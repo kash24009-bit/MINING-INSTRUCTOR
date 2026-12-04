@@ -311,7 +311,7 @@ def cmd_save(a):
     branch = sh(["git", "rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip()
     latest_index(branch)
     sh(["git", "add", "-A", "--", ".", ":!work"])
-    changed = sh(["git", "diff", "--cached", "--name-only"]).stdout.split()
+    changed = [c for c in sh(["git", "diff", "--cached", "--name-only", "-z"]).stdout.split("\0") if c]  # names may hold spaces
     sh(["git", "commit", "-q", "-m", f"MI | {a.message}"])
     pushed = "not pushed (--no-push)"
     if not a.no_push:
