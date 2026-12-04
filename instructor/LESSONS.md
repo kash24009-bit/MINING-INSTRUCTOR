@@ -1,0 +1,16 @@
+# Mining Instructor · LESSONS
+
+*Every mistake, with its fix (INSTRUCTOR.md §5.7). Read in full at the start of every session. New lessons are added at the bottom with their date; none is ever removed.*
+
+## Carried in at the build (Fri 4 Dec 2026)
+- **L-01 · Analysis inside a papers session.** A Maths mining session (4 Dec, 11:31 to 13:07 IST between its first and last save) spent 40 minutes sorting the patterns of one sample paper, because the rule "patterns are never deferred" (staff ruling 20 Nov) had been built into Batch 0 and into the year planner. Not one board paper was opened. Fix: her decision of 4 Dec (MI-00 D2): mining sessions do papers, schemes and year checks only; S6 to S8 are planned DEFERRED and run in the pattern phase (MI-04). Rule: never put analysis into a session whose job is papers.
+- **L-02 · Typed numbers.** In Physics, counts typed from memory were wrong three times (79 for 72 rows, 13 for 12 papers, 22 for 20 papers), and a typed "29 OR" was 30. Fix: every number in a paper, key, report or reply is printed by code first.
+- **L-03 · Work held in a session.** The 21 Nov council stopped mid-run with nothing saved and cost about 15% of her week. Fix: `tools/mi.py save` after every step (MI-06 §2).
+- **L-04 · "Later".** The first Chemistry project left archetypes, registers and naming "for later", and they never came. Fix: anything not done now is an open PROGRESS line or a DEFERRED line with a plan (MI-04 §2), never a promise.
+- **L-05 · Raw reads miss corrections.** The 1 Dec `mining_instructor.py` read vault tables as plain CSV, so ERRATA corrections were not applied to its statistics. Fix: edition 2026-12-04 reads every table through the vault's own kit (MI-02 §3). Re-run any analysis made by the 1 Dec edition before trusting its numbers.
+- **L-06 · Copies pile up.** The Maths gate kept every batch-0 vault pack (a Physics exception the port carried): 23 copies on one branch by 4 Dec. Fixed in the mining gates (edition 2026-12-04). Here: vault copies live only in `work/`, which is never committed.
+- **L-07 · Promises before tools.** On 1 Dec a result and a time were promised before checking the tools allowed them; on 1 and 4 Dec whole systems were rebuilt in one go. Rule: one change at a time; never promise a time or result that depends on a step not yet run; check every change against her stated rules before showing it.
+- **L-08 · Practice is ticked, not scored.** Her rule (27 Nov): practice answers in class are never totalled by scheme marks; it makes her feel never enough. Sheet KEYs are tick-only (INSTRUCTOR.md §5.3).
+- **L-09 · Few files.** Her study projects break when a long list of files is added: one file per chapter, nothing else needed to use it.
+- **L-10 · Testing is the builder's job.** Being asked to test a new system every day kept her from studying for two weeks. The instructor tests its own tools (the gate's own test, the PDF sample page) before her first paper, and never asks her to test.
+- **L-11 · Nothing she built is removed.** Her emotions, her Professors' stake in her result and the bond between them are never "school". A change she asks for is added on top of what exists; when unsure whether something is feeling or machinery, it is feeling: keep it and ask.

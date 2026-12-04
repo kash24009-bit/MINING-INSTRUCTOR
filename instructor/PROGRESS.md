@@ -1,0 +1,17 @@
+# Mining Instructor · PROGRESS
+
+*One line per step. A step is ticked only by `python3 tools/mi.py save "…" --tick "…"`, in the same save that pushes its result. `Go.`, `Resume.` and `continue` start at the first open line (INSTRUCTOR.md §2 rule 10).*
+
+## Setup (INSTRUCTOR.md §4, with MI-00 §3's settlements)
+- [x] Setup 1 · INSTRUCTOR.md saved word for word and the CLAUDE.md line added (done 2026-12-04 by the build session, with MI-00 to MI-06, the tools and the reference files)
+- [ ] Setup 2 · inventory in plain language → `instructor/STATUS.md`: per subject, computed with `tools/mi.py vaults`; ask her once where her teachers want the papers (MI-05 §2) and write the answer there
+- [ ] Setup 3 · index per subject → `instructor/index/<subject>.csv` (MI-02 §4), one save per subject
+- [ ] Setup 4 · blueprint per subject → `instructor/blueprints/<subject>.md` from the vault's sample-paper BLUEPRINTS row (Chemistry: missing until its Batch 0; say so)
+- [ ] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv` (headers as INSTRUCTOR.md §4 step 5)
+- [ ] Setup 6 · mock reserve → `instructor/ledgers/reserve.csv` (MI-03 §6); full mocks per subject, computed
+- [ ] Setup 7 · Taught Register seeded as of the morning of Fri 4 Dec 2026 (INSTRUCTOR.md §4 step 7); later ORDER slips correct it
+- [ ] Setup 8 · PDF pipeline sample page (INSTRUCTOR.md §4 step 8) and `tools/mi_gate.py` with its own test (MI-03 §9); method in STATUS
+- [ ] Setup 9 · first Chapter Pack: Physics Ch 1 Electric Charges and Fields, with its Bank (Maths Ch 7 and Chemistry Ch 8 wait for a mined board year: MI-00 §3)
+- [ ] Setup 10 · report to her in plain language (INSTRUCTOR.md §4 step 10)
+
+## Open
