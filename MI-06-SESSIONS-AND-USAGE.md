@@ -3,7 +3,7 @@
 *Her rule (22 Nov 2026): every step's result is written to the repository the moment it finishes, never only at the end and never only on a session's own disk. Her word (4 Dec 2026): "we don't have that much money and time."*
 
 ## 1 · Boot (every session, before anything else)
-1. `python3 tools/mi.py boot`. It fetches every branch, finds the newest saved state (the highest `instructor/SAVED.txt` stamp), copies `instructor/`, `papers/`, `packs/`, `analysis/` and `figures/` from it into this session's branch, commits that as "carry forward", and prints the open PROGRESS lines and the number of LESSONS. If it fails, say so in one line and work from the files on this branch.
+1. `python3 tools/mi.py boot`. It fetches every branch, finds the newest saved state (the highest `instructor/SAVED.txt` stamp), copies `instructor/` (with the instructor's own code in `instructor/tools/`), `papers/`, `packs/`, `analysis/` and `figures/` from it into this session's branch, commits that as "carry forward", and prints the open PROGRESS lines and the number of LESSONS. If it fails, say so in one line and work from the files on this branch.
 2. Read, in one batch: CLAUDE.md, INSTRUCTOR.md, MI-00, this file, `instructor/LESSONS.md`, the open PROGRESS lines. Nothing else until a command needs it, and then only the cited section.
 3. `python3 tools/mi.py vaults` only when the command needs mined data (most do; filing an ORDER doesn't).
 

@@ -10,7 +10,7 @@
 - [ ] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv` (headers as INSTRUCTOR.md §4 step 5)
 - [ ] Setup 6 · mock reserve → `instructor/ledgers/reserve.csv` (MI-03 §6); full mocks per subject, computed
 - [ ] Setup 7 · Taught Register seeded as of the morning of Fri 4 Dec 2026 (INSTRUCTOR.md §4 step 7); later ORDER slips correct it
-- [ ] Setup 8 · PDF pipeline sample page (INSTRUCTOR.md §4 step 8) and `tools/mi_gate.py` with its own test (MI-03 §9); method in STATUS
+- [ ] Setup 8 · PDF pipeline sample page (INSTRUCTOR.md §4 step 8) and `instructor/tools/mi_gate.py` with its own test (MI-03 §9); code in `instructor/tools/`, method in STATUS
 - [ ] Setup 9 · first Chapter Pack: Physics Ch 1 Electric Charges and Fields, with its Bank (Maths Ch 7 and Chemistry Ch 8 wait for a mined board year: MI-00 §3)
 - [ ] Setup 10 · report to her in plain language (INSTRUCTOR.md §4 step 10)
 

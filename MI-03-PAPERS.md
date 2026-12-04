@@ -44,7 +44,7 @@ Exactly INSTRUCTOR.md §5.4, §5.5, §5.6. A mock uses the reserve only and the 
 - **The prediction paper**: a full mock to the blueprint built around the high-confidence patterns, titled "Prediction paper: probabilities, not promises". It may use reserve items, because it is a mock.
 - Never "this will come". Never a reason to skip any part of the syllabus (INSTRUCTOR.md §2 rule 9).
 
-## 9 · The gate: every paper, before it goes out (INSTRUCTOR.md §5.7, as code: `tools/mi_gate.py`)
+## 9 · The gate: every paper, before it goes out (INSTRUCTOR.md §5.7, as code: `instructor/tools/mi_gate.py`)
 Built and tested at setup (PROGRESS setup step 8); until it passes its own test, no paper goes out. It reads the paper's plan file, the KEY and the ledgers, and prints PASS or FAIL per line:
 1. The marks add up exactly to the spec's total; section counts and marks match the spec or the blueprint.
 2. Every item has a real uid present in the loaded vault (or in `ncert.csv`) and a label in the right format.
@@ -61,5 +61,5 @@ Fix every FAIL at its cause, run the gate again, then deliver. Every mistake goe
 
 ## 10 · Files and the PDF
 - Names and places exactly as INSTRUCTOR.md §3.3 (`papers/<YYYY-MM-DD>/…`, a PDF plus a Markdown copy, each KEY separate; packs in `packs/`). The custom test, the practice sheet and the predictions use the names in §7 and §8.
-- The PDF pipeline is built once at setup (INSTRUCTOR.md §4 step 8): A4, print-ready, stacked fractions, integrals, vectors, chemical equations with conditions over the arrow, cropped figures. Its method is written in `instructor/STATUS.md` and reused by every paper. Text extraction of each PDF after building is part of the gate (§9 line 10).
+- The PDF pipeline is built once at setup (INSTRUCTOR.md §4 step 8): A4, print-ready, stacked fractions, integrals, vectors, chemical equations with conditions over the arrow, cropped figures. Its code lives in `instructor/tools/` (carried forward by `tools/mi.py boot` like every other file the instructor makes), its method is written in `instructor/STATUS.md`, and it is reused by every paper. Text extraction of each PDF after building is part of the gate (§9 line 10).
 - After delivering, append every served item to `instructor/ledgers/served.csv` (date, paper, uid, label, marks) in the same save as the paper.
