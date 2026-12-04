@@ -15,7 +15,7 @@ For each subject and each year: **S6** gives every mined row its pattern code (t
 ## 3 · The analysis (`tools/mining_instructor.py`, from the 1 Dec instructor)
 The method, the categories and the eleven checks are `reference/MINING-INSTRUCTOR.md` §3 to §8, unchanged. Here it runs on a vault that `tools/mi.py vaults` loaded:
 1. `python3 tools/mining_instructor.py --vault work/vaults/<SUB> gate [--preview]`
-2. `python3 tools/mining_instructor.py --vault work/vaults/<SUB> --out analysis/<SUB> analyse [--preview]` then `python3 tools/mi.py save "Analyse <SUB>" --tick "Analyse <SUB>"`.
+2. `python3 tools/mining_instructor.py --vault work/vaults/<SUB> --out analysis/<SUB> analyse [--preview]` then `python3 tools/mi.py save "Analyse <SUB>: analysed"` (add `--tick "<text>"` only when an open PROGRESS line names this analysis; `save` refuses a tick that matches no open line).
 3. Read `analysis/<SUB>/INSTRUCTOR-REPORT.md` and `INSTRUCTOR-CALIBRATION.md`; `grep` the CSVs and `show <code>`; never read a CSV whole.
 4. Write `analysis/<SUB>/INSTRUCTOR-NOTES.md` (at most 40 lines: faults as `Fix: …` lines with row ids, also copied to `instructor/FIX-FOR-MINER.md`; the five things she must not miss; what the watch list and the yearly tweaks mean for 2027).
 5. `python3 tools/mining_instructor.py --vault work/vaults/<SUB> --out analysis/<SUB> check`; a FAIL is fixed at its cause and `analyse` and `check` run once more; that is the only second run. Save.
