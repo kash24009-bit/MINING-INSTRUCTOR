@@ -12,8 +12,12 @@ from mi import load_table
 SUBJ = {'PHY': 'Physics', 'MAT': 'Maths', 'CHE': 'Chemistry'}
 TWIST = {'MCQ': 'MCQ', 'AR': 'assertion–reason', 'NUM': 'numerical', 'DRV': 'derivation / show that', 'DEF': 'define or state',
          'CON': 'explain or give reason', 'DGM': 'draw', 'GRF': 'graph', 'PRD': 'predict how it changes', 'CMP': 'compare or distinguish',
-         'APP': 'application', 'PRF': 'proof'}
+         'APP': 'application', 'PRF': 'proof', 'CNV': 'conversion', 'RXN': 'reaction / product', 'STR': 'structure',
+         'DST': 'distinguishing test', 'ORD': 'arrange in order', 'NRX': 'named reaction'}
+STEPS = {}
+BYID = {}
 TODAY = '2026-12-07'
+NOTE = {'PHY': '; the 2022 papers were Term 2 and compartment papers without it'}
 
 
 def fnum(x):
@@ -44,7 +48,14 @@ def label(r):
 
 
 def marks(r):
-    return fnum(r['marks_part']) if r['marks_part'] else fnum(r['q_marks_printed'])
+    # a part's own marks: printed for the part, else the sum of its scheme lines, else (a whole question) the printed marks
+    if r['marks_part']:
+        return fnum(r['marks_part'])
+    if r['part'] and r['rel'] != 'origin' and r['rel_to'] in BYID:  # a copy in another set: its original's marks
+        return marks(BYID[r['rel_to']])
+    if r['part'] and STEPS.get(r['instance_id']):
+        return sum(fnum(x['marks']) for x in STEPS[r['instance_id']])
+    return fnum(r['q_marks_printed'])
 
 
 def clean(t):
@@ -65,9 +76,14 @@ def build(sub, ch, chname):
         steps[s['instance_id']].append(s)
     for k in steps:
         steps[k].sort(key=lambda s: fnum(s['step_no']))
+    STEPS.clear(); STEPS.update(steps)
+    BYID.clear(); BYID.update({r['instance_id']: r for r in I})
+    if sub == 'MAT':
+        TWIST['NUM'] = 'evaluate or solve'
     res = {r['uid'] for r in csv.DictReader(open(os.path.join(ROOT, 'instructor/ledgers/reserve.csv'), encoding='utf-8')) if r['subject'] == sub}
     ideas = list(csv.DictReader(open(os.path.join(ROOT, f'instructor/packs/{sub}-CH{ch}-ideas.csv'), encoding='utf-8')))
-    code2idea = {c: int(r['idea_no']) for r in ideas for c in r['codes'].split()}
+    code2idea = {c: int(r['idea_no']) for r in ideas for c in (r.get('codes') or '').split()}
+    kw_rules = [(int(r['idea_no']), set((r.get('topics') or '').split()), re.compile(r['keywords'], re.I) if (r.get('keywords') or '').strip() else None) for r in ideas]
     chance = {}
     ap = os.path.join(ROOT, f'analysis/{sub}/chapters/CH{ch}.md')
     if os.path.exists(ap):
@@ -123,11 +139,14 @@ def build(sub, ch, chname):
 
     # chapter weight per main paper, OR options counted once (side B left out)
     per_paper = defaultdict(float)
-    seen_q = set()
+    per_or = defaultdict(float)
     for r in board:
-        if r['exam'] != 'MAIN' or r['side'] == 'B' or vi_paper(r):
+        if r['exam'] != 'MAIN' or vi_paper(r):
             continue
-        per_paper[r['paper_id']] += marks(r)
+        if r['side'] == 'B':
+            per_or[r['paper_id']] += marks(r)
+        else:
+            per_paper[r['paper_id']] += marks(r)
     by_year = defaultdict(list)
     for r in I:  # every regular main paper of the year, with or without this chapter
         if r['exam'] == 'MAIN' and not vi_paper(r) and r['year'] in years_ch:
@@ -136,13 +155,27 @@ def build(sub, ch, chname):
     for y in sorted(by_year):
         ps = sorted(set(by_year[y]))
         avg = sum(per_paper[p] for p in ps) / len(ps)
-        weight.append(f"{y}: {fmt(round(avg, 1))} marks a paper ({len(ps)} papers)")
+        aor = sum(per_or[p] for p in ps) / len(ps)
+        weight.append(f"{y}: {fmt(round(avg, 1))} marks a paper" + (f" + {fmt(round(aor, 1))} in OR options" if aor else "") + f" ({len(ps)} papers)")
 
     # per idea data
     D = defaultdict(list)
     other = []
-    for r in origin:
+    def place(r):
         i = code2idea.get(code(r))
+        if i:
+            return i
+        txt = clean(r['stem']) + ' ' + clean(r['options']) + ' ' + ' '.join(clean(x['step_text']) for x in steps[r['instance_id']])
+        for n, tps, rx in kw_rules:  # keyword ideas first, inside their topics
+            if rx and (not tps or r['topic_id'] in tps) and rx.search(txt):
+                return n
+        for n, tps, rx in kw_rules:  # then the topic's catch-all idea
+            if not rx and r['topic_id'] in tps:
+                return n
+        return None
+
+    for r in origin:
+        i = place(r)
         (D[i] if i else other).append(r)
 
     out = []
@@ -150,24 +183,36 @@ def build(sub, ch, chname):
     n_res_ch = sum(1 for r in origin if reserved(r))
     w(f"# {SUBJ[sub]} · Chapter {int(ch)} · {chname} · Chapter Pack")
     w("")
-    w(f"*For Professor {SUBJ[sub]}. Built by the Mining Instructor on Mon 7 Dec 2026 from the mined vault (batch {open(os.path.join(ROOT, f'work/vaults/{sub}/SOURCE.txt')).read().split('PHY-VAULT-B')[1][:2] if sub == 'PHY' else ''}). "
-      f"Every number below is computed from the vault by code. Question text and scheme lines are copied word for word; anything the instructor wrote itself is marked. Taught in NCERT order: when you reach §1.x, Pack §1.x is here.*")
+    src = open(os.path.join(ROOT, f'work/vaults/{sub}/SOURCE.txt')).read()
+    bno = re.search(r'VAULT-B(\d+)', src).group(1)
+    w(f"*For Professor {SUBJ[sub]}. Built by the Mining Instructor on Mon 7 Dec 2026 from the mined vault (batch {bno}). "
+      f"Every number below is computed from the vault by code. Question text and scheme lines are copied word for word; anything the instructor wrote itself is marked. Taught in NCERT order: when you reach §{int(ch)}.x, Pack §{int(ch)}.x is here.*")
     w("")
     w("## Header")
-    w(f"- **Based on {len(years_all)} mined board years ({years_all[0]}–{years_all[-1]}), {len(papers_all)} board papers (main and compartment, every set).** "
-      f"This chapter appears in {len(years_ch)} of them ({', '.join(years_ch)}; the 2022 papers were Term 2 and compartment papers without it), in {len(papers_ch)} papers; "
+    yr_txt = years_all[0] if len(years_all) == 1 else f"{years_all[0]}–{years_all[-1]}"
+    w(f"- **Based on {len(years_all)} mined board year{'s' if len(years_all) != 1 else ''} ({yr_txt}), {len(papers_all)} board papers (main and compartment, every set).** "
+      f"This chapter appears in {len(years_ch)} of them ({', '.join(years_ch)}){NOTE.get(sub, '')}, in {len(papers_ch)} papers; "
       f"plus the sample papers {', '.join(sqp_name(y) for y in sqps)}.")
-    w(f"- **Weight (main papers, average marks of this chapter per paper, an OR counted once):** " + " · ".join(weight) + ".")
+    w(f"- **Weight (regular main papers, average marks of this chapter per paper; the side of an internal choice you may skip is shown apart as \"in OR options\"):** " + " · ".join(weight) + ".")
     tc = Counter(r['q_type'] for r in origin if r['exam'] != 'SQP' and regular(r))
     w("- **Most-asked question types (board askings, OR options included):** " + " · ".join(f"{TWIST.get(t, t)} {n}" for t, n in tc.most_common(6)) + ".")
     top = sorted(((len([r for r in D[int(x['idea_no'])] if r['exam'] != 'SQP' and regular(r)]), x) for x in ideas), key=lambda t: -t[0])[:6]
     w("- **Most-asked ideas:** " + " · ".join(f"{x['idea']} ({n})" for n, x in top) + ".")
     zero = [x['idea'] for x in ideas if not [r for r in D[int(x['idea_no'])] if r['exam'] != 'SQP' and regular(r)]]
     w("- **Not asked in the mined board years (" + ", ".join(years_ch) + "):** " + ("; ".join(zero) if zero else "every idea below has been asked at least once") + ".")
-    w(f"- **Reserved for mocks: don't use.** {n_res_ch} rows of this chapter sit in the 10 reserved board papers (2026: every series; 2025: series 55/1, 55/2, 55/4, 55/5, 55/6). They are counted in every number here and never quoted.")
+    if res:
+        rp = sorted({(r['year'], r['series']) for r in csv.DictReader(open(os.path.join(ROOT, 'instructor/ledgers/reserve.csv'), encoding='utf-8')) if r['subject'] == sub})
+        w(f"- **Reserved for mocks: don't use.** {n_res_ch} questions of this chapter sit in the {len(rp)} reserved board papers ({', '.join(y + ' ' + s_ for y, s_ in rp)}). They are counted in every number here and never quoted.")
+    else:
+        w(f"- **Mock reserve:** none yet for {SUBJ[sub]}. Only one board year is mined, so this Pack quotes the 2026 papers (MI-00 D11); every quoted question is logged and kept out of the future reserve, which will take the newest papers no Pack has quoted.")
+    if not any(code(r) in code2idea for r in origin):
+        w("- **How questions were placed under ideas:** this subject's pattern phase has not run yet, so the instructor placed each question by its syllabus topic and the words of its question and scheme. If a question sits under the wrong idea, say so in an ORDER `need:` line and the next build fixes it.")
     w("- **Star lines and NCERT exercises:** the NCERT PDF is not yet in a repository, so NCERT page anchors are not mapped (MI-00 D12). Section numbers follow the rationalised NCERT printing; your own NCERT copy wins if a number differs.")
     w("- **VI paper** = CBSE's paper for visually-impaired candidates: its own questions are real board questions but no regular candidate sat them, so they are counted apart (\"+n only in the VI paper\").")
-    w("- **How to read a 2027 watch line:** the chance is the backtested preview chance of the pattern appearing (tested on 2024, 2025, 2026); high ≥ 45%, medium 30–44%, low below 30%. Probabilities, not promises: no idea is ever skipped for a low line.")
+    if not chance:
+        w("- **2027 watch:** not estimated yet: with one mined year there is nothing to backtest. Where an idea is in the 2026-27 sample paper, its line says so: that is the paper the board tends to follow. Probabilities, not promises: no idea is ever skipped.")
+    else:
+        w("- **How to read a 2027 watch line:** the chance is the backtested preview chance of the pattern appearing (tested on 2024, 2025, 2026); high ≥ 45%, medium 30–44%, low below 30%. Probabilities, not promises: no idea is ever skipped for a low line.")
     w("")
 
     sec_done = None
@@ -183,12 +228,13 @@ def build(sub, ch, chname):
         sq = [r for r in rows if r['exam'] == 'SQP']
         yrs = sorted({r['year'] for r in brd})
         st = sets_of([r['instance_id'] for r in brd])
-        mk = sum(marks(r) for r in brd if r['side'] != 'B')
+        mk = sum(marks(r) for r in brd if r['side'] != 'B') or sum(marks(r) for r in brd)
         w(f"### Idea {n} · {x['idea']}")
         ch_ = [chance[c] for c in x['codes'].split() if c in chance]
         hi = max(ch_) if ch_ else None
         watch = (f" · **2027 watch: {'high' if hi >= 45 else 'medium' if hi >= 30 else 'low'}** ({hi}%, preview backtest)" if hi is not None
-                 else " · **2027 watch: low** (no backtested chance yet)")
+                 else (" · **2027 watch: not estimated yet** (one mined year" + ("; it is in the 2026-27 sample paper, the paper the board tends to follow" if any(r['exam'] == 'SQP' and r['year'] == '2027' for r in rows) else "") + ")" if len(years_ch) < 2
+                       else " · **2027 watch: low** (no backtested chance yet)"))
         if brd:
             w(f"- **Weight:** asked {len(brd)}× in {len(yrs)} of {len(years_ch)} years ({', '.join(yrs)}) · {len(st)} paper{'s' if len(st) != 1 else ''} with the sets · {fmt(mk)} mark{'s' if mk != 1 else ''}"
               + (f" · +{len(vio)} only in the VI paper" if vio else "") + (f" · sample papers {len(sq)}" if sq else "") + watch + ".")
@@ -261,7 +307,11 @@ def build(sub, ch, chname):
             if k:
                 lock.append((k, r['name']))
     lock.sort(key=lambda t: -t[0])
-    w("**The lock list the board has actually asked, ranked by regular-paper askings (2023–2026):** " + " · ".join(f"{nm} ({k})" for k, nm in lock[:14]) + ".")
+    if lock:
+        w(f"**The lock list the board has actually asked, ranked by regular-paper askings ({years_ch[0]}–{years_ch[-1]}):** " + " · ".join(f"{nm} ({k})" for k, nm in lock[:14]) + ".")
+    else:
+        rk = sorted(((len([r for r in D[int(x['idea_no'])] if r['exam'] != 'SQP' and regular(r)]), x['idea']) for x in ideas), key=lambda t: -t[0])
+        w(f"**Ideas ranked by regular-paper askings ({', '.join(years_ch)}):** " + " · ".join(f"{nm} ({k})" for k, nm in rk if k) + ".")
     w("")
     mcq = []
     for c, r in RG.items():
@@ -269,10 +319,21 @@ def build(sub, ch, chname):
             k = len([o for o in origin if code(o) == c])
             mcq.append((k, r['name'], clean(r['traps'])))
     mcq.sort(key=lambda t: -t[0])
-    w("**MCQ and assertion–reason traps the schemes record:** " + " · ".join(f"{nm}: {t}" for k, nm, t in mcq[:8]) + ".")
+    if mcq:
+        w("**MCQ and assertion–reason traps the schemes record:** " + " · ".join(f"{nm}: {t}" for k, nm, t in mcq[:8]) + ".")
+    else:
+        w(f"**MCQ and assertion–reason:** {len([r for r in origin if r['q_type'] in ('MCQ', 'AR') and r['exam'] != 'SQP' and regular(r)])} board askings; the trap patterns (the wrong options the board favours) are written in the pattern phase, not yet run for {SUBJ[sub]}. Every one is in the Bank with its key.")
     w("")
     drv = sorted({RG[c]['name'] for c in RG if RG[c]['chapter'] == ch and RG[c]['q_type'] == 'DRV' and RG[c]['status'] == 'VERIFIED'})
-    w("**Derivations the board has set (no syllabus limit is printed on them for 2026-27):** " + " · ".join(drv) + ".")
+    if drv:
+        w("**Derivations the board has set (no syllabus limit is printed on them for 2026-27):** " + " · ".join(drv) + ".")
+    syl = [r for r in load_table(sub, 'j/SYLLABUS.csv') if r['chapter'] == ch]
+    lim = [r for r in syl if clean(r.get('limitation', ''))]
+    if lim:
+        w("**Syllabus limits for 2026-27:** " + " · ".join(f"{clean(r['topic'])}: {clean(r['limitation'])}" for r in lim) + ".")
+    dl = [r for r in syl if r['status'] != 'IN']
+    if dl:
+        w("**Deleted or doubtful for 2026-27 (never taught from here):** " + " · ".join(f"{clean(r['topic'])} ({r['status']})" for r in dl) + ".")
     w("")
     tm = Counter((TWIST.get(r['q_type'], r['q_type']), fmt(fnum(r['q_marks_printed']))) for r in origin if r['exam'] != 'SQP' and regular(r))
     w("**Question types, by the marks of the question they sat in (regular board askings; a part of a 5-mark question counts under 5):** " + " · ".join(f"{t} in a {m}-mark question ×{n}" for (t, m), n in sorted(tm.items(), key=lambda kv: -kv[1])[:14]) + ".")
