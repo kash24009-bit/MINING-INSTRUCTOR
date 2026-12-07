@@ -4,14 +4,16 @@
 
 ## Setup (INSTRUCTOR.md §4, with MI-00 §3's settlements)
 - [x] Setup 1 · INSTRUCTOR.md saved word for word and the CLAUDE.md line added (done 2026-12-04 by the build session, with MI-00 to MI-06, the tools and the reference files)
+- [x] Setup 1b · the 7 Dec edition saved (INSTRUCTOR.md with every 4 Dec detail kept; MI-00 D8–D12; MI-07; both old texts in `reference/`) (saved 2026-12-07T04:25:28Z)
 - [ ] Setup 2 · inventory in plain language → `instructor/STATUS.md`: per subject, computed with `tools/mi.py vaults`; ask her once where her teachers want the papers (MI-05 §2) and write the answer there
 - [ ] Setup 3 · index per subject → `instructor/index/<subject>.csv` (MI-02 §4), one save per subject
 - [ ] Setup 4 · blueprint per subject → `instructor/blueprints/<subject>.md` from the vault's sample-paper BLUEPRINTS row (Chemistry: missing until its Batch 0; say so)
-- [ ] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv` (headers as INSTRUCTOR.md §4 step 5)
+- [ ] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv`, `staff.csv`, `league.csv`, `pack_used.csv` (headers as INSTRUCTOR.md §4 step 5, MI-07 §1)
 - [ ] Setup 6 · mock reserve → `instructor/ledgers/reserve.csv` (MI-03 §6); full mocks per subject, computed
 - [ ] Setup 7 · Taught Register seeded as of the morning of Fri 4 Dec 2026 (INSTRUCTOR.md §4 step 7); later ORDER slips correct it
 - [ ] Setup 8 · PDF pipeline sample page (INSTRUCTOR.md §4 step 8) and `instructor/tools/mi_gate.py` with its own test (MI-03 §9); code in `instructor/tools/`, method in STATUS
-- [ ] Setup 9 · first Chapter Pack: Physics Ch 1 Electric Charges and Fields, with its Bank (Maths Ch 7 and Chemistry Ch 8 wait for a mined board year: MI-00 §3)
+- [ ] Setup 9 · first Chapter Packs (INSTRUCTOR.md §6.1, MI-07), each with its Bank, in order: Physics Ch 1 Electric Charges and Fields → Maths Ch 7 Integrals → Chemistry Ch 8 Aldehydes, Ketones and Carboxylic Acids (MI-00 D10: from what is held, "based on <N> years")
+- [ ] Setup 9b · next Packs, one chapter ahead of teaching in each subject (Physics Ch 2, Maths Ch 8, Chemistry Ch 9 unless an ORDER names another)
 - [ ] Setup 10 · report to her in plain language (INSTRUCTOR.md §4 step 10)
 
 ## Open

@@ -255,7 +255,7 @@ def cmd_boot(a):
             if sh(["git", "cat-file", "-e", f"{best[1]}:{d}"], check=False).returncode == 0:
                 sh(["git", "checkout", best[1], "--", d])
                 moved.append(d)
-        sh(["git", "add", "-A", "--", "."] + [f":!{x}" for x in ("work",)])
+        sh(["git", "add", "-A", "--", "."])  # work/ is in .gitignore (L-14)
         sh(["git", "commit", "-q", "-m", f"MI | carry forward from {best[1]} (saved {best[0]})"], check=False)
         print(f"BOOT: carried forward {', '.join(moved)} from {best[1]} (saved {best[0]}); this branch had {here or 'nothing saved'}")
     else:
@@ -310,7 +310,7 @@ def cmd_save(a):
         f.write(f"{stamp}\n{a.message}\n")
     branch = sh(["git", "rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip()
     latest_index(branch)
-    sh(["git", "add", "-A", "--", ".", ":!work"])
+    sh(["git", "add", "-A", "--", "."])  # work/ is in .gitignore; an explicit :!work pathspec fails once work/ exists (L-14)
     changed = [c for c in sh(["git", "diff", "--cached", "--name-only", "-z"]).stdout.split("\0") if c]  # names may hold spaces
     sh(["git", "commit", "-q", "-m", f"MI | {a.message}"])
     pushed = "not pushed (--no-push)"

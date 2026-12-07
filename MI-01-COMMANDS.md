@@ -31,7 +31,8 @@
 ## 3 · For her Professors
 | She types | The instructor does |
 |---|---|
-| `Pack Maths ch 7.` | The Chapter Pack (INSTRUCTOR.md §6.1, ≤ 15 KB) and the Chapter Bank beside it (MI-00 §3). |
+| `Pack Maths ch 7.` · "make the pack for physics chapter 1" | The Chapter Pack (INSTRUCTOR.md §6.1, about 30 KB, NCERT teaching order, the board lens per idea) and the Chapter Bank beside it, built by `MI-07-CHAPTER-PACKS.md` (MI-00 D10). |
+| `Update pack Physics ch 1.` | The Pack rebuilt from its saved idea map with the newest mined years (MI-07 §3). |
 | `Watchlist Chemistry.` | `instructor/predictions/<subject>.md` brought up to date (INSTRUCTOR.md §6.2). |
 | `Weekly report.` | INSTRUCTOR.md §6.4 (normally Saturday night's BUILD). |
 | `Model answers Physics ch 9.` · `Value points …` · `Command words.` | INSTRUCTOR.md §6.3's libraries, for one chapter or one subject. |

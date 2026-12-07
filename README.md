@@ -26,6 +26,7 @@ Her Professors' prompt is `INSTRUCTOR.md`, word for word. Her decisions of 4 Dec
 | `MI-04-PATTERNS-AND-ANALYSIS.md` | The pattern phase after the papers are mined, and the analysis tool |
 | `MI-05-DELIVERY.md` | Where her papers go, and the links |
 | `MI-06-SESSIONS-AND-USAGE.md` | Boot, saving every step, resuming, lean usage |
+| `MI-07-CHAPTER-PACKS.md` | How a Chapter Pack and its Bank are built and updated (7 Dec 2026) |
 | `instructor/PROGRESS.md` · `instructor/LESSONS.md` | Every step, ticked when saved · every mistake with its fix |
 | `tools/mi.py` | Boot (carry the newest saved work forward), load the vaults read only, read tables with corrections, read a custom-test format, save and push |
 | `tools/mining_instructor.py` | The pattern sort, backtested chances and 2027 map (edition 2026-12-04: corrections applied) |
