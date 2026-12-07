@@ -1,2 +1,2 @@
-2026-12-05T04:33:19Z
-Practice Sheet Maths Ch 5 Differentiation only, with KEY and plan
+2026-12-07T04:25:42Z
+7 Dec edition of the instructions: INSTRUCTOR.md merged (nothing from 4 Dec removed), MI-00 D8-D12, MI-07 pack method, old texts in reference/; save fixed (L-14)

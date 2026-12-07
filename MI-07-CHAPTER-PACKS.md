@@ -1,0 +1,27 @@
+# MI-07 · How a Chapter Pack is built
+
+*Written Mon 7 Dec 2026 (MI-00 D9–D12). The Pack is the fuel of every class: her Professors take every board fact they teach from it and never from memory (INSTRUCTOR.md §1, §6.1). Read this file whenever a Pack or a Bank is built or updated.*
+
+## 1 · What goes out
+| File | What it is | Where she puts it |
+|---|---|---|
+| `packs/<Subject> Ch <nn> Chapter Pack.md` | The board lens of the chapter, in NCERT teaching order, at most about 30 KB (INSTRUCTOR.md §6.1) | That subject's project knowledge (one file per chapter: LESSONS L-09) |
+| `packs/<Subject> Ch <nn> Chapter Bank.md` | Every usable board question of the chapter with its scheme lines word for word, grouped by idea | Only if a Professor asks |
+| `instructor/packs/<SUB>-CH<nn>-ideas.csv` | The idea map the Pack was built from: idea, NCERT section, topic_id, pattern codes | Stays here; the next update starts from it |
+| `instructor/ledgers/pack_used.csv` | Every uid a Pack or Bank quotes (date, pack, uid) | Stays here; such a uid never enters the reserve (MI-00 D11) |
+
+## 2 · The steps (each ends in `python3 tools/mi.py save`)
+1. **Load** the subject's vault (`tools/mi.py vaults`) and the reserve (`instructor/ledgers/reserve.csv`; if it doesn't exist yet for that subject, build that subject's part of it first, MI-00 D11).
+2. **The idea map.** List the chapter's NCERT sections in teaching order and, inside each, its ideas (each definition, law, derivation, reaction, formula, graph, theorem or method), named as NCERT names them. Map every vault row of the chapter to one idea: through its `topic_id` (SYLLABUS names), its pattern code where the pattern phase has run (`j/CLASSIFY.csv`, VERIFIED codes only), and its stem. A row that fits no idea is listed under "other" and counted, never dropped. Save the map.
+3. **Compute every number by code** (weights, years, sets, marks, types, twists, chances): per idea, over origin rows only (shuffles and variants are the same question; they add sets, not new askings); visually-impaired alternatives (`vi_alt = y`) never counted; deleted-syllabus rows counted separately and never shown as teaching items. Every count printed with its base: "asked in <k> of <N> mined years (<which>), <s> papers, <m> marks in all".
+4. **Choose the quoted items.** For each idea: the model question (the best representative unreserved board question with PRINTED scheme lines; prefer the newest unreserved, a full-mark answer the board has marked), one real example per twist (simplest first), and a twin lineup of two or three versions. Never a reserved row; never a row whose paper is quarantined; never a deleted-syllabus row. Write every quoted uid to `pack_used.csv`.
+5. **Write the Pack** in the order of INSTRUCTOR.md §6.1: the header; per section, per idea, the eleven points (a point with no evidence says so in one line: "not asked in the mined years (<which>)"); per piece, the practice set; per chapter, the ranked lock list, the MCQ and assertion–reason trap patterns, the derivations with their syllabus limits, the question types with their marks. Question text and scheme lines are copied from the vault word for word; anything the instructor wrote itself (a full-mark layout where the scheme gives only the points) is marked "layout by the instructor".
+6. **The Bank:** every usable board question of the chapter, grouped by idea, each with its label, marks and scheme lines word for word; reserved questions listed by uid only, "reserved for mocks: don't use".
+7. **The gate (INSTRUCTOR.md §5.7) as code:** every quoted uid real and unreserved; every count carries its base; no "never asked"; no deleted-syllabus item taught; every figure-dependent question either carries its figure or says "figure in the paper: ask the instructor" and is not set as practice; size about 30 KB or less; the file renders as Markdown.
+8. **Deliver:** save, and tell her in two lines: the file, its link, "add it to your <Subject> project".
+
+## 3 · Updating a Pack
+When a new year is mined: re-run steps 1–3 and 7 from the saved idea map, add the new evidence, bump "based on", and say in the reply which ideas changed their 2027 watch. When a Professor's `need:` line asks for something a Pack lacks, add it in the next BUILD.
+
+## 4 · What a Pack never holds
+A reserved question's wording or answer; an invented or altered question; a number typed by hand; a prediction without its evidence and confidence; NCERT text from memory (MI-00 D12); a lesson (teaching is the Professors' work; the Pack gives them the board's facts).
