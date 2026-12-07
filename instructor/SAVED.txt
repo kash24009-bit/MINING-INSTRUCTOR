@@ -1,2 +1,2 @@
-2026-12-07T04:27:42Z
-Physics mock reserve: 10 whole board papers (2026 all five series, 2025 series 1, 2, 4, 5, 6), instructor/tools/reserve.py; Maths and Chemistry wait (MI-00 D11)
+2026-12-07T04:32:28Z
+Physics Ch 1 Chapter Pack and Bank (board lens per idea, NCERT order, 30 ideas; reserved papers counted, never quoted); instructor/tools/pack.py; idea map; pack_used ledger

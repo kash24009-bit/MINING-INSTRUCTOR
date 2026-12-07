@@ -1,0 +1,31 @@
+idea_no,section,section_name,idea,codes
+1,1.2–1.4,"Electric Charge · Conductors and Insulators · Basic Properties of Electric Charge",Quantisation of charge: q = ne,PH-01-028
+2,1.2–1.4,"Electric Charge · Conductors and Insulators · Basic Properties of Electric Charge",Conservation of charge: sharing charge between conductors that touch,PH-01-036 PH-01-037 PH-01-038
+3,1.2–1.4,"Electric Charge · Conductors and Insulators · Basic Properties of Electric Charge",Conductors and induced charges,PH-01-039
+4,1.5,Coulomb's Law,Coulomb's law: statement and vector form,PH-01-041
+5,1.5,Coulomb's Law,Force between two point charges: size and direction; how it changes with distance; charge and medium,PH-01-046 PH-01-047 PH-01-025 PH-01-044 PH-01-045
+6,1.5,Coulomb's Law,Coulomb force against gravitational force,PH-01-040
+7,1.5,Coulomb's Law,Coulomb force from graphs; true and false statements; shielding,PH-01-042 PH-01-043 PH-01-035 PH-01-096
+8,1.6,Forces between Multiple Charges,Superposition: the net force on one charge from several,PH-01-002 PH-01-048 PH-01-017
+9,1.6,Forces between Multiple Charges,The point of zero net field between two charges; the field of a system of charges,PH-01-049 PH-01-050 PH-01-051 PH-01-052
+10,1.7,Electric Field,Electric field: definition; SI unit; the test charge; direction for + and − charges,PH-01-056 PH-01-055 PH-01-057 PH-01-065 PH-01-064 PH-01-066 PH-01-032
+11,1.7,Electric Field,The field at a point due to several point charges,PH-01-004 PH-01-026
+12,1.7,Electric Field,A charge in a uniform field: force; motion; balance; path,PH-01-020 PH-01-058 PH-01-059 PH-01-060 PH-01-061 PH-01-062 PH-01-063
+13,1.8,Electric Field Lines,Field lines: sketches and properties,PH-01-006 PH-01-067
+14,1.9,Electric Flux,Electric flux: definition; unit; area vector; open and closed surfaces,PH-01-078 PH-01-077 PH-01-079
+15,1.9,Electric Flux,Flux of a uniform field through a flat or closed surface,PH-01-011 PH-01-080
+16,1.9,Electric Flux,Net flux through a box in a non-uniform field; cube symmetry,PH-01-081 PH-01-083
+17,1.10,Electric Dipole,Dipole and dipole moment: definition; size; direction; dimensions; adding two dipoles,PH-01-068 PH-01-027 PH-01-029 PH-01-030 PH-01-069
+18,1.10,Electric Dipole,Field of a dipole on its equatorial line (derivation),PH-01-008
+19,1.10,Electric Dipole,Dipole field far away: axial against equatorial; fall-off with distance,PH-01-024 PH-01-070 PH-01-071
+20,1.11,Dipole in a Uniform External Field,Torque on a dipole in a uniform field (derivation),PH-01-009
+21,1.11,Dipole in a Uniform External Field,Torque and force on a dipole: values; direction; zero and maximum; graph,PH-01-075 PH-01-076 PH-01-019 PH-01-031 PH-01-072 PH-01-073 PH-01-074
+22,1.12,Continuous Charge Distribution,Field of a uniformly charged ring at its centre,PH-01-053 PH-01-054
+23,1.13,Gauss's Law,Gauss's law: statement; meaning for charges inside and outside; link to the inverse square law,PH-01-012 PH-01-085 PH-01-086 PH-01-087
+24,1.13,Gauss's Law,Flux through a closed surface from the charge it encloses (numericals),PH-01-082 PH-01-022 PH-01-018 PH-01-084
+25,1.14.1,Applications of Gauss's Law: Field due to an Infinitely Long Straight Uniformly Charged Wire,Field of a long charged wire (derivation),PH-01-013
+26,1.14.1,Applications of Gauss's Law: Field due to an Infinitely Long Straight Uniformly Charged Wire,Using the field of a long wire: two wires; force per length; a charge circling a wire,PH-01-090 PH-01-034 PH-01-021 PH-01-088 PH-01-089 PH-01-091
+27,1.14.2,Applications of Gauss's Law: Field due to a Uniformly Charged Infinite Plane Sheet,Field of an infinite charged sheet (derivation); a conductor's field twice a sheet's,PH-01-014 PH-01-092
+28,1.14.2,Applications of Gauss's Law: Field due to a Uniformly Charged Infinite Plane Sheet,Two parallel charged sheets: the field between and outside,PH-01-016 PH-01-093
+29,1.14.3,Applications of Gauss's Law: Field due to a Uniformly Charged Thin Spherical Shell,Field of a thin charged shell inside and outside (derivation),PH-01-015
+30,1.14.3,Applications of Gauss's Law: Field due to a Uniformly Charged Thin Spherical Shell,Concentric spheres and shells; E against r graphs; the field at the surface,PH-01-023 PH-01-033 PH-01-094 PH-01-095
