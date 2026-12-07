@@ -23,5 +23,12 @@
 ## 3 · Updating a Pack
 When a new year is mined: re-run steps 1–3 and 7 from the saved idea map, add the new evidence, bump "based on", and say in the reply which ideas changed their 2027 watch. When a Professor's `need:` line asks for something a Pack lacks, add it in the next BUILD.
 
-## 4 · What a Pack never holds
+## 4 · Traps in the mined data (checked on 7 Dec 2026)
+- **The visually-impaired paper is often the origin.** Many questions were mined first from the VI paper (`55/B`, `56/B`, `65/B` and their compartment forms), so the regular sets hold them only as shuffles (`rel_to` points at the VI row). Leaving out VI rows drops real askings. Count a question as asked in regular papers when any copy of it sits in a regular paper; count questions found only in a VI paper apart; label a quoted question by a regular set where one holds it.
+- **A question is reserved when any copy of it is reserved.** Check the origin and every shuffle against `reserve.csv`.
+- **A part's marks.** Shuffle rows in sets 2 and 3 carry no scheme lines and often no part marks, so a part can look worth the whole question. A part's marks are its printed part marks, else the sum of its scheme lines, else its original's. Check by code that every regular main paper totals its blueprint marks (Physics and Chemistry 70, Maths 80) before trusting any weight.
+- **Internal choices.** Show the marks on the side you may skip (side B) apart from the compulsory marks, or a chapter that lives in OR options looks smaller than it is.
+- **Size.** A chapter with many ideas may not fit about 30 KB with every value point; keep the value points, trim repetition first, and tell her the size plainly.
+
+## 5 · What a Pack never holds
 A reserved question's wording or answer; an invented or altered question; a number typed by hand; a prediction without its evidence and confidence; NCERT text from memory (MI-00 D12); a lesson (teaching is the Professors' work; the Pack gives them the board's facts).
