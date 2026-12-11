@@ -50,3 +50,11 @@ Her order (in the mining repositories, MI-00 D1): Chemistry 2026 → Maths 2026 
 - Chemistry 2025: not in the vault yet.
 - Maths 2025: running now. The vault holds the set-1 paper of six 2025 main series with no scheme lines yet.
 - Physics: every year 2022 to 2026 mined (batch 12, 22 Nov); its pattern codes are sorted but no year is closed.
+
+## The index (`instructor/index/<subject>.csv`, built by `instructor/tools/index.py`)
+One row per mined question part, from the vaults as they stood on 11 Dec 2026. Fields left blank, and why:
+- **region:** CBSE prints no region name on its papers; the series (55/1, 55/2 …) stands in for it.
+- **NCERT anchor:** no NCERT PDF is in any repository (MI-02 §6).
+- **NCERT section:** filled for the six chapters with Packs (Physics Ch 1 and 2, Maths Ch 7 and 8, Chemistry Ch 8 and 9) from `instructor/packs/ncert_sections.csv` (the rationalised printing's section numbers; her Professor's own NCERT PDF wins if a number differs, MI-00 D12). Other chapters are filled as their Packs are built.
+- **idea and pattern code:** from the vault's VERIFIED pattern codes. Physics has them on almost every row; Maths only on the 2026-27 sample paper; Chemistry on none yet (its pattern phase has not run). Until then, Maths and Chemistry Packs place each question by its syllabus topic and its wording.
+- **set and series:** blank for sample papers, which have no set.

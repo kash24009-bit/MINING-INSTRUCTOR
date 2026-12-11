@@ -1,2 +1,2 @@
-2026-12-11T05:52:13Z
-Setup 2: inventory in STATUS (computed); papers go to GitHub links, the default, her word of 11 Dec
+2026-12-11T05:53:11Z
+Setup 3: Physics index, 6978 rows (instructor/index/physics.csv)
