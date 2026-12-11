@@ -1,2 +1,2 @@
-2026-12-07T04:40:37Z
-Undo: the Packs, reserve and pack tools built in the 7 Dec update are removed (the instructor builds those in its own session, L-15); Setup 9 open again; data traps written into MI-07 §4
+2026-12-11T07:17:05Z
+Mock Physics 5 KEY rebuilt: alternative methods printed once per item (L-24); gate PASS

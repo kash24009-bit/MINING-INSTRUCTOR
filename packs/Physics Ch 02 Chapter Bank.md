@@ -1,0 +1,737 @@
+# Physics · Chapter 2 Electrostatic Potential and Capacitance · Chapter Bank
+
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-11; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only.*
+
+
+## 1. Field and potential relation (§2.2)
+
+- **SQP 2026-27 · Q31B(I) [3]: (I) Show that the electric field at any point is equal to the negative of the potential gradient at that point.**
+    - I. consider a small positive charge +q placed in an electric field vec(E), displaced through a very small distance dx in the direction of the field (six ½ are printed down the margin of (I), loosely aligned with its lines; read in order) **[0.5]**
+    - force on the charge vec(F) = q*vec(E) **[0.5]**
+    - work done by the electric field in moving the charge through distance dr: dW = vec(F).vec(dr) = qE.dr ...(1) (the set-up writes dx, the working dr) **[0.5]**
+    - the change in electric potential dV = -dW/q **[0.5]**
+    - from (1): dV = -qE.dr/q; dV = -E.dr; => E = -dV/dr **[0.5]**
+    - i.e. the electric field at any point is equal to the negative gradient of electric potential at that point **[0.5]**
+- 2026-5511-Q01: reserved for mocks: don't use
+- 2026-5512-Q01: reserved for mocks: don't use
+- 2026-5513-Q05: reserved for mocks: don't use
+- 2026-5551-Q02: reserved for mocks: don't use
+- 2026-5551-Q29-i: reserved for mocks: don't use
+- **Board 2026 · 55/B · Q31A(a-ii) (VI paper) [2]: (a) Deduce the relation between the electric field (vec(E)) at a point due to a charge Q and ... (ii) the potential at that point due to charge Q.**
+    - two closely spaced equipotential surfaces A and B with potential values V and V + delta V, delta l the perpendicular distance between them; small work done in moving a unit positive charge from B to A along delta l **[0.5]**
+    - delta W = |vec(E)|*delta l = V - (V + delta V) = -delta V **[0.5]**
+    - |vec(E)| = -delta V/delta l **[0.5]**
+    - since delta V is negative, |vec(E)| = -delta V/delta l = +|delta V|/delta l **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q29(i) [1]: (i) The electrostatic potential V at a point x is given by V = 10 A x^2 - 20 B x. The electric field at that point will be zero when x is equal to : — A) A/B | B) B/A | C) -A/B | D) -B/A**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **SQP 2024-25 · Q1 [1]: A uniform electric field pointing in positive X-direction exists in a region. Let A be the origin, B be the point on the X-axis at x = +1 cm and C be the point on the Y-axis at y = +1 cm. Then the potential at points A, B and C satisfy. — A) V_A < V_B | B) V_A > V_B. | C) V_A < V_C | D) V_A > V_C**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5521-Q29A-iv: reserved for mocks: don't use
+- 2025-5521-Q31A-ii-d2: reserved for mocks: don't use
+- 2025-5541-Q29-iii: reserved for mocks: don't use
+- 2025-5551-Q02: reserved for mocks: don't use
+- 2025-5561-Q33A-i: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q29A(iv) (VI paper) [1]: (iv) (a) The electric field between two parallel plates of a charged capacitor is 200 V/m. The plates are 5 mm apart. The potential difference between the two plates is — A) 20 V | B) 10 V | C) 5.0 V | D) 1.0 V**
+    - (D) **[1]**
+- **Board 2024 · 55/3/1 · Q29(i) [1]: (i) For which pair of the plates is the electric field vec(E) along i^ ? — A) I | B) II | C) III | D) IV *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/3/1 · Q29(iii) [1]: (iii) Let V_0 be the potential at the left plate of any set, taken to be at x = 0 m. Then potential V at any point (0 <= x <= 2 cm) between the plates of that set can be expressed as : ... where alpha is a constant, positive or negative. — A) V = V_0 + alpha*x | B) V = V_0 + alpha*x^2 | C) V = V_0 + alpha*x^(1/2) | D) V = V_0 + alpha*x^(3/2) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/3/1 · Q29A(iv) [1]: (iv) (a) Let E_1, E_2, E_3 and E_4 be the magnitudes of the electric field between the pairs of plates, I, II, III and IV respectively. Then : — A) E_1 > E_2 > E_3 > E_4 | B) E_3 > E_4 > E_1 > E_2 | C) E_4 > E_3 > E_2 > E_1 | D) E_2 > E_3 > E_4 > E_1 *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/4/1 · Q23(i) [2]: The electric field in a region is given by vec(E) = (10x + 4) i^ where x is in m and E is in N/C. Calculate the amount of work done in taking a unit charge from (i) (5 m, 0) to (10 m, 0)**
+    - (i) DeltaV = -integral from x_1 to x_2 of E dx **[0.5]**
+    - DeltaV = -integral from 5 to 10 of (10x + 4) dx = -[10x^2/2 + 4x] from 5 to 10 **[0.5]**
+    - = -395 V **[0.5]**
+    - W = q*DeltaV = -395 x 1 = -395 J **[0.5]**
+- **Board 2024 · 55/4/1 · Q23(ii) [1]: The electric field in a region is given by vec(E) = (10x + 4) i^ where x is in m and E is in N/C. Calculate the amount of work done in taking a unit charge from ... (ii) (5 m, 0) to (5 m, 10 m)**
+    - (ii) DeltaV = -integral from x_1 to x_2 of E dx; DeltaV = -integral from 5 to 5 of (10x + 4) dx = 0 **[0.5]**
+    - W = q.DeltaV = 0 **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q25A(i) [1]: (a) A uniform electric field E of 500 N/C is directed along +x axis. O, B and A are three points in the field having x and y coordinates (in cm ) (0, 0), (4, 0) and (0, 3) respectively. Calculate the potential difference between the points (i) O and A, and (ii) O and B.** (also in 2 other sets)
+    - (a) (i) V_OA = E (x_2 - x_1) (sic; -E (x_2 - x_1) as in (ii); the value 0 is unaffected) (box: (i) Calculation of V_OA 0.5 + 0.5, (ii) Calculation of V_OB 0.5 + 0.5) **[0.5]**
+    - V_OA = 500 x 0 = 0 volt **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q25A(ii) [1]: (a) A uniform electric field E of 500 N/C is directed along +x axis. O, B and A are three points in the field having x and y coordinates (in cm ) (0, 0), (4, 0) and (0, 3) respectively. Calculate the potential difference between the points (i) O and A, and (ii) O and B.** (also in 2 other sets)
+    - (ii) V_OB = -E (x_2 - x_1) **[0.5]**
+    - V_OB = -500 x (4e-2) = -20 V (V_OB taken as V_B - V_O) **[0.5]**
+
+## 2. Work and energy of a charge in a potential difference (§2.2)
+
+- 2025-5512-Q01: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q1 [1]: Two horizontal plates, separated by 1 cm, are arranged one above the other. A particle of mass 5 mg and charge 2 nC is released in air between the plates. The potential difference that should be applied to the plates so that the particle remains suspended between them, is : — A) 250 V | B) 200 V | C) 100 V | D) 50 V**
+    - (A) **[1]**
+- **Board 2025 · 55/B · Q29(ii) (VI paper) [1]: (ii) An electron is released between the two parallel plates of a charged capacitor. Which of the following statements is incorrect ? — A) The electric field between the plates is directed from the positively charged plate to the negatively charged plate. | B) The magnitude of electric field is the same at all points between the plates. | C) The acceleration of the electrons will be constant between the plates. | D) The potential increases in the direction of the electric field between the plates.**
+    - (D) **[1]**
+- **Board 2025 · 55/B · Q29(iii) (VI paper) [1]: (iii) The potential difference between the two plates of a capacitor is V. An electron of mass m and charge - e is released from rest near the negative plate. The maximum speed gained by the electron is — A) 2*e*V*m | B) sqrt(e*m/(2*V)) | C) sqrt(2*e*V/m) | D) sqrt(2*m*e/V)**
+    - (C) **[1]**
+- **SQP 2023-24 · Q15 [1]: Assertion (A): An electron has a higher potential energy when it is at a location associated with a negative value of potential and has a lower potential energy when at a location associated with a positive potential. Reason (R): Electrons move from a region of higher potential to a region of lower potential.**
+    - (C) **[1]**
+- **Board 2024 · 55/3/1 · Q2 [1]: A proton is taken from point P_1 to point P_2, both located in an electric field. The potentials at points P_1 and P_2 are -5 V and +5 V respectively. Assuming that kinetic energies of the proton at points P_1 and P_2 are zero, the work done on the proton is : — A) -1.6e-18 J | B) 1.6e-18 J | C) Zero | D) 0.8e-18 J** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/3/1 · Q29(ii) [1]: (ii) An electron is released midway between the plates of pair IV. It will : — A) move along i^ at constant speed | B) move along -i^ at constant speed | C) accelerate along i^ | D) accelerate along -i^ *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/3/1 · Q29B(iv) [1]: (iv) (b) An electron is projected from the right plate of set I directly towards its left plate. It just comes to rest at the plate. The speed with which it was projected is about : (Take (e/m) = 1.76e11 C/kg) — A) 1.3e5 m/s | B) 2.6e6 m/s | C) 6.5e5 m/s | D) 5.2e7 m/s *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/1 · Q1 [1]: Two particles A and B of the same mass but having charges q and 4q respectively, are accelerated from rest through different potential differences V_A and V_B such that they attain same kinetic energies. The value of (V_A/V_B) is : — A) 1/4 | B) 1/2 | C) 2 | D) 4** (also in 1 other set)
+    - (D) **[1]**
+- **SQP 2021-22 · Q46 [0]: Given below are two statements labelled as Assertion (A) and Reason (R) Assertion (A): An electron has a high potential energy when it is at a location associated with a more negative value of potential, and a low potential energy when at a location associated with a more positive potential. Reason (R): Electrons move from a region of higher potential to region of lower potential. Select the most appropriate answer from the options given below:**
+    - (C) **[UNK]**
+- **SQP 2021-22 · Q51 [0]: A free electron and a free proton are placed between two oppositely charged parallel plates. Both are closer to the positive plate than the negative plate. Which of the following statements is true? I. The force on the proton is greater than the force on the electron. II. The potential energy of the proton is greater than that of the electron. III. The potential energy of the proton and the electron is the same. — A) I only | B) II only | C) III and I only | D) II and I only *(figure in the paper: ask the instructor)***
+    - (B) **[UNK]**
+
+## 3. Conservative field and path independence (§2.2)
+
+- **SQP 2025-26 · Q31B(B) [1]: (B) If one charge particle is moved from A to C To B and another charge particle of equal magnitude is moved from A to D to B, In uniform external magnetic (sic) field. Than (sic) for which charge particle more work will be needed? (use fig for reference) *(figure in the paper: ask the instructor)***
+    - work done will be same for both paths, as the electric field is conservative in nature **[1]**
+- **Compartment 2025 · 55/S/1 · Q13 [1]: Assertion (A) : Electrostatic force is a conservative force. Reason (R) : In an electrostatic field, the work done between two points per unit positive charge depends on the path followed.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/2/1 · Q17 [1]: Assertion (A) : Work done in moving a charge around a closed path, in an electric field is always zero. Reason (R) : Electrostatic force is a conservative force.** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2023 · 55/B · Q17 [1]: Assertion (A) : The electrostatic field vec(E) is a conservative field. Reason (R) : Line integral of electric field vec(E) around a closed path is non zero.**
+    - (C) **[1]**
+
+## 4. Potential of a dipole (§2.4)
+
+- 2026-5521-Q23-b: reserved for mocks: don't use
+- **Compartment 2026 · 55/B/7 · Q22A(i-I) [0]: (a) An electric dipole consists of two point charges + q and - q separated by a distance 2a. The dipole is centered at the origin and is placed along the x-axis. Obtain : (i) the electric potential at a point which is at a distance x from the centre of the dipole when (I) x > a**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2026 · 55/B/7 · Q22A(i-II) [0]: (a) An electric dipole consists of two point charges + q and - q separated by a distance 2a. The dipole is centered at the origin and is placed along the x-axis. Obtain : (i) the electric potential at a point which is at a distance x from the centre of the dipole when ... (II) x >> a.**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Board 2025 · 55/7/1 · Q31B(i-I) [1.5]: (b) (i) An electric dipole of dipole moment p consists of point charges q and -q, separated by 2a. Derive an expression for electric potential in terms of its dipole moment at a point at a distance x (>> a) from its centre and lying (I) along its axis, ...** (also in 2 other sets)
+    - I. along its axis: V_- = -kq/(x + a); V_+ = kq/(x - a) (figure: -q, O, +q and P on the axis, -q to +q = 2a, O to P = x) **[0.5]**
+    - V = V_- + V_+ = kq*(-1/(x + a) + 1/(x - a)) = kq*2a/(x^2 - a^2) = kp/(x^2 - a^2) **[0.5]**
+    - x >> a, therefore V = kp/x^2 **[0.5]**
+- **Board 2025 · 55/7/1 · Q31B(i-II) [1.5]: (b) (i) An electric dipole of dipole moment p consists of point charges q and -q, separated by 2a. Derive an expression for electric potential in terms of its dipole moment at a point at a distance x (>> a) from its centre and lying ... and (II) along its bisector line.** (also in 2 other sets)
+    - II. along the bisector line: V_- = kq/sqrt(x^2 + a^2) (sic; the potential of -q is V_- = -kq/sqrt(x^2 + a^2) and that of +q is V_+ = +kq/sqrt(x^2 + a^2): the signs are swapped, the sum is 0 either way) (figure: -q at A, +q at B, AB = 2a, O the midpoint, D at distance x from O on the bisector, AD and BD dashed) **[0.5]**
+    - V_+ = -kq/sqrt(x^2 + a^2) (sic; V_+ = +kq/sqrt(x^2 + a^2), see the line before) **[0.5]**
+    - V = V_- + V_+ = 0 **[0.5]**
+- **Board 2024 · 55/1/1 · Q31B(i) [2.5]: (b) (i) An electric dipole (dipole moment vec(p) = p i^), consisting of charges -q and q, separated by distance 2a, is placed along the x-axis, with its centre at the origin. Show that the potential V, due to this dipole, at a point x, (x >> a) is equal to (1/(4*pi*eps0)) . (vec(p).i^)/x^2.** (also in 2 other sets)
+    - (i) figure: -q and +q on the axis separated by 2a, centre O, point P at distance x from O along i^ **[0.5]**
+    - V = (1/(4*pi*eps0))*q/r; V = V_+q - V_-q **[0.5]**
+    - V = (1/(4*pi*eps0))*[q/(x - a) - q/(x + a)] = (q/(4*pi*eps0))*[(x + a - x + a)/(x^2 - a^2)]; V = (q/(4*pi*eps0))*(2a/(x^2 - a^2)) = p/(4*pi*eps0*(x^2 - a^2)) **[0.5]**
+    - as p is along x-axis, so V = (1/(4*pi*eps0))*(vec(p).i^)/(x^2 - a^2) **[0.5]**
+    - if x >> a: V = (1/(4*pi*eps0))*(vec(p).i^)/x^2 **[0.5]**
+- **Board 2024 · 55/2/1 · Q31A(i) [3]: (a) (i) Obtain an expression for the electric potential due to a small dipole of dipole moment vec(p), at a point vec(r) from its centre, for much larger distances compared to the size of the dipole.** (also in 2 other sets)
+    - (i) figure: q at the top and -q at the bottom, separation 2a, centre O, vec(p) upwards, P at distance r from O at angle theta to the axis, r_1 from q and r_2 from -q **[0.5]**
+    - potential due to the dipole is the sum of potentials due to charges q and -q: V = (1/(4*pi*eps0))*(q/r_1 - q/r_2) ...(1) **[0.5]**
+    - by geometry r_1^2 = r^2 + a^2 - 2ar cos(theta); r_2^2 = r^2 + a^2 + 2ar cos(theta) **[0.5]**
+    - for r >> a, retaining terms only up to first order in a/r: r_1^2 = r^2 (1 - 2a cos(theta)/r + a^2/r^2) ~ r^2 (1 - 2a cos(theta)/r); similarly r_2^2 ~ r^2 (1 + 2a cos(theta)/r) **[0.5]**
+    - using the binomial theorem and retaining terms up to the first order in a/r: 1/r_1 ~ (1/r)(1 - 2a cos(theta)/r)^(-1/2) ~ (1/r)(1 + a cos(theta)/r) ...(2); 1/r_2 ~ (1/r)((1 + 2a cos(theta))/r)^(-1/2) ...(3) (sic; (1/r)(1 + 2a cos(theta)/r)^(-1/2)) ~ (1/r)(1 - a cos(theta)/r) **[0.5]**
+    - using eqn. (1) (2), (3) and p = 2qa: V = (q/(4*pi*eps0))*(2a cos(theta)/r^2) = p cos(theta)/(4*pi*eps0*r^2) **[0.5]**
+- **Board 2023 · 55/2/1 · Q2 [1]: A point P lies at a distance x from the mid point of an electric dipole on its axis. The electric potential at point P is proportional to — A) 1/x^2 | B) 1/x^3 | C) 1/x^4 | D) 1/x^(1/2)**
+    - (A) **[1]**
+
+## 5. Potential of point charges and charge systems (§2.5)
+
+- **SQP 2026-27 · Q19 [2]: Two like charges +q and +q are placed at a distance d. What work must be done by an external agent to bring another charge +q from infinity to the midpoint of the line joining the two given charges?**
+    - at the midpoint, distance from both charges is d/2 **[0.5]**
+    - potential due to one charge +q at the midpoint: V_1 = kq/(d/2) = 2kq/d **[0.5]**
+    - potential due to both charges: V = 2 x 2kq/d = 4kq/d **[0.5]**
+    - work done by external gent (sic; agent): W = qV = q(4kq/d) = 4kq^2/d **[0.5]**
+- 2026-5531-Q31A-i-I: reserved for mocks: don't use
+- 2026-5531-Q31A-i-II: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/3 · Q23(ii) [0]: Four point charges + q, - q, + q and - q are to be arranged respectively at the four corners of a square ABCD of the sides l. Calculate the amount of : ... (ii) extra work done to bring a point charge q_0 at the centre of the square when the charges at the corners are kept fixed.**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2026 · 55/B/7 · Q29B(iii) [1]: (iii) (b) Two point charges 4 microC and - 2 microC are 1 m apart in air. The least distance of the point from 4 microC charge, where the potential is zero is : — A) 1/3 m | B) 2/3 m | C) 1/2 m | D) 1 m**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5511-Q31B-ii: reserved for mocks: don't use
+- 2025-5541-Q31B-ii: reserved for mocks: don't use
+- 2025-5553-Q03: reserved for mocks: don't use
+- **SQP 2023-24 · Q23 [3]: Charges (+q) and (-q) are placed at the points A and B respectively which are a distance 2L apart. C is the midpoint between A and B. What is the work done in moving a charge +Q along the semicircle CRD. *(figure in the paper: ask the instructor)***
+    - diagram: A, C, B, D on one line, semicircle from C through R to D with B at its centre; V_C = 0 **[1]**
+    - V_D = (1/(4*pi*eps0))[q/(3L) - q/L] = -q/(6*pi*eps0*L) **[1]**
+    - W = Q[V_D - V_C] = -Qq/(6*pi*eps0*L) **[1]**
+- **Board 2024 · 55/4/2 · Q1 [1]: Three point charges, each of charge q are placed on vertices of a triangle ABC, with AB = AC = 5L, BC = 6L. The electrostatic potential at midpoint of side BC will be — A) (11/48)*q/(pi*eps0*L) | B) 8q/(36*pi*eps0*L) | C) 5q/(24*pi*eps0*L) | D) (1/16)*q/(pi*eps0*L)**
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q31B(i) (VI paper) [3]: (b) (i) Obtain an expression for electric potential at a distance r from a point charge Q.**
+    - (i) At some intermediate point P' the electrostatic force on unit positive test charge = Q/(4*pi*eps0*r'^2) **[0.5]**
+    - Work done in bringing a unit charge against this force is Delta W = -Q/(4*pi*eps0*r'^2) Delta r' **[0.5]**
+    - Total work done (W) by the external force is W = -integral from infinity to r of Q/(4*pi*eps0*r'^2) dr' = Q/(4*pi*eps0*r) **[1]**
+    - This work done is the potential at point P due to charge Q. V(r) = Q/(4*pi*eps0*r) **[1]**
+- **Board 2023 · 55/1/1 · Q26(a) [2]: (a) Twelve negative charges of same magnitude are equally spaced and fixed on the circumference of a circle of radius R as shown in Fig. (i). Relative to potential being zero at infinity, find the electric potential and electric field at the centre C of the circle. *(figure in the paper: ask the instructor)***
+    - (a) electric potential due to point charge V = kq/R **[0.5]**
+    - value of each charge = -q, total charge = -12q; total potential V = k(-12q)/R; V = -12kq/R = -12q/(4*pi*eps0*R) **[0.5]**
+    - By symmetry the resultant of all electric field vectors becomes zero. So electric field is zero. **[1]**
+- **Board 2023 · 55/1/1 · Q26(b) [1]: (b) If the charges are unequally spaced and fixed on an arc of 120 deg of radius R as shown in Fig. (ii), find electric potential at the centre C. *(figure in the paper: ask the instructor)***
+    - (b) Electric potential is a scalar quantity and does not depend on placement of charges; therefore V = -12kq/R = -12q/(4*pi*eps0*R) **[1]**
+- **Board 2023 · 55/2/1 · Q31B(i-2) [1.5]: (b) (i) Consider two identical point charges located at points (0, 0) and (a, 0). ... (2) Is there a point on the line joining them at which the electric potential is zero ? Justify your answers for each case.** (also in 2 other sets)
+    - (2) No, potential cannot be zero on line joining the charges.; marks as printed beside the lines, (i)(1) 0, (i)(2) 1 1/2, (ii) significance 1/2 + 1 (the 1 beside the alternative); the scheme box prints (i) answers of (1) and (2) with justification 2 and (ii) significance 1 **[0.5]**
+    - Electric potential being a scalar quantity, the net potential due to two (first printed line of this sentence) **[0.5]**
+    - identical charges cannot be zero. (second printed line of the sentence) **[0.5]**
+- **Board 2023 · 55/3/1 · Q31B(i) [1]: (b) (i) Define electric potential at a point and write its SI unit.** (also in 2 other sets)
+    - (i) Electrical Potential: Electrostatic potential at any point in a region with electrostatic field is the work done in bringing a unit positive charge (without acceleration) from infinity to that point. **[0.5]**
+    - S.I. unit of electrostatic potential is volt. **[0.5]**
+- **Board 2023 · 55/4/1 · Q34(b) [1]: (b) The figure shows the variation of potential V with 1/r for two point charges Q_1 and Q_2, where V is the potential at a distance r due to a point charge. Find Q_1/Q_2. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) since V = k Q/r; Slope of graph is proportional to Q **[0.5]**
+    - Q_1/Q_2 = tan 60 deg/tan 30 deg = 3 **[0.5]**
+- **Board 2023 · 55/5/3 · Q22(ii) [1]: Three point charges Q, q and - q are kept at the vertices of an equilateral triangle of side L as shown in figure. What is ... (ii) the potential at point D ? *(figure in the paper: ask the instructor)***
+    - (ii) V = V_DA + V_DB + V_DC; V = 2KQ/(L sqrt(3)) - 2Kq/L + 2Kq/L (the first line has no mark of its own; the half is beside the second) **[0.5]**
+    - V = 2KQ/(L sqrt(3)) **[0.5]**
+- **SQP 2021-22 · Q29 [0]: Three Charges 2q, -q and -q lie at vertices of a triangle. The value of E and V at centroid of triangle will be- — A) E#0 and V#0 | B) E=0 and V=0 | C) E#0 and V=0 | D) E=0 and V#0**
+    - (C) **[UNK]**
+
+## 6. Equipotential surfaces (§2.6)
+
+- 2026-5521-Q23-a: reserved for mocks: don't use
+- 2026-5522-Q25-i: reserved for mocks: don't use
+- 2026-5522-Q25-ii: reserved for mocks: don't use
+- 2026-5523-Q26-a: reserved for mocks: don't use
+- 2026-5523-Q26-b: reserved for mocks: don't use
+- 2026-5541-Q33A-i-I: reserved for mocks: don't use
+- 2026-5553-Q11: reserved for mocks: don't use
+- 2025-5521-Q31A-ii-d1: reserved for mocks: don't use
+- **Compartment 2025 · 55/S/2 · Q1 [1]: A point charge of 10 nC is fixed at the origin of x-y plane. A second point charge of -20 nC is moved from point (5 cm, 0) to point (0, 5 cm). The change in the potential energy of the system of the two charges is : — A) 36 microJ | B) -36 microJ | C) 72 microJ | D) 0**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **SQP 2023-24 · Q1 [1]: Which of the following is not the property of an equipotential surface? — A) They do not cross each other. | B) The work done in carrying a charge from one point to another on an equipotential surface is zero. | C) For a uniform electric field, they are concentric spheres. | D) They can be imaginary spheres.**
+    - (C) **[1]**
+- **Board 2024 · 55/3/1 · Q1 [1]: Consider a group of charges q_1, q_2, q_3 ... such that Sigma q != 0. Then equipotentials at a large distance, due to this group are approximately : — A) Plane | B) Spherical surface | C) Paraboloidal surface | D) Ellipsoidal surface**
+    - (B) **[1]**
+- **Board 2024 · 55/5/1 · Q31A(i) [1]: (a) (i) Draw equipotential surfaces for an electric dipole.** (also in 2 other sets)
+    - (a) (i) figure: equipotential surfaces drawn as concentric circles round each charge, the negative charge on the left and the positive charge on the right, the circles crowding near each charge **[1]**
+- **Compartment 2024 · 55/B/S · Q29(i) [1]: (i) The shape of equipotential surface due to an isolated point charge is : — A) ellipsoidal, with charge at its one foci (sic) | B) plane surface not passing through point charge | C) spherical with charge at its centre | D) cylindrical with charge at its axis**
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q29(ii) [1]: (ii) The equipotential surfaces in a uniform electric field acting along + Z direction are : — A) planes parallel to the XY plane | B) concentric spherical surfaces | C) planes parallel to the YZ plane | D) planes parallel to the XZ plane**
+    - (A) **[1]**
+- **Compartment 2024 · 55/B/S · Q29(iii) [1]: (iii) Which of the following statements is not true for equipotential surfaces ? — A) Potentials at two equipotential surfaces are different. | B) No work is done in moving a charge on an equipotential surface. | C) Equipotential surfaces always enclose some volume. | D) Two equipotential surfaces do not intersect each other.**
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q29A(iv) [1]: (iv) (a) The angle between the electric field at a point and outward normal at that point on an equipotential surface is : — A) 90 deg | B) 45 deg | C) 30 deg | D) 0 deg**
+    - (D) **[1]**
+- **Compartment 2024 · 55/B/S · Q29B(iv) [1]: (iv) (b) A and B are two equipotential surfaces around a point charge Q. Surface A is closer to the charge than surface B. If a test charge is released between them, it will : — A) remain stationary | B) move from A to B | C) move from B to A | D) move around Q in a circular path between the equipotential surfaces A and B**
+    - (B) **[1]**
+- **SQP 2021-22 · Q1 [0]: Which of the following is NOT the property of equipotential surface? — A) They do not cross each other. | B) The rate of change of potential with distance on them is zero. | C) For a uniform electric field they are concentric spheres. | D) They can be imaginary spheres.**
+    - (C) **[UNK]**
+
+## 7. Potential energy of a system of charges (§2.7)
+
+- 2026-5521-Q01: reserved for mocks: don't use
+- 2026-5522-Q01: reserved for mocks: don't use
+- 2026-5523-Q12: reserved for mocks: don't use
+- 2026-5541-Q33A-ii: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q28B(i) [0]: (b) Two charges of 8 microC and - 4 microC are located at points (-18 cm, 0, 0) and (18 cm, 0, 0) respectively. (i) Calculate the electrostatic potential energy of the system of the two charges.** (also in 2 other sets)
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2026 · 55/7/3 · Q23(i) [0]: Four point charges + q, - q, + q and - q are to be arranged respectively at the four corners of a square ABCD of the sides l. Calculate the amount of : (i) work done to obtain this arrangement.**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2026 · 55/B/7 · Q29(ii) [1]: (ii) The electrostatic potential energy (U) of a system of two point charges q_1 and q_2 with their position vectors vec(r_1) and vec(r_2) is : (k = 1/(4*pi*eps0)) — A) k[q_1/r_1 + q_2/r_2] | B) k(q_1 + q_2)/r_12 | C) k(q_1 - q_2)/r_12 | D) k(q_1 q_2)/r_12**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2026 · 55/B/7 · Q29(iv) [1]: (iv) Two protons are held at a distance of 1e-10 m in free space. When released, they move far away from each other. The kinetic energy of each proton will be : — A) 1.15e-18 J | B) 2.29e-18 J | C) 3.16e-18 J | D) 4.05e-18 J**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2026 · 55/B/7 · Q29A(iii) [1]: (iii) (a) If the distance between two point charges is halved, the electrostatic potential energy of the system will : — A) become double | B) become half | C) become one-fourth | D) remain the same**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5541-Q31A-ii: reserved for mocks: don't use
+- **Board 2025 · 55/7/2 · Q28(a) [1]: Two point charges of -5 microC and 2 microC are located in free space at (-4 cm, 0) and (6 cm, 0) respectively. (a) Calculate the amount of work done to separate the two charges at infinite distance.**
+    - (a) U = k*q_1*q_2/r **[0.5]**
+    - = 9e9 x (-5e-6) x (2e-6)/(10e-2) = -0.9 J; W = U(infinity) - U(r) = 0.9 J **[0.5]**
+- **Compartment 2025 · 55/S/3 · Q1 [1]: A point charge of 20 nC is fixed at the origin of x-y plane. The work done in taking a second point charge of -50 nC from point (4 cm, 0) to point (0, 5 cm) is : — A) 45 microJ | B) -45 microJ | C) 90 microJ | D) -90 microJ**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Board 2024 · 55/1/2 · Q22 [3]: Three point charges Q_1, Q_2 and Q_3 are located in x - y plane at points (-d, 0), (0, 0) and (d, 0) respectively. Q_1 and Q_3 are identical and Q_2 is positive. What will be the nature and value of Q_1 so that the potential energy of the system is zero ?**
+    - figure (no mark of its own): Q_1 at (-d,0), +Q_2 at 0, Q_3 at (+d,0) on one line; nature of Q_1 will be negative **[1]**
+    - let Q_1 = Q_3 = q; (1/(4*pi*eps_0))*[q*Q_2/d + q*q/(2d) + Q_2*q/d] = 0 **[0.5]**
+    - (1/(4*pi*eps_0*d))*[q*Q_2 + q^2/2 + Q_2*q] = 0; 2q*Q_2 + q^2/2 = 0 **[0.5]**
+    - 2q*Q_2 = -q^2/2; Q_1 = q = -4Q_2 **[1]**
+- **Board 2024 · 55/2/1 · Q31A(ii) [1.5]: (a) (ii) Three point charges q, 2q and nq are placed at the vertices of an equilateral triangle. If the potential energy of the system is zero, find the value of n.** (also in 2 other sets)
+    - (ii) consider the side of equilateral triangle as 'a'; potential energy U = k*q_1*q_2/a + k*q_2*q_3/a + k*q_1*q_3/a (box: (ii) 2; the halves printed beside the lines of (ii) total 1.5 and n = -2/3 has no mark of its own; the 1/2 printed just above (ii), level with the alternative's V = P cos(theta)/(4*pi*eps0*r^2), makes that alternative 3.5 against the 3 of (i)) **[0.5]**
+    - according to question: U = k(q)(2q)/a + k(2q)(nq)/a + k(q)(nq)/a = 0 **[0.5]**
+    - = 2q^2/a + 2nq^2/a + nq^2/a = 0; 2 + 2n + n = 0 **[0.5]**
+    - 3n = -2; n = -2/3 (printed with no mark of its own) **[0]**
+- **Board 2024 · 55/4/1 · Q1 [1]: Two charges + q each are kept '2a' distance apart. A third charge - 2q is placed midway between them. The potential energy of the system is - — A) q^2/(8*pi*eps0*a) | B) -6q^2/(8*pi*eps0*a) | C) -7q^2/(8*pi*eps0*a) | D) 9q^2/(8*pi*eps0*a)**
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q1 [1]: Three points (sic) charges + q, - 4q and + 2q are kept at the vertices of an equilateral triangle of side 'a'. The electrostatic potential energy of this system of charges is : — A) -(1/(4*pi*eps0))*(q^2/a^2) | B) +(1/(4*pi*eps0))*(8q^2/a^2) | C) +(1/(4*pi*eps0))*(6q^2/a) | D) -(1/(4*pi*eps0))*(10q^2/a)**
+    - (D) **[1]**
+- **Board 2023 · 55/1/3 · Q28 [3]: Three point charges Q_1 (-15 microC), Q_2 (10 microC) and Q_3 (16 microC) are located at (0 cm, 0 cm), (0 cm, 3 cm) and (4 cm, 3 cm) respectively. Calculate the electrostatic potential energy of this system of charges.**
+    - U_Q1Q2 = (1/(4*pi*eps0)) Q_1 Q_2/r_12 **[0.5]**
+    - = 9e9 x (-15e-6) x (10e-6)/(3e-2) = -45 J **[0.5]**
+    - U_Q2Q3 = (1/(4*pi*eps0)) Q_2 Q_3/r_23 = 9e9 x (10e-6) x (16e-6)/(4e-2) = 36 J **[0.5]**
+    - U_Q1Q3 = (1/(4*pi*eps0)) Q_1 Q_3/r_13 = 9e9 x (-15e-6) x (16e-6)/(5e-2) **[0.5]**
+    - = -43.2 J **[0.5]**
+    - U_net = U_Q1Q2 + U_Q2Q3 + U_Q1Q3 = -45 + 36 - 43.2 = -52.2 J **[0.5]**
+- **Board 2023 · 55/2/1 · Q31B(ii-d1) [1.5]: (ii) State the significance of negative value of electrostatic potential energy of a system of charges. Three charges are placed at the corners of an equilateral triangle ABC of side 2.0 m as shown in figure. Calculate the electric potential energy of the system of three charges.** (also in 2 other sets)
+    - (ii) Negative value of electrostatic potential energy of a system signifies that the system has attractive forces.; marks as printed beside the lines, (i)(1) 0, (i)(2) 1 1/2, (ii) significance 1/2 + 1 (the 1 beside the alternative); the scheme box prints (i) answers of (1) and (2) with justification 2 and (ii) significance 1 **[0.5]**
+    - Alternatively: Give full credit, if a candidate writes the system is stable /bound. (the 1 is printed beside this alternative) **[1]**
+- **Board 2023 · 55/2/1 · Q31B(ii-d2) [2]: (ii) State the significance of negative value of electrostatic potential energy of a system of charges. Three charges are placed at the corners of an equilateral triangle ABC of side 2.0 m as shown in figure. Calculate the electric potential energy of the system of three charges. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - U = (1/(4*pi*eps0)) x q_1 q_2/r (figure as in the paper: A +4.0 microC, B -4.0 microC, C +2.0 microC) **[0.5]**
+    - U = (1/(4*pi*eps0)) [q_A q_B/r + q_B q_c/r + q_c q_A/r] **[0.5]**
+    - = (9e9/2) [-16 - 8 + 8] x 1e-12 **[0.5]**
+    - = -7.2e-2 J **[0.5]**
+- **Board 2023 · 55/3/1 · Q31B(iii) [2]: (iii) Two point charges +q and -q are located at points (3a, 0) and (0, 4a) respectively in x-y plane. A third charge Q is kept at the origin. Find the value of Q, in terms of q and a, so that the electrostatic potential energy of the system is zero.** (also in 2 other sets)
+    - (iii) Potential energy of the system = K[Q(-q)/(4a) + Qq/(3a) - q^2/(5a)] **[0.5]**
+    - Potential energy of the system = 0 => K[-Qq/(4a) + Qq/(3a) - q^2/(5a)] = 0 => -Q/4 + Q/3 - q/5 = 0 **[0.5]**
+    - => +Q/12 - q/5 = 0 => Q = +12q/5 **[1]**
+- **Board 2023 · 55/4/1 · Q25A [2]: (a) Obtain an expression for electrostatic potential energy of a system of three charges q, 2q and -3q placed at the vertices of an equilateral triangle of side a.** (also in 2 other sets)
+    - (a) (diagram: equilateral triangle of side a, q at the top vertex, 2q and -3q at the base vertices; OR a similar diagram with different order of charges) U = (1/(4 pi eps0)) . q_1 q_2/r **[0.5]**
+    - U = (1/(4 pi eps0)) [2q^2/a - 6q^2/a - 3q^2/a] **[1]**
+    - U = (1/(4 pi eps0)) (-7q^2)/a **[0.5]**
+- **Board 2023 · 55/5/3 · Q22(i) [1]: Three point charges Q, q and - q are kept at the vertices of an equilateral triangle of side L as shown in figure. What is (i) the electrostatic potential energy of the arrangement ? and *(figure in the paper: ask the instructor)***
+    - (i) U = -kQq/L + kQq/L - kq^2/L **[0.5]**
+    - U = -kq^2/L **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q25B [2]: (b) Three point charges 1 microC, -1 microC and 2 microC are kept at the vertices A, B and C respectively of an equilateral triangle of side 1 m. A_1, B_1 and C_1 are the midpoints of the sides AB, BC and CA respectively. Calculate the net amount of work done in displacing the charge from A to A_1, from B to B_1 and from C to C_1.** (also in 2 other sets)
+    - Initial electrostatic potential energy of the system U_i = (k/r)[1 x (-1) + (-1) x 2 + (1) x (2)] x 1e-12 = (9e9/1)[-1 - 2 + 2] x 1e-12 = -9e-3 J; Now A_1B_1 = B_1C_1 = A_1C_1 = 1/2 m (the 1 is printed level with this last line; box: Calculating of initial potential energy 1, Calculation of final potential energy 0.5, Calculation of net work done 0.5) **[1]**
+    - Final electrostatic potential energy of the system U_f = -9e-9 (sic; -9e-3 J)/(1/2) = -18e-3 J **[0.5]**
+    - Amount of work done W = U_f - U_i; W = -18e-3 + 9e-3 = -9e-3 J **[0.5]**
+
+## 8. Potential energy of charges in an external field (§2.7)
+
+- **SQP 2025-26 · Q31B(A) [3]: (A) If a charge of 1 microC is placed at the origin and another charge of 3 microC placed at the point (20m,0m,0m) in an external uniform electric field of 40V/m i^ with the electric potential at origin to be zero. Find the electrical potential energy of system.**
+    - U = K*q_1*q_2/r_12 + q_1*V(r_1) + q_2*V(r_2) = K*q_1*q_2/r_12 + q_1*(E*r_1 - 0) + q_2*(E*r_2 - 0) (sic; V(x) = -E*x for a field along +i^ with V(0) = 0) **[1]**
+    - U = (9e9 x 1e-6 x 3e-6/20 + 0 + 3e-6 x 40 x 20) J **[1]**
+    - U = 37.5e-4 J (sic; 1.35e-3 J - 2.4e-3 J = -1.05e-3 J) **[1]**
+- 2026-5531-Q31A-ii: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q28B(ii) [0]: (b) Two charges of 8 microC and - 4 microC are located at points (-18 cm, 0, 0) and (18 cm, 0, 0) respectively. (ii) The same system of charges is placed in a region where electrostatic potential V(r) = A/r, where A = 9e4 V.m. Calculate the potential energy of the system.** (also in 2 other sets)
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5511-Q31A-i: reserved for mocks: don't use
+- **Board 2025 · 55/7/2 · Q28(b) [2]: Two point charges of -5 microC and 2 microC are located in free space at (-4 cm, 0) and (6 cm, 0) respectively. ... (b) If this system of charges was initially kept in an electric field E = A/r^2, where A = 8e4 N C^-1 m^2, calculate the electrostatic potential energy of the system.**
+    - (b) E = -dV/dr; dV = -(A/r^2)*dr; V = A/r **[0.5]**
+    - U = q_1*V_1 + q_2*V_2 + k*q_1*q_2/r **[0.5]**
+    - = (-5e-6)*(8e4/4e-2) + (2e-6)*(8e4/6e-2) - 0.9 **[0.5]**
+    - = -10 + 2.67 - 0.9 = -8.24 J (sic; -10 + 2.67 - 0.9 = -8.23 J; exact -8.233 J) **[0.5]**
+- **Board 2025 · 55/B · Q31A(A) (VI paper) [3]: (a) (A) Two points (sic) charges q_1 and q_2 in air are located at vec(r_1) and vec(r_2) respectively in a region of uniform external field vec(E). Obtain an expression for the electrostatic potential energy of the system.**
+    - work done in bringing the charge q_1 from infinity to r_1, W_1 = q_1*V(vec(r_1)) **[0.5]**
+    - work done in bringing the charge q_2 from infinity to r_2 is not only against the external field but also against the field due to q_1 **[0.5]**
+    - W_2 = q_2*V(vec(r_2)) + q_1*q_2/(4*pi*epsilon_o*vec(r_12)) (sic; the scalar distance r_12 is meant, as the scheme's next line says) **[1]**
+    - where r_12 is the distance between q_1 and q_2; thus, potential energy of the system = total work done in assembling the system **[0.5]**
+    - U = q_1*V(vec(r_1)) + q_2*V(vec(r_2)) + q_1*q_2/(4*pi*epsilon_o*vec(r_12)) (sic; the scalar distance r_12 is meant) **[0.5]**
+- **Board 2024 · 55/5/1 · Q31A(ii) [2]: (a) (ii) Two point charges q_1 and q_2 are located at vec(r_1) and vec(r_2) respectively in an external electric field vec(E). Obtain an expression for the potential energy of the system.** (also in 2 other sets)
+    - (ii) work done in bringing a charge q_1 from infinity to vec(r_1): W_1 = q_1 V(vec(r_1)) ---(1) **[0.5]**
+    - work done in bringing a charge q_2 from infinity to vec(r_2) against the external field: W_2 = q_2 V(vec(r_2)) ---(2) **[0.5]**
+    - work done on q_2 against the field due to q_1: W_12 = q_1 q_2/(4*pi*eps0*r_12) ---(3) **[0.5]**
+    - potential energy of the system = total work done = q_1 V(vec(r_1)) + q_2 V(vec(r_2)) + q_1 q_2/(4*pi*eps0*r_12) **[0.5]**
+- **Board 2024 · 55/B · Q31B(ii) (VI paper) [2]: (b) (ii) Two point charges of 10 microC and - 5 microC are placed at (-3 cm, 0) and (6 cm, 0) in an external electric field E = A/r^2, where A = 1.8e5 N C^-1 m^2. Calculate the electrostatic energy of the system.**
+    - (ii) V = -integral vec(E).dvec(r); U_1 = q_1*V_1 = (A x 10 x 1e-6)/(3 x 1e-2) = (1.8e5 x 10 x 1e-6)/(3 x 1e-2) = 60 J **[0.5]**
+    - U_2 = q_2*V_2 = (A x (-5) x 1e-6)/(6 x 1e-2) = (1.8e5 x (-5) x 1e-6)/(6 x 1e-2); U_2 = -15 J **[0.5]**
+    - U_12 = K*q_1*q_2/r_12 = (9e9 x 10 x 1e-6 x (-5 x 1e-6))/(9 x 1e-2) = -5 J **[0.5]**
+    - Total Energy = U_1 + U_2 + U_3 (sic; U_3 printed for U_12) = 60 - 15 - 5 = 40 J **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q23 [3]: Two point charges of 10 microC and 20 microC are located at points (- 4 cm, 0, 0) and (5 cm, 0, 0) respectively, in a region with electric field E = A/r^2, where A = 2e6 NC^-1 m^2 and vec(r) is the position vector of the point under consideration. Calculate the electrostatic potential energy of the system.** (also in 2 other sets)
+    - Electrostatic potential energy of the system: U = kq_1q_2/r_12 + q_1V_1 + q_2V_2 **[1]**
+    - kq_1q_2/r_12 = 9e9 x 10e-6 x 20e-6/9e-2 = 20 J **[0.5]**
+    - q_1V_1 = q_1 A/r_1 = 10e-6 x 2e6/4e-2 = 500 J **[0.5]**
+    - q_2V_2 = q_2 A/r_2 = 20e-6 x 2e6/5e-2 = 800 J **[0.5]**
+    - U = (20 + 500 + 800) J; U = 1320 J **[0.5]**
+
+## 9. Energy and work of a dipole in a uniform field (§2.8)
+
+- 2026-5533-Q05: reserved for mocks: don't use
+- 2026-5541-Q17: reserved for mocks: don't use
+- **Board 2026 · 55/B · Q29A(iii) (VI paper) [1]: (iii) (a) An electric dipole having dipole moment of 4e-9 C m is placed in a uniform electric field of 5e4 N/C. If the angle between the dipole moment and the electric field is 30 deg then the value of potential energy of the dipole is - — A) 3.23e-4 J | B) 1.0e-5 J | C) 1.73e-4 J | D) 5e4 J**
+    - (C) **[1]**
+- **Compartment 2025 · 55/B/S · Q31A(ii-I) [1]: (a) (ii) A dipole is aligned parallel to the electric field. Find the work done in rotating it through an angle (I) 180 deg, and**
+    - (the four halves of (ii) are printed one line low, the last beside 'OR'; taken in order, one per line, as the box's 1 + 1, which the box labels (b)) (ii) W = U_2 - U_1 = -pE cos(180 deg) - (-pE cos(0 deg)) **[0.5]**
+    - = pE + pE = 2pE **[0.5]**
+- **Compartment 2025 · 55/B/S · Q31A(ii-II) [1]: (a) (ii) A dipole is aligned parallel to the electric field. Find the work done in rotating it through an angle ... (II) 90 deg.**
+    - W = -pE cos(90 deg) - (-pE cos(0 deg)) **[0.5]**
+    - = 0 + pE = pE **[0.5]**
+- **Board 2024 · 55/1/1 · Q31A(i-d1) [2]: (a) (i) Derive an expression for potential energy of an electric dipole vec(p) in an external uniform electric field vec(E).** (also in 2 other sets)
+    - figure (no mark of its own): dipole -q, q separated by 2a, axis at theta to the uniform field vec(E) along x, projections -a*cos(theta) and a*cos(theta); the amount of work done in rotating the dipole from theta = theta_0 to theta = theta_1 by the external torque: W = integral from theta_0 to theta_1 of tau_ext d(theta) **[0.5]**
+    - = integral from theta_0 to theta_1 of p*E*sin(theta) d(theta) **[0.5]**
+    - W = p*E*(cos(theta_0) - cos(theta_1)) **[0.5]**
+    - for theta_0 = pi/2 and theta_1 = theta: = p*E*(cos(pi/2) - cos(theta)); U(theta) = -p*E*cos(theta) = -vec(p).vec(E) **[0.5]**
+- **Board 2024 · 55/1/1 · Q31A(i-d2-1) [0.5]: (a) (i) Derive an expression for potential energy of an electric dipole vec(p) in an external uniform electric field vec(E). When is the potential energy of the dipole (1) maximum, and** (also in 2 other sets)
+    - (1) potential energy is maximum when vec(p) is antiparallel to vec(E) **[0.5]**
+- **Board 2024 · 55/1/1 · Q31A(i-d2-2) [0.5]: (a) (i) Derive an expression for potential energy of an electric dipole vec(p) in an external uniform electric field vec(E). When is the potential energy of the dipole ... (2) minimum ?** (also in 2 other sets)
+    - (2) potential energy is minimum when vec(p) is along to vec(E) **[0.5]**
+- **Board 2024 · 55/4/3 · Q1 [1]: An electric dipole of dipole moment vec(p) is kept in a uniform electric field vec(E). The amount of work done to rotate it from the position of stable equilibrium to that of unstable equilibrium will be — A) 2 pE | B) -2 pE | C) pE | D) zero**
+    - (A) **[1]**
+- **Board 2024 · 55/5/1 · Q31A(iii) [2]: (a) (iii) The dipole moment of a molecule is 1e-30 Cm. It is placed in an electric field vec(E) of 1e5 V/m such that its axis is along the electric field. The direction of vec(E) is suddenly changed by 60 deg at an instant. Find the change in the potential energy of the dipole, at that instant.** (also in 2 other sets)
+    - (iii) change in potential energy = work done; W = pE [cos theta_0 - cos theta_1] **[1]**
+    - W = 1e-30 x 1e5 [cos 0 deg - cos 60 deg] **[0.5]**
+    - W = 5.0e-26 J **[0.5]**
+- **Board 2024 · 55/B · Q30B(iv) (VI paper) [1]: (iv) (b) A (sic) electric dipole consists of two point charges + 2 pC and - 2 pC, separated by a distance 1 mm. It is kept in a uniform electric field of 2e5 NC^-1. The amount of work done in rotating it from its position of stable to unstable equilibrium will be : — A) 2e-10 J | B) 4e-10 J | C) 8e-10 J | D) 1.6e-11 J**
+    - (C) **[1]**
+- **Board 2023 · 55/4/1 · Q34A(c) [2]: (c) An electric dipole of dipole moment of 6e-7 C-m is kept in a uniform electric field of 1e4 N/C such that the dipole moment and the electric field are parallel. Calculate the potential energy of the dipole.** (also in 2 other sets)
+    - (c) U = - p E cos theta **[0.5]**
+    - theta = 0 deg **[0.5]**
+    - U = - (6e-7) x (1e4); U = - 6e-3 J **[1]**
+- **Board 2023 · 55/4/1 · Q34B(c) [2]: (c) An electric dipole of dipole moment vec(p) is initially kept in a uniform electric field vec(E) such that vec(p) is perpendicular to vec(E). Find the amount of work done in rotating the dipole to a position at which vec(p) becomes antiparallel to vec(E).** (also in 2 other sets)
+    - since Work done W = - p E (cos theta_2 - cos theta_1) **[0.5]**
+    - where theta_2 = 180 deg, theta_1 = 90 deg **[0.5]**
+    - => W = - p E (cos 180 deg - cos 90 deg) **[0.5]**
+    - W = + p E **[0.5]**
+- **Board 2023 · 55/5/1 · Q22(a) [1]: Depict the orientation of an electric dipole in (a) stable and ... equilibrium in an external uniform electric field. Write the potential energy of the dipole in each case.**
+    - diagram (a): field lines vec(E) to the right; dipole vec(p) to the right, along vec(E); theta = 0 deg **[0.5]**
+    - U = - pE **[0.5]**
+- **Board 2023 · 55/5/1 · Q22(b) [1]: Depict the orientation of an electric dipole in ... (b) unstable equilibrium in an external uniform electric field. Write the potential energy of the dipole in each case.**
+    - diagram (b): field lines vec(E) to the right; dipole vec(p) to the left, opposite to vec(E); theta = 180 deg **[0.5]**
+    - U = pE (Note - Award 0.5 mark, if a student mentions the value of theta as 0 deg and 180 deg without drawing the diagram.) **[0.5]**
+- **SQP 2021-22 · Q3 [0]: An electric dipole of moment p is placed parallel to the uniform electric field. The amount of work done in rotating the dipole by 90 deg is- — A) 2pE | B) pE | C) pE/2 | D) Zero**
+    - (B) **[UNK]**
+
+## 10. Potential of charged spheres and joined conductors (§2.9)
+
+- **SQP 2026-27 · Q31B(II) [2]: (II) A small metallic sphere is gradually charged in open air. It is observed that electrical breakdown of air occurs when the electric field at its surface reaches 2.5e6 V m^-1. If the sphere is allowed to attain a maximum potential of 5e5 V without causing any discharge, determine the minimum radius the insulated sphere must have.**
+    - II. potential gradient dV/dr = 2.5e6 V m^-1 (2.5 x 10^6, 5 x 10^5 and 2 x 10^-1 read from the crop; text layer "106", "105", "10-1") **[0.5]**
+    - dV = 2.5e6 dr; V = 2.5e6 r (the working integrates a constant gradient; for a sphere V = kQ/r and E = kQ/r^2 give the same V = E*r, so the value stands) **[0.5]**
+    - r = V/(2.5e6) = 5e5/(2.5e6) **[0.5]**
+    - r = 2e-1 = 0.2 m **[0.5]**
+- 2026-5511-Q02: reserved for mocks: don't use
+- 2026-5521-Q02: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q1 [1]: Assume that the surface charge density of the Earth is 1 electron charge/m^2. The potential of the Earth's surface (radius 6400 km) will be : — A) -0.12 V | B) -0.21 V | C) +2.1 V | D) +1.2 V** (also in 2 other sets)
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **SQP 2024-25 · Q2 [1]: A conducting wire connects two charged conducting spheres of radii r_1 and r_2 such that they attain equilibrium with respect to each other. The distance of separation between the two spheres is very large as compared to either of their radii. The ratio of the magnitudes of the electric fields at the surfaces of the spheres of radii r_1 and r_2 is — A) r_1/r_2 | B) r_2/r_1 | C) r_2^2/r_1^2 | D) r_1^2/r_2^2**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5521-Q31A-i: reserved for mocks: don't use
+- 2025-5551-Q28A: reserved for mocks: don't use
+- 2025-5561-Q33A-ii-II: reserved for mocks: don't use
+- **Board 2024 · 55/1/1 · Q31B(ii) [2.5]: (b) (ii) Two isolated metallic spheres S_1 and S_2 of radii 1 cm and 3 cm respectively are charged such that both have the same charge density ((2/pi) x 1e-9) C/m^2. They are placed far away from each other and connected by a thin wire. Calculate the new charge on sphere S_1.** (also in 2 other sets)
+    - (ii) charge on sphere S_1: Q_1 = surface charge density x surface area = ((2/pi) x 1e-9) x 4*pi*(1e-2)^2 = 8e-13 C **[0.5]**
+    - charge on sphere S_2: Q_2 = surface charge density x surface area = ((2/pi) x 1e-9) x 4*pi*(3e-2)^2 = 72e-13 C **[0.5]**
+    - when connected by a thin wire they acquire a common potential V and the charge remains conserved: Q_1 + Q_2 = Q_1' + Q_2' **[0.5]**
+    - = C_1*V + C_2*V; Q_1 + Q_2 = (C_1 + C_2)*V; common potential V = (Q_1 + Q_2)/(C_1 + C_2); C_1 = 4*pi*eps0*r_1 = (1/9e9) x 1e-2 = (1/9) x 1e-11 F; C_2 = 4*pi*eps0*r_2 = (1/9e9) x 3e-2 = (1/3) x 1e-11 F; V = 80e-13/((1/9 + 1/3) x 1e-11) = 1.8 V **[0.5]**
+    - Q_1' = C_1*V = (1/9) x 1e-11 x 1.8; Q_1' = 2e-12 C **[0.5]**
+- **Board 2024 · 55/3/1 · Q31A(ii-i) [1.5]: (a) (ii) A charge of 6 microC is given to a hollow metallic sphere of radius 0.2 m. Find the potential at (i) the surface and ...** (also in 2 other sets)
+    - (ii) electric potential due to a point charge: V = (1/(4*pi*eps0))*q/r **[0.5]**
+    - (i) at the surface: V = (1/(4*pi*eps0))*q/r = 9e9 x 6e-6/0.2 **[0.5]**
+    - V = 2.7e5 V **[0.5]**
+- **Board 2024 · 55/3/1 · Q31A(ii-ii) [0.5]: (a) (ii) A charge of 6 microC is given to a hollow metallic sphere of radius 0.2 m. Find the potential at ... (ii) the centre of the sphere.** (also in 2 other sets)
+    - (ii) since electric field inside the hollow sphere is zero, hence V is same as that of the surface and remains constant throughout the volume: V = 2.7e5 V **[0.5]**
+- **Board 2024 · 55/4/2 · Q23(ii) [1.5]: A thin spherical conducting shell of radius R has a charge q. A point charge Q is placed at the centre of the shell. Find ... (ii) the potential at a distance of (R/2) from the centre of the shell.**
+    - (ii) Potential due to shell at a distance of (R/2) from the centre of the shell: V_1 = (1/(4*pi*eps0))*q/R **[0.5]**
+    - Potential due to charge Q at a distance of (R/2) from the centre of the shell: V_2 = (1/(4*pi*eps0)).Q/(R/2) **[0.5]**
+    - Net potential at a distance of (R/2) from the centre of the shell: V = V_2 + V_2 (sic; V = V_1 + V_2); V = (1/(4*pi*eps0*R))*(q + 2Q) **[0.5]**
+- **Board 2024 · 55/4/3 · Q23 [3]: Two conducting spherical shells A and B of radii R and 2R are kept far apart and charged to the same charge density sigma. They are connected by a wire. Obtain an expression for final potential of shell A.**
+    - Charge on spherical Shell A: q_A = 4*pi*R^2*sigma **[0.5]**
+    - Charge on speherical (sic) shell B: q_B = 4*pi*(2R)^2*sigma = 16*pi*R^2*sigma **[0.5]**
+    - After connecting by a wire, their potentials will become equal after sharing of charge: (1/(4*pi*eps0))*q'_A/R = (1/(4*pi*eps0))*q'_B/(2R); q'_B = 2q'_A **[0.5]**
+    - From conservation of charge: q_A + q_B = q'_A + q'_B **[0.5]**
+    - 4*pi*R^2*sigma + 16*pi*R^2*sigma = 3q'_A; q'_A = 20*pi*R^2*sigma/3 **[0.5]**
+    - Final potential of Shell A: V_A = (1/(4*pi*eps0))*q'_A/R; V_A = (1/(4*pi*eps0))*(20*pi*R^2*sigma/(3R)); V_A = 5*sigma*R/(3*eps0) **[0.5]**
+- **Board 2023 · 55/2/1 · Q26A [3]: (a) Two charged conducting spheres of radii a and b are connected to each other by a wire. Find the ratio of the electric fields at their surfaces.** (also in 2 other sets)
+    - (a) When connected by a conducting wire both spheres will be at the same potential. **[0.5]**
+    - therefore k q_1/a = k q_2/b **[0.5]**
+    - therefore q_1/q_2 = a/b **[0.5]**
+    - E_1/E_2 = (k q_1/a^2)/(k q_2/b^2) **[1]**
+    - E_1/E_2 = b/a **[0.5]**
+- **Board 2023 · 55/4/1 · Q25B [2]: (b) Two small conducting balls A and B of radius r_1 and r_2 have charges q_1 and q_2 respectively. They are connected by a wire. Obtain the expression for charges on A and B, in equilibrium.** (also in 2 other sets)
+    - (b) According to law of conservation of charge q_i = q_f; q_1 + q_2 = q_1' + q_2' = Q **[0.5]**
+    - When two balls are connected with wire V_1 = V_2; kq_1'/r_1 = kq_2'/r_2 or q_1'/r_1 = q_2'/r_2 **[0.5]**
+    - q_1' r_2 = q_2' r_1; q_1' r_2 = (Q - q_1') r_1; q_1' r_2 = Q r_1 - q_1' r_1; q_1' (r_1 + r_2) = Q r_1; q_1' = Q r_1/(r_1 + r_2) = (q_1 + q_2) r_1/(r_1 + r_2) **[0.5]**
+    - q_2' = Q - q_1' = Q - Q r_1/(r_1 + r_2) = Q r_2/(r_1 + r_2) = (q_1 + q_2) r_2/(r_1 + r_2) **[0.5]**
+
+## 11. Charge and field of conductors (§2.9)
+
+- **SQP 2026-27 · Q16 [1]: Assertion (A): If a conductor is placed in an external electric field, the electric field inside the conductor becomes infinity in electrostatic equilibrium. Reason (R): Free electrons inside the conductor rearrange themselves in such a way that the internal electric field is in the same direction as that of the external field.**
+    - (D) **[1]**
+- **SQP 2025-26 · Q1 [1]: If a charged hollow sphere and a solid sphere of aluminum and copper of equal radii are in electrostatic equilibrium, then which of the following statements is true? — A) Both the spheres are having equal charges. | B) The hollow sphere will have more charge than solid sphere at its surface. | C) The aluminum sphere will have more charge on its surface than copper sphere. | D) If hollow sphere is also made up of aluminum then it will have more charge.**
+    - (A) **[1]**
+- **SQP 2025-26 · Q31B(C) [1]: (C) Electrostatic potential is constant throughout the volume of conductor has the same value on its surface why?**
+    - the electric field inside the conductor is zero, so no work is needed to move a unit positive charge inside or on the surface **[1]**
+- 2026-5531-Q31B-ii-III-1: reserved for mocks: don't use
+- 2026-5531-Q31B-ii-III-2: reserved for mocks: don't use
+- 2025-5522-Q01: reserved for mocks: don't use
+- **Board 2025 · 55/7/2 · Q1 [1]: The electric field (E) and electric potential (V) at a point inside a charged hollow metallic sphere are respectively : — A) E = 0, V = 0 | B) E = 0, V = V_0 (a constant) | C) E != 0, V != 0 | D) E = E_0 (a constant), V = 0**
+    - (B) **[1]**
+- **Board 2024 · 55/3/2 · Q1 [1]: An isolated conductor, with a cavity, has a net charge +Q. A point charge +q is inside the cavity. The charges on the cavity wall and the outer surface are respectively : — A) 0 and Q | B) -q and Q - q | C) -q and Q + q | D) 0 and Q - q**
+    - (C) **[1]**
+- **Board 2024 · 55/4/2 · Q23(i) [1.5]: A thin spherical conducting shell of radius R has a charge q. A point charge Q is placed at the centre of the shell. Find (i) The charge density on the outer surface of the shell and**
+    - (i) When a point charge Q is placed at the centre of the shell, a charge (-Q) is induced at its inner surface, consequently a net charge on outer surface of the shell = q + Q **[1]**
+    - Charge density on outer surface of the shell sigma = charge/Area = (q + Q)/(4*pi*R^2) **[0.5]**
+- **Compartment 2024 · 55/S/2 · Q3 [1]: A conducting sphere of radius R is given a charge Q. Consider three points A, B and C - A at the centre, B at a distance R/2 from the centre and C on the surface of the sphere. The electric potentials at these points are such that : — A) V_A = V_B = V_C | B) V_A = V_B != V_C | C) V_A != V_B != V_C | D) V_A != V_B = V_C**
+    - (A) **[1]**
+- **SQP 2021-22 · Q28 [0]: Consider an uncharged conducting sphere. A positive point charge is placed outside the sphere. The net charge on the sphere is then, — A) negative and uniformly distributed over the surface of sphere | B) positive and uniformly distributed over the surface of sphere | C) negative and appears at a point the surface of sphere closest to point charge. | D) Zero**
+    - (D) **[UNK]**
+- **SQP 2021-22 · Q33 [0]: A solid spherical conductor has charge +Q and radius R. It is surrounded by a solid spherical shell with charge -Q, innerradius (sic) 2R, and outer radius 3R. Which of the following statements is true? — A) The electric potential has a maximum magnitude at C and the electric field has a maximum magnitude at A | B) The electric potential has a maximum magnitude at D and the electric field has a maximum magnitude at B. | C) The electric potential at A is zero and the electric field has a maximum magnitude at D. | D) Both the electric potential and electric field achieve a maximum magnitude at B. *(figure in the paper: ask the instructor)***
+    - (D) **[UNK]**
+
+## 12. Dielectrics and polarisation (§2.10)
+
+- 2026-5541-Q33A-i-II: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/2 · Q23(a) [0]: (a) Find the expression for the induced charge on a surface of a linear dielectric slab (dielectric constant K) inserted between the parallel plates of a charged capacitor fully occupying the intervening region.**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5561-Q29-ii: reserved for mocks: don't use
+- **Board 2024 · 55/5/1 · Q29(i) [1]: (i) Which of the following is a polar molecule ? — A) O_2 | B) H_2 | C) N_2 | D) HCl** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/5/1 · Q29(ii) [1]: (ii) Which of the following statements about dielectrics is correct ? — A) A polar dielectric has a net dipole moment in absence of an external electric field which gets modified due to the induced dipoles. | B) The net dipole moments of induced dipoles is along the direction of the applied electric field. | C) Dielectrics contain free charges. | D) The electric field produced due to induced surface charges inside a dielectric is along the external electric field.** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2024 · 55/B/S · Q25(d1) [1]: Explain the polarization of a dielectric medium filled inside a charged capacitor.**
+    - When a dielectric medium is filled inside a charged capacitor, it will develop a net dipole moment. **[1]**
+- **Compartment 2024 · 55/B/S · Q25(d3) [1]: ... What is dielectric constant of a dielectric ?**
+    - Dielectric constant of a medium :- It is the ratio of the permittivity of a medium to the permittivity of free space. **[1]**
+- **Board 2023 · 55/5/1 · Q35(ii) [1]: (ii) A dielectric slab is inserted between the plates of a parallel plate capacitor. The electric field between the plates decreases. Explain.** (also in 2 other sets)
+    - (ii) Within the dielectric slab, induced electric field due to polarization, Decreases the electric field. **[1]**
+
+## 13. Capacitance and charging (§2.11)
+
+- **SQP 2026-27 · Q31A(I) [2]: (I) An isolated conductor cannot have a large capacitance. Why?**
+    - I. an isolated conductor cannot have a large capacitance because its capacitance depends directly on its size (radius) **[0.5]**
+    - for an isolated sphere: C = 4*pi*eps0*R **[0.5]**
+    - since eps0 is a constant, the only way to increase capacitance is by increasing R (the radius) **[0.5]**
+    - a very large capacitance would require an extremely large-sized conductor, which is not practically possible; therefore an isolated conductor always has a small capacitance **[0.5]**
+- **SQP 2026-27 · Q31A(III) [1]: (III) The capacitance of a parallel plate capacitor is increased as the area of the plates increases. What are the other two factors on which the capacitance depends?**
+    - III. i. distance between the plates (C proportional to 1/d) (½ x 2 printed beside the two factors) **[0.5]**
+    - ii. permittivity of the medium between the plates (C proportional to eps) (½ x 2 printed beside the two factors) **[0.5]**
+- **SQP 2025-26 · Q31A(B) [2]: (B) A copper sphere of capacitor (sic) C is dropped in ocean. Will the capacitance of the sphere increase, decrease or remain same? Justify.**
+    - capacitance of the sphere will increase **[1]**
+    - C = q/V and V = integral of vec(E).vec(dl); the electric field decreases due to polarization of water, so the potential decreases and the capacitance increases **[1]**
+- **Compartment 2026 · 55/7/1 · Q23(a) [1]: (a) Briefly explain the process of charging a parallel plate capacitor, when it is connected across a dc source.**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5511-Q29-i: reserved for mocks: don't use
+- 2025-5511-Q29-ii: reserved for mocks: don't use
+- 2025-5511-Q29-iii: reserved for mocks: don't use
+- 2025-5511-Q29A-iv: reserved for mocks: don't use
+- 2025-5511-Q29B-iv: reserved for mocks: don't use
+- 2025-5511-Q31A-ii-1: reserved for mocks: don't use
+- 2025-5511-Q31A-ii-3: reserved for mocks: don't use
+- 2025-5541-Q29B-iv: reserved for mocks: don't use
+- 2025-5553-Q22-a: reserved for mocks: don't use
+- **Compartment 2025 · 55/B/S · Q31B(i-d1) [1]: (b) (i) A parallel plate capacitor of capacitance C is connected to a battery. Explain how the plates of the capacitor acquire equal and opposite charges.**
+    - (b)(i) As soon as we switch on the circuit the plate of the capacitor connected with positive terminal of battery loses electrons and gains positive charge. At the same time plate connected with negative terminal gains electrons and acquires negative charge till the potential difference between the capacitor plates is equal to potential difference between the terminals of battery. **[1]**
+
+## 14. Capacitor changes with a slab or gap (§2.12)
+
+- **SQP 2025-26 · Q31A(C) [1]: (C) A capacitor is connected across a source of potential difference V and then the separation 'd' between the plates is increased using insulating stick. Plot 'V' vs 'd' graph for the given capacitor.**
+    - graph: V against d, straight line through the origin (V proportional to d holds at constant charge; with the source kept connected V stays constant) **[1]**
+- 2026-5511-Q23-a: reserved for mocks: don't use
+- 2026-5511-Q23-b: reserved for mocks: don't use
+- 2026-5511-Q23-c: reserved for mocks: don't use
+- 2026-5513-Q26-a: reserved for mocks: don't use
+- 2026-5513-Q26-b: reserved for mocks: don't use
+- 2026-5513-Q26-c: reserved for mocks: don't use
+- 2026-5521-Q32A-b-i: reserved for mocks: don't use
+- 2026-5521-Q32A-b-ii: reserved for mocks: don't use
+- 2026-5541-Q33A-i-III: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q23(b) [2]: (b) A capacitor, of capacitance C, plate area A and plate separation d is charged to V volts by a battery. The energy stored in it is U. After some time, the battery is disconnected and a slab of dielectric constant K, is inserted to fill the space between the plates of the capacitor. Let V' and U' now be the potential difference across the plates of the capacitor and the energy stored in it respectively. Find (V'/V) and (U'/U).**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **Board 2026 · 55/B · Q31B(a-d2) (VI paper) [1]: (a) ... How will the energy stored in the capacitor be affected when space between its plates is filled by a medium of dielectric constant K. Justify your answer.**
+    - when the space between its plates is filled by a medium of dielectric constant K, the energy increases by K times (U' = K*U) **[0.5]**
+    - justification: capacitance increases by K times (C' = K*C) **[0.5]**
+- 2025-5511-Q31A-ii-2: reserved for mocks: don't use
+- 2025-5521-Q29-i: reserved for mocks: don't use
+- 2025-5521-Q29-ii: reserved for mocks: don't use
+- 2025-5521-Q29-iii: reserved for mocks: don't use
+- 2025-5552-Q24-a: reserved for mocks: don't use
+- 2025-5552-Q24-b: reserved for mocks: don't use
+- **Board 2024 · 55/5/1 · Q29(iii) [1]: (iii) When a dielectric slab is inserted between the plates of an isolated charged capacitor, the energy stored in it : — A) increases and the electric field inside it also increases. | B) decreases and the electric field also decreases. | C) decreases and the electric field increases. | D) increases and the electric field decreases.** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/B · Q31A(i-1) (VI paper) [1]: (a) (i) A capacitor of capacitance C is charged to a potential difference V by a battery. The battery is disconnected and the separation between the plates is halved. How will the following quantities be affected ? (1) Capacitance of the capacitor ... Justify your answer in each case.**
+    - (1) Capacitance becomes two times / increases. **[0.5]**
+    - Justification: C = eps0*A/d; d is reduced to d/2. Hence C' = 2(eps0*A/d) = 2C **[0.5]**
+- **Board 2024 · 55/B · Q31A(i-2) (VI paper) [1.5]: (a) (i) A capacitor of capacitance C is charged to a potential difference V by a battery. The battery is disconnected and the separation between the plates is halved. How will the following quantities be affected ? ... (2) Electric field between the plates ... Justify your answer in each case.**
+    - (2) Electric field remains constant; marks as printed beside the lines, (2) 1.5 and (3) 0.5; the scheme box prints (2) 1/2 + 1/2 and (3) 1/2 + 1/2 (conflict recorded, Q-QUEUE) **[0.5]**
+    - Justification: Electric field between the plates (the 1/2 is printed level with the word Justification) **[0.5]**
+    - E = sigma/eps0; When battery is removed sigma is constant, hence E is constant. **[0.5]**
+- **Board 2024 · 55/B · Q31A(i-3) (VI paper) [0.5]: (a) (i) A capacitor of capacitance C is charged to a potential difference V by a battery. The battery is disconnected and the separation between the plates is halved. How will the following quantities be affected ? ... (3) Energy stored in the capacitor. Justify your answer in each case.**
+    - (3) Energy becomes half / decreases; Energy U_E = (1/2)*q^2/C; C becomes two times, hence U_E becomes half (the 1/2 is printed level with the U_E line; the result line has no mark of its own); marks as printed beside the lines, (2) 1.5 and (3) 0.5; the scheme box prints (2) 1/2 + 1/2 and (3) 1/2 + 1/2 (conflict recorded, Q-QUEUE) **[0.5]**
+- **Compartment 2024 · 55/B/S · Q25(d2) [1]: ... How does the capacity of a capacitor increase due to filling ?**
+    - The capacitance of a capacitor increases due to filling a dielectric medium because the electric field decreases. **[1]**
+- **Compartment 2024 · 55/S/1 · Q12 [1]: A parallel plate capacitor is charged by a battery. The battery is then disconnected and the plates of the charged capacitor are then moved farther apart. In the process : — A) the charge on the capacitor increases. | B) the potential difference across the plates decreases. | C) the capacitance of the capacitor increases. | D) the electrostatic energy stored in the capacitor increases.**
+    - (D) **[1]**
+- **Compartment 2023 · 55/B · Q31B(i-1) [1]: (b) (i) How will the capacitance of a parallel plate capacitor change if : (1) the plates area is doubled ?**
+    - (b) (i) (1) C proportional to A: Capacitance gets doubled **[1]**
+- **Compartment 2023 · 55/B · Q31B(i-2) [1]: (b) (i) How will the capacitance of a parallel plate capacitor change if : (2) the separation between the plates is doubled ?**
+    - (2) C proportional to 1/d: Capacitance reduces to half **[1]**
+- **Compartment 2023 · 55/C/1 · Q34(a) [1]: (a) The capacitance of a parallel plate capacitor increases from 10 microF to 80 microF on introducing a dielectric medium between the plates. Find the dielectric constant of the medium. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (a) K = C/C_0 (its half sits just above this line, level with C) (box: (a) Finding dielectric constant 1, (b) Finding equivalent capacitance 1, (c) Effect on potential difference and justification 0.5 + 0.5, Effect on energy stored and justification 0.5 + 0.5; OR Calculation of effective capacitance 2) **[0.5]**
+    - K = C/C_0 (second half, printed level with C_0); K = 80 microF/10 microF = 8 (printed below with no mark of its own) **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q34A(c) [2]: (c) A capacitor is charged to a potential (V) by connecting it to a battery. After some time, the battery is disconnected and a dielectric is introduced between the plates. How will the potential difference between the plates, and the energy stored in it be affected ? Justify your answer. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (c) Charge is constant Q_1 = Q_2; C_2 = KC_1 (the lines of (c) print five halves, 2.5, against the box's 0.5 + 0.5 + 0.5 + 0.5 = 2 and the part's 2, and the A side prints 4.5 against the total 4; the gate allows the part at most 2, so the half printed beside the fourth line is written there as 0) **[0.5]**
+    - C_1V_1 = K C_1V_2; V_2 = V_1/K Potential diff decreases by a factor (1/K) **[0.5]**
+    - U_2 = (1/2) Q^2/C_2 **[0.5]**
+    - = (1/2) Q^2/(kC_1) = (1/k)(Q^2/2C_2) (sic; (1/k)(Q^2/2C_1)) (a half is printed beside this line; it is the fifth half of (c), 0.5 over the part's 2, so it is written as 0 and reported; the box gives the energy effect and its justification 0.5 + 0.5) **[0]**
+    - U_2 = U_1/K; Energy reduces by a factor of 1/K. **[0.5]**
+- **SQP 2021-22 · Q7 [0]: A capacitor plates are charged by a battery with 'V' volts. After charging battery is disconnected and a dielectric slab with dielectric constant 'K' is inserted between its plates, the potential across the plates of a capacitor will become — A) Zero | B) V/2 | C) V/K | D) KV**
+    - (C) **[UNK]**
+
+## 15. Parallel plate capacitance with dielectrics (§2.12)
+
+- **SQP 2025-26 · Q31A(A) [2]: (A) A dielectric slab of thickness t, is introduced between the plates of parallel plate capacitor of area A and separation d (where t<d). Find an expression for the capacitance with the dielectric slab.**
+    - without the slab C = A*eps0/d **[0.5]**
+    - E_o = sigma/eps0 in air (sigma = q/A), E = E_o/K inside the slab; V = E_o*(d - t) + E*t = E_o*(d - t) + (E_o/K)*t **[1]**
+    - V = E_o*(d - t + t/k) = (sigma/eps0)*(d - t + t/k) = (q/(A*eps0))*(d - t + t/k); figure: slab of thickness t between plates d apart, E_0 in air, E = E_0/K in the slab (C = q/V = A*eps0/(d - t + t/K) is not written) **[0.5]**
+- 2026-5521-Q32A-a: reserved for mocks: don't use
+- **Board 2026 · 55/B · Q31B(b) (VI paper) [2]: (b) A parallel plate capacitor of plate area A and plate separation d is completely filled with two dielectric slabs of dielectric constants K_1 and K_2, each of area A/2. Find the effective capacitance of the capacitor.**
+    - C_1 = K_1*eps0*(A/2)/d, C_2 = K_2*eps0*(A/2)/d; printed 1/2 + 1/2 **[0.5]**
+    - C_1 = K_1*eps0*(A/2)/d, C_2 = K_2*eps0*(A/2)/d; printed 1/2 + 1/2 **[0.5]**
+    - the capacitor behaves as the parallel combination of two capacitors C_1 and C_2: C_net = C_1 + C_2 **[0.5]**
+    - C_net = (eps0*A/(2d))*(K_1 + K_2) **[0.5]**
+- **SQP 2024-25 · Q23(I) [0]: Find the expression for the capacitance of a parallel plate capacitor of plate area A and plate separation d when (I) a dielectric slab of thickness t and (II) a metallic slab of thickness t, where (t < d) are introduced one by one between the plates of the capacitor. In which case would the capacitance be more and why?**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- **SQP 2024-25 · Q23(II) [0]: Find the expression for the capacitance of a parallel plate capacitor of plate area A and plate separation d when (I) a dielectric slab of thickness t and (II) a metallic slab of thickness t, where (t < d) are introduced one by one between the plates of the capacitor. In which case would the capacitance be more and why?**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5521-Q29B-iv: reserved for mocks: don't use
+- 2025-5541-Q29A-iv: reserved for mocks: don't use
+- 2025-5551-Q01: reserved for mocks: don't use
+- 2025-5551-Q23: reserved for mocks: don't use
+- 2025-5561-Q29-i: reserved for mocks: don't use
+- 2025-5561-Q29B-iv: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q31A(i) [3]: (a) (i) A parallel plate capacitor with plate area A and plate separation d has a capacitance C_0. A slab of dielectric constant K having area A and thickness (d/4) is inserted in the capacitor, parallel to the plates. Find the new value of its capacitance.** (also in 2 other sets)
+    - (i) C_0 = eps0*A/d **[0.5]**
+    - C = eps0*A/((d - t) + t/K) **[0.5]**
+    - t = d/4; C = eps0*A/((d - d/4) + d/(4K)) = eps0*A/(d*(3/4 + 1/(4K))) **[1]**
+    - = C_0*4K/(3K + 1) **[1]**
+- **Compartment 2025 · 55/B/S · Q31B(ii) [2]: (b) (ii) A parallel plate capacitor has + 4.0 microC and - 4.0 microC charges on its plates. Find the area of each plate so that an electric field of 1600 V/mm is produced between the plates.**
+    - (ii) electric field, E = sigma/eps0 = Q/(A*eps0) **[0.5]**
+    - A = Q/(E*eps0) = 4.0e-6/(1600e3 x 8.85e-12) m^2 **[1]**
+    - A = 0.28 m^2 (rounded in the scheme, not a slip; exact: 0.2825 m^2) **[0.5]**
+- **SQP 2023-24 · Q32A(i) [2]: i. Derive an expression for the capacitance of a parallel plate capacitor with air present between the two plates.**
+    - A32: (i) Derivation of the expression for the capacitance (2M printed beside this heading; the working follows): figure: two parallel plates of area A, charges Q and -Q (sigma and -sigma), separation d; let the two plates be kept parallel to each other separated by a distance d and cross-sectional area of each plate is A. Electric field by a single thin plate E = sigma/(2*eps0); total electric field between the plates E = sigma/eps0 = Q/(A*eps0); potential difference between the plates V = Ed = [Q/(A*eps0)]d; capacitance C = Q/V = A*eps0/d **[2]**
+- **SQP 2023-24 · Q32B(i) [3]: i. A dielectric slab of thickness 't' is kept between the plates of a parallel plate capacitor with plate separation 'd' (t < d). Derive the expression for the capacitance of the capacitor.**
+    - (i) Derivation of the expression for capacitance with dielectric slab (t < d) **[3]**
+- **Board 2024 · 55/2/2 · Q1 [1]: The capacitance of a parallel plate capacitor having a medium of dielectric constant K = 4 in between the plates is C. If this medium is removed, then the capacitance of the capacitor becomes : — A) 4C | B) C | C) C/4 | D) 2C**
+    - (C) **[1]**
+- **Board 2024 · 55/3/1 · Q31A(i) [3]: (a) (i) Obtain the expression for the capacitance of a parallel plate capacitor with a dielectric medium between its plates.** (also in 2 other sets)
+    - (i) when a dielectric slab is inserted between the plates of capacitor, there is induced charge density sigma_P which opposes the original charge density (sigma) on the plate of capacitance **[0.5]**
+    - electric field with dielectric medium is E = (sigma - sigma_P)/eps0 **[0.5]**
+    - V = E x d = (sigma - sigma_P)*d/eps0 **[0.5]**
+    - (sigma - sigma_P) = sigma/K **[0.5]**
+    - V = sigma*d/(eps0*K) = Q*d/(A*eps0*K) **[0.5]**
+    - C = Q/V = K*eps0*A/d **[0.5]**
+- **Board 2024 · 55/4/1 · Q32A(i) [3]: (a) (i) A dielectric slab of dielectric constant 'K' and thickness 't' is inserted between plates of a parallel plate capacitor of plate separation d and plate area A. Obtain an expression for its capacitance.** (also in 2 other sets)
+    - a) (i) figure (no mark of its own): parallel plates with a dielectric slab of thickness t between them, induced charges on the slab faces, plate separation d; Electric field in air between plates E_0 = sigma/eps0 **[0.5]**
+    - Electric field inside the dielectric E = sigma/(eps0*K) **[0.5]**
+    - Potential difference between the plates V = E_0*(d - t) + E*t **[0.5]**
+    - V = (sigma/eps0)*[d - t + t/K]; V = (q/(A*eps0))*[d - t + t/K] **[0.5]**
+    - Capacitance C = q/V **[0.5]**
+    - C = A*eps0/(d - t + t/K); C = A*eps0/(d - t*(1 - 1/K)) **[0.5]**
+- **Board 2024 · 55/5/1 · Q29A(iv) [1]: (iv) (a) An air-filled capacitor with plate area A and plate separation d has capacitance C_0. A slab of dielectric constant K, area A and thickness (d/5) is inserted between the plates. The capacitance of the capacitor will become — A) [4K/(5K + 1)] C_0 | B) [(K + 5)/4] C_0 | C) [5K/(4K + 1)] C_0 | D) [(K + 4)/(5K)] C_0** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q31B(i) [2]: (b) (i) Obtain an expression for the capacitance of a parallel plate capacitor.**
+    - (i) figure on p11 (no mark of its own): parallel plates 1 and 2 of area A at separation d, surface charge density sigma on plate 1 (upper) and -sigma on plate 2 (lower), field E between the plates pointing from plate 1 to plate 2, regions I above and II below. Electric field in between the plates of the capacitor E = sigma/eps0 = Q/(eps0*A) ...(1) **[0.5]**
+    - The potential difference between the plates of the capacitor V = Ed **[0.5]**
+    - The capacitance of the parallel plate capacitor C = Q/V; C = eps0*A/d **[1]**
+- **Compartment 2024 · 55/B/S · Q31B(ii-1) [1]: (b) (ii) Two identical plates, each of area A having surface charge densities + sigma and - sigma, respectively, are separated by a distance d in air and a dielectric of dielectric constant K is filled between them. Write the expressions for : (1) the potential difference between the plates**
+    - (ii) (1) Potential difference when dielectric of constant K is filled = sigma*d/(eps0*K) **[1]**
+- **Compartment 2024 · 55/B/S · Q31B(ii-2) [1]: (b) (ii) Two identical plates, each of area A having surface charge densities + sigma and - sigma, respectively, are separated by a distance d in air and a dielectric of dielectric constant K is filled between them. Write the expressions for : ... (2) capacitance of the capacitor so formed**
+    - (2) Capacitance of the capacitor formed = K*A*eps0/d; C' = KC **[1]**
+- **Compartment 2024 · 55/B/S · Q31B(ii-3) [1]: (b) (ii) Two identical plates, each of area A having surface charge densities + sigma and - sigma, respectively, are separated by a distance d in air and a dielectric of dielectric constant K is filled between them. Write the expressions for : ... (3) energy stored in this capacitor**
+    - (3) Energy stored in the capacitor = U/K **[1]**
+- **Compartment 2024 · 55/S/2 · Q4 [1]: The capacitance of a parallel plate capacitor is 10 microF when the distance between its plates is 8 cm. If the distance between the plates is halved, the capacitance will become : — A) 10 microF | B) 15 microF | C) 20 microF | D) 40 microF**
+    - (C) **[1]**
+- **Board 2023 · 55/5/1 · Q35B(iii) [2]: (iii) Two slabs of dielectric constants 2K and K fill the space between the plates of a parallel plate capacitor of plate area A and plate separation d as shown in figure. Find an expression for capacitance of the system. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - Capacitance of left portion, C_1 = 6K eps0 A/d **[0.5]**
+    - Capacitance of right portion, C_2 = 3K eps0 A/(2d) **[0.5]**
+    - As the capacitors are in series 1/C_eqi = 1/C_1 + 1/C_2 **[0.5]**
+    - 1/C_eqi = d/(6K eps0 A) + 2d/(3K eps0 A) = 5d/(6KA eps0); C_eqi = 6KA eps0/(5d) **[0.5]**
+
+## 16. Capacitor combinations (§2.14)
+
+- **SQP 2026-27 · Q31A(II-i) [1]: (II) How would you connect 6 microF, 9 microF and 18 microF capacitors to obtain- (i) the minimum capacitance**
+    - II. i. for minimum capacitance, the three capacitors must be connected in series **[0.5]**
+    - 1/C_min = 1/6 + 1/9 + 1/18 = 6/18 = 1/3; C_min = 3 microF **[0.5]**
+- **SQP 2026-27 · Q31A(II-ii) [1]: (II) How would you connect 6 microF, 9 microF and 18 microF capacitors to obtain- ... (ii) the maximum capacitance**
+    - ii. for maximum capacitance, the three capacitors must be connected in parallel **[0.5]**
+    - C_max = 6 + 9 + 18 = 33 microF **[0.5]**
+- 2026-5531-Q29-i: reserved for mocks: don't use
+- 2026-5531-Q29A-iv: reserved for mocks: don't use
+- 2026-5531-Q29-ii: reserved for mocks: don't use
+- 2026-5531-Q29-iii: reserved for mocks: don't use
+- 2026-5531-Q29B-iv: reserved for mocks: don't use
+- 2026-5551-Q22-a: reserved for mocks: don't use
+- 2026-5551-Q22-b: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/2 · Q23(b) [0]: (b) Four capacitors, each of capacitance 1 microF are to be connected to obtain a net capacitance of 0.75 microF. Draw a diagram to show the required combination.**
+    - *(no scheme lines in the vault: answer key not yet available)*
+- 2025-5541-Q29-i: reserved for mocks: don't use
+- 2025-5541-Q29-ii: reserved for mocks: don't use
+- 2025-5552-Q02: reserved for mocks: don't use
+- 2025-5561-Q29A-iv: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q31A(ii) [2]: (a) (ii) You are provided with a large number of 1 microF identical capacitors and a power supply of 1200 V. The dielectric medium used in each capacitor can withstand up to 200 V only. Find the minimum number of capacitors and their arrangement, required to build a capacitor system of equivalent capacitance of 2 microF for use with this supply.** (also in 2 other sets)
+    - (ii) each capacitance can withstand 200V; no. of capacitors in each row = 1200/200 = 6 **[0.5]**
+    - net capacitance of each row = 1/6 microF **[0.5]**
+    - number of rows = n; C_eq = C_1 + C_2 + ... + C_n; C_eq = 1/6 + 1/6 + ... n; 2 = n/6; therefore n = 12 **[0.5]**
+    - total no. of capacitors in the arrangement = 6 x 12 = 72 **[0.5]**
+- **Board 2025 · 55/7/3 · Q1 [1]: In the circuit shown, the charge on the left plate of 20 microF capacitor is -50 microC. The charge on the right plate of the 12 microF capacitor is : — A) 20 microC | B) -20 microC | C) 30 microC | D) -30 microC *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **SQP 2023-24 · Q32A(ii) [3]: ii. Obtain the equivalent capacitance of the network shown in figure. For a 300 V supply, determine the charge on each capacitor. *(figure in the paper: ask the instructor)***
+    - (ii) three equivalent drawings: C_1 = 100 pF; C_2 = 200 pF and C_3 = 200 pF in series; C_4 = 100 pF; 300 V -> C_1 = 100 pF parallel to C_23 = 100 pF, in series with C_4 = 100 pF -> C_123 = 200 pF in series with C_4 = 100 pF; the equivalent capacitance = 200/3 pF (the 1M is printed beside the third drawing, above this line) **[1]**
+    - charge on C_4 = (200/3) x 1e-12 x 300 = 2e-8 C **[0.5]**
+    - potential difference across C_4 = 200 x 1e-12 x 300/(3 x 100 x 1e-12) = 200 V; potential difference across C_1 = 300 - 200 = 100 V; charge on C_1 = 100 x 1e-12 x 100 = 1e-8 C **[0.5]**
+    - potential difference across C_2 and C_3 series combination = 100 V; potential difference across C_2 and C_3 each = 50 V; charge on C_2 and C_3 each = 200 x 1e-12 x 50 = 1e-8 C: C_2 (printed ½ + ½ in one cell) **[0.5]**
+    - potential difference across C_2 and C_3 series combination = 100 V; potential difference across C_2 and C_3 each = 50 V; charge on C_2 and C_3 each = 200 x 1e-12 x 50 = 1e-8 C: C_3 (printed ½ + ½ in one cell) **[0.5]**
+- **Board 2024 · 55/3/3 · Q1 [1]: The plates P_1 and P_2 of a 2 microF capacitor are at potentials 25 V and -25 V respectively. The charge on plate P_1 will be : — A) 0.02 mC | B) 0.1 mC | C) 0.1 microC | D) 1 microC**
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q31B(ii) [2]: (ii) Two capacitors are connected in series. Derive an expression of the equivalent capacitance of the combination.** (also in 2 other sets)
+    - diagram (ii): capacitors C_1 and C_2 in series, plates charged Q, -Q and Q, -Q **[0.5]**
+    - V = V_1 + V_2 = Q/C_1 + Q/C_2 **[0.5]**
+    - Q/C_eq = Q(1/C_1 + 1/C_2) **[0.5]**
+    - 1/C_eq = 1/C_1 + 1/C_2 **[0.5]**
+- **Board 2023 · 55/5/1 · Q12 [1]: The capacitors, each of 4 microF are to be connected in such a way that the effective capacitance of the combination is 6 microF. This can be achieved by connecting — A) All three in parallel | B) All three in series | C) Two of them connected in series and the combination in parallel to the third. | D) Two of them connected in parallel and the combination in series to the third.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/5/1 · Q35(i) [1]: (i) Find the equivalent capacitance between points A and B in the given diagram. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (i) diagram: the network redrawn with five capacitors C (the paper figure prints six): from A, an upper path C - C and a lower path C - C meeting at a node joined to B, and a fifth C directly from A to B **[0.5]**
+    - C_net = C + C = 2C (Note: Give full credit to a student if 2C written directly) **[0.5]**
+- **Compartment 2023 · 55/B · Q31B(ii-1) [1.5]: (ii) The effective capacitance of three capacitors of the same capacitance connected in series is 1 microF. Find the : (1) effective capacitance if they are connected in parallel.**
+    - (ii) C/3 = 1 microF (given); C = 3 microF; (1) Effective capacitance in parallel: C_P = 3C = 3 x 3 microF; C_P = 9 microF **[1.5]**
+- **Compartment 2023 · 55/C/1 · Q34(b) [1]: (b) n capacitors, each of capacitance C, are connected in series. Find the equivalent capacitance of the combination. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) 1/C_S = 1/C_1 + 1/C_2 + ... + 1/C_n **[0.5]**
+    - 1/C_S = n/C; C_S = C/n **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q34B(c) [2]: (c) Find the equivalent capacitance between points A and B, if capacitance of each capacitor is C. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - For calculating effective capacitance = 2 C. **[2]**
+- **SQP 2021-22 · Q4 [0]: Three capacitors 2 microF, 3 microF and 6 microF are joined in series with each other. The equivalent capacitance is- — A) 1/2 microF | B) 1 microF | C) 2 microF | D) 11 microF**
+    - (B) **[UNK]**
+
+## 17. Charge sharing between capacitors (§2.14)
+
+- 2026-5512-Q26: reserved for mocks: don't use
+- 2025-5553-Q22-b: reserved for mocks: don't use
+- **Compartment 2025 · 55/B/S · Q18 [2]: A 50 pF capacitor is charged by a 100 V battery. The battery is disconnected and the capacitor is connected to another uncharged 50 pF capacitor. Find the energy stored in the combination.**
+    - C_1 = C_2 = 50e-12 F; V_1 = 100 V, V_2 = 0; common potential V = (C_1*V_1 + C_2*V_2)/(C_1 + C_2) **[0.5]**
+    - V = 50e-12 x 100/(100e-12) = 50 V **[0.5]**
+    - energy stored U = (1/2)*(C_1 + C_2)*V^2 **[0.5]**
+    - U = (1/2) x 100e-12 x 50 x 50 J; U = 1.25e-7 J **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q32A(i-III) [1]: (a) (i) A parallel plate capacitor A of capacitance C is charged by a battery to a potential 'V'. The battery is disconnected and an uncharged identical capacitor B is connected across it. Calculate for the capacitor A the new value of the : ... (III) energy stored ... Justify your answers.** (also in 2 other sets)
+    - (III) energy stored will becomes one fourth; U_A = (1/2)*C*V^2 **[0.5]**
+    - U'_A = (1/2)*C*V_common^2 = (1/2)*C*(V/2)^2 = U_A/4 **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q32A(i-I) [1]: (a) (i) A parallel plate capacitor A of capacitance C is charged by a battery to a potential 'V'. The battery is disconnected and an uncharged identical capacitor B is connected across it. Calculate for the capacitor A the new value of the : (I) charge ... Justify your answers.** (also in 2 other sets)
+    - (i)(I) the two halves stand beside the working printed after 'Alternatively' (the statement printed before it carries no mark: see alt_accepted): q_A = cv, q_B = 0; V_common = (q_A + q_B)/(c_A + c_B) = cv/(2c) = v/2 **[0.5]**
+    - q'_A = c*v_common = cv/2 = q_A/2 **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q32A(i-II) [1]: (a) (i) A parallel plate capacitor A of capacitance C is charged by a battery to a potential 'V'. The battery is disconnected and an uncharged identical capacitor B is connected across it. Calculate for the capacitor A the new value of the : ... (II) potential difference ... Justify your answers.** (also in 2 other sets)
+    - (II) potential difference will become half; V_common = (q_A + q_B)/(c_A + c_B) **[0.5]**
+    - = (cv + 0)/(2c) = v/2 **[0.5]**
+- **SQP 2023-24 · Q32B(ii) [2]: ii. A capacitor of capacity C_1 is charged to the potential of V_o. On disconnecting with the battery, it is connected with an uncharged capacitor of capacity C_2 as shown in the adjoining figure. Find the ratio of energies before and after the connection of switch S. *(figure in the paper: ask the instructor)***
+    - (ii) figure: C_1V_0 on the left and C_2 on the right, switch S (open) on the top wire; before the connection of switch S, Initial energy U_i = 1/2 C_1V_0^2 + 1/2 C_2 0^2 = 1/2 C_1V_0^2 **[0.5]**
+    - After the connection of switch S common potential V = (C_1V_1 + C_2V_2)/(C_1 + C_2) = C_1V_o/(C_1 + C_2) **[0.5]**
+    - Final energy = U_f = 1/2 (C_1 + C_2)(C_1V_0)^2/(C_1 + C_2)^2 = 1/2 C_1^2V_o^2/(C_1 + C_2) **[0.5]**
+    - U_f : U_i = C_1/(C_1 + C_2) (as printed, final to initial; the paper asks before to after: U_i : U_f = (C_1 + C_2)/C_1) **[0.5]**
+- **Board 2024 · 55/B · Q31A(ii) (VI paper) [2]: (a) (ii) A capacitor of 20 microF is charged to 30 V. It is then connected to an uncharged 30 microF capacitor. Calculate the charges on each capacitor in equilibrium.**
+    - (ii) Common potential on the capacitors = V'; Total Charge q = q_1 + q_2, q = C_1V_1 + C_2V_2 = 20 x 30 = 600 microC ...(1) **[0.5]**
+    - q_1/q_2 = C_1V'/(C_2V') = 2/3 ...(2) **[0.5]**
+    - Solving (1) and (2): q_1 = 240 microC **[0.5]**
+    - q_2 = 360 microC **[0.5]**
+- **Board 2023 · 55/1/2 · Q30(b) [2]: A 100 microF capacitor is charged by a 12 V battery. ... (b) The capacitor is disconnected from the battery and connected in parallel to another uncharged 100 microF capacitor. What is the electrostatic energy stored by the system ?**
+    - b) C_eq = C_1 + C_2 = 200 microF **[0.5]**
+    - Q = CV = 100e-6 x 12 = 12e-4 C **[0.5]**
+    - U = Q^2/(2 C_eq) = (12e-4)^2/(2 x 200e-6) **[0.5]**
+    - = (144/4) x 1e-4 = 36e-4 J = 3.6 mJ **[0.5]**
+- **Board 2023 · 55/2/1 · Q26B(ii) [2]: (b) A parallel plate capacitor (A) of capacitance C is charged by a battery to voltage V. The battery is disconnected and an uncharged capacitor (B) of capacitance 2C is connected across A. Find the ratio of ... (ii) total electrostatic energy stored in A and B finally and that stored in A initially.** (also in 2 other sets)
+    - ii) q_A + q_b = Q; therefore q_A = Q/3 & q_B = 2Q/3; U_f/U_i = (U_A + U_B)/U_Ai **[0.5]**
+    - = (q_A^2/2C_A + q_B^2/2C_B)/(Q^2/2C_A) **[1]**
+    - = 1/3 **[0.5]**
+- **Board 2023 · 55/2/1 · Q26B(i) [1]: (b) A parallel plate capacitor (A) of capacitance C is charged by a battery to voltage V. The battery is disconnected and an uncharged capacitor (B) of capacitance 2C is connected across A. Find the ratio of (i) final charges on A and B.** (also in 2 other sets)
+    - (b) i) Initially Q = CV; Finally q_A = C_A V_1 & q_B = C_B V_1 **[0.5]**
+    - q_A/q_B = C_A/C_B = 1/2 **[0.5]**
+- **Board 2023 · 55/5/1 · Q35A(iii-a) [1]: (iii) A capacitor A of capacitance C, having charge Q is connected across another uncharged capacitor B of capacitance 2C. Find an expression for (a) the potential difference across the combination and** (also in 2 other sets)
+    - (iii) (a) V' = Q_Total/C_eqi = Q/(3C) **[0.5]**
+    - V' = Q/(3C) = V/3 **[0.5]**
+- **Board 2023 · 55/5/1 · Q35A(iii-b) [1]: (iii) A capacitor A of capacitance C, having charge Q is connected across another uncharged capacitor B of capacitance 2C. Find an expression for ... (b) the charge lost by capacitor A.** (also in 2 other sets)
+    - (b) Q_A' = C x V/3 = Q/3 **[0.5]**
+    - Q_A = CV = Q; Charge lost by capacitor A is Delta Q = Q - Q/3 = 2Q/3 **[0.5]**
+
+## 18. Energy stored in a capacitor (§2.15)
+
+- **Board 2026 · 55/B · Q31B(a-d1) (VI paper) [2]: (a) Derive an expression for the energy stored in a parallel plate capacitor having air between its plates.**
+    - capacitor of capacitance C connected across a battery; at an intermediate stage the plates have charges Q' and -Q' and the potential difference is V' = Q'/C **[0.5]**
+    - small work done in transferring delta Q' from plate 1 to plate 2: delta W = V'*delta Q'; total work done W = integral of delta W = integral from 0 to Q of V'*delta Q' **[0.5]**
+    - = integral from 0 to Q of (Q'/C)*delta Q'; W = Q^2/(2C) = (1/2)*C*V^2 = (1/2)*Q*V **[0.5]**
+    - this work done is stored as energy: U = Q^2/(2C) = (1/2)*C*V^2 = (1/2)*Q*V **[0.5]**
+- 2025-5552-Q24-c: reserved for mocks: don't use
+- 2025-5561-Q29-iii: reserved for mocks: don't use
+- **Compartment 2025 · 55/B/S · Q31B(i-d2) [2]: (b) (i) ... Hence obtain expression for the energy stored in the capacitor.**
+    - work done in charging the capacitor through charge dQ: dW = V*dQ; as V = Q/C **[0.5]**
+    - dW = (Q/C)*dQ **[0.5]**
+    - total work done: integral dW = integral (Q/C) dQ **[0.5]**
+    - W = Q^2/(2C) = (1/2)*C*V^2 (since Q = CV) **[0.5]**
+- **Board 2024 · 55/1/1 · Q2 [1]: Ten capacitors, each of capacitance 1 microF, are connected in parallel to a source of 100 V. The total energy stored in the system is equal to : — A) 1e-2 J | B) 1e-3 J | C) 0.5e-3 J | D) 5.0e-2 J**
+    - (D) **[1]**
+- **Board 2024 · 55/1/3 · Q22 [3]: An air-filled parallel plate capacitor with plate separation 1 mm has a capacitance of 20 pF. It is charged to 4.0 microC. Calculate the amount of work done to pull its plates to a separation of 5 mm. Assume the charge on the plates remains the same.**
+    - C = A*eps_o/d; C' = A*eps_o/d' => C'/C = d/d' => C' = (1/5) x 20; C' = 4 pF **[1]**
+    - work done = change in energy = (1/2)*Q^2/C' - (1/2)*Q^2/C = (Q^2/2)*[1/4 - 1/20] x 1e12 **[1]**
+    - on solving; work done = (8/5) J = 1.6 J **[1]**
+- **Board 2024 · 55/4/1 · Q32A(ii) [2]: (a) (ii) Two capacitors of different capacitances are connected first (1) in series and then (2) in parallel across a dc source of 100 V. If the total energy stored in the combination in the two cases are 40 mJ and 250 mJ respectively, find the capacitance of the capacitors.** (also in 2 other sets)
+    - ii) Total energy stored in series combination: (1/2)*(C_1C_2/(C_1 + C_2))*V^2 = 40e-3 J ...(1) **[0.5]**
+    - Energy stored in parallel combination: (1/2)*(C_1 + C_2)*V^2 = 250e-3 J ...(2) **[0.5]**
+    - Substituting value of V = 100 V in eq (1) and (2), on solving C_1 = 4e-5 F or 40 microF **[0.5]**
+    - C_2 = 1e-5 F or 10 microF **[0.5]**
+- **Board 2024 · 55/5/1 · Q29B(iv) [1]: (iv) (b) Two capacitors of capacitances 2 C_0 and 6 C_0 are first connected in series and then in parallel across the same battery. The ratio of energies stored in series combination to that in parallel is — A) 1/4 | B) 1/6 | C) 2/15 | D) 3/16** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2023 · 55/1/2 · Q30(a) [1]: A 100 microF capacitor is charged by a 12 V battery. (a) How much electrostatic energy is stored by the capacitor ?**
+    - C = 100 microF = 100e-6 F, V = 12 V; a) U = (1/2) C V^2 **[0.5]**
+    - = (1/2) x 100e-6 x (12)^2 = (1/2) x 1e-4 x 144 = 72e-4 J = 7.2 mJ **[0.5]**
+- **Compartment 2023 · 55/B · Q31B(ii-2) [1.5]: (ii) The effective capacitance of three capacitors of the same capacitance connected in series is 1 microF. Find the : (2) ratio of energy stored in the parallel combination of the capacitors to that in the series combination, if the combinations are connected to the same source one by one.**
+    - (2) U = (1/2) C V^2; U_P/P_S (sic; U_S) = C_p/C_S = 9/3 = 3:1 (sic; the series capacitance C_S is 1 microF, so U_P/U_S = C_P/C_S = 9/1 = 9:1) **[1.5]**
+- **SQP 2021-22 · Q30 [0]: Two parallel plate capacitors X and Y, have the same area of plates and same separation between plates. X has air and Y with dielectric of constant 2, between its plates. They are connected in series to a battery of 12 V. The ratio of electrostatic energy stored in X and Y is- — A) 4:1 | B) 1:4 | C) 2:1 | D) 1:2**
+    - (C) **[UNK]**

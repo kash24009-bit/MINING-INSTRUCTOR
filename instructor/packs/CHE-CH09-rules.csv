@@ -1,0 +1,16 @@
+topic_id,keywords,idea
+T-09-01,.,Classify and name amines
+T-09-02,Gabriel,Gabriel phthalimide synthesis and its limit
+T-09-02,Hoffmann|Hofmann|NaOBr|Br2 and aqueous|Br2 and aq,Hoffmann bromamide degradation
+T-09-02,Fe \+ HCl|Fe and HCl|nitro|Nitro,Reduction of nitro compounds
+T-09-02,ammonia|Ammonolysis|alkyl halide|Iodomethane|ethyl chloride,Ammonolysis of alkyl halides
+T-09-02,.,"Reduction of nitriles and amides, and other preparations"
+T-09-03,.,Boiling points and solubility of amines
+T-09-04,base|basic|pK_b|K_b,Basic strength of amines (aqueous and gas phase)
+T-09-04,Hinsberg|distinguish,Hinsberg test and telling amines apart
+T-09-04,carbylamine|Carbylamine|isocyanide|CHCl3,Carbylamine reaction
+T-09-04,nitration|Nitration|acetylat|bromin|Br2|Sulphanilic|Tribromo|Acetanilide|COCl|\(CH3CO\)2O,Ring substitution of aniline and protecting –NH2 by acetylation
+T-09-04,.,Other reactions of amines
+T-09-05,stable|Diazotisation|Nitrobenzene to Benzenediazonium,Making diazonium salts and their stability
+T-09-05,phenol|OH|NH2 ->|-NH2|coupling,Coupling reactions: azo dyes
+T-09-05,.,"Replacing the diazo group: Sandmeyer, Gattermann and others"

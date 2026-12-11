@@ -1,0 +1,49 @@
+subject,chapter,topic_id,section_no,section_name
+PHY,01,T-01-01,1.4,Basic Properties of Electric Charge
+PHY,01,T-01-02,1.5,Coulomb's Law
+PHY,01,T-01-03,1.6,Forces between Multiple Charges
+PHY,01,T-01-05,1.7,Electric Field
+PHY,01,T-01-06,1.8,Electric Field Lines
+PHY,01,T-01-09,1.9,Electric Flux
+PHY,01,T-01-07,1.10,Electric Dipole
+PHY,01,T-01-08,1.11,Dipole in a Uniform External Field
+PHY,01,T-01-04,1.12,Continuous Charge Distribution
+PHY,01,T-01-10,1.13,Gauss's Law
+PHY,01,T-01-11,1.14,Applications of Gauss's Law
+PHY,01,T-01-12,1.14,Applications of Gauss's Law
+PHY,01,T-01-13,1.14,Applications of Gauss's Law
+PHY,02,T-02-01,2.2,Electrostatic Potential
+PHY,02,T-02-02,2.3,Potential due to a Point Charge
+PHY,02,T-02-03,2.4,Potential due to an Electric Dipole
+PHY,02,T-02-04,2.5,Potential due to a System of Charges
+PHY,02,T-02-05,2.6,Equipotential Surfaces
+PHY,02,T-02-06,2.7,Potential Energy of a System of Charges
+PHY,02,T-02-07,2.8,Potential Energy in an External Field
+PHY,02,T-02-08,2.9,Electrostatics of Conductors
+PHY,02,T-02-09,2.10,Dielectrics and Polarisation
+PHY,02,T-02-10,2.11,Capacitors and Capacitance
+PHY,02,T-02-12,2.12,The Parallel Plate Capacitor; Effect of Dielectric on Capacitance (2.13)
+PHY,02,T-02-11,2.14,Combination of Capacitors
+PHY,02,T-02-13,2.15,Energy Stored in a Capacitor
+MAT,07,T-07-01,7.2,Integration as an Inverse Process of Differentiation
+MAT,07,T-07-02,7.3,Methods of Integration (substitution; trigonometric identities)
+MAT,07,T-07-05,7.4,Integrals of some Particular Functions
+MAT,07,T-07-03,7.5,Integration by Partial Fractions
+MAT,07,T-07-04,7.6,Integration by Parts
+MAT,07,T-07-07,7.7,"Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10)"
+MAT,07,T-07-06,7.8,Fundamental Theorem of Calculus
+MAT,08,T-08-01,8.2,Area under Simple Curves
+CHE,08,T-08-01,8.1,Nomenclature and Structure of Carbonyl Group
+CHE,08,T-08-02,8.2,Preparation of Aldehydes and Ketones
+CHE,08,T-08-03,8.3,Physical Properties (aldehydes and ketones)
+CHE,08,T-08-04,8.4,Chemical Reactions (aldehydes and ketones)
+CHE,08,T-08-05,8.5,Uses of Aldehydes and Ketones
+CHE,08,T-08-06,8.6,Nomenclature and Structure of Carboxyl Group; Methods of Preparation of Carboxylic Acids (8.7)
+CHE,08,T-08-07,8.8,Physical Properties (8.8) and Chemical Reactions (8.9) of Carboxylic Acids
+CHE,08,T-08-08,8.10,Uses of Carboxylic Acids
+CHE,09,T-09-01,9.1,"Structure (9.1), Classification (9.2) and Nomenclature (9.3) of Amines"
+CHE,09,T-09-02,9.4,Preparation of Amines
+CHE,09,T-09-03,9.5,Physical Properties (amines)
+CHE,09,T-09-04,9.6,Chemical Reactions (amines)
+CHE,09,T-09-05,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)"
+CHE,09,T-09-06,9.8,Physical Properties (diazonium salts)

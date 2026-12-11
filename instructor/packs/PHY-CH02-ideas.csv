@@ -1,0 +1,19 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,2.2,Electrostatic Potential,Field and potential relation,FAM-02-02 Field and potential relation,T-02-01 T-02-02 T-02-05 T-02-12,PH-02-005 PH-02-020 PH-02-022 PH-02-033 PH-02-036,22
+2,2.2,Electrostatic Potential,Work and energy of a charge in a potential difference,FAM-02-06 Work and energy of a charge in a potential difference,T-02-01 T-02-05,PH-02-046 PH-02-048 PH-02-049,11
+3,2.2,Electrostatic Potential,Conservative field and path independence,FAM-02-05 Conservative field and path independence,T-02-01,PH-02-019 PH-02-045,4
+4,2.4,Potential due to an Electric Dipole,Potential of a dipole,FAM-02-03 Potential of a dipole,T-02-03,PH-02-002 PH-02-025 PH-02-052 PH-02-086,8
+5,2.5,Potential due to a System of Charges,Potential of point charges and charge systems,FAM-02-01 Potential of point charges and charge systems,T-02-01 T-02-02 T-02-04,PH-02-001 PH-02-003 PH-02-043 PH-02-047 PH-02-050 PH-02-053 PH-02-054,18
+6,2.6,Equipotential Surfaces,Equipotential surfaces,FAM-02-04 Equipotential surfaces,T-02-05 T-02-06,PH-02-004 PH-02-024 PH-02-026 PH-02-027 PH-02-034 PH-02-055,18
+7,2.7,Potential Energy of a System of Charges,Potential energy of a system of charges,FAM-02-07 Potential energy of a system of charges,T-02-06,PH-02-006 PH-02-023 PH-02-044 PH-02-056,23
+8,2.7,Potential Energy of a System of Charges,Potential energy of charges in an external field,FAM-02-08 Potential energy of charges in an external field,T-02-06,PH-02-018 PH-02-057,9
+9,2.8,Potential Energy in an External Field,Energy and work of a dipole in a uniform field,FAM-02-09 Energy and work of a dipole in a uniform field,T-02-07,PH-02-007 PH-02-031 PH-02-032 PH-02-035 PH-02-058,16
+10,2.9,Electrostatics of Conductors,Potential of charged spheres and joined conductors,FAM-02-11 Potential of charged spheres and joined conductors,T-02-02 T-02-04 T-02-08,PH-02-021 PH-02-039 PH-02-051 PH-02-060 PH-02-061,15
+11,2.9,Electrostatics of Conductors,Charge and field of conductors,FAM-02-10 Charge and field of conductors,T-02-08,PH-02-008 PH-02-015 PH-02-030 PH-02-059 PH-02-062 PH-02-063,12
+12,2.10,Dielectrics and Polarisation,Dielectrics and polarisation,FAM-02-12 Dielectrics and polarisation,T-02-09,PH-02-009 PH-02-041 PH-02-064 PH-02-065 PH-02-066,8
+13,2.11,Capacitors and Capacitance,Capacitance and charging,FAM-02-13 Capacitance and charging,T-02-10 T-02-12,PH-02-016 PH-02-040 PH-02-067 PH-02-068 PH-02-069 PH-02-070 PH-02-071 PH-02-072,14
+14,2.12,The Parallel Plate Capacitor; Effect of Dielectric on Capacitance (2.13),Capacitor changes with a slab or gap,FAM-02-15 Capacitor changes with a slab or gap,T-02-12 T-02-13,PH-02-013 PH-02-017 PH-02-076 PH-02-077 PH-02-078,29
+15,2.12,The Parallel Plate Capacitor; Effect of Dielectric on Capacitance (2.13),Parallel plate capacitance with dielectrics,FAM-02-14 Parallel plate capacitance with dielectrics,T-02-12 T-02-13,PH-02-010 PH-02-038 PH-02-073 PH-02-074 PH-02-075 PH-02-079 PH-02-080,25
+16,2.14,Combination of Capacitors,Capacitor combinations,FAM-02-16 Capacitor combinations,T-02-10 T-02-11 T-02-12,PH-02-011 PH-02-028 PH-02-029 PH-02-042 PH-02-082 PH-02-083,25
+17,2.14,Combination of Capacitors,Charge sharing between capacitors,FAM-02-17 Charge sharing between capacitors,T-02-11 T-02-13,PH-02-014 PH-02-084,13
+18,2.15,Energy Stored in a Capacitor,Energy stored in a capacitor,FAM-02-18 Energy stored in a capacitor,T-02-11 T-02-13,PH-02-012 PH-02-037 PH-02-081 PH-02-085,11

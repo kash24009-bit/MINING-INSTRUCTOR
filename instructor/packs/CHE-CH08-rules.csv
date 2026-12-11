@@ -1,0 +1,20 @@
+topic_id,keywords,idea
+T-08-02,Rosenmund|Stephen|nitrile|MgBr,"From acid chlorides and nitriles: Rosenmund, Stephen, Grignard on a nitrile"
+T-08-02,Etard|CrO3|CrO2Cl2|Toluene|toluene,From toluene and side chains: Etard and chromium(VI) oxidation
+T-08-02,Benzene to|acylation|Friedel,Friedel-Crafts acylation to aryl ketones
+T-08-02,.,Oxidation of alcohols and other preparations
+T-08-03,.,Boiling points of carbonyl compounds
+T-08-04,distinguish|test,"Chemical tests to tell carbonyl compounds apart (Tollens, Fehling, iodoform)"
+T-08-04,C\dH\d+O|molecular formula,Identify the compound from its reactions
+T-08-04,[Aa]ldol|Cannizzaro|conc\. NaOH|alpha|Alpha,α-hydrogen chemistry: aldol and Cannizzaro
+T-08-04,Clemmensen|Wolff|Zn\(Hg\)|NH2-NH2|NH2NH2|hydrocarbon|Ethane|Propene,Reduction to hydrocarbons: Clemmensen and Wolff-Kishner
+T-08-04,HCN|nucleophilic|electrophilic|bisulphite|sulphite|dry HCl|CH3OH|semicarbaz|DNP|dinitrophenyl|ammonia|NH3,"Nucleophilic addition and addition-elimination (HCN, NaHSO3, acetals, NH2-Z)"
+T-08-04,[Oo]xid,Oxidation of aldehydes versus ketones
+T-08-04,Haloform|iodoform,Haloform reaction
+T-08-04,.,Other reactions of aldehydes and ketones
+T-08-06,.,"Preparing carboxylic acids (oxidation, Grignard with CO2, hydrolysis)"
+T-08-07,stronger|acid strength|acidic strength|acids than,Acid strength and the effect of substituents
+T-08-07,boiling,Boiling points of carboxylic acids
+T-08-07,Hell|HVZ|Friedel|Decarboxyl|Benzene|P2O5|NH3,"Reactions of the COOH group and ring: HVZ, decarboxylation, anhydrides, amides"
+T-08-07,distinguish|test|NaHCO3,Chemical tests for carboxylic acids
+T-08-07,.,Other properties and reactions of carboxylic acids

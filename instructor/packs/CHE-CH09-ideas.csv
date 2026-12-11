@@ -1,0 +1,15 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,9.1,"Structure (9.1), Classification (9.2) and Nomenclature (9.3) of Amines",Classify and name amines,Classify and name amines,T-09-01,,2
+2,9.4,Preparation of Amines,Hoffmann bromamide degradation,Hoffmann bromamide degradation,T-09-02,,7
+3,9.4,Preparation of Amines,"Reduction of nitriles and amides, and other preparations","Reduction of nitriles and amides, and other preparations",T-09-02,,4
+4,9.4,Preparation of Amines,Gabriel phthalimide synthesis and its limit,Gabriel phthalimide synthesis and its limit,T-09-02,,4
+5,9.4,Preparation of Amines,Reduction of nitro compounds,Reduction of nitro compounds,T-09-02,,4
+6,9.4,Preparation of Amines,Ammonolysis of alkyl halides,Ammonolysis of alkyl halides,T-09-02,,3
+7,9.5,Physical Properties (amines),Boiling points and solubility of amines,Boiling points and solubility of amines,T-09-03,,3
+8,9.6,Chemical Reactions (amines),Ring substitution of aniline and protecting –NH2 by acetylation,Ring substitution of aniline and protecting –NH2 by acetylation,T-09-04,,13
+9,9.6,Chemical Reactions (amines),Basic strength of amines (aqueous and gas phase),Basic strength of amines (aqueous and gas phase),T-09-04,,13
+10,9.6,Chemical Reactions (amines),Hinsberg test and telling amines apart,Hinsberg test and telling amines apart,T-09-04,,6
+11,9.6,Chemical Reactions (amines),Carbylamine reaction,Carbylamine reaction,T-09-04,,5
+12,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)","Replacing the diazo group: Sandmeyer, Gattermann and others","Replacing the diazo group: Sandmeyer, Gattermann and others",T-09-05,,11
+13,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)",Coupling reactions: azo dyes,Coupling reactions: azo dyes,T-09-05,,7
+14,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)",Making diazonium salts and their stability,Making diazonium salts and their stability,T-09-05,,6

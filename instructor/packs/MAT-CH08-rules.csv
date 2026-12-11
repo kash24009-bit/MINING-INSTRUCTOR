@@ -1,0 +1,7 @@
+topic_id,keywords,idea
+T-08-01,roundabout|pond|park|track|ground|table top|ant |C_1|boundary line|Express y|co-ordinates of the points,Case questions: area from a real-life layout
+T-08-01,\|x|x\|x\|,Area under a modulus curve: y = |x − a| or y = x|x|
+T-08-01,x\^2/\d+ \+ y\^2|\d+x\^2 \+ \d+y\^2|ellipse|sqrt\(4 - x\^2\)|circle,Area of an ellipse or circle (or part of one)
+T-08-01,y\^2 = |y = x\^2|sqrt\(x\),Area between a parabola and a line
+T-08-01,y = \d*x|line,Area under a straight line
+T-08-01,.,Other area questions
