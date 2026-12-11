@@ -91,9 +91,11 @@ title: "KEY · Mock Physics 2"
 
 **17** · Board 2026 · 55/2/1 · Q17 · 2 mark(s)
 
-- first difference (any two of: (1) intrinsic n$_{e}$ = n$_{h}$, extrinsic n$_{e}\ \ne$ n$_{h}$ (alternatively n$_{e}$ \>\> n$_{h}$ or n$_{e}$ \<\< n$_{h}$); (2) low conductivity / high conductivity; (3) semiconductor without any impurity atoms added, pure semiconductor / semiconductor with doping, impure semiconductor; (4) conductivity depends only on temperature / depends on temperature and concentration of dopants; (5) naturally occurring / manufactured semiconductors); printed 1+1 · **1** (also accepted: any two differences or any other relevant differences)
+- first difference (any two of: (1) intrinsic n$_{e}$ = n$_{h}$, extrinsic n$_{e}\ \ne$ n$_{h}$ (alternatively n$_{e}$ \>\> n$_{h}$ or n$_{e}$ \<\< n$_{h}$); (2) low conductivity / high conductivity; (3) semiconductor without any impurity atoms added, pure semiconductor / semiconductor with doping, impure semiconductor; (4) conductivity depends only on temperature / depends on temperature and concentration of dopants; (5) naturally occurring / manufactured semiconductors); printed 1+1 · **1**
 
-- second difference (any two of the five listed); printed 1+1 · **1** (also accepted: any two differences or any other relevant differences)
+- second difference (any two of the five listed); printed 1+1 · **1**
+
+*Note from the scheme:* any two differences or any other relevant differences
 
 
 **18** · Board 2026 · 55/2/1 · Q18(i) · 1 mark(s)
@@ -143,13 +145,17 @@ title: "KEY · Mock Physics 2"
 
 **21** · Board 2026 · 55/2/1 · Q21B · 2 mark(s)
 
-- n$_{1}\ \lambda_{1}$ = n$_{2}\ \lambda_{2}$; n$_{1}$/n$_{2}$ = $\lambda_{2}$/$\lambda_{1}$ · **0.5** (also accepted: Alternatively: n*lambda_1 = (n + 1)*lambda_2 (sic; n*lambda_2 = (n + 1)*lambda_1 with lambda_1 = 500 nm, lambda_2 = 600 nm gives n = 5), we get n = 5; y_5^max = n_2*lambda_2*D/d = 5*600e-9*1.8/0.3e-3 = 18 mm)
+- n$_{1}\ \lambda_{1}$ = n$_{2}\ \lambda_{2}$; n$_{1}$/n$_{2}$ = $\lambda_{2}$/$\lambda_{1}$ · **0.5**
 
-- n$_{1}$/n$_{2}$ = 600/500 = 6/5 · **0.5** (also accepted: Alternatively: n*lambda_1 = (n + 1)*lambda_2 (sic; n*lambda_2 = (n + 1)*lambda_1 with lambda_1 = 500 nm, lambda_2 = 600 nm gives n = 5), we get n = 5; y_5^max = n_2*lambda_2*D/d = 5*600e-9*1.8/0.3e-3 = 18 mm)
+- n$_{1}$/n$_{2}$ = 600/500 = 6/5 · **0.5**
 
-- y$_{6}^{max}$ = n$_{1}\ \lambda_{1}$ D/d · **0.5** (also accepted: Alternatively: n*lambda_1 = (n + 1)*lambda_2 (sic; n*lambda_2 = (n + 1)*lambda_1 with lambda_1 = 500 nm, lambda_2 = 600 nm gives n = 5), we get n = 5; y_5^max = n_2*lambda_2*D/d = 5*600e-9*1.8/0.3e-3 = 18 mm)
+- y$_{6}^{max}$ = n$_{1}\ \lambda_{1}$ D/d · **0.5**
 
-- = 6$\times500$$\times 10^{-9}$ 1.8/0.3$\times 10^{-3}$ = 18 mm · **0.5** (also accepted: Alternatively: n*lambda_1 = (n + 1)*lambda_2 (sic; n*lambda_2 = (n + 1)*lambda_1 with lambda_1 = 500 nm, lambda_2 = 600 nm gives n = 5), we get n = 5; y_5^max = n_2*lambda_2*D/d = 5*600e-9*1.8/0.3e-3 = 18 mm)
+- = 6$\times500$$\times 10^{-9}$ 1.8/0.3$\times 10^{-3}$ = 18 mm · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> n $\lambda_{1}$ = (n + 1) $\lambda_{2}$ (sic; n $\lambda_{2}$ = (n + 1) $\lambda_{1}$ with $\lambda_{1}$ = 500 nm, $\lambda_{2}$ = 600 nm gives n = 5), we get n = 5; y$_{5}^{max}$ = n$_{2}\ \lambda_{2}$ D/d = 5$\times600$$\times 10^{-9}$ 1.8/0.3$\times 10^{-3}$ = 18 mm
 
 
 **22** · Board 2026 · 55/2/1 · Q22(a) · 1 mark(s)
@@ -160,7 +166,7 @@ title: "KEY · Mock Physics 2"
 
 **22** · Board 2026 · 55/2/1 · Q22(b) · 2 mark(s)
 
-- size of nucleus $\alpha$ A$^{1/3}$ (sic; $\alpha$ printed for the proportionality sign: size proportional to A$^{1/3}$) · **0.5** (also accepted: Alternatively: R = R_0*A^(1/3))
+- size of nucleus $\alpha$ A$^{1/3}$ (sic; $\alpha$ printed for the proportionality sign: size proportional to A$^{1/3}$) · **0.5**
 
 - m the average mass of a nucleon; density of nucleus $\rho$ = mass/volume · **0.5**
 
@@ -168,10 +174,18 @@ title: "KEY · Mock Physics 2"
 
 - $\rho$ = 3m/(4$\pi$ R$_{0}^{3}$) = constant · **0.5**
 
+*Alternative method* · the scheme prints no split for this method
+
+> R = R$_{0}$ A$^{1/3}$
+
 
 **23** · Board 2026 · 55/2/1 · Q23(a) · 1 mark(s)
 
-- figure: three equipotential planes perpendicular to the field lines of E (along x) · **1** (also accepted: Alternatively: field lines along x with three dashed equipotential lines perpendicular to them, x-y-z axes drawn)
+- figure: three equipotential planes perpendicular to the field lines of E (along x) · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> field lines along x with three dashed equipotential lines perpendicular to them, x-y-z axes drawn
 
 **23** · Board 2026 · 55/2/1 · Q23(b) · 2 mark(s)
 
@@ -205,9 +219,13 @@ title: "KEY · Mock Physics 2"
 
 **25** · Board 2026 · 55/2/1 · Q25A(i) · 1.5 mark(s)
 
-- mutual inductance is the ratio of the magnetic flux linked with a coil to the current flowing in the neighbouring coil · **1** (also accepted: Alternatively: the ratio of magnitude of induced emf in a coil to the rate of change of current in the neighbouring coil; Note: award (1/2) mark if a student writes M = phi/I or M = |epsilon|/(di/dt))
+- mutual inductance is the ratio of the magnetic flux linked with a coil to the current flowing in the neighbouring coil · **1**
 
 - SI unit: henry (H) or T m$^{2}$ A$^{-1}$ or Wb A$^{-1}$ or V s A$^{-1}$ · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> the ratio of magnitude of induced emf in a coil to the rate of change of current in the neighbouring coil; Note: award (1/2) mark if a student writes M = $\phi$/I or M = |$\varepsilon$|/(di/dt)
 
 **25** · Board 2026 · 55/2/1 · Q25A(ii) · 1.5 mark(s)
 
@@ -221,20 +239,32 @@ title: "KEY · Mock Physics 2"
 
 - figure: conductors A and B with currents I$_{a}$, I$_{b}$ in the same direction; B$_{a}$ at B, B$_{b}$ at A; F$_{BA}$ on B towards A, F$_{AB}$ on A towards B; x-y-z axes · **1** (also accepted: Note: deduct 1/2 mark if direction of force on conductor B is not shown; Note: award 1 mark for the diagram, if the directions are not indicated in the diagram but written)
 
-- magnetic field due to conductor A at all points along conductor B: $\vec{B}_{a}$ = ($\mu_0$ I$_{a}$/(2$\pi$ d))(-$\hat{k}$) · **0.5** (also accepted: Alternatively: B_a = mu0*I_a/(2*pi*d) vertically inward; F_BA = I_b*L*B_a = mu0*I_a*I_b*L/(2*pi*d) directed towards A; F_AB = I_a*L*B_b = mu0*I_a*I_b*L/(2*pi*d), equal in magnitude to F_BA but directed towards conductor B; thus vec(F)_BA = -vec(F)_AB, Newton's third law (figure: A and B vertical, d apart, F_AB and F_BA pointing towards each other))
+- magnetic field due to conductor A at all points along conductor B: $\vec{B}_{a}$ = ($\mu_0$ I$_{a}$/(2$\pi$ d))(-$\hat{k}$) · **0.5**
 
-- force on a segment of length L of conductor B: $\vec{F}_{BA}$ = I$_{b}\ \vec{L}$ x $\vec{B}_{a}$ = I$_{b}$ L ($\mu_0$ I$_{a}$/(2$\pi$ d))\[$\hat{i}$ x (-$\hat{k}$)\] = ($\mu_0$ I$_{a}$ I$_{b}$ L/(2$\pi$ d)) $\hat{j}$ · **0.5** (also accepted: Alternatively: B_a = mu0*I_a/(2*pi*d) vertically inward; F_BA = I_b*L*B_a = mu0*I_a*I_b*L/(2*pi*d) directed towards A; F_AB = I_a*L*B_b = mu0*I_a*I_b*L/(2*pi*d), equal in magnitude to F_BA but directed towards conductor B; thus vec(F)_BA = -vec(F)_AB, Newton's third law (figure: A and B vertical, d apart, F_AB and F_BA pointing towards each other))
+- force on a segment of length L of conductor B: $\vec{F}_{BA}$ = I$_{b}\ \vec{L}$ x $\vec{B}_{a}$ = I$_{b}$ L ($\mu_0$ I$_{a}$/(2$\pi$ d))\[$\hat{i}$ x (-$\hat{k}$)\] = ($\mu_0$ I$_{a}$ I$_{b}$ L/(2$\pi$ d)) $\hat{j}$ · **0.5**
 
-- similarly $\vec{F}_{AB}$ = ($\mu_0$ I$_{a}$ I$_{b}$ L/(2$\pi$ d))(-$\hat{j}$) · **0.5** (also accepted: Alternatively: B_a = mu0*I_a/(2*pi*d) vertically inward; F_BA = I_b*L*B_a = mu0*I_a*I_b*L/(2*pi*d) directed towards A; F_AB = I_a*L*B_b = mu0*I_a*I_b*L/(2*pi*d), equal in magnitude to F_BA but directed towards conductor B; thus vec(F)_BA = -vec(F)_AB, Newton's third law (figure: A and B vertical, d apart, F_AB and F_BA pointing towards each other))
+- similarly $\vec{F}_{AB}$ = ($\mu_0$ I$_{a}$ I$_{b}$ L/(2$\pi$ d))(-$\hat{j}$) · **0.5**
 
-- $\vec{F}_{BA}$ = -$\vec{F}_{AB}$; it follows Newton's third law · **0.5** (also accepted: Alternatively: B_a = mu0*I_a/(2*pi*d) vertically inward; F_BA = I_b*L*B_a = mu0*I_a*I_b*L/(2*pi*d) directed towards A; F_AB = I_a*L*B_b = mu0*I_a*I_b*L/(2*pi*d), equal in magnitude to F_BA but directed towards conductor B; thus vec(F)_BA = -vec(F)_AB, Newton's third law (figure: A and B vertical, d apart, F_AB and F_BA pointing towards each other))
+- $\vec{F}_{BA}$ = -$\vec{F}_{AB}$; it follows Newton's third law · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> B$_{a}$ = $\mu_0$ I$_{a}$/(2$\pi$ d) vertically inward; F$_{BA}$ = I$_{b}$ L B$_{a}$ = $\mu_0$ I$_{a}$ I$_{b}$ L/(2$\pi$ d) directed towards A; F$_{AB}$ = I$_{a}$ L B$_{b}$ = $\mu_0$ I$_{a}$ I$_{b}$ L/(2$\pi$ d), equal in magnitude to F$_{BA}$ but directed towards conductor B; thus $\vec{F}_{BA}$ = -$\vec{F}_{AB}$, Newton's third law (figure: A and B vertical, d apart, F$_{AB}$ and F$_{BA}$ pointing towards each other)
 
 
 **26** · Board 2026 · 55/2/1 · Q26(a) · 1.5 mark(s)
 
-- Bohr's second postulate: the electron revolves around the nucleus only in those orbits for which angular momentum is some integral multiple of h/(2$\pi$), where h is Planck's constant · **1** (also accepted: Alternatively: L = n*(h/(2*pi)))
+- Bohr's second postulate: the electron revolves around the nucleus only in those orbits for which angular momentum is some integral multiple of h/(2$\pi$), where h is Planck's constant · **1**
 
-- significance: it defines stable / stationary orbits · **0.5** (also accepted: Alternatively: angular momentum is quantised)
+- significance: it defines stable / stationary orbits · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> L = n (h/(2$\pi$))
+
+*Alternative method* · the scheme prints no split for this method
+
+> angular momentum is quantised
 
 **26** · Board 2026 · 55/2/1 · Q26(b) · 1.5 mark(s)
 
@@ -247,17 +277,23 @@ title: "KEY · Mock Physics 2"
 
 **27** · Board 2026 · 55/2/1 · Q27(a) · 1 mark(s)
 
-- electric current is a scalar because it does not obey the law of vector addition; the arrow only signifies the direction of conventional current · **1** (also accepted: Alternatively: current does not follow the law of vector addition; the current through an area of cross-section is the scalar product of two vectors, I = vec(j).vec(Delta S))
+- electric current is a scalar because it does not obey the law of vector addition; the arrow only signifies the direction of conventional current · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> current does not follow the law of vector addition; the current through an area of cross-section is the scalar product of two vectors, I = $\vec{j}$.$\overrightarrow{\Delta  S}$
 
 **27** · Board 2026 · 55/2/1 · Q27(b) · 2 mark(s)
 
-- circuit with current distribution: I along A-B-C-D, I$_{1}$ from E to B through 3 $\Omega$, I - I$_{1}$ from E to F through 4 $\Omega$ and F to A · **0.5** (also accepted: Note: award full marks if a student solves by another appropriate current distribution in the circuit)
+- circuit with current distribution: I along A-B-C-D, I$_{1}$ from E to B through 3 $\Omega$, I - I$_{1}$ from E to F through 4 $\Omega$ and F to A · **0.5**
 
-- loop ABEFA: 3 + 3I$_{1}$ - 4(I - I$_{1}$) = 0; 4I - 7I$_{1}$ = 3 (1) · **0.5** (also accepted: Note: award full marks if a student solves by another appropriate current distribution in the circuit)
+- loop ABEFA: 3 + 3I$_{1}$ - 4(I - I$_{1}$) = 0; 4I - 7I$_{1}$ = 3 (1) · **0.5**
 
-- loop BCDEB: 5 - 2I - 3I$_{1}$ = 0; 2I + 3I$_{1}$ = 5 (2) · **0.5** (also accepted: Note: award full marks if a student solves by another appropriate current distribution in the circuit)
+- loop BCDEB: 5 - 2I - 3I$_{1}$ = 0; 2I + 3I$_{1}$ = 5 (2) · **0.5**
 
-- solving (1) and (2): current through 3 $\Omega$ resistor I$_{1}$ = 7/13 A · **0.5** (also accepted: Note: award full marks if a student solves by another appropriate current distribution in the circuit)
+- solving (1) and (2): current through 3 $\Omega$ resistor I$_{1}$ = 7/13 A · **0.5**
+
+*Note from the scheme:* Note: award full marks if a student solves by another appropriate current distribution in the circuit
 
 
 **28** · Board 2026 · 55/2/1 · Q28 · 3 mark(s)
@@ -321,7 +357,11 @@ title: "KEY · Mock Physics 2"
 
 - coherent sources: two sources of light emitting waves of same frequency and constant phase or zero phase difference · **1**
 
-- if the sources are incoherent the interference pattern changes with time; positions of maxima and minima vary rapidly with time and a time-averaged intensity distribution is obtained · **1** (also accepted: Alternatively: if the two sources are coherent the phase difference at any point does not change with time and a stable interference pattern is obtained)
+- if the sources are incoherent the interference pattern changes with time; positions of maxima and minima vary rapidly with time and a time-averaged intensity distribution is obtained · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> if the two sources are coherent the phase difference at any point does not change with time and a stable interference pattern is obtained
 
 **31** · Board 2026 · 55/2/1 · Q31A(a-d2) · 1 mark(s)
 
@@ -329,15 +369,19 @@ title: "KEY · Mock Physics 2"
 
 **31** · Board 2026 · 55/2/1 · Q31A(b-i) · 1 mark(s)
 
-- I = 4I$_{0}$ cos$^{2}$($\phi$/2); $\Delta$ p = $\lambda$/4; $\phi$ = (2$\pi$/$\lambda$) ($\lambda$/4) = $\pi$/2 · **0.5** (also accepted: Note: award (1/2) mark if the student writes I = 4*I_0*cos^2(phi/2))
+- I = 4I$_{0}$ cos$^{2}$($\phi$/2); $\Delta$ p = $\lambda$/4; $\phi$ = (2$\pi$/$\lambda$) ($\lambda$/4) = $\pi$/2 · **0.5**
 
-- I = 4I$_{0}$ cos$^{2}$($\pi$/4) = 2I$_{0}$ · **0.5** (also accepted: Note: award (1/2) mark if the student writes I = 4*I_0*cos^2(phi/2))
+- I = 4I$_{0}$ cos$^{2}$($\pi$/4) = 2I$_{0}$ · **0.5**
+
+*Note from the scheme:* Note: award (1/2) mark if the student writes I = 4I$_{0}$ cos$^{2}$($\phi$/2)
 
 **31** · Board 2026 · 55/2/1 · Q31A(b-ii) · 1 mark(s)
 
-- $\Delta$ p = $\lambda$/3; $\phi$ = (2$\pi$/$\lambda$) ($\lambda$/3) = 2$\pi$/3 · **0.5** (also accepted: Note: award (1/2) mark if the student writes I = 4*I_0*cos^2(phi/2))
+- $\Delta$ p = $\lambda$/3; $\phi$ = (2$\pi$/$\lambda$) ($\lambda$/3) = 2$\pi$/3 · **0.5**
 
-- I = 4I$_{0}$ cos$^{2}$($\pi$/3) = I$_{0}$ · **0.5** (also accepted: Note: award (1/2) mark if the student writes I = 4*I_0*cos^2(phi/2))
+- I = 4I$_{0}$ cos$^{2}$($\pi$/3) = I$_{0}$ · **0.5**
+
+*Note from the scheme:* Note: award (1/2) mark if the student writes I = 4I$_{0}$ cos$^{2}$($\phi$/2)
 
 **31** · Board 2026 · 55/2/1 · Q31B(a) · 3 mark(s)
 
@@ -351,13 +395,19 @@ title: "KEY · Mock Physics 2"
 
 **31** · Board 2026 · 55/2/1 · Q31B(b-i) · 1 mark(s)
 
-- with larger aperture even the fainter objects can be observed clearly · **1** (also accepted: Alternatively: with larger aperture the light gathering power and its resolution / resolving power increases; Alternatively: large aperture helps in correcting (sic; collecting) more light from distant object which forms sharper / brighter images)
+- with larger aperture even the fainter objects can be observed clearly · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> with larger aperture the light gathering power and its resolution / resolving power increases; Alternatively: large aperture helps in correcting (sic; collecting) more light from distant object which forms sharper / brighter images
 
 **31** · Board 2026 · 55/2/1 · Q31B(b-ii) · 1 mark(s)
 
-- first advantage (any two of: no chromatic aberration in a mirror; spherical aberration removed with parabolic reflectors; requires less mechanical support; cost effective; brighter / sharper image is formed); printed (1/2+1/2) · **0.5** (also accepted: any two from above or any other appropriate advantages)
+- first advantage (any two of: no chromatic aberration in a mirror; spherical aberration removed with parabolic reflectors; requires less mechanical support; cost effective; brighter / sharper image is formed); printed (1/2+1/2) · **0.5**
 
-- second advantage (any two of the five listed); printed (1/2+1/2) · **0.5** (also accepted: any two from above or any other appropriate advantages)
+- second advantage (any two of the five listed); printed (1/2+1/2) · **0.5**
+
+*Note from the scheme:* any two from above or any other appropriate advantages
 
 
 **32** · Board 2026 · 55/2/1 · Q32A(a) · 3 mark(s)
@@ -370,19 +420,31 @@ title: "KEY · Mock Physics 2"
 
 **32** · Board 2026 · 55/2/1 · Q32A(b-i) · 1 mark(s)
 
-- in parallel combination the potential difference is same across the capacitors; on insertion of dielectric slab capacitance of each capacitor becomes K (dielectric constant) times · **1** (also accepted: Alternatively: C' = K*C, hence final charge on each capacitor becomes K times; Alternatively: q' = C'V = K*C*V = K*q; Alternatively: q'_1 = K*C_1*V = K*q_1, q'_2 = K*C_2*V = K*q_2)
+- in parallel combination the potential difference is same across the capacitors; on insertion of dielectric slab capacitance of each capacitor becomes K (dielectric constant) times · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> C' = K C, hence final charge on each capacitor becomes K times; Alternatively: q' = C'V = K C V = K q; Alternatively: q'\_1 = K C$_{1}$ V = K q$_{1}$, q'\_2 = K C$_{2}$ V = K q$_{2}$
 
 **32** · Board 2026 · 55/2/1 · Q32A(b-ii) · 1 mark(s)
 
-- energy stored U = (1/2) C V$^{2}$; as the capacitance becomes K times, energy stored by each capacitor also increases by factor K · **1** (also accepted: Alternatively: U' = K*U; Alternatively: U'_1 = (1/2)*K*C_1*V^2 = K*U_1, U'_2 = (1/2)*K*C_2*V^2 = K*U_2)
+- energy stored U = (1/2) C V$^{2}$; as the capacitance becomes K times, energy stored by each capacitor also increases by factor K · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> U' = K U; Alternatively: U'\_1 = (1/2) K C$_{1}$ V$^{2}$ = K U$_{1}$, U'\_2 = (1/2) K C$_{2}$ V$^{2}$ = K U$_{2}$
 
 **32** · Board 2026 · 55/2/1 · Q32B(a) · 3 mark(s)
 
-- $\vec{v}_{d}$ = -e $\vec{E}\ \tau$/m, $\tau$ the average time between two successive collisions, which is constant; distance between successive collisions almost same, S = (1/2) a t$^{2}$ with a constant, so t is constant · **1** (also accepted: Alternatively: at any instant some electrons have spent time more than tau and some less than tau; averaging over all the times gives a constant time, so the average velocity is independent of time)
+- $\vec{v}_{d}$ = -e $\vec{E}\ \tau$/m, $\tau$ the average time between two successive collisions, which is constant; distance between successive collisions almost same, S = (1/2) a t$^{2}$ with a constant, so t is constant · **1**
 
 - n free electrons per unit volume in the conductor of length L and area A; charge crossing area A in time $\Delta$ t: q = -n e A |$\vec{v}_{d}$| $\Delta$ t (negative sign: electrons flow opposite to the field) · **1**
 
 - current is opposite to flow of electrons: I $\Delta$ t = n e A |$\vec{v}_{d}$| $\Delta$ t; I = n e A |$\vec{v}_{d}$| · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> at any instant some electrons have spent time more than $\tau$ and some less than $\tau$; averaging over all the times gives a constant time, so the average velocity is independent of time
 
 **32** · Board 2026 · 55/2/1 · Q32B(b-i) · 1 mark(s)
 
@@ -411,7 +473,11 @@ title: "KEY · Mock Physics 2"
 
 **33** · Board 2026 · 55/2/1 · Q33A(b-ii) · 1 mark(s)
 
-- when the average power consumed is zero · **1** (also accepted: Alternatively: P_avg = V_rms*I_rms*cos(phi); for phi = pi/2, cos(phi) = 0, P_avg = 0)
+- when the average power consumed is zero · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> P$_{avg}$ = V$_{rms}$ I$_{rms}$ cos($\phi$); for $\phi$ = $\pi$/2, cos($\phi$) = 0, P$_{avg}$ = 0
 
 **33** · Board 2026 · 55/2/1 · Q33B(i) · 3 mark(s)
 
