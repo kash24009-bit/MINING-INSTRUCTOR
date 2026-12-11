@@ -224,7 +224,10 @@ def build(sub, ch):
     if deleted:
         L.append(f"\n**Deleted-syllabus questions** (counted apart, never taught): {len(deleted)}.")
     L.append("\n**NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).")
-    L.append(f"\n**Reserved for mocks: don't use:** {len(resv)} questions of this chapter in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
+    if resv:
+        L.append(f"\n**Reserved for mocks: don't use:** {len(resv)} questions of this chapter in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
+    else:
+        L.append("\n**Reserved for mocks:** none of this chapter's mined questions; the reserve years for this subject are not mined yet.\n")
 
     # ---------- per section, per idea
     cursec = None
