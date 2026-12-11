@@ -103,7 +103,7 @@ class Chapter:
                 for y, l in sorted(out.items())}
 
 
-def build(sub, ch):
+def build(sub, ch, nrich=None, nfull=None):
     C = Chapter(sub, ch)
     v = C.v
     subj = NAMES[sub]
@@ -231,7 +231,7 @@ def build(sub, ch):
 
     # ---------- per section, per idea
     cursec = None
-    rich = {k for k in rank[:RICH.get(sub, 8)]}
+    rich = {k for k in rank[:(RICH.get(sub, 8) if nrich is None else nrich)]}
     for n, k in enumerate(keys, 1):
         fs = ideas[k]
         reg, vio, ys, ps, mk, sqp = stats(fs)
@@ -239,6 +239,23 @@ def build(sub, ch):
             cursec = k[0]
             L.append(f"\n## §{k[0]} {k[1]}\n")
         L.append(f"### {n}. {k[3]}\n")
+        if nfull is not None and k not in rank[:nfull]:
+            # short entry: one of the chapter's least-asked ideas; its questions and scheme lines are in the Bank
+            L.append(f"*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*")
+            L.append(f"1. **Weight:** {base(reg, ys, ps, mk)}" + (f"; sample papers: {len(sqp)}" if sqp else '') + '.')
+            tw = collections.defaultdict(list)
+            for f in reg + sqp:
+                tw[v.by[f]['q_type']].append(f)
+            parts = []
+            for t, l in sorted(tw.items(), key=lambda x: -len(x[1])):
+                ex = [f for f in l if usable(f)]
+                ex.sort(key=lambda f: (v.marks(C.show(f)) or 9, -int(C.show(f)['year'])))
+                parts.append(f"{TYPE.get(t, t)} ({len(l)})" + (f", e.g. {used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0]))}" if ex else ', all reserved'))
+            L.append("2. **Forms asked:** " + '; '.join(parts) + '.')
+            w, why = watch(reg, ys)
+            L.append(f"3. **2027 watch:** {w} ({why}).")
+            L.append('')
+            continue
         L.append(f"1. **Weight:** {base(reg, ys, ps, mk)}" + (f"; VI papers only: {len(vio)}" if vio else '') + (f"; sample papers: {len(sqp)}" if sqp else '') + '.')
         verbs = collections.Counter(short(v.by[f]['command_verb'], 60).lower() for f in reg + sqp
                                     if v.by[f]['command_verb'] and not v.by[f]['command_verb'].startswith('Select the correct'))
@@ -404,6 +421,15 @@ def gate(sub, ch, pk, used, C):
 
 if __name__ == '__main__':
     sub, ch = sys.argv[1], sys.argv[2]
-    pk, bk, used, C = build(sub, ch)
+    pul = os.path.join(LEDGERS, 'pack_used.csv')
+    before = open(pul).read()
+    # fewer full model questions until the Pack fits (MI-07: about 30 KB); never fewer than 2
+    tries = [(r, None) for r in range(RICH.get(sub, 8), 1, -1)] + [(2, f) for f in range(30, 5, -1)]
+    for nrich, nfull in tries:
+        open(pul, 'w').write(before)
+        pk, bk, used, C = build(sub, ch, nrich, nfull)
+        if os.path.getsize(pk) / 1024 <= 32:
+            break
+    print(f'full model questions: {nrich} ideas; full entries: {nfull or "all"}')
     ok, kb = gate(sub, ch, pk, used, C)
     print('PACK GATE', 'PASS' if ok else 'FAIL', pk, f'{kb:.1f} KB; Bank {os.path.getsize(bk) / 1024:.1f} KB; quoted {len(used)}')

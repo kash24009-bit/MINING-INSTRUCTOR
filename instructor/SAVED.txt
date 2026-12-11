@@ -1,2 +1,2 @@
-2026-12-11T06:12:34Z
-Setup 9: Chemistry Ch 8 Chapter Pack (31 KB, 19 ideas, based on 1 year) and Bank (41 KB); 116 quoted uids in pack_used
+2026-12-11T06:14:03Z
+Setup 9b: Physics Ch 2 Chapter Pack (31.9 KB, 18 ideas, 11 full entries, based on 5 years) and Bank (94 KB); pack.py shortens the least-asked ideas when a Pack runs over 32 KB; 191 quoted uids in pack_used
