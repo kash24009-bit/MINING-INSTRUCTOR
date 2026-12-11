@@ -65,6 +65,12 @@ Whole board series (set 1 with its sibling sets), main papers only, newest first
 - **Maths:** the six 2025 main series (65/1, 65/2, 65/4, 65/5, 65/6, 65/7, set 1 each) are reserved; none can be a mock yet, because their marking schemes are not mined. 2026 feeds the Maths Packs (LESSONS L-18).
 - **Chemistry:** nothing reserved: only 2026 is mined, and it feeds the Chemistry Packs. The reserve fills when Chemistry 2025 is mined.
 
+## Mocks (`papers/mocks/`, ledger `instructor/ledgers/mocks.csv`; her decision of 11 Dec: built ahead, served on the day she sits it)
+- **Physics:** Mocks 6 to 10 built on 11 Dec from the 2025 reserve (series 55/1, 55/2, 55/4, 55/5, 55/6, set 1 each), each through the gate with the blueprint check, status `built`. Each question prints whole as the board's own print (`instructor/tools/crop_paper.py`, LESSONS L-20); the KEY is the vault's scheme lines. Built by `instructor/tools/build_mock.py PHY <n>`. On the day she sits one, copy it to `papers/<YYYY-MM-DD>/<YYYY-MM-DD> Mock Physics <n>.pdf` (and KEY), set `served_on`, and write its uids to `served.csv`.
+- **Physics Mocks 1 to 5** (2026 series 55/1 to 55/5) wait for the 2026 Physics question-paper PDFs in a repository this instructor can read: the vault rows and schemes are ready, the crops are not.
+- **Maths:** 0 mocks possible: the six reserved 2025 series have 325 rows and none has scheme lines yet (computed 11 Dec). Each becomes one mock as its scheme lines are mined.
+- **Chemistry:** 0 mocks possible: nothing reserved until Chemistry 2025 is mined.
+
 ## The Taught Register (`instructor/ledgers/taught.csv`)
 Seeded as of the morning of Fri 4 Dec 2026 (nothing was taught 4 to 6 Dec), exactly as INSTRUCTOR.md §4 step 7 writes it; her ORDER slips bring it up to date and correct it.
 - **Physics:** Ch 9 Ray Optics and Ch 10 Wave Optics complete; the vectors bridge taught; next: Ch 1 Electric Charges and Fields.

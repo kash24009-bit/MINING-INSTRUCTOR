@@ -1,2 +1,2 @@
-2026-12-11T06:31:13Z
-Mock Physics 10 built (reserve mock 10, board 2025 whole crops) with its KEY; gate PASS with blueprint; recorded as built, not served
+2026-12-11T06:31:30Z
+STATUS: mocks built (Physics 6 to 10), what Mocks 1 to 5 wait for, Maths and Chemistry 0 mocks with the numbers
