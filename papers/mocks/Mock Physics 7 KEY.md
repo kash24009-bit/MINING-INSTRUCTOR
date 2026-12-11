@@ -110,13 +110,17 @@ title: "KEY · Mock Physics 7"
 
 **18** · Board 2025 · 55/2/1 · Q18 · 2 mark(s)
 
-- phase difference for 6th dark fringe = 11$\pi$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): path difference for 6th dark fringe x_6 = 11*lambda/2; path difference for 8th bright fringe x_8 = 8*lambda; increase in path difference after introducing the sheet Delta x = (lambda/(2*pi)) x 2*pi*(n-1)*t/lambda = (n-1)*t; therefore x_6 + Delta x = x_8; 11*lambda/2 + (n-1)*t = 8*lambda; on solving t = 5*lambda/(2(n-1)))
+- phase difference for 6th dark fringe = 11$\pi$ · **0.5**
 
-- phase difference for 8th bright fringe = 16$\pi$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): path difference for 6th dark fringe x_6 = 11*lambda/2; path difference for 8th bright fringe x_8 = 8*lambda; increase in path difference after introducing the sheet Delta x = (lambda/(2*pi)) x 2*pi*(n-1)*t/lambda = (n-1)*t; therefore x_6 + Delta x = x_8; 11*lambda/2 + (n-1)*t = 8*lambda; on solving t = 5*lambda/(2(n-1)))
+- phase difference for 8th bright fringe = 16$\pi$ · **0.5**
 
-- $\Delta\ \phi$ + $\phi_{6}$ = $\phi_{8}$; 2$\pi$ (n-1) t/$\lambda$ + 11$\pi$ = 16$\pi$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): path difference for 6th dark fringe x_6 = 11*lambda/2; path difference for 8th bright fringe x_8 = 8*lambda; increase in path difference after introducing the sheet Delta x = (lambda/(2*pi)) x 2*pi*(n-1)*t/lambda = (n-1)*t; therefore x_6 + Delta x = x_8; 11*lambda/2 + (n-1)*t = 8*lambda; on solving t = 5*lambda/(2(n-1)))
+- $\Delta\ \phi$ + $\phi_{6}$ = $\phi_{8}$; 2$\pi$ (n-1) t/$\lambda$ + 11$\pi$ = 16$\pi$ · **0.5**
 
-- t = 5$\lambda$/(2(n-1)) · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): path difference for 6th dark fringe x_6 = 11*lambda/2; path difference for 8th bright fringe x_8 = 8*lambda; increase in path difference after introducing the sheet Delta x = (lambda/(2*pi)) x 2*pi*(n-1)*t/lambda = (n-1)*t; therefore x_6 + Delta x = x_8; 11*lambda/2 + (n-1)*t = 8*lambda; on solving t = 5*lambda/(2(n-1)))
+- t = 5$\lambda$/(2(n-1)) · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2 + 1/2 + 1/2**
+
+> path difference for 6th dark fringe x$_{6}$ = 11$\lambda$/2; path difference for 8th bright fringe x$_{8}$ = 8$\lambda$; increase in path difference after introducing the sheet $\Delta$ x = ($\lambda$/(2$\pi$)) x 2$\pi$ (n-1) t/$\lambda$ = (n-1) t; therefore x$_{6}$ + $\Delta$ x = x$_{8}$; 11$\lambda$/2 + (n-1) t = 8$\lambda$; on solving t = 5$\lambda$/(2(n-1))
 
 
 **19** · Board 2025 · 55/2/1 · Q19 · 2 mark(s)
@@ -171,9 +175,13 @@ title: "KEY · Mock Physics 7"
 
 **23** · Board 2025 · 55/2/1 · Q23A(ii) · 1 mark(s)
 
-- (ii) electric force · **0.5** (also accepted: Alternatively (no marks printed): F_E = e*E; F_B = e*v*B)
+- (ii) electric force · **0.5**
 
-- magnetic force · **0.5** (also accepted: Alternatively (no marks printed): F_E = e*E; F_B = e*v*B)
+- magnetic force · **0.5**
+
+*Alternative method* · mark split as printed: **no marks printed**
+
+> F$_{E}$ = e E; F$_{B}$ = e v B
 
 **23** · Board 2025 · 55/2/1 · Q23A(iii) · 1 mark(s)
 
@@ -210,9 +218,11 @@ title: "KEY · Mock Physics 7"
 
 **24** · Board 2025 · 55/2/1 · Q24(b-iv) · 1 mark(s)
 
-- (iv) first way (any two of: by increasing the number of turns in the armature coil / by increasing the speed of rotation of the armature coil / by increasing the strength of the magnetic field B); printed 1/2 + 1/2 · **0.5** (also accepted: any two)
+- (iv) first way (any two of: by increasing the number of turns in the armature coil / by increasing the speed of rotation of the armature coil / by increasing the strength of the magnetic field B); printed 1/2 + 1/2 · **0.5**
 
-- second way (any two of the three listed); printed 1/2 + 1/2 · **0.5** (also accepted: any two)
+- second way (any two of the three listed); printed 1/2 + 1/2 · **0.5**
+
+*Note from the scheme:* any two
 
 
 **25** · Board 2025 · 55/2/1 · Q25(a) · 1 mark(s)
@@ -234,7 +244,11 @@ title: "KEY · Mock Physics 7"
 
 **26** · Board 2025 · 55/2/1 · Q26(a) · 1 mark(s)
 
-- (a) width of the parallel beam of light increases in water · **1** (also accepted: Alternatively: if a student explains using diagram, full credit to be given)
+- (a) width of the parallel beam of light increases in water · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> if a student explains using diagram, full credit to be given
 
 **26** · Board 2025 · 55/2/1 · Q26(b) · 1 mark(s)
 
@@ -331,9 +345,11 @@ title: "KEY · Mock Physics 7"
 
 **31** · Board 2025 · 55/2/1 · Q31A(ii-d1) · 1 mark(s)
 
-- (ii) first characteristic of equipotential surfaces (any two of: potential at all points on the surface is same / equipotential surface is normal to the direction of the electric field / the work done in moving a charge on an equipotential surface is zero); printed 1/2+1/2 · **0.5** (also accepted: any two)
+- (ii) first characteristic of equipotential surfaces (any two of: potential at all points on the surface is same / equipotential surface is normal to the direction of the electric field / the work done in moving a charge on an equipotential surface is zero); printed 1/2+1/2 · **0.5**
 
-- second characteristic (any two of the three listed); printed 1/2+1/2 · **0.5** (also accepted: any two)
+- second characteristic (any two of the three listed); printed 1/2+1/2 · **0.5**
+
+*Note from the scheme:* any two
 
 **31** · Board 2025 · 55/2/1 · Q31A(ii-d2) · 2 mark(s)
 
@@ -355,7 +371,11 @@ title: "KEY · Mock Physics 7"
 
 **31** · Board 2025 · 55/2/1 · Q31B(ii-d1) · 1 mark(s)
 
-- (ii) electric flux is defined as the number of electric field lines crossing an area normally · **1** (also accepted: Alternatively: phi = vec(E).vec(A); Alternatively: phi = E*A*cos(theta))
+- (ii) electric flux is defined as the number of electric field lines crossing an area normally · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> $\phi$ = $\vec{E}$.$\vec{A}$; Alternatively: $\phi$ = E A cos($\theta$)
 
 **31** · Board 2025 · 55/2/1 · Q31B(ii-d2) · 1 mark(s)
 
@@ -400,7 +420,11 @@ title: "KEY · Mock Physics 7"
 
 - (ii) magnetic moment M proportional to current I and to area A; therefore $\vec{M}$ = I $\vec{A}$ · **1**
 
-- direction is same as the area vector · **1** (also accepted: Alternatively: magnetic moment is perpendicular to the plane of the coil)
+- direction is same as the area vector · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> magnetic moment is perpendicular to the plane of the coil
 
 **32** · Board 2025 · 55/2/1 · Q32B(iii-d1) · 1 mark(s)
 
@@ -408,32 +432,44 @@ title: "KEY · Mock Physics 7"
 
 **32** · Board 2025 · 55/2/1 · Q32B(iii-d2) · 1 mark(s)
 
-- the potential energy U$_{B}$ of a current carrying loop in an external magnetic field = -$\vec{M}$.$\vec{B}$; for the coil to be in stable equilibrium U$_{B}$ should be minimum, so $\theta$ = 0$^\circ$ · **0.5** (also accepted: Alternatively (no marks printed): orientation of stable equilibrium is one where the area vector A of the loop is in the direction of the external magnetic field; in this orientation the magnetic field produced by the loop is in the same direction as the external field, both normal to the plane of the loop, thus giving rise to maximum flux of the total field)
+- the potential energy U$_{B}$ of a current carrying loop in an external magnetic field = -$\vec{M}$.$\vec{B}$; for the coil to be in stable equilibrium U$_{B}$ should be minimum, so $\theta$ = 0$^\circ$ · **0.5**
 
-- therefore magnetic flux $\phi$ due to the total field = (B$_{coil}$ + B$_{ext}$) A, which is its maximum value · **0.5** (also accepted: Alternatively (no marks printed): orientation of stable equilibrium is one where the area vector A of the loop is in the direction of the external magnetic field; in this orientation the magnetic field produced by the loop is in the same direction as the external field, both normal to the plane of the loop, thus giving rise to maximum flux of the total field)
+- therefore magnetic flux $\phi$ due to the total field = (B$_{coil}$ + B$_{ext}$) A, which is its maximum value · **0.5**
+
+*Alternative method* · mark split as printed: **no marks printed**
+
+> orientation of stable equilibrium is one where the area vector A of the loop is in the direction of the external magnetic field; in this orientation the magnetic field produced by the loop is in the same direction as the external field, both normal to the plane of the loop, thus giving rise to maximum flux of the total field
 
 
 **33** · Board 2025 · 55/2/1 · Q33A(i) · 2.5 mark(s)
 
-- (i) as the pencil lies between f and 2f such that one end of the pencil coincides with 2f, position of the other end u = -(2f - f/4) = -7f/4 · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1): as the pencil lies between f and 2f such that one end of the pencil coincides with 2f, position of the other end u = -(2f - f/4) = -7f/4; 1/v + 1/u = 1/f; 1/v - 4/(7f) = -1/f; 1/v = -1/f + 4/(7f); v = -7f/3; m = -v/u = -4/3)
+- (i) as the pencil lies between f and 2f such that one end of the pencil coincides with 2f, position of the other end u = -(2f - f/4) = -7f/4 · **0.5**
 
-- magnification m = f/(f - u) · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1): as the pencil lies between f and 2f such that one end of the pencil coincides with 2f, position of the other end u = -(2f - f/4) = -7f/4; 1/v + 1/u = 1/f; 1/v - 4/(7f) = -1/f; 1/v = -1/f + 4/(7f); v = -7f/3; m = -v/u = -4/3)
+- magnification m = f/(f - u) · **0.5**
 
-- = -f/(-f - (-7f/4)) · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1): as the pencil lies between f and 2f such that one end of the pencil coincides with 2f, position of the other end u = -(2f - f/4) = -7f/4; 1/v + 1/u = 1/f; 1/v - 4/(7f) = -1/f; 1/v = -1/f + 4/(7f); v = -7f/3; m = -v/u = -4/3)
+- = -f/(-f - (-7f/4)) · **0.5**
 
-- m = -4/3 · **1** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1): as the pencil lies between f and 2f such that one end of the pencil coincides with 2f, position of the other end u = -(2f - f/4) = -7f/4; 1/v + 1/u = 1/f; 1/v - 4/(7f) = -1/f; 1/v = -1/f + 4/(7f); v = -7f/3; m = -v/u = -4/3)
+- m = -4/3 · **1**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2 + 1/2 + 1**
+
+> as the pencil lies between f and 2f such that one end of the pencil coincides with 2f, position of the other end u = -(2f - f/4) = -7f/4; 1/v + 1/u = 1/f; 1/v - 4/(7f) = -1/f; 1/v = -1/f + 4/(7f); v = -7f/3; m = -v/u = -4/3
 
 **33** · Board 2025 · 55/2/1 · Q33A(ii) · 2.5 mark(s)
 
-- (ii) for prism: i + e = A + $\delta$ · **0.5** (also accepted: Alternatively: if the same is shown using diagram full credit to be given)
+- (ii) for prism: i + e = A + $\delta$ · **0.5**
 
-- 45$^\circ$ + e = 30$^\circ$ + 15$^\circ$ · **0.5** (also accepted: Alternatively: if the same is shown using diagram full credit to be given)
+- 45$^\circ$ + e = 30$^\circ$ + 15$^\circ$ · **0.5**
 
-- therefore e = 0$^\circ$; hence r$_{2}$ = 0$^\circ$; therefore emergent ray is perpendicular to face AC · **0.5** (also accepted: Alternatively: if the same is shown using diagram full credit to be given)
+- therefore e = 0$^\circ$; hence r$_{2}$ = 0$^\circ$; therefore emergent ray is perpendicular to face AC · **0.5**
 
 - r$_{1}$ + r$_{2}$ = A; as r$_{2}$ = 0, hence r$_{1}$ = 30$^\circ$ · **0.5**
 
 - refractive index n = sin(i)/sin(r) = sin(45$^\circ$)/sin(30$^\circ$); n = $\sqrt{2}$ · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> if the same is shown using diagram full credit to be given
 
 **33** · Board 2025 · 55/2/1 · Q33B(i-1) · 1 mark(s)
 
@@ -443,9 +479,17 @@ title: "KEY · Mock Physics 7"
 
 **33** · Board 2025 · 55/2/1 · Q33B(i-2) · 1 mark(s)
 
-- (2) n$_{1}\ \lambda_{1}$ = n$_{2}\ \lambda_{2}$; n$_{1}$ x 600 = n$_{2}$ x 480; n$_{1}$/n$_{2}$ = 480/600; n$_{1}$/n$_{2}$ = 4/5 · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2): (n-1)*lambda_1 = n*lambda_2; (n-1) x 600 = n x 450 (sic; lambda_2 = 480 nm, and (n-1) x 600 = n x 480 gives n = 5); on solving n = 4 (sic; n = 5: the 4th bright fringe of 600 nm coincides with the 5th of 480 nm); position of the 4th bright fringe of 600 nm = 4 x 600 = 2400 m; position of the 5th bright fringe of 480 nm = 5 x 480 = 2400 m)
+- (2) n$_{1}\ \lambda_{1}$ = n$_{2}\ \lambda_{2}$; n$_{1}$ x 600 = n$_{2}$ x 480; n$_{1}$/n$_{2}$ = 480/600; n$_{1}$/n$_{2}$ = 4/5 · **0.5**
 
-- position of the 4th bright fringe of 600 nm = 4 x 600 = 2400 m (sic; x = 4 x 600$\times 10^{-9}$ x 1/1$\times 10^{-9}$ = 2400 m with the paper's printed d = 1.0 nm, but n $\lambda$/d = 2.4 \> 1, so no such fringe can form) · **0.5** (also accepted: Alternatively (no marks printed): position of the 5th bright fringe of 480 nm = 5 x 480 = 2400 m; Alternatively (printed 1/2 + 1/2): (n-1)*lambda_1 = n*lambda_2; (n-1) x 600 = n x 450 (sic; lambda_2 = 480 nm, and (n-1) x 600 = n x 480 gives n = 5); on solving n = 4 (sic; n = 5: the 4th bright fringe of 600 nm coincides with the 5th of 480 nm); position of the 4th bright fringe of 600 nm = 4 x 600 = 2400 m; position of the 5th bright fringe of 480 nm = 5 x 480 = 2400 m)
+- position of the 4th bright fringe of 600 nm = 4 x 600 = 2400 m (sic; x = 4 x 600$\times 10^{-9}$ x 1/1$\times 10^{-9}$ = 2400 m with the paper's printed d = 1.0 nm, but n $\lambda$/d = 2.4 \> 1, so no such fringe can form) · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2**
+
+> (n-1) $\lambda_{1}$ = n $\lambda_{2}$; (n-1) x 600 = n x 450 (sic; $\lambda_{2}$ = 480 nm, and (n-1) x 600 = n x 480 gives n = 5); on solving n = 4 (sic; n = 5: the 4th bright fringe of 600 nm coincides with the 5th of 480 nm); position of the 4th bright fringe of 600 nm = 4 x 600 = 2400 m; position of the 5th bright fringe of 480 nm = 5 x 480 = 2400 m
+
+*Alternative method* · mark split as printed: **no marks printed**
+
+> position of the 5th bright fringe of 480 nm = 5 x 480 = 2400 m; Alternatively (printed 1/2 + 1/2): (n-1) $\lambda_{1}$ = n $\lambda_{2}$; (n-1) x 600 = n x 450 (sic; $\lambda_{2}$ = 480 nm, and (n-1) x 600 = n x 480 gives n = 5); on solving n = 4 (sic; n = 5: the 4th bright fringe of 600 nm coincides with the 5th of 480 nm); position of the 4th bright fringe of 600 nm = 4 x 600 = 2400 m; position of the 5th bright fringe of 480 nm = 5 x 480 = 2400 m
 
 **33** · Board 2025 · 55/2/1 · Q33B(ii-1) · 2 mark(s)
 

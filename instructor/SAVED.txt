@@ -1,2 +1,2 @@
-2026-12-11T07:15:13Z
-Fix (her report): an alternative method prints once per item in a KEY, with its mark split (paper.key_md); gate check 7 catches repeats. Mock Physics 6 KEY rebuilt; gate PASS
+2026-12-11T07:15:27Z
+Mock Physics 7 KEY rebuilt: alternative methods printed once per item (L-24); gate PASS
