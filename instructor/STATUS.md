@@ -41,7 +41,7 @@ Vault read: `CHE-VAULT-B01-20261207-0509-3930r.json` on branch `claude/awesome-s
 ## What is not here
 - **NCERT text, NCERT Exemplar and CFPQ:** no PDF of them in any repository. Packs say so in one line where star lines and NCERT exercises would go, and papers use board items only until she supplies a PDF (MI-02 §6).
 - **Paper PDFs for figures:** the board papers are not in this repository. Physics 2022 to 2025 papers sit in her private `PHY-PHYSICS-*` repositories; no Physics 2026 paper repository exists. A question that needs a figure is served only with its crop (rule 5).
-- **Packs and Banks:** none yet (Setup 9 builds the first six).
+- **Packs and Banks:** six built on 11 Dec 2026 in `packs/`, each through the Pack gate: Physics Ch 1 and Ch 2 (based on 5 years), Maths Ch 7 and Ch 8 (based on 2 years; 2025 has no schemes yet, so quotes come from 2026), Chemistry Ch 8 and Ch 9 (based on 1 year). Built by `instructor/tools/pack.py`; Maths and Chemistry ideas come from the keyword rules in `instructor/packs/<SUB>-CH<nn>-rules.csv` until their pattern phase gives codes.
 
 ## Her mining order and how far it has got
 Her order (in the mining repositories, MI-00 D1): Chemistry 2026 → Maths 2026 → Chemistry 2025 → Maths 2025 → Chemistry 2024 → Maths 2024 → older.
