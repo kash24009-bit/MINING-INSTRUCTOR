@@ -1,2 +1,2 @@
-2026-12-11T15:02:49Z
-Chapter Test Chemistry Ch 7 for Tue 15 Dec built (25 marks, 65 min, 12 board questions, A 7 · C 9 · D 4 · E 5), KEY with scheme lines, gate PASS 11/11; served.csv, tests.csv and the 15 Dec Notice written; build_chapter_test.py; gate accepts number-less crops (self-test 13/13)
+2026-12-11T15:03:21Z
+STATUS: new vaults (PHY B13, MAT B03, CHE B02), Chemistry reserve and mocks, tests ordered, container tools; LESSONS L-25 to L-27
