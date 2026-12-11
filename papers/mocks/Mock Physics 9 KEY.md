@@ -108,13 +108,15 @@ title: "KEY · Mock Physics 9"
 
 **18** · Board 2025 · 55/5/1 · Q18B · 2 mark(s)
 
-- $\phi$ = (2$\pi$/$\lambda$) x $\Delta$ x · **0.5** (also accepted: Note: if a student attempts by using I = I_1 + I_2 + 2*sqrt(I_1*I_2)*cos(phi), award full credit for correct answer)
+- $\phi$ = (2$\pi$/$\lambda$) x $\Delta$ x · **0.5**
 
-- = (2$\pi$/$\lambda$) ($\lambda$/3) = 2$\pi$/3 · **0.5** (also accepted: Note: if a student attempts by using I = I_1 + I_2 + 2*sqrt(I_1*I_2)*cos(phi), award full credit for correct answer)
+- = (2$\pi$/$\lambda$) ($\lambda$/3) = 2$\pi$/3 · **0.5**
 
-- I' = 4I cos$^{2}$($\phi$/2); given 4I = I$_{0}$ · **0.5** (also accepted: Note: if a student attempts by using I = I_1 + I_2 + 2*sqrt(I_1*I_2)*cos(phi), award full credit for correct answer)
+- I' = 4I cos$^{2}$($\phi$/2); given 4I = I$_{0}$ · **0.5**
 
-- = I$_{0}$ cos$^{2}$(2$\pi$/6) = I$_{0/4}$ · **0.5** (also accepted: Note: if a student attempts by using I = I_1 + I_2 + 2*sqrt(I_1*I_2)*cos(phi), award full credit for correct answer)
+- = I$_{0}$ cos$^{2}$(2$\pi$/6) = I$_{0/4}$ · **0.5**
+
+*Note from the scheme:* Note: if a student attempts by using I = I$_{1}$ + I$_{2}$ + 2$\sqrt{I_{1} I_{2}}$ cos($\phi$), award full credit for correct answer
 
 
 **19** · Board 2025 · 55/5/1 · Q19 · 2 mark(s)
@@ -192,16 +194,24 @@ title: "KEY · Mock Physics 9"
 
 **24** · Board 2025 · 55/5/1 · Q24(b) · 1.5 mark(s)
 
-- b) n $\lambda_{1}$ D/d = (n + 1) $\lambda_{2}$ D/d · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2): n_1*lambda_1 = n_2*lambda_2; n_1/n_2 = 5/6; therefore n = 5; position of 5th bright for lambda_1 (600 nm): x = 5*lambda_1*D/d = 3 mm)
+- b) n $\lambda_{1}$ D/d = (n + 1) $\lambda_{2}$ D/d · **0.5**
 
-- n 600$\times 10^{-9}$ = (n + 1) 500$\times 10^{-9}$; n = 5 · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2): n_1*lambda_1 = n_2*lambda_2; n_1/n_2 = 5/6; therefore n = 5; position of 5th bright for lambda_1 (600 nm): x = 5*lambda_1*D/d = 3 mm)
+- n 600$\times 10^{-9}$ = (n + 1) 500$\times 10^{-9}$; n = 5 · **0.5**
 
-- x = 5$\lambda_{1}$ D/d = 5$\times600$$\times 10^{-9}$ 1/1$\times 10^{-3}$ = 3 mm · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2): n_1*lambda_1 = n_2*lambda_2; n_1/n_2 = 5/6; therefore n = 5; position of 5th bright for lambda_1 (600 nm): x = 5*lambda_1*D/d = 3 mm)
+- x = 5$\lambda_{1}$ D/d = 5$\times600$$\times 10^{-9}$ 1/1$\times 10^{-3}$ = 3 mm · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2 + 1/2**
+
+> n$_{1}\ \lambda_{1}$ = n$_{2}\ \lambda_{2}$; n$_{1}$/n$_{2}$ = 5/6; therefore n = 5; position of 5th bright for $\lambda_{1}$ (600 nm): x = 5$\lambda_{1}$ D/d = 3 mm
 
 
 **25** · Board 2025 · 55/5/1 · Q25(d1) · 1 mark(s)
 
-- in half wave rectification there is output in one half of input cycle, whereas in full wave rectification, output is obtained for both half cycles of input (positive and negative) · **1** (also accepted: Alternatively: graphs: half wave rectification, input ac voltage at A and output voltage across R_L in alternate half cycles only; full wave rectification, waveforms at A and at B in antiphase and output waveform across R_L in every half cycle (due to D_1, D_2, D_1, D_2))
+- in half wave rectification there is output in one half of input cycle, whereas in full wave rectification, output is obtained for both half cycles of input (positive and negative) · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> graphs: half wave rectification, input ac voltage at A and output voltage across R$_{L}$ in alternate half cycles only; full wave rectification, waveforms at A and at B in antiphase and output waveform across R$_{L}$ in every half cycle (due to D$_{1}$, D$_{2}$, D$_{1}$, D$_{2}$)
 
 **25** · Board 2025 · 55/5/1 · Q25(d2) · 2 mark(s)
 
@@ -258,17 +268,19 @@ title: "KEY · Mock Physics 9"
 
 **28** · Board 2025 · 55/5/1 · Q28B · 3 mark(s)
 
-- figure: wire 1 (+, $\lambda$) and wire 2 (-, -$\lambda$/2) d apart; regions A (left of wire 1), B (between) and C (right of wire 2); point P in region A at distance x from wire 1, E$_{1}$ pointing away from wire 1, E$_{2}$ towards wire 2 · **0.5** (also accepted: Note: award full credit if a student finds the position by taking point in region C directly)
+- figure: wire 1 (+, $\lambda$) and wire 2 (-, -$\lambda$/2) d apart; regions A (left of wire 1), B (between) and C (right of wire 2); point P in region A at distance x from wire 1, E$_{1}$ pointing away from wire 1, E$_{2}$ towards wire 2 · **0.5**
 
-- electric field due to wire 1 and wire 2 at point P: E$_{1}$ = $\lambda$/(2$\pi\ \varepsilon_0$ x) · **0.5** (also accepted: Note: award full credit if a student finds the position by taking point in region C directly)
+- electric field due to wire 1 and wire 2 at point P: E$_{1}$ = $\lambda$/(2$\pi\ \varepsilon_0$ x) · **0.5**
 
-- E$_{2}$ = ($\lambda$/2)/(2$\pi\ \varepsilon_0$ (x + d)) · **0.5** (also accepted: Note: award full credit if a student finds the position by taking point in region C directly)
+- E$_{2}$ = ($\lambda$/2)/(2$\pi\ \varepsilon_0$ (x + d)) · **0.5**
 
-- at P, net electric field is zero: E$_{1}$ = E$_{2}$; $\lambda$/(2$\pi\ \varepsilon_0$ x) = $\lambda$/(2$\times2$$\pi\ \varepsilon_0$ (x + d)) · **0.5** (also accepted: Note: award full credit if a student finds the position by taking point in region C directly)
+- at P, net electric field is zero: E$_{1}$ = E$_{2}$; $\lambda$/(2$\pi\ \varepsilon_0$ x) = $\lambda$/(2$\times2$$\pi\ \varepsilon_0$ (x + d)) · **0.5**
 
-- x = -2d · **0.5** (also accepted: Note: award full credit if a student finds the position by taking point in region C directly)
+- x = -2d · **0.5**
 
-- negative sign indicates that point lies in the region C; at a distance 2d from wire 1 electric field is zero · **0.5** (also accepted: Note: award full credit if a student finds the position by taking point in region C directly)
+- negative sign indicates that point lies in the region C; at a distance 2d from wire 1 electric field is zero · **0.5**
+
+*Note from the scheme:* Note: award full credit if a student finds the position by taking point in region C directly
 
 
 **29** · Board 2025 · 55/5/1 · Q29(i) · 1 mark(s)
@@ -355,18 +367,24 @@ title: "KEY · Mock Physics 9"
 
 **31** · Board 2025 · 55/5/1 · Q31B(ii) · 2 mark(s)
 
-- figure (no mark of its own): q$_{2}$ (1 $\mu$C) at 4 on the y axis, q$_{1}$ (16 $\mu$C) at 3 on the x axis, P at 3i\^ + 4j\^, E$_{1}$ along +y and E$_{2}$ along +x at P; (ii) $\vec{E}$ = (K q/r$^{2}$) r\^ · **0.5** (also accepted: Note: award full credit of this part if a student finds magnitude and direction separately)
+- figure (no mark of its own): q$_{2}$ (1 $\mu$C) at 4 on the y axis, q$_{1}$ (16 $\mu$C) at 3 on the x axis, P at 3i\^ + 4j\^, E$_{1}$ along +y and E$_{2}$ along +x at P; (ii) $\vec{E}$ = (K q/r$^{2}$) r\^ · **0.5**
 
-- $\vec{E_{1}}$ = 9$\times 10^{9}$ 16$\times 10^{-6}$/(4)$^{2}\ \hat{j}$ = 9$\times 10^{3}\ \hat{j}$ · **0.5** (also accepted: Note: award full credit of this part if a student finds magnitude and direction separately)
+- $\vec{E_{1}}$ = 9$\times 10^{9}$ 16$\times 10^{-6}$/(4)$^{2}\ \hat{j}$ = 9$\times 10^{3}\ \hat{j}$ · **0.5**
 
-- $\vec{E_{2}}$ = 9$\times 10^{9}$ 1$\times 10^{-6}$/(3)$^{2}\ \hat{i}$ = 1$\times 10^{3}\ \hat{i}$ · **0.5** (also accepted: Note: award full credit of this part if a student finds magnitude and direction separately)
+- $\vec{E_{2}}$ = 9$\times 10^{9}$ 1$\times 10^{-6}$/(3)$^{2}\ \hat{i}$ = 1$\times 10^{3}\ \hat{i}$ · **0.5**
 
-- $\overrightarrow{E_{net}}$ = ($\hat{i}$ + 9j\^) 1$\times 10^{3}$ N/C · **0.5** (also accepted: Note: award full credit of this part if a student finds magnitude and direction separately)
+- $\overrightarrow{E_{net}}$ = ($\hat{i}$ + 9j\^) 1$\times 10^{3}$ N/C · **0.5**
+
+*Note from the scheme:* Note: award full credit of this part if a student finds magnitude and direction separately
 
 
 **32** · Board 2025 · 55/5/1 · Q32A(i-d1) · 1 mark(s)
 
-- self inductance is magnetic flux linked with a coil when the current through the coil is unity · **1** (also accepted: Alternatively: self inductance is the induced emf induced in the coil when rate of change of current through the coil is unity)
+- self inductance is magnetic flux linked with a coil when the current through the coil is unity · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> self inductance is the induced emf induced in the coil when rate of change of current through the coil is unity
 
 **32** · Board 2025 · 55/5/1 · Q32A(i-d2) · 1 mark(s)
 
@@ -388,7 +406,11 @@ title: "KEY · Mock Physics 9"
 
 **32** · Board 2025 · 55/5/1 · Q32B(i-d1) · 1 mark(s)
 
-- (i) mutual inductance is defined as the induced emf in primary coil when the current in secondary coil changes at the unit rate (the scheme labels this OR side (a)) · **1** (also accepted: Alternatively: mutual inductance is defined as the magnetic flux linked with the primary coil when the current in secondary coil is unity)
+- (i) mutual inductance is defined as the induced emf in primary coil when the current in secondary coil changes at the unit rate (the scheme labels this OR side (a)) · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> mutual inductance is defined as the magnetic flux linked with the primary coil when the current in secondary coil is unity
 
 **32** · Board 2025 · 55/5/1 · Q32B(i-d2) · 2 mark(s)
 
@@ -435,9 +457,11 @@ title: "KEY · Mock Physics 9"
 
 **33** · Board 2025 · 55/5/1 · Q33B(i-d1) · 1 mark(s)
 
-- (i) first advantage (any two of: larger magnification / brighter image); printed 1/2 + 1/2 · **0.5** (also accepted: any other valid advantage)
+- (i) first advantage (any two of: larger magnification / brighter image); printed 1/2 + 1/2 · **0.5**
 
-- second advantage (any two of the listed); printed 1/2 + 1/2 · **0.5** (also accepted: any other valid advantage)
+- second advantage (any two of the listed); printed 1/2 + 1/2 · **0.5**
+
+*Note from the scheme:* any other valid advantage
 
 **33** · Board 2025 · 55/5/1 · Q33B(i-d2) · 2 mark(s)
 
