@@ -5,6 +5,9 @@ order (side A, "OR", side B). How a row is printed (plan column `print`):
   text   the vault's own words, converted symbol by symbol (render.latex_of); `printed` holds the
          exact vault text used, always a piece of the stem with nothing added
   image  the board's own print, cropped from the source paper: figures/<SUB>/Q-<uid>.png
+  whole  the whole printed question (number, all parts, OR sides, passage), cropped from the board's
+         own print as one picture: figures/<SUB>/<name>.png, given as 'whole:<name>'; `printed`
+         holds <name>. Used for mocks from scanned papers, so not one word is retyped.
 A row's figures print under it from figures/<SUB>/<figure_id>.png; a case question's passage
 prints from figures/<SUB>/CASE-<case_id>.png (the vaults hold the passage only in summary).
 """
@@ -49,6 +52,9 @@ def options(r):
 
 def question_md(v, slot, rows, prints):
     sub = v.sub
+    whole = {p for p in prints.values() if p.startswith('whole:')}
+    if whole:
+        return '\n'.join(img(sub, w.split(':', 1)[1], '17cm') for w in sorted(whole))
     lines, first = [], True
     case = rows[0].get('case_id')
     if case:
@@ -114,9 +120,12 @@ def build(name, sub, slots, outdir, kind, minutes, total, why='', extra_front=''
         keyb.append(key_md(v, slot, rows))
         for r in rows:
             p = prints.get(r['instance_id'], 'text')
+            shown = printed_text(r) if p == 'text' else ''
+            if p.startswith('whole:'):
+                p, shown = 'whole', p.split(':', 1)[1]
             plan.append({'slot': slot, 'uid': r['instance_id'], 'label': label(r), 'marks': fmt(v.marks(r)),
                          'section': sections[slot][0] if sections and slot in sections else r['section'],
-                         'print': p, 'printed': printed_text(r) if p == 'text' else '', 'why chosen': why,
+                         'print': p, 'printed': shown, 'why chosen': why,
                          'checks passed': ''})
     md = od / f'{name}.md'
     md.write_text('\n'.join(head) + '\n---\n' + '\n\n'.join(body) + '\n')

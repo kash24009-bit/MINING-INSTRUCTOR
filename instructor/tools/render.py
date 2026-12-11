@@ -128,9 +128,15 @@ def latex_of(text, sub='PHY'):
     s = s.replace(M1 + M1, M1).replace(M2 + M2, M2)
     out, pos = [], 0
     for m in re.finditer(M1 + '(.*?)' + M2, s, re.S):
+        if m.start() < pos:
+            continue
         out.append(_esc(s[pos:m.start()]))
-        out.append('$' + _unstash(m.group(1)).strip() + '$')
-        pos = m.end()
+        # pandoc reads no maths when a closing $ is followed by a digit ("3$\times$0.4"):
+        # the number right after a maths run goes inside it
+        tail = re.match(r'[0-9][0-9.]*', s[m.end():])
+        t = tail.group(0) if tail else ''
+        out.append('$' + _unstash(m.group(1)).strip() + t + '$')
+        pos = m.end() + len(t)
     out.append(_esc(s[pos:]))
     r = ''.join(out)
     r = re.sub(r'(\S)\$\^', r'\1$^', r)

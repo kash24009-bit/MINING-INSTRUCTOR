@@ -83,6 +83,10 @@ def gate(base, sub, kind, total, minutes, use_bp=False, retest=False, rate=None,
     for p, r in rows:
         if not r:
             continue
+        if p['print'] == 'whole':
+            if not p['printed'] or not os.path.exists(os.path.join(ROOT, 'figures', sub, p['printed'] + '.png')):
+                miss.append(p['uid'] + ' (whole-question crop)')
+            continue
         if p['print'] == 'image':
             if not os.path.exists(os.path.join(ROOT, 'figures', sub, f"Q-{r['instance_id']}.png")):
                 miss.append(p['uid'] + ' (question image)')
@@ -105,6 +109,10 @@ def gate(base, sub, kind, total, minutes, use_bp=False, retest=False, rate=None,
             seg = key.split(p['label'], 1)[1][:400]
             if not re.search(r'INFERRED|TRANSFERRED|key by the instructor', seg):
                 b.append('no scheme lines and no label: ' + p['uid'])
+    if os.path.exists(base + ' KEY.pdf'):
+        kb = [x for x in BAD_IN_PDF if x in pdf_text(base + ' KEY.pdf')]
+        if kb:
+            b.append('KEY PDF broken: ' + ', '.join(map(repr, kb)))
     put(7, not b, '; '.join(b[:6]) or 'a KEY entry for every item')
     # 8 OR pairs whole
     cp = collections.defaultdict(set)
@@ -136,7 +144,14 @@ def gate(base, sub, kind, total, minutes, use_bp=False, retest=False, rate=None,
     # 11 the words are the vault's
     S = skeleton(txt)
     b = []
+    fled = os.path.join(LEDGERS, 'figures.csv')
+    cropped = {f['figure_id'] for f in read_csv(fled)} if os.path.exists(fled) else set()
     for p, r in rows:
+        if r and p['print'] == 'whole':
+            # the board's own print of this very question, cropped and logged
+            if p['printed'] != f"QP-{r['paper_id']}-Q{int(r['q_no']):02d}" or p['printed'] not in cropped:
+                b.append(p['uid'] + ' (whole crop is not this question)')
+            continue
         if not r or p['print'] != 'text':
             continue
         if ' '.join(p['printed'].split()) not in ' '.join(r['stem'].split()):
