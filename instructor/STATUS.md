@@ -67,7 +67,7 @@ Whole board series (set 1 with its sibling sets), main papers only, newest first
 
 ## Mocks (`papers/mocks/`, ledger `instructor/ledgers/mocks.csv`; her decision of 11 Dec: built ahead, served on the day she sits it)
 - **Physics:** Mocks 6 to 10 built on 11 Dec from the 2025 reserve (series 55/1, 55/2, 55/4, 55/5, 55/6, set 1 each), each through the gate with the blueprint check, status `built`. Each question prints whole as the board's own print (`instructor/tools/crop_paper.py`, LESSONS L-20); the KEY is the vault's scheme lines. Built by `instructor/tools/build_mock.py PHY <n>`. On the day she sits one, copy it to `papers/<YYYY-MM-DD>/<YYYY-MM-DD> Mock Physics <n>.pdf` (and KEY), set `served_on`, and write its uids to `served.csv`.
-- **Physics Mocks 1 to 5** (2026 series 55/1 to 55/5) wait for the 2026 Physics question-paper PDFs in a repository this instructor can read: the vault rows and schemes are ready, the crops are not.
+- **Physics Mocks 1 to 5** built on 11 Dec from the 2026 reserve (series 55/1 to 55/5, set 1 each), the same way, from the PDFs in her repo `pyq-physics-` (folder `2026-question-papers`; every file's sha256 matches the vault's FILES row). All ten Physics mocks are built; none is served yet.
 - **Maths:** 0 mocks possible: the six reserved 2025 series have 325 rows and none has scheme lines yet (computed 11 Dec). Each becomes one mock as its scheme lines are mined.
 - **Chemistry:** 0 mocks possible: nothing reserved until Chemistry 2025 is mined.
 
