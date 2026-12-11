@@ -1,2 +1,2 @@
-2026-12-11T06:31:30Z
-STATUS: mocks built (Physics 6 to 10), what Mocks 1 to 5 wait for, Maths and Chemistry 0 mocks with the numbers
+2026-12-11T07:10:05Z
+Mock Physics 1 built (reserve mock 1, board 2026 55/1/1, whole crops) with its KEY; gate PASS with blueprint; recorded as built, not served. Crops of the five 2026 reserve papers (files match the vault's FILES sha256); crop_paper.py fixed for the 2026 layouts (L-23)
