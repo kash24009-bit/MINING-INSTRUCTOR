@@ -1,2 +1,2 @@
-2026-12-11T05:53:14Z
-Setup 3: Chemistry index, 1635 rows (instructor/index/chemistry.csv); index done for all three subjects
+2026-12-11T05:53:42Z
+Setup 4: blueprints 2026-27 for Physics, Maths and Chemistry from each sample paper's BLUEPRINTS row (Chemistry's sample paper is now mined)
