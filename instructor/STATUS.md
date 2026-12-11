@@ -58,3 +58,9 @@ One row per mined question part, from the vaults as they stood on 11 Dec 2026. F
 - **NCERT section:** filled for the six chapters with Packs (Physics Ch 1 and 2, Maths Ch 7 and 8, Chemistry Ch 8 and 9) from `instructor/packs/ncert_sections.csv` (the rationalised printing's section numbers; her Professor's own NCERT PDF wins if a number differs, MI-00 D12). Other chapters are filled as their Packs are built.
 - **idea and pattern code:** from the vault's VERIFIED pattern codes. Physics has them on almost every row; Maths only on the 2026-27 sample paper; Chemistry on none yet (its pattern phase has not run). Until then, Maths and Chemistry Packs place each question by its syllabus topic and its wording.
 - **set and series:** blank for sample papers, which have no set.
+
+## The mock reserve (`instructor/ledgers/reserve.csv`, built by `instructor/tools/reserve.py`)
+Whole board series (set 1 with its sibling sets), main papers only, newest first, about ten mocks per subject. Reserved questions appear in mocks and nowhere else.
+- **Physics:** 10 series reserved: 2026 series 55/1 to 55/5 and 2025 series 55/1, 55/2, 55/4, 55/5, 55/6. All ten have scheme lines and total 70 marks. Left free for Packs and papers: 2025 series 55/7 and every 2024 and 2023 main series.
+- **Maths:** the six 2025 main series (65/1, 65/2, 65/4, 65/5, 65/6, 65/7, set 1 each) are reserved; none can be a mock yet, because their marking schemes are not mined. 2026 feeds the Maths Packs (LESSONS L-18).
+- **Chemistry:** nothing reserved: only 2026 is mined, and it feeds the Chemistry Packs. The reserve fills when Chemistry 2025 is mined.

@@ -1,2 +1,2 @@
-2026-12-11T05:53:50Z
-Setup 5: ledgers taught, results, red, staff, league, pack_used and mocks (headers); served.csv kept with its 5 Dec rows
+2026-12-11T05:54:21Z
+Setup 6: mock reserve. Physics 10 series (2026 x5, 2025 x5), all with schemes; Maths 6 series of 2025, 0 mock-ready (no schemes yet); Chemistry 0 (one board year, feeds the Packs); L-18
