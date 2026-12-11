@@ -8,7 +8,7 @@
 - [x] Setup 2 · inventory in plain language → `instructor/STATUS.md`: per subject, computed with `tools/mi.py vaults`; ask her once where her teachers want the papers (MI-05 §2) and write the answer there (saved 2026-12-11T05:52:13Z)
 - [x] Setup 3 · index per subject → `instructor/index/<subject>.csv` (MI-02 §4), one save per subject (saved 2026-12-11T05:53:14Z)
 - [x] Setup 4 · blueprint per subject → `instructor/blueprints/<subject>.md` from the vault's sample-paper BLUEPRINTS row (Chemistry: missing until its Batch 0; say so) (saved 2026-12-11T05:53:42Z)
-- [ ] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv`, `staff.csv`, `league.csv`, `pack_used.csv` (headers as INSTRUCTOR.md §4 step 5, MI-07 §1)
+- [x] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv`, `staff.csv`, `league.csv`, `pack_used.csv` (headers as INSTRUCTOR.md §4 step 5, MI-07 §1) (saved 2026-12-11T05:53:50Z)
 - [ ] Setup 6 · mock reserve → `instructor/ledgers/reserve.csv` (MI-03 §6); full mocks per subject, computed
 - [ ] Setup 7 · Taught Register seeded as of the morning of Fri 4 Dec 2026 (INSTRUCTOR.md §4 step 7); later ORDER slips correct it
 - [ ] Setup 8 · PDF pipeline sample page (INSTRUCTOR.md §4 step 8) and `instructor/tools/mi_gate.py` with its own test (MI-03 §9); code in `instructor/tools/`, method in STATUS
