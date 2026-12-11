@@ -1,13 +1,9 @@
-# Newest papers · 2026-12-05
+# Newest papers · 2026-12-15
 *Rewritten by tools/mi.py save at every delivery. Links point to the branch that saved them.*
 
-- [2026-12-05 Practice Sheet Maths Ch 5 Differentiation KEY.md](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205%20Differentiation%20KEY.md)
-- [2026-12-05 Practice Sheet Maths Ch 5 Differentiation KEY.pdf](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205%20Differentiation%20KEY.pdf)
-- [2026-12-05 Practice Sheet Maths Ch 5 Differentiation.md](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205%20Differentiation.md)
-- [2026-12-05 Practice Sheet Maths Ch 5 Differentiation.pdf](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205%20Differentiation.pdf)
-- [2026-12-05 Practice Sheet Maths Ch 5 Differentiation.plan.csv](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205%20Differentiation.plan.csv)
-- [2026-12-05 Practice Sheet Maths Ch 5 KEY.md](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205%20KEY.md)
-- [2026-12-05 Practice Sheet Maths Ch 5 KEY.pdf](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205%20KEY.pdf)
-- [2026-12-05 Practice Sheet Maths Ch 5.md](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205.md)
-- [2026-12-05 Practice Sheet Maths Ch 5.pdf](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205.pdf)
-- [2026-12-05 Practice Sheet Maths Ch 5.plan.csv](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/duet-instructor/papers/2026-12-05/2026-12-05%20Practice%20Sheet%20Maths%20Ch%205.plan.csv)
+- [2026-12-15 Chapter Test Chemistry Ch 7 KEY.md](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/sleepy-planck-qmej6x/papers/2026-12-15/2026-12-15%20Chapter%20Test%20Chemistry%20Ch%207%20KEY.md)
+- [2026-12-15 Chapter Test Chemistry Ch 7 KEY.pdf](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/sleepy-planck-qmej6x/papers/2026-12-15/2026-12-15%20Chapter%20Test%20Chemistry%20Ch%207%20KEY.pdf)
+- [2026-12-15 Chapter Test Chemistry Ch 7.md](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/sleepy-planck-qmej6x/papers/2026-12-15/2026-12-15%20Chapter%20Test%20Chemistry%20Ch%207.md)
+- [2026-12-15 Chapter Test Chemistry Ch 7.pdf](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/sleepy-planck-qmej6x/papers/2026-12-15/2026-12-15%20Chapter%20Test%20Chemistry%20Ch%207.pdf)
+- [2026-12-15 Chapter Test Chemistry Ch 7.plan.csv](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/sleepy-planck-qmej6x/papers/2026-12-15/2026-12-15%20Chapter%20Test%20Chemistry%20Ch%207.plan.csv)
+- [2026-12-15 Notice.md](https://github.com/kash24009-bit/MINING-INSTRUCTOR/blob/claude/sleepy-planck-qmej6x/papers/2026-12-15/2026-12-15%20Notice.md)

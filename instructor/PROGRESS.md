@@ -17,3 +17,5 @@
 - [x] Setup 10 · report to her in plain language (INSTRUCTOR.md §4 step 10) (saved 2026-12-11T06:14:37Z)
 
 ## Open
+- [ ] Mon 14 Dec BUILD · deliver Chapter Test Chemistry Ch 7 (built 11 Dec, papers/2026-12-15/): check tonight's Chemistry ORDER (11 Dec) confirms Ch 7 pp. 212–219 taught and its 'solved in class' items against the 25 served uids (swap any for its twin, gate again); put it on LATEST.md and the Notice; list it on the 12–14 Dec Notices
+- [ ] Maths vault B03 now holds all 18 Maths 2025 main papers (no scheme lines yet): rerun reserve.py MAT when its schemes land; the Physics vault is now B13 (mocks were built from B12: rerun the gate on Mocks 1–10 in a quiet session)
