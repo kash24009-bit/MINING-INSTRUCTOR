@@ -11,7 +11,7 @@ order (side A, "OR", side B). How a row is printed (plan column `print`):
 A row's figures print under it from figures/<SUB>/<figure_id>.png; a case question's passage
 prints from figures/<SUB>/CASE-<case_id>.png (the vaults hold the passage only in summary).
 """
-import os, re, csv, pathlib
+import os, re, csv, pathlib, collections
 from milib import Vault, label, fmt, ROOT, NAMES, write_csv
 from render import latex_of, render
 
@@ -89,9 +89,23 @@ def key_md(v, slot, rows):
             continue
         if src == 'origin':
             out.append('*Scheme lines TRANSFERRED from the same question in another set of this series (word for word).*\n')
+        # The vault writes an alternative method (and a note on the whole question) on every step
+        # it covers. Such a text prints once, as its own block under the steps, with its mark split;
+        # a text that belongs to one step only stays beside that step.
+        count = collections.Counter(s['alt_accepted'] for s in st if s['alt_accepted'])
+        block = [a for a in count if count[a] > 1 or re.match(r'\s*Alternatively\b', a)]
         for s in st:
-            alt = f" (also accepted: {s['alt_accepted']})" if s['alt_accepted'] else ''
+            a = s['alt_accepted']
+            alt = f" (also accepted: {latex_of(a, v.sub)})" if a and a not in block else ''
             out.append(f"- {latex_of(s['step_text'], v.sub)} · **{s['marks']}**{alt}\n")
+        for a in block:
+            m = re.match(r'\s*Alternatively\s*(?:\((?:printed\s*)?([^)]*)\))?\s*:?\s*(.*)', a, re.S)
+            if m:
+                split = (f" · mark split as printed: **{m.group(1).strip()}**" if m.group(1)
+                         else ' · the scheme prints no split for this method')
+                out.append(f"*Alternative method*{split}\n\n> {latex_of(m.group(2).strip(), v.sub)}\n")
+            else:
+                out.append(f"*Note from the scheme:* {latex_of(a, v.sub)}\n")
     return '\n'.join(out)
 
 

@@ -110,13 +110,17 @@ title: "KEY · Mock Physics 6"
 
 **18** · Board 2025 · 55/1/1 · Q18B · 2 mark(s)
 
-- phase difference = (2$\pi$/$\lambda$) x path difference · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): phase difference = (2*pi/lambda) x path difference; Delta phi = (2*pi/lambda)*Delta x; Delta x = lambda/8 (given); Delta phi = (2*pi/lambda)*(lambda/8) = pi/4; I = 4*I_o*cos^2(phi/2); I = 4*I_o*cos^2(pi/8))
+- phase difference = (2$\pi$/$\lambda$) x path difference · **0.5**
 
-- $\Delta\ \phi$ = (2$\pi$/$\lambda$) $\Delta$ x; $\Delta$ x = $\lambda$/8 (given); $\Delta\ \phi$ = (2$\pi$/$\lambda$) ($\lambda$/8); $\Delta\ \phi$ = $\pi$/4 · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): phase difference = (2*pi/lambda) x path difference; Delta phi = (2*pi/lambda)*Delta x; Delta x = lambda/8 (given); Delta phi = (2*pi/lambda)*(lambda/8) = pi/4; I = 4*I_o*cos^2(phi/2); I = 4*I_o*cos^2(pi/8))
+- $\Delta\ \phi$ = (2$\pi$/$\lambda$) $\Delta$ x; $\Delta$ x = $\lambda$/8 (given); $\Delta\ \phi$ = (2$\pi$/$\lambda$) ($\lambda$/8); $\Delta\ \phi$ = $\pi$/4 · **0.5**
 
-- I = I$_{o}$ + I$_{o}$ + 2$\sqrt{I_{o} I_{o}}$ cos($\pi$/4) · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): phase difference = (2*pi/lambda) x path difference; Delta phi = (2*pi/lambda)*Delta x; Delta x = lambda/8 (given); Delta phi = (2*pi/lambda)*(lambda/8) = pi/4; I = 4*I_o*cos^2(phi/2); I = 4*I_o*cos^2(pi/8))
+- I = I$_{o}$ + I$_{o}$ + 2$\sqrt{I_{o} I_{o}}$ cos($\pi$/4) · **0.5**
 
-- I = 2I$_{o}$ + 2I$_{o}$ (1/$\sqrt{2}$); I = 2I$_{o}$ (1 + 1/$\sqrt{2}$) = I$_{o}$ (2 + $\sqrt{2}$); I = 3.414 I$_{o}$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): phase difference = (2*pi/lambda) x path difference; Delta phi = (2*pi/lambda)*Delta x; Delta x = lambda/8 (given); Delta phi = (2*pi/lambda)*(lambda/8) = pi/4; I = 4*I_o*cos^2(phi/2); I = 4*I_o*cos^2(pi/8))
+- I = 2I$_{o}$ + 2I$_{o}$ (1/$\sqrt{2}$); I = 2I$_{o}$ (1 + 1/$\sqrt{2}$) = I$_{o}$ (2 + $\sqrt{2}$); I = 3.414 I$_{o}$ · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2 + 1/2 + 1/2**
+
+> phase difference = (2$\pi$/$\lambda$) x path difference; $\Delta\ \phi$ = (2$\pi$/$\lambda$) $\Delta$ x; $\Delta$ x = $\lambda$/8 (given); $\Delta\ \phi$ = (2$\pi$/$\lambda$) ($\lambda$/8) = $\pi$/4; I = 4I$_{o}$ cos$^{2}$($\phi$/2); I = 4I$_{o}$ cos$^{2}$($\pi$/8)
 
 
 **19** · Board 2025 · 55/1/1 · Q19 · 2 mark(s)
@@ -132,13 +136,17 @@ title: "KEY · Mock Physics 6"
 
 **20** · Board 2025 · 55/1/1 · Q20 · 2 mark(s)
 
-- T = 2$\pi$ r/v (1) · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): T = 2*pi*r/v; since r proportional to n^2 and v proportional to 1/n; therefore T proportional to n^3)
+- T = 2$\pi$ r/v (1) · **0.5**
 
-- from Bohr's quantization condition m v r = n h/(2$\pi$); v = n h/(2$\pi$ m r) (2) · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): T = 2*pi*r/v; since r proportional to n^2 and v proportional to 1/n; therefore T proportional to n^3)
+- from Bohr's quantization condition m v r = n h/(2$\pi$); v = n h/(2$\pi$ m r) (2) · **0.5**
 
-- from (1) and (2): T = 2$\pi$ r/(n h/(2$\pi$ m r)) = 2$\pi$ r (2$\pi$ m r)/(n h); T = 4$\pi^{2}$ m r$^{2}$/(n h) · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): T = 2*pi*r/v; since r proportional to n^2 and v proportional to 1/n; therefore T proportional to n^3)
+- from (1) and (2): T = 2$\pi$ r/(n h/(2$\pi$ m r)) = 2$\pi$ r (2$\pi$ m r)/(n h); T = 4$\pi^{2}$ m r$^{2}$/(n h) · **0.5**
 
-- from r = n$^{2}$ h$^{2}$/(4$\pi^{2}$ m k e$^{2}$): T = (4$\pi^{2}$ m/(n h)) (n$^{2}$ h$^{2}$/(4$\pi^{2}$ m k e$^{2}$))$^{2}$; T = n$^{3}$ h$^{3}$/(4$\pi^{2}$ m k$^{2}$ e$^{4}$); T proportional to n$^{3}$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): T = 2*pi*r/v; since r proportional to n^2 and v proportional to 1/n; therefore T proportional to n^3)
+- from r = n$^{2}$ h$^{2}$/(4$\pi^{2}$ m k e$^{2}$): T = (4$\pi^{2}$ m/(n h)) (n$^{2}$ h$^{2}$/(4$\pi^{2}$ m k e$^{2}$))$^{2}$; T = n$^{3}$ h$^{3}$/(4$\pi^{2}$ m k$^{2}$ e$^{4}$); T proportional to n$^{3}$ · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2 + 1/2 + 1/2**
+
+> T = 2$\pi$ r/v; since r proportional to n$^{2}$ and v proportional to 1/n; therefore T proportional to n$^{3}$
 
 
 **21** · Board 2025 · 55/1/1 · Q21(d1) · 1 mark(s)
@@ -170,9 +178,13 @@ title: "KEY · Mock Physics 6"
 
 **22** · Board 2025 · 55/1/1 · Q22B(i-i) · 1 mark(s)
 
-- (i) l' = 2l; A l = A' l' = volume of the wire; A l = A' (2l); A/2 = A'; R = $\rho$ l/A · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2): R' = n^2*R; n = 2; R' = 4R)
+- (i) l' = 2l; A l = A' l' = volume of the wire; A l = A' (2l); A/2 = A'; R = $\rho$ l/A · **0.5**
 
-- R' = $\rho$ l'/A' = $\rho$ (2l)/(A/2); R'/R = 4 · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2): R' = n^2*R; n = 2; R' = 4R)
+- R' = $\rho$ l'/A' = $\rho$ (2l)/(A/2); R'/R = 4 · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2**
+
+> R' = n$^{2}$ R; n = 2; R' = 4R
 
 **22** · Board 2025 · 55/1/1 · Q22B(i-ii) · 1 mark(s)
 
@@ -219,13 +231,17 @@ title: "KEY · Mock Physics 6"
 
 **25** · Board 2025 · 55/1/1 · Q25(a) · 2 mark(s)
 
-- since total current I = I$_{c}$ + I$_{d}$; outside the capacitor I$_{d}$ = 0; so I = I$_{c}$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): total current I = I_c + I_d; outside the capacitor I_d = 0, I = I_c; inside the capacitor I_c = 0; I = I_d = eps0*d(phi_E)/dt = eps0*(d/dt)[Q/eps0]; I = dQ/dt = I_c; hence I_c + I_d has the same value at all points of the circuit)
+- since total current I = I$_{c}$ + I$_{d}$; outside the capacitor I$_{d}$ = 0; so I = I$_{c}$ · **0.5**
 
-- inside the capacitor I$_{c}$ = 0 · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): total current I = I_c + I_d; outside the capacitor I_d = 0, I = I_c; inside the capacitor I_c = 0; I = I_d = eps0*d(phi_E)/dt = eps0*(d/dt)[Q/eps0]; I = dQ/dt = I_c; hence I_c + I_d has the same value at all points of the circuit)
+- inside the capacitor I$_{c}$ = 0 · **0.5**
 
-- so I = I$_{d}$ = $\varepsilon_0$ d($\phi_{E}$)/dt · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): total current I = I_c + I_d; outside the capacitor I_d = 0, I = I_c; inside the capacitor I_c = 0; I = I_d = eps0*d(phi_E)/dt = eps0*(d/dt)[Q/eps0]; I = dQ/dt = I_c; hence I_c + I_d has the same value at all points of the circuit)
+- so I = I$_{d}$ = $\varepsilon_0$ d($\phi_{E}$)/dt · **0.5**
 
-- = $\varepsilon_0$ (d/dt)\[E A\] = $\varepsilon_0$ (d/dt)\[($\sigma$/$\varepsilon_0$) A\] = ($\varepsilon_0$/$\varepsilon_0$) A (d/dt)\[Q/A\]; I = dQ/dt = I$_{c}$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): total current I = I_c + I_d; outside the capacitor I_d = 0, I = I_c; inside the capacitor I_c = 0; I = I_d = eps0*d(phi_E)/dt = eps0*(d/dt)[Q/eps0]; I = dQ/dt = I_c; hence I_c + I_d has the same value at all points of the circuit)
+- = $\varepsilon_0$ (d/dt)\[E A\] = $\varepsilon_0$ (d/dt)\[($\sigma$/$\varepsilon_0$) A\] = ($\varepsilon_0$/$\varepsilon_0$) A (d/dt)\[Q/A\]; I = dQ/dt = I$_{c}$ · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2 + 1/2 + 1/2**
+
+> total current I = I$_{c}$ + I$_{d}$; outside the capacitor I$_{d}$ = 0, I = I$_{c}$; inside the capacitor I$_{c}$ = 0; I = I$_{d}$ = $\varepsilon_0$ d($\phi_{E}$)/dt = $\varepsilon_0$ (d/dt)\[Q/$\varepsilon_0$\]; I = dQ/dt = I$_{c}$; hence I$_{c}$ + I$_{d}$ has the same value at all points of the circuit
 
 **25** · Board 2025 · 55/1/1 · Q25(b) · 1 mark(s)
 
@@ -276,9 +292,11 @@ title: "KEY · Mock Physics 6"
 
 **28** · Board 2025 · 55/1/1 · Q28(c) · 1 mark(s)
 
-- first information (any two of: knee voltage / reverse saturation current / breakdown voltage / very low resistance in forward biasing / very high resistance in reverse biasing); printed 1/2+1/2 · **0.5** (also accepted: any two informations)
+- first information (any two of: knee voltage / reverse saturation current / breakdown voltage / very low resistance in forward biasing / very high resistance in reverse biasing); printed 1/2+1/2 · **0.5**
 
-- second information (any two of the five listed); printed 1/2+1/2 · **0.5** (also accepted: any two informations)
+- second information (any two of the five listed); printed 1/2+1/2 · **0.5**
+
+*Note from the scheme:* any two informations
 
 
 **29** · Board 2025 · 55/1/1 · Q29(i) · 1 mark(s)
@@ -396,15 +414,19 @@ title: "KEY · Mock Physics 6"
 
 **32** · Board 2025 · 55/1/1 · Q32B(i) · 3 mark(s)
 
-- figure: loop seen edge-on, arms a/2 either side of the axis, magnetic moment m at angle $\theta$ to B, forces F$_{1}$ (down) and F$_{2}$ (up) on the two arms, lever arm (a/2) sin($\theta$) · **0.5** (also accepted: Alternatively (printed 1/2 six times): figure: rectangular coil ABCD (sides a, b) in a uniform field B along X, plane of the coil at angle alpha with the field, normal N at theta, forces F on the arms at P and Q; F_DA = -F_BC (cancel each other); force on the arm DC into the plane of the paper, |F_DC| = I*b*B; force on the arm AB out of the plane of the paper, |F_AB| = I*b*B; both form a couple: tau = either force x perpendicular distance between the two forces = I*b*B x a*cos(alpha) = I*a*b*B*cos(alpha); tau = I*A*B*cos(alpha); n^ = outward drawn normal to the plane of the coil, theta + alpha = 90 deg, tau = I*A*B*cos(90 - theta) = I*A*B*sin(theta); vec(tau) = I*vec(A) x vec(B))
+- figure: loop seen edge-on, arms a/2 either side of the axis, magnetic moment m at angle $\theta$ to B, forces F$_{1}$ (down) and F$_{2}$ (up) on the two arms, lever arm (a/2) sin($\theta$) · **0.5**
 
-- $\vec{F_{1}}$ and $\vec{F_{2}}$ are the forces acting on two arms of the rectangular coil having sides a and b: |F$_{1}$| = |F$_{2}$| = I b B (b = length of the arm) · **1** (also accepted: Alternatively (printed 1/2 six times): figure: rectangular coil ABCD (sides a, b) in a uniform field B along X, plane of the coil at angle alpha with the field, normal N at theta, forces F on the arms at P and Q; F_DA = -F_BC (cancel each other); force on the arm DC into the plane of the paper, |F_DC| = I*b*B; force on the arm AB out of the plane of the paper, |F_AB| = I*b*B; both form a couple: tau = either force x perpendicular distance between the two forces = I*b*B x a*cos(alpha) = I*a*b*B*cos(alpha); tau = I*A*B*cos(alpha); n^ = outward drawn normal to the plane of the coil, theta + alpha = 90 deg, tau = I*A*B*cos(90 - theta) = I*A*B*sin(theta); vec(tau) = I*vec(A) x vec(B))
+- $\vec{F_{1}}$ and $\vec{F_{2}}$ are the forces acting on two arms of the rectangular coil having sides a and b: |F$_{1}$| = |F$_{2}$| = I b B (b = length of the arm) · **1**
 
-- forces constitute a couple; the magnitude of torque on the loop is $\tau$ = F$_{1}$ (a/2) sin($\theta$) + F$_{2}$ (a/2) sin($\theta$) = I a b B sin($\theta$) · **0.5** (also accepted: Alternatively (printed 1/2 six times): figure: rectangular coil ABCD (sides a, b) in a uniform field B along X, plane of the coil at angle alpha with the field, normal N at theta, forces F on the arms at P and Q; F_DA = -F_BC (cancel each other); force on the arm DC into the plane of the paper, |F_DC| = I*b*B; force on the arm AB out of the plane of the paper, |F_AB| = I*b*B; both form a couple: tau = either force x perpendicular distance between the two forces = I*b*B x a*cos(alpha) = I*a*b*B*cos(alpha); tau = I*A*B*cos(alpha); n^ = outward drawn normal to the plane of the coil, theta + alpha = 90 deg, tau = I*A*B*cos(90 - theta) = I*A*B*sin(theta); vec(tau) = I*vec(A) x vec(B))
+- forces constitute a couple; the magnitude of torque on the loop is $\tau$ = F$_{1}$ (a/2) sin($\theta$) + F$_{2}$ (a/2) sin($\theta$) = I a b B sin($\theta$) · **0.5**
 
-- = I A B sin($\theta$) · **0.5** (also accepted: Alternatively (printed 1/2 six times): figure: rectangular coil ABCD (sides a, b) in a uniform field B along X, plane of the coil at angle alpha with the field, normal N at theta, forces F on the arms at P and Q; F_DA = -F_BC (cancel each other); force on the arm DC into the plane of the paper, |F_DC| = I*b*B; force on the arm AB out of the plane of the paper, |F_AB| = I*b*B; both form a couple: tau = either force x perpendicular distance between the two forces = I*b*B x a*cos(alpha) = I*a*b*B*cos(alpha); tau = I*A*B*cos(alpha); n^ = outward drawn normal to the plane of the coil, theta + alpha = 90 deg, tau = I*A*B*cos(90 - theta) = I*A*B*sin(theta); vec(tau) = I*vec(A) x vec(B))
+- = I A B sin($\theta$) · **0.5**
 
-- $\overrightarrow{\tau }$ = I $\vec{A}$ x $\vec{B}$ · **0.5** (also accepted: Alternatively (printed 1/2 six times): figure: rectangular coil ABCD (sides a, b) in a uniform field B along X, plane of the coil at angle alpha with the field, normal N at theta, forces F on the arms at P and Q; F_DA = -F_BC (cancel each other); force on the arm DC into the plane of the paper, |F_DC| = I*b*B; force on the arm AB out of the plane of the paper, |F_AB| = I*b*B; both form a couple: tau = either force x perpendicular distance between the two forces = I*b*B x a*cos(alpha) = I*a*b*B*cos(alpha); tau = I*A*B*cos(alpha); n^ = outward drawn normal to the plane of the coil, theta + alpha = 90 deg, tau = I*A*B*cos(90 - theta) = I*A*B*sin(theta); vec(tau) = I*vec(A) x vec(B))
+- $\overrightarrow{\tau }$ = I $\vec{A}$ x $\vec{B}$ · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 six times**
+
+> figure: rectangular coil ABCD (sides a, b) in a uniform field B along X, plane of the coil at angle $\alpha$ with the field, normal N at $\theta$, forces F on the arms at P and Q; F$_{DA}$ = -F$_{BC}$ (cancel each other); force on the arm DC into the plane of the paper, |F$_{DC}$| = I b B; force on the arm AB out of the plane of the paper, |F$_{AB}$| = I b B; both form a couple: $\tau$ = either force x perpendicular distance between the two forces = I b B x a cos($\alpha$) = I a b B cos($\alpha$); $\tau$ = I A B cos($\alpha$); n\^ = outward drawn normal to the plane of the coil, $\theta$ + $\alpha$ = 90$^\circ$, $\tau$ = I A B cos(90 - $\theta$) = I A B sin($\theta$); $\overrightarrow{\tau }$ = I $\vec{A}$ x $\vec{B}$
 
 **32** · Board 2025 · 55/1/1 · Q32B(ii-1) · 1 mark(s)
 
@@ -421,9 +443,13 @@ title: "KEY · Mock Physics 6"
 
 **33** · Board 2025 · 55/1/1 · Q33A(i-1) · 2 mark(s)
 
-- if the phase difference between the displacement produced by each of the wave from two sources does not change with time then two sources are said to be coherent · **1** (also accepted: Alternatively: two sources are said to be coherent if they emit light continuously of same frequency / wavelength and having zero or constant phase difference)
+- if the phase difference between the displacement produced by each of the wave from two sources does not change with time then two sources are said to be coherent · **1**
 
 - coherent sources are required to get constant phase difference · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> two sources are said to be coherent if they emit light continuously of same frequency / wavelength and having zero or constant phase difference
 
 **33** · Board 2025 · 55/1/1 · Q33A(i-2) · 1 mark(s)
 

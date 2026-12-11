@@ -109,6 +109,11 @@ def gate(base, sub, kind, total, minutes, use_bp=False, retest=False, rate=None,
             seg = key.split(p['label'], 1)[1][:400]
             if not re.search(r'INFERRED|TRANSFERRED|key by the instructor', seg):
                 b.append('no scheme lines and no label: ' + p['uid'])
+    # an alternative method or note prints once per item, not after every step
+    for blk in re.split(r'\n(?=\*\*[^*]+\*\* · )', key):
+        alts = re.findall(r'\(also accepted: (.*?)\)\n', blk)
+        if len(alts) != len(set(alts)):
+            b.append('alternative repeated in: ' + blk.split('\n', 1)[0][:60])
     if os.path.exists(base + ' KEY.pdf'):
         kb = [x for x in BAD_IN_PDF if x in pdf_text(base + ' KEY.pdf')]
         if kb:

@@ -1,2 +1,2 @@
-2026-12-11T07:11:01Z
-STATUS: Physics Mocks 1 to 5 built; all ten Physics mocks built, none served
+2026-12-11T07:15:13Z
+Fix (her report): an alternative method prints once per item in a KEY, with its mark split (paper.key_md); gate check 7 catches repeats. Mock Physics 6 KEY rebuilt; gate PASS
