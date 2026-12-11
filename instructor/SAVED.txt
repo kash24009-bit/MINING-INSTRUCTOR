@@ -1,2 +1,2 @@
-2026-12-11T06:14:37Z
-Setup 10: setup report to her; STATUS lists the six Packs
+2026-12-11T06:16:16Z
+Plan patterns: computed from the three vaults (instructor/PLAN-PATTERNS.md, plan_patterns.py)
