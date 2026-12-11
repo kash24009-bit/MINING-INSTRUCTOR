@@ -154,7 +154,8 @@ def gate(base, sub, kind, total, minutes, use_bp=False, retest=False, rate=None,
     for p, r in rows:
         if r and p['print'] == 'whole':
             # the board's own print of this very question, cropped and logged
-            if p['printed'] != f"QP-{r['paper_id']}-Q{int(r['q_no']):02d}" or p['printed'] not in cropped:
+            # QP-: cropped whole with the board's number (mocks); QN-: without it (renumbered papers, crop_question.py)
+            if p['printed'] not in (f"{x}-{r['paper_id']}-Q{int(r['q_no']):02d}" for x in ('QP', 'QN')) or p['printed'] not in cropped:
                 b.append(p['uid'] + ' (whole crop is not this question)')
             continue
         if not r or p['print'] != 'text':
