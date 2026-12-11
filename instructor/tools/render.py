@@ -116,7 +116,9 @@ def latex_of(text, sub='PHY'):
     # 5. superscripts and subscripts (the base stays upright text)
     s = re.sub(r'(?<=[\w)\]' + M2 + r'])\^(\([^()]*\)|[+-]?\d+(?:\.\d+)?[+-]?|[+-]|[A-Za-z]+)',
                lambda m: _math('^{%s}' % _inner(m.group(1).strip('()'))), s)
-    s = re.sub(r'(?<=[\w)' + M2 + r'])_(\([^()]*\)|\d+/\d+|[A-Za-z0-9]+)',
+    # "A_1B_1" (the points A1 and B1) is A sub 1, B sub 1: a digit subscript stops before a capital
+    # that carries its own subscript
+    s = re.sub(r'(?<=[\w)' + M2 + r'])_(\([^()]*\)|\d+/\d+|\d+(?=[A-Z][A-Za-z]*_)|[A-Za-z0-9]+)',
                lambda m: _math('_{%s}' % _inner(m.group(1).strip('()'))), s)
     # 6. multiplication signs: digit*digit is a times sign, otherwise juxtaposition
     s = re.sub(r'(?<=\d)\*(?=\d)', lambda m: _math(r'\times'), s)

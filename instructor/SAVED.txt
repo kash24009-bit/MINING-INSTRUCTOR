@@ -1,2 +1,2 @@
-2026-12-11T06:28:28Z
-Mock Physics 6 built (reserve mock 6, board 2025 55/1/1, whole crops) with its KEY; gate PASS with blueprint; recorded as built, not served. Crops of the five 2025 reserve papers; crop_paper.py, build_mock.py; LESSONS L-20, L-21
+2026-12-11T06:30:27Z
+Mock Physics 7 built (reserve mock 7, board 2025 55/2/1, whole crops) with its KEY; gate PASS with blueprint; recorded as built, not served. render fix L-22
