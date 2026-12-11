@@ -114,11 +114,19 @@ title: "KEY · Mock Physics 5"
 
 **18** · Board 2026 · 55/5/1 · Q18(a) · 1 mark(s)
 
-- graph of $\phi$ against $\omega$ t with $\phi$ = B A cos($\omega$ t + $\pi$/2): zero at 0, minimum at $\pi$/2, zero at $\pi$, maximum at 3$\pi$/2, zero at 2$\pi$ · **1** (also accepted: Alternatively: phi rising from zero to a maximum at pi/2, zero at pi, minimum at 3*pi/2, zero at 2*pi; Note: award full marks even if formula is not written by student)
+- graph of $\phi$ against $\omega$ t with $\phi$ = B A cos($\omega$ t + $\pi$/2): zero at 0, minimum at $\pi$/2, zero at $\pi$, maximum at 3$\pi$/2, zero at 2$\pi$ · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> $\phi$ rising from zero to a maximum at $\pi$/2, zero at $\pi$, minimum at 3$\pi$/2, zero at 2$\pi$; Note: award full marks even if formula is not written by student
 
 **18** · Board 2026 · 55/5/1 · Q18(b) · 1 mark(s)
 
-- graph of e against $\omega$ t with e = $\omega$ B A sin($\omega$ t + $\pi$/2): maximum at 0, zero at $\pi$/2, minimum at $\pi$, zero at 3$\pi$/2, rising towards 2$\pi$ · **1** (also accepted: Alternatively: e negative maximum at 0, zero at pi/2, maximum at pi, zero at 3*pi/2, falling towards 2*pi; Note: award full marks even if formula is not written by student)
+- graph of e against $\omega$ t with e = $\omega$ B A sin($\omega$ t + $\pi$/2): maximum at 0, zero at $\pi$/2, minimum at $\pi$, zero at 3$\pi$/2, rising towards 2$\pi$ · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> e negative maximum at 0, zero at $\pi$/2, maximum at $\pi$, zero at 3$\pi$/2, falling towards 2$\pi$; Note: award full marks even if formula is not written by student
 
 
 **19** · Board 2026 · 55/5/1 · Q19 · 2 mark(s)
@@ -168,7 +176,11 @@ title: "KEY · Mock Physics 5"
 
 - V$_{X}$ = Q/C$_{X}$ = 24$\times 10^{-6}$/5$\times 10^{-6}$ = 4.8 V · **0.5**
 
-- V$_{Y}$ = Q/C$_{Y}$ = 24$\times 10^{-6}$/20$\times 10^{-6}$ = 1.2 V · **0.5** (also accepted: Alternatively: V_Y = V - V_X = 6 - 4.8 V = 1.2 V)
+- V$_{Y}$ = Q/C$_{Y}$ = 24$\times 10^{-6}$/20$\times 10^{-6}$ = 1.2 V · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> V$_{Y}$ = V - V$_{X}$ = 6 - 4.8 V = 1.2 V
 
 
 **23** · Board 2026 · 55/5/1 · Q23(d1) · 1 mark(s)
@@ -177,13 +189,17 @@ title: "KEY · Mock Physics 5"
 
 **23** · Board 2026 · 55/5/1 · Q23(d2) · 2 mark(s)
 
-- dB = $\mu_0$ i dl sin($\theta$)/(4$\pi$ r$^{2}$) · **0.5** (also accepted: Alternatively: vec(r) = (i^ + j^) m, r = sqrt(2) m; d(vec(l)) = 1e-2 m; I*d(vec(l)) = 10*1e-2 i^ A m; d(vec(B)) = mu0*I*(d(vec(l)) x vec(r))/(4*pi*r^3) = (4*pi*1e-7/(4*pi))*10*[(1e-2) i^ x (i^ + j^)]/(sqrt(2))^3 = (1e-7/(2*sqrt(2)))*(0.1)*(0 + k^) = (5/sqrt(2))*1e-9 k^; d(vec(B)) = 3.53e-9 k^ T)
+- dB = $\mu_0$ i dl sin($\theta$)/(4$\pi$ r$^{2}$) · **0.5**
 
-- r = $\sqrt{2}$ m; dB = 1$\times 10^{-7}$ (10$\times1$$\times 10^{-2}$ sin(45$^\circ$))/2 · **0.5** (also accepted: Alternatively: vec(r) = (i^ + j^) m, r = sqrt(2) m; d(vec(l)) = 1e-2 m; I*d(vec(l)) = 10*1e-2 i^ A m; d(vec(B)) = mu0*I*(d(vec(l)) x vec(r))/(4*pi*r^3) = (4*pi*1e-7/(4*pi))*10*[(1e-2) i^ x (i^ + j^)]/(sqrt(2))^3 = (1e-7/(2*sqrt(2)))*(0.1)*(0 + k^) = (5/sqrt(2))*1e-9 k^; d(vec(B)) = 3.53e-9 k^ T)
+- r = $\sqrt{2}$ m; dB = 1$\times 10^{-7}$ (10$\times1$$\times 10^{-2}$ sin(45$^\circ$))/2 · **0.5**
 
-- dB = 3.53$\times 10^{-9}$ T · **0.5** (also accepted: Alternatively: vec(r) = (i^ + j^) m, r = sqrt(2) m; d(vec(l)) = 1e-2 m; I*d(vec(l)) = 10*1e-2 i^ A m; d(vec(B)) = mu0*I*(d(vec(l)) x vec(r))/(4*pi*r^3) = (4*pi*1e-7/(4*pi))*10*[(1e-2) i^ x (i^ + j^)]/(sqrt(2))^3 = (1e-7/(2*sqrt(2)))*(0.1)*(0 + k^) = (5/sqrt(2))*1e-9 k^; d(vec(B)) = 3.53e-9 k^ T)
+- dB = 3.53$\times 10^{-9}$ T · **0.5**
 
-- direction: along +ve z-axis · **0.5** (also accepted: Alternatively: vec(r) = (i^ + j^) m, r = sqrt(2) m; d(vec(l)) = 1e-2 m; I*d(vec(l)) = 10*1e-2 i^ A m; d(vec(B)) = mu0*I*(d(vec(l)) x vec(r))/(4*pi*r^3) = (4*pi*1e-7/(4*pi))*10*[(1e-2) i^ x (i^ + j^)]/(sqrt(2))^3 = (1e-7/(2*sqrt(2)))*(0.1)*(0 + k^) = (5/sqrt(2))*1e-9 k^; d(vec(B)) = 3.53e-9 k^ T)
+- direction: along +ve z-axis · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> $\vec{r}$ = ($\hat{i}$ + $\hat{j}$) m, r = $\sqrt{2}$ m; d($\vec{l}$) = 1$\times 10^{-2}$ m; I d($\vec{l}$) = 10$\times1$$\times 10^{-2}\ \hat{i}$ A m; d($\vec{B}$) = $\mu_0$ I (d($\vec{l}$) x $\vec{r}$)/(4$\pi$ r$^{3}$) = (4$\pi$ 1$\times 10^{-7}$/(4$\pi$)) 10\[(1$\times 10^{-2}$) $\hat{i}$ x ($\hat{i}$ + $\hat{j}$)\]/($\sqrt{2}$)$^{3}$ = (1$\times 10^{-7}$/(2$\sqrt{2}$)) (0.1) (0 + $\hat{k}$) = (5/$\sqrt{2}$) 1$\times 10^{-9}\ \hat{k}$; d($\vec{B}$) = 3.53$\times 10^{-9}\ \hat{k}$ T
 
 
 **24** · Board 2026 · 55/5/1 · Q24 · 3 mark(s)
@@ -194,11 +210,15 @@ title: "KEY · Mock Physics 5"
 
 - N$_{1}\ \phi_{1}$ = M$_{12}$ I$_{2}$ (iii) · **0.5**
 
-- from (ii) and (iii): M$_{12}$ = $\mu_0$ n$_{1}$ n$_{2}\ \pi$ r$_{1}^{2}$ L · **0.5** (also accepted: Alternatively: M_12 = M_21 = mu0*N_1*N_2*pi*r_1^2/L)
+- from (ii) and (iii): M$_{12}$ = $\mu_0$ n$_{1}$ n$_{2}\ \pi$ r$_{1}^{2}$ L · **0.5**
 
-- reverse case, current I$_{1}$ set up in S$_{1}$, flux linkage with S$_{2}$: N$_{2}\ \phi_{2}$ = N$_{2}$ A$_{1}$ B$_{1}$ (iv); N$_{2}\ \phi_{2}$ = (n$_{2}$ L) ($\pi$ r$_{1}^{2}$) ($\mu_0$ n$_{1}$ I$_{1}$) (v); N$_{2}\ \phi_{2}$ = M$_{21}$ I$_{1}$ (vi); from (v) and (vi): M$_{21}$ = $\mu_0$ n$_{1}$ n$_{2}\ \pi$ r$_{1}^{2}$ L · **0.5** (also accepted: Alternatively: M_12 = M_21 = mu0*N_1*N_2*pi*r_1^2/L)
+- reverse case, current I$_{1}$ set up in S$_{1}$, flux linkage with S$_{2}$: N$_{2}\ \phi_{2}$ = N$_{2}$ A$_{1}$ B$_{1}$ (iv); N$_{2}\ \phi_{2}$ = (n$_{2}$ L) ($\pi$ r$_{1}^{2}$) ($\mu_0$ n$_{1}$ I$_{1}$) (v); N$_{2}\ \phi_{2}$ = M$_{21}$ I$_{1}$ (vi); from (v) and (vi): M$_{21}$ = $\mu_0$ n$_{1}$ n$_{2}\ \pi$ r$_{1}^{2}$ L · **0.5**
 
-- therefore M$_{12}$ = M$_{21}$ · **0.5** (also accepted: Alternatively: M_12 = M_21 = mu0*N_1*N_2*pi*r_1^2/L)
+- therefore M$_{12}$ = M$_{21}$ · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> M$_{12}$ = M$_{21}$ = $\mu_0$ N$_{1}$ N$_{2}\ \pi$ r$_{1}^{2}$/L
 
 
 **25** · Board 2026 · 55/5/1 · Q25 · 3 mark(s)
@@ -216,9 +236,11 @@ title: "KEY · Mock Physics 5"
 
 **26** · Board 2026 · 55/5/1 · Q26A(i) · 2 mark(s)
 
-- first feature (any two of: (1) charge independent; (2) strongest force; (3) short-range force/saturated force; (4) does not follow inverse square law); printed 1+1 · **1** (also accepted: Note: award full marks for any two valid points)
+- first feature (any two of: (1) charge independent; (2) strongest force; (3) short-range force/saturated force; (4) does not follow inverse square law); printed 1+1 · **1**
 
-- second feature (any two of the four listed); printed 1+1 · **1** (also accepted: Note: award full marks for any two valid points)
+- second feature (any two of the four listed); printed 1+1 · **1**
+
+*Note from the scheme:* Note: award full marks for any two valid points
 
 **26** · Board 2026 · 55/5/1 · Q26A(ii) · 1 mark(s)
 
@@ -321,15 +343,17 @@ title: "KEY · Mock Physics 5"
 
 **31** · Board 2026 · 55/5/1 · Q31A(ii) · 2.5 mark(s)
 
-- circuit with currents: I$_{1}$ in 20 $\Omega$ (A to B), (I - I$_{1}$) in 12 $\Omega$ (A to D), I$_{2}$ in 3 $\Omega$ (B to D), (I$_{1}$ - I$_{2}$) in 2 $\Omega$ (B to C), (I - I$_{1}$ + I$_{2}$) in 1 $\Omega$ (D to C), I through the cell E; loops I, II, III marked · **0.5** (also accepted: Note: award full marks if student takes another appropriate current distribution in the circuit)
+- circuit with currents: I$_{1}$ in 20 $\Omega$ (A to B), (I - I$_{1}$) in 12 $\Omega$ (A to D), I$_{2}$ in 3 $\Omega$ (B to D), (I$_{1}$ - I$_{2}$) in 2 $\Omega$ (B to C), (I - I$_{1}$ + I$_{2}$) in 1 $\Omega$ (D to C), I through the cell E; loops I, II, III marked · **0.5**
 
-- loop I (ABDA): -20I$_{1}$ - 3I$_{2}$ + 12(I - I$_{1}$) = 0 (i) · **0.5** (also accepted: Note: award full marks if student takes another appropriate current distribution in the circuit)
+- loop I (ABDA): -20I$_{1}$ - 3I$_{2}$ + 12(I - I$_{1}$) = 0 (i) · **0.5**
 
-- loop II (BCDB): -2(I$_{1}$ - I$_{2}$) + 1(I - I$_{1}$ + I$_{2}$) + 3I$_{2}$ = 0 (ii) · **0.5** (also accepted: Note: award full marks if student takes another appropriate current distribution in the circuit)
+- loop II (BCDB): -2(I$_{1}$ - I$_{2}$) + 1(I - I$_{1}$ + I$_{2}$) + 3I$_{2}$ = 0 (ii) · **0.5**
 
-- loop III (EADCE): -12(I - I$_{1}$) - 1(I - I$_{1}$ + I$_{2}$) = -6 (iii) · **0.5** (also accepted: Note: award full marks if student takes another appropriate current distribution in the circuit)
+- loop III (EADCE): -12(I - I$_{1}$) - 1(I - I$_{1}$ + I$_{2}$) = -6 (iii) · **0.5**
 
-- after solving eq. (i), (ii), (iii): I$_{2}$ = 12/821 =\~ 0.014 A (sic; 12/821 A = 0.0146 A =\~ 0.015 A; I = 603/821 A, I$_{1}$ = 225/821 A) · **0.5** (also accepted: Note: award full marks if student takes another appropriate current distribution in the circuit)
+- after solving eq. (i), (ii), (iii): I$_{2}$ = 12/821 =\~ 0.014 A (sic; 12/821 A = 0.0146 A =\~ 0.015 A; I = 603/821 A, I$_{1}$ = 225/821 A) · **0.5**
+
+*Note from the scheme:* Note: award full marks if student takes another appropriate current distribution in the circuit
 
 **31** · Board 2026 · 55/5/1 · Q31B(i) · 3 mark(s)
 
@@ -345,28 +369,36 @@ title: "KEY · Mock Physics 5"
 
 **31** · Board 2026 · 55/5/1 · Q31B(ii) · 2 mark(s)
 
-- $\alpha$ = (R$_{2}$ - R$_{1}$)/\[R$_{1}$ (T$_{2}$ - T$_{1}$)\] · **0.5** (also accepted: Alternatively: R_1 = R_0*(1 + alpha*Delta T_1) (i); R_2 = R_0*(1 + alpha*Delta T_2) (ii); R_1/R_2 = (1 + alpha*Delta T_1)/(1 + alpha*Delta T_2); 1.05/1.38 = (1 + 20*alpha)/(1 + 100*alpha); on solving alpha = 11/2580 per deg C = 0.0042 per deg C)
+- $\alpha$ = (R$_{2}$ - R$_{1}$)/\[R$_{1}$ (T$_{2}$ - T$_{1}$)\] · **0.5**
 
-- $\alpha$ = (1.38 - 1.05)/\[1.05(100 - 20)\] · **0.5** (also accepted: Alternatively: R_1 = R_0*(1 + alpha*Delta T_1) (i); R_2 = R_0*(1 + alpha*Delta T_2) (ii); R_1/R_2 = (1 + alpha*Delta T_1)/(1 + alpha*Delta T_2); 1.05/1.38 = (1 + 20*alpha)/(1 + 100*alpha); on solving alpha = 11/2580 per deg C = 0.0042 per deg C)
+- $\alpha$ = (1.38 - 1.05)/\[1.05(100 - 20)\] · **0.5**
 
-- $\alpha$ = 0.33/(1.05$\times80$) · **0.5** (also accepted: Alternatively: R_1 = R_0*(1 + alpha*Delta T_1) (i); R_2 = R_0*(1 + alpha*Delta T_2) (ii); R_1/R_2 = (1 + alpha*Delta T_1)/(1 + alpha*Delta T_2); 1.05/1.38 = (1 + 20*alpha)/(1 + 100*alpha); on solving alpha = 11/2580 per deg C = 0.0042 per deg C)
+- $\alpha$ = 0.33/(1.05$\times80$) · **0.5**
 
-- = 0.0039 per $^\circ$ C · **0.5** (also accepted: Alternatively: R_1 = R_0*(1 + alpha*Delta T_1) (i); R_2 = R_0*(1 + alpha*Delta T_2) (ii); R_1/R_2 = (1 + alpha*Delta T_1)/(1 + alpha*Delta T_2); 1.05/1.38 = (1 + 20*alpha)/(1 + 100*alpha); on solving alpha = 11/2580 per deg C = 0.0042 per deg C)
+- = 0.0039 per $^\circ$ C · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> R$_{1}$ = R$_{0}$ (1 + $\alpha\ \Delta$ T$_{1}$) (i); R$_{2}$ = R$_{0}$ (1 + $\alpha\ \Delta$ T$_{2}$) (ii); R$_{1}$/R$_{2}$ = (1 + $\alpha\ \Delta$ T$_{1}$)/(1 + $\alpha\ \Delta$ T$_{2}$); 1.05/1.38 = (1 + 20$\alpha$)/(1 + 100$\alpha$); on solving $\alpha$ = 11/2580 per $^\circ$ C = 0.0042 per $^\circ$ C
 
 
 **32** · Board 2026 · 55/5/1 · Q32A(i) · 3 mark(s)
 
-- diagram: (a) rectangular loop ABCD carrying I between N and S poles, $\vec{m}$ at $\theta$ to $\vec{B}$; (b) top view with F$_{1}$ and F$_{2}$ on the arms, a/2 and (a/2) sin($\theta$) marked · **0.5** (also accepted: Alternatively: rectangular loop PQRS between N and S poles, normal at theta to B; by Fleming's left-hand rule the forces on sides PS and QR are equal and opposite and cancel; PQ experiences a normal inward force I*b*B and RS an equal normal outward force, forming a couple; tau = force x perpendicular distance = I*b*B*a*sin(theta) = I*A*B*sin(theta); I*A = m, tau = m*B*sin(theta); vec(tau) = vec(m) x vec(B))
+- diagram: (a) rectangular loop ABCD carrying I between N and S poles, $\vec{m}$ at $\theta$ to $\vec{B}$; (b) top view with F$_{1}$ and F$_{2}$ on the arms, a/2 and (a/2) sin($\theta$) marked · **0.5**
 
-- according to right hand screw rule, forces on BC and DA are equal and opposite in direction with same line of action, hence they cancel out each other · **0.5** (also accepted: Alternatively: rectangular loop PQRS between N and S poles, normal at theta to B; by Fleming's left-hand rule the forces on sides PS and QR are equal and opposite and cancel; PQ experiences a normal inward force I*b*B and RS an equal normal outward force, forming a couple; tau = force x perpendicular distance = I*b*B*a*sin(theta) = I*A*B*sin(theta); I*A = m, tau = m*B*sin(theta); vec(tau) = vec(m) x vec(B))
+- according to right hand screw rule, forces on BC and DA are equal and opposite in direction with same line of action, hence they cancel out each other · **0.5**
 
-- forces on arms AB and CD are also equal and opposite but there is a difference in line of action, so a torque acts; F$_{1}$ = F$_{2}$ = I b B · **0.5** (also accepted: Alternatively: rectangular loop PQRS between N and S poles, normal at theta to B; by Fleming's left-hand rule the forces on sides PS and QR are equal and opposite and cancel; PQ experiences a normal inward force I*b*B and RS an equal normal outward force, forming a couple; tau = force x perpendicular distance = I*b*B*a*sin(theta) = I*A*B*sin(theta); I*A = m, tau = m*B*sin(theta); vec(tau) = vec(m) x vec(B))
+- forces on arms AB and CD are also equal and opposite but there is a difference in line of action, so a torque acts; F$_{1}$ = F$_{2}$ = I b B · **0.5**
 
-- $\tau$ = force x perpendicular distance; $\tau$ = F$_{1}$ (a/2) sin($\theta$) + F$_{2}$ (a/2) sin($\theta$) = (I b B) a sin($\theta$) · **0.5** (also accepted: Alternatively: rectangular loop PQRS between N and S poles, normal at theta to B; by Fleming's left-hand rule the forces on sides PS and QR are equal and opposite and cancel; PQ experiences a normal inward force I*b*B and RS an equal normal outward force, forming a couple; tau = force x perpendicular distance = I*b*B*a*sin(theta) = I*A*B*sin(theta); I*A = m, tau = m*B*sin(theta); vec(tau) = vec(m) x vec(B))
+- $\tau$ = force x perpendicular distance; $\tau$ = F$_{1}$ (a/2) sin($\theta$) + F$_{2}$ (a/2) sin($\theta$) = (I b B) a sin($\theta$) · **0.5**
 
-- $\tau$ = I A B sin($\theta$); $\vec{m}$ = I $\vec{A}$; $\tau$ = m B sin($\theta$) · **0.5** (also accepted: Alternatively: rectangular loop PQRS between N and S poles, normal at theta to B; by Fleming's left-hand rule the forces on sides PS and QR are equal and opposite and cancel; PQ experiences a normal inward force I*b*B and RS an equal normal outward force, forming a couple; tau = force x perpendicular distance = I*b*B*a*sin(theta) = I*A*B*sin(theta); I*A = m, tau = m*B*sin(theta); vec(tau) = vec(m) x vec(B))
+- $\tau$ = I A B sin($\theta$); $\vec{m}$ = I $\vec{A}$; $\tau$ = m B sin($\theta$) · **0.5**
 
-- $\overrightarrow{\tau }$ = $\vec{m}$ x $\vec{B}$ · **0.5** (also accepted: Alternatively: rectangular loop PQRS between N and S poles, normal at theta to B; by Fleming's left-hand rule the forces on sides PS and QR are equal and opposite and cancel; PQ experiences a normal inward force I*b*B and RS an equal normal outward force, forming a couple; tau = force x perpendicular distance = I*b*B*a*sin(theta) = I*A*B*sin(theta); I*A = m, tau = m*B*sin(theta); vec(tau) = vec(m) x vec(B))
+- $\overrightarrow{\tau }$ = $\vec{m}$ x $\vec{B}$ · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> rectangular loop PQRS between N and S poles, normal at $\theta$ to B; by Fleming's left-hand rule the forces on sides PS and QR are equal and opposite and cancel; PQ experiences a normal inward force I b B and RS an equal normal outward force, forming a couple; $\tau$ = force x perpendicular distance = I b B a sin($\theta$) = I A B sin($\theta$); I A = m, $\tau$ = m B sin($\theta$); $\overrightarrow{\tau }$ = $\vec{m}$ x $\vec{B}$
 
 **32** · Board 2026 · 55/5/1 · Q32A(ii-I) · 1 mark(s)
 
@@ -392,26 +424,34 @@ title: "KEY · Mock Physics 5"
 
 **32** · Board 2026 · 55/5/1 · Q32B(ii) · 2.5 mark(s)
 
-- force on the wire l$_{1}$ (50 cm) placed along x-axis: $\vec{F_{1}}$ = I ($\vec{l_{1}}$ x $\vec{B}$) · **0.5** (also accepted: Alternatively: vec(F) = vec(F_1) + vec(F_2) = I*(vec(l_x) x vec(B)) + I*(vec(l_y) x vec(B)) = {2*(50e-2) i^ x (-0.5) k^} + {2*(20e-2)*(-j^) x (-0.5) k^} = 0.5 j^ + 0.2 i^; F = sqrt(F_1^2 + F_2^2) = sqrt(0.25 + 0.04) = sqrt(0.29) N)
+- force on the wire l$_{1}$ (50 cm) placed along x-axis: $\vec{F_{1}}$ = I ($\vec{l_{1}}$ x $\vec{B}$) · **0.5**
 
-- = 2(50$\times 10^{-2}$) $\hat{i}$ x (-0.5) $\hat{k}$ = 0.5 $\hat{j}$ N · **0.5** (also accepted: Alternatively: vec(F) = vec(F_1) + vec(F_2) = I*(vec(l_x) x vec(B)) + I*(vec(l_y) x vec(B)) = {2*(50e-2) i^ x (-0.5) k^} + {2*(20e-2)*(-j^) x (-0.5) k^} = 0.5 j^ + 0.2 i^; F = sqrt(F_1^2 + F_2^2) = sqrt(0.25 + 0.04) = sqrt(0.29) N)
+- = 2(50$\times 10^{-2}$) $\hat{i}$ x (-0.5) $\hat{k}$ = 0.5 $\hat{j}$ N · **0.5**
 
-- force on the wire l$_{2}$ (20 cm) placed along y-axis: $\vec{F_{2}}$ = I ($\vec{l_{2}}$ x $\vec{B}$) = 2(20$\times 10^{-2}$) ($\hat{j}$) x (-0.5) $\hat{k}$ = 0.2 $\hat{i}$ N (sic; with +$\hat{j}$ as printed the product is -0.2 $\hat{i}$ N; the 20 cm segment runs down, along -$\hat{j}$, which gives +0.2 $\hat{i}$ N as in the alternative; magnitude 0.2 N either way) · **0.5** (also accepted: Alternatively: vec(F) = vec(F_1) + vec(F_2) = I*(vec(l_x) x vec(B)) + I*(vec(l_y) x vec(B)) = {2*(50e-2) i^ x (-0.5) k^} + {2*(20e-2)*(-j^) x (-0.5) k^} = 0.5 j^ + 0.2 i^; F = sqrt(F_1^2 + F_2^2) = sqrt(0.25 + 0.04) = sqrt(0.29) N)
+- force on the wire l$_{2}$ (20 cm) placed along y-axis: $\vec{F_{2}}$ = I ($\vec{l_{2}}$ x $\vec{B}$) = 2(20$\times 10^{-2}$) ($\hat{j}$) x (-0.5) $\hat{k}$ = 0.2 $\hat{i}$ N (sic; with +$\hat{j}$ as printed the product is -0.2 $\hat{i}$ N; the 20 cm segment runs down, along -$\hat{j}$, which gives +0.2 $\hat{i}$ N as in the alternative; magnitude 0.2 N either way) · **0.5**
 
-- F$_{1}$ and F$_{2}$ are perpendicular to each other: F = $\sqrt{F_{1}^{2} + F_{2}^{2}}$ · **0.5** (also accepted: Alternatively: vec(F) = vec(F_1) + vec(F_2) = I*(vec(l_x) x vec(B)) + I*(vec(l_y) x vec(B)) = {2*(50e-2) i^ x (-0.5) k^} + {2*(20e-2)*(-j^) x (-0.5) k^} = 0.5 j^ + 0.2 i^; F = sqrt(F_1^2 + F_2^2) = sqrt(0.25 + 0.04) = sqrt(0.29) N)
+- F$_{1}$ and F$_{2}$ are perpendicular to each other: F = $\sqrt{F_{1}^{2} + F_{2}^{2}}$ · **0.5**
 
-- = $\sqrt{0.25 + 0.04}$ = $\sqrt{0.29}$ N · **0.5** (also accepted: Alternatively: vec(F) = vec(F_1) + vec(F_2) = I*(vec(l_x) x vec(B)) + I*(vec(l_y) x vec(B)) = {2*(50e-2) i^ x (-0.5) k^} + {2*(20e-2)*(-j^) x (-0.5) k^} = 0.5 j^ + 0.2 i^; F = sqrt(F_1^2 + F_2^2) = sqrt(0.25 + 0.04) = sqrt(0.29) N)
+- = $\sqrt{0.25 + 0.04}$ = $\sqrt{0.29}$ N · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> $\vec{F}$ = $\vec{F_{1}}$ + $\vec{F_{2}}$ = I ($\vec{l_{x}}$ x $\vec{B}$) + I ($\vec{l_{y}}$ x $\vec{B}$) = \{2(50$\times 10^{-2}$) $\hat{i}$ x (-0.5) $\hat{k}$\} + \{2(20$\times 10^{-2}$) (-$\hat{j}$) x (-0.5) $\hat{k}$\} = 0.5 $\hat{j}$ + 0.2 $\hat{i}$; F = $\sqrt{F_{1}^{2} + F_{2}^{2}}$ = $\sqrt{0.25 + 0.04}$ = $\sqrt{0.29}$ N
 
 
 **33** · Board 2026 · 55/5/1 · Q33A(i-I) · 2 mark(s)
 
-- figure: plane wave from S on slit LN with midpoint M and points M$_{1}$, M$_{2}$; rays to C straight on and to P at angle $\theta$; NQ marked · **0.5** (also accepted: Alternatively: the light from the slit superimposes at the centre of the screen forming the central maximum with maximum intensity; for secondary maxima light coming from a part (one-third, one-fifth, one-seventh, ...) of the whole slit contributes to the intensity on the screen; for secondary minima contributions from the two halves of the whole slit cancel each other, so the intensity falls to zero)
+- figure: plane wave from S on slit LN with midpoint M and points M$_{1}$, M$_{2}$; rays to C straight on and to P at angle $\theta$; NQ marked · **0.5**
 
-- path difference between the waves from points L and N superimposed at P on the screen: NQ = a sin($\theta$) · **0.5** (also accepted: Alternatively: the light from the slit superimposes at the centre of the screen forming the central maximum with maximum intensity; for secondary maxima light coming from a part (one-third, one-fifth, one-seventh, ...) of the whole slit contributes to the intensity on the screen; for secondary minima contributions from the two halves of the whole slit cancel each other, so the intensity falls to zero)
+- path difference between the waves from points L and N superimposed at P on the screen: NQ = a sin($\theta$) · **0.5**
 
-- secondary minima: a sin($\theta$) = n $\lambda$, n = +-1, +-2, ... · **0.5** (also accepted: Alternatively: the light from the slit superimposes at the centre of the screen forming the central maximum with maximum intensity; for secondary maxima light coming from a part (one-third, one-fifth, one-seventh, ...) of the whole slit contributes to the intensity on the screen; for secondary minima contributions from the two halves of the whole slit cancel each other, so the intensity falls to zero)
+- secondary minima: a sin($\theta$) = n $\lambda$, n = +-1, +-2, ... · **0.5**
 
-- secondary maxima: a sin($\theta$) = (2n + 1) $\lambda$/2, n = +-1, +-2, ... · **0.5** (also accepted: Alternatively: the light from the slit superimposes at the centre of the screen forming the central maximum with maximum intensity; for secondary maxima light coming from a part (one-third, one-fifth, one-seventh, ...) of the whole slit contributes to the intensity on the screen; for secondary minima contributions from the two halves of the whole slit cancel each other, so the intensity falls to zero)
+- secondary maxima: a sin($\theta$) = (2n + 1) $\lambda$/2, n = +-1, +-2, ... · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> the light from the slit superimposes at the centre of the screen forming the central maximum with maximum intensity; for secondary maxima light coming from a part (one-third, one-fifth, one-seventh, ...) of the whole slit contributes to the intensity on the screen; for secondary minima contributions from the two halves of the whole slit cancel each other, so the intensity falls to zero
 
 **33** · Board 2026 · 55/5/1 · Q33A(i-II) · 1 mark(s)
 
@@ -419,13 +459,15 @@ title: "KEY · Mock Physics 5"
 
 **33** · Board 2026 · 55/5/1 · Q33A(ii) · 2 mark(s)
 
-- first difference, interference side (any two of: (1) interference: the width of bright and dark bands is equal / diffraction: the width of central maximum is twice the width of secondary maxima or minima; (2) interference: intensity of all bright fringes is same / diffraction: intensity of bright fringe decreases with distance from central maximum; (3) interference: good contrast between bright and dark fringes / diffraction: poor contrast between bright and dark fringes; (4) intensity distribution curves: equal peaks / a central peak with weaker side peaks); printed (1/2)x4 · **0.5** (also accepted: Note: award full marks for any two correct differences)
+- first difference, interference side (any two of: (1) interference: the width of bright and dark bands is equal / diffraction: the width of central maximum is twice the width of secondary maxima or minima; (2) interference: intensity of all bright fringes is same / diffraction: intensity of bright fringe decreases with distance from central maximum; (3) interference: good contrast between bright and dark fringes / diffraction: poor contrast between bright and dark fringes; (4) intensity distribution curves: equal peaks / a central peak with weaker side peaks); printed (1/2)x4 · **0.5**
 
-- first difference, diffraction side (the four listed); printed (1/2)x4 · **0.5** (also accepted: Note: award full marks for any two correct differences)
+- first difference, diffraction side (the four listed); printed (1/2)x4 · **0.5**
 
-- second difference, interference side (the four listed); printed (1/2)x4 · **0.5** (also accepted: Note: award full marks for any two correct differences)
+- second difference, interference side (the four listed); printed (1/2)x4 · **0.5**
 
-- second difference, diffraction side (the four listed); printed (1/2)x4 · **0.5** (also accepted: Note: award full marks for any two correct differences)
+- second difference, diffraction side (the four listed); printed (1/2)x4 · **0.5**
+
+*Note from the scheme:* Note: award full marks for any two correct differences
 
 **33** · Board 2026 · 55/5/1 · Q33B(i) · 3 mark(s)
 
