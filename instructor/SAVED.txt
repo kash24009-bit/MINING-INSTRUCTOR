@@ -1,2 +1,2 @@
 2026-12-11T05:53:14Z
-Setup 3: Maths index, 1472 rows (instructor/index/maths.csv)
+Setup 3: Chemistry index, 1635 rows (instructor/index/chemistry.csv); index done for all three subjects

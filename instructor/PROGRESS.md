@@ -6,7 +6,7 @@
 - [x] Setup 1 · INSTRUCTOR.md saved word for word and the CLAUDE.md line added (done 2026-12-04 by the build session, with MI-00 to MI-06, the tools and the reference files)
 - [x] Setup 1b · the 7 Dec edition saved (INSTRUCTOR.md with every 4 Dec detail kept; MI-00 D8–D12; MI-07; both old texts in `reference/`) (saved 2026-12-07T04:25:28Z)
 - [x] Setup 2 · inventory in plain language → `instructor/STATUS.md`: per subject, computed with `tools/mi.py vaults`; ask her once where her teachers want the papers (MI-05 §2) and write the answer there (saved 2026-12-11T05:52:13Z)
-- [ ] Setup 3 · index per subject → `instructor/index/<subject>.csv` (MI-02 §4), one save per subject
+- [x] Setup 3 · index per subject → `instructor/index/<subject>.csv` (MI-02 §4), one save per subject (saved 2026-12-11T05:53:14Z)
 - [ ] Setup 4 · blueprint per subject → `instructor/blueprints/<subject>.md` from the vault's sample-paper BLUEPRINTS row (Chemistry: missing until its Batch 0; say so)
 - [ ] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv`, `staff.csv`, `league.csv`, `pack_used.csv` (headers as INSTRUCTOR.md §4 step 5, MI-07 §1)
 - [ ] Setup 6 · mock reserve → `instructor/ledgers/reserve.csv` (MI-03 §6); full mocks per subject, computed
