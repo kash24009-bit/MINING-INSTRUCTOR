@@ -104,7 +104,11 @@ title: "KEY · Mock Physics 4"
 
 - Huygens' principle: each point of the wavefront is the source of a secondary disturbance and the wavelets emanating from these points spread out in all directions with the speed of the wave; these secondary wavelets, a common tangent to all these spheres gives the new position of the wavefront at a later time · **1**
 
-- the amplitude of the secondary wavelets is maximum in the forward direction and zero in the backward direction · **1** (also accepted: Alternatively: amplitude (A) proportional to (1 + cos(theta)); for back wave theta = 180 deg => amplitude = 0)
+- the amplitude of the secondary wavelets is maximum in the forward direction and zero in the backward direction · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> amplitude (A) proportional to (1 + cos($\theta$)); for back wave $\theta$ = 180$^\circ$ =\> amplitude = 0
 
 **18** · Board 2026 · 55/4/1 · Q18B(i) · 1 mark(s)
 
@@ -148,17 +152,21 @@ title: "KEY · Mock Physics 4"
 
 **22** · Board 2026 · 55/4/1 · Q22(d1) · 1 mark(s)
 
-- junction rule: at any junction, the sum of the currents entering the junction is equal to the sum of the currents leaving the junction · **0.5** (also accepted: Note: full credit to be given if stated mathematically)
+- junction rule: at any junction, the sum of the currents entering the junction is equal to the sum of the currents leaving the junction · **0.5**
 
-- loop rule: the algebraic sum of changes in potential around any closed loop involving resistors and cells in the loop is zero · **0.5** (also accepted: Note: full credit to be given if stated mathematically)
+- loop rule: the algebraic sum of changes in potential around any closed loop involving resistors and cells in the loop is zero · **0.5**
+
+*Note from the scheme:* Note: full credit to be given if stated mathematically
 
 **22** · Board 2026 · 55/4/1 · Q22(d2) · 2 mark(s)
 
-- circuit with i$_{1}$ in A-B branch towards A, i$_{2}$ in F-C branch towards F, i$_{1}$ + i$_{2}$ in E-D; loop AFCBA: 3i$_{1}$ + i$_{1}$ - i$_{2}$ = -3 + 5 - 2; 4i$_{1}$ - i$_{2}$ = 0; 4i$_{1}$ = i$_{2}$ (i) · **0.5** (also accepted: Note: award full marks if a student solves using another appropriate current distribution in the above circuit)
+- circuit with i$_{1}$ in A-B branch towards A, i$_{2}$ in F-C branch towards F, i$_{1}$ + i$_{2}$ in E-D; loop AFCBA: 3i$_{1}$ + i$_{1}$ - i$_{2}$ = -3 + 5 - 2; 4i$_{1}$ - i$_{2}$ = 0; 4i$_{1}$ = i$_{2}$ (i) · **0.5**
 
-- loop FEDCF: i$_{2}$ + 4(i$_{1}$ + i$_{2}$) = 2; 4i$_{1}$ + 5i$_{2}$ = 2 (ii) · **0.5** (also accepted: Note: award full marks if a student solves using another appropriate current distribution in the above circuit)
+- loop FEDCF: i$_{2}$ + 4(i$_{1}$ + i$_{2}$) = 2; 4i$_{1}$ + 5i$_{2}$ = 2 (ii) · **0.5**
 
-- solving (i) and (ii): i$_{1}$ = 1/12 A; i$_{2}$ = 1/3 A · **1** (also accepted: Note: award full marks if a student solves using another appropriate current distribution in the above circuit)
+- solving (i) and (ii): i$_{1}$ = 1/12 A; i$_{2}$ = 1/3 A · **1**
+
+*Note from the scheme:* Note: award full marks if a student solves using another appropriate current distribution in the above circuit
 
 
 **23** · Board 2026 · 55/4/1 · Q23A(i) · 1.5 mark(s)
@@ -209,13 +217,21 @@ title: "KEY · Mock Physics 4"
 
 **25** · Board 2026 · 55/4/1 · Q25 · 3 mark(s)
 
-- infrared waves are the waves produced by hot bodies and molecules · **1** (also accepted: Alternatively: they are electromagnetic (em) waves whose wavelength lies between 1 mm to 700 nm)
+- infrared waves are the waves produced by hot bodies and molecules · **1**
 
-- they are referred to as heat waves because water molecules present in most materials readily absorb infrared waves; after absorption their thermal motion increases, that is, they heat up and heat their surroundings · **1** (also accepted: Alternatively: when infrared waves pass through a medium, they heat up the medium)
+- they are referred to as heat waves because water molecules present in most materials readily absorb infrared waves; after absorption their thermal motion increases, that is, they heat up and heat their surroundings · **1**
 
 - first use (any two of: (1) infrared lamps are used in physical therapy; (2) they help in maintaining Earth's average temperature; (3) they are used in satellites for military purpose; (4) they are used in satellites to observe growth of crops; (5) they are used in remote switches); printed 1/2 + 1/2 · **0.5**
 
 - second use (any two of the five listed); printed 1/2 + 1/2 · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> they are electromagnetic (em) waves whose wavelength lies between 1 mm to 700 nm
+
+*Alternative method* · the scheme prints no split for this method
+
+> when infrared waves pass through a medium, they heat up the medium
 
 
 **26** · Board 2026 · 55/4/1 · Q26(a) · 1 mark(s)
@@ -303,7 +319,11 @@ title: "KEY · Mock Physics 4"
 
 **31** · Board 2026 · 55/4/1 · Q31A(i) · 1 mark(s)
 
-- refractive index of a medium is the ratio of the speed of light in vacuum to the speed of light in the medium · **1** (also accepted: Alternatively: n_21 = c/v)
+- refractive index of a medium is the ratio of the speed of light in vacuum to the speed of light in the medium · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> n$_{21}$ = c/v
 
 **31** · Board 2026 · 55/4/1 · Q31A(ii) · 2 mark(s)
 
@@ -317,15 +337,23 @@ title: "KEY · Mock Physics 4"
 
 **31** · Board 2026 · 55/4/1 · Q31A(iii) · 2 mark(s)
 
-- ray diagram: equilateral prism (60$^\circ$ angles), ray QP normal to BC, meets AB at an angle of incidence of 60$^\circ$, totally reflected, meets AC normally and emerges · **1** (also accepted: Alternatively: right-angled prism (A = 90 deg, B = C = 45 deg): ray QP strikes BC normally and goes undeviated, i > i_c so TIR at AB, i > i_c so TIR at AC, the ray comes out of face BC undeviated; Note: award full credit of this part if the student takes the value of A other than 60 deg or 90 deg and traces the path correctly and according to the angle taken)
+- ray diagram: equilateral prism (60$^\circ$ angles), ray QP normal to BC, meets AB at an angle of incidence of 60$^\circ$, totally reflected, meets AC normally and emerges · **1**
 
-- the ray QP strikes the face BC normally and hence goes undeviated; as i \> i$_{c}$ it undergoes TIR; it strikes the face AC normally and comes out undeviated · **1** (also accepted: Alternatively: right-angled prism (A = 90 deg, B = C = 45 deg): ray QP strikes BC normally and goes undeviated, i > i_c so TIR at AB, i > i_c so TIR at AC, the ray comes out of face BC undeviated; Note: award full credit of this part if the student takes the value of A other than 60 deg or 90 deg and traces the path correctly and according to the angle taken)
+- the ray QP strikes the face BC normally and hence goes undeviated; as i \> i$_{c}$ it undergoes TIR; it strikes the face AC normally and comes out undeviated · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> right-angled prism (A = 90$^\circ$, B = C = 45$^\circ$): ray QP strikes BC normally and goes undeviated, i \> i$_{c}$ so TIR at AB, i \> i$_{c}$ so TIR at AC, the ray comes out of face BC undeviated; Note: award full credit of this part if the student takes the value of A other than 60$^\circ$ or 90$^\circ$ and traces the path correctly and according to the angle taken
 
 **31** · Board 2026 · 55/4/1 · Q31B(i) · 1 mark(s)
 
-- ray: it is a straight line depicting the rectilinear propagation of light · **0.5** (also accepted: Alternatively: diagrams of rays perpendicular to spherical and plane wavefronts)
+- ray: it is a straight line depicting the rectilinear propagation of light · **0.5**
 
-- wavefront: it is the locus of points which oscillate in same phase · **0.5** (also accepted: Alternatively: diagrams of rays perpendicular to spherical and plane wavefronts)
+- wavefront: it is the locus of points which oscillate in same phase · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> diagrams of rays perpendicular to spherical and plane wavefronts
 
 **31** · Board 2026 · 55/4/1 · Q31B(ii) · 3 mark(s)
 
@@ -344,13 +372,21 @@ title: "KEY · Mock Physics 4"
 
 **32** · Board 2026 · 55/4/1 · Q32A(i-I) · 1 mark(s)
 
-- for series LCR circuit, the frequency at which the current amplitude is maximum · **1** (also accepted: Alternatively: the frequency at which the impedance is minimum (Z = R); Alternatively: frequency at which X_L = X_C)
+- for series LCR circuit, the frequency at which the current amplitude is maximum · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> the frequency at which the impedance is minimum (Z = R); Alternatively: frequency at which X$_{L}$ = X$_{C}$
 
 **32** · Board 2026 · 55/4/1 · Q32A(i-II) · 2 mark(s)
 
-- power factor: it is the ratio of resistance to impedance of the series LCR circuit · **1** (also accepted: Alternatively: cos(phi) = R/Z, where phi is the angle between the voltage and the current; Alternatively: cos(phi) = V_R/V)
+- power factor: it is the ratio of resistance to impedance of the series LCR circuit · **1**
 
 - P = V$_{eff}$ I$_{eff}$ cos($\phi$); P is maximum when cos($\phi$) is unity · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> cos($\phi$) = R/Z, where $\phi$ is the angle between the voltage and the current; Alternatively: cos($\phi$) = V$_{R}$/V
 
 **32** · Board 2026 · 55/4/1 · Q32A(ii-I) · 1 mark(s)
 
@@ -391,11 +427,15 @@ title: "KEY · Mock Physics 4"
 
 **33** · Board 2026 · 55/4/1 · Q33A(i-I) · 1 mark(s)
 
-- if the field were not normal to the equipotential surface, it would have non-zero component along the surface; to move a unit test charge against the direction of the component of the field, work would be done; this is in contradiction to the definition of equipotential surface · **1** (also accepted: Alternatively: closed-loop integral of vec(E).vec(dl) = V_A - V_B (sic; the line integral from A to B, -integral of vec(E).vec(dl) = V_B - V_A, not a closed loop); V_A = V_B for equipotential surface; closed-loop integral of vec(E).vec(dl) = 0 => cos(theta) = 0 as E != 0 and dl != 0, and theta = 90 deg)
+- if the field were not normal to the equipotential surface, it would have non-zero component along the surface; to move a unit test charge against the direction of the component of the field, work would be done; this is in contradiction to the definition of equipotential surface · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> closed-loop integral of $\vec{E}$.$\vec{dl}$ = V$_{A}$ - V$_{B}$ (sic; the line integral from A to B, -integral of $\vec{E}$.$\vec{dl}$ = V$_{B}$ - V$_{A}$, not a closed loop); V$_{A}$ = V$_{B}$ for equipotential surface; closed-loop integral of $\vec{E}$.$\vec{dl}$ = 0 =\> cos($\theta$) = 0 as E $\ne$ 0 and dl $\ne$ 0, and $\theta$ = 90$^\circ$
 
 **33** · Board 2026 · 55/4/1 · Q33A(i-II) · 1 mark(s)
 
-- when a dielectric is placed in an external electric field, due to polarization of its molecules, an electric field is induced in a direction opposite to the external field, hence net electric field inside is reduced · **1** (also accepted: Note: full credit to be given if explained diagrammatically; Alternatively: epsilon = epsilon_0 - epsilon_p (sic; field symbols printed as epsilon: E = E_0 - E_p))
+- when a dielectric is placed in an external electric field, due to polarization of its molecules, an electric field is induced in a direction opposite to the external field, hence net electric field inside is reduced · **1** (also accepted: Note: full credit to be given if explained diagrammatically; Alternatively: $\varepsilon$ = $\varepsilon_{0}$ - $\varepsilon_{p}$ (sic; field symbols printed as $\varepsilon$: E = E$_{0}$ - E$_{p}$))
 
 **33** · Board 2026 · 55/4/1 · Q33A(i-III) · 1 mark(s)
 
@@ -423,11 +463,15 @@ title: "KEY · Mock Physics 4"
 
 **33** · Board 2026 · 55/4/1 · Q33B(ii) · 2 mark(s)
 
-- $\varepsilon_{AB}$ = ($\varepsilon_{1}$ r$_{2}$ + $\varepsilon_{2}$ r$_{1}$)/(r$_{1}$ + r$_{2}$) · **0.5** (also accepted: Alternatively (for emf only): loop PQRSP: -6 - 0.5I + 12 - 1*I = 0; -1.5I + 6 = 0; I = 6/1.5 = 4 A; V_AB = epsilon - I*r = 12 - 4*1 = 8 V)
+- $\varepsilon_{AB}$ = ($\varepsilon_{1}$ r$_{2}$ + $\varepsilon_{2}$ r$_{1}$)/(r$_{1}$ + r$_{2}$) · **0.5**
 
-- = (12$\times0.5$ + 6$\times1$)/1.5 = 8 V · **0.5** (also accepted: Alternatively (for emf only): loop PQRSP: -6 - 0.5I + 12 - 1*I = 0; -1.5I + 6 = 0; I = 6/1.5 = 4 A; V_AB = epsilon - I*r = 12 - 4*1 = 8 V)
+- = (12$\times0.5$ + 6$\times1$)/1.5 = 8 V · **0.5**
 
 - internal resistance = r$_{1}$ r$_{2}$/(r$_{1}$ + r$_{2}$) · **0.5**
 
 - = 0.5$\times1$/1.5 = 1/3 $\Omega$ · **0.5**
+
+*Alternative method* · mark split as printed: **for emf only**
+
+> loop PQRSP: -6 - 0.5I + 12 - 1I = 0; -1.5I + 6 = 0; I = 6/1.5 = 4 A; V$_{AB}$ = $\varepsilon$ - I r = 12 - 4$\times1$ = 8 V
 

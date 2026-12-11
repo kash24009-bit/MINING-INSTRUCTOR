@@ -1,2 +1,2 @@
-2026-12-11T07:16:41Z
-Mock Physics 3 KEY rebuilt: alternative methods printed once per item (L-24); gate PASS
+2026-12-11T07:16:54Z
+Mock Physics 4 KEY rebuilt: alternative methods printed once per item (L-24); gate PASS
