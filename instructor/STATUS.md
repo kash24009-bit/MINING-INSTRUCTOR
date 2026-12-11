@@ -64,3 +64,9 @@ Whole board series (set 1 with its sibling sets), main papers only, newest first
 - **Physics:** 10 series reserved: 2026 series 55/1 to 55/5 and 2025 series 55/1, 55/2, 55/4, 55/5, 55/6. All ten have scheme lines and total 70 marks. Left free for Packs and papers: 2025 series 55/7 and every 2024 and 2023 main series.
 - **Maths:** the six 2025 main series (65/1, 65/2, 65/4, 65/5, 65/6, 65/7, set 1 each) are reserved; none can be a mock yet, because their marking schemes are not mined. 2026 feeds the Maths Packs (LESSONS L-18).
 - **Chemistry:** nothing reserved: only 2026 is mined, and it feeds the Chemistry Packs. The reserve fills when Chemistry 2025 is mined.
+
+## The Taught Register (`instructor/ledgers/taught.csv`)
+Seeded as of the morning of Fri 4 Dec 2026 (nothing was taught 4 to 6 Dec), exactly as INSTRUCTOR.md §4 step 7 writes it; her ORDER slips bring it up to date and correct it.
+- **Physics:** Ch 9 Ray Optics and Ch 10 Wave Optics complete; the vectors bridge taught; next: Ch 1 Electric Charges and Fields.
+- **Chemistry:** the GOC bridge, Ch 6 Haloalkanes and Haloarenes, Ch 7 Alcohols, Phenols and Ethers taught; Ch 8 piece 1 taught (the family table, naming, the C=O group's structure and polarity).
+- **Maths:** Ch 5 Continuity and Differentiability and Ch 6 Application of Derivatives complete; next: Ch 7 Integrals.

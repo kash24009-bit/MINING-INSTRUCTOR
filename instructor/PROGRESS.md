@@ -10,7 +10,7 @@
 - [x] Setup 4 · blueprint per subject → `instructor/blueprints/<subject>.md` from the vault's sample-paper BLUEPRINTS row (Chemistry: missing until its Batch 0; say so) (saved 2026-12-11T05:53:42Z)
 - [x] Setup 5 · ledgers → `instructor/ledgers/taught.csv`, `served.csv`, `results.csv`, `red.csv`, `staff.csv`, `league.csv`, `pack_used.csv` (headers as INSTRUCTOR.md §4 step 5, MI-07 §1) (saved 2026-12-11T05:53:50Z)
 - [x] Setup 6 · mock reserve → `instructor/ledgers/reserve.csv` (MI-03 §6); full mocks per subject, computed (saved 2026-12-11T05:54:21Z)
-- [ ] Setup 7 · Taught Register seeded as of the morning of Fri 4 Dec 2026 (INSTRUCTOR.md §4 step 7); later ORDER slips correct it
+- [x] Setup 7 · Taught Register seeded as of the morning of Fri 4 Dec 2026 (INSTRUCTOR.md §4 step 7); later ORDER slips correct it (saved 2026-12-11T05:54:32Z)
 - [ ] Setup 8 · PDF pipeline sample page (INSTRUCTOR.md §4 step 8) and `instructor/tools/mi_gate.py` with its own test (MI-03 §9); code in `instructor/tools/`, method in STATUS
 - [ ] Setup 9 · first Chapter Packs (INSTRUCTOR.md §6.1, MI-07), each with its Bank, in order: Physics Ch 1 Electric Charges and Fields → Maths Ch 7 Integrals → Chemistry Ch 8 Aldehydes, Ketones and Carboxylic Acids (MI-00 D10: from what is held, "based on <N> years")
 - [ ] Setup 9b · next Packs, one chapter ahead of teaching in each subject (Physics Ch 2, Maths Ch 8, Chemistry Ch 9 unless an ORDER names another)

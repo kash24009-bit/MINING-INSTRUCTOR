@@ -1,1 +1,10 @@
 subject,chapter,piece,name,ncert_refs,date_taught,status,lock_items
+PHY,09,all,Ray Optics and Optical Instruments,,by 2026-12-04,complete (seed),
+PHY,10,all,Wave Optics,,by 2026-12-04,complete (seed),
+PHY,bridge,vectors,"Vectors bridge: components, unit vectors, dot and cross product",,by 2026-12-04,taught (seed),
+CHE,bridge,GOC,GOC bridge,,by 2026-12-04,taught (seed),
+CHE,06,all,Haloalkanes and Haloarenes,,by 2026-12-04,taught (seed),
+CHE,07,all,"Alcohols, Phenols and Ethers",,by 2026-12-04,taught (seed),
+CHE,08,1,"The family table, naming, the C=O group's structure and polarity",,by 2026-12-04,taught (seed),
+MAT,05,all,Continuity and Differentiability,,by 2026-12-04,complete (seed),
+MAT,06,all,Application of Derivatives,,by 2026-12-04,complete (seed),

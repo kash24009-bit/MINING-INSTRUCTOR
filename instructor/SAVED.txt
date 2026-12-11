@@ -1,2 +1,2 @@
-2026-12-11T05:54:21Z
-Setup 6: mock reserve. Physics 10 series (2026 x5, 2025 x5), all with schemes; Maths 6 series of 2025, 0 mock-ready (no schemes yet); Chemistry 0 (one board year, feeds the Packs); L-18
+2026-12-11T05:54:32Z
+Setup 7: Taught Register seeded as of the morning of Fri 4 Dec 2026, as INSTRUCTOR.md §4 step 7 writes it
