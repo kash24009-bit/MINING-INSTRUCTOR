@@ -138,9 +138,11 @@ title: "KEY · Mock Physics 10"
 
 **20** · Board 2025 · 55/6/1 · Q20 · 2 mark(s)
 
-- ray diagram: ray MN enters face AB normally at N (right-angle mark) and meets face AC at an angle of incidence of 45$^\circ$ (dashed normal), where it is totally reflected straight down through BC into prism DBC (angles 60$^\circ$ at B and C) · **1** (also accepted: Note: please deduct 1/2 mark for not showing arrows with the rays)
+- ray diagram: ray MN enters face AB normally at N (right-angle mark) and meets face AC at an angle of incidence of 45$^\circ$ (dashed normal), where it is totally reflected straight down through BC into prism DBC (angles 60$^\circ$ at B and C) · **1**
 
-- the ray meets face CD near D at an angle of incidence of 60$^\circ$ (dashed normal), is totally reflected at 60$^\circ$ and emerges normally through face BD (right-angle mark); arrows on the incident, internal and emergent rays · **1** (also accepted: Note: please deduct 1/2 mark for not showing arrows with the rays)
+- the ray meets face CD near D at an angle of incidence of 60$^\circ$ (dashed normal), is totally reflected at 60$^\circ$ and emerges normally through face BD (right-angle mark); arrows on the incident, internal and emergent rays · **1**
+
+*Note from the scheme:* Note: please deduct 1/2 mark for not showing arrows with the rays
 
 
 **21** · Board 2025 · 55/6/1 · Q21 · 2 mark(s)
@@ -186,17 +188,25 @@ title: "KEY · Mock Physics 10"
 
 **24** · Board 2025 · 55/6/1 · Q24A(d2) · 2 mark(s)
 
-- figure (no mark of its own): rod MQ of length L pivoted at M, the centre of a metallic ring, rotating with $\omega$, angle $\theta$ = $\omega$ t from MN, in a field into the page (crosses); the magnitude of the emf generated across the length dr of the rod as it moves at right angles to the magnetic field is given by d($\varepsilon$) = B v dr · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): area of the sector (QMN) = (1/2)*L^2*theta; induced emf is epsilon = B x d/dt((1/2)*L^2*theta); epsilon = (1/2)*B*L^2*(d(theta)/dt); epsilon = (1/2)*B*L^2*omega)
+- figure (no mark of its own): rod MQ of length L pivoted at M, the centre of a metallic ring, rotating with $\omega$, angle $\theta$ = $\omega$ t from MN, in a field into the page (crosses); the magnitude of the emf generated across the length dr of the rod as it moves at right angles to the magnetic field is given by d($\varepsilon$) = B v dr · **0.5**
 
-- $\varepsilon$ = integral d($\varepsilon$) = integral$_{0}^{L}$ B v dr · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): area of the sector (QMN) = (1/2)*L^2*theta; induced emf is epsilon = B x d/dt((1/2)*L^2*theta); epsilon = (1/2)*B*L^2*(d(theta)/dt); epsilon = (1/2)*B*L^2*omega)
+- $\varepsilon$ = integral d($\varepsilon$) = integral$_{0}^{L}$ B v dr · **0.5**
 
-- $\varepsilon$ = integral$_{0}^{L}$ B $\omega$ r dr · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): area of the sector (QMN) = (1/2)*L^2*theta; induced emf is epsilon = B x d/dt((1/2)*L^2*theta); epsilon = (1/2)*B*L^2*(d(theta)/dt); epsilon = (1/2)*B*L^2*omega)
+- $\varepsilon$ = integral$_{0}^{L}$ B $\omega$ r dr · **0.5**
 
-- $\varepsilon$ = (1/2) B L$^{2}\ \omega$ · **0.5** (also accepted: Alternatively (printed 1/2 + 1/2 + 1/2 + 1/2): area of the sector (QMN) = (1/2)*L^2*theta; induced emf is epsilon = B x d/dt((1/2)*L^2*theta); epsilon = (1/2)*B*L^2*(d(theta)/dt); epsilon = (1/2)*B*L^2*omega)
+- $\varepsilon$ = (1/2) B L$^{2}\ \omega$ · **0.5**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2 + 1/2 + 1/2**
+
+> area of the sector (QMN) = (1/2) L$^{2}\ \theta$; induced emf is $\varepsilon$ = B x d/dt((1/2) L$^{2}\ \theta$); $\varepsilon$ = (1/2) B L$^{2}$ (d($\theta$)/dt); $\varepsilon$ = (1/2) B L$^{2}\ \omega$
 
 **24** · Board 2025 · 55/6/1 · Q24B(d1) · 1 mark(s)
 
-- self inductance of a coil is the ratio of the flux linkage to the current flowing in the coil · **1** (also accepted: Alternatively: self inductance of a coil is defined as the flux linked with the coil when unit current flows through it; Alternatively: self inductance of a coil may be defined as the magnitude of emf induced in the coil when current changes at the rate of 1 A/s in the coil)
+- self inductance of a coil is the ratio of the flux linkage to the current flowing in the coil · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> self inductance of a coil is defined as the flux linked with the coil when unit current flows through it; Alternatively: self inductance of a coil may be defined as the magnitude of emf induced in the coil when current changes at the rate of 1 A/s in the coil
 
 **24** · Board 2025 · 55/6/1 · Q24B(d2) · 2 mark(s)
 
@@ -247,15 +257,17 @@ title: "KEY · Mock Physics 10"
 
 **27** · Board 2025 · 55/6/1 · Q27(d2) · 2.5 mark(s)
 
-- m v$^{2}$/r = e$^{2}$/(4$\pi\ \varepsilon_0$ r$^{2}$) (1) (Z = 1 for hydrogen atom) · **0.5** (also accepted: Note: full credit of this part should be given if a student shows this derivation using alternative method)
+- m v$^{2}$/r = e$^{2}$/(4$\pi\ \varepsilon_0$ r$^{2}$) (1) (Z = 1 for hydrogen atom) · **0.5**
 
-- kinetic energy of the electron: K = (1/2) m v$^{2}$; K = e$^{2}$/(8$\pi\ \varepsilon_0$ r) (from eq (1)) · **0.5** (also accepted: Note: full credit of this part should be given if a student shows this derivation using alternative method)
+- kinetic energy of the electron: K = (1/2) m v$^{2}$; K = e$^{2}$/(8$\pi\ \varepsilon_0$ r) (from eq (1)) · **0.5**
 
-- potential energy of the electron: U = -e$^{2}$/(4$\pi\ \varepsilon_0$ r) (since U = q$_{1}$ q$_{2}$/(4$\pi\ \varepsilon_0$ r)) · **0.5** (also accepted: Note: full credit of this part should be given if a student shows this derivation using alternative method)
+- potential energy of the electron: U = -e$^{2}$/(4$\pi\ \varepsilon_0$ r) (since U = q$_{1}$ q$_{2}$/(4$\pi\ \varepsilon_0$ r)) · **0.5**
 
-- total energy of the electron: E = K + U; E = -e$^{2}$/(8$\pi\ \varepsilon_0$ r) · **0.5** (also accepted: Note: full credit of this part should be given if a student shows this derivation using alternative method)
+- total energy of the electron: E = K + U; E = -e$^{2}$/(8$\pi\ \varepsilon_0$ r) · **0.5**
 
 - negative sign signifies that electron is bound to the nucleus · **0.5** (also accepted: OR force is attractive)
+
+*Note from the scheme:* Note: full credit of this part should be given if a student shows this derivation using alternative method
 
 
 **28** · Board 2025 · 55/6/1 · Q28(a) · 2 mark(s)
@@ -415,7 +427,11 @@ title: "KEY · Mock Physics 10"
 
 **33** · Board 2025 · 55/6/1 · Q33A(ii-I) · 1 mark(s)
 
-- (ii) (I) electric field at the common centre will be zero as the charge enclosed by the inner sphere is zero; figure (no mark of its own): concentric spheres, inner of radius r with charge q, outer of radius R with charge Q - q · **1** (also accepted: Alternatively (printed 1/2 + 1/2): q_en = 0; phi_E = 0; closed integral vec(E).vec(ds) = 0; E = 0)
+- (ii) (I) electric field at the common centre will be zero as the charge enclosed by the inner sphere is zero; figure (no mark of its own): concentric spheres, inner of radius r with charge q, outer of radius R with charge Q - q · **1**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2**
+
+> q$_{en}$ = 0; $\phi_{E}$ = 0; closed integral $\vec{E}$.$\vec{ds}$ = 0; E = 0
 
 **33** · Board 2025 · 55/6/1 · Q33A(ii-II) · 2 mark(s)
 
