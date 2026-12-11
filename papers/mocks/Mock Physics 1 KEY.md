@@ -106,9 +106,13 @@ title: "KEY · Mock Physics 1"
 
 - n 600 = (n+1) 400; n = 2 · **0.5**
 
-- position of dark fringe from the central maxima: y = (n+1) $\lambda_{1}$ D/d · **0.5** (also accepted: Alternatively: y = n*lambda_2*D/d; y = 2*600e-9*1.5/1e-3; y = 1.8 mm)
+- position of dark fringe from the central maxima: y = (n+1) $\lambda_{1}$ D/d · **0.5**
 
-- y = 3$\times400$$\times 10^{-9}$ 1.5/1$\times 10^{-3}$; y = 1.8 mm · **0.5** (also accepted: Alternatively: y = n*lambda_2*D/d; y = 2*600e-9*1.5/1e-3; y = 1.8 mm)
+- y = 3$\times400$$\times 10^{-9}$ 1.5/1$\times 10^{-3}$; y = 1.8 mm · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> y = n $\lambda_{2}$ D/d; y = 2$\times600$$\times 10^{-9}$ 1.5/1$\times 10^{-3}$; y = 1.8 mm
 
 **18** · Board 2026 · 55/1/1 · Q18B · 2 mark(s)
 
@@ -116,9 +120,13 @@ title: "KEY · Mock Physics 1"
 
 - n 660 = (n+1) 440; n = 2 · **0.5**
 
-- position of bright fringe from the central maxima: y = n $\lambda_{2}$ D/d · **0.5** (also accepted: Alternatively: y = (n+1)*lambda_1*D/d; y = 3.3 mm)
+- position of bright fringe from the central maxima: y = n $\lambda_{2}$ D/d · **0.5**
 
-- y = 2$\times660$$\times 10^{-9}$ 1.5/0.6$\times 10^{-3}$; y = 3.3 mm · **0.5** (also accepted: Alternatively: y = (n+1)*lambda_1*D/d; y = 3.3 mm)
+- y = 2$\times660$$\times 10^{-9}$ 1.5/0.6$\times 10^{-3}$; y = 3.3 mm · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> y = (n+1) $\lambda_{1}$ D/d; y = 3.3 mm
 
 
 **19** · Board 2026 · 55/1/1 · Q19 · 2 mark(s)
@@ -149,9 +157,11 @@ title: "KEY · Mock Physics 1"
 
 - graph of potential energy (MeV) of a pair of nucleons against separation r (fm), minimum at r$_{0}$ · **1**
 
-- first conclusion (any two of: (i) potential energy is minimum at a distance r$_{0}$ of about 0.8 fm; (ii) force is attractive for distances larger than 0.8 fm; (iii) force is repulsive for distances smaller than 0.8 fm); printed 1/2+1/2 · **0.5** (also accepted: any two conclusions)
+- first conclusion (any two of: (i) potential energy is minimum at a distance r$_{0}$ of about 0.8 fm; (ii) force is attractive for distances larger than 0.8 fm; (iii) force is repulsive for distances smaller than 0.8 fm); printed 1/2+1/2 · **0.5**
 
-- second conclusion (any two of the three listed); printed 1/2+1/2 · **0.5** (also accepted: any two conclusions)
+- second conclusion (any two of the three listed); printed 1/2+1/2 · **0.5**
+
+*Note from the scheme:* any two conclusions
 
 
 **22** · Board 2026 · 55/1/1 · Q22A(a) · 2 mark(s)
@@ -225,19 +235,31 @@ title: "KEY · Mock Physics 1"
 
 **25** · Board 2026 · 55/1/1 · Q25(a) · 0.5 mark(s)
 
-- diode D$_{2}$ is in forward bias and it conducts · **0.5** (also accepted: Alternatively (positive cycle taken as reaching D_1): (a) D_1 forward biased and conducts; (b) equivalent circuit through D_1; (c) V_PB = 12 V, V_PR = 3 V, V_RB = 9 V)
+- diode D$_{2}$ is in forward bias and it conducts · **0.5**
+
+*Alternative method* · mark split as printed: **positive cycle taken as reaching D_1**
+
+> (a) D$_{1}$ forward biased and conducts; (b) equivalent circuit through D$_{1}$; (c) V$_{PB}$ = 12 V, V$_{PR}$ = 3 V, V$_{RB}$ = 9 V
 
 **25** · Board 2026 · 55/1/1 · Q25(b) · 1 mark(s)
 
-- equivalent circuit: V$_{i}$, A, D$_{2}$ to R; 1 kohm R-P, 3 kohm R-B, 2 kohm P-B · **1** (also accepted: Alternatively (positive cycle taken as reaching D_1): (a) D_1 forward biased and conducts; (b) equivalent circuit through D_1; (c) V_PB = 12 V, V_PR = 3 V, V_RB = 9 V)
+- equivalent circuit: V$_{i}$, A, D$_{2}$ to R; 1 kohm R-P, 3 kohm R-B, 2 kohm P-B · **1**
+
+*Alternative method* · mark split as printed: **positive cycle taken as reaching D_1**
+
+> (a) D$_{1}$ forward biased and conducts; (b) equivalent circuit through D$_{1}$; (c) V$_{PB}$ = 12 V, V$_{PR}$ = 3 V, V$_{RB}$ = 9 V
 
 **25** · Board 2026 · 55/1/1 · Q25(c) · 1.5 mark(s)
 
-- V$_{RP}$ = 4 V · **0.5** (also accepted: Alternatively (positive cycle taken as reaching D_1): (a) D_1 forward biased and conducts; (b) equivalent circuit through D_1; (c) V_PB = 12 V, V_PR = 3 V, V_RB = 9 V)
+- V$_{RP}$ = 4 V · **0.5**
 
-- V$_{PB}$ = 8 V · **0.5** (also accepted: Alternatively (positive cycle taken as reaching D_1): (a) D_1 forward biased and conducts; (b) equivalent circuit through D_1; (c) V_PB = 12 V, V_PR = 3 V, V_RB = 9 V)
+- V$_{PB}$ = 8 V · **0.5**
 
-- V$_{RB}$ = 12 V · **0.5** (also accepted: Alternatively (positive cycle taken as reaching D_1): (a) D_1 forward biased and conducts; (b) equivalent circuit through D_1; (c) V_PB = 12 V, V_PR = 3 V, V_RB = 9 V)
+- V$_{RB}$ = 12 V · **0.5**
+
+*Alternative method* · mark split as printed: **positive cycle taken as reaching D_1**
+
+> (a) D$_{1}$ forward biased and conducts; (b) equivalent circuit through D$_{1}$; (c) V$_{PB}$ = 12 V, V$_{PR}$ = 3 V, V$_{RB}$ = 9 V
 
 
 **26** · Board 2026 · 55/1/1 · Q26 · 3 mark(s)
@@ -259,9 +281,11 @@ title: "KEY · Mock Physics 1"
 
 **27** · Board 2026 · 55/1/1 · Q27(b) · 1 mark(s)
 
-- first reason (any two of: no chromatic aberration; less mechanical support; image brighter and clear; cost efficient; no/less spherical aberration); printed 1/2+1/2 · **0.5** (also accepted: any two reasons)
+- first reason (any two of: no chromatic aberration; less mechanical support; image brighter and clear; cost efficient; no/less spherical aberration); printed 1/2+1/2 · **0.5**
 
-- second reason (any two of the five listed); printed 1/2+1/2 · **0.5** (also accepted: any two reasons)
+- second reason (any two of the five listed); printed 1/2+1/2 · **0.5**
+
+*Note from the scheme:* any two reasons
 
 
 **28** · Board 2026 · 55/1/1 · Q28(a) · 1 mark(s)
@@ -341,9 +365,13 @@ title: "KEY · Mock Physics 1"
 
 - = 0 N · **0.5**
 
-- torque $\overrightarrow{\tau }$ = $\vec{p}$ x $\vec{E}$ = p(-$\hat{i}$) x 2 $\hat{i}$ · **0.5** (also accepted: Alternatively: tau = p*E*sin(theta), angle between vec(p) and vec(E) is pi, tau = 0)
+- torque $\overrightarrow{\tau }$ = $\vec{p}$ x $\vec{E}$ = p(-$\hat{i}$) x 2 $\hat{i}$ · **0.5**
 
-- $\tau$ = 0 · **0.5** (also accepted: Alternatively: tau = p*E*sin(theta), angle between vec(p) and vec(E) is pi, tau = 0)
+- $\tau$ = 0 · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> $\tau$ = p E sin($\theta$), angle between $\vec{p}$ and $\vec{E}$ is $\pi$, $\tau$ = 0
 
 **31** · Board 2026 · 55/1/1 · Q31B(a) · 3 mark(s)
 
@@ -388,19 +416,25 @@ title: "KEY · Mock Physics 1"
 
 - lens L$_{2}$: u$_{2}$ = 120 - 80 = 40 cm; 1/40 = 1/v$_{2}$ + 1/40; v$_{2}$ = infinity · **0.5**
 
-- lens L$_{3}$: u$_{3}$ = infinity, v$_{3}$ = 40 cm; distance between final image and object = 80 + 120 + 20 + 40 = 260 cm · **0.5** (also accepted: Alternatively: ray diagram O, L_1, I_1, L_2, L_3, I_2 with 80 cm, 80 cm, 40 cm, 20 cm, 40 cm; 260 cm)
+- lens L$_{3}$: u$_{3}$ = infinity, v$_{3}$ = 40 cm; distance between final image and object = 80 + 120 + 20 + 40 = 260 cm · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> ray diagram O, L$_{1}$, I$_{1}$, L$_{2}$, L$_{3}$, I$_{2}$ with 80 cm, 80 cm, 40 cm, 20 cm, 40 cm; 260 cm
 
 **32** · Board 2026 · 55/1/1 · Q32B(a) · 3 mark(s)
 
 - ray diagram: concave mirror, object AB between F and C, image A'B', f, u, v marked · **1**
 
-- triangles BAP and B'A'P similar: BA/B'A' = AP/A'P (1) · **0.5** (also accepted: Note: award full marks for any other justified derivation of the mirror formula)
+- triangles BAP and B'A'P similar: BA/B'A' = AP/A'P (1) · **0.5**
 
-- BA = MN; triangles MNF and B'A'F similar: BA/B'A' = NF/A'F = PF/A'F (N very close to P) (2) · **0.5** (also accepted: Note: award full marks for any other justified derivation of the mirror formula)
+- BA = MN; triangles MNF and B'A'F similar: BA/B'A' = NF/A'F = PF/A'F (N very close to P) (2) · **0.5**
 
-- from (1) and (2): AP/A'P = PF/A'F; -u/-v = -f/(-v + f) · **0.5** (also accepted: Note: award full marks for any other justified derivation of the mirror formula)
+- from (1) and (2): AP/A'P = PF/A'F; -u/-v = -f/(-v + f) · **0.5**
 
-- 1/f = 1/v + 1/u · **0.5** (also accepted: Note: award full marks for any other justified derivation of the mirror formula)
+- 1/f = 1/v + 1/u · **0.5**
+
+*Note from the scheme:* Note: award full marks for any other justified derivation of the mirror formula
 
 **32** · Board 2026 · 55/1/1 · Q32B(b) · 2 mark(s)
 
@@ -415,17 +449,23 @@ title: "KEY · Mock Physics 1"
 
 **33** · Board 2026 · 55/1/1 · Q33A(a) · 1 mark(s)
 
-- the magnitude of the induced e.m.f in a circuit is equal to the time rate of change of magnetic flux through the circuit · **1** (also accepted: Alternatively: epsilon = -d(phi_B)/dt)
+- the magnitude of the induced e.m.f in a circuit is equal to the time rate of change of magnetic flux through the circuit · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> $\varepsilon$ = -d($\phi_{B}$)/dt
 
 **33** · Board 2026 · 55/1/1 · Q33A(b) · 2 mark(s)
 
-- B = $\mu_0$ n I inside the long solenoid; total flux linked N $\phi_{B}$ = (n l) ($\mu_0$ n I) (A) · **0.5** (also accepted: Note: award full marks for any other correct alternative method)
+- B = $\mu_0$ n I inside the long solenoid; total flux linked N $\phi_{B}$ = (n l) ($\mu_0$ n I) (A) · **0.5**
 
-- N $\phi_{B}$ = $\mu_0$ n$^{2}$ A l I · **0.5** (also accepted: Note: award full marks for any other correct alternative method)
+- N $\phi_{B}$ = $\mu_0$ n$^{2}$ A l I · **0.5**
 
-- L = N $\phi_{B}$/I · **0.5** (also accepted: Note: award full marks for any other correct alternative method)
+- L = N $\phi_{B}$/I · **0.5**
 
-- L = $\mu_0$ n$^{2}$ A l · **0.5** (also accepted: Note: award full marks for any other correct alternative method)
+- L = $\mu_0$ n$^{2}$ A l · **0.5**
+
+*Note from the scheme:* Note: award full marks for any other correct alternative method
 
 **33** · Board 2026 · 55/1/1 · Q33A(c) · 2 mark(s)
 
@@ -437,7 +477,7 @@ title: "KEY · Mock Physics 1"
 
 **33** · Board 2026 · 55/1/1 · Q33B(a) · 3.5 mark(s)
 
-- labelled diagram of step-up transformer (primary, secondary, soft iron core) · **1** (also accepted: Alternatively: second printed diagram (primary and secondary on opposite limbs of the soft iron core))
+- labelled diagram of step-up transformer (primary, secondary, soft iron core) · **1**
 
 - principle: alternating current in the primary produces alternating flux linking the secondary and induces an e.m.f in it / mutual induction · **0.5**
 
@@ -448,6 +488,10 @@ title: "KEY · Mock Physics 1"
 - v$_{s}$/v$_{p}$ = N$_{s}$/N$_{p}$ · **0.5**
 
 - ideal transformer, P = I V: I$_{p}$ V$_{p}$ = I$_{s}$ V$_{s}$; V$_{p}$/V$_{s}$ = I$_{s}$/I$_{p}$ · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> second printed diagram (primary and secondary on opposite limbs of the soft iron core)
 
 **33** · Board 2026 · 55/1/1 · Q33B(b-i) · 0.5 mark(s)
 
