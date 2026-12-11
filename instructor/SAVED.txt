@@ -1,2 +1,2 @@
-2026-12-11T14:45:41Z
-Chemistry 2025 now in the vault (B02): reserve rebuilt by code (2025 main series 56/1, 56/2, 56/4, 56/5, 56/6, 56/7 reserved, 6 mocks ready); Chemistry index rebuilt
+2026-12-11T14:53:05Z
+Chapter Test Chemistry Ch 7 (for Tue 15 Dec): crop_question.py (single board questions cropped without the board's number, from text-layer papers, sha256-checked against the vault); 12 questions and the AR codes cropped from the 2026 and 2025 compartment papers
