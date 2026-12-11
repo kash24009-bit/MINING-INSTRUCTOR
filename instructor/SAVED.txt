@@ -1,2 +1,2 @@
-2026-12-11T06:10:20Z
-Setup 9: Physics Ch 1 Chapter Pack (31.7 KB, 13 ideas, based on 5 years) and Bank (76 KB); pack.py; idea map; 164 quoted uids in pack_used
+2026-12-11T06:12:22Z
+Setup 9: Maths Ch 7 Chapter Pack (22.7 KB, 17 ideas, based on 2 years) and Bank (23.5 KB); keyword idea rules for Maths Ch 7 and Chemistry Ch 8; 65 quoted uids in pack_used

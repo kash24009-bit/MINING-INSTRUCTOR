@@ -1,0 +1,18 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,7.2,Integration as an Inverse Process of Differentiation,"Integration as the reverse of differentiation: simplify, then use standard forms","Integration as the reverse of differentiation: simplify, then use standard forms",T-07-01,,5
+2,7.3,Methods of Integration (substitution; trigonometric identities),Substitution t = g(x),Substitution t = g(x),T-07-02,MA-07-002,6
+3,7.3,Methods of Integration (substitution; trigonometric identities),Substitutions with e^x and 2^x,Substitutions with e^x and 2^x,T-07-02,MA-07-012,5
+4,7.3,Methods of Integration (substitution; trigonometric identities),"Simplify with a trig identity first, then integrate","Simplify with a trig identity first, then integrate",T-07-02,,5
+5,7.4,Integrals of some Particular Functions,Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…),Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…),T-07-05,MA-07-007,12
+6,7.4,Integrals of some Particular Functions,Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c),Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c),T-07-05,,3
+7,7.5,Integration by Partial Fractions,Partial fractions with linear and quadratic factors,Partial fractions with linear and quadratic factors,T-07-03,,4
+8,7.5,Integration by Partial Fractions,Two quadratic factors: put t = x²,Two quadratic factors: put t = x²,T-07-03,,4
+9,7.5,Integration by Partial Fractions,"Substitute t = sin x first, then partial fractions","Substitute t = sin x first, then partial fractions",T-07-03,,2
+10,7.6,Integration by Parts,By parts with an inverse trig or log function (ILATE),By parts with an inverse trig or log function (ILATE),T-07-04,,7
+11,7.6,Integration by Parts,The form ∫ e^x [f(x) + f′(x)] dx,The form ∫ e^x [f(x) + f′(x)] dx,T-07-04,,4
+12,7.6,Integration by Parts,Split and integrate (x ± sin x)/(1 ± cos x),Split and integrate (x ± sin x)/(1 ± cos x),T-07-04,,2
+13,7.7,Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10),The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x),The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x),T-07-07,,12
+14,7.7,Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10),Definite integrals with |x − a|: split the interval at each corner,Definite integrals with |x − a|: split the interval at each corner,T-07-07,MA-07-013,8
+15,7.7,Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10),Odd and even functions over a symmetric interval (−a to a),Odd and even functions over a symmetric interval (−a to a),T-07-07,MA-07-010,4
+16,7.7,Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10),The property ∫ from 0 to 2a of f(x) dx,The property ∫ from 0 to 2a of f(x) dx,T-07-07,,1
+17,7.8,Fundamental Theorem of Calculus,"Evaluate with the fundamental theorem, often to find k or a","Evaluate with the fundamental theorem, often to find k or a",T-07-06,,7

@@ -1,0 +1,19 @@
+topic_id,keywords,idea
+T-07-07,\|x|\|\w,Definite integrals with |x − a|: split the interval at each corner
+T-07-07,int_\(-,Odd and even functions over a symmetric interval (−a to a)
+T-07-07,2a,The property ∫ from 0 to 2a of f(x) dx
+T-07-07,int_0\^|int_\(pi/\d+\)\^\(\d,The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x)
+T-07-07,.,"Evaluate a definite integral, then use its properties"
+T-07-02,cos 2x|1 \+ cos x|1 - cos x|sec x \+ tan x,"Simplify with a trig identity first, then integrate"
+T-07-02,e\^|2\^,Substitutions with e^x and 2^x
+T-07-02,.,Substitution t = g(x)
+T-07-05,sqrt,Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…)
+T-07-05,.,Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c)
+T-07-04,e\^x,The form ∫ e^x [f(x) + f′(x)] dx
+T-07-04,tan\^-1|sin\^-1|log,By parts with an inverse trig or log function (ILATE)
+T-07-04,.,Split and integrate (x ± sin x)/(1 ± cos x)
+T-07-03,sin x|cos x,"Substitute t = sin x first, then partial fractions"
+T-07-03,\(x\^2 \+ \d+\)\s*\(\d?x\^2|x\^2 \+ \d+\)\(x\^2,Two quadratic factors: put t = x²
+T-07-03,.,Partial fractions with linear and quadratic factors
+T-07-06,.,"Evaluate with the fundamental theorem, often to find k or a"
+T-07-01,.,"Integration as the reverse of differentiation: simplify, then use standard forms"
