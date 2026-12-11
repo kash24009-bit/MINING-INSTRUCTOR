@@ -91,15 +91,23 @@ title: "KEY · Mock Physics 8"
 
 **17** · Board 2025 · 55/4/1 · Q17A(i) · 1 mark(s)
 
-- (a) (i) brightness of the bulb S will be more than bulbs P and Q · **0.5** (also accepted: Alternatively (no marks printed): brightness of the bulb S will be more than bulbs P and Q; the potential difference across S is twice than the potential difference across bulbs P and Q)
+- (a) (i) brightness of the bulb S will be more than bulbs P and Q · **0.5**
 
-- the current flowing through the bulb S is twice of the current in bulbs P and Q · **0.5** (also accepted: Alternatively (no marks printed): brightness of the bulb S will be more than bulbs P and Q; the potential difference across S is twice than the potential difference across bulbs P and Q)
+- the current flowing through the bulb S is twice of the current in bulbs P and Q · **0.5**
+
+*Alternative method* · mark split as printed: **no marks printed**
+
+> brightness of the bulb S will be more than bulbs P and Q; the potential difference across S is twice than the potential difference across bulbs P and Q
 
 **17** · Board 2025 · 55/4/1 · Q17A(ii) · 1 mark(s)
 
-- (ii) brightness of the bulb S and Q will be same · **0.5** (also accepted: Alternatively (no marks printed): brightness of both bulbs S and Q is same; the potential difference across S and Q will be same)
+- (ii) brightness of the bulb S and Q will be same · **0.5**
 
-- the current flowing through both bulbs is same · **0.5** (also accepted: Alternatively (no marks printed): brightness of both bulbs S and Q is same; the potential difference across S and Q will be same)
+- the current flowing through both bulbs is same · **0.5**
+
+*Alternative method* · mark split as printed: **no marks printed**
+
+> brightness of both bulbs S and Q is same; the potential difference across S and Q will be same
 
 **17** · Board 2025 · 55/4/1 · Q17B · 2 mark(s)
 
@@ -162,13 +170,17 @@ title: "KEY · Mock Physics 8"
 
 **22** · Board 2025 · 55/4/1 · Q22A(i) · 2 mark(s)
 
-- (a) (i) figure (no mark of its own): conductor of cross-section A, length $\Delta$ x = v$_{d}\ \Delta$ t, electrons drifting opposite to $\vec{E}$; total charge transported along E is I $\Delta$ t = (e$^{2}$ A/m) $\tau$ n $\Delta$ t E · **0.5** (also accepted: Alternatively (no marks printed): current in the conductor I = n*e*A*v_d; I/A = n*e*(e*E/m)*tau; J = (n*e^2*tau/m)*E; J = (1/rho)*E; rho = m/(n*e^2*tau))
+- (a) (i) figure (no mark of its own): conductor of cross-section A, length $\Delta$ x = v$_{d}\ \Delta$ t, electrons drifting opposite to $\vec{E}$; total charge transported along E is I $\Delta$ t = (e$^{2}$ A/m) $\tau$ n $\Delta$ t E · **0.5**
 
-- I/A = (n e$^{2}$/m) $\tau$ E · **0.5** (also accepted: Alternatively (no marks printed): current in the conductor I = n*e*A*v_d; I/A = n*e*(e*E/m)*tau; J = (n*e^2*tau/m)*E; J = (1/rho)*E; rho = m/(n*e^2*tau))
+- I/A = (n e$^{2}$/m) $\tau$ E · **0.5**
 
-- J = (1/$\rho$) E · **0.5** (also accepted: Alternatively (no marks printed): current in the conductor I = n*e*A*v_d; I/A = n*e*(e*E/m)*tau; J = (n*e^2*tau/m)*E; J = (1/rho)*E; rho = m/(n*e^2*tau))
+- J = (1/$\rho$) E · **0.5**
 
-- $\rho$ = m/(n e$^{2}\ \tau$) · **0.5** (also accepted: Alternatively (no marks printed): current in the conductor I = n*e*A*v_d; I/A = n*e*(e*E/m)*tau; J = (n*e^2*tau/m)*E; J = (1/rho)*E; rho = m/(n*e^2*tau))
+- $\rho$ = m/(n e$^{2}\ \tau$) · **0.5**
+
+*Alternative method* · mark split as printed: **no marks printed**
+
+> current in the conductor I = n e A v$_{d}$; I/A = n e (e E/m) $\tau$; J = (n e$^{2}\ \tau$/m) E; J = (1/$\rho$) E; $\rho$ = m/(n e$^{2}\ \tau$)
 
 **22** · Board 2025 · 55/4/1 · Q22A(ii) · 1 mark(s)
 
@@ -231,11 +243,13 @@ title: "KEY · Mock Physics 8"
 
 **25** · Board 2025 · 55/4/1 · Q25(a) · 1.5 mark(s)
 
-- (a) (any three) electromagnetic wave carries energy · **0.5** (also accepted: any three of the printed list; also printed: in electromagnetic wave, electric field vector, magnetic field vector and direction of propagation, all are mutually perpendicular / electromagnetic waves are transverse in nature / electromagnetic waves do not require a physical medium to propagate and can travel through a vacuum / electromagnetic waves consist of oscillating electric and magnetic fields)
+- (a) (any three) electromagnetic wave carries energy · **0.5**
 
-- electromagnetic wave carries momentum · **0.5** (also accepted: any three of the printed list; also printed: in electromagnetic wave, electric field vector, magnetic field vector and direction of propagation, all are mutually perpendicular / electromagnetic waves are transverse in nature / electromagnetic waves do not require a physical medium to propagate and can travel through a vacuum / electromagnetic waves consist of oscillating electric and magnetic fields)
+- electromagnetic wave carries momentum · **0.5**
 
-- electromagnetic wave moves with velocity of light in vacuum · **0.5** (also accepted: any three of the printed list; also printed: in electromagnetic wave, electric field vector, magnetic field vector and direction of propagation, all are mutually perpendicular / electromagnetic waves are transverse in nature / electromagnetic waves do not require a physical medium to propagate and can travel through a vacuum / electromagnetic waves consist of oscillating electric and magnetic fields)
+- electromagnetic wave moves with velocity of light in vacuum · **0.5**
+
+*Note from the scheme:* any three of the printed list; also printed: in electromagnetic wave, electric field vector, magnetic field vector and direction of propagation, all are mutually perpendicular / electromagnetic waves are transverse in nature / electromagnetic waves do not require a physical medium to propagate and can travel through a vacuum / electromagnetic waves consist of oscillating electric and magnetic fields
 
 **25** · Board 2025 · 55/4/1 · Q25(b) · 1.5 mark(s)
 
@@ -365,7 +379,11 @@ title: "KEY · Mock Physics 8"
 
 **31** · Board 2025 · 55/4/1 · Q31B(i-d1) · 1 mark(s)
 
-- (b) (i) Gauss's theorem is based on the inverse square dependence on distance contained in the Coulomb's law · **1** (also accepted: Alternatively (printed 1/2 + 1/2): according to Gauss's theorem oint vec(E).d vec(s) = q/eps0; E = (1/(4*pi*eps0))*q/r^2; according to Coulomb's law, force on charge q_o in this field F = (1/(4*pi*eps0))*q*q_o/r^2; therefore, Gauss's law is consistent with Coulomb's law)
+- (b) (i) Gauss's theorem is based on the inverse square dependence on distance contained in the Coulomb's law · **1**
+
+*Alternative method* · mark split as printed: **1/2 + 1/2**
+
+> according to Gauss's theorem oint $\vec{E}$.d $\vec{s}$ = q/$\varepsilon_0$; E = (1/(4$\pi\ \varepsilon_0$)) q/r$^{2}$; according to Coulomb's law, force on charge q$_{o}$ in this field F = (1/(4$\pi\ \varepsilon_0$)) q q$_{o}$/r$^{2}$; therefore, Gauss's law is consistent with Coulomb's law
 
 **31** · Board 2025 · 55/4/1 · Q31B(i-d2-I) · 1 mark(s)
 
@@ -410,9 +428,13 @@ title: "KEY · Mock Physics 8"
 
 **32** · Board 2025 · 55/4/1 · Q32B(i) · 1.5 mark(s)
 
-- (b) (i) peak value - it is the maximum value of alternating current; rms value - it is the equivalent dc current that would produce the same average power loss as alternating current · **1** (also accepted: Alternatively (no marks printed): peak value - it is the maximum value of alternating current; rms value - it is the effective value of an ac representing the equivalent dc, that would produce the same heating effect in same resistor in same time period)
+- (b) (i) peak value - it is the maximum value of alternating current; rms value - it is the equivalent dc current that would produce the same average power loss as alternating current · **1**
 
 - relation I$_{rms}$ = I$_{o}$/$\sqrt{2}$ · **0.5**
+
+*Alternative method* · mark split as printed: **no marks printed**
+
+> peak value - it is the maximum value of alternating current; rms value - it is the effective value of an ac representing the equivalent dc, that would produce the same heating effect in same resistor in same time period
 
 **32** · Board 2025 · 55/4/1 · Q32B(ii-I) · 1 mark(s)
 
