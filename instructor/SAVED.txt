@@ -1,2 +1,2 @@
-2026-12-11T06:06:37Z
-Setup 8: PDF pipeline (pandoc + xelatex) with its sample page, paper builder, and mi_gate.py with its own test (13 of 13 pass); L-19
+2026-12-11T06:10:20Z
+Setup 9: Physics Ch 1 Chapter Pack (31.7 KB, 13 ideas, based on 5 years) and Bank (76 KB); pack.py; idea map; 164 quoted uids in pack_used

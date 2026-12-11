@@ -1,0 +1,14 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,1.4,Basic Properties of Electric Charge,Charge properties,FAM-01-06 Charge properties,T-01-01,PH-01-028 PH-01-039,8
+2,1.4,Basic Properties of Electric Charge,Charge sharing on contact,FAM-01-07 Charge sharing on contact,T-01-01,PH-01-036 PH-01-037 PH-01-038,3
+3,1.5,Coulomb's Law,Coulomb force between two charges,FAM-01-08 Coulomb force between two charges,T-01-02,PH-01-040 PH-01-041 PH-01-042 PH-01-043 PH-01-044 PH-01-045 PH-01-046 PH-01-047 PH-01-096,19
+4,1.6,Forces between Multiple Charges,Coulomb's law and superposition,FAM-01-01 Coulomb's law and superposition,T-01-02 T-01-03,PH-01-002 PH-01-017 PH-01-025 PH-01-035 PH-01-048,9
+5,1.6,Forces between Multiple Charges,Point of zero net field,FAM-01-10 Point of zero net field,T-01-03 T-01-05,PH-01-049 PH-01-050 PH-01-051,4
+6,1.7,Electric Field,Electric field and field lines,FAM-01-02 Electric field and field lines,T-01-03 T-01-05 T-01-06 T-01-07,PH-01-004 PH-01-006 PH-01-020 PH-01-026 PH-01-032 PH-01-052 PH-01-055 PH-01-056 PH-01-064 PH-01-065 PH-01-066 PH-01-067,27
+7,1.7,Electric Field,Charge in a uniform field,FAM-01-11 Charge in a uniform field,T-01-05,PH-01-057 PH-01-058 PH-01-059 PH-01-060 PH-01-061 PH-01-062 PH-01-063,16
+8,1.9,Electric Flux,Electric flux,FAM-01-04 Electric flux,T-01-09 T-01-10,PH-01-011 PH-01-018 PH-01-022 PH-01-077 PH-01-078 PH-01-079 PH-01-080 PH-01-081 PH-01-082,25
+9,1.9,Electric Flux,Flux through one face of a cube,FAM-01-13 Flux through one face of a cube,T-01-09 T-01-10,PH-01-083 PH-01-084,4
+10,1.10,Electric Dipole,Electric dipole,FAM-01-03 Electric dipole,T-01-07 T-01-08,PH-01-008 PH-01-009 PH-01-019 PH-01-024 PH-01-027 PH-01-029 PH-01-030 PH-01-031 PH-01-068 PH-01-069 PH-01-070 PH-01-071 PH-01-072 PH-01-073 PH-01-074 PH-01-075 PH-01-076,37
+11,1.12,Continuous Charge Distribution,Field of a charged ring,FAM-01-09 Field of a charged ring,T-01-04,PH-01-053 PH-01-054,2
+12,1.13,Gauss's Law,Meaning of Gauss's law,FAM-01-14 Meaning of Gauss's law,T-01-10,PH-01-085 PH-01-086 PH-01-087,8
+13,1.14,Applications of Gauss's Law,Gauss's law applications,FAM-01-05 Gauss's law applications,T-01-10 T-01-11 T-01-12 T-01-13,PH-01-012 PH-01-013 PH-01-014 PH-01-015 PH-01-016 PH-01-021 PH-01-023 PH-01-033 PH-01-034 PH-01-088 PH-01-089 PH-01-090 PH-01-091 PH-01-092 PH-01-093 PH-01-094 PH-01-095,44
