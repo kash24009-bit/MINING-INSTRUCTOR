@@ -187,7 +187,11 @@ title: "KEY · Mock Physics 3"
 
 **23** · Board 2026 · 55/3/1 · Q23B(i) · 0.5 mark(s)
 
-- particle enters the magnetic field at angle 0$^\circ$ \< $\theta$ \< 90$^\circ$ · **0.5** (also accepted: Alternatively: if a component of velocity is parallel or antiparallel to the magnetic field and another component is perpendicular to the magnetic field)
+- particle enters the magnetic field at angle 0$^\circ$ \< $\theta$ \< 90$^\circ$ · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> if a component of velocity is parallel or antiparallel to the magnetic field and another component is perpendicular to the magnetic field
 
 **23** · Board 2026 · 55/3/1 · Q23B(ii) · 0.5 mark(s)
 
@@ -196,7 +200,11 @@ title: "KEY · Mock Physics 3"
 
 **24** · Board 2026 · 55/3/1 · Q24(a-i) · 0.5 mark(s)
 
-- initially the inductor opposes the change in current and gradually the current becomes steady · **0.5** (also accepted: Alternatively: inductor behaves like a conductor)
+- initially the inductor opposes the change in current and gradually the current becomes steady · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> inductor behaves like a conductor
 
 **24** · Board 2026 · 55/3/1 · Q24(a-ii) · 0.5 mark(s)
 
@@ -360,13 +368,21 @@ title: "KEY · Mock Physics 3"
 
 - brightness of the bulb decreases · **0.5**
 
-- as the iron bar is inserted, inductive reactance of the coil increases; a larger fraction of the applied AC voltage appears across the inductor, leaving less voltage across the bulb · **0.5** (also accepted: Alternatively: L' = mu_r*L, L increases, X_L = omega*L increases, current decreases)
+- as the iron bar is inserted, inductive reactance of the coil increases; a larger fraction of the applied AC voltage appears across the inductor, leaving less voltage across the bulb · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> L' = $\mu_{r}$ L, L increases, X$_{L}$ = $\omega$ L increases, current decreases
 
 **32** · Board 2026 · 55/3/1 · Q32A(i-II) · 1 mark(s)
 
 - brightness of the bulb increases · **0.5**
 
-- as the frequency of the source decreases, inductive reactance of the coil decreases; a smaller fraction of the applied AC voltage appears across the inductor, hence higher voltage appears across the bulb · **0.5** (also accepted: Alternatively: X_L = omega*L, omega decreases, X_L decreases, current increases)
+- as the frequency of the source decreases, inductive reactance of the coil decreases; a smaller fraction of the applied AC voltage appears across the inductor, hence higher voltage appears across the bulb · **0.5**
+
+*Alternative method* · the scheme prints no split for this method
+
+> X$_{L}$ = $\omega$ L, $\omega$ decreases, X$_{L}$ decreases, current increases
 
 **32** · Board 2026 · 55/3/1 · Q32A(ii-I) · 1 mark(s)
 
@@ -390,7 +406,11 @@ title: "KEY · Mock Physics 3"
 
 - Lenz's law: the polarity of induced emf is such that it tends to produce a current which opposes the change in magnetic flux that produces it · **1**
 
-- north pole of a magnet moved towards a coil: flux increases, current induced anticlockwise, the side of the coil behaves as a north pole causing repulsion; otherwise bringing the magnet towards the coil would construct a perpetual motion machine; therefore induced emf opposing the change in flux follows from the law of conservation of energy · **1** (also accepted: Alternatively: diagram of a magnet (N pole) moved towards and away from a coil with the induced current directions; Note: award full credit for this part if a student draws the diagram and explains conservation of energy)
+- north pole of a magnet moved towards a coil: flux increases, current induced anticlockwise, the side of the coil behaves as a north pole causing repulsion; otherwise bringing the magnet towards the coil would construct a perpetual motion machine; therefore induced emf opposing the change in flux follows from the law of conservation of energy · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> diagram of a magnet (N pole) moved towards and away from a coil with the induced current directions; Note: award full credit for this part if a student draws the diagram and explains conservation of energy
 
 **32** · Board 2026 · 55/3/1 · Q32B(ii-d1) · 1 mark(s)
 
@@ -407,15 +427,17 @@ title: "KEY · Mock Physics 3"
 
 **33** · Board 2026 · 55/3/1 · Q33A(i) · 3 mark(s)
 
-- ray diagram: point object O before a convex spherical surface of radius R (centre C, pole M), refracted ray from N meeting the axis at I in medium n; angles i and r; u, v, R marked · **1** (also accepted: Note: give full credit of this part if the student derives the relation by forming a virtual image)
+- ray diagram: point object O before a convex spherical surface of radius R (centre C, pole M), refracted ray from N meeting the axis at I in medium n; angles i and r; u, v, R marked · **1**
 
-- for small angles tan(NOM) = MN/MO, tan(NCM) = MN/MC, tan(NIM) = MN/MI; i = NOM + NCM = MN/MO + MN/OC (sic; MN/MC) (1) · **0.5** (also accepted: Note: give full credit of this part if the student derives the relation by forming a virtual image)
+- for small angles tan(NOM) = MN/MO, tan(NCM) = MN/MC, tan(NIM) = MN/MI; i = NOM + NCM = MN/MO + MN/OC (sic; MN/MC) (1) · **0.5**
 
-- similarly r = NCM - NIM = MN/MC - MN/MI (2) · **0.5** (also accepted: Note: give full credit of this part if the student derives the relation by forming a virtual image)
+- similarly r = NCM - NIM = MN/MC - MN/MI (2) · **0.5**
 
-- by Snell's law for small angles 1i = n r; substituting i and r from (1) and (2): 1/MO + n/MI = (n - 1)/MC (3) · **0.5** (also accepted: Note: give full credit of this part if the student derives the relation by forming a virtual image)
+- by Snell's law for small angles 1i = n r; substituting i and r from (1) and (2): 1/MO + n/MI = (n - 1)/MC (3) · **0.5**
 
-- cartesian sign convention MO = -u, MI = +v, MC = +R; substituting in (3): n/v - 1/u = (n - 1)/R · **0.5** (also accepted: Note: give full credit of this part if the student derives the relation by forming a virtual image)
+- cartesian sign convention MO = -u, MI = +v, MC = +R; substituting in (3): n/v - 1/u = (n - 1)/R · **0.5**
+
+*Note from the scheme:* Note: give full credit of this part if the student derives the relation by forming a virtual image
 
 **33** · Board 2026 · 55/3/1 · Q33A(ii) · 2 mark(s)
 
@@ -451,5 +473,9 @@ title: "KEY · Mock Physics 3"
 
 **33** · Board 2026 · 55/3/1 · Q33B(ii-III) · 1 mark(s)
 
-- fringe width decreases · **1** (also accepted: Alternatively: beta' = beta/n)
+- fringe width decreases · **1**
+
+*Alternative method* · the scheme prints no split for this method
+
+> $\beta$' = $\beta$/n
 
