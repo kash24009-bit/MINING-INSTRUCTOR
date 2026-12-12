@@ -1,2 +1,2 @@
-2026-12-12T14:17:41Z
-v19 update order of 12 Dec applied in place: INSTRUCTOR.md 12 Dec edition; MI-00 D13-D16; MI-01, MI-02, MI-03, README in line; old texts in reference/; LESSONS L-28, L-29
+2026-12-12T14:34:45Z
+Maths mock reserve rebuilt from vault B04 (2025 schemes mined): six 2025 main series, all three sets, 976 rows, 6 mocks ready
