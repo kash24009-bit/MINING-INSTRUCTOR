@@ -20,10 +20,10 @@
 | `Mock Physics.` · "make a mock paper" | **A full mock** to the 2026-27 blueprint, from the reserve only (INSTRUCTOR.md §5.6). If the reserve cannot fill it, say so with the numbers and build nothing. |
 | `Predictions Physics.` · "most likely questions of 2027 for chemistry" | **The 2027 watchlist** (INSTRUCTOR.md §6.2) and **Most likely questions** (MI-03 §8): for every high-confidence pattern, the best real PYQ, with its evidence and confidence. Probabilities, never promises. |
 | `Prediction paper Maths.` | INSTRUCTOR.md §6.2's prediction paper, titled "Prediction paper: probabilities, not promises". Normally in the last fortnight before that subject's paper; earlier only on her word. |
-| `Practice sheet Chemistry · Ch 7 · 15 questions` · "make a practice sheet" | **A practice sheet** to the Physics Daily Sheet's rules (INSTRUCTOR.md §5.3: Section A locks due, Section B practice, a KEY she can tick in five minutes, never totalled by scheme marks), in any subject, on the chapters named (else the newest taught), 10 questions unless she gives a number. |
-| `Daily test Maths.` | INSTRUCTOR.md §5.2 (at BUILD the instructor picks the subject itself; this is the manual order). |
-| `Chapter test Chemistry ch 7 · 30 marks · 70 min` | INSTRUCTOR.md §5.4. |
-| `Weekly tests.` | INSTRUCTOR.md §5.5 (normally Friday night's BUILD). |
+| `Practice sheet Chemistry · Ch 7 · 15 questions` · "make a practice sheet" | **A practice sheet** on demand, in any subject (her 4 Dec word, MI-00 D3), on the chapters named (else the newest taught), 10 questions unless she gives a number: built to the evening sheet's rules (INSTRUCTOR.md §5.3: real labelled items, a KEY of a few lines per item that she checks herself, never totalled by scheme marks). The daily morning and evening sheets are built at every BUILD without being asked. |
+| `Chapter test Chemistry ch 7 · 30 marks · 70 min` | INSTRUCTOR.md §5.5 (it opens that subject's class; notice at least two days ahead where possible). |
+| `Stretch set Physics.` | INSTRUCTOR.md §5.4 (normally Saturday night's BUILD, or a `stretch:` line asking for the next set). |
+| `Weekly tests.` | INSTRUCTOR.md §5.6 (paused while Sundays are class days; when resumed, Friday night's BUILD). |
 | `Sprint Physics · Section A` (or case-based, 5-mark, internal choice) | INSTRUCTOR.md §6.3's section sprint, when a Professor orders it. |
 | `72-hour sheet Physics.` | INSTRUCTOR.md §6.3's final sheet (most-asked lock items and question types of every chapter). |
 | `Retest exact <label>` | The identical question again (INSTRUCTOR.md §2 rule 7's one exception). |
@@ -31,10 +31,11 @@
 ## 3 · For her Professors
 | She types | The instructor does |
 |---|---|
-| `Pack Maths ch 7.` · "make the pack for physics chapter 1" | The Chapter Pack (INSTRUCTOR.md §6.1, about 30 KB, NCERT teaching order, the board lens per idea) and the Chapter Bank beside it, built by `MI-07-CHAPTER-PACKS.md` (MI-00 D10). |
+| `Pack Maths ch 7.` · "make the pack for physics chapter 1" | The Chapter Pack (INSTRUCTOR.md §6.1, about 30 KB, NCERT teaching order, the board lens per idea, two chapters ahead of teaching) and the Chapter Bank beside it, built by `MI-07-CHAPTER-PACKS.md` (MI-00 D10). |
+| `BACKCAT Physics Ch 9` with that chapter's old class documents attached | The chapter document and its printable Chapter Sheet for a chapter closed before v19 (INSTRUCTOR.md §6.6): Physics Ch 9 and 10, Chemistry Ch 6, Maths Ch 5. Never before the day's sheets are delivered. |
 | `Update pack Physics ch 1.` | The Pack rebuilt from its saved idea map with the newest mined years (MI-07 §3). |
 | `Watchlist Chemistry.` | `instructor/predictions/<subject>.md` brought up to date (INSTRUCTOR.md §6.2). |
-| `Weekly report.` | INSTRUCTOR.md §6.4 (normally Saturday night's BUILD). |
+| `Weekly report.` | INSTRUCTOR.md §6.5 (normally Saturday night's BUILD). |
 | `Model answers Physics ch 9.` · `Value points …` · `Command words.` | INSTRUCTOR.md §6.3's libraries, for one chapter or one subject. |
 | `Readiness.` | INSTRUCTOR.md §6.3's readiness per subject, computed. |
 

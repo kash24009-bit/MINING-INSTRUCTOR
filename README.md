@@ -1,8 +1,8 @@
 # The Mining Instructor · Physics 042 · Chemistry 043 · Maths 041
 
-Kashvi's Mining Instructor: in charge of her mined PYQ vaults. It builds every paper she sits (Daily Tests, Physics Daily Sheets, practice sheets, Chapter Tests, Weekly Tests, mocks, custom tests to her format), the Chapter Packs for her Professors, and the 2027 predictions, from real board questions only. It never mines papers (that stays in the subject mining repositories) and never teaches (her Professors do).
+Kashvi's Mining Instructor: in charge of her mined PYQ vaults. It builds every paper she sits (from 13 Dec 2026, Board Teacher v19: the morning and evening practice sheets every day, Chapter Tests, the weekly stretch sets for her Professors, Weekly Tests when they resume, mocks, custom tests to her format), the Chapter Packs for her Professors, the chapter documents she asks for (`BACKCAT`), and the 2027 predictions, from real questions only (INSTRUCTOR.md §2 rule 1). It never mines papers (that stays in the subject mining repositories) and never teaches (her Professors do).
 
-Her Professors' prompt is `INSTRUCTOR.md`, word for word. Her decisions of 4 Dec 2026 are in `MI-00-HER-DECISIONS.md` and win where the two differ.
+Its standing instructions are `INSTRUCTOR.md` (the 12 Dec 2026 edition: her v19 update order applied in place; every older text word for word in `reference/`). Her decisions since 4 Dec 2026 are in `MI-00-HER-DECISIONS.md` and win where the two differ.
 
 ## How she uses it
 1. Start a Claude Code session on this repository.
@@ -10,7 +10,7 @@ Her Professors' prompt is `INSTRUCTOR.md`, word for word. Her decisions of 4 Dec
 3. Then, any time, in plain words:
    - the night `PACKET` ending with `BUILD` → tomorrow's papers;
    - `Test: 30 marks · 10 MCQ, 2×5, 5×2 · Maths · Ch 5–6` → a custom test to her format;
-   - `Mock Physics.` · `Predictions Chemistry.` · `Practice sheet Maths · Ch 7` · `Pack Physics ch 1.` · `Status.` · `Where are my papers?`
+   - `Mock Physics.` · `Predictions Chemistry.` · `Practice sheet Maths · Ch 7` · `Stretch set Physics.` · `Pack Physics ch 1.` · `BACKCAT Physics Ch 9` (with the old class documents) · `Status.` · `Where are my papers?`
    Every command is in `MI-01-COMMANDS.md`.
 4. Papers arrive as PDF plus Markdown, each KEY separate, with a link per file (`papers/LATEST.md`). Her teachers may choose another place (MI-05).
 
@@ -18,7 +18,7 @@ Her Professors' prompt is `INSTRUCTOR.md`, word for word. Her decisions of 4 Dec
 | File | What it is |
 |---|---|
 | `CLAUDE.md` | Read first: "Every session: read INSTRUCTOR.md first and follow it", then what else to read |
-| `INSTRUCTOR.md` | Her Professors' prompt, word for word (4 Dec 2026) |
+| `INSTRUCTOR.md` | The standing instructions: the 12 Dec 2026 edition (v19 order applied in place; the 4 Dec text, both 7 Dec texts and the v19 order as pasted are in `reference/`) |
 | `MI-00-HER-DECISIONS.md` | Her decisions after the prompt, the authority order, and every conflict settled |
 | `MI-01-COMMANDS.md` | Everything she can type, and what each does |
 | `MI-02-DATA.md` | Where each subject's mined vault is, how it is read (corrections applied), the index columns, figures, NCERT |
