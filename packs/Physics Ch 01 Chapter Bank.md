@@ -1,6 +1,6 @@
 # Physics · Chapter 1 Electric Charges and Fields · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-11; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-12; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only.*
 
 
 ## 1. Charge properties (§1.4)
@@ -8,7 +8,7 @@
 - **Board 2026 · 55/B · Q1 (VI paper) [1]: How many protons are needed to make 1 nC charge ? — A) 1.60e+28 | B) 1.60e+10 | C) 3.1e9 | D) 6.25e9**
     - (D) **[1]**
 - **Compartment 2026 · 55/B/7 · Q1 [1]: In a printer, neutral ink droplets are passed through an electron beam and some electrons are captured by the ink droplets and become charged. The net charge on an ink droplet is found to be - 1e-12 C. The number of electrons captured by this ink droplet is : — A) 1.6e4 | B) 1e8 | C) 6.25e6 | D) 8e9**
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (C) (inferred: n = q/e = 1e-12/1.6e-19 = 6.25e6 electrons) **[1]**
 - 2025-5541-Q01: reserved for mocks: don't use
 - **Board 2025 · 55/B · Q1 (VI paper) [1]: A charge of -1 microC on a body represents — A) loss of 6.25e12 electrons by the body. | B) gain of 6.25e12 electrons by the body. | C) gain of 1.6e13 electrons by the body. | D) loss of 1.6e13 electrons by the body.**
     - (B) **[1]**
@@ -49,12 +49,14 @@
     - towards nucleus **[0.5]**
 - **Compartment 2025 · 55/S/1 · Q32B(i-d1) [1]: (b) (i) Write Coulomb's law of electrostatics in vector form.** (also in 2 other sets)
     - (i) vec(F)_21 = (1/(4*pi*eps0))*(q_1*q_2/r_21^2)*r^_21 **[1]**
-- **Compartment 2025 · 55/S/2 · Q22(d1) [0]: Write Coulomb's law in vector form.**
-    - *(no scheme lines in the vault: answer key not yet available)*
-- **Compartment 2025 · 55/S/2 · Q22(d2-i) [0]: Two point charges q_1 = 10 microC and q_2 = 20 microC are located at points (0, 0) and (3 cm, 4 cm) in x-y plane respectively. Find (i) the magnitude of the force exerted on q_2 by q_1, and**
-    - *(no scheme lines in the vault: answer key not yet available)*
-- **Compartment 2025 · 55/S/2 · Q22(d2-ii) [0]: Two point charges q_1 = 10 microC and q_2 = 20 microC are located at points (0, 0) and (3 cm, 4 cm) in x-y plane respectively. Find ... (ii) the angle that the force makes with the x-axis.**
-    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2025 · 55/S/2 · Q22(d1) [1]: Write Coulomb's law in vector form.**
+    - vec(F)_21 = (1/(4*pi*eps0))*(q_1*q_2/r_21^2)*r^_21 **[1]**
+- **Compartment 2025 · 55/S/2 · Q22(d2-i) [1]: Two point charges q_1 = 10 microC and q_2 = 20 microC are located at points (0, 0) and (3 cm, 4 cm) in x-y plane respectively. Find (i) the magnitude of the force exerted on q_2 by q_1, and**
+    - (i) r = sqrt(3^2 + 4^2) cm = 5 cm = 0.05 m; F = (1/(4*pi*eps0))*q_1*q_2/r^2 **[0.5]**
+    - F = 9e9 x 10e-6 x 20e-6/(0.05)^2 = 720 N **[0.5]**
+- **Compartment 2025 · 55/S/2 · Q22(d2-ii) [1]: Two point charges q_1 = 10 microC and q_2 = 20 microC are located at points (0, 0) and (3 cm, 4 cm) in x-y plane respectively. Find ... (ii) the angle that the force makes with the x-axis.**
+    - (ii) like charges repel: the force on q_2 acts along the line from q_1 to q_2, away from q_1, along (3 i^ + 4 j^) **[0.5]**
+    - tan(theta) = 4/3; theta = tan^-1(4/3) = 53.1 deg with the x-axis **[0.5]**
 - **Board 2024 · 55/2/3 · Q1 [1]: Coulomb force F versus (1/r^2) graphs for two pairs of point charges (q_1 and q_2) and (q_2 and q_3) are shown in the figure. The ratio of charges (q_1/q_3) is : — A) sqrt(3) | B) 1/sqrt(3) | C) 3 | D) 1/3 *(figure in the paper: ask the instructor)***
     - (D) **[1]**
 - **Board 2024 · 55/4/2 · Q2 [1]: The Coulomb force (F) versus (1/r^2) graphs for two pairs of point charges (q_1 and q_2) and (q_2 and q_3) are shown in figure. The charge q_2 is positive and has least magnitude. Then — A) q_1 > q_2 > q_3 | B) q_1 > q_3 > q_2 | C) q_3 > q_2 > q_1 | D) q_3 > q_1 > q_2 *(figure in the paper: ask the instructor)***
@@ -69,8 +71,6 @@
     - vec(F) = (1/(4*pi*eps0)) x (2q^2/(2a^2)) x (i^ + j^)/sqrt(2) = (1/(4*pi*eps0)) x (q^2/(sqrt(2) a^2)) x (i^ + j^); vec(F) = q^2/(4*sqrt(2)*pi*eps0*a^2) (i^ + j^) **[0.5]**
 - **Board 2023 · 55/2/3 · Q9 [1]: A point charge q_0 is moving along a circular path of radius a, with a point charge -Q at the centre of the circle. The kinetic energy of q_0 is — A) q_0 Q/(4*pi*eps0*a) | B) q_0 Q/(8*pi*eps0*a) | C) q_0 Q/(4*pi*eps0*a^2) | D) q_0 Q/(8*pi*eps0*a^2)**
     - (B) **[1]**
-- **Board 2023 · 55/4/1 · Q1 [1]: Two charges q_1 and q_2 are placed at the centres of two spherical conducting shells of radius r_1 and r_2 respectively. The shells are arranged such that their centres are d [ > (r_1 + r_2)] distance apart. The force on q_2 due to q_1 is : — A) (1/(4*pi*eps0)) * q_1*q_2/d^2 | B) (1/(4*pi*eps0)) * q_1*q_2/(d - r_1)^2 | C) Zero | D) (1/(4*pi*eps0)) * q_1*q_2/[d - (r_1 + r_2)]^2**
-    - (C) **[1]**
 - **Board 2023 · 55/4/3 · Q4 [1]: A particle of mass m and charge -q is moving with a uniform speed v in a circle of radius r, with another charge q at the centre of the circle. The value of r is : — A) (1/(4*pi*eps0*m))*(q/v) | B) (1/(4*pi*eps0*m))*(q/v)^2 | C) (m/(4*pi*eps0))*(q/v) | D) (m/(4*pi*eps0))*(q/v)^2**
     - (B) **[1]**
 - **Board 2023 · 55/B · Q34A(iii) (VI paper) [2]: (iii) What was initial charge on spheres S_1 and S_2 ?**
@@ -92,7 +92,7 @@
     - F_1 = F_2 = F (as charges are same); F_net = sqrt(2F^2 + 2F^2*cos(60 deg)) = sqrt(3F^2) = sqrt(3)*F **[0.5]**
     - F_net = sqrt(3)*(1/(4*pi*eps0))*(q^2/a^2) **[0.5]**
 - **Compartment 2026 · 55/B/7 · Q2 [1]: Which of the following is not correct about the electrostatic force between two charges ? — A) The magnitude of the force is directly proportional to the magnitudes of the two charges. | B) It is inversely proportional to the square of the distance between the two charges. | C) It depends on the permittivity of the medium in which the charges are placed. | D) It is inversely proportional to the distance between the two charges.**
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (D) (inferred: F = q_1*q_2/(4*pi*eps0*eps_r*r^2) is proportional to each charge, inversely proportional to the square of the distance and depends on the medium; the statement 'inversely proportional to the distance' is the incorrect one) **[1]**
 - 2025-5543-Q01: reserved for mocks: don't use
 - **Compartment 2025 · 55/S/1 · Q1 [1]: A small metallic sphere S of charge +q is placed exactly at a point midway between two-point charges A (+Q) and B (+Q) where Q >> q. If the sphere is slightly displaced towards charge A and released, then : — A) it will move further towards A | B) it will move towards B | C) it will oscillate about its original position | D) it will not move at all**
     - (C) **[1]**
@@ -130,8 +130,9 @@
 - **Board 2026 · 55/B · Q31A(a-i) (VI paper) [1]: (a) Deduce the relation between the electric field (vec(E)) at a point due to a charge Q and (i) the force vec(F) on a charge q placed at that point.**
     - electric field produced by the charge Q at a point r: vec(E)(r) = (1/(4*pi*eps0))*(Q/r^2)*r^ = (1/(4*pi*eps0))*(Q/r^3)*vec(r) **[0.5]**
     - vec(F)(r) = (1/(4*pi*eps0))*(Q*q/r^2)*r^; vec(F)(r) = q*vec(E)(r) **[0.5]**
-- **Compartment 2026 · 55/B/7 · Q22A(ii) [0]: (a) An electric dipole consists of two point charges + q and - q separated by a distance 2a. The dipole is centered at the origin and is placed along the x-axis. Obtain : (ii) the electric field at the centre of the dipole.**
-    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2026 · 55/B/7 · Q22A(ii) [1]: (a) An electric dipole consists of two point charges + q and - q separated by a distance 2a. The dipole is centered at the origin and is placed along the x-axis. Obtain : (ii) the electric field at the centre of the dipole.**
+    - (ii) at the centre each charge is at distance a: E_+q = E_-q = (1/(4*pi*eps0))*q/a^2, both directed from +q towards -q **[0.5]**
+    - E = 2*(1/(4*pi*eps0))*q/a^2 = q/(2*pi*eps0*a^2), directed from +q towards -q (opposite to the dipole moment p) **[0.5]**
 - 2025-5521-Q01: reserved for mocks: don't use
 - 2025-5521-Q08: reserved for mocks: don't use
 - 2025-5551-Q31B-ii: reserved for mocks: don't use
@@ -146,12 +147,15 @@
     - vec(E)_1 = (1/(4*pi*eps0))*(q_1/r_1p^2)*r^_1p; vec(E)_2 = (1/(4*pi*eps0))*(q_2/r_2p^2)*r^_2p and so on **[0.5]**
     - by superposition principle vec(E) = vec(E)_1 + vec(E)_2 + ... + vec(E)_n **[0.5]**
     - vec(E) = (1/(4*pi*eps0))*sum_{i=1}^{n} (q_i/r_ip^2)*r^_ip **[0.5]**
-- **Compartment 2025 · 55/S/3 · Q22(d1) [0]: Define electric field. Write its SI unit.**
-    - *(no scheme lines in the vault: answer key not yet available)*
-- **Compartment 2025 · 55/S/3 · Q22(d2-i) [0]: A point charge q = 25 microC is located at the point (0, 0) in x-y plane. Find (i) the magnitude of electric field at point (3 cm, 4 cm), and**
-    - *(no scheme lines in the vault: answer key not yet available)*
-- **Compartment 2025 · 55/S/3 · Q22(d2-ii) [0]: A point charge q = 25 microC is located at the point (0, 0) in x-y plane. Find ... (ii) the angle the field makes with the x-axis.**
-    - *(no scheme lines in the vault: answer key not yet available)*
+- **Compartment 2025 · 55/S/3 · Q22(d1) [1]: Define electric field. Write its SI unit.**
+    - electric field at a point: the force experienced by a unit positive test charge placed at that point, vec(E) = vec(F)/q_0 **[0.5]**
+    - SI unit N/C **[0.5]**
+- **Compartment 2025 · 55/S/3 · Q22(d2-i) [1]: A point charge q = 25 microC is located at the point (0, 0) in x-y plane. Find (i) the magnitude of electric field at point (3 cm, 4 cm), and**
+    - (i) r = sqrt(3^2 + 4^2) cm = 5 cm = 0.05 m; E = (1/(4*pi*eps0))*q/r^2 **[0.5]**
+    - E = 9e9 x 25e-6/(0.05)^2 = 9e7 N/C **[0.5]**
+- **Compartment 2025 · 55/S/3 · Q22(d2-ii) [1]: A point charge q = 25 microC is located at the point (0, 0) in x-y plane. Find ... (ii) the angle the field makes with the x-axis.**
+    - (ii) q is positive: the field at (3 cm, 4 cm) points away from q, along (3 i^ + 4 j^) **[0.5]**
+    - tan(theta) = 4/3; theta = tan^-1(4/3) = 53.1 deg with the x-axis **[0.5]**
 - **Board 2024 · 55/5/1 · Q17B [2]: (b) Three point charges, 1 pC each, are kept at the vertices of an equilateral triangle of side 10 cm. Find the net electric field at the centroid of triangle.** (also in 2 other sets)
     - (b) diagram: equilateral triangle ABC of side 10 cm, q_A = q_B = q_C = 1 pC at A (top), B (bottom left) and C (bottom right), centroid O; vec(E_OA) from O away from A (downwards), vec(E_OB) and vec(E_OC) from O away from B and C, their resultant vec(E_BC) upwards towards A, an angle arc at O between vec(E_OB) and vec(E_OC) **[1]**
     - q_A = q_B = q_C = 1 pC; AO = BO = CO = r; |vec(E_OA)| = |vec(E_OB)| = |vec(E_OC)|; vec(E_BC) = vec(E_OB) + vec(E_OC); E_BC = sqrt(E_OB^2 + E_OC^2 + 2*E_OB*E_OC*cos 120 deg) **[0.5]**
@@ -241,8 +245,8 @@
     - dividing (i) by (ii): phi_sphere/phi_cube = 1/(2*eps_water) = 1/160 **[1]**
 - 2026-5531-Q31B-ii-I-1: reserved for mocks: don't use
 - 2026-5531-Q31B-ii-I-2: reserved for mocks: don't use
-- **SQP 2024-25 · Q28B(a) [0]: (a) Define electric flux and write its SI unit.**
-    - *(no scheme lines in the vault: answer key not yet available)*
+- **SQP 2024-25 · Q28B(a) [1]: (a) Define electric flux and write its SI unit.**
+    - (II) (a) Definition of electric flux and its SI unit (no definition or unit printed) **[1]**
 - 2025-5521-Q31B-i-d1: reserved for mocks: don't use
 - 2025-5521-Q31B-i-d2: reserved for mocks: don't use
 - 2025-5521-Q31B-ii-d1: reserved for mocks: don't use
@@ -438,24 +442,41 @@
 - 2026-5531-Q31B-ii-II-1: reserved for mocks: don't use
 - 2026-5531-Q31B-ii-II-2: reserved for mocks: don't use
 - **Compartment 2026 · 55/7/1 · Q2 [1]: A conducting sphere of radius R has a charge Q on it. Which of the following graphs correctly represents the value of electric field E in the range 0 <= x < infinity, where x is the distance of the point from the centre of the sphere ? — A) constant from 0 to R, then falling beyond R | B) curved rise from 0 to R, then falling | C) zero from 0 to R, maximum at R, then falling | D) straight rise from 0 to R, then falling *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (C) (inferred: inside a conductor E = 0 for x < R; largest at the surface, kQ/R^2; falls as kQ/x^2 for x > R) **[1]**
 - **Compartment 2026 · 55/7/1 · Q28A [3]: (a) Two infinitely long thin straight wires AB and CD with charge densities -12 microC/m and +12 microC/m are lying parallel to y-axis at points (-1 m, 0, 0) and (1 m, 0, 0) respectively, as shown in the figure. Find the net electric field vec(E) at points P_1 (- 2m, 0, 0), O (0, 0, 0) and P_2 (2m, 0, 0). *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (a) field of a long line charge E = lambda/(2*pi*eps0*r) = 2k*lambda/r, directed away from the positive wire CD and towards the negative wire AB **[0.5]**
+    - at P_1: E_AB = 2*9e9*12e-6/1 = 2.16e5 N/C along +i^; E_CD = 2*9e9*12e-6/3 = 7.2e4 N/C along -i^ **[0.5]**
+    - vec(E)(P_1) = (2.16e5 - 7.2e4) i^ = 1.44e5 i^ N/C **[0.5]**
+    - at O: E_AB = 2.16e5 N/C along -i^; E_CD = 2.16e5 N/C along -i^ **[0.5]**
+    - vec(E)(O) = -4.32e5 i^ N/C (that is 4.32e5 N/C along -i^) **[0.5]**
+    - at P_2: E_AB = 7.2e4 N/C along -i^; E_CD = 2.16e5 N/C along +i^; vec(E)(P_2) = 1.44e5 i^ N/C **[0.5]**
 - **Compartment 2026 · 55/B/7 · Q22B [3]: (b) Using Gauss's law, derive an expression for the electric field vec(E) due to an infinitely long straight wire with uniform charge density lambda at a distance r from the wire. Mention the direction of vec(E) at that point.**
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (b) Gaussian surface: a cylinder of radius r and length l coaxial with the wire; by symmetry vec(E) is radial and of the same magnitude at every point of the curved surface **[0.5]**
+    - flux through the plane end faces is zero (vec(E) perpendicular to their normals); flux through the curved surface = E x 2*pi*r*l **[0.5]**
+    - charge enclosed q = lambda*l **[0.5]**
+    - Gauss's law: E x 2*pi*r*l = lambda*l/eps0 **[0.5]**
+    - E = lambda/(2*pi*eps0*r) **[0.5]**
+    - direction: vec(E) = (lambda/(2*pi*eps0*r)) n^, radially outward from the wire, perpendicular to it, for lambda > 0 (radially inward for lambda < 0) **[0.5]**
 - **SQP 2024-25 · Q28A [3]: State Gauss's theorem in electrostatics. Using this theorem, derive an expression for the electric field due to an infinitely long straight wire of linear charge density lambda.**
-    - *(no scheme lines in the vault: answer key not yet available)*
-- **SQP 2024-25 · Q28B(b) [0]: (b) Use Gauss's law to obtain the expression for the electric field due to a uniformly charged infinite plane sheet of charge.**
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (I) Gauss's theorem: The flux of electric field through any closed surface is 1/eps0 times the total charge enclosed by the closed surface; phi = q/eps0 (1); by definition phi = closed-integral vec(E).vec(ds) (2); from (1) and (2), phi = closed-integral vec(E).vec(ds) = q/eps0: the surface integral of electric field over a closed surface is equal to 1/eps0 times the total charge enclosed by the surface **[1]**
+    - Application of Gauss's theorem: infinitely long line charge along XX' with linear charge density lambda; point P at distance r; cylindrical Gaussian surface of radius r and length l coaxial with the line charge; figure: cylinder with E radial at P on the curved surface, ds outward on the end faces **[0.5]**
+    - phi = closed-integral vec(E).vec(ds) = integral_LCF vec(E).vec(ds) + integral_CS vec(E).vec(ds) + integral_RCF vec(E).vec(ds) **[0.5]**
+    - = integral_LCF E ds cos(90 deg) + integral_CS E ds cos(0 deg) + integral_RCF E ds cos(90 deg) **[0.5]**
+    - phi = integral_CS E ds cos(0 deg) = E.2*pi*r*l (1); the charge enclosed by the Gaussian surface is q = lambda*l (2); using Gauss's theorem E(2*pi*r*l) = lambda*l/eps0 => E = lambda/(2*pi*eps0*r) **[0.5]**
+- **SQP 2024-25 · Q28B(b) [2]: (b) Use Gauss's law to obtain the expression for the electric field due to a uniformly charged infinite plane sheet of charge.**
+    - (b) Electric field due to an infinite plane sheet of charge: infinite thin plane sheet of positive charge, uniform surface charge density sigma; P where E is to be found; cylindrical Gaussian surface of length 2r containing P; figure: sheet sigma with the cylinder through it, r on each side, E and dA along the axis at the end face at P, E parallel to the curved surface **[0.5]**
+    - phi = closed-integral vec(E).vec(dA) = integral_RCF vec(E).vec(dA) + integral_LCF vec(E).vec(dA) + integral_CS vec(E).vec(dA) **[0.5]**
+    - = integral_RCF E dA cos(0 deg) + integral_LCF E dA cos(0 deg) + integral_CS E dA cos(90 deg) **[0.5]**
+    - = EA + EA + 0; phi = 2EA (1), A the area of cross-section of each circular face (LCF and RCF); total charge enclosed by the Gaussian cylinder = sigma*A (2); using Gauss's theorem 2EA = sigma*A/eps0, E = sigma/(2*eps0) **[0.5]**
 - 2025-5511-Q31B-i: reserved for mocks: don't use
 - 2025-5541-Q31B-i-d2-I: reserved for mocks: don't use
 - 2025-5541-Q31B-i-d2-II: reserved for mocks: don't use
 - 2025-5551-Q28B: reserved for mocks: don't use
 - 2025-5561-Q33A-ii-I: reserved for mocks: don't use
 - **Compartment 2025 · 55/S/2 · Q9 [1]: The electric field due to an infinitely long, straight, uniformly and positively charged wire at a point at distance r from the wire is : — A) proportional to 1/r and is directed outward | B) proportional to 1/r^2 and is directed outward | C) proportional to 1/r and is directed inward | D) proportional to 1/r^2 and is directed inward**
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (A) (inferred: Gauss law on a coaxial cylinder: E*2*pi*r*l = lambda*l/eps0, E = lambda/(2*pi*eps0*r), proportional to 1/r, radially outward for lambda > 0) **[1]**
 - **Compartment 2025 · 55/S/3 · Q9 [1]: The electric field due to a uniformly and negatively charged thin spherical shell at a point outside the shell at a distance r from its centre is : — A) proportional to 1/r and is directed outward | B) proportional to 1/r and is directed inward | C) proportional to 1/r^2 and is directed outward | D) proportional to 1/r^2 and is directed inward**
-    - *(no scheme lines in the vault: answer key not yet available)*
+    - (D) (inferred: Gauss law on a concentric sphere of radius r: E*4*pi*r^2 = q/eps0, E = q/(4*pi*eps0*r^2), proportional to 1/r^2, radially inward for q < 0) **[1]**
 - **Board 2024 · 55/1/2 · Q2 [1]: A charged sphere of radius r has surface charge density sigma. The electric field on its surface is E. If the radius of the sphere is doubled, keeping charge density the same, the ratio of the electric field on the old sphere to that on the new sphere will be : — A) 1 | B) 1/2 | C) 1/4 | D) 4**
     - (A) **[1]**
 - **Board 2024 · 55/2/1 · Q31B(i-d2) [2]: (b) (i) ... Apply this to obtain the electric field vec(E) at a point near a uniformly charged infinite plane sheet.** (also in 2 other sets)

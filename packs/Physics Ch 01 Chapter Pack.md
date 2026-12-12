@@ -1,6 +1,6 @@
 # Physics · Chapter 1 Electric Charges and Fields · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-11; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7).*
+*Built by the Mining Instructor on 2026-12-12; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7).*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.
 
@@ -11,18 +11,18 @@
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
 | 2022 | 15 | 0.0 | 0.0 | 0.0 |
-| 2023 | 15 | 2.2 | 3.4 | 1.0 |
+| 2023 | 15 | 2.1 | 3.4 | 1.0 |
 | 2024 | 15 | 1.3 | 0.8 | 4.4 |
 | 2025 | 18 | 0.7 | 0.7 | 3.7 |
 | 2026 | 15 | 0.5 | 1.6 | 0.8 |
 
 *A year with 0.0 throughout did not examine this chapter: the 2022 board papers were Term 2, half the syllabus.*
 
-**In all:** asked 141 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 69 of 93 papers, 178 marks in all (each question counted once). Visually-impaired papers only: 52 more.
+**In all:** asked 140 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 69 of 93 papers, 183 marks in all (each question counted once). Visually-impaired papers only: 52 more.
 
-**Most-asked question types:** numerical 48, MCQ 44, derivation / show that 23, define or state 9, explain or give reason 7, graph 3.
+**Most-asked question types:** numerical 48, MCQ 43, derivation / show that 22, define or state 9, explain or give reason 8, graph 3.
 
-**Most-asked ideas:** Gauss's law applications (37); Electric dipole (24); Electric flux (22); Electric field and field lines (20); Coulomb force between two charges (13); Coulomb's law and superposition (5).
+**Most-asked ideas:** Gauss's law applications (37); Electric dipole (24); Electric flux (22); Electric field and field lines (20); Coulomb force between two charges (12); Coulomb's law and superposition (5).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -66,15 +66,15 @@
 
 ### 3. Coulomb force between two charges
 
-1. **Weight:** asked 13 times in 3 of 5 mined years (2023, 2024, 2025), in 13 of 93 papers, 12 marks in all (each question counted once); VI papers only: 5; sample papers: 1.
-2. **The board's words:** "state ... and write it in vector form, for two charges" (1), "find the force exerted by a on b, in terms of i^ and j^" (1), "the kinetic energy of q_0 is" (1), "the force on q_2 due to q_1 is" (1).
+1. **Weight:** asked 12 times in 3 of 5 mined years (2023, 2024, 2025), in 12 of 93 papers, 14 marks in all (each question counted once); VI papers only: 5; sample papers: 1.
+2. **The board's words:** "state ... and write it in vector form, for two charges" (1), "find the force exerted by a on b, in terms of i^ and j^" (1), "the kinetic energy of q_0 is" (1), "the value of r is" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Find the Coulomb force between two point charges with its direction: F = (1/(4*pi*eps0))*q_1*q_2/r^2 (1/2); substitution (1/2); magnitude with unit (1/2); direction, for example towards the nucleus or along i^ + j^ (1/2)
     - State Coulomb's law and write it in vector form: statement: force proportional to the product of the charges and inversely to the square of the distance (1); vec(F_12) = (1/(4*pi*eps0))*(q_1*q_2/r_12^2)*r^_12 (1)
 4. **Twists** (each form, simplest first, one real example):
     - define or state (3): Compartment 2025 · 55/S/1 · Q32B(i-d1) [1]: (b) (i) Write Coulomb's law of electrostatics in vector form.
-    - MCQ (8): Board 2024 · 55/2/3 · Q1 [1]: Coulomb force F versus (1/r^2) graphs for two pairs of point charges (q_1 and q_2) and ... *(figure in the paper: ask the instructor)*
-    - numerical (3): Board 2023 · 55/1/1 · Q31A(iii) [2]: (iii) Two charges A (charge q) and B (charge 2q) are located at points (0, 0) and (a, a) ...
+    - numerical (3): Compartment 2025 · 55/S/2 · Q22(d2-i) [1]: Two point charges q_1 = 10 microC and q_2 = 20 microC are located at points (0, 0) and (3 ...
+    - MCQ (7): Board 2024 · 55/2/3 · Q1 [1]: Coulomb force F versus (1/r^2) graphs for two pairs of point charges (q_1 and q_2) and ... *(figure in the paper: ask the instructor)*
 5. **Traps:** The 2025C-55BS-Q17 scheme prints q_1*q_1 for q_1*q_2 (sic); the component method gets full credit (2023-5511-Q31A-iii).
 6. **Not asked in:** 2022, 2026.
 7. **Model question:** Compartment 2025 · 55/S/1 · Q32B(i-d1) [1]: (b) (i) Write Coulomb's law of electrostatics in vector form.
@@ -123,17 +123,17 @@
 
 ### 6. Electric field and field lines
 
-1. **Weight:** asked 20 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 25 of 93 papers, 24 marks in all (each question counted once); VI papers only: 7.
+1. **Weight:** asked 20 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 25 of 93 papers, 27 marks in all (each question counted once); VI papers only: 7.
 2. **The board's words:** "obtain the magnitude and direction of the net electric field" (1), "from the same charged object the electric field of ..." (1), "the distance of the point at which the field is vec(e)/4 ..." (1), "which one of the following is not a scalar quantity" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Find the electric field at a point due to several charges: E = (1/(4*pi*eps0))*q/r^2 for each charge (1/2); substitute for each charge (1/2); vector sum of the fields with their directions (1/2); direction of the net field stated (1/2)
     - Find the net field of several point charges at a point (MCQ): 1 mark for the option; E = kq/r^2 for each charge, away from positive and towards negative charges; vector sum
 4. **Twists** (each form, simplest first, one real example):
+    - numerical (8): Compartment 2025 · 55/S/3 · Q22(d2-i) [1]: A point charge q = 25 microC is located at the point (0, 0) in x-y plane. Find (i) the ...
     - MCQ (8): Board 2023 · 55/2/1 · Q1 [1]: The magnitude of the electric field due to a point charge object at a distance of 4.0 m ...
+    - define or state (1): Compartment 2025 · 55/S/3 · Q22(d1) [1]: Define electric field. Write its SI unit.
     - draw a diagram (2): Compartment 2025 · 55/S/1 · Q32A(ii-I) [1]: (a) (ii) Draw the pattern of electric field lines due to : (I) positively charged ...
-    - numerical (8): Board 2024 · 55/5/1 · Q17B [2]: (b) Three point charges, 1 pC each, are kept at the vertices of an equilateral triangle ...
     - derivation / show that (1): Compartment 2025 · 55/S/1 · Q32B(i-d2) [2]: (b) (i) ... Apply it to determine the electric field at a point due to a system of point ...
-    - define or state (1): Compartment 2025 · 55/S/3 · Q22(d1) [0]: Define electric field. Write its SI unit.
 5. **Traps:** Leaving out the direction of the net field loses its half mark (2026 55/5/3 Q25(b)) · The 2024C-55BS-Q31A-i-d1 scheme prints change for charge (sic); accepted alternative unit V/m · Writing magnitudes only, without the ....
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2025 · 55/S/1 · Q32B(i-d2) [2]: (b) (i) ... Apply it to determine the electric field at a point due to a system of point charges.
@@ -262,8 +262,7 @@
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Use Gauss's law to judge the flux through a closed surface (MCQ): 1 mark for the correct option (only the key is printed); rests on phi = q_enclosed/eps0, independent of the ...
 4. **Twists** (each form, simplest first, one real example):
-    - explain or give reason (3): Board 2023 · 55/1/1 · Q31A(ii)
-    - derivation / show that (1): every example is reserved for mocks
+    - explain or give reason (4): Board 2023 · 55/1/1 · Q31A(ii)
     - MCQ (3): SQP 2026-27 · Q1
 5. **Traps:** none recorded by the schemes for this idea yet.
 6. **Not asked in:** 2022, 2024, 2026.
@@ -289,12 +288,8 @@
     - define or state (1): Board 2024 · 55/2/1 · Q31B(i-d1) [1]: (b) (i) State Gauss's Law in electrostatics.
 5. **Traps:** The direction of E is asked for and must be stated (2026 compartment 55/B/7 Q22(b)) · The 2023-5521-Q31A-iii scheme prints K = = e*lambda/(4*pi*eps0) (sic) and labels the part (ii) · No figure of the Gaussian cylinder ....
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2024 · 55/4/1 · Q32B(i) [3]: (b) (i) Using Gauss's law, show that the electric field vec(E) at a point due to a uniformly charged infinite plane sheet is given by vec(E) = (sigma/(2*eps0)) n^ where symbols have their usual meanings.
-    - (i) figure: plane sheet of surface charge density sigma in the y-z plane; a Gaussian box through it along the x axis with end faces 1 and 2 at distance x on each side; E outward from the sheet at both ends **[1]**
-    - closed integral of vec(E).vec(ds) = integral over 1 of vec(E).vec(ds) + integral over 2 of vec(E).vec(ds) = 2EA **[0.5]**
-    - From Gauss's law closed integral of vec(E).vec(ds) = q/eps0 **[0.5]**
-    - 2EA = sigma*A/eps0; E = sigma/(2*eps0) **[0.5]**
-    - Vectorially vec(E) = (sigma/(2*eps0)) n^; Electric field is normally outward of the sheet. **[0.5]**
+7. **Model question:** Compartment 2025 · 55/S/2 · Q9 [1]: The electric field due to an infinitely long, straight, uniformly and positively charged wire at a point at distance r from the wire is : — A) proportional to 1/r and is directed outward | B) proportional to 1/r^2 and is directed outward | C) proportional to 1/r and is directed inward | D) proportional to 1/r^2 and is directed inward
+    - (A) (inferred: Gauss law on a coaxial cylinder: E*2*pi*r*l = lambda*l/eps0, E = lambda/(2*pi*eps0*r), proportional to 1/r, radially outward for lambda > 0) **[1]**
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
 9. **Star lines:** NCERT not held yet. 10. **Case passages on it:** Board 2023 · 55/4/1 · Q34(a).
 11. **Twin lineup:** Board 2024 · 55/3/1 · Q31B(i-i): charge +Q on a thin conducting spherical shell of radius R; point ... | Board 2024 · 55/5/1 · Q31B(i-i): thin spherical shell of radius R with uniform surface charge density ...
@@ -304,9 +299,9 @@
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
 - **§1.4** MCQ: Board 2024 · 55/4/1 · Q2.
-- **§1.5** define or state: Compartment 2025 · 55/S/1 · Q32B(i-d1); MCQ: Board 2023 · 55/2/3 · Q9; numerical: Board 2023 · 55/1/1 · Q31A(iii).
+- **§1.5** define or state: Compartment 2025 · 55/S/1 · Q32B(i-d1); MCQ: Board 2023 · 55/2/3 · Q9; numerical: Compartment 2025 · 55/S/2 · Q22(d2-i).
 - **§1.6** explain or give reason: Board 2023 · 55/2/1 · Q31B(i-1); MCQ: Compartment 2025 · 55/S/1 · Q1; numerical: Compartment 2025 · 55/S/1 · Q32B(ii).
-- **§1.7** define or state: Compartment 2025 · 55/S/3 · Q22(d1); draw a diagram: Compartment 2025 · 55/S/1 · Q32A(ii-I); derivation / show that: Compartment 2025 · 55/S/1 · Q32B(i-d2); MCQ: Board 2024 · 55/2/1 · Q1; numerical: Board 2024 · 55/5/1 · Q17B.
+- **§1.7** define or state: Compartment 2025 · 55/S/3 · Q22(d1); draw a diagram: Compartment 2025 · 55/S/1 · Q32A(ii-I); derivation / show that: Compartment 2025 · 55/S/1 · Q32B(i-d2); MCQ: Board 2024 · 55/2/1 · Q1; numerical: Compartment 2025 · 55/S/3 · Q22(d2-i).
 - **§1.9** define or state: Compartment 2025 · 55/S/1 · Q22(d1); derivation / show that: Compartment 2025 · 55/S/1 · Q22(d2); MCQ: Board 2023 · 55/5/2 · Q1; numerical: Board 2025 · 55/7/3 · Q23(b); predict a change: Compartment 2025 · 55/S/1 · Q22(d3).
 - **§1.10** explain or give reason: Board 2023 · 55/5/2 · Q22(i); derivation / show that: Board 2023 · 55/1/1 · Q31B(i); graph: Board 2023 · 55/5/2 · Q22(d1); MCQ: Compartment 2024 · 55/S/1 · Q29(i); numerical: Board 2025 · 55/7/1 · Q31B(ii); predict a change: Board 2023 · 55/1/1 · Q31B(ii).
 - **§1.12** MCQ: Board 2024 · 55/1/1 · Q1.
@@ -328,16 +323,16 @@
 - State Gauss's law in electrostatics · define or state · 1×
 - Show a charged conductor's field is twice a thin sheet's · derivation / show that · 1×
 - Draw the area vector of an element of a closed surface · draw a diagram · 1×
-- Relate Gauss's law to the inverse square law · derivation / show that · 1×
 - Use a cube's symmetry to find the flux through one face · derivation / show that · 1×
+- Derive the net field of a system of point charges · derivation / show that · 1×
 
 ## MCQ and assertion-reason patterns
 
-- MCQs asked: 44; assertion-reason: 1 with keys (C) 1.
-- Choosing a field that rises or stays constant inside the conductor (2026 compartment 55/7/1 Q2)
+- MCQs asked: 43; assertion-reason: 1 with keys (C) 1.
+- Wrong direction for a negative charge's field, or a stray factor in the magnitude (2026 55/5/2 Q6; 55/5/3 Q9)
 - Inverting the ratio to 1/2 (2026 55/3/2 Q4; 55/B Q29(ii))
 - Keeping the attraction, or forgetting the changed distance (2026 55/5/1 Q1)
-- Wrong direction for a negative charge's field, or a stray factor in the magnitude (2026 55/5/2 Q6; 55/5/3 Q9)
+- Choosing a field that rises or stays constant inside the conductor (2026 compartment 55/7/1 Q2)
 - Multiplying by e instead of dividing, or slipping the power of ten (2026 55/B Q1)
 - Options that square x, q or E_0 (2026 55/3/1 Q1)
 
@@ -345,7 +340,7 @@
 
 - Forces between multiple charges; superposition principle: 1 derivation question.
 - Electric dipole; field due to a dipole: 6 derivation questions.
-- Gauss's theorem (statement): 2 derivation questions.
+- Gauss's theorem (statement): 1 derivation question.
 - Gauss's law: field of an infinitely long straight wire: 2 derivation questions.
 - Gauss's law: field of a uniformly charged infinite plane sheet: 6 derivation questions.
 - Gauss's law: field of a uniformly charged thin spherical shell (inside and outside): 6 derivation questions.
@@ -354,11 +349,11 @@
 
 | Type | Asked | By marks |
 |---|---|---|
-| numerical | 48 | 0.5 m × 7, 1 m × 9, 1.5 m × 2, 2 m × 22, 2.5 m × 1, 3 m × 3, part marks not printed × 4 |
-| MCQ | 44 | 1 m × 44 |
-| derivation / show that | 23 | 0.5 m × 2, 1 m × 5, 1.5 m × 2, 2 m × 11, 3 m × 3 |
-| define or state | 9 | 1 m × 5, 1.5 m × 1, 2 m × 1, part marks not printed × 2 |
-| explain or give reason | 7 | 0.5 m × 2, 1 m × 4, part marks not printed × 1 |
+| numerical | 48 | 0.5 m × 7, 1 m × 13, 1.5 m × 2, 2 m × 22, 2.5 m × 1, 3 m × 3 |
+| MCQ | 43 | 1 m × 43 |
+| derivation / show that | 22 | 0.5 m × 2, 1 m × 4, 1.5 m × 2, 2 m × 11, 3 m × 3 |
+| define or state | 9 | 1 m × 7, 1.5 m × 1, 2 m × 1 |
+| explain or give reason | 8 | 0.5 m × 2, 1 m × 5, part marks not printed × 1 |
 | graph | 3 | 1 m × 3 |
 | draw a diagram | 3 | 1 m × 3 |
 | predict a change | 2 | 1 m × 2 |
