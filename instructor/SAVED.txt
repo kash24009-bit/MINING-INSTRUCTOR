@@ -1,2 +1,2 @@
-2026-12-11T15:03:21Z
-STATUS: new vaults (PHY B13, MAT B03, CHE B02), Chemistry reserve and mocks, tests ordered, container tools; LESSONS L-25 to L-27
+2026-12-12T14:17:41Z
+v19 update order of 12 Dec applied in place: INSTRUCTOR.md 12 Dec edition; MI-00 D13-D16; MI-01, MI-02, MI-03, README in line; old texts in reference/; LESSONS L-28, L-29

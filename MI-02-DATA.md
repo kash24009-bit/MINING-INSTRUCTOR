@@ -50,5 +50,7 @@ A question with `has_figure = y` is served only with its figure (INSTRUCTOR.md �
 ## 6 · NCERT, Exemplar, CFPQ
 Not mined and not in any repository on 4 Dec 2026. An item from them is used only from a PDF she supplies: its page read once, the item copied from the page image with its exact label (`NCERT Exercise 3.4`, `NCERT p. 212 (2026-27 printing)`, `Exemplar 9.14`, `CFPQ Physics · Ch 9 · Q4`), and saved to `instructor/ledgers/ncert.csv` so it is never read twice. Never from memory.
 
+The same rule holds, from 12 Dec 2026 (v19), for the olympiad first-round papers (NSEP, NSEC, IOQM) and the JEE Main and Advanced papers the stretch set may use (INSTRUCTOR.md §5.4), each item saved to `ncert.csv` with its exact label (e.g. `NSEP 2024 · Q12`, `JEE Main 2025 · <date and shift> · Q61`, `JEE Advanced 2024 · Paper 2 · Q7`), and for her old class documents sent with `BACKCAT` (INSTRUCTOR.md §6.6), each read once, her mistakes copied with the document's name. On 12 Dec 2026 none of these books or papers (NCERT, Exemplar, CFPQ, olympiad, JEE) is in any of her repositories.
+
 ## 7 · What the instructor never does with the data
 Never writes to a mining repository or a vault; never re-mines a paper; never applies one subject's numbers to another; never uses a row whose paper is quarantined (the miner's `validate` lists them) until the miner clears it; never serves a question whose scheme lines are TRANSFERRED or INFERRED without saying so in the KEY.
