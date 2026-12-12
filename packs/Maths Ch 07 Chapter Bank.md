@@ -1,16 +1,23 @@
 # Maths · Chapter 7 Integrals · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-11; based on 2 mined years, 2025, 2026). Reserved questions are listed by uid only.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-12; based on 2 mined years, 2025, 2026). Reserved questions are listed by uid only.*
 
 
 ## 1. Integration as the reverse of differentiation: simplify, then use standard forms (§7.2)
 
 - **Board 2026 · 65/B · Q8 (VI paper) [1]: int (cos 2x)/(sin^2 x cos^2 x) dx is equal to : — A) cot x + tan x + C | B) -cot x + sec x + C | C) -cot x + tan x + C | D) -(tan x + cot x) + C**
     - (D) **[1]**
+- 2025-6512-Q03: reserved for mocks: don't use
+- 2025-6522-Q03: reserved for mocks: don't use
 - 2025-6541-Q14: reserved for mocks: don't use
+- 2025-6543-Q14: reserved for mocks: don't use
 - 2025-6551-Q11: reserved for mocks: don't use
+- 2025-6552-Q11: reserved for mocks: don't use
+- 2025-6553-Q11: reserved for mocks: don't use
 - 2025-6561-Q10: reserved for mocks: don't use
 - 2025-6571-Q12: reserved for mocks: don't use
+- **Compartment 2025 · 65/S/1 · Q11 [1]: If d/dx f(x) = 3x^2 - 3/x^4 such that f(1) = 0, then f(x) is : — A) 6x + 12/x^5 | B) x^4 - 1/x^3 + 2 | C) x^3 + 1/x^3 - 2 | D) x^3 + 1/x^3 + 2** (also in 2 other sets)
+    - (C) **[1]**
 
 ## 2. Substitution t = g(x) (§7.3)
 
@@ -32,8 +39,38 @@
     - Let sec(3x + 2) = t => 3 sec(3x + 2) tan(3x + 2) dx = dt **[0.5]**
     - So int sec^3 (3x + 2) tan(3x + 2) dx = (1/3) int t^2 dt **[0.5]**
     - = (1/9) t^3 + C = (1/9) sec^3 (3x + 2) + C **[1]**
+- 2025-6542-Q34B: reserved for mocks: don't use
+- 2025-6543-Q26: reserved for mocks: don't use
+- **Board 2025 · 65/B · Q11 (VI paper) [1]: int (2x^3)/(4 + x^8) dx is equal to — A) (1/4) tan^-1 ((x^4)/2) + C | B) (1/2) tan^-1 ((x^4)/2) + C | C) (1/4) tan^-1 ((x^4)/4) + C | D) (1/4) tan^-1 x^4 + C**
+    - (A) **[1]**
+- **Compartment 2025 · 65/B/S · Q27A [3]: (a) Find : int sin^3 x . cos^4 x dx**
+    - int sin^3 x cos^4 x dx = int (1 - cos^2 x) cos^4 x sin x dx **[0.5]**
+    - = -int (1 - t^2) t^4 dt (putting cos x = t) = -int (t^4 - t^6) dt = int (t^6 - t^4) dt **[1]**
+    - = t^7/7 - t^5/5 + C **[1]**
+    - = (1/7) cos^7 x - (1/5) cos^5 x + C **[0.5]**
+- **Compartment 2025 · 65/S/1 · Q10 [1]: int (3 cos sqrt(x))/sqrt(x) dx is equal to : — A) -6 sin sqrt(x) + C | B) -6 cos sqrt(x) + C | C) 6 cos sqrt(x) + C | D) 6 sin sqrt(x) + C**
+    - (D) **[1]**
+- **Compartment 2025 · 65/S/2 · Q12 [1]: int (tan^2 sqrt(x))/sqrt(x) dx is equal to : — A) sec sqrt(x) + C | B) 2 sqrt(x) tan x - x + C | C) 2 (tan sqrt(x) - sqrt(x)) + C | D) 2 tan sqrt(x) - x + C**
+    - (C) **[1]**
+- **Compartment 2025 · 65/S/3 · Q13 [1]: int (cot sqrt(x))/sqrt(x) dx is equal to : — A) log sin sqrt(x) + C | B) (log sin sqrt(x))/(2 sqrt(x)) + C | C) 2 log sin sqrt(x) + C | D) (log sin sqrt(x))/sqrt(x) + C**
+    - (C) **[1]**
 
-## 3. Substitutions with e^x and 2^x (§7.3)
+## 3. Simplify with a trig identity first, then integrate (§7.3)
+
+- **Board 2026 · 65/2/2 · Q1 [1]: int dx/(1 + cos x) is equal to — A) (1/2) tan(x/2) + C | B) (-1/2) cot(x/2) + C | C) -cot(x/2) + C | D) tan(x/2) + C**
+    - (D) **[1]**
+- **Board 2026 · 65/2/3 · Q12 [1]: int dx/(sec x + tan x) is equal to — A) log |sec x + tan x| + C | B) log |sec x - tan x| + C | C) log |1 + cos x| + C | D) log |1 + sin x| + C**
+    - (D) **[1]**
+- **Board 2026 · 65/5/1 · Q10 [1]: int 1/sqrt(1 + cos 2x) dx is equal to : — A) log cos x + C | B) (1/sqrt(2)) log |sec x + tan x| + C | C) (1/sqrt(2)) log |sec x - tan x| + C | D) log sin 2x + C**
+    - (B) **[1]**
+- **Board 2026 · 65/5/2 · Q10 [1]: int sqrt((1 - cos 2x)/(1 + cos 2x)) dx is equal to : — A) log |sec^2 x| + C | B) log |cos x| + C | C) log |1 + cos 2x| + C | D) log |sec x| + C**
+    - (D) **[1]**
+- **Board 2026 · 65/5/3 · Q10 [1]: int sqrt((1 + cos x)/(1 - cos x)) dx is equal to : — A) 2 log |sin (x/2)| + C | B) (1/2) log |sin 2x| + C | C) log |1 - cos 2x| + C | D) log |1 + cos 2x| + C**
+    - (A) **[1]**
+- 2025-6512-Q30A: reserved for mocks: don't use
+- 2025-6542-Q28: reserved for mocks: don't use
+
+## 4. Substitutions with e^x and 2^x (§7.3)
 
 - **SQP 2026-27 · Q12 [1]: If int 1/(1 + e^(2x)) dx = x - P log(1 + e^(2x)) + C, then 'P' is equal to — A) -1/2 | B) -1/3 | C) 1/3 | D) 1/2**
     - (D) **[1]**
@@ -47,19 +84,6 @@
 - **Board 2026 · 65/3/2 · Q3 [1]: int dx/sqrt(e^(-2x) - 1) is equal to — A) sin^-1 e^-x + C | B) log|e^-x + sqrt(e^(-2x) - 1)| + C | C) sin^-1 e^x + C | D) log|e^-x - sqrt(e^(-2x) - 1)| + C**
     - (C) **[1]**
 - 2025-6511-Q10: reserved for mocks: don't use
-
-## 4. Simplify with a trig identity first, then integrate (§7.3)
-
-- **Board 2026 · 65/2/2 · Q1 [1]: int dx/(1 + cos x) is equal to — A) (1/2) tan(x/2) + C | B) (-1/2) cot(x/2) + C | C) -cot(x/2) + C | D) tan(x/2) + C**
-    - (D) **[1]**
-- **Board 2026 · 65/2/3 · Q12 [1]: int dx/(sec x + tan x) is equal to — A) log |sec x + tan x| + C | B) log |sec x - tan x| + C | C) log |1 + cos x| + C | D) log |1 + sin x| + C**
-    - (D) **[1]**
-- **Board 2026 · 65/5/1 · Q10 [1]: int 1/sqrt(1 + cos 2x) dx is equal to : — A) log cos x + C | B) (1/sqrt(2)) log |sec x + tan x| + C | C) (1/sqrt(2)) log |sec x - tan x| + C | D) log sin 2x + C**
-    - (B) **[1]**
-- **Board 2026 · 65/5/2 · Q10 [1]: int sqrt((1 - cos 2x)/(1 + cos 2x)) dx is equal to : — A) log |sec^2 x| + C | B) log |cos x| + C | C) log |1 + cos 2x| + C | D) log |sec x| + C**
-    - (D) **[1]**
-- **Board 2026 · 65/5/3 · Q10 [1]: int sqrt((1 + cos x)/(1 - cos x)) dx is equal to : — A) 2 log |sin (x/2)| + C | B) (1/2) log |sin 2x| + C | C) log |1 - cos 2x| + C | D) log |1 + cos 2x| + C**
-    - (A) **[1]**
 
 ## 5. Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…) (§7.4)
 
@@ -107,7 +131,13 @@
     - = sin^-1 ((t + 2)/3) + C **[1]**
     - = sin^-1 ((e^x + 2)/3) + C **[0.5]**
 - 2025-6521-Q31: reserved for mocks: don't use
+- 2025-6523-Q33: reserved for mocks: don't use
 - 2025-6571-Q14: reserved for mocks: don't use
+- 2025-6572-Q14: reserved for mocks: don't use
+- **Compartment 2025 · 65/S/1 · Q27A [3]: (a) Find : int sqrt(4x^2 - 4x + 10) dx** (also in 1 other set)
+    - I = int sqrt(4x^2 - 4x + 10) dx = int sqrt((2x - 1)^2 + (3)^2) dx **[1]**
+    - = (1/2)[((2x - 1)/2) sqrt(4x^2 - 4x + 10) + (9/2) log |(2x - 1) + sqrt(4x^2 - 4x + 10)|] + C (printed 1+1 in one cell; this row the first term, ((2x - 1)/2) sqrt(4x^2 - 4x + 10)) **[1]**
+    - = (1/2)[((2x - 1)/2) sqrt(4x^2 - 4x + 10) + (9/2) log |(2x - 1) + sqrt(4x^2 - 4x + 10)|] + C (printed 1+1 in one cell; this row the second term, (9/2) log |(2x - 1) + sqrt(4x^2 - 4x + 10)|) **[1]**
 
 ## 6. Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c) (§7.4)
 
@@ -119,6 +149,9 @@
     - = (1/2) log|x^2 + 4x + 5| + tan^-1(x + 2) + c **[1]**
 - **Board 2026 · 65/B · Q9 (VI paper) [1]: int dx/(x^2 + 6x + 10) is equal to : — A) x tan^-1 (x + 3) + C | B) tan^-1 (x + 3) + C | C) (1/3) tan^-1 (x + 3) + C | D) tan^-1 x + C**
     - (B) **[1]**
+- 2025-6573-Q14: reserved for mocks: don't use
+- **Compartment 2025 · 65/B/S · Q10 [1]: int 1/(9x^2 + 6x + 10) dx is equal to : — A) (1/3) tan^-1 (3x + 1) + C | B) (1/9) tan^-1 (3x + 1) + C | C) tan^-1 ((3x + 1)/3) + C | D) (1/9) tan^-1 ((3x + 1)/3) + C**
+    - (D) **[1]**
 
 ## 7. Partial fractions with linear and quadratic factors (§7.5)
 
@@ -130,8 +163,20 @@
     - Let I = int 2/((1 - x)(1 + x^2)) dx; Let 2/((1 - x)(1 + x^2)) = A/(1 - x) + (Bx + C)/(1 + x^2) **[0.5]**
     - For getting A = B = C = 1 **[1]**
     - so, I = int 1/(1 - x) dx + (1/2) int 2x/(1 + x^2) dx + int 1/(1 + x^2) dx; I = -log|1 - x| + (1/2) log(1 + x^2) + tan^-1 x + c **[1.5]**
+- 2025-6513-Q27A: reserved for mocks: don't use
 - 2025-6521-Q33: reserved for mocks: don't use
+- 2025-6522-Q33: reserved for mocks: don't use
 - 2025-6561-Q32A: reserved for mocks: don't use
+- 2025-6572-Q32A: reserved for mocks: don't use
+- 2025-6573-Q32A: reserved for mocks: don't use
+- **Board 2025 · 65/B · Q27A (VI paper) [3]: (a) Find : int (x^2 - x + 1)/((x - 1)(x^2 + 1)) dx**
+    - (a) Let (x^2 - x + 1)/((x - 1)(x^2 + 1)) = A/(x - 1) + (Bx + C)/(x^2 + 1) **[0.5]**
+    - Getting A = 1/2, B = 1/2, C = -1/2 **[1]**
+    - (1/2) int 1/(x - 1) dx + (1/2) int x/(x^2 + 1) dx - (1/2) int 1/(x^2 + 1) dx = (1/2) log|x - 1| + (1/4) log|x^2 + 1| - (1/2) tan^-1 x + C **[1.5]**
+- **Compartment 2025 · 65/S/2 · Q26B [3]: (b) Find : int dx/((x + 2)(x^2 + 1))**
+    - Let 1/((x + 2)(x^2 + 1)) = A/(x + 2) + (Bx + C)/(x^2 + 1) = (1/5)/(x + 2) + (-x)/(5(x^2 + 1)) + (2/5)/(x^2 + 1) (printed ½ + 1 in one cell; this row the ½) **[0.5]**
+    - Let 1/((x + 2)(x^2 + 1)) = A/(x + 2) + (Bx + C)/(x^2 + 1) = (1/5)/(x + 2) + (-x)/(5(x^2 + 1)) + (2/5)/(x^2 + 1) (printed ½ + 1 in one cell; this row the 1) **[1]**
+    - I = (1/5) log|x+2| - (1/10) log (x^2 + 1) + (2/5) tan^-1 x + C **[1.5]**
 
 ## 8. Two quadratic factors: put t = x² (§7.5)
 
@@ -154,6 +199,7 @@
     - int cos x/((2 + sin x)(4 + sin x)) dx = int 1/((2 + t)(4 + t)) dt = (1/2) int (1/(2 + t) - 1/(4 + t)) dt = (1/2) log |(2 + t)/(4 + t)| + c **[1.5]**
     - = (1/2) log |(2 + sin x)/(4 + sin x)| + c **[0.5]**
 - 2025-6541-Q34A: reserved for mocks: don't use
+- 2025-6543-Q34B: reserved for mocks: don't use
 
 ## 10. By parts with an inverse trig or log function (ILATE) (§7.6)
 
@@ -182,6 +228,7 @@
     - (A) **[1]**
 - **Compartment 2026 · 65/7/2 · Q13 [1]: int [sin (log x) + cos (log x)] dx is equal to : — A) -cos (log x) + C | B) 1/(cos x) + 1/(sin x) + C | C) sin (log x) + C | D) x sin (log x) + C**
     - (D) **[1]**
+- 2025-6513-Q33: reserved for mocks: don't use
 
 ## 11. The form ∫ e^x [f(x) + f′(x)] dx (§7.6)
 
@@ -191,8 +238,12 @@
     - I (Say) = int (x - 4)/(x - 2)^3 e^x dx = int (1/(x - 2)^2 - 2/(x - 2)^3) e^x dx **[1]**
     - Let f(x) = 1/(x - 2)^2 => f'(x) = -2/(x - 2)^3 **[0.5]**
     - Thus, I = e^x 1/(x - 2)^2 + c **[0.5]**
+- 2025-6513-Q03: reserved for mocks: don't use
 - 2025-6541-Q28: reserved for mocks: don't use
+- 2025-6542-Q14: reserved for mocks: don't use
 - 2025-6561-Q11: reserved for mocks: don't use
+- **Board 2025 · 65/B · Q12 (VI paper) [1]: int e^x . x/((1 + x)^2) dx is equal to — A) e^x . x/(1 + x) + C | B) e^x . 1/(1 + x) + C | C) e^x . 1/x + C | D) e^x . 1/((1 + x)^2) + C**
+    - (B) **[1]**
 
 ## 12. Split and integrate (x ± sin x)/(1 ± cos x) (§7.6)
 
@@ -202,6 +253,7 @@
     - = -(x/2).2 cot (x/2) - (1/2) int -2 cot (x/2) dx - int cot (x/2) dx **[1]**
     - = -x cot (x/2) + C **[0.5]**
 - 2025-6511-Q28A: reserved for mocks: don't use
+- 2025-6523-Q22: reserved for mocks: don't use
 
 ## 13. The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x) (§7.7)
 
@@ -234,11 +286,25 @@
     - 2I = pi int_0^pi (sec^2 x - sec x tan x) dx = pi (tan x - sec x)_0^pi **[1]**
     - therefore I = pi **[0.5]**
 - 2025-6511-Q28B: reserved for mocks: don't use
+- 2025-6512-Q30B: reserved for mocks: don't use
 - 2025-6521-Q22: reserved for mocks: don't use
+- 2025-6522-Q22: reserved for mocks: don't use
+- 2025-6522-Q31: reserved for mocks: don't use
 - 2025-6541-Q34B: reserved for mocks: don't use
+- 2025-6542-Q34A: reserved for mocks: don't use
 - 2025-6551-Q12: reserved for mocks: don't use
+- 2025-6552-Q12: reserved for mocks: don't use
+- 2025-6553-Q12: reserved for mocks: don't use
 - 2025-6561-Q32B: reserved for mocks: don't use
 - 2025-6571-Q32B: reserved for mocks: don't use
+- 2025-6572-Q32B: reserved for mocks: don't use
+- 2025-6573-Q32B: reserved for mocks: don't use
+- **Compartment 2025 · 65/S/1 · Q27B [3]: (b) Evaluate : int_0^pi (x sin x)/(1 + cos^2 x) dx** (also in 1 other set)
+    - I = int_0^pi (x sin x)/(1 + cos^2 x) dx ...(i) = int_0^pi ((pi - x) sin (pi - x))/(1 + cos^2 (pi - x)) dx; I = int_0^pi ((pi - x) sin x)/(1 + cos^2 x) dx ...(ii) **[0.5]**
+    - Adding (i) and (ii): 2I = int_0^pi (pi sin x)/(1 + cos^2 x) dx **[0.5]**
+    - => I = (pi/2) int_0^pi (sin x)/(1 + cos^2 x) dx; Put cos x = t => -sin x dx = dt (½ printed between these two lines) **[0.5]**
+    - I = -(pi/2) int_1^-1 dt/(1 + t^2) **[0.5]**
+    - = pi [tan^-1 t]_0^1 = pi^2/4 **[1]**
 
 ## 14. Definite integrals with |x − a|: split the interval at each corner (§7.7)
 
@@ -262,7 +328,21 @@
     - = [x^2/2 - x]_1^3 + [2x - x^2/2]_1^2 + [x^2/2 - 2x]_2^3 + [3x - x^2/2]_1^3 **[1]**
     - = 2 + 1/2 + 1/2 + 2 = 5 **[0.5]**
 - 2025-6511-Q03: reserved for mocks: don't use
+- 2025-6513-Q27B: reserved for mocks: don't use
+- 2025-6543-Q34A: reserved for mocks: don't use
 - 2025-6551-Q27B: reserved for mocks: don't use
+- **Board 2025 · 65/B · Q27B (VI paper) [3]: (b) Evaluate : int_1^4 (|x| + |3 - x|) dx**
+    - (b) int_1^4 (|x| + |3 - x|) dx = int_1^4 |x| dx + int_1^4 |3 - x| dx = int_1^4 x dx + int_1^3 (3 - x) dx - int_3^4 (3 - x) dx **[1.5]**
+    - = (1/2)[x^2]_1^4 + [3x - x^2/2]_1^3 - [3x - x^2/2]_3^4 **[1]**
+    - = 15/2 + 2 + 1/2 = 10 **[0.5]**
+- **Compartment 2025 · 65/B/S · Q27B [3]: (b) Evaluate : int_-2^1 |x^3 - x| dx**
+    - |x^3 - x| = |x(x - 1)(x + 1)| = {-(x^3 - x), if -2 < x < -1; x^3 - x, if -1 < x < 0; -(x^3 - x), if 0 < x < 1}; int_-2^1 |x^3 - x| dx = int_-2^-1 (x - x^3) dx + int_-1^0 (x^3 - x) dx + int_0^1 (x - x^3) dx **[1]**
+    - = [x^2/2 - x^4/4]_-2^-1 + [x^4/4 - x^2/2]_-1^0 + [x^2/2 - x^4/4]_0^1 **[1]**
+    - = [(1/2 - 1/4) - (2 - 4)] + [0 - (1/4 - 1/2)] + [(1/2 - 1/4) - 0] = 9/4 + 1/4 + 1/4 = 11/4 **[1]**
+- **Compartment 2025 · 65/S/2 · Q26A [3]: (a) Evaluate : I = int_2^4 (|x - 2| + |x - 3| + |x - 4|) dx**
+    - Let I = int_2^4 (|x - 2| + |x - 3| + |x - 4|) dx = int_2^3 (x - 2 + 3 - x + 4 - x) dx + int_3^4 (x - 2 + x - 3 + 4 - x) dx **[1]**
+    - = int_2^3 (5 - x) dx + int_3^4 (x - 1) dx = (-(5 - x)^2/2)_2^3 + ((x - 1)^2/2)_3^4 (the 1 printed between these two lines) **[1]**
+    - = 5 **[1]**
 
 ## 15. Odd and even functions over a symmetric interval (−a to a) (§7.7)
 
@@ -291,7 +371,12 @@
 
 - 2025-6521-Q03: reserved for mocks: don't use
 
-## 17. Evaluate with the fundamental theorem, often to find k or a (§7.8)
+## 17. Evaluate a definite integral, then use its properties (§7.7)
+
+- **Compartment 2025 · 65/B/S · Q11 [1]: The value of int_-2^2 sin^5 x cos x dx is : — A) 64/3 | B) 0 | C) 2 sin^6 2 | D) sin^6 (-2) - sin^6 2**
+    - (B) **[1]**
+
+## 18. Evaluate with the fundamental theorem, often to find k or a (§7.8)
 
 - **Board 2026 · 65/2/1 · Q9 [1]: If int_0^(2a) 1/(1 + 4x^2) dx = pi/6, then the value of a is — A) sqrt(3)/4 | B) sqrt(3)/2 | C) sqrt(3) | D) 2*sqrt(3)**
     - (A) **[1]**
@@ -305,4 +390,6 @@
     - (B) **[1]**
 - **Compartment 2026 · 65/7/1 · Q12 [1]: If int_0^1 (9x^2 - 4x - 2k) dx = 0, then the value of 'k' is : — A) 1 | B) 0 | C) 1/2 | D) -1/2** (also in 2 other sets)
     - (C) **[1]**
+- 2025-6523-Q03: reserved for mocks: don't use
+- 2025-6523-Q31: reserved for mocks: don't use
 - 2025-6541-Q15: reserved for mocks: don't use
