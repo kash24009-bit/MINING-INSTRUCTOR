@@ -72,9 +72,19 @@ class Chapter:
                 return sec, g['family'].split(' ', 1)[1] if ' ' in g['family'] else g['family'], g['family']
         sec = self.secmap.get(r['topic_id'], ('?', 'other'))
         text = r['stem'] + ' ' + r['options']
-        for ru in self.rules:
-            if ru['topic_id'] == r['topic_id'] and re.search(ru['keywords'], text, re.I):
-                return sec, ru['idea'], ru['idea']
+        hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and re.search(ru['keywords'], text, re.I)), None)
+        if (hit is None or hit['keywords'] == '.') and 'drawn' in r['stem']:
+            # the stem is a drawn scheme the vault cannot write out: read the scheme's own lines for its reaction
+            # (only for a row the stem alone would put in a catch-all, so no row placed by its stem moves; 12 Dec 2026)
+            st, _ = v.scheme(r)
+            if not st:
+                st, _ = v.scheme(v.by[f])
+            stext = ' '.join(s['step_text'] for s in st)
+            alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.'
+                        and re.search(ru['keywords'], stext, re.I)), None)
+            hit = alt or hit
+        if hit:
+            return sec, hit['idea'], hit['idea']
         tn = v.syl.get(r['topic_id'], {}).get('topic', 'other')
         return sec, 'Other questions on ' + tn[0].lower() + tn[1:], 'other:' + r['topic_id']
 
@@ -145,11 +155,11 @@ def build(sub, ch, nrich=None, nfull=None):
         sqp = [f for f in fs if all(kind(c) == 'SQP' for c in C.copies(f))]
         return reg, vio, ys, ps, mk, sqp
 
-    def base(reg, ys, ps, mk):
+    def base(reg, ys, ps, mk, once=False):   # once: say how questions are counted (the header says it for every idea)
         if not reg:
             return f"not asked in the mined board years ({', '.join(years)})"
         return (f"asked {len(reg)} time{'s' * (len(reg) != 1)} in {len(ys)} of {len(years)} mined years "
-                f"({', '.join(ys)}), in {len(ps)} of {npapers} papers, {fmt(mk)} marks in all (each question counted once)")
+                f"({', '.join(ys)}), in {len(ps)} of {npapers} papers, {fmt(mk)} mark{'s' * (mk != 1)} in all" + (' (each question counted once)' if once else ''))
 
     def usable(f):
         return not C.reserved(f) and not v.deleted(v.by[f])
@@ -178,7 +188,7 @@ def build(sub, ch, nrich=None, nfull=None):
         if len(ys) >= 3 and recent:
             return 'high', f"asked in {len(ys)} of {len(years)} years, including {', '.join(recent)}"
         if len(ys) >= 2 or (recent and len(reg) >= 2):
-            return 'medium', f"asked in {len(ys)} of {len(years)} years ({', '.join(ys)}), {len(reg)} questions"
+            return 'medium', f"asked in {len(ys)} of {len(years)} years, {len(reg)} questions"   # the years are in point 1
         if reg:
             return 'low', f"asked {len(reg)} time{'s' * (len(reg) != 1)}, only in {', '.join(ys)}"
         return 'low', 'not asked in the mined board years'
@@ -217,13 +227,15 @@ def build(sub, ch, nrich=None, nfull=None):
         L.append(f"| {y} | {n} | {a:.1f} | {b:.1f} | {c:.1f} |")
     if sub == 'PHY' and any(a + b + c == 0 for n, a, b, c in W.values()):
         L.append("\n*A year with 0.0 throughout did not examine this chapter: the 2022 board papers were Term 2, half the syllabus.*")
-    L.append(f"\n**In all:** {base(allreg, allys, allps, allmk)}." + (f" Visually-impaired papers only: {len(allvio)} more." if allvio else ''))
+    L.append(f"\n**In all:** {base(allreg, allys, allps, allmk, once=True)}." + (f" Visually-impaired papers only: {len(allvio)} more." if allvio else ''))
     L.append("\n**Most-asked question types:** " + ', '.join(f"{TYPE.get(t, t)} {n}" for t, n in tc.most_common(6)) + '.')
     L.append("\n**Most-asked ideas:** " + '; '.join(f"{k[3]} ({len(stats(ideas[k])[0])})" for k in rank[:6]) + '.')
     L.append("\n**Not asked in the mined years:** " + ('; '.join(f"{t['topic']} ({t['topic_id']})" for t in unasked) or 'every syllabus topic of the chapter has been asked') + '.')
     if deleted:
         L.append(f"\n**Deleted-syllabus questions** (counted apart, never taught): {len(deleted)}.")
     L.append("\n**NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).")
+    if sub != 'PHY':
+        L.append(f"\n**Value points:** until the pattern phase gives {NAMES[sub]} its value-point skeletons, an idea's value points are its model question's scheme lines, word for word: printed under point 7 for the most-asked ideas, and in the Bank for the rest.")
     if resv:
         L.append(f"\n**Reserved for mocks: don't use:** {len(resv)} questions of this chapter in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
     else:
@@ -266,7 +278,7 @@ def build(sub, ch, nrich=None, nfull=None):
             for c, _ in codes.most_common(2 if k in rich else 1):
                 L.append(f"    - {v.reg[c]['name']}: {short(v.reg[c]['skeleton'], 200 if k in rich else 110)}")
         else:
-            L.append("3. **Value points:** the model question's scheme lines below (pattern skeletons come when the pattern phase runs for " + NAMES[sub] + ").")
+            L.append("3. **Value points:** " + ("the model question's scheme lines (point 7)." if k in rich else "in the Bank, with the model question."))
         tw = collections.defaultdict(list)
         for f in reg + sqp:
             tw[v.by[f]['q_type']].append(f)
@@ -274,7 +286,7 @@ def build(sub, ch, nrich=None, nfull=None):
         for t, l in sorted(tw.items(), key=lambda x: min(v.marks(C.show(f)) or 9 for f in x[1])):
             ex = [f for f in l if usable(f)]
             ex.sort(key=lambda f: (v.marks(C.show(f)) or 9, -int(C.show(f)['year'])))
-            L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ((quote(ex[0], full=False, n=90) if k in rich else (used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0])))) if ex else 'every example is reserved for mocks'))
+            L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ((quote(ex[0], full=False, n=70) if k in rich else (used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0])))) if ex else 'all reserved for mocks'))
         traps = [v.reg[c]['traps'] for c in codes if v.reg[c].get('traps')]
         traps = [t for t in traps if not t.startswith('No trap printed')]
         L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none recorded by the schemes for this idea yet') + '.')
@@ -307,7 +319,9 @@ def build(sub, ch, nrich=None, nfull=None):
                 tw2.append(f)
         twins = tw2[:3 if k in rich else 2]
         if len(twins) >= 2:
-            L.append("11. **Twin lineup:** " + ' | '.join(f"{label(C.show(f))}: {short(C.show(f)['givens'] or C.show(f)['stem'], 70)}" for f in twins))
+            mq = cand[0] if cand else None   # the model question is already quoted under point 7: its label only
+            L.append("11. **Twin lineup:** " + ' | '.join(f"{label(C.show(f))} (the model question)" if f == mq else
+                                                          f"{label(C.show(f))}: {short(C.show(f)['givens'] or C.show(f)['stem'], 70 if k in rich else 55)}" for f in twins))
             used.update(C.show(f)['instance_id'] for f in twins)
         L.append('')
 
@@ -352,10 +366,13 @@ def build(sub, ch, nrich=None, nfull=None):
     for t in [t for t in dict.fromkeys(mt) if not t.startswith('No trap printed')][:6]:
         L.append(f"- {short(t, 200)}")
     L.append("\n## Derivations and their syllabus limits\n")
+    nlim = len(L)
     for t in syl:
         if t['limitation'] or any(C.show(f)['q_type'] == 'DRV' and v.by[f]['topic_id'] == t['topic_id'] for f in allreg):
             nd = sum(1 for f in allreg if C.show(f)['q_type'] == 'DRV' and v.by[f]['topic_id'] == t['topic_id'])
             L.append(f"- {t['topic']}: {nd} derivation question{'s' * (nd != 1)}" + (f"; syllabus: {t['limitation']}" if t['limitation'] else '') + '.')
+    if len(L) == nlim:
+        L.append("- No derivation asked in the mined board years, and the syllabus sets no limit on this chapter's topics.")
     L.append("\n## Question types and their marks\n")
     L.append("| Type | Asked | By marks |\n|---|---|---|")
     for t, n in tc.most_common():
@@ -413,7 +430,7 @@ def gate(sub, ch, pk, used, C):
     lines = [l for l in txt.splitlines() if re.match(r'1\. \*\*Weight', l)]
     out.append(('every count carries its base', all('of ' in l or 'not asked' in l for l in lines), ''))
     kb = len(txt.encode()) / 1024
-    out.append((f'size {kb:.1f} KB (about 30 KB or less)', kb <= 32, ''))
+    out.append((f'size {kb:.1f} KB (about 30 KB; up to 34 KB only to keep the most-asked ideas\' value points, MI-07 §4)', kb <= 34, ''))
     for n, ok, m in out:
         print(('PASS ' if ok else 'FAIL ') + n + (': ' + m if m else ''))
     return all(ok for _, ok, _ in out), kb
@@ -428,7 +445,7 @@ if __name__ == '__main__':
     for nrich, nfull in tries:
         open(pul, 'w').write(before)
         pk, bk, used, C = build(sub, ch, nrich, nfull)
-        if os.path.getsize(pk) / 1024 <= 32:
+        if os.path.getsize(pk) / 1024 <= 34:   # MI-07 §4: keep the value points, trim repetition first, say the size (L-31)
             break
     print(f'full model questions: {nrich} ideas; full entries: {nfull or "all"}')
     ok, kb = gate(sub, ch, pk, used, C)
