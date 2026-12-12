@@ -9,7 +9,7 @@ Branch she reads from: `claude/duet-instructor` (this session's branch; boot car
 ## What the vaults hold (computed)
 <!-- INVENTORY START (computed by instructor/tools/status.py) -->
 ### Physics
-Vault read: `PHY-VAULT-B13-20261211-1356-34845r.json` on branch `claude/duet-physics` of `kash24009-bit/pyq-physics-minning-instructions-updated` (loaded 2026-12-11T15:02:57Z). 6978 question rows, 7559 scheme lines.
+Vault read: `PHY-VAULT-B13-20261212-0639-34845r.json` on branch `claude/duet-physics` of `kash24009-bit/pyq-physics-minning-instructions-updated` (loaded 2026-12-12T14:33:41Z). 6978 question rows, 7559 scheme lines.
 - **2022:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/6/1, 55/6/2, 55/6/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B/5, 55/B/6); scheme lines on 2 of 2; the sample paper for 2021-22 (with its marking scheme)
 - **2023:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/C/1, 55/C/2, 55/C/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B, 55/B); scheme lines on 2 of 2
 - **2024:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/S/1, 55/S/2, 55/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B, 55/B/S); scheme lines on 2 of 2; the sample paper for 2023-24 (with its marking scheme)
@@ -21,21 +21,21 @@ Vault read: `PHY-VAULT-B13-20261211-1356-34845r.json` on branch `claude/duet-phy
 - Rows that need a figure: 750. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 
 ### Maths
-Vault read: `MAT-VAULT-B03-20261211-0818-9961r.json` on branch `claude/duet-maths` of `kash24009-bit/MATHS-MINING-INSTRUCTIONS` (loaded 2026-12-11T14:53:58Z). 2390 question rows, 1467 scheme lines.
-- **2025:** main: 6 series, 18 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3, 65/6/1, 65/6/2, 65/6/3, 65/7/1, 65/7/2, 65/7/3); scheme lines on 0 of 18; compartment: 1 series, 3 papers (65/S/1, 65/S/2, 65/S/3); scheme lines on 0 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/S); scheme lines on 0 of 2
+Vault read: `MAT-VAULT-B04-20261212-1107-14117r.json` on branch `claude/project-thread-4j3hlx` of `kash24009-bit/MATHS-MINING-INSTRUCTIONS` (loaded 2026-12-12T14:33:42Z). 2390 question rows, 2947 scheme lines.
+- **2025:** main: 6 series, 18 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3, 65/6/1, 65/6/2, 65/6/3, 65/7/1, 65/7/2, 65/7/3); scheme lines on 18 of 18; compartment: 1 series, 3 papers (65/S/1, 65/S/2, 65/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/S); scheme lines on 2 of 2
 - **2026:** main: 5 series, 15 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/3/1, 65/3/2, 65/3/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (65/7/1, 65/7/2, 65/7/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/7); scheme lines on 2 of 2
 - **2027:** the sample paper for 2026-27 (with its marking scheme)
 - Board years held (main or compartment): 2 (2025, 2026). Years closed by the pattern phase: none.
-- Pattern codes (VERIFIED) on 58 of 2390 rows. Rows missing a field: none
+- Pattern codes (VERIFIED) on 2109 of 2390 rows. Rows missing a field: none
 - Rows that need a figure: 326. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 
 ### Chemistry
-Vault read: `CHE-VAULT-B02-20261211-1405-8027r.json` on branch `claude/duet-chemistry-a1` of `kash24009-bit/CHEMISTRY-MINING-INSTRUCTIONS` (loaded 2026-12-11T14:45:26Z). 3388 question rows, 2643 scheme lines.
+Vault read: `CHE-VAULT-B04-20261212-0747-12141r.json` on branch `claude/duet-chemistry-a1` of `kash24009-bit/CHEMISTRY-MINING-INSTRUCTIONS` (loaded 2026-12-12T14:33:43Z). 3388 question rows, 2643 scheme lines.
 - **2025:** main: 6 series, 18 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3, 56/6/1, 56/6/2, 56/6/3, 56/7/1, 56/7/2, 56/7/3); scheme lines on 18 of 18; compartment: 1 series, 3 papers (56/S/1, 56/S/2, 56/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/S); scheme lines on 2 of 2
 - **2026:** main: 5 series, 15 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/3/1, 56/3/2, 56/3/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (56/7/1, 56/7/2, 56/7/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/7); scheme lines on 2 of 2
 - **2027:** the sample paper for 2026-27 (with its marking scheme)
 - Board years held (main or compartment): 2 (2025, 2026). Years closed by the pattern phase: none.
-- Pattern codes (VERIFIED) on 0 of 3388 rows. Rows missing a field: none
+- Pattern codes (VERIFIED) on 3380 of 3388 rows. Rows missing a field: none
 - Rows that need a figure: 196. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 <!-- INVENTORY END -->
 

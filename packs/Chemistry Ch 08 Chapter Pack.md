@@ -23,7 +23,7 @@
 
 **NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).
 
-**Value points:** until the pattern phase gives Chemistry its value-point skeletons, an idea's value points are its model question's scheme lines, word for word: printed under point 7 for the most-asked ideas, and in the Bank for the rest.
+**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
 
 **Reserved for mocks: don't use:** 185 questions of this chapter in 2025 56/1, 2025 56/2, 2025 56/4, 2025 56/5, 2025 56/6, 2025 56/7 (every set of those series); the Bank lists each by uid.
 
@@ -34,7 +34,8 @@
 
 1. **Weight:** asked 1 time in 1 of 2 mined years (2025), in 3 of 39 papers, 1 mark in all.
 2. **The board's words:** "give iupac name of" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write IUPAC names of carbonyl compounds and acids: IUPAC name of the compound (1)
 4. **Twists** (each form, simplest first, one real example):
     - structure (1): all reserved for mocks
 5. **Traps:** none recorded by the schemes for this idea yet.
@@ -49,29 +50,27 @@
 ### 2. From acyl chlorides and nitriles: Rosenmund, (CH3)2Cd, Stephen, DIBAL-H, Grignard on a nitrile
 
 1. **Weight:** asked 13 times in 2 of 2 mined years (2025, 2026), in 24 of 39 papers, 17 marks in all; VI papers only: 4.
-2. **The board's words:** "complete the following reactions by writing the structure ..." (2), "how do you convert the following ?" (2), "complete each synthesis by giving missing starting ..." (1), "how can acetaldehyde be prepared from acetyl chloride ?" (1).
-3. **Value points:** the model question's scheme lines (point 7).
+2. **The board's words:** "complete the following reactions by writing the structure ..." (2), "how do you convert the following ?" (2).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write the Rosenmund reduction of an acyl chloride to an aldehyde: equation acyl chloride to aldehyde with H2 and Pd-BaSO4 on the arrow (1); or the statement that an acid ...
 4. **Twists** (each form, simplest first, one real example):
-    - reaction / product (6): Board 2026 · 56/4/1 · Q23(a) [1]: What happens when : (a) Propanenitrile is treated with phenyl ...
-    - conversion (4): Board 2026 · 56/1/1 · Q31B(iv) [1]: Answer the following questions : (iv) Write the name of the reagent ...
-    - named reaction (1): Board 2026 · 56/2/1 · Q27(a) [1]: Write the reaction involved in (a) Rosenmund's reduction
-    - structure (2): Board 2026 · 56/3/1 · Q28 [3]: An organic compound (A) with molecular formula C3H5N on reaction with ...
-5. **Traps:** CH3COCl or (CH3CO)2O accepted (2025-5621-Q31B-e) · statement or equation accepted (2026C-56B7-Q27-b) · any other suitable method accepted (2026-5621-Q31A-a-ii).
+    - reaction / product (6): Board 2026 · 56/4/1 · Q23(a)
+    - conversion (4): Board 2026 · 56/1/1 · Q31B(iv)
+    - named reaction (1): Board 2026 · 56/2/1 · Q27(a)
+    - structure (2): Board 2026 · 56/3/1 · Q28
+5. **Traps:** CH3COCl or (CH3CO)2O accepted (2025-5621-Q31B-e) · statement or equation accepted (2026C-56B7-Q27-b) · any other ....
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/3/1 · Q28 [3]: An organic compound (A) with molecular formula C3H5N on reaction with C6H5MgBr followed by hydrolysis, gives a compound (B). Compound (B) forms an orange-red precipitate with 2,4-DNP reagent and does not give iodoform test. It neither reduces Tollens' or Fehling's reagent nor does it decolourise bromine water. On drastic oxidation with chromic acid it gives a carboxylic acid (C) having molecular formula C7H6O2. Identify the compounds (A), (B) and (C). Write the reactions of compound (A) with C6H5MgBr followed by hydrolysis to give compound (B).
-    - A = CH3CH2CN **[1]**
-    - B = C6H5-CO-CH2-CH3 (drawn: C6H5C(=O)-CH2-CH3) (the 0.5 is printed a little above this line) **[0.5]**
-    - C = C6H5COOH **[0.5]**
-    - CH3-CH2-CN + C6H5MgBr -[H2O, H^+]-> CH3CH2-C(=O)-C6H5 (drawn: benzene ring below the C=O carbon) (pasted picture; the 1 is printed beside the drawn product) **[1]**
+7. **Model question:** Board 2026 · 56/3/1 · Q28 [3]: An organic compound (A) with molecular formula C3H5N on reaction with C6H5MgBr followed by hydrolysis, gives a compound ... (scheme lines in the Bank)
 8. **2027 watch:** medium (asked in 2 of 2 years, 13 questions).
 9. **Star lines:** NCERT not held yet.
-11. **Twin lineup:** Board 2026 · 56/3/1 · Q28 (the model question) | Board 2026 · 56/1/1 · Q31B(iv): Answer the following questions : (iv) Write the name of the reagent ... | Board 2026 · 56/2/1 · Q27(a): Write the reaction involved in (a) Rosenmund's reduction
+11. **Twin lineup:** Board 2026 · 56/3/1 · Q28 (the model question) | Board 2026 · 56/1/1 · Q31B(iv): Answer the following questions : (iv) Write the name ...
 
 ### 3. From toluene and side chains: Etard and chromium(VI) oxidation
 
 1. **Weight:** asked 8 times in 2 of 2 mined years (2025, 2026), in 19 of 39 papers, 10 marks in all; sample papers: 1.
 2. **The board's words:** "explain the following reactions and write chemical equation ..." (1), "identify a, b and c in the following reactions :" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write the Etard reaction of toluene with chromyl chloride: equation toluene with CrO2Cl2 to the chromium complex, then hydrolysis to benzaldehyde (1)
 4. **Twists** (each form, simplest first, one real example):
     - named reaction (4): SQP 2026-27 · Q24(II)
     - structure (2): Board 2026 · 56/1/1 · Q31B(v)
@@ -88,7 +87,8 @@
 
 1. **Weight:** asked 4 times in 2 of 2 mined years (2025, 2026), in 12 of 39 papers, 4 marks in all.
 2. **The board's words:** "complete each synthesis by giving missing starting ..." (2), "ch3ch2oh can be converted to ch3cho by :" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Identify the alkene that gives stated carbonyl compounds on ozonolysis: structure of the alkene (1); structures of the carbonyl products where asked (1 each)
 4. **Twists** (each form, simplest first, one real example):
     - reaction / product (2): all reserved for mocks
     - MCQ (1): all reserved for mocks
@@ -103,7 +103,8 @@
 
 1. **Weight:** asked 4 times in 2 of 2 mined years (2025, 2026), in 10 of 39 papers, 4 marks in all.
 2. **The board's words:** "carry out the following conversions :" (1), "how will you bring about the following conversions :" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Convert benzene to m-nitroacetophenone by acylation then nitration: benzene with CH3COCl and anhydrous AlCl3 to acetophenone, then conc. HNO3 and conc. H2SO4 to the meta nitro ...
 4. **Twists** (each form, simplest first, one real example):
     - conversion (4): Board 2026 · 56/4/1 · Q32A(i-II)
 5. **Traps:** CH3COCl or (CH3CO)2O accepted (2025-5621-Q31B-e) · any other suitable method accepted (2026-5621-Q31A-a-iii).
@@ -120,7 +121,8 @@
 
 1. **Weight:** asked 2 times in 2 of 2 mined years (2025, 2026), in 6 of 39 papers, 2 marks in all; VI papers only: 1.
 2. **The board's words:** "arrange the following compounds in the increasing order of ..." (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Arrange compounds in order of boiling points: the correct order of the given compounds (1)
 4. **Twists** (each form, simplest first, one real example):
     - assertion-reason (1): all reserved for mocks
     - arrange in order (1): Board 2026 · 56/2/1 · Q31B(b-ii)
@@ -137,7 +139,9 @@
 
 1. **Weight:** asked 29 times in 2 of 2 mined years (2025, 2026), in 35 of 39 papers, 30 marks in all; VI papers only: 7; sample papers: 4.
 2. **The board's words:** "give plausible explanation for each of the following :" (5), "complete each synthesis by giving missing starting ..." (3), "arrange the following compounds in increasing order of ..." (3), "account for the following" (3).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write the product of a carbonyl compound with an ammonia derivative: structure of the product (1)
+    - Arrange carbonyl compounds by reactivity towards nucleophiles: the correct order of the given compounds (1)
 4. **Twists** (each form, simplest first, one real example):
     - explain or give reason (14): SQP 2026-27 · Q31A(I-a) [1]: Account for the following a. The pH should be around 3.5 during the ...
     - conversion (3): Board 2026 · 56/4/1 · Q32A(i-I) [1]: (a) (i) How will you bring about the following conversions : (I) ...
@@ -156,7 +160,9 @@
 
 1. **Weight:** asked 18 times in 2 of 2 mined years (2025, 2026), in 36 of 39 papers, 19.5 marks in all; VI papers only: 9; sample papers: 1.
 2. **The board's words:** "carry out the following conversions :" (2), "explain the following reactions and write chemical equation ..." (1), "write the structures of a, b and c in the following ..." (1), "which of the following aldehydes will undergo cannizzaro ..." (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write aldol and cross aldol condensation products: definition: a carbonyl compound with alpha hydrogen in dilute alkali gives a beta hydroxy aldehyde or ketone (1); equation of an example with dil. NaOH (1)
+    - Write the Cannizzaro reaction and predict its products: equation: two molecules of the aldehyde with conc. alkali give the alcohol and the carboxylate salt (1)
 4. **Twists** (each form, simplest first, one real example):
     - conversion (3): all reserved for mocks
     - named reaction (3): SQP 2026-27 · Q24(I) [1]: Identify each name reaction and complete the missing reactant/ ...
@@ -179,7 +185,9 @@
 
 1. **Weight:** asked 22 times in 2 of 2 mined years (2025, 2026), in 36 of 39 papers, 30 marks in all; VI papers only: 5; sample papers: 1.
 2. **The board's words:** "give chemical tests to distinguish between the following ..." (3), "give a simple chemical test to distinguish between the ..." (2), "draw structures for (x) if it :" (2), "identify the compounds a, b and c." (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Distinguish compounds by the iodoform test: test named with the result for each compound: yellow precipitate of iodoform (1)
+    - Distinguish an aldehyde from a ketone or phenol by Tollens test: test named with the result for each compound (1)
 4. **Twists** (each form, simplest first, one real example):
     - structure (8): Board 2026 · 56/1/1 · Q31A(i-I) [1]: (a) (i) An organic compound (X) has the molecular formula C5H10O. ...
     - distinguishing test (14): Board 2026 · 56/2/1 · Q31B(a-i) [1]: (B) (a) Give chemical tests to distinguish between the following ...
@@ -196,7 +204,8 @@
 
 1. **Weight:** asked 8 times in 2 of 2 mined years (2025, 2026), in 22 of 39 papers, 8 marks in all; VI papers only: 3; sample papers: 1.
 2. **The board's words:** "explain the following reactions and write chemical equation ..." (1), "write an equation for clemmensen reduction." (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write the Clemmensen reduction of a carbonyl group to methylene: equation >C=O with Zn-Hg and conc. HCl to >CH2 (1)
 4. **Twists** (each form, simplest first, one real example):
     - named reaction (5): SQP 2026-27 · Q24(III)
     - conversion (2): Board 2026 · 56/2/1 · Q31A(a-i)
@@ -212,7 +221,8 @@
 
 1. **Weight:** asked 7 times in 2 of 2 mined years (2025, 2026), in 18 of 39 papers, 15 marks in all; VI papers only: 3.
 2. **The board's words:** "draw each of the structures if it :" (2), "identify 'p', 'q', 'r' and 's'." (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Draw a carbonyl isomer of a given formula that fits stated tests: structure of each isomer asked (1 each, or 1/2 each)
 4. **Twists** (each form, simplest first, one real example):
     - structure (7): Board 2026 · 56/1/1 · Q31A(i-III)
 5. **Traps:** KMnO4 route also printed (2026-5611-Q31A-ii-I).
@@ -226,7 +236,8 @@
 
 1. **Weight:** asked 3 times in 2 of 2 mined years (2025, 2026), in 4 of 39 papers, 3 marks in all; VI papers only: 2.
 2. **The board's words:** "write the structures of the main products of the following ..." (2), "identify 'x' in the following reaction :" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write the product of borohydride reduction of a keto ester: structure of the hydroxy ester (1)
 4. **Twists** (each form, simplest first, one real example):
     - structure (2): all reserved for mocks
     - MCQ (1): Board 2026 · 56/1/3 · Q12
@@ -240,7 +251,8 @@
 
 1. **Weight:** not asked in the mined board years (2025, 2026); VI papers only: 2; sample papers: 1.
 2. **The board's words:** "arrange the following according to the property indicated" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Explain why aldehydes are oxidised more easily than ketones: reason: the C-H bond of the aldehyde breaks more easily than the C-C bond of the ketone (1)
 4. **Twists** (each form, simplest first, one real example):
     - arrange in order (1): SQP 2026-27 · Q31B(I-a)
 5. **Traps:** none recorded by the schemes for this idea yet.
@@ -253,7 +265,8 @@
 
 1. **Weight:** asked 1 time in 1 of 2 mined years (2026), in 1 of 39 papers, 1 mark in all; VI papers only: 1.
 2. **The board's words:** "how do you convert the following ?" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Convert a methyl ketone to a carboxylic acid by the haloform reaction: methyl ketone with NaOI or NaOH and I2, then acid, to the carboxylic acid (1)
 4. **Twists** (each form, simplest first, one real example):
     - conversion (1): Board 2026 · 56/5/3 · Q27(c)
 5. **Traps:** KMnO4 route also printed (2026-5611-Q31A-ii-I).
@@ -268,20 +281,20 @@
 ### 15. Preparing carboxylic acids (oxidation, Grignard with CO2, hydrolysis)
 
 1. **Weight:** asked 13 times in 2 of 2 mined years (2025, 2026), in 20 of 39 papers, 17 marks in all; VI papers only: 3.
-2. **The board's words:** "carry out the following conversions :" (2), "show how each of the following compounds can be converted ..." (2), "how do you convert the following ?" (2), "complete the given equation :" (2).
-3. **Value points:** the model question's scheme lines (point 7).
+2. **The board's words:** "carry out the following conversions :" (2), "show how each of the following compounds can be converted ..." (2).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Oxidise an alkylbenzene side chain to benzoic acid: alkylbenzene with KMnO4-KOH, then H+, to benzoic acid (1)
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
-    - conversion (7): Board 2026 · 56/1/1 · Q31A(ii-I) [1]: (ii) Show how each of the following compounds can be converted to ...
-    - reaction / product (4): Compartment 2026 · 56/7/1 · Q22A(iii) [1]: (a) (iii) Complete the given equation : C6H5-C(=O)-O-C(=O)-CH3 ...
+    - conversion (7): Board 2026 · 56/1/1 · Q31A(ii-I)
+    - reaction / product (4): Compartment 2026 · 56/7/1 · Q22A(iii)
     - structure (1): all reserved for mocks
 5. **Traps:** any other suitable method accepted (2026-5652-Q23-c) · KMnO4 route also printed (2026-5611-Q31A-ii-I).
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/1 · Q31A(ii-I) [1]: (ii) Show how each of the following compounds can be converted to benzoic acid : (I) Acetophenone
-    - (ii) (I) C6H5COCH3 (drawn) -[NaOI, H^+]-> C6H5COOH (drawn) / C6H5COCH3 -[KMnO4-KOH, Heat]-> C6H5COOK -[H3O^+]-> C6H5COOH (drawn) **[1]**
+7. **Model question:** Board 2026 · 56/1/1 · Q31A(ii-I) [1]: (ii) Show how each of the following compounds can be converted to benzoic acid : (I) Acetophenone (scheme lines in the Bank)
 8. **2027 watch:** medium (asked in 2 of 2 years, 13 questions).
 9. **Star lines:** NCERT not held yet.
-11. **Twin lineup:** Board 2026 · 56/1/1 · Q31A(ii-I) (the model question) | Board 2026 · 56/5/1 · Q27(a): acetophenone -> benzoic acid | Board 2026 · 56/5/2 · Q23(c): bromobenzene -> benzoic acid
+11. **Twin lineup:** Board 2026 · 56/1/1 · Q31A(ii-I) (the model question) | Board 2026 · 56/5/1 · Q27(a): acetophenone -> benzoic acid
 
 
 ## §8.8 Physical Properties (8.8) and Chemical Reactions (8.9) of Carboxylic Acids
@@ -290,7 +303,9 @@
 
 1. **Weight:** asked 16 times in 2 of 2 mined years (2025, 2026), in 27 of 39 papers, 18.5 marks in all; VI papers only: 5; sample papers: 1.
 2. **The board's words:** "write the product(s) in the following reactions :" (2), "give reasons for the following :" (2), "carry out the following conversions :" (1), "write the structures of a, b and c in the following ..." (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Write the decarboxylation of a carboxylic acid salt with soda lime: equation: sodium salt with NaOH and CaO, heat, to the hydrocarbon and Na2CO3 (1)
+    - Write the Hell-Volhard-Zelinsky reaction of a carboxylic acid: equation: the acid with Cl2 and red P, then H2O, gives the alpha chloro acid (1)
 4. **Twists** (each form, simplest first, one real example):
     - conversion (2): Board 2026 · 56/5/1 · Q27(c) [1]: How do you convert the following ? (c) Benzoic acid to Benzene
     - reaction / product (7): Board 2026 · 56/3/1 · Q32A(i-III) [1]: (a) (i) Write the product(s) when : (III) Ethanoic acid is heated in ...
@@ -311,7 +326,8 @@
 
 1. **Weight:** asked 9 times in 2 of 2 mined years (2025, 2026), in 19 of 39 papers, 9 marks in all; VI papers only: 2.
 2. **The board's words:** "give reasons for the following :" (2), "which of the following acids is stronger and why ?" (2).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Explain how a substituent changes the strength of a carboxylic acid: the stronger acid (1/2); reason: -I effect of the group (1/2)
 4. **Twists** (each form, simplest first, one real example):
     - explain or give reason (7): Board 2026 · 56/2/1 · Q31B(b-i)
     - arrange in order (2): Board 2026 · 56/4/1 · Q32A(iii)
@@ -326,7 +342,8 @@
 
 1. **Weight:** asked 3 times in 2 of 2 mined years (2025, 2026), in 9 of 39 papers, 3 marks in all; VI papers only: 3; sample papers: 1.
 2. **The board's words:** "give simple chemical test to distinguish between the ..." (1), "ch3ch2cho and ch3ch2cooh can be distinguished by :" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Distinguish a carboxylic acid from another compound with sodium bicarbonate: test named with the result for each compound (1)
 4. **Twists** (each form, simplest first, one real example):
     - distinguishing test (3): Board 2026 · 56/1/1 · Q31B(iii)
     - MCQ (1): all reserved for mocks
@@ -340,7 +357,8 @@
 
 1. **Weight:** asked 2 times in 1 of 2 mined years (2026), in 6 of 39 papers, 2 marks in all; VI papers only: 1.
 2. **The board's words:** "give reasons for the following :" (2).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Explain why carboxylic acids boil higher than comparable alcohols: reason: extensive intermolecular hydrogen bonding, dimer formation (1)
 4. **Twists** (each form, simplest first, one real example):
     - explain or give reason (2): Board 2026 · 56/1/1 · Q26(a)
 5. **Traps:** none recorded by the schemes for this idea yet.
@@ -354,7 +372,8 @@
 
 1. **Weight:** asked 1 time in 1 of 2 mined years (2025), in 3 of 39 papers, 1 mark in all.
 2. **The board's words:** "give reasons for the following :" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Explain why carboxylic acids do not show carbonyl group reactions: reason: resonance with the OH group makes the carboxyl carbon less electrophilic (1)
 4. **Twists** (each form, simplest first, one real example):
     - explain or give reason (1): all reserved for mocks
 5. **Traps:** none recorded by the schemes for this idea yet.

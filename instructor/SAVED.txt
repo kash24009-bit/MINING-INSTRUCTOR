@@ -1,2 +1,2 @@
-2026-12-12T14:42:22Z
-Physics Ch 1 and Maths Ch 7 Packs re-laid with the tightened Pack layout (no repeated model question in the twin lineup, value-point note once in the header); same quoted items; Pack gates PASS
+2026-12-12T14:43:31Z
+Packs Physics Ch 1, Maths Ch 7, Chemistry Ch 8: point 3 now prints the mining registry's value-point skeletons for every idea (Maths and Chemistry pattern phase has run: VERIFIED codes on 2109 and 3380 rows); STATUS inventory recomputed from vaults PHY B13, MAT B04, CHE B04; Pack gates PASS

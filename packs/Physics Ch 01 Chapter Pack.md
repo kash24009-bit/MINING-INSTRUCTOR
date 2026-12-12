@@ -28,6 +28,8 @@
 
 **NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).
 
+**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
+
 **Reserved for mocks: don't use:** 98 questions of this chapter in 2025 55/1, 2025 55/2, 2025 55/4, 2025 55/5, 2025 55/6, 2026 55/1, 2026 55/3, 2026 55/5 (every set of those series); the Bank lists each by uid.
 
 
@@ -329,12 +331,12 @@
 ## MCQ and assertion-reason patterns
 
 - MCQs asked: 43; assertion-reason: 1 with keys (C) 1.
-- Keeping the attraction, or forgetting the changed distance (2026 55/5/1 Q1)
-- Choosing a field that rises or stays constant inside the conductor (2026 compartment 55/7/1 Q2)
-- Wrong direction for a negative charge's field, or a stray factor in the magnitude (2026 55/5/2 Q6; 55/5/3 Q9)
 - Options that square x, q or E_0 (2026 55/3/1 Q1)
 - Inverting the ratio to 1/2 (2026 55/3/2 Q4; 55/B Q29(ii))
+- Choosing a field that rises or stays constant inside the conductor (2026 compartment 55/7/1 Q2)
+- Keeping the attraction, or forgetting the changed distance (2026 55/5/1 Q1)
 - Multiplying by e instead of dividing, or slipping the power of ten (2026 55/B Q1)
+- Wrong direction for a negative charge's field, or a stray factor in the magnitude (2026 55/5/2 Q6; 55/5/3 Q9)
 
 ## Derivations and their syllabus limits
 

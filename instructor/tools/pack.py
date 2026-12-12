@@ -234,8 +234,7 @@ def build(sub, ch, nrich=None, nfull=None):
     if deleted:
         L.append(f"\n**Deleted-syllabus questions** (counted apart, never taught): {len(deleted)}.")
     L.append("\n**NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).")
-    if sub != 'PHY':
-        L.append(f"\n**Value points:** until the pattern phase gives {NAMES[sub]} its value-point skeletons, an idea's value points are its model question's scheme lines, word for word: printed under point 7 for the most-asked ideas, and in the Bank for the rest.")
+    L.append("\n**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.")
     if resv:
         L.append(f"\n**Reserved for mocks: don't use:** {len(resv)} questions of this chapter in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
     else:
@@ -273,12 +272,13 @@ def build(sub, ch, nrich=None, nfull=None):
                                     if v.by[f]['command_verb'] and not v.by[f]['command_verb'].startswith('Select the correct'))
         L.append(f"2. **The board's words:** " + (', '.join(f'"{w}" ({c})' for w, c in verbs.most_common(4 if k in rich else 2)) if verbs else 'MCQ only ("select the correct answer")') + '.')
         codes = collections.Counter(v.code_of(v.by[f]) for f in fs if v.code_of(v.by[f]))
-        if sub == 'PHY' and codes:
+        codes = collections.Counter({c: n for c, n in codes.items() if v.reg[c].get('skeleton')})
+        if codes:
             L.append("3. **Value points** (what the scheme marks, from the mining registry's skeletons):")
             for c, _ in codes.most_common(2 if k in rich else 1):
                 L.append(f"    - {v.reg[c]['name']}: {short(v.reg[c]['skeleton'], 200 if k in rich else 110)}")
         else:
-            L.append("3. **Value points:** " + ("the model question's scheme lines (point 7)." if k in rich else "in the Bank, with the model question."))
+            L.append("3. **Value points:** no pattern code on this idea yet: " + ("the model question's scheme lines (point 7)." if k in rich else "in the Bank, with the model question."))
         tw = collections.defaultdict(list)
         for f in reg + sqp:
             tw[v.by[f]['q_type']].append(f)

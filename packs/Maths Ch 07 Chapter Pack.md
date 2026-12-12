@@ -23,7 +23,7 @@
 
 **NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).
 
-**Value points:** until the pattern phase gives Maths its value-point skeletons, an idea's value points are its model question's scheme lines, word for word: printed under point 7 for the most-asked ideas, and in the Bank for the rest.
+**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
 
 **Reserved for mocks: don't use:** 79 questions of this chapter in 2025 65/1, 2025 65/2, 2025 65/4, 2025 65/5, 2025 65/6, 2025 65/7 (every set of those series); the Bank lists each by uid.
 
@@ -34,7 +34,9 @@
 
 1. **Weight:** asked 10 times in 1 of 2 mined years (2025), in 16 of 39 papers, 10 marks in all; VI papers only: 1.
 2. **The board's words:** "... is equal to" (7), "if ..., then f(x) is" (1), "let .... then, ... is" (1), "if ... such that ..., then ... is" (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Simplify with identities or log laws, then integrate (MCQ): correct option from the key (1); no working is marked
+    - Find a function from its derivative and a given value (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (10): Compartment 2025 · 65/S/1 · Q11 [1]: If d/dx f(x) = 3x^2 - 3/x^4 such that f(1) = 0, then f(x) is :
 5. **Traps:** none recorded by the schemes for this idea yet.
@@ -51,7 +53,9 @@
 
 1. **Weight:** asked 8 times in 2 of 2 mined years (2025, 2026), in 11 of 39 papers, 16 marks in all; VI papers only: 4; sample papers: 1.
 2. **The board's words:** "... is equal to" (4), "find" (3), "then the value of ... is" (1), "evaluate" (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Integrate by substitution: integrand rearranged and a substitution chosen with its differential (1/2); integral rewritten in the new variable as a standard form and integrated (1); result back in the original variable with the ...
+    - Integrate by substitution and choose the result or a coefficient (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (5): Board 2026 · 65/1/1 · Q8 [1]: If int (3ax)/(b^2 + c^2x^2) dx = A log|b^2 + c^2x^2| + K, then the ...
     - numerical (4): SQP 2026-27 · Q21A [2]: Evaluate int 1/(x sqrt(x^6 - 1)) dx
@@ -69,7 +73,8 @@
 
 1. **Weight:** asked 7 times in 2 of 2 mined years (2025, 2026), in 7 of 39 papers, 11 marks in all.
 2. **The board's words:** "... is equal to" (5), "find" (2).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Simplify with identities or log laws, then integrate (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (5): Board 2026 · 65/2/2 · Q1
     - numerical (2): all reserved for mocks
@@ -84,7 +89,8 @@
 
 1. **Weight:** asked 4 times in 2 of 2 mined years (2025, 2026), in 8 of 39 papers, 6 marks in all; sample papers: 1.
 2. **The board's words:** "... is equal to" (2), "if ..., then ... is equal to" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Integrate by substitution and choose the result or a coefficient (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (4): SQP 2026-27 · Q12
     - numerical (1): Board 2026 · 65/2/1 · Q28
@@ -102,7 +108,9 @@
 
 1. **Weight:** asked 12 times in 2 of 2 mined years (2025, 2026), in 19 of 39 papers, 34 marks in all; VI papers only: 2; sample papers: 1.
 2. **The board's words:** "find" (7), "evaluate" (3), "... is equal to" (2), "is equal to" (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Integrate expressions with a quadratic in the denominator or a root: integrand rewritten, by an identity or by completing the square, so that a square plus or minus a constant appears (1/2); substitution with its differential (1/2); special standard integral applied ...
+    - Integrate a linear expression over a quadratic or its square root: numerator written as A times the derivative of the quadratic plus B, with A and B found (1); the two integrals separated, one by substitution and one by completing the square (1); result with the ...
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (3): Board 2026 · 65/4/1 · Q9 [1]: int dx/sqrt(25 - 16x^2) is equal to :
     - numerical (10): SQP 2026-27 · Q21B [2]: Evaluate int (cos x - sin x)/sqrt(sin(2x)) dx
@@ -122,7 +130,8 @@
 
 1. **Weight:** asked 3 times in 2 of 2 mined years (2025, 2026), in 7 of 39 papers, 5 marks in all; VI papers only: 2.
 2. **The board's words:** "... is equal to" (1), "integrate the function obtained in (i) with respect to" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Integrate a special standard form of a quadratic or its root (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
     - numerical (2): Board 2026 · 65/2/1 · Q37(ii)
@@ -139,7 +148,8 @@
 
 1. **Weight:** asked 8 times in 2 of 2 mined years (2025, 2026), in 12 of 39 papers, 36 marks in all; VI papers only: 2.
 2. **The board's words:** "find" (8).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Integrate a rational function with linear and quadratic factors by partial fractions: partial fractions A over the linear factor plus Bx + C over the quadratic (1/2 to 2); constants found (1 to 1 ...
 4. **Twists** (each form, simplest first, one real example):
     - numerical (8): Compartment 2025 · 65/S/2 · Q26B
 5. **Traps:** none recorded by the schemes for this idea yet.
@@ -153,7 +163,8 @@
 
 1. **Weight:** asked 3 times in 2 of 2 mined years (2025, 2026), in 7 of 39 papers, 11 marks in all; VI papers only: 1.
 2. **The board's words:** "find" (3).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Integrate a rational function in x squared using partial fractions: x squared put equal to t and the partial fractions set up (1/2 to 1); constants found (1); parts written back ...
 4. **Twists** (each form, simplest first, one real example):
     - numerical (3): Board 2026 · 65/1/1 · Q27B
 5. **Traps:** 2025 65/4/3 Q34B: the scheme prints sin x dx = dt for cos x = t (sic); the minus sign of the differential is carried on ....
@@ -166,7 +177,8 @@
 
 1. **Weight:** asked 3 times in 2 of 2 mined years (2025, 2026), in 5 of 39 papers, 13 marks in all.
 2. **The board's words:** "find" (3).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Substitute, then integrate the resulting rational function by partial fractions: integrand rearranged, with an identity where needed, and the substitution with its differential (1/2 to 2); ...
 4. **Twists** (each form, simplest first, one real example):
     - numerical (3): Board 2026 · 65/3/1 · Q28A
 5. **Traps:** 2025 65/4/3 Q34B: the scheme prints sin x dx = dt for cos x = t (sic); the minus sign of the differential is carried on ....
@@ -182,7 +194,8 @@
 
 1. **Weight:** asked 8 times in 2 of 2 mined years (2025, 2026), in 12 of 39 papers, 24 marks in all.
 2. **The board's words:** "evaluate" (4), "find" (2).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Simplify an inverse trigonometric integrand by substitution, then integrate by parts: substitution or identity, with its differential, that simplifies the inverse trigonometric function (1 to 2); ...
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (2): Compartment 2026 · 65/7/1 · Q13
     - numerical (6): Board 2026 · 65/1/1 · Q26
@@ -197,7 +210,8 @@
 
 1. **Weight:** asked 5 times in 2 of 2 mined years (2025, 2026), in 7 of 39 papers, 7 marks in all; VI papers only: 2.
 2. **The board's words:** "... is equal to" (3), "if ... then ... is equal to" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Recognise an integrand as the derivative of a product (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (4): Compartment 2026 · 65/7/3 · Q13
     - numerical (1): all reserved for mocks
@@ -211,7 +225,8 @@
 
 1. **Weight:** asked 3 times in 2 of 2 mined years (2025, 2026), in 5 of 39 papers, 8 marks in all.
 2. **The board's words:** "find" (3).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Split using half-angle identities and integrate by parts so terms cancel: integrand rewritten with half-angle identities and split into two integrals (1/2 to 1); one part integrated ...
 4. **Twists** (each form, simplest first, one real example):
     - numerical (3): Board 2026 · 65/5/1 · Q27A
 5. **Traps:** none recorded by the schemes for this idea yet.
@@ -227,7 +242,9 @@
 
 1. **Weight:** asked 20 times in 2 of 2 mined years (2025, 2026), in 25 of 39 papers, 64 marks in all; VI papers only: 1.
 2. **The board's words:** "evaluate" (15), "... is equal to" (2), "show that" (1), "if ..., then the value of ... is" (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Evaluate a definite integral using the sum of limits minus variable property: property that the integral of f(x) from a to b equals that of f(a + b - x) applied (1 to 2); the two forms added (1/2 to 1); the simpler integral evaluated, by a substitution or identity where needed ...
+    - Evaluate a definite integral or find an unknown in it (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (4): Compartment 2026 · 65/7/1 · Q16 [1]: If int_0^4 1/(x + sqrt(x)) dx = k log 3, then the value of k is :
     - numerical (15): Board 2026 · 65/2/1 · Q27A [3]: Evaluate : int_(pi/12)^(5*pi/12) dx/(1 + sqrt(cot x))
@@ -249,7 +266,9 @@
 
 1. **Weight:** asked 9 times in 2 of 2 mined years (2025, 2026), in 16 of 39 papers, 23 marks in all; VI papers only: 3; sample papers: 1.
 2. **The board's words:** "evaluate" (5), "is equal to" (1), "the value of ... is" (1), "then show that" (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Evaluate a definite integral of a modulus function by splitting the interval: interval split at the zeros of the expressions inside the moduli, with the signs removed (1 to 1 1/2); each part integrated between its limits (1); value (1/2 to 1)
+    - Use a property of definite integrals to evaluate or rewrite one (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (3): Board 2026 · 65/1/1 · Q9 [1]: The value of int_(-1)^1 x^3/(x^2 + 2|x| + 1) dx is
     - assertion-reason (1): SQP 2026-27 · Q19 [1]: Assertion: The value of the integral int_(-1)^1 |x - 2| dx is 4. ...
@@ -270,7 +289,8 @@
 
 1. **Weight:** asked 3 times in 2 of 2 mined years (2025, 2026), in 5 of 39 papers, 9 marks in all; sample papers: 1.
 2. **The board's words:** "evaluate" (3), "for a function ..., which of the following holds true" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Evaluate a definite integral using even, odd or symmetry properties: integrand rationalised (1/2); integral split into two parts (1); first part even, so int_(-a)^a f(x) dx = 2 ...
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
     - numerical (3): Board 2026 · 65/3/2 · Q31
@@ -285,7 +305,8 @@
 
 1. **Weight:** asked 1 time in 1 of 2 mined years (2025), in 1 of 39 papers, 1 mark in all.
 2. **The board's words:** "if ..., then ... is" (1).
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Use a property of definite integrals to evaluate or rewrite one (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
 5. **Traps:** none recorded by the schemes for this idea yet.
@@ -298,7 +319,8 @@
 
 1. **Weight:** not asked in the mined board years (2025, 2026); VI papers only: 1.
 2. **The board's words:** MCQ only ("select the correct answer").
-3. **Value points:** in the Bank, with the model question.
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Use a property of definite integrals to evaluate or rewrite one (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
 5. **Traps:** none recorded by the schemes for this idea yet.
 6. **Not asked in:** 2025, 2026.
@@ -313,7 +335,9 @@
 
 1. **Weight:** asked 9 times in 2 of 2 mined years (2025, 2026), in 14 of 39 papers, 11 marks in all.
 2. **The board's words:** "if ..., then the value of k is" (3), "the value of ... is" (2), "if ..., then" (1), "find the values of" (1).
-3. **Value points:** the model question's scheme lines (point 7).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Evaluate a definite integral or find an unknown in it (MCQ): correct option from the key (1); no working is marked
+    - Find unknown limits from given values of definite integrals: first integral evaluated and equated to its value (1); second integral evaluated and equated to its value (1); limits found (1)
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (8): Board 2026 · 65/2/1 · Q9 [1]: If int_0^(2a) 1/(1 + 4x^2) dx = pi/6, then the value of a is
     - numerical (1): all reserved for mocks
