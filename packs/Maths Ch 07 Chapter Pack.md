@@ -1,6 +1,6 @@
 # Maths · Chapter 7 Integrals · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-15; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 3 mined board years (2024, 2025, 2026), 57 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-15; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 3 mined board years (2024, 2025, 2026), 57 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words. Point 9 (NCERT star lines) comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.
 
@@ -39,11 +39,10 @@
     - Simplify with identities or log laws, then integrate (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (9): all reserved for mocks
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2026.
 7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
 8. **2027 watch:** medium (asked in 2 of 3 years, 9 questions).
-9. **Star lines:** NCERT not held yet.
 
 ### 2. Find a function from its derivative and a given value
 
@@ -58,7 +57,6 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/2/1 · Q28 [3]: If d/dx (F(x)) = 1/(e^x + 1), then find F(x) given that F(0) = log (1/2). (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/2/1 · Q28 (the model question) | Compartment 2025 · 65/S/1 · Q11: d/dx f(x) = 3x^2 - 3/x^4; f(1) = 0
 
 
@@ -74,14 +72,13 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (5): Board 2026 · 65/1/1 · Q8 [1]: If int (3ax)/(b^2 + c^2x^2) dx = A log|b^2 + c^2x^2| + K, then the ...
     - numerical (8): SQP 2026-27 · Q21A [2]: Evaluate int 1/(x sqrt(x^6 - 1)) dx
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/3/1 · Q26A [3]: (a) Find : int dx/(x^(1/2) + x^(1/3))
     - Put x = t^6 => dx = 6t^5 dt **[1]**
     - int dx/(x^(1/2) + x^(1/3)) = 6 int t^5/(t^3 + t^2) dt = 6 int t^3/(t + 1) dt = 6 int (t^2 - t + 1 - 1/(t + 1)) dt **[1]**
     - = 6(t^3/3 - t^2/2 + t - log |t + 1|) + c = 2x^(1/2) - 3x^(1/3) + 6x^(1/6) - 6log|x^(1/6) + 1| + c **[1]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/3/1 · Q26A (the model question) | Board 2026 · 65/1/1 · Q8: int (3ax)/(b^2 + c^2x^2) dx = A log|b^2 + c^2x^2| + K | Compartment 2025 · 65/S/1 · Q10: integrand (3 cos sqrt(x))/sqrt(x)
 
 ### 4. Simplify with a trig identity first, then integrate
@@ -93,11 +90,10 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (5): Board 2026 · 65/2/2 · Q1
     - numerical (5): all reserved for mocks
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/2/2 · Q1 [1]: int dx/(1 + cos x) is equal to (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/2/2 · Q1 (the model question) | Board 2026 · 65/2/3 · Q12: integrand 1/(sec x + tan x)
 
 ### 5. Substitutions with e^x and 2^x
@@ -109,11 +105,10 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (3): SQP 2026-27 · Q12
     - numerical (2): Board 2024 · 65/5/1 · Q24A
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2026.
 7. **Model question:** Board 2024 · 65/5/1 · Q24A [2]: (a) Find : int cos^3 x e^(log sin x) dx (scheme lines in the Bank)
 8. **2027 watch:** medium (asked in 2 of 3 years, 4 questions).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2024 · 65/5/1 · Q24A (the model question) | Compartment 2024 · 65/S/2 · Q11: int e^(3 log x) (x^4 + 1)^-1 dx
 
 
@@ -129,7 +124,7 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (6): Board 2026 · 65/4/1 · Q9 [1]: int dx/sqrt(25 - 16x^2) is equal to :
     - numerical (14): SQP 2026-27 · Q21B [2]: Evaluate int (cos x - sin x)/sqrt(sin(2x)) dx
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Compartment 2026 · 65/7/1 · Q32 [5]: Evaluate : int_(pi/6)^(pi/3) (sin x + cos x)/sqrt(sin 2x) dx
     - Let I = int_(pi/6)^(pi/3) (sin x + cos x)/sqrt(sin 2x) dx. Put sin x - cos = t *[note: sic; sin x - cos x = t]* => (sin x + cos x) dx = dt **[1]**
@@ -138,7 +133,6 @@
     - = [sin^-1 t]_((1 - sqrt(3))/2)^((sqrt(3) - 1)/2) **[1]**
     - = 2 sin^-1 ((sqrt(3) - 1)/2) **[1]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q32 (the model question) | Board 2026 · 65/1/1 · Q27A: int sqrt((x + 2)/(x - 2)) dx | Board 2026 · 65/2/1 · Q26: integrand (x + 2)/sqrt(9x - x^2)
 
 ### 7. Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c)
@@ -150,11 +144,11 @@
 4. **Twists** (each form, simplest first, one real example):
     - numerical (7): Board 2026 · 65/2/1 · Q37(ii)
     - MCQ (2): Board 2026 · 65/3/1 · Q10
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/3/1 · Q28B [3]: (b) Find : int (x + 3)/(x^2 + 4x + 5) dx (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet. 10. **Case passages on it:** Board 2026 · 65/2/1 · Q37(ii).
+10. **Case passages on it:** Board 2026 · 65/2/1 · Q37(ii).
 11. **Twin lineup:** Board 2026 · 65/3/1 · Q28B (the model question) | Board 2024 · 65/5/1 · Q24B: int 1/(5 + 4x - x^2) dx
 
 
@@ -169,14 +163,13 @@
     - Integrate a rational function with a repeated linear factor by partial fractions: partial fractions with a term for each power of the repeated factor, constants found (2 1/2 to 3); each part integrated, the squared term as a power, with the constant of integration (2 to 2 1/2)
 4. **Twists** (each form, simplest first, one real example):
     - numerical (12): Compartment 2024 · 65/S/1 · Q24A [2]: (a) Find : int ((x^3 - 1)/(x^3 - x)) dx
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/4/1 · Q32A [5]: (a) Find : int x/((x - 1)(x^2 + 4)) dx
     - Let x/((x - 1)(x^2 + 4)) = A/(x - 1) + (Bx + C)/(x^2 + 4) **[1]**
     - on solving we get, A = 1/5, B = -1/5, C = 4/5 **[1.5]**
     - so, int x/((x - 1)(x^2 + 4)) dx = (1/5) int dx/(x - 1) - (1/10) int 2x dx/(x^2 + 4) + (4/5) int dx/(x^2 + 4); int x/((x - 1)(x^2 + 4)) dx = (1/5) log|x - 1| - (1/10) log(x^2 + 4) + (2/5) tan^-1 (x/2) + c **[2.5]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/4/1 · Q32A (the model question) | Compartment 2025 · 65/S/2 · Q26B: int dx/((x + 2)(x^2 + 1)) | Board 2024 · 65/5/1 · Q28B: int (2x + 1)/((x + 1)^2 (x - 1)) dx
 
 ### 9. Substitute first (t = sin x, log x, x² …), then partial fractions
@@ -191,7 +184,6 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/3/1 · Q28A [3]: (a) Find : int cos x/((2 + sin x)(4 + sin x)) dx (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 
 ### 10. Two quadratic factors: put t = x²
 
@@ -201,11 +193,10 @@
     - Integrate a rational function in x squared using partial fractions: x squared put equal to t and the partial fractions set up (1/2 to 1); constants found (1); parts written back ...
 4. **Twists** (each form, simplest first, one real example):
     - numerical (4): Board 2026 · 65/1/1 · Q27B
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/1/1 · Q27B [3]: Find : int x^2/((x^2 + 9)(x^2 + 16)) dx (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 
 
 ## §7.6 Integration by Parts
@@ -220,7 +211,7 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (2): Compartment 2026 · 65/7/1 · Q13 [1]: int [1/(log x) - 1/(log x)^2] dx is equal to :
     - numerical (11): Board 2026 · 65/1/1 · Q26 [3]: Evaluate : int_0^1 x tan^-1 x dx.
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/4/1 · Q32B [5]: (b) Evaluate : int_0^1 (x tan^-1 x)/(1 + x^2)^(3/2) dx
     - Let x = tan t => dx = sec^2 t dt **[1]**
@@ -228,7 +219,6 @@
     - I = (-t cos t + sin t)_0^(pi/4) **[1]**
     - I = -pi/(4 sqrt(2)) + 1/sqrt(2) or (-pi + 4)/(4 sqrt(2)) **[1]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/4/1 · Q32B (the model question) | Board 2026 · 65/1/1 · Q26: int_0^1 x tan^-1 x dx | Board 2026 · 65/1/2 · Q30: int_0^1 x sin^-1 x dx
 
 ### 12. The form ∫ e^x [f(x) + f′(x)] dx
@@ -240,11 +230,10 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (5): Compartment 2026 · 65/7/3 · Q13
     - numerical (4): all reserved for mocks
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Compartment 2026 · 65/7/3 · Q13 [1]: int e^x ((2 + sin 2x)/(1 + cos 2x)) dx is equal to : (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Compartment 2026 · 65/7/3 · Q13 (the model question) | Compartment 2024 · 65/S/1 · Q12: int ((x - 3)/(x - 1)^3) e^x dx
 
 ### 13. Split and integrate (x ± sin x)/(1 ± cos x)
@@ -255,11 +244,10 @@
     - Split using half-angle identities and integrate by parts so terms cancel: integrand rewritten with half-angle identities and split into two integrals (1/2 to 1); one part integrated ...
 4. **Twists** (each form, simplest first, one real example):
     - numerical (2): Board 2026 · 65/5/1 · Q27A
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/5/1 · Q27A [3]: (a) Find : int (x - sin x)/(1 - cos x) dx (scheme lines in the Bank)
 8. **2027 watch:** medium (asked in 2 of 3 years, 2 questions).
-9. **Star lines:** NCERT not held yet.
 
 
 ## §7.7 Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10)
@@ -275,7 +263,7 @@
     - MCQ (2): Board 2024 · 65/5/3 · Q11 [1]: If int_-2^3 x^2 dx = k int_0^2 x^2 dx + int_2^3 x^2 dx, then the ...
     - numerical (14): Board 2026 · 65/2/1 · Q27A [3]: Evaluate : int_(pi/12)^(5*pi/12) dx/(1 + sqrt(cot x))
     - proof (1): all reserved for mocks
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Compartment 2026 · 65/7/2 · Q32 [5]: Evaluate : int_0^(pi/2) (sin^2 x)/(1 + sin x cos x) dx
     - Let I = int_0^(pi/2) (sin^2 x)/(1 + sin x cos x) dx = int_0^(pi/2) (cos^2 x)/(1 + sin x cos x) dx **[1]**
@@ -285,7 +273,6 @@
     - I = (1/2) int_0^inf 1/((p + 1/2)^2 + (sqrt(3)/2)^2) dp = [(1/sqrt(3)) tan^-1 ((2p + 1)/sqrt(3))]_0^inf **[1]**
     - I = (1/sqrt(3))(pi/3) = pi/(3 sqrt(3)) **[0.5]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Compartment 2026 · 65/7/2 · Q32 (the model question) | Board 2026 · 65/2/1 · Q27A: int_(pi/12)^(5*pi/12) dx/(1 + sqrt(cot x)) | Board 2026 · 65/3/1 · Q27: int_0^pi (sin^2026 x)/(sin^2026 x + cos^2026 x) dx
 
 ### 15. Definite integrals with |x − a|: split the interval at each corner
@@ -297,11 +284,10 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (5): Board 2026 · 65/1/1 · Q9
     - numerical (7): Compartment 2024 · 65/S/1 · Q24B
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/2/1 · Q27B [3]: Evaluate : int_(-pi/6)^(pi/2) (sin |x| + cos |x|) dx (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/2/1 · Q27B (the model question) | Board 2026 · 65/1/1 · Q9: int_(-1)^1 x^3/(x^2 + 2|x| + 1) dx
 
 ### 16. Odd and even functions over a symmetric interval (−a to a)
@@ -315,11 +301,10 @@
     - assertion-reason (1): SQP 2026-27 · Q19
     - numerical (6): SQP 2026-27 · Q33
     - proof (1): Board 2026 · 65/1/1 · Q28
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Compartment 2026 · 65/7/3 · Q32 [5]: Evaluate : I = int_(-pi)^pi (2x (1 + sin x))/(1 + cos^2 x) dx (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Compartment 2026 · 65/7/3 · Q32 (the model question) | Board 2026 · 65/1/1 · Q28: I_1 = int_(-pi/4)^(pi/4) dx/(1 + cos 2x); I_2 = ...
 
 ### 17. Evaluate a definite integral, then use its properties
@@ -330,11 +315,10 @@
     - Use a property of definite integrals to evaluate or rewrite one (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (3): Compartment 2024 · 65/S/3 · Q11
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2025, 2026.
 7. **Model question:** Compartment 2024 · 65/S/3 · Q11 [1]: int_(pi/6)^(pi/3) log (tan x) dx is equal to : (scheme lines in the Bank)
 8. **2027 watch:** low (asked 3 times, only in 2024).
-9. **Star lines:** NCERT not held yet.
 
 ### 18. The property ∫ from 0 to 2a of f(x) dx
 
@@ -344,11 +328,10 @@
     - Use a property of definite integrals to evaluate or rewrite one (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2024, 2026.
 7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
 8. **2027 watch:** low (asked 1 time, only in 2025).
-9. **Star lines:** NCERT not held yet.
 
 
 ## §7.8 Fundamental Theorem of Calculus
@@ -363,12 +346,11 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (18): Compartment 2026 · 65/7/1 · Q16 [1]: If int_0^4 1/(x + sqrt(x)) dx = k log 3, then the value of k is :
     - numerical (1): all reserved for mocks
-5. **Traps:** none recorded by the schemes for this idea yet.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Compartment 2026 · 65/7/1 · Q16 [1]: If int_0^4 1/(x + sqrt(x)) dx = k log 3, then the value of k is : — A) 4 | B) -2 | C) -4 | D) 2
     - (D) **[1]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q16 (the model question) | Board 2026 · 65/2/1 · Q9: int_0^(2a) 1/(1 + 4x^2) dx = pi/6 | Board 2026 · 65/4/1 · Q10: int_0^1 dx/(e^x + e^-x) = tan^-1 e + k
 
 

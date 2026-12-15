@@ -1,15 +1,17 @@
 idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
-1,9.1,"Structure (9.1), Classification (9.2) and Nomenclature (9.3) of Amines",Classify and name amines,Classify and name amines,T-09-01,,2
-2,9.4,Preparation of Amines,Hoffmann bromamide degradation,Hoffmann bromamide degradation,T-09-02,,7
-3,9.4,Preparation of Amines,"Reduction of nitriles and amides, and other preparations","Reduction of nitriles and amides, and other preparations",T-09-02,,4
-4,9.4,Preparation of Amines,Gabriel phthalimide synthesis and its limit,Gabriel phthalimide synthesis and its limit,T-09-02,,4
-5,9.4,Preparation of Amines,Reduction of nitro compounds,Reduction of nitro compounds,T-09-02,,4
-6,9.4,Preparation of Amines,Ammonolysis of alkyl halides,Ammonolysis of alkyl halides,T-09-02,,3
-7,9.5,Physical Properties (amines),Boiling points and solubility of amines,Boiling points and solubility of amines,T-09-03,,3
-8,9.6,Chemical Reactions (amines),Ring substitution of aniline and protecting –NH2 by acetylation,Ring substitution of aniline and protecting –NH2 by acetylation,T-09-04,,13
-9,9.6,Chemical Reactions (amines),Basic strength of amines (aqueous and gas phase),Basic strength of amines (aqueous and gas phase),T-09-04,,13
-10,9.6,Chemical Reactions (amines),Hinsberg test and telling amines apart,Hinsberg test and telling amines apart,T-09-04,,6
-11,9.6,Chemical Reactions (amines),Carbylamine reaction,Carbylamine reaction,T-09-04,,5
-12,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)","Replacing the diazo group: Sandmeyer, Gattermann and others","Replacing the diazo group: Sandmeyer, Gattermann and others",T-09-05,,11
-13,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)",Coupling reactions: azo dyes,Coupling reactions: azo dyes,T-09-05,,7
-14,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)",Making diazonium salts and their stability,Making diazonium salts and their stability,T-09-05,,6
+1,9.1,"Structure (9.1), Classification (9.2) and Nomenclature (9.3) of Amines",Classify and name amines,Classify and name amines,T-09-01,CH-09-001 CH-09-012 CH-09-073,6
+2,9.4,Preparation of Amines,"Reduction of nitriles and amides, and other preparations","Reduction of nitriles and amides, and other preparations",T-09-02,CH-09-002 CH-09-003 CH-09-019 CH-09-022 CH-09-023 CH-09-024 CH-09-025 CH-09-077 CH-09-078,14
+3,9.4,Preparation of Amines,Hoffmann bromamide degradation,Hoffmann bromamide degradation,T-09-02 T-09-04,CH-09-003 CH-09-020 CH-09-026 CH-09-090,14
+4,9.4,Preparation of Amines,Gabriel phthalimide synthesis and its limit,Gabriel phthalimide synthesis and its limit,T-09-02,CH-09-013 CH-09-014 CH-09-015 CH-09-075,13
+5,9.4,Preparation of Amines,Ammonolysis of alkyl halides,Ammonolysis of alkyl halides,T-09-02,CH-09-014 CH-09-016 CH-09-017 CH-09-018 CH-09-022 CH-09-076,9
+6,9.4,Preparation of Amines,Reduction of nitro compounds,Reduction of nitro compounds,T-09-02,CH-09-002 CH-09-019 CH-09-021 CH-09-027 CH-09-074,8
+7,9.5,Physical Properties (amines),Boiling points and solubility of amines,Boiling points and solubility of amines,T-09-03,CH-09-011 CH-09-028 CH-09-029 CH-09-030 CH-09-031 CH-09-032 CH-09-079,17
+8,9.6,Chemical Reactions (amines),Basic strength of amines (aqueous and gas phase),Basic strength of amines (aqueous and gas phase),T-09-04,CH-09-004 CH-09-005 CH-09-034 CH-09-037 CH-09-038 CH-09-039 CH-09-046 CH-09-048 CH-09-049 CH-09-057 CH-09-058 CH-09-080 CH-09-081 CH-09-089,45
+9,9.6,Chemical Reactions (amines),Ring substitution of aniline and protecting –NH2 by acetylation,Ring substitution of aniline and protecting –NH2 by acetylation,T-09-04,CH-09-007 CH-09-008 CH-09-033 CH-09-034 CH-09-035 CH-09-041 CH-09-042 CH-09-043 CH-09-047 CH-09-050 CH-09-056 CH-09-059 CH-09-062 CH-09-084 CH-09-088,27
+10,9.6,Chemical Reactions (amines),Hinsberg test and telling amines apart,Hinsberg test and telling amines apart,T-09-04,CH-09-006 CH-09-040 CH-09-051 CH-09-052 CH-09-055 CH-09-060 CH-09-083 CH-09-085 CH-09-086 CH-09-091,22
+11,9.6,Chemical Reactions (amines),Carbylamine reaction,Carbylamine reaction,T-09-04,CH-09-044 CH-09-045 CH-09-053 CH-09-061,10
+12,9.6,Chemical Reactions (amines),Why aniline does not undergo Friedel-Crafts reaction,Why aniline does not undergo Friedel-Crafts reaction,T-09-04,CH-09-036 CH-09-082,7
+13,9.6,Chemical Reactions (amines),Primary aliphatic amines with nitrous acid,Primary aliphatic amines with nitrous acid,T-09-04,CH-09-054,4
+14,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)","Replacing the diazo group: Sandmeyer, Gattermann and others","Replacing the diazo group: Sandmeyer, Gattermann and others",T-09-05,CH-09-009 CH-09-010 CH-09-065 CH-09-067 CH-09-069 CH-09-087 CH-09-092,21
+15,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)",Coupling reactions: azo dyes,Coupling reactions: azo dyes,T-09-05,CH-09-009 CH-09-010 CH-09-067 CH-09-068 CH-09-069 CH-09-070 CH-09-071 CH-09-072 CH-09-093,19
+16,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)",Making diazonium salts and their stability,Making diazonium salts and their stability,T-09-05,CH-09-063 CH-09-064 CH-09-065 CH-09-066,10

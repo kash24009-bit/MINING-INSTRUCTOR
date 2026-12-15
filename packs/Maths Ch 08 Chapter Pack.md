@@ -1,6 +1,6 @@
 # Maths · Chapter 8 Application of the Integrals · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-15; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 3 mined board years (2024, 2025, 2026), 57 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-15; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 3 mined board years (2024, 2025, 2026), 57 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words. Point 9 (NCERT star lines) comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.
 
@@ -49,7 +49,6 @@
     - = 2 (y^(3/2)/(3/2))_0^2 **[1]**
     - = (4/3)(2 sqrt(2)) = 8 sqrt(2)/3 **[1]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q33A (the model question) | Board 2026 · 65/2/1 · Q10: curve y = x^2; line y = 16 | Compartment 2025 · 65/S/1 · Q34: region {(x, y): 0 <= y <= x^2, 0 <= y <= x, 0 <= x <= 3}
 
 ### 2. Area of an ellipse or circle (or part of one)
@@ -70,7 +69,6 @@
     - = 8 [(x/2) sqrt(25 - x^2) + (25/2) sin^-1 (x/5)]_0^5 **[1]**
     - = 50 pi **[1]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/5/1 · Q34 (the model question) | Board 2026 · 65/5/2 · Q34: curve {(x, y) : 9x^2 + 16y^2 = 144} | Board 2026 · 65/5/3 · Q34: graph {(x, y) : x^2/25 + y^2/25 = 1} (a circle of radius 5 centred at ...
 
 ### 3. Case questions: area from a real-life layout
@@ -90,7 +88,7 @@
 7. **Model question:** Board 2026 · 65/5/1 · Q12 [1]: An ant is observed crawling on a sheet of paper along a straight line given by equation y = 2x - 4. Area of the surface covered by the ant bounded by y-axis, x-axis and x = 1 is : — A) 1 sq. unit | B) 3 sq. units | C) 2 sq. units | D) 4 sq. units
     - (B) **[1]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet. 10. **Case passages on it:** Board 2026 · 65/1/1 · Q38(i); Board 2026 · 65/1/1 · Q38(ii); Board 2026 · 65/1/1 · Q38A(iii); Board 2026 · 65/1/1 · Q38B(iii).
+10. **Case passages on it:** Board 2026 · 65/1/1 · Q38(i); Board 2026 · 65/1/1 · Q38(ii); Board 2026 · 65/1/1 · Q38A(iii); Board 2026 · 65/1/1 · Q38B(iii).
 
 ### 4. Area under a straight line
 
@@ -110,7 +108,6 @@
     - Area = -int_(-1)^(-4/5) (5x + 4) dx + int_(-4/5)^1 (5x + 4) dx **[1]**
     - Area = -((5x + 4)^2/10)_(-1)^(-4/5) + ((5x + 4)^2/10)_(-4/5)^1 = 1/10 + 81/10 = 41/5 or 41/5 sq. units **[2]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/4/3 · Q33 (the model question) | Board 2026 · 65/4/1 · Q11: curve y = x; x-axis; between x = 0 and x = 2 | Compartment 2025 · 65/S/3 · Q9: line y = x; y-axis; lines y = 0 and y = 4
 
 ### 5. Area under a modulus curve: y = |x − a| or y = x|x|
@@ -131,7 +128,6 @@
     - Area = -int_4^6 (x - 6) dx + int_6^8 (x - 6) dx **[1]**
     - Area = -((x - 6)^2/2)_4^6 + ((x - 6)^2/2)_6^8 = 2 + 2 = 4 or 4 sq. units **[2]**
 8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-9. **Star lines:** NCERT not held yet.
 11. **Twin lineup:** Board 2026 · 65/4/1 · Q33 (the model question) | Board 2026 · 65/4/2 · Q33: curve y = x|x|; x-axis; x = -2 and x = 2 | Board 2026 · 65/1/1 · Q10: y = x|x|; x-axis; ordinates x = -1 and x = 1
 
 

@@ -1,2 +1,2 @@
-2026-12-15T07:08:06Z
-Maths Ch 7 and Ch 8 Packs and Banks rebuilt from vault B05 (board years 2024, 2025, 2026): 2024 counted in every number, quoted only where unreserved (2024 series 65/5, compartment and VI papers); 2025 and 2024 series 1 to 4 reserved, counted never quoted; Ch 7 ideas now placed by the registry's VERIFIED pattern codes (code rules in MAT-CH07-rules.csv; the old 'int_0^' rule had swept plain evaluations into the f(a-x) property); Ch 8 parabola and circle rules fixed, no catch-all left; miner's notes inside scheme lines print as [note: ...]; both Pack gates PASS
+2026-12-15T07:20:45Z
+Chemistry Ch 8 and Ch 9 Packs and Banks rebuilt from vault B05 (2024, 2025, 2026); Ch 9 code rules; catch-all rescue only for Other ideas; Pack trims (star-line point once in the header, 3 twist forms for least-asked ideas, 4 model answers before shortening entries); Maths Ch 7 and Ch 8 rebuilt with the same builder

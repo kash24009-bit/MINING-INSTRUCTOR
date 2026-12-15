@@ -109,10 +109,37 @@ class Chapter:
             alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.' and not ru['keywords'].startswith('code:')
                         and re.search(ru['keywords'], stext, re.I)), None)
             hit = alt or hit
+        if hit and hit['keywords'] != '.':
+            return sec, hit['idea'], hit['idea']
+        # a catch-all row joins the idea that most rows of its own VERIFIED pattern code were placed in by the rules
+        # (only rows of an "Other ..." catch-all move, LESSONS L-30; a '.' rule that names a real idea, as each
+        # Maths topic's default does, is a deliberate home and keeps its rows; vault audit 15 Dec 2026, L-34)
+        if c and self.sub != 'PHY' and (hit is None or hit['idea'].startswith('Other')):
+            best = self.code_majority().get(c)
+            if best:
+                return sec, best, best
         if hit:
             return sec, hit['idea'], hit['idea']
         tn = v.syl.get(r['topic_id'], {}).get('topic', 'other')
         return sec, 'Other questions on ' + tn[0].lower() + tn[1:], 'other:' + r['topic_id']
+
+    def code_majority(self):
+        """pattern code -> the idea most of its rows get from a specific (non-catch-all) rule, if any"""
+        if getattr(self, '_cm', None) is None:
+            self._cm = {}
+            cnt = collections.defaultdict(collections.Counter)
+            for f in self.fams:
+                r = self.v.by[f]
+                c = self.v.code_of(r)
+                if not c:
+                    continue
+                text = r['stem'] + ' ' + r['options']
+                ru = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
+                           and re.search(ru['keywords'], text, re.I)), None)
+                if ru and ru['keywords'] != '.':
+                    cnt[c][ru['idea']] += 1
+            self._cm = {c: k.most_common(1)[0][0] for c, k in cnt.items()}
+        return self._cm
 
     # -------------------------------------------------- numbers
     def years_mined(self):
@@ -244,7 +271,8 @@ def build(sub, ch, nrich=None, nfull=None):
              f"{subj} vault. Based on {len(years)} mined board year{'s' * (len(years) != 1)} ({', '.join(years)}), "
              f"{npapers} board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, "
              f"word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is "
-             f"the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*\n")
+             f"the miner's reading note (what the scheme drew, how its marks were printed), not the board's words. Point 9 (NCERT star lines) "
+             f"comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank.*\n")
     L.append("**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired "
              "paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.\n")
     L.append("## The chapter at a glance\n")
@@ -310,13 +338,17 @@ def build(sub, ch, nrich=None, nfull=None):
         for f in reg + sqp:
             tw[v.by[f]['q_type']].append(f)
         L.append("4. **Twists** (each form, simplest first, one real example):")
-        for t, l in sorted(tw.items(), key=lambda x: min(v.marks(C.show(f)) or 9 for f in x[1])):
+        forms = sorted(tw.items(), key=lambda x: min(v.marks(C.show(f)) or 9 for f in x[1]))
+        more = forms[3:] if k not in rich and len(forms) > 4 else []
+        for t, l in forms[:len(forms) - len(more)]:
             ex = [f for f in l if usable(f)]
             ex.sort(key=lambda f: (v.marks(C.show(f)) or 9, -int(C.show(f)['year'])))
             L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ((quote(ex[0], full=False, n=70) if k in rich else (used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0])))) if ex else 'all reserved for mocks'))
+        if more:
+            L.append(f"    - {len(more)} more forms in the Bank: " + ', '.join(f"{TYPE.get(t, t)} ({len(l)})" for t, l in more))
         traps = [v.reg[c]['traps'] for c in codes if v.reg[c].get('traps')]
         traps = [t for t in traps if not t.startswith('No trap printed')]
-        L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none recorded by the schemes for this idea yet') + '.')
+        L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none in the schemes yet') + '.')
         missing = [y for y in years if y not in ys]
         L.append("6. **Not asked in:** " + (', '.join(missing) if missing else 'asked in every mined year') + '.')
         cand = [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] == 'own']
@@ -333,7 +365,8 @@ def build(sub, ch, nrich=None, nfull=None):
         w, why = watch(reg, ys)
         L.append(f"8. **2027 watch:** {w} ({why}).")
         cases = sorted({label(C.show(f)) for f in reg if v.by[f]['case_id']})
-        L.append("9. **Star lines:** NCERT not held yet." + (' 10. **Case passages on it:** ' + '; '.join(cases[:4]) + '.' if cases else ''))
+        if cases:
+            L.append('10. **Case passages on it:** ' + '; '.join(cases[:4]) + '.')
         twins = []
         for c, _ in codes.most_common(1):
             twins = [f for f in fs if v.code_of(v.by[f]) == c and usable(f) and C.regular(f)]
@@ -469,7 +502,11 @@ if __name__ == '__main__':
     pul = os.path.join(LEDGERS, 'pack_used.csv')
     before = open(pul).read()
     # fewer full model questions until the Pack fits (MI-07: about 30 KB); never fewer than 2
-    tries = [(r, None) for r in range(RICH.get(sub, 8), 1, -1)] + [(2, f) for f in range(30, 5, -1)]
+    # Four full model answers on the most-asked ideas are worth more than full entries on the least-asked (LESSONS L-35):
+    # at 4 model answers, shorten the least-asked ideas (never below 15 full entries) before dropping to 3 or 2.
+    R = RICH.get(sub, 8)
+    tries = ([(r, None) for r in range(R, 3, -1)] + ([(4, f) for f in range(30, 14, -1)] if R >= 4 else [])
+             + [(r, None) for r in range(min(R, 3), 1, -1)] + [(2, f) for f in range(30, 5, -1)])
     for nrich, nfull in tries:
         open(pul, 'w').write(before)
         pk, bk, used, C = build(sub, ch, nrich, nfull)
