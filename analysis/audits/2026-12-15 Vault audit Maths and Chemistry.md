@@ -59,4 +59,4 @@ Both vaults are clean: complete scheme coverage, marks that add up, text that ma
 4. **Part marks are often blank.** Multi-part questions without `marks_part` (40 in Maths, most 2024 Chemistry "any" parts) leave the Pack to infer a part's marks from its scheme lines. It works, but a printed part mark is safer.
 5. **One Maths 2024 file is not mined:** the VI compartment scheme `MARKING SCHEME 65(B) 2024 Comptt.pdf` (the miner's own open PROGRESS line).
 6. **No year is closed** (S8 deferred to the instructor's pattern phase for 2024, 2025 and 2026 in both subjects; MI-00 D2). Until then every analysis is a preview.
-7. **The Maths and Chemistry Packs still place questions by keyword rules,** not by the vault's VERIFIED pattern families as Physics does (open PROGRESS line).
+7. **The Maths and Chemistry Packs still place questions mostly by keyword rules,** not by the vault's VERIFIED pattern families as Physics does. Done on 15 Dec: Maths Ch 7 and Chemistry Ch 9 place their main codes by code, and "Other …" catch-all rows join their code's idea (LESSONS L-34). Still to do: Maths Ch 8 and Chemistry Ch 8 (open PROGRESS line).
