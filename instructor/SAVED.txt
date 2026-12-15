@@ -1,2 +1,2 @@
-2026-12-15T07:03:16Z
-Vault audit of Maths B05 and Chemistry B05 (2024 to 2026 and the 2026-27 sample paper): kit validate 16/16 both; scheme lines on every origin row; marks add up (exceptions are board quirks and 2024 'any k of n'); 415 question rows and 155 scheme lines matched to 11 board PDFs (sha256 all match); report analysis/audits/2026-12-15; tools vault_accuracy.py and vault_marks_check.py
+2026-12-15T07:04:20Z
+Mock reserve rebuilt from vault B05 for Maths and Chemistry: each now holds 10 series (the six 2025 main series unchanged, plus 2024 series 1 to 4), all 10 mock-ready; reserve.py counts 'any k of n' questions at their printed marks (milib.paper_marks, LESSONS L-32); 2024 series 5 and every compartment and VI paper stay free for the Packs
