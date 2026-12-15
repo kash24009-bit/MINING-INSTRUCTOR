@@ -1,2 +1,2 @@
-2026-12-15T07:04:20Z
-Mock reserve rebuilt from vault B05 for Maths and Chemistry: each now holds 10 series (the six 2025 main series unchanged, plus 2024 series 1 to 4), all 10 mock-ready; reserve.py counts 'any k of n' questions at their printed marks (milib.paper_marks, LESSONS L-32); 2024 series 5 and every compartment and VI paper stay free for the Packs
+2026-12-15T07:08:06Z
+Maths Ch 7 and Ch 8 Packs and Banks rebuilt from vault B05 (board years 2024, 2025, 2026): 2024 counted in every number, quoted only where unreserved (2024 series 65/5, compartment and VI papers); 2025 and 2024 series 1 to 4 reserved, counted never quoted; Ch 7 ideas now placed by the registry's VERIFIED pattern codes (code rules in MAT-CH07-rules.csv; the old 'int_0^' rule had swept plain evaluations into the f(a-x) property); Ch 8 parabola and circle rules fixed, no catch-all left; miner's notes inside scheme lines print as [note: ...]; both Pack gates PASS

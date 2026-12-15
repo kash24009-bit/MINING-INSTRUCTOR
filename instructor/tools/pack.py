@@ -25,6 +25,21 @@ def short(t, n=150):
     return t if len(t) <= n else t[:n].rsplit(' ', 1)[0] + ' ...'
 
 
+NOTE_RE = re.compile(r'\((?:[^()]|\([^()]*\))*\)')
+NOTE_WORDS = re.compile(r'\b(printed|drawn|pasted|legible|sic|this row|the paper|crop|image|no equation|names? not)\b'
+                        r'|\b(above|below) (the arrow|it)\b|\bp\d+\b', re.I)
+
+
+def mark_notes(t):
+    """The vault's scheme lines carry the miner's reading notes in brackets ("(printed 1/2 + 1/2 in one cell)", "(drawn: ...)",
+    "(sic)"). They are not the board's words, so they print as *[note: ...]*; the board's own brackets, such as "(Any Three)",
+    stay as printed (vault audit 15 Dec 2026, LESSONS L-33)."""
+    def sub(m):
+        inner = m.group(0)[1:-1].strip()
+        return f"*[note: {inner}]*" if NOTE_WORDS.search(inner) else m.group(0)
+    return NOTE_RE.sub(sub, t)
+
+
 def sec_key(s):
     return [int(x) if x.isdigit() else x for x in re.split(r'[.]', s)]
 
@@ -72,7 +87,18 @@ class Chapter:
                 return sec, g['family'].split(' ', 1)[1] if ' ' in g['family'] else g['family'], g['family']
         sec = self.secmap.get(r['topic_id'], ('?', 'other'))
         text = r['stem'] + ' ' + r['options']
-        hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and re.search(ru['keywords'], text, re.I)), None)
+        # code rules first ("code:<pattern code regex>[ <keyword regex>]", topic_id "*"): the miner's VERIFIED pattern code
+        # places the question, a keyword only splits one code between two ideas (PROGRESS: move the Maths and Chemistry idea
+        # maps to the registry; vault audit 15 Dec 2026, LESSONS L-34)
+        c = v.code_of(r)
+        for ru in self.rules:
+            if not ru['keywords'].startswith('code:'):
+                continue
+            cre, _, kre = ru['keywords'][5:].partition(' ')
+            if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text, re.I)):
+                return self.secmap.get(r['topic_id'], ('?', 'other')), ru['idea'], ru['idea']
+        hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
+                    and re.search(ru['keywords'], text, re.I)), None)
         if (hit is None or hit['keywords'] == '.') and 'drawn' in r['stem']:
             # the stem is a drawn scheme the vault cannot write out: read the scheme's own lines for its reaction
             # (only for a row the stem alone would put in a catch-all, so no row placed by its stem moves; 12 Dec 2026)
@@ -80,7 +106,7 @@ class Chapter:
             if not st:
                 st, _ = v.scheme(v.by[f])
             stext = ' '.join(s['step_text'] for s in st)
-            alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.'
+            alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.' and not ru['keywords'].startswith('code:')
                         and re.search(ru['keywords'], stext, re.I)), None)
             hit = alt or hit
         if hit:
@@ -178,7 +204,7 @@ def build(sub, ch, nrich=None, nfull=None):
         st, src = v.scheme(r)
         if not st:
             st, src = v.scheme(v.by[f])
-        out = [f"    - {' '.join(s['step_text'].split())} **[{s['marks']}]**" for s in st]
+        out = [f"    - {mark_notes(' '.join(s['step_text'].split()))} **[{s['marks']}]**" for s in st]
         if src == 'origin':
             out.insert(0, '    - *(scheme lines of the same question in another set of the series)*')
         return out, bool(st)
@@ -217,7 +243,8 @@ def build(sub, ch, nrich=None, nfull=None):
     L.append(f"*Built by the Mining Instructor on {TODAY}; every number computed by `instructor/tools/pack.py` from the "
              f"{subj} vault. Based on {len(years)} mined board year{'s' * (len(years) != 1)} ({', '.join(years)}), "
              f"{npapers} board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, "
-             f"word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7).*\n")
+             f"word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is "
+             f"the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*\n")
     L.append("**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired "
              "paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.\n")
     L.append("## The chapter at a glance\n")
@@ -382,7 +409,8 @@ def build(sub, ch, nrich=None, nfull=None):
     # ---------- the Bank
     B = [f"# {subj} · Chapter {int(ch)} {C.name} · Chapter Bank\n",
          f"*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word ({TODAY}; based on {len(years)} mined years, {', '.join(years)}). "
-         "Reserved questions are listed by uid only.*\n"]
+         "Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, "
+         "how its marks were printed), not the board's words.*\n"]
     for n, k in enumerate(keys, 1):
         fs = ideas[k]
         B.append(f"\n## {n}. {k[3]} (§{k[0]})\n")

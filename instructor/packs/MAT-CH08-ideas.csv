@@ -1,7 +1,6 @@
 idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
-1,8.2,Area under Simple Curves,Case questions: area from a real-life layout,Case questions: area from a real-life layout,T-08-01,,11
-2,8.2,Area under Simple Curves,Area between a parabola and a line,Area between a parabola and a line,T-08-01,MA-08-004,8
-3,8.2,Area under Simple Curves,Area of an ellipse or circle (or part of one),Area of an ellipse or circle (or part of one),T-08-01,MA-08-004,8
-4,8.2,Area under Simple Curves,Area under a modulus curve: y = |x − a| or y = x|x|,Area under a modulus curve: y = |x − a| or y = x|x|,T-08-01,,6
-5,8.2,Area under Simple Curves,Area under a straight line,Area under a straight line,T-08-01,,4
-6,8.2,Area under Simple Curves,Other area questions,Other area questions,T-08-01,,2
+1,8.2,Area under Simple Curves,Area between a parabola and a line,Area between a parabola and a line,T-08-01,MA-08-001 MA-08-004 MA-08-008 MA-08-009 MA-08-011 MA-08-013,18
+2,8.2,Area under Simple Curves,Area of an ellipse or circle (or part of one),Area of an ellipse or circle (or part of one),T-08-01,MA-08-002 MA-08-004 MA-08-013,16
+3,8.2,Area under Simple Curves,Case questions: area from a real-life layout,Case questions: area from a real-life layout,T-08-01,MA-08-001 MA-08-002 MA-08-006 MA-08-008 MA-08-010 MA-08-012 MA-08-014 MA-08-015 MA-08-016,15
+4,8.2,Area under Simple Curves,Area under a straight line,Area under a straight line,T-08-01,MA-08-005 MA-08-011,9
+5,8.2,Area under Simple Curves,Area under a modulus curve: y = |x − a| or y = x|x|,Area under a modulus curve: y = |x − a| or y = x|x|,T-08-01,MA-08-005 MA-08-006 MA-08-007,8
