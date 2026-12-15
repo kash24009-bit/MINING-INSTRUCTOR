@@ -1,2 +1,2 @@
-2026-12-12T14:43:57Z
-STATUS (Packs, Maths reserve and mocks, mining order, pattern codes, branch), LESSONS L-30 and L-31, PROGRESS Pack line brought up to date
+2026-12-15T07:03:16Z
+Vault audit of Maths B05 and Chemistry B05 (2024 to 2026 and the 2026-27 sample paper): kit validate 16/16 both; scheme lines on every origin row; marks add up (exceptions are board quirks and 2024 'any k of n'); 415 question rows and 155 scheme lines matched to 11 board PDFs (sha256 all match); report analysis/audits/2026-12-15; tools vault_accuracy.py and vault_marks_check.py
