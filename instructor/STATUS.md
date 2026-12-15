@@ -4,12 +4,12 @@
 
 ## Where her papers go
 **Papers go to: GitHub links (the default, MI-05 §2).** Every paper, KEY and Pack is saved in this repository and each reply gives a direct link she can open on her tablet (the GitHub viewer's Download button gives the PDF). `papers/LATEST.md` always lists the newest day. Her word of 11 Dec 2026: GitHub links for now; her teachers may change it later, and the new place will be written here.
-Branch she reads from: the newest session's branch (12 Dec 2026: `claude/dreamy-newton-baj8xy`); boot carries everything forward to the next one.
+Branch she reads from: the newest session's branch (15 Dec 2026: `claude/packs-2023-mat-che`); boot carries everything forward to the next one.
 
 ## What the vaults hold (computed)
 <!-- INVENTORY START (computed by instructor/tools/status.py) -->
 ### Physics
-Vault read: `PHY-VAULT-B13-20261212-0639-34845r.json` on branch `claude/duet-physics` of `kash24009-bit/pyq-physics-minning-instructions-updated` (loaded 2026-12-12T14:33:41Z). 6978 question rows, 7559 scheme lines.
+Vault read: `PHY-VAULT-B13-20261212-0639-34845r.json` on branch `claude/duet-physics` of `kash24009-bit/pyq-physics-minning-instructions-updated` (loaded 2026-12-15T06:53:16Z). 6978 question rows, 7559 scheme lines.
 - **2022:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/6/1, 55/6/2, 55/6/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B/5, 55/B/6); scheme lines on 2 of 2; the sample paper for 2021-22 (with its marking scheme)
 - **2023:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/C/1, 55/C/2, 55/C/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B, 55/B); scheme lines on 2 of 2
 - **2024:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/S/1, 55/S/2, 55/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B, 55/B/S); scheme lines on 2 of 2; the sample paper for 2023-24 (with its marking scheme)
@@ -21,28 +21,30 @@ Vault read: `PHY-VAULT-B13-20261212-0639-34845r.json` on branch `claude/duet-phy
 - Rows that need a figure: 750. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 
 ### Maths
-Vault read: `MAT-VAULT-B04-20261212-1107-14117r.json` on branch `claude/project-thread-4j3hlx` of `kash24009-bit/MATHS-MINING-INSTRUCTIONS` (loaded 2026-12-12T14:33:42Z). 2390 question rows, 2947 scheme lines.
+Vault read: `MAT-VAULT-B05-20261214-1148-20310r.json` on branch `claude/project-thread-892spc` of `kash24009-bit/MATHS-MINING-INSTRUCTIONS` (loaded 2026-12-15T06:53:16Z). 3384 question rows, 4139 scheme lines.
+- **2024:** main: 5 series, 15 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/3/1, 65/3/2, 65/3/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (65/S/1, 65/S/2, 65/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 1 papers (65/B); scheme lines on 1 of 1
 - **2025:** main: 6 series, 18 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3, 65/6/1, 65/6/2, 65/6/3, 65/7/1, 65/7/2, 65/7/3); scheme lines on 18 of 18; compartment: 1 series, 3 papers (65/S/1, 65/S/2, 65/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/S); scheme lines on 2 of 2
 - **2026:** main: 5 series, 15 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/3/1, 65/3/2, 65/3/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (65/7/1, 65/7/2, 65/7/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/7); scheme lines on 2 of 2
 - **2027:** the sample paper for 2026-27 (with its marking scheme)
-- Board years held (main or compartment): 2 (2025, 2026). Years closed by the pattern phase: none.
-- Pattern codes (VERIFIED) on 2109 of 2390 rows. Rows missing a field: none
-- Rows that need a figure: 326. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
+- Board years held (main or compartment): 3 (2024, 2025, 2026). Years closed by the pattern phase: none.
+- Pattern codes (VERIFIED) on 3383 of 3384 rows. Rows missing a field: none
+- Rows that need a figure: 505. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 
 ### Chemistry
-Vault read: `CHE-VAULT-B04-20261212-0747-12141r.json` on branch `claude/duet-chemistry-a1` of `kash24009-bit/CHEMISTRY-MINING-INSTRUCTIONS` (loaded 2026-12-12T14:33:43Z). 3388 question rows, 2643 scheme lines.
+Vault read: `CHE-VAULT-B05-20261214-1121-17382r.json` on branch `claude/duet-chemistry-2024-up4486` of `kash24009-bit/CHEMISTRY-MINING-INSTRUCTIONS` (loaded 2026-12-15T06:53:17Z). 4906 question rows, 3745 scheme lines.
+- **2024:** main: 5 series, 15 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/3/1, 56/3/2, 56/3/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (56/S/1, 56/S/2, 56/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/S); scheme lines on 2 of 2
 - **2025:** main: 6 series, 18 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3, 56/6/1, 56/6/2, 56/6/3, 56/7/1, 56/7/2, 56/7/3); scheme lines on 18 of 18; compartment: 1 series, 3 papers (56/S/1, 56/S/2, 56/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/S); scheme lines on 2 of 2
 - **2026:** main: 5 series, 15 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/3/1, 56/3/2, 56/3/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (56/7/1, 56/7/2, 56/7/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/7); scheme lines on 2 of 2
 - **2027:** the sample paper for 2026-27 (with its marking scheme)
-- Board years held (main or compartment): 2 (2025, 2026). Years closed by the pattern phase: none.
-- Pattern codes (VERIFIED) on 3380 of 3388 rows. Rows missing a field: none
-- Rows that need a figure: 196. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
+- Board years held (main or compartment): 3 (2024, 2025, 2026). Years closed by the pattern phase: none.
+- Pattern codes (VERIFIED) on 4898 of 4906 rows. Rows missing a field: none
+- Rows that need a figure: 295. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 <!-- INVENTORY END -->
 
 ## What is not here
 - **NCERT text, NCERT Exemplar and CFPQ:** no PDF of them in any repository. Packs say so in one line where star lines and NCERT exercises would go, and papers use board items only until she supplies a PDF (MI-02 §6).
 - **Paper PDFs for figures:** the board papers are not in this repository. Physics 2022 to 2025 papers sit in her private `PHY-PHYSICS-*` repositories; no Physics 2026 paper repository exists. A question that needs a figure is served only with its crop (rule 5).
-- **Packs and Banks:** six built on 11 Dec 2026 in `packs/`, each through the Pack gate: Physics Ch 1 and Ch 2, Maths Ch 7 and Ch 8, Chemistry Ch 8 and Ch 9. Updated 12 Dec 2026 at her order: Physics Ch 1 (vault B13, every board year 2022 to 2026), Maths Ch 7 (with Maths 2025, its schemes now mined) and Chemistry Ch 8 (with Chemistry 2025), each based on the years it names in its own header; the reserved 2025 main papers are counted in every number and never quoted. Built by `instructor/tools/pack.py`; Maths and Chemistry ideas come from the keyword rules in `instructor/packs/<SUB>-CH<nn>-rules.csv`, and since 12 Dec every idea's value points (point 3) come from the registry's skeletons in all three subjects. Physics Ch 2, Maths Ch 8 and Chemistry Ch 9 still stand as built on 11 Dec.
+- **Packs and Banks:** six built on 11 Dec 2026 in `packs/`, each through the Pack gate: Physics Ch 1 and Ch 2, Maths Ch 7 and Ch 8, Chemistry Ch 8 and Ch 9. Updated 12 Dec 2026 at her order: Physics Ch 1 (vault B13, every board year 2022 to 2026), Maths Ch 7 (with Maths 2025, its schemes now mined) and Chemistry Ch 8 (with Chemistry 2025), each based on the years it names in its own header; the reserved 2025 main papers are counted in every number and never quoted. Built by `instructor/tools/pack.py`; Maths and Chemistry ideas come from the keyword rules in `instructor/packs/<SUB>-CH<nn>-rules.csv`, and since 12 Dec every idea's value points (point 3) come from the registry's skeletons in all three subjects. Updated 15 Dec 2026 at her order, from vaults B05 (Maths and Chemistry 2024, 2025 and 2026): Maths Ch 7 and Ch 8, Chemistry Ch 8 and Ch 9; the reserved 2024 and 2025 main series are counted and never quoted. Scheme lines show the miner's own reading notes as *[note: …]*. Maths Ch 7 and Chemistry Ch 9 now place most questions by their VERIFIED pattern code (`code:` rules), and an "Other …" catch-all row joins the idea most rows of its code are in (LESSONS L-34). Physics Ch 2 still stands as built on 11 Dec. Vault audit of 15 Dec: `analysis/audits/2026-12-15 Vault audit Maths and Chemistry.md`.
 
 ## Her mining order and how far it has got
 Her order (in the mining repositories, MI-00 D1): Chemistry 2026 → Maths 2026 → Chemistry 2025 → Maths 2025 → Chemistry 2024 → Maths 2024 → older.
@@ -50,6 +52,9 @@ Her order (in the mining repositories, MI-00 D1): Chemistry 2026 → Maths 2026 
 - Maths 2026: mined (main, compartment, VI papers and schemes), and the 2026-27 sample paper.
 - Chemistry 2025: mined (main, compartment, VI papers and schemes; vault B02, 11 Dec 2026).
 - Maths 2025: mined (main, compartment, VI papers and schemes; vault B04, 12 Dec 2026).
+- Chemistry 2024: mined (main, compartment, VI papers and schemes; vault B05, 14 Dec 2026).
+- Maths 2024: mined (main, compartment and VI papers, main and compartment schemes; vault B05, 14 Dec 2026; the VI compartment scheme is not mined).
+- Chemistry 2023 and Maths 2023: not mined yet (15 Dec 2026). Her 2023 papers are uploaded to her repositories; the vaults hold no 2023 row.
 - Physics: every year 2022 to 2026 mined (batch 12, 22 Nov); its pattern codes are sorted but no year is closed.
 
 ## The index (`instructor/index/<subject>.csv`, built by `instructor/tools/index.py`)
@@ -57,20 +62,20 @@ One row per mined question part, from the vaults as they stood on 11 Dec 2026. F
 - **region:** CBSE prints no region name on its papers; the series (55/1, 55/2 …) stands in for it.
 - **NCERT anchor:** no NCERT PDF is in any repository (MI-02 §6).
 - **NCERT section:** filled for the six chapters with Packs (Physics Ch 1 and 2, Maths Ch 7 and 8, Chemistry Ch 8 and 9) from `instructor/packs/ncert_sections.csv` (the rationalised printing's section numbers; her Professor's own NCERT PDF wins if a number differs, MI-00 D12). Other chapters are filled as their Packs are built.
-- **idea and pattern code:** from the vault's VERIFIED pattern codes (12 Dec 2026: Physics on 6961 of 6978 rows, Maths on 2109 of 2390, Chemistry on 3380 of 3388; computed above). The Maths and Chemistry Packs still place each question by its syllabus topic and its wording (the rules files), and take their value points from the codes.
+- **idea and pattern code:** from the vault's VERIFIED pattern codes (15 Dec 2026: Physics on 6961 of 6978 rows, Maths on 3383 of 3384, Chemistry on 4898 of 4906; computed above). The Maths and Chemistry Packs place each question by its syllabus topic and its wording (the rules files), by its code where a `code:` rule names it (Maths Ch 7, Chemistry Ch 9 since 15 Dec), and take their value points from the codes.
 - **set and series:** blank for sample papers, which have no set.
 
 ## The mock reserve (`instructor/ledgers/reserve.csv`, built by `instructor/tools/reserve.py`)
 Whole board series (set 1 with its sibling sets), main papers only, newest first, about ten mocks per subject. Reserved questions appear in mocks and nowhere else.
 - **Physics:** 10 series reserved: 2026 series 55/1 to 55/5 and 2025 series 55/1, 55/2, 55/4, 55/5, 55/6. All ten have scheme lines and total 70 marks. Left free for Packs and papers: 2025 series 55/7 and every 2024 and 2023 main series.
-- **Maths** (rebuilt 12 Dec 2026, vault B04): the six 2025 main series (65/1, 65/2, 65/4, 65/5, 65/6, 65/7), every set (976 rows), are reserved, and all six are mock-ready (scheme lines on every set-1 row, 80 marks each). 2026 still feeds the Maths Packs (LESSONS L-18); the 2025 compartment and VI papers stay free for papers.
-- **Chemistry** (rebuilt 11 Dec 2026, vault B02): the six 2025 main series (56/1, 56/2, 56/4, 56/5, 56/6, 56/7) are reserved, and all six are mock-ready (scheme lines on every set-1 row, 70 marks each). 2026 still feeds the Chemistry Packs (L-18); the 2025 compartment and VI papers stay free for papers.
+- **Maths** (rebuilt 15 Dec 2026, vault B05): 10 series reserved, every set (1604 rows): the six 2025 main series (65/1, 65/2, 65/4, 65/5, 65/6, 65/7) and 2024 series 65/1 to 65/4. All ten are mock-ready (scheme lines on every set-1 row, 80 marks each). 2026 still feeds the Maths Packs (LESSONS L-18); 2024 series 65/5 and every compartment and VI paper stay free for papers.
+- **Chemistry** (rebuilt 15 Dec 2026, vault B05): 10 series reserved, every set (2286 rows): the six 2025 main series (56/1, 56/2, 56/4, 56/5, 56/6, 56/7) and 2024 series 56/1 to 56/4. All ten are mock-ready (scheme lines on every set-1 row, 70 marks each, an "any three of four" question counted at its printed marks, L-32). 2026 still feeds the Chemistry Packs (L-18); 2024 series 56/5 and every compartment and VI paper stay free for papers.
 
 ## Mocks (`papers/mocks/`, ledger `instructor/ledgers/mocks.csv`; her decision of 11 Dec: built ahead, served on the day she sits it)
 - **Physics:** Mocks 6 to 10 built on 11 Dec from the 2025 reserve (series 55/1, 55/2, 55/4, 55/5, 55/6, set 1 each), each through the gate with the blueprint check, status `built`. Each question prints whole as the board's own print (`instructor/tools/crop_paper.py`, LESSONS L-20); the KEY is the vault's scheme lines. Built by `instructor/tools/build_mock.py PHY <n>`. On the day she sits one, copy it to `papers/<YYYY-MM-DD>/<YYYY-MM-DD> Mock Physics <n>.pdf` (and KEY), set `served_on`, and write its uids to `served.csv`.
 - **Physics Mocks 1 to 5** built on 11 Dec from the 2026 reserve (series 55/1 to 55/5, set 1 each), the same way, from the PDFs in her repo `pyq-physics-` (folder `2026-question-papers`; every file's sha256 matches the vault's FILES row). All ten Physics mocks are built; none is served yet.
-- **Maths:** 6 mocks possible from the 2025 reserve (computed 12 Dec); none built yet (mocks are not built ahead for now, MI-00 D14).
-- **Chemistry:** 6 mocks possible from the 2025 reserve (computed 11 Dec); none built yet. The 2025 and 2026 Chemistry papers are in her public repositories `CHEMISTRY-PYQ2025` and `CHEMISTRY-PYQ2026` (zips; every file's sha256 checked against the vault's FILES rows on 11 Dec).
+- **Maths:** 10 mocks possible from the reserve (2025 six series, 2024 series 65/1 to 65/4; computed 15 Dec); none built yet (mocks are not built ahead for now, MI-00 D14).
+- **Chemistry:** 10 mocks possible from the reserve (2025 six series, 2024 series 56/1 to 56/4; computed 15 Dec); none built yet. Before a 2024 mock is built, the mock gate must count "any k of n" questions at their printed marks (PROGRESS). The 2025 and 2026 Chemistry papers are in her public repositories `CHEMISTRY-PYQ2025` and `CHEMISTRY-PYQ2026` (zips; every file's sha256 checked against the vault's FILES rows on 11 Dec).
 
 ## Tests ordered (`instructor/ledgers/tests.csv`)
 - **Chapter Test · Chemistry · Ch 7** · Tue 15 Dec 2026 · end of Block 3, 8:25 to 9:30 pm · 25 marks · 65 minutes. Built 11 Dec (`papers/2026-12-15/`), gate PASS; delivered in the Mon 14 Dec build (PROGRESS). Built by `instructor/tools/build_chapter_test.py instructor/tests/CHE-CH07-2026-12-15.py`: each question is the board's own print, cropped without its number by `instructor/tools/crop_question.py` (papers with a text layer; LESSONS L-25).

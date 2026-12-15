@@ -31,7 +31,7 @@ def ready(v, rows):
     if not s1:
         return False, 'no set 1'
     nos = sum(1 for r in s1 if not v.scheme(r)[0])
-    tot = sum(v.marks(r) for r in s1 if r['side'] != 'B')
+    tot = v.paper_marks(s1)   # OR once, 'any k of n' at its printed marks (LESSONS L-32)
     if nos:
         return False, f'{nos} rows of set 1 without scheme lines'
     if tot != BP_TOTAL[v.sub]:

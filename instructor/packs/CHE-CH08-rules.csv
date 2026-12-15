@@ -18,14 +18,14 @@ T-08-04,amalgam|to propane\b,Reduction to hydrocarbons: Clemmensen and Wolff-Kis
 T-08-04,H2NCONH|NH2CONH|oxime|NH2OH|hydrazone|hemiacetal|acetal|cyanohydrin|2-hydroxy|CH\(OH\)-?CN|MgBr|Grignard|phenylethanol,"Nucleophilic addition and addition-elimination (HCN, NaHSO3, acetals, NH2-Z)"
 T-08-04,NaBH4|LiAlH4|propan-2-ol,"Reduction to alcohols (NaBH4, LiAlH4, H2 with a catalyst)"
 T-08-04,NaOI|but-3-en-2-one,Haloform reaction
-T-08-04,nitroacetophenone|m-nitro|nitration,Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta
+T-08-04,nitroacetophenone|m-nitro|nitration|HNO3,Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta
 T-08-04,acetophenone to benzoic,"Preparing carboxylic acids (oxidation, Grignard with CO2, hydrolysis)"
 T-08-04,benzophenone,Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta
 T-08-04,.,Other reactions of aldehydes and ketones
 T-08-06,.,"Preparing carboxylic acids (oxidation, Grignard with CO2, hydrolysis)"
-T-08-07,stronger|acid strength|acidic strength|acids than,Acid strength and the effect of substituents
+T-08-07,stronger|strongest acid|weakest acid|acid strength|acidic strength|acids than,Acid strength and the effect of substituents
 T-08-07,boiling,Boiling points of carboxylic acids
-T-08-07,Hell|HVZ|Friedel|Decarboxyl|Benzene|P2O5|NH3,"Reactions of the COOH group and ring: HVZ, decarboxylation, anhydrides, amides"
+T-08-07,Hell|HVZ|Friedel|Decarboxyl|Benzene|P2O5|NH3|bromination|meta-directing|nitration|HNO3,"Reactions of the COOH group and ring: HVZ, decarboxylation, anhydrides, amides"
 T-08-07,distinguish|test|NaHCO3,Chemical tests for carboxylic acids
 T-08-07,more acidic|acidity|acidic than,Acid strength and the effect of substituents
 T-08-07,red P|P4O10|SOCl2|COCl|CONH2|strong heating|to ethane|acyl substitution|soda lime,"Reactions of the COOH group and ring: HVZ, decarboxylation, anhydrides, amides"

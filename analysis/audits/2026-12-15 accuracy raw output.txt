@@ -1,0 +1,135 @@
+== CHE QP 56/1/1: sha256 matches FILES row: True ('FL-dc4a47dd31', '56-1-1_Chemistry.pdf') text_chars 41736
+   OCR pages so far 0
+   items 78 · mean word recall 0.971 · median 1.000 · below 0.85: 6
+      (0.5, '2024-5611-Q32-f', 'answer any five questions')
+      (0.56, '2024-5611-Q32-g', 'answer any five questions')
+      (0.6, '2024-5611-Q32-e', 'answer any five questions')
+      (0.67, '2024-5611-Q32-d', 'answer any five questions')
+      (0.69, '2024-5611-Q32-c', 'answer any five questions')
+      (0.83, '2024-5611-Q06', 'bromocyclohexene')
+== CHE QP 56/4/1: sha256 matches FILES row: True ('FL-6b86e49481', '56-4-1_Chemistry.pdf') text_chars 0
+   OCR pages so far 24
+   items 63 · mean word recall 1.000 · median 1.000 · below 0.85: 0
+== CHE MS 56/S/1: sha256 matches FILES row: True ('FL-72920ad4a8', '56_S_1 English.pdf') text_chars 20135
+   OCR pages so far 0
+   items 45 · mean word recall 0.867 · median 1.000 · below 0.85: 15
+      (0.0, 'SA-2024C-56S1-Q22-a-02', 'trans isomer opposite opposite')
+      (0.14, 'SA-2024C-56S1-Q18-a-01', 'opposite ring carbons para name printed')
+      (0.5, 'SA-2024C-56S1-Q22-a-01', 'cis isomer side')
+      (0.5, 'SA-2024C-56S1-Q31-d-01', 'printed after')
+      (0.6, 'SA-2024C-56S1-Q31-e-01', 'printed after')
+      (0.67, 'SA-2024C-56S1-Q26-a-01', 'printed after')
+      (0.67, 'SA-2024C-56S1-Q32A-ii-04', 'sic')
+      (0.71, 'SA-2024C-56S1-Q26-c-01', 'printed after')
+      (0.71, 'SA-2024C-56S1-Q26-d-01', 'printed after')
+      (0.75, 'SA-2024C-56S1-Q24-04', 'takes')
+      (0.75, 'SA-2024C-56S1-Q26-b-01', 'printed after')
+      (0.75, 'SA-2024C-56S1-Q31-a-01', 'printed after')
+== CHE QP 56/1/1: sha256 matches FILES row: True ('FL-d62c873888', '56-1-1_Chemistry.pdf') text_chars 0
+   OCR pages so far 24
+   items 74 · mean word recall 0.996 · median 1.000 · below 0.85: 1
+      (0.8, '2025-5611-Q32B-a', 'example')
+== CHE QP 56/6/2: sha256 matches FILES row: True ('FL-67bd49f603', '56-6-2_Chemistry.pdf') text_chars 41700
+   OCR pages so far 24
+   items 78 · mean word recall 0.991 · median 1.000 · below 0.85: 3
+      (0.67, '2025-5662-Q19-a', 'against time straight line origin')
+      (0.8, '2025-5662-Q10', 'ext ext ext')
+      (0.83, '2025-5662-Q32B-ii', 'sic')
+== CHE MS 56/6/1: sha256 matches FILES row: True ('FL-90bcd17fb9', 'XII_043_Chemistry_MS_56-6-1.pdf') text_chars 21879
+   OCR pages so far 0
+   items 46 · mean word recall 0.897 · median 1.000 · below 0.85: 7
+      (0.0, 'SA-2025-5661-Q33B-i-II-01', 'acetophenone name not printed')
+      (0.0, 'SA-2025-5661-Q33B-i-III-01', 'phthalimide name not printed')
+      (0.2, 'SA-2025-5661-Q28-c-01', 'ring names printed text')
+      (0.2, 'SA-2025-5661-Q33A-i-01', 'benzylidene diacetate name printed')
+      (0.33, 'SA-2025-5661-Q25A-i-01', 'answer paper')
+      (0.78, 'SA-2025-5661-Q25B-i-01', 'answer paper')
+      (0.8, 'SA-2025-5661-Q32A-ii-I-01', 'sic')
+== MAT QP 65/1/1: sha256 matches FILES row: True ('FL-36305ff284', '65_1_1_Mathematics.pdf') text_chars 42413
+   OCR pages so far 0
+   items 37 · mean word recall 0.992 · median 1.000 · below 0.85: 1
+      (0.71, '2024-6511-Q24', 'perpendicular perpendicular')
+== MAT QP 65/4/1: sha256 matches FILES row: True ('FL-c6330bd1c0', '65_4_1_Mathematics.pdf') text_chars 36148
+   OCR pages so far 1
+   items 40 · mean word recall 0.994 · median 1.000 · below 0.85: 1
+      (0.75, '2024-6541-Q37A-iii', 'angle')
+== MAT QP 65/1/1: sha256 matches FILES row: True ('FL-1394b05360', '65-1-1_Mathematics.pdf') text_chars 0
+   OCR pages so far 25
+   items 45 · mean word recall 0.986 · median 1.000 · below 0.85: 2
+      (0.67, '2025-6511-Q13', 'scalar')
+      (0.8, '2025-6511-Q02', 'perpendicular')
+== MAT MS 65/1/1: sha256 matches FILES row: True ('FL-262c6e093d', 'XII_MS 041_65-1-1 Mathematics 2024-25_.p') text_chars 33708
+   OCR pages so far 1
+   items 33 · mean word recall 0.787 · median 1.000 · below 0.85: 14
+      (0.19, 'SA-2025-6511-Q31-01', 'two half lines meeting axis vertical lines labelled region between curve axis shaded axis ticks axis ticks')
+      (0.2, 'SA-2025-6511-Q30B-01', 'applicant male applicant female')
+      (0.25, 'SA-2025-6511-Q21B-02', 'differentiate both sides')
+      (0.25, 'SA-2025-6511-Q32A-05', 'differentiate both sides')
+      (0.29, 'SA-2025-6511-Q27-01', 'dashed grid axes labelled axis axis tick label origin points marked dots regions shaded two greys darkest right above da')
+      (0.5, 'SA-2025-6511-Q26-02', 'area equilateral')
+      (0.5, 'SA-2025-6511-Q37B-iii-01', 'added relation equivalence relation')
+      (0.67, 'SA-2025-6511-Q25A-01', 'sic one intended')
+      (0.67, 'SA-2025-6511-Q26-01', 'side')
+      (0.67, 'SA-2025-6511-Q29B-01', 'therefore diagram beside points')
+      (0.67, 'SA-2025-6511-Q32B-06', 'sic')
+      (0.67, 'SA-2025-6511-Q34A-d1-01', 'diagram beside joined beyond')
+== MAT MS 65/4/1: sha256 matches FILES row: True ('FL-413425eedc', 'XII_MS 041_65-4-1 Mathematics 2024-25.pd') text_chars 32828
+   OCR pages so far 1
+   items 31 · mean word recall 0.683 · median 0.667 · below 0.85: 21
+      (0.2, 'SA-2025-6541-Q25-04', 'slope curve decreasing rate')
+      (0.23, 'SA-2025-6541-Q24-01', 'head column ellipse axes labels centre half above axis shaded')
+      (0.26, 'SA-2025-6541-Q31-01', 'lines grid axis ticks axis ticks left end feasible region shaded points marked dots')
+      (0.3, 'SA-2025-6541-Q35A-01', 'sic figure next step take diagonal therefore')
+      (0.33, 'SA-2025-6541-Q32-01', 'inverse therefore')
+      (0.33, 'SA-2025-6541-Q34A-03', 'partial fraction')
+      (0.33, 'SA-2025-6541-Q37A-iii-02', 'therefore pathway')
+      (0.38, 'SA-2025-6541-Q26A-02', 'therefore there exists therefore onto')
+      (0.5, 'SA-2025-6541-Q32-02', 'therefore therefore')
+      (0.5, 'SA-2025-6541-Q35B-01', 'lines first form')
+      (0.6, 'SA-2025-6541-Q30-03', 'satisfy therefore')
+      (0.6, 'SA-2025-6541-Q37A-iii-01', 'pathway therefore')
+== CHE MS 56/S/1: sha256 matches FILES row: True ('FL-72920ad4a8', '56_S_1 English.pdf') text_chars 20135
+   OCR pages so far 0
+   items 45 · mean word recall 0.880 · median 1.000 · below 0.85: 15
+      (0.25, 'SA-2024C-56S1-Q22-a-02', 'isomer opposite opposite')
+      (0.29, 'SA-2024C-56S1-Q18-a-01', 'opposite ring carbons name printed')
+      (0.5, 'SA-2024C-56S1-Q31-d-01', 'printed after')
+      (0.6, 'SA-2024C-56S1-Q31-e-01', 'printed after')
+      (0.67, 'SA-2024C-56S1-Q22-a-01', 'cis isomer')
+      (0.67, 'SA-2024C-56S1-Q26-a-01', 'printed after')
+      (0.67, 'SA-2024C-56S1-Q32A-ii-04', 'sic')
+      (0.71, 'SA-2024C-56S1-Q26-c-01', 'printed after')
+      (0.71, 'SA-2024C-56S1-Q26-d-01', 'printed after')
+      (0.75, 'SA-2024C-56S1-Q24-04', 'takes')
+      (0.75, 'SA-2024C-56S1-Q26-b-01', 'printed after')
+      (0.75, 'SA-2024C-56S1-Q31-a-01', 'printed after')
+== CHE MS 56/6/1: sha256 matches FILES row: True ('FL-90bcd17fb9', 'XII_043_Chemistry_MS_56-6-1.pdf') text_chars 21879
+   OCR pages so far 0
+   items 46 · mean word recall 0.907 · median 1.000 · below 0.85: 6
+      (0.0, 'SA-2025-5661-Q33B-i-II-01', 'acetophenone name not printed')
+      (0.0, 'SA-2025-5661-Q33B-i-III-01', 'phthalimide name not printed')
+      (0.2, 'SA-2025-5661-Q33A-i-01', 'benzylidene diacetate name printed')
+      (0.33, 'SA-2025-5661-Q25A-i-01', 'answer paper')
+      (0.4, 'SA-2025-5661-Q28-c-01', 'names printed text')
+      (0.78, 'SA-2025-5661-Q25B-i-01', 'answer paper')
+== MAT MS 65/1/1: sha256 matches FILES row: True ('FL-262c6e093d', 'XII_MS 041_65-1-1 Mathematics 2024-25_.p') text_chars 33708
+   OCR pages so far 1
+   items 33 · mean word recall 0.918 · median 1.000 · below 0.85: 5
+      (0.19, 'SA-2025-6511-Q31-01', 'two half lines meeting axis vertical lines labelled region between curve axis shaded axis ticks axis ticks')
+      (0.29, 'SA-2025-6511-Q27-01', 'dashed grid axes labelled axis axis tick label origin points marked dots regions shaded two greys darkest right above da')
+      (0.67, 'SA-2025-6511-Q25A-01', 'sic one intended')
+      (0.67, 'SA-2025-6511-Q29B-01', 'therefore diagram beside points')
+      (0.67, 'SA-2025-6511-Q34A-d1-01', 'diagram beside joined beyond')
+== MAT MS 65/4/1: sha256 matches FILES row: True ('FL-413425eedc', 'XII_MS 041_65-4-1 Mathematics 2024-25.pd') text_chars 32828
+   OCR pages so far 1
+   items 31 · mean word recall 0.861 · median 1.000 · below 0.85: 10
+      (0.23, 'SA-2025-6541-Q24-01', 'head column ellipse axes labels centre half above axis shaded')
+      (0.26, 'SA-2025-6541-Q31-01', 'lines grid axis ticks axis ticks left end feasible region shaded points marked dots')
+      (0.4, 'SA-2025-6541-Q35A-01', 'sic figure next step take therefore')
+      (0.5, 'SA-2025-6541-Q32-02', 'therefore therefore')
+      (0.67, 'SA-2025-6541-Q32-01', 'therefore')
+      (0.67, 'SA-2025-6541-Q37A-iii-02', 'therefore')
+      (0.75, 'SA-2025-6541-Q26A-02', 'therefore therefore')
+      (0.8, 'SA-2025-6541-Q30-03', 'therefore')
+      (0.8, 'SA-2025-6541-Q37A-iii-01', 'therefore')
+      (0.83, 'SA-2025-6541-Q35B-04', 'therefore')

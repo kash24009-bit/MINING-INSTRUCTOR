@@ -1,4 +1,23 @@
 topic_id,keywords,idea
+*,code:MA-07-002 e\^|2\^,Substitutions with e^x and 2^x
+*,code:MA-07-012 e\^|2\^,Substitutions with e^x and 2^x
+*,code:MA-07-002|MA-07-012,Substitution t = g(x)
+*,code:MA-07-003,"Simplify with a trig identity first, then integrate"
+*,code:MA-07-004|MA-07-022|MA-07-023,Partial fractions with linear and quadratic factors
+*,code:MA-07-024,Two quadratic factors: put t = x²
+*,code:MA-07-025,"Substitute first (t = sin x, log x, x² …), then partial fractions"
+*,code:MA-07-006,The form ∫ e^x [f(x) + f′(x)] dx
+*,code:MA-07-018 e\^,The form ∫ e^x [f(x) + f′(x)] dx
+*,code:MA-07-005|MA-07-018|MA-07-027,Integration by parts: choose u by ILATE
+*,code:MA-07-026,Split and integrate (x ± sin x)/(1 ± cos x)
+*,code:MA-07-007|MA-07-008|MA-07-017|MA-07-021 sqrt,Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…)
+*,code:MA-07-007|MA-07-008|MA-07-017,Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c)
+*,code:MA-07-021,Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…)
+*,code:MA-07-014|MA-07-015,Find a function from its derivative and a given value
+*,code:MA-07-019|MA-07-030,"Evaluate with the fundamental theorem, often to find k or a"
+*,code:MA-07-010|MA-07-013,Odd and even functions over a symmetric interval (−a to a)
+*,code:MA-07-028,Definite integrals with |x − a|: split the interval at each corner
+*,code:MA-07-029,The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x)
 T-07-07,\|x|\|\w,Definite integrals with |x − a|: split the interval at each corner
 T-07-07,int_\(-,Odd and even functions over a symmetric interval (−a to a)
 T-07-07,2a,The property ∫ from 0 to 2a of f(x) dx
@@ -10,9 +29,9 @@ T-07-02,.,Substitution t = g(x)
 T-07-05,sqrt,Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…)
 T-07-05,.,Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c)
 T-07-04,e\^x,The form ∫ e^x [f(x) + f′(x)] dx
-T-07-04,tan\^-1|sin\^-1|log,By parts with an inverse trig or log function (ILATE)
+T-07-04,tan\^-1|sin\^-1|log,Integration by parts: choose u by ILATE
 T-07-04,.,Split and integrate (x ± sin x)/(1 ± cos x)
-T-07-03,sin x|cos x,"Substitute t = sin x first, then partial fractions"
+T-07-03,sin x|cos x,"Substitute first (t = sin x, log x, x² …), then partial fractions"
 T-07-03,\(x\^2 \+ \d+\)\s*\(\d?x\^2|x\^2 \+ \d+\)\(x\^2,Two quadratic factors: put t = x²
 T-07-03,.,Partial fractions with linear and quadratic factors
 T-07-06,.,"Evaluate with the fundamental theorem, often to find k or a"

@@ -117,6 +117,30 @@ class Vault:
             return float(r['q_marks_printed'])
         return 0.0
 
+    ANY_K = re.compile(r'\bany\s+(one|two|three|four|five|six|seven|\d)\b', re.I)
+
+    def any_k(self, rows):
+        """True when the rows are the parts of one 'answer any k of n' question (2024 Chemistry Q27 and Q32 style):
+        the board printed the rule in the stem and the miner wrote it in the note (vault audit 15 Dec 2026, LESSONS L-32)."""
+        return any(self.ANY_K.search((r.get('stem') or '') + ' ' + (r.get('note') or '')) for r in rows)
+
+    def paper_marks(self, rows):
+        """Marks of a paper's rows with each internal choice once (side B left out) and each 'any k of n' question at its
+        printed marks, not the sum of its n parts (LESSONS L-32)."""
+        g = collections.defaultdict(list)
+        for r in rows:
+            if r['side'] != 'B':
+                g[r['q_no']].append(r)
+        tot = 0.0
+        for q, rs in g.items():
+            part = sum(self.marks(r) for r in rs)
+            printed = [float(r['q_marks_printed']) for r in rs if re.match(r'^[\d.]+$', r['q_marks_printed'] or '')]
+            pm = max(printed) if printed else None
+            if pm is not None and part > pm + 1e-9 and self.any_k(rs):
+                part = pm
+            tot += part
+        return tot
+
     def code_of(self, r):
         return self.code.get(r['instance_id']) or self.code.get(self.family(r), '')
 
