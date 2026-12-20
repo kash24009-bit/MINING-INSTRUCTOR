@@ -83,19 +83,21 @@ def has_english(lines):
     return sum(english(l[2]) for l in lines) >= 3
 
 
-def locate(pdf, page, q, last=False):
+def locate(pdf, page, q, last=False, skip=0):
+    """skip: how many earlier matches of "<q>." to pass over (a legacy-font Hindi page reads as ASCII,
+    so its "<q>." line can look English: crop() tries the next match when the words do not fit, L-37)"""
     P = pages_lines(pdf, max(1, page - 2), page + 3)
-    start = None
+    starts = []
     for p in sorted(P):
         w, h, lines = P[p]
-        for ln in lines:
-            if is_number(ln, w) and int(NUM.match(ln[2][0][2]).group(1)) == q and english(ln[2][1:] or ln[2]):
-                start = (p, ln)
+        for i, ln in enumerate(lines):
+            nxt = lines[i + 1][2] if i + 1 < len(lines) else []
+            if is_number(ln, w) and int(NUM.match(ln[2][0][2]).group(1)) == q and english(ln[2][1:] or nxt or ln[2]):
+                starts.append((p, ln))
                 break
-        if start:
-            break
-    if not start:
+    if len(starts) <= skip:
         raise SystemExit(f'REFUSED: no English line "{q}." found near page {page}')
+    start = starts[skip]
     p0, ln0 = start
     xnum = ln0[2][0][1]
     pieces, p = [], p0
@@ -165,18 +167,26 @@ def crop(sub, paper_id, q, pdf, save=True):
         raise SystemExit(f'REFUSED: {pdf} is not the vault\'s source file {rows[0]["file_id"]} for {paper_id}')
     page = int(rows[0]['source_page'])
     last = q == max(int(r['q_no']) for r in v.I if r['paper_id'] == paper_id)
-    pieces, xnum = locate(pdf, page, q, last)
-    # the crop's own text must hold the vault's opening words
-    txt = ''
-    for p, y0, y1, w, h in pieces:
-        txt += subprocess.run(['pdftotext', '-q', '-f', str(p), '-l', str(p), '-x', str(int(xnum + 2)), '-y', str(int(y0)),
-                               '-W', str(int(w - xnum - 2)), '-H', str(int(y1 - y0)), pdf, '-'],
-                              capture_output=True, text=True).stdout
     def words(s):
         return re.findall(r'[A-Za-z]{3,}', re.sub(r'\[[^\]]*\]|\(sic\)', ' ', s))
     want = sorted({x for r in rows for x in words(r['stem']) if len(x) >= 4})
-    got = set(words(txt))
-    share = sum(x in got for x in want) / max(1, len(want))
+    for skip in range(4):
+        try:
+            pieces, xnum = locate(pdf, page, q, last, skip)
+        except SystemExit:
+            if skip == 0:
+                raise
+            break
+        # the crop's own text must hold the vault's opening words
+        txt = ''
+        for p, y0, y1, w, h in pieces:
+            txt += subprocess.run(['pdftotext', '-q', '-f', str(p), '-l', str(p), '-x', str(int(xnum + 2)), '-y', str(int(y0)),
+                                   '-W', str(int(w - xnum - 2)), '-H', str(int(y1 - y0)), pdf, '-'],
+                                  capture_output=True, text=True).stdout
+        got = set(words(txt))
+        share = sum(x in got for x in want) / max(1, len(want))
+        if share >= 0.8:
+            break
     if share < 0.8:  # the vault may add a lead-in the board did not print; nearly all its words must be there
         raise SystemExit(f'REFUSED: crop of {paper_id} Q{q} holds only {share:.0%} of the vault words '
                          f'(missing {[x for x in want if x not in got][:8]})')
