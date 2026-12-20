@@ -184,7 +184,7 @@ def crop(sub, paper_id, q, pdf, save=True):
                                    '-W', str(int(w - xnum - 2)), '-H', str(int(y1 - y0)), pdf, '-'],
                                   capture_output=True, text=True).stdout
         got = set(words(txt))
-        share = sum(x in got for x in want) / max(1, len(want))
+        share = sum(x in got for x in want) / len(want) if want else 1.0
         if share >= 0.8:
             break
     if share < 0.8:  # the vault may add a lead-in the board did not print; nearly all its words must be there

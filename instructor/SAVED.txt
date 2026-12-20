@@ -1,2 +1,2 @@
-2026-12-20T19:07:15Z
-Custom tests 20 Dec: 19 Physics Ch 1 question crops (board print), crop_question.py fix for legacy-font Hindi pages, new crop_box.py
+2026-12-20T19:08:49Z
+Custom tests 20 Dec: 18 Maths Ch 6 question crops (board print, hand-placed lines), crop tools fixed

@@ -19,17 +19,18 @@ import tempfile
 
 
 def main(sub, paper_id, q, pdf, spans):
-    files = [f for f in load_table(sub, 'l1/FILES.csv') if f['paper_id'] == paper_id and f['kind'] == 'QP']
+    files = [f for f in load_table(sub, 'l1/FILES.csv') if f['paper_id'] == paper_id and f['kind'] in ('QP', 'SQP')]
     sha = hashlib.sha256(open(pdf, 'rb').read()).hexdigest()
     if not any(f['sha256'] == sha for f in files):
         raise SystemExit(f'REFUSED: {pdf} is not the vault source file of {paper_id}')
     p0, t0, _ = spans[0]
     w, h, lines = pages_lines(pdf, p0, p0)[p0]
-    num = [ln for ln in lines if NUM.match(ln[2][0][2]) and int(NUM.match(ln[2][0][2]).group(1)) == q
-           and t0 - 2 <= ln[0] <= t0 + 20]
+    QN = __import__('re').compile(r'^Q?(\d{1,2})\.?$')   # "27." or, in the sample papers, "Q27." / "Q28"
+    num = [(ln, w2) for ln in lines for w2 in ln[2][:2] if QN.match(w2[2]) and int(QN.match(w2[2]).group(1)) == q
+           and w2[0] < 0.2 * w and t0 - 2 <= ln[0] <= t0 + 20]
     if not num:
         raise SystemExit(f'REFUSED: no "{q}." line near {t0} pt on page {p0}')
-    xnum = num[0][2][0][1]
+    xnum = num[0][1][1]
     parts = []
     with tempfile.TemporaryDirectory() as tmp:
         for p, y0, y1 in spans:
