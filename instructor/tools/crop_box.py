@@ -7,7 +7,8 @@ once (pdftotext -bbox-layout), names the page and the top and bottom of the ques
 crops from just right of the printed number "<q>." to the right margin, trims blank rows and records the crop
 in instructor/ledgers/figures.csv with the source file's sha256 (the file must be a vault source file).
 Nothing is retyped. Each crop is looked at once before use.
-Usage: python3 instructor/tools/crop_box.py <SUB> <paper_id> <q_no> <pdf> <page> <top pt> <bottom pt> [<page> <top> <bottom> ...]
+Usage: python3 instructor/tools/crop_box.py <SUB> <paper_id> <q_no> <pdf> <page> <top pt> <bottom pt> [<page> <top> <bottom> ...] [x=<pt>]
+(x=<pt>: the text's left edge, for a page with no text layer, placed by eye on the page image)
 """
 import datetime, hashlib, os, sys
 import numpy as np
@@ -18,7 +19,7 @@ from crop_question import pages_lines, render, trim, NUM, S, FIG_COLS  # noqa: E
 import tempfile
 
 
-def main(sub, paper_id, q, pdf, spans):
+def main(sub, paper_id, q, pdf, spans, x_at=None):
     files = [f for f in load_table(sub, 'l1/FILES.csv') if f['paper_id'] == paper_id and f['kind'] in ('QP', 'SQP')]
     sha = hashlib.sha256(open(pdf, 'rb').read()).hexdigest()
     if not any(f['sha256'] == sha for f in files):
@@ -28,9 +29,12 @@ def main(sub, paper_id, q, pdf, spans):
     QN = __import__('re').compile(r'^Q?(\d{1,2})\.?$')   # "27." or, in the sample papers, "Q27." / "Q28"
     num = [(ln, w2) for ln in lines for w2 in ln[2][:2] if QN.match(w2[2]) and int(QN.match(w2[2]).group(1)) == q
            and w2[0] < 0.2 * w and t0 - 2 <= ln[0] <= t0 + 20]
-    if not num:
-        raise SystemExit(f'REFUSED: no "{q}." line near {t0} pt on page {p0}')
-    xnum = num[0][1][1]
+    if num:
+        xnum = num[0][1][1]
+    elif x_at is not None:   # a page with no text layer: the text's left edge placed by eye on the page image (x=<pt>)
+        xnum = x_at - 3
+    else:
+        raise SystemExit(f'REFUSED: no "{q}." line near {t0} pt on page {p0} (no text layer? give x=<pt>)')
     parts = []
     with tempfile.TemporaryDirectory() as tmp:
         for p, y0, y1 in spans:
@@ -54,6 +58,7 @@ def main(sub, paper_id, q, pdf, spans):
 
 
 if __name__ == '__main__':
-    a = sys.argv[1:]
+    a = [x for x in sys.argv[1:] if not x.startswith('x=')]
+    xa = [float(x[2:]) for x in sys.argv[1:] if x.startswith('x=')]
     sp = [(int(a[i]), float(a[i + 1]), float(a[i + 2])) for i in range(4, len(a), 3)]
-    main(a[0], a[1], int(a[2]), a[3], sp)
+    main(a[0], a[1], int(a[2]), a[3], sp, xa[0] if xa else None)
