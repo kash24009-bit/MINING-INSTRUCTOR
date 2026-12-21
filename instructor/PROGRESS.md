@@ -29,3 +29,4 @@
 - [ ] Maths and Chemistry 2023 are not mined (15 Dec; her 2023 papers are uploaded, mining is the miner's job, MI-00 D1). When a vault with 2023 arrives: audit it as on 15 Dec (`instructor/tools/vault_accuracy.py`, `vault_marks_check.py`, report in `analysis/audits/`), then update the Maths Ch 7 and Ch 8 and Chemistry Ch 8 and Ch 9 Packs with it (her order of 15 Dec)
 - [ ] Mock gate: `mi_gate.py` and `build_mock.py` count a paper's marks with `milib.paper_marks` (an internal choice once, an "any k of n" question at its printed marks) before any 2024 Chemistry mock is built (L-32)
 - [ ] Physics Ch 1 entered as taught from her 20 Dec test order (no Physics ORDER slip since 4 Dec): correct taught.csv from the next Physics ORDER's taught: line
+- [ ] English Packs: rebuild Flamingo Ch 1 and Ch 2 when the English miner finishes the 2024 schemes (and the 2024 compartment sets 1/S/2, 1/S/3): unpack the newest ENG vault into work/vaults/ENG, run build_eng_pack.py 07 08
