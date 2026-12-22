@@ -420,3 +420,15 @@ average marks per main paper by chapter (OR side B left out): 2023 2024 2025 202
 == MAT QP 65/4/2: sha256 matches FILES row: True ('FL-dbaea03e85', '65-4-2 MATHEMATICS.pdf') text_chars 36979
    OCR pages so far 2
    items 35 · mean word recall 0.999 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+
+
+==== SECOND CHECK, 22 Dec 2026 (independent code) ====
+Question numbers: every 2023 Maths paper holds Q1-38, every 2023 Chemistry paper Q1-35 (20 papers each).
+Uploads: 85 of 85 PDFs matched by sha256 to the vaults' FILES.csv; 80 in scope, 5 out of scope (2 Applied Maths, 3 Economics).
+Numbers of 2+ digits, vault text against the PDF text layer plus OCR of every page:
+  Maths papers 522/531 (98.3%), Maths schemes 1152/1164 (99.0%), Chemistry papers 714/728 (98.1%), Chemistry schemes 487/493 (98.8%)
+  The unmatched: figure ids and the miner's own notes, except 15 pages opened by eye, all right in the vault:
+  papers 65/1/1 p9, 65/1/3 p5, 65/3/1 p17, 65/B/C p19; schemes 65/1/1 p10, 65/2/1 p18, 65/4/3 p14, 65/5/1 p18, 65/5/3 p16, 65/C/1 p25, 65/B p14, 56/1/3 p4, 56/3/2 p4, 56/C/2 p4, 56/B (compartment) p7
+Random sample read line by line (random.seed 20261222, pages with 4 or more items): no difference on 12 pages:
+  papers 65/B/C p15, 65/3/1 p9, 65/2/1 p7, 56/5/1 p19, 56/5/2 p11, 56/2/1 p13; schemes 65/B p20, 65/3/1 p16, 65/B p10, 56/C/3 p5, 56/5/1 p5, 56/1/3 p4
+Not covered by code: single digits, signs, powers, drawn structures.
