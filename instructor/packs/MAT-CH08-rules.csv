@@ -1,4 +1,15 @@
 topic_id,keywords,idea
+*,code:MA-08-010|MA-08-014|MA-08-015|MA-08-016,Case questions: area from a real-life layout
+*,code:MA-08-001|MA-08-002|MA-08-004|MA-08-012 roundabout|pond|elliptical ground|region OAC|region AOB,Case questions: area from a real-life layout
+*,code:MA-08-005|MA-08-006|MA-08-007 \|,Area under a modulus curve: y = |x − a| or y = x|x|
+*,code:MA-08-017,Area of a triangle using integration
+*,code:MA-08-005|MA-08-006,Area with part of the region below the x-axis
+*,code:MA-08-009,Find an unknown from a given area (or a line that halves it)
+*,code:MA-08-004|MA-08-008,Area of the region between a curve and a line
+*,code:MA-08-013,Choose the integral that gives the area
+*,code:MA-08-002|MA-08-012,Area of an ellipse or circle (or part of one)
+*,code:MA-08-001|MA-08-011 \^2|sqrt,Area under a parabola between given lines
+*,code:MA-08-001|MA-08-011,Area under a straight line
 T-08-01,roundabout|pond|park|track|ground|table top|ant |C_1|boundary line|Express y|co-ordinates of the points|children|region OAC|region AOB,Case questions: area from a real-life layout
 T-08-01,\|x|x\|x\|,Area under a modulus curve: y = |x − a| or y = x|x|
 T-08-01,x\^2/\d+ \+ y\^2|\d*x\^2 \+ \d*y\^2|ellipse|sqrt\(\d+ - x\^2\)|circle,Area of an ellipse or circle (or part of one)

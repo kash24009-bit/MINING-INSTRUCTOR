@@ -1,0 +1,38 @@
+topic_id,keywords,idea
+*,code:CH-10-040|CH-10-045|CH-10-057|CH-10-059|CH-10-021,Reducing and non-reducing sugars
+*,code:CH-10-023 reducing|Benedict,Reducing and non-reducing sugars
+*,code:CH-10-023|CH-10-041|CH-10-042|CH-10-043|CH-10-044|CH-10-058|CH-10-069,"Classify carbohydrates: mono-, di-, oligo- and polysaccharides"
+*,code:CH-10-002|CH-10-013,Reactions of glucose and its open chain structure
+*,code:CH-10-015 not explained,What the open chain structure cannot explain: cyclic glucose and anomers
+*,code:CH-10-015,Reactions of glucose and its open chain structure
+*,code:CH-10-003|CH-10-014|CH-10-016|CH-10-017|CH-10-046,What the open chain structure cannot explain: cyclic glucose and anomers
+*,code:CH-10-022|CH-10-048,D and L configuration and optical rotation
+*,code:CH-10-047|CH-10-068,Invert sugar: hydrolysis of sucrose
+*,code:CH-10-024 plant based,Functions and sources of carbohydrates
+*,code:CH-10-024|CH-10-054,Hydrolysis products of disaccharides and polysaccharides
+*,code:CH-10-053|CH-10-067,Glycosidic linkage
+*,code:CH-10-018|CH-10-025,"Starch (amylose, amylopectin), cellulose and glycogen"
+*,code:CH-10-019|CH-10-055,Functions and sources of carbohydrates
+*,code:CH-10-006 peptide|polypeptide,Peptide linkage (and how it differs from other linkages)
+*,code:CH-10-029 joined|linkage|linked|bond,Peptide linkage (and how it differs from other linkages)
+*,code:CH-10-006|CH-10-026|CH-10-029,"Amino acids: zwitterion, amphoteric nature and structure"
+*,code:CH-10-020|CH-10-051|CH-10-070,Peptide linkage (and how it differs from other linkages)
+*,code:CH-10-049|CH-10-050,"Essential and non-essential, acidic and basic amino acids"
+*,code:CH-10-007 denatur|native protein|casein|boil|egg,Denaturation of proteins
+*,code:CH-10-033,Denaturation of proteins
+*,code:CH-10-030,Fibrous and globular proteins
+*,code:CH-10-007|CH-10-031|CH-10-032,"Primary, secondary, tertiary and quaternary structure"
+*,code:CH-10-008,Enzymes and how they act
+*,code:CH-10-034,Fat-soluble and water-soluble vitamins; storage in the body
+*,code:CH-10-009|CH-10-035 soluble|stored|regularly,Fat-soluble and water-soluble vitamins; storage in the body
+*,code:CH-10-009|CH-10-035|CH-10-060|CH-10-061|CH-10-062,"Vitamins: deficiency diseases, chemical names and sources"
+*,code:CH-10-011,Nucleoside and nucleotide
+*,code:CH-10-056,Linkage between nucleotides and the backbone
+*,code:CH-10-039 joined,Linkage between nucleotides and the backbone
+*,code:CH-10-071,Linkage between nucleotides and the backbone
+*,code:CH-10-036|CH-10-038|CH-10-065|CH-10-063,DNA double helix: complementary strands and base pairing
+*,code:CH-10-010|CH-10-064,DNA and RNA: differences and functions
+*,code:CH-10-037|CH-10-039|CH-10-052|CH-10-066,Composition and hydrolysis products of nucleic acids
+*,code:CH-10-012,Hormones and their functions
+T-10-04,.,Denaturation of proteins
+T-10-07,.,Composition and hydrolysis products of nucleic acids
