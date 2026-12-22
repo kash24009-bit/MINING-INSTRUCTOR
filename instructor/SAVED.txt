@@ -1,2 +1,2 @@
-2026-12-15T07:22:08Z
-Audit report: improvement 7 brought up to date (code rules done for Maths Ch 7 and Chemistry Ch 9)
+2026-12-21T07:53:40Z
+English Core: Chapter Pack and Bank for Flamingo Ch 1 The Last Lesson and Ch 2 Lost Spring (vault ENG B06: 2024-2026 papers, 2025-2026 schemes); builder build_eng_pack.py; STATUS, L-40
