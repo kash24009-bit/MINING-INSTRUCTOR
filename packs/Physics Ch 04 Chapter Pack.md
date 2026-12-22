@@ -30,7 +30,7 @@
 
 **Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
 
-**Reserved for mocks: don't use:** 239 questions of this chapter in 2025 55/1, 2025 55/2, 2025 55/4, 2025 55/5, 2025 55/6, 2026 55/1, 2026 55/2, 2026 55/3, 2026 55/4, 2026 55/5 (every set of those series); the Bank lists each by uid.
+**Reserved for mocks: don't use:** 106 questions of this chapter (printed 239 times across the sets) in 2025 55/1, 2025 55/2, 2025 55/4, 2025 55/5, 2025 55/6, 2026 55/1, 2026 55/2, 2026 55/3, 2026 55/4, 2026 55/5 (every set of those series); the Bank lists each by uid.
 
 
 ## §4.2 Magnetic Force
@@ -107,7 +107,7 @@
     - (i) r = m*v/(q*B) **[0.5]**
     - = 9e-31 x 3.2e7/(1.6e-19 x 4.5e-4) = 0.4 m **[0.5]**
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 55/3/1 · Q30(ii); Board 2026 · 55/3/1 · Q30(iii); Board 2026 · 55/3/1 · Q30A(iv); Compartment 2026 · 55/7/1 · Q29(i).
+10. **Case passages on it:** Compartment 2026 · 55/7/1 · Q29(i); Compartment 2026 · 55/7/1 · Q29A(ii); Compartment 2026 · 55/7/1 · Q29B(ii); 3 parts reserved for mocks.
 11. **Twin lineup:** Compartment 2024 · 55/S/2 · Q22(a): particle of mass m and charge q moving with velocity vec(v) in a ... | Board 2023 · 55/4/3 · Q23(a): particle of charge q and mass m moving with uniform velocity v_0 i^ ...
 
 ### 6. Energy of a charge in a magnetic field
@@ -125,7 +125,7 @@
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2026 · 55/7/1 · Q26(b) [1]: (b) A charged particle moving with velocity vec(v) enters a region of uniform magnetic field vec(B). The force acting ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 55/3/1 · Q30(i); Board 2026 · 55/3/1 · Q30B(iv).
+10. **Case passages on it:** 2 parts reserved for mocks.
 11. **Twin lineup:** Compartment 2025 · 55/S/1 · Q25B(iii): m = 9e-31 kg; v = 3.2e7 m/s (lead-in) | Board 2024 · 55/1/1 · Q24(a): proton; K = 1.3384e-14 J; moving horizontally from ...
 
 ### 7. Crossed fields and balanced forces
@@ -139,7 +139,7 @@
     - explain or give reason (2): Compartment 2024 · 55/S/3 · Q18(b)
     - draw a diagram (1): all reserved for mocks
     - MCQ (2): Compartment 2026 · 55/7/1 · Q29(iii)
-5. **Traps:** the direction of the field carries 1/2 (2023-5531 Q34(b)(c)); 2025-5513 Q23(c) prints q F_e = -F_B (sic).
+5. **Traps:** the direction of the field carries 1/2 (2023-5531 Q34(b)(c)).
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2024 · 55/S/3 · Q18(b) [1]: An electron is passing through a region and experiences no force. Under what condition is it possible when the region ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
@@ -165,7 +165,7 @@
     - define or state (4): Board 2025 · 55/7/1 · Q23A(i)
     - MCQ (4): Board 2024 · 55/3/1 · Q3
     - numerical (2): all reserved for mocks
-5. **Traps:** the direction carries its own 1/2 (2026-5551 Q23).
+5. **Traps:** the direction carries its own 1/2.
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2025 · 55/7/1 · Q23A(i) [1]: (a) (i) Write Biot-Savart's law in vector form. (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
@@ -209,7 +209,7 @@
 4. **Twists** (each form, simplest first, one real example):
     - numerical (7): Board 2024 · 55/5/1 · Q24B(ii)
     - MCQ (7): Compartment 2026 · 55/7/1 · Q3
-5. **Traps:** the direction of the net field carries 1/2 (2024-5551 Q24(b)(ii); 2025-5541 Q23(b)) · 2023-5553 Q2: no option is ....
+5. **Traps:** the direction of the net field carries 1/2 (2024-5551 Q24(b)(ii)) · 2023-5553 Q2: no option is correct; one mark to ....
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2024 · 55/5/1 · Q24B(ii) [2]: (b) (ii) Two long straight parallel wires separated by 20 cm, carry 5 A and 10 A current respectively, in the same ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
@@ -294,11 +294,11 @@
     - derivation / show that (7): Board 2025 · 55/7/1 · Q23B(ii)
     - numerical (11): Compartment 2026 · 55/7/3 · Q26(i)
     - 2 more forms in the Bank: assertion-reason (2), predict a change (1)
-5. **Traps:** field at 30 deg to the plane of the coil puts sin(60 deg) in tau (2026-5531 Q23(a)); vec(m) parallel to vec(B) gives ....
+5. **Traps:** field at 30 deg to the plane of the coil puts sin(60 deg) in tau; vec(m) parallel to vec(B) gives tau = 0 (2024-5513 ....
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2025 · 55/7/1 · Q23B(ii) [2]: (b) (ii) The loop is placed in a uniform magnetic field vec(B) and is free to rotate about an axis which is ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 55/5/1 · Q29B(iv); Board 2026 · 55/1/1 · Q29A(III).
+10. **Case passages on it:** 2 parts reserved for mocks.
 11. **Twin lineup:** Compartment 2026 · 55/7/3 · Q26(i): loop MNOP 5 cm x 10 cm carrying 1.0 A; long straight ... | Compartment 2025 · 55/S/1 · Q28(b): vec(B) = [(0.20 T) j^ + (0.50 T) k^]; vec(m) from (a); ...
 
 
@@ -316,7 +316,7 @@
     - numerical (10): Compartment 2024 · 55/S/1 · Q27(b) [1]: A galvanometer is converted into a voltmeter of range (0 - V) volt ...
     - MCQ (16): Compartment 2025 · 55/S/1 · Q7 [1]: A galvanometer having a coil resistance of 48 ohm shows full-scale ...
     - assertion-reason (1): SQP 2021-22 · Q45 [0]: Given below are two statements labelled as Assertion (A) and Reason ...
-5. **Traps:** the SQP 2025-26 Q33(I)(C) scheme prints the two connections reversed (sic) · Shunt drawn in series; using I instead of I - I_g (SQP 2025-26 Q33(I)(B), (C)) · one mark to all students on the repeated sub-part (2025-5553 ....
+5. **Traps:** the SQP 2025-26 Q33(I)(C) scheme prints the two connections reversed (sic) · Shunt drawn in series; using I instead of I - I_g (SQP 2025-26 Q33(I)(B), (C)) · one mark to all students on the repeated sub-part.
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2026 · 55/7/2 · Q26(b) [1.5]: (b) A galvanometer of resistance 100 ohm shows full scale deflection for a current of 5 mA. Explain how you will convert it into a voltmeter of range (0 - 1 V). Obtain the value of the resistance required.
     - (b) a high resistance R is connected in series with the galvanometer, so that the full-scale current I_g = 5 mA flows when 1 V is applied across the combination **[0.5]**
@@ -324,7 +324,7 @@
     - R = V/I_g - G = 1/(5e-3) - 100 *[note: no mark of its own in the inferred split]* **[0]**
     - R = 200 - 100 = 100 ohm, in series **[0.5]**
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 55/5/1 · Q29(ii); Board 2025 · 55/5/1 · Q29(iii); Board 2025 · 55/5/1 · Q29A(iv); Board 2025 · 55/5/3 · Q29(ii).
+10. **Case passages on it:** 6 parts reserved for mocks.
 11. **Twin lineup:** Compartment 2025 · 55/S/1 · Q7: galvanometer coil resistance G = 48 ohm; full-scale deflection ... | Board 2024 · 55/1/1 · Q6: galvanometer resistance G ohm; ammeter range 0 to I A; galvanometer ... | Board 2024 · 55/4/1 · Q7: galvanometer resistance G = 100 ohm; ammeter range 0 to 1 A; ...
 
 ### 19. Moving coil galvanometer and its sensitivity
@@ -342,7 +342,7 @@
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2025 · 55/7/1 · Q32A(i-d1) [2]: (a) (i) With the help of a labelled diagram, explain the principle of working of a moving coil galvanometer. (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 55/5/1 · Q29(i); Board 2026 · 55/1/1 · Q29(I); Board 2026 · 55/1/1 · Q29(II).
+10. **Case passages on it:** 3 parts reserved for mocks.
 
 
 ## Practice sets by section
@@ -379,12 +379,10 @@
 ## MCQ and assertion-reason patterns
 
 - MCQs asked: 95; assertion-reason: 14 with keys (A) 7, (B) 2, (C) 1, (D) 4.
-- one mark to all students on the repeated sub-part (2025-5553 Q29(ii))
-- Thinking current, radius or speed changes the motion (SQP 2025-26 Q8)
-- full marks for any choice of answer (2025C-55BS Q29(iii))
-- no option correct, 1 mark awarded (2024-5543 Q05)
 - 2023-5553 Q2: no option is correct; one mark to every student
 - no option correct, one mark to every student (2023-5551 Q02)
+- no option correct, 1 mark awarded (2024-5543 Q05)
+- one mark to all students on the repeated sub-part
 
 ## Derivations and their syllabus limits
 

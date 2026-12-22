@@ -15,11 +15,11 @@
 | 2025 | 18 | 6.5 | 0.5 | 0.5 |
 | 2026 | 15 | 6.0 | 1.1 | 1.0 |
 
-**In all:** asked 363 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 378 marks in all (each question counted once). Visually-impaired papers only: 65 more.
+**In all:** asked 360 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 375 marks in all (each question counted once). Visually-impaired papers only: 65 more.
 
-**Most-asked question types:** explain or give reason 87, define or state 79, reaction / product 65, MCQ 62, compare 45, assertion-reason 22.
+**Most-asked question types:** explain or give reason 87, define or state 79, reaction / product 63, MCQ 62, compare 44, assertion-reason 22.
 
-**Most-asked ideas:** Reactions of glucose and its open chain structure (71); Vitamins: deficiency diseases, chemical names and sources (28); What the open chain structure cannot explain: cyclic glucose and anomers (24); Hydrolysis products of disaccharides and polysaccharides (19); Primary, secondary, tertiary and quaternary structure (19); Denaturation of proteins (17).
+**Most-asked ideas:** Reactions of glucose and its open chain structure (73); Vitamins: deficiency diseases, chemical names and sources (28); What the open chain structure cannot explain: cyclic glucose and anomers (22); Primary, secondary, tertiary and quaternary structure (19); Hydrolysis products of disaccharides and polysaccharides (17); Denaturation of proteins (17).
 
 **Not asked in the mined years:** Enzymes (T-10-05).
 
@@ -27,31 +27,52 @@
 
 **Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
 
-**Reserved for mocks: don't use:** 229 questions of this chapter in 2024 56/1, 2024 56/2, 2024 56/3, 2024 56/4, 2025 56/1, 2025 56/2, 2025 56/4, 2025 56/5, 2025 56/6, 2025 56/7 (every set of those series); the Bank lists each by uid.
+**Reserved for mocks: don't use:** 138 questions of this chapter (printed 229 times across the sets) in 2024 56/1, 2024 56/2, 2024 56/3, 2024 56/4, 2025 56/1, 2025 56/2, 2025 56/4, 2025 56/5, 2025 56/6, 2025 56/7 (every set of those series); the Bank lists each by uid.
 
 
 ## §10.1.1 Classification of Carbohydrates
 
 ### 1. Classify carbohydrates: mono-, di-, oligo- and polysaccharides
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
-1. **Weight:** asked 13 times in 3 of 4 mined years (2024, 2025, 2026), in 21 of 75 papers, 16 marks in all.
-2. **Forms asked:** explain or give reason (6), e.g. Board 2024 · 56/5/1 · Q18; define or state (6), e.g. Board 2026 · 56/2/2 · Q28A(a-ii); MCQ (1), e.g. Board 2026 · 56/5/1 · Q11.
-3. **2027 watch:** high (asked in 3 of 4 years, including 2025, 2026).
+1. **Weight:** asked 13 times in 3 of 4 mined years (2024, 2025, 2026), in 21 of 75 papers, 16 marks in all; VI papers only: 6.
+2. **The board's words:** "define the following terms :" (5), "classify the following sugars into monosaccharides and ..." (3).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Sort given sugars into monosaccharides and disaccharides: the monosaccharides named (1/2); the disaccharides named (1/2); or the disaccharide picked (1)
+4. **Twists** (each form, simplest first, one real example):
+    - explain or give reason (6): Board 2024 · 56/5/1 · Q18
+    - define or state (6): Board 2026 · 56/2/2 · Q28A(a-ii)
+    - MCQ (1): Board 2026 · 56/5/1 · Q11
+5. **Traps:** 2023 56(B) Q14: options A, B and D all accepted · any other correct example accepted (2025-56B) · any one of starch, ....
+6. **Not asked in:** 2023.
+7. **Model question:** Board 2026 · 56/2/2 · Q28A(a-ii) [1]: (A) (a) Define the following terms : (ii) Oligosaccharides (scheme lines in the Bank)
+8. **2027 watch:** high (asked in 3 of 4 years, including 2025, 2026).
+10. **Case passages on it:** Compartment 2025 · 56/S/1 · Q30(b); 1 part reserved for mocks.
+11. **Twin lineup:** Board 2026 · 56/2/2 · Q28A(a-ii) (the model question) | Board 2026 · 56/2/3 · Q28A(a-ii): (A) (a) Define the following terms : (ii) ...
 
 ### 2. Reducing and non-reducing sugars
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
-1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 22 of 75 papers, 13.5 marks in all; sample papers: 1.
-2. **Forms asked:** assertion-reason (5), e.g. Compartment 2024 · 56/S/1 · Q13; define or state (4), e.g. Board 2026 · 56/4/1 · Q30(b); MCQ (3), e.g. SQP 2026-27 · Q30(I); explain or give reason (2), e.g. Board 2026 · 56/4/2 · Q19(d3).
-3. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
+1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 22 of 75 papers, 13.5 marks in all; VI papers only: 2; sample papers: 1.
+2. **The board's words:** "what are reducing sugars ?" (2), "which of the following is a non-reducing sugar ?" (1).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Reducing and non reducing disaccharides (A-R): key (1)
+4. **Twists** (each form, simplest first, one real example):
+    - explain or give reason (2): Board 2026 · 56/4/2 · Q19(d3)
+    - MCQ (3): SQP 2026-27 · Q30(I)
+    - define or state (4): Board 2026 · 56/4/1 · Q30(b)
+    - assertion-reason (5): Compartment 2024 · 56/S/1 · Q13
+5. **Traps:** none in the schemes yet.
+6. **Not asked in:** asked in every mined year.
+7. **Model question:** Board 2026 · 56/2/1 · Q28A(a) [2]: (A) Define the following term : (a) Reducing sugar (scheme lines in the Bank)
+8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
+10. **Case passages on it:** Board 2026 · 56/4/1 · Q30(b); Compartment 2023 · 56/C/1 · Q31B(c-i); 2 parts reserved for mocks.
+11. **Twin lineup:** Board 2026 · 56/2/1 · Q28A(a) (the model question) | Board 2026 · 56/4/1 · Q30(b): as in the passage (carbohydrates classified as ...
 
 
 ## §10.1.2 Monosaccharides
 
 ### 3. Reactions of glucose and its open chain structure
 
-1. **Weight:** asked 71 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 57 of 75 papers, 75 marks in all; VI papers only: 5.
+1. **Weight:** asked 73 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 58 of 75 papers, 77 marks in all; VI papers only: 5.
 2. **The board's words:** "how do you explain the following ?" (10), "what happens when d-glucose is treated with the following ..." (6), "write the structure of product when d-glucose reacts with ..." (4), "write the reactions of glucose with :" (4).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Write the reaction of glucose with a given reagent: equation of glucose with the reagent showing the product (1)
@@ -59,56 +80,52 @@
 4. **Twists** (each form, simplest first, one real example):
     - reaction / product (48): Board 2026 · 56/1/1 · Q25(a) [1]: Write the reactions of D-Glucose with the following : (a) HI
     - MCQ (6): Compartment 2025 · 56/S/1 · Q7 [1]: Glucose on reaction with Br2 water gives :
+    - assertion-reason (2): Board 2026 · 56/2/1 · Q16 [1]: Assertion (A): Glucose gets oxidized to six carbon gluconic acid on ...
     - explain or give reason (17): Board 2026 · 56/1/3 · Q26(a) [1]: How do you explain the presence of following in open structure of ...
 5. **Traps:** Accepted alternatives: oxime with hydroxylamine or cyanohydrin with HCN for the carbonyl group (2026 compartment 56B7).
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/1/1 · Q25(a) [1]: Write the reactions of D-Glucose with the following : (a) HI
     - (a) CHO-(CHOH)4-CH2OH -[HI, Delta]-> CH3-(CH2)4-CH3 *[note: printed 1x3 beside (a) for (a), (b) and (c)]* **[1]**
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2024 · 56/2/1 · Q29B(c-ii); Board 2025 · 56/5/1 · Q29(a); Board 2026 · 56/4/1 · Q30(a-i); Board 2026 · 56/4/1 · Q30(a-ii).
+10. **Case passages on it:** Board 2026 · 56/4/1 · Q30(a-i); Board 2026 · 56/4/1 · Q30(a-ii); 2 parts reserved for mocks.
 11. **Twin lineup:** Board 2026 · 56/1/1 · Q25(a) (the model question) | Board 2026 · 56/1/3 · Q26(a): open structure of glucose | Board 2026 · 56/2/1 · Q28B(a): glucose; H2N-OH
 
 ### 4. What the open chain structure cannot explain: cyclic glucose and anomers
 
-1. **Weight:** asked 24 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 36 of 75 papers, 24 marks in all; VI papers only: 4.
-2. **The board's words:** "define the following terms :" (2), "the penta-acetate of glucose does not react with ..." (1), "define the following as related to carbohydrates :" (1), "in the ring structure of glucose, the anomeric carbon is :" (1).
+1. **Weight:** asked 22 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 35 of 75 papers, 22 marks in all; VI papers only: 4.
+2. **The board's words:** "define the following terms :" (2), "the penta-acetate of glucose does not react with ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Ring formation and anomeric carbon of glucose or fructose (MCQ): correct option (1)
-    - Define anomers: definition: isomers differing in the configuration of the OH at C-1, or C-2 (1)
 4. **Twists** (each form, simplest first, one real example):
-    - explain or give reason (3): Board 2026 · 56/5/2 · Q21(b) [1]: (b) How will you prove the absence of free - CHO group in the cyclic ...
-    - define or state (6): Board 2026 · 56/1/2 · Q25(a) [1]: Define the following terms : (a) Anomers
-    - MCQ (9): Board 2026 · 56/1/3 · Q1 [1]: In the ring structure of fructose, the anomeric carbon is
-    - assertion-reason (4): Board 2026 · 56/1/1 · Q16 [1]: Assertion (A): The pentaacetate of glucose does not react with ...
-    - structure (2): Board 2026 · 56/4/1 · Q30B(c-ii) [1]: Answer the following questions : (c) (ii) Draw the six-membered ring ...
+    - explain or give reason (3): Board 2026 · 56/5/2 · Q21(b)
+    - define or state (6): Board 2026 · 56/1/2 · Q25(a)
+    - MCQ (9): Board 2026 · 56/1/3 · Q1
+    - 2 more forms in the Bank: structure (2), assertion-reason (2)
 5. **Traps:** Accepted alternatives: any other suitable reason (2026 5652).
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/2 · Q25(a) [1]: Define the following terms : (a) Anomers
-    - (a) Isomers which differ in the configuration of -OH at C-1 or C-2 of monosaccharides. *[note: printed 1x3 beside (a) for (a), (b) and (c)]* **[1]**
+7. **Model question:** Board 2026 · 56/1/2 · Q25(a) [1]: Define the following terms : (a) Anomers (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2023 · 56/2/1 · Q32(a); Board 2023 · 56/2/1 · Q32B(c-i); Board 2024 · 56/2/1 · Q29B(c-i); Board 2025 · 56/5/1 · Q29A(b-i).
-11. **Twin lineup:** Board 2026 · 56/1/2 · Q25(a) (the model question) | Board 2026 · 56/4/1 · Q30B(c-ii): as in the passage (glucose forms a six-membered cyclic hemiacetal) | Board 2026 · 56/5/2 · Q21(b): glucose; cyclic structure
+10. **Case passages on it:** Board 2023 · 56/2/1 · Q32(a); Board 2023 · 56/2/1 · Q32B(c-i); Board 2026 · 56/4/1 · Q30B(c-ii); 3 parts reserved for mocks.
+11. **Twin lineup:** Board 2026 · 56/1/2 · Q25(a) (the model question) | Board 2026 · 56/4/1 · Q30B(c-ii): as in the passage (glucose forms a six-membered cyclic ...
 
 
 ## §10.1.3 Disaccharides
 
 ### 5. Hydrolysis products of disaccharides and polysaccharides
 
-1. **Weight:** asked 19 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 19 of 75 papers, 18.5 marks in all; VI papers only: 2.
-2. **The board's words:** "on hydrolysis, which of the following carbohydrates gives ..." (7), "what are the hydrolysis products of ..." (4), "what are the hydrolysis products of :" (2), "write the hydrolysis products of sucrose." (1).
+1. **Weight:** asked 17 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 19 of 75 papers, 16.5 marks in all; VI papers only: 2.
+2. **The board's words:** "on hydrolysis, which of the following carbohydrates gives ..." (7), "what are the hydrolysis products of ..." (2).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Give the hydrolysis products of a disaccharide: the two monosaccharides: glucose and fructose from sucrose, glucose and galactose from lactose (1/2 each, or 1 together)
-    - Hydrolysis units and sources of di and polysaccharides (MCQ): correct option (1)
+    - Give the hydrolysis products of a disaccharide: the two monosaccharides: glucose and fructose from sucrose, glucose and galactose from lactose (1/2 each, or ...
 4. **Twists** (each form, simplest first, one real example):
-    - reaction / product (11): Board 2026 · 56/4/2 · Q19(d2) [0.5]: Name the sugar present in sugarcane. What are the hydrolysis products ...
-    - MCQ (8): Board 2026 · 56/3/1 · Q12 [1]: On hydrolysis, which of the following carbohydrates gives only ...
+    - reaction / product (9): Board 2026 · 56/4/2 · Q19(d2)
+    - MCQ (8): Board 2026 · 56/3/1 · Q12
 5. **Traps:** 2025-5613 accepted the chemical equation.
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/4/1 · Q20(a) [1]: What are the hydrolysis products of the following ? (a) Lactose
-    - (a) Glucose and Galactose **[1]**
+7. **Model question:** Board 2026 · 56/4/1 · Q20(a) [1]: What are the hydrolysis products of the following ? (a) Lactose (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
 10. **Case passages on it:** Compartment 2023 · 56/C/1 · Q31(b).
-11. **Twin lineup:** Board 2026 · 56/4/1 · Q20(a) (the model question) | Board 2026 · 56/5/1 · Q20(a): hydrolysis of sucrose | Board 2026 · 56/5/2 · Q20(a): hydrolysis of lactose
+11. **Twin lineup:** Board 2026 · 56/4/1 · Q20(a) (the model question) | Board 2026 · 56/5/1 · Q20(a): hydrolysis of sucrose
 
 ### 6. Glycosidic linkage
 
@@ -136,21 +153,10 @@
 
 ### 9. Starch (amylose, amylopectin), cellulose and glycogen
 
-1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 20 of 75 papers, 16 marks in all; VI papers only: 1; sample papers: 2.
-2. **The board's words:** "give the basic structural difference between starch and ..." (2), "give one point of difference between the following :" (2).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Distinguish amylose, amylopectin, starch, cellulose and glycogen: each difference in branching, linkage or solubility, or one feature of the named component (1/2 to 1 each)
-4. **Twists** (each form, simplest first, one real example):
-    - compare (9): Board 2026 · 56/2/2 · Q28A(b)
-    - define or state (1): all reserved for mocks
-    - explain or give reason (4): Board 2026 · 56/2/3 · Q28B(a)
-    - experiment or observation (2): SQP 2026-27 · Q30A(III)
-5. **Traps:** Accepted alternatives: any other suitable structural difference (2026 5622); any other two (2026 56B); any other ....
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/2/2 · Q28A(b) [1]: (A) (b) On the basis of structure differentiate between Amylose and Amylopectin. (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2024 · 56/2/1 · Q29A(c-d1); Board 2024 · 56/2/1 · Q29A(c-d2); Compartment 2023 · 56/C/1 · Q31A(c).
-11. **Twin lineup:** Board 2026 · 56/2/2 · Q28A(b) (the model question) | Board 2026 · 56/2/3 · Q28B(a): (B) (a) Why is glycogen known as animal starch ?
+*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 20 of 75 papers, 15 marks in all; sample papers: 2.
+2. **Forms asked:** compare (8), e.g. Board 2026 · 56/2/2 · Q28A(b); explain or give reason (4), e.g. Board 2026 · 56/2/3 · Q28B(a); experiment or observation (2), e.g. SQP 2026-27 · Q30A(III); define or state (1), all reserved.
+3. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
 
 
 ## §10.1.5 Importance of Carbohydrates
@@ -180,7 +186,7 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/1/1 · Q20(i) [1]: Differentiate between the following : (i) Peptide linkage and Glycosidic linkage (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2023 · 56/2/1 · Q32A(c-i); Board 2023 · 56/4/1 · Q31(i); Board 2024 · 56/3/1 · Q30A(c-ii); Board 2025 · 56/6/1 · Q30(a-i).
+10. **Case passages on it:** Board 2023 · 56/2/1 · Q32A(c-i); Board 2023 · 56/4/1 · Q31(i); 2 parts reserved for mocks.
 11. **Twin lineup:** Board 2026 · 56/1/1 · Q20(i) (the model question) | Compartment 2026 · 56/7/2 · Q25(c): (c) Write the name of the linkage present between ...
 
 ### 12. Amino acids: zwitterion, amphoteric nature and structure
@@ -206,7 +212,7 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/1/1 · Q20(ii) [1]: Differentiate between the following : (ii) Essential amino acids and Non-essential amino acids (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2023 · 56/4/1 · Q31(ii); Board 2024 · 56/3/1 · Q30(a).
+10. **Case passages on it:** Board 2023 · 56/4/1 · Q31(ii); 1 part reserved for mocks.
 11. **Twin lineup:** Board 2026 · 56/1/1 · Q20(ii) (the model question) | Board 2026 · 56/1/2 · Q21(i): Differentiate between the following : (i) Acidic amino ...
 
 
@@ -227,7 +233,7 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/4/3 · Q18(d2) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2023 · 56/4/1 · Q31A(iii-d1); Board 2023 · 56/4/1 · Q31A(iii-d2); Board 2025 · 56/6/1 · Q30B(c-ii).
+10. **Case passages on it:** Board 2023 · 56/4/1 · Q31A(iii-d1); Board 2023 · 56/4/1 · Q31A(iii-d2); 1 part reserved for mocks.
 11. **Twin lineup:** Board 2026 · 56/4/3 · Q18(d2) (the model question) | Compartment 2026 · 56/7/1 · Q25(c): (c) Explain the beta-pleated sheet structure of ...
 
 ### 15. Fibrous and globular proteins
@@ -255,7 +261,7 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/2/2 · Q28A(a-i) [1]: (A) (a) Define the following terms : (i) Denaturation as related to proteins (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2023 · 56/2/1 · Q32A(c-ii); Board 2023 · 56/4/1 · Q31B(iii-d1); Board 2023 · 56/4/1 · Q31B(iii-d2); Board 2025 · 56/6/1 · Q30(a-ii).
+10. **Case passages on it:** Board 2023 · 56/2/1 · Q32A(c-ii); Board 2023 · 56/4/1 · Q31B(iii-d1); Board 2023 · 56/4/1 · Q31B(iii-d2); 1 part reserved for mocks.
 11. **Twin lineup:** Board 2026 · 56/2/2 · Q28A(a-i) (the model question) | Board 2026 · 56/2/3 · Q28B(c): (B) (c) What is the effect of denaturation on the ...
 
 
@@ -326,7 +332,7 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/2/2 · Q28B(a) [1]: (B) (a) What products would be formed when a nucleotide from DNA containing thymine is hydrolysed ? (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 56/4/1 · Q30(a-d1); Board 2026 · 56/3/1 · Q29(a-d1); Board 2026 · 56/3/1 · Q29A(b-i); Compartment 2024 · 56/S/1 · Q29(b).
+10. **Case passages on it:** Board 2026 · 56/3/1 · Q29(a-d1); Board 2026 · 56/3/1 · Q29A(b-i); Compartment 2024 · 56/S/1 · Q29(b); Compartment 2024 · 56/S/1 · Q29A(c-i-d1); 1 part reserved for mocks.
 11. **Twin lineup:** Board 2026 · 56/2/2 · Q28B(a) (the model question) | Board 2026 · 56/3/1 · Q29A(b-i): as in the passage (a nucleotide is a base, a pentose ...
 
 ### 21. DNA and RNA: differences and functions
@@ -343,7 +349,7 @@
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/3/1 · Q29B(b-ii) [1]: (b) (ii) Write one structural difference between DNA and RNA. (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 56/4/1 · Q30(a-d2); Board 2025 · 56/4/1 · Q30A(c-i); Board 2025 · 56/4/1 · Q30B(c-ii-d2); Board 2026 · 56/3/1 · Q29B(b-ii).
+10. **Case passages on it:** Board 2026 · 56/3/1 · Q29B(b-ii); Compartment 2024 · 56/S/1 · Q29(a); Compartment 2024 · 56/S/1 · Q29B(c-ii); Compartment 2024 · 56/S/3 · Q29(a); 3 parts reserved for mocks.
 11. **Twin lineup:** Board 2026 · 56/3/1 · Q29B(b-ii) (the model question) | Compartment 2026 · 56/7/1 · Q25(a): (a) Mention any two types of RNA molecules.
 
 ### 22. Nucleoside and nucleotide
@@ -382,7 +388,7 @@
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
 - **§10.1.1** assertion-reason: Compartment 2024 · 56/S/1 · Q13; explain or give reason: Board 2026 · 56/4/2 · Q19(d3); define or state: Board 2026 · 56/2/2 · Q28A(a-ii); MCQ: Board 2026 · 56/5/1 · Q11.
-- **§10.1.2** assertion-reason: Board 2026 · 56/1/1 · Q16; explain or give reason: Board 2026 · 56/1/3 · Q26(a); define or state: Board 2026 · 56/1/2 · Q25(a); MCQ: Board 2026 · 56/1/3 · Q1; reaction / product: Board 2026 · 56/1/1 · Q25(a); structure: Board 2026 · 56/4/1 · Q30B(c-ii).
+- **§10.1.2** assertion-reason: Board 2026 · 56/2/1 · Q16; explain or give reason: Board 2026 · 56/1/3 · Q26(a); define or state: Board 2026 · 56/1/2 · Q25(a); MCQ: Board 2026 · 56/1/3 · Q1; reaction / product: Board 2026 · 56/1/1 · Q25(a); structure: Board 2026 · 56/4/1 · Q30B(c-ii).
 - **§10.1.3** assertion-reason: Board 2026 · 56/5/1 · Q13; explain or give reason: Compartment 2023 · 56/C/1 · Q31B(c-ii); define or state: Board 2026 · 56/1/2 · Q25(c); MCQ: Board 2026 · 56/3/1 · Q12; reaction / product: Board 2026 · 56/4/2 · Q19(d2).
 - **§10.1.4** compare: Board 2026 · 56/2/2 · Q28A(b); explain or give reason: Board 2026 · 56/2/3 · Q28B(a).
 - **§10.1.5** explain or give reason: Board 2026 · 56/4/2 · Q19(d1).
@@ -398,9 +404,9 @@
 ## The lock list (ranked by how often the board asked it)
 
 - Reactions of glucose and its open chain structure · reaction / product · 48×
-- Hydrolysis products of disaccharides and polysaccharides · reaction / product · 11×
 - Denaturation of proteins · define or state · 11×
 - Essential and non-essential, acidic and basic amino acids · define or state · 11×
+- Hydrolysis products of disaccharides and polysaccharides · reaction / product · 9×
 - Peptide linkage (and how it differs from other linkages) · define or state · 8×
 - Vitamins: deficiency diseases, chemical names and sources · define or state · 8×
 - What the open chain structure cannot explain: cyclic glucose and anomers · define or state · 6×
@@ -428,9 +434,9 @@
 |---|---|---|
 | explain or give reason | 87 | 0.5 m × 5, 1 m × 78, 2 m × 4 |
 | define or state | 79 | 1 m × 77, 2 m × 2 |
-| reaction / product | 65 | 0.5 m × 1, 1 m × 60, 2 m × 4 |
+| reaction / product | 63 | 0.5 m × 1, 1 m × 58, 2 m × 4 |
 | MCQ | 62 | 1 m × 62 |
-| compare | 45 | 1 m × 37, 2 m × 8 |
+| compare | 44 | 1 m × 36, 2 m × 8 |
 | assertion-reason | 22 | 1 m × 22 |
 | structure | 2 | 1 m × 2 |
 | predict a change | 1 | 1 m × 1 |

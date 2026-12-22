@@ -315,7 +315,7 @@ def build(sub, ch, nrich=None, nfull=None):
     L.append("\n**NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).")
     L.append("\n**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.")
     if resv:
-        L.append(f"\n**Reserved for mocks: don't use:** {len(resv)} questions of this chapter in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
+        L.append(f"\n**Reserved for mocks: don't use:** {len({v.family(v.by[u]) for u in resv})} questions of this chapter (printed {len(resv)} times across the sets) in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
     else:
         L.append("\n**Reserved for mocks:** none of this chapter's mined questions; the reserve years for this subject are not mined yet.\n")
 
@@ -370,8 +370,7 @@ def build(sub, ch, nrich=None, nfull=None):
             L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ((quote(ex[0], full=False, n=70) if k in rich else (used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0])))) if ex else 'all reserved for mocks'))
         if more:
             L.append(f"    - {len(more)} more forms in the Bank: " + ', '.join(f"{TYPE.get(t, t)} ({len(l)})" for t, l in more))
-        traps = [v.reg[c]['traps'] for c in codes if v.reg[c].get('traps')]
-        traps = [t for t in traps if not t.startswith('No trap printed')]
+        traps = [t for t in (clean_trap(v, v.reg[c].get('traps'), set(fs), ruids) for c in codes) if t]
         L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none in the schemes yet') + '.')
         missing = [y for y in years if y not in ys]
         L.append("6. **Not asked in:** " + (', '.join(missing) if missing else 'asked in every mined year') + '.')
@@ -389,9 +388,10 @@ def build(sub, ch, nrich=None, nfull=None):
             L.append("7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).")
         w, why = watch(reg, ys)
         L.append(f"8. **2027 watch:** {w} ({why}).")
-        cases = sorted({label(C.show(f)) for f in reg if v.by[f]['case_id']})
-        if cases:
-            L.append('10. **Case passages on it:** ' + '; '.join(cases[:4]) + '.')
+        cf = [f for f in reg if v.by[f]['case_id']]   # a reserved passage is counted, never pointed at (L-43)
+        cases, nres = sorted({label(C.show(f)) for f in cf if not C.reserved(f)}), sum(1 for f in cf if C.reserved(f))
+        if cf:
+            L.append('10. **Case passages on it:** ' + '; '.join(cases[:4] + ([f"{nres} part{'s' * (nres != 1)} reserved for mocks"] if nres else [])) + '.')
         twins = []
         for c, _ in codes.most_common(1):
             twins = [f for f in fs if v.code_of(v.by[f]) == c and usable(f) and C.regular(f)]
@@ -447,8 +447,9 @@ def build(sub, ch, nrich=None, nfull=None):
                 ar[m.group(1)] += 1
     mcq = sum(1 for f in allreg if C.show(f)['q_type'] == 'MCQ')
     L.append(f"- MCQs asked: {mcq}; assertion-reason: {sum(ar.values()) or 0} with keys " + (', '.join(f'({k}) {n}' for k, n in sorted(ar.items())) or 'none recorded') + '.')
-    mt = [v.reg[c]['traps'] for c in {v.code_of(C.show(f)) for f in allreg if C.show(f)['q_type'] in ('MCQ', 'AR')} if c and v.reg[c].get('traps')]
-    for t in [t for t in dict.fromkeys(mt) if not t.startswith('No trap printed')][:6]:
+    mqf = {f for f in allreg if C.show(f)['q_type'] in ('MCQ', 'AR')}
+    mt = [clean_trap(v, v.reg[c].get('traps'), mqf, ruids) for c in sorted({v.code_of(C.show(f)) for f in mqf} - {'', None})]
+    for t in [t for t in dict.fromkeys(mt) if t][:6]:
         L.append(f"- {short(t, 200)}")
     L.append("\n## Derivations and their syllabus limits\n")
     nlim = len(L)
@@ -499,6 +500,61 @@ def build(sub, ch, nrich=None, nfull=None):
     return pk, bk, used, C
 
 
+CITE = re.compile(r'(?:SQP (20\d\d)-(\d\d)|(20\d\d)(C?)(?: (main|compartment))?[ -](\d\d(?:[/(]?[A-Z0-9]+\)?)*)) Q(\d+)((?:\(\w+\))*)')
+
+
+def cites(v, t):
+    """The questions a registry note names ('2025 55/5/1 Q31(b)(i)', '2023-5553 Q2', 'SQP 2025-26 Q18'), as lists of the vault's rows."""
+    out = []
+    for m in CITE.finditer(t):
+        q = m.group(7).lstrip('0')
+        if m.group(1):
+            rows = [r for r in v.I if r['exam'] == 'SQP' and r['year'] == '20' + m.group(2) and r['q_no'].lstrip('0') == q]
+        else:
+            code = re.sub(r'[^A-Z0-9]', '', m.group(6))
+            ids = [f"{m.group(3)}C-{code}"] if m.group(4) or m.group(5) == 'compartment' else [f"{m.group(3)}-{code}", f"{m.group(3)}C-{code}"]
+            rows = next((x for x in ([r for r in v.I if r['paper_id'] == i and r['q_no'].lstrip('0') == q] for i in ids) if x), [])
+        out.append((m, rows))
+    return out
+
+
+def clean_trap(v, t, fams, res):
+    """A registry note as one idea may print it (L-43). A note belongs to a code, and one code can feed two ideas, so a note about a
+    question of another idea is dropped; a note that tells the answer or working of a reserved question is dropped, and a general
+    rule that only cites one in brackets keeps the rule and loses the citation."""
+    if not t or t.startswith('No trap printed'):
+        return ''
+    resd = lambda rows: any(r['instance_id'] in res for r in rows)
+    mine = lambda rows: not rows or any(v.family(r) in fams for r in rows)
+    drop = []
+
+    def paren(m):
+        cs = cites(v, m.group(0))
+        if not cs:
+            return m.group(0)
+        good = [c for c, rows in cs if not resd(rows) and mine(rows)]
+        if len(good) == len(cs):
+            return m.group(0)
+        about = m.string[m.end():].startswith(':') or '(sic)' in m.string[:m.start()]   # the note is about that one question, not a rule
+        if not good and (about or not any(resd(rows) for _, rows in cs)):
+            drop.append(1)
+        return ' (' + '; '.join(c.group(0) for c in good) + ')' if good else ''
+    t = re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)', lambda m: paren(m) if CITE.match(m.group(0).strip()[1:]) else m.group(0), t)
+    if drop:
+        return ''
+    keep = []
+    for seg in re.split(r';\s+(?![^()]*\))', t):
+        bare = re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)', lambda m: '' if CITE.match(m.group(0).strip()[1:]) else m.group(0), seg)
+        cs = cites(v, bare)
+        if any(resd(rows) or not mine(rows) for _, rows in cs):
+            head = bare[:cs[0][0].start()]
+            if head.rstrip().endswith(':') and len(head.split()) >= 5:
+                keep.append(head.rstrip()[:-1])
+            continue
+        keep.append(seg)
+    return '; '.join(keep).strip()
+
+
 def gate(sub, ch, pk, used, C):
     """MI-07 §2 step 7"""
     v = C.v
@@ -510,6 +566,10 @@ def gate(sub, ch, pk, used, C):
     out.append(('no "never asked"', 'never asked' not in txt.lower(), ''))
     bad = [u for u in used if v.deleted(v.by[u])]
     out.append(('no deleted-syllabus item', not bad, ', '.join(bad[:5])))
+    bad = [m.group(0) for l in txt.splitlines() if l.startswith(('5. **Traps', '- ')) for m, rows in cites(v, l) if any(r['instance_id'] in res for r in rows)]
+    labs = {label(v.by[u]) for u in res if u in v.by}
+    bad += [x for x in re.findall(r'(?:Board|Compartment) 20\d\d(?: \(Term 2\))? · [\w/]+ · Q[\w()-]+', txt) if x in labs]
+    out.append(('no note tells about a reserved question, no line points at one', not bad, ', '.join(bad[:5])))
     figs = [u for u in used if v.by[u]['has_figure'] == 'y']
     bad = [u for u in figs if label(v.by[u]) in txt and f"{label(v.by[u])} [" in txt and 'ask the instructor' not in txt.split(label(v.by[u]) + ' [', 1)[1][:2500]]
     out.append(('figure questions say "ask the instructor"', not bad, ', '.join(bad[:5])))

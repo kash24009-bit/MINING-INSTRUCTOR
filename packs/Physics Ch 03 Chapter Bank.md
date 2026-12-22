@@ -17,7 +17,7 @@
     - (B) **[1]**
 - **Board 2023 · 55/2/3 · Q11 [1]: The current in a device varies with time t as I = 6 t, where I is in mA and t is in s. The amount of charge that passes through the device during t = 0s to t = 3s is — A) 10 mC | B) 18 mC | C) 27 mC | D) 54 mC**
     - (C) **[1]**
-- **Compartment 2023 · 55/B · Q3 [1]: The amount of charge flowing across a cross-section of a conductor, connected to a battery, in 4.0 s is 720 mC. The current in the circuit is : — A) 0.18 A | B) 1.8 A | C) 18 mA | D) 18 A**
+- **Compartment 2023 · 55/B · Q3 (VI paper) [1]: The amount of charge flowing across a cross-section of a conductor, connected to a battery, in 4.0 s is 720 mC. The current in the circuit is : — A) 0.18 A | B) 1.8 A | C) 18 mA | D) 18 A**
     - (A) **[1]**
 
 ## 2. Resistor combinations and meters (§3.4)
@@ -45,90 +45,7 @@
 - **SQP 2021-22 · Q14 [0]: The equivalent resistance between A and B is- — A) 3 ohms | B) 5.5 ohms | C) 7.5 ohms | D) 9.5 ohms *(figure in the paper: ask the instructor)***
     - (C) **[UNK]**
 
-## 3. Current and drift (§3.5)
-
-- 2026-5511-Q20-d1: reserved for mocks: don't use
-- 2026-5511-Q20-d2: reserved for mocks: don't use
-- 2026-5521-Q32B-a: reserved for mocks: don't use
-- 2026-5521-Q32B-b-ii: reserved for mocks: don't use
-- 2026-5531-Q22-a: reserved for mocks: don't use
-- **Board 2026 · 55/B · Q22A(i) (VI paper) [2]: (a) (i) An electric field vec(E) is maintained in a conductor of length L and area of cross-section A. Show that the electrons drift with an average velocity vec(v_d) = (-e*vec(E)/m)*tau. Here symbols have their usual meanings.**
-    - an electron suffers collisions with the heavy fixed ions and emerges with the same speed in random directions; average velocity of N electrons is zero: (1/N)*Sum(vec(v_i)) = 0 **[0.5]**
-    - in an electric field the electron is accelerated: vec(a) = -e*vec(E)/m **[0.5]**
-    - velocity at time t: vec(v_t) = vec(v_i) + (-e*vec(E)/m)*t_i, where vec(v_i) is the velocity immediately after the last collision and t_i the time elapsed after the last collision **[0.5]**
-    - collisions occur at random times; tau = average time between successive collisions (relaxation time); vec(v_d) = (vec(v_t))_average = (vec(v_i))_av - (e*vec(E)/m)*(t_i)_av; vec(v_d) = 0 - (e*vec(E)/m)*tau **[0.5]**
-- **Compartment 2026 · 55/B/7 · Q31A(i) [3]: (a) (i) Derive the expression for the current density (j) in a current-carrying conductor, in terms of the drift velocity (v_d), the number of free electrons per unit volume (n) and the electrons charge (e).**
-    - (a)(i) consider a conductor of cross-sectional area A with n free electrons per unit volume moving with drift velocity v_d; in time Delta t the electrons within a length v_d*Delta t cross the area: their number is n*A*v_d*Delta t **[0.5]**
-    - charge transported across the area in time Delta t: Q = -n*e*A*v_d*Delta t **[0.5]**
-    - electrons move opposite to the electric field, so the charge crossing in the direction of the field is I*Delta t = n*e*A*v_d*Delta t **[0.5]**
-    - I = n*e*A*v_d **[0.5]**
-    - current density j = I/A **[0.5]**
-    - j = n*e*v_d (vec(j) = -n*e*vec(v_d), along the field) **[0.5]**
-- 2025-5541-Q02: reserved for mocks: don't use
-- 2025-5551-Q31B-i-II: reserved for mocks: don't use
-- 2025-5562-Q22-a: reserved for mocks: don't use
-- 2025-5563-Q18-a: reserved for mocks: don't use
-- 2025-5563-Q18-b: reserved for mocks: don't use
-- **Board 2025 · 55/7/2 · Q17(i) [1]: Two wires made of the same material have the same length (l) but different cross-sectional areas A_1 and A_2. They are connected together with a cell of voltage V. Find the ratio of the drift velocities of free electrons in the two wires when they are joined in (i) series,**
-    - (i) series: I = neAv_d **[0.5]**
-    - v_d1/v_d2 = A_2/A_1 **[0.5]**
-- **Board 2025 · 55/7/2 · Q17(ii) [1]: Two wires made of the same material have the same length (l) but different cross-sectional areas A_1 and A_2. They are connected together with a cell of voltage V. Find the ratio of the drift velocities of free electrons in the two wires when they are joined in ... and (ii) parallel.**
-    - (ii) parallel: v_d = V/(RneA) = V/(rho*l*n*e) **[0.5]**
-    - v_d1/v_d2 = 1/1 **[0.5]**
-- **Board 2025 · 55/B · Q22B(d1) (VI paper) [1.5]: (b) Define the term current density. Write its SI unit.**
-    - current density - it is defined as the current through unit area normal to the current **[1]**
-    - S.I unit A/m^2 **[0.5]**
-- **Compartment 2025 · 55/S/1 · Q27(d1) [1]: Define the term 'drift velocity' of electrons in a current carrying conductor**
-    - the drift velocity is defined as average velocity with which free electrons in a conductor get drifted under the influence of electric field applied across the conductor **[1]**
-- **Compartment 2025 · 55/S/1 · Q27(d2) [2]: ... and derive, in its term, the expression for current flowing through the conductor.**
-    - let us consider a conductor of length l and cross-sectional area A connected across the battery of voltage V *[note: figure: cylindrical conductor of length l across a cell, v_d drawn to the left at its left end]*; let n be the electron density, current flowing through the conductor is given by I = total charge/time ... (1) **[0.5]**
-    - i.e. Q = nAL x e ... (2); t = L/v_d ... (3) *[note: the length is written l in the text and figure, L in the equations]* **[0.5]**
-    - using (2) and (3) in (1): I = Q/t = nALe/(L/v_d) **[0.5]**
-    - I = neAv_d **[0.5]**
-- **Board 2024 · 55/1/1 · Q23A(d1) [1]: (a) Define 'current density'. Is it a scalar or a vector ?** (also in 1 other set)
-    - current density is the amount of charge flowing per second per unit area normal to the flow **[0.5]**
-    - it is a vector quantity **[0.5]**
-- **Board 2024 · 55/1/3 · Q23A(d1) [1]: (a) Define current density. Is it a scalar or a vector ?**
-    - current density is the amount of charge flowing per second per unit area normal to the flow **[0.5]**
-    - it is a vector quantity **[0.5]**
-- **Board 2024 · 55/3/3 · Q22(b) [1]: A current of 1.6 A flows through a wire when a potential difference of 1.0 V is applied across it. The length and cross-sectional area of the wire are 1.0 m and 1.0e-7 m^2 respectively. Calculate : ... (b) Current density ... (Number density of free electrons in the wire is 9.0e28 m^-3)**
-    - (b) J = I/A **[0.5]**
-    - J = 1.6 A/(1.0e-7 m^2) = 1.6e7 A/m^2 **[0.5]**
-- **Board 2024 · 55/5/3 · Q28(i) [1.5]: A potential difference of 1.0 V is applied across a conductor of length 5.0 m and area of cross-section 1.0 mm^2. When current of 4.25 A is passed through the conductor, calculate (i) the drift speed and ..., of electrons. (Given number density of electrons in the conductor, n = 8.5e28 m^-3).**
-    - (i) v_d = I/(enA) *[note: the scheme's description box labels the parts (a) and (b); its answers and the paper use (i) and (ii)]* **[0.5]**
-    - = 4.25/(1.6e-19 x 8.5e28 x 1e-6) m/s **[0.5]**
-    - = 3.125e-4 m/s **[0.5]**
-- **Board 2024 · 55/B · Q22B(d1) (VI paper) [1]: (b) Define 'drift velocity'.**
-    - Drift velocity is the average velocity acquired by electrons under the application of external electric field. **[1]**
-- **Compartment 2024 · 55/B/S · Q17 [2]: Two conducting wires of same material have radii r and r/2. The current flowing through them is I and 2I, respectively. Find the ratio of drift velocity of free electrons in the wires.**
-    - For the first wire v_d = I/(enA); v_d = I/(en*pi*r^2) ...(1) **[0.5]**
-    - For the second wire v'_d = 2I/(pi*e*n*(r^2/4)) = 8I/(pi*e*n*r^2) ...(2) **[0.5]**
-    - From eq (1) and (2): v'_d/v_d = 8/1 **[1]**
-- **Board 2023 · 55/2/1 · Q27(d1) [1]: Define current density and relaxation time. Derive an expression for resistivity of a conductor in terms of number density of charge carriers in the conductor and relaxation time.**
-    - Current density is defined as the current flowing per unit area of cross section of a conductor. **[0.5]**
-    - Relaxation time is the average time interval between two successive collisions for drifting electrons in a conductor. **[0.5]**
-- **Board 2023 · 55/3/1 · Q3 [1]: The current density due to drift of electrons in a conductor is given by : (symbols have their usual meanings) — A) n e A v_d | B) n A v_d / e | C) n v_d / (e A) | D) n e v_d**
-    - (D) **[1]**
-- **Board 2023 · 55/3/3 · Q29(d1) [1.5]: Obtain a relation between the current flowing in a conductor and drift velocity of electrons in it. Hence, obtain Ohm's law.**
-    - figure *[note: no mark of its own]*: conductor of cross-section A, electrons drifting to the right, field E to the left, Delta x = v_d Delta t; Volume of the wire = A l **[0.5]**
-    - No. of e^- in this volume = n A l; Charge on the conductor = (n A l) e; The amount of charge crossing the area A in time Delta t is I Delta t; where I is the magnitude of the current. Hence, I Delta t = +n e A |v_d| Delta t **[0.5]**
-    - => I = n e A v_d **[0.5]**
-- **Board 2023 · 55/5/1 · Q31A(i-d2) [2]: Hence obtain an expression for it.** (also in 2 other sets)
-    - Expression of average velocity: Under the action of an electric field electrons get accelerated with a = -eE/m **[0.5]**
-    - Velocity of an electron at any instant of time is vec(V_i) = vec(v_i) - (e vec(E)/m) t_i **[0.5]**
-    - Average velocity of the electrons at time 't' is the drift velocity vec(v_d) = (vec(V_i))_average; (vec(V_i))_average = (vec(v_i))_average - (e vec(E)/m)(t_i)_average **[0.5]**
-    - But (vec(v_i))_average = 0 due to randomness; vec(v_d) = 0 - (e vec(E)/m) tau; vec(v_d) = -(e vec(E)/m) tau **[0.5]**
-- **Board 2023 · 55/5/1 · Q31A(ii) [2]: (ii) Consider two conducting wires A and B of the same diameter but made of different materials joined in series across a battery. The number density of electrons in A is 1.5 times that in B. Find the ratio of drift velocity of electrons in wire A to that in wire B.** (also in 2 other sets)
-    - (ii) v_d = I/(enA) = (4I/(e pi D^2)) x 1/n **[0.5]**
-    - v_d proportional to 1/n for same diameter and current **[0.5]**
-    - n_A = 1.5 n_B (Given); v_dA/v_dB = n_B/n_A = 2/3 **[1]**
-- **Compartment 2023 · 55/C/1 · Q32A(i-d1) [2]: (a) (i) Derive the relation between the current and the drift velocity of free electrons in a conductor. Briefly explain the variation of resistance of a conductor with rise in temperature.** (also in 2 other sets)
-    - (a) (i) diagram: conductor of cross-section A, electrons drifting to the right against the field E (arrow to the left), length Delta x = v_d Delta t marked (box: (a) (i) Derivation of relation between I and v_d 2, Explanation 1, (ii) Calculating internal resistance of each battery 2) **[0.5]**
-    - Total charge transported across the area A in time Delta t is Delta Q = -neAV_d Delta t ---(1) **[0.5]**
-    - Also the amount of charge crossing area 'A' in time Delta t is Delta Q = I Delta t ---(2) **[0.5]**
-    - Comparing equation (1) and (2) I = neAV_d **[0.5]**
-
-## 4. How drift, field and current density vary (§3.5)
+## 3. How drift, field and current density vary (§3.5)
 
 - 2026-5531-Q22-b: reserved for mocks: don't use
 - 2026-5541-Q29A-iv: reserved for mocks: don't use
@@ -143,7 +60,7 @@
 - 2025-5513-Q02: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q29B(iv) [1]: (iv) (b) A steady current flows in a copper wire of non-uniform cross-section. Consider the following three physical quantities : I. Electric field II. Current density III. Drift speed Then at the different points along the wire : — A) II and III change, but I is constant. | B) I and II change, but III is constant. | C) I and III change, but II is constant. | D) All I, II and III change.** (also in 2 other sets)
     - (D) **[1]**
-- **Compartment 2025 · 55/B/S · Q22A(ii) [1.5]: (a) (ii) A conductor of length L is connected to a battery of emf E. This conductor is replaced by another conductor of the same material and the same cross-sectional area, but of length 2L. How will the drift speed change ?**
+- **Compartment 2025 · 55/B/S · Q22A(ii) (VI paper) [1.5]: (a) (ii) A conductor of length L is connected to a battery of emf E. This conductor is replaced by another conductor of the same material and the same cross-sectional area, but of length 2L. How will the drift speed change ?**
     - (ii) v_d = eE*tau/m = eV*tau/(m*l) **[0.5]**
     - v_d proportional to 1/l **[0.5]**
     - when l becomes 2l, drift velocity reduces to half **[0.5]**
@@ -197,7 +114,7 @@
     - In parallel drift velocity is independent of area cross section. So drift velocities are same in both the conductors *[note: the half is printed beside the second sentence; the first has no mark of its own]* **[0.5]**
 - **Board 2023 · 55/B · Q2 (VI paper) [1]: A current flows through a series combination of two copper wires of equal length but their radii are in the ratio of 1 : 2. The ratio of drift velocities of free electrons in the wires will be : — A) 8 | B) 4 | C) 2 | D) 1**
     - (B) **[1]**
-- **Compartment 2023 · 55/B · Q26(a) [1.5]: A cylindrical conductor of resistance R is connected to a battery. The drift velocity of electrons in this conductor is v_d. The conductor is disconnected from the battery and gradually stretched so that its length increases by 25%. It is again connected to the same battery. Find the new value of : (a) the drift speed of electrons, and**
+- **Compartment 2023 · 55/B · Q26(a) (VI paper) [1.5]: A cylindrical conductor of resistance R is connected to a battery. The drift velocity of electrons in this conductor is v_d. The conductor is disconnected from the battery and gradually stretched so that its length increases by 25%. It is again connected to the same battery. Find the new value of : (a) the drift speed of electrons, and**
     - (a) V_d = (eV/(ml)) tau **[0.5]**
     - V'_d = (eV/(ml')) tau **[0.5]**
     - l' = 1.25 l; V'_d = (V_d/1.25) = (4/5) V_d **[0.5]**
@@ -205,6 +122,86 @@
     - (B) **[UNK]**
 - **SQP 2021-22 · Q34 [0]: A battery is connected to the conductor of non-uniform cross section area. The quantities or quantity which remains constant is- — A) electric field only | B) drift speed and electric field | C) electric field and current | D) current only**
     - (D) **[UNK]**
+
+## 4. Current and drift (§3.5)
+
+- 2026-5511-Q20-d1: reserved for mocks: don't use
+- 2026-5511-Q20-d2: reserved for mocks: don't use
+- 2026-5521-Q32B-a: reserved for mocks: don't use
+- 2026-5521-Q32B-b-ii: reserved for mocks: don't use
+- 2026-5531-Q22-a: reserved for mocks: don't use
+- **Board 2026 · 55/B · Q22A(i) (VI paper) [2]: (a) (i) An electric field vec(E) is maintained in a conductor of length L and area of cross-section A. Show that the electrons drift with an average velocity vec(v_d) = (-e*vec(E)/m)*tau. Here symbols have their usual meanings.**
+    - an electron suffers collisions with the heavy fixed ions and emerges with the same speed in random directions; average velocity of N electrons is zero: (1/N)*Sum(vec(v_i)) = 0 **[0.5]**
+    - in an electric field the electron is accelerated: vec(a) = -e*vec(E)/m **[0.5]**
+    - velocity at time t: vec(v_t) = vec(v_i) + (-e*vec(E)/m)*t_i, where vec(v_i) is the velocity immediately after the last collision and t_i the time elapsed after the last collision **[0.5]**
+    - collisions occur at random times; tau = average time between successive collisions (relaxation time); vec(v_d) = (vec(v_t))_average = (vec(v_i))_av - (e*vec(E)/m)*(t_i)_av; vec(v_d) = 0 - (e*vec(E)/m)*tau **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q31A(i) (VI paper) [3]: (a) (i) Derive the expression for the current density (j) in a current-carrying conductor, in terms of the drift velocity (v_d), the number of free electrons per unit volume (n) and the electrons charge (e).**
+    - (a)(i) consider a conductor of cross-sectional area A with n free electrons per unit volume moving with drift velocity v_d; in time Delta t the electrons within a length v_d*Delta t cross the area: their number is n*A*v_d*Delta t **[0.5]**
+    - charge transported across the area in time Delta t: Q = -n*e*A*v_d*Delta t **[0.5]**
+    - electrons move opposite to the electric field, so the charge crossing in the direction of the field is I*Delta t = n*e*A*v_d*Delta t **[0.5]**
+    - I = n*e*A*v_d **[0.5]**
+    - current density j = I/A **[0.5]**
+    - j = n*e*v_d (vec(j) = -n*e*vec(v_d), along the field) **[0.5]**
+- 2025-5541-Q02: reserved for mocks: don't use
+- 2025-5551-Q31B-i-II: reserved for mocks: don't use
+- 2025-5562-Q22-a: reserved for mocks: don't use
+- 2025-5563-Q18-a: reserved for mocks: don't use
+- 2025-5563-Q18-b: reserved for mocks: don't use
+- **Board 2025 · 55/7/2 · Q17(i) [1]: Two wires made of the same material have the same length (l) but different cross-sectional areas A_1 and A_2. They are connected together with a cell of voltage V. Find the ratio of the drift velocities of free electrons in the two wires when they are joined in (i) series,**
+    - (i) series: I = neAv_d **[0.5]**
+    - v_d1/v_d2 = A_2/A_1 **[0.5]**
+- **Board 2025 · 55/7/2 · Q17(ii) [1]: Two wires made of the same material have the same length (l) but different cross-sectional areas A_1 and A_2. They are connected together with a cell of voltage V. Find the ratio of the drift velocities of free electrons in the two wires when they are joined in ... and (ii) parallel.**
+    - (ii) parallel: v_d = V/(RneA) = V/(rho*l*n*e) **[0.5]**
+    - v_d1/v_d2 = 1/1 **[0.5]**
+- **Board 2025 · 55/B · Q22B(d1) (VI paper) [1.5]: (b) Define the term current density. Write its SI unit.**
+    - current density - it is defined as the current through unit area normal to the current **[1]**
+    - S.I unit A/m^2 **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q27(d1) [1]: Define the term 'drift velocity' of electrons in a current carrying conductor**
+    - the drift velocity is defined as average velocity with which free electrons in a conductor get drifted under the influence of electric field applied across the conductor **[1]**
+- **Compartment 2025 · 55/S/1 · Q27(d2) [2]: ... and derive, in its term, the expression for current flowing through the conductor.**
+    - let us consider a conductor of length l and cross-sectional area A connected across the battery of voltage V *[note: figure: cylindrical conductor of length l across a cell, v_d drawn to the left at its left end]*; let n be the electron density, current flowing through the conductor is given by I = total charge/time ... (1) **[0.5]**
+    - i.e. Q = nAL x e ... (2); t = L/v_d ... (3) *[note: the length is written l in the text and figure, L in the equations]* **[0.5]**
+    - using (2) and (3) in (1): I = Q/t = nALe/(L/v_d) **[0.5]**
+    - I = neAv_d **[0.5]**
+- **Board 2024 · 55/1/1 · Q23A(d1) [1]: (a) Define 'current density'. Is it a scalar or a vector ?** (also in 2 other sets)
+    - current density is the amount of charge flowing per second per unit area normal to the flow **[0.5]**
+    - it is a vector quantity **[0.5]**
+- **Board 2024 · 55/3/3 · Q22(b) [1]: A current of 1.6 A flows through a wire when a potential difference of 1.0 V is applied across it. The length and cross-sectional area of the wire are 1.0 m and 1.0e-7 m^2 respectively. Calculate : ... (b) Current density ... (Number density of free electrons in the wire is 9.0e28 m^-3)**
+    - (b) J = I/A **[0.5]**
+    - J = 1.6 A/(1.0e-7 m^2) = 1.6e7 A/m^2 **[0.5]**
+- **Board 2024 · 55/5/3 · Q28(i) [1.5]: A potential difference of 1.0 V is applied across a conductor of length 5.0 m and area of cross-section 1.0 mm^2. When current of 4.25 A is passed through the conductor, calculate (i) the drift speed and ..., of electrons. (Given number density of electrons in the conductor, n = 8.5e28 m^-3).**
+    - (i) v_d = I/(enA) *[note: the scheme's description box labels the parts (a) and (b); its answers and the paper use (i) and (ii)]* **[0.5]**
+    - = 4.25/(1.6e-19 x 8.5e28 x 1e-6) m/s **[0.5]**
+    - = 3.125e-4 m/s **[0.5]**
+- **Board 2024 · 55/B · Q22B(d1) (VI paper) [1]: (b) Define 'drift velocity'.**
+    - Drift velocity is the average velocity acquired by electrons under the application of external electric field. **[1]**
+- **Compartment 2024 · 55/B/S · Q17 (VI paper) [2]: Two conducting wires of same material have radii r and r/2. The current flowing through them is I and 2I, respectively. Find the ratio of drift velocity of free electrons in the wires.**
+    - For the first wire v_d = I/(enA); v_d = I/(en*pi*r^2) ...(1) **[0.5]**
+    - For the second wire v'_d = 2I/(pi*e*n*(r^2/4)) = 8I/(pi*e*n*r^2) ...(2) **[0.5]**
+    - From eq (1) and (2): v'_d/v_d = 8/1 **[1]**
+- **Board 2023 · 55/2/1 · Q27(d1) [1]: Define current density and relaxation time. Derive an expression for resistivity of a conductor in terms of number density of charge carriers in the conductor and relaxation time.**
+    - Current density is defined as the current flowing per unit area of cross section of a conductor. **[0.5]**
+    - Relaxation time is the average time interval between two successive collisions for drifting electrons in a conductor. **[0.5]**
+- **Board 2023 · 55/3/1 · Q3 [1]: The current density due to drift of electrons in a conductor is given by : (symbols have their usual meanings) — A) n e A v_d | B) n A v_d / e | C) n v_d / (e A) | D) n e v_d**
+    - (D) **[1]**
+- **Board 2023 · 55/3/3 · Q29(d1) [1.5]: Obtain a relation between the current flowing in a conductor and drift velocity of electrons in it. Hence, obtain Ohm's law.**
+    - figure *[note: no mark of its own]*: conductor of cross-section A, electrons drifting to the right, field E to the left, Delta x = v_d Delta t; Volume of the wire = A l **[0.5]**
+    - No. of e^- in this volume = n A l; Charge on the conductor = (n A l) e; The amount of charge crossing the area A in time Delta t is I Delta t; where I is the magnitude of the current. Hence, I Delta t = +n e A |v_d| Delta t **[0.5]**
+    - => I = n e A v_d **[0.5]**
+- **Board 2023 · 55/5/1 · Q31A(i-d2) [2]: Hence obtain an expression for it.** (also in 2 other sets)
+    - Expression of average velocity: Under the action of an electric field electrons get accelerated with a = -eE/m **[0.5]**
+    - Velocity of an electron at any instant of time is vec(V_i) = vec(v_i) - (e vec(E)/m) t_i **[0.5]**
+    - Average velocity of the electrons at time 't' is the drift velocity vec(v_d) = (vec(V_i))_average; (vec(V_i))_average = (vec(v_i))_average - (e vec(E)/m)(t_i)_average **[0.5]**
+    - But (vec(v_i))_average = 0 due to randomness; vec(v_d) = 0 - (e vec(E)/m) tau; vec(v_d) = -(e vec(E)/m) tau **[0.5]**
+- **Board 2023 · 55/5/1 · Q31A(ii) [2]: (ii) Consider two conducting wires A and B of the same diameter but made of different materials joined in series across a battery. The number density of electrons in A is 1.5 times that in B. Find the ratio of drift velocity of electrons in wire A to that in wire B.** (also in 2 other sets)
+    - (ii) v_d = I/(enA) = (4I/(e pi D^2)) x 1/n **[0.5]**
+    - v_d proportional to 1/n for same diameter and current **[0.5]**
+    - n_A = 1.5 n_B (Given); v_dA/v_dB = n_B/n_A = 2/3 **[1]**
+- **Compartment 2023 · 55/C/1 · Q32A(i-d1) [2]: (a) (i) Derive the relation between the current and the drift velocity of free electrons in a conductor. Briefly explain the variation of resistance of a conductor with rise in temperature.** (also in 2 other sets)
+    - (a) (i) diagram: conductor of cross-section A, electrons drifting to the right against the field E (arrow to the left), length Delta x = v_d Delta t marked (box: (a) (i) Derivation of relation between I and v_d 2, Explanation 1, (ii) Calculating internal resistance of each battery 2) **[0.5]**
+    - Total charge transported across the area A in time Delta t is Delta Q = -neAV_d Delta t ---(1) **[0.5]**
+    - Also the amount of charge crossing area 'A' in time Delta t is Delta Q = I Delta t ---(2) **[0.5]**
+    - Comparing equation (1) and (2) I = neAV_d **[0.5]**
 
 ## 5. Mobility and relaxation time (§3.5)
 
@@ -214,7 +211,7 @@
     - tau = 9.1e-31/(8.5e28 x (1.6e-19)^2 x 1.72e-8) **[0.5]**
     - tau = 2.43e-14 s **[0.5]**
     - average number of collisions per second = 1/tau = 4.11e13 **[0.5]**
-- **Compartment 2026 · 55/B/7 · Q31A(ii) [2]: (a) (ii) Calculate the relaxation time for free electrons in a metal if the density of free electrons is 8.0e28 m^-3 and the resistivity of metal at room temperature is 2.5e-8 ohm-m. (Given : m_e = 9e-31 kg and q_e = 1.6e-19 C.)**
+- **Compartment 2026 · 55/B/7 · Q31A(ii) (VI paper) [2]: (a) (ii) Calculate the relaxation time for free electrons in a metal if the density of free electrons is 8.0e28 m^-3 and the resistivity of metal at room temperature is 2.5e-8 ohm-m. (Given : m_e = 9e-31 kg and q_e = 1.6e-19 C.)**
     - (ii) rho = m_e/(n*e^2*tau) **[0.5]**
     - tau = m_e/(n*e^2*rho) **[0.5]**
     - tau = 9e-31/(8.0e28 x (1.6e-19)^2 x 2.5e-8) **[0.5]**
@@ -237,11 +234,11 @@
     - (ii) tau = v_d*m*l/(eV) **[0.5]**
     - = 3.12e-4 x 9.1e-31 x 5/(1.6e-19 x 1) m/s *[note: sic; tau is a time, its unit is s]* **[0.5]**
     - = 88.72e-16 s = 8.872e-15 s *[note: rounded in the scheme, not a slip; exact with the printed v_d = 3.12e-4 m/s: 8.8725e-15 s; with v_d = 3.125e-4 m/s: 8.887e-15 s]* **[0.5]**
-- **Compartment 2024 · 55/B/S · Q22A(d1) [1]: (a) Define mobility of free electrons in a conductor.**
+- **Compartment 2024 · 55/B/S · Q22A(d1) (VI paper) [1]: (a) Define mobility of free electrons in a conductor.**
     - Mobility of free electrons in a conductor is defined as the magnitude of the drift velocity per unit electric field. **[1]**
-- **Compartment 2024 · 55/B/S · Q22A(d2-i) [1]: (a) ... How does the mobility of electrons in a metal change when : (i) temperature of the conductor is decreased at constant potential difference ?**
+- **Compartment 2024 · 55/B/S · Q22A(d2-i) (VI paper) [1]: (a) ... How does the mobility of electrons in a metal change when : (i) temperature of the conductor is decreased at constant potential difference ?**
     - (i) When the temperature of the conductor is decreased at constant potential difference the mobility will increase. **[1]**
-- **Compartment 2024 · 55/B/S · Q22A(d2-ii) [1]: (a) ... How does the mobility of electrons in a metal change when : ... (ii) applied potential difference is doubled at a constant temperature ?**
+- **Compartment 2024 · 55/B/S · Q22A(d2-ii) (VI paper) [1]: (a) ... How does the mobility of electrons in a metal change when : ... (ii) applied potential difference is doubled at a constant temperature ?**
     - (ii) When the applied potential difference is doubled at a constant temperature the mobility will be unchanged. **[1]**
 - **Compartment 2024 · 55/S/1 · Q24A(iii) [1]: (a) The radius of a conducting wire AB uniformly decreases from its one end A to another end B. It is connected across a battery. How will ... (iii) mobility of electrons change from end A to end B ? Justify your answer in each case.** (also in 2 other sets)
     - (iii) mu_e = e*tau/m, mobility remains same: variation *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
@@ -268,7 +265,7 @@
     - each free electron accelerates, increasing to its drift speed until it collides with a positive ion of the metal; it loses its drift speed after collision but starts to accelerate and increase its drift speed again only to suffer a collision and so on; on the average, therefore, electrons acquire only a drift speed **[1]**
 - 2025-5511-Q22B-ii: reserved for mocks: don't use
 - 2025-5542-Q02: reserved for mocks: don't use
-- **Compartment 2025 · 55/B/S · Q22A(i) [1.5]: (a) (i) When a potential difference is applied across the ends of a conductor, the free electrons must accelerate along the length of the conductor. But they acquire a steady drift speed. Explain why.**
+- **Compartment 2025 · 55/B/S · Q22A(i) (VI paper) [1.5]: (a) (i) When a potential difference is applied across the ends of a conductor, the free electrons must accelerate along the length of the conductor. But they acquire a steady drift speed. Explain why.**
     - (a)(i) Due to the force exerted by the external electric field, each free electron inside the conductor does accelerate and increases its speed until it collides with a positive ion of the metal. It losses its speed and again starts to accelerate to increase its speed again to suffer a collision again and so on. Therefore electrons acquire on average a drift speed. **[1.5]**
 - **Board 2024 · 55/2/2 · Q17(a) [1]: (a) "The electron drift speed is only a few mm/s for currents in the range of a few amperes for a given conductor." How then is current established almost the instant a circuit is closed ? Explain.**
     - (a) electric field is established throughout the circuit, almost instantly; it causes a local electron drift at every point, thus establishment of current does not have to wait for electrons from one end of the conductor to travel to other end **[1]**
@@ -348,7 +345,7 @@
     - vec(E) = vec(J)*rho; vec(J) = (I/rho)*vec(E) = sigma*vec(E) *[note: sic; 1/rho: from vec(E) = vec(J)*rho, vec(J) = (1/rho)*vec(E)]* **[0.5]**
 - **Board 2025 · 55/B · Q28(a) (VI paper) [1]: (a) Define the term 'resistivity of a material'.**
     - resistivity - it is the property of material that measures how much it resists the flow of current **[1]**
-- **Compartment 2025 · 55/B/S · Q19 [2]: A current of 4.0 A passes through a wire, when a potential difference of 6.0 V is applied across it. The length of the wire and its area of cross-section respectively are 4 m and 8e-6 m^2. Find the electrical conductivity of the material of the wire.**
+- **Compartment 2025 · 55/B/S · Q19 (VI paper) [2]: A current of 4.0 A passes through a wire, when a potential difference of 6.0 V is applied across it. The length of the wire and its area of cross-section respectively are 4 m and 8e-6 m^2. Find the electrical conductivity of the material of the wire.**
     - sigma = 1/rho = l/(RA) **[0.5]**
     - R = V/I = 6/4 = 1.5 ohm **[0.5]**
     - sigma = 4/(1.5 x 8e-6) **[0.5]**
@@ -414,7 +411,7 @@
     - In a conductor of resistance R, the potential difference V and Current I. V = I R **[0.5]**
     - El = I rho (l/A) **[0.5]**
     - j = I/A = E/rho; j = sigma E **[0.5]**
-- **Compartment 2023 · 55/B · Q26(b) [1.5]: A cylindrical conductor of resistance R is connected to a battery. The drift velocity of electrons in this conductor is v_d. The conductor is disconnected from the battery and gradually stretched so that its length increases by 25%. It is again connected to the same battery. Find the new value of : (b) the resistance of the conductor.**
+- **Compartment 2023 · 55/B · Q26(b) (VI paper) [1.5]: A cylindrical conductor of resistance R is connected to a battery. The drift velocity of electrons in this conductor is v_d. The conductor is disconnected from the battery and gradually stretched so that its length increases by 25%. It is again connected to the same battery. Find the new value of : (b) the resistance of the conductor.**
     - (b) A x l = A' x l' **[0.5]**
     - l' = 1.25 l; A' = A/1.25; R' = rho l'/A' = rho (1.25 x 1.25 l)/A **[0.5]**
     - R' = (25/16) R **[0.5]**
@@ -437,7 +434,7 @@
     - R = 108 ohm **[0.5]**
 - **Compartment 2026 · 55/7/1 · Q31B(b-ii) [1]: (b) The resistance of a heating coil is 100 ohm at 25 deg C and 120 ohm at 1025 deg C. (ii) Draw a plot showing variation of its resistance as a function of increase in temperature.** (also in 2 other sets)
     - (b)(ii) graph: resistance R (vertical axis) against increase in temperature (horizontal axis), a straight line rising from 100 ohm at zero increase, R = 100*(1 + 2e-4*Delta t) ohm, reaching 120 ohm at an increase of 1000 deg C **[1]**
-- **Compartment 2026 · 55/B/7 · Q17 [2]: The resistance of a metal wire at 0 deg C is 5.00 ohm and is 5.25 ohm at 100 deg C. Calculate the temperature coefficient of resistance of the metal.**
+- **Compartment 2026 · 55/B/7 · Q17 (VI paper) [2]: The resistance of a metal wire at 0 deg C is 5.00 ohm and is 5.25 ohm at 100 deg C. Calculate the temperature coefficient of resistance of the metal.**
     - alpha = (R_2 - R_1)/[R_1*(T_2 - T_1)] **[0.5]**
     - alpha = (5.25 - 5.00)/[5.00*(100 - 0)] **[0.5]**
     - alpha = 0.25/(5.00*100) **[0.5]**
@@ -497,7 +494,7 @@
     - (D) **[1]**
 - **Board 2023 · 55/1/2 · Q14 [1]: Which one of the following is the correct representation of variation of conductivity of a conductor with temperature ? — A) straight line rising from the origin | B) straight line falling from a point on the sigma axis to the T axis | C) curve falling with T, concave upward, levelling off | D) curve falling from a point on the sigma axis, concave downward, steepening towards the T axis *(figure in the paper: ask the instructor)***
     - (C) **[1]**
-- **Compartment 2023 · 55/B · Q14 [1]: Which of the following has a negative temperature coefficient of resistivity ? — A) Silver | B) Copper | C) Nichrome | D) Germanium**
+- **Compartment 2023 · 55/B · Q14 (VI paper) [1]: Which of the following has a negative temperature coefficient of resistivity ? — A) Silver | B) Copper | C) Nichrome | D) Germanium**
     - (D) **[1]**
 - **Compartment 2023 · 55/C/1 · Q16 [1]: Assertion (A) : The temperature coefficient of resistance is positive for metals and negative for semi-conductors. Reason (R) : The charge carriers in metals are negatively charged whereas in semiconductors they are positively charged.** (also in 2 other sets)
     - (C) **[1]**
@@ -520,16 +517,16 @@
 - 2026-5521-Q16: reserved for mocks: don't use
 - 2026-5551-Q17A-i: reserved for mocks: don't use
 - 2026-5551-Q17A-ii: reserved for mocks: don't use
-- **Compartment 2026 · 55/B/7 · Q31B(i) [3]: (b) (i) Define electric power and give its SI unit. A potential difference V is applied across a resistance R. Find a relation for the power consumed.**
+- **Compartment 2026 · 55/B/7 · Q31B(i) (VI paper) [3]: (b) (i) Define electric power and give its SI unit. A potential difference V is applied across a resistance R. Find a relation for the power consumed.**
     - (b)(i) electric power: the rate at which electrical energy is consumed (work is done by the source) in a circuit, P = W/t **[1]**
     - SI unit: watt (W), 1 W = 1 J/s **[0.5]**
     - P = W/t = V*Q/t = V*I **[0.5]**
     - by Ohm's law I = V/R **[0.5]**
     - P = V^2/R (= I^2*R) **[0.5]**
-- **Compartment 2026 · 55/B/7 · Q31B(ii-I) [1]: (b) (ii) A 60 W bulb and a 120 W bulb are connected to a 220 V ac mains (I) first in series, and then (II) is (sic) parallel. Which of the bulbs will consume more power in each case ? Justify your answer.**
+- **Compartment 2026 · 55/B/7 · Q31B(ii-I) (VI paper) [1]: (b) (ii) A 60 W bulb and a 120 W bulb are connected to a 220 V ac mains (I) first in series, and then (II) is (sic) parallel. Which of the bulbs will consume more power in each case ? Justify your answer.**
     - (ii)(I) in series the 60 W bulb consumes more power (P_60 = 26.7 W, P_120 = 13.3 W) **[0.5]**
     - the same current (0.182 A) flows through both, P = I^2*R, and R_60 = 220^2/60 = 806.7 ohm is twice R_120 = 220^2/120 = 403.3 ohm **[0.5]**
-- **Compartment 2026 · 55/B/7 · Q31B(ii-II) [1]: (b) (ii) A 60 W bulb and a 120 W bulb are connected to a 220 V ac mains (I) first in series, and then (II) is (sic) parallel. Which of the bulbs will consume more power in each case ? Justify your answer.**
+- **Compartment 2026 · 55/B/7 · Q31B(ii-II) (VI paper) [1]: (b) (ii) A 60 W bulb and a 120 W bulb are connected to a 220 V ac mains (I) first in series, and then (II) is (sic) parallel. Which of the bulbs will consume more power in each case ? Justify your answer.**
     - (II) in parallel the 120 W bulb consumes more power (120 W against 60 W) **[0.5]**
     - the potential difference across both bulbs is the same (220 V), P = V^2/R, and R_120 = 403.3 ohm is half of R_60 = 806.7 ohm **[0.5]**
 - 2025-5541-Q17A-i: reserved for mocks: don't use
@@ -537,7 +534,7 @@
 - 2025-5562-Q01: reserved for mocks: don't use
 - **Board 2025 · 55/7/3 · Q3 [1]: A steady current I is passed through a conductor at room temperature for time t. It is observed that its temperature rises by 0.5 deg C. If 2I current is passed through the conductor (at room temperature) for the same duration, the rise in its temperature will be approximately : — A) 1.0 deg C | B) 1.5 deg C | C) 2.0 deg C | D) 4.0 deg C**
     - (C) **[1]**
-- **Compartment 2025 · 55/B/S · Q2 [1]: A battery of emf 6.0 V and internal resistance 0.40 ohm is connected to an external resistor of resistance 11.6 ohm. The power dissipated in the external resistance is : — A) 1.45 W | B) 2.9 W | C) 5.8 W | D) 11.6 W**
+- **Compartment 2025 · 55/B/S · Q2 (VI paper) [1]: A battery of emf 6.0 V and internal resistance 0.40 ohm is connected to an external resistor of resistance 11.6 ohm. The power dissipated in the external resistance is : — A) 1.45 W | B) 2.9 W | C) 5.8 W | D) 11.6 W**
     - (B) **[1]**
 - **Board 2024 · 55/4/1 · Q20(d1) [1.5]: Two electric heaters have power ratings P_1 and P_2, at voltage V. They are connected in series to a dc source of voltage V. Find the power consumed by the combination.**
     - R_1 = V^2/P_1 & R_2 = V^2/P_2 **[0.5]**
@@ -550,7 +547,7 @@
     - Power supplied: P = V^2/R_net = (6)^2/30 = 1.2 W **[0.5]**
 - **Board 2024 · 55/5/3 · Q1 [1]: A heater coil rated as (P, V) is cut into two equal parts. One of the parts is then connected to a battery of V volt. The power consumed by it will be — A) P | B) P/2 | C) P/4 | D) 2P**
     - (D) **[1]**
-- **Compartment 2024 · 55/B/S · Q2 [1]: The element of a heater is cut into two equal parts. Now only one part is used in the heater. The heat generated now as compared to the original rating of the heater will be : — A) halved | B) doubled | C) four times | D) same**
+- **Compartment 2024 · 55/B/S · Q2 (VI paper) [1]: The element of a heater is cut into two equal parts. Now only one part is used in the heater. The heat generated now as compared to the original rating of the heater will be : — A) halved | B) doubled | C) four times | D) same**
     - (B) **[1]**
 - **Board 2023 · 55/1/1 · Q34B(c) [2]: (c) What is the power dissipated in resistance R_2 ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (c) P = (I_1 - I_2)^2 x R_2 = (0.5)^2 x 5 **[1]**
@@ -627,9 +624,9 @@
 - **Board 2025 · 55/B · Q22A(d2) (VI paper) [1]: (a) ... Can the terminal voltage of a cell ever exceed its emf ? Explain.**
     - Yes **[0.5]**
     - during charging, V = epsilon - (-I)*r = epsilon + I*r **[0.5]**
-- **Compartment 2025 · 55/B/S · Q22B(i-d1) [0.5]: (b) (i) What is meant by internal resistance of a cell ?**
+- **Compartment 2025 · 55/B/S · Q22B(i-d1) (VI paper) [0.5]: (b) (i) What is meant by internal resistance of a cell ?**
     - (b)(i) The resistance offered by the electrolyte of a cell to the flow of current between its two electrodes is called internal resistance. **[0.5]**
-- **Compartment 2025 · 55/B/S · Q22B(i-d2) [1]: (b) (i) ... Name any two factors on which it depends.**
+- **Compartment 2025 · 55/B/S · Q22B(i-d2) (VI paper) [1]: (b) (i) ... Name any two factors on which it depends.**
     - factors (any two, 1/2 each): nature of electrolyte; r proportional to concentration of electrolyte; r proportional to distance b/w two electrodes; r proportional to 1/(area of electrodes) immersed in electrolyte **[0.5]**
     - r proportional to 1/Temp.; any two factors **[0.5]**
 - **Compartment 2025 · 55/S/2 · Q27(d1) [1]: Define 'emf' of a cell.**
@@ -709,7 +706,7 @@
 - 2025-5511-Q22A-iii: reserved for mocks: don't use
 - 2025-5513-Q17: reserved for mocks: don't use
 - 2025-5561-Q22-d2: reserved for mocks: don't use
-- **Compartment 2025 · 55/B/S · Q22B(ii) [1.5]: (b) (ii) n identical cells, each of emf E and internal resistance r are connected in series to a resistor of resistance R. If a current I flows through the circuit, derive an expression for the internal resistance 'r' of one cell in terms of E, I, n and R.**
+- **Compartment 2025 · 55/B/S · Q22B(ii) (VI paper) [1.5]: (b) (ii) n identical cells, each of emf E and internal resistance r are connected in series to a resistor of resistance R. If a current I flows through the circuit, derive an expression for the internal resistance 'r' of one cell in terms of E, I, n and R.**
     - (ii) total resistance in the current = R + nr; total emf = n*epsilon; I = n*epsilon/(R + nr) **[0.5]**
     - nr = n*epsilon/I - R **[0.5]**
     - r = epsilon/I - R/n **[0.5]**
@@ -741,7 +738,7 @@
     - In Parallel Combination: E = I(r/2 + 8); E = 1(r/2 + 8) ...(2) **[0.5]**
     - Solving equation (1) & (2): 2 = 1.5(2r + 8)/(r/2 + 8); r + 16 = 3r + 12; 2r = 4; r = 2 ohm **[0.5]**
     - Substituting the value of r in equation (2): E = (2/2 + 8); E = 9 V **[0.5]**
-- **Compartment 2024 · 55/B/S · Q22B [3]: (b) Obtain an expression for emf and internal resistance of a cell which is equivalent to parallel combination of two cells of emf and internal resistance (E_1, r_1) and (E_2, r_2), respectively.**
+- **Compartment 2024 · 55/B/S · Q22B (VI paper) [3]: (b) Obtain an expression for emf and internal resistance of a cell which is equivalent to parallel combination of two cells of emf and internal resistance (E_1, r_1) and (E_2, r_2), respectively.**
     - (b) figure *[note: no mark of its own]*: cells (eps_1, r_1) and (eps_2, r_2) in parallel between junctions B_1 and B_2, branch currents I_1 and I_2, total current I flowing from C towards A; equivalent cell (eps_eq, r_eq) between A and C. When two cells are connected in parallel the total current I = I_1 + I_2 ...(1); I = (eps_1 - V)/r_1 + (eps_2 - V)/r_2 **[0.5]**
     - I = (eps_1/r_1 + eps_2/r_2) - V*(1/r_1 + 1/r_2) **[0.5]**
     - V = (eps_1*r_2 + eps_2*r_1)/(r_1 + r_2) - I*(r_1*r_2/(r_1 + r_2)) **[0.5]**
@@ -771,7 +768,7 @@
     - The terminal potential difference V = E_eq - I r_eq **[0.5]**
     - V = E - (E/(R + r)) x r **[0.5]**
     - V = ER/(R + r) **[0.5]**
-- **Compartment 2023 · 55/B · Q4 [1]: Two cells, one of emf 2E and internal resistance r and the other of emf E and internal resistance r/2 are connected in parallel, by connecting their positive terminals together and their negative terminals together. The equivalent emf of the combination is : — A) 3E | B) 4E/3 | C) 2E | D) 3E/4**
+- **Compartment 2023 · 55/B · Q4 (VI paper) [1]: Two cells, one of emf 2E and internal resistance r and the other of emf E and internal resistance r/2 are connected in parallel, by connecting their positive terminals together and their negative terminals together. The equivalent emf of the combination is : — A) 3E | B) 4E/3 | C) 2E | D) 3E/4**
     - (B) **[1]**
 - **Compartment 2023 · 55/C/1 · Q32A(ii) [2]: (ii) An ammeter, together with an unknown resistance in series is connected across two identical batteries, each of emf 1.5 V, connected (i) in series, and (ii) in parallel. If the current recorded in the two cases be (1/2) A and (1/3) A respectively, calculate the internal resistance of each battery.** (also in 2 other sets)
     - (ii) For series I = E/(R + r); 1/2 = 3/(R + 2r); R + 2r = 6 ---(1) **[0.5]**

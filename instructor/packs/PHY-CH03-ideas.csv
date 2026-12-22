@@ -1,8 +1,8 @@
 idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
 1,3.2,Electric Current,Charge and current,FAM-03-06 Charge and current,T-03-01,PH-03-019 PH-03-020 PH-03-021 PH-03-022,9
 2,3.4,Ohm's Law,Resistor combinations and meters,FAM-03-13 Resistor combinations and meters,T-03-03 T-03-11,PH-03-052 PH-03-053 PH-03-054 PH-03-101,13
-3,3.5,Drift of Electrons and the Origin of Resistivity,Current and drift,FAM-03-01 Current and drift,T-03-02,PH-03-001 PH-03-002 PH-03-014 PH-03-029 PH-03-030 PH-03-031 PH-03-037 PH-03-042 PH-03-047 PH-03-111,29
-4,3.5,Drift of Electrons and the Origin of Resistivity,"How drift, field and current density vary","FAM-03-08 How drift, field and current density vary",T-03-02 T-03-03 T-03-06,PH-03-003 PH-03-034 PH-03-035 PH-03-036 PH-03-040 PH-03-041 PH-03-109,28
+3,3.5,Drift of Electrons and the Origin of Resistivity,"How drift, field and current density vary","FAM-03-08 How drift, field and current density vary",T-03-02 T-03-03 T-03-06,PH-03-003 PH-03-034 PH-03-035 PH-03-036 PH-03-040 PH-03-041 PH-03-109,28
+4,3.5,Drift of Electrons and the Origin of Resistivity,Current and drift,FAM-03-01 Current and drift,T-03-02,PH-03-001 PH-03-002 PH-03-014 PH-03-029 PH-03-030 PH-03-031 PH-03-037 PH-03-042 PH-03-047 PH-03-111,28
 5,3.5,Drift of Electrons and the Origin of Resistivity,Mobility and relaxation time,FAM-03-09 Mobility and relaxation time,T-03-02 T-03-06,PH-03-032 PH-03-033 PH-03-038 PH-03-039 PH-03-043 PH-03-044 PH-03-108,16
 6,3.5,Drift of Electrons and the Origin of Resistivity,Random motion and drift of electrons,FAM-03-07 Random motion and drift of electrons,T-03-02,PH-03-023 PH-03-024 PH-03-025 PH-03-026 PH-03-027 PH-03-028,12
 7,3.6,Limitations of Ohm's Law,Ohm's law and its limits,FAM-03-10 Ohm's law and its limits,T-03-03 T-03-04 T-03-07,PH-03-006 PH-03-048 PH-03-049 PH-03-051 PH-03-055 PH-03-056,11

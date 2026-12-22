@@ -25,7 +25,7 @@
     - Required Area = 4 int_0^2 y dx = 4 x (3/4) int_0^2 sqrt(4^2 - x^2) dx **[2]**
     - = 3 x ((x sqrt(4^2 - x^2))/2 + 8 sin^-1 (x/4))_0^2 **[1]**
     - = 3 (2 sqrt(3) + (8 x pi)/6) = (6 sqrt(3) + 4 pi) **[1]**
-- **Compartment 2026 · 65/B/7 · Q34 [5]: Using integration, find the area of the region bounded by the ellipse x^2/4 + y^2/3 = 1 and the lines x = -sqrt(2) and x = sqrt(2).**
+- **Compartment 2026 · 65/B/7 · Q34 (VI paper) [5]: Using integration, find the area of the region bounded by the ellipse x^2/4 + y^2/3 = 1 and the lines x = -sqrt(2) and x = sqrt(2).**
     - *[note: figure printed above this line with no mark of its own: ellipse centred at the origin cut by the vertical lines labelled x = -sqrt(2) and x = sqrt(2), the part of the ellipse between the lines shaded; its raster tick labels are blurred, -3, -1, 1, 3 on the x-axis and 2, -2 on the y-axis legible]* x^2/4 + y^2/3 = 1 => y = (sqrt(3)/2) sqrt(4 - x^2) = (sqrt(3)/2) sqrt(2^2 - x^2) **[1]**
     - Required Area = 4 int_0^sqrt(2) ((sqrt(3)/2) sqrt(2^2 - x^2)) dx **[1.5]**
     - = 2 sqrt(3) int_0^sqrt(2) sqrt(2^2 - x^2) dx = 2 sqrt(3) [(x/2) sqrt(2^2 - x^2) + (2^2/2) sin^-1 (x/2)]_0^sqrt(2) **[1]**
@@ -33,9 +33,9 @@
     - = 2 sqrt(3) [1 + 2 sin^-1 (1/sqrt(2))] = sqrt(3)(2 + pi) **[0.5]**
 - 2025-6541-Q24: reserved for mocks: don't use
 - 2025-6563-Q33: reserved for mocks: don't use
-- **Compartment 2025 · 65/B/S · Q12 [1]: The area enclosed by the curve y = sqrt(4 - x^2) and the coordinate axes in the first quadrant is : — A) 2pi sq. units | B) pi sq. units | C) pi/2 sq. units | D) 4pi sq. units**
+- **Compartment 2025 · 65/B/S · Q12 (VI paper) [1]: The area enclosed by the curve y = sqrt(4 - x^2) and the coordinate axes in the first quadrant is : — A) 2pi sq. units | B) pi sq. units | C) pi/2 sq. units | D) 4pi sq. units**
     - (B) **[1]**
-- **Compartment 2025 · 65/B/S · Q34 [5]: Using integration, find the area of the region bounded between the lines x = -2, x = 2 and the circle x^2 + y^2 = 16.**
+- **Compartment 2025 · 65/B/S · Q34 (VI paper) [5]: Using integration, find the area of the region bounded between the lines x = -2, x = 2 and the circle x^2 + y^2 = 16.**
     - Required Area = 4 int_0^2 sqrt(16 - x^2) dx [figure printed beside, with no mark of its own: circle x^2 + y^2 = 16 crossing the x-axis at -4 and 4, vertical lines x = -2 and x = 2, the part of the disc between them hatched, ticks -4, -2, 0, 2, 4] **[2]**
     - = 4[(x/2) sqrt(4^2 - x^2) + (4^2/2) sin^-1 (x/4)]_0^2 **[2]**
     - = 4[(sqrt(12) - 0) + 8(sin^-1 (1/2) - sin^-1 0)] = 4(2sqrt(3) + 8 x pi/6) = (8sqrt(3) + 16pi/3) **[1]**
@@ -53,19 +53,13 @@
     - Area of the region bounded by the curve = int_(-sqrt(2))^(sqrt(3)) sqrt(4 - x^2) dx **[1.5]**
     - = [(x/2) sqrt(4 - x^2) + 2 sin^-1 (x/2)]_(-sqrt(2))^(sqrt(3)) **[1.5]**
     - = sqrt(3)/2 + 2 . pi/3 + 1 + 2 . pi/4 = sqrt(3)/2 + 1 + 7pi/6 **[1]**
-- **Board 2023 · 65/4/1 · Q33 [5]: Using integration, find the area of the region bounded by the parabola y^2 = 4ax and its latus rectum.** (also in 1 other set)
-    - Figure *[note: printed: parabola y^2 = 4ax with vertex O, axes X and Y, the vertical line x = a marked "Latus Rectum", the region between the parabola and x = a shaded; one mark beside the figure]* **[1]**
-    - Required area = 2 int_0^a 2 sqrt(ax) dx **[1.5]**
-    - = 4 sqrt(a) int_0^a sqrt(x) dx **[0.5]**
-    - = 4 sqrt(a) | 2x^(3/2)/3 |_0^a **[1]**
-    - = (8/3) a sqrt(a) sqrt(a) = (8/3) a^2 *[note: the first line is printed with no mark of its own]* **[1]**
 - **Board 2023 · 65/5/2 · Q29 [3]: Find the area of the minor segment of the circle x^2 + y^2 = 4 cut off by the line x = 1, using integration.**
     - Figure: circle x^2 + y^2 = 4 and line x = 1, B = (0, 2), A = (2, 0), the minor segment between x = 1 and the circle shaded; 1 for correct figure **[1]**
     - Required area = 2 int_1^2 sqrt(4 - x^2) dx **[0.5]**
     - = 2 [(x/2) sqrt(4 - x^2) + (4/2) sin^-1 (x/2)]_1^2 **[0.5]**
     - = 2 [{0 + 2(pi/2)} - {(1/2) sqrt(3) + 2 . pi/6}] **[0.5]**
     - = 2(pi - sqrt(3)/2 - pi/3) = (4pi/3 - sqrt(3)) *[note: the first form printed with no mark of its own]* **[0.5]**
-- **Compartment 2023 · 65/B/C · Q33 [5]: Using integration, find the area enclosed by the curve x^2/9 + y^2/4 = 1.**
+- **Compartment 2023 · 65/B/C · Q33 (VI paper) [5]: Using integration, find the area enclosed by the curve x^2/9 + y^2/4 = 1.**
     - Required area = 4 . (2/3) int_0^3 sqrt(9 - x^2) dx *[note: a graph is printed beside, with no mark of its own: the ellipse x^2/9 + y^2/4 = 1 on a grid, through (-3, 0), (3, 0), (0, 2), (0, -2)]* **[2]**
     - = (8/3)[x sqrt(9 - x^2)/2 + (9/2) sin^-1 (x/3)]_0^3 **[1.5]**
     - = (8/3)[0 + 9 pi/4] = 6 pi **[1.5]**
@@ -100,6 +94,12 @@
     - Correct Graph *[note: printed beside the graph]*: the parabola y = x^2 with the horizontal lines y = 1 and y = 3 on axes X'X and the y-axis *[note: its upper end labelled Y' as printed; x ticks -6 to 5, y ticks 1 to 5]*, the region between y = 1 and y = 3 from the y-axis to the right branch of the parabola hatched (first quadrant only) **[1]**
     - Area of the region bounded by the curve = int_1^3 sqrt(y) dy **[2]**
     - = [2y^(3/2)/3]_1^3 = (2/3)(3 sqrt(3) - 1) **[2]**
+- **Board 2023 · 65/4/1 · Q33 [5]: Using integration, find the area of the region bounded by the parabola y^2 = 4ax and its latus rectum.** (also in 1 other set)
+    - Figure *[note: printed: parabola y^2 = 4ax with vertex O, axes X and Y, the vertical line x = a marked "Latus Rectum", the region between the parabola and x = a shaded; one mark beside the figure]* **[1]**
+    - Required area = 2 int_0^a 2 sqrt(ax) dx **[1.5]**
+    - = 4 sqrt(a) int_0^a sqrt(x) dx **[0.5]**
+    - = 4 sqrt(a) | 2x^(3/2)/3 |_0^a **[1]**
+    - = (8/3) a sqrt(a) sqrt(a) = (8/3) a^2 *[note: the first line is printed with no mark of its own]* **[1]**
 
 ## 3. Area of the region between a curve and a line (§8.2)
 
@@ -211,8 +211,6 @@
     - Required Area = -int_(-2)^0 x|x| dx + int_0^2 x|x| dx **[1]**
     - Area = int_(-2)^0 -x^2 dx + int_0^2 x^2 dx *[note: sic; -int_(-2)^0 x|x| dx = -int_(-2)^0 (-x^2) dx = int_(-2)^0 x^2 dx = 8/3, so the first term should be int_(-2)^0 x^2 dx; as printed it equals -8/3]* **[1]**
     - Area = -(x^3/3)_(-2)^0 + (x^3/3)_0^2 = 8/3 + 8/3 = 16/3 or 16/3 sq. units (sic; -(x^3/3)_(-2)^0 = -(0 - (-8/3)) = -8/3, so the first term should read (x^3/3)_(-2)^0 = 8/3; the total 16/3 sq. units is right) **[2]**
-- **Board 2026 · 65/5/1 · Q12 [1]: An ant is observed crawling on a sheet of paper along a straight line given by equation y = 2x - 4. Area of the surface covered by the ant bounded by y-axis, x-axis and x = 1 is : — A) 1 sq. unit | B) 3 sq. units | C) 2 sq. units | D) 4 sq. units** (also in 2 other sets)
-    - (B) **[1]**
 - 2025-6511-Q31: reserved for mocks: don't use
 - 2025-6551-Q13: reserved for mocks: don't use
 - 2025-6553-Q32: reserved for mocks: don't use
@@ -240,7 +238,24 @@
     - = m [x^2/2]_1^2 **[0.5]**
     - = (3/2) m **[0.5]**
 
-## 7. Area of a triangle using integration (§8.2)
+## 7. Area with part of the region below the x-axis (§8.2)
+
+- **Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, y = 0, x = -1 and x = 1.**
+    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the line *[note: no equation printed on it]* and two vertical lines *[note: no equation printed on them]*, the right one meeting the x-axis at the dot labelled (1, 0); dots on the x-axis where the left vertical line meets it and where the line meets it (labelled A); axes marked -2, 0, 2 (x) and 5, 10 (y); the region between the line and the x-axis shaded, a small part below the x-axis left of A and the rest above it from A to (1, 0) **[1]**
+    - Required Area = |int_(-1)^(-4/5) y dx| + int_(-4/5)^1 y dx **[1]**
+    - Area = -int_(-1)^(-4/5) (5x + 4) dx + int_(-4/5)^1 (5x + 4) dx **[1]**
+    - Area = -((5x + 4)^2/10)_(-1)^(-4/5) + ((5x + 4)^2/10)_(-4/5)^1 = 1/10 + 81/10 = 41/5 or 41/5 sq. units **[2]**
+- **Board 2026 · 65/5/1 · Q12 [1]: An ant is observed crawling on a sheet of paper along a straight line given by equation y = 2x - 4. Area of the surface covered by the ant bounded by y-axis, x-axis and x = 1 is : — A) 1 sq. unit | B) 3 sq. units | C) 2 sq. units | D) 4 sq. units** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2026 · 65/B · Q34 (VI paper) [5]: Find the area of the region bounded by the line y = 3x + 2, the x-axis and the ordinates x = -1 and x = 1.**
+    - A = -int_(-1)^(-2/3) (3x + 2) dx + int_(-2/3)^1 (3x + 2) dx (graph beside lines I-II: the line y = 3x + 2 crossing the x-axis left of the origin 0, two vertical lines (unlabelled) on either side of the y-axis, y-axis tick 5, the parts between the line and the x-axis shaded) **[2]**
+    - A = -((3x + 2)^2/6)_(-1)^(-2/3) + ((3x + 2)^2/6)_(-2/3)^1 **[2]**
+    - therefore Required Area = 1/6 + 25/6 = 13/3 **[1]**
+- 2025-6521-Q32: reserved for mocks: don't use
+- 2025-6562-Q33: reserved for mocks: don't use
+- 2024-6532-Q33: reserved for mocks: don't use
+
+## 8. Area of a triangle using integration (§8.2)
 
 - **Board 2023 · 65/1/3 · Q34 [5]: Find the area of the region bounded by the lines y = 4x + 5, x + y = 5 and 4y = x + 5, using integration.**
     - Correct Figure: three lines *[note: no equations printed on the figure]* on axes with x ticks -2, -1, 0, 1, 2, ..., 12 and y ticks 1 to 9; vertices A, B, C labelled with no coordinates; the triangle ABC shaded **[1]**
@@ -270,21 +285,6 @@
     - = int_(-1)^1 ((7 + 3x)/2) dx + int_1^3 ((11 - x)/2) dx - int_(-1)^3 ((5 + x)/2) dx **[1]**
     - = (1/2) x (7x + 3x^2/2)]_(-1)^1 + (1/2) x (11x - x^2/2)]_1^3 - (1/2) x (5x + x^2/2)]_(-1)^3 **[1]**
     - = 7 + 9 - 12 = 4 **[1]**
-
-## 8. Area with part of the region below the x-axis (§8.2)
-
-- **Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, y = 0, x = -1 and x = 1.**
-    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the line *[note: no equation printed on it]* and two vertical lines *[note: no equation printed on them]*, the right one meeting the x-axis at the dot labelled (1, 0); dots on the x-axis where the left vertical line meets it and where the line meets it (labelled A); axes marked -2, 0, 2 (x) and 5, 10 (y); the region between the line and the x-axis shaded, a small part below the x-axis left of A and the rest above it from A to (1, 0) **[1]**
-    - Required Area = |int_(-1)^(-4/5) y dx| + int_(-4/5)^1 y dx **[1]**
-    - Area = -int_(-1)^(-4/5) (5x + 4) dx + int_(-4/5)^1 (5x + 4) dx **[1]**
-    - Area = -((5x + 4)^2/10)_(-1)^(-4/5) + ((5x + 4)^2/10)_(-4/5)^1 = 1/10 + 81/10 = 41/5 or 41/5 sq. units **[2]**
-- **Board 2026 · 65/B · Q34 (VI paper) [5]: Find the area of the region bounded by the line y = 3x + 2, the x-axis and the ordinates x = -1 and x = 1.**
-    - A = -int_(-1)^(-2/3) (3x + 2) dx + int_(-2/3)^1 (3x + 2) dx (graph beside lines I-II: the line y = 3x + 2 crossing the x-axis left of the origin 0, two vertical lines (unlabelled) on either side of the y-axis, y-axis tick 5, the parts between the line and the x-axis shaded) **[2]**
-    - A = -((3x + 2)^2/6)_(-1)^(-2/3) + ((3x + 2)^2/6)_(-2/3)^1 **[2]**
-    - therefore Required Area = 1/6 + 25/6 = 13/3 **[1]**
-- 2025-6521-Q32: reserved for mocks: don't use
-- 2025-6562-Q33: reserved for mocks: don't use
-- 2024-6532-Q33: reserved for mocks: don't use
 
 ## 9. Choose the integral that gives the area (§8.2)
 

@@ -17,7 +17,7 @@
 - **Board 2026 · 56/B · Q30B(b-ii) (VI paper) [1]: (b) (ii) Define polysaccharide with an example.**
     - Saccharide which on hydrolysis give large number of monosaccharides. *[note: the 0.5 is printed between this line and the Ex. line]* **[0.5]**
     - Ex. Starch/cellulose/Glycogen. (Any one) *[note: the 0.5 is printed about 5 mm below this line]* **[0.5]**
-- **Compartment 2026 · 56/B/7 · Q30A(b-i) [1]: (b) (i) What are polysaccharides ?**
+- **Compartment 2026 · 56/B/7 · Q30A(b-i) (VI paper) [1]: (b) (i) What are polysaccharides ?**
     - (b) (i)Saccharides which on hydrolysis give large number of monosaccharides **[1]**
 - 2025-5611-Q28-b: reserved for mocks: don't use
 - 2025-5621-Q28-c: reserved for mocks: don't use
@@ -62,7 +62,7 @@
     - (b) Those which reduce Tollen's reagent/Fehling solution. *[note: the 1 is printed between this line and the (c)(i) line, nearer this one; (c)(i) has its own 0.5 + 0.5]* **[1]**
 - **Board 2026 · 56/4/2 · Q19(d3) [0.5]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
     - No **[0.5]**
-- **Compartment 2026 · 56/B/7 · Q14 [1]: Assertion (A): Sucrose is a non-reducing sugar. Reason (R): A free aldehydic functional group is present in sucrose.**
+- **Compartment 2026 · 56/B/7 · Q14 (VI paper) [1]: Assertion (A): Sucrose is a non-reducing sugar. Reason (R): A free aldehydic functional group is present in sucrose.**
     - (C) **[1]**
 - 2025-5672-Q16: reserved for mocks: don't use
 - 2024-5621-Q29-a: reserved for mocks: don't use
@@ -74,7 +74,7 @@
     - (D) **[1]**
 - **Board 2023 · 56/1/3 · Q14 [1]: Which of the following is a non-reducing sugar ? — A) Sucrose | B) Maltose | C) Glucose | D) Lactose**
     - (A) **[1]**
-- **Compartment 2023 · 56/B · Q16 [1]: Assertion (A): Sucrose is a non-reducing sugar. Reason (R): Sucrose has a glycosidic linkage.**
+- **Compartment 2023 · 56/B · Q16 (VI paper) [1]: Assertion (A): Sucrose is a non-reducing sugar. Reason (R): Sucrose has a glycosidic linkage.**
     - (B) **[1]**
 - **Compartment 2023 · 56/C/1 · Q31B(c-i) [1]: (c) (i) What are reducing sugars ?** (also in 2 other sets)
     - (c) (i) Sugars which reduce Fehling's / Tollen's reagents. **[1]**
@@ -95,6 +95,8 @@
     - (b) Glucose on reaction with (CH3CO)2O forms pentaacetate as a stable compound and confirms the presence of 5-OH group. / CHO-(CHOH)4-CH2OH *[note: drawn]* -[Acetic anhydride]-> CHO-(CH-O-C(=O)-CH3)4-CH2-O-C(=O)-CH3 *[note: drawn; its 1 is printed beside this reaction, below the sentence]* **[1]**
 - **Board 2026 · 56/1/3 · Q26(c) [1]: How do you explain the presence of following in open structure of glucose ? (c) an aldehyde group.**
     - (c) Glucose on reaction with Br2 water gives Gluconic acid and confirms the presence of aldehydic group. / CHO-(CHOH)4-CH2OH *[note: drawn]* -[Br2 water]-> COOH-(CHOH)4-CH2OH *[note: drawn]* **[1]**
+- **Board 2026 · 56/2/1 · Q16 [1]: Assertion (A): Glucose gets oxidized to six carbon gluconic acid on reaction with bromine water. Reason (R): The carbonyl group is absent in the open chain structure of glucose.** (also in 2 other sets)
+    - (C) **[1]**
 - **Board 2026 · 56/2/1 · Q28B(a) [1]: (B) Write the reaction of glucose with the following : (a) H2N-OH**
     - (a) CHO-(CHOH)4-CH2OH -[NH2OH]-> CH=N-OH-(CHOH)4-CH2OH *[note: pasted picture]* *[note: printed 1x3 beside (a) for (a), (b) and (c)]* **[1]**
 - **Board 2026 · 56/2/1 · Q28B(b) [1]: (B) Write the reaction of glucose with the following : (b) (CH3CO)2O**
@@ -131,7 +133,7 @@
     - (b) CHO-(CHOH)4-CH2OH -[NH2OH]-> CH=NOH-(CHOH)4-CH2OH *[note: pasted picture; chains drawn vertically]* **[1]**
 - **Compartment 2026 · 56/7/3 · Q28(b) [1]: (b) What happens when glucose reacts with HCN ? Write the reaction involved.**
     - (b) CHO-(CHOH)4-CH2OH + HCN -> CH(CN)(OH)-(CHOH)4-CH2OH *[note: pasted picture; chains drawn vertically; nothing printed over the arrow; names not printed]* **[1]**
-- **Compartment 2026 · 56/B/7 · Q30(a) [2]: (a) How do you confirm the presence of straight chain and the presence of a carbonyl group in the open chain structure of glucose ?**
+- **Compartment 2026 · 56/B/7 · Q30(a) (VI paper) [2]: (a) How do you confirm the presence of straight chain and the presence of a carbonyl group in the open chain structure of glucose ?**
     - 30. (a) Glucose with HI gives n-hexane **[1]**
     - Glucose on reaction with H2N-OH forms oxime/or with HCN forms cyanohydrin. **[1]**
 - 2025-5611-Q11: reserved for mocks: don't use
@@ -170,11 +172,11 @@
 - 2024-5643-Q21-a: reserved for mocks: don't use
 - **Board 2024 · 56/B · Q31(e) (VI paper) [1]: Do any five of the following : (e) What happens when D-glucose is heated with HI ?**
     - (e)n - hexane is formed / CH3-(CH2)4-CH3 *[note: printed 1 x 5 in one cell beside (a); (Any five) printed at the end of (g)]* **[1]**
-- **Compartment 2024 · 56/B/S · Q6 [1]: Which of the following statements is not true about glucose ? — A) It is an aldohexose. | B) It gives 2,4-DNP test. | C) It is present in pyranose form. | D) On heating with HI it forms n-hexane.**
+- **Compartment 2024 · 56/B/S · Q6 (VI paper) [1]: Which of the following statements is not true about glucose ? — A) It is an aldohexose. | B) It gives 2,4-DNP test. | C) It is present in pyranose form. | D) On heating with HI it forms n-hexane.**
     - (B) **[1]**
-- **Compartment 2024 · 56/B/S · Q21(a) [1]: What happens when D-glucose is treated with the following reagents : (a) HCN**
+- **Compartment 2024 · 56/B/S · Q21(a) (VI paper) [1]: What happens when D-glucose is treated with the following reagents : (a) HCN**
     - (a) D-Glucose cyanohydrin is formed. **[1]**
-- **Compartment 2024 · 56/B/S · Q21(b) [1]: What happens when D-glucose is treated with the following reagents : (b) Br2 water**
+- **Compartment 2024 · 56/B/S · Q21(b) (VI paper) [1]: What happens when D-glucose is treated with the following reagents : (b) Br2 water**
     - (b) D-Gluconic acid is formed. **[1]**
 - **Compartment 2024 · 56/S/1 · Q21(a) [1]: Write the reaction of glucose with : (a) HI** (also in 1 other set)
     - (a) CHO-(CHOH)4-CH2OH -[HI, Delta]-> CH3-CH2-CH2-CH2-CH2-CH3 *[note: pasted picture with a watermark]* **[1]**
@@ -211,6 +213,8 @@
     - Confirms the presence of carbonyl / aldehydic group. **[1]**
 - **Compartment 2023 · 56/C/1 · Q20B(ii) [1]: (b) (ii) What happens when D-Glucose is treated with hydroxylamine ?** (also in 2 other sets)
     - (ii) CHO-(CHOH)4-CH2OH -[NH2OH]-> CH=N-OH-(CHOH)4-CH2OH *[note: open chains drawn vertically]* *[note: pasted picture]* / Glucose oxime is formed. **[1]**
+- **Compartment 2023 · 56/C/3 · Q16 [1]: Assertion (A): Glucose gets oxidised to six carbon carboxylic acid on reaction with bromine water. Reason (R): Glucose contains a ketonic group.**
+    - (C) **[1]**
 
 ## 4. What the open chain structure cannot explain: cyclic glucose and anomers (§10.1.2)
 
@@ -224,8 +228,6 @@
     - (A) **[1]**
 - **Board 2026 · 56/2/1 · Q12 [1]: Which of the following reactions is not explained by the open chain structure of glucose ? — A) Glucose on prolonged heating with HI forms n-hexane. | B) Glucose reacts with hydroxylamine to form an oxime. | C) Glucose gets oxidized to gluconic acid on reaction with bromine water. | D) Glucose exists in two different crystalline forms, alpha (alpha) and beta (beta).** (also in 2 other sets)
     - (D) **[1]**
-- **Board 2026 · 56/2/1 · Q16 [1]: Assertion (A): Glucose gets oxidized to six carbon gluconic acid on reaction with bromine water. Reason (R): The carbonyl group is absent in the open chain structure of glucose.** (also in 2 other sets)
-    - (C) **[1]**
 - **Board 2026 · 56/4/1 · Q30B(c-ii) [1]: Answer the following questions : (c) (ii) Draw the six-membered ring structure of alpha-D(+)-glucose.** (also in 2 other sets)
     - (c) (ii) alpha-D-glucose six-membered ring *[note: drawn: ring O between C5 and C1, carbons numbered 1 to 6; C1: H up, OH down; C2: H up, OH down; C3: OH up, H down; C4: H up, HO down; C5: H down, 6CH2OH up]* *[note: pasted picture]* **[1]**
 - **Board 2026 · 56/5/2 · Q21(b) [1]: (b) How will you prove the absence of free - CHO group in the cyclic structure of glucose molecule ?**
@@ -259,8 +261,6 @@
     - (a) Absence of free -CHO group. *[note: printed 1 x 3 in one cell beside (c); any three]* **[1]**
 - **Board 2023 · 56/B · Q32A(iii-2) (VI paper) [1]: (iii) Define the following terms : (2) Anomers**
     - (2) The isomers (in aldoses or ketoses) having a change in configuration at C-1 or C-2. *[note: printed 1+1 in one cell]* **[1]**
-- **Compartment 2023 · 56/C/3 · Q16 [1]: Assertion (A): Glucose gets oxidised to six carbon carboxylic acid on reaction with bromine water. Reason (R): Glucose contains a ketonic group.**
-    - (C) **[1]**
 
 ## 5. Hydrolysis products of disaccharides and polysaccharides (§10.1.3)
 
@@ -283,13 +283,9 @@
 - 2025-5613-Q21-a: reserved for mocks: don't use
 - 2025-5613-Q21-b: reserved for mocks: don't use
 - 2024-5613-Q03: reserved for mocks: don't use
-- **Board 2023 · 56/1/1 · Q30(a-i) [1]: (a) What are the hydrolysis products of (i) Lactose, (ii) Maltose ?**
+- **Board 2023 · 56/1/1 · Q30(a-i) [1]: (a) What are the hydrolysis products of (i) Lactose, (ii) Maltose ?** (also in 1 other set)
     - (a) (i) Glucose and Galactose *[note: printed 1+1 in one cell]* **[1]**
-- **Board 2023 · 56/1/1 · Q30(a-ii) [1]: (a) What are the hydrolysis products of (i) Lactose, (ii) Maltose ?**
-    - (ii) Glucose and Glucose *[note: printed 1+1 in one cell]* **[1]**
-- **Board 2023 · 56/1/2 · Q29(a-i) [1]: (a) What are the hydrolysis products of (i) Lactose, (ii) Maltose ?**
-    - (a) (i) Glucose and Galactose *[note: printed 1+1 in one cell]* **[1]**
-- **Board 2023 · 56/1/2 · Q29(a-ii) [1]: (a) What are the hydrolysis products of (i) Lactose, (ii) Maltose ?**
+- **Board 2023 · 56/1/1 · Q30(a-ii) [1]: (a) What are the hydrolysis products of (i) Lactose, (ii) Maltose ?** (also in 1 other set)
     - (ii) Glucose and Glucose *[note: printed 1+1 in one cell]* **[1]**
 - **Board 2023 · 56/3/1 · Q5 [1]: On hydrolysis, which of the following carbohydrates gives only glucose ? — A) Starch | B) Fructose | C) Lactose | D) Sucrose**
     - (A) **[1]**
@@ -313,7 +309,7 @@
     - (c) Glycosidic linkage in which two or more monosaccharides are joined together by an oxygen atom. *[note: its mark is the 1x3 printed beside (a) on p5]* **[1]**
 - **Board 2026 · 56/B · Q30(c) (VI paper) [1]: (c) Name the linkage which joins two monosaccharide units.**
     - (c) Glycosidic linkage. *[note: the 1 is printed about 5 mm below this line]* **[1]**
-- **Compartment 2026 · 56/B/7 · Q30(c) [1]: (c) Define glycosidic linkage.**
+- **Compartment 2026 · 56/B/7 · Q30(c) (VI paper) [1]: (c) Define glycosidic linkage.**
     - (c) The linkage which joins two monosaccharides through oxygen atom. **[1]**
 - 2025-5621-Q28-a: reserved for mocks: don't use
 - 2024-5643-Q26-a: reserved for mocks: don't use
@@ -382,9 +378,7 @@
     - (b) Amylose is water-soluble component of the starch, while amylopectin is an insoluble component of the starch *[note: the 1 is printed beside the second line, which ends with (Or any other one suitable difference)]* **[1]**
 - 2024-5621-Q29A-c-d1: reserved for mocks: don't use
 - 2024-5621-Q29A-c-d2: reserved for mocks: don't use
-- **Board 2023 · 56/1/1 · Q30(b) [1]: (b) Give the basic structural difference between starch and cellulose.**
-    - (b) Starch is a polymer of alpha-glucose while cellulose is a polymer of beta-glucose **[1]**
-- **Board 2023 · 56/1/2 · Q29(b) [1]: (b) Give the basic structural difference between starch and cellulose.**
+- **Board 2023 · 56/1/1 · Q30(b) [1]: (b) Give the basic structural difference between starch and cellulose.** (also in 1 other set)
     - (b) Starch is a polymer of alpha-glucose while cellulose is a polymer of beta-glucose **[1]**
 - **Board 2023 · 56/3/1 · Q22A(ii) [1]: (a) (ii) What is the basic structural difference between starch and cellulose ?** (also in 2 other sets)
     - (ii) Starch is a polymer of alpha-Glucose whereas Cellulose is a polymer of beta-Glucose. *[note: the 1 printed in italics]* **[1]**
@@ -398,7 +392,7 @@
     - (B) **[1]**
 - **Board 2026 · 56/4/2 · Q19(d1) [1]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
     - Sucrose **[1]**
-- **Compartment 2026 · 56/B/7 · Q30B(b-ii) [1]: (b) (ii) How are carbohydrates used as food storage molecules in plants and animals ?**
+- **Compartment 2026 · 56/B/7 · Q30B(b-ii) (VI paper) [1]: (b) (ii) How are carbohydrates used as food storage molecules in plants and animals ?**
     - (b) (ii) In plants as starch, **[0.5]**
     - In animals as glycogen **[0.5]**
 - **Compartment 2025 · 56/S/1 · Q30(a) [2]: Answer the following questions : (a) Write any two functions of carbohydrates.** (also in 2 other sets)
@@ -426,13 +420,13 @@
 - 2025-5672-Q22-b: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q29(a-d1) (VI paper) [1]: (a) What is difference between glycosidic linkage and peptide linkage ?**
     - a) Table: Glycosidic linkage | Peptide linkage: A glycosidic linkage is an oxide(-O-) linkage that joins two monosaccharides. | A peptide linkage is an amide (-CONH-) linkage that forms between two amino acids. **[1]**
-- **Compartment 2025 · 56/B/S · Q21(a) [1]: Define the following terms as related to proteins : (a) Peptide linkage**
+- **Compartment 2025 · 56/B/S · Q21(a) (VI paper) [1]: Define the following terms as related to proteins : (a) Peptide linkage**
     - (i) Linkage which joins two amino acids through -CONH- bond. *[note: the scheme labels the paper's (a) as (i)]* **[1]**
 - 2024-5611-Q27-a: reserved for mocks: don't use
 - 2024-5623-Q19-a: reserved for mocks: don't use
 - 2024-5631-Q30A-c-ii: reserved for mocks: don't use
 - 2024-5641-Q26-b: reserved for mocks: don't use
-- **Compartment 2024 · 56/B/S · Q29(b) [1]: (b) Name the linkage formed when carboxyl end of one amino acid condenses with amino end of other amino acid.**
+- **Compartment 2024 · 56/B/S · Q29(b) (VI paper) [1]: (b) Name the linkage formed when carboxyl end of one amino acid condenses with amino end of other amino acid.**
     - (b) Peptide linkage **[1]**
 - **Board 2023 · 56/1/1 · Q25(b) [1]: (b) What type of linkage is responsible for the formation of protein ?** (also in 1 other set)
     - (b) Peptide linkage **[1]**
@@ -455,7 +449,7 @@
     - (C) **[1]**
 - **Board 2026 · 56/B · Q21A(d2) (VI paper) [1]: (a) How do you explain the amphoteric behaviour of amino acids ?**
     - Because of its zwitter ionic nature. **[1]**
-- **Compartment 2026 · 56/B/7 · Q21(d2) [1]: Why are amino acids amphoteric in nature ?**
+- **Compartment 2026 · 56/B/7 · Q21(d2) (VI paper) [1]: Why are amino acids amphoteric in nature ?**
     - Because of Zwitter ionic nature. **[1]**
 - 2025-5611-Q16: reserved for mocks: don't use
 - 2025-5612-Q21-a: reserved for mocks: don't use
@@ -469,9 +463,9 @@
 - 2024-5631-Q30-b: reserved for mocks: don't use
 - **Board 2024 · 56/B · Q31(b) (VI paper) [1]: Do any five of the following : (b) Why do amino acids behave like salts ?**
     - (b)Because of zwitterion formation *[note: printed 1 x 5 in one cell beside (a); (Any five) printed at the end of (g)]* **[1]**
-- **Compartment 2024 · 56/B/S · Q29B(c-ii-d1) [1]: (c) (ii) What is meant by zwitter ionic form of amino acids ? Why do amino acids show amphoteric behaviour ?**
+- **Compartment 2024 · 56/B/S · Q29B(c-ii-d1) (VI paper) [1]: (c) (ii) What is meant by zwitter ionic form of amino acids ? Why do amino acids show amphoteric behaviour ?**
     - (c) (ii) Dipolar form of amino acid is known as zwitter ion /ion containing both positive and negative charge in an amino acid. *[note: printed 1+1 in one cell beside the next line; OR printed inside the answer cell]* **[1]**
-- **Compartment 2024 · 56/B/S · Q29B(c-ii-d2) [1]: (c) (ii) What is meant by zwitter ionic form of amino acids ? Why do amino acids show amphoteric behaviour ?**
+- **Compartment 2024 · 56/B/S · Q29B(c-ii-d2) (VI paper) [1]: (c) (ii) What is meant by zwitter ionic form of amino acids ? Why do amino acids show amphoteric behaviour ?**
     - Because they react with both acids and bases. *[note: printed 1+1 in one cell]* **[1]**
 - **Board 2023 · 56/1/3 · Q30(b) [1]: (b) Amino acids show amphoteric behaviour. Why ?**
     - (b) Due to the presence of -COOH and -NH2 group / Due to the formation of Zwitter ion. **[1]**
@@ -496,7 +490,7 @@
     - (b) The amino acids which are synthesised in the body. **[1]**
 - **Board 2026 · 56/B · Q21A(d1) (VI paper) [1]: (a) What are essential amino acids ?**
     - (a) Amino acids which are not synthetized in our body and are required in our diet. **[1]**
-- **Compartment 2026 · 56/B/7 · Q21(d1) [1]: What are essential amino acids ?**
+- **Compartment 2026 · 56/B/7 · Q21(d1) (VI paper) [1]: What are essential amino acids ?**
     - 21. Amino acids which are not synthesized in body and are required in our diet. **[1]**
 - 2025-5613-Q28-c: reserved for mocks: don't use
 - 2025-5623-Q28-c: reserved for mocks: don't use
@@ -504,16 +498,16 @@
 - 2025-5672-Q22-a: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q29(c) (VI paper) [1]: (c) Define Acidic amino acids.**
     - c)Amino acids which contain more carboxyl groups as compared to amino groups. **[1]**
-- **Compartment 2025 · 56/B/S · Q25(c) [1]: Differentiate between the following : (c) Essential amino acids and Non-essential amino acids**
+- **Compartment 2025 · 56/B/S · Q25(c) (VI paper) [1]: Differentiate between the following : (c) Essential amino acids and Non-essential amino acids**
     - (c) Essential amino acids: The amino acids which are required in our diet. Non-essential amino acids: The amino acids which are synthesised in our body. **[1]**
 - 2024-5622-Q17-a: reserved for mocks: don't use
 - 2024-5623-Q19-b: reserved for mocks: don't use
 - 2024-5631-Q30-a: reserved for mocks: don't use
 - 2024-5641-Q26-a: reserved for mocks: don't use
 - 2024-5642-Q26-a: reserved for mocks: don't use
-- **Compartment 2024 · 56/B/S · Q29(a) [1]: (a) Give one point of difference between acidic and basic amino acid.**
+- **Compartment 2024 · 56/B/S · Q29(a) (VI paper) [1]: (a) Give one point of difference between acidic and basic amino acid.**
     - (a) Amino acids with more carboxyl groups as compared to amino groups are acidic whereas amino acids with more number of amino than carboxyl groups is basic. **[1]**
-- **Compartment 2024 · 56/B/S · Q29A(c-i) [2]: (c) (i) What are essential amino acids and non-essential amino acids ?**
+- **Compartment 2024 · 56/B/S · Q29A(c-i) (VI paper) [2]: (c) (i) What are essential amino acids and non-essential amino acids ?**
     - (c) (i) The amino acids, which can be synthesised in the body, are known as non-essential amino acids. *[note: printed 1+1 in one cell beside the next sentence]* **[1]**
     - On the other hand, those which cannot be synthesised in the body and must be obtained through diet, are known as essential amino acids. *[note: printed 1+1 in one cell]* **[1]**
 - **Board 2023 · 56/4/1 · Q31(ii) [1]: (ii) Which amino acids are called essential amino acids ?** (also in 2 other sets)
@@ -537,7 +531,7 @@
     - (c) Hydrogen and disulphide bonds. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 - 2025-5661-Q30B-c-ii: reserved for mocks: don't use
 - 2025-5671-Q12: reserved for mocks: don't use
-- **Compartment 2025 · 56/B/S · Q8 [1]: The alpha-helix structure of proteins is stabilized by : — A) van der Waals forces | B) Hydrogen bonds | C) Disulphide bonds | D) Peptide bonds**
+- **Compartment 2025 · 56/B/S · Q8 (VI paper) [1]: The alpha-helix structure of proteins is stabilized by : — A) van der Waals forces | B) Hydrogen bonds | C) Disulphide bonds | D) Peptide bonds**
     - (B) **[1]**
 - **Compartment 2025 · 56/S/1 · Q17(b) [1]: Give one point of difference between the following : (b) Primary and Secondary structure of protein** (also in 1 other set)
     - (b) Amino acids linked with each other in a specific sequence is a primary structure while secondary structure refers to the shape in which a long polypeptide chain can exist. *[note: the 1 is printed beside the line (Or any other one suitable difference) below it]* **[1]**
@@ -581,7 +575,7 @@
 - **Board 2025 · 56/B · Q21(d2) (VI paper) [1]: Give one example each of fibrous protein and globular protein.**
     - Fibrous protein- keratin/ Myosin **[0.5]**
     - Globular protein- Insulin / Albumin **[0.5]**
-- **Compartment 2025 · 56/B/S · Q25(a) [1]: Differentiate between the following : (a) Fibrous protein and Globular protein**
+- **Compartment 2025 · 56/B/S · Q25(a) (VI paper) [1]: Differentiate between the following : (a) Fibrous protein and Globular protein**
     - (a) Fibrous protein: When the polypeptide chains run parallel and are held together by hydrogen and disulphide bonds. Globular protein: When the chains of polypeptides coil around to give a spherical shape. **[1]**
 - 2024-5631-Q30A-c-i: reserved for mocks: don't use
 
@@ -606,7 +600,7 @@
 - 2025-5661-Q30-a-ii: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q21(d1) (VI paper) [1]: What is the effect of denaturation on the structures of protein ?**
     - The hydrogen bonds are disturbed. Due to this, globules unfold and helix get uncoiled and protein loses its biological activity./ Secondary and tertiary structures get destroyed and primary remains intact. **[1]**
-- **Compartment 2025 · 56/B/S · Q21(b) [1]: Define the following terms as related to proteins : (b) Denaturation**
+- **Compartment 2025 · 56/B/S · Q21(b) (VI paper) [1]: Define the following terms as related to proteins : (b) Denaturation**
     - (ii) Loss of biological activity when protein is subjected to either physical or chemical change or a change in pH, temperature, etc. *[note: the scheme labels the paper's (b) as (ii)]* **[1]**
 - 2024-5621-Q21-a: reserved for mocks: don't use
 - 2024-5641-Q26-c: reserved for mocks: don't use
@@ -646,7 +640,7 @@
 - 2025-5653-Q28-a: reserved for mocks: don't use
 - 2025-5672-Q12: reserved for mocks: don't use
 - 2025-5673-Q12: reserved for mocks: don't use
-- **Compartment 2025 · 56/B/S · Q7 [1]: The deficiency of which vitamin causes pernicious anaemia ? — A) Vitamin B12 | B) Vitamin B6 | C) Vitamin B1 | D) Vitamin B2**
+- **Compartment 2025 · 56/B/S · Q7 (VI paper) [1]: The deficiency of which vitamin causes pernicious anaemia ? — A) Vitamin B12 | B) Vitamin B6 | C) Vitamin B1 | D) Vitamin B2**
     - (A) **[1]**
 - **Compartment 2025 · 56/S/1 · Q30A(c-i) [1]: (c) (i) Write the name of the deficiency diseases caused due to the lack of Vitamin D.** (also in 2 other sets)
     - (c) (i) Rickets (in children) / Osteomalacia (in adults). **[1]**
@@ -677,7 +671,7 @@
     - (B) **[1]**
 - **Board 2023 · 56/B · Q13 (VI paper) [1]: The deficiency of which Vitamin causes rickets ? — A) Vitamin A | B) Vitamin B | C) Vitamin C | D) Vitamin D**
     - (D) **[1]**
-- **Compartment 2023 · 56/B · Q13 [1]: Vitamin B_12 is also called : — A) Riboflavin | B) Thiamine | C) Pyridoxine | D) Cyanocobalamine**
+- **Compartment 2023 · 56/B · Q13 (VI paper) [1]: Vitamin B_12 is also called : — A) Riboflavin | B) Thiamine | C) Pyridoxine | D) Cyanocobalamine**
     - (D) **[1]**
 - **Compartment 2023 · 56/C/1 · Q20A(ii-1) [0.5]: (a) (ii) Which vitamin deficiency causes : (1) Bone deformities in children ?** (also in 2 other sets)
     - (ii) (1) Vitamin D **[0.5]**
@@ -755,9 +749,9 @@
     - (b) Thymine base, 2-Deoxyribose sugar, and a Phosphoric acid. **[1]**
 - **Board 2023 · 56/2/3 · Q19 [1]: What are nucleic acids ? Why two strands in DNA are not identical but are complementary ?**
     - Nucleic acids are polymers of Nucleotides. *[note: printed with no mark of its own: the Marks cell of 19 is empty, though the paper prints 1 x 2 beside the question]* **[0]**
-- **Compartment 2023 · 56/B · Q14 [1]: Which one among the following bases is present in RNA but usually not in DNA ? — A) Uracil | B) Thymine | C) Adenine | D) Guanine**
+- **Compartment 2023 · 56/B · Q14 (VI paper) [1]: Which one among the following bases is present in RNA but usually not in DNA ? — A) Uracil | B) Thymine | C) Adenine | D) Guanine**
     - (A) **[1]**
-- **Compartment 2023 · 56/B · Q32(i) [1]: (i) What are nucleic acids ?**
+- **Compartment 2023 · 56/B · Q32(i) (VI paper) [1]: (i) What are nucleic acids ?**
     - (i) Polymer of nucleotide. **[1]**
 - **Compartment 2023 · 56/C/1 · Q20A(i) [1]: (a) (i) Name any two bases which are common to both DNA and RNA.** (also in 2 other sets)
     - (a) (i) Adenine, Guanine, Cytosine (any two) *[note: printed 0.5 + 0.5 in one cell]*: the first base **[0.5]**
@@ -793,10 +787,10 @@
 - **Board 2023 · 56/2/1 · Q25 [2]: Write two differences between DNA and RNA.**
     - 1. DNA: Double stranded | RNA: Single stranded *[note: printed 1 x 2 in one cell]* **[1]**
     - 2. DNA: Thymine base is present | RNA: Uracil base is present *[note: printed 1 x 2 in one cell]* **[1]**
-- **Compartment 2023 · 56/B · Q32A(iii) [2]: (iii) Write two differences between DNA and RNA.**
+- **Compartment 2023 · 56/B · Q32A(iii) (VI paper) [2]: (iii) Write two differences between DNA and RNA.**
     - (iii) Table DNA / RNA: Double-strand helix structure / Single strand helix; Thymine base / Uracil base; 2-Deoxyribose sugar / Ribose sugar *[note: printed 1+1 in one cell beside the second row; (any two) printed below the table]*: the first difference **[1]**
     - (iii) Table DNA / RNA: Double-strand helix structure / Single strand helix; Thymine base / Uracil base; 2-Deoxyribose sugar / Ribose sugar *[note: printed 1+1 in one cell beside the second row; (any two) printed below the table]*: the second difference **[1]**
-- **Compartment 2023 · 56/B · Q32B(iii-2) [1]: (iii) (2) Write one important function of nucleic acid.**
+- **Compartment 2023 · 56/B · Q32B(iii-2) (VI paper) [1]: (iii) (2) Write one important function of nucleic acid.**
     - (2) Basis of hereditary characters. **[1]**
 
 ## 22. Nucleoside and nucleotide (§10.5)
@@ -810,7 +804,7 @@
 - 2025-5613-Q28-b: reserved for mocks: don't use
 - 2025-5623-Q28-b: reserved for mocks: don't use
 - 2025-5641-Q30-b: reserved for mocks: don't use
-- **Compartment 2025 · 56/B/S · Q25(b) [1]: Differentiate between the following : (b) Nucleotide and Nucleoside**
+- **Compartment 2025 · 56/B/S · Q25(b) (VI paper) [1]: Differentiate between the following : (b) Nucleotide and Nucleoside**
     - (b) Nucleotide: Base + Sugar + Phosphate; Nucleoside: Base + Sugar **[1]**
 - 2024-5622-Q17-b: reserved for mocks: don't use
 - 2024-5631-Q30B-c-ii: reserved for mocks: don't use
@@ -820,7 +814,7 @@
     - (a) Nucleoside -> Nitrogenous base + Sugar whereas Nucleotide -> Nitrogenous base + Sugar + Phosphate group. *[note: the 1 is printed beside the Nucleoside line]* **[1]**
 - **Board 2023 · 56/3/1 · Q22B(ii) [1]: (b) Differentiate between : (ii) Nucleoside and Nucleotide** (also in 2 other sets)
     - (ii) Nucleoside: Base + Sugar; Nucleotide: Base + Sugar + Phosphate **[1]**
-- **Compartment 2023 · 56/B · Q32(ii) [1]: (ii) What is the difference between Nucleoside and Nucleotide ?**
+- **Compartment 2023 · 56/B · Q32(ii) (VI paper) [1]: (ii) What is the difference between Nucleoside and Nucleotide ?**
     - (ii) Nucleoside: Base + Sugar, Nucleotide: Base + Sugar + Phosphate **[1]**
 
 ## 23. DNA double helix: complementary strands and base pairing (§10.5)
@@ -842,7 +836,7 @@
     - Because the H-bonds are formed between specific pairs of bases / pairing between A & T and between C & G. *[note: printed with no mark of its own: the Marks cell of 19 is empty]* **[0]**
 - **Board 2023 · 56/5/1 · Q29(d) [1]: Give reasons for any 3 of the following observations : (d) The two strands in DNA are complimentary (sic) to each other.** (also in 2 other sets)
     - (d) Because the H-bonds are formed between specific pairs of bases / pairing between A & T and between C & G. *[note: printed 1 x 3 in one cell beside (c); any three]* **[1]**
-- **Compartment 2023 · 56/B · Q32B(iii-1) [1]: (iii) (1) The two strands in DNA are not identical but are complementary. Why ?**
+- **Compartment 2023 · 56/B · Q32B(iii-1) (VI paper) [1]: (iii) (1) The two strands in DNA are not identical but are complementary. Why ?**
     - (iii) (1) The hydrogen bonds are formed between specific pairs of bases / Thymine forms H bonds with adenine while Guanine forms H bonds with cytosine of the other strand. (the OR side prints no question number) **[1]**
 
 ## 24. Linkage between nucleotides and the backbone (§10.5)

@@ -18,11 +18,11 @@
 
 *A year with 0.0 throughout did not examine this chapter: the 2022 board papers were Term 2, half the syllabus.*
 
-**In all:** asked 279 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 75 of 93 papers, 370 marks in all (each question counted once). Visually-impaired papers only: 49 more.
+**In all:** asked 278 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 75 of 93 papers, 369 marks in all (each question counted once). Visually-impaired papers only: 49 more.
 
-**Most-asked question types:** numerical 83, MCQ 67, derivation / show that 36, explain or give reason 21, define or state 19, graph 19.
+**Most-asked question types:** numerical 83, MCQ 67, derivation / show that 36, explain or give reason 21, graph 19, define or state 18.
 
-**Most-asked ideas:** Cells, emf and internal resistance (40); Resistance and resistivity (37); Temperature dependence of resistance (25); Current and drift (24); Combinations of cells (24); Kirchhoff's rules (24).
+**Most-asked ideas:** Cells, emf and internal resistance (40); Resistance and resistivity (37); Temperature dependence of resistance (25); Combinations of cells (24); Kirchhoff's rules (24); Current and drift (23).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -32,7 +32,7 @@
 
 **Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
 
-**Reserved for mocks: don't use:** 231 questions of this chapter in 2025 55/1, 2025 55/2, 2025 55/4, 2025 55/5, 2025 55/6, 2026 55/1, 2026 55/2, 2026 55/3, 2026 55/4, 2026 55/5 (every set of those series); the Bank lists each by uid.
+**Reserved for mocks: don't use:** 117 questions of this chapter (printed 231 times across the sets) in 2025 55/1, 2025 55/2, 2025 55/4, 2025 55/5, 2025 55/6, 2026 55/1, 2026 55/2, 2026 55/3, 2026 55/4, 2026 55/5 (every set of those series); the Bank lists each by uid.
 
 
 ## §3.2 Electric Current
@@ -70,33 +70,12 @@
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2024 · 55/5/2 · Q1 [1]: An ammeter and a voltmeter are connected in series to a battery. Their readings are noted as 'A' and 'V' respectively. ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 55/4/1 · Q29(iii).
+10. **Case passages on it:** 1 part reserved for mocks.
 
 
 ## §3.5 Drift of Electrons and the Origin of Resistivity
 
-### 3. Current and drift
-
-1. **Weight:** asked 24 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 30 of 93 papers, 32.5 marks in all; VI papers only: 5.
-2. **The board's words:** "define ... is it a scalar or a vector ?" (2), "define the term 'drift velocity'" (2), "define" (1), "the current density due to drift of electrons in a ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Calculate drift velocity of electrons from the current they carry: v_d = I/(n*e*A) (1/2); substitution (1/2); value with unit (1/2); for wires in series the current is the same, so v_d1/v_d2 = A_2/A_1 (1/2 + 1/2)
-    - Derive the relation between current and drift velocity: charge crossing area A in time Delta t from n free electrons per unit volume: Q = -n*e*A*v_d*Delta t (1/2 to 1); electrons move opposite to the field, so I*Delta t = n*e*A*v_d*Delta t (1/2); I = ...
-4. **Twists** (each form, simplest first, one real example):
-    - define or state (6): Compartment 2025 · 55/S/1 · Q27(d1) [1]: Define the term 'drift velocity' of electrons in a current carrying ...
-    - MCQ (2): Board 2023 · 55/3/1 · Q3 [1]: The current density due to drift of electrons in a conductor is given ...
-    - numerical (8): Board 2025 · 55/7/2 · Q17(i) [1]: Two wires made of the same material have the same length (l) but ...
-    - compare (1): all reserved for mocks
-    - derivation / show that (7): Board 2023 · 55/3/3 · Q29(d1) [1.5]: Obtain a relation between the current flowing in a conductor and ...
-5. **Traps:** The 2025 55/5/1 Q31(b)(i)(II) scheme prints 3.6e-4 m/s (sic) where the substitution gives 3.68e-4 m/s.
-6. **Not asked in:** 2022.
-7. **Model question:** Board 2025 · 55/7/2 · Q17(i) [1]: Two wires made of the same material have the same length (l) but different cross-sectional areas A_1 and A_2. They are connected together with a cell of voltage V. Find the ratio of the drift velocities of free electrons in the two wires when they are joined in (i) series,
-    - (i) series: I = neAv_d **[0.5]**
-    - v_d1/v_d2 = A_2/A_1 **[0.5]**
-8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-11. **Twin lineup:** Board 2025 · 55/7/2 · Q17(i) (the model question) | Board 2024 · 55/5/3 · Q28(i): potential difference V = 1.0 V across a conductor of length l = 5.0 m ... | Board 2023 · 55/5/1 · Q31A(ii): wires A and B of the same diameter, different materials, joined in ...
-
-### 4. How drift, field and current density vary
+### 3. How drift, field and current density vary
 
 1. **Weight:** asked 22 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 32 of 93 papers, 26 marks in all; VI papers only: 3; sample papers: 3.
 2. **The board's words:** "how will the ... be affected when (a) v is doubled and (b) ..." (3), "briefly explain how the current density j in the conductor ..." (2).
@@ -111,8 +90,25 @@
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2026 · 55/7/1 · Q31A(a-i) [1]: (a) A potential difference V is applied across the ends of a cylindrical conductor of length l, area of cross-section A ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 55/7/1 · Q29B(iv); Board 2026 · 55/4/1 · Q29A(iv); Board 2026 · 55/4/1 · Q29B(iv).
+10. **Case passages on it:** Board 2025 · 55/7/1 · Q29B(iv); 2 parts reserved for mocks.
 11. **Twin lineup:** Compartment 2026 · 55/7/1 · Q31A(a-i) (the model question) | Board 2023 · 55/2/3 · Q29(a): conductor of length l and cross-sectional area A; ...
+
+### 4. Current and drift
+
+1. **Weight:** asked 23 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 30 of 93 papers, 31.5 marks in all; VI papers only: 5.
+2. **The board's words:** "define the term 'drift velocity'" (2), "define" (1).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Calculate drift velocity of electrons from the current they carry: v_d = I/(n*e*A) (1/2); substitution (1/2); value with unit (1/2); for wires in series the current is the ...
+4. **Twists** (each form, simplest first, one real example):
+    - define or state (5): Compartment 2025 · 55/S/1 · Q27(d1)
+    - MCQ (2): Board 2023 · 55/3/1 · Q3
+    - numerical (8): Board 2025 · 55/7/2 · Q17(i)
+    - 2 more forms in the Bank: compare (1), derivation / show that (7)
+5. **Traps:** none in the schemes yet.
+6. **Not asked in:** 2022.
+7. **Model question:** Board 2025 · 55/7/2 · Q17(i) [1]: Two wires made of the same material have the same length (l) but different cross-sectional areas A_1 and A_2. They are ... (scheme lines in the Bank)
+8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
+11. **Twin lineup:** Board 2025 · 55/7/2 · Q17(i) (the model question) | Board 2024 · 55/5/3 · Q28(i): potential difference V = 1.0 V across a conductor of ...
 
 ### 5. Mobility and relaxation time
 
@@ -165,7 +161,7 @@
 6. **Not asked in:** 2022, 2023.
 7. **Model question:** Board 2024 · 55/1/1 · Q21(a) [1.5]: Plot a graph showing the variation of current with voltage for the material GaAs. On the graph, mark the region where : ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 3 of 5 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 55/4/1 · Q29(i); Board 2026 · 55/4/1 · Q29(ii).
+10. **Case passages on it:** 2 parts reserved for mocks.
 
 
 ## §3.7 Resistivity of Various Materials
@@ -262,7 +258,7 @@
     - graph (10): Compartment 2026 · 55/7/1 · Q31B(a-i) [1]: (a) A cell of emf E and internal resistance r is connected across a ...
     - derivation / show that (4): all reserved for mocks
     - define or state (1): Compartment 2025 · 55/S/2 · Q27(d1) [1]: Define 'emf' of a cell.
-5. **Traps:** The slope of V against I is negative: 2025 55/6/2 Q17 writes r = |slope| · The 2025 55/4/1 Q22(b)(i)(II) scheme prints V = V_+ + V_- - I*r (sic) for V = V_+ - V_- = E - I*r · Reading E at a non-zero current; sign of the ....
+5. **Traps:** The slope of V against I is negative · Reading E at a non-zero current; sign of the slope (SQP 2025-26 Q18).
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2026 · 55/7/1 · Q31B(a-i) [1]: (a) A cell of emf E and internal resistance r is connected across a resistor of variable resistance R. Draw a plot showing the variation of (i) the current (I) in the circuit with R
     - (a)(i) graph: current I (vertical axis) against R (horizontal axis), a curve starting at E/r on the I axis, falling steeply and flattening towards the R axis **[1]**
@@ -276,19 +272,25 @@
 ### 12. Combinations of cells
 
 1. **Weight:** asked 24 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 31 of 93 papers, 41 marks in all; VI papers only: 4.
-2. **The board's words:** "find" (3), "obtain expressions for" (2).
+2. **The board's words:** "find" (3), "obtain expressions for" (2), "derive expression for the equivalent emf and the equivalent ..." (2), "obtain an expression for" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Find current or terminal voltage for cells joined in series or parallel: equivalent emf and internal resistance of the combination (1/2 each); I = E_eq/(R + r_eq), one equation per ...
+    - Find current or terminal voltage for cells joined in series or parallel: equivalent emf and internal resistance of the combination (1/2 each); I = E_eq/(R + r_eq), one equation per arrangement when E or r is unknown (1/2); terminal voltage of a cell, V = E - I*r, or V = E ...
+    - Find the equivalent emf and internal resistance of combined cells (MCQ): 1 mark for the option; series: emfs add with their signs and internal resistances add; parallel: E_eq = (E_1*r_2 + E_2*r_1)/(r_1 + r_2), r_eq = r_1*r_2/(r_1 + r_2)
 4. **Twists** (each form, simplest first, one real example):
-    - MCQ (6): Board 2024 · 55/1/1 · Q3
-    - numerical (10): Compartment 2026 · 55/7/1 · Q21
-    - derivation / show that (8): Board 2023 · 55/5/1 · Q31B(ii-i)
-5. **Traps:** A reversed cell's terminal voltage is E + I*r (2025 55/1/3 Q17); the 2026 55/1/1 Q31(b)(b) scheme prints r_eq = ....
+    - MCQ (6): Board 2024 · 55/1/1 · Q3 [1]: Consider the circuit shown in the figure. The potential difference ... *(figure in the paper: ask the instructor)*
+    - numerical (10): Compartment 2026 · 55/7/1 · Q21 [2]: Find the equivalent emf and the equivalent resistance between points ... *(figure in the paper: ask the instructor)*
+    - derivation / show that (8): Board 2023 · 55/5/1 · Q31B(ii-i) [1.5]: (ii) Three cells, each of emf E but internal resistances 2r, 3r and ...
+5. **Traps:** A reversed cell's terminal voltage is E + I*r.
 6. **Not asked in:** 2022.
-7. **Model question:** Compartment 2025 · 55/S/3 · Q27 [3]: Two cells are connected in parallel by connecting their positive terminals together and connecting their negative ... (scheme lines in the Bank)
+7. **Model question:** Compartment 2025 · 55/S/3 · Q27 [3]: Two cells are connected in parallel by connecting their positive terminals together and connecting their negative terminals together. Derive expression for the equivalent emf and the equivalent internal resistance of the combination.
+    - cells (E_1, r_1) and (E_2, r_2) in parallel: I = I_1 + I_2; terminal p.d. of cell E_1: V = E_1 - I_1*r_1 **[0.5]**
+    - V = E_2 - I_2*r_2; I = I_1 + I_2 = (E_1 - V)/r_1 + (E_2 - V)/r_2 **[0.5]**
+    - I = (E_1/r_1 + E_2/r_2) - V*(1/r_1 + 1/r_2); V = (E_1*r_2 + E_2*r_1)/(r_1 + r_2) - I*(r_1*r_2/(r_1 + r_2)) **[0.5]**
+    - V = E_eq - I*r_eq; E_eq = (E_1*r_2 + E_2*r_1)/(r_1 + r_2) **[0.5]**
+    - r_eq = r_1*r_2/(r_1 + r_2) **[1]**
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
 10. **Case passages on it:** Board 2024 · 55/2/1 · Q29(ii); Board 2024 · 55/2/1 · Q29A(iv).
-11. **Twin lineup:** Board 2024 · 55/1/2 · Q17: E_1 = 6 V, r_1 = 0.8 ohm; E_2 = 3 V, r_2 = 0.2 ohm; ... | Board 2023 · 55/4/2 · Q25: two identical cells, each of emf E and internal ...
+11. **Twin lineup:** Board 2024 · 55/1/2 · Q17: E_1 = 6 V, r_1 = 0.8 ohm; E_2 = 3 V, r_2 = 0.2 ohm; both in series ... | Board 2023 · 55/4/2 · Q25: two identical cells, each of emf E and internal resistance r; load ... | Board 2023 · 55/5/1 · Q31B(ii-i): three cells each of emf E, internal resistances 2r, 3r and 6r, ...
 
 
 ## §3.12 Kirchhoff's Rules
@@ -304,7 +306,7 @@
     - numerical (18): Board 2023 · 55/1/1 · Q34(b)
     - define or state (5): SQP 2025-26 · Q23(I-A)
     - assertion-reason (1): all reserved for mocks
-5. **Traps:** A negative answer means the assumed direction is reversed: 2026 55/4/2 Q28(b) finds I_2 = -3/23 A, so the current in 1 ....
+5. **Traps:** A negative answer means the assumed direction is reversed · Swapping the two conservation laws (SQP 2025-26 Q23(I)).
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2025 · 55/7/1 · Q22 [3]: Three cells A, B and C of emfs 2 V, 3 V and 5 V respectively are connected in parallel to each other. Their internal ... (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
@@ -325,7 +327,7 @@
     - define or state (1): Board 2024 · 55/1/1 · Q23B(d1)
     - numerical (6): Board 2025 · 55/7/3 · Q17
     - 3 more forms in the Bank: MCQ (3), predict a change (1), derivation / show that (7)
-5. **Traps:** The 2026 55/1/1 Q22(b)(b) scheme prints 6R ohm (sic) where R already carries the unit · Saying the balance point shifts ....
+5. **Traps:** Saying the balance point shifts (SQP 2025-26 Q23(II)).
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2024 · 55/1/1 · Q23B(d2) [2]: (b) Obtain the necessary conditions under which the Wheatstone bridge is balanced. (scheme lines in the Bank)
 8. **2027 watch:** high (asked in 4 of 5 years, including 2025, 2026).
@@ -359,9 +361,9 @@
 - State Kirchhoff's rules and the conservation law behind each · define or state · 4×
 - Plot resistivity or resistance against temperature · graph · 4×
 - Find terminal voltage, current or internal resistance of a cell · derivation / show that · 4×
-- Define current density and say whether it is a vector · define or state · 3×
 - Plot the power in a resistor against resistance, current or voltage · graph · 3×
 - Find current or terminal voltage for cells joined in series or parallel · derivation / show that · 3×
+- Define current density and say whether it is a vector · define or state · 2×
 - Draw the I-V graph of a non-ohmic material such as GaAs · graph · 2×
 - Derive the vector form of Ohm's law from its usual form · derivation / show that · 2×
 
@@ -369,7 +371,6 @@
 
 - MCQs asked: 67; assertion-reason: 11 with keys (A) 3, (B) 3, (C) 4, (D) 1.
 - 2023 55/1/2 Q13 has no correct option, and the scheme gives the mark to every candidate
-- Using the coil's diameter for the cross-section, or radius for diameter (SQP 2025-26 Q2)
 
 ## Derivations and their syllabus limits
 
@@ -388,8 +389,8 @@
 | MCQ | 67 | 1 m × 67 |
 | derivation / show that | 36 | 1 m × 5, 1.5 m × 7, 2 m × 18, 2.5 m × 1, 3 m × 5 |
 | explain or give reason | 21 | 0.5 m × 4, 1 m × 14, 2 m × 3 |
-| define or state | 19 | 0.5 m × 2, 1 m × 15, 1.5 m × 2 |
 | graph | 19 | 0.5 m × 1, 1 m × 15, 1.5 m × 1, 2 m × 2 |
+| define or state | 18 | 0.5 m × 2, 1 m × 14, 1.5 m × 2 |
 | predict a change | 18 | 0.5 m × 3, 1 m × 11, 1.5 m × 2, 2 m × 2 |
 | assertion-reason | 11 | 1 m × 11 |
 | compare | 5 | 1 m × 5 |

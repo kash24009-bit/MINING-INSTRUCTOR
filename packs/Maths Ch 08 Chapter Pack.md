@@ -19,7 +19,7 @@
 
 **Most-asked question types:** numerical 54, MCQ 17, application 1, graph 1.
 
-**Most-asked ideas:** Area of an ellipse or circle (or part of one) (14); Area under a parabola between given lines (12); Case questions: area from a real-life layout (11); Area under a modulus curve: y = |x − a| or y = x|x| (9); Area of the region between a curve and a line (8); Area under a straight line (5).
+**Most-asked ideas:** Area of an ellipse or circle (or part of one) (13); Area under a parabola between given lines (13); Case questions: area from a real-life layout (11); Area of the region between a curve and a line (8); Area under a modulus curve: y = |x − a| or y = x|x| (8); Area under a straight line (5).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -27,20 +27,20 @@
 
 **Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
 
-**Reserved for mocks: don't use:** 48 questions of this chapter in 2024 65/1, 2024 65/2, 2024 65/3, 2024 65/4, 2025 65/1, 2025 65/2, 2025 65/4, 2025 65/5, 2025 65/6, 2025 65/7 (every set of those series); the Bank lists each by uid.
+**Reserved for mocks: don't use:** 22 questions of this chapter (printed 48 times across the sets) in 2024 65/1, 2024 65/2, 2024 65/3, 2024 65/4, 2025 65/1, 2025 65/2, 2025 65/4, 2025 65/5, 2025 65/6, 2025 65/7 (every set of those series); the Bank lists each by uid.
 
 
 ## §8.2 Area under Simple Curves
 
 ### 1. Area of an ellipse or circle (or part of one)
 
-1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 27 of 75 papers, 65 marks in all; VI papers only: 4.
-2. **The board's words:** "using integration, find the area of" (4), "using integration, find the area of the region bounded by" (2), "using integration, find the area bounded by" (2), "find the area of ... using integration" (1).
+1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 25 of 75 papers, 60 marks in all; VI papers only: 4.
+2. **The board's words:** "using integration, find the area of" (4), "using integration, find the area bounded by" (2), "find the area of ... using integration" (1), "find the area of the region bounded by ... using integration" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Find the area enclosed by a circle, parabola or ellipse: correct sketch of the curve, when the scheme credits one (1/2 to 1 1/2); equation in standard form and y written as a function of x (0 to 1); area written by symmetry as a multiple of the integral ...
     - Find the area of a circle or ellipse or part (MCQ): correct option from the key (1); no working is marked
 4. **Twists** (each form, simplest first, one real example):
-    - numerical (14): Board 2023 · 65/5/2 · Q29 [3]: Find the area of the minor segment of the circle x^2 + y^2 = 4 cut ...
+    - numerical (13): Board 2023 · 65/5/2 · Q29 [3]: Find the area of the minor segment of the circle x^2 + y^2 = 4 cut ...
 5. **Traps:** (sic) 2026 main 65/5/2 Q34: the printed upper limit is 5 where 4 is meant, while the answer 12 pi stands.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 65/5/1 · Q34 [5]: Sketch the curve {(x, y) : 100x^2 + 25y^2 = 2500} and find the area of the region enclosed by it, using integration.
@@ -53,22 +53,22 @@
 
 ### 2. Area under a parabola between given lines
 
-1. **Weight:** asked 12 times in 3 of 4 mined years (2024, 2025, 2026), in 22 of 75 papers, 32 marks in all; VI papers only: 1.
-2. **The board's words:** "the area bounded by ... is" (2), "if ... and ..., find" (1), "area of the region bounded by ... and ... between ... and ..." (1), "the area of the region bounded by ... and ... is" (1).
+1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 37 marks in all; VI papers only: 1.
+2. **The board's words:** "the area bounded by ... is" (2), "using integration, find the area of the region bounded by" (1), "if ... and ..., find" (1), "area of the region bounded by ... and ... between ... and ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Find the area under a curve between given limits (MCQ): correct option from the key (1); no working is marked
     - Find the area under a curve between given limits: correct figure of the region, when the scheme credits one (1/2 to 2); curve identified and the region between the curve, the axis and the given lines described (0 to 1/2); area written as the ...
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (7): Compartment 2025 · 65/S/1 · Q8 [1]: The area bounded by the parabola x^2 = y and the line y = 1 is :
-    - numerical (5): Compartment 2026 · 65/7/1 · Q33A [5]: (a) Using integration, find the area bounded by the curve y = x^2 and ...
-5. **Traps:** Accepted (2025 main 65/5/1 Q32, printed note): the area found in the second quadrant may be considered.
-6. **Not asked in:** 2023.
+    - numerical (6): Compartment 2026 · 65/7/1 · Q33A [5]: (a) Using integration, find the area bounded by the curve y = x^2 and ...
+5. **Traps:** none in the schemes yet.
+6. **Not asked in:** asked in every mined year.
 7. **Model question:** Compartment 2026 · 65/7/1 · Q33A [5]: (a) Using integration, find the area bounded by the curve y = x^2 and the line y = 2.
     - (a) Graph *[note: printed with its mark '1 (For correct graph)']*: parabola *[note: no equation printed]* through 0 and the horizontal line at height 2, meeting at A (left) and B (right), both marked with dots; the region between them shaded; ticks -1, 0, 1 on the x-axis and 1, 2, 3 on the y-axis **[1]**
     - Required Area = 2 int_0^2 x dy = 2 int_0^2 sqrt(y) dy **[2]**
     - = 2 (y^(3/2)/(3/2))_0^2 **[1]**
     - = (4/3)(2 sqrt(2)) = 8 sqrt(2)/3 **[1]**
-8. **2027 watch:** high (asked in 3 of 4 years, including 2025, 2026).
+8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
 11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q33A (the model question) | Compartment 2025 · 65/S/1 · Q8: parabola x^2 = y; line y = 1 | Compartment 2025 · 65/S/2 · Q8: curve x = y^2; y-axis; lines y = 3 and y = 4
 
 ### 3. Area of the region between a curve and a line
@@ -102,7 +102,7 @@
 4. **Twists** (each form, simplest first, one real example):
     - graph (1): Board 2026 · 65/1/1 · Q38(i) [1]: (i) Represent the given equations C_1 and C_2 with the help of a ... *(figure in the paper: ask the instructor)*
     - numerical (10): Board 2026 · 65/1/1 · Q38(ii) [1]: (ii) Express y as a function of x, (y = f(x)), for both C_1 an (sic) ... *(figure in the paper: ask the instructor)*
-5. **Traps:** (sic) 2026 main 65/5/2 Q34: the printed upper limit is 5 where 4 is meant, while the answer 12 pi stands · Accepted (2025 main 65/5/1 Q32, printed note): the area found in the second quadrant may be considered.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2023, 2024, 2025.
 7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
 8. **2027 watch:** medium (asked in 1 of 4 years, 11 questions).
@@ -110,15 +110,15 @@
 
 ### 5. Area under a modulus curve: y = |x − a| or y = x|x|
 
-1. **Weight:** asked 9 times in 3 of 4 mined years (2024, 2025, 2026), in 18 of 75 papers, 31 marks in all.
+1. **Weight:** asked 8 times in 3 of 4 mined years (2024, 2025, 2026), in 15 of 75 papers, 30 marks in all.
 2. **The board's words:** "sketch the graph of ... and hence find the area bounded by ..." (1), "sketch the graph of ... and find the area of" (1), "the area of the region enclosed between ... is" (1), "in a rough sketch, mark the region bounded by ... using ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Find the area under a modulus function between given lines: correct graph of the modulus function with the region shaded (1 to 2); modulus opened on each side of its corner and the area written as a sum of integrals, or twice one by symmetry (1/2 to 2); each ...
-    - Find an area lying partly below the x-axis (MCQ): correct option from the key (1); no working is marked
+    - Find an area where part of the region lies below the x-axis: correct graph with the region shaded (1 to 2); area split at the point where the curve meets the x-axis, the part below the axis taken with a minus sign or a modulus (1 to 2); each part integrated ...
 4. **Twists** (each form, simplest first, one real example):
-    - MCQ (3): Board 2026 · 65/1/1 · Q10 [1]: The area bounded by the curve y = x|x|, x-axis and the ordinates x = ...
+    - MCQ (2): Board 2026 · 65/1/1 · Q10 [1]: The area bounded by the curve y = x|x|, x-axis and the ordinates x = ...
     - numerical (6): Board 2026 · 65/4/1 · Q33 [5]: Using integration, find the area of the region enclosed by the curve ...
-5. **Traps:** (sic) 2026 main 65/4/2 Q33: the printed working drops a sign in the part below the axis while its answer 16/3 stands; accepted alternative (same paper, printed box): twice the integral from 0 to 2 by symmetry; (sic) ....
+5. **Traps:** (sic) 2026 main 65/4/2 Q33: the printed working drops a sign in the part below the axis while its answer 16/3 stands; accepted alternative (same paper, printed box): twice the integral from 0 to 2 by symmetry.
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/4/1 · Q33 [5]: Using integration, find the area of the region enclosed by the curve y = |x - 6|, the x-axis, and between x = 4 and x = 8.
     - For correct graph *[note: printed in the marks cell with the 1]*: graph of the lines y = 6 - x and y = x - 6 (labelled) with vertical lines through (4, 0) and (8, 0), region between them above the x-axis down to (6, 0) shaded **[1]**
@@ -138,7 +138,7 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (3): Board 2026 · 65/4/1 · Q11 [1]: The area of the region bounded by the curve y = x and x-axis, between ...
     - numerical (2): Board 2023 · 65/5/1 · Q23 [2]: Sketch the region bounded by the lines 2x + y = 8, y = 2, y = 4 and ...
-5. **Traps:** Accepted (2025 main 65/5/1 Q32, printed note): the area found in the second quadrant may be considered.
+5. **Traps:** none in the schemes yet.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2023 · 65/5/3 · Q27 [3]: Using integration, find the area of the region bounded by y = mx (m > 0), x = 1, x = 2 and the x-axis.
     - Figure: line y = mx through O, lines x = 1 and x = 2 and the x-axis; the region under y = mx between x = 1 and x = 2 shaded; 1 mark for correct figure **[1]**
@@ -148,7 +148,22 @@
 8. **2027 watch:** high (asked in 4 of 4 years, including 2025, 2026).
 11. **Twin lineup:** Board 2026 · 65/4/1 · Q11: curve y = x; x-axis; between x = 0 and x = 2 | Compartment 2025 · 65/S/3 · Q9: line y = x; y-axis; lines y = 0 and y = 4 | Compartment 2024 · 65/S/1 · Q13: y = x; x-axis; x = 0; x = 2
 
-### 7. Area of a triangle using integration
+### 7. Area with part of the region below the x-axis
+
+1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 9 of 75 papers, 21 marks in all; VI papers only: 1.
+2. **The board's words:** "using integration, find the area of the region bounded by" (2), "find the area of the region bounded by ..., using ..." (1).
+3. **Value points** (what the scheme marks, from the mining registry's skeletons):
+    - Find an area where part of the region lies below the x-axis: correct graph with the region shaded (1 to 2); area split at the point where the curve meets the x-axis, the ...
+4. **Twists** (each form, simplest first, one real example):
+    - MCQ (1): Board 2026 · 65/5/1 · Q12
+    - numerical (4): Board 2026 · 65/4/3 · Q33
+5. **Traps:** accepted alternative (same paper, printed box): twice the integral from 0 to 2 by symmetry.
+6. **Not asked in:** 2023.
+7. **Model question:** Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, y = 0, x = -1 and x = 1. (scheme lines in the Bank)
+8. **2027 watch:** high (asked in 3 of 4 years, including 2025, 2026).
+11. **Twin lineup:** Board 2026 · 65/4/3 · Q33 (the model question) | Board 2026 · 65/5/1 · Q12: ant crawling along the line y = 2x - 4; region bounded ...
+
+### 8. Area of a triangle using integration
 
 1. **Weight:** asked 5 times in 1 of 4 mined years (2023), in 5 of 75 papers, 25 marks in all.
 2. **The board's words:** "using integration, find the area of the region bounded by ..." (2), "find the area of the region bounded by ... using integration" (1).
@@ -161,19 +176,6 @@
 7. **Model question:** Board 2023 · 65/1/3 · Q34 [5]: Find the area of the region bounded by the lines y = 4x + 5, x + y = 5 and 4y = x + 5, using integration. (scheme lines in the Bank)
 8. **2027 watch:** low (asked 5 times, only in 2023).
 11. **Twin lineup:** Board 2023 · 65/1/3 · Q34 (the model question) | Board 2023 · 65/2/2 · Q33: triangle with vertices (-1, 1), (0, 5), (3, 2)
-
-### 8. Area with part of the region below the x-axis
-
-1. **Weight:** asked 4 times in 3 of 4 mined years (2024, 2025, 2026), in 6 of 75 papers, 20 marks in all; VI papers only: 1.
-2. **The board's words:** "using integration, find the area of the region bounded by" (2), "find the area of the region bounded by ..., using ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Find an area where part of the region lies below the x-axis: correct graph with the region shaded (1 to 2); area split at the point where the curve meets the x-axis, the ...
-4. **Twists** (each form, simplest first, one real example):
-    - numerical (4): Board 2026 · 65/4/3 · Q33
-5. **Traps:** (sic) 2026 main 65/4/2 Q33: the printed working drops a sign in the part below the axis while its answer 16/3 stands; ....
-6. **Not asked in:** 2023.
-7. **Model question:** Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, y = 0, x = -1 and x = 1. (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 4 years, including 2025, 2026).
 
 ### 9. Choose the integral that gives the area
 
