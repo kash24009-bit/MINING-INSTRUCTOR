@@ -15,7 +15,7 @@ TYPE = {'MCQ': 'MCQ', 'AR': 'assertion-reason', 'NUM': 'numerical', 'DRV': 'deri
         'CON': 'explain or give reason', 'DGM': 'draw a diagram', 'GRF': 'graph', 'PRD': 'predict a change', 'CMP': 'compare',
         'APP': 'application', 'PRF': 'proof', 'CNV': 'conversion', 'RXN': 'reaction / product', 'STR': 'structure',
         'DST': 'distinguishing test', 'ORD': 'arrange in order', 'NRX': 'named reaction', 'EVL': 'evaluate', 'SLV': 'solve',
-        'CASE': 'case-based'}
+        'CASE': 'case-based', 'EXP': 'experiment or observation', 'DEV': 'device (principle, working)', 'MEC': 'mechanism'}
 RICH = {'PHY': 5, 'MAT': 6, 'CHE': 6}
 LOCK_TYPES = {'DEF', 'DRV', 'DGM', 'GRF', 'NRX', 'RXN', 'STR', 'PRF'}
 
@@ -27,7 +27,7 @@ def short(t, n=150):
 
 NOTE_RE = re.compile(r'\((?:[^()]|\([^()]*\))*\)')
 NOTE_WORDS = re.compile(r'\b(printed|drawn|pasted|legible|sic|this row|the paper|crop|image|no equation|names? not)\b'
-                        r'|\b(above|below) (the arrow|it)\b|\bp\d+\b', re.I)
+                        r'|\binferred split|\bof its own\b|\bis written\b|\bthis row\b|\b(above|below) (the arrow|it)\b|\bp\d+\b', re.I)
 
 
 def mark_notes(t):
@@ -77,6 +77,11 @@ class Chapter:
         cs = sorted(self.copies(f), key=lambda c: ({'MAIN': 0, 'COMPT': 1, 'SQP': 2, 'VI': 3}.get(kind(c), 4), -int(c['year']), c['paper_code']))
         return cs[0]
 
+    def sec_of(self, idea, default):
+        """an idea may name its own NCERT section in ncert_sections.csv (topic_id "idea:<name>"), when a syllabus topic
+        covers several sections (Chemistry Ch 10: L-41)"""
+        return self.secmap.get('idea:' + idea, default)
+
     def idea_of(self, f):
         v, r = self.v, self.v.by[f]
         if self.sub == 'PHY':
@@ -84,6 +89,11 @@ class Chapter:
             if c:
                 g = v.reg[c]
                 sec = self.secmap.get(g['topic_id'], ('?', '?'))
+                # a rules file may split a family that spans two NCERT ideas (Ch 3: Kirchhoff and Wheatstone; L-41)
+                for ru in self.rules:
+                    if ru['keywords'].startswith('code:') and re.fullmatch(ru['keywords'][5:], c):
+                        return self.sec_of(ru['idea'], sec), ru['idea'], ru['idea']
+                sec = self.secmap.get(g['family'].split(' ', 1)[0], sec)
                 return sec, g['family'].split(' ', 1)[1] if ' ' in g['family'] else g['family'], g['family']
         sec = self.secmap.get(r['topic_id'], ('?', 'other'))
         text = r['stem'] + ' ' + r['options']
@@ -96,7 +106,7 @@ class Chapter:
                 continue
             cre, _, kre = ru['keywords'][5:].partition(' ')
             if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text, re.I)):
-                return self.secmap.get(r['topic_id'], ('?', 'other')), ru['idea'], ru['idea']
+                return self.sec_of(ru['idea'], self.secmap.get(r['topic_id'], ('?', 'other'))), ru['idea'], ru['idea']
         hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
                     and re.search(ru['keywords'], text, re.I)), None)
         if (hit is None or hit['keywords'] == '.') and 'drawn' in r['stem']:
@@ -110,7 +120,7 @@ class Chapter:
                         and re.search(ru['keywords'], stext, re.I)), None)
             hit = alt or hit
         if hit and hit['keywords'] != '.':
-            return sec, hit['idea'], hit['idea']
+            return self.sec_of(hit['idea'], sec), hit['idea'], hit['idea']
         # a catch-all row joins the idea that most rows of its own VERIFIED pattern code were placed in by the rules
         # (only rows of an "Other ..." catch-all move, LESSONS L-30; a '.' rule that names a real idea, as each
         # Maths topic's default does, is a deliberate home and keeps its rows; vault audit 15 Dec 2026, L-34)
@@ -119,7 +129,7 @@ class Chapter:
             if best:
                 return sec, best, best
         if hit:
-            return sec, hit['idea'], hit['idea']
+            return self.sec_of(hit['idea'], sec), hit['idea'], hit['idea']
         tn = v.syl.get(r['topic_id'], {}).get('topic', 'other')
         return sec, 'Other questions on ' + tn[0].lower() + tn[1:], 'other:' + r['topic_id']
 
@@ -155,10 +165,17 @@ class Chapter:
         main = collections.defaultdict(lambda: [0.0, 0.0, 0.0])
         pids = {r['paper_id'] for r in v.I if kind(r) == 'MAIN'}
         yr = {r['paper_id']: r['year'] for r in v.I}
+        # an 'any k of n' question counts at its printed marks, shared evenly over its parts (L-32, L-41)
+        qs = collections.defaultdict(list)
         for r in v.I:
-            if r['paper_id'] in pids and r['chapter'] == self.ch and r.get('vi_alt') != 'y':
-                k = 0 if not r['side'] else (1 if r['side'] == 'A' else 2)
-                main[r['paper_id']][k] += v.marks(r)
+            if r['paper_id'] in pids and r.get('vi_alt') != 'y':
+                qs[(r['paper_id'], r['q_no'], r['side'])].append(r)
+        for (pid, _, side), rs in qs.items():
+            tot = sum(v.marks(r) for r in rs)
+            pm = max([float(r['q_marks_printed']) for r in rs if re.match(r'^[\d.]+$', r['q_marks_printed'] or '')] or [0])
+            share = pm / tot if pm and tot > pm + 1e-9 and v.any_k(rs) else 1.0
+            k = 0 if not side else (1 if side == 'A' else 2)
+            main[pid][k] += share * sum(v.marks(r) for r in rs if r['chapter'] == self.ch)
         for pid in pids:
             y = yr[pid]
             out.setdefault(y, []).append(main[pid] if pid in main else [0.0, 0.0, 0.0])
@@ -166,8 +183,12 @@ class Chapter:
                 for y, l in sorted(out.items())}
 
 
+_CH = {}
+
+
 def build(sub, ch, nrich=None, nfull=None):
-    C = Chapter(sub, ch)
+    C = _CH.setdefault((sub, ch), None) or Chapter(sub, ch)   # the vault is read once, not once per size attempt
+    _CH[(sub, ch)] = C
     v = C.v
     subj = NAMES[sub]
     years = C.years_mined()
@@ -187,6 +208,8 @@ def build(sub, ch, nrich=None, nfull=None):
     keys = sorted(ideas, key=lambda k: (sec_key(k[0]) if k[0] != '?' else [99], -len(ideas[k])))
     used = set()
     deleted = [f for f in C.fams if v.deleted(v.by[f])]
+    # an idea whose every question is on a deleted topic (Ch 3: the potentiometer) is counted in the header, never listed (L-41)
+    keys = [k for k in keys if any(not v.deleted(v.by[f]) for f in ideas[k])]
 
     # ---------- the idea map
     imap = []
@@ -259,7 +282,8 @@ def build(sub, ch, nrich=None, nfull=None):
     rank = sorted(keys, key=lambda k: -len(stats(ideas[k])[0]))
     syl = [t for t in v.syl.values() if t['chapter'] == ch]
     unasked = [t for t in syl if t['status'] == 'IN' and not any(v.by[f]['topic_id'] == t['topic_id'] for f in allreg)]
-    resv = sorted({c['instance_id'] for f in C.fams if C.reserved(f) for c in C.copies(f) if c['instance_id'] in reserved_uids(sub)})
+    ruids = reserved_uids(sub)   # read once: reading the ledger per row made a Pack take minutes (L-41)
+    resv = sorted({c['instance_id'] for f in C.fams if C.reserved(f) for c in C.copies(f) if c['instance_id'] in ruids})
     resq = collections.defaultdict(set)
     for u in resv:
         r = v.by[u]
@@ -353,7 +377,8 @@ def build(sub, ch, nrich=None, nfull=None):
         L.append("6. **Not asked in:** " + (', '.join(missing) if missing else 'asked in every mined year') + '.')
         cand = [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] == 'own']
         cand += [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and f not in cand and v.scheme(C.show(f))[1] != 'none']
-        cand.sort(key=lambda f: (-int(C.show(f)['year']), -(v.marks(C.show(f)) or 0)))
+        # a written answer shows how marks are won; an option letter does not: MCQ and A-R only when nothing else is usable (L-41)
+        cand.sort(key=lambda f: (C.show(f)['q_type'] in ('MCQ', 'AR'), C.show(f)['stem'].lstrip().startswith('...'), -int(C.show(f)['year']), -(v.marks(C.show(f)) or 0)))
         if cand and k in rich:
             L.append("7. **Model question:** " + quote(cand[0]))
             sl, _ = scheme_lines(cand[0])
@@ -503,10 +528,10 @@ if __name__ == '__main__':
     before = open(pul).read()
     # fewer full model questions until the Pack fits (MI-07: about 30 KB); never fewer than 2
     # Four full model answers on the most-asked ideas are worth more than full entries on the least-asked (LESSONS L-35):
-    # at 4 model answers, shorten the least-asked ideas (never below 15 full entries) before dropping to 3 or 2.
+    # at 4 model answers, shorten the least-asked ideas (never below 12 full entries, L-41) before dropping to 3 or 2.
     R = RICH.get(sub, 8)
-    tries = ([(r, None) for r in range(R, 3, -1)] + ([(4, f) for f in range(30, 14, -1)] if R >= 4 else [])
-             + [(r, None) for r in range(min(R, 3), 1, -1)] + [(2, f) for f in range(30, 5, -1)])
+    tries = ([(r, None) for r in range(R, 3, -1)] + ([(4, f) for f in range(30, 11, -1)] if R >= 4 else [])
+             + [(3, None)] + [(3, f) for f in range(30, 12, -1)] + [(2, None)] + [(2, f) for f in range(30, 5, -1)])
     for nrich, nfull in tries:
         open(pul, 'w').write(before)
         pk, bk, used, C = build(sub, ch, nrich, nfull)
