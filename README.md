@@ -30,7 +30,7 @@ Its standing instructions are `INSTRUCTOR.md` (the 12 Dec 2026 edition: her v19 
 | `instructor/PROGRESS.md` · `instructor/LESSONS.md` | Every step, ticked when saved · every mistake with its fix |
 | `tools/mi.py` | Boot (carry the newest saved work forward), load the vaults read only, read tables with corrections, read a custom-test format, save and push |
 | `tools/mining_instructor.py` | The pattern sort, backtested chances and 2027 map (edition 2026-12-04: corrections applied) |
-| `analysis/PHY/` | Physics PREVIEW analysis made by that tool on vault batch 12 on 4 Dec 2026 (check: 11 of 11 pass) |
+| `analysis/PHY/` | Physics analysis made by that tool on vault batch 13 (12 Dec 2026, every year closed), rebuilt 23 Dec 2026 (check: 11 of 11 pass) |
 | `reference/` | History and method: the 1 Dec instructor (`MINING-INSTRUCTOR.md`), the two Physics B12 reports she pasted (made before the corrections fix), the pattern-sorting method of each subject (`*-10-PATTERN-SORTING.md`), the Maths and Chemistry teaching handoffs (`*-11-TEACHING-HANDOFF.md`) |
 | `work/` | Never committed: the vaults loaded fresh each session |
 

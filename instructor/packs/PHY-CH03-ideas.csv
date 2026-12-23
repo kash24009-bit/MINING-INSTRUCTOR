@@ -1,0 +1,15 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,3.2,Electric Current,Charge and current,FAM-03-06 Charge and current,T-03-01,PH-03-019 PH-03-020 PH-03-021 PH-03-022,9
+2,3.4,Ohm's Law,Resistor combinations and meters,FAM-03-13 Resistor combinations and meters,T-03-03 T-03-11,PH-03-052 PH-03-053 PH-03-054 PH-03-101,13
+3,3.5,Drift of Electrons and the Origin of Resistivity,"How drift, field and current density vary","FAM-03-08 How drift, field and current density vary",T-03-02 T-03-03 T-03-06,PH-03-003 PH-03-034 PH-03-035 PH-03-036 PH-03-040 PH-03-041 PH-03-109,28
+4,3.5,Drift of Electrons and the Origin of Resistivity,Current and drift,FAM-03-01 Current and drift,T-03-02,PH-03-001 PH-03-002 PH-03-014 PH-03-029 PH-03-030 PH-03-031 PH-03-037 PH-03-042 PH-03-047 PH-03-111,28
+5,3.5,Drift of Electrons and the Origin of Resistivity,Mobility and relaxation time,FAM-03-09 Mobility and relaxation time,T-03-02 T-03-06,PH-03-032 PH-03-033 PH-03-038 PH-03-039 PH-03-043 PH-03-044 PH-03-108,16
+6,3.5,Drift of Electrons and the Origin of Resistivity,Random motion and drift of electrons,FAM-03-07 Random motion and drift of electrons,T-03-02,PH-03-023 PH-03-024 PH-03-025 PH-03-026 PH-03-027 PH-03-028,12
+7,3.6,Limitations of Ohm's Law,Ohm's law and its limits,FAM-03-10 Ohm's law and its limits,T-03-03 T-03-04 T-03-07,PH-03-006 PH-03-048 PH-03-049 PH-03-051 PH-03-055 PH-03-056,11
+8,3.7,Resistivity of Various Materials,Resistance and resistivity,FAM-03-02 Resistance and resistivity,T-03-02 T-03-03 T-03-06,PH-03-004 PH-03-007 PH-03-015 PH-03-050 PH-03-067 PH-03-068 PH-03-069 PH-03-070 PH-03-071 PH-03-072 PH-03-073 PH-03-110,48
+9,3.8,Temperature Dependence of Resistivity,Temperature dependence of resistance,FAM-03-11 Temperature dependence of resistance,T-03-07,PH-03-005 PH-03-074 PH-03-075 PH-03-076 PH-03-077 PH-03-078 PH-03-079 PH-03-080 PH-03-081 PH-03-082 PH-03-106 PH-03-112,36
+10,3.9,"Electrical Energy, Power",Electrical power and energy,FAM-03-05 Electrical power and energy,T-03-05,PH-03-013 PH-03-057 PH-03-058 PH-03-059 PH-03-060 PH-03-061 PH-03-062 PH-03-063 PH-03-064 PH-03-065 PH-03-066,32
+11,3.10,"Cells, EMF, Internal Resistance","Cells, emf and internal resistance","FAM-03-03 Cells, emf and internal resistance",T-03-08,PH-03-008 PH-03-016 PH-03-083 PH-03-084 PH-03-085 PH-03-086 PH-03-087 PH-03-088 PH-03-089 PH-03-090 PH-03-091 PH-03-092 PH-03-093,52
+12,3.11,Cells in Series and in Parallel,Combinations of cells,FAM-03-12 Combinations of cells,T-03-08 T-03-09,PH-03-009 PH-03-094 PH-03-095 PH-03-096,28
+13,3.12,Kirchhoff's Rules,Kirchhoff's rules,Kirchhoff's rules,T-03-09 T-03-10,PH-03-010 PH-03-017 PH-03-097 PH-03-098,26
+14,3.13,Wheatstone Bridge,Wheatstone bridge,Wheatstone bridge,T-03-10 T-03-11,PH-03-011 PH-03-012 PH-03-018 PH-03-100 PH-03-102 PH-03-103,20

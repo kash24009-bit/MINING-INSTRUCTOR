@@ -1,0 +1,1008 @@
+# Physics · Chapter 4 Moving Charges and Magnetism · Chapter Bank
+
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-22; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+
+
+## 1. Force on moving charges (§4.2)
+
+- **SQP 2025-26 · Q8 [1]: A charged particle is projected along the axis of a current carrying loop. Which of the following statements is true? — A) The acceleration of the charged particle will depend on the velocity with which it is projected. | B) The acceleration of the charged particle will depend on the magnitude of the current passing through the coil. | C) The acceleration of the charged particle will depend on the radius of the coil. | D) The charged particle will move with constant velocity.**
+    - (D) **[1]**
+- **Compartment 2026 · 55/7/2 · Q26(a) [1.5]: (a) A long straight wire carries a steady current I along the positive y-axis in a three-dimensional coordinate system. A particle of charge + Q is moving with a velocity vec(v) = v_0 i^. Find the magnitude and direction of the magnetic force experienced by the particle at the instant it is at (x, 0, 0).**
+    - (a) magnetic field at (x, 0, 0) due to the long wire carrying I along +y: vec(B) = -(mu0*I/(2*pi*x)) k^ **[0.5]**
+    - force on the charge in this magnetic field: vec(F) = Q(vec(v) x vec(B)) *[note: no mark of its own in the inferred split]* **[0]**
+    - vec(F) = Q[(v_0 i^) x (-(mu0*I/(2*pi*x)) k^)] *[note: no mark of its own in the inferred split]* **[0]**
+    - vec(F) = (mu0*Q*v_0*I/(2*pi*x)) j^ (since i^ x k^ = -j^) *[note: no mark of its own in the inferred split]* **[0]**
+    - The magnitude of force F = mu0*Q*v_0*I/(2*pi*x) **[0.5]**
+    - The direction of force on the charge is along the +ve y-axis (parallel to the current, for x > 0) **[0.5]**
+- **Board 2026 · 55/B · Q30(ii) (VI paper) [1]: (ii) The direction of the magnetic force acting on the moving particle is given by - — A) Biot-Savart's law | B) Lenz's law | C) Ampere's circuital law | D) Right hand rule**
+    - (D) **[1]**
+- **Board 2026 · 55/B · Q30B(iii) (VI paper) [1]: (iii) (b) A particle having charge 1 microC is moving with a velocity of 5e6 m s^-1 in a uniform magnetic field of 1T. If the angle between the velocity (vec(v)) and the magnetic field (vec(B)) is 30 deg, the magnitude of the force on the particle will be - — A) 25 N | B) 5 N | C) 2.5 N | D) 1.2 N**
+    - (C) **[1]**
+- **Compartment 2026 · 55/B/7 · Q32B(ii) (VI paper) [2]: (b) (ii) A long straight wire lying along y-axis carries a current 2 A in positive y-direction. At a distance of 0.1 m from it, a proton is moving at 3e6 m/s parallel to the wire along + y direction. Calculate the force exerted on the proton. Mention its direction. Take the position of proton to the right of the wire.**
+    - (ii) magnetic field of the wire at the proton (d = 0.1 m, to the right of the wire): B = mu0*I/(2*pi*d) = 4*pi*1e-7 x 2/(2*pi x 0.1) = 4e-6 T, along -k^ (right-hand rule) **[0.5]**
+    - charge on the proton q = e = 1.6e-19 C; force on a charge moving in a magnetic field vec(F) = q(vec(v) x vec(B)) **[0.5]**
+    - vec(v) perpendicular to vec(B), theta = 90 deg: F = e*v*B = 1.6e-19 x 3e6 x 4e-6 = 1.92e-18 N **[0.5]**
+    - direction: vec(F) = e(3e6 j^) x (4e-6)(-k^) = -1.92e-18 i^ N, along -x, towards the wire (attraction, as between parallel currents) **[0.5]**
+- **SQP 2024-25 · Q29(iii) [1]: (iii) A charged particle is projected in a magnetic field vec(B) = (2 i^ + 4 j^) X 1e2 T. The acceleration of the particle is found to be vec(a) = (x i^ + 2 j^) m/s^2. Find the value of x. — A) 4 ms^-2 | B) -4 ms^-2 | C) -2 ms^-2 | D) 2 ms^-2**
+    - (B) **[1]**
+- **SQP 2024-25 · Q29B(iv) [1]: If this electron of charge (e) is moving parallel to uniform magnetic field with constant velocity v, the force acting on the electron is — A) Bev | B) Be/v | C) B/ev | D) Zero**
+    - (D) **[1]**
+- 2025-5513-Q23-b: reserved for mocks: don't use
+- 2025-5542-Q03: reserved for mocks: don't use
+- 2025-5543-Q03: reserved for mocks: don't use
+- 2025-5543-Q23-a: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q3 (VI paper) [1]: A particle of mass m and charge q moving with a velocity vec(V) at right angle to a magnetic field vec(B), experiences a force vec(F). Another particle of mass 2 m and charge 2q enters the same field vec(B) with a velocity vec(V)/2, in the same direction. This particle will experience a force — A) 4 vec(F) | B) 2 vec(F) | C) vec(F) | D) vec(F)/2**
+    - (C) **[1]**
+- **Compartment 2025 · 55/B/S · Q3 (VI paper) [1]: The acceleration of a particle of mass 'm' and charge 'q' moving with uniform speed v at right angles to a magnetic field B is given by : — A) q*B/(v*m) | B) q*B*v/m | C) q*v/(B*m) | D) B*q*v*m**
+    - (B) **[1]**
+- **SQP 2023-24 · Q5 [1]: An electron is moving along positive x-axis in a magnetic field which is parallel to the positive y-axis. In what direction will the magnetic force be acting on the electron? — A) Along -x axis | B) Along -z axis | C) Along +z axis | D) Along -y axis**
+    - (B) **[1]**
+- **Board 2024 · 55/1/1 · Q24(b) [1]: A proton with kinetic energy 1.3384e-14 J moving horizontally from north to south, enters a uniform magnetic field B of 2.0 mT directed eastward. Calculate : ... (b) the magnitude of acceleration of the proton [Take (q/m) for proton = 1.0e8 C/kg]**
+    - b) acceleration = q*v*B/m **[0.5]**
+    - = 8e11 m/s^2 **[0.5]**
+- **Board 2024 · 55/4/3 · Q26 [3]: An infinite straight conductor is kept along X'X axis and carries a current I. A charge q at point P(0, r) starts moving with velocity vec(v) = v_0 j^ as shown in figure. Find the direction and magnitude of force initially experienced by the charge. *(figure in the paper: ask the instructor)***
+    - Magnetic field at P due to infinite straight conductor carrying current: vec(B) = (mu0*I/(2*pi*r)) k^ **[0.5]**
+    - Force on charge q in this magnetic field: vec(F) = q(vec(v) x vec(B)) **[0.5]**
+    - vec(F) = q[(v_0 j^) x (mu0*I/(2*pi*r)) k^] **[0.5]**
+    - vec(F) = (mu0*q*v_0*I/(2*pi*r)) i^ **[0.5]**
+    - The magnitude of force F = mu0*q*v_0*I/(2*pi*r) **[0.5]**
+    - The direction of force on charge is along +ve X-axis. **[0.5]**
+- **Board 2024 · 55/5/3 · Q27(a) [2]: An electron is moving with a velocity vec(v) = (3e6 m/s) i^. It enters a region of magnetic field vec(B) = (91 mT) k^. (a) Calculate the magnetic force vec(F_B) acting on electron and the radius of its path.**
+    - (a) vec(F_B) = q(vec(v) x vec(B)) **[0.5]**
+    - = -1.6e-19 [(3e6 i^) x (91e-3 k^)] = 1.6e-19 [3e6 x 91e-3] j^ = 4.368e-14 j^ N **[0.5]**
+    - r = m*v/(qB) **[0.5]**
+    - r = 9.1e-31 x 3e6/(1.6e-19 x 91e-3) m; r = 1.875e-4 m **[0.5]**
+- **Compartment 2024 · 55/B/S · Q15 (VI paper) [1]: Assertion (A) : A magnetic field does not interact with a moving charge. Reason (R) : A moving charge does not produce a magnetic field.**
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/1 · Q18 [2]: A long straight horizontal wire is carrying a current I. At an instant, an alpha particle at a distance r from it, is travelling with speed v parallel to the wire in a direction opposite to the current. Find the magnitude and direction of the force experienced by the particle at this instant.**
+    - Magnetic field due to current carrying wire at distance r: B = mu0*I/(2*pi*r) **[0.5]**
+    - Charge on alpha particle, q = 2e; Force acting on a charged particle in motion in a uniform magnetic field: vec(F) = q(vec(v) x vec(B)) **[0.5]**
+    - therefore F = 2ev(mu0*I/(2*pi*r)) (since theta = 90 deg); F = mu0*e*v*I/(pi*r) **[0.5]**
+    - Direction of the force on alpha particle is away from the wire. **[0.5]**
+- **Compartment 2024 · 55/S/3 · Q18(a) [1]: An electron is passing through a region and experiences no force. Under what condition is it possible when the region has (a) only the magnetic field, ... ? Justify your answers.**
+    - (a) Force on an electron in magnetic field is zero when it moves parallel/antiparallel to the direction of magnetic field **[0.5]**
+    - F = qvB sin theta; Hence F = 0, when theta = 0 deg, theta = 180 deg **[0.5]**
+- **Board 2023 · 55/1/1 · Q19 [2]: An alpha particle is projected with velocity vec(v) = (3.0e5 m/s) i^ into a region in which magnetic field vec(B) = [(0.4 T) i^ + (0.3 T) j^] exists. Calculate the acceleration of the particle in the region. i^, j^ and k^ are unit vectors along x, y and z axis respectively and charge to mass ratio for alpha particle is 4.8e7 C/kg.** (also in 2 other sets)
+    - vec(F) = q(vec(v) x vec(B)) = q(3e5 i^ x (0.4 i^ + 0.3 j^)) N **[0.5]**
+    - vec(F) = q(0.9e5 k^) N **[0.5]**
+    - vec(F) = m vec(a) = q(0.9e5 k^) N; vec(a) = (q/m)(0.9e5 k^) m s^-2 **[0.5]**
+    - vec(a) = 4.8e7 x 0.9 x 1e5 k^ m s^-2 = 4.32e12 k^ m s^-2 (Note: deduct 0.5 mark if a student does not mention the direction of acceleration) **[0.5]**
+- **Board 2023 · 55/1/1 · Q32B(i-d3-1) [0.5]: (b) (i) ... Give the condition under which this force is (1) maximum, and** (also in 2 other sets)
+    - condition for maximum force theta = 90 deg; |vec(F)| = I l B sin(theta) = I l B **[0.5]**
+- **Board 2023 · 55/1/1 · Q32B(i-d3-2) [0.5]: (b) (i) ... Give the condition under which this force is ... (2) minimum.** (also in 2 other sets)
+    - condition for minimum force theta = 0 deg or 180 deg; |vec(F)| = 0 **[0.5]**
+- **Board 2023 · 55/5/1 · Q23A(d1) [0.5]: (a) Write the expression for the Lorentz force on a particle of charge q moving with a velocity vec(v) in a magnetic field vec(B).** (also in 1 other set)
+    - vec(F_m) = q(vec(v) x vec(B)) **[0.5]**
+- **Board 2023 · 55/5/1 · Q23A(d2) [0.5]: When is the magnitude of this force maximum ?** (also in 1 other set)
+    - F_m = q v B sin theta (because vec(v) perp vec(B)); Force is maximum for theta = 90 deg *[note: half printed between these two lines]* **[0.5]**
+- **Board 2023 · 55/5/1 · Q23B [2]: (b) A long straight wire AB carries a current I. A particle (mass m and charge q) moves with a velocity vec(v), parallel to the wire, at a distance d from it as shown in the figure. Obtain the expression for the force experienced by the particle and mention its directions. *(figure in the paper: ask the instructor)*** (also in 1 other set)
+    - The magnetic field produced by current carrying conductor AB: B = mu0 I/(2 pi d), directed into the plane of paper. **[0.5]**
+    - Force experienced by charged particle: vec(F_m) = q(vec(v) x vec(B)) **[0.5]**
+    - therefore vec(v) perp vec(B); F_m = q v B sin 90 deg; F_m = q v x mu0 I/(2 pi d) **[0.5]**
+    - Force is repulsive/acts towards right / away from the conductor. **[0.5]**
+- **Board 2023 · 55/5/3 · Q23B [2]: (b) A long straight conductor kept along X' X axis, carries a steady current I along + x direction. At an instant t, a particle of mass m and charge q at point (x, y) moves with a velocity vec(v) along + y direction. Find the magnitude and direction of the force on the particle due to the conductor.**
+    - vec(F) = q(vec(V) x vec(B)) **[0.5]**
+    - B = mu_o I/(2 pi y) and theta = 90 deg **[0.5]**
+    - F = mu_o q v I/(2 pi y) **[0.5]**
+    - Force is along + X axis **[0.5]**
+- **Board 2023 · 55/B · Q3 (VI paper) [1]: A charged particle at rest is subjected to an external magnetic field vec(B). If no other force acts on the particle, then it will : — A) accelerate along vec(B) | B) remain at rest | C) move in a circular path | D) move with a constant speed along vec(B)**
+    - (B) **[1]**
+- **Compartment 2023 · 55/C/1 · Q2 [1]: An electron with velocity vec(v) = (v_x i^ + v_y j^) moves through a magnetic field vec(B) = (B_x i^ - B_y j^). The force vec(F) on the electron is : (e is the magnitude of its charge) — A) -e (v_x B_y - v_y B_x) k^ | B) e (v_x B_y - v_y B_x) k^ | C) -e (v_x B_y + v_y B_x) k^ | D) e (v_x B_y + v_y B_x) k^** (also in 1 other set)
+    - (D) **[1]**
+
+## 2. Force on conductors (§4.2)
+
+- 2026-5551-Q32B-i: reserved for mocks: don't use
+- 2026-5551-Q32B-ii: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q29(iv) [1]: (iv) A current-element (I d(vec(l))) of mass per unit length (m) is held in air as shown in the figure. After withdrawing the support, it will remain suspended in its position, when subjected to an external magnetic field vec(B) equal to : — A) (m*g*dl/I) k^ | B) (m*g/I) j^ | C) -(m*g/(I*dl)) i^ | D) -(I*dl/(m*g)) k^ *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (B) (inferred: force per unit length I*(i^ x vec(B)) must be m*g upwards (+k^): vec(B) = (m*g/I) j^ gives I*(m*g/I)*(i^ x j^) = m*g k^) **[1]**
+- 2025-5511-Q03: reserved for mocks: don't use
+- 2025-5521-Q32A-i-d1: reserved for mocks: don't use
+- 2025-5562-Q03: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q4 (VI paper) [1]: A 5.0 cm long wire carrying 1.0 A current is kept in a region in which a uniform magnetic field of 0.3 T is applied perpendicular to the length of the wire. The magnitude of the force acting on the wire is - — A) zero | B) 0.45 N | C) 0.03 N | D) 0.015 N**
+    - (D) **[1]**
+- **Compartment 2025 · 55/B/S · Q29(iii) (VI paper) [1]: (iii) If wire X carries a current I_1 = 10 A in east to west direction, r = 2 mm, and mass per unit length of wire Y is 5 g/cm, the wire Y will remain suspended in air (without any support) when : — A) I_2 = 10 A flows from west to east direction. | B) I_2 = 50 A flows from west to east direction. | C) I_2 = 25 A flows from east to west direction. | D) I_2 = 10 A flows from east to west direction.**
+    - (iii) Give full marks for any choice of answer. **[1]**
+- **Board 2024 · 55/1/1 · Q5 [1]: A 10 cm long wire lies along y-axis. It carries a current of 1.0 A in positive y-direction. A magnetic field vec(B) = (5 mT) j^ - (8 mT) k^ exists in the region. The force on the wire is : — A) (0.8 mN) i^ | B) -(0.8 mN) i^ | C) (80 mN) i^ | D) -(80 mN) i^** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/1/3 · Q24(c) [1]: A circular coil with cross-sectional area 0.2 cm^2 carries a current of 4 A. It is kept in a uniform magnetic field of magnitude 0.5 T normal to the plane of the coil. Calculate : ... (c) the average force on each electron in the coil due to the magnetic field. The free electron density in the material of the coil is 1e28 m^-3.**
+    - (c) f_avg = e*(vec(v_d) x vec(B)) **[0.5]**
+    - = e*v_d*B*sin 90 deg = e*v_d*B; therefore I = n*e*A*v_d; v_d = I/(n*e*A); f_avg = e x (I/(n*e*A))*B = I*B/(n*A) = (4 x 0.5)/(1e28 x 0.2 x 1e-4) = 1e-23 N **[0.5]**
+- **Board 2024 · 55/5/1 · Q18(d1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B).** (also in 2 other sets)
+    - total number of mobile charge carriers in a conductor of length L, cross-sectional area A and number density of charge carriers n: = nLA; force acting on the charge carriers in external magnetic field vec(B): vec(F) = (nAL) q vec(v_d) x vec(B) ---(1) **[0.5]**
+    - where vec(v_d) is the drift velocity of the charge carriers; current flowing I = v_d qnA **[0.5]**
+    - I vec(L) = vec(v_d) qnAL ---(2); on solving equation (1) and (2) vec(F) = I (vec(L) x vec(B)) **[0.5]**
+- **Board 2024 · 55/5/1 · Q18(d2) [0.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B). Is it valid when the conductor is in zig-zag form ? Justify.** (also in 2 other sets)
+    - Yes, because this force can be calculated by considering zig-zag conductor as a collection of linear strips (vec(dl)) and summing them vectorically **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q7 [1]: A straight wire of length 1.0 m is placed along x-axis, in a region with magnetic field vec(B) = (3 i^ + 2 j^) T. A current of 2.0 A flows in the wire along +x direction. The magnetic force acting on the wire is : — A) 2.0 N, along z-axis | B) 2.0 N, along -z-axis | C) 4.0 N, along z-axis | D) 4.0 N, along -z-axis**
+    - (C) **[1]**
+- **Compartment 2024 · 55/S/3 · Q7 [1]: A current of 5 A is flowing in a wire of length 1.5 cm. A force of 7.5 mN acts on it when it is placed in a uniform magnetic field of 0.2 T. The angle between the magnetic field and the direction of current is : — A) 30 deg | B) 45 deg | C) 60 deg | D) 90 deg**
+    - (A) **[1]**
+- **Board 2023 · 55/1/1 · Q32B(i-d1) [2]: (b) (i) Derive an expression for the force acting on a current carrying straight conductor kept in a magnetic field. State the rule which is used to find the direction of this force. Give the condition under which this force is (1) maximum, and (2) minimum.** (also in 2 other sets)
+    - Consider a rod of uniform cross sectional area A and length l. Let the number density of mobile charge carriers in it be n. Thus the total number of mobile charge carriers in it is n l A. **[0.5]**
+    - For steady current I, drift velocity of electrons vec(v_d), in the presence of external magnetic field vec(B), the force on these carriers is vec(F) = n l A q (vec(v_d) x vec(B)) **[0.5]**
+    - = [vec(j) A l] x vec(B) **[0.5]**
+    - = I (vec(l) x vec(B)), where n q vec(v_d) is current density (vec(j)) and |vec(j) A| is current (I) **[0.5]**
+- **Board 2023 · 55/1/1 · Q32B(i-d2) [0.5]: (b) (i) Derive an expression for the force acting on a current carrying straight conductor kept in a magnetic field. State the rule which is used to find the direction of this force. Give the condition under which this force is (1) maximum, and (2) minimum.** (also in 2 other sets)
+    - Fleming's left hand rule: if forefinger, middle finger and thumb are stretched in mutually perpendicular directions, such that forefinger indicates the direction of magnetic field, middle finger indicates the direction of current in the conductor, then thumb indicates the direction of force on the conductor *[note: the 0.5 is printed beside the alternative]* **[0.5]**
+- **Compartment 2023 · 55/B · Q32B(i) (VI paper) [3]: (b) (i) Derive an expression for the force acting on a conductor carrying current I in a magnetic field vec(B).**
+    - (b) (i) Consider a wire of length l, area of cross-section A and having number density of free electrons n and carrying electric current I. Total number of charge carriers in the wire = nIA *[note: sic; n l A]*. If vec(v_d) is drift velocity of electrons, magnetic force experience by the electrons is **[0.5]**
+    - vec(F) = -(nIA) e vec(v_d) x vec(B) **[1]**
+    - As I vec(l) = -enIA vec(v_d) **[0.5]**
+    - vec(F) = I(vec(l) x vec(B)) **[1]**
+
+## 3. Forces on a current loop in a uniform field (§4.2)
+
+- **Board 2026 · 55/B · Q23(b) (VI paper) [1]: (b) A flexible loop of irregular shape carrying current is placed in an external magnetic field. Why does it change to circular shape ?**
+    - circular shape of the loop with its plane normal to the field to maximize flux, since for a given perimeter a circle encloses greater area than any other shape **[1]**
+- 2025-5521-Q32B-iii-d1: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q32B(i-III) [1]: (b) (i) (III) A flexible loop of irregular shape carrying current when located in an external magnetic field, changes to a circular shape. Give reason.** (also in 2 other sets)
+    - (III) for a given perimeter, a circle encloses greater area than any other shape, which maximizes the flux **[1]**
+- **Board 2024 · 55/1/1 · Q4 [1]: A loop carrying a current I clockwise is placed in x-y plane, in a uniform magnetic field directed along z-axis. The tendency of the loop will be to : — A) move along x-axis | B) move along y-axis | C) shrink | D) expand**
+    - (C) **[1]**
+- **Board 2024 · 55/1/3 · Q24(a) [1]: A circular coil with cross-sectional area 0.2 cm^2 carries a current of 4 A. It is kept in a uniform magnetic field of magnitude 0.5 T normal to the plane of the coil. Calculate : (a) the net force on the coil.**
+    - (a) net force = zero; by symmetry, force on each element of the coil is equal and opposite to the force on the diametrically opposite element of the coil; hence, the net force is zero **[1]**
+- **Board 2024 · 55/3/1 · Q4 [1]: A circular loop of wire, carrying a current 'I' is lying in xy-plane with its centre coinciding with the origin. It is subjected to a uniform magnetic field pointing along + z-axis. The loop will : — A) move along x-axis | B) move along -y-axis | C) move along z-axis | D) remain stationary**
+    - (D) **[1]**
+- **Compartment 2023 · 55/C/1 · Q17 [1]: Assertion (A) : A planar loop of irregular shape carrying current is subjected to a magnetic field acting perpendicular to the plane of the loop. If the wire is flexible, the loop takes a circular shape. Reason (R) : The force acting on each point of a current carrying loop, in a magnetic field perpendicular to its plane, is radially outward.**
+    - (A) **[1]**
+
+## 4. Nature of the magnetic field (§4.2)
+
+- **Board 2025 · 55/B · Q23(a) (VI paper) [1]: (a) Write one point of similarity and one point of difference between magnetic field and the electrostatic field.**
+    - point of similarity (any one): (i) both obey inverse square law; (ii) both are long range; (iii) superposition principle is applicable on both **[0.5]**
+    - point of difference (any one): (i) the electric field is produced by scalar source, the magnetic field is produced by vector source; (ii) electric field is radially outward or inward towards the source charge, the magnetic field is perpendicular to plane; (iii) electric field is due to static charge, magnetic field is due to moving charge **[0.5]**
+- **Compartment 2025 · 55/B/S · Q32A(i) (VI paper) [1]: (a) (i) What is the difference between an electric field and a magnetic field ?**
+    - (i) electric field: 1. produced due to stationary charged particles. 2. influence electric charges. 3. electric field lines do not form closed loop. magnetic field: 1. produced due to moving charges. 2. influence magnetic materials. 3. magnetic field lines form closed loop **[1]**
+- **SQP 2021-22 · Q15 [0]: The SI unit of magnetic field intensity is — A) A m N^-1 | B) N A^-1 m^-1 | C) N A^-2 m^-2 | D) N A^-1 m^-2**
+    - (B) **[UNK]**
+
+## 5. Circular and helical paths in a magnetic field (§4.3)
+
+- **SQP 2025-26 · Q27A(A) [1]: If a point sized object having charge 1C and mass 1g is projected with velocity of 2i^ m/s from a point (0,2cm,0) in the region of magnetic field -0.1k^ T which spreads in the first quadrant. (A) What will be the shape of the path followed by the given charged particle? *(figure in the paper: ask the instructor)***
+    - quarter circle: the particle moves perpendicular to the field and follows a circular path clockwise *[note: sic; with vec(B) = -0.1 k^ as printed, F = q*v x B = +0.2 j^ N at the start, so the path turns anticlockwise about (0, 4 cm) and leaves the field through the y-axis; the printed quarter circle to the X-axis fits vec(B) = +0.1 k^]*; R = m*v/(q*B) = 2 cm **[1]**
+- **SQP 2025-26 · Q27A(B) [1]: If a point sized object having charge 1C and mass 1g is projected with velocity of 2i^ m/s from a point (0,2cm,0) in the region of magnetic field -0.1k^ T which spreads in the first quadrant. (B) At what point it will cross the X-axis? *(figure in the paper: ask the instructor)***
+    - it will cross the X axis at 2 cm *[note: sic; with vec(B) = -0.1 k^ as printed the path never reaches the X-axis, see Q27A-A]* **[1]**
+- 2026-5531-Q23B-d1: reserved for mocks: don't use
+- 2026-5531-Q23B-i: reserved for mocks: don't use
+- 2026-5531-Q23B-ii: reserved for mocks: don't use
+- 2026-5531-Q30-ii: reserved for mocks: don't use
+- 2026-5531-Q30-iii: reserved for mocks: don't use
+- 2026-5531-Q30A-iv: reserved for mocks: don't use
+- 2026-5541-Q02: reserved for mocks: don't use
+- 2026-5553-Q05: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q29(i) [1]: (i) A negative ion enters a region of uniform magnetic field vec(B) as shown in the figure. It will : — A) go straight, undeviated | B) describe a circular path | C) describe a semicircular path | D) describe a helical path *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) (inferred: vec(v) perpendicular to vec(B): the magnetic force bends the ion on a circle; entering at the edge of the field region it completes half a circle and leaves the region) **[1]**
+- **Compartment 2026 · 55/7/1 · Q29A(ii) [1]: (ii) (a) An electron is moving in a circular path in a uniform magnetic field of 3.14e-4 T. Its period of revolution will be approximately : — A) 0.11 microsecond | B) 0.28 microsecond | C) 0.014 microsecond | D) 0.024 microsecond** (also in 2 other sets)
+    - (A) (inferred: T = 2*pi*m/(e*B) = 2*pi*9.1e-31/(1.6e-19*3.14e-4) = 1.14e-7 s = 0.11 microsecond) **[1]**
+- **Compartment 2026 · 55/7/1 · Q29B(ii) [1]: (ii) (b) An alpha particle (mass 6.4e-27 kg) moves in a circular path with a speed of 6.28e5 m/s in a uniform magnetic field of 3.14e-3 T. The radius of the path is : — A) 1.00 m | B) 2.00 m | C) 3.00 m | D) 4.00 m** (also in 2 other sets)
+    - (D) (inferred: r = m*v/(q*B), q = 2e: 6.4e-27*6.28e5/(3.2e-19*3.14e-3) = 4.00 m) **[1]**
+- **Board 2026 · 55/B · Q30(i) (VI paper) [1]: (i) The charged particle exhibiting this motion is — A) electron | B) proton | C) alpha-particle | D) neutron**
+    - (A) **[1]**
+- **Board 2026 · 55/B · Q30(iv) (VI paper) [1]: (iv) The frequency of revolution of a particle of mass m and charge q, moving with speed v along a circular path of radius R, in magnetic field vec(B) (perpendicular to vec(v)) will be — A) m*v/(q*B) | B) q*B/(2*pi*m) | C) q*B/(2*pi*R) | D) pi*m/(2*q*B)**
+    - (B) **[1]**
+- **Board 2026 · 55/B · Q30A(iii) (VI paper) [1]: (iii) (a) If the velocity of the particle is doubled, the radius of the circle described will be — A) R/4 | B) R/2 | C) 2R | D) R**
+    - (C) **[1]**
+- **SQP 2024-25 · Q19(I) [0.5]: P and Q are two identical charged particles each of mass 4e-26 kg and charge 4.8e-19 C, each moving with the same speed of 2.4e5 m/s as shown in the figure. The two particles are equidistant (0.5 m) from the vertical Y -axis. At some instant, a magnetic field B is switched on so that the two particles undergo head-on collision. Find - (I) the direction of the magnetic field and *(figure in the paper: ask the instructor)***
+    - (I) The direction of the magnetic field is perpendicular and inward into the plane of the paper (the answer heading prints 2 Marks for Q19) **[0.5]**
+- **SQP 2024-25 · Q19(II) [1.5]: P and Q are two identical charged particles each of mass 4e-26 kg and charge 4.8e-19 C, each moving with the same speed of 2.4e5 m/s as shown in the figure. The two particles are equidistant (0.5 m) from the vertical Y -axis. At some instant, a magnetic field B is switched on so that the two particles undergo head-on collision. Find - (II) the magnitude of the magnetic field applied in the region. *(figure in the paper: ask the instructor)***
+    - (II) For a head-on collision to take place, the radius of the path of each ion should be equal to 0.5 m; r = mv/(qB) = 0.5 m **[0.5]**
+    - B = mv/(qr) = (4e-26 x 2.4e5)/(4.8e-19 x 0.5) **[0.5]**
+    - B = 0.04 T **[0.5]**
+- **SQP 2024-25 · Q29(i) [1]: (i) If the speed of the electron is now doubled to 2v_o. The radius of the circle will change to — A) 4r_o | B) 2 r_o | C) r_o | D) r_o/2 *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
+- **SQP 2024-25 · Q29(ii) [1]: (ii) If v = 2v_o, then the time required for one revolution of the electron (T_o) will change to — A) 4 T_o | B) 2 T_o | C) T_o | D) T_o/2**
+    - (C) **[1]**
+- **SQP 2024-25 · Q29A(iv) [1]: (iv) If the given electron has a velocity not perpendicular to B, then trajectory of the electron is — A) straight line | B) circular | C) helical | D) zig-zag**
+    - (C) **[1]**
+- 2025-5511-Q32A-i: reserved for mocks: don't use
+- 2025-5511-Q32B-ii-1: reserved for mocks: don't use
+- 2025-5511-Q32B-ii-2: reserved for mocks: don't use
+- 2025-5521-Q32A-iii: reserved for mocks: don't use
+- 2025-5541-Q03: reserved for mocks: don't use
+- 2025-5542-Q23-a: reserved for mocks: don't use
+- 2025-5551-Q04: reserved for mocks: don't use
+- 2025-5561-Q06: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q13 [1]: Assertion (A) : A charged particle is moving with velocity v in x-y plane, making an angle theta (0 < theta < pi/2) with x-axis. If a uniform magnetic field vec(B) is applied in the region, along y-axis, the particle will move in a helical path with its axis parallel to x-axis. Reason (R) : The direction of the magnetic force acting on a charged particle moving in a magnetic field is along the velocity of the particle.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2025 · 55/B · Q32B(A-i) (VI paper) [0.5]: (b) (A) A particle of mass m and charge q is moving with velocity v in a circular path under the influence of a uniform magnetic field vec(B). Explain how will the path followed be affected when (i) the strength of magnetic field is decreased. In each of the above cases, other factors remain the same.**
+    - radius of circular path in magnetic field is r = m*v/(q*B); r proportional to 1/B; if B decreases, r increases **[0.5]**
+- **Board 2025 · 55/B · Q32B(A-ii) (VI paper) [0.5]: (b) (A) A particle of mass m and charge q is moving with velocity v in a circular path under the influence of a uniform magnetic field vec(B). Explain how will the path followed be affected when ... (ii) the velocity of the particle is decreased. ... In each of the above cases, other factors remain the same.**
+    - r proportional to v; if v decreases, r decreases **[0.5]**
+- **Board 2025 · 55/B · Q32B(A-iii) (VI paper) [0.5]: (b) (A) A particle of mass m and charge q is moving with velocity v in a circular path under the influence of a uniform magnetic field vec(B). Explain how will the path followed be affected when ... (iii) the velocity of charged particle is such that one of its component is perpendicular to B and another component is parallel to vec(B). ... In each of the above cases, other factors remain the same.**
+    - under the influence of these two components the charge particle follow helical path **[0.5]**
+- **Board 2025 · 55/B · Q32B(A-v) (VI paper) [0.5]: (b) (A) A particle of mass m and charge q is moving with velocity v in a circular path under the influence of a uniform magnetic field vec(B). Explain how will the path followed be affected when ... (v) the magnetic field is suddenly removed. In each of the above cases, other factors remain the same.**
+    - the charge particle will fly off tangently along the direction of velocity **[0.5]**
+- **Compartment 2025 · 55/B/S · Q32A(ii-I) (VI paper) [1]: (a) (ii) Briefly explain the condition under which a particle (charge q and mass m) moving through a magnetic field vec(B) with a velocity vec(v) : (I) describes a circular path.**
+    - (ii) force on a moving charged particle vec(F) = q(vec(v) x vec(B)) *[note: printed once before (I), (II) and (III)]* **[0.5]**
+    - (I) when vec(v) perpendicular to vec(B) i.e. angle between vec(v) and vec(B) is 90 deg **[0.5]**
+- **Compartment 2025 · 55/B/S · Q32A(ii-II) (VI paper) [0.5]: (a) (ii) Briefly explain the condition under which a particle (charge q and mass m) moving through a magnetic field vec(B) with a velocity vec(v) : ... (II) describes a helical path.**
+    - (II) when angle between vec(v) and vec(B) lies between 0 deg and 180 deg, except 90 deg, 0 deg and 180 deg i.e. 0 deg < theta < 180 deg, except theta = 90 deg **[0.5]**
+- **Compartment 2025 · 55/B/S · Q32A(ii-III) (VI paper) [0.5]: (a) (ii) Briefly explain the condition under which a particle (charge q and mass m) moving through a magnetic field vec(B) with a velocity vec(v) : ... (III) moves undeviated in a straight linear path.**
+    - (III) when angle between vec(v) and vec(B) is either theta = 0 deg or theta = 180 deg **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q25B(i) [1]: (b) An electron (mass 9e-31 kg and charge 1.6e-19 C) is moving in a circle with a speed of 3.2e7 m/s in a magnetic field of 4.5e-4 T perpendicular to it. Calculate : (i) the radius of the circular path,** (also in 2 other sets)
+    - (i) r = m*v/(q*B) **[0.5]**
+    - = 9e-31 x 3.2e7/(1.6e-19 x 4.5e-4) = 0.4 m **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q25B(ii) [1]: (b) An electron (mass 9e-31 kg and charge 1.6e-19 C) is moving in a circle with a speed of 3.2e7 m/s in a magnetic field of 4.5e-4 T perpendicular to it. Calculate : ... (ii) its frequency of rotation, and** (also in 2 other sets)
+    - (ii) frequency = v/(2*pi*r) *[note: printed upsilon = nu/(2*pi*r): the speed symbol upsilon of (i) and (iii) on the left and nu in the numerator]* **[0.5]**
+    - = 3.2e7/(2*pi x 0.4) = (4/pi) x 1e7 Hz **[0.5]**
+- **Board 2024 · 55/1/1 · Q24(c) [1]: A proton with kinetic energy 1.3384e-14 J moving horizontally from north to south, enters a uniform magnetic field B of 2.0 mT directed eastward. Calculate : ... (c) the radius of the path traced by the proton [Take (q/m) for proton = 1.0e8 C/kg]**
+    - c) r = m*v/(B*q) **[0.5]**
+    - = 20 m **[0.5]**
+- **Board 2024 · 55/1/3 · Q4 [1]: Two charged particles, P and Q, each having charge q but of masses m_1 and m_2, are accelerated through the same potential difference V. They enter a region of magnetic field vec(B) (perpendicular to vec(v)) and describe the circular paths of radii a and b respectively. Then (m_1/m_2) is equal to : — A) a/b | B) b/a | C) (a/b)^2 | D) (b/a)^2**
+    - (C) **[1]**
+- **Board 2024 · 55/2/1 · Q15 [1]: Assertion (A) : An electron and a proton enter with the same momentum vec(p) in a magnetic field vec(B) such that vec(p) perpendicular to vec(B). Then both describe a circular path of the same radius. Reason (R) : The radius of the circular path described by the charged particle (charge q, mass m) moving in the magnetic field vec(B) is given by r = mv/(qB).** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/2/1 · Q32A(i) [3]: (a) (i) A particle of mass m and charge q is moving with a velocity vec(v) in a magnetic field vec(B) as shown in the figure. Show that it follows a helical path. Hence, obtain its frequency of revolution. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - figure: helical path of a positive charge q about B along the x-axis, with v_perpendicular, v and v_parallel marked, pitch and radius labelled **[0.5]**
+    - v_perp = v sin(theta) is perpendicular to vec(B) and v_parallel = v cos(theta) is parallel to vec(B); due to v_perp the charge describes circular path and v_parallel pushes it in the direction of vec(B); therefore under the combined effect of two components the charged particle describes helical path, as shown in the figure **[1]**
+    - the centripetal force: m*v_perp^2/r = B*q*v_perp **[0.5]**
+    - v_perp = Bqr/m (v_perp = v sin(theta)) **[0.5]**
+    - time period T = 2*pi*r/v_perp = 2*pi*m/(Bq); frequency v = 1/T = Bq/(2*pi*m) *[note: v printed for the frequency]* **[0.5]**
+- **Board 2024 · 55/3/1 · Q15 [1]: Assertion (A) : A proton and an electron enter a uniform magnetic field vec(B) with the same momentum vec(p) such that vec(p) is perpendicular to vec(B). They describe circular paths of the same radius. Reason (R) : In a magnetic field, orbital radius r is equal to p/(qB).** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/4/2 · Q5 [1]: A particle of mass m and charge q is moving with velocity vec(v) = v_x i^ + v_y j^. If it is subjected to a magnetic field vec(B) = B_0 i^, it will move in a - — A) straight line path | B) circular path | C) helical path | D) parabolic path**
+    - (C) **[1]**
+- **Board 2024 · 55/5/1 · Q2 [1]: A particle of mass m and charge q describes a circular path of radius R in a magnetic field. If its mass and charge were 2 m and q/2 respectively, the radius of its path would be — A) R/4 | B) R/2 | C) 2 R | D) 4 R**
+    - (D) **[1]**
+- **Board 2024 · 55/5/1 · Q25(d1) [1]: An electron moving with a velocity vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^ enters a region of uniform magnetic field vec(B) = (0.5 mT) j^. Find the radius of the circular path described by it.** (also in 1 other set)
+    - radius of circular path r = m*v_x/(eB) **[0.5]**
+    - r = 9.1e-31 x 1e7/(1.6e-19 x 0.5e-3) = 11.38e-2 m (rounded in the scheme, not a slip; exact: 0.11375 m) **[0.5]**
+- **Board 2024 · 55/5/1 · Q25(d2) [2]: An electron moving with a velocity vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^ enters a region of uniform magnetic field vec(B) = (0.5 mT) j^. ... While rotating; does the electron trace a linear path too ? If so, calculate the linear distance covered by it during the period of one revolution.** (also in 1 other set)
+    - Yes, it traces a linear path too **[0.5]**
+    - linear distance during period of one revolution y = (2*pi*m/(eB)) x v_y **[0.5]**
+    - = 2 x pi x 9.1e-31 x 0.5e7/(1.6e-19 x 0.5e-3) **[0.5]**
+    - = 0.357 m = 0.36 m (rounded in the scheme, not a slip; exact: 0.35736 m) **[0.5]**
+- **Board 2024 · 55/5/3 · Q27(b) [1]: An electron is moving with a velocity vec(v) = (3e6 m/s) i^. It enters a region of magnetic field vec(B) = (91 mT) k^. ... (b) Trace the path described by it.**
+    - (b) Anticlockwise circular path; figure *[note: hand-drawn]*: the electron enters at the bottom moving to the right, follows a semicircle bulging to the right with an upward arrow on its right side, and leaves at the top moving to the left; a dashed radius R from the centre to the path **[1]**
+- **Compartment 2024 · 55/B/S · Q32A(i-1) (VI paper) [1]: (a) (i) Discuss the motion of a charged particle of mass m and charge q in a uniform magnetic field vec(B) with initial velocity vec(v) (1) at an angle theta with field direction,**
+    - (i) The force on a charge particle of mass m and charge q moving in a uniform magnetic field vec(B) velocity vec(v): vec(F) = q(vec(v) x vec(B)); (1) The particle follows a helical path. As the component of velocity parallel to magnetic field tends to move the particle along linear path while the component perpendicular to magnetic field tends to move the particle in circular path. Hence, the particle follows a helical path. **[1]**
+- **Compartment 2024 · 55/B/S · Q32A(i-2) (VI paper) [1]: (a) (i) Discuss the motion of a charged particle of mass m and charge q in a uniform magnetic field vec(B) with initial velocity vec(v) ... (2) perpendicular to the field direction (theta = 90 deg), and**
+    - (2) The particle follows a circular path. As total magnetic force (F = qvB) **[1]**
+- **Compartment 2024 · 55/B/S · Q32A(i-3) (VI paper) [1]: (a) (i) Discuss the motion of a charged particle of mass m and charge q in a uniform magnetic field vec(B) with initial velocity vec(v) ... (3) parallel to the field direction (theta = 0 deg).**
+    - (3) The particle moves in a straight line. As force on particle will be zero. **[1]**
+- **Compartment 2024 · 55/B/S · Q32A(ii-1) (VI paper) [1]: (a) (ii) An electron is moving along a circular path of radius 18.2e-2 m in a uniform magnetic field 2e-3 T. Calculate : (1) the speed of the electron, and**
+    - (ii) (1) Speed of the electron v = qBr/m **[0.5]**
+    - v = 1.6e-19 x 2e-3 x 18.2e-2/(9.1e-31); v = 6.4e7 m/s **[0.5]**
+- **Compartment 2024 · 55/S/2 · Q22(a) [1]: A particle of mass m and charge q is moving in a magnetic field vec(B) with a velocity vec(v). Discuss, giving reasons, the shape of its trajectory when the angle between vec(v) and vec(B) is : (a) 0 deg**
+    - (a) We know vec(F) = q(vec(v) x vec(B)); figure: vec(v) and vec(B) as parallel arrows in the same direction **[0.5]**
+    - As the angle between vec(v) & vec(B) is 0 deg hence vec(F) = 0 **[0.5]**
+- **Compartment 2024 · 55/S/2 · Q22(b) [1]: A particle of mass m and charge q is moving in a magnetic field vec(B) with a velocity vec(v). Discuss, giving reasons, the shape of its trajectory when the angle between vec(v) and vec(B) is : ... (b) 90 deg**
+    - (b) figure: circular path of radius r of a positive charge q in a uniform magnetic field vec(B) into the page (crosses); at three points of the circle vec(v) along the tangent and vec(F) towards the centre **[0.5]**
+    - F is perpendicular to both vec(v) & vec(B) **[0.5]**
+- **Compartment 2024 · 55/S/2 · Q22(c) [1]: A particle of mass m and charge q is moving in a magnetic field vec(B) with a velocity vec(v). Discuss, giving reasons, the shape of its trajectory when the angle between vec(v) and vec(B) is : ... (c) 120 deg**
+    - (c) figure: helical path of a positive charge q along the field lines of vec(B), drawn parallel to the x-axis (axes x, y, z), with the velocity v and its two components drawn at one point and the pitch and the radius labelled **[0.5]**
+    - F = q v B Sin theta; Component of velocity parallel to magnetic field tends to move the particle along linear path while the component perpendicular to magnetic field tends to move the particle in circular path. As a consequence the particle moves in a helical path. **[0.5]**
+- **Board 2023 · 55/3/1 · Q5 [1]: A particle of mass m and charge q moving with a uniform velocity vec(v) = v_0x i^ + v_0y j^ enters a region with a magnetic field vec(B) = B_0 j^. After some time, an electric field vec(E) = E_0 j^ is also switched on in the region. The resulting path described by the particle will be : — A) a circle in x-z plane | B) a parabola in x-y plane | C) a helix with constant pitch | D) a helix with increasing pitch**
+    - (D) **[1]**
+- **Board 2023 · 55/4/3 · Q23(a) [1]: A particle of charge q and mass m starts moving with uniform velocity v_0 i^. Specify the direction of magnetic field which should be set up in the region so that the particle moves (a) straight undeviated, and ... Justify your answers.**
+    - (a) For straight undeviated path, magnetic field should be set up parallel or antiparallel to velocity vector **[0.5]**
+    - vec(F) = q(vec(v) x vec(B)) **[0.5]**
+- **Board 2023 · 55/4/3 · Q23(b) [1]: A particle of charge q and mass m starts moving with uniform velocity v_0 i^. Specify the direction of magnetic field which should be set up in the region so that the particle moves ... (b) in a circle. Justify your answers.**
+    - (b) If charge particle moves in circle magnetic field should be setup perpendicular to the velocity vector. *[note: first half printed beside the first text line of this sentence]* **[0.5]**
+    - perpendicular to the velocity vector *[note: second half printed beside the second text line of the same sentence]*; printed below it with no mark of its own: vec(F) = q(vec(v) x vec(B)), vec(v) perp vec(B) **[0.5]**
+- **Board 2023 · 55/B · Q32B(i) (VI paper) [3]: (b) (i) A particle of mass m and charge q, at the origin moves with a velocity vec(v) in xy-plane making an angle theta with x-axis. It is subjected to a uniform magnetic field vec(B) along x-axis. Justify that the particle will move in a helical path. Hence, obtain expression for the radius of the helix.**
+    - (b) (i) The velocity may be resolved in two rectangular components v_x == v cos theta *[note: sic]* along (magnetic field) x-axis and v_y = v sin theta perpendicular to magnetic field. Due to component v_x the particle moves along straight line and due to the component v_y it moves in circular path. The resultant of straight line motion and circular motion will be on helical path. **[1]**
+    - For circular motions, centripetal force is given by magnetic force m v_y^2/r = q v_y B **[1]**
+    - => r = m v_y/(qB) = m v sin theta/(qB) *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - => r = m v_y/(qB) = m v sin theta/(qB) *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Compartment 2023 · 55/B · Q32A(ii-d1) (VI paper) [1.5]: (ii) In a region, a uniform magnetic field of 6e-4 T is maintained. An electron enters the field with a speed of 3e6 m s^-1 normal to the field. Find radius of its path. Also calculate its energy in eV.**
+    - (ii) r = mv/(qB) **[0.5]**
+    - = 9.1e-31 x 3e6/(1.6e-19 x 6e-4) = 2.8 cm (rounded in the scheme, not a slip; exact: 2.84 cm) **[1]**
+- **Compartment 2023 · 55/C/3 · Q17 [1]: Assertion (A) : A proton and an alpha particle having same kinetic energy are moving in circular paths in a uniform magnetic field. The radii of their circular paths will be equal. Reason (R) : The centripetal force required to move a charged particle in a circle does not depend on the magnitude of the magnetic field.**
+    - (D) **[1]**
+- **SQP 2021-22 · Q48 [0]: Given below are two statements labelled as Assertion (A) and Reason (R) Assertion (A): A proton and an electron, with same momenta, enter in a magnetic field in a direction at right angles to the lines of the force. The radius of the paths followed by them will be same. Reason (R): Electron has less mass than the proton. Select the most appropriate answer from the options given below:**
+    - (B) **[UNK]**
+
+## 6. Energy of a charge in a magnetic field (§4.3)
+
+- **SQP 2025-26 · Q27A(C) [1]: If a point sized object having charge 1C and mass 1g is projected with velocity of 2i^ m/s from a point (0,2cm,0) in the region of magnetic field -0.1k^ T which spreads in the first quadrant. (C) What will be the kinetic energy of particle when it will enter in the fourth quadrant? *(figure in the paper: ask the instructor)***
+    - work done by B on the charged particle is zero, so its kinetic energy remains the same: K = (1/2)*m*v^2 = (1/2)*1e-3*2^2 J = 2e-3 J **[1]**
+- 2026-5531-Q30-i: reserved for mocks: don't use
+- 2026-5531-Q30B-iv: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q26(b) [1]: (b) A charged particle moving with velocity vec(v) enters a region of uniform magnetic field vec(B). The force acting on it is non-zero. Would the particle gain any energy ? Explain.**
+    - (b) No: the magnetic force q*(vec(v) x vec(B)) always acts perpendicular to the velocity, so it does no work on the particle; its speed and kinetic energy stay the same (only the direction of motion changes) **[1]**
+- 2025-5521-Q32A-ii: reserved for mocks: don't use
+- **Compartment 2025 · 55/S/1 · Q25B(iii) [1]: (b) An electron (mass 9e-31 kg and charge 1.6e-19 C) is moving in a circle with a speed of 3.2e7 m/s in a magnetic field of 4.5e-4 T perpendicular to it. Calculate : ... (iii) its energy.** (also in 2 other sets)
+    - (iii) E = (1/2)*m*v^2 **[0.5]**
+    - = (1/2) x 9e-31 x 3.2 x 3.2 x 1e14 = 4.608e-16 J **[0.5]**
+- **Board 2024 · 55/1/1 · Q24(a) [1]: A proton with kinetic energy 1.3384e-14 J moving horizontally from north to south, enters a uniform magnetic field B of 2.0 mT directed eastward. Calculate : (a) the speed of the proton [Take (q/m) for proton = 1.0e8 C/kg]**
+    - a) v = sqrt(2 x K.E./m) **[0.5]**
+    - = 4e6 m/s **[0.5]**
+- **Board 2024 · 55/5/1 · Q14 [1]: Assertion (A) : The energy of a charged particle moving in a magnetic field does not change. Reason (R) : It is because the work done by the magnetic force on the charge moving in a magnetic field is zero.** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2024 · 55/B/S · Q32A(ii-2) (VI paper) [1]: (a) (ii) An electron is moving along a circular path of radius 18.2e-2 m in a uniform magnetic field 2e-3 T. Calculate : ... (2) the potential difference through which the electron must be accelerated to acquire this speed.**
+    - (2) Accelerating Potential Difference V = m*v^2/(2e) **[0.5]**
+    - V = 9.1e-31 x (6.4e7)^2/(2 x 1.6e-19) = 11.65 kV (rounded in the scheme, not a slip; exact: 11.648 kV) **[0.5]**
+- **Board 2023 · 55/4/1 · Q2 [1]: An electron enters a uniform magnetic field with speed v. It describes a semicircular path and comes out of the field. The final speed of the electron is : — A) Zero | B) v | C) v/2 | D) 2v**
+    - (B) **[1]**
+- **Board 2023 · 55/5/1 · Q23A(d3) [1]: Show that no work is done by this force on the particle during its motion from a point vec(r)_1 to point vec(r)_2.** (also in 1 other set)
+    - As magnetic force always acts in a direction perpendicular to the velocity vector, hence no work is done by this force on the particle during motion. **[1]**
+- **Compartment 2023 · 55/B · Q32A(i) (VI paper) [2]: (a) (i) A charged particle with speed v_0 enters a region in which a strong and non-uniform magnetic field exists everywhere. It comes out of the region following a complicated trajectory without suffering any collision in the region. Would its final speed v be equal to its initial speed v_0 ? Justify your answer.**
+    - (a) (i) Yes, the final speed v would be equal to its initial speed v_o. **[1]**
+    - Because the magnetic fore *[note: sic]* is perpendicular to the direction of motion of the charged particle. **[1]**
+- **Compartment 2023 · 55/B · Q32A(ii-d2) (VI paper) [1.5]: (ii) In a region, a uniform magnetic field of 6e-4 T is maintained. An electron enters the field with a speed of 3e6 m s^-1 normal to the field. Find radius of its path. Also calculate its energy in eV.**
+    - K.E = (1/2) m v^2 = (1/2) x 9.1e-31 x (3e6)^2/1.6e-19 eV **[0.5]**
+    - = 25.59 eV **[1]**
+
+## 7. Crossed fields and balanced forces (§4.3)
+
+- 2026-5552-Q08: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q29(iii) [1]: (iii) A charged particle enters with a velocity v = (6e6 m/s) i^ in a region of magnetic field vec(B) = (0.5 G) j^ and an electric field vec(E). If the particle goes straight undeviated in the region, then vec(E) equals : — A) (120 N/C) k^ | B) -(300 N/C) k^ | C) (600 N/C) j^ | D) -(150 N/C) i^** (also in 2 other sets)
+    - (B) (inferred: undeviated: vec(E) = -vec(v) x vec(B) = -(6e6 i^) x (0.5e-4 T j^) = -300 k^ N/C) **[1]**
+- **SQP 2024-25 · Q26 [3]: A boy is holding a smooth, hollow and non-conducting pipe vertically with charged spherical ball of mass 10 g carrying a charge of +10 mC inside it which is free to move along the axis of the pipe. The boy is moving the pipe from East to West direction in the presence of magnetic field of 2T. With what minimum velocity, should the boy move the pipe such that the ball does not move along the axis. Also determine the direction of the magnetic field.**
+    - Given B = 2 T, q = 10 mC, mass of the ball = 1e-2 kg, g = 9.8 m/s^2; Magnetic force (qvB sin(theta)) = gravitational force (mg); v = mg/(qB sin(theta)) (the answer heading prints 3 Marks) **[0.5]**
+    - For min. velocity sin(theta) = 1: v = mg/(qB sin(theta)) = v = mg/(qB) **[0.5]**
+    - = (1e-2 x 9.8)/(1e-2 x 2) m/s **[0.5]**
+    - = 4.9 m/s; v = 4.9 m/s^2 *[note: sic; m/s]* **[0.5]**
+    - As force is in upward direction so from Fleming's Left-hand rule, magnetic field will be along North to South **[1]**
+- 2025-5513-Q23-c: reserved for mocks: don't use
+- 2025-5521-Q23A-i: reserved for mocks: don't use
+- 2025-5521-Q23A-ii: reserved for mocks: don't use
+- 2025-5521-Q23A-iii: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q32B(A-iv) (VI paper) [0.5]: (b) (A) A particle of mass m and charge q is moving with velocity v in a circular path under the influence of a uniform magnetic field vec(B). Explain how will the path followed be affected when ... (iv) an electric field is applied in such a way that electrostatic force balances the magnetic force on the charged particle. ... In each of the above cases, other factors remain the same.**
+    - the charge particle will move in the field undeviated **[0.5]**
+- **Compartment 2024 · 55/S/3 · Q18(b) [1]: An electron is passing through a region and experiences no force. Under what condition is it possible when the region has ... and (b) both the electric and the magnetic fields ? Justify your answers.**
+    - (b) Force is zero when electron moves in a crossed field of electric and magnetic fields with condition **[0.5]**
+    - vec(F_E) + vec(F_B) = 0; v = E/B **[0.5]**
+- **Board 2023 · 55/3/1 · Q34B(c) [2]: (c) Find the magnitude and direction of the magnetic field which should be created in the space between the plates so that the electron beam goes straight undeviated. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (c) |qE| = |qvB|; B = E/v = (m a_y/e)(1/v) (the box prints 1+1 for magnitude and direction; the lines print 0.5 + 0.5 + 0.5 for the magnitude and 0.5 for the direction) **[0.5]**
+    - Along y-direction: S_y = u_y t + (1/2) a_y t^2; -0.5e-2 = 0 + (1/2) a_y (1e-9)^2; a_y = -1e16 m/s^2 **[0.5]**
+    - B = ((9.1e-31 x 1e16)/1.6e-19) x (1/(3e7)); B = 1.9e-3 T (rounded in the scheme, not a slip; exact: 1.8958e-3 T) **[0.5]**
+    - Direction of magnetic field will be out of the plane of the paper. **[0.5]**
+
+## 8. Charge in a uniform electric field (§4.3)
+
+- 2026-5511-Q24: reserved for mocks: don't use
+- 2026-5551-Q29-ii: reserved for mocks: don't use
+- 2026-5551-Q29-iv: reserved for mocks: don't use
+- 2026-5551-Q29A-iii: reserved for mocks: don't use
+- 2026-5551-Q29B-iii: reserved for mocks: don't use
+- 2026-5552-Q07: reserved for mocks: don't use
+- 2025-5563-Q03: reserved for mocks: don't use
+
+## 9. Field of a current element (§4.4)
+
+- 2026-5512-Q09: reserved for mocks: don't use
+- 2026-5522-Q09: reserved for mocks: don't use
+- 2026-5551-Q23-d1: reserved for mocks: don't use
+- 2026-5551-Q23-d2: reserved for mocks: don't use
+- 2025-5521-Q03: reserved for mocks: don't use
+- 2025-5541-Q23-a: reserved for mocks: don't use
+- 2025-5553-Q18: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q23A(i) [1]: (a) (i) Write Biot-Savart's law in vector form.** (also in 2 other sets)
+    - (i) vec(dB) = (mu0/(4*pi))*I*(vec(dl) x vec(r))/r^3 **[1]**
+- **Compartment 2025 · 55/B/S · Q32A(iii) (VI paper) [2]: (a) (iii) An element Delta vec(l) = Delta x i^ is placed at the origin and carries a current I = 10 A along i^. Find the magnitude and direction of the magnetic field at a distance of 1.0 m on y-axis. Take Delta x = 0.5 cm.**
+    - (iii) dB = mu0*I*dl*sin(theta)/(4*pi*r^2) **[0.5]**
+    - dB = 4*pi*1e-7 x 10 x 0.5e-2 x sin 90/(4*pi x 1^2) **[1]**
+    - dB = -5e-9 T *[note: sic; the magnitude is +5e-9 T; the direction, along +z since i^ x j^ = k^, is not printed although the question asks for it]* **[0.5]**
+- **Board 2024 · 55/3/1 · Q3 [1]: A 2.0 cm segment of wire, carrying 5.0 A current in positive y-direction lies along y-axis, as shown in the figure. The magnetic field at a point (3 m, 4 m, 0) due to this segment (part of a circuit) is : — A) (0.12 nT) j^ | B) -(0.10 nT) j^ | C) -(0.24 nT) k^ | D) (0.24 nT) k^ *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/1/1 · Q32A(i-d1) [1]: (a) (i) State Biot-Savart's law for the magnetic field due to a current carrying element. Use this law to obtain an expression for the magnetic field at the centre of a circular loop of radius 'a' and carrying a current 'I'. Draw the magnetic field lines for a current loop indicating the direction of magnetic field.** (also in 2 other sets)
+    - (i) The magnetic field at a point due to a current carrying element is proportional to magnitude of current, element length and inversely proportional to the square of the distance from the element. vec(dB) = (mu0/(4*pi)) I (vec(dl) x vec(r))/r^3; |dB| = (mu0/(4*pi)) I dl sin(theta)/r^2 (diagram: current element I dl, r to point P, dB into the page at P) **[1]**
+
+## 10. Field at the centre of loops and coils (§4.5)
+
+- **SQP 2026-27 · Q12 [1]: A current of 5A is passing through a long wire which has semicircular loop of radius 10 cm as shown in the figure- The magnetic field produced at the center of the loop is- — A) 2*pi microT | B) 4*pi microT | C) 5*pi microT | D) 8*pi microT *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- 2026-5513-Q10: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q19 [2]: Two identical circular coils A and B of radius 10 cm each are placed concentrically and mutually perpendicular in XY and YZ planes respectively. Currents of 1 A and sqrt(3) A flow anticlockwise in the coils as seen from YZ plane. Find the magnitude of the net magnetic field at the common centre of the coils.** (also in 2 other sets)
+    - B_1 = mu0*I_1/(2R) = 4*pi*1e-7*1/(2*0.10) = 6.28e-6 T **[0.5]**
+    - B_2 = mu0*I_2/(2R) = 4*pi*1e-7*sqrt(3)/(2*0.10) = 1.09e-5 T (perpendicular to B_1) **[0.5]**
+    - B = sqrt(B_1^2 + B_2^2) **[0.5]**
+    - B = (mu0/(2R))*sqrt(1^2 + (sqrt(3))^2) = mu0/R = 4*pi*1e-7/0.10 = 1.26e-5 T (= 4*pi*1e-6 T) **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q32A(i) (VI paper) [3]: (a) (i) State Biot-Savarts (sic) law. Using it, derive an expression for the magnetic field B at the centre of a current-carrying circular loop.**
+    - (a)(i) Biot-Savart's law: the magnetic field dB at a point due to a current element I*dl is proportional to I, dl and sin(theta) and inversely proportional to r^2: dB = (mu0/(4*pi))*I*dl*sin(theta)/r^2, direction along dl x r (vec(dB) = (mu0/(4*pi))*I*vec(dl) x vec(r)/r^3) **[1]**
+    - circular loop of radius R carrying current I: every element I*dl is perpendicular to the radius joining it to the centre, theta = 90 deg, so dB = (mu0/(4*pi))*I*dl/R^2 **[0.5]**
+    - the fields of all the elements at the centre point the same way (perpendicular to the plane of the loop), so they add **[0.5]**
+    - B = integral of dB over 0 to 2*pi*R = (mu0/(4*pi))*(I/R^2)*2*pi*R **[0.5]**
+    - B = mu0*I/(2*R), along the axis of the loop (right-hand rule) **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q32A(ii) (VI paper) [2]: (a) (ii) A circular coil of 100 turns has a radius of 10 cm and carries a current of 5 A. Calculate the magnetic field at the centre of the coil.**
+    - (ii) B = mu0*N*I/(2*r) **[0.5]**
+    - B = 4*pi*1e-7 x 100 x 5/(2 x 0.1) **[0.5]**
+    - B = pi*1e-3 T = 3.14e-3 T **[1]**
+- 2025-5552-Q19: reserved for mocks: don't use
+- 2025-5561-Q03: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q23A(ii) [2]: (a) (ii) Two identical circular coils A and B, each of radius R, carrying currents I and sqrt(3) I respectively, are placed concentrically in XY and YZ planes respectively. Find the magnitude and direction of the net magnetic field at their common centre.** (also in 2 other sets)
+    - (ii) B_1 = mu0*I/(2R); B_2 = mu0*sqrt(3)*I/(2R) (figure beside: flat coil carrying I and upright coil carrying sqrt(3) I; B_1 vertical, B_2 horizontal, resultant B at theta above B_2) **[0.5]**
+    - B = sqrt(B_1^2 + B_2^2); B = (mu0*I/(2R))*sqrt(1 + 3) **[0.5]**
+    - B = mu0*I/R **[0.5]**
+    - tan(theta) = B_1/B_2 = 1/sqrt(3); direction of net magnetic field is 30 deg with direction of B_2 / 60 deg with the direction of B_1 **[0.5]**
+- **Board 2025 · 55/7/2 · Q3 [1]: In a circular loop of radius R, current I enters at point A and exits at point B, as shown in the figure. The value of the magnetic field at the centre O of the loop is : — A) mu0*I/R | B) zero | C) mu0*I/(2*R) | D) mu0*I/(4*R) *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
+- **Board 2025 · 55/B · Q23(b) (VI paper) [2]: (b) A wire of length l is first bent into a circular loop and then into a circular coil of two turns. For the same current passing through them, find the ratio of the magnetic fields at their centres.**
+    - magnetic field at the center of circular coil B = N*mu_0*I/(2r) **[0.5]**
+    - for coil 1, l = 2*pi*r_1 => r_1 = l/(2*pi); B_1 = 1 x mu_0*I/(2*(l/(2*pi))) = mu_0*pi*I/l **[0.5]**
+    - for coil 2, l = 2 x 2*pi*r_2 => r_2 = l/(4*pi); B_2 = 2 x mu_0*I/(2 x (l/(4*pi))) = mu_0*4*pi*I/l **[0.5]**
+    - B_1/B_2 = 1/4 **[0.5]**
+- **Board 2024 · 55/1/2 · Q4 [1]: A piece of wire bent in the form of a circular loop A carries a current I. The wire is then bent into a circular loop B of two turns and carries the same current. The ratio of magnetic fields at the centre of loop A to that of loop B will be : — A) 1/16 | B) 16 | C) 4 | D) 1/4**
+    - (D) **[1]**
+- **Board 2024 · 55/4/1 · Q26 [3]: A circular loop of radius 10 cm carrying current of 1.0 A lies in x-y plane. A long straight wire lies in the same plane parallel to x-axis at a distance of 20 cm as shown in figure. Find the direction and value of current that has to be maintained in the wire so that the net magnetic field at O is zero. *(figure in the paper: ask the instructor)***
+    - Magnetic field due to circular current loop at its centre O: B_1 = mu0*I_1/(2r) **[0.5]**
+    - = mu0 x 1/(2 x 0.1) = 5mu0 T; the magnetic field B_1 is perpendicular to plane of loop and directed inwards **[0.5]**
+    - Magnetic field due to long current carrying straight wire at O: B_2 = mu0*I_2/(2*pi*r); B_2 = mu0*I_2/(2*pi x 0.2) T **[0.5]**
+    - For net magnetic field at O to be zero, B_1 should be equal and opposite to B_2: 5mu0 = mu0*I_2/(0.4*pi) **[0.5]**
+    - I_2 = 2*pi A = 6.28 A **[0.5]**
+    - Direction of current in the straight wire is along +ve x axis. **[0.5]**
+- **Board 2024 · 55/5/3 · Q2 [1]: Two insulated concentric coils, each of radius R, placed at right angles to each other, carry currents I and sqrt(3) I respectively. The magnitude of the net magnetic field at their common centre will be — A) mu0*I/R | B) mu0*I/(2*R) | C) mu0*I/(4*R) | D) 2*mu0*I/R**
+    - (A) **[1]**
+- **Compartment 2024 · 55/S/2 · Q2 [1]: Two circular loops of areas A and 4A carry currents 2I and I respectively. The magnetic fields at their centres will be in the ratio of : — A) 3 : 1 | B) 4 : 1 | C) 1 : 1 | D) 1 : 2**
+    - (B) **[1]**
+- **Board 2023 · 55/1/1 · Q32A(i-d2) [2]: (a) (i) State Biot-Savart's law for the magnetic field due to a current carrying element. Use this law to obtain an expression for the magnetic field at the centre of a circular loop of radius 'a' and carrying a current 'I'. Draw the magnetic field lines for a current loop indicating the direction of magnetic field.** (also in 2 other sets)
+    - consider a circular coil of radius a carrying current I (diagram: circle of radius a, current element I dl at A perpendicular to the radius) **[0.5]**
+    - according to Biot-Savart's law |vec(dB)| = (mu0/(4*pi)) I dl sin(theta)/r^2 **[0.5]**
+    - at point A I vec(dl) perpendicular to vec(a), therefore theta = 90 deg, sin 90 deg = 1; hence dB = (mu0/(4*pi)) I dl/a^2; magnetic field at centre B = integral of dB from 0 to 2*pi*a = integral (mu0/(4*pi)) I dl/a^2 **[0.5]**
+    - B = (mu0/(4*pi)) x (I/a^2) x 2*pi*a; B = mu0 I/(2a) **[0.5]**
+- **Board 2023 · 55/3/1 · Q19 [2]: A wire of length l is in the form of a circular loop A of one turn. This loop is reshaped into loop B of three turns. Find the ratio of the magnetic fields at the centres of loop A and loop B for the same current through them.**
+    - B = mu0 N I/(2r) **[0.5]**
+    - l = 2*pi*r; 2*pi*r_A = 3(2*pi*r_B); r_B = r_A/3 **[0.5]**
+    - B_A/B_B = (mu0 N_A I/(2 r_A)) x (2 r_B/(mu0 N_B I)) **[0.5]**
+    - B_A/B_B = 1/9 **[0.5]**
+- **Board 2023 · 55/4/3 · Q27 [3]: A current carrying circular loop and a straight wire bent partly in the form of a semicircle are placed as shown in the figure. Find the magnitude and direction of net magnetic field at point O. *(figure in the paper: ask the instructor)***
+    - Magnetic field due to inner circle at O, B_1 = mu0 I/(2r) **[0.5]**
+    - = 2 pi x 1e-7 x 1/(4 x 1e-2) = (pi/2) x 1e-5 T into the page **[0.5]**
+    - Magnetic field due to semi- circle at O, B_2 = (mu0 I/(2r)) . (1/2) **[0.5]**
+    - = 2 pi x 1e-7 x 2/(12 x 1e-2) = (pi/6) x 1e-5 T out of the page (sic; 2 pi x 1e-7 x 2/(12 x 1e-2) = (pi/3) x 1e-5 T, the substitution drops the factor 1/2 of the line above; (mu0 I/(2r))(1/2) = (pi/6) x 1e-5 T = 5.24e-6 T, so the result is right) **[0.5]**
+    - B_net = B_1 - B_2 = ((pi/2) x 1e-5 - (pi/6) x 1e-5) T ~ 1.0e-5 T (rounded in the scheme, not a slip; exact: (pi/3) x 1e-5 T = 1.047e-5 T) **[0.5]**
+    - Direction of the net magnetic field is into the page, since B_1 > B_2. **[0.5]**
+- **Board 2023 · 55/5/3 · Q23A [2]: (a) Two identical circular loops P and Q, each of radius R carrying current I are kept in perpendicular planes such that they have a common centre O as shown in the figure. Find the magnitude and direction of the net magnetic field at point O. *(figure in the paper: ask the instructor)***
+    - B_1 = mu0 I/(2R) **[0.5]**
+    - B_2 = mu0 I/(2R) **[0.5]**
+    - B = sqrt(B_1^2 + B_2^2) **[0.5]**
+    - B = sqrt(2 (mu0 I/(2R))^2); B = sqrt(2) mu0 I/(2R) (Note: Since direction of current is shown clockwise as well as anti-clock wise in the vertical loop. So no marks is assigned for direction of magnetic field.) **[0.5]**
+- **Board 2023 · 55/B · Q6 (VI paper) [1]: Two identical coils carrying equal currents are held concentric with their planes perpendicular to each other. The ratio of the magnitude of magnetic field at the centre of one coil to that of the resultant magnetic field at the centre is : — A) 1/sqrt(2) | B) sqrt(2) | C) 1/2 | D) 2**
+    - (A) **[1]**
+- **Board 2023 · 55/B · Q32A(ii-d1) (VI paper) [1.5]: (ii) A closely wound circular coil of radius 6.28 cm, having 50 turns carries a steady current of 4 A. Find the magnetic field at the centre of the coil. How will the magnitude of the magnetic field be affected if the radius of the coil is halved keeping other factors same ?**
+    - (ii) Magnetic field at the centre of the current carrying coil B = N mu0 I/(2a) **[0.5]**
+    - a = 6.28 cm N = 50 I = 4A; B = 50 x 4 pi x 1e-7 x 4/(2 x 6.28e-2) **[0.5]**
+    - = 4e-3 T *[note: sic; 50 x 4 pi x 1e-7 x 4/(2 x 6.28e-2) = 2.0e-3 T]* **[0.5]**
+- **Board 2023 · 55/B · Q32A(ii-d2) (VI paper) [0.5]: (ii) A closely wound circular coil of radius 6.28 cm, having 50 turns carries a steady current of 4 A. Find the magnetic field at the centre of the coil. How will the magnitude of the magnetic field be affected if the radius of the coil is halved keeping other factors same ?**
+    - When radius of the coil is halved i.e. a/2 then magnetic field becomes two times. B = 8e-3 T *[note: sic; 2 x 2.0e-3 T = 4.0e-3 T]* **[0.5]**
+
+## 11. Biot-Savart applications (§4.5)
+
+- 2026-5521-Q28: reserved for mocks: don't use
+- 2025-5511-Q23: reserved for mocks: don't use
+- **Board 2024 · 55/B · Q3 (VI paper) [1]: The magnetic field due to a current carrying circular coil at a point far off on its axis at a distance 'r' from the centre of the coil is proportional to : — A) 1/r | B) 1/r^2 | C) 1/r^(3/2) | D) 1/r^3**
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/2 · Q27 [3]: Two circular coils of radius R each and having equal number of turns N, carry equal currents I in the same direction. They are placed coaxially at a distance 2*sqrt(3) R. Find the magnitude and direction of the net magnetic field produced at the midpoint of the line joining their centres.**
+    - figure *[note: no mark of its own; hand-drawn, scanned, printed on p22]*: two coaxial circular coils of radius R each, 2*sqrt(3)R apart, midpoint P on the common axis, current I in each coil in the same sense; Magnetic field due to a circular coil having N number of turns at point on the axis of the coil B = N*mu0*I*R^2/(2(a^2 + R^2)^(3/2)) **[0.5]**
+    - Net field at mid point = B_1 + B_2 = N*mu0*I*R^2/(a^2 + R^2)^(3/2) **[0.5]**
+    - (As a = sqrt(3)R) Net magnetic field B = N*mu0*I*R^2/(3R^2 + R^2)^(3/2) **[0.5]**
+    - B = N*mu0*I/(8R) **[0.5]**
+    - Direction of the net field will be towards left or right along the axis depending on direction of current in the two loops. **[1]**
+- **Board 2023 · 55/3/1 · Q32B(i) [3]: (b) (i) Derive an expression for magnetic field on the axis of a current carrying circular loop.** (also in 2 other sets)
+    - diagram (i): circular loop of radius R, centre O, current I; point P on the axis (X) at distance x; element dl and r from dl to P; dB at P with components dB_x along X and dB_perp, angle theta **[0.5]**
+    - dB = (mu0/(4*pi)) I |dl x r|/r^3 **[0.5]**
+    - = mu0 i dl sin 90 deg/(4*pi (x^2 + R^2)); dB_perp cancels out. **[0.5]**
+    - Net B = integral dB_x = integral dB cos theta = (mu0/(4*pi)) integral (i dl/(x^2 + R^2)) x (R/(x^2 + R^2)^(1/2)) = (mu0 i R/(4*pi (x^2 + R^2)^(3/2))) integral dl **[0.5]**
+    - = (mu0 i R/(4*pi (x^2 + R^2)^(3/2))) (2*pi*R) **[0.5]**
+    - vec(B) = B_x i^ = mu0 I R^2/(2(x^2 + R^2)^(3/2)) i^ **[0.5]**
+- **Board 2023 · 55/4/1 · Q26 [3]: Two circular loops A and B, each of radius 3 m, are placed coaxially at a distance of 4 m. They carry currents of 3 A and 2 A in opposite directions respectively. Find the net magnetic field at the centre of loop A.**
+    - B_1 = mu0 I/(2r); B_1 = (4 pi x 1e-7 x 3)/(2 x 3) = 2 pi x 1e-7 T = 6.28e-7 T **[1]**
+    - B_2 = mu0 I R^2/(2(R^2 + x^2)^(3/2)) = (2 pi x 1e-7 x 2 x 9)/(3^2 + 4^2)^(3/2), opposite to B_1; B_2 = (36 pi x 1e-7/125) T = 0.9e-7 T (rounded in the scheme, not a slip; exact: 9.05e-8 T) **[1]**
+    - B_net = B_1 - B_2 = 6.28e-7 - 0.9e-7; B_net = 5.38e-7 T **[1]**
+
+## 12. Field of long straight wires (§4.6)
+
+- 2026-5521-Q05: reserved for mocks: don't use
+- 2026-5523-Q05: reserved for mocks: don't use
+- 2026-5541-Q23A-i: reserved for mocks: don't use
+- 2026-5551-Q03: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q3 [1]: Two infinitely long straight conductors lie along x-axis and y-axis in the plane of the page. If they carry current I each along +x-axis and +y-axis respectively, the net magnetic field at a point with position vector vec(r) = (3 i^ + 4 j^) m will be : — A) mu0*I/(6*pi) k^ | B) -mu0*I/(12*pi) k^ | C) -mu0*I/(24*pi) k^ | D) mu0*I/(48*pi) k^** (also in 2 other sets)
+    - (C) (inferred: wire on x-axis: mu0*I/(2*pi*4) along +k^; wire on y-axis: mu0*I/(2*pi*3) along -k^; net = (mu0*I/(2*pi))*(1/4 - 1/3) k^ = -mu0*I/(24*pi) k^) **[1]**
+- **Board 2026 · 55/B · Q23(a) (VI paper) [2]: (a) A straight vertical wire carries a current of 3 A upward along +z axis. Calculate the magnitude and direction of the magnetic field at a point 15 cm away from the wire on +x-axis. Name the rule used to find the direction of magnetic field.**
+    - B = (mu0/(4*pi))*(2I/r) **[0.5]**
+    - = (1e-7)(2)(3)/(15e-2) = 4e-6 T **[0.5]**
+    - direction: along Y-axis or j^ **[0.5]**
+    - rule: right hand thumb rule or Maxwell screw rule **[0.5]**
+- 2025-5513-Q23-a: reserved for mocks: don't use
+- 2025-5521-Q23B: reserved for mocks: don't use
+- 2025-5541-Q12: reserved for mocks: don't use
+- 2025-5541-Q23-b: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q32A(A-i) (VI paper) [1]: (a) (A) When a current passes through a conductor it produces a magnetic field. (i) State the right-hand thumb rule that gives the direction of the magnetic field.**
+    - right hand thumb rule: when we hold a conductor in right hand in such a way that a thumb stretches in the direction of flow of current than the curled fingers shows the direction of magnetic field **[1]**
+- **Board 2025 · 55/B · Q32A(A-ii) (VI paper) [1]: (a) (A) When a current passes through a conductor it produces a magnetic field. ... (ii) How does the magnetic field vary with the distance from the conductor ?**
+    - magnetic field due to straight conductor at a distance r is given by: since B proportional to 1/r, as r increases, B decreases **[1]**
+- **Board 2025 · 55/B · Q32A(A-iii) (VI paper) [1]: (a) (A) When a current passes through a conductor it produces a magnetic field. ... (iii) Name the factors (other than the distance) which affect the magnitude of the magnetic field.**
+    - first of any two factors: (cell 1/2 + 1/2; any two factors) B depends on current, nature of medium and angle theta between current element and displacement r **[0.5]**
+    - second of any two factors: (cell 1/2 + 1/2; any two factors) B depends on current, nature of medium and angle theta between current element and displacement r **[0.5]**
+- **Compartment 2025 · 55/B/S · Q29(i) (VI paper) [1]: (i) The magnitude of the magnetic field at a point on wire Y due to current I_1 in the wire X is : — A) mu0*I_1/r | B) mu0*I_1/(2*r) | C) mu0*I_1/(4*pi*r) | D) mu0*I_1/(2*pi*r)**
+    - (D) **[1]**
+- **Compartment 2025 · 55/B/S · Q29A(iv) (VI paper) [1]: (iv) (a) The net magnetic field will be zero at a point between the two wires X and Y when the distance (d) of the point from wire X is : — A) I_1*r/(I_1 + I_2), I_1 and I_2 flow in the same direction. | B) I_1*r/(I_1 + I_2), I_1 and I_2 flow in the opposite direction. | C) I_1*r/(I_1 - I_2), I_1 and I_2 flow in the same direction. | D) I_1*r/(I_1 - I_2), I_1 and I_2 flow in the opposite direction.**
+    - (A) **[1]**
+- **Compartment 2025 · 55/B/S · Q29B(iv) (VI paper) [1]: (iv) (b) Suppose wires X and Y are arranged perpendicular to each other, in horizontal plane, with their centres coinciding (without touching). Wire X carries current I from west to east and wire Y carries current I from south to north. Then the net magnetic field at a point equidistant (distance r) from both the wires is : — A) mu0*I/(2*r) | B) mu0*I/(pi*r) | C) zero | D) mu0*I/(2*pi*r)**
+    - (C) **[1]**
+- **Board 2024 · 55/4/1 · Q5 [1]: A straight wire is kept horizontally along east-west direction. If a steady current flows in wire from east to west, the magnetic field at a point above the wire will point towards — A) East | B) West | C) North | D) South**
+    - (C) **[1]**
+- **Board 2024 · 55/4/2 · Q25 [3]: Two long insulated straight wires carrying currents of 3 A and 5 A are arranged in XY plane as shown in figure. Find the magnitude and direction of the net magnetic fields at points P_1(2m, 2m) and P_2(-1m, 1m). *(figure in the paper: ask the instructor)***
+    - Net magnetic field at point P_1: B = B_y(wire) - B_x(wire) **[0.5]**
+    - = mu0*I_1/(2*pi*r) - mu0*I_2/(2*pi*r) = (mu0/(2*pi x 2))*(5 - 3); B = 2e-7 T **[0.5]**
+    - The direction of net magnetic field is along -ve z-axis. **[0.5]**
+    - Net magnetic field at point P_2: B = B_y(wire) + B_x(wire) **[0.5]**
+    - = mu0*I_1/(2*pi*r) + mu0*I_2/(2*pi*r) = (4mu0/(2*pi x 1))*(5 + 3) (sic; (mu0/(2*pi x 1))*(5 + 3) = 4mu0/pi) = 4mu0/pi = 16e-7 T **[0.5]**
+    - The direction of net magnetic field is along +ve z-axis. **[0.5]**
+- **Board 2024 · 55/5/1 · Q24B(ii) [2]: (b) (ii) Two long straight parallel wires separated by 20 cm, carry 5 A and 10 A current respectively, in the same direction. Find the magnitude and direction of the net magnetic field at a point midway between them.** (also in 2 other sets)
+    - (ii) figure *[note: no mark of its own]*: two parallel wires, 5 A (upper) and 10 A (lower), both currents to the right, P midway; B = mu0*I/(2*pi*r) **[0.5]**
+    - net magnetic field B = B_2 - B_1; B = (mu0 x 1e2/(20*pi)) [10 - 5]; B = 4*pi*1e-7 x 1e2 x 5/(20*pi) **[0.5]**
+    - B = 1e-5 T **[0.5]**
+    - along the direction of magnetic field produced by the conductor carrying current 10 A **[0.5]**
+- **Board 2023 · 55/4/2 · Q29(a) [2]: Two infinitely long parallel conductors A and B, separated by 2 cm, carry 6 A and 2 A currents in opposite directions respectively. Find : (a) the net magnetic field at a point midway between A and B.**
+    - (a) B_1 = mu0 I_1/(2 pi r) = (2e-7 x 6)/(1e-2) = 1.2e-4 T into the page **[0.5]**
+    - B_2 = mu0 I_2/(2 pi r) = (2e-7 x 2)/(1e-2) = 0.4e-4 T into the page **[0.5]**
+    - Since B_1 and B_2 are in same direction, B_net = B_1 + B_2 = 1.2e-4 T + 0.4e-4 T = 1.6e-4 T into the page *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - Since B_1 and B_2 are in same direction, B_net = B_1 + B_2 = 1.2e-4 T + 0.4e-4 T = 1.6e-4 T into the page *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2023 · 55/5/3 · Q2 [1]: Two horizontal thin long parallel wires, separated by a distance r carry current I each in the opposite directions. The net magnetic field at a point midway between them, will be — A) zero | B) (mu0*I/(2*pi*r)) vertically downward | C) (2*mu0*I/r) vertically upward | D) (mu0*I/(pi*r)) vertically downward**
+    - No option is correct. [Award one mark to each student] **[1]**
+- **Board 2023 · 55/B · Q32B(ii) (VI paper) [2]: (ii) A long straight wire kept horizontally carries a current of 4 A from west to east direction. Find the direction and magnitude of magnetic field vec(B) at a point 20 cm below the wire.**
+    - (ii) Magnetic field at a point at distance 'a' from the wire B = mu0 I/(2 pi a); I = 4 A a = 0.2 m **[0.5]**
+    - B = 4 pi x 1e-7 x 4/(2 x pi x 20e-2) **[0.5]**
+    - = 4e-6 T **[0.5]**
+    - Direction of the magnetic field at a point below the wire is from South to North. **[0.5]**
+- **Compartment 2023 · 55/B · Q32B(ii) (VI paper) [2]: (ii) A long horizontal conductor carries a current of 30 A, in east to west direction. What are the magnitude and direction of the magnetic field due to the current 1.0 m below the conductor ?**
+    - (ii) B = 2 mu0 I/(4 pi r) **[0.5]**
+    - B = 2e-7 x 30/1 = 0.6e-5 T **[0.5]**
+    - Magnetic field is directed towards SOUTH **[1]**
+
+## 13. Ampere's law applications (§4.6)
+
+- 2026-5511-Q03: reserved for mocks: don't use
+- **SQP 2024-25 · Q3 [1]: A long straight wire of circular cross section of radius 'a' carries a steady current I. The current is uniformly distributed across its cross section. The ratio of magnitudes of the magnetic field at a point a/2 above the surface of wire to that of a point a/2 below its surface is — A) 4:1 | B) 1:1 | C) 4:3 | D) 3:4**
+    - (C) **[1]**
+- 2025-5552-Q27-a: reserved for mocks: don't use
+- 2025-5552-Q27-b: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q32B(i-I) [1]: (b) (i) (I) Write Ampere's circuital law in mathematical form and explain the terms used.** (also in 2 other sets)
+    - (i) (I) closed integral vec(B).vec(dl) = mu0*I_e **[0.5]**
+    - I_e = total current through the surface; B = magnetic field; dl = length of small element **[0.5]**
+- **SQP 2023-24 · Q26 [3]: The given figure shows a long straight wire of a circular cross-section (radius a) carrying steady current I. The current I is uniformly distributed across this cross-section. Calculate the magnetic field in the region r < a and r > a. *(figure in the paper: ask the instructor)***
+    - (a) Consider the case r > a. The Amperian loop, labelled 2, is a circle concentric with the cross-section. For this loop, L = 2*pi*r. Using Ampere circuital Law, B(2*pi*r) = mu0*I, B = mu0*I/(2*pi*r), B proportional to 1/r (r > a) **[1.5]**
+    - (b) Consider the case r < a. The Amperian loop is a circle labelled 1; L = 2*pi*r; the current enclosed I_e = I(pi*r^2/(pi*a^2)) = I*r^2/a^2; using Ampere's law, B(2*pi*r) = mu0*I*r^2/a^2; B = (mu0*I/(2*pi*a^2))*r, B proportional to r (r < a) **[1.5]**
+- **Board 2024 · 55/5/1 · Q24B(i) [1]: (b) (i) State and explain Ampere's circuital law.** (also in 2 other sets)
+    - (b) (i) line integral of magnetic field over a closed loop in vacuum is equal to mu0 times the total current passing through the loop **[1]**
+- **Board 2023 · 55/2/1 · Q6 [1]: A long straight wire of radius 'a' carries a steady current 'I'. The current is uniformly distributed across its area of cross-section. The ratio of magnitude of magnetic field vec(B_1) at a/2 and vec(B_2) at distance 2a is — A) 1/2 | B) 1 | C) 2 | D) 4** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q4 [1]: Which of the following graphs correctly represents the variation of the magnitude of the magnetic field outside a straight infinite current carrying wire of radius 'a', as a function of distance 'r' from the centre of the wire ? — A) straight line falling from the top of a dashed vertical line at r = a | B) straight line falling from a point on the B axis | C) curve falling from the top of a dashed vertical line at r = a, concave upward, levelling off | D) curve falling from a point on the B axis, concave upward, levelling off *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2023 · 55/C/3 · Q2 [1]: The current I flowing through a conductor of radius r is uniformly distributed across its cross-section. Which of the following graphs represents the variation of magnitude of magnetic field vec(B) with distance x from the axis of the conductor ? — A) straight line rising from the origin to a peak at x = r, then a curve falling, concave upward | B) curve falling from a positive intercept on the B axis to zero at x = r, then a curve rising, concave downward | C) straight line falling from a positive intercept on the B axis to zero at x = r, then a straight line rising | D) curve rising from the origin, concave upward, to a peak at x = r, then a curve falling *(figure in the paper: ask the instructor)***
+    - (A) **[1]**
+
+## 14. Field of a solenoid (§4.7)
+
+- **Compartment 2026 · 55/7/1 · Q26(a) [2]: (a) Derive the expression for the magnetic field (near its centre) due to an air-filled long solenoid carrying a current I and having n number of turns per unit length.**
+    - (a) figure: long solenoid with a rectangular Amperian loop abcd, side ab = h inside along the axis, side cd outside **[0.5]**
+    - closed integral vec(B).d(vec(l)) = B*h: the field is along ab inside, zero outside along cd, and perpendicular to bc and da **[0.5]**
+    - current enclosed = n*h*I; Ampere's law: B*h = mu0*n*h*I **[0.5]**
+    - B = mu0*n*I **[0.5]**
+- 2025-5542-Q23-b-i: reserved for mocks: don't use
+- 2025-5542-Q23-b-ii: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q32B(i-II) [1]: (b) (i) (II) As the current carrying solenoid is made longer, the magnetic field produced outside it approaches zero. Why ?** (also in 2 other sets)
+    - (II) as length of solenoid increases, it appears like a long cylindrical metal sheet, so field outside approaches zero **[1]**
+- **Board 2024 · 55/B · Q4 (VI paper) [1]: The magnetic field B within the solenoid of length L having N turns and carrying current I will be : — A) mu0*N*I*L | B) mu0*N*I/L | C) mu0*N*I/(4*pi*L) | D) mu0*N*I**
+    - (B) **[1]**
+- **Board 2023 · 55/2/1 · Q34B [2]: (b) Briefly explain various ways to increase the strength of magnetic field produced by a given solenoid.** (also in 2 other sets)
+    - OR Ways to increase strength of magnetic field produced by a solenoid: By inserting soft iron core inside the solenoid. **[1]**
+    - By increasing current in the solenoid. **[1]**
+- **Compartment 2023 · 55/B · Q6 (VI paper) [1]: A long solenoid of length L and number of turns N carrying a current I produces a magnetic field B along its axis. If the current in the solenoid is doubled and its number of turns halved, the magnetic field along its axis will be : — A) 2B | B) 4B | C) B/2 | D) B**
+    - (D) **[1]**
+- **Compartment 2023 · 55/C/2 · Q17 [1]: Assertion (A) : The magnetic field produced by a current carrying solenoid is independent of its length and cross-sectional area. Reason (R) : The magnetic field inside the solenoid is uniform.**
+    - (B) **[1]**
+
+## 15. Force between parallel currents (§4.8)
+
+- **SQP 2025-26 · Q20A [2]: Write an expression for the magnetic force per unit length between two parallel thin current carrying wires. Hence define one ampere.**
+    - F/L = mu0*I_1*I_2/(2*pi*r) (I_1, I_2 the currents in the two wires) **[1]**
+    - one ampere: the current in each of two parallel conductors a unit distance apart such that one exerts a force of 2e-7 N on a unit length of the other **[1]**
+- 2026-5521-Q25B: reserved for mocks: don't use
+- 2026-5541-Q23A-ii: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/3 · Q26(ii) [2]: The figure shows rectangular loop MNOP of wire of size 5 cm x 10 cm carrying a steady current of 1.0 A. A straight long wire carrying 2.0 A current is kept near the loop. If the loop and the wire are coplanar, find : ... (ii) the magnitude and direction of the net force on the loop. *(figure in the paper: ask the instructor)***
+    - (ii) F = mu0*I_1*I_2*l/(2*pi*r) on each side parallel to the wire (l = 10 cm; PM at r_1 = 1 cm, NO at r_2 = 6 cm); the forces on MN and OP cancel **[0.5]**
+    - F_net = (mu0*I_1*I_2*l/(2*pi))*(1/r_1 - 1/r_2) = (4*pi*1e-7 x 2 x 1 x 10e-2/(2*pi))*(1/1e-2 - 1/6e-2) **[0.5]**
+    - F_net = 4e-6 - 6.67e-7 = 3.33e-6 N **[0.5]**
+    - net force on the loop is towards the long straight wire (PM, current parallel to the wire's, is attracted; NO, current opposite, is repelled less) **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q32B(i) (VI paper) [3]: (b) (i) Derive an expression for the magnitude of the force between two long straight parallel current-carrying wires. Hence define one Ampere.**
+    - (b)(i) two long straight parallel wires 1 and 2 carrying currents I_1 and I_2, d apart: the field set up by I_1 at the second wire is B_1 = mu0*I_1/(2*pi*d) ...(1) **[0.5]**
+    - the magnetic force on a length l of the second wire is F_2 = I_2*l*B_1*sin 90 deg ...(2); from (1) and (2), F_2 = mu0*I_1*I_2*l/(2*pi*d), towards the first wire for currents in the same direction; F_2/l = mu0*I_1*I_2/(2*pi*d) ...(3) **[0.5]**
+    - the field set up by I_2 at the first wire is B_2 = mu0*I_2/(2*pi*d) ...(4) **[0.5]**
+    - the force on a length l of the first wire is F_1 = I_1*l*B_2*sin 90 deg ...(5); from (4) and (5), F_1 = mu0*I_1*I_2*l/(2*pi*d), towards the second wire; the force per unit length F/l = mu0*I_1*I_2/(2*pi*d) ...(6) **[0.5]**
+    - definition of 1 A: with I_1 = I_2 = 1 A and d = 1 m in vacuum, F/l = mu0 x 1 x 1/(2*pi x 1) = 2e-7 N/m; one ampere is that steady current which, flowing in each of two infinitely long straight parallel conductors placed 1 m apart in vacuum, makes each experience a force of 2e-7 N per metre of length **[1]**
+- 2025-5521-Q32A-i-d2: reserved for mocks: don't use
+- 2025-5543-Q23-b: reserved for mocks: don't use
+- 2025-5561-Q23-ii: reserved for mocks: don't use
+- **Compartment 2025 · 55/B/S · Q29(ii) (VI paper) [1]: (ii) If the current in the two wires X and Y flows from west to east direction, the force acting on per unit length of wire Y will be : — A) mu0*I_1*I_2/(2*r), pointing vertically downward. | B) mu0*I_1*I_2/(2*pi*r), pointing vertically downward. | C) mu0*I_1*I_2/(2*r), pointing vertically upward. | D) mu0*I_1*I_2/(2*pi*r), pointing vertically upward.**
+    - (B) **[1]**
+- **Compartment 2025 · 55/S/1 · Q11 [1]: Two parallel beams of protons moving in the same direction will : — A) attract each other | B) repel each other | C) be deflected normal to the plane containing the two beams | D) not interact with each other**
+    - (A) **[1]**
+- **Compartment 2025 · 55/S/2 · Q11 [1]: Consider two long, straight, parallel conductors A and B separated by a distance d. They carry steady current I in the same direction. The force acting on unit length of conductor B due to conductor A is : — A) (mu0/(2*pi))*(I^2/d) and is attractive | B) (mu0/(2*pi))*(I^2/d) and is repulsive | C) (mu0/(4*pi))*(I^2/d) and is attractive | D) (mu0/(4*pi))*(I^2/d) and is repulsive**
+    - (A) (inferred: B_A = mu0*I/(2*pi*d) at B; force per unit length f = B_A*I = (mu0/(2*pi))*(I^2/d); currents in the same direction attract) **[1]**
+- **Compartment 2025 · 55/S/3 · Q11 [1]: Two long, straight, parallel conductors carry the same current and attract each other with a force F per unit length. If the current is doubled in each conductor and their separation is made half, the force per unit length becomes : — A) F/2 | B) 2F | C) 4F | D) 8F**
+    - (D) (inferred: f = mu0*I_1*I_2/(2*pi*d) = mu0*I^2/(2*pi*d), proportional to I^2/d; f_new/F = 2^2/(1/2) = 8, so 8F) **[1]**
+- **SQP 2023-24 · Q28B [3]: Two long straight parallel current carrying conductors are kept 'a' distant apart in air. The direction of current in both the conductors is same. Find the magnitude of force per unit length and direction of the force between them. Hence define one ampere.**
+    - The magnetic induction B_1 set up by the current I_1 flowing in first conductor at a point somewhere in the middle of second conductor is B_1 = mu0*I_1/(2*pi*a) ...(1) **[0.5]**
+    - figure: conductors 1 and 2, a apart in AIR/V, I_1 and I_2 both upward; B_2 out of the page at 1, B_1 into the page at 2; F_1 on 1 points towards 2, F_2 on 2 points towards 1. The magnetic force acting on the portion P_2Q_2 of length l_2 of second conductor is F_2 = I_2*l_2*B_1*sin 90 deg ...(2); from equation (1) and (2), F_2 = mu0*I_1*I_2*l_2/(2*pi*a), towards first conductor; F_2/l_2 = mu0*I_1*I_2/(2*pi*a) ...(3) **[0.5]**
+    - The magnetic induction B_2 set up by the current I_2 flowing in second conductor at a point somewhere in the middle of first conductor is B_2 = mu0*I_2/(2*pi*a) ...(4) **[0.5]**
+    - The magnetic force acting on the portion P_1Q_1 of length l_1 of first conductor is F_1 = I_1*l_1*B_2*sin 90 deg ...(5); from equation (3) and (5) *[note: sic; B_2 is equation (4)]* F_1 = mu0*I_1*I_2*l_1/(2*pi*a), towards second conductor; F_1/l_1 = mu0*I_1*I_2/(2*pi*a) ...(6) **[0.5]**
+    - The standard definition of 1A: if I_1 = I_2 = 1A, l_1 = l_2 = 1m, a = 1m in V/A then F_1/l_1 = F_2/l_2 = mu0 x 1 x 1/(2*pi x 1) = 2e-7 N/m; therefore one ampere is that electric current which when flows in each one of the two infinitely long straight parallel conductors placed 1m apart in vacuum causes each one of them to experience a force of 2e-7 N/m **[1]**
+- **Board 2024 · 55/1/1 · Q15 [1]: Assertion (A) : Two long parallel wires, freely suspended and connected in series to a battery, move apart. Reason (R) : Two wires carrying current in opposite directions repel each other.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/2/1 · Q25A(d1) [0.5]: (a) Two long, straight, parallel conductors carry steady currents in opposite directions. Explain the nature of the force of interaction between them.** (also in 2 other sets)
+    - nature of force is repulsive **[0.5]**
+- **Board 2024 · 55/2/1 · Q25A(d2) [2.5]: (a) ... Obtain an expression for the magnitude of the force between the two conductors. Hence define one ampere.** (also in 2 other sets)
+    - figure: conductors a and b of length L at separation d, currents I_a and I_b in opposite directions; vec(B) at b directed downwards and vec(F_ba) on b directed away from a **[0.5]**
+    - magnetic field due to current I_a at all points of conductor b: B_ab = mu_0*I_a/(2*pi*d) directed downwards **[0.5]**
+    - force experienced by conductor b on its segment of length l: F_ab = I_b*l*B_ab = (mu_0*I_a*I_b/(2*pi*d))*l directed towards left; similarly force experienced by conductor a on its segment of length l: F_ba = (mu_0*I_a*I_b/(2*pi*d))*l directed towards right **[0.5]**
+    - one ampere is that steady current which when maintained in each of two very long straight parallel conductors of negligible cross-section, placed one metre apart in vacuum produces a force of 2e-7 N/m on each conductor **[1]**
+- **Board 2024 · 55/3/1 · Q23(d1) [0.5]: Two long straight parallel conductors carrying currents, exert a force on each other. Why ?**
+    - one conductor experiences a force due to magnetic field of the other conductor **[0.5]**
+- **Board 2024 · 55/3/1 · Q23(d2) [2]: ... Derive an expression for the force per unit length between two long straight parallel conductors carrying currents in opposite directions.**
+    - figure: conductors a and b, each of length L, at separation d; current I_a in a and I_b in b in opposite directions; at b, vec(B) directed downwards and vec(F_ba) directed away from a **[0.5]**
+    - magnetic field produced by conductor 'a' at all points along the length of conductor 'b': B_a = mu0*I_a/(2*pi*d) **[0.5]**
+    - force on conductor 'b' due to this magnetic field: F_ba = I_b*L*B_a; F_ba = mu0*I_a*I_b*L/(2*pi*d) **[0.5]**
+    - f_ba = F_ba/L = mu0*I_a*I_b/(2*pi*d) directed away from a **[0.5]**
+- **Board 2024 · 55/3/1 · Q23(d3) [0.5]: ... Explain the nature of the force between these conductors.**
+    - f_ab = F_ab/L = mu0*I_a*I_b/(2*pi*d) directed away from b; repulsive, the forces acting on them are away from each other **[0.5]**
+- **Board 2024 · 55/3/2 · Q4 [1]: Two thin long parallel wires separated by a distance 'a' carry current 'I' in opposite directions. The wires will : — A) Repel each other with a force mu0*I^2/(2*pi*a^2), per unit length. | B) Attract each other with a force mu0*I^2/(2*pi*a^2), per unit length. | C) Attract each other with a force mu0*I^2/(2*pi*a), per unit length. | D) Repel each other with a force mu0*I^2/(2*pi*a), per unit length.**
+    - (D) **[1]**
+- **Board 2024 · 55/4/3 · Q5 [1]: Two long straight parallel conductors A and B, kept at a distance r, carry current I in opposite directions. A third identical conductor C, kept at a distance (r/3) from A carry current I_1 in the same direction as in A. The net magnetic force on unit length of C is — A) 3*mu0*I*I_1/(2*pi*r), towards A | B) 3*mu0*I*I_1/(2*pi*r), towards B | C) 3*mu0*I*I_1/(4*pi*r), towards A | D) 3*mu0*I*I_1/(4*pi*r), towards B**
+    - No option is correct, award 1 mark. **[1]**
+- **Board 2024 · 55/B · Q15 (VI paper) [1]: Assertion (A) : When current is passed through a spring, two adjacent turns move towards each other. Reason (R) : There is a force between any two adjacent turns of a current carrying spring.**
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q23(d1) (VI paper) [2]: Two parallel straight wires of lengths 15 m and 20 m carrying currents 6.0 A and 8.0 A respectively in opposite directions, are 10 cm apart. Calculate the force on a 10 cm long section of the second wire near its centre.**
+    - F/l = mu0*I_1*I_2/(2*pi*d) **[1]**
+    - = (4*pi x 1e-7 x 6 x 8)/(2*pi x 10 x 1e-2) = 96e-6 N/m **[0.5]**
+    - Force on 10 cm long section of II wire: F = 96e-6 x 10 x 1e-2 = 96e-7 N **[0.5]**
+- **Board 2024 · 55/B · Q23(d2) (VI paper) [1]: ... Also mention the nature of the force between these wires.**
+    - Nature of force is repulsive. **[1]**
+- **Compartment 2024 · 55/B/S · Q5 (VI paper) [1]: Two parallel straight wires carrying currents I_1 and I_2 are separated by a distance x. The current in the first wire is increased from I_1 to 2I_1 and their separation is reduced to x/2. The value of force between the wires will : — A) become four times | B) become two times | C) becomes one-fourth | D) remain the same**
+    - (A) **[1]**
+- **Compartment 2024 · 55/S/1 · Q32A(ii) [2]: (a) (ii) A long, straight horizontal wire X'X is held stationary and carries a current of 3.0 A. A square loop MNPS of side 10 cm, carrying a current of 1.0 A is kept near the wire X'X as shown in the figure. Find the magnitude and direction of the net magnetic force acting on the loop due to the wire. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) F = mu0*I_1*I_2*l/(2*pi*r); force on arm MN of the loop F_1 = 4*pi x 1e-7 x 3 x 1 x 10e-2/(2*pi x 20e-2); F_1 = 3e-7 N; Force is directed away from the wire **[0.5]**
+    - Force on arm SP of the loop F_2 = 4*pi x 1e-7 x 3 x 1 x 10e-2/(2*pi x 30e-2); F_2 = 2e-7 N; Force is directed towards the wire **[0.5]**
+    - Net force on the loop F = F_1 - F_2 = 1e-7 N **[0.5]**
+    - Net force on the loop is away from the wire. **[0.5]**
+- **Board 2023 · 55/1/1 · Q32B(ii) [1.5]: (ii) Two long parallel straight wires A and B are 2.5 cm apart in air. They carry 5.0 A and 2.5 A currents respectively in opposite directions. Calculate the magnitude of the force exerted by wire A on a 10 cm length of wire B.** (also in 2 other sets)
+    - ii) diagram: wires A (5 A, upwards) and B (2.5 A, downwards) 2.5 cm apart, 10 cm length of B marked; F = (mu0/(4*pi)) (2 I_1 I_2/d) l **[0.5]**
+    - = (1e-7 x 2 x 5 x 2.5/(2.5e-2)) x 10 x 1e-2 N **[0.5]**
+    - = 1e-5 N **[0.5]**
+- **Board 2023 · 55/2/1 · Q5 [1]: Beams of electrons and protons move parallel to each other in the same direction. They — A) attract each other. | B) repel each other. | C) neither attract nor repel. | D) force of attraction or repulsion depends upon speed of beams.** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/3/3 · Q3 [1]: Two thin long parallel wires A and B are separated by a distance r and carry current I each in the same direction. The force per unit length exerted by A on wire B is : — A) mu0 I/(2r), attractive | B) mu0 I^2/(2 pi r), repulsive | C) mu0 I^2/(2 pi r), attractive | D) mu0 I/(2 pi r), repulsive**
+    - (C) **[1]**
+- **Board 2023 · 55/4/2 · Q29(b) [1]: Two infinitely long parallel conductors A and B, separated by 2 cm, carry 6 A and 2 A currents in opposite directions respectively. Find : ... (b) the force acting per unit length on B.**
+    - (b) Magnitude of magnetic force per unit length F/l = (mu0/(2 pi)) I_1 I_2/r **[0.5]**
+    - = (2e-7 x 6 x 2)/(2e-2) = 1.2e-4 N/m **[0.5]**
+- **Board 2023 · 55/5/1 · Q2 [1]: Two long parallel wires kept 2 m apart carry 3A current each, in the same direction. The force per unit length on one wire due to the other is — A) 4.5e-5 N m^-1, attractive | B) 4.5e-7 N/m, repulsive | C) 9e-7 N/m, repulsive | D) 9e-5 N/m, attractive** (also in 1 other set)
+    - No option is correct. [Award one mark to each student] **[1]**
+- **Board 2023 · 55/B · Q32A(i-d1) (VI paper) [2.5]: (a) (i) Two long parallel straight conductors carrying current I_1 and I_2 are kept r distance apart in air. Obtain an expression for the force per unit length on one conductor due to the magnetic field produced by the other conductor. Hence, define one ampere. Under what condition will the force between the conductors be attractive in nature ?**
+    - (a) (i) Consider two long parallel conductors P and Q, distance r apart carrying currents I_1 and I_2 respectively. magnetic field of P at a point in the position of Q B_1 = mu0 I_1/(2 pi r) ____(i); Magnetic force on Q at length l F_QP = B_1 I_2 l = mu0 I_1 I_2 l/(2 pi r) ____(ii) **[0.5]**
+    - f_2 = F_QP/l = mu0 I_1 I_2/(2 pi r) ____(iii) **[0.5]**
+    - Similarly force per unit length of P due to magnetic field of Q f_1 = F_PQ/l = mu0 I_1 I_2/(2 pi r) ____(iv); From eq. (ii) and (iv) f_1 = f_2 = f = mu0 I_1 I_2/(2 pi r) ____(v) **[0.5]**
+    - Definition of one ampere: One ampere is the value of the steady current which when maintained in each of the two very long straight parallel conductors of negligible cross section, placed one meter apart in vaccum *[note: sic]*, would produce on each of these conductors a force equal to 2e-7 newton per meter of length. **[1]**
+- **Board 2023 · 55/B · Q32A(i-d2) (VI paper) [0.5]: (a) (i) Two long parallel straight conductors carrying current I_1 and I_2 are kept r distance apart in air. Obtain an expression for the force per unit length on one conductor due to the magnetic field produced by the other conductor. Hence, define one ampere. Under what condition will the force between the conductors be attractive in nature ?**
+    - The force between the two conductors will be attractive when they carry current in the same direction. **[0.5]**
+- **Compartment 2023 · 55/B · Q5 (VI paper) [1]: Two long straight parallel conductors carrying steady currents I_1 and I_2 in the same direction are separated by a distance d. The force exerted by one conductor on unit length of the other is : — A) mu0*I_1*I_2/(4*pi*d), attractive | B) mu0*I_1*I_2/(4*pi*d), repulsive | C) mu0*I_1*I_2/(2*pi*d), attractive | D) mu0*I_1*I_2/(2*pi*d), repulsive**
+    - (C) **[1]**
+- **SQP 2021-22 · Q39 [0]: Three infinitely long parallel straight current carrying wires A, B and C are kept at equal distance from each other as shown in the figure. The wire C experiences net force F. The net force on wire C, when the current in wire A is reversed will be — A) Zero | B) F/2 | C) F | D) 2F *(figure in the paper: ask the instructor)***
+    - (A) **[UNK]**
+
+## 16. Current loops as dipoles (§4.9)
+
+- **SQP 2026-27 · Q27B(I) [1]: (I) A small current loop behaves like a tiny magnet when placed in a magnetic field. Using this idea, explain what physical quantity determines the strength and orientation of such a magnetic dipole. Also state the SI unit of this quantity.**
+    - I. magnetic dipole moment **[0.5]**
+    - SI unit: ampere metre^2 (A m^2) or joule per tesla (J T^-1) (the second ½ of this pair sits between this line and (II)) **[0.5]**
+- 2026-5542-Q08: reserved for mocks: don't use
+- 2026-5551-Q32A-ii-I: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/3 · Q17 [2]: An electron is revolving around a proton in a circular orbit of radius r. Using classical physics, prove that the ratio of value of the angular momentum and the value of magnetic moment of electron revolving in the orbit is a constant.**
+    - the revolving electron is equivalent to a current I = e/T, with T = 2*pi*r/v: I = e*v/(2*pi*r) **[0.5]**
+    - magnetic moment mu = I*A = (e*v/(2*pi*r)) x pi*r^2 = e*v*r/2 **[0.5]**
+    - orbital angular momentum L = m_e*v*r **[0.5]**
+    - L/mu = m_e*v*r/(e*v*r/2) = 2*m_e/e, independent of r and v, hence a constant (= 2 x 9.1e-31/1.6e-19 = 1.14e-11 kg/C) **[0.5]**
+- 2025-5511-Q32A-ii: reserved for mocks: don't use
+- 2025-5512-Q23-a: reserved for mocks: don't use
+- 2025-5521-Q32B-i: reserved for mocks: don't use
+- 2025-5521-Q32B-ii: reserved for mocks: don't use
+- 2025-5551-Q05: reserved for mocks: don't use
+- 2025-5551-Q26-a: reserved for mocks: don't use
+- 2025-5551-Q26-b: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q23B(i) [1]: (b) (i) A rectangular loop of sides l and b carries a current I clockwise. Write the magnetic moment vec(m) of the loop and show its direction in a diagram.** (also in 2 other sets)
+    - (i) vec(m) = I*vec(A) **[0.5]**
+    - figure: loop ABCD drawn in perspective, current I from A up to B, B to C, C down to D, D to A; vec(m) drawn on the line from the centre through side CD, arrowhead pointing back towards the centre **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q28(a) [1.5]: A rectangular loop (4 cm x 5 cm) of wire carrying current of 0.25 A is placed in a magnetic field vec(B) = [(0.20 T) j^ + (0.50 T) k^] such that outward unit vector normal to the plane of the loop is (0.80 i^ - 0.60 j^). Calculate : (a) the magnetic moment vec(m) of the loop, and**
+    - (a) vec(m) = I*vec(A) = I*|vec(A)|*n^ **[0.5]**
+    - = 0.25 A x (4 x 5 x 1e-4 m^2)[0.8 i^ - 0.6 j^] **[0.5]**
+    - = 5e-4 (0.8 i^ - 0.6 j^) A m^2 **[0.5]**
+- **Compartment 2025 · 55/S/2 · Q28(a) [1.5]: A circular loop of wire of radius 7.0 cm carrying a current of 1.0 A is placed in a magnetic field vec(B) = (0.5 i^ + 0.4 k^) T such that the outward unit vector normal to the plane of the loop is [0.60 i^ + 0.80 j^]. Calculate : (a) the magnetic moment vec(m) of the loop, and**
+    - (a) vec(m) = I*vec(A) = I*|vec(A)|*n^ = I*pi*r^2*n^ **[0.5]**
+    - = 1.0 A x (22/7) x (7.0e-2 m)^2 [0.60 i^ + 0.80 j^] **[0.5]**
+    - = 1.54e-2 (0.60 i^ + 0.80 j^) A m^2 = (9.24e-3 i^ + 1.23e-2 j^) A m^2 **[0.5]**
+- **Compartment 2025 · 55/S/3 · Q28(a) [1.5]: A rectangular loop (1 cm x 5 cm) of wire carrying current of 0.4 A is placed in a magnetic field vec(B) = (0.03 i^ + 0.04 k^) T such that the outward unit vector normal to the plane of the loop is (0.60 i^ - 0.80 j^). Calculate : (a) the magnetic moment vec(m) of the loop, and**
+    - (a) vec(m) = I*vec(A) = I*|vec(A)|*n^ **[0.5]**
+    - = 0.4 A x (1 x 5 x 1e-4 m^2)[0.60 i^ - 0.80 j^] **[0.5]**
+    - = 2e-4 (0.60 i^ - 0.80 j^) A m^2 = (1.2e-4 i^ - 1.6e-4 j^) A m^2 **[0.5]**
+- **SQP 2023-24 · Q8 [1]: An electron with angular momentum L moving around the nucleus has a magnetic moment given by — A) eL/(2m) | B) eL/(3m) | C) eL/(4m) | D) eL/m**
+    - (A) **[1]**
+- **Board 2024 · 55/2/1 · Q3 [1]: A wire of length 4.4 m is bent round in the shape of a circular loop and carries a current of 1.0 A. The magnetic moment of the loop will be : — A) 0.7 Am^2 | B) 1.54 Am^2 | C) 2.10 Am^2 | D) 3.5 Am^2**
+    - (B) **[1]**
+- **Board 2024 · 55/2/1 · Q32A(ii) [2]: (a) (ii) In a hydrogen atom, the electron moves in an orbit of radius 2 Angstrom making 8e14 revolutions per second. Find the magnetic moment associated with the orbital motion of the electron.** (also in 2 other sets)
+    - (ii) magnetic moment m = I*A; I = e/T = e*v = 1.6e-19 x 8e14 *[note: v printed for the frequency]* **[0.5]**
+    - = 1.28e-4 A **[0.5]**
+    - M = 1.28e-4 x 3.14 x (2e-10)^2 **[0.5]**
+    - = 5.12*pi x 1e-24 Am^2 = 1.6e-23 Am^2 **[0.5]**
+- **Board 2024 · 55/3/3 · Q23(d1) [2.5]: An electron (charge -e, mass m) is revolving around a nucleus, in a hydrogen atom, in a circle of radius r. Derive an expression, in vector form, for the magnetic dipole moment, vec(mu_e) in terms of its orbital angular momentum vec(L).**
+    - electron revolve around the nucleus constitute a current: I = e/T **[0.5]**
+    - T = 2*pi*r/v; I = e*v/(2*pi*r) **[0.5]**
+    - magnetic moment, M = I.A; mu_l = e*v*pi*r^2/(2*pi*r) **[0.5]**
+    - mu_l = e*v*r/2; (L = m*v*r) **[0.5]**
+    - since electron has negative charge, mu_l is opposite in direction of an electron of angular momentum L: vec(mu_l) = -(e/(2m)) vec(L) **[0.5]**
+- **Board 2024 · 55/3/3 · Q23(d2) [0.5]: ... What is gyromagnetic ratio ?**
+    - gyromagnetic ratio - the ratio of magnetic moment to angular momentum is called gyromagnetic ratio; that is, mu_e/L = e/(2m) **[0.5]**
+- **Board 2024 · 55/4/1 · Q33B(ii) [2]: (b) (ii) An electron is revolving around a proton in an orbit of radius r with a speed v. Obtain expression for magnetic moment associated with the electron.** (also in 2 other sets)
+    - (ii) The equivalent current I = q/t = e/(2*pi*r/v) = ev/(2*pi*r) **[0.5]**
+    - Mangetic *[note: sic]* moment of revolving electron m = IA **[0.5]**
+    - = (ev/(2*pi*r)) x pi*r^2 **[0.5]**
+    - = (1/2)*evr **[0.5]**
+- **Board 2024 · 55/B · Q5 (VI paper) [1]: A circular loop of radius 'a' carries a current 3I through it. Another concentric circular loop of radius 2a carrying a current I is placed perpendicular to the first loop. The dipole moment of the equivalent magnetic dipole for the system is : — A) pi*I*a^2 | B) 5*I*a | C) 5*pi*I*a^2 | D) 7*pi*I*a^2**
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q32B(ii-2) (VI paper) [1]: (b) (ii) The maximum torque acting on a current carrying loop of area 0.08 m^2 is 8e-8 N-m. The current in the loop is 1.6 microA. Calculate : ... (2) the magnetic dipole moment of the loop**
+    - (2) Magnetic dipole moment (m) = IA **[0.5]**
+    - m = 1.6e-6 x 0.08; m = 1.28e-7 Am^2 **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q29A(iv) [1]: (iv) (a) An electron is revolving with speed v around the proton in a hydrogen atom, in a circular orbit of radius r. The magnitude of magnetic dipole moment of the electron is : — A) 4*e*v*r | B) 2*e*v*r | C) (1/2)*e*v*r | D) (1/4)*e*v*r** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2024 · 55/S/1 · Q29B(iv) [1]: (iv) (b) A square loop of side 5.0 cm carries a current of 2.0 A. The magnitude of magnetic dipole moment associated with the loop is : — A) 1.0e-3 Am^2 | B) 5.0e-3 Am^2 | C) 1.0e-2 Am^2 | D) 5.0e-2 Am^2** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/1/1 · Q32A(i-d3) [0.5]: (a) (i) State Biot-Savart's law for the magnetic field due to a current carrying element. Use this law to obtain an expression for the magnetic field at the centre of a circular loop of radius 'a' and carrying a current 'I'. Draw the magnetic field lines for a current loop indicating the direction of magnetic field.** (also in 2 other sets)
+    - diagram: magnetic field lines of a current loop, closed curves round each side of the loop and nearly straight through its centre, with arrows for the direction of the field **[0.5]**
+- **Board 2023 · 55/1/1 · Q32A(ii) [1.5]: (ii) An electron is revolving around the nucleus in a circular orbit with a speed of 1e7 m s^-1. If the radius of the orbit is 1e-10 m, find the current constituted by the revolving electron in the orbit.** (also in 2 other sets)
+    - ii) q = e, v = 1e7 m s^-1, r = 1e-10 m; i = q/T **[0.5]**
+    - = qv/(2*pi*r) = ev/(2*pi*r) = 1.6e-19 x 1e7/(2 x pi x 1e-10) **[0.5]**
+    - = (0.8/pi) x 1e-2 A = 0.255e-2 A = 2.55 mA (rounded in the scheme, not a slip; exact: 2.546 mA) **[0.5]**
+- **Board 2023 · 55/3/1 · Q17 [1]: Assertion (A) : When radius of a circular loop carrying a steady current is doubled, its magnetic moment becomes four times. Reason (R): The magnetic moment of a circular loop carrying a steady current is proportional to the area of the loop.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2023 · 55/4/2 · Q7 [1]: The ratio of the magnitude of magnetic moment to that of angular momentum, of an electron revolving around the nucleus in a hydrogen atom is : — A) Zero | B) 9.27e-24 C/kg | C) 8.8e10 C/kg | D) 6.6e-12 C/kg**
+    - (C) **[1]**
+- **Board 2023 · 55/B · Q7 (VI paper) [1]: An electron is revolving around a nucleus in a circular orbit of radius r with a constant speed v. The magnetic moment associated with the circulating current is : — A) evr/4 | B) 4 evr | C) 2 evr | D) evr/2**
+    - (D) **[1]**
+- **SQP 2021-22 · Q17 [0]: Two wires of the same length are shaped into a square of side 'a' and a circle with radius 'r'. If they carry same current, the ratio of their magnetic moment is — A) 2 : pi | B) pi : 2 | C) pi : 4 | D) 4 : pi**
+    - (C) **[UNK]**
+- **SQP 2021-22 · Q40 [0]: In a hydrogen atom the electron moves in an orbit of radius 0.5 angstrom making 10 revolutions per second, the magnetic moment associated with the orbital motion of the electron will be — A) 2.512e-38 A m^2 | B) 1.256e-38 A m^2 | C) 0.628e-38 A m^2 | D) zero**
+    - (B) **[UNK]**
+
+## 17. Torque on a current loop (§4.9)
+
+- 2026-5511-Q19: reserved for mocks: don't use
+- 2026-5511-Q29A-III: reserved for mocks: don't use
+- 2026-5531-Q23A-d1: reserved for mocks: don't use
+- 2026-5531-Q23A-d2: reserved for mocks: don't use
+- 2026-5551-Q32A-i: reserved for mocks: don't use
+- 2026-5551-Q32A-ii-II: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/3 · Q26(i) [1]: The figure shows rectangular loop MNOP of wire of size 5 cm x 10 cm carrying a steady current of 1.0 A. A straight long wire carrying 2.0 A current is kept near the loop. If the loop and the wire are coplanar, find : (i) the torque acting on the loop, and *(figure in the paper: ask the instructor)***
+    - (i) tau = m*B*sin(theta) **[0.5]**
+    - loop and wire coplanar: the field of the wire at the loop (into the page) and the magnetic moment vec(m) of the loop (current P to M to N to O, clockwise, into the page) are in the same direction, theta = 0 deg; tau = 0 **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q30(iv) (VI paper) [1]: (iv) A moving coil galvanometer has parameters as N = 125 turns, I = 20 mA, B = 0.5 T and A = 400 mm^2. The deflecting torque on the coil of the galvanometer is : — A) 20 N m | B) 0.1 N m | C) 5e-4 N m | D) 3e-6 N m**
+    - (C) (inferred: tau = N*I*A*B = 125*20e-3*400e-6*0.5 = 5e-4 N m) **[1]**
+- 2025-5511-Q32B-i: reserved for mocks: don't use
+- 2025-5512-Q23-b: reserved for mocks: don't use
+- 2025-5521-Q32B-iii-d2: reserved for mocks: don't use
+- 2025-5551-Q29B-iv: reserved for mocks: don't use
+- 2025-5561-Q23-i: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q23B(ii) [2]: (b) (ii) The loop is placed in a uniform magnetic field vec(B) and is free to rotate about an axis which is perpendicular to vec(B). Prove that the loop experiences no net force, but a torque vec(tau) = vec(m) x vec(B).** (also in 2 other sets)
+    - (ii) F_1 = F_2 = IbB; F_1 = force on AB into the plane, F_2 = force on CD out of the plane (figure: loop ABCD between pole pieces N and S, vec(B) from N towards S, vec(m) at theta to vec(B)) **[0.5]**
+    - since forces are equal & opposite so net force = 0 **[0.5]**
+    - both forces form a couple, magnitude of torque acting on the coil is tau = F_1*(l/2)*sin(theta) + F_2*(l/2)*sin(theta) (figure beside: F_1 down and F_2 up at the ends of arms l/2, perpendicular distances (l/2)*sin(theta), vec(m) at theta to vec(B)) **[0.5]**
+    - = IbBl*sin(theta) = IAB*sin(theta) = mB*sin(theta); vec(tau) = vec(m) x vec(B) **[0.5]**
+- **Board 2025 · 55/B · Q32B(B) (VI paper) [2.5]: (b) (B) Derive an expression for torque acting as (sic) a rectangular loop carrying a steady current when placed in a uniform magnetic field.**
+    - derivation of torque: the magnetic field exerts no force on two arms of length 'a' parallel to magnetic field **[0.5]**
+    - the field exerts a force on two arms of length b perpendicular to magnetic field, F_1 = F_2 = I*b*B **[0.5]**
+    - F_1 is directed into the plane of the loop and F_2 is directed out of the plane of paper; thus the net force on the loop is zero **[0.5]**
+    - there is a torque on loop due to pair of forces vec(F_1) and vec(F_2); the torque on the loop tends to rotate anticlockwise; the magnitude of torque tau = F_1*(a/2) + F_2*(a/2) **[0.5]**
+    - = I*b*B*(a/2) + I*b*B*(a/2) = I*(ab)*B; tau = I*A*B, where A = ab is the area of rectangle **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q28(b) [1.5]: A rectangular loop (4 cm x 5 cm) of wire carrying current of 0.25 A is placed in a magnetic field vec(B) = [(0.20 T) j^ + (0.50 T) k^] such that outward unit vector normal to the plane of the loop is (0.80 i^ - 0.60 j^). Calculate : ... (b) the torque vec(tau) acting on the loop.**
+    - (b) vec(tau) = vec(m) x vec(B) *[note: tau printed as t with an arrow]* **[0.5]**
+    - = 5e-4 (0.8 i^ - 0.6 j^) x (0.2 j^ + 0.5 k^) N m **[0.5]**
+    - = 5e-4 (0.16 k^ - 0.4 j^ - 0.3 i^) N m = 5e-4 (-0.3 i^ - 0.4 j^ + 0.16 k^) N m **[0.5]**
+- **Compartment 2025 · 55/S/2 · Q28(b) [1.5]: A circular loop of wire of radius 7.0 cm carrying a current of 1.0 A is placed in a magnetic field vec(B) = (0.5 i^ + 0.4 k^) T such that the outward unit vector normal to the plane of the loop is [0.60 i^ + 0.80 j^]. Calculate : ... (b) the torque vec(tau) acting on the loop. (Take pi = 22/7)**
+    - (b) vec(tau) = vec(m) x vec(B) **[0.5]**
+    - = 1.54e-2 (0.60 i^ + 0.80 j^) x (0.5 i^ + 0.4 k^) N m **[0.5]**
+    - = 1.54e-2 (0.32 i^ - 0.24 j^ - 0.40 k^) N m = (4.93e-3 i^ - 3.70e-3 j^ - 6.16e-3 k^) N m **[0.5]**
+- **Compartment 2025 · 55/S/3 · Q28(b) [1.5]: A rectangular loop (1 cm x 5 cm) of wire carrying current of 0.4 A is placed in a magnetic field vec(B) = (0.03 i^ + 0.04 k^) T such that the outward unit vector normal to the plane of the loop is (0.60 i^ - 0.80 j^). Calculate : ... (b) the torque vec(tau) acting on the loop.**
+    - (b) vec(tau) = vec(m) x vec(B) **[0.5]**
+    - = 2e-4 (0.60 i^ - 0.80 j^) x (0.03 i^ + 0.04 k^) N m **[0.5]**
+    - = 2e-4 (-0.032 i^ - 0.024 j^ + 0.024 k^) N m = (-6.4e-6 i^ - 4.8e-6 j^ + 4.8e-6 k^) N m **[0.5]**
+- **Board 2024 · 55/1/3 · Q24(b) [1]: A circular coil with cross-sectional area 0.2 cm^2 carries a current of 4 A. It is kept in a uniform magnetic field of magnitude 0.5 T normal to the plane of the coil. Calculate : ... (b) the torque on the coil.**
+    - (b) torque on the coil: vec(tau) = vec(m) x vec(B); tau = m*B*sin(theta) [vec(m) || vec(B)]; tau = m*B*sin 0 deg, theta = 0 deg; tau = 0 **[1]**
+- **Board 2024 · 55/2/1 · Q25B [3]: (b) Obtain an expression for the torque vec(tau) acting on a current carrying loop in a uniform magnetic field vec(B). Draw the necessary diagram.** (also in 2 other sets)
+    - figure: rectangular loop ABCD carrying current I between the poles N and S, field B, magnetic moment m at angle theta to B; end view with F_1 downwards and F_2 upwards on the two arms, a/2 and a/2 sin(theta) marked **[1]**
+    - forces on arm BC and DA are equal and opposite and act along the axis of the coil; being collinear they cancel each other **[0.5]**
+    - forces on arms AB and CD are equal and opposite but not collinear; they form a couple; F_1 = F_2 = IbB **[0.5]**
+    - tau = F_1*(a/2) sin(theta) + F_2*(a/2) sin(theta); tau = IabB sin(theta) **[0.5]**
+    - tau = IAB sin(theta) (where A = ab & m = IA); vec(tau) = vec(m) x vec(B) **[0.5]**
+- **Board 2024 · 55/3/1 · Q5 [1]: A current carrying circular loop of magnetic moment vec(M) is suspended in a vertical plane in an external magnetic field vec(B) such that its plane is normal to vec(B). The work done in rotating this loop by 45 deg about an axis perpendicular to vec(B) is closest to : — A) -0.3 MB | B) 0.3 MB | C) -1.7 MB | D) 1.7 MB** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/3/2 · Q23 [3]: A rectangular loop of area vec(A), carrying current I, is placed in a uniform magnetic field vec(B). With the help of a suitable diagram, derive an expression, in vector form, for the torque acting on the loop.**
+    - figure: rectangular loop ABCD between the poles N and S, current I along its sides (arrows), field B to the right, magnetic moment m at angle theta below B; end view: the loop edge as a line split into a/2 and a/2 about the centre, a/2 sin(theta) marked by dashed lines, theta between m and B, force F_1 drawn downward from the lower end, an unlabelled vertical line rising from the upper end **[1]**
+    - forces on the arms BC and DA are equal, opposite and collinear; hence they will cancel each other **[0.5]**
+    - the forces on arms AB and CD are vec(F_1) and vec(F_2), equal but not collinear; the magnitude of the torque on the loop is tau = F_1*(a/2) sin(theta) + F_2*(a/2) sin(theta) **[0.5]**
+    - = IabB sin(theta) = mB sin(theta) (m = IA) **[0.5]**
+    - vec(tau) = vec(m) x vec(B) **[0.5]**
+- **Compartment 2024 · 55/B/S · Q32B(i) (VI paper) [3]: (b) (i) Deduce an expression for the torque experienced by a current carrying coil placed in an external uniform magnetic field.**
+    - (i) figure *[note: no mark of its own]*: rectangular coil ABCD (sides a and b) between the poles N and S in field B, rotation axis with omega, current I fed through brushes from a cell, torque tau and moment m marked; end view with F_1 (down) and F_2 (up) at a/2 on either side of the axis and m. The field exerts no force on the two arms AD and BC of the coil. The force on arm AB = F_1 = IbB **[0.5]**
+    - The force on arm CD = F_2 = IbB **[0.5]**
+    - The torque on the coil due to the pair of forces F_1 & F_2 tends to rotate the coil. Torque acting on the coil, tau = F_1*(a/2) + F_2*(a/2) **[0.5]**
+    - = IbB*(a/2) + IbB*(a/2) **[0.5]**
+    - tau = IAB **[1]**
+- **Compartment 2024 · 55/B/S · Q32B(ii-1) (VI paper) [1]: (b) (ii) The maximum torque acting on a current carrying loop of area 0.08 m^2 is 8e-8 N-m. The current in the loop is 1.6 microA. Calculate : (1) the magnetic field in which the loop is kept, and**
+    - (ii) (1) Torque tau = IAB **[0.5]**
+    - B = tau/(IA) = 8e-8/(1.6e-6 x 0.08); B = 0.62T (rounded in the scheme, not a slip; exact: 0.625 T) **[0.5]**
+- **Board 2023 · 55/3/2 · Q10 [1]: In a moving coil galvanometer, the deflecting torque tau acting on the coil is related to the current I flowing through it as : — A) tau proportional to I^3 | B) tau proportional to I^2 | C) tau proportional to I | D) tau proportional to sqrt(I)**
+    - (C) **[1]**
+- **Board 2023 · 55/3/2 · Q23 [2]: Two wires of equal lengths are shaped in the form of a square loop and a circular loop. Both loops are suspended in a uniform magnetic field. Prove that for the same current, the circular loop will experience larger torque.**
+    - Let the length of the wire be l. For square loop; l = 4a => a = l/4; Area of square loop = a^2 = l^2/16 ---(i) **[0.5]**
+    - For Circular loop; l = 2*pi*r => r = l/(2*pi); Area of circular loop (A_c) = pi r^2 = l^2/(4*pi) ----(ii) **[0.5]**
+    - Torque acting on the loop (tau) alpha A **[0.5]**
+    - since A_c > A_s, therefore tau_c > tau_s **[0.5]**
+- **Board 2023 · 55/3/3 · Q22 [2]: A wire of length L is bent round in the form of (i) a square, and then (ii) an equilateral triangle. If current I is passed through each of them, find the ratio of magnetic moment of the square loop to that of the triangle.**
+    - For square loop; L = 4a => a = L/4; Area of square loop = L^2/16 **[0.5]**
+    - For equilateral triangle; L = 3a => a = L/3; Area of equilateral triangle = (sqrt(3)/4) a^2 = (sqrt(3)/4)(L^2/9) = sqrt(3) L^2/36 **[0.5]**
+    - Magnetic moment alpha Area of the loop. **[0.5]**
+    - => m_s/m_t = (L^2/16) x (36/(sqrt(3) L^2)) = 3 sqrt(3)/4 **[0.5]**
+- **Board 2023 · 55/4/1 · Q17 [1]: Assertion (A) : A current carrying square loop made of a wire of length L is placed in a magnetic field. It experiences a torque which is greater than the torque on a circular loop made of the same wire carrying the same current in the same magnetic field. Reason (R) : A square loop occupies more area than a circular loop, both made of wire of the same length.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2023 · 55/5/1 · Q18 [1]: Assertion (A) : The deflecting torque acting on a current carrying loop is zero when its plane is perpendicular to the direction of magnetic field. Reason (R) : The deflecting torque acting on a loop of magnetic moment vec(m) in a magnetic field vec(B) is given by the dot product of vec(m) and vec(B).** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/B · Q5 (VI paper) [1]: A current carrying loop is placed in a uniform magnetic field. The torque acting on it does not depend upon the : — A) magnetic field | B) current in the loop | C) area of the loop | D) shape of the loop**
+    - (D) **[1]**
+
+## 18. Converting a galvanometer into an ammeter or voltmeter (§4.10)
+
+- **SQP 2026-27 · Q27A(I) [2]: (I) An ammeter has an internal resistance of 13 ohm and is originally designed to measure currents only up to 100 A. To extend its range for high-current measurements, a shunt resistor is connected in parallel with it. After adding the shunt, the same meter can now read currents as high as 750 A without damage. Using the principle of current division in parallel circuits, determine the value of the shunt resistance required to increase the measuring range of the ammeter.**
+    - I. the original ammeter can be treated as the galvanometer *[note: the 1 is printed between this line and the formula below]* **[1]**
+    - S = I_g*G/(I - I_g) **[0.5]**
+    - = 100 x 13/(750 - 100) = 1300/650 = 2 ohm *[note: the ½ is printed level with the substitution; the result line has no mark of its own]* **[0.5]**
+- **SQP 2025-26 · Q33A(B) [2]: (B) If a galvanometer of resistance 49.5 ohm has range of 0.05A. What will be the value of resistance needed to convert it in ammeter of range 5A?**
+    - range x R_g = R_a*(5 - 0.05) **[1]**
+    - R_a = 0.5 x 49.5/4.95 *[note: sic; 0.05 x 49.5/4.95]* = 0.5 ohm **[1]**
+- **SQP 2025-26 · Q33A(C) [1]: (C) How these two resistors should be connected to galvanometer in both cases?**
+    - R_a will be connected in series and R_v in parallel *[note: sic; the ammeter shunt goes in parallel with the galvanometer, the voltmeter resistance in series]* **[1]**
+- 2026-5511-Q29-IV: reserved for mocks: don't use
+- 2026-5511-Q29B-III: reserved for mocks: don't use
+- 2026-5521-Q07: reserved for mocks: don't use
+- 2026-5543-Q11: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/2 · Q26(b) [1.5]: (b) A galvanometer of resistance 100 ohm shows full scale deflection for a current of 5 mA. Explain how you will convert it into a voltmeter of range (0 - 1 V). Obtain the value of the resistance required.**
+    - (b) a high resistance R is connected in series with the galvanometer, so that the full-scale current I_g = 5 mA flows when 1 V is applied across the combination **[0.5]**
+    - V = I_g*(G + R) **[0.5]**
+    - R = V/I_g - G = 1/(5e-3) - 100 *[note: no mark of its own in the inferred split]* **[0]**
+    - R = 200 - 100 = 100 ohm, in series **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q30A(iii) (VI paper) [1]: (iii) (a) A galvanometer acting as a voltmeter will have : — A) High resistance in parallel with its coil | B) High resistance in series with its coil | C) Low resistance in parallel with its coil | D) Low resistance in series with its coil**
+    - (B) (inferred: a voltmeter is a galvanometer with a high resistance R = V/I_g - G in series with its coil) **[1]**
+- **Compartment 2026 · 55/B/7 · Q30B(iii) (VI paper) [1]: (iii) (b) To protect the galvanometer from possible damage due to large current, which of the following should be connected to its coil ? — A) Low resistance in series | B) Low resistance in parallel | C) High resistance in parallel | D) High resistance in series**
+    - (B) (inferred: a low resistance (shunt) in parallel with the coil carries most of the current) **[1]**
+- 2025-5551-Q19: reserved for mocks: don't use
+- 2025-5551-Q29-ii: reserved for mocks: don't use
+- 2025-5551-Q29-iii: reserved for mocks: don't use
+- 2025-5551-Q29A-iv: reserved for mocks: don't use
+- 2025-5553-Q29-ii: reserved for mocks: don't use
+- 2025-5561-Q05: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q32B(ii) [2]: (b) (ii) A galvanometer of resistance G is converted into a voltmeter to measure up to V volts, by connecting a resistance R_1 in series with the coil. If R_1 is replaced by R_2, then it can only measure up to V/2 volt. Find the value of the resistance R_3 (in terms of R_1 and R_2) needed to convert it into a voltmeter that can read up to 2 V.** (also in 2 other sets)
+    - (ii) R_1 = V/I_g - G => V/I_g = R_1 + G (1) **[0.5]**
+    - R_2 = V/(2I_g) - G => V/(2I_g) = R_2 + G (2) **[0.5]**
+    - solving (1) & (2): G = R_1 - 2R_2 **[0.5]**
+    - R_3 = 2V/I_g - G (3); solving using eq (1) & (3): R_3 = 3R_1 - 2R_2 **[0.5]**
+- **Compartment 2025 · 55/B/S · Q32B(ii) (VI paper) [2]: (b) (ii) A galvanometer of 100 ohm shows full scale deflection for a current of 10 mA. How will you convert it into a voltmeter of range (0 - 10 V) ? What will be the resistance of the voltmeter so obtained ?**
+    - (ii) R = V/I_g - G **[0.5]**
+    - R = 10/(10e-3) - 100; R = 900 ohm in series **[0.5]**
+    - resistance of voltmeter R_V = G + R **[0.5]**
+    - R_V = 100 + 900 = 1000 ohm **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q7 [1]: A galvanometer having a coil resistance of 48 ohm shows full-scale deflection for a current of 2.0 A. It can be converted into an ammeter of range (0 - 10 A) by connecting : — A) in series a resistance of 8 ohm | B) in parallel a resistance of 8 ohm | C) in parallel a resistance of 12 ohm | D) in series a resistance of 12 ohm** (also in 2 other sets)
+    - (C) **[1]**
+- **SQP 2023-24 · Q7 [1]: An ammeter of resistance 0.81 ohm reads up to 1 A. The value of the required shunt to increase the range to 10 A is — A) 0.9 ohm | B) 0.09 ohm | C) 0.03 ohm | D) 0.3 ohm**
+    - (B) **[1]**
+- **Board 2024 · 55/1/1 · Q6 [1]: A galvanometer of resistance G ohm is converted into an ammeter of range 0 to I A. If the current through the galvanometer is 0.1% of I A, the resistance of the ammeter is : — A) G/999 ohm | B) G/1000 ohm | C) G/1001 ohm | D) G/100.1 ohm** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/2/1 · Q32B(ii) [2]: (b) (ii) A moving coil galvanometer has a resistance 15 ohm and takes 20 mA to produce full scale deflection. How can this galvanometer be converted into a voltmeter of range 0 to 100 V ?** (also in 2 other sets)
+    - (ii) V = I_G*(R + G); R = V/I_G - G **[0.5]**
+    - = 100/(20e-3) - 15 = 5000 - 15 **[0.5]**
+    - = 4985 ohm **[0.5]**
+    - by connecting 4985 ohm in series with galvanometer it is converted to voltmeter of range (0-100V) **[0.5]**
+- **Board 2024 · 55/3/1 · Q32A(i-2) [1.5]: (a) (i) (2) A galvanometer of resistance G is converted into a voltmeter of range (0 - V) by using a resistance R. Find the resistance, in terms of R and G, required to convert it into a voltmeter of range (0 - V/2).** (also in 2 other sets)
+    - (2) R = V/I - G for (0 - V) range **[0.5]**
+    - R_1 = V/(2I) - G for (0 - V/2) range **[0.5]**
+    - V/I = R + G; R_1 = ((R + G)/2) - G; R_1 = (R - G)/2 **[0.5]**
+- **Board 2024 · 55/4/1 · Q7 [1]: A galvanometer of resistance 100 ohm is converted into an ammeter of range (0 - 1 A) using a resistance of 0.1 ohm. The ammeter will show full scale deflection for a current of about — A) 0.1 mA | B) 1 mA | C) 10 mA | D) 0.1 A** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/5/1 · Q4 [1]: A galvanometer of resistance 50 ohm is converted into a voltmeter of range (0 - 2V) using a resistor of 1.0 kohm. If it is to be converted into a voltmeter of range (0 - 10 V), the resistance required will be — A) 4.8 kohm | B) 5.0 kohm | C) 5.2 kohm | D) 5.4 kohm**
+    - (C) **[1]**
+- **Board 2024 · 55/5/2 · Q4 [1]: A galvanometer shows full scale deflection for a current I_g. If a shunt of resistance S_1 is connected to the galvanometer, it gets converted into an ammeter of range (0 - I). When resistance of the shunt is made S_2, its range becomes (0 - 2I). Then (S_1/S_2) is — A) (I + I_g)/(I - I_g) | B) (I - I_g)/(I + I_g) | C) (2I - I_g)/(I - I_g) | D) (I - I_g)/(2I - I_g)**
+    - (C) **[1]**
+- **Board 2024 · 55/5/3 · Q4 [1]: A galvanometer of resistance 100 ohm gives full scale deflection for a current of 1.0 mA. It is converted into an ammeter of range (0 - 1A). The resistance of the ammeter will be close to — A) 0.1 ohm | B) 0.8 ohm | C) 1.0 ohm | D) 10 ohm**
+    - (A) **[1]**
+- **Compartment 2024 · 55/S/1 · Q27(a) [2]: A galvanometer is converted into a voltmeter of range (0 - V) volt using a resistor of 9900 ohm. If a resistor of 4900 ohm is used, the range becomes half, i.e. (0 - V/2) volt. Calculate : (a) resistance of the galvanometer**
+    - (a) V = I_g(R + G); V = I_g(9900 + G) ---(1) **[0.5]**
+    - V/2 = I_g(4900 + G) ---(2) **[0.5]**
+    - On Solving above eq (1) and eq (2) G = 100 ohm **[1]**
+- **Compartment 2024 · 55/S/1 · Q27(b) [1]: A galvanometer is converted into a voltmeter of range (0 - V) volt using a resistor of 9900 ohm. If a resistor of 4900 ohm is used, the range becomes half, i.e. (0 - V/2) volt. Calculate : ... (b) resistance required to convert it into a voltmeter of range (0 - 2V) volt.**
+    - (b) 2V = I_g(R_1 + G) ---(3) **[0.5]**
+    - From eq (1) and (3) R_1 = 19900 ohm **[0.5]**
+- **Board 2023 · 55/2/1 · Q19 [2]: Briefly explain why and how a galvanometer is converted into an ammeter.** (also in 2 other sets)
+    - Why: Due to very high sensitivity **[1]**
+    - How: A galvanometer can be converted into an ammeter of desired range by connecting a shunt of proper value across its coil. **[1]**
+- **Board 2023 · 55/3/1 · Q32A(i-d2) [1]: (a) (i) Write the principle and explain the working of a moving coil galvanometer. A galvanometer as such cannot be used to measure the current in a circuit. Why ?** (also in 2 other sets)
+    - Galvanometer cannot be used as such to measure current because: It has large resistance and hence will change the value of current in the circuit. It is a sensitive device. (Any one of the above) **[1]**
+- **Board 2023 · 55/5/1 · Q29(b) [2]: (b) A galvanometer shows full scale deflection for current I_g. A resistance R_1 is required to convert it into a voltmeter of range (0 - V) and a resistance R_2 to convert it into a voltmeter of range (0 - 2V). Find the resistance of the galvanometer.** (also in 2 other sets)
+    - (b) R = V/I_g - G **[0.5]**
+    - For range (0 - V): R_1 = V/I_g - G ---(1) **[0.5]**
+    - For range (0-2V): R_2 = 2V/I_g - G ---(2) **[0.5]**
+    - On solving equations (1) and (2): G = R_2 - 2R_1 **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q27(a) [1]: (a) It is not advisable to use a galvanometer as such to measure current directly. Why ?** (also in 2 other sets)
+    - (a) It will not measure accurate value of current because its high resistance will affect the current in the circuit. (box: (a) Explanation 1, (b) Explanation 1, (c) Answer 0.5, Explanation 0.5) **[1]**
+- **Compartment 2023 · 55/C/1 · Q27(b) [1]: (b) Why should the value of resistance connected in parallel to a galvanometer be low ?** (also in 2 other sets)
+    - (b) To reduce the galvanometer resistance a small resistance is connected in parallel. **[1]**
+- **Compartment 2023 · 55/C/1 · Q27(c) [1]: (c) Is the reading shown by an ammeter in a circuit less than or more than the actual value of current flowing in the circuit ? Why ?** (also in 2 other sets)
+    - (c) It is less than the actual value of current because it has some resistance *[note: one mark of 1 printed beside the line; box: Answer 0.5, Explanation 0.5]* **[1]**
+- **SQP 2021-22 · Q45 [0]: Given below are two statements labelled as Assertion (A) and Reason (R) Assertion (A): To increase the range of an ammeter, we must connect a suitable high resistance in series to it. Reason (R): The ammeter with increased range should have high resistance. Select the most appropriate answer from the options given below:**
+    - (D) **[UNK]**
+
+## 19. Moving coil galvanometer and its sensitivity (§4.10)
+
+- **SQP 2026-27 · Q27A(II) [1]: (II) The coil of a moving coil galvanometer is wound over a metal frame. Why?**
+    - II. to provide electromagnetic damping: the induced currents set up in the metal frame help to damp the oscillation of the coil in the magnetic field **[1]**
+- **SQP 2025-26 · Q33A(A) [2]: (A) State the working principle of a moving coil galvanometer? What modification is required in the galvanometer to make its scale linear?**
+    - working principle: torque on a current carrying coil **[1]**
+    - (i) poles of magnet are made spherical *[note: sic; concave pole pieces giving a radial field]* **[0.5]**
+    - (ii) iron ore *[note: sic; a soft iron core]* is placed inside the coil **[0.5]**
+- 2026-5511-Q29-I: reserved for mocks: don't use
+- 2026-5511-Q29-II: reserved for mocks: don't use
+- 2026-5531-Q14: reserved for mocks: don't use
+- **Compartment 2026 · 55/B/7 · Q30(i) (VI paper) [1]: (i) The purpose of using a radial magnetic field in a moving coil galvanometer is to : — A) increase the sensitivity | B) produce a constant deflecting torque | C) reduce the damping | D) increase the resistance**
+    - (B) (inferred: in a radial field the plane of the coil stays parallel to vec(B) in every position, sin(theta) = 1, so the deflecting torque tau = N*I*A*B is the same for a given current at every deflection and the deflection is proportional to the current) **[1]**
+- **Compartment 2026 · 55/B/7 · Q30(ii) (VI paper) [1]: (ii) Which of the following does not affect the current sensitivity of a moving coil galvanometer ? — A) Number of turns in the coil | B) Area of the coil | C) Strength of the magnetic field | D) Resistance of the coil**
+    - (D) (inferred: current sensitivity = N*B*A/k does not contain the resistance of the coil) **[1]**
+- **SQP 2024-25 · Q13 [1]: Assertion (A): On increasing the current sensitivity of a galvanometer by increasing the number of turns may not necessarily increase its voltage sensitivity. Reason (R): The resistance of the coil of the galvanometer increases on increasing the number of turns.**
+    - (A) **[1]**
+- 2025-5511-Q14: reserved for mocks: don't use
+- 2025-5551-Q29-i: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q32A(i-d1) [2]: (a) (i) With the help of a labelled diagram, explain the principle of working of a moving coil galvanometer.** (also in 2 other sets)
+    - labelled diagram: moving coil galvanometer with scale, pointer, permanent magnet with concave poles N and S, coil, spring (Sp), pivot, soft-iron core, uniform radial magnetic field **[1]**
+    - principle: a current carrying coil placed in uniform magnetic field, experiences a torque **[1]**
+- **Board 2025 · 55/7/1 · Q32A(i-d2-i) [0.5]: (a) (i) ... Write the purpose of using (i) radial magnetic field, and ... in it.** (also in 2 other sets)
+    - (i) radial magnetic field makes the scale linear **[0.5]**
+- **Board 2025 · 55/7/1 · Q32A(i-d2-ii) [0.5]: (a) (i) ... Write the purpose of using ... and (ii) soft iron core, in it.** (also in 2 other sets)
+    - (ii) use of soft iron core is to increase the strength of magnetic field/ increase sensitivity of the galvanometer **[0.5]**
+- **Board 2025 · 55/7/1 · Q32A(ii-d1) [1]: (a) (ii) Define current sensitivity of a galvanometer.** (also in 2 other sets)
+    - (ii) current sensitivity is defined as deflection per unit current **[1]**
+- **Board 2025 · 55/7/1 · Q32A(ii-d2) [1]: (a) (ii) ... "Increasing the current sensitivity may not necessarily increase the voltage sensitivity." Give reason.** (also in 2 other sets)
+    - voltage sensitivity V_s = Phi/V = (NAB/k)*(I/V) = (NAB/k)*(1/R) **[0.5]**
+    - increase in number of turns, increases the current sensitivity and resistance of the galvanometer in the same proportion of current sensitivity therefore voltage sensitivity remains unchanged **[0.5]**
+- **Compartment 2025 · 55/B/S · Q32B(i) (VI paper) [3]: (b) (i) State the principle of working of a moving coil galvanometer. Briefly describe its construction and working.**
+    - (i) current carrying coil placed in a magnetic field experiences a torque **[1]**
+    - moving coil galvanometer is made of 1. coil having many turns free to rotate about a fixed axis. 2. a cylindrical soft iron core. 3. concave shaped magnetic poles. 4. spring to provide restoring/ counter torque. 5. pointer and scale. **[1]**
+    - when current flows through a coil a torque acts on it tau = NIBA (1) (due to radial magnetic field sin(theta) = 1) **[0.5]**
+    - spring provides a counter torque tau_r = k*phi (2); in equilibrium k*phi = NIBA; phi = (NBA/k)*I **[0.5]**
+- **Board 2024 · 55/2/1 · Q32B(i-d1) [1]: (b) (i) What is current sensitivity of a galvanometer ?** (also in 2 other sets)
+    - (i) deflection produced per unit current is called its current sensitivity: I_S = theta/I = NBA/K **[1]**
+- **Board 2024 · 55/2/1 · Q32B(i-d2) [1]: (b) (i) ... Show how the current sensitivity of a galvanometer may be increased.** (also in 2 other sets)
+    - current sensitivity can be increased by (a) increasing number of turns in coil (b) increasing area of coil in magnetic field (c) decreasing K (torsional constant) **[1]**
+- **Board 2024 · 55/2/1 · Q32B(i-d3) [1]: (b) (i) ... "Increasing the current sensitivity of a galvanometer may not necessarily increase its voltage sensitivity." Explain.** (also in 2 other sets)
+    - V_s = theta/V = NBA/(KR); if current sensitivity is increased by increasing number of turns of the coil, the resistance of the galvanometer will also increase; thus voltage sensitivity may not increase **[1]**
+- **Board 2024 · 55/3/1 · Q32A(i-1-d1) [1]: (a) (i) (1) What is meant by current sensitivity of a galvanometer ?** (also in 2 other sets)
+    - (a) (i) (1) current sensitivity of galvanometer is defined as the deflection per unit current **[1]**
+- **Board 2024 · 55/3/1 · Q32A(i-1-d2) [1]: (a) (i) (1) ... Mention the factors on which it depends.** (also in 2 other sets)
+    - factors (Any two): number of turns in coil / magnetic field intensity / area of coil / torsional constant; first factor *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second factor from the same list *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q14 [1]: Assertion (A) : The torque acting on a current carrying coil is maximum when it is suspended in a radial magnetic field. Reason (R) : The torque tends to rotate the coil on its own axis.** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/2 · Q12 [1]: The current sensitivity of a galvanometer does not depend on the : — A) magnetic field in which the coil is suspended. | B) current flowing in the coil. | C) torsional constant of the spring. | D) area of the coil.**
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q32A(i-d1) [2]: (a) (i) Write the principle and explain the working of a moving coil galvanometer. A galvanometer as such cannot be used to measure the current in a circuit. Why ?** (also in 2 other sets)
+    - (i) Principle: When a rectangular loop carrying current I is placed in a uniform magnetic field, it experiences a torque. **[1]**
+    - Working: When a current flows through the coil of a galvanometer, a torque acts on it. tau = N i A B sin theta. For radial magnetic field; sin theta = 1. The spring provides a counter or restoring toqrue *[note: sic]* k phi. k phi = N i A B. In equilibrium; phi = (NAB/k) i **[1]**
+- **Board 2023 · 55/3/1 · Q32A(ii-d1) [1]: (ii) Why is the magnetic field made radial in a moving coil galvanometer ? How is it achieved ?** (also in 2 other sets)
+    - (ii) The magnetic field is made radial in a moving coil galvanometer so that the magnetic dipole moment (vec(m)) is always perpendicular to the magnetic field (vec(B)). Hence, sin theta = 1 always **[1]**
+- **Board 2023 · 55/3/1 · Q32A(ii-d2) [1]: (ii) Why is the magnetic field made radial in a moving coil galvanometer ? How is it achieved ?** (also in 2 other sets)
+    - It is achieved by using curved magnetic poles. **[1]**
+- **Board 2023 · 55/5/1 · Q29(a) [1]: (a) Briefly describe how the current sensitivity of a moving coil galvanometer can be increased.** (also in 2 other sets)
+    - (a) Current sensitivity of moving coil galvanometer can be increased by (1) increasing number of turns in the coil (I_s alpha N) (2) increasing magnetic field strength (I_s alpha B) (3) using a material having lesser value of torsional constant (I_s alpha 1/k) (4) increasing area of cross-section of the coil (Note- Any one of the above) **[1]**
+- **SQP 2021-22 · Q16 [0]: The coil of a moving coil galvanometer is wound over a metal frame in order to — A) reduce hysteresis | B) increase sensitivity | C) increase moment of inertia | D) provide electromagnetic damping**
+    - (D) **[UNK]**
+- **SQP 2021-22 · Q38 [0]: The current sensitivity of a galvanometer increases by 20%. If its resistance also increases by 25%, the voltage sensitivity will — A) decrease by 1% | B) increased by 5% | C) increased by 10% | D) decrease by 4%**
+    - (D) **[UNK]**
+- **SQP 2021-22 · Q49 [0]: Given below are two statements labelled as Assertion (A) and Reason (R) Assertion (A): On Increasing the current sensitivity of a galvanometer by increasing the number of turns, may not necessarily increase its voltage sensitivity. Reason (R): The resistance of the coil of the galvanometer increases on increasing the number of turns. Select the most appropriate answer from the options given below:**
+    - (A) **[UNK]**
