@@ -1,4 +1,4 @@
-# Mining Instructor report · Physics (042) · vault batch B12 · board years 2022, 2023, 2024, 2025, 2026 · years closed: none · PREVIEW (not every year is closed)
+# Mining Instructor report · Physics (042) · vault batch B13 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2022, 2023, 2024, 2025, 2027, 2026
 _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
 ## The headline
@@ -13,23 +13,23 @@ _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 |  | patterns |
 |---|---|
 | Keep - Core | 48 |
-| Keep - Likely | 729 |
-| Keep - Possible | 0 |
+| Keep - Likely | 630 |
+| Keep - Possible | 98 |
 | Return | 202 |
 
 | asked | patterns |
 |---|---|
 | Every year | 69 |
-| Most years | 240 |
-| Some years | 262 |
-| Once | 398 |
+| Most years | 242 |
+| Some years | 260 |
+| Once | 397 |
 | Sample paper only | 10 |
 
 | difficulty | patterns |
 |---|---|
-| Easy | 447 |
-| Medium | 484 |
-| Hard | 48 |
+| Easy | 446 |
+| Medium | 483 |
+| Hard | 49 |
 
 Return holds the lowest-chance groups, which together held 3% of the backtest years' marks, plus deleted topics and forms the syllabus blocks. Nothing is deleted from the vault.
 
@@ -94,34 +94,34 @@ Return holds the lowest-chance groups, which together held 3% of the backtest ye
 | PH-14-004 Explain the depletion region and barrier potential of a p-n junction | 14 | 2022 2023 2024 2025 2026 | 66% |
 | PH-14-005 Draw the V-I characteristic curve of a junction diode | 14 | 2022 2023 2024 2025 2026 | 66% |
 | PH-14-006 Draw a rectifier circuit with input and output waveforms | 14 | 2022 2023 2024 2025 2026 | 66% |
-| PH-01-004 Find the electric field at a point due to several charges | 01 | 2023 2024 2025 2026 | 46% |
-| PH-02-014 Find the common potential and charges when capacitors are joined | 02 | 2023 2024 2025 2026 | 46% |
-| PH-02-028 Find the equivalent capacitance and charge of joined capacitors (MCQ) | 02 | 2023 2024 2025 2026 | 46% |
+| PH-01-004 Find the electric field at a point due to several charges | 01 | 2023 2024 2025 2026 | 47% |
+| PH-02-014 Find the common potential and charges when capacitors are joined | 02 | 2023 2024 2025 2026 | 47% |
+| PH-02-028 Find the equivalent capacitance and charge of joined capacitors (MCQ) | 02 | 2023 2024 2025 2026 | 47% |
 
 ## Hard and likely (learn with a worked example first)
 
 | pattern | chapter | chance | marks |
 |---|---|---|---|
-| PH-04-001 Derive the magnetic field on the axis of a circular loop | 04 | 46% | 3 |
-| PH-09-005 Derive the relation for refraction at a spherical surface | 09 | 46% | 2.5 |
-| PH-09-068 Find the final image formed by separated lenses or mirrors | 09 | 46% | 2.25 |
-| PH-04-068 Find the deflecting voltage for an electron beam between plates | 04 | 33% | 3 |
-| PH-03-012 Use the balance of a Wheatstone bridge to simplify a network | 03 | 46% | 2 |
-| PH-09-054 Find refractive index or incidence for grazing emergence at a face | 09 | 46% | 2 |
+| PH-04-001 Derive the magnetic field on the axis of a circular loop | 04 | 47% | 3 |
+| PH-09-005 Derive the relation for refraction at a spherical surface | 09 | 47% | 2.5 |
+| PH-09-068 Find the final image formed by separated lenses or mirrors | 09 | 47% | 2.25 |
+| PH-04-068 Find the deflecting voltage for an electron beam between plates | 04 | 34% | 3 |
+| PH-09-054 Find refractive index or incidence for grazing emergence at a face | 09 | 47% | 2 |
 | PH-09-006 Derive the lens maker's formula | 09 | 35% | 2.5 |
+| PH-03-012 Use the balance of a Wheatstone bridge to simplify a network | 03 | 43% | 2 |
 | PH-01-091 Locate the point of zero field near two charged wires | 01 | 27% | 3 |
 | PH-04-029 Find the net field of two coaxial loops on their axis | 04 | 27% | 3 |
 | PH-09-073 Find the focal length or image of half a cut lens | 09 | 27% | 3 |
+| PH-04-009 Derive the torque on a current loop in a magnetic field | 04 | 47% | 1.67 |
+| PH-07-058 Derive the voltage and current ratios of an ideal transformer | 07 | 47% | 1.67 |
+| PH-09-023 Derive the mirror formula from a ray diagram | 09 | 47% | 1.67 |
 | PH-09-027 Find the image length of an object lying along a mirror's axis | 09 | 35% | 2.25 |
-| PH-04-009 Derive the torque on a current loop in a magnetic field | 04 | 46% | 1.67 |
-| PH-07-058 Derive the voltage and current ratios of an ideal transformer | 07 | 46% | 1.67 |
-| PH-09-023 Derive the mirror formula from a ray diagram | 09 | 46% | 1.67 |
-| PH-01-008 Derive the field of a dipole on its equatorial line | 01 | 46% | 1.46 |
 | PH-02-002 Derive the potential due to a dipole at a general point | 02 | 27% | 2.5 |
 | PH-02-012 Find the energy stored in a capacitor or combination | 02 | 27% | 2.5 |
 | PH-02-083 Design a bank of identical capacitors for a voltage rating | 02 | 27% | 2.5 |
 | PH-04-052 Deduce the field direction from a charge's curved path | 04 | 27% | 2.5 |
 | PH-04-059 Show that a charge at an angle to B follows a helix | 04 | 27% | 2.5 |
+| PH-01-008 Derive the field of a dipole on its equatorial line | 01 | 47% | 1.46 |
 
 ## Watch list: in the 2027 sample paper but never on a board paper
 
