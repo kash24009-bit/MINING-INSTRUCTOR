@@ -47,3 +47,31 @@ add,CHE,01,idea:The van't Hoff factor for complete dissociation or association,1
 add,CHE,01,idea:Comparing colligative properties by the number of particles,1.7,Abnormal Molar Masses
 add,CHE,01,idea:Colligative properties of electrolytes: numericals with the van't Hoff factor,1.7,Abnormal Molar Masses
 add,CHE,01,idea:Degree of dissociation or association from the van't Hoff factor,1.7,Abnormal Molar Masses
+add,CHE,02,idea:A galvanic cell against a larger external potential,2.1,Electrochemical Cells
+add,CHE,02,"idea:Galvanic cells: electrodes, salt bridge and cell notation",2.2,Galvanic Cells
+add,CHE,02,idea:Standard cell potential from the two electrode potentials,2.2,Galvanic Cells
+add,CHE,02,idea:Standard electrode potentials: oxidising and reducing power,2.2.1,Measurement of Electrode Potential
+add,CHE,02,idea:Nernst equation: potential of a single electrode,2.3,Nernst Equation
+add,CHE,02,idea:Nernst equation: potential of a cell,2.3,Nernst Equation
+add,CHE,02,idea:How concentration changes the cell potential,2.3,Nernst Equation
+add,CHE,02,idea:Equilibrium constant from the standard cell potential,2.3.1,Equilibrium Constant from Nernst Equation
+add,CHE,02,idea:Gibbs energy of the cell reaction,2.3.2,Electrochemical Cell and Gibbs Energy of the Reaction
+add,CHE,02,idea:Conductivity and molar conductivity: meaning and units,2.4,Conductance of Electrolytic Solutions
+add,CHE,02,idea:Measuring conductivity: the conductivity cell and alternating current,2.4.1,Measurement of the Conductivity of Ionic Solutions
+add,CHE,02,"idea:Resistance, cell constant and conductivity: numericals",2.4.1,Measurement of the Conductivity of Ionic Solutions
+add,CHE,02,idea:Conductivity and molar conductivity on dilution,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Strong and weak electrolytes: the graph of molar conductivity,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Limiting molar conductivity,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Kohlrausch's law and its applications,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Limiting molar conductivity from ionic conductivities,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Degree of dissociation of a weak electrolyte,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Faraday's laws of electrolysis,2.5,Electrolytic Cells and Electrolysis
+add,CHE,02,"idea:Faraday's laws in numericals: charge, mass and time",2.5,Electrolytic Cells and Electrolysis
+add,CHE,02,idea:Products of electrolysis,2.5.1,Products of Electrolysis
+add,CHE,02,idea:Primary and secondary batteries,2.6,Batteries
+add,CHE,02,idea:Dry cell (Leclanche cell),2.6.1,Primary Batteries
+add,CHE,02,idea:Mercury cell and its constant potential,2.6.1,Primary Batteries
+add,CHE,02,idea:Lead storage battery,2.6.2,Secondary Batteries
+add,CHE,02,idea:Fuel cells and their advantages,2.7,Fuel Cells
+add,CHE,02,idea:Corrosion (rusting) of iron,2.8,Corrosion
+add,CHE,02,idea:Protecting iron with a more reactive metal,2.8,Corrosion

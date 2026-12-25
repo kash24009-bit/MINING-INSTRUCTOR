@@ -1,0 +1,29 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,2.1,Electrochemical Cells,A galvanic cell against a larger external potential,A galvanic cell against a larger external potential,T-02-01 T-02-07,CH-02-016 CH-02-017 CH-02-087,8
+2,2.2,Galvanic Cells,"Galvanic cells: electrodes, salt bridge and cell notation","Galvanic cells: electrodes, salt bridge and cell notation",T-02-01,CH-02-001 CH-02-013 CH-02-015 CH-02-018 CH-02-088 CH-02-089 CH-02-097 CH-02-098 CH-02-099,13
+3,2.2,Galvanic Cells,Standard cell potential from the two electrode potentials,Standard cell potential from the two electrode potentials,T-02-01 T-02-02,CH-02-014 CH-02-021,9
+4,2.2.1,Measurement of Electrode Potential,Standard electrode potentials: oxidising and reducing power,Standard electrode potentials: oxidising and reducing power,T-02-02,CH-02-002 CH-02-019 CH-02-020,9
+5,2.3,Nernst Equation,Nernst equation: potential of a single electrode,Nernst equation: potential of a single electrode,T-02-03,CH-02-022,6
+6,2.3,Nernst Equation,Nernst equation: potential of a cell,Nernst equation: potential of a cell,T-02-03,CH-02-003 CH-02-090,28
+7,2.3,Nernst Equation,How concentration changes the cell potential,How concentration changes the cell potential,T-02-03,CH-02-023 CH-02-024,4
+8,2.3.1,Equilibrium Constant from Nernst Equation,Equilibrium constant from the standard cell potential,Equilibrium constant from the standard cell potential,T-02-04,CH-02-004 CH-02-027 CH-02-028,4
+9,2.3.2,Electrochemical Cell and Gibbs Energy of the Reaction,Gibbs energy of the cell reaction,Gibbs energy of the cell reaction,T-02-04,CH-02-004 CH-02-025 CH-02-026 CH-02-029 CH-02-030 CH-02-091 CH-02-100,22
+10,2.4,Conductance of Electrolytic Solutions,Conductivity and molar conductivity: meaning and units,Conductivity and molar conductivity: meaning and units,T-02-05,CH-02-038 CH-02-039 CH-02-040 CH-02-042 CH-02-084 CH-02-085 CH-02-086 CH-02-101 CH-02-102,12
+11,2.4.1,Measurement of the Conductivity of Ionic Solutions,Measuring conductivity: the conductivity cell and alternating current,Measuring conductivity: the conductivity cell and alternating current,T-02-05,CH-02-034 CH-02-035 CH-02-036 CH-02-041,8
+12,2.4.1,Measurement of the Conductivity of Ionic Solutions,"Resistance, cell constant and conductivity: numericals","Resistance, cell constant and conductivity: numericals",T-02-05 T-02-06,CH-02-005 CH-02-031 CH-02-032 CH-02-033 CH-02-092,13
+13,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration,Conductivity and molar conductivity on dilution,Conductivity and molar conductivity on dilution,T-02-06,CH-02-045 CH-02-046 CH-02-047 CH-02-103 CH-02-105 CH-02-109,17
+14,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration,Strong and weak electrolytes: the graph of molar conductivity,Strong and weak electrolytes: the graph of molar conductivity,T-02-06,CH-02-006 CH-02-043 CH-02-044 CH-02-049 CH-02-104 CH-02-106 CH-02-108 CH-02-110,13
+15,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration,Limiting molar conductivity,Limiting molar conductivity,T-02-06,CH-02-048 CH-02-053,6
+16,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration,Kohlrausch's law and its applications,Kohlrausch's law and its applications,T-02-05 T-02-06,CH-02-052 CH-02-054,13
+17,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration,Limiting molar conductivity from ionic conductivities,Limiting molar conductivity from ionic conductivities,T-02-06,CH-02-050 CH-02-093 CH-02-107 CH-02-111,9
+18,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration,Degree of dissociation of a weak electrolyte,Degree of dissociation of a weak electrolyte,T-02-06,CH-02-007 CH-02-051,14
+19,2.5,Electrolytic Cells and Electrolysis,Faraday's laws of electrolysis,Faraday's laws of electrolysis,T-02-07,CH-02-062 CH-02-063,14
+20,2.5,Electrolytic Cells and Electrolysis,"Faraday's laws in numericals: charge, mass and time","Faraday's laws in numericals: charge, mass and time",T-02-07,CH-02-008 CH-02-064 CH-02-065,23
+21,2.5.1,Products of Electrolysis,Products of electrolysis,Products of electrolysis,T-02-07,CH-02-009 CH-02-055 CH-02-056 CH-02-057 CH-02-058 CH-02-059 CH-02-060 CH-02-061,21
+22,2.6,Batteries,Primary and secondary batteries,Primary and secondary batteries,T-02-08,CH-02-068 CH-02-072 CH-02-094 CH-02-095 CH-02-112,9
+23,2.6.1,Primary Batteries,Dry cell (Leclanche cell),Dry cell (Leclanche cell),T-02-08,CH-02-066 CH-02-073 CH-02-074,4
+24,2.6.1,Primary Batteries,Mercury cell and its constant potential,Mercury cell and its constant potential,T-02-08,CH-02-067 CH-02-069 CH-02-070 CH-02-071 CH-02-074 CH-02-075,17
+25,2.6.2,Secondary Batteries,Lead storage battery,Lead storage battery,T-02-08,CH-02-010 CH-02-074 CH-02-075 CH-02-076 CH-02-113,13
+26,2.7,Fuel Cells,Fuel cells and their advantages,Fuel cells and their advantages,T-02-08 T-02-09,CH-02-011 CH-02-073 CH-02-074 CH-02-075 CH-02-077 CH-02-078 CH-02-079 CH-02-080 CH-02-096 CH-02-114,36
+27,2.8,Corrosion,Corrosion (rusting) of iron,Corrosion (rusting) of iron,T-02-10,CH-02-083 CH-02-115,4
+28,2.8,Corrosion,Protecting iron with a more reactive metal,Protecting iron with a more reactive metal,T-02-10,CH-02-081 CH-02-082,8
