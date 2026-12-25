@@ -47,3 +47,42 @@ CHE,09,T-09-03,9.5,Physical Properties (amines)
 CHE,09,T-09-04,9.6,Chemical Reactions (amines)
 CHE,09,T-09-05,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)"
 CHE,09,T-09-06,9.8,Physical Properties (diazonium salts)
+PHY,03,T-03-01,3.2,Electric Current
+PHY,03,T-03-03,3.4,Ohm's Law
+PHY,03,T-03-02,3.5,Drift of Electrons and the Origin of Resistivity
+PHY,03,T-03-04,3.6,Limitations of Ohm's Law
+PHY,03,T-03-06,3.7,Resistivity of Various Materials
+PHY,03,T-03-07,3.8,Temperature Dependence of Resistivity
+PHY,03,T-03-05,3.9,"Electrical Energy, Power"
+PHY,03,T-03-08,3.10,"Cells, EMF, Internal Resistance"
+PHY,03,T-03-09,3.11,Cells in Series and in Parallel
+PHY,03,T-03-10,3.12,Kirchhoff's Rules
+PHY,03,T-03-11,3.13,Wheatstone Bridge
+PHY,04,T-04-01,4.2,Magnetic Force
+PHY,04,FAM-04-11,4.2,Magnetic Force
+PHY,04,FAM-04-03,4.2,Magnetic Force
+PHY,04,T-04-06,4.2,Magnetic Force
+PHY,04,T-04-05,4.3,Motion in a Magnetic Field
+PHY,04,FAM-04-07,4.4,"Magnetic Field due to a Current Element, Biot-Savart Law"
+PHY,04,T-04-02,4.5,Magnetic Field on the Axis of a Circular Current Loop
+PHY,04,T-04-03,4.6,Ampere's Circuital Law
+PHY,04,T-04-04,4.7,The Solenoid
+PHY,04,T-04-07,4.8,"Force between Two Parallel Currents, the Ampere"
+PHY,04,T-04-08,4.9,"Torque on Current Loop, Magnetic Dipole"
+PHY,04,T-04-09,4.9,"Torque on Current Loop, Magnetic Dipole"
+PHY,04,T-04-10,4.10,The Moving Coil Galvanometer
+PHY,04,T-04-11,4.10,The Moving Coil Galvanometer
+CHE,10,T-10-01,10.1.2,Monosaccharides
+CHE,10,T-10-02,10.1.3,Disaccharides
+CHE,10,T-10-03,10.2.1,Amino Acids
+CHE,10,T-10-04,10.2.3,Structure of Proteins
+CHE,10,T-10-05,10.3,Enzymes
+CHE,10,T-10-06,10.4,Vitamins
+CHE,10,T-10-07,10.5,Nucleic Acids
+CHE,10,T-10-08,10.6,Hormones
+CHE,10,"idea:Classify carbohydrates: mono-, di-, oligo- and polysaccharides",10.1.1,Classification of Carbohydrates
+CHE,10,idea:Reducing and non-reducing sugars,10.1.1,Classification of Carbohydrates
+CHE,10,"idea:Starch (amylose, amylopectin), cellulose and glycogen",10.1.4,Polysaccharides
+CHE,10,idea:Functions and sources of carbohydrates,10.1.5,Importance of Carbohydrates
+CHE,10,"idea:Essential and non-essential, acidic and basic amino acids",10.2.2,Classification of Amino Acids
+CHE,10,idea:Denaturation of proteins,10.2.4,Denaturation of Proteins

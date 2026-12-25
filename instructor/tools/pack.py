@@ -15,7 +15,7 @@ TYPE = {'MCQ': 'MCQ', 'AR': 'assertion-reason', 'NUM': 'numerical', 'DRV': 'deri
         'CON': 'explain or give reason', 'DGM': 'draw a diagram', 'GRF': 'graph', 'PRD': 'predict a change', 'CMP': 'compare',
         'APP': 'application', 'PRF': 'proof', 'CNV': 'conversion', 'RXN': 'reaction / product', 'STR': 'structure',
         'DST': 'distinguishing test', 'ORD': 'arrange in order', 'NRX': 'named reaction', 'EVL': 'evaluate', 'SLV': 'solve',
-        'CASE': 'case-based'}
+        'CASE': 'case-based', 'EXP': 'experiment or observation', 'DEV': 'device (principle, working)', 'MEC': 'mechanism'}
 RICH = {'PHY': 5, 'MAT': 6, 'CHE': 6}
 LOCK_TYPES = {'DEF', 'DRV', 'DGM', 'GRF', 'NRX', 'RXN', 'STR', 'PRF'}
 
@@ -27,7 +27,7 @@ def short(t, n=150):
 
 NOTE_RE = re.compile(r'\((?:[^()]|\([^()]*\))*\)')
 NOTE_WORDS = re.compile(r'\b(printed|drawn|pasted|legible|sic|this row|the paper|crop|image|no equation|names? not)\b'
-                        r'|\b(above|below) (the arrow|it)\b|\bp\d+\b', re.I)
+                        r'|\binferred split|\bof its own\b|\bis written\b|\bthis row\b|\b(above|below) (the arrow|it)\b|\bp\d+\b', re.I)
 
 
 def mark_notes(t):
@@ -77,6 +77,11 @@ class Chapter:
         cs = sorted(self.copies(f), key=lambda c: ({'MAIN': 0, 'COMPT': 1, 'SQP': 2, 'VI': 3}.get(kind(c), 4), -int(c['year']), c['paper_code']))
         return cs[0]
 
+    def sec_of(self, idea, default):
+        """an idea may name its own NCERT section in ncert_sections.csv (topic_id "idea:<name>"), when a syllabus topic
+        covers several sections (Chemistry Ch 10: L-41)"""
+        return self.secmap.get('idea:' + idea, default)
+
     def idea_of(self, f):
         v, r = self.v, self.v.by[f]
         if self.sub == 'PHY':
@@ -84,6 +89,11 @@ class Chapter:
             if c:
                 g = v.reg[c]
                 sec = self.secmap.get(g['topic_id'], ('?', '?'))
+                # a rules file may split a family that spans two NCERT ideas (Ch 3: Kirchhoff and Wheatstone; L-41)
+                for ru in self.rules:
+                    if ru['keywords'].startswith('code:') and re.fullmatch(ru['keywords'][5:], c):
+                        return self.sec_of(ru['idea'], sec), ru['idea'], ru['idea']
+                sec = self.secmap.get(g['family'].split(' ', 1)[0], sec)
                 return sec, g['family'].split(' ', 1)[1] if ' ' in g['family'] else g['family'], g['family']
         sec = self.secmap.get(r['topic_id'], ('?', 'other'))
         text = r['stem'] + ' ' + r['options']
@@ -96,7 +106,7 @@ class Chapter:
                 continue
             cre, _, kre = ru['keywords'][5:].partition(' ')
             if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text, re.I)):
-                return self.secmap.get(r['topic_id'], ('?', 'other')), ru['idea'], ru['idea']
+                return self.sec_of(ru['idea'], self.secmap.get(r['topic_id'], ('?', 'other'))), ru['idea'], ru['idea']
         hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
                     and re.search(ru['keywords'], text, re.I)), None)
         if (hit is None or hit['keywords'] == '.') and 'drawn' in r['stem']:
@@ -110,7 +120,7 @@ class Chapter:
                         and re.search(ru['keywords'], stext, re.I)), None)
             hit = alt or hit
         if hit and hit['keywords'] != '.':
-            return sec, hit['idea'], hit['idea']
+            return self.sec_of(hit['idea'], sec), hit['idea'], hit['idea']
         # a catch-all row joins the idea that most rows of its own VERIFIED pattern code were placed in by the rules
         # (only rows of an "Other ..." catch-all move, LESSONS L-30; a '.' rule that names a real idea, as each
         # Maths topic's default does, is a deliberate home and keeps its rows; vault audit 15 Dec 2026, L-34)
@@ -119,7 +129,7 @@ class Chapter:
             if best:
                 return sec, best, best
         if hit:
-            return sec, hit['idea'], hit['idea']
+            return self.sec_of(hit['idea'], sec), hit['idea'], hit['idea']
         tn = v.syl.get(r['topic_id'], {}).get('topic', 'other')
         return sec, 'Other questions on ' + tn[0].lower() + tn[1:], 'other:' + r['topic_id']
 
@@ -155,10 +165,17 @@ class Chapter:
         main = collections.defaultdict(lambda: [0.0, 0.0, 0.0])
         pids = {r['paper_id'] for r in v.I if kind(r) == 'MAIN'}
         yr = {r['paper_id']: r['year'] for r in v.I}
+        # an 'any k of n' question counts at its printed marks, shared evenly over its parts (L-32, L-41)
+        qs = collections.defaultdict(list)
         for r in v.I:
-            if r['paper_id'] in pids and r['chapter'] == self.ch and r.get('vi_alt') != 'y':
-                k = 0 if not r['side'] else (1 if r['side'] == 'A' else 2)
-                main[r['paper_id']][k] += v.marks(r)
+            if r['paper_id'] in pids and r.get('vi_alt') != 'y':
+                qs[(r['paper_id'], r['q_no'], r['side'])].append(r)
+        for (pid, _, side), rs in qs.items():
+            tot = sum(v.marks(r) for r in rs)
+            pm = max([float(r['q_marks_printed']) for r in rs if re.match(r'^[\d.]+$', r['q_marks_printed'] or '')] or [0])
+            share = pm / tot if pm and tot > pm + 1e-9 and v.any_k(rs) else 1.0
+            k = 0 if not side else (1 if side == 'A' else 2)
+            main[pid][k] += share * sum(v.marks(r) for r in rs if r['chapter'] == self.ch)
         for pid in pids:
             y = yr[pid]
             out.setdefault(y, []).append(main[pid] if pid in main else [0.0, 0.0, 0.0])
@@ -166,8 +183,12 @@ class Chapter:
                 for y, l in sorted(out.items())}
 
 
+_CH = {}
+
+
 def build(sub, ch, nrich=None, nfull=None):
-    C = Chapter(sub, ch)
+    C = _CH.setdefault((sub, ch), None) or Chapter(sub, ch)   # the vault is read once, not once per size attempt
+    _CH[(sub, ch)] = C
     v = C.v
     subj = NAMES[sub]
     years = C.years_mined()
@@ -187,6 +208,8 @@ def build(sub, ch, nrich=None, nfull=None):
     keys = sorted(ideas, key=lambda k: (sec_key(k[0]) if k[0] != '?' else [99], -len(ideas[k])))
     used = set()
     deleted = [f for f in C.fams if v.deleted(v.by[f])]
+    # an idea whose every question is on a deleted topic (Ch 3: the potentiometer) is counted in the header, never listed (L-41)
+    keys = [k for k in keys if any(not v.deleted(v.by[f]) for f in ideas[k])]
 
     # ---------- the idea map
     imap = []
@@ -259,7 +282,8 @@ def build(sub, ch, nrich=None, nfull=None):
     rank = sorted(keys, key=lambda k: -len(stats(ideas[k])[0]))
     syl = [t for t in v.syl.values() if t['chapter'] == ch]
     unasked = [t for t in syl if t['status'] == 'IN' and not any(v.by[f]['topic_id'] == t['topic_id'] for f in allreg)]
-    resv = sorted({c['instance_id'] for f in C.fams if C.reserved(f) for c in C.copies(f) if c['instance_id'] in reserved_uids(sub)})
+    ruids = reserved_uids(sub)   # read once: reading the ledger per row made a Pack take minutes (L-41)
+    resv = sorted({c['instance_id'] for f in C.fams if C.reserved(f) for c in C.copies(f) if c['instance_id'] in ruids})
     resq = collections.defaultdict(set)
     for u in resv:
         r = v.by[u]
@@ -291,7 +315,7 @@ def build(sub, ch, nrich=None, nfull=None):
     L.append("\n**NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).")
     L.append("\n**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.")
     if resv:
-        L.append(f"\n**Reserved for mocks: don't use:** {len(resv)} questions of this chapter in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
+        L.append(f"\n**Reserved for mocks: don't use:** {len({v.family(v.by[u]) for u in resv})} questions of this chapter (printed {len(resv)} times across the sets) in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
     else:
         L.append("\n**Reserved for mocks:** none of this chapter's mined questions; the reserve years for this subject are not mined yet.\n")
 
@@ -346,14 +370,14 @@ def build(sub, ch, nrich=None, nfull=None):
             L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ((quote(ex[0], full=False, n=70) if k in rich else (used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0])))) if ex else 'all reserved for mocks'))
         if more:
             L.append(f"    - {len(more)} more forms in the Bank: " + ', '.join(f"{TYPE.get(t, t)} ({len(l)})" for t, l in more))
-        traps = [v.reg[c]['traps'] for c in codes if v.reg[c].get('traps')]
-        traps = [t for t in traps if not t.startswith('No trap printed')]
+        traps = [t for t in (clean_trap(v, v.reg[c].get('traps'), set(fs), ruids) for c in codes) if t]
         L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none in the schemes yet') + '.')
         missing = [y for y in years if y not in ys]
         L.append("6. **Not asked in:** " + (', '.join(missing) if missing else 'asked in every mined year') + '.')
         cand = [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] == 'own']
         cand += [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and f not in cand and v.scheme(C.show(f))[1] != 'none']
-        cand.sort(key=lambda f: (-int(C.show(f)['year']), -(v.marks(C.show(f)) or 0)))
+        # a written answer shows how marks are won; an option letter does not: MCQ and A-R only when nothing else is usable (L-41)
+        cand.sort(key=lambda f: (C.show(f)['q_type'] in ('MCQ', 'AR'), C.show(f)['stem'].lstrip().startswith('...'), -int(C.show(f)['year']), -(v.marks(C.show(f)) or 0)))
         if cand and k in rich:
             L.append("7. **Model question:** " + quote(cand[0]))
             sl, _ = scheme_lines(cand[0])
@@ -364,9 +388,10 @@ def build(sub, ch, nrich=None, nfull=None):
             L.append("7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).")
         w, why = watch(reg, ys)
         L.append(f"8. **2027 watch:** {w} ({why}).")
-        cases = sorted({label(C.show(f)) for f in reg if v.by[f]['case_id']})
-        if cases:
-            L.append('10. **Case passages on it:** ' + '; '.join(cases[:4]) + '.')
+        cf = [f for f in reg if v.by[f]['case_id']]   # a reserved passage is counted, never pointed at (L-43)
+        cases, nres = sorted({label(C.show(f)) for f in cf if not C.reserved(f)}), sum(1 for f in cf if C.reserved(f))
+        if cf:
+            L.append('10. **Case passages on it:** ' + '; '.join(cases[:4] + ([f"{nres} part{'s' * (nres != 1)} reserved for mocks"] if nres else [])) + '.')
         twins = []
         for c, _ in codes.most_common(1):
             twins = [f for f in fs if v.code_of(v.by[f]) == c and usable(f) and C.regular(f)]
@@ -422,8 +447,9 @@ def build(sub, ch, nrich=None, nfull=None):
                 ar[m.group(1)] += 1
     mcq = sum(1 for f in allreg if C.show(f)['q_type'] == 'MCQ')
     L.append(f"- MCQs asked: {mcq}; assertion-reason: {sum(ar.values()) or 0} with keys " + (', '.join(f'({k}) {n}' for k, n in sorted(ar.items())) or 'none recorded') + '.')
-    mt = [v.reg[c]['traps'] for c in {v.code_of(C.show(f)) for f in allreg if C.show(f)['q_type'] in ('MCQ', 'AR')} if c and v.reg[c].get('traps')]
-    for t in [t for t in dict.fromkeys(mt) if not t.startswith('No trap printed')][:6]:
+    mqf = {f for f in allreg if C.show(f)['q_type'] in ('MCQ', 'AR')}
+    mt = [clean_trap(v, v.reg[c].get('traps'), mqf, ruids) for c in sorted({v.code_of(C.show(f)) for f in mqf} - {'', None})]
+    for t in [t for t in dict.fromkeys(mt) if t][:6]:
         L.append(f"- {short(t, 200)}")
     L.append("\n## Derivations and their syllabus limits\n")
     nlim = len(L)
@@ -474,6 +500,61 @@ def build(sub, ch, nrich=None, nfull=None):
     return pk, bk, used, C
 
 
+CITE = re.compile(r'(?:SQP (20\d\d)-(\d\d)|(20\d\d)(C?)(?: (main|compartment))?[ -](\d\d(?:[/(]?[A-Z0-9]+\)?)*)) Q(\d+)((?:\(\w+\))*)')
+
+
+def cites(v, t):
+    """The questions a registry note names ('2025 55/5/1 Q31(b)(i)', '2023-5553 Q2', 'SQP 2025-26 Q18'), as lists of the vault's rows."""
+    out = []
+    for m in CITE.finditer(t):
+        q = m.group(7).lstrip('0')
+        if m.group(1):
+            rows = [r for r in v.I if r['exam'] == 'SQP' and r['year'] == '20' + m.group(2) and r['q_no'].lstrip('0') == q]
+        else:
+            code = re.sub(r'[^A-Z0-9]', '', m.group(6))
+            ids = [f"{m.group(3)}C-{code}"] if m.group(4) or m.group(5) == 'compartment' else [f"{m.group(3)}-{code}", f"{m.group(3)}C-{code}"]
+            rows = next((x for x in ([r for r in v.I if r['paper_id'] == i and r['q_no'].lstrip('0') == q] for i in ids) if x), [])
+        out.append((m, rows))
+    return out
+
+
+def clean_trap(v, t, fams, res):
+    """A registry note as one idea may print it (L-43). A note belongs to a code, and one code can feed two ideas, so a note about a
+    question of another idea is dropped; a note that tells the answer or working of a reserved question is dropped, and a general
+    rule that only cites one in brackets keeps the rule and loses the citation."""
+    if not t or t.startswith('No trap printed'):
+        return ''
+    resd = lambda rows: any(r['instance_id'] in res for r in rows)
+    mine = lambda rows: not rows or any(v.family(r) in fams for r in rows)
+    drop = []
+
+    def paren(m):
+        cs = cites(v, m.group(0))
+        if not cs:
+            return m.group(0)
+        good = [c for c, rows in cs if not resd(rows) and mine(rows)]
+        if len(good) == len(cs):
+            return m.group(0)
+        about = m.string[m.end():].startswith(':') or '(sic)' in m.string[:m.start()]   # the note is about that one question, not a rule
+        if not good and (about or not any(resd(rows) for _, rows in cs)):
+            drop.append(1)
+        return ' (' + '; '.join(c.group(0) for c in good) + ')' if good else ''
+    t = re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)', lambda m: paren(m) if CITE.match(m.group(0).strip()[1:]) else m.group(0), t)
+    if drop:
+        return ''
+    keep = []
+    for seg in re.split(r';\s+(?![^()]*\))', t):
+        bare = re.sub(r'\s*\((?:[^()]|\([^()]*\))*\)', lambda m: '' if CITE.match(m.group(0).strip()[1:]) else m.group(0), seg)
+        cs = cites(v, bare)
+        if any(resd(rows) or not mine(rows) for _, rows in cs):
+            head = bare[:cs[0][0].start()]
+            if head.rstrip().endswith(':') and len(head.split()) >= 5:
+                keep.append(head.rstrip()[:-1])
+            continue
+        keep.append(seg)
+    return '; '.join(keep).strip()
+
+
 def gate(sub, ch, pk, used, C):
     """MI-07 §2 step 7"""
     v = C.v
@@ -485,6 +566,10 @@ def gate(sub, ch, pk, used, C):
     out.append(('no "never asked"', 'never asked' not in txt.lower(), ''))
     bad = [u for u in used if v.deleted(v.by[u])]
     out.append(('no deleted-syllabus item', not bad, ', '.join(bad[:5])))
+    bad = [m.group(0) for l in txt.splitlines() if l.startswith(('5. **Traps', '- ')) for m, rows in cites(v, l) if any(r['instance_id'] in res for r in rows)]
+    labs = {label(v.by[u]) for u in res if u in v.by}
+    bad += [x for x in re.findall(r'(?:Board|Compartment) 20\d\d(?: \(Term 2\))? · [\w/]+ · Q[\w()-]+', txt) if x in labs]
+    out.append(('no note tells about a reserved question, no line points at one', not bad, ', '.join(bad[:5])))
     figs = [u for u in used if v.by[u]['has_figure'] == 'y']
     bad = [u for u in figs if label(v.by[u]) in txt and f"{label(v.by[u])} [" in txt and 'ask the instructor' not in txt.split(label(v.by[u]) + ' [', 1)[1][:2500]]
     out.append(('figure questions say "ask the instructor"', not bad, ', '.join(bad[:5])))
@@ -503,10 +588,10 @@ if __name__ == '__main__':
     before = open(pul).read()
     # fewer full model questions until the Pack fits (MI-07: about 30 KB); never fewer than 2
     # Four full model answers on the most-asked ideas are worth more than full entries on the least-asked (LESSONS L-35):
-    # at 4 model answers, shorten the least-asked ideas (never below 15 full entries) before dropping to 3 or 2.
+    # at 4 model answers, shorten the least-asked ideas (never below 12 full entries, L-41) before dropping to 3 or 2.
     R = RICH.get(sub, 8)
-    tries = ([(r, None) for r in range(R, 3, -1)] + ([(4, f) for f in range(30, 14, -1)] if R >= 4 else [])
-             + [(r, None) for r in range(min(R, 3), 1, -1)] + [(2, f) for f in range(30, 5, -1)])
+    tries = ([(r, None) for r in range(R, 3, -1)] + ([(4, f) for f in range(30, 11, -1)] if R >= 4 else [])
+             + [(3, None)] + [(3, f) for f in range(30, 12, -1)] + [(2, None)] + [(2, f) for f in range(30, 5, -1)])
     for nrich, nfull in tries:
         open(pul, 'w').write(before)
         pk, bk, used, C = build(sub, ch, nrich, nfull)

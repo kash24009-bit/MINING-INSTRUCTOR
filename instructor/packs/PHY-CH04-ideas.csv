@@ -1,0 +1,20 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,4.2,Magnetic Force,Force on moving charges,FAM-04-03 Force on moving charges,T-04-05 T-04-06,PH-04-014 PH-04-051 PH-04-054 PH-04-055 PH-04-060 PH-04-071,29
+2,4.2,Magnetic Force,Force on conductors,FAM-04-04 Force on conductors,T-04-05 T-04-06 T-04-07,PH-04-007 PH-04-074 PH-04-081 PH-04-082 PH-04-083 PH-04-084 PH-04-085 PH-04-086,17
+3,4.2,Magnetic Force,Forces on a current loop in a uniform field,FAM-04-16 Forces on a current loop in a uniform field,T-04-06 T-04-08,PH-04-077 PH-04-078 PH-04-079 PH-04-080,7
+4,4.2,Magnetic Force,Nature of the magnetic field,FAM-04-11 Nature of the magnetic field,T-04-01 T-04-02,PH-04-016 PH-04-017,3
+5,4.3,Motion in a Magnetic Field,Circular and helical paths in a magnetic field,FAM-04-12 Circular and helical paths in a magnetic field,T-04-05,PH-04-005 PH-04-006 PH-04-048 PH-04-049 PH-04-052 PH-04-057 PH-04-059 PH-04-063 PH-04-064 PH-04-072 PH-04-075 PH-04-076,63
+6,4.3,Motion in a Magnetic Field,Energy of a charge in a magnetic field,FAM-04-13 Energy of a charge in a magnetic field,T-04-05,PH-04-050 PH-04-058 PH-04-066 PH-04-067 PH-04-070,13
+7,4.3,Motion in a Magnetic Field,Crossed fields and balanced forces,FAM-04-14 Crossed fields and balanced forces,T-04-05,PH-04-053 PH-04-056 PH-04-062 PH-04-069 PH-04-073,10
+8,4.3,Motion in a Magnetic Field,Charge in a uniform electric field,FAM-04-15 Charge in a uniform electric field,T-04-05,PH-04-061 PH-04-068,7
+9,4.4,"Magnetic Field due to a Current Element, Biot-Savart Law",Field of a current element,FAM-04-07 Field of a current element,T-04-02,PH-04-018 PH-04-020 PH-04-021,11
+10,4.5,Magnetic Field on the Axis of a Circular Current Loop,Field at the centre of loops and coils,FAM-04-08 Field at the centre of loops and coils,T-04-02 T-04-03,PH-04-002 PH-04-019 PH-04-022 PH-04-023 PH-04-024 PH-04-025 PH-04-026 PH-04-027 PH-04-028 PH-04-032,21
+11,4.5,Magnetic Field on the Axis of a Circular Current Loop,Biot-Savart applications,FAM-04-01 Biot-Savart applications,T-04-02,PH-04-001 PH-04-029 PH-04-030,6
+12,4.6,Ampere's Circuital Law,Field of long straight wires,FAM-04-09 Field of long straight wires,T-04-03,PH-04-004 PH-04-034 PH-04-036 PH-04-039 PH-04-040 PH-04-041 PH-04-042,23
+13,4.6,Ampere's Circuital Law,Ampere's law applications,FAM-04-02 Ampere's law applications,T-04-03,PH-04-003 PH-04-033 PH-04-035 PH-04-037 PH-04-038,10
+14,4.7,The Solenoid,Field of a solenoid,FAM-04-10 Field of a solenoid,T-04-04,PH-04-043 PH-04-044 PH-04-045 PH-04-046 PH-04-047,8
+15,4.8,"Force between Two Parallel Currents, the Ampere",Force between parallel currents,FAM-04-17 Force between parallel currents,T-04-07,PH-04-008 PH-04-015 PH-04-087 PH-04-088 PH-04-089 PH-04-090 PH-04-091 PH-04-092 PH-04-093 PH-04-094 PH-04-095,35
+16,4.9,"Torque on Current Loop, Magnetic Dipole",Current loops as dipoles,FAM-04-05 Current loops as dipoles,T-04-09,PH-04-010 PH-04-103 PH-04-104 PH-04-105 PH-04-106 PH-04-107 PH-04-108 PH-04-109 PH-04-110 PH-04-111 PH-04-112 PH-04-113 PH-04-114,32
+17,4.9,"Torque on Current Loop, Magnetic Dipole",Torque on a current loop,FAM-04-18 Torque on a current loop,T-04-08 T-04-09 T-04-10,PH-04-009 PH-04-096 PH-04-097 PH-04-098 PH-04-099 PH-04-100 PH-04-101 PH-04-102,30
+18,4.10,The Moving Coil Galvanometer,Converting a galvanometer into an ammeter or voltmeter,Converting a galvanometer into an ammeter or voltmeter,T-04-11,PH-04-012 PH-04-123 PH-04-124 PH-04-125,36
+19,4.10,The Moving Coil Galvanometer,Moving coil galvanometer and its sensitivity,Moving coil galvanometer and its sensitivity,T-04-10,PH-04-011 PH-04-013 PH-04-115 PH-04-116 PH-04-117 PH-04-118 PH-04-119 PH-04-120 PH-04-121 PH-04-122,30
