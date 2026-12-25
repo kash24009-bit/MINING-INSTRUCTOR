@@ -36,7 +36,7 @@ CSS = """
 @font-face{font-family:Schola;font-weight:bold;font-style:italic;src:url('file://%(f)stexgyreschola-bolditalic.otf')}
 *{box-sizing:border-box} html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{margin:0;color:#191919;background:#fff;font:11.2pt/1.42 Termes,'Noto Serif',serif;overflow-wrap:break-word}
-body.schola{font:10.1pt/1.43 Schola,'Noto Serif',serif} body.schola .katex{font-family:Schola,KaTeX_Main,serif;font-size:1.06em}
+body.schola{font:10.1pt/1.43 Schola,'Noto Serif',serif} body.schola .katex{font-family:Schola,KaTeX_Main,serif;font-size:1.06em} body.schola .katex .accent-body,body.schola .katex .mrel:has(.rlap){font-family:KaTeX_Main,serif}
 body.list{font:8.9pt/1.36 Inter,'Noto Sans',sans-serif}
 h1,h2,h3,.sans,.src,.front,.chip,table.list,.sec,.meta{font-family:Inter,'Noto Sans',sans-serif}
 h1{font-size:19pt;line-height:1.2;margin:0 0 2mm;letter-spacing:-.01em} h2{font-size:12.5pt;margin:7mm 0 2mm;break-after:avoid}
@@ -53,7 +53,7 @@ table.list td{border-top:.18mm solid #d9d9d9;padding:1.15mm 1.4mm 1.15mm 0;verti
 .sec small{display:block;font-weight:400;font-size:8.4pt;color:#444;margin-top:.5mm}
 .q{position:relative;padding:0 13mm 0 9.5mm;margin:0 0 4.6mm;break-inside:avoid} .q.long{break-inside:auto} .q>.qn{position:absolute;left:0;top:0;font-weight:bold;min-width:8mm} .q>.m{position:absolute;right:0;top:0;font-weight:bold}
 .q p{margin:0 0 1.6mm} .q img,.fig img{max-width:100%%;height:auto;display:block;margin:1mm 0} .crop{margin:0 -13mm 0 0}
-.opts{display:grid;grid-template-columns:1fr 1fr;gap:.7mm 7mm;margin:.6mm 0 1mm} .opts.one{grid-template-columns:1fr} .opts.four{grid-template-columns:repeat(4,1fr)} .opts div{padding-left:7.5mm;text-indent:-7.5mm}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.7mm 7mm;margin:.6mm 0 1mm} .opts.one{grid-template-columns:1fr} .opts.four{grid-template-columns:repeat(4,1fr)} .opts.tall{row-gap:1.8mm} .opts div{padding-left:7.5mm;text-indent:-7.5mm}
 .opts .katex,.opts img{text-indent:0} .opts b{display:inline-block;width:7.5mm;text-indent:0;font-weight:normal}
 .or{text-align:center;font-weight:bold;margin:2mm 0} .src{font-size:7.5pt;color:#666;line-height:1.35;margin-top:.8mm} .star{color:#1757ac;font-weight:600}
 .step{display:flex;gap:5mm;padding:.7mm 0;border-top:.15mm solid #e3e3e3;break-inside:avoid} .step .t{flex:1;min-width:0} .step .mk{width:12mm;text-align:right;font-weight:bold;font-family:Inter,sans-serif;font-size:9pt}

@@ -1,0 +1,190 @@
+#!/usr/bin/env python3
+"""papers.py - the prediction papers of 2027 with their KEYs (MI-00 D17 part 4), from the draws of predict.py (work/predict/<SUB>-<A|B|C>.json).
+
+    python3 -I instructor/tools/papers.py PHY:A PHY:B …      builds "Kashvi · Physics 2027 · Prediction paper A.pdf" and "… · KEY.pdf"
+    python3 -I instructor/tools/papers.py --ledger            enters every question of the nine papers in served.csv and keeps the plans
+
+SECRET: Kashvi sits these papers herself. This tool prints counts and PASS or FAIL, never a question, a chapter or a file name of a picture.
+A question is typeset from the vault's words where it stands on its own, otherwise it is the board's own print (qrender.py, cutall.py).
+The source of every question stands in the KEY only."""
+import collections, csv, datetime, json, os, re, shutil, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE)); sys.path[:0] = [HERE, os.path.join(ROOT, 'tools')]
+import bank, priority, qrender, sheet                      # noqa: E402
+from milib import Vault, label                             # noqa: E402
+esc = sheet.esc; OUT = os.path.join('papers', 'predictions-2027'); PRED = os.path.join(ROOT, 'instructor', 'predictions', '2027'); SERVED = os.path.join(ROOT, 'instructor', 'ledgers', 'served.csv')
+SUB = {'PHY': ('physics', 'Physics', '042', 70), 'CHE': ('chemistry', 'Chemistry', '043', 70), 'MAT': ('maths', 'Maths', '041', 80)}
+# the values the board prints on its own Physics papers of 2026
+CONST = ('c = 3 x 10^8 m/s', 'h = 6.63 x 10^-34 J s', 'e = 1.6 x 10^-19 C', 'mu0 = 4 pi x 10^-7 T m A^-1', 'eps0 = 8.854 x 10^-12 C^2 N^-1 m^-2', '1/(4 pi eps0) = 9 x 10^9 N m^2 C^-2',
+         'mass of electron (m_e) = 9.1 x 10^-31 kg', 'mass of neutron = 1.675 x 10^-27 kg', 'mass of proton = 1.673 x 10^-27 kg', "Avogadro's number = 6.023 x 10^23 per gram mole", 'Boltzmann constant = 1.38 x 10^-23 J K^-1')
+
+
+def plan(sub, a):
+    return json.load(open(os.path.join(ROOT, 'work', 'predict', f'{sub}-{a}.json'), encoding='utf-8'))
+
+
+def names(sub, a):
+    n = SUB[sub][1]; stem = f'Kashvi · {n} 2027 · Prediction paper {a}'
+    return os.path.join(OUT, stem + '.pdf'), os.path.join(OUT, stem + ' · KEY.pdf')
+
+
+def spans(ns):
+    ns = sorted(ns); out = []
+    for n in ns:
+        if out and n == out[-1][1] + 1:
+            out[-1][1] = n
+        else:
+            out.append([n, n])
+    return ', '.join(str(a) if a == b else f'{a} and {b}' if b == a + 1 else f'{a} to {b}' for a, b in out)
+
+
+CSS = qrender.CSS + """<style>
+.ins{font-family:Inter,sans-serif;font-size:8.9pt;line-height:1.5;margin:0 0 4mm;padding:0 0 0 5.5mm} .ins li{margin:0 0 .8mm;padding-left:1mm}
+.dir{font-size:9.6pt;margin:1mm 0 4mm;break-inside:avoid;break-after:avoid} .dir .codes div{padding-left:7.5mm;text-indent:-7.5mm;margin:.3mm 0}
+.side{position:relative;padding-left:9mm} .side>b.l{position:absolute;left:0;top:0;font-weight:normal} .or{margin:1.4mm 0;font-size:10pt}
+.kq{margin:0 0 4.4mm} .kt{font-family:Inter,sans-serif;font-size:8.8pt;font-weight:600;margin:0 0 .6mm;break-after:avoid} .kt span{font-weight:400;color:#555} .kt .chip{color:inherit;margin-left:1mm}
+.sd{font-weight:bold;margin:1.4mm 0 .3mm;break-after:avoid} .kq .or{font-size:8.8pt;margin:1mm 0} .ans{font-size:9.9pt} table.list td.w{width:22mm;border-left:.18mm solid #d9d9d9}
+</style>"""
+
+
+def choice(q, rows):
+    """the two sides of a choice, as (a) and (b)"""
+    return ''.join((f'<div class="or">OR</div>' if i else '') + f'<div class="side"><b class="l">({"ab"[i]})</b>{h}</div>' for i, h in enumerate(rows))
+
+
+def qhtml(v, q):
+    """(HTML of the question, typeset or picture)"""
+    sides = {k: [v.by[u] for u in us] for k, us in q['sides'].items()}
+    H = {k: None if q['crop'] else qrender.question(v, r, k) for k, r in sides.items()}
+    if any(h is None for h in H.values()) or set(H) not in ({''}, {'A', 'B'}):
+        return qrender.crop(v.sub, f"QN-{q['paper_id']}-Q{int(q['q_no']):02d}"), 'picture'
+    return (H[''] if '' in H else choice(q, [H['A'], H['B']])), 'typeset'
+
+
+def front(sub, a, P):
+    s, name, code, total = SUB[sub]; n = len(P); sec = collections.OrderedDict()
+    for p in P:
+        sec.setdefault(p['section'], []).append(p)
+    ar = [p['no'] for p in P if p['type'] == 'AR']; ch = [p['no'] for p in P if p['choice'] or p['inside']]
+    L = [f'There are {n} questions in five sections, A to E. All are compulsory.']
+    kind = {1: 'multiple choice', 2: 'very short answers', 3: 'short answers', 4: 'case-based', 5: 'long answers'}
+    L.append('. '.join(f'Section {k}: questions {spans([p["no"] for p in x if p["type"] != "AR"])}, {kind[x[0]["marks"]]}' + (f', and {spans(ar)}, assertion and reason' if k == 'A' else '') + f', {x[0]["marks"]} mark{"s" if x[0]["marks"] > 1 else ""} each' for k, x in sec.items()) + '.')
+    L.append(f'There is no choice between questions. Inside questions {spans(ch)} stands a choice: answer one side of it only.')
+    L.append('Calculators are not allowed.' + (' Log tables are not allowed.' if False else ''))
+    if sub == 'PHY':
+        L.append('You may use these values where you need them: ' + '; '.join(qrender.tx(sub, c) for c in CONST) + '.')
+    if sub == 'MAT':
+        L.append('Take ' + qrender.tx(sub, 'pi = 22/7') + ' where a value is needed, unless the question says otherwise.')
+    head = sheet.front(f'Prediction paper {name} {a} · probabilities, not promises', f'{name} ({code}) · Class 12 · 2027', '3 hours, after 15 minutes of reading', str(total))
+    return head + '<ol class="ins">' + ''.join(f'<li>{x if "<" in x else esc(x)}</li>' for x in L) + '</ol>'
+
+
+def body(sub, a, P, v):
+    out, stat, now = [front(sub, a, P)], collections.Counter(), None; first_ar = next((p['no'] for p in P if p['type'] == 'AR'), 0)
+    for p in P:
+        if p['section'] != now:
+            now = p['section']; g = [x for x in P if x['section'] == now]; m = g[0]['marks']
+            out.append(f'<div class="sec">Section {now}<small>questions {g[0]["no"]} to {g[-1]["no"]} · {m} mark{"s" if m > 1 else ""} each</small></div>')
+        if p['no'] == first_ar:
+            out.append(f'<div class="dir">Questions {spans([x["no"] for x in P if x["type"] == "AR"])}: {esc(bank.AR[0][0].lower() + bank.AR[0][1:])}{bank.ar_codes(sub)}</div>')
+        h, how = qhtml(v, p); stat[how] += 1
+        out.append(f'<div class="q"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}</div>')
+    return ''.join(out) + f'<p class="or">End of the paper</p>', stat
+
+
+def segments(v, q):
+    """the question's rows in their printed order as [(side, rows)]"""
+    at = {r['instance_id']: i for i, r in enumerate(v.I)}; rows = sorted(((at[u], k, u) for k, us in q['sides'].items() for u in us)); out = []
+    if set(q['sides']) == {'A', 'B'}:
+        return [(k, [v.by[u] for u in q['sides'][k]]) for k in 'AB']
+    for _, k, u in rows:
+        if out and out[-1][0] == k:
+            out[-1][1].append(v.by[u])
+        else:
+            out.append((k, [v.by[u]]))
+    return out
+
+
+def awarded(v, rows):
+    return sum(float(s['marks']) for r in rows for s in v.scheme(r)[0] if re.fullmatch(r'[\d.]+', s['marks']))
+
+
+def keybody(sub, a, P, v, T, pics):
+    s, name, code, total = SUB[sub]; faults = []
+    out = [f'<h1>KEY · Prediction paper {name} {a}</h1><p class="sans" style="font-size:9.4pt;line-height:1.5">For Kashvi, to be opened only when the paper is written. Every line of the board’s marking scheme stands here with its marks: mark your '
+           'paper line by line and fill in the table at the end. A line with * has marks the board printed only as a total; the split is worked out. The grey words beside an answer letter repeat that option.</p>']
+    tab, chap = [], collections.OrderedDict(); level = collections.Counter()
+    for p in P:
+        tops = sorted(p['topics'].items(), key=lambda x: -float(x[1] if not isinstance(x[1], dict) else 1)) if isinstance(p['topics'], dict) else [(t, 1) for t in p['topics']]
+        tn = [priority.tname(s, T[t]['topic']) for t, _ in tops if t in T][:3]; ch = int(p['chapter']); level[p['level']] += p['marks']
+        src = p['label'] + (f' and its other side' if False else ''); seg = segments(v, p); html = []
+        plain = sum(awarded(v, r) for k, r in seg if k == ''); both = {k: sum(awarded(v, r) for x, r in seg if x == k) for k in 'AB' if k in p['sides']}
+        for t in ([plain + x for x in both.values()] or [plain]):
+            if abs(t - p['marks']) > 1e-6:
+                faults.append((p['no'], t, p['marks']))
+        for i, (k, rows) in enumerate(seg):
+            if k == 'B' and i and seg[i - 1][0] == 'A':
+                html.append('<div class="or">OR</div>')
+            if set(p['sides']) == {'A', 'B'}:
+                html.append(f'<div class="sd">({"ab"["AB".index(k)]})</div>')
+            html.append(qrender.key(v, rows, pics))
+        m = qrender.marks(p['marks'])
+        out.append(f'<div class="kq ans"><div class="kt">{p["no"]} <span>· {esc(src)} · Chapter {ch}: {"; ".join(tn)}</span> <span class="chip {p["level"]}">{p["level"]}</span> <span>· {m} mark{"" if m == "1" else "s"}</span></div>{"".join(html)}</div>')
+        tab.append(f'<tr><td class="n">{p["no"]}</td><td class="n">{ch}</td><td>{"; ".join(tn)}</td><td><span class="chip {p["level"]}">{p["level"]}</span></td><td class="n">{m}</td><td class="w"></td></tr>')
+        for c, x in p['chapters'].items():
+            chap[int(c)] = chap.get(int(c), 0) + float(x)
+    N = {int(t['chapter']): priority.chapter(t['chapter_name']) for t in T.values()}
+    out.append('<div class="newpage"></div><h1>Your marks</h1><table class="list"><thead><tr><th class="n">question</th><th class="n">chapter</th><th>topic</th><th>level</th><th class="n">marks</th><th>yours</th></tr></thead><tbody>' + ''.join(tab)
+               + f'<tr><td></td><td></td><td><b>Together</b></td><td></td><td class="n"><b>{total}</b></td><td class="w"></td></tr></tbody></table><h2>By chapter</h2><p class="small sans">A question over two chapters is shared between them.</p>'
+               '<table class="list"><thead><tr><th class="n">chapter</th><th>name</th><th class="n">marks here</th><th>yours</th></tr></thead><tbody>'
+               + ''.join(f'<tr><td class="n">{c}</td><td>{esc(N.get(c, ""))}</td><td class="n">{x:g}</td><td class="w"></td></tr>' for c, x in sorted(chap.items())) + '</tbody></table>'
+               + f'<p class="small sans" style="margin-top:3mm">Topics the forecast calls HIGH carry {level["HIGH"]} of the {total} marks here, MEDIUM {level["MEDIUM"]}, LOW {level["LOW"]}.</p>')
+    return ''.join(out), faults
+
+
+def build(todo):
+    docs, info = [], []; V = {}
+    for sub, a in todo:
+        v = V.setdefault(sub, Vault(sub)); s, name, code, total = SUB[sub]; P = plan(sub, a)['places']; pics = bank.pictures(sub)
+        T = {r['topic_id']: r for r in csv.DictReader(open(os.path.join(PRED, f'{s}-topics.csv'), encoding='utf-8'))}
+        q, stat = body(sub, a, P, v); k, faults = keybody(sub, a, P, v, T, pics); po, ko = names(sub, a)
+        docs.append(dict(body=CSS + q, out=po, kind='paper', cls='schola', left=f'Prediction paper {name} {a}', right='', title=f'Prediction paper {name} {a}'))
+        docs.append(dict(body=CSS + k, out=ko, kind='key', cls='schola', left=f'KEY · Prediction paper {name} {a}', right='', title=f'KEY · Prediction paper {name} {a}'))
+        info.append((sub, a, stat, faults, P, total))
+    reps = sheet.pdfs(docs)
+    for i, (sub, a, stat, faults, P, total) in enumerate(info):
+        res = {'marks add up': sum(p['marks'] for p in P) == total, 'every side: scheme marks = printed marks': not faults, 'nothing cut off or broken': not sheet.faults(reps[2 * i]) and not sheet.faults(reps[2 * i + 1])}
+        txt = ' '.join(text(x) for x in names(sub, a)); res['no "official", no board name'] = not re.search(r'\bofficial|\bCBSE\b|Central Board', txt, re.I)
+        print(sub, a, dict(stat), 'pages', bank.count(os.path.join(ROOT, names(sub, a)[0])), '+ KEY', bank.count(os.path.join(ROOT, names(sub, a)[1])), '|', ' · '.join(('PASS ' if ok else 'FAIL ') + k for k, ok in res.items()),
+              '' if not faults else f'| questions whose lines do not add up: {[f[0] for f in faults]}')
+        for r in (reps[2 * i], reps[2 * i + 1]):
+            f = sheet.faults(r)
+            if f:
+                print('     faults:', len(f), [x.split(':')[0] for x in f][:5])
+
+
+def text(rel):
+    import pymupdf
+    return ' '.join(p.get_text() for p in pymupdf.open(os.path.join(ROOT, rel)))
+
+
+def ledger():
+    L = list(csv.reader(open(SERVED, encoding='utf-8', newline=''))); have = {(r[1], r[2]) for r in L[1:]}; day = datetime.date.today().isoformat(); new = []; keep = os.path.join(PRED, 'plans'); os.makedirs(keep, exist_ok=True)
+    for sub in SUB:
+        v = Vault(sub)
+        for a in 'ABC':
+            shutil.copy(os.path.join(ROOT, 'work', 'predict', f'{sub}-{a}.json'), os.path.join(keep, f'{sub}-{a}.json')); why = f'prediction paper {SUB[sub][1]} {a}'
+            for p in plan(sub, a)['places']:
+                for us in p['sides'].values():
+                    for u in us:
+                        if (why, u) not in have:
+                            new.append([day, why, u, label(v.by[u]), f"{v.marks(v.by[u]):g}", '']); have.add((why, u))
+    with open(SERVED, 'a', encoding='utf-8', newline='') as f:
+        csv.writer(f, lineterminator='\n').writerows(new)
+    print(len(new), 'lines entered in served.csv for the prediction papers')
+
+
+if __name__ == '__main__':
+    if '--ledger' in sys.argv:
+        ledger()
+    else:
+        build([tuple(x.split(':')) for x in sys.argv[1:]] or [(s, a) for s in SUB for a in 'ABC'])
