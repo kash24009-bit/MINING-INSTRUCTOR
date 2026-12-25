@@ -88,9 +88,17 @@
 ### 2. Reducing and non-reducing sugars
 
 1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 22 of 75 papers, 13.5 marks in all; VI papers only: 2; sample papers: 1.
+2. **The board's words:** "define the following term :" (1), "what type of carbohydrates are called reducing sugars ?" (1).
 3. **Value points:** Define a reducing sugar: definition: reduces Fehling's solution or Tollens' reagent (1).
-4. **Forms asked:** assertion-reason (5), e.g. Compartment 2024 · 56/S/1 · Q13; define or state (4), e.g. Board 2026 · 56/4/1 · Q30(b); MCQ (3), e.g. SQP 2026-27 · Q30(I); explain or give reason (2), e.g. Board 2026 · 56/4/2 · Q19(d3).
+4. **Twists:**
+    - explain or give reason (2): Board 2026 · 56/4/2 · Q19(d3)
+    - MCQ (3): SQP 2026-27 · Q30(I)
+    - define or state (4): Board 2026 · 56/4/1 · Q30(b)
+    - assertion-reason (5): Compartment 2024 · 56/S/1 · Q13
+7. **Model question:** Board 2026 · 56/2/1 · Q28A(a) [2]: (A) Define the following term : (a) Reducing sugar (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 10 is HIGH, this idea 0.3 marks, in 4 of 4 years).
+10. **Case passages on it:** Board 2026 · 56/4/1 · Q30(b).
+11. **Twin lineup:** the model question | Board 2026 · 56/4/1 · Q30(b): as in the passage (carbohydrates classified as ...
 
 
 ## §10.1.2 Monosaccharides
@@ -257,8 +265,7 @@
     - compare (3): Compartment 2025 · 56/S/1 · Q17(b)
     - explain or give reason (5): Board 2026 · 56/4/3 · Q18(d2)
     - define or state (2): all reserved for mocks
-7. **Model question:** Board 2026 · 56/4/3 · Q18(d2) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of proteins ?
-    - alpha-helix and beta-pleated sheet structure *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
+7. **Model question:** Board 2026 · 56/4/3 · Q18(d2) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 40, this idea 0.3 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 56/4/1 · Q31A(iii-d1); Board 2023 · 56/4/1 · Q31A(iii-d2).
 11. **Twin lineup:** the model question | Compartment 2026 · 56/7/1 · Q25(c): (c) Explain the beta-pleated sheet structure of ...
@@ -322,18 +329,16 @@
 
 1. **Weight:** asked 17 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 26 of 75 papers, 17 marks in all; VI papers only: 2.
 2. **The board's words:** "give reasons for" (1), "why can't vitamin C be stored in our body ?" (1).
-3. **Value points:** Classify vitamins and name deficiency diseases: named vitamin or deficiency disease (1); or one fat soluble and one water soluble vitamin (1/2 each); or reason: water soluble and excreted in urine (1).
+3. **Value points:** Classify vitamins and name deficiency diseases: as under idea 18.
 4. **Twists:**
     - explain or give reason (9): Board 2026 · 56/3/1 · Q29(c)
     - MCQ (2): Board 2026 · 56/4/2 · Q12
     - assertion-reason (5): Board 2023 · 56/5/2 · Q15
     - define or state (1): Board 2024 · 56/5/1 · Q30B(c-d2)
-7. **Model question:** Board 2026 · 56/3/1 · Q29(c) [1]: (c) Give one example each of a fat-soluble vitamin and a water-soluble vitamin.
-    - (c) Fat soluble : Vitamin. A/D/E/K **[0.5]**
-    - Water soluble : Vitamin. B /C **[0.5]**
+7. **Model question:** Board 2026 · 56/5/1 · Q21(a) [1]: (a) Write any two fat soluble vitamins. (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 42, this idea 0.3 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2024 · 56/5/1 · Q30B(c-d1); Board 2024 · 56/5/1 · Q30B(c-d2); Board 2026 · 56/3/1 · Q29(c).
-11. **Twin lineup:** the model question | Board 2026 · 56/5/1 · Q21(a): (a) Write any two fat soluble vitamins.
+11. **Twin lineup:** Board 2026 · 56/3/1 · Q29(c): as in the passage (fat-soluble and water-soluble ... | the model question
 
 
 ## §10.5 Nucleic Acids
@@ -348,7 +353,8 @@
     - define or state (2): Compartment 2024 · 56/S/1 · Q29A(c-i-d1)
     - explain or give reason (5): Compartment 2026 · 56/7/2 · Q25(a)
     - MCQ (4): Board 2026 · 56/2/1 · Q10
-7. **Model question:** Board 2026 · 56/2/2 · Q28B(a) [1]: (B) (a) What products would be formed when a nucleotide from DNA containing thymine is hydrolysed ? (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 56/2/2 · Q28B(a) [1]: (B) (a) What products would be formed when a nucleotide from DNA containing thymine is hydrolysed ?
+    - (a) Thymine, pentose sugar (deoxy ribose), phosphoric acid. **[1]**
 8. **2027 watch:** MEDIUM (topic 28, this idea 0.3 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/3/1 · Q29(a-d1); Board 2026 · 56/3/1 · Q29A(b-i); Compartment 2024 · 56/S/1 · Q29(b); Compartment 2024 · 56/S/1 · Q29A(c-i-d1).
 11. **Twin lineup:** the model question | Board 2026 · 56/3/1 · Q29A(b-i): as in the passage (a nucleotide is a base, a pentose ...
@@ -363,10 +369,10 @@
     - compare (9): Compartment 2026 · 56/7/3 · Q25(a)
     - define or state (2): Compartment 2024 · 56/S/1 · Q29(a)
 5. **Traps:** Accepted alternatives: any other difference (2026 compartment 56/7/3) · Accepted alternatives: any other suitable similarity and difference (2024 compartment 56/S/1).
-7. **Model question:** Compartment 2024 · 56/S/3 · Q29A(c-i) [2]: Based on the above passage, answer the following questions : (c) (i) Give two differences between DNA and RNA. (scheme lines in the Bank)
+7. **Model question:** Compartment 2026 · 56/7/1 · Q25(a) [1]: (a) Mention any two types of RNA molecules. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 28, this idea 0.3 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2024 · 56/S/1 · Q29(a); Compartment 2024 · 56/S/1 · Q29B(c-ii); Compartment 2024 · 56/S/3 · Q29(a); Compartment 2024 · 56/S/3 · Q29A(c-i).
-11. **Twin lineup:** Compartment 2026 · 56/7/1 · Q25(a): (a) Mention any two types of RNA molecules. | Compartment 2026 · 56/7/3 · Q25(a): DNA, RNA
+11. **Twin lineup:** the model question | Compartment 2026 · 56/7/3 · Q25(a): DNA, RNA
 
 ### 22. Nucleoside and nucleotide
 

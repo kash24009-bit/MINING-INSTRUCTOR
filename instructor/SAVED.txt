@@ -1,5 +1,5 @@
-2026-12-25T19:56:20Z
-D17 parts 3 and 4: banks and KEYs with the board's own scheme drawings (187 pictures; 9 Physics lines without, reasons in the log), schemecrop.py finished
+2026-12-25T20:54:48Z
+pack.py: lane P2's eight changes taken over (2023 answer keys counted, whole questions before case parts as models, repeated value points once, the miner's drawings marked as notes); the nine older Packs rebuilt, gate PASS
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
