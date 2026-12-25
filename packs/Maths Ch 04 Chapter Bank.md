@@ -168,7 +168,7 @@
 
 ## 11. Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A (§4.5)
 
-- **Board 2026 · 65/4/1 · Q37A(iii) [2]: (iii) (a) Find A^-1.** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q37A(iii) [2]: (iii) (a) Find A^-1. *[note: given above this part in the paper: A of AX = B from (i); cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*** (also in 2 other sets)
     - (iii) (a) A^-1 = (1/|A|)(adj A) = (1/(-8)) [[20, -8, 4], [-17, 4, -3], [11, -4, 1]] *[note: 1 Mark for any 4 correct entries: printed in the marks cell with the 2]* **[2]**
 - **Board 2025 · 65/B · Q7 (VI paper) [1]: If A^-1 = [[7, 2], [8, 2]], then matrix A is — A) [[2, -2], [-8, 7]] | B) [[-7, 8], [2, -2]] | C) [[-1, 1], [4, -7/2]] | D) [[1, -1], [-4, 7/2]]**
     - (C) **[1]**
@@ -298,7 +298,7 @@
 - **SQP 2026-27 · Q38(i) [2]: (i) Write the matrix form of the equations involved in this situation and find the adjoint of the coefficient matrix involved. *(figure in the paper: ask the instructor)***
     - Taking price of each kg of apples, oranges and pomegranate as Rs x, Rs y, Rs z respectively, matrix form is AX = B, where A = [[5, 10, 5], [10, 10, 5], [8, 15, 7]], X = [[x], [y], [z]], B = [[2750], [3500], [4100]] **[1]**
     - Here |A| = 25 != 0, so the system is consistent and has unique solution; adjoint of the matrix A = adj A = [[-5, 5, 0], [-30, -5, 25], [70, 5, -50]] **[1]**
-- **Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B.** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B. *[note: given above this part in the paper: box as in the passage: cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*** (also in 2 other sets)
     - (i) [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] [[l], [b], [h]] = [[3], [10], [-1]], i.e. A X = B **[1]**
 - **Compartment 2024 · 65/S/1 · Q38(i) [2]: (i) Formulate the linear equations in x and y to represent the given information. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) (x - 25)(y + 25) = xy + 625 => x - y = 50 **[1]**

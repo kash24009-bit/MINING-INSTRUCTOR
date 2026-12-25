@@ -270,9 +270,12 @@
 4. **Twists:**
     - application (2): all reserved for mocks
 6. **Not asked in:** 2023, 2026.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
+7. **Model question:** Compartment 2026 · 65/B/7 · Q36A(iii) (VI paper) [2]: (iii) (a) If dealers P and Q each earned a profit of Rs 30,000 on one motorcycle A and Rs 20,000 on one motorcycle B in the year 2022, then find the total profit earned by each, using the matrix multiplication. *[note: given above this part in the paper: dealer P: 160 of type A and 70 of type B in 2022, 300 of type A and 150 of type B in 2023; dealer Q: 100 of type A and 40 of type B in 2022, 200 of type A and 60 of type B in 2023; profit Rs 30,000 on one motorcycle A and Rs 20,000 on one motorcycle B in 2022 for each dealer]*
+    - (iii) (a) Profit matrix = P_1 = [[30000], [20000]]. So, profit earned by both in 2022 = S_1 P_1 = [[160, 70], [100, 40]] [[30000], [20000]] = [[6200000], [3800000]] **[1]**
+    - Profit earned by dealer P in 2022 = Rs 62,00,000. Profit earned by dealer Q in 2022 = Rs 38,00,000 **[1]**
 8. **2027 watch:** MEDIUM (topic 15 is HIGH, this idea 0.2 marks, in 2 of 4 years).
 10. **Case passages on it:** all reserved for mocks.
+11. **Twin lineup:** the model question | Compartment 2025 · 65/B/S · Q36A(iii) (VI paper): costs Rs 15, 10, 25 per house call, letter, ...
 
 
 ## §3.5 Transpose of a Matrix

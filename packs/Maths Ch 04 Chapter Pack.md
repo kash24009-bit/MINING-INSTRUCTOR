@@ -223,7 +223,7 @@
 4. **Twists:**
     - MCQ (4): Board 2024 · 65/5/1 · Q4
     - numerical (3): Board 2026 · 65/4/1 · Q37A(iii)
-7. **Model question:** Board 2026 · 65/4/1 · Q37A(iii) [2]: (iii) (a) Find A^-1.
+7. **Model question:** Board 2026 · 65/4/1 · Q37A(iii) [2]: (iii) (a) Find A^-1. *[note: given above this part in the paper: A of AX = B from (i); cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*
     - (iii) (a) A^-1 = (1/|A|)(adj A) = (1/(-8)) [[20, -8, 4], [-17, 4, -3], [11, -4, 1]] *[note: 1 Mark for any 4 correct entries: printed in the marks cell with the 2]* **[2]**
 8. **2027 watch:** MEDIUM (topic 23, this idea 0.2 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/5/1 · Q37A(III); Board 2026 · 65/4/1 · Q37A(iii).
@@ -316,7 +316,7 @@
 3. **Value points:** Write the equations of a situation as a matrix equation: unknowns defined and the equations written as the matrix equation AX = B (1).
 4. **Twists:**
     - application (6): Board 2026 · 65/4/1 · Q37(i)
-7. **Model question:** Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B.
+7. **Model question:** Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B. *[note: given above this part in the paper: box as in the passage: cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*
     - (i) [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] [[l], [b], [h]] = [[3], [10], [-1]], i.e. A X = B **[1]**
 8. **2027 watch:** MEDIUM (topic 4 is HIGH, this idea 0.2 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/5/1 · Q37(I); Board 2026 · 65/4/1 · Q37(i); Compartment 2024 · 65/S/1 · Q38(i).

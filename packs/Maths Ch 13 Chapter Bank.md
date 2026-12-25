@@ -5,7 +5,7 @@
 
 ## 1. Probability of one event: favourable outcomes over all outcomes (§13.1)
 
-- **Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ?**
+- **Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ? *[note: given above this part in the paper: ten cards numbered 1 to 10 mixed in a box; one card drawn at random, as in the passage]***
     - S = {1, 2, 3, ..., 9, 10}; (i) P(getting number > 4) = P(5 or 6 or 7 or 8 or 9 or 10) *[note: the first two equations of this line are printed with no mark of their own]* **[1]**
     - = 6/10 or 3/5 **[1]**
 - **Compartment 2023 · 65/C/1 · Q36(i) [1]: (i) Find the probability that the age of the selected student is a composite number. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
@@ -84,7 +84,7 @@
 
 - **Board 2026 · 65/3/1 · Q37(ii) [1]: (ii) A student is selected at random from a group of dropout students. What is the probability that the student will not qualify the examination ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) Probability that the selected student from the group of dropout will not qualify the examination = 95/100 or 19/20 **[1]**
-- **Board 2026 · 65/5/1 · Q37(i) [1]: Find the probability that : (i) The person taking vaccine A_2 will get infected.** (also in 2 other sets)
+- **Board 2026 · 65/5/1 · Q37(i) [1]: Find the probability that : (i) The person taking vaccine A_2 will get infected. *[note: given above this part in the paper: vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; probabilities of protection 60%, 55%, 50% respectively]*** (also in 2 other sets)
     - (i) P (Person taking vaccine A_2 will be infected) = 45% or 0.45 **[1]**
 - **Board 2024 · 65/5/1 · Q38(ii) [1]: (ii) Let A denotes (sic) the event of customer paying second month's bill in time, then find P(A|E_1) and P(A|E_2).** (also in 2 other sets)
     - (ii) P(A|E_1) = 0.8, P(A|E_2) = 0.4 **[1]**
@@ -148,7 +148,7 @@
     - (D) **[1]**
 - **Board 2026 · 65/B · Q17 (VI paper) [1]: The probability of getting an odd prime number on each die, when a pair of dice is rolled, is : — A) 1/18 | B) 1/9 | C) 1/36 | D) 1/6**
     - (B) **[1]**
-- **Board 2026 · 65/B · Q38(i) (VI paper) [1]: (i) One ball is drawn at random from each of the two bags. Find the probability of getting both red balls.**
+- **Board 2026 · 65/B · Q38(i) (VI paper) [1]: (i) One ball is drawn at random from each of the two bags. Find the probability of getting both red balls. *[note: given above this part in the paper: Bag I: 5 red and 6 black balls; Bag II: 3 red and 4 black balls; one ball drawn at random from each bag]***
     - (i) P(RR) = (5/11) . (3/7) = 15/77 **[1]**
 - **Compartment 2026 · 65/B/7 · Q17 (VI paper) [1]: A die is thrown once and a card is selected at random from a pack of 52 playing cards. The probability of getting a number greater than 4 and a card of Hearts is : — A) 1/3 | B) 1/4 | C) 7/12 | D) 1/12**
     - (D) **[1]**
@@ -258,7 +258,7 @@
 
 - **Board 2026 · 65/3/1 · Q37(i) [1]: (i) Find the probability that a student selected at random is a regular student. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) Probability that a student selected at random is a regular student = 3/5 **[1]**
-- **Board 2024 · 65/5/1 · Q38(i) [1]: (i) Let E_1 and E_2 respectively denote the event of customer paying or not paying the first month bill in time. Find P(E_1), P(E_2).** (also in 2 other sets)
+- **Board 2024 · 65/5/1 · Q38(i) [1]: (i) Let E_1 and E_2 respectively denote the event of customer paying or not paying the first month bill in time. Find P(E_1), P(E_2). *[note: given above this part in the paper: 70% of customers pay the first month bill in time; P(pay in time next month | paid in time) = 0.8; P(pay in time next month | not paid in time) = 0.4; E_1, E_2 the events of paying or not paying the first month bill in time]*** (also in 2 other sets)
     - (i) P(E_1) = 7/10 = 0.7, P(E_2) = 3/10 = 0.3 **[1]**
 
 ## 18. Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + … (§13.5.2)

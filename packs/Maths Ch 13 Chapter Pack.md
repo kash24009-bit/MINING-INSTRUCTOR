@@ -71,7 +71,7 @@
 4. **Twists:**
     - application (2): Compartment 2023 · 65/C/1 · Q36(i)
 6. **Not asked in:** 2024, 2025.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
+7. **Model question:** Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ? (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 21 is MEDIUM, this idea under 0.1 marks, in 2 of 4 years).
 10. **Case passages on it:** Compartment 2023 · 65/C/1 · Q36(i).
 
@@ -164,7 +164,7 @@
 4. **Twists:**
     - application (8): Board 2026 · 65/3/1 · Q37(ii)
 6. **Not asked in:** 2025.
-7. **Model question:** Board 2026 · 65/5/1 · Q37(i) [1]: Find the probability that : (i) The person taking vaccine A_2 will get infected.
+7. **Model question:** Board 2026 · 65/5/1 · Q37(i) [1]: Find the probability that : (i) The person taking vaccine A_2 will get infected. *[note: given above this part in the paper: vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; probabilities of protection 60%, 55%, 50% respectively]*
     - (i) P (Person taking vaccine A_2 will be infected) = 45% or 0.45 **[1]**
 8. **2027 watch:** MEDIUM (topic 21, this idea 0.2 marks, in 3 of 4 years).
 10. **Case passages on it:** Board 2024 · 65/5/1 · Q38(ii); Board 2026 · 65/3/1 · Q37(ii); Board 2026 · 65/5/1 · Q37(i).
@@ -239,8 +239,10 @@
     - MCQ (2): SQP 2026-27 · Q16
     - application (1): all reserved for mocks
 6. **Not asked in:** 2023, 2024, 2026.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
+7. **Model question:** Board 2026 · 65/B · Q38(i) (VI paper) [1]: (i) One ball is drawn at random from each of the two bags. Find the probability of getting both red balls. *[note: given above this part in the paper: Bag I: 5 red and 6 black balls; Bag II: 3 red and 4 black balls; one ball drawn at random from each bag]*
+    - (i) P(RR) = (5/11) . (3/7) = 15/77 **[1]**
 8. **2027 watch:** MEDIUM (topic 16 is HIGH, this idea 0.2 marks, in 1 of 4 years).
+11. **Twin lineup:** SQP 2026-27 · Q16: P(rain on a day) = 1/5; weather on any two days ... | the model question
 
 ### 12. Properties of independent events: their complements are independent too
 
@@ -310,11 +312,7 @@
 4. **Twists:**
     - application (1): Board 2023 · 65/2/1 · Q30B
 6. **Not asked in:** 2024, 2025, 2026.
-7. **Model question:** Board 2023 · 65/2/1 · Q30B [3]: (b) A and B throw a die alternately till one of them gets a '6' and wins the game. Find their respective probabilities of wining (sic), if A starts the game first.
-    - Or: (b) P(getting a six) = 1/6; P(not getting a six) = 5/6 *[note: printed ½ + ½ in one cell; this row P(getting a six) = 1/6]* **[0.5]**
-    - Or: (b) P(getting a six) = 1/6; P(not getting a six) = 5/6 *[note: printed ½ + ½ in one cell; this row P(not getting a six) = 5/6]* **[0.5]**
-    - P(A wins) = 1/6 + (5/6)^2 . 1/6 + (5/6)^4 . 1/6 + ... = (1/6)/(1 - 25/36) = 6/11 **[1.5]**
-    - P(B wins) = 1 - P(A wins) = 1 - 6/11 = 5/11 **[0.5]**
+7. **Model question:** Board 2023 · 65/2/1 · Q30B [3]: (b) A and B throw a die alternately till one of them gets a '6' and wins the game. Find their respective probabilities ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 16 is HIGH, this idea under 0.1 marks, in 1 of 4 years).
 
 
@@ -328,7 +326,7 @@
 4. **Twists:**
     - application (4): Board 2026 · 65/3/1 · Q37(i)
 6. **Not asked in:** 2025.
-7. **Model question:** Board 2024 · 65/5/1 · Q38(i) [1]: (i) Let E_1 and E_2 respectively denote the event of customer paying or not paying the first month bill in time. Find P(E_1), P(E_2).
+7. **Model question:** Board 2024 · 65/5/1 · Q38(i) [1]: (i) Let E_1 and E_2 respectively denote the event of customer paying or not paying the first month bill in time. Find P(E_1), P(E_2). *[note: given above this part in the paper: 70% of customers pay the first month bill in time; P(pay in time next month | paid in time) = 0.8; P(pay in time next month | not paid in time) = 0.4; E_1, E_2 the events of paying or not paying the first month bill in time]*
     - (i) P(E_1) = 7/10 = 0.7, P(E_2) = 3/10 = 0.3 **[1]**
 8. **2027 watch:** LOW (topic 25 is MEDIUM, this idea 0.1 marks, in 3 of 4 years).
 10. **Case passages on it:** Board 2024 · 65/5/1 · Q38(i); Board 2026 · 65/3/1 · Q37(i).
@@ -344,12 +342,14 @@
 3. **Value points:** Use the theorem of total probability: events defined: each cause and the event of interest, the causes forming a partition of the sample space, with the probability of each cause (1); conditional probability of the event under each cause written (1); theorem of total probability: sum over the causes of the probability of the cause times the conditional probability of the event, evaluated to its value (1 1/2).
 4. **Twists:**
     - application (18): Board 2026 · 65/5/1 · Q37(ii) [1]: Find the probability that : (ii) If a person is chosen randomly, ...
-7. **Model question:** Board 2026 · 65/4/1 · Q38(i) [2]: (i) What is the probability that he selects a red cap ?
-    - (i) Let B_1, B_2 & B_3 be the event that box I, box II and box III selected respectively. P(B_1) = 1/6, P(B_2) = 2/6, P(B_3) = 3/6 **[1]**
-    - Now, P(selecting a red cap) = (1/6) x 1 + (2/6) x (2/3) + (3/6) x 0 = 7/18 **[1]**
+7. **Model question:** Board 2026 · 65/1/1 · Q31A [3]: Out of two bags, bag I contains 3 red and 4 white balls and bag II contains 8 red and 6 white balls. A die is thrown. If it shows a number less than 3 then a ball is drawn at random from bag I, otherwise a ball is drawn at random from bag II. Find the probability that the ball drawn from one of the bags is a red ball.
+    - Let E_1: the number appearing on the die < 3; E_2: the number appearing on the die >= 3; A: red ball is drawn **[0.5]**
+    - P(E_1) = 2/6, P(A/E_1) = 3/7, P(E_2) = 4/6, P(A/E_2) = 8/14 **[1]**
+    - The required probability = P(A) = P(E_1)P(A/E_1) + P(E_2)P(A/E_2) = (2/6) * (3/7) + (4/6) * (8/14) **[1]**
+    - = 11/21 **[0.5]**
 8. **2027 watch:** MEDIUM (topic 25, this idea 1.1 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2024 · 65/5/1 · Q38A(iii); Board 2026 · 65/4/1 · Q38(i); Board 2026 · 65/5/1 · Q37(ii).
-11. **Twin lineup:** Board 2026 · 65/1/1 · Q31A: bag I: 3 red, 4 white; bag II: 8 red, 6 white; die thrown: number ... | Board 2026 · 65/4/1 · Q31: P(debate) = 1/3; P(quiz) = 2/3; team A: 4 girls and 6 boys; team B: 7 ... | Board 2026 · 65/5/1 · Q37(ii): vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; ...
+11. **Twin lineup:** the model question | Board 2026 · 65/4/1 · Q31: P(debate) = 1/3; P(quiz) = 2/3; team A: 4 girls and 6 boys; team B: 7 ... | Board 2026 · 65/5/1 · Q37(ii): vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; ...
 
 ### 19. Total probability when balls are moved from one bag to another first
 
@@ -372,12 +372,13 @@
 3. **Value points:** Use Bayes' theorem to find the probability of a cause: Bayes' theorem: probability of the chosen cause times the conditional probability of the event under it, over the total probability of the event, evaluated to the fraction (1 1/2); in SQP2627-041-Q35 the events, their probabilities and the total probability are marked in the shared set-up and part (i).
 4. **Twists:**
     - application (31): SQP 2026-27 · Q35(ii) [1.5]: A fitness app syncs with four types of smartwatches: Alpha, Beta, ...
-7. **Model question:** Board 2026 · 65/4/1 · Q38(ii) [2]: (ii) If he selects a green cap, what is the probability that the cap has come from Box II ?
-    - (ii) P(selecting a green cap) = 1 - 7/18 = 11/18 **[1]**
-    - Now, P(B_2/Green cap) = ((2/6) x (1/3))/(11/18) = 2/11 **[1]**
+7. **Model question:** Compartment 2024 · 65/S/1 · Q31 [3]: It is known that 20% of the students in a school have above 90% attendance and 80% of the students are irregular. Past year results show that 80% of students who have above 90% attendance and 20% of irregular students get 'A' grade in their annual examination. At the end of a year, a student is chosen at random from the school and is found to have an 'A' grade. What is the probability that the student is irregular ?
+    - Let B : Student getting 'A' grade; E_1 : Student having above 90% attendance; E_2 : Student being irregular *[note: printed ½ with a brace over these lines]* **[0.5]**
+    - P(E_1) = 20/100; P(E_2) = 80/100; P(B|E_1) = 80/100; P(B|E_2) = 20/100 **[1.5]**
+    - P(E_2|B) = P(E_2) P(B|E_2)/(P(E_1) P(B|E_1) + P(E_2) P(B|E_2)) = (0.8 x 0.2)/(0.2 x 0.8 + 0.8 x 0.2) = 1/2 *[note: printed ½ + ½ in one cell beside the last line]* **[0.5 + 0.5]**
 8. **2027 watch:** HIGH (topic 17, this idea 1.8 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2024 · 65/5/1 · Q38B(iii); Board 2026 · 65/3/1 · Q37A(iii); Board 2026 · 65/3/1 · Q37B(iii); Board 2026 · 65/4/1 · Q38(ii).
-11. **Twin lineup:** Board 2026 · 65/3/1 · Q37A(iii): 40% of students appearing were dropouts, the rest regular students of ... | the model question | Board 2026 · 65/5/1 · Q37A(iii): vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; ...
+11. **Twin lineup:** Board 2026 · 65/3/1 · Q37A(iii): 40% of students appearing were dropouts, the rest regular students of ... | Board 2026 · 65/4/1 · Q38(ii): Box I: 30 red caps; Box II: 20 red and 10 green caps; Box III: 30 ... | Board 2026 · 65/5/1 · Q37A(iii): vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; ...
 
 
 ## Practice sets by section
