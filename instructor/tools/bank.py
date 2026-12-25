@@ -82,7 +82,7 @@ def build(s):
             star = f' · <span class="star">★ asked in the same words in {years(r["star_years"].replace(",", " ").split())}</span>' if r['star_years'] else ''
             star = (' · the slip in the wording is the board’s' if r['display'] == 'text' and qrender.misprint(rows) else '') + star
             src = f'{esc(r["label"])} · {esc(priority.kname(r["kind"]))} · asked in {r["kind_years_asked"]} of {r["of_years"]} years{star} · <a href="#a{no}">answer</a>'
-            qs.append(f'<div class="q" id="q{no}"><span class="qn">{no}{"<i>★</i>" if r["star_years"] else ""}</span><span class="m">{qrender.marks(r["marks"])}</span>{body}<div class="src">{src}</div></div>')
+            qs.append(f'<div class="q{" long" if "crop tall" in body else ""}" id="q{no}"><span class="qn">{no}{"<i>★</i>" if r["star_years"] else ""}</span><span class="m">{qrender.marks(r["marks"])}</span>{body}<div class="src">{src}</div></div>')
             slip = f'<div class="slip"><b>Often lost:</b> {qrender.tx(sub, r["half_mark"])}</div>' if r['half_mark'] else ''
             m = qrender.marks(r['marks'])
             an.append(f'<div class="ans{" keep" if len(srows) < 3 else ""}" id="a{no}"><div class="kt">{no} <span>· {esc(r["label"])} · {m} mark{"" if m in ("1", "½") else "s"} · <a href="#q{no}">question</a></span></div>{qrender.key(v, srows, pics)}{slip}</div>')

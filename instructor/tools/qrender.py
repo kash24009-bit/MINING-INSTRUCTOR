@@ -213,8 +213,43 @@ def sharp(sub, fid, up=2):
 def crop(sub, fid, scale=.88):
     """the board's print at `scale` of its own size (its type then stands as large as ours)"""
     from PIL import Image
-    w = Image.open(cut_png(sub, fid)).width / 200 * 25.4 * scale
-    return f'<div class="crop">{sheet.img(sharp(sub, fid), f"{w:.1f}mm")}</div>'
+    w = Image.open(cut_png(sub, fid)).width / 200 * 25.4 * scale; P = pieces(sharp(sub, fid), w)
+    return f'<div class="crop{" tall" if len(P) > 1 else ""}">{"".join(sheet.img(p, f"{w:.1f}mm") for p in P)}</div>'
+
+
+TALL, LEAST = 105, 16                                       # mm on our page: a print higher than TALL may go over a page, in pieces of LEAST or more
+
+
+def pieces(path, mm):
+    """a print higher than TALL in pieces, so that a page ends between two printed lines, never in one: cut in the middle of a wide blank row whose
+    neighbours above and below are single lines of print (never beside or inside a drawing, a table or a tall formula)"""
+    import numpy as np
+    from PIL import Image
+    im = Image.open(path); k = mm / im.width
+    if im.height * k <= TALL:
+        return [path]
+    ink = (np.asarray(im.convert('L')) < 150).any(1); e = np.flatnonzero(np.diff(np.r_[False, ink, False].astype(int))); B = [list(b) for b in zip(e[::2], e[1::2])]; L = []
+    for b in B:                                              # dots, bars and accents belong to their line
+        if L and (b[0] - L[-1][1]) * k < .75:
+            L[-1][1] = b[1]
+        else:
+            L.append(b)
+    out, a = [], 0
+    for least_gap in (2.3, 1.5):
+        cuts, a = [], 0
+        for x, y in zip(L, L[1:]):
+            c = (x[1] + y[0]) // 2
+            if (y[0] - x[1]) * k >= least_gap and max(x[1] - x[0], y[1] - y[0]) * k <= 8 and (c - a) * k >= LEAST and (im.height - c) * k >= LEAST:
+                cuts.append(c); a = c
+        P = list(zip([0] + cuts, cuts + [im.height]))
+        if max(b - a for a, b in P) * k <= 235:
+            break
+    for i, (a, b) in enumerate(P):
+        p = f'{path[:-4]}.{i + 1}of{len(P)}.png'
+        if not os.path.exists(p) or os.path.getmtime(p) < os.path.getmtime(path):
+            im.crop((0, a, im.width, b)).save(p, optimize=True)
+        out.append(p)
+    return out
 
 
 # ------------------------------------------------------------------------------------------------------------- the scheme

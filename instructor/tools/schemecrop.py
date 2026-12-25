@@ -388,28 +388,31 @@ class Page:
         return 'big'
 
     def pale(self, b, t):
-        """the box t of an image's dark ink widened to its pale ink (a line drawn in light grey belongs to the drawing)"""
+        """(the box t of an image's dark ink widened to its pale ink, does the image hold a large stroke in grey?)
+        a line drawn in light grey belongs to the drawing"""
         x0, y0, x1, y1 = max(b[0], self.x0), max(b[1], self.top), min(b[2], self.x1), min(b[3], self.bot)
         if x1 - x0 < 4 or y1 - y0 < 4:
-            return t
+            return t, False
         m = (self.im[y0:y1, x0:x1] < 232) & ~ndimage.binary_dilation(self.rule[y0:y1, x0:x1], iterations=2)
         for w in self.words:
             if w[0] < x1 and x0 < w[2] and w[1] < y1 and y0 < w[3]:
                 m[max(0, w[1] - 3 - y0):max(0, w[3] + 3 - y0), max(0, w[0] - 3 - x0):max(0, w[2] + 3 - x0)] = False
+        grey, _ = ndimage.label(m & (self.im[y0:y1, x0:x1] < 215), structure=np.ones((3, 3)))
+        large = any(o[1].stop - o[1].start > 40 * S and o[0].stop - o[0].start > 28 * S for o in ndimage.find_objects(grey))
         lab, n = ndimage.label(m, structure=np.ones((3, 3)))
         if not n:
-            return t
+            return t, False
         size = np.bincount(lab.ravel(), minlength=n + 1)
         bs = [([x0 + o[1].start, y0 + o[0].start, x0 + o[1].stop, y0 + o[0].stop], size[k + 1]) for k, o in enumerate(ndimage.find_objects(lab)) if size[k + 1] >= 30]
         for _ in range(4):
             new = t
             for q, z in bs:
-                if self.near(new, q, 5 * S, 5 * S) and (z >= 90 or self.near(new, q, 1, 1)):
+                if self.near(new, q, 12 * S, 12 * S) and (z >= 90 and not any(o != b and self.near(o, q, 0, 0) for o in self.imgs) or self.near(new, q, 1, 1)):
                     new = self.join(new, q)
             if new == t:
                 break
             t = new
-        return t
+        return t, large
 
     def drawings(self, sub):
         """[dict(box, w, ids, ws, img, inline)] what is drawn on the page: images that hold ink of their own and strokes that are no letters.
@@ -426,8 +429,8 @@ class Page:
                 bad.update(int(i) for i in on)
         seeds = []
 
-        def seed(box, w, ids, ws=(), img=-1):
-            plain = not any(self.kind[j] == 'big' and min(W[j], H[j]) >= 12 or self.kind[j] in ('arrow', 'bar') and sub != 'CHE' for j in ids)
+        def seed(box, w, ids, ws=(), img=-1, large=False):
+            plain = not large and not any(self.kind[j] == 'big' and min(W[j], H[j]) >= 12 or self.kind[j] in ('arrow', 'bar') and sub != 'CHE' for j in ids)
             seeds.append({'plain': plain, 'box': [int(x) for x in box], 'w': w, 'ids': set(int(i) for i in ids), 'ws': set(ws), 'img': img >= 0, 'raw': [self.imgs[img]] if img >= 0 else []})
         for i, b in enumerate(self.imgs):
             ids = [j for j in np.where((self.img == i) & (self.area >= 4))[0] if j not in bad]
@@ -448,8 +451,10 @@ class Page:
                 sure = 0.2 if not any(self.kind[j] == 'big' and max(W[j], H[j]) >= 22 for j in ids) else 1.0 if h >= 24 and w >= 24 else 0.6
             if len(inside) >= 3 and self.area[ids].sum() < 0.35 * sum(int(self.area[self.own == k].sum()) for k in inside):
                 sure = min(sure, 0.3)
-            t = self.pale(b, t)
-            seed(t, sure, ids, [k for k in inside if self.inside(self.words[k], t)], i)
+            t, large = self.pale(b, t)
+            if large and sub != 'CHE':
+                sure = 1.0
+            seed(t, sure, ids, [k for k in inside if self.inside(self.words[k], t)], i, large and sub != 'CHE')
         loose = [int(i) for i in np.where((self.own < 0) & (self.img < 0) & (self.area >= 4))[0] if i not in bad and int(i) not in bad]
         for i in loose:
             b = self.box[i]
@@ -927,15 +932,9 @@ def cut(sub, Q, i, p, ds):
                     take(x, k)
             elif k and not x['run'] and not prose(x['text']) and min(abs(x['y'] - core[3]), abs(core[1] - x['y1'])) < 14 * S and re.search(r'[A-Z][A-Za-z]?\d|[+→=]', x['text']):
                 take(x, k)
-    if sub != 'CHE':                                 # the names of the axes typed beside a pasted graph: words of the vault's own description
-        said = set(re.findall(r'[a-z]+', Q.L[i]['step_text'].lower()))
-        for x in Q.items:
-            if 'draw' in x or x['p'] != p or x['run'] or len(x['ws']) > 3 or NAMELESS.search(x['text']):
-                continue
-            t = [GREEK.get(w, w).lower() for w in re.findall(r'[A-Za-z]+|[α-ωΩΔΦ]', x['text'])]
-            b = [x['x0'], x['y'], x['x1'], x['y1']]
-            if t and all(w in said for w in t) and g.near(box, b, 25 * S, 18 * S) and not any(g.parted(b, d['box']) for d in ds):
-                take(x, x['ws'])
+    if sub != 'CHE':
+        for x in typed(g, Q, i, p, ds, ids, box):
+            take(x, x['ws'])
     for _ in range(4):                               # nothing that the box cuts through stays outside
         more = [j for j in range(len(g.box)) if g.own[j] < 0 and j not in ids and g.area[j] >= 4 and g.kind[j] != 'frame' and g.near(box, g.box[j], 0, 0)]
         if not more:
@@ -979,6 +978,33 @@ def cut(sub, Q, i, p, ds):
     if t:
         bad.append(t)
     return np.pad(im, 12, constant_values=255), box, bad, note
+
+
+def typed(g, Q, i, p, ds, ids, box):
+    """the names of the axes typed beside a pasted graph: a short item that stands alone in its row, at an end of the drawing; never a piece of a formula"""
+    said = set(re.findall(r'[a-z]+', Q.L[i]['step_text'].lower().replace('micro', 'mu ')))
+    lines = [x for x in Q.items if 'draw' not in x and x['p'] == p]
+    out = []
+    for x in lines:
+        if x['run'] or len(x['ws']) > 3 or NAMELESS.search(x['text']) or LABS.match(g.words[x['ws'][0]][4]) or '=' in x['text']:
+            continue
+        b = [x['x0'], x['y'], x['x1'], x['y1']]
+        if any(g.parted(b, d['box']) for d in ds):
+            continue
+        over = box[0] - 5 * S < (b[0] + b[2]) / 2 < box[2] + 5 * S and g.near(box, b, 0, 8 * S)
+        aside = box[1] - 2 * S < (b[1] + b[3]) / 2 < box[3] + 2 * S and g.near(box, b, 25 * S, 0)
+        if not over and not aside:
+            continue
+        if any(o is not x and min(o['y1'], b[3]) - max(o['y'], b[1]) > 0.3 * min(o['y1'] - o['y'], b[3] - b[1]) and g.near([o['x0'], o['y'], o['x1'], o['y1']], b, 40 * S, 0) for o in lines):
+            continue                                 # more text in its row
+        if any(g.own[j] < 0 and g.img[j] < 0 and g.area[j] >= 4 and j not in ids and g.near(b, g.box[j], 3 * S, 3 * S) for j in range(len(g.box))):
+            continue                                 # a fraction bar, a root, a bracket
+        t = [GREEK.get(w, w).lower() for w in re.findall(r'[A-Za-z]+|[α-ωΩΔΦ]', x['text'].replace('µ', 'μ'))]
+        known = bool(t) and all(w in said for w in t)
+        unit = re.match(r'^\S{1,3}\s*[(\[]\s*\S{1,4}\s*[)\]]$', x['text'].strip())
+        if known and any(len(w) >= 3 for w in t) or unit or aside and (known or len(x['text'].strip()) <= 2):
+            out.append(x)
+    return out
 
 
 def trim(g, ids, ws, box):

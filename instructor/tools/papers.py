@@ -94,7 +94,7 @@ def body(sub, title, P, v, draw=qhtml):
         if p['no'] == first_ar:
             out.append(f'<div class="dir">Questions {spans([x["no"] for x in P if x["type"] == "AR"])}: {esc(bank.AR[0][0].lower() + bank.AR[0][1:])}{bank.ar_codes(sub)}</div>')
         h, how = draw(v, p); stat[how] += 1
-        out.append(f'<div class="q"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}</div>')
+        out.append(f'<div class="q{" long" if "crop tall" in h else ""}"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}</div>')
     return ''.join(out) + f'<p class="or">End of the paper</p>', stat
 
 

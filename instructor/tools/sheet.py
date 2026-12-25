@@ -128,7 +128,7 @@ def pdf(body, out, kind='bank', **k):
 
 def faults(rep):
     return ([f'broken formula: {a} ({b})' for a, b in rep['texErrors']] + [f'missing picture: {b}' for b in rep['badImages']] +
-            [f'cut off by {w[2]} px: {w[0]}.{w[1]} {w[3]}' for w in rep['wide']])
+            [f'cut off by {w[2]} px: {w[0]}.{w[1]} {w[3]}' for w in rep['wide']] + [f'higher than a page by {w[2]} mm: {w[0]}.{w[1]}' for w in rep.get('tall', [])])
 
 
 def require(rep):
