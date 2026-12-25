@@ -1,8 +1,31 @@
 op,subject,chapter,topic_id,section_no,section_name
-add,MAT,10,T-10-01,10.2,Some Basic Concepts; Types of Vectors (10.3)
+add,MAT,10,T-10-01,10.2,Some Basic Concepts
 add,MAT,10,T-10-02,10.5,Multiplication of a Vector by a Scalar
 add,MAT,10,T-10-03,10.6.1,Scalar (or Dot) Product of Two Vectors
 add,MAT,10,T-10-04,10.6.3,Vector (or Cross) Product of Two Vectors
+add,MAT,10,idea:Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1,10.2,Some Basic Concepts
+add,MAT,10,"idea:Triangle and parallelogram laws: sides, diagonals and the fourth vertex",10.4,Addition of Vectors
+add,MAT,10,idea:Magnitude of a scalar multiple: |λa| = |λ||a|,10.5,Multiplication of a Vector by a Scalar
+add,MAT,10,"idea:Magnitude from components: |r| = √(x² + y² + z²), and an unknown component",10.5.1,Components of a Vector
+add,MAT,10,"idea:Collinear (parallel) vectors: b = λa, components in proportion",10.5.1,Components of a Vector
+add,MAT,10,"idea:Unit vector a/|a|, and a vector of given length along or against a",10.5.1,Components of a Vector
+add,MAT,10,"idea:Vector joining two points: PQ = q − p, its length, and the figure the points form",10.5.2,Vector Joining Two Points
+add,MAT,10,idea:Three points in a straight line: AB is a multiple of BC,10.5.2,Vector Joining Two Points
+add,MAT,10,"idea:Section formula: internal and external division, and the mid-point",10.5.3,Section Formula
+add,MAT,10,idea:Median of a triangle from two sides: AD = ½(AB + AC),10.5.3,Section Formula
+add,MAT,10,"idea:Basic facts of the dot product: a number, its sign, and |a·b| ≤ |a||b|",10.6.1,Scalar (or Dot) Product of Two Vectors
+add,MAT,10,idea:Angle between two vectors: cos θ = a·b/(|a||b|),10.6.1,Scalar (or Dot) Product of Two Vectors
+add,MAT,10,idea:Perpendicular vectors: a·b = 0,10.6.1,Scalar (or Dot) Product of Two Vectors
+add,MAT,10,idea:Right-angled triangle: two of its sides have dot product 0,10.6.1,Scalar (or Dot) Product of Two Vectors
+add,MAT,10,idea:Square the relation: |a ± b|² = |a|² ± 2a·b + |b|²,10.6.1,Scalar (or Dot) Product of Two Vectors
+add,MAT,10,"idea:Three vectors, mostly with a + b + c = 0: square the sum",10.6.1,Scalar (or Dot) Product of Two Vectors
+add,MAT,10,idea:Projection of a on b: a·b/|b|,10.6.2,Projection of a Vector on a Line
+add,MAT,10,"idea:Basic facts of the cross product: a × b = 0 for parallel vectors, i × j = k",10.6.3,Vector (or Cross) Product of Two Vectors
+add,MAT,10,"idea:Angle from the cross product, dot and cross together: |a × b|² + (a·b)² = |a|²|b|²",10.6.3,Vector (or Cross) Product of Two Vectors
+add,MAT,10,"idea:A vector perpendicular to two given vectors: along a × b, with the length asked",10.6.3,Vector (or Cross) Product of Two Vectors
+add,MAT,10,idea:Area of a triangle ½|a × b| and of a parallelogram |a × b|,10.6.3,Vector (or Cross) Product of Two Vectors
+add,MAT,10,idea:Area of a parallelogram from its diagonals: ½|d₁ × d₂|,10.6.3,Vector (or Cross) Product of Two Vectors
+add,MAT,10,"idea:Proofs with the cross product: perpendicular to both vectors, zero for parallel ones",10.6.3,Vector (or Cross) Product of Two Vectors
 add,MAT,11,T-11-01,11.2,Direction Cosines and Direction Ratios of a Line
 add,MAT,11,T-11-02,11.3,Equation of a Line in Space
 add,MAT,11,T-11-03,11.4,Angle between Two Lines
