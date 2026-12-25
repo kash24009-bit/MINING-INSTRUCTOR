@@ -1,5 +1,5 @@
-2026-12-25T05:17:36Z
-One look for every PDF of the 2027 prediction: sheet.py and sheet.mjs (HTML, KaTeX, Chromium; stops at a broken formula, a missing picture or anything cut off)
+2026-12-25T05:20:01Z
+Priority lists 2027 for Physics, Chemistry and Maths: proof page with three charts, every topic by rank, the same in NCERT order (priority.py)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

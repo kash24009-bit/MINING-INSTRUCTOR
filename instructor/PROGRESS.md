@@ -38,10 +38,14 @@
 - [x] D17 · 1a · forecast.py saved as given, run for Physics, Chemistry and Maths; every control number comes out (saved 2026-12-25T05:02:39Z)
 - [x] D17 · 1b · PE forecast by topic from its own vault (control: 17 HIGH of 51 held 59% of 2026, random 39%) (saved 2026-12-25T05:05:24Z)
 - D17 and D18 run in two sessions since 25 Dec, 10:45 am (MI-00 D18): this branch builds Physics, Chemistry and Maths; branch claude/pe-english-2027 builds PE and English and is merged here.
-- [ ] D17 · 2 · priority lists, one PDF a subject: Physics, Chemistry, Maths, PE; English by its 13 questions
-- [ ] D17 · 3 · banks "The most likely questions", one PDF a subject: Physics, Chemistry, Maths, PE, English; every question in served.csv as "bank 2027"
-- [ ] D17 · 4 · prediction papers with KEYs: Physics A B C, Chemistry A B C, Maths A B C, PE A B, English A B (never write in the chat what is in them)
-- [ ] D17 · 5 · every PDF checked by a second helper: control numbers, 20 questions word for word, marks by code, every prediction question worked against its scheme, every page looked at
+- [x] D17 · 2 · session one · priority lists: Physics, Chemistry, Maths (saved 2026-12-25T05:20:01Z)
+- [ ] D17 · 2 · session two · priority lists: PE, English by its 13 questions
+- [ ] D17 · 3 · session one · banks "The most likely questions", every question in served.csv as "bank 2027": Physics, Chemistry, Maths
+- [ ] D17 · 3 · session two · banks "The most likely questions", every question in served.csv as "bank 2027": PE, English
+- [ ] D17 · 4 · session one · prediction papers with KEYs (never write in the chat what is in them): Physics A B C, Chemistry A B C, Maths A B C
+- [ ] D17 · 4 · session two · prediction papers with KEYs (never write in the chat what is in them): PE A B, English A B
+- [ ] D17 · 5 · session one · every PDF checked by a second helper: control numbers, 20 questions word for word, marks by code, every prediction question against its scheme, every page looked at: Physics, Chemistry, Maths
+- [ ] D17 · 5 · session two · every PDF checked by a second helper: control numbers, 20 questions word for word, marks by code, every prediction question against its scheme, every page looked at: PE, English
 - [ ] D17 · 7 · Tue 16 Feb 2027, the day of the Physics paper: score the list (HIGH, HIGH and MEDIUM, chapters told and come), say it as it is
 
 ## Fri 25 Dec 2026 · THE LONG LIST (MI-00 D18; the order: `instructor/orders/2026-12-25 37b …`). Goes on when D17 is done
