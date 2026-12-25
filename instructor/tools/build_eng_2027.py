@@ -38,8 +38,11 @@ def block(u, no, m=None):
     a = answer(u); i = a.find('</div></div>') + 12; return f'<div class="ans"><div class="keep"><div class="hd"><b>{no}</b> · {m or u.marks} marks<span class="src">{esc(u.src)}{" · " + esc(names(u)) if names(u) else ""}</span></div>{a[:i]}</div>{a[i:]}<div class="note small">{esc(LOSE[u.q])}</div></div>'
 
 def papers():
-    for p, got in PLAN['papers'].items():
-        name = f'Prediction paper English {p}'; title = f'{name} · probabilities, not promises'
+    for p, got in PLAN['papers'].items(): whole(f'Prediction paper English {p}', f'Prediction paper English {p} · probabilities, not promises', got, 'papers/predictions-2027')
+
+def whole(name, title, got, o):
+    """one paper and its KEY: got = {question number: [uids in order]}"""
+    if True:
         b = [sheet.front(title, 'English Core (301) · Class 12', '3 hours', '80'), '<p class="note">This paper has 13 questions in three sections, as the sample paper 2026-27. All questions are compulsory; the choices are printed inside them.</p>']; tot = 0
         k = [f'<h1>KEY · {esc(title)}</h1><p class="note">For your teacher: attach with your photographed answers. Don\'t open it before.</p><p class="note">Every line is the board\'s own marking scheme with its marks. “Also paid” lists other points the scheme accepts.</p>']
         for q in range(1, 14):
@@ -52,7 +55,7 @@ def papers():
                 lab = f'({ROM[i]})' if q in (10, 11) else f'({"AB"[i]})'
                 if q not in (10, 11) and i: b.append('<div class="or">OR</div>')
                 b.append(f'<div class="q{" long" if q in (7, 8, 9) else ""}" data-id="{q}{lab}"><span class="qn">{lab}</span>{pic(u)}</div>'); k.append(block(u, f'{q} {lab}'))
-        assert tot == 80; o = 'papers/predictions-2027'
+        assert tot == 80
         for r in sheet.pdfs([dict(body=CSS + ''.join(b), out=f'{o}/{name}.pdf', kind='paper', left=title, right='Kashvi'), dict(body=CSS + ''.join(k), out=f'{o}/{name} KEY.pdf', kind='key', left=f'KEY · {title}', right='Kashvi')]): sheet.require(r)
         print(f'{name}: 13 questions, {tot} marks, paper and KEY rendered, no fault')
 

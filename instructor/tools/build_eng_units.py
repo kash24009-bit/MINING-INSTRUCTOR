@@ -84,7 +84,7 @@ def build(key, full=99, asks=14):
         if not fr: w(f'2. Every question on it is kept for her papers. **2027 watch inside this {"chapter" if chs else "part"}: {lev[k]}.**\n'); continue
         cv = collections.Counter(one(re.split(';', u.rows[0]['command_verb'])[0]) for u in fr if u.rows[0]['command_verb'] and len(u.rows[0]['command_verb']) < 45); w('2. **The board\'s words:** ' + (', '.join(f'"{x}"' + (f' ({c})' if c > 1 else '') for x, c in cv.most_common(6)) or 'no command word') + '.')
         m = fr[0]; used.append(m); w('3. **Value points** (content lines of the schemes):' if len(fr) > 1 else '3. **Value points:** see the model question.')
-        for u in fr[1:5]: used.append(u); w(f"    - {u.src}: " + short(' · '.join(t for kd, t, _, _ in lines(u.rows[0], u.steps[0]) if kd not in ('accuracy', 'organisation', 'format') and not re.fullmatch(r'(content|CONTENT)?[\s:\[\]–-]*(\(any [^()]*\))?[\s\].]*', t, re.I)), 330))
+        for u in fr[1:3 if key == 'writing' else 5]: used.append(u); w(f"    - {u.src}: " + short(' · '.join(t for kd, t, _, _ in lines(u.rows[0], u.steps[0]) if kd not in ('accuracy', 'organisation', 'format') and not re.fullmatch(r'(content|CONTENT)?[\s:\[\]–-]*(\(any [^()]*\))?[\s\].]*', t, re.I)), 330))
         if key == 'writing': fm = [t for u in fr for kd, t, _, _ in lines(u.rows[0], u.steps[0]) if kd == 'format']; w('    - **Format line of the scheme:** ' + max(fm[:8], key=len)[:420])
         w('4. **Every free asking** (newest first):' if len(fr) > 1 else '4. **Every free asking:** the model question is the only one.')
         for u in fr[:asks] if len(fr) > 1 else []: used.append(u); two = [E.CH[c] for c in u.ch if chs and c not in chs]; w(f"    - {u.src}: {short(stem(u.rows[0]), 240 if u.q < 12 else 330)}" + (f' *(with {", ".join(two)})*' if two else ''))
@@ -134,7 +134,7 @@ if __name__ == '__main__':
     keys = sys.argv[1:] or E.PROSE + E.POEM + E.VISTAS + ['reading', 'writing']; LED = os.path.join(E.ROOT, 'instructor/ledgers/incoming/pe-english-pack_used.csv'); old = [r for r in list(csv.reader(open(LED)))[1:] if not r[1].startswith('English')] if os.path.exists(LED) else []; new = []
     for k in keys:
         n, pk, bk, used, tot = build(k)
-        for full, asks in ((14, 10), (11, 8), (9, 7), (7, 6), (5, 5), (3, 4), (2, 3), (1, 2), (0, 2), (0, 1)):      # over 32 KB: the least-asked ideas send her to the Bank for their model answer
+        for full, asks in ((99, 5), (99, 4), (99, 3), (99, 2), (8, 2), (7, 2), (6, 2)) if k == 'writing' else ((14, 10), (11, 8), (9, 7), (7, 6), (5, 5), (3, 4), (2, 3), (1, 2), (0, 2), (0, 1)):      # over 32 KB: the least-asked ideas send her to the Bank for their model answer
             if len(pk.encode()) <= 32 * 1024: break
             n, pk, bk, used, tot = build(k, full, asks)
         f = gate(pk, bk, used); print('PASS' if not f else 'FAIL', n, f'Pack {len(pk.encode()) / 1024:.1f} KB, Bank {len(bk.encode()) / 1024:.1f} KB, {len(used)} quoted, {tot} in all', f)
