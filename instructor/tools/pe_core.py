@@ -17,6 +17,17 @@ LEVEL = {t: r['level'] for t, r in FC.items()}
 _src = open(os.path.join(HERE, 'build_pe_pack.py'), encoding='utf-8').read(); _g = {}
 exec(_src[_src.index('AUDIT = {'):_src.index('\n}\n', _src.index('AUDIT = {')) + 2], _g); AUDIT = _g['AUDIT']
 clean = scheme_text.strip
+# notes of the second look (26 Dec 2026) on scheme answers that are wrong, debatable or thin; the secret ones belong to papers and mocks
+NOTES = {}
+for _f in ('notes-PE.csv', 'SECRET-notes-PE.csv'):
+    _f = os.path.join(ROOT, 'instructor/packs/checks-pe-english', _f)
+    if os.path.exists(_f):
+        for _r in csv.DictReader(open(_f, encoding='utf-8')):
+            if _r.get('verdict', 'confirmed') == 'confirmed' and _r['note'].strip(): NOTES[_r['instance'].strip()] = _r['note'].strip()
+def note_of(rows):
+    """what is printed under an answer when its scheme has a slip: the second look's words, else the audit's"""
+    out = [(r, NOTES.get(r['instance_id']) or (slip_text(AUDIT[r['instance_id']]) if r['instance_id'] in AUDIT else '')) for r in rows]; out = [(r, t) for r, t in out if t]
+    return ' '.join((f"({r['part']}) " if len(rows) > 1 and r['part'] and not r['part'].startswith('d') and not t.startswith('(') else '') + t for r, t in out)
 
 class Q:
     """one printed question: every part and side of it, without the part for visually impaired candidates"""
@@ -117,6 +128,10 @@ KIND = dict(point='point', definition='definition', procedure='procedure', reaso
 def asked(r):
     """the words of one demand of a question the mine split into parts: 'What is speed ?'"""
     t = re.sub(r'\([^()]*\)', ' ', r['stem']); return re.sub(r'\s+', ' ', t).strip()
+def slip_text(t):
+    """the audit's note on a slip of the scheme, without its marks and its references to the mine"""
+    t = re.sub(r"\s*\((?:settles the )?miners' Q-\d+\)|[*⚠◇]|\bofficial |Queued in the vault as Q-\d+\. |Found by this audit[^.]*\(ER-[^)]*\)\. |Found by this audit and now recorded in the vault[^.]*\. ", '', t)
+    t = re.sub(r"\s*\(settles the[^)]*\)", '', t); return re.sub(r'\s+', ' ', re.sub(r'^\s*Note:\s*', '', t)).strip()
 def grid(t):
     """a line the scheme prints as a table: 'Head | Head: cell | cell', 'A: ... | B: ...', 'Table: a | b; c | d'"""
     if '|' not in t: return esc(t)
@@ -148,12 +163,13 @@ def answer(q):
                 if a: out.append(f'<div class="acc">{esc(a)}</div>')
             words += len(t.split())
             if mk: pays.append((mk, KIND.get(s['step_kind'], 'part')))
-    if q.slip: out.append(f'<div class="slip">{esc(re.sub(r" ?[(]?miners' Q-[0-9]+[)]?", "", re.sub(r"[*⚠◇]", "", q.slip)).replace("official ", "").replace("Queued in the vault as Q-038. ", "").replace("Found by this audit and now recorded in the vault (ER-B06-001, Q-037). ", "").replace(" (settles the)", "").replace(" (settles the )", "").replace(" (settles the", "").replace("  ", " ").strip())}</div>')
+    nt = note_of(q.rows)
+    if nt: out.append(f'<div class="slip">{esc(nt)}</div>')
     pic = os.path.join(CROPS, 'scheme', f'{q.uid}.png')
     if os.path.exists(pic):                                  # what the scheme draws, cut from it by scheme_figs_pe.py
         from PIL import Image
         out.append(f'<div class="fig" style="break-inside:avoid;break-before:avoid;margin:1.5mm 0">{sheet.img(pic, f"{min(118, Image.open(pic).width * 25.4 / 200 * .8):.0f}mm")}<div class="acc">The pictures as the scheme prints them.</div></div>')
-    if thin and not q.slip and (not os.path.exists(pic) or any(re.search(r'no (procedure|benefits)', s['step_text']) for r in q.rows for s in V.steps[r['instance_id']])): out.append('<div class="slip">The scheme prints only the name or a picture for a part of this answer, not the words it pays for. Take those from your textbook.</div>')
+    if thin and not nt and (not os.path.exists(pic) or any(re.search(r'no (procedure|benefits)', s['step_text']) for r in q.rows for s in V.steps[r['instance_id']])): out.append('<div class="slip">The scheme prints only the name or a picture for a part of this answer, not the words it pays for. Take those from your textbook.</div>')
     elif q.sec in 'BCE' and re.search(r'\b(explain|discuss|describe|elaborate|comment|justify)\b', q.text, re.I) and (words < 9 * q.marks or paid and sum(paid) / len(paid) <= 7): out.append('<div class="slip">The scheme prints only the bare points, but the question asks you to explain: write a line on each.</div>')
     if q.sec == 'A': lose = 'All or nothing: the right letter, one mark.'
     elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark.'

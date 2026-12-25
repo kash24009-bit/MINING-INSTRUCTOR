@@ -94,6 +94,7 @@ Read the given case study carefully and answer the questions that follow: The In
 - (b) Name reason: Started for paraplegic athletes **[1]**
 - (c) Governing body: IPC **[1]**
 - (d) Formed: 1989 **[1]**
+- *Note: (b) The scheme pays "started for paraplegic athletes". The name is also explained by the Greek para, beside the Olympics: write both.*
 
 ## Advantages of physical activities for children with special needs (1)
 

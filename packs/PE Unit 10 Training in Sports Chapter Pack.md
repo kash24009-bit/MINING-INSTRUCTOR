@@ -48,7 +48,7 @@
     - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q17: The duration of micro cycle is : (A) 3 to 6 weeks · (B) 3 to 10 days · (C) 3 to 12 months · (D) 3 to 10 years
     - **define, name, 2 marks** · Compartment 2024 · 75/S · Q22: What do you understand by Macro-cycle ?
     - **define, name, 5 marks** · Sample paper 2026-27 · Q36: What is Sports training cycle? Explain micro cycle, meso cycle and macro cycle.
-5. **Traps:** The schemes split a written answer point by point (2; 1 + 4), so a point left out is a mark or half a mark gone.
+5. **Traps:** Other board schemes print 3 to 10 days; of these options (A) is the answer (Compartment 2023 · 75 · Q5); Other board schemes print 3 to 10 days for the micro cycle, 3 to 6 weeks for the meso cycle and 3 to 12 months for the macro cycle (Sample paper 2026-27 · Q36). The schemes split a written answer point by point (2; 1 + 4), so a point left out is a mark or half a mark gone.
 6. **Model question** · Sample paper 2026-27 · Q36 [5]: What is Sports training cycle? Explain micro cycle, meso cycle and macro cycle.
     - *What is Sports training cycle?*
     - The sports training cycle is a systematic and planned process of training, divided into different time phases, which aims at achieving peak performance of an athlete at the right time of competition. **[1]**

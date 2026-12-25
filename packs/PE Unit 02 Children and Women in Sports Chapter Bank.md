@@ -13,6 +13,7 @@ No free question.
 Given below are two statements labelled Assertion (A) and Reason (R). Assertion (A) : In a normal standing posture, both knees touch each other, while there is a gap of 3-4 inches between the ankles. Reason (R) : It is due to Genu Valgum and it can develop due to an injury or infection in the knee or leg, rickets, severe lack of vitamin D and calcium, obesity, or arthritis in the knee. In the context of the above two statements, which one of the following option is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). · (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.  
 
 - (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). **[1]**
+- *Note: The board reads the assertion as the sign of knock knee (the knees touch, the ankles stay 3 to 4 inches apart). Learn it with (A).*
 
 **Board 2023 · 75 · Q16 · 1 mark · MCQ**
 
@@ -25,6 +26,7 @@ Match the following : List - I: I. Knock Knee / Genu Valgum; II. Kyphosis; III. 
 Match the following: Column I: (a) Knock knee; (b) Kyphosis; (c) Lordosis; (d) Bow legs | Column II: (i) Increase exaggeration of backward curve; (ii) Wide gap between the knees when standing with feet together; (iii) Knees touch each other in normal standing position; (iv) Inward curvature of the spine (A) A-(iii), B-(i), C-(iv), D-(ii) · (B) A-(i), B-(iii), C-(iv), D-(ii) · (C) A-(iv), B-(ii), C-(i), D-(iii) · (D) A(iii), B-(i), C-(iv), D-(ii)  
 
 - (A) A-(iii), B-(i), C-(iv), D-(ii) **[1]**
+- *Note: Options (A) and (D) print the same pairs, so either letter is right.*
 
 **Compartment 2023 · 75 · Q20 · 2 marks · define, name**
 

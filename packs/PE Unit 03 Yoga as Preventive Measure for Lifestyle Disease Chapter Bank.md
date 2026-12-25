@@ -36,7 +36,7 @@ Identify the asana shown in the picture given below and choose the correct optio
 *Figure: Line drawing in a box: a person lying prone (face down) with the head at the right, face towards the floor; arms held straight under the body along the thighs; one leg raised straight and high, pointing up and back to the left; the other leg on the floor; a horizontal line crosses the box at hip height. No label or name printed.*
 
 - (D) **[1]**
-- *Note: the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes (settles the.*
+- *Note: the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes.*
 
 **Compartment 2024 · 75/S · Q14 · 1 mark · MCQ**
 
@@ -124,6 +124,7 @@ Identify the Asana : (A) Bhujangasana · (B) Halasana · (C) Vajrasana · (D) Dh
 Which asana is preparatory asana for pawanmuktasana? (A) Vajra asana · (B) Bhujang asana · (C) Matsendra asana · (D) Nauka asana  
 
 - (C) Matsendra asana **[1]**
+- *Note: The scheme keys (C). No book held here confirms it, so learn it only as the board's key.*
 
 **Board 2022 (Term 2) · 75 · Q1 · 2 marks · explain**
 

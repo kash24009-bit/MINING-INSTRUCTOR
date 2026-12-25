@@ -153,7 +153,7 @@ In relation to the pictures, answer the following questions: [pictures] (a) Whil
 - (b) 2. R.I.C.E. Method: R - Rest: Stop playing to prevent further damage. I - Ice: Apply ice packs to reduce swelling and pain. C - Compression: Use elastic bandage to limit swelling. E - Elevation: Keep the injured area above heart level to minimize swelling. **[1]**
 - (c) 3. Difference: Sprain - Ligament injury (e.g., twisted ankle). Strain - Muscle or tendon injury (e.g., pulled hamstring). **[1]**
 - (d) 4. Preventive Measures: Proper warm-up and stretching before play. Wearing appropriate footwear and protective gear. **[1]** *(OR: Possible Effects: Chronic pain, joint instability, ligament tear, or repeated injuries)*
-- *Note: The sample paper's scheme answers a different set of sub-questions for Q33: (a)–(d) below are as printed and do not all match the questions.*
+- *Note: (a) The sample paper's scheme answers other sub-questions than the paper prints. Key by the instructor, double-checked: protect the injured part first (PRICE: protection, rest, ice, compression, elevation). (b) To this question only the last line belongs: the part is held above heart level, so the swelling goes down. (c) The scheme gives no time. Key by the instructor, double-checked: ice for 15 to 20 minutes at a time, never straight on the skin. The scheme answers another question. Key by the instructor, double-checked: the third P is Promote recovery.*
 
 ## Physiological changes due to ageing (1)
 

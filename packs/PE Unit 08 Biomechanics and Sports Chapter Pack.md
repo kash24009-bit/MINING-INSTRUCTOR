@@ -31,7 +31,7 @@
     - see the model question.
 4. **Twists**, one real example each, smallest first:
     - **case, 4 marks** · Board 2023 · 75 · Q32: Study the pictures given below : [two ball drawings] Based on your above study and your knowledge, answer the following questions : (a) Which law of motion will be applied to initiate motion of the ball as depicted in the illustration (A) ? / (b) In illustration (B) which force is acting upon the ball to slow it down ? / …
-5. **Traps:** Note: the stem says “directly depends upon the mass”; by a = F/m acceleration is inversely proportional to mass. The scheme keys Acceleration. (Board 2023 · 75 · Q32). MCQ and case parts are all or nothing.
+5. **Traps:** the stem says “directly depends upon the mass”; by a = F/m acceleration is inversely proportional to mass. The scheme keys Acceleration (Board 2023 · 75 · Q32). MCQ and case parts are all or nothing.
 6. **Model question** · Board 2023 · 75 · Q32 [4]: Study the pictures given below : [two ball drawings] Based on your above study and your knowledge, answer the following questions : (a) Which law of motion will be applied to initiate motion of the ball as depicted in the illustration (A) ? / (b) In illustration (B) which force is acting upon the ball to slow it down ? / (c) Which law of motion will determine the quality of bounce ? / (d) ____ of an object directly depends upon the mass of the object and net force applied on it. / OR (d) "When a cricket ball is moving with a certain velocity, the player has to apply retarding force to bring the ball at rest in his hands." Which Newton's Law is applied in this illustration ?
     - (a) Law of Inertia/Newton's first law of motion **[1]**
     - (b) Friction **[1]**
@@ -74,7 +74,7 @@
     - **MCQ, 1 mark** · Compartment 2023 · 75 · Q17: Friction can be increased by using ____. (A) Lubricant · (B) Polishing · (C) Magnesium Powder · (D) Ball Bearing
     - **define, name, 3 marks** · Sample paper 2026-27 · Q29: List down any three advantages of friction.
     - **define, name, 5 marks** · Board 2023 · 75 · Q37: What is Friction ? Write the advantages and disadvantages of friction by giving suitable examples from sports.
-5. **Traps:** Doubtful key. The scheme prints “C. Reaction”, but resistance to motion at the contact of two surfaces is friction, option (B). (Sample paper 2026-27 · Q13). The schemes split a written answer point by point (1 + 2 + 2; 1 + 1 + 1), so a point left out is a mark or half a mark gone.
+5. **Traps:** Doubtful key. The scheme prints “C. Reaction”, but resistance to motion at the contact of two surfaces is friction, option (B) (Sample paper 2026-27 · Q13). The schemes split a written answer point by point (1 + 2 + 2; 1 + 1 + 1), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2023 · 75 · Q37 [5]: What is Friction ? Write the advantages and disadvantages of friction by giving suitable examples from sports.
     - *What is Friction ? Write the advantages and disadvantages of friction by giving suitable examples from sports.*
     - Friction is a force acting over the area of contact between two surfaces in the direction opposite to that of motion. **[1]** *(Or Friction is a force that acts parallel to the two surfaces.; Or In other words, it is a force that resists the movement.; Or (Similar kind of explanation))*
@@ -94,7 +94,7 @@
     - Sample paper 2026-27 · Q37 [5]: *What is a Projectile?* · A projectile is an object which is thrown or projected into the air and, after leaving the hand or an implement, moves under the influence of gravity alone. Once released, no further force acts on it except gravity. **[2]** · *Discuss the factors affecting projectile's trajectory.* · Factors - Explain any three: Angle of projection; Velocity; Height of release **[3]** *(Any 3 of the 5 points. Also paid: Gravity; Air resistance)*
 4. **Twists**, one real example each, smallest first:
     - **define, name, 5 marks** · Board 2024 · 75 · Q36: What do you understand by projectile trajectory ? Explain the factors affecting projectile trajectory in sports.
-5. **Traps:** The schemes split a written answer point by point (1 + 4; 2 + 3), so a point left out is a mark or half a mark gone.
+5. **Traps:** The scheme writes "a projectile is a force". A projectile is the object itself, thrown into the air and moving under gravity and air resistance; its curved path is the trajectory (Board 2024 · 75 · Q36). The schemes split a written answer point by point (1 + 4; 2 + 3), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2024 · 75 · Q36 [5]: What do you understand by projectile trajectory ? Explain the factors affecting projectile trajectory in sports.
     - *What do you understand by projectile trajectory ?*
     - A projectile is a force that acts under the influence of gravity and air resistance. When any object is projected in the air, these force result into a curved or parabolic path, known as projectile trajectory. **[1]**

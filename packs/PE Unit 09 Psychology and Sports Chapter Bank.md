@@ -53,6 +53,7 @@ Define personality. Describe endomorph and mesomorph in detail.
 Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A) : Aggression is part of human behaviour and is necessary for an individual to live and struggle for higher achievements. Reason (R) : Aggression is inevitable and inseparable in sport activities. In the context of the above two statements, which one of the following is correct ? (A) Both (A) and (R) are true and (R) is the correct explanation of (A). · (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A). · (C) (A) is true, but (R) is false. · (D) (A) is false, but (R) is true.  
 
 - (A) Both (A) and (R) are true and (R) is the correct explanation of (A). **[1]**
+- *Note: The board's key is (A). (B) can be defended too, because the reason speaks of sport only.*
 
 **Board 2022 (Term 2, compartment) · 75 · Q6 · 2 marks · compare**
 

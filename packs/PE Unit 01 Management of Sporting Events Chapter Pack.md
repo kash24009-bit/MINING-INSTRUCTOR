@@ -48,7 +48,7 @@
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q13: Preparing budget of the tournament and maintaining a record of income and expenditure of the tournament are the responsibilities of which committee ? (A) Technical · (B) Finance · (C) Transport · (D) Medical
     - **explain, 3 marks** · Board 2024 · 75 · Q27: Explain the responsibilities of any two committees during sports competition.
-5. **Traps:** Note: the scheme says “any one committee”, the paper asks “any two”; marks follow the paper. (Board 2024 · 75 · Q27). MCQ and case parts are all or nothing.
+5. **Traps:** the scheme says “any one committee”, the paper asks “any two”; marks follow the paper (Board 2024 · 75 · Q27). MCQ and case parts are all or nothing.
 6. **Model question** · Board 2024 · 75 · Q27 [3]: Explain the responsibilities of any two committees during sports competition.
     - Committees during sport competition: 1.Reception committee **[1½]**
     - 2.First aid committee **[1½]** *(Any 2 of the 10 committees. Also paid: 3.Refreshment committee; 4.Technical committee; 5. Media reporting committee; 6. Announcement committee; 7. Ground and equipment committee; 8.Transportation committee; 9. Finance committee; 10.Boarding and loading committee; (Explanation of any 2 from the above /relevant committees))*

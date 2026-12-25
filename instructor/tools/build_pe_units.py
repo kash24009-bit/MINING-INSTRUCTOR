@@ -111,8 +111,8 @@ def build(u):
             if k in seen: continue
             seen.add(k); used.append(b.uid); tx = ' / '.join(b.text()) if not b.case else ' / '.join(x for x in b.text()[:2]) + ' / …'; f = b.figs(); w(f"    - **{k[1]}, {mk(b.marks)}** · {b.src}: {tx if len(tx) < 420 else tx[:420].rsplit(' ', 1)[0] + ' …'}" + (f' *(figure in the paper: {f[0][:110].rsplit(" ", 1)[0]} …)*' if f and not b.case else ''))
         if not fr: w('    - every question on it is kept for her papers.')
-        sl = [b for b in fr if b.slip]; cost = collections.Counter(tuple(half(K.num(s['marks'])) for x in b.rows for s in V.steps[x['instance_id']] if K.num(s['marks'])) for b in wr)
-        w('5. **Traps:** ' + ('; '.join(re.sub(r"\s*\(?miners' Q-\d+\)?|[*⚠]|Found by this audit.*?\)\. |Queued in the vault as Q-\d+\. |official ", '', b.slip).strip() + f' ({b.src})' for b in sl) + '. ' if sl else '') + (f"The schemes split a written answer point by point ({'; '.join(' + '.join(k) for k, _ in cost.most_common(3))}), so a point left out is a mark or half a mark gone." if cost else 'MCQ and case parts are all or nothing.'))
+        sl = [b for b in fr if K.note_of(b.rows)]; cost = collections.Counter(tuple(half(K.num(s['marks'])) for x in b.rows for s in V.steps[x['instance_id']] if K.num(s['marks'])) for b in wr)
+        w('5. **Traps:** ' + ('; '.join(K.note_of(b.rows).rstrip('.') + f' ({b.src})' for b in sl) + '. ' if sl else '') + (f"The schemes split a written answer point by point ({'; '.join(' + '.join(k) for k, _ in cost.most_common(3))}), so a point left out is a mark or half a mark gone." if cost else 'MCQ and case parts are all or nothing.'))
         mq = sorted(wr, key=lambda b: (-(b.marks >= 3), b.exam == 'SQP', -b.marks, ORDER(b)))
         if mq:
             b = mq[0]; used.append(b.uid); w(f"6. **Model question** · {b.src} [{b.marks}]: {' / '.join(b.text())}"); [w(f'    - {x}') for x in b.scheme()]
@@ -152,7 +152,7 @@ def build(u):
             elif b.figs(): Q.append('*Figure: ' + ' '.join(one(f) for f in b.figs()[:2]) + '*')
             Q.append(''); Q += [f'- {x}' for x in b.scheme()]
             if XI[(b.pid, b.no)]: Q.append(f"- *The other {mk(XI[(b.pid, b.no)])} of this question pay for Class XI content, which is not in the 2026-27 syllabus.*")
-            if b.slip: Q.append('- *Note: ' + re.sub(r'^Note:\s*', '', re.sub(r"\s*\(?miners' Q-\d+\)?|[*⚠]|Found by this audit.*?\)\. |Queued in the vault as Q-\d+\. |official ", '', b.slip).strip()) + '*')
+            if K.note_of(b.rows): Q.append(f'- *Note: {K.note_of(b.rows)}*')
             Q.append('')
     return f'PE Unit {u} {uname}'.replace(' (Children With Special Needs - Divyang)', ''), '\n'.join(P) + '\n', '\n'.join(Q) + '\n', list(dict.fromkeys(used)), B
 

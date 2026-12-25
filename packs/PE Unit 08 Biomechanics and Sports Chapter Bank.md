@@ -80,6 +80,7 @@ What do you understand by projectile trajectory ? Explain the factors affecting 
 - A projectile is a force that acts under the influence of gravity and air resistance. When any object is projected in the air, these force result into a curved or parabolic path, known as projectile trajectory. **[1]**
 - *Explain the factors affecting projectile trajectory in sports.*
 - Factors that affect projectile trajectory: 1.Angle of projection- When it is 45 degree, maximum horizontal distance is achieved 2. Initial velocity - The horizontal range depends on initial velocity. Greater the initial velocity applied on the projectile during release, greater horizontal distance is achieved. 3. Gravity -It is the force of attraction exerted by the earth. The greater the weight of an object, the greater is the influence of gravity upon it. Gravitational pull stops the upward movement of an object resulting into decreased height of projectile. 4. Air resistance -Surface area, speed, surface of object and mass of object all have an impact on air resistance. 5. Spin- It changes the path of projectile. The amount and direction of spin directly affects the distance that projectile travels because the air pressure acts on the ball. **[4]** *((Or any other relevant point))*
+- *Note: The scheme writes "a projectile is a force". A projectile is the object itself, thrown into the air and moving under gravity and air resistance; its curved path is the trajectory.*
 
 **Compartment 2023 · 75 · Q35 · 5 marks · define, name**
 

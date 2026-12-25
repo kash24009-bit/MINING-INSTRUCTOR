@@ -54,7 +54,7 @@
     - **MCQ, 1 mark** · Board 2024 · 75 · Q13: Identify the asana shown in the picture given below and choose the correct option from the following : (A) Bhujangasana · (B) Katichakrasana · (C) Pawanmuktasana · (D) Shalbhasana *(figure in the paper: Line drawing in a box: a person lying prone (face down) with the head at the right, face towards the floor; …)*
     - **asana: procedure, benefits, 2 marks** · Compartment 2023 · 75 · Q21: State any four benefits of Kapalbhati.
     - **define, name, 5 marks** · Sample paper 2026-27 · Q34: What is Diabetes and its types. Draw stick diagram of Gomukhasana and mention its benefits.
-5. **Traps:** Note: the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes (settles the. (Board 2024 · 75 · Q13); Doubtful key: Matsyendrasana (B) is also performed sitting; the scheme keys (D) Mandukasana. (Compartment 2024 · 75/S · Q14). The schemes split a written answer point by point (½ + ½ + ½ + ½; 2 + 1 + 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes (Board 2024 · 75 · Q13); Doubtful key: Matsyendrasana (B) is also performed sitting; the scheme keys (D) Mandukasana (Compartment 2024 · 75/S · Q14). The schemes split a written answer point by point (½ + ½ + ½ + ½; 2 + 1 + 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Sample paper 2026-27 · Q34 [5]: What is Diabetes and its types. Draw stick diagram of Gomukhasana and mention its benefits.
     - *What is Diabetes and its types.*
     - Diabetes Mellitus is a chronic metabolic disorder in which the body is unable to regulate blood glucose (sugar) levels due to: insufficient production of insulin, or improper utilization of insulin by body. As a result, the level of glucose in the blood becomes abnormally high (hyperglycaemia). Type 1 Diabetes; Type 2 Diabetes **[2]**
@@ -111,7 +111,7 @@
     - see the model question.
 4. **Twists**, one real example each, smallest first:
     - **asana: procedure, benefits, 3 marks** · Compartment 2025 · 75/S · Q28: Enlist any two asanas for back pain and explain the procedure of any one asana.
-5. **Traps:** The scheme prints no procedure and no benefits here, only the list of back-pain asanas. Use NCERT for the procedure. (Board 2024 · 75 · Q28). The schemes split a written answer point by point (1 + 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** The scheme prints no procedure and no benefits here, only the list of back-pain asanas. Use NCERT for the procedure (Board 2024 · 75 · Q28). The schemes split a written answer point by point (1 + 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Compartment 2025 · 75/S · Q28 [3]: Enlist any two asanas for back pain and explain the procedure of any one asana.
     - *Enlist any two asanas for back pain*
     - Asana for Back-pain: 1. Tadasan; 2. Urdhwahastottanasana **[1]** *(Any 2 of the 10 asanas. Also paid: 3. Ardh - Chakrasana; 4. Ushtrasana; 5. Vakrasana; 6. Saral Matsyendrasana; 7. Bhujangasana; 8. Gomukhasana; 9. Bhadrasana; 10. Makarasana; (Enlist any two asanas and explain the procedure of any one from the list provided.))*
@@ -135,7 +135,7 @@
     - **explain, 2 marks** · Board 2022 (Term 2) · 75 · Q1: "Asanas can be used as a preventive measures." Comment.
     - **asana: procedure, benefits, 2 marks** · Board 2022 (Term 2, compartment) · 75 · Q1: Enlist any four benefits of Pavanmuktasana.
     - **asana: procedure, benefits, 3 marks** · Compartment 2023 · 75 · Q30: Describe the procedure and any two benefits of Pavanmuktasana.
-5. **Traps:** The schemes split a written answer point by point (2 + 1; 2; 1½ + 1½), so a point left out is a mark or half a mark gone.
+5. **Traps:** The scheme keys (C). No book held here confirms it, so learn it only as the board's key (Sample paper 2026-27 · Q6). The schemes split a written answer point by point (2 + 1; 2; 1½ + 1½), so a point left out is a mark or half a mark gone.
 6. **Model question** · Compartment 2023 · 75 · Q30 [3]: Describe the procedure and any two benefits of Pavanmuktasana.
     - *Describe the procedure and any two benefits of Pavanmuktasana.*
     - Procedure of Pavanmuktasana: 1. Lie on back, stretching your legs straight. 2. Now bend your right knee and hold it with your hands, pressing it towards your abdomen. Breathe out, while lifting up your head and try to touch your knee with your chin. 3. Breathe in and come to initial position. 4. Now repeat the same procedure from left leg. 5. Then press your abdomen with both legs, placing your chin between your knees. **[2]**

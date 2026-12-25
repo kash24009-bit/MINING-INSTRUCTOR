@@ -19,6 +19,7 @@ The duration of micro cycle is : (A) 3 to 6 weeks · (B) 3 to 10 days · (C) 3 t
 The duration of micro plan in sports training may be ____. (A) 3 - 7 days · (B) 3 - 7 weeks · (C) 3 - 4 months · (D) 3 - 4 years  
 
 - (A) 3 - 7 days **[1]**
+- *Note: Other board schemes print 3 to 10 days; of these options (A) is the answer.*
 
 **Compartment 2024 · 75/S · Q22 · 2 marks · define, name**
 
@@ -34,6 +35,7 @@ What is Sports training cycle? Explain micro cycle, meso cycle and macro cycle.
 - The sports training cycle is a systematic and planned process of training, divided into different time phases, which aims at achieving peak performance of an athlete at the right time of competition. **[1]**
 - *Explain micro cycle, meso cycle and macro cycle.*
 - 1. Micro Cycle: The shortest unit of the training cycle. Usually lasts for one week (5-7 days). Includes daily training sessions, rest, and recovery. Focuses on specific training objectives like strength, speed, or skill improvement. 2. Meso Cycle: The medium-term training phase. Generally, lasts for 3 to 6 weeks. Consists of several micro cycles combined together. Aims at development of a particular fitness component, such as endurance or strength. 3. Macro Cycle: The longest phase of the training cycle. Usually covers one full season or one year. Includes pre-season, competitive season, and transition period. Main aim is to achieve peak performance during major competitions. **[4]**
+- *Note: Other board schemes print 3 to 10 days for the micro cycle, 3 to 6 weeks for the meso cycle and 3 to 12 months for the macro cycle.*
 
 ## Types of and methods to develop strength, endurance and speed (8)
 

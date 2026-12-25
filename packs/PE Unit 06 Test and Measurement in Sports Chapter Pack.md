@@ -52,7 +52,7 @@
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Sample paper 2026-27 · Q10: Which of the following is an aerobic endurance test. (A) Rockport · (B) Harvard · (C) 6 min walk · (D) 100 m run
     - **calculate, 3 marks** · Board 2024 · 75 · Q25: Mr. X performs the Harvard step test for 275 seconds and his pulse in 1 - 1.5 min after exercise was 100. Write the formula of fitness index score for Harvard step test and calculate the fitness index score of Mr. X.
-5. **Traps:** Scheme slip. The scheme prints “D. Harvard”, but Harvard is option (B) in the paper (D is 100 m run). Take (B) Harvard. (Sample paper 2026-27 · Q10). The schemes split a written answer point by point (1 + 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** The scheme prints "D. Harvard", but Harvard is option (B) in the paper; (D) is the 100 m run. Learn (B). The 6 minute walk (C) also tests aerobic endurance (Sample paper 2026-27 · Q10). The schemes split a written answer point by point (1 + 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2024 · 75 · Q25 [3]: Mr. X performs the Harvard step test for 275 seconds and his pulse in 1 - 1.5 min after exercise was 100. Write the formula of fitness index score for Harvard step test and calculate the fitness index score of Mr. X.
     - Harvard step test fitness index score: Duration of exercise = 275 seconds pulse count of 1-1.5 min after exercise = 100; Formula = Duration of the exercise in seconds x 100/5.5 x pulse count of 1-1.5 min after exercise **[1]**
     - = (275x100) / (5.5x100) = 27500 / 550 = 50 **[2]**
