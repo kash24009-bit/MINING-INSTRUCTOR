@@ -57,6 +57,27 @@ add,MAT,05,T-05-06,5.4,Exponential and Logarithmic Functions
 add,MAT,05,T-05-07,5.5,Logarithmic Differentiation
 add,MAT,05,T-05-08,5.6,Derivatives of Functions in Parametric Forms
 add,MAT,05,T-05-09,5.7,Second Order Derivative
+add,MAT,05,idea:Is it continuous at x = a? Left limit = right limit = f(a),5.2,Continuity
+add,MAT,05,idea:Find the value that makes it continuous: work out the limit first,5.2,Continuity
+add,MAT,05,idea:Find the constants that join the pieces of a function,5.2,Continuity
+add,MAT,05,"idea:Where is a function not continuous? Zero denominators, [x], |x|/x and joints",5.2,Continuity
+add,MAT,05,idea:Is it differentiable at x = a? Left derivative = right derivative,5.3,Differentiability
+add,MAT,05,"idea:Continuous but not differentiable: |x|, [x] and x|x|",5.3,Differentiability
+add,MAT,05,idea:Find the constants that make a piecewise function differentiable,5.3,Differentiability
+add,MAT,05,"idea:Derivative straight from the rules: powers, and the piece that holds at that x",5.3,Differentiability
+add,MAT,05,idea:Chain rule: dy/dx = (dy/du) · (du/dx),5.3.1,Derivatives of Composite Functions
+add,MAT,05,"idea:Implicit functions: differentiate both sides, then solve for dy/dx",5.3.2,Derivatives of Implicit Functions
+add,MAT,05,"idea:Implicit proofs that need a step first: solve for one variable, or substitute",5.3.2,Derivatives of Implicit Functions
+add,MAT,05,"idea:Inverse trigonometric functions: the standard derivatives, with the chain rule",5.3.3,Derivatives of Inverse Trigonometric Functions
+add,MAT,05,"idea:Inverse trigonometric functions: simplify by a substitution or an identity, then differentiate",5.3.3,Derivatives of Inverse Trigonometric Functions
+add,MAT,05,"idea:Chain rule with eˣ, aˣ and log x: use the log laws first",5.4,Exponential and Logarithmic Functions
+add,MAT,05,"idea:Logarithmic differentiation: a function raised to a function, and sums of such terms",5.5,Logarithmic Differentiation
+add,MAT,05,"idea:Equations with powers in both x and y: take logs of both sides, then differentiate",5.5,Logarithmic Differentiation
+add,MAT,05,idea:Parametric form: dy/dx = (dy/dt) ÷ (dx/dt),5.6,Derivatives of Functions in Parametric Forms
+add,MAT,05,idea:Derivative of one function with respect to another: (du/dx) ÷ (dv/dx),5.6,Derivatives of Functions in Parametric Forms
+add,MAT,05,"idea:Second derivative: its value, or a relation shown by substituting",5.7,Second Order Derivative
+add,MAT,05,"idea:Prove a second order relation: clear the root or fraction in dy/dx, then differentiate again",5.7,Second Order Derivative
+add,MAT,05,idea:Second derivative in parametric form: d/dt(dy/dx) ÷ (dx/dt),5.7,Second Order Derivative
 add,MAT,09,T-09-01,9.2,Basic Concepts: Order and Degree of a Differential Equation
 add,MAT,09,-,9.3,General and Particular Solutions of a Differential Equation
 add,MAT,09,T-09-02,9.4.1,Differential Equations with Variables Separable

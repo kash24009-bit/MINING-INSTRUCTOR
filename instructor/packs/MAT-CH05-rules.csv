@@ -1,0 +1,29 @@
+topic_id,keywords,idea
+*,uid:2026-6531-Q36-ii,"Derivative straight from the rules: powers, and the piece that holds at that x"
+*,uid:2024-6511-Q36-ii,"Inverse trigonometric functions: the standard derivatives, with the chain rule"
+*,code:MA-05-018 verify|show that,Is it continuous at x = a? Left limit = right limit = f(a)
+*,code:MA-05-001|MA-05-017,Is it continuous at x = a? Left limit = right limit = f(a)
+*,code:MA-05-018|MA-05-019,Find the value that makes it continuous: work out the limit first
+*,code:MA-05-002|MA-05-020|MA-05-042,Find the constants that join the pieces of a function
+*,code:MA-05-003|MA-05-021,"Where is a function not continuous? Zero denominators, [x], |x|/x and joints"
+*,code:MA-05-004|MA-05-051,Is it differentiable at x = a? Left derivative = right derivative
+*,code:MA-05-022|MA-05-023|MA-05-024,"Continuous but not differentiable: |x|, [x] and x|x|"
+*,code:MA-05-012|MA-05-044,Find the constants that make a piecewise function differentiable
+*,code:MA-05-013|MA-05-025|MA-05-026|MA-05-045,"Derivative straight from the rules: powers, and the piece that holds at that x"
+*,code:MA-05-005 e\^\(cos\^-1,"Chain rule with eˣ, aˣ and log x: use the log laws first"
+*,code:MA-05-005 (sin|cos|tan|cot|sec|cosec)\^-1,"Inverse trigonometric functions: the standard derivatives, with the chain rule"
+*,code:MA-05-005|MA-05-027 ^(?:(?! A\)).)*(\blog\b|e\^),"Chain rule with eˣ, aˣ and log x: use the log laws first"
+*,code:MA-05-005|MA-05-027,Chain rule: dy/dx = (dy/du) · (du/dx)
+*,code:MA-05-008|MA-05-034,"Chain rule with eˣ, aˣ and log x: use the log laws first"
+*,code:MA-05-007|MA-05-015|MA-05-031,"Implicit functions: differentiate both sides, then solve for dy/dx"
+*,code:MA-05-032|MA-05-033|MA-05-043,"Implicit proofs that need a step first: solve for one variable, or substitute"
+*,code:MA-05-029,"Inverse trigonometric functions: the standard derivatives, with the chain rule"
+*,code:MA-05-006|MA-05-030,"Inverse trigonometric functions: simplify by a substitution or an identity, then differentiate"
+*,code:MA-05-009|MA-05-047,"Logarithmic differentiation: a function raised to a function, and sums of such terms"
+*,code:MA-05-037|MA-05-048,"Equations with powers in both x and y: take logs of both sides, then differentiate"
+*,code:MA-05-010|MA-05-046,Parametric form: dy/dx = (dy/dt) ÷ (dx/dt)
+*,code:MA-05-014|MA-05-028|MA-05-035|MA-05-036,Derivative of one function with respect to another: (du/dx) ÷ (dv/dx)
+*,code:MA-05-038 theta,Second derivative in parametric form: d/dt(dy/dx) ÷ (dx/dt)
+*,code:MA-05-016|MA-05-039,Second derivative in parametric form: d/dt(dy/dx) ÷ (dx/dt)
+*,code:MA-05-040,"Prove a second order relation: clear the root or fraction in dy/dx, then differentiate again"
+*,code:MA-05-011|MA-05-038|MA-05-041|MA-05-049|MA-05-050,"Second derivative: its value, or a relation shown by substituting"
