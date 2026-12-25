@@ -62,6 +62,10 @@ When two conflict, follow the higher one, write the conflict as one line in `ins
 **D18 · THE LONG LIST.** Her word of the same morning, kept word for word in `instructor/orders/2026-12-25 37b The long list (as pasted).md`; it goes on once D17 is done. For this job it replaces D14 (mocks are built now), the "two chapters ahead" of INSTRUCTOR.md §6.1 (every chapter is built now), the "last fortnight" of §6.2 (prediction papers are built now), the PE and English line of STATUS (she is asking for them), and MI-06 usage rule 6 (at most four helpers at a time; only the main session writes ledgers, runs `mi.py save` and pushes). Everything else in INSTRUCTOR.md stays: real questions only, every number from code, the reserve is sacred, the gate before anything goes out. Every Pack gets a page called "Priorities" in front.
 - **The clock, for D17 and D18:** India time, checked before every new piece of work. Between 12:50 pm and 9:30 pm, and between 7:30 and 8:40 am, nothing is started: save and stop, even if something wakes the session.
 - **Her yes stands until the list is done:** nothing is asked in between.
+- **Two cloud sessions side by side** (her suggestion, 25 Dec, 10:41 am). File 37b warns that two sessions would overwrite each other's ledgers, so the work is split by subject and only one session writes the shared files:
+  - **Session one** (branch `claude/pensive-ride-9fyc5h`): Physics, Chemistry and Maths, parts D17 · 2 to 5 and D18 · 1, 3, 5. It alone writes the ledgers, PROGRESS, STATUS, LESSONS, MI-00 and SAVED.txt, and it alone runs `mi.py save`.
+  - **Session two** (branch `claude/pe-english-2027`): PE and English, the same parts of D17 and then D18 · 6. It pushes its own files on its own branch; its ledger lines wait in `instructor/ledgers/incoming/`. Session one merges the branch and enters the lines.
+  - Four helpers at a time in all: two each.
 
 ## 3 · Where INSTRUCTOR.md meets the repositories (settled)
 | INSTRUCTOR.md | What it means here |

@@ -1,5 +1,5 @@
-2026-12-25T05:05:24Z
-PE forecast by topic from the corrected vault (forecast_pe.py): 17 HIGH of 52 held 54% of 2026, random 37%; why the control said 59% is LESSONS L-44
+2026-12-25T05:14:20Z
+Two sessions side by side at her suggestion: split by subject, one writer for the ledgers (MI-00 D18); loader for the PE and English vaults
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
