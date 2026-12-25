@@ -14,3 +14,6 @@ Chemistry Ch 1, 2, 3, then the update of Ch 8. **No Pack or Bank is built yet.**
 3. Ch 8: `code:` rules in place of the keyword-only file, the 2023 papers, the L-43 filter; compare the idea list with the saved one.
 
 Several helpers must not run `pack.py` in one folder: each run rewrites `pack_used.csv`. One copy of the repository per chapter (`tools instructor packs work`) keeps them apart.
+
+**First command tonight, after the boot:** the 25 section lines stand only in `instructor/ledgers/incoming/P4-ncert_sections.csv` until the first session merges them. Load them into the table on disk before adding more, or the next `lane.py save` writes the incoming file without them:
+`python3 -c "import sys; sys.path.insert(0,'instructor/tools'); import lane; print(lane.apply('P4'))"`
