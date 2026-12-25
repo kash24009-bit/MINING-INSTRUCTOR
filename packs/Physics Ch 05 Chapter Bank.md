@@ -120,7 +120,7 @@
 - **Board 2023 · 55/5/3 · Q3 [1]: Which of the following cannot modify an external magnetic field as shown in the figure ? — A) Nickel | B) Silicon | C) Sodium Chloride | D) Copper *(figure in the paper: ask the instructor)***
     - (A) **[1]**
 - **Compartment 2023 · 55/C/1 · Q20(d1) [1]: Two identical bars, one of a paramagnetic material and another of a diamagnetic material are kept in a uniform magnetic field. Show diagrammatically the modifications in the pattern of magnetic field in each case. How are the two materials affected by increase in temperature ?** (also in 1 other set)
-    - diagram (a): lines of the uniform field bend outward round the bar, one line passing through it (the diamagnetic pattern; the scheme prints only the labels (a) and (b)) *[note: printed 0.5 + 0.5 in one cell beside the two diagrams; box: Showing the modifications in the pattern of magnetic field 0.5 + 0.5, Effect of increase in temperature 0.5 + 0.5]* **[0.5]**
+    - diagram (a): lines of the uniform field bend outward round the bar, one line passing through it *[note: the diamagnetic pattern; the scheme prints only the labels (a) and (b)]* *[note: printed 0.5 + 0.5 in one cell beside the two diagrams; box: Showing the modifications in the pattern of magnetic field 0.5 + 0.5, Effect of increase in temperature 0.5 + 0.5]* **[0.5]**
     - diagram (b): the field lines are drawn into the bar and pass through it (the paramagnetic pattern) *[note: printed 0.5 + 0.5 in one cell beside the two diagrams]* **[0.5]**
 
 ## 9. How a substance moves near a magnet (§5.5)
@@ -147,7 +147,7 @@
     - (b) Ferromagnetic substances are those which get strongly magnetised when placed in an external magnetic field. **[1]**
 - **Board 2024 · 55/4/1 · Q28B(d2) [2]: (b) ... Explain ferromagnetism with the help of suitable diagrams, using the concept of magnetic domain.** (also in 2 other sets)
     - diagram (a): domains randomly oriented, their arrows in all directions *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
-    - diagram (b): domains aligned, their arrows along the applied field B_0 (arrow to the right) *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - diagram (b): domains aligned, their arrows along the applied field B_0 *[note: arrow to the right]* *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
     - In absence of external magnetic field, domains are randomly oriented and it exhibits weak magnetisation. **[0.5]**
     - In the presence of external magnetic field domains orient themselves in the direction of magnetic field and it exhibits strong magnetisation. **[0.5]**
 

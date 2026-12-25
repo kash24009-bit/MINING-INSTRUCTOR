@@ -1,68 +1,27 @@
 #!/usr/bin/env python3
-"""pack_p6.py <SUB> <ch>: builds a Pack and Bank with the newest pack.py and the mends below (lane P6, 25 Dec 2026; offered to lane ONE).
+"""pack_p6.py <SUB> <ch>: builds a Pack and Bank with the newest pack.py plus instructor/tools/pack_p6.patch (lane P6, 25 Dec 2026).
 
-pack.py stays as it is on disk. Each mend is put into its text in memory, and only where its old text stands exactly once; a mend that
-pack.py has taken over is skipped; anything else stops the build, so a changed pack.py is never mended wrongly.
-Its own data: instructor/packs/PHY-pack-notes.csv (kind, key, text):
-  lead     key = uid: a part whose lead-in the vault keeps only in `givens`; the facts print after the question as *[note: ...]*
-  section  key = "<ch> <section>": one line under that section's heading
+pack.py stays as it is on disk; the patch (offered to lane ONE) goes on a copy in work/. It mends: value points, traps and MCQ patterns print
+whole instead of cut in the middle; the miner's own words print as *[note: ...]*; a scheme cell with two marks prints once; the board's words
+keep their capitals; a part whose lead-in stands only in the vault's `givens` gets it as a note; one line under a section heading where
+PHY-pack-notes.csv has one. If the patch no longer fits a changed pack.py, the build stops; if pack.py has it already, it is left out.
 Size: as many ideas as fit in 30 KB get their full model answer (at least the 5 most asked, then pack.py's own rule up to 34 KB)."""
-import csv, os, sys
-HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, 'pack.py')
+import csv, os, subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE)); SRC, PATCH = os.path.join(HERE, 'pack.py'), os.path.join(HERE, 'pack_p6.patch')
 sys.path.insert(0, HERE)
-MENDS = [
- ('a scheme cell with two marks prints once', """        out = [f"    - {mark_notes(' '.join(s['step_text'].split()))} **[{s['marks']}]**" for s in st]
-""", """        runs = []                                # a cell the scheme prints once with two marks stands in the vault as two equal lines
-        for s in st:
-            t = ' '.join(s['step_text'].split())
-            if runs and runs[-1][0] == t:
-                runs[-1][1].append(s['marks'])
-            else:
-                runs.append((t, [s['marks']]))
-        out = [f"    - {mark_notes(t)} **[{' + '.join(m)}]**" for t, m in runs]
-"""),
- ("the board's words keep their capitals (M' is not m')", "collections.Counter(short(v.by[f]['command_verb'], 60).lower() for f in reg + sqp",
-  "collections.Counter(as_printed(short(v.by[f]['command_verb'], 60)) for f in reg + sqp"),
- ('its helper', "\n\nclass Chapter:\n", """
-
-def as_printed(t):
-    \"\"\"only the first word's capital goes, so that "Define" and "define" count as one; symbols keep theirs\"\"\"
-    return t[:1].lower() + t[1:] if t[1:2].islower() else t
-
-
-class Chapter:
-"""),
- ('a lead-in the vault keeps in its givens', """            txt += ' — ' + r['options']
-""", """            txt += ' — ' + r['options']
-        if full and r['instance_id'] in LEAD:
-            txt += f" *[note: given above this part in the paper: {LEAD[r['instance_id']] or r['givens']}]*"
-"""),
- ('a line under a section heading', """            L.append(f"\\n## §{k[0]} {k[1]}\\n")
-""", """            L.append(f"\\n## §{k[0]} {k[1]}\\n")
-            if f"{ch} {k[0]}" in SECTION:
-                L.append(f"*{SECTION[ch + ' ' + k[0]]}*\\n")
-"""),
-]
 
 
 def load():
-    src, told = open(SRC, encoding='utf-8').read(), []
-    for name, old, new in MENDS:
-        if src.count(old) == 1 and new not in src:
-            src = src.replace(old, new)
-        elif new in src:
-            told.append(name)
-        else:
-            sys.exit(f'STOP: pack.py has changed, this mend no longer fits: {name}')
-    if told:
-        print('already in pack.py:', '; '.join(told))
-    p = os.path.join(HERE, '..', 'packs', 'PHY-pack-notes.csv')
-    N = list(csv.DictReader(open(p, encoding='utf-8'))) if os.path.exists(p) else []
-    ns = {'__name__': 'pack_mended', '__file__': SRC, 'LEAD': {r['key']: r['text'] for r in N if r['kind'] == 'lead'},
-          'SECTION': {r['key']: r['text'] for r in N if r['kind'] == 'section'}}
-    exec(compile(src, SRC, 'exec'), ns)
-    return ns
+    git = lambda *a: subprocess.run(['git', '-C', ROOT, 'apply', *a, PATCH], capture_output=True, text=True)
+    if not git('--reverse', '--check').returncode:
+        print('pack.py holds the patch already'); text = open(SRC, encoding='utf-8').read()
+    else:
+        out = os.path.join(ROOT, 'work', 'p6', 'pack_mended.py'); os.makedirs(os.path.dirname(out), exist_ok=True)
+        r = subprocess.run(['patch', '-s', '-F0', '-r', '-', '-o', out, SRC, PATCH], capture_output=True, text=True)
+        if r.returncode:
+            sys.exit('STOP: pack.py has changed and the patch no longer fits:\n' + (r.stdout + r.stderr)[-800:])
+        text = open(out, encoding='utf-8').read()
+    ns = {'__name__': 'pack_mended', '__file__': SRC}; exec(compile(text, SRC, 'exec'), ns); return ns
 
 
 def main(sub, ch):

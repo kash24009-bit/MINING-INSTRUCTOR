@@ -50,7 +50,6 @@ add,PHY,06,idea:Self-induced emf and flux linkage,6.7.2,Inductance: Self-Inducta
 add,PHY,06,idea:Energy stored in an inductor,6.7.2,Inductance: Self-Inductance
 add,PHY,06,idea:Coil rotating in a field,6.8,AC Generator
 add,PHY,07,T-07-01,7.2,AC Voltage Applied to a Resistor
-add,PHY,07,FAM-07-02,7.3,Representation of AC Current and Voltage by Rotating Vectors: Phasors
 add,PHY,07,T-07-02,7.4,AC Voltage Applied to an Inductor
 add,PHY,07,T-07-03,7.6,AC Voltage Applied to a Series LCR Circuit
 add,PHY,07,T-07-04,7.6.2,Resonance
@@ -58,3 +57,30 @@ add,PHY,07,T-07-05,7.7,Power in AC Circuit: The Power Factor
 add,PHY,07,T-07-06,7.7,Power in AC Circuit: The Power Factor
 add,PHY,07,T-07-08,7.8,Transformers
 add,PHY,07,T-07-07,6.8,AC Generator
+add,PHY,07,"idea:AC generator: principle, parts and working",6.8,AC Generator
+add,PHY,07,idea:Instantaneous emf of a rotating coil,6.8,AC Generator
+add,PHY,07,idea:Peak emf of an ac generator,6.8,AC Generator
+add,PHY,07,idea:Nature and equation of an alternating current,7.2,AC Voltage Applied to a Resistor
+add,PHY,07,"idea:Peak, rms and average values",7.2,AC Voltage Applied to a Resistor
+add,PHY,07,idea:Phase between current and voltage: which element is it,7.3,Representation of AC Current and Voltage by Rotating Vectors: Phasors
+add,PHY,07,idea:Pure inductor: the current lags by a quarter cycle,7.4,AC Voltage Applied to an Inductor
+add,PHY,07,idea:Pure capacitor: its current and reactance,7.5,AC Voltage Applied to a Capacitor
+add,PHY,07,idea:Reactance of an inductor or a capacitor: calculations,7.5,AC Voltage Applied to a Capacitor
+add,PHY,07,idea:How reactance changes with frequency: graphs and claims,7.5,AC Voltage Applied to a Capacitor
+add,PHY,07,idea:An inductor or a capacitor on dc and on ac,7.5,AC Voltage Applied to a Capacitor
+add,PHY,07,"idea:How a bulb's glow or the current changes with L, C, R or frequency",7.5,AC Voltage Applied to a Capacitor
+add,PHY,07,idea:Impedance of a series LCR circuit from the phasor diagram,7.6,AC Voltage Applied to a Series LCR Circuit
+add,PHY,07,"idea:Resistance, reactance and impedance: the difference",7.6,AC Voltage Applied to a Series LCR Circuit
+add,PHY,07,"idea:Series LCR, RL and RC circuits: impedance, current, voltages and phase",7.6,AC Voltage Applied to a Series LCR Circuit
+add,PHY,07,"idea:A coil on dc, then on ac: finding Z and L",7.6,AC Voltage Applied to a Series LCR Circuit
+add,PHY,07,"idea:Voltages across R, L and C add as phasors",7.6,AC Voltage Applied to a Series LCR Circuit
+add,PHY,07,"idea:Resonance: its condition, resonant frequency and impedance",7.6.2,Resonance
+add,PHY,07,idea:Resonance curve and behaviour near resonance,7.6.2,Resonance
+add,PHY,07,"idea:Uses of resonance: tuning a radio, the metal detector",7.6.2,Resonance
+add,PHY,07,idea:Average power and power factor,7.7,Power in AC Circuit: The Power Factor
+add,PHY,07,idea:Wattless current: no power in a pure inductor or capacitor,7.7,Power in AC Circuit: The Power Factor
+add,PHY,07,"idea:Transformer: principle, working and turns ratio",7.8,Transformers
+add,PHY,07,idea:Transformer calculations,7.8,Transformers
+add,PHY,07,idea:Energy losses in a real transformer,7.8,Transformers
+add,PHY,07,idea:Transformer and energy conservation,7.8,Transformers
+add,PHY,07,idea:Long-distance power transmission,7.8,Transformers

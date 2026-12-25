@@ -114,14 +114,14 @@
 - **Compartment 2023 · 55/C/1 · Q26B(ii) [1.5]: (b) Two identical circular loops, one of copper and the other of aluminium are rotated about their diameters with the same angular speed in a magnetic field directed perpendicular to their axes of rotation. Compare (i) the emf induced, and (ii) the current in the two loops. Justify your answers.**
     - (ii) Induced current is more in copper loops, as its resistance is lesser than that of aluminum. *[note: one mark of 1.5 printed beside the line; box: Answer and justification 0.5 + 1]* **[1.5]**
 - **Compartment 2023 · 55/C/3 · Q30(a) [1]: Answer the following, giving reasons : (a) Induced emf does not always produce induced current.**
-    - (a) Even in the open loop e.m.f. can be induced but since circuit is open no current can flow. (box: (a) Give reason for no current even with e.m.f. induced in loop 1, (b) Giving reason for damping of the copper plate 1, (c) Giving reason for no power consumption in pure inductor 1) **[1]**
+    - (a) Even in the open loop e.m.f. can be induced but since circuit is open no current can flow. *[note: box: (a) Give reason for no current even with e.m.f. induced in loop 1, (b) Giving reason for damping of the copper plate 1, (c) Giving reason for no power consumption in pure inductor 1]* **[1]**
 
 ## 6. Loop crossing a field region (§6.4)
 
 - 2026-5541-Q24-b: reserved for mocks: don't use
 - 2025-5541-Q32A-ii-II: reserved for mocks: don't use
 - **Board 2024 · 55/2/2 · Q24(a) [1.5]: A rectangular loop of sides 10 cm x 20 cm is kept outside a region of uniform magnetic field |vec(B)| = 5 mT as shown in the figure. The loop is moved with the velocity of 5 cm/s till it goes completely out of the magnetic field. (a) Plot a graph showing variation of the magnetic flux phi with x (0 <= x <= 100 cm). *(figure in the paper: ask the instructor)***
-    - (a) graph *[note: scanned hand-drawn]*: flux against x, vertical axis label faint in the scan (read as phi), x axis marked 20, 40, 60, 80, 100, 120 *[note: no unit printed]*; phi zero up to x = 20, rising linearly to a maximum at x = 40, constant from 40 to 80 (dashed verticals at 40 and 80), falling linearly to zero at x = 100; the maximum marked by a tick on the phi axis with no value **[1.5]**
+    - (a) graph *[note: scanned hand-drawn]*: flux against x, vertical axis label faint in the scan *[note: read as phi]*, x axis marked 20, 40, 60, 80, 100, 120 *[note: no unit printed]*; phi zero up to x = 20, rising linearly to a maximum at x = 40, constant from 40 to 80 (dashed verticals at 40 and 80), falling linearly to zero at x = 100; the maximum marked by a tick on the phi axis with no value **[1.5]**
 - **Board 2023 · 55/4/2 · Q30(b) [1]: (b) A square loop of side 20 cm starts moving at t = 0 with a velocity of 5 cm/s towards a region of uniform magnetic field as shown in the figure. Specify the time interval(s) during which induced emf is produced in the loop. *(figure in the paper: ask the instructor)***
     - (b) t = l/v; Induced e.m.f. during time interval 2 s < t <= 6 s & 10 s <= t <= 14 s *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
 
@@ -155,7 +155,7 @@
 - 2025-5541-Q32A-i: reserved for mocks: don't use
 - 2025-5561-Q24A-d1: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q24(b) [1]: (b) Explain, with an example, that Lenz's law is consistent with the law of conservation of energy.**
-    - (b) when magnet is moved closer/away from the loop, same/opposite pole is developed on the approaching face of the loop; so, mechanical work is required to move a magnet which gets converted into electrical energy which is consistent with law of conservation of energy (figures: bar magnet, N pole towards a loop, moved towards it and away from it, with the induced current direction marked on the loop) **[1]**
+    - (b) when magnet is moved closer/away from the loop, same/opposite pole is developed on the approaching face of the loop; so, mechanical work is required to move a magnet which gets converted into electrical energy which is consistent with law of conservation of energy *[note: figures: bar magnet, N pole towards a loop, moved towards it and away from it, with the induced current direction marked on the loop]* **[1]**
 - **Board 2024 · 55/2/1 · Q14 [1]: Assertion (A) : Lenz's law is a consequence of the law of conservation of energy. Reason (R) : There is no power loss in an ideal inductor.** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2024 · 55/5/1 · Q24A(i) [1.5]: (a) (i) State Lenz's Law. In a closed circuit, the induced current opposes the change in magnetic flux that produced it as per the law of conservation of energy. Justify.** (also in 2 other sets)
@@ -168,7 +168,7 @@
 - **Compartment 2023 · 55/B · Q28(d2) (VI paper) [2]: State Lenz's law. Show that it is consistent with the principle of conservation of energy.**
     - The e.m.f. induced opposes the causes of its change. So in order to change the magnetic flux work is always needed to be done. This work done gets converted to induced e.m.f. Hence this is consistent with conservation of energy. **[2]**
 - **Compartment 2023 · 55/C/1 · Q26A(d1) [2]: (a) State Lenz's law. Determine the direction of the induced current when a rectangular conducting loop abcd in xy-plane is moved into a region of magnetic field which is directed along z-axis.**
-    - (a) Lenz's law: 'the polarity of induced e.m.f is such that it tends to produce a current which opposes the change in magnetic flux that produced it' (box: (a) Statement of lenz's law 2, Finding direction of induced e.m.f 1; OR (b) (i) Answer and Justification 0.5 + 1, (ii) Answer and justification 0.5 + 1) **[2]**
+    - (a) Lenz's law: 'the polarity of induced e.m.f is such that it tends to produce a current which opposes the change in magnetic flux that produced it' *[note: box: (a) Statement of lenz's law 2, Finding direction of induced e.m.f 1; OR (b) (i) Answer and Justification 0.5 + 1, (ii) Answer and justification 0.5 + 1]* **[2]**
 
 ## 10. Direction of induced current by Lenz's law (§6.5)
 
@@ -240,7 +240,7 @@
     - (b) Power required P = F v = IBlv **[0.5]**
     - P = B^2 l^2 v^2/r **[0.5]**
 - **Compartment 2023 · 55/C/2 · Q26(a) [2]: A horizontal straight metallic rod of length 4 m is held at some height above the surface of Earth, in east-west direction. If it is allowed to fall from rest, find the : (a) emf induced in the rod 2 s after it starts falling, ... The horizontal component of the Earth's magnetic field at the place is 0.3e-4 Wb/m^2 and take g = 10 m/s^2.**
-    - (a) epsilon = Blv (box: (a) Calculation e.m.f induced 2, (b) Finding the polarity of e.m.f induced 0.5, (c) Identifying the end of rod at higher potential 0.5) **[0.5]**
+    - (a) epsilon = Blv *[note: box: (a) Calculation e.m.f induced 2, (b) Finding the polarity of e.m.f induced 0.5, (c) Identifying the end of rod at higher potential 0.5]* **[0.5]**
     - B = 0.3e-4 Wb m^-2; v = 20 m s^-1; l = 4 m **[0.5]**
     - v = 0 + 10 x 2; v = 20 m/s; epsilon = 0.3e-4 x 20 x 4 **[0.5]**
     - = 24e-4 V = 2.4 mV **[0.5]**
@@ -249,7 +249,7 @@
 - **Compartment 2023 · 55/C/2 · Q26(c) [0.5]: A horizontal straight metallic rod of length 4 m is held at some height above the surface of Earth, in east-west direction. If it is allowed to fall from rest, find the : ... (c) the end of the rod which is at the higher potential. The horizontal component of the Earth's magnetic field at the place is 0.3e-4 Wb/m^2 and take g = 10 m/s^2.**
     - (c) East end of the rod is at higher potential. **[0.5]**
 - **Compartment 2023 · 55/C/3 · Q26(i) [1.5]: The figure shows a rectangular conductor PQRS with a movable arm PQ, kept in a uniform magnetic field vec(B) pointing into the page. (i) PQ is moved towards the right with a velocity vec(v). Obtain the expression for the emf developed across PQ. *(figure in the paper: ask the instructor)***
-    - (i) phi_B = B l x (box: (i) Obtaining the expression for e.m.f. 1.5, (ii) Finding the force required 1.5) **[0.5]**
+    - (i) phi_B = B l x *[note: box: (i) Obtaining the expression for e.m.f. 1.5, (ii) Finding the force required 1.5]* **[0.5]**
     - epsilon = -d phi_B/dt **[0.5]**
     - = -d/dt (B l x) = -B l dx/dt; epsilon = -B l v *[note: its half is printed just below epsilon = -B l v, above (ii)]* **[0.5]**
 - **Compartment 2023 · 55/C/3 · Q26(ii) [1.5]: The figure shows a rectangular conductor PQRS with a movable arm PQ, kept in a uniform magnetic field vec(B) pointing into the page. (ii) If r is the resistance of PQRS, find the force required to move PQ with constant velocity vec(v). *(figure in the paper: ask the instructor)***
@@ -271,7 +271,7 @@
 - **Compartment 2023 · 55/B · Q27A(ii) (VI paper) [2]: (a) A metallic rod of length 40 cm is rotated with a frequency of 300 rpm about a vertical axis passing through its centre. If a uniform magnetic field of 0.2 T acts vertically downward, find the emf induced between (ii) the centre and one end of the rod.**
     - (ii) epsilon = (1/2) B l^2 omega **[0.5]**
     - epsilon = (1/2) B l^2 (2 pi nu); epsilon = (1/2) x 0.2 x (20e-2)^2 x (2 pi x 5) **[0.5]**
-    - epsilon = 0.125 V; epsilon = 125e-3 V (rounded in the scheme, not a slip; exact: 0.04 pi = 0.1257 V) **[1]**
+    - epsilon = 0.125 V; epsilon = 125e-3 V *[note: rounded in the scheme, not a slip; exact: 0.04 pi = 0.1257 V]* **[1]**
 
 ## 14. Mutual inductance: definition, unit and what it depends on (§6.7.1)
 
@@ -317,14 +317,14 @@
     - = -N*A*dB/dt = -N*A*d/dt(mu_0*n*I) = -N*mu_0*n*(pi*r^2)*dI/dt; epsilon = (100 x 4*pi x 1e-7 x 250e2 x pi x (1.6e-2)^2 x 1.5)/(25e-3) **[1]**
     - = 0.1536 V **[0.5]**
     - I = epsilon/R **[0.5]**
-    - = 0.03 A (rounded in the scheme, not a slip; exact: 0.1536/5 = 0.03072 A) **[0.5]**
+    - = 0.03 A *[note: rounded in the scheme, not a slip; exact: 0.1536/5 = 0.03072 A]* **[0.5]**
 - **Board 2024 · 55/4/1 · Q28A(ii) [2]: (a) (ii) Derive an expression for the mutual inductance of a system of two long coaxial solenoids of same length l, having turns N_1 and N_2 and of radii r_1 and r_2 (> r_1).** (also in 2 other sets)
     - (ii) figure *[note: no mark of its own]*: two long coaxial solenoids of length l, inner S_1 of radius r_1 with N_1 turns, outer S_2 of radius r_2 with N_2 turns; when current I_2 flows in outer solenoid, the resulting flux linkage with inner solenoid: N_1*phi_1 = N_1*B_2*A_1 **[0.5]**
     - N_1*phi_1 = N_1*(mu0*N_2*I_2/l)*pi*r_1^2; N_1*phi_1 = mu0*N_1*N_2*pi*r_1^2*I_2/l ...(1) **[0.5]**
     - N_1*phi_1 = M_12*I_2 ...(2) **[0.5]**
     - From equations (1) and (2): M_12 = mu0*N_1*N_2*pi*r_1^2/l **[0.5]**
 - **Compartment 2024 · 55/S/1 · Q22 [3]: A small circular loop of area (6/pi) cm^2 is placed inside a long solenoid at its centre such that its axis makes an angle of 60 deg with the axis of the solenoid. The number of turns per cm is 10 in the solenoid. The current in the solenoid changes uniformly from 5 A to zero in 10 ms. Calculate the emf induced in the loop.** (also in 1 other set)
-    - figure *[note: no mark of its own]*: a circular loop drawn tilted, its axis A (arrow) at an angle (arc) to the solenoid axis B (horizontal arrow), label axis; E.m.f induced in the circular loop: |epsilon| = d(phi)/dt **[0.5]**
+    - figure *[note: no mark of its own]*: a circular loop drawn tilted, its axis A *[note: arrow]* at an angle (arc) to the solenoid axis B *[note: horizontal arrow]*, label axis; E.m.f induced in the circular loop: |epsilon| = d(phi)/dt **[0.5]**
     - = d/dt (BA cos theta) = d/dt (mu0*n*I*A cos theta); |epsilon| = (mu0*n*A cos theta . dI/dt) **[1]**
     - |epsilon| = 4*pi x 1e-7 x 1000 x (6/pi) x 1e-4 x cos 60 deg x 5/1e-2 **[1]**
     - = 6e-5 V **[0.5]**
