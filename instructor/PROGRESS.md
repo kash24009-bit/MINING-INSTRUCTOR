@@ -36,7 +36,7 @@
 
 ## Fri 25 Dec 2026 · THE 2027 PREDICTION (MI-00 D17; the order: `instructor/orders/2026-12-25 37a …`). Done first, then the long list (D18). Clock: nothing is started 12:50 pm to 9:30 pm or 7:30 to 8:40 am IST
 - [x] D17 · 1a · forecast.py saved as given, run for Physics, Chemistry and Maths; every control number comes out (saved 2026-12-25T05:02:39Z)
-- [ ] D17 · 1b · PE forecast by topic from its own vault (control: 17 HIGH of 51 held 59% of 2026, random 39%)
+- [x] D17 · 1b · PE forecast by topic from its own vault (control: 17 HIGH of 51 held 59% of 2026, random 39%) (saved 2026-12-25T05:05:24Z)
 - [ ] D17 · 2 · priority lists, one PDF a subject: Physics, Chemistry, Maths, PE; English by its 13 questions
 - [ ] D17 · 3 · banks "The most likely questions", one PDF a subject: Physics, Chemistry, Maths, PE, English; every question in served.csv as "bank 2027"
 - [ ] D17 · 4 · prediction papers with KEYs: Physics A B C, Chemistry A B C, Maths A B C, PE A B, English A B (never write in the chat what is in them)
