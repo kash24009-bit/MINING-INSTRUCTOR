@@ -36,7 +36,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words. Point 9 (NCERT star lines) comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank.*
+*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words. Point 9 (NCERT star lines) comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank. "Short entry" marks the ideas that have carried the fewest marks: every question on them, with its scheme lines, is in the Bank.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.
 
@@ -70,7 +70,7 @@
 
 ### 1. Concentration terms: mole fraction, molarity, molality and ppm
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 1 time in 1 of 4 mined years (2026), in 3 of 75 papers, 1 mark in all; sample papers: 1.
 2. **Forms asked:** MCQ (1), e.g. Board 2026 · 56/3/1 · Q9; numerical (1), e.g. SQP 2026-27 · Q25(II).
 3. **2027 watch:** LOW (topic 60, this idea under 0.1 marks, in 1 of 4 years).
@@ -80,7 +80,7 @@
 
 ### 2. Solubility of a solid in a liquid
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 1 time in 1 of 4 mined years (2023), in 1 of 75 papers, 1 mark in all.
 2. **Forms asked:** MCQ (1), e.g. Board 2023 · 56/1/3 · Q1.
 3. **2027 watch:** LOW (topic 45, this idea under 0.1 marks, in 1 of 4 years).
@@ -91,7 +91,7 @@
 ### 3. Henry's law and the constant K_H
 
 1. **Weight:** asked 11 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 20 of 75 papers, 15 marks in all; VI papers only: 1; sample papers: 1.
-2. **The board's words:** "state henry's law." (2), "what is henry's law ?" (1).
+2. **The board's words:** "what is henry's law ?" (1), "state henry's law" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - State Henry's law: statement: at constant temperature, solubility of a gas is directly proportional to its partial pressure (1)
 4. **Twists** (each form, simplest first, one real example):
@@ -107,14 +107,14 @@
 
 ### 4. Effect of temperature on the solubility of a gas
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 8 times in 3 of 4 mined years (2023, 2024, 2025), in 12 of 75 papers, 8 marks in all.
 2. **Forms asked:** explain or give reason (4), e.g. Board 2023 · 56/1/2 · Q26(b); MCQ (2), e.g. Board 2023 · 56/2/1 · Q7; assertion-reason (2), all reserved.
 3. **2027 watch:** LOW (topic 45, this idea 0.1 marks, in 3 of 4 years).
 
 ### 5. Applications of Henry's law: soft drinks, scuba divers, high altitudes
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 5 times in 3 of 4 mined years (2023, 2024, 2026), in 9 of 75 papers, 5 marks in all.
 2. **Forms asked:** explain or give reason (4), e.g. Board 2026 · 56/4/1 · Q18A(i); MCQ (1), e.g. Board 2023 · 56/1/1 · Q2.
 3. **2027 watch:** LOW (topic 45, this idea 0.2 marks, in 3 of 4 years).
@@ -124,7 +124,7 @@
 
 ### 6. Vapour pressure and boiling point: the pressure cooker
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 4 times in 2 of 4 mined years (2025, 2026), in 8 of 75 papers, 4 marks in all.
 2. **Forms asked:** assertion-reason (2), all reserved; explain or give reason (1), all reserved; MCQ (1), e.g. Board 2026 · 56/4/1 · Q8.
 3. **2027 watch:** LOW (topic 53, this idea under 0.1 marks, in 2 of 4 years).
@@ -134,7 +134,7 @@
 
 ### 7. Raoult's law for two volatile liquids
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 6 times in 3 of 4 mined years (2023, 2024, 2025), in 16 of 75 papers, 11 marks in all.
 2. **Forms asked:** numerical (4), e.g. Board 2023 · 56/2/1 · Q19; define or state (2), all reserved.
 3. **2027 watch:** LOW (topic 53, this idea 0.2 marks, in 3 of 4 years).
@@ -144,7 +144,7 @@
 
 ### 8. Raoult's law as a special case of Henry's law
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 1 time in 1 of 4 mined years (2025), in 3 of 75 papers, 1 mark in all.
 2. **Forms asked:** explain or give reason (1), all reserved.
 3. **2027 watch:** LOW (topic 53, this idea under 0.1 marks, in 1 of 4 years).
@@ -154,7 +154,7 @@
 
 ### 9. Why a non-volatile solute lowers the vapour pressure
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 1 time in 1 of 4 mined years (2025), in 1 of 75 papers, 1 mark in all.
 2. **Forms asked:** explain or give reason (1), all reserved.
 3. **2027 watch:** LOW (topic 18 is HIGH, this idea under 0.1 marks, in 1 of 4 years).
@@ -165,20 +165,20 @@
 ### 10. Ideal solutions and how they differ from non-ideal ones
 
 1. **Weight:** asked 12 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 21 of 75 papers, 13 marks in all; VI papers only: 3.
-2. **The board's words:** "differentiate between ideal solution and non-ideal solution." (1), "select the most appropriate answer from the options given ..." (1).
+2. **The board's words:** "differentiate between ideal solution and non-ideal solution." (1), "which one of the following pairs will not form an ideal ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Volume and forces in ideal solutions (A-R): key (1)
+    - Write characteristics of an ideal solution: two characteristics: equal interactions, zero enthalpy of mixing, zero volume of mixing, or obeys Raoult's ...
 4. **Twists** (each form, simplest first, one real example):
     - compare (2): Board 2023 · 56/1/1 · Q26(a)
     - assertion-reason (5): Compartment 2026 · 56/7/1 · Q13
     - MCQ (3): Board 2026 · 56/3/3 · Q12
     - 2 more forms in the Bank: define or state (1), explain or give reason (1)
-5. **Traps:** Accepted alternatives: any other two suitable characteristics (2025 5641).
+5. **Traps:** Accepted alternatives: any other two suitable characteristics.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/5/1 · Q31A(ii) [2]: (a) (ii) Write two differences between ideal and non-ideal solutions. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 19 is HIGH, this idea 0.2 marks, in 4 of 4 years).
 10. **Case passages on it:** 1 part reserved for mocks.
-11. **Twin lineup:** Board 2026 · 56/5/1 · Q31A(ii) (the model question) | Board 2026 · 56/3/3 · Q12: n_A = 1 mol (liquid A); n_B = 2 mol (liquid B); total ...
+11. **Twin lineup:** Board 2026 · 56/5/1 · Q31A(ii) (the model question) | Compartment 2026 · 56/7/1 · Q13: Assertion (A): The volume of an ideal solution is ...
 
 
 ## §1.5.2 Non-ideal Solutions
@@ -194,7 +194,7 @@
     - MCQ (3): all reserved for mocks
     - predict a change (1): all reserved for mocks
     - define or state (1): all reserved for mocks
-5. **Traps:** Accepted alternatives: any other correct example (2025 5641, 5671, 5672, 5651).
+5. **Traps:** Accepted alternatives: any other correct example.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/1/2 · Q17 [2]: What type of deviation from Raoult's law is shown by mixture of ethanol and acetone ? Give reason. What will happen to ... (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 19, this idea 0.4 marks, in 4 of 4 years).
@@ -204,7 +204,7 @@
 ### 12. Negative deviation from Raoult's law
 
 1. **Weight:** asked 12 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 22 of 75 papers, 17.5 marks in all; VI papers only: 2; sample papers: 1.
-2. **The board's words:** "what type of deviation from raoult's law is shown by the ..." (2), "what do you conclude from the above data ?" (1).
+2. **The board's words:** "what type of deviation from raoult's law is shown by the ..." (1), "what do you conclude from the above data ?" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Explain positive and negative deviations from Raoult's law: type of deviation (1/2); reason from A-B interactions against A-A and B-B (1/2 to 1); consequence for boiling ...
 4. **Twists** (each form, simplest first, one real example):
@@ -212,7 +212,7 @@
     - MCQ (2): all reserved for mocks
     - predict a change (1): SQP 2026-27 · Q25(I-b)
     - define or state (1): all reserved for mocks
-5. **Traps:** Accepted alternatives: any other correct example (2025 5641, 5671, 5672, 5651).
+5. **Traps:** Accepted alternatives: any other correct example.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/1/1 · Q17 [2]: What type of deviation from Raoult's law is shown by a mixture of phenol and aniline ? Give reason. What will happen to ... (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 19, this idea 0.4 marks, in 4 of 4 years).
@@ -222,30 +222,27 @@
 ### 13. Azeotropes: minimum boiling and maximum boiling
 
 1. **Weight:** asked 19 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 29 of 75 papers, 19 marks in all; VI papers only: 4; sample papers: 1.
-2. **The board's words:** "define azeotrope." (2), "what type of azeotrope is formed by negative deviation from ..." (2), "an azeotropic solution of two liquids has boiling point ..." (2), "an azeotropic mixture of two liquids will have a boiling ..." (1).
+2. **The board's words:** "an azeotropic mixture of two liquids will have a boiling ..." (1), "an azeotropic mixture of two liquids has a boiling point ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Azeotrope type from its boiling point (MCQ): key (1)
-    - Name the azeotrope type from the deviation or the liquid pair: type: maximum boiling for negative deviation, minimum boiling for positive deviation (1/2 to 1); reason, the deviation or stronger interactions, or an example where asked (1/2 to 1)
+    - Name the azeotrope type from the deviation or the liquid pair: type: maximum boiling for negative deviation, minimum boiling for positive deviation (1/2 to 1); reason, the ...
 4. **Twists** (each form, simplest first, one real example):
-    - explain or give reason (9): SQP 2026-27 · Q28(II) [1]: It has been observed that nitric acid solution containing 32% of ...
-    - MCQ (6): Board 2026 · 56/3/1 · Q8 [1]: The boiling point of an azeotropic mixture of water and ethanol is ...
-    - define or state (2): Board 2023 · 56/4/1 · Q20B(d1) [1]: (b) Define Azeotrope. What type of azeotrope is formed by negative ...
-    - assertion-reason (3): Board 2026 · 56/1/1 · Q13 [1]: Assertion (A): It is not possible to separate the components of an ...
-5. **Traps:** Accepted alternatives: any other correct example; the percentage in the example can be ignored (2025 5611).
+    - explain or give reason (9): SQP 2026-27 · Q28(II)
+    - MCQ (6): Board 2026 · 56/3/1 · Q8
+    - define or state (2): Board 2023 · 56/4/1 · Q20B(d1)
+    - assertion-reason (3): Board 2026 · 56/1/1 · Q13
+5. **Traps:** Accepted alternatives: any other correct example; the percentage in the example can be ignored.
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/5/1 · Q31B(ii) [2]: (b) (ii) What type of azeotrope will be formed by a solution of acetone and chloroform ? Give reason.
-    - (ii) Maximum boiling azeotrope **[1]**
-    - Because this mixture shows negative deviation / Acetone - chloroform interactions are stronger. **[1]**
+7. **Model question:** Board 2026 · 56/5/1 · Q31B(ii) [2]: (b) (ii) What type of azeotrope will be formed by a solution of acetone and chloroform ? Give reason. (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 19, this idea 0.4 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2024 · 56/S/1 · Q30(a).
-11. **Twin lineup:** Board 2026 · 56/5/1 · Q31B(ii) (the model question) | Board 2026 · 56/1/1 · Q13: Assertion (A): It is not possible to separate the components of an ... | Board 2026 · 56/1/2 · Q15: Assertion (A): Components of azeotropes are easily separated by ...
+11. **Twin lineup:** Board 2026 · 56/5/1 · Q31B(ii) (the model question) | Board 2026 · 56/3/1 · Q8: azeotrope of water and ethanol boils below both pure ...
 
 
 ## §1.6 Colligative Properties and Determination of Molar Mass
 
 ### 14. Colligative properties and their expressions
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 9 of 75 papers, 5 marks in all.
 2. **Forms asked:** MCQ (4), e.g. Compartment 2026 · 56/7/1 · Q6; define or state (1), all reserved.
 3. **2027 watch:** LOW (topic 18 is HIGH, this idea under 0.1 marks, in 3 of 4 years).
@@ -256,13 +253,13 @@
 ### 15. Relative lowering of vapour pressure
 
 1. **Weight:** asked 11 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 28 of 75 papers, 25 marks in all; VI papers only: 1; sample papers: 1.
-2. **The board's words:** "calculate the molar mass of the solute." (3), "calculate the vapour pressure of water for this solution ..." (1).
+2. **The board's words:** "calculate the molar mass of the solute." (2), "calculate the vapour pressure of water for this solution ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Find molar mass from relative lowering of vapour pressure: relative lowering equals mole fraction, or the masses form (1/2 to 1); substitution (1/2 to 1); molar mass ...
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
     - numerical (11): SQP 2026-27 · Q28(I)
-5. **Traps:** Deduct half a mark for no or incorrect unit (2025 5621).
+5. **Traps:** Deduct half a mark for no or incorrect unit.
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Compartment 2026 · 56/7/1 · Q20 [2]: 10 g of a non-volatile solute is dissolved in 200 g of water to make a solution. It has a vapour pressure of 31.84 mm ... (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 18, this idea 0.8 marks, in 4 of 4 years).
@@ -275,20 +272,26 @@
 ### 16. Elevation of boiling point
 
 1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 22 of 75 papers, 26 marks in all; VI papers only: 3.
-2. **The board's words:** "calculate the molar mass of the solute." (2), "select the most appropriate answer from the options given ..." (1).
+2. **The board's words:** "calculate the molar mass of the solute." (2), "if molality of a dilute solution is doubled, the value of ..." (1), "explain the above observations." (1), "calculate the molar mass of the compound" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Find molar mass or mass of solute from boiling or freezing point: Delta T from the two boiling or freezing points (1/2, or within the formula line); relation Delta T = K ...
+    - Find molar mass or mass of solute from boiling or freezing point: Delta T from the two boiling or freezing points (1/2, or within the formula line); relation Delta T = K (W_B/M_B)(1000/W_A) (1/2 to 1); substitution (1/2 to 1); molar mass or mass of solute with unit ...
+    - Explain boiling point change by volatile and non-volatile solutes: reason for the rise: dissociation gives more particles (1); reason for the fall: the volatile solute changes the vapour pressure (1)
 4. **Twists** (each form, simplest first, one real example):
-    - assertion-reason (3): Board 2023 · 56/2/2 · Q15
-    - MCQ (1): Board 2023 · 56/5/1 · Q9
-    - explain or give reason (2): Board 2026 · 56/3/1 · Q19
-    - numerical (7): Compartment 2024 · 56/S/1 · Q30B(c-ii)
-5. **Traps:** Deduct half a mark for no or incorrect unit (2026 5621; 2024 5651; 2025C 56S1).
+    - assertion-reason (3): Board 2023 · 56/2/2 · Q15 [1]: Assertion (A): Elevation in boiling point is a colligative property. ...
+    - MCQ (1): Board 2023 · 56/5/1 · Q9 [1]: If molality of a dilute solution is doubled, the value of the molal ...
+    - explain or give reason (2): Board 2026 · 56/3/1 · Q19 [2]: Explain why, on addition of 1 mol of KCl to 1 litre of water, the ...
+    - numerical (7): Compartment 2024 · 56/S/1 · Q30B(c-ii) [2]: Based on the above passage, answer the following questions : (c) (ii) ...
+5. **Traps:** Deduct half a mark for no or incorrect unit (2026 56/2/1; 2024 56/5/1; 2025 compartment 56/S/1).
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/2/1 · Q22 [3]: When 1.5 g of a non-volatile solute was dissolved in 90 g of benzene, the boiling point of benzene got raised from ... (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 56/2/1 · Q22 [3]: When 1.5 g of a non-volatile solute was dissolved in 90 g of benzene, the boiling point of benzene got raised from 353.23 K to 353.93 K. Calculate the molar mass of the solute. (Given K_b for benzene = 2.52 K kg mol^-1)
+    - Delta T_b = K_b x (W_B/M_B) x (1000/W_A) **[0.5]**
+    - Delta T_b = T_b - T0_b = 353.93 - 353.23 = 0.70 K **[0.5]**
+    - 0.70 = 2.52 x (1.5/M_B) x (1000/90) **[0.5]**
+    - M_B = (2.52 x 1.5 x 1000)/(0.70 x 90) **[0.5]**
+    - M_B = 3780/63; M_B = 60 g mol^-1 (Deduct 0.5 mark if no or incorrect unit is given) **[1]**
 8. **2027 watch:** HIGH (topic 18, this idea 0.4 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2023 · 56/C/1 · Q32B(c); Compartment 2024 · 56/S/1 · Q30B(c-ii).
-11. **Twin lineup:** Board 2026 · 56/2/1 · Q22 (the model question) | Board 2026 · 56/2/2 · Q22: w_B = 8.0 g non-volatile solute; w_A = 100 g diethyl ...
+11. **Twin lineup:** Board 2026 · 56/2/1 · Q22 (the model question) | Board 2026 · 56/2/2 · Q22: w_B = 8.0 g non-volatile solute; w_A = 100 g diethyl ether; T_b = ... | Board 2026 · 56/3/1 · Q19: 1 mol KCl in 1 litre of water; 1 mol methyl alcohol in 1 litre of ...
 
 
 ## §1.6.3 Depression of Freezing Point
@@ -296,17 +299,17 @@
 ### 17. Depression of freezing point
 
 1. **Weight:** asked 18 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 28 of 75 papers, 31 marks in all; VI papers only: 2.
-2. **The board's words:** "how does sprinkling of salt help in clearing the snow ..." (2), "give reasons for the following :" (1), "calculate the formula of sulphur (s_x)." (1), "find the molar mass of the solute." (1).
+2. **The board's words:** "give reasons for the following :" (1), "calculate the formula of sulphur (s_x)." (1), "find the molar mass of the solute." (1), "how many grams of ethylene glycol ... must ishan add to get ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Find molar mass or mass of solute from boiling or freezing point: Delta T from the two boiling or freezing points (1/2, or within the formula line); relation Delta T = K (W_B/M_B)(1000/W_A) (1/2 to 1); substitution (1/2 to 1); molar mass or mass of solute with unit ...
-    - Explain clearing snow with salt by freezing point depression: reason: salt lowers the freezing point so the snow melts (1); property named, depression of freezing point (1)
+    - Find elevation of boiling point or depression of freezing point: relation Delta T = K m with the masses and molar mass (1/2); substitution (1/2 to 1); Delta T (1/2); boiling or freezing point of the solution from the pure solvent's (1/2 to 1)
 4. **Twists** (each form, simplest first, one real example):
     - explain or give reason (4): Board 2023 · 56/3/1 · Q25(b) [1]: Give reasons for the following : (b) Sprinkling of salt helps in ...
     - assertion-reason (4): Board 2023 · 56/4/1 · Q15 [1]: Assertion (A): When NaCl is added to water, a depression in freezing ...
     - define or state (1): all reserved for mocks
     - MCQ (1): Board 2026 · 56/1/3 · Q2 [1]: Which of the following is the correct expression of K_f which depends ...
     - numerical (8): Board 2023 · 56/5/1 · Q33B(iii) [2]: (b) (iii) When 25.6g of Sulphur was dissolved in 1000g of benzene, ...
-5. **Traps:** The 2023 5651 scheme prints Delta T_b for the freezing point depression (sic) · Deduct half a mark for no or incorrect unit (2026 5621; 2024 5651; 2025C 56S1) · Deduct half a mark for no or incorrect unit (2025 56/S/1 ....
+5. **Traps:** The 2023 56/5/1 scheme prints Delta T_b for the freezing point depression (sic) · Deduct half a mark for no or incorrect unit (2026 56/2/1; 2024 56/5/1; 2025 compartment 56/S/1) · Deduct half a mark for no or incorrect ....
 6. **Not asked in:** asked in every mined year.
 7. **Model question:** Board 2026 · 56/2/3 · Q22 [3]: 60 g of glucose is dissolved in 250 g of water. Calculate the freezing point of this solution. (molar mass of glucose = 180 g mol^-1, K_f for water = 1.86 K kg mol^-1)
     - Delta T_f = K_f x (W_B/M_B) x (1000/W_A) **[0.5]**
@@ -322,7 +325,7 @@
 
 ### 18. Osmosis in cells, raisins and fruit
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 15 of 75 papers, 5 marks in all.
 2. **Forms asked:** predict a change (3), all reserved; MCQ (1), all reserved; explain or give reason (1), e.g. Board 2026 · 56/2/1 · Q29A(b).
 3. **2027 watch:** MEDIUM (topic 18 is HIGH, this idea 0.1 marks, in 3 of 4 years).
@@ -330,27 +333,24 @@
 ### 19. Osmotic pressure and isotonic solutions
 
 1. **Weight:** asked 14 times in 3 of 4 mined years (2023, 2024, 2025), in 20 of 75 papers, 22 marks in all; VI papers only: 3.
-2. **The board's words:** "calculate the molecular weight of the unknown organic ..." (3), "calculate the mass of glucose present in one litre of its ..." (2), "define osmotic pressure." (2), "select the most appropriate answer from the options given ..." (1).
+2. **The board's words:** "isotonic solutions have :" (1), "calculate the molar mass of the protein." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Calculate osmotic pressure of a solution: relation pi = iCRT or pi = CRT, with equal concentrations for isotonic solutions (1/2 to 1); substitution (1/2); unknown mass or quantity with unit (1)
-    - Define osmotic pressure: definition: extra pressure applied on the solution side to just stop the flow of solvent through a semipermeable membrane (1)
+    - Calculate osmotic pressure of a solution: relation pi = iCRT or pi = CRT, with equal concentrations for isotonic solutions (1/2 to 1); substitution ...
 4. **Twists** (each form, simplest first, one real example):
-    - assertion-reason (1): Board 2023 · 56/2/1 · Q15 [1]: Assertion (A): Osmotic pressure is a colligative property. Reason ...
-    - MCQ (3): Board 2024 · 56/5/1 · Q6 [1]: Isotonic solutions have the same
-    - explain or give reason (2): Compartment 2025 · 56/S/1 · Q32A(i-d2) [1]: (a) (i) Define osmotic pressure. Why is it considered as a ...
-    - define or state (2): Compartment 2025 · 56/S/1 · Q32A(i-d1) [1]: (a) (i) Define osmotic pressure. Why is it considered as a ...
-    - numerical (6): Compartment 2023 · 56/C/1 · Q28(b) [2]: (b) Osmotic pressure of a solution containing 3.5 g of dissolved ...
+    - assertion-reason (1): Board 2023 · 56/2/1 · Q15
+    - MCQ (3): Board 2024 · 56/5/1 · Q6
+    - explain or give reason (2): Compartment 2025 · 56/S/1 · Q32A(i-d2)
+    - 2 more forms in the Bank: define or state (2), numerical (6)
 5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2026.
-7. **Model question:** Compartment 2025 · 56/S/1 · Q32A(i-d1) [1]: (a) (i) Define osmotic pressure. Why is it considered as a colligative property ?
-    - (a) (i) The extra pressure applied on the solution side, which just stops the flow of solvent across the semipermeable membrane. **[1]**
+7. **Model question:** Compartment 2025 · 56/S/1 · Q32A(i-d1) [1]: (a) (i) Define osmotic pressure. Why is it considered as a colligative property ? (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 18 is HIGH, this idea 0.4 marks, in 3 of 4 years).
 10. **Case passages on it:** 1 part reserved for mocks.
-11. **Twin lineup:** Compartment 2025 · 56/S/1 · Q32A(i-d1) (the model question) | Board 2024 · 56/5/1 · Q6: Isotonic solutions have the same | Compartment 2023 · 56/C/1 · Q28(b): 3.5 g protein in 0.05 L of solution; osmotic pressure 0.035 atm at ...
+11. **Twin lineup:** Compartment 2025 · 56/S/1 · Q32A(i-d1) (the model question) | Board 2024 · 56/5/1 · Q6: Isotonic solutions have the same
 
 ### 20. Osmotic pressure for the molar mass of proteins and polymers
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 6 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 10 of 75 papers, 6 marks in all.
 2. **Forms asked:** explain or give reason (4), e.g. Board 2026 · 56/2/1 · Q29B(b); MCQ (2), e.g. Board 2023 · 56/1/1 · Q1.
 3. **2027 watch:** MEDIUM (topic 34, this idea 0.1 marks, in 4 of 4 years).
@@ -360,7 +360,7 @@
 
 ### 21. Reverse osmosis and water purification
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 5 marks in all.
 2. **Forms asked:** explain or give reason (3), e.g. Board 2026 · 56/2/1 · Q29(c); define or state (2), all reserved.
 3. **2027 watch:** MEDIUM (topic 18 is HIGH, this idea 0.1 marks, in 3 of 4 years).
@@ -371,25 +371,23 @@
 ### 22. The van't Hoff factor for complete dissociation or association
 
 1. **Weight:** asked 14 times in 3 of 4 mined years (2023, 2024, 2025), in 22 of 75 papers, 14 marks in all; VI papers only: 3.
-2. **The board's words:** "the van't hoff factor 'i' is :" (3), "why is the value of van't hoff factor for ethanoic acid in ..." (1), "find the value of van't hoff factor for acetic acid in ..." (1), "find the van't hoff factor for aqueous kcl, assuming ..." (1).
+2. **The board's words:** "the van't hoff factor 'i' is :" (3), "why is the value of van't hoff factor for ethanoic acid in ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Value of the van 't Hoff factor (MCQ): key (1)
     - Find the van 't Hoff factor for complete dissociation or association: value of the van 't Hoff factor (1)
 4. **Twists** (each form, simplest first, one real example):
-    - MCQ (9): Compartment 2025 · 56/S/1 · Q8 [1]: A compound CaCl2 . 6H2O undergoes complete dissociation in water. The ...
-    - explain or give reason (1): Board 2023 · 56/5/1 · Q33B(i) [1]: (b) (i) Why is the value of Van't Hoff factor for ethanoic acid in ...
-    - numerical (3): Compartment 2023 · 56/C/1 · Q28(a) [1]: (a) Find the value of van't Hoff factor for acetic acid in benzene as ...
+    - MCQ (9): Compartment 2025 · 56/S/1 · Q8
+    - explain or give reason (1): Board 2023 · 56/5/1 · Q33B(i)
+    - numerical (3): Compartment 2023 · 56/C/1 · Q28(a)
     - predict a change (1): all reserved for mocks
-5. **Traps:** Accepted alternatives: one half or 0.5 for complete dimerisation (2023C 56C1).
+5. **Traps:** Accepted alternatives: one half or 0.5 for complete dimerisation (2023 compartment 56/C/1).
 6. **Not asked in:** 2026.
-7. **Model question:** Board 2023 · 56/5/1 · Q33B(i) [1]: (b) (i) Why is the value of Van't Hoff factor for ethanoic acid in benzene close to 0.5 ?
-    - (b) (i) Ethanoic acid molecules associate to form dimer so the number of particles are nearly reduced to half. **[1]**
+7. **Model question:** Compartment 2023 · 56/C/1 · Q28(a) [1]: (a) Find the value of van't Hoff factor for acetic acid in benzene as per the given equation : 2CH3COOH <=> (CH3COOH)2, ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 7 is HIGH, this idea 0.3 marks, in 3 of 4 years).
-11. **Twin lineup:** Compartment 2025 · 56/S/1 · Q8: CaCl2 . 6H2O; complete dissociation in water | Board 2024 · 56/5/1 · Q12: Na2SO4.10H2O; complete ionization | Board 2024 · 56/5/2 · Q8: KCl; complete dissociation
+11. **Twin lineup:** Compartment 2025 · 56/S/1 · Q8: CaCl2 . 6H2O; complete dissociation in water | Board 2024 · 56/5/1 · Q12: Na2SO4.10H2O; complete ionization
 
 ### 23. Comparing colligative properties by the number of particles
 
-*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*
+*Short entry.*
 1. **Weight:** asked 9 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 9 marks in all.
 2. **Forms asked:** MCQ (5), e.g. Board 2026 · 56/1/1 · Q2; explain or give reason (3), e.g. Board 2023 · 56/1/2 · Q26(c); compare (1), all reserved.
 3. **2027 watch:** MEDIUM (topic 7 is HIGH, this idea 0.1 marks, in 4 of 4 years).
@@ -397,33 +395,42 @@
 ### 24. Colligative properties of electrolytes: numericals with the van't Hoff factor
 
 1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 30 of 75 papers, 34 marks in all; VI papers only: 3.
-2. **The board's words:** "calculate the boiling point elevation for a solution ..." (1), "determine the osmotic pressure of a solution prepared by ..." (1).
+2. **The board's words:** "calculate the boiling point elevation for a solution ..." (1), "determine the osmotic pressure of a solution prepared by ..." (1), "calculate elevation of the boiling point of the solution" (1), "calculate elevation of the boiling point of solution" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Find boiling or freezing point of a fully dissociated electrolyte: van 't Hoff factor from the ions (1/2); relation Delta T = i K m (1/2); substitution and Delta T (1 to 1 ...
+    - Find boiling or freezing point of a fully dissociated electrolyte: van 't Hoff factor from the ions (1/2); relation Delta T = i K m (1/2); substitution and Delta T (1 to 1 1/2); boiling or freezing point of the solution (1/2 to 1)
+    - Find osmotic pressure of a fully dissociated electrolyte: dissociation and van 't Hoff factor (1/2); relation pi V = i n R T (1/2); substitution (1); osmotic pressure with unit (1)
 4. **Twists** (each form, simplest first, one real example):
-    - MCQ (2): Board 2026 · 56/4/1 · Q7
-    - numerical (12): Board 2026 · 56/2/1 · Q29(a)
-5. **Traps:** Deduct 1/2 for an incorrect or missing unit (2024 5621); accepted alternatives: the mole fraction form with moles of ....
+    - MCQ (2): Board 2026 · 56/4/1 · Q7 [1]: The boiling point of one molal NaCl solution, assuming NaCl to be ...
+    - numerical (12): Board 2026 · 56/2/1 · Q29(a) [2]: (a) Calculate the amount of CaCl2 (i = 2.59) dissolved in 2.46 litre ...
+5. **Traps:** Deduct 1/2 for an incorrect or missing unit; accepted alternatives: the mole fraction form with moles of solute and solvent (2026 56/4/1).
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/4/1 · Q26 [3]: Calculate the vapour pressure of a solution containing 61 g of benzoic acid (molar mass = 122 g mol^-1) dissolved in ... (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 56/5/1 · Q31A(i) [3]: (a) (i) Calculate the freezing point of a solution when 10.5 g of MgBr2 was dissolved in 250 g of water, assuming MgBr2 undergoes complete dissociation. (Given : Molar mass of MgBr2 = 184 g mol^-1, K_f for water = 1.86 K kg mol^-1)
+    - (a) (i) Vant Hoff factor (i) = 3 **[0.5]**
+    - Delta T_f = i K_f x m **[0.5]**
+    - Delta T_f = i K_f . (W_B/M_B) x (1000/W_A) = 3x1.86 x (10.5 x1000)/(184 x250) = 1.27 K *[note: the 1 is printed between the formula and the substitution]* **[1]**
+    - Freezing point of solution = Freezing point of solvent - Delta T_f = 273.15 - 1.27 / = 273 - 1.27 = 271.88 K or -1.27 deg C / 271.73 K **[1]**
 8. **2027 watch:** HIGH (topic 7, this idea 0.9 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/2/1 · Q29(a).
-11. **Twin lineup:** Board 2026 · 56/4/1 · Q26 (the model question) | Board 2026 · 56/5/1 · Q31A(i): MgBr2 10.5 g; water 250 g; complete dissociation; ...
+11. **Twin lineup:** Board 2026 · 56/5/1 · Q31A(i) (the model question) | Compartment 2026 · 56/7/1 · Q24: w_B = 2 g Na2SO4; w_A = 50 g water; complete dissociation; M(Na2SO4) ... | Board 2026 · 56/4/1 · Q26: benzoic acid 61 g, molar mass 122 g mol^-1; benzene 500 g; vapour ...
 
 ### 25. Degree of dissociation or association from the van't Hoff factor
 
 1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 27 marks in all; VI papers only: 3.
-2. **The board's words:** "calculate the percentage association of acid if it forms a ..." (2), "calculate the percentage dissociation of naoh in this ..." (2).
+2. **The board's words:** "calculate the degree of dissociation of f-ch2-cooh." (1), "calculate the percentage association of acid if it forms a ..." (1), "... then what is the percentage association of benzoic acid ..." (1), "calculate the boiling point of a solution ..." (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Use the van 't Hoff factor for dissociation or association: relation Delta T = i K m, or i = normal over abnormal molar mass (1/2); substitution (1); van 't Hoff factor ...
+    - Use the van 't Hoff factor for dissociation or association: relation Delta T = i K m, or i = normal over abnormal molar mass (1/2); substitution (1); van 't Hoff factor (1/2); relation of degree of association or dissociation to i (1/2); degree as a ...
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
-    - numerical (9): Board 2026 · 56/5/1 · Q17A
-5. **Traps:** Accepted alternatives: any other suitable method (2025 5641, 5643, 5671).
+    - numerical (9): Board 2026 · 56/5/1 · Q17A [2]: (a) 1.00 molal aqueous solution of trichloroacetic acid is heated to ...
+5. **Traps:** Accepted alternatives: any other suitable method.
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/1 · Q24 [3]: Calculate the boiling point of a solution containing 0.61 g of benzoic acid (Molar mass = 122 g mol^-1) in 5 g of CS2 ... (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 56/1/1 · Q24 [3]: Calculate the boiling point of a solution containing 0.61 g of benzoic acid (Molar mass = 122 g mol^-1) in 5 g of CS2 in which it dimerises to the extent of 88%. The boiling point and K_b of CS2 are 46.2 deg C and 2.3 K kg mol^-1 respectively.
+    - alpha = 88% = 0.88; Delta T_b = i K_b m = i K_b (W_B/M_B) x (1000/W_A) **[0.5]**
+    - 0.88 = (1 - i)/(1 - 1/2); i = 0.56 **[0.5]**
+    - T_b - T0_b = 0.56 x 2.3 x (0.61/122) x (1000/5) **[1]**
+    - T_b - 46.2 deg C = 1.288 K or deg C; therefore T_b = (46.2 + 1.288) deg C = 47.488 deg C /320.638 K **[1]**
 8. **2027 watch:** HIGH (topic 7, this idea 0.7 marks, in 4 of 4 years).
-11. **Twin lineup:** Board 2026 · 56/1/1 · Q24 (the model question) | Board 2026 · 56/5/1 · Q17A: 1.00 molal aqueous solution of trichloroacetic acid; ...
+11. **Twin lineup:** Board 2026 · 56/1/1 · Q24 (the model question) | Board 2026 · 56/5/1 · Q17A: 1.00 molal aqueous solution of trichloroacetic acid; boiling point of ... | Board 2023 · 56/2/1 · Q29: 19.5 g of F-CH2-COOH (molar mass 78 g mol^-1) in 500 g of water; ...
 
 
 ## Practice sets by section
@@ -448,16 +455,21 @@
 
 ## The lock list (ranked by how often the board asked it)
 
+- Colligative properties of electrolytes: numericals with the van't Hoff factor · the relation its numericals use · 12×
+- Relative lowering of vapour pressure · the relation its numericals use · 10×
+- Degree of dissociation or association from the van't Hoff factor · the relation its numericals use · 9×
+- Depression of freezing point · the relation its numericals use · 8×
+- Elevation of boiling point · the relation its numericals use · 7×
+- Osmotic pressure and isotonic solutions · the relation its numericals use · 6×
 - Henry's law and the constant K_H · define or state · 4×
+- Raoult's law for two volatile liquids · the relation its numericals use · 4×
+- The van't Hoff factor for complete dissociation or association · the relation its numericals use · 3×
+- Henry's law and the constant K_H · the relation its numericals use · 3×
 - Azeotropes: minimum boiling and maximum boiling · define or state · 2×
 - Reverse osmosis and water purification · define or state · 2×
 - Raoult's law for two volatile liquids · define or state · 2×
 - Osmotic pressure and isotonic solutions · define or state · 2×
 - Colligative properties and their expressions · define or state · 1×
-- Depression of freezing point · define or state · 1×
-- Ideal solutions and how they differ from non-ideal ones · define or state · 1×
-- Positive deviation from Raoult's law · define or state · 1×
-- Negative deviation from Raoult's law · define or state · 1×
 
 ## MCQ and assertion-reason patterns
 

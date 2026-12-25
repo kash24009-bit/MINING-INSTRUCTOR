@@ -1,0 +1,140 @@
+diff --git a/instructor/tools/pack.py b/instructor/tools/pack.py
+index 3acf05e..eecaf60 100644
+--- a/instructor/tools/pack.py
++++ b/instructor/tools/pack.py
+@@ -39,7 +39,8 @@ TYPE = {'MCQ': 'MCQ', 'AR': 'assertion-reason', 'NUM': 'numerical', 'DRV': 'deri
+ BRIEF = {'AR': 'A-R', 'DRV': 'derive or show', 'DEF': 'define or state', 'CON': 'explain', 'DGM': 'draw', 'PRD': 'predict', 'APP': 'apply', 'PRF': 'prove',
+          'CNV': 'convert', 'RXN': 'reaction', 'DST': 'distinguish', 'ORD': 'put in order', 'CASE': 'case', 'EXP': 'experiment', 'DEV': 'device'}   # the front page's short names
+ RICH = {'PHY': 5, 'MAT': 6, 'CHE': 6}
+-LOCK_TYPES = {'DEF', 'DRV', 'DGM', 'GRF', 'NRX', 'RXN', 'STR', 'PRF'}
++LOCK_TYPES = {'DEF', 'DRV', 'DGM', 'GRF', 'NRX', 'RXN', 'STR', 'PRF', 'NUM'}
++KEY_ONLY = re.compile(r'(?:the )?(?:key|correct (?:option|order))\b[^;]*', re.I)   # a skeleton that says no more than "right option"
+ 
+ 
+ def short(t, n=150):
+@@ -406,6 +407,7 @@ def build(sub, ch, nrich=None, nfull=None):
+         mm = v.marks(r) or v.marks(v.by[f])
+         tm[r['q_type']][fmt(mm) if mm else '?'] += 1
+     rank = sorted(keys, key=lambda k: -len(stats(ideas[k])[0]))
++    worth = sorted(keys, key=lambda k: (-stats(ideas[k])[4], -len(stats(ideas[k])[0])))   # by marks, as the front page: these get the full model answers and entries
+     syl = [t for t in v.syl.values() if t['chapter'] == ch]
+     unasked = [t for t in syl if t['status'] == 'IN' and not any(v.by[f]['topic_id'] == t['topic_id'] for f in allreg)]
+     named = reserved_uids(sub)   # read once: reading the ledger per row made a Pack take minutes (L-41)
+@@ -457,7 +459,7 @@ def build(sub, ch, nrich=None, nfull=None):
+              f"{npapers} board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, "
+              f"word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is "
+              f"the miner's reading note (what the scheme drew, how its marks were printed), not the board's words. Point 9 (NCERT star lines) "
+-             f"comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank.*\n")
++             f"comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank. \"Short entry\" marks the ideas that have carried the fewest marks: every question on them, with its scheme lines, is in the Bank.*\n")
+     L.append("**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired "
+              "paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.\n")
+     L.append("## The chapter at a glance\n")
+@@ -483,7 +485,7 @@ def build(sub, ch, nrich=None, nfull=None):
+ 
+     # ---------- per section, per idea
+     cursec = None
+-    rich = {k for k in rank[:(RICH.get(sub, 8) if nrich is None else nrich)]}
++    rich = {k for k in worth[:(RICH.get(sub, 8) if nrich is None else nrich)]}
+     for n, k in enumerate(keys, 1):
+         fs = ideas[k]
+         reg, vio, ys, ps, mk, sqp = stats(fs)
+@@ -491,9 +493,9 @@ def build(sub, ch, nrich=None, nfull=None):
+             cursec = k[0]
+             L.append(f"\n## §{k[0]} {k[1]}\n")
+         L.append(f"### {n}. {k[3]}\n")
+-        if nfull is not None and k not in rank[:nfull]:
+-            # short entry: one of the chapter's least-asked ideas; its questions and scheme lines are in the Bank
+-            L.append(f"*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*")
++        if nfull is not None and k not in worth[:nfull]:
++            # short entry: an idea that has carried few marks; its questions and scheme lines are in the Bank (said once in the header)
++            L.append("*Short entry.*")
+             L.append(f"1. **Weight:** {base(reg, ys, ps, mk)}" + (f"; sample papers: {len(sqp)}" if sqp else '') + '.')
+             tw = collections.defaultdict(list)
+             for f in reg + sqp:
+@@ -509,17 +511,21 @@ def build(sub, ch, nrich=None, nfull=None):
+             L.append('')
+             continue
+         L.append(f"1. **Weight:** {base(reg, ys, ps, mk)}" + (f"; VI papers only: {len(vio)}" if vio else '') + (f"; sample papers: {len(sqp)}" if sqp else '') + '.')
+-        verbs = collections.Counter(short(v.by[f]['command_verb'], 60).lower() for f in reg + sqp
+-                                    if v.by[f]['command_verb'] and not v.by[f]['command_verb'].startswith('Select the correct'))
+-        L.append(f"2. **The board's words:** " + (', '.join(f'"{w}" ({c})' for w, c in verbs.most_common(4 if k in rich else 2)) if verbs else 'MCQ only ("select the correct answer")') + '.')
++        # only the words of questions she may see: in Chemistry command_verb is the whole phrase, and 27 phrases of the saved Ch 9 Pack
++        # stood only in reserved questions (found 25 Dec 2026)
++        written = [f for f in reg + sqp if v.by[f]['command_verb'] and not v.by[f]['command_verb'].startswith(('Select the correct', 'Select the most appropriate'))]
++        verbs = collections.Counter(short(v.by[f]['command_verb'], 60).lower() for f in written if not C.reserved(f))
++        L.append(f"2. **The board's words:** " + (', '.join(f'"{w}" ({c})' for w, c in verbs.most_common(4 if k in rich else 2)) if verbs else 'every written question on it is reserved for mocks' if written else 'MCQ only ("select the correct answer")') + '.')
+         codes = collections.Counter(v.code_of(v.by[f]) for f in fs if v.code_of(v.by[f]))
+         codes = collections.Counter({c: n for c, n in codes.items() if v.reg[c].get('skeleton')})
+-        if codes:
++        seen_in = collections.Counter(v.code_of(v.by[f]) for f in fs if not C.reserved(f))          # a kind only reserved questions carry stays out
++        points = sorted((c for c in codes if seen_in[c]), key=lambda c: (bool(KEY_ONLY.fullmatch(re.sub(r'\s*\([^()]*\)\s*$', '', v.reg[c]['skeleton'].strip()))), -codes[c], c))
++        if points:
+             L.append("3. **Value points** (what the scheme marks, from the mining registry's skeletons):")
+-            for c, _ in codes.most_common(2 if k in rich else 1):
++            for c in points[:2 if k in rich else 1]:
+                 L.append(f"    - {v.reg[c]['name']}: {short(v.reg[c]['skeleton'], 200 if k in rich else 110)}")
+         else:
+-            L.append("3. **Value points:** no pattern code on this idea yet: " + ("the model question's scheme lines (point 7)." if k in rich else "in the Bank, with the model question."))
++            L.append("3. **Value points:** " + ('every coded kind on it is reserved for mocks: ' if codes else 'no pattern code on this idea yet: ') + ("the model question's scheme lines (point 7)." if k in rich else "in the Bank, with the model question."))
+         tw = collections.defaultdict(list)
+         for f in reg + sqp:
+             tw[v.by[f]['q_type']].append(f)
+@@ -532,14 +538,15 @@ def build(sub, ch, nrich=None, nfull=None):
+             L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ((quote(ex[0], full=False, n=70) if k in rich else (used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0])))) if ex else 'all reserved for mocks'))
+         if more:
+             L.append(f"    - {len(more)} more forms in the Bank: " + ', '.join(f"{TYPE.get(t, t)} ({len(l)})" for t, l in more))
+-        traps = [t for t in (clean_trap(v, v.reg[c].get('traps'), set(fs), ruids) for c in codes) if t]
+-        L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none in the schemes yet') + '.')
++        traps = [t for t in (clean_trap(v, v.reg[c].get('traps'), set(fs), ruids) for c in codes if seen_in[c]) if t]
++        traps = list({re.sub(r'\([^()]*\)|\W+', ' ', t).strip().lower(): t for t in reversed(traps)}.values())[::-1]
++        L.append("5. **Traps:** " + (re.sub(r' ?\.+$', '', short(' · '.join(traps), 220 if k in rich else 120)) + ('' if len(' · '.join(traps)) <= (220 if k in rich else 120) else ' ...') if traps else 'none in the schemes yet') + '.')
+         missing = [y for y in years if y not in ys]
+         L.append("6. **Not asked in:** " + (', '.join(missing) if missing else 'asked in every mined year') + '.')
+         cand = [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] == 'own']
+         cand += [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and f not in cand and v.scheme(C.show(f))[1] != 'none']
+         # a written answer shows how marks are won; an option letter does not: MCQ and A-R only when nothing else is usable (L-41)
+-        cand.sort(key=lambda f: (C.show(f)['q_type'] in ('MCQ', 'AR'), C.show(f)['stem'].lstrip().startswith('...'), -int(C.show(f)['year']), -(v.marks(C.show(f)) or 0)))
++        cand.sort(key=lambda f: (C.show(f)['q_type'] in ('MCQ', 'AR'), C.show(f)['stem'].lstrip().startswith('...'), -int(C.show(f)['year']), -(v.marks(C.show(f)) or 0), -codes[v.code_of(v.by[f])]))
+         if cand and k in rich:
+             L.append("7. **Model question:** " + quote(cand[0]))
+             sl, _ = scheme_lines(cand[0])
+@@ -594,7 +601,7 @@ def build(sub, ch, nrich=None, nfull=None):
+         r = C.show(f)
+         if r['q_type'] in LOCK_TYPES:
+             nm = v.reg[v.code_of(r)]['name'] if sub == 'PHY' and v.code_of(r) else C.idea_of(f)[1]
+-            lock[(nm, TYPE.get(r['q_type'], r['q_type']))] += 1
++            lock[(nm, 'the relation its numericals use' if r['q_type'] == 'NUM' else TYPE.get(r['q_type'], r['q_type']))] += 1
+     for (nm, t), c in lock.most_common(15):
+         L.append(f"- {nm} · {t} · {c}×")
+     L.append("\n## MCQ and assertion-reason patterns\n")
+@@ -685,6 +692,21 @@ def cites(v, t):
+     return out
+ 
+ 
++def paper_words(t, kept=()):
++    """A note's papers as the board prints them: '2023 5651', '2025C 56S1', '2024-5621, 5622' -> 2023 56/5/1, 2025 compartment 56/S/1,
++    2024 56/2/1, 56/2/2. A paper of the reserve (kept: its paper ids) loses its name: the note's rule stays, the pointer goes."""
++    one = r'(?:5[56]|65)[1-9SBC][1-9S]?'
++
++    def names(m):
++        comp = 'C' if m.group(2) or m.group(3) else ''
++        free = [c for c in re.findall(one, m.group(4)) if f'{m.group(1)}{comp}-{c}' not in kept]
++        inside = m.string[:m.start()].count('(') > m.string[:m.start()].count(')')
++        return m.group(1) + (' compartment ' if comp else ' ') + ', '.join('/'.join([c[:2], *c[2:]]) for c in free) if free else '' if inside else 'one scheme'
++    t = re.sub(rf'\b(20\d\d)(C?)(?: (compartment))?[ -]({one}(?:(?:,| and) {one})*)(?![\w/(])', names, t)
++    t = re.sub(r'\(\s*(?:[;,]\s*)+', '(', re.sub(r'(?:\s*[;,])+\s*\)', ')', re.sub(r'([;,])(?:\s*[;,])+', r'\1', t)))
++    return re.sub(r'\bone scheme scheme\b', 'one scheme', re.sub(r'\s*\(\s*\)', '', t))
++
++
+ def clean_trap(v, t, fams, res):
+     """A registry note as one idea may print it (L-43). A note belongs to a code, and one code can feed two ideas, so a note about a
+     question of another idea is dropped; a note that tells the answer or working of a reserved question is dropped, and a general
+@@ -719,7 +741,7 @@ def clean_trap(v, t, fams, res):
+                 keep.append(head.rstrip()[:-1])
+             continue
+         keep.append(seg)
+-    return '; '.join(keep).strip()
++    return paper_words('; '.join(keep).strip(), {u.rsplit('-Q', 1)[0] for u in res})
+ 
+ 
+ def gate(sub, ch, pk, used, C):
