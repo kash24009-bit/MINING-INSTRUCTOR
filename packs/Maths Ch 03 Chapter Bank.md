@@ -1,6 +1,6 @@
 # Maths · Chapter 3 Matrices · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Elements a_ij of a matrix: build the matrix (or its transpose) from a rule (§3.2)
@@ -11,8 +11,6 @@
     - (A) **[1]**
 - **Board 2026 · 65/4/3 · Q2 [1]: Let A = [a_ij] be a 2 x 2 matrix whose elements are given by a_ij = (i + 2j)^2/3. Then A' is given by : — A) [[12, 25/3], [16/3, 3]] | B) [[12, 16/3], [25/3, 3]] | C) [[3, 25/3], [16/3, 12]] | D) [[3, 16/3], [25/3, 12]]**
     - (D) **[1]**
-- 2025-6512-Q13: reserved for mocks: don't use
-- 2024-6521-Q12: reserved for mocks: don't use
 - **Board 2023 · 65/B · Q2 (VI paper) [1]: In a 3 x 3 matrix A = [a_ij] whose elements are given by a_ij = (1/2) |-3i + j|, the element a_31 is : — A) -4 | B) 5 | C) 4 | D) 8**
     - (c) **[1]**
 
@@ -28,13 +26,8 @@
     - (D) **[1]**
 - **Compartment 2026 · 65/B/7 · Q3 (VI paper) [1]: The matrix B = [[0, 0, 7], [0, 7, 0], [-7, 0, 0]] is a : — A) skew symmetric matrix | B) square matrix | C) identity matrix | D) diagonal matrix**
     - (B) **[1]**
-- 2025-6521-Q19: reserved for mocks: don't use
-- 2025-6563-Q02: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/3 · Q2 [1]: The matrix [[1, 0, 0], [0, 3, 0], [0, 0, 4]] is : — A) an identity matrix | B) a scalar matrix | C) a symmetric matrix | D) a skew-symmetric matrix**
     - (C) **[1]**
-- 2024-6521-Q01: reserved for mocks: don't use
-- 2024-6531-Q01: reserved for mocks: don't use
-- 2024-6531-Q19: reserved for mocks: don't use
 
 ## 3. Equality of matrices: equate corresponding elements to find unknowns (§3.3)
 
@@ -42,13 +35,8 @@
     - As A = B so 3x = x^2 + 2 and -6 = x^2 - 5x **[1]**
     - Thus, 3x - 2 = 5x - 6 **[0.5]**
     - gives x = 2 **[0.5]**
-- 2025-6511-Q13: reserved for mocks: don't use
-- 2025-6513-Q06: reserved for mocks: don't use
-- 2025-6571-Q07: reserved for mocks: don't use
 - **Board 2025 · 65/B · Q3 (VI paper) [1]: If A = [[x, 0, m], [y, z, 0], [0, 0, 6]] = 6I, where I is a unit matrix, then x + y + z + m is equal to — A) 18 | B) 12 | C) 6 | D) 2**
     - (B) **[1]**
-- 2024-6511-Q05: reserved for mocks: don't use
-- 2024-6541-Q01: reserved for mocks: don't use
 - **Board 2024 · 65/B · Q1 (VI paper) [1]: If A = [[cos x, -sin x], [sin x, cos x]], then the value of x, for which A is an identity matrix, is — A) pi/2 | B) pi | C) 0 | D) 3pi/2**
     - (C) **[1]**
 - **Compartment 2023 · 65/C/3 · Q14 [1]: In the matrix equation [[x + y + z], [x + z], [y + 2z]] = [[3], [2], [-1]], the value of z is : — A) 1 | B) 2 | C) -1 | D) -2**
@@ -58,9 +46,6 @@
 
 - **Board 2026 · 65/B · Q2 (VI paper) [1]: The number of all possible matrices of order 2 x 3 with each entry 1 or 2 is : — A) 16 | B) 81 | C) 64 | D) 32**
     - (C) **[1]**
-- 2025-6571-Q03: reserved for mocks: don't use
-- 2024-6511-Q02: reserved for mocks: don't use
-- 2024-6522-Q06: reserved for mocks: don't use
 - **Board 2023 · 65/2/3 · Q10 [1]: Number of symmetric matrices of order 3 x 3 with each entry 1 or - 1 is — A) 512 | B) 64 | C) 8 | D) 4**
     - (B) **[1]**
 
@@ -97,13 +82,8 @@
     - (B) **[1]**
 - **Compartment 2026 · 65/B/7 · Q2 (VI paper) [1]: If A = [[5, 4, 1]] [[1, 2, 3], [3, 0, 1], [1, 4, 5]] [[2], [0], [1]], then the order of A is : — A) 1 x 3 | B) 1 x 2 | C) 3 x 1 | D) 1 x 1**
     - (D) **[1]**
-- 2025-6511-Q09: reserved for mocks: don't use
-- 2025-6512-Q09: reserved for mocks: don't use
-- 2025-6551-Q03: reserved for mocks: don't use
-- 2025-6561-Q01: reserved for mocks: don't use
 - **Board 2025 · 65/B · Q4 (VI paper) [1]: If B = [[23, 41, 57]] [[31, 42], [53, 64], [75, 86]], then the order of B is : — A) 3 x 2 | B) 2 x 2 | C) 1 x 3 | D) 1 x 2**
     - (D) **[1]**
-- 2024-6513-Q06: reserved for mocks: don't use
 - **Board 2024 · 65/5/2 · Q5 [1]: The product of matrix P and Q is equal to a diagonal matrix. If the order of matrix Q is 3 x 2, then order of matrix P is : — A) 2 x 2 | B) 3 x 3 | C) 2 x 3 | D) 3 x 2**
     - (C) **[1]**
 - **Compartment 2024 · 65/S/1 · Q3 [1]: If X, Y and XY are matrices of order 2 x 3, m x n and 2 x 5 respectively, then number of elements in matrix Y is : — A) 6 | B) 10 | C) 15 | D) 35** (also in 2 other sets)
@@ -121,7 +101,6 @@
     - (B) **[1]**
 - **Compartment 2026 · 65/B/7 · Q21A (VI paper) [2]: (a) Find the product [[2, 1], [3, 2], [-1, 1]] [[1, 0, 1], [-1, 2, 1]].**
     - (a) [[2, 1], [3, 2], [-1, 1]] [[1, 0, 1], [-1, 2, 1]] = [[1, 2, 3], [1, 4, 5], [-2, 2, 0]] *[note: ½ Marks for every two correct entries: printed in the marks cell, no step label; the 2 printed beside the question]* **[2]**
-- 2025-6562-Q26: reserved for mocks: don't use
 - **Board 2023 · 65/2/1 · Q32B [5]: (b) If f(alpha) = [[cos alpha, -sin alpha, 0], [sin alpha, cos alpha, 0], [0, 0, 1]], prove that f(alpha).f(-beta) = f(alpha - beta)** (also in 1 other set)
     - Or: (b) LHS = f(alpha) f(-beta) = [[cos alpha, -sin alpha, 0], [sin alpha, cos alpha, 0], [0, 0, 1]] [[cos beta, sin beta, 0], [-sin beta, cos beta, 0], [0, 0, 1]] **[1]**
     - = [[cos alpha cos beta + sin alpha sin beta, cos alpha sin beta - sin alpha cos beta, 0], [sin alpha cos beta - cos alpha sin beta, sin alpha sin beta + cos alpha cos beta, 0], [0, 0, 1]] **[2]**
@@ -141,14 +120,10 @@
     - (D) **[1]**
 - **Board 2026 · 65/5/1 · Q1 [1]: If matrix A = [[-p, q], [r, p]] is such that A^2 = I, then : — A) 1 + p^2 + qr = 0 | B) 1 - p^2 - qr = 0 | C) 1 - p^2 + qr = 0 | D) 1 + p^2 - qr = 0**
     - (B) **[1]**
-- 2025-6563-Q26: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/2 · Q2 [1]: If [[2x, 3]] [[x], [-8]] = 0, then the value of x is : — A) zero | B) 3 | C) 2 sqrt(3) | D) +/- 2 sqrt(3)**
     - (D) **[1]**
 - **Compartment 2025 · 65/S/3 · Q3 [1]: If [[3x, 5]] . [[x], [-15]] = 0, then the value of x is : — A) zero | B) 5 | C) 2 sqrt(5) | D) +/- 5**
     - (D) **[1]**
-- 2024-6521-Q17: reserved for mocks: don't use
-- 2024-6541-Q05: reserved for mocks: don't use
-- 2024-6543-Q05: reserved for mocks: don't use
 - **Board 2024 · 65/5/1 · Q5 [1]: If [x 2 0] [[5], [-1], [x]] = [3 1] [[-2], [x]], then value of x is : — A) -1 | B) 0 | C) 1 | D) 2**
     - (A) **[1]**
 - **Board 2024 · 65/5/3 · Q5 [1]: If A = [[x, 0], [1, 1]] and B = [[4, 0], [-1, 1]], then value of x for which A^2 = B is : — A) -2 | B) 2 | C) 2 or -2 | D) 4**
@@ -162,8 +137,6 @@
 
 ## 9. Find an unknown matrix X from AX = B or XA = B (§3.4.5)
 
-- 2025-6561-Q26: reserved for mocks: don't use
-- 2025-6572-Q22: reserved for mocks: don't use
 - **Board 2024 · 65/B · Q4 (VI paper) [1]: If [[8, 14], [9, 7]] = [[1, 2], [3, 1]] X, then matrix X is : — A) [[3, 7], [2, 0]] | B) [[2, 0], [7, 3]] | C) [[2, 0], [3, 7]] | D) [[2, 0], [-3, 7]]**
     - (C) **[1]**
 - **Compartment 2023 · 65/C/1 · Q15 [1]: It is given that X [[3, 2], [1, -1]] = [[4, 1], [2, 3]]. Then matrix X is : — A) [[1, 0], [0, 1]] | B) [[0, -1], [1, 1]] | C) [[1, 1], [1, -1]] | D) [[1, -1], [1, -1]]** (also in 2 other sets)
@@ -175,12 +148,8 @@
     - (C) **[1]**
 - **Board 2026 · 65/4/1 · Q19 [1]: Assertion (A): If A and B are two square matrices such that AB and BA are defined, then it is not necessary that AB = BA. Reason (R): Product of two diagonal matrices of same order is commutative.** (also in 2 other sets)
     - (B) **[1]**
-- 2025-6521-Q10: reserved for mocks: don't use
-- 2025-6521-Q17: reserved for mocks: don't use
-- 2025-6552-Q03: reserved for mocks: don't use
 - **Board 2025 · 65/B · Q5 (VI paper) [1]: If A and B are square matrices of the same order, then (A - B)^2 = ? — A) A^2 - 2AB + B^2 | B) A^2 - AB - BA + B^2 | C) A^2 - 2BA + B^2 | D) A^2 - AB + BA + B^2**
     - (B) **[1]**
-- 2024-6511-Q18: reserved for mocks: don't use
 - **Board 2023 · 65/3/3 · Q10 [1]: A and B are square matrices of same order. If (A + B)^2 = A^2 + B^2, then : — A) AB = BA | B) AB = -BA | C) AB = O | D) BA = O**
     - (b) **[1]**
 
@@ -201,12 +170,8 @@
     - A^2 = [[2, 0, 1], [2, 1, 3], [1, -1, 0]] [[2, 0, 1], [2, 1, 3], [1, -1, 0]] = [[5, -1, 2], [9, -2, 5], [0, -1, -2]] *[note: 0.5 for any three correct elements: printed in the marks cell with the 1.5]* **[1.5]**
     - A^2 - 5A + 4I = [[5, -1, 2], [9, -2, 5], [0, -1, -2]] - [[10, 0, 5], [10, 5, 15], [5, -5, 0]] + [[4, 0, 0], [0, 4, 0], [0, 0, 4]] **[1]**
     - A^2 - 5A + 4I = [[-1, -1, -3], [-1, -3, -10], [-5, 4, 2]] **[0.5]**
-- 2025-6551-Q01: reserved for mocks: don't use
-- 2025-6561-Q36B-iii: reserved for mocks: don't use
-- 2025-6571-Q22: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/1 · Q1 [1]: If the matrix A = [a_ij]_(2x2) is such that a_ij = {1, if i != j; 0, if i = j}, then A + A^2 is equal to : — A) [[1, 0], [0, 1]] | B) [[0, 1], [1, 0]] | C) [[1, 1], [1, 1]] | D) [[0, 0], [0, 0]]**
     - (C) **[1]**
-- 2024-6541-Q03: reserved for mocks: don't use
 - **Board 2024 · 65/5/1 · Q6 [1]: Find the matrix A^2, where A = [a_ij] is a 2 x 2 matrix whose elements are given by a_ij = maximum (i, j) - minimum (i, j) : — A) [[0, 0], [0, 0]] | B) [[0, 1], [1, 0]] | C) [[1, 0], [0, 1]] | D) [[1, 1], [1, 1]]** (also in 2 other sets)
     - (C) **[1]**
 - **Board 2023 · 65/2/1 · Q1 [1]: If A = [[0, 1], [0, 0]], then A^2023 is equal to — A) [[0, 1], [0, 0]] | B) [[0, 2023], [0, 0]] | C) [[0, 0], [0, 0]] | D) [[2023, 0], [0, 2023]]**
@@ -235,10 +200,6 @@
     - Now, A^2 + aA + bI = [[11, 4], [8, 3]] + [[3a, a], [2a, a]] + [[b, 0], [0, b]] = O **[0.5]**
     - => [[11 + 3a + b, 4 + a], [8 + 2a, 3 + a + b]] = [[0, 0], [0, 0]] **[0.5]**
     - Thus, a = -4, b = 1 **[0.5]**
-- 2025-6543-Q21: reserved for mocks: don't use
-- 2025-6573-Q22: reserved for mocks: don't use
-- 2024-6542-Q05: reserved for mocks: don't use
-- 2024-6543-Q04: reserved for mocks: don't use
 - **Board 2023 · 65/1/1 · Q14 [1]: If A = [[0, 1], [-1, 0]] and (3I + 4A) (3I - 4A) = x^2 I, then the value(s) x is/are : — A) +/- sqrt(7) | B) 0 | C) +/- 5 | D) 25** (also in 2 other sets)
     - (c) **[1]**
 - **Compartment 2023 · 65/C/1 · Q10 [1]: If matrix A = [[1, -1], [-1, 1]] and A^2 = kA, then the value of k is : — A) 1 | B) -2 | C) 2 | D) -1** (also in 2 other sets)
@@ -250,7 +211,6 @@
     - (D) **[1]**
 - **Board 2026 · 65/5/1 · Q2 [1]: If A is a square matrix such that A^2 = A, then (A - I)^3 - A is equal to : — A) I | B) -I | C) A | D) A^2**
     - (B) **[1]**
-- 2025-6541-Q02: reserved for mocks: don't use
 - **Board 2023 · 65/4/1 · Q3 [1]: If A is a square matrix and A^2 = A, then (I + A)^2 - 3A is equal to : — A) I | B) A | C) 2A | D) 3I** (also in 1 other set)
     - (a) **[1]**
 
@@ -266,7 +226,6 @@
 - **Compartment 2026 · 65/B/7 · Q36B(iii) (VI paper) [2]: (iii) (b) If dealers P and Q each earned a profit of Rs 40,000 on one motorcycle A and Rs 30,000 on one motorcycle B in the year 2023, then using the matrix multiplication find the total profit of each in the year 2023.**
     - (iii) (b) Profit matrix = P_2 = [[40000], [30000]]. So, profit earned by both in 2023 = S_2 P_2 = [[300, 150], [200, 60]] [[40000], [30000]] = [[16500000], [9800000]] **[1]**
     - Profit earned by dealer P in 2023 = Rs 1,65,00,000. Profit earned by dealer Q in 2023 = Rs 98,00,000 **[1]**
-- 2025-6571-Q27B: reserved for mocks: don't use
 - **Compartment 2025 · 65/B/S · Q36(i) (VI paper) [1]: (i) Write A, the matrix for cost per visit/communication.**
     - (i) A = (15 10 25) **[1]**
 - **Compartment 2025 · 65/B/S · Q36(ii) (VI paper) [1]: (ii) Write B, the matrix representing number of contacts in two villages, X and Y.**
@@ -279,7 +238,6 @@
     - (iii)(b) AB = (15 10 25)[[100, 150], [150, 200], [110, 150]] = (5750 8000) *[note: printed 1 + ½ in one cell beside the AB and BA lines; this row the 1]* **[1]**
     - (iii)(b) AB = (15 10 25)[[100, 150], [150, 200], [110, 150]] = (5750 8000) *[note: printed 1 + ½ in one cell beside the AB and BA lines; this row the ½]* **[0.5]**
     - Cost incurred by the NGO for village Y = Rs 8000 **[0.5]**
-- 2024-6531-Q38B-iii: reserved for mocks: don't use
 
 ## 15. Transpose and its properties: (A + B)′ = A′ + B′, (AB)′ = B′A′ (§3.5)
 
@@ -288,7 +246,6 @@
 - **Compartment 2026 · 65/B/7 · Q21B (VI paper) [2]: (b) If A' = [[2, 4], [3, 6], [1, 5]] and B = [[1, 1, 2], [-1, 3, 2]], then find A' - B'.**
     - (b) A' - B' = [[2, 4], [3, 6], [1, 5]] - [[1, -1], [1, 3], [2, 2]] **[1]**
     - = [[1, 5], [2, 3], [-1, 3]] **[1]**
-- 2025-6553-Q08: reserved for mocks: don't use
 - **Board 2023 · 65/3/2 · Q15 [1]: If A = [[1, 0], [0, 0]] and B = [[1, 1], [0, 0]], then B'A' is equal to : — A) [[1, 1], [0, 0]] | B) [[1, 0], [1, 0]] | C) [[1, 1], [1, 1]] | D) [[0, 0], [0, 0]]**
     - (b) **[1]**
 - **Board 2023 · 65/4/1 · Q4 [1]: If a matrix A = [[1, 2, 3]], then the matrix AA' (where A' is the transpose of A) is : — A) 14 | B) [[1, 0, 0], [0, 2, 0], [0, 0, 3]] | C) [[1, 2, 3], [2, 3, 1], [3, 1, 2]] | D) [[14]]** (also in 2 other sets)
@@ -308,7 +265,6 @@
     - (B) **[1]**
 - **Board 2026 · 65/B · Q3 (VI paper) [1]: If A = [[cos 2alpha, -sin 2alpha], [sin 2alpha, cos 2alpha]], then A + A' = I, if alpha is equal to : — A) pi/3 | B) pi/6 | C) pi/2 | D) 3*pi/2**
     - (B) **[1]**
-- 2024-6523-Q05: reserved for mocks: don't use
 - **Board 2023 · 65/3/1 · Q4 [1]: For what value of x in [0, pi/2], is A + A' = sqrt(3) I, where A = [[cos x, sin x], [-sin x, cos x]] ? — A) pi/3 | B) pi/6 | C) 0 | D) pi/2** (also in 2 other sets)
     - (b) **[1]**
 - **Compartment 2023 · 65/B/C · Q4 (VI paper) [1]: If A = [[cos alpha, -sin alpha], [sin alpha, cos alpha]] and A + A' = I, then the value of alpha is : — A) pi/6 | B) pi/3 | C) pi/2 | D) pi/4**
@@ -320,11 +276,6 @@
     - (B) **[1]**
 - **Board 2026 · 65/2/1 · Q3 [1]: If A = [[1, a, b], [-1, 2, c], [0, 5, 3]] is a symmetric matrix, then the value of 3a + b + c is — A) 2 | B) 6 | C) 4 | D) 0** (also in 2 other sets)
     - (A) **[1]**
-- 2025-6521-Q04: reserved for mocks: don't use
-- 2025-6541-Q10: reserved for mocks: don't use
-- 2025-6561-Q02: reserved for mocks: don't use
-- 2025-6562-Q02: reserved for mocks: don't use
-- 2025-6571-Q04: reserved for mocks: don't use
 - **Compartment 2025 · 65/B/S · Q4 (VI paper) [1]: For a skew-symmetric matrix A = [[0, 7, -4], [r, p, 5], [q, -5, 0]], the value of p + q - r is : — A) 11 | B) -3 | C) -11 | D) 3**
     - (A) **[1]**
 - **Board 2024 · 65/5/1 · Q2 [1]: If A = [[a, c, -1], [b, 0, 5], [1, -5, 0]] is a skew-symmetric matrix, then the value of 2a - (b + c) is : — A) 0 | B) 1 | C) -10 | D) 10**
@@ -356,13 +307,6 @@
     - (B) **[1]**
 - **Compartment 2026 · 65/7/1 · Q2 [1]: If A is a square matrix, then which of the following is not true ? — A) A + A' is a symmetric matrix | B) AA' and A'A are symmetric matrices | C) A + A' is a skew symmetric matrix | D) A - A' is a skew symmetric matrix** (also in 2 other sets)
     - (C) **[1]**
-- 2025-6521-Q08: reserved for mocks: don't use
-- 2025-6523-Q04: reserved for mocks: don't use
-- 2025-6552-Q08: reserved for mocks: don't use
-- 2025-6561-Q04: reserved for mocks: don't use
-- 2024-6521-Q19: reserved for mocks: don't use
-- 2024-6531-Q12: reserved for mocks: don't use
-- 2024-6532-Q07: reserved for mocks: don't use
 - **Board 2023 · 65/3/1 · Q3 [1]: A and B are skew-symmetric matrices of same order. AB is symmetric, if : — A) AB = O | B) AB = -BA | C) AB = BA | D) BA = O** (also in 2 other sets)
     - (c) **[1]**
 
@@ -385,7 +329,6 @@
     - (A) **[1]**
 - **Compartment 2025 · 65/S/1 · Q4 [1]: For a non-singular matrix X, if X^2 = I, then X^-1 is equal to : — A) X | B) X^2 | C) I | D) O** (also in 1 other set)
     - (A) **[1]**
-- 2024-6511-Q32B: reserved for mocks: don't use
 - **Compartment 2024 · 65/S/1 · Q26B [3]: (b) Given a square matrix A of order 3 such that A^2 = [[3, -4, 4], [0, -1, 0], [-2, 2, -3]], show that A^3 = A^-1.** (also in 2 other sets)
     - (b) A^3 = A^-1 <=> A^4 = I **[1.5]**
     - A^4 = A^2 A^2 = [[3, -4, 4], [0, -1, 0], [-2, 2, -3]] [[3, -4, 4], [0, -1, 0], [-2, 2, -3]] = [[1, 0, 0], [0, 1, 0], [0, 0, 1]] = I **[1.5]**
@@ -396,8 +339,38 @@
 
 ## 21. Properties of the inverse: (kA)⁻¹ = (1/k)A⁻¹, inverse of a diagonal matrix (§3.7)
 
-- **Board 2026 · 65/2/1 · Q5 [1]: For a square matrix A, (3A)^-1 = — A) 3A^-1 | B) 9A^-1 | C) (1/3)A^-1 | D) (1/9)A^-1** (also in 2 other sets)
-    - (C) **[1]**
-- 2025-6511-Q01: reserved for mocks: don't use
 - **Compartment 2024 · 65/S/1 · Q2 [1]: For two matrices A and B, given that A^-1 = (1/4) B, then inverse of (4A) is : — A) 4B | B) B | C) (1/4) B | D) (1/16) B** (also in 2 other sets)
     - (D) **[1]**
+
+## Reserved for mocks: don't use
+
+- 2024-6511-Q02, 2024-6511-Q05, 2024-6511-Q18, 2024-6511-Q32B
+- 2024-6512-Q12, 2024-6512-Q14, 2024-6512-Q17, 2024-6512-Q35B
+- 2024-6513-Q06, 2024-6513-Q08, 2024-6513-Q11, 2024-6513-Q33B
+- 2024-6521-Q01, 2024-6521-Q12, 2024-6521-Q17, 2024-6521-Q19
+- 2024-6522-Q06, 2024-6522-Q11, 2024-6522-Q13, 2024-6522-Q20
+- 2024-6523-Q05, 2024-6523-Q07, 2024-6523-Q18, 2024-6523-Q19
+- 2024-6531-Q01, 2024-6531-Q12, 2024-6531-Q19, 2024-6531-Q38B-iii
+- 2024-6532-Q07, 2024-6532-Q18, 2024-6532-Q20, 2024-6532-Q37B-iii
+- 2024-6533-Q07, 2024-6533-Q18, 2024-6533-Q20, 2024-6533-Q36B-iii
+- 2024-6541-Q01, 2024-6541-Q03, 2024-6541-Q05
+- 2024-6542-Q05, 2024-6542-Q10, 2024-6542-Q11
+- 2024-6543-Q04, 2024-6543-Q05, 2024-6543-Q15, 2024-6543-Q17
+- 2025-6511-Q01, 2025-6511-Q09, 2025-6511-Q13
+- 2025-6512-Q09, 2025-6512-Q11, 2025-6512-Q13
+- 2025-6513-Q05, 2025-6513-Q06, 2025-6513-Q16
+- 2025-6521-Q04, 2025-6521-Q08, 2025-6521-Q10, 2025-6521-Q17, 2025-6521-Q19
+- 2025-6522-Q08, 2025-6522-Q14, 2025-6522-Q16, 2025-6522-Q19
+- 2025-6523-Q02, 2025-6523-Q04, 2025-6523-Q17, 2025-6523-Q18, 2025-6523-Q20
+- 2025-6541-Q02, 2025-6541-Q10
+- 2025-6542-Q03, 2025-6542-Q08
+- 2025-6543-Q02, 2025-6543-Q10, 2025-6543-Q21
+- 2025-6551-Q01, 2025-6551-Q03
+- 2025-6552-Q03, 2025-6552-Q05, 2025-6552-Q08
+- 2025-6553-Q07, 2025-6553-Q08
+- 2025-6561-Q01, 2025-6561-Q02, 2025-6561-Q04, 2025-6561-Q26, 2025-6561-Q36B-iii
+- 2025-6562-Q01, 2025-6562-Q02, 2025-6562-Q04, 2025-6562-Q26, 2025-6562-Q37B-iii
+- 2025-6563-Q02, 2025-6563-Q05, 2025-6563-Q06, 2025-6563-Q26, 2025-6563-Q38B-iii
+- 2025-6571-Q03, 2025-6571-Q04, 2025-6571-Q07, 2025-6571-Q22, 2025-6571-Q27B
+- 2025-6572-Q02, 2025-6572-Q05, 2025-6572-Q06, 2025-6572-Q22, 2025-6572-Q26B
+- 2025-6573-Q04, 2025-6573-Q06, 2025-6573-Q09, 2025-6573-Q22, 2025-6573-Q31B

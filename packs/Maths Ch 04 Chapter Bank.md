@@ -1,6 +1,6 @@
 # Maths · Chapter 4 Determinants · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Expand a determinant of order 2 or 3 and simplify it (§4.2)
@@ -12,13 +12,8 @@
     - = (1 + x)(1 + z + y + yz - 1) - z - y = xy + yz + zx + xyz **[1]**
     - Delta = 0 => xy + yz + zx + xyz = 0 => yz + zx + xy = -xyz **[1]**
     - Dividing both sides by xyz, x^-1 + y^-1 + z^-1 = -1 **[1]**
-- 2025-6551-Q06: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/1 · Q3 [1]: The value of the determinant det[[cos 75 deg, sin 75 deg], [sin 15 deg, cos 15 deg]] is : — A) 1 | B) zero | C) 1/2 | D) sqrt(3)/2** (also in 1 other set)
     - (B) **[1]**
-- 2024-6511-Q12: reserved for mocks: don't use
-- 2024-6511-Q19: reserved for mocks: don't use
-- 2024-6521-Q03: reserved for mocks: don't use
-- 2024-6533-Q01: reserved for mocks: don't use
 - **Board 2023 · 65/4/1 · Q5 [1]: The value of det[[x + y, y + z, z + x], [z, x, y], [1, 1, 1]] is — A) 0 | B) 1 | C) x + y + z | D) 2(x + y + z)**
     - (a) **[1]**
 - **Board 2023 · 65/4/2 · Q5 [1]: The value of the determinant det[[2, 7, 1], [1, 1, 1], [10, 8, 1]] is : — A) 47 | B) -79 | C) 49 | D) -51**
@@ -45,13 +40,10 @@
     - (A) **[1]**
 - **Compartment 2026 · 65/B/7 · Q1 (VI paper) [1]: If det[[3, x, -4], [5, -6, 0], [-7, 8, 1]] = 0, then the value of x is : — A) 2 | B) -2 | C) -26/5 | D) 26/5**
     - (B) **[1]**
-- 2025-6542-Q07: reserved for mocks: don't use
-- 2025-6551-Q04: reserved for mocks: don't use
 - **Board 2025 · 65/B · Q6 (VI paper) [1]: If det[[5, 3, -1], [-7, x, 2], [9, 6, -2]] = 0, then the value of x is — A) 0 | B) 9 | C) -6 | D) 6**
     - (C) **[1]**
 - **Compartment 2025 · 65/B/S · Q5 (VI paper) [1]: If det[[x + 1, x - 1], [x - 3, x + 2]] = det[[5, 5], [3, 7]], then the value of x is : — A) 4 | B) 3 | C) 6 | D) 2**
     - (B) **[1]**
-- 2024-6531-Q13: reserved for mocks: don't use
 - **Board 2024 · 65/B · Q3 (VI paper) [1]: If det[[x + 2, x - 4], [x - 2, x + 3]] = det[[6, -2], [1, 3]], then the value of x is : — A) 1 | B) 2 | C) -2 | D) -1**
     - (B) **[1]**
 - **Board 2023 · 65/5/1 · Q5 [1]: If det[[alpha, 3, 4], [1, 2, 1], [1, 4, 1]] = 0, then the value of alpha is — A) 1 | B) 2 | C) 3 | D) 4** (also in 1 other set)
@@ -63,10 +55,6 @@
 
 - **Compartment 2026 · 65/7/1 · Q8 [1]: If A and B are square matrices of order 3 such that |A| = 4 and |B| = 7, then |2AB| is : — A) 112 | B) 56 | C) 28 | D) 224** (also in 2 other sets)
     - (D) **[1]**
-- 2025-6541-Q07: reserved for mocks: don't use
-- 2025-6541-Q21: reserved for mocks: don't use
-- 2025-6553-Q03: reserved for mocks: don't use
-- 2025-6571-Q05: reserved for mocks: don't use
 - **Compartment 2025 · 65/B/S · Q2 (VI paper) [1]: If A = [[x, 3], [3, x]] and |A^3| = 343, then x is : — A) +/- 7 | B) +/- 4 | C) +/- 3 | D) +/- 5**
     - (B) **[1]**
 - **Compartment 2025 · 65/B/S · Q3 (VI paper) [1]: If A and B are square matrices both of order 3, such that |A| = -3 and |B| = 2, then |2AB| is equal to : — A) 48 | B) -48 | C) -24 | D) -12**
@@ -84,7 +72,6 @@
 
 - **Compartment 2026 · 65/B/7 · Q19 (VI paper) [1]: Assertion (A): If A is a skew symmetric matrix of order 3, then |A| = 0. Reason (R): If A is a square matrix of order 2, then |A| = |A'|.**
     - (B) **[1]**
-- 2025-6522-Q04: reserved for mocks: don't use
 - **Compartment 2025 · 65/B/S · Q19 (VI paper) [1]: Assertion (A): If A is a skew-symmetric matrix of order 3, then |A| = 0. Reason (R): If A is a square matrix of order 3, then |A| = |A'|.**
     - (A) **[1]**
 - **Board 2023 · 65/3/2 · Q2 [1]: Let A be a skew-symmetric matrix of order 3. If |A| = x, then (2023)^x is equal to : — A) 2023 | B) 1/2023 | C) (2023)^2 | D) 1**
@@ -127,8 +114,6 @@
 
 - **Compartment 2025 · 65/S/1 · Q5 [1]: The cofactor of the element a_32 in the determinant Delta = det[[1, 2, 3], [2, 3, 1], [3, 1, 2]] is : — A) +/- 5 | B) -5 | C) 5 | D) 0**
     - (C) **[1]**
-- 2024-6512-Q06: reserved for mocks: don't use
-- 2024-6542-Q04: reserved for mocks: don't use
 - **Board 2023 · 65/B · Q5 (VI paper) [1]: In the determinant det[[2, -3, 5], [6, 0, 4], [1, 5, -7]], M_23 is : (where M_ij denotes the minor of element a_ij) — A) 7 | B) -13 | C) 13 | D) -7**
     - (c) **[1]**
 - **Compartment 2023 · 65/C/1 · Q8 [1]: The value of the cofactor of the element of second row and third column in the matrix [[4, 3, 2], [2, -1, 0], [1, 2, 3]] is : — A) 5 | B) -5 | C) -11 | D) 11** (also in 1 other set)
@@ -146,7 +131,6 @@
     - (D) **[1]**
 - **Compartment 2025 · 65/S/1 · Q6 [1]: If A is an identity matrix of order n, then A (Adj A) is a/an : — A) identity matrix | B) row matrix | C) zero matrix | D) skew symmetric matrix** (also in 1 other set)
     - (A) **[1]**
-- 2024-6541-Q04: reserved for mocks: don't use
 - **Compartment 2024 · 65/S/1 · Q1 [1]: If A = [[0, 1, -1], [1, 2, 1], [0, 3, -2]], then the value of |A adj (A)| is : — A) -1 | B) 1 | C) 2 | D) 3**
     - (A) **[1]**
 - **Board 2023 · 65/3/1 · Q2 [1]: If A . (adj A) = [[3, 0, 0], [0, 3, 0], [0, 0, 3]], then the value of |A| + |adj A| is equal to : — A) 12 | B) 9 | C) 3 | D) 27** (also in 2 other sets)
@@ -162,9 +146,6 @@
     - Solving to get x = 0, pi/6 **[1]**
 - **Board 2026 · 65/4/1 · Q37(ii) [1]: (ii) Find if A^-1 exists. Justify your answer.** (also in 2 other sets)
     - (ii) |A| = -8 != 0, so A^-1 exists. **[1]**
-- 2025-6551-Q08: reserved for mocks: don't use
-- 2025-6561-Q36-ii: reserved for mocks: don't use
-- 2024-6531-Q38-ii: reserved for mocks: don't use
 - **Board 2024 · 65/5/3 · Q2 [1]: For the matrix A = [[2, -1, 1], [lambda, 2, 0], [1, -2, 3]] to be invertible, the value of lambda is : — A) 0 | B) 10 | C) R - {10} | D) R - {-10}**
     - (D) **[1]**
 - **Board 2023 · 65/1/3 · Q11 [1]: If [[x, 2], [3, x - 1]] is a singular matrix, then the product of all possible values of x is : — A) 6 | B) -6 | C) 0 | D) -7**
@@ -176,8 +157,6 @@
 
 - **SQP 2026-27 · Q5 [1]: If P and Q are matrices of same order such that P = [[2, 1], [0, 1]], |Q| = 3, then find |adj(PQ)| — A) -3 | B) 1 | C) 6 | D) 36**
     - (C) **[1]**
-- 2025-6511-Q06: reserved for mocks: don't use
-- 2025-6571-Q06: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/3 · Q6 [1]: If A = [[2, 3], [1, 4]], then the value of |adj A| is : — A) 5 | B) 25 | C) -5 | D) -25**
     - (A) **[1]**
 - **Board 2024 · 65/5/1 · Q3 [1]: If A is a square matrix of order 3 such that the value of |adj.A| = 8, then the value of |A^T| is : — A) sqrt(2) | B) -sqrt(2) | C) 8 | D) 2 sqrt(2)** (also in 2 other sets)
@@ -191,12 +170,8 @@
 
 - **Board 2026 · 65/4/1 · Q37A(iii) [2]: (iii) (a) Find A^-1.** (also in 2 other sets)
     - (iii) (a) A^-1 = (1/|A|)(adj A) = (1/(-8)) [[20, -8, 4], [-17, 4, -3], [11, -4, 1]] *[note: 1 Mark for any 4 correct entries: printed in the marks cell with the 2]* **[2]**
-- 2025-6561-Q36A-iii: reserved for mocks: don't use
 - **Board 2025 · 65/B · Q7 (VI paper) [1]: If A^-1 = [[7, 2], [8, 2]], then matrix A is — A) [[2, -2], [-8, 7]] | B) [[-7, 8], [2, -2]] | C) [[-1, 1], [4, -7/2]] | D) [[1, -1], [-4, 7/2]]**
     - (C) **[1]**
-- 2024-6531-Q03: reserved for mocks: don't use
-- 2024-6531-Q18: reserved for mocks: don't use
-- 2024-6541-Q02: reserved for mocks: don't use
 - **Board 2024 · 65/5/1 · Q4 [1]: If inverse of matrix [[7, -3, -3], [-1, 1, 0], [-1, 0, 1]] is the matrix [[1, 3, 3], [1, lambda, 3], [1, 3, 4]], then value of lambda is : — A) -4 | B) 1 | C) 3 | D) 4** (also in 2 other sets)
     - (D) **[1]**
 - **Board 2023 · 65/5/1 · Q37A(III) [2]: (III) Find A^-1.** (also in 2 other sets)
@@ -215,10 +190,6 @@
     - AB = [[34, 39], [82, 94]] => (AB)^-1 = (1/-2) [[94, -39], [-82, 34]] **[2]**
     - Now, A^-1 = [[5, -2], [-7, 3]] & B^-1 = (1/-2) [[9, -7], [-8, 6]] **[2]**
     - Thus, B^-1 A^-1 = (1/-2) [[9, -7], [-8, 6]] [[5, -2], [-7, 3]] = (1/-2) [[94, -39], [-82, 34]]; therefore (AB)^-1 = B^-1 A^-1 **[1]**
-- 2025-6511-Q15: reserved for mocks: don't use
-- 2025-6541-Q32: reserved for mocks: don't use
-- 2024-6521-Q34B: reserved for mocks: don't use
-- 2024-6522-Q33A: reserved for mocks: don't use
 - **Board 2023 · 65/1/1 · Q33A [5]: (a) If A = [[1, 2, -2], [-1, 3, 0], [0, -2, 1]] and B^-1 = [[3, -1, 1], [-15, 6, -5], [5, -2, 2]], find (AB)^-1.** (also in 2 other sets)
     - (a) A = [[1, 2, -2], [-1, 3, 0], [0, -2, 1]], B^-1 = [[3, -1, 1], [-15, 6, -5], [5, -2, 2]]; (AB)^-1 = B^-1 A^-1 **[0.5]**
     - |A| = 1(3) - 2(-1) - 2(2) = 3 + 2 - 4 = 1 != 0 **[1]**
@@ -228,8 +199,6 @@
 
 ## 13. Determinant of the inverse: det(A⁻¹) = 1/det A (§4.5)
 
-- 2025-6512-Q06: reserved for mocks: don't use
-- 2025-6543-Q07: reserved for mocks: don't use
 - **Compartment 2024 · 65/S/3 · Q1 [1]: If A = [[1, 3, 3], [1, 3, 4], [1, 4, 3]], then the value of det (A^-1) is : — A) -1 | B) 1 | C) 0 | D) 2**
     - (A) **[1]**
 - **Board 2023 · 65/1/1 · Q2 [1]: If |A| = 2, where A is a 2 x 2 matrix, then |4A^-1| equals : — A) 4 | B) 2 | C) 8 | D) 1/32**
@@ -239,13 +208,6 @@
 
 ## 14. Find an unknown matrix with the help of inverses (§4.5)
 
-- **Board 2026 · 65/3/1 · Q34B [5]: (b) Given that P = [[2, -1], [3, 4]], Q = [[5, 2], [7, 4]] and R = [[2, 5], [3, 8]], find a matrix S such that PQ - RS is a null matrix.** (also in 2 other sets)
-    - Let S = [[a, b], [c, d]] **[0.5]**
-    - PQ = [[3, 0], [43, 22]] **[1]**
-    - RS = [[2a + 5c, 2b + 5d], [3a + 8c, 3b + 8d]] **[1]**
-    - Given that PQ - RS = null matrix => PQ = RS; On comparing corresponding elements, 2a + 5c = 3, 2b + 5d = 0, 3a + 8c = 43, 3b + 8d = 22 **[0.5]**
-    - By solving, a = -191, b = -110, c = 77, d = 44 **[1.5]**
-    - Hence, S = [[-191, -110], [77, 44]] **[0.5]**
 - **Compartment 2024 · 65/S/1 · Q26A [3]: (a) Find a matrix A such that A [[4, 0], [-1, -2]] = [[17, 10], [0, -16]]. Also, find A^-1.** (also in 2 other sets)
     - (a) A = [[17, 10], [0, -16]] [[4, 0], [-1, -2]]^-1 **[0.5]**
     - = -(1/8) [[17, 10], [0, -16]] [[-2, 0], [1, 4]] **[1]**
@@ -254,8 +216,7 @@
 
 ## 15. Consistent or inconsistent: when a system has a unique solution (§4.6)
 
-- 2025-6513-Q11: reserved for mocks: don't use
-- 2025-6542-Q21: reserved for mocks: don't use
+*All reserved for mocks.*
 
 ## 16. Solve a given system by the matrix method: X = A⁻¹B (§4.6)
 
@@ -270,7 +231,6 @@
     - => A^-1 = (1/|A|)(adj A) = (1/10) [[4, 2, 2], [-5, 0, 5], [1, -2, 3]] **[0.5]**
     - Now, given equations can be written in matrix form as [[1, -1, 1], [2, 1, -3], [1, 1, 1]] [[x], [y], [z]] = [[4], [0], [2]] (the three matrices labelled A, X, B below them) => X = A^-1 B *[note: text begins on p13; the 0.5 is printed on p14]* **[0.5]**
     - [[x], [y], [z]] = (1/10) [[4, 2, 2], [-5, 0, 5], [1, -2, 3]] [[4], [0], [2]] = [[2], [-1], [1]]; x = 2, y = -1, z = 1 **[1]**
-- 2025-6571-Q27A: reserved for mocks: don't use
 - **Board 2025 · 65/B · Q32 (VI paper) [5]: If A = [[2, -3, 5], [3, 2, -4], [1, 1, -2]], then find A^-1. Using A^-1, solve the system of equations : 2x - 3y + 5z = 11; 3x + 2y - 4z = -5; x + y - 2z = -3**
     - adjA = [[0, -1, 2], [2, -9, 23], [1, -5, 13]] **[1.5]**
     - |A| = 2 x 0 - 3 x 2 + 5 x 1 = -6 + 5 = -1 != 0 => A^-1 exists **[1]**
@@ -283,10 +243,6 @@
     - A^-1 = adjA/|A| = (1/-1)[[0, -1, 2], [2, -9, 23], [1, -5, 13]] **[0.5]**
     - Given system in the form AX = B is [[2, -3, 5], [3, 2, -4], [1, 1, -2]][[x], [y], [z]] = [[11], [-5], [-3]]; X = A^-1 B *[note: printed with no mark of its own]* = (1/-1)[[0, -1, 2], [2, -9, 23], [1, -5, 13]][[11], [-5], [-3]] **[1]**
     - = [[1], [2], [3]]; x = 1, y = 2, z = 3 **[0.5]**
-- 2024-6511-Q32A: reserved for mocks: don't use
-- 2024-6521-Q34A: reserved for mocks: don't use
-- 2024-6522-Q33B: reserved for mocks: don't use
-- 2024-6541-Q34: reserved for mocks: don't use
 - **Board 2024 · 65/5/1 · Q32A [5]: (a) If A = [[1, 2, -3], [2, 0, -3], [1, 2, 0]], then find A^-1 and hence solve the following system of equations : x + 2y - 3z = 1; 2x - 3z = 2; x + 2y = 3** (also in 2 other sets)
     - (a) |A| = 1(6) - 2(3) - 3(4) = -12 != 0, therefore A^-1 exist **[1]**
     - adjA = [[6, -6, -6], [-3, 3, -3], [4, 0, -4]] **[2]**
@@ -344,8 +300,6 @@
     - Here |A| = 25 != 0, so the system is consistent and has unique solution; adjoint of the matrix A = adj A = [[-5, 5, 0], [-30, -5, 25], [70, 5, -50]] **[1]**
 - **Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B.** (also in 2 other sets)
     - (i) [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] [[l], [b], [h]] = [[3], [10], [-1]], i.e. A X = B **[1]**
-- 2025-6561-Q36-i: reserved for mocks: don't use
-- 2024-6531-Q38-i: reserved for mocks: don't use
 - **Compartment 2024 · 65/S/1 · Q38(i) [2]: (i) Formulate the linear equations in x and y to represent the given information. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) (x - 25)(y + 25) = xy + 625 => x - y = 50 **[1]**
     - (x - 20)(y + 10) = xy - 200 => x - 2y = 0 **[1]**
@@ -361,12 +315,6 @@
 - **SQP 2026-27 · Q38(ii) [2]: (ii) Using inverse of the matrix, calculate the price of each fruit per kg. *(figure in the paper: ask the instructor)***
     - Unique solution of the system is given by X = A^-1 B = (1/25) [[-5, 5, 0], [-30, -5, 25], [70, 5, -50]] [[2750], [3500], [4100]] => [[x], [y], [z]] = [[150], [100], [200]] => x = 150, y = 100, z = 200 **[1]**
     - So the price of Apples, Oranges and Pomegranate are respectively Rs 150 per kg, Rs 100 per kg, Rs 200 per kg **[1]**
-- **Board 2026 · 65/3/1 · Q34A [5]: (a) On the inauguration day of a new showroom, a lucky draw was organized and some vouchers of Rs 1,000 and Rs 500 were given to the lucky draw winners. [figure] A total of 60 vouchers were given on the day. The number of Rs 1,000 vouchers added to 3 times the number of Rs 500 vouchers, gives 100. Express the given information as a system of linear equations in two variables. Hence, find the number of vouchers of each type by matrix method. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - Let, number of Rs 1000 vouchers = x and number of Rs 500 vouchers = y; Hence, x + y = 60 and x + 3y = 100 **[1]**
-    - In matrix form, [[1, 1], [1, 3]] [[x], [y]] = [[60], [100]] => AX = B where A = [[1, 1], [1, 3]], B = [[60], [100]] and X = [[x], [y]] => X = A^-1 B ...(1) **[1]**
-    - |A| = 2; Since |A| != 0 => A is an invertible matrix. **[0.5]**
-    - adj A = [[3, -1], [-1, 1]] and A^-1 = (1/2) [[3, -1], [-1, 1]] **[1.5]**
-    - By eq. (1), [[x], [y]] = (1/2) [[3, -1], [-1, 1]] [[60], [100]] = [[40], [20]]; On comparing, x = 40 and y = 20; Hence, number of Rs 1000 vouchers = 40 and number of Rs 500 vouchers = 20 **[1]**
 - **Board 2026 · 65/5/1 · Q32 [5]: A man goes to buy fruits from the market. The shopkeeper informs him that 4 apples, 3 oranges and 2 bananas cost Rs 60; 2 apples, 4 oranges and 6 bananas cost Rs 90; whereas 6 apples, 2 oranges and 3 bananas cost Rs 70. Using matrix method, find the cost of one fruit of each kind.**
     - Let cost of one apple, one orange, one banana be Rs x, Rs y and Rs z respectively. According to the question, 4x + 3y + 2z = 60, 2x + 4y + 6z = 90, 6x + 2y + 3z = 70 **[1]**
     - Let A = [[4, 3, 2], [2, 4, 6], [6, 2, 3]], X = [[x], [y], [z]], B = [[60], [90], [70]]; |A| = 50 != 0 => A^-1 exists **[1]**
@@ -385,11 +333,6 @@
     - System becomes AX = B. So, X = A^-1 B; adj A = [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] **[1.5]**
     - A^-1 = (1/(-5)) [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] **[0.5]**
     - X = (1/(-5)) [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] [[21], [60], [70]]; X = [[5], [8], [8]]; therefore cost of one art book, one story book, one puzzle solving book is Rs 5, Rs 8 and Rs 8 respectively **[1]**
-- 2025-6511-Q35: reserved for mocks: don't use
-- 2025-6551-Q33: reserved for mocks: don't use
-- 2025-6552-Q33: reserved for mocks: don't use
-- 2025-6553-Q33: reserved for mocks: don't use
-- 2024-6531-Q38A-iii: reserved for mocks: don't use
 - **Compartment 2024 · 65/S/1 · Q38(ii) [2]: (ii) Find the dimensions of the plot of land by matrix method. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) The system of linear equations can be written in matrix form as [[1, -1], [1, -2]] [[x], [y]] = [[50], [0]] **[0.5]**
     - => [[x], [y]] = [[1, -1], [1, -2]]^-1 [[50], [0]] = -[[-2, 1], [-1, 1]] [[50], [0]] = [[100], [50]] **[1]**
@@ -403,13 +346,11 @@
     - Given system of equations is given by PX = R where, X = [[x], [y], [z]], R = [[3], [17], [7]] **[0.5]**
     - PX = R => X = P^-1 R => X = (1/6) Q.R = (1/6) [[2, 2, -4], [-4, 2, -4], [2, -1, 5]] [[3], [17], [7]] **[0.5]**
     - => [[x], [y], [z]] = (1/6) [[12], [-6], [24]] = [[2], [-1], [4]] => x = 2, y = -1, z = 4 **[1.5]**
-- 2025-6521-Q35A: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/3 · Q33 [5]: If A = [[2, 2, -4], [-4, 2, -4], [2, -1, 5]] and B = [[1, -1, 0], [2, 3, 4], [0, 1, 2]], find BA and use this to solve the system of equations : y + 2z = 8, x - y = -1, 2x + 3y + 4z = 20**
     - BA = [[6, 0, 0], [0, 6, 0], [0, 0, 6]] = 6I **[2]**
     - Given system is [[1, -1, 0], [2, 3, 4], [0, 1, 2]][[x], [y], [z]] = [[-1], [20], [8]] i.e., BX = C say, so X = B^-1 C **[1]**
     - = (1/6) AC *[note: printed with no mark of its own]* = (1/6)[[2, 2, -4], [-4, 2, -4], [2, -1, 5]][[-1], [20], [8]] = [[1], [2], [3]] **[1.5]**
     - x = 1, y = 2, z = 3 **[0.5]**
-- 2024-6542-Q34: reserved for mocks: don't use
 - **Board 2024 · 65/5/1 · Q32B [5]: (b) Find the product of the matrices [[1, 2, -3], [2, 3, 2], [3, -3, -4]] [[-6, 17, 13], [14, 5, -8], [-15, 9, -1]] and hence solve the system of linear equations : x + 2y - 3z = -4; 2x + 3y + 2z = 2; 3x - 3y - 4z = 11** (also in 2 other sets)
     - (b) [[1, 2, -3], [2, 3, 2], [3, -3, -4]] [[-6, 17, 13], [14, 5, -8], [-15, 9, -1]] = [[67, 0, 0], [0, 67, 0], [0, 0, 67]] **[2.5]**
     - => [[1, 2, -3], [2, 3, 2], [3, -3, -4]]^-1 = (1/67) [[-6, 17, 13], [14, 5, -8], [-15, 9, -1]] **[1]**
@@ -431,13 +372,6 @@
 
 ## 20. Solve a system whose coefficients form the transpose A′ (§4.6)
 
-- **Board 2026 · 65/1/1 · Q33A [5]: If A = [[0, 2, 1], [-2, -1, -2], [1, -1, 0]], find A^-1 and use it to solve the following system of equations : -2y + z = 7, 2x - y - z = 8, x - 2y = 10** (also in 2 other sets)
-    - |A| = -2(2) + 1(3) = -1 != 0 **[1]**
-    - adj A = [[-2, -1, -3], [-2, -1, -2], [3, 2, 4]] **[1.5]**
-    - A^-1 = (1/|A|) adj A = [[2, 1, 3], [2, 1, 2], [-3, -2, -4]] **[0.5]**
-    - Given system of equations is equivalent to A^T X = B, where X = [[x], [y], [z]], B = [[7], [8], [10]] **[0.5]**
-    - X = (A^T)^-1 B = (A^-1)^T B => [[x], [y], [z]] = [[2, 2, -3], [1, 1, -2], [3, 2, -4]] [[7], [8], [10]] = [[0], [-5], [-3]]; therefore x = 0, y = -5, z = -3 **[1.5]**
-- 2025-6521-Q35B: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/1 · Q32 [5]: If A = [[3, 2, 1], [4, -1, 2], [7, 3, -3]], find A^-1. Using A^-1, solve the given system of equations 3x + 4y + 7z = 14; 2x - y + 3z = 4; x + 2y - 3z = 0.**
     - |A| = 3(-3) - 2(-26) + 1(19) = 62 != 0 => A^-1 exists. **[0.5]**
     - cofactor Matrix = [[-3, 26, 19], [9, -16, 5], [5, -2, -11]]; adj A = [[-3, 9, 5], [26, -16, -2], [19, 5, -11]] **[2]**
@@ -445,7 +379,6 @@
     - Given system of equations can be written as A'.X = B where X = [[x], [y], [z]], B = [[14], [4], [0]]. Now, A'.X = B => X = (A')^-1 . B **[0.5]**
     - => X = (A^-1)' . B = (1/62)[[-3, 26, 19], [9, -16, 5], [5, -2, -11]][[14], [4], [0]] **[0.5]**
     - = (1/62)[[62], [62], [62]] = [[1], [1], [1]] => x = 1, y = 1, z = 1 **[1]**
-- 2024-6543-Q34: reserved for mocks: don't use
 - **Board 2023 · 65/3/1 · Q34B [5]: (b) If A = [[3, 2], [5, -7]], then find A^-1 and use it to solve the following system of equations : 3x + 5y = 11, 2x - 7y = -3.** (also in 2 other sets)
     - Or: (b) adj A = [[-7, -2], [-5, 3]] **[1]**
     - |A| = -31 **[1]**
@@ -454,3 +387,36 @@
     - => X = (A')^-1 B **[0.5]**
     - => X = (A^-1)' B **[0.5]**
     - = (-1/31) [[-7, -5], [-2, 3]] [[11], [-3]] = [[2], [1]] therefore x = 2, y = 1 *[note: the last line is printed with no mark of its own]* **[1]**
+
+## Reserved for mocks: don't use
+
+- 2024-6511-Q12, 2024-6511-Q19, 2024-6511-Q32A
+- 2024-6512-Q06, 2024-6512-Q20, 2024-6512-Q35A
+- 2024-6513-Q18, 2024-6513-Q19, 2024-6513-Q33A
+- 2024-6521-Q03, 2024-6521-Q34A, 2024-6521-Q34B
+- 2024-6522-Q15, 2024-6522-Q33A, 2024-6522-Q33B
+- 2024-6523-Q09, 2024-6523-Q35A, 2024-6523-Q35B
+- 2024-6531-Q03, 2024-6531-Q13, 2024-6531-Q18, 2024-6531-Q38-i, 2024-6531-Q38-ii, 2024-6531-Q38A-iii
+- 2024-6532-Q01, 2024-6532-Q06, 2024-6532-Q09, 2024-6532-Q37-i, 2024-6532-Q37-ii, 2024-6532-Q37A-iii
+- 2024-6533-Q01, 2024-6533-Q06, 2024-6533-Q09, 2024-6533-Q36-i, 2024-6533-Q36-ii, 2024-6533-Q36A-iii
+- 2024-6541-Q02, 2024-6541-Q04, 2024-6541-Q34
+- 2024-6542-Q04, 2024-6542-Q12, 2024-6542-Q34
+- 2024-6543-Q16, 2024-6543-Q34
+- 2025-6511-Q06, 2025-6511-Q15, 2025-6511-Q35
+- 2025-6512-Q06, 2025-6512-Q16, 2025-6512-Q34
+- 2025-6513-Q11, 2025-6513-Q17, 2025-6513-Q32
+- 2025-6521-Q35A, 2025-6521-Q35B
+- 2025-6522-Q04, 2025-6522-Q34A, 2025-6522-Q34B
+- 2025-6523-Q35A, 2025-6523-Q35B
+- 2025-6541-Q07, 2025-6541-Q21, 2025-6541-Q32
+- 2025-6542-Q07, 2025-6542-Q21, 2025-6542-Q33
+- 2025-6543-Q07, 2025-6543-Q35
+- 2025-6551-Q04, 2025-6551-Q06, 2025-6551-Q08, 2025-6551-Q33
+- 2025-6552-Q04, 2025-6552-Q06, 2025-6552-Q33
+- 2025-6553-Q02, 2025-6553-Q03, 2025-6553-Q05, 2025-6553-Q33
+- 2025-6561-Q36-i, 2025-6561-Q36-ii, 2025-6561-Q36A-iii
+- 2025-6562-Q37-i, 2025-6562-Q37-ii, 2025-6562-Q37A-iii
+- 2025-6563-Q38-i, 2025-6563-Q38-ii, 2025-6563-Q38A-iii
+- 2025-6571-Q05, 2025-6571-Q06, 2025-6571-Q27A
+- 2025-6572-Q03, 2025-6572-Q04, 2025-6572-Q26A
+- 2025-6573-Q02, 2025-6573-Q03, 2025-6573-Q31A

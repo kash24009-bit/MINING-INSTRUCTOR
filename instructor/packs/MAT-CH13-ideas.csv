@@ -1,0 +1,21 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,13.1,Introduction (the probability rules of Class 11),Probability of one event: favourable outcomes over all outcomes,Probability of one event: favourable outcomes over all outcomes,T-13-01,MA-13-014,3
+2,13.1,Introduction (the probability rules of Class 11),"P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams","P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams",T-13-01 T-13-02,MA-13-015 MA-13-016 MA-13-024 MA-13-047,8
+3,13.2,Conditional Probability,Conditional probability by counting: P(E|F) = n(E ∩ F)/n(F),Conditional probability by counting: P(E|F) = n(E ∩ F)/n(F),T-13-01,MA-13-001 MA-13-008,11
+4,13.2,Conditional Probability,"The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities","The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities",T-13-01,MA-13-011 MA-13-025 MA-13-048,10
+5,13.2,Conditional Probability,P(A ∪ B) together with a conditional probability: first find P(A ∩ B),P(A ∪ B) together with a conditional probability: first find P(A ∩ B),T-13-01 T-13-02,MA-13-022,9
+6,13.2,Conditional Probability,What a relation between P(A|B) and P(B|A) tells about A and B,What a relation between P(A|B) and P(B|A) tells about A and B,T-13-01,MA-13-023 MA-13-041,5
+7,13.2,Conditional Probability,Read P(E|F) or its complement off the data of a case,Read P(E|F) or its complement off the data of a case,T-13-01,MA-13-013,8
+8,13.2.1,Properties of Conditional Probability,"Properties of conditional probability: P(E′|F) = 1 − P(E|F), P(E′|F′)","Properties of conditional probability: P(E′|F) = 1 − P(E|F), P(E′|F′)",T-13-01,MA-13-012 MA-13-021 MA-13-042,7
+9,13.3,Multiplication Theorem on Probability,Multiplication theorem P(E ∩ F) = P(E)·P(F|E): draws without replacement,Multiplication theorem P(E ∩ F) = P(E)·P(F|E): draws without replacement,T-13-02,MA-13-002 MA-13-017,5
+10,13.4,Independent Events,"Check whether two events are independent, or mutually exclusive","Check whether two events are independent, or mutually exclusive",T-13-03,MA-13-003 MA-13-020,7
+11,13.4,Independent Events,Independent events that all happen: multiply their probabilities,Independent events that all happen: multiply their probabilities,T-13-03,MA-13-009 MA-13-018,7
+12,13.4,Independent Events,Properties of independent events: their complements are independent too,Properties of independent events: their complements are independent too,T-13-03,MA-13-028 MA-13-030,7
+13,13.4,Independent Events,"At least one, or none, of several independent events","At least one, or none, of several independent events",T-13-03,MA-13-018 MA-13-026,15
+14,13.4,Independent Events,"Exactly one, exactly two, at most one: add the separate cases","Exactly one, exactly two, at most one: add the separate cases",T-13-03,MA-13-018 MA-13-029 MA-13-050,14
+15,13.4,Independent Events,Find an unknown probability of independent events,Find an unknown probability of independent events,T-13-03,MA-13-010 MA-13-019 MA-13-027 MA-13-028 MA-13-043 MA-13-051,8
+16,13.4,Independent Events,Two players take turns until one wins: an infinite geometric series,Two players take turns until one wins: an infinite geometric series,T-13-03,MA-13-049,1
+17,13.5.1,Partition of a Sample Space,"Name the events E₁, E₂, … of a case and write their probabilities","Name the events E₁, E₂, … of a case and write their probabilities",T-13-01 T-13-04,MA-13-014,4
+18,13.5.2,Theorem of Total Probability,Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …,Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …,T-13-04,MA-13-004,20
+19,13.5.2,Theorem of Total Probability,Total probability when balls are moved from one bag to another first,Total probability when balls are moved from one bag to another first,T-13-04,MA-13-004,4
+20,13.5.2,Bayes' Theorem (13.5; stated right after the theorem of total probability),"Bayes' theorem: the probability of a cause, P(E₁|A)","Bayes' theorem: the probability of a cause, P(E₁|A)",T-13-05,MA-13-005,35
