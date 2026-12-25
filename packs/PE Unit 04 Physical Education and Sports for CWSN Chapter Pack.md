@@ -44,7 +44,7 @@
     - (iii) (A) 1 **[1]**
     - (iv) (C) 2003 **[1]**
 7. **2027 watch: HIGH** · 3.9 marks expected, chance 90% (main papers: 4 of 4 years). A probability, never a promise.
-8. **Case passages so far:** India's medals at the 10th Asia Pacific Deaf Games in Kuala Lumpur are printed as a medal table by discipline · A greyscale picture of the Deaflympics logo is to be studied · The International Paralympic Committee is the global governing body of the Paralympic Movement and organises the summer and winter Paralympic Games.
+8. **Case passages so far:** India's medals at the 10th Asia Pacific Deaf Games in Kuala Lumpur are · A greyscale picture of the Deaflympics logo is to be studied · The International Paralympic Committee is the global governing body of the Paralympic Movement and organises the summer and winter Paralympic Games.
 9. **Twins** (nearly the same question in two years): Compartment 2024 · 75/S · Q11 “There are ____ different types of physical impairment in Paralympics. (A) Seven · (B) Six ” and Compartment 2025 · 75/S · Q29 “What types of physical impairments are considered for grouping the athletes for Paralympic”.
 10. **Every free question on it:** in the Bank (11).
 

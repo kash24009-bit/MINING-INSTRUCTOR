@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): define, name 13, MCQ 11, explain 10, assertion-reason 2, compare 1.
 - **New sample paper 2026-27:** Q4 (1 mark), Q8 (1 mark), Q9 (1 mark), Q20 (2 marks), Q28 (3 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 16 of the 33 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 19 of the 33 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Concept of balanced diet and nutrition
@@ -30,13 +30,14 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - no written question on it is free; the MCQs below show the facts asked.
 4. **Twists**, one real example each, smallest first:
-    - every question on it is kept for her papers.
+    - **assertion-reason, 1 mark** · Compartment 2025 · 75/S · Q7: Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Balanced diet is the diet which contains all the essential nutrients in adequate quantity and proportion. Reason (R) : Requirement of food depends upon age, type of work, etc. In the context of the above two statements, which one of the following is correct ? (A) Both Assertion (A) and Reason …
 5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question:** none free.
+6. **Model question** · Compartment 2025 · 75/S · Q7 [1]: Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Balanced diet is the diet which contains all the essential nutrients in adequate quantity and proportion. Reason (R) : Requirement of food depends upon age, type of work, etc. In the context of the above two statements, which one of the following is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). · (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.
+    - (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). **[1]**
 7. **2027 watch: LOW** · 0.2 marks expected, chance 28% (main papers: 1 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (0).
+10. **Every free question on it:** in the Bank (1).
 
 ## 2 · Macro and micro nutrients: food sources and functions
 
@@ -59,28 +60,28 @@
     - Vitamin D | Helps in absorption of calcium and phosphorus | Rickets, Osteomalacia, Osteoporosis, Tetnay, Dental Cavities. **[2]** *(Any 2 of the 13 vitamins. Also paid: Vitamin E | Keep skin healthy, maintain normal functioning of reproductive organs. | Alzheimer's Paralysis, Slow Growth; Vitamin K | Prevention of hemorrhage and excessive bleeding in wounds | Anemia, Blood Does Not Clot; Vitamin B1 (Thiamin) | Helps in metabolizing carbohydrate, maintain health of liver, kidney etc. | Beri-Beri; Vitamin B2 (Riboflavin) | Helps in preserving and maintaining the characteristics of youth, tightness and smoothness of skin. | Cheilosis; Vitamin B3 (Niacin) | Helps on the growth of the body | Pellagra, Grey Hair; Vitamin B5 (Pantothenic acid) | Helps in maintaining the body weight | Burning Feet; Vitamin B6 (Pyridoxine | Formation of haemoglobin and keeps the skin healthy | Dermatitis, Glossitis; Vitamin B7 (Biotin) | Helps in converting certain nutrients into energy. It also plays an important role in the health of your hair, skin, and nails. | Hair Loss; Vitamin B9 (Folic acid) | Essential for reproduction, growth and development of body | Loss of Leucocytes (WBC); Vitamin B12 (Cobalamin) | Plays an essential role in the production of Red blood cells and DNA, as well as the proper functioning of nervous system. | Anemia; Vitamin C | Helps in healing the wounds, increase metabolic rate, helpful in absorbing calcium.......... | Scurvy; (One function and one deficiency disease of any 2 vitamins from the list provided/ or any relevant function or disease))*
 7. **2027 watch: HIGH** · 2.7 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
-9. **Twins** (nearly the same question in two years): Compartment 2024 · 75/S · Q17 “Fat soluble vitamins include the following vitamins except ____. (A) Vitamin-B · (B) Vitam” and Sample paper 2026-27 · Q9 “From the following find water soluble vitamins. (A) A, D · (B) E, K · (C) C, A · (D) B, C” · Board 2023 · 75 · Q11 “Which of the following are water soluble vitamins ? (A) Vitamin D & K · (B) Vitamin B & C ” and Compartment 2024 · 75/S · Q17 “Fat soluble vitamins include the following vitamins except ____. (A) Vitamin-B · (B) Vitam” · Board 2023 · 75 · Q11 “Which of the following are water soluble vitamins ? (A) Vitamin D & K · (B) Vitamin B & C ” and Sample paper 2026-27 · Q9 “From the following find water soluble vitamins. (A) A, D · (B) E, K · (C) C, A · (D) B, C”.
-10. **Every free question on it:** in the Bank (8).
+9. **Twins** (nearly the same question in two years): none among the free questions.
+10. **Every free question on it:** in the Bank (5).
 
 ## 3 · Nutritive and non-nutritive components of diet
 
 1. **Weight:** 5 questions, 9 marks, in 3 of 5 mined years (2023, 2024, 2025), 5 of 10 board papers; sizes: 2 marks × 2, assertion-reason × 1, 3 marks × 1, MCQ × 1; also in the sample paper.
 2. **The board's words:** "Enlist", "What do you mean by", "Mention its importance also".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - Compartment 2024 · 75/S · Q23 [2]: Fibre or Roughage **[½]** · - water **[½]** · - Colour Compounds **[½]** · - Flavour Compounds **[½]** *(Any 4 of the 9 items. Also paid: - Plant compounds; - Artificial sweeteners; - Preservatives; - Spices; - coffee; (Enlist any 4 relevant components))*
     - Sample paper 2026-27 · Q20 [2]: *What do you mean by roughage?* · Roughage: Indigestible part of food (dietary fibre) **[1]** · *Mention its importance also.* · Importance (any one): Roughage consists of water and improves intestinal function by adding bulk to food **[1]** *(Any 1 of the 5 points. Also paid: It helps correct the disorder of large intestine.; It prevents constipation; …
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Board 2023 · 75 · Q10: Role of water in human body is to ____ (A) regulate body temperature · (B) give energy · (C) repair cell · (D) protect from disease
-    - **explain, 2 marks** · Compartment 2025 · 75/S · Q21: 'Roughage is an essential component for our body.' Explain this statement by enumerating the functions of roughage.
     - **define, name, 2 marks** · Compartment 2024 · 75/S · Q23: Enlist four non-nutritive food items.
-5. **Traps:** The schemes split a written answer point by point (1 + 1; ½ + ½ + ½ + ½), so a point left out is a mark or half a mark gone.
-6. **Model question** · Compartment 2025 · 75/S · Q21 [2]: 'Roughage is an essential component for our body.' Explain this statement by enumerating the functions of roughage.
-    - 1. Roughage improves digestion **[1]**
-    - 2. Promotes gut health **[1]** *(Any 2 of the 9 functions. Also paid: 3. Reduces risk factor of heart disease; 4. Manages weight and blood sugar; 5. Reduces bowel irritation; 6. Helps in keeping the digestive system clean.; 7. Prevents constipation and helps release faecal matter.; 8. Satisfies appetite; 9. Softens stool; (Any 2 functions))*
+5. **Traps:** The schemes split a written answer point by point (½ + ½ + ½ + ½; 1 + 1), so a point left out is a mark or half a mark gone.
+6. **Model question** · Compartment 2024 · 75/S · Q23 [2]: Enlist four non-nutritive food items.
+    - Fibre or Roughage **[½]**
+    - - water **[½]**
+    - - Colour Compounds **[½]**
+    - - Flavour Compounds **[½]** *(Any 4 of the 9 items. Also paid: - Plant compounds; - Artificial sweeteners; - Preservatives; - Spices; - coffee; (Enlist any 4 relevant components))*
 7. **2027 watch: MEDIUM** · 0.9 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (4).
+10. **Every free question on it:** in the Bank (3).
 
 ## 4 · Eating for weight control: a healthy weight, the pitfalls of dieting, food intolerance and food myths
 
@@ -129,6 +130,7 @@
 - Importance of diet in sports: A Balanced diet consists of all the essential food elements i.e. Proteins, Carbohydrates, Vitamins, Fats, minerals and water in correct proportion. *(Board 2024 · 75 · Q35)*
 - Nutritive and non-nutritive components of diet: Roughage: Indigestible part of food (dietary fibre) *(Sample paper 2026-27 · Q20)*
 
-**MCQ and assertion-reason:** 11 MCQs and 2 assertion-reason questions in the board papers of 2023 to 2026. 2 of the 9 free ones turn the question round (NOT, except): underline that word first.
+**MCQ and assertion-reason:** 11 MCQs and 2 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 7 free ones turns the question round (NOT, except): underline that word first.
+Answers of the free assertion-reason questions: both true, but no explanation 1. Check each statement alone, then ask "because?". The order of the four options changes from paper to paper, so read them every time.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

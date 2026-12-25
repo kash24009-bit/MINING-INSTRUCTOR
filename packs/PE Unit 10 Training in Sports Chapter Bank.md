@@ -1,6 +1,6 @@
 # Physical Education (048) · Unit X · Training in Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 23 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 24 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
 ## Concept of talent identification and talent development in sports (0)
 
@@ -99,13 +99,7 @@ What is speed ? Explain any two methods of speed development.
 - Method of Speed Development: 1.Acceleration runs: Method used to develop speed while attaining maximum speed from a static position. A sports person is required to run a specific distance, gain maximum speed at the earliest and finish the specified distance at that speed. These runs are repeated with sufficient rest in between. No of acceleration runs should be set as per age, capacity and fitness of the athlete. **[2]**
 - 2. Pace runs: Running a set distance at uniform speed. Usually includes races of 800mts and above. It is important to keep pace in mind when running middle and long distance races. In the beginning of the race, the race should not be too high and pace should be maintained throughout. Repetition of pace runs can be done as per level of athlete. **[2]** *((Any relevant definition and explain 2 methods))*
 
-## Types of and methods to develop flexibility and coordinative ability (6)
-
-**Compartment 2025 · 75/S · Q18 · 1 mark · MCQ**
-
-In which method is stretching done rhythmically ? (A) Slow stretch · (B) Slow stretch and hold · (C) Ballistic method · (D) PNF  
-
-- (C) Ballistic method **[1]**
+## Types of and methods to develop flexibility and coordinative ability (5)
 
 **Board 2023 · 75 · Q6 · 1 mark · MCQ**
 

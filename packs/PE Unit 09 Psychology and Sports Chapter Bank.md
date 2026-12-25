@@ -1,32 +1,14 @@
 # Physical Education (048) · Unit IX · Psychology and Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 16 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 19 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Personality: definition and types (Jung's classification and the Big Five theory) (9)
+## Personality: definition and types (Jung's classification and the Big Five theory) (6)
 
 **Compartment 2025 · 75/S · Q15 · 1 mark · MCQ**
 
 Which one of the following is not a trait of Big Five Theory ? (A) Openness to new ideas · (B) Neuroticism · (C) Extraversion · (D) Submissiveness  
 
 - (D) Submissiveness **[1]**
-
-**Compartment 2025 · 75/S · Q16 · 1 mark · MCQ**
-
-A person who is bold and outgoing is a/an __________. (A) Introvert · (B) Ambivert · (C) Extrovert · (D) Somatotype  
-
-- (C) Extrovert **[1]**
-
-**Board 2024 · 75 · Q9 · 1 mark · MCQ**
-
-Identify the characteristic of introvert personality. (A) Meet unknown people easily · (B) Self - centered · (C) Highly socialized · (D) Expressive nature  
-
-- (B) Self - centered **[1]**
-
-**Compartment 2024 · 75/S · Q3 · 1 mark · MCQ**
-
-____ is characterized by high sociability, if a person is outgoing and has a tendency to seek stimulation in the company of others. (A) Conscientiousness · (B) Agreeableness · (C) Extraversion · (D) Neuroticism  
-
-- (C) Extraversion **[1]**
 
 **Board 2023 · 75 · Q2 · 1 mark · MCQ**
 
@@ -40,12 +22,12 @@ Given below are the two statements labelled Assertion (A) and Reason (R). Assert
 
 - (B) (A) is true, but (R) is false **[1]**
 
-**Compartment 2023 · 75 · Q24 · 2 marks · define, name**
+**Compartment 2025 · 75/S · Q23 · 2 marks · compare**
 
-According to 'Big Five Theory', write any two traits of personality.  
+Differentiate between extroverts and introverts.  
 
-- Traits of personality (Big five theory): 1. Openness-Imaginative, Insightful, creative, Intellectual, Curious, open to learn new things, Independent. **[1]**
-- 2.Conscientiousness-Competence, Self discipline, Goal driven, Thoughtfulness, Hardworking, Organized, Responsible, Laborious **[1]** *(Any 2 of the 5 traits. Also paid: 3.Extraversion- Energetic, Talkative, Erective, Interactive, Affectionate, Social; 4.Agreeableness-Friendly, co-operative, Compatible, Kind, Gentle, Generous, Sympathetic, Trustworthy, Helpful; 5.Neuroticism-Insecure, Nervous, Anxious, Unpleasant Emotions, Impulsive, Hostile; (Any 2 traits))*
+- Extroverts | Introverts: 1. Social, outgoing, confident, lively and make friends easily. | 1. Reserved, too self-conscious, more interested in own thoughts and ideas. **[1]**
+- 2. They are generous, supportive and courageous. | 2. They are self-centred unable to adjust easily in society. **[1]** *(Any 2 of the 4 differences. Also paid: 3. They are action oriented. | 3. They think before acting.; 4. Group leaders, politicians, heads, actors are extroverts generally. | 4. Poets, artists, philosophers, writers etc. are usually introverts; (Any 02 differences))*
 
 **Board 2022 (Term 2) · 75 · Q15 · 4 marks · define, name**
 
@@ -99,12 +81,6 @@ What do you understand by Aggression in sports ? Explain any 2 types of Aggressi
 
 ## Psychological attributes in sports: self-esteem, mental imagery, self-talk, goal setting (3)
 
-**Compartment 2024 · 75/S · Q15 · 1 mark · assertion-reason**
-
-Given below are two statements labelled Assertion (A) and Reason (R) : Assertion (A) : Self-esteem is centred around a belief in the self and respect for the self. Reason (R) : Mental imagery is a psychological skill, that can be created in the mind in the absence of any external stimuli. In the context of the above two statements which one of the following is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). · (B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.  
-
-- (B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). **[1]**
-
 **Board 2023 · 75 · Q20 · 2 marks · define, name**
 
 What do you understand by "Goal Setting" ?  
@@ -119,6 +95,19 @@ What is self-esteem? How participation in physical activities enhances self-este
 - Self-esteem: Feeling of self-worth **[1]**
 - *How participation in physical activities enhances self-esteem among children?*
 - Enhancement: Success in sports; Social interaction; Confidence building; Peer recognition **[2]**
+
+**Compartment 2023 · 75 · Q33 · 4 marks · case**
+
+Psychological attributes have an important role in an athlete's life and can influence the athlete's performance, behaviour and psychological well-being. A wise coach can use these techniques and may enhance the performance of the athlete. [photograph] (i) An image can be created in the mind in the absence of any external stimuli, and this is known as ____.  
+(ii) ____ is an effective technique to control thoughts and to influence feelings.  
+(iii) ____ is necessary to achieve the target within a specified time.  
+(iv) ____ is centred around a belief in the self, respect for self and confidence for self.  
+*Passage or picture in short (read it in the paper): A passage says psychological attributes influence an athlete's performance, behaviour and well-being and a wise coach can use them, with a photograph of two athletes.*
+
+- (i) An image can be created in the mind in the absence of any external stimuli, and this is known as mental imagery **[1]**
+- (ii) Self talk is an effective technique to control thoughts and to influence feelings. **[1]**
+- (iii) Goal setting is necessary to achieve the target within a specified time. **[1]**
+- (iv) Self esteem is centered around a belief in the self, respect for self and confidence for self. **[1]**
 
 ## Motivation: its types and techniques (4)
 

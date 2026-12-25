@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): apply to a case 14, MCQ 13, define, name 8, explain 6, assertion-reason 2, compare 1.
 - **New sample paper 2026-27:** Q13 (1 mark), Q29 (3 marks), Q37 (5 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 22 of the 34 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 24 of the 34 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Newton's laws of motion and their application in sports
@@ -71,7 +71,7 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Sample paper 2026-27 · Q29 [3]: Advantages of Friction e.g. Gymnastics- To increase the frictional force between rod and hands. **[1]** · Weightlifting- The lifter needs more friction between their feet and the floor to prevent slipping while lifting heavy weights. **[1]** · Badminton- Badminton racket had a knot of clothing that increases the frictional force of the player's hand due to which the racket does not slip **[1]**
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q7: Match the following : Column I: I. Sliding friction; II. Fluid friction; III. Rolling friction; IV. Static friction | Column II: 1. Cycling; 2. Ice skating; 3. Try to push heavy object; 4. Swimming (A) I-2, II-1, III-3, IV-4 · (B) I-2, II-1, III-4, IV-3 · (C) I-2, II-4, III-1, IV-3 · (D) I-4, II-2, III-3, IV-1
+    - **MCQ, 1 mark** · Compartment 2023 · 75 · Q17: Friction can be increased by using ____. (A) Lubricant · (B) Polishing · (C) Magnesium Powder · (D) Ball Bearing
     - **define, name, 3 marks** · Sample paper 2026-27 · Q29: List down any three advantages of friction.
     - **define, name, 5 marks** · Board 2023 · 75 · Q37: What is Friction ? Write the advantages and disadvantages of friction by giving suitable examples from sports.
 5. **Traps:** Doubtful key. The scheme prints “C. Reaction”, but resistance to motion at the contact of two surfaces is friction, option (B). (Sample paper 2026-27 · Q13). The schemes split a written answer point by point (1 + 2 + 2; 1 + 1 + 1), so a point left out is a mark or half a mark gone.
@@ -83,20 +83,18 @@
 7. **2027 watch: HIGH** · 2.1 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): Board 2023 · 75 · Q37 “What is Friction ? Write the advantages and disadvantages of friction by giving suitable e” and Sample paper 2026-27 · Q29 “List down any three advantages of friction.”.
-10. **Every free question on it:** in the Bank (5).
+10. **Every free question on it:** in the Bank (4).
 
 ## 4 · Projectile in sports
 
 1. **Weight:** 7 questions, 22 marks, in 4 of 5 mined years (2023, 2024, 2025, 2026), 7 of 10 board papers; sizes: 3 marks × 3, 5 marks × 2, 2 marks × 1, MCQ × 1; also in the sample paper.
-2. **The board's words:** "What do you understand by", "Explain the factors affecting", "Elucidate", "Define", "Describe", "What is", "Discuss the factors affecting".
+2. **The board's words:** "What do you understand by", "Explain the factors affecting", "Define", "Describe", "What is", "Discuss the factors affecting".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Compartment 2023 · 75 · Q35 [5]: *Define Projectile.* · Projectile -Any object that can be thrown, hurled, fired, pitched, tossed and flung in the air. It is a body which is thrown with some initial velocity and then allowed to be acted upon by the forces of gravity and possible drag. … · *Describe any four factors that affect projectile trajectory.* · Factors that affect projectile trajectory: 1.Angle of projection- When it is 45 deg,maximum horizontal distance is achieved; 2. Initial velocity - The horizontal range depends on initial velocity.Greater the initial velocity …
-    - Compartment 2024 · 75/S · Q27 [3]: Factors that affect projectile trajectory: 1.Angle of projection- When it is 45degree, maximum horizontal distance is achieved **[1]** · 2. Initial velocity - The horizontal range depends on initial velocity. Greater the initial velocity applied on the projectile during release, greater horizontal distance is achieved. **[1]** · 3. Gravity -It is the force of attraction exerted by the earth. The greater the weight of an object, the greater is the influence of gravity upon it. Gravitational pull stops the upward movement of an object resulting into …
     - Sample paper 2026-27 · Q37 [5]: *What is a Projectile?* · A projectile is an object which is thrown or projected into the air and, after leaving the hand or an implement, moves under the influence of gravity alone. Once released, no further force acts on it except gravity. **[2]** · *Discuss the factors affecting projectile's trajectory.* · Factors - Explain any three: Angle of projection; Velocity; Height of release **[3]** *(Any 3 of the 5 points. Also paid: Gravity; Air resistance)*
 4. **Twists**, one real example each, smallest first:
-    - **explain, 3 marks** · Compartment 2024 · 75/S · Q27: Elucidate any three factors, affecting projectile trajectory.
     - **define, name, 5 marks** · Board 2024 · 75 · Q36: What do you understand by projectile trajectory ? Explain the factors affecting projectile trajectory in sports.
-5. **Traps:** The schemes split a written answer point by point (1 + 4; 1 + 1 + 1; 2 + 3), so a point left out is a mark or half a mark gone.
+5. **Traps:** The schemes split a written answer point by point (1 + 4; 2 + 3), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2024 · 75 · Q36 [5]: What do you understand by projectile trajectory ? Explain the factors affecting projectile trajectory in sports.
     - *What do you understand by projectile trajectory ?*
     - A projectile is a force that acts under the influence of gravity and air resistance. When any object is projected in the air, these force result into a curved or parabolic path, known as projectile trajectory. **[1]**
@@ -104,8 +102,8 @@
     - Factors that affect projectile trajectory: 1.Angle of projection- When it is 45 degree, maximum horizontal distance is achieved 2. Initial velocity - The horizontal range depends on initial velocity. Greater the initial velocity applied on the projectile during release, greater horizontal distance is achieved. 3. Gravity -It is the force of attraction exerted by the earth. The greater the weight of an object, the greater is the influence of gravity upon it. Gravitational pull stops the upward movement of an object resulting into decreased height of projectile. 4. Air resistance -Surface area, speed, surface of object and mass of object all have an impact on air resistance. 5. Spin- It changes the path of projectile. The amount and direction of spin directly affects the distance that projectile travels because the air pressure acts on the ball. **[4]** *((Or any other relevant point))*
 7. **2027 watch: HIGH** · 2.2 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
-9. **Twins** (nearly the same question in two years): Board 2024 · 75 · Q36 “What do you understand by projectile trajectory ? Explain the factors affecting projectile” and Sample paper 2026-27 · Q37 “What is a Projectile? Discuss the factors affecting projectile's trajectory.” · Compartment 2024 · 75/S · Q27 “Elucidate any three factors, affecting projectile trajectory.” and Sample paper 2026-27 · Q37 “What is a Projectile? Discuss the factors affecting projectile's trajectory.” · Compartment 2023 · 75 · Q35 “Define Projectile. Describe any four factors that affect projectile trajectory.” and Board 2024 · 75 · Q36 “What do you understand by projectile trajectory ? Explain the factors affecting projectile”.
-10. **Every free question on it:** in the Bank (4).
+9. **Twins** (nearly the same question in two years): Board 2024 · 75 · Q36 “What do you understand by projectile trajectory ? Explain the factors affecting projectile” and Sample paper 2026-27 · Q37 “What is a Projectile? Discuss the factors affecting projectile's trajectory.” · Compartment 2023 · 75 · Q35 “Define Projectile. Describe any four factors that affect projectile trajectory.” and Board 2024 · 75 · Q36 “What do you understand by projectile trajectory ? Explain the factors affecting projectile” · Compartment 2023 · 75 · Q35 “Define Projectile. Describe any four factors that affect projectile trajectory.” and Sample paper 2026-27 · Q37 “What is a Projectile? Discuss the factors affecting projectile's trajectory.”.
+10. **Every free question on it:** in the Bank (3).
 
 ## 5 · Types of levers and their application in sports
 

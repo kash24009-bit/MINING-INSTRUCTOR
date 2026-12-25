@@ -1,6 +1,6 @@
 # Physical Education (048) · Unit VIII · Biomechanics and Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 22 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 24 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
 ## Newton's laws of motion and their application in sports (1)
 
@@ -38,13 +38,7 @@ Define Equilibrium. Explain Static and Dynamic Equilibrium by giving suitable ex
 - Two types of equilibrium are: 1.Static equilibrium: A state when a body is at rest or completely motion less. Example: 1. Performing handstand in gymnastics 2. Stance maintained by the batsman in crickets. 3. On the starting block by the sprinter. 4. Wide stance maintained by the wrestler. 5. A shooter maintains a steady stance and grip while aiming at a target. **[2]**
 - 2. Dynamic equilibrium: A state when the body or an object is moving with a constant velocity with no change in speed or direction is known as dynamic equilibrium. Example: 1. Cyclist balance while riding 2. Surfer balancing on a moving surfboard 3. A basket ball player maintaining balance while dribbling and shooting 4. A figure skater maintaining balance during footwork sequences. 5. A diver maintaining balance during the take off **[2]**
 
-## Friction and sports (5)
-
-**Compartment 2024 · 75/S · Q7 · 1 mark · MCQ**
-
-Match the following : Column I: I. Sliding friction; II. Fluid friction; III. Rolling friction; IV. Static friction | Column II: 1. Cycling; 2. Ice skating; 3. Try to push heavy object; 4. Swimming (A) I-2, II-1, III-3, IV-4 · (B) I-2, II-1, III-4, IV-3 · (C) I-2, II-4, III-1, IV-3 · (D) I-4, II-2, III-3, IV-1  
-
-- (C) I-2, II-4, III-1, IV-3 **[1]**
+## Friction and sports (4)
 
 **Compartment 2023 · 75 · Q17 · 1 mark · MCQ**
 
@@ -76,15 +70,7 @@ What is Friction ? Write the advantages and disadvantages of friction by giving 
 - Advantages: 1. Running and walking are the result of friction between ground and the shoes. For e.g.: An athlete uses spikes and a footballer uses studs. 2. The grip in badminton and tennis play a major role in performing a perfect shot. That is why a good grip is used for better friction. **[2]** *(Any 2 of the 4 advantages. Also paid: 3. The friction between the tyres and the surface prevents cyclist from slipping and skidding. Also, a cyclist uses a pointed helmet to reduce friction.; 4. Gymnasts and javelin thrower used Magnesium powder to increase friction.)*
 - Disadvantages: 1. If the air pressure in the cycle tyres is not appropriate, then due to excessive friction, more energy is used. 2. Flight of an object also depends on friction because air resistance slows down the speed of the projectile. **[2]** *(Any 2 of the 4 disadvantages. Also paid: 3. During pole-vault, an athlete may lose grip on the pole if less friction is there between palm and pole and may get injured.; 4. Friction can cause injuries because a player slides across the ground during play.; (Any two advantages and disadvantages or relevant answer))*
 
-## Projectile in sports (4)
-
-**Compartment 2024 · 75/S · Q27 · 3 marks · explain**
-
-Elucidate any three factors, affecting projectile trajectory.  
-
-- Factors that affect projectile trajectory: 1.Angle of projection- When it is 45degree, maximum horizontal distance is achieved **[1]**
-- 2. Initial velocity - The horizontal range depends on initial velocity. Greater the initial velocity applied on the projectile during release, greater horizontal distance is achieved. **[1]**
-- 3. Gravity -It is the force of attraction exerted by the earth. The greater the weight of an object, the greater is the influence of gravity upon it. Gravitational pull stops the upward movement of an object resulting into decreased height of projectile. **[1]** *(Any 3 of the 5 factors. Also paid: 4. Air resistance -Surface area, speed, surface of object and mass of object all have an impact on air resistance.; 5. Spin- It changes the path of projectile. The amount and direction of spin directly affects the distance that projectile travels because the air pressure acts on it.; (any 3 relevant factors))*
+## Projectile in sports (3)
 
 **Board 2024 · 75 · Q36 · 5 marks · define, name**
 

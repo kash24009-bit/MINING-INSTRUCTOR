@@ -1,8 +1,8 @@
 # Physical Education (048) · Unit VI · Test and Measurement in Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 18 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 20 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Fitness test: SAI Khelo India fitness test in school (age 5-8 / classes 1-3 and age 9-18 / classes 4-12 test items, BMI included) (6)
+## Fitness test: SAI Khelo India fitness test in school (age 5-8 / classes 1-3 and age 9-18 / classes 4-12 test items, BMI included) (4)
 
 **Board 2024 · 75 · Q16 · 1 mark · MCQ**
 
@@ -15,18 +15,6 @@ In partial curl up test the difference between two parallel lines is ____. (A) 8
 Match the following : List - I: I. Plate Tapping Test; II. Push-up; III. Partial Curl up; IV. Modified push up | List - II: 1. Upper body strength endurance of boys; 2. Speed and coordination of limb movement; 3. Upper body strength endurance of girls; 4. Abdominal strength. Choose the correct option from the following : (A) I-2, II-1, III-4, IV-3 · (B) I-2, II-3, III-1, IV-4 · (C) I-1, II-3, III-2, IV-4 · (D) I-2, II-3, III-4, IV-1  
 
 - (A) I-2, II-1, III-4, IV-3 **[1]**
-
-**Compartment 2023 · 75 · Q6 · 1 mark · MCQ**
-
-Partial curl-up test is used to measure ____. (A) Speed · (B) Strength · (C) Reaction time · (D) Flexibility  
-
-- (B) Strength **[1]**
-
-**Compartment 2023 · 75 · Q16 · 1 mark · MCQ**
-
-The purpose of Plate Tapping Test is : (A) To know the strength of hands · (B) To know the cardiovascular efficiency · (C) To know hand-eye quickness and co-ordination · (D) To know the flexibility  
-
-- (C) To know hand-eye quickness and co-ordination **[1]**
 
 **Compartment 2025 · 75/S · Q27 · 3 marks · test: purpose, procedure**
 
@@ -103,11 +91,14 @@ What is the purpose of Riklli sic and Jones fitness test ? Explain the procedure
 
 ## Johnson-Metheny test of motor educability (2)
 
-**Compartment 2024 · 75/S · Q18 · 1 mark · MCQ**
+**Board 2024 · 75 · Q20 · 2 marks · test: purpose, procedure**
 
-Johnson-Metheny Test Battery does not consist of ____ motor stunt. (A) Front Roll · (B) Side Roll · (C) Back Roll · (D) Jumping Full Turns  
+Enlist four test items of Johnson – Metheny Test of Motor Educability.  
 
-- (B) Side Roll **[1]**
+- I. Front Roll **[½]**
+- II. Back Roll **[½]**
+- III. Jumping Half-Turns **[½]**
+- IV. Jumping Full-Turns **[½]**
 
 **Sample paper 2026-27 · Q35 · 5 marks · test: purpose, procedure**
 

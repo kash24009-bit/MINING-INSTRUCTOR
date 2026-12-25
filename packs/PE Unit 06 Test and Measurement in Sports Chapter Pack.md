@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): test: purpose, procedure 24, MCQ 14, calculate 3, define, name 2, assertion-reason 1.
 - **New sample paper 2026-27:** Q10 (1 mark), Q35 (5 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 18 of the 33 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 20 of the 33 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Fitness test: SAI Khelo India fitness test in school (age 5-8 / classes 1-3 and age 9-18 / classes 4-12 test items, BMI included)
@@ -41,7 +41,7 @@
 7. **2027 watch: HIGH** · 2.5 marks expected, chance 90% (main papers: 4 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (6).
+10. **Every free question on it:** in the Bank (4).
 
 ## 2 · Measurement of cardio-vascular fitness: Harvard step test
 
@@ -101,13 +101,13 @@
 ## 5 · Johnson-Metheny test of motor educability
 
 1. **Weight:** 2 questions, 3 marks, in 1 of 5 mined years (2024), 2 of 10 board papers; sizes: 2 marks × 1, MCQ × 1; also in the sample paper.
-2. **The board's words:** "Explain the procedure of" (2), "Make a list of all the test items in".
+2. **The board's words:** "Explain the procedure of" (2), "Enlist", "Make a list of all the test items in".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - see the model question.
+    - Sample paper 2026-27 · Q35 [5]: *Make a list of all the test items in Jhonson - Metheny Test of Motor Educability.* · Forward Roll; Backward Roll; Jumping Half Turn; Jumping Full Turn **[1]** · *Explain the procedure of jumping Half turns Johnson-Metheny educability test battery.* · (a) Jumping Half Turn: In Jumping Half Turn, the subject jumps vertically upward from both feet. While in the air, the performer turns the body 180 degrees (half rotation). The performer lands on both feet, maintaining balance … · *Explain the procedure of jumping full turns Johnson-Metheny educability test battery.* · (b) Jumping Full Turn: In Jumping Full Turn, the subject jumps upward from a standing position. During the jump, the performer rotates the body 360 degrees (full turn) in the air. The performer lands safely on both feet without …
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q18: Johnson-Metheny Test Battery does not consist of ____ motor stunt. (A) Front Roll · (B) Side Roll · (C) Back Roll · (D) Jumping Full Turns
+    - **test: purpose, procedure, 2 marks** · Board 2024 · 75 · Q20: Enlist four test items of Johnson – Metheny Test of Motor Educability.
     - **test: purpose, procedure, 5 marks** · Sample paper 2026-27 · Q35: Make a list of all the test items in Jhonson - Metheny Test of Motor Educability. Explain the procedure of jumping Half turns and jumping full turns Johnson-Metheny educability test battery.
-5. **Traps:** The schemes split a written answer point by point (1 + 2 + 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** The schemes split a written answer point by point (½ + ½ + ½ + ½; 1 + 2 + 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Sample paper 2026-27 · Q35 [5]: Make a list of all the test items in Jhonson - Metheny Test of Motor Educability. Explain the procedure of jumping Half turns and jumping full turns Johnson-Metheny educability test battery.
     - *Make a list of all the test items in Jhonson - Metheny Test of Motor Educability.*
     - Forward Roll; Backward Roll; Jumping Half Turn; Jumping Full Turn **[1]**
@@ -117,7 +117,7 @@
     - (b) Jumping Full Turn: In Jumping Full Turn, the subject jumps upward from a standing position. During the jump, the performer rotates the body 360 degrees (full turn) in the air. The performer lands safely on both feet without losing balance. Proper coordination of arms, legs, and trunk is required. Purpose / importance: Measures advanced coordination, agility, and motor educability; Reflects the learner's capacity to acquire complex motor skills **[2]**
 7. **2027 watch: LOW** · 0.8 marks expected, chance 28% (main papers: 1 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
-9. **Twins** (nearly the same question in two years): none among the free questions.
+9. **Twins** (nearly the same question in two years): Board 2024 · 75 · Q20 “Enlist four test items of Johnson – Metheny Test of Motor Educability.” and Sample paper 2026-27 · Q35 “Make a list of all the test items in Jhonson - Metheny Test of Motor Educability. Explain ”.
 10. **Every free question on it:** in the Bank (2).
 
 ## For the whole unit
@@ -125,7 +125,7 @@
 **Lock list** (definitions the schemes print; learn them in these words):
 - no definition stands in a free scheme; take them from the textbook.
 
-**MCQ and assertion-reason:** 14 MCQs and 1 assertion-reason question in the board papers of 2023 to 2026. 2 of the 9 free ones turn the question round (NOT, except): underline that word first.
+**MCQ and assertion-reason:** 14 MCQs and 1 assertion-reason question in the board papers of 2023 to 2026. 1 of the 6 free ones turns the question round (NOT, except): underline that word first.
 Answers of the free assertion-reason questions: both true and the reason explains it 1. Check each statement alone, then ask "because?". The order of the four options changes from paper to paper, so read them every time.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

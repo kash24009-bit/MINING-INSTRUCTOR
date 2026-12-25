@@ -1,12 +1,16 @@
 # Physical Education (048) · Unit V · Sports and Nutrition · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 16 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 19 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Concept of balanced diet and nutrition (0)
+## Concept of balanced diet and nutrition (1)
 
-No free question.
+**Compartment 2025 · 75/S · Q7 · 1 mark · assertion-reason**
 
-## Macro and micro nutrients: food sources and functions (8)
+Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Balanced diet is the diet which contains all the essential nutrients in adequate quantity and proportion. Reason (R) : Requirement of food depends upon age, type of work, etc. In the context of the above two statements, which one of the following is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). · (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.  
+
+- (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). **[1]**
+
+## Macro and micro nutrients: food sources and functions (5)
 
 **Compartment 2024 · 75/S · Q5 · 1 mark · MCQ**
 
@@ -14,29 +18,11 @@ Which of the following is a macro mineral ? (A) Iodine · (B) Copper · (C) Iron
 
 - (D) Sodium **[1]**
 
-**Compartment 2024 · 75/S · Q17 · 1 mark · MCQ**
-
-Fat soluble vitamins include the following vitamins except ____. (A) Vitamin-B · (B) Vitamin-D · (C) Vitamin-A · (D) Vitamin-E  
-
-- (A) Vitamin-B **[1]**
-
-**Board 2023 · 75 · Q11 · 1 mark · MCQ**
-
-Which of the following are water soluble vitamins ? (A) Vitamin D & K · (B) Vitamin B & C · (C) Vitamin A & E · (D) Vitamin A & C  
-
-- (B) Vitamin B & C **[1]**
-
 **Sample paper 2026-27 · Q8 · 1 mark · MCQ**
 
 Deficiency of which of the following nutrients leads osteoporosis? (A) Iron · (B) Iodine · (C) Calcium · (D) Sulphur  
 
 - (C) Calcium **[1]**
-
-**Sample paper 2026-27 · Q9 · 1 mark · MCQ**
-
-From the following find water soluble vitamins. (A) A, D · (B) E, K · (C) C, A · (D) B, C  
-
-- (D) B, C **[1]**
 
 **Compartment 2023 · 75 · Q22 · 2 marks · define, name**
 
@@ -66,20 +52,13 @@ Vitamins are divided into two different categories. Enlist them and explain any 
 - Vitamin | Function | Deficiency: Vitamin A | Helpful in formation of bones and teeth, promote normal vision | Night blindness, Keratomalacia, Xerophthalmia **[2]**
 - Vitamin D | Helps in absorption of calcium and phosphorus | Rickets, Osteomalacia, Osteoporosis, Tetnay, Dental Cavities. **[2]** *(Any 2 of the 13 vitamins. Also paid: Vitamin E | Keep skin healthy, maintain normal functioning of reproductive organs. | Alzheimer's Paralysis, Slow Growth; Vitamin K | Prevention of hemorrhage and excessive bleeding in wounds | Anemia, Blood Does Not Clot; Vitamin B1 (Thiamin) | Helps in metabolizing carbohydrate, maintain health of liver, kidney etc. | Beri-Beri; Vitamin B2 (Riboflavin) | Helps in preserving and maintaining the characteristics of youth, tightness and smoothness of skin. | Cheilosis; Vitamin B3 (Niacin) | Helps on the growth of the body | Pellagra, Grey Hair; Vitamin B5 (Pantothenic acid) | Helps in maintaining the body weight | Burning Feet; Vitamin B6 (Pyridoxine | Formation of haemoglobin and keeps the skin healthy | Dermatitis, Glossitis; Vitamin B7 (Biotin) | Helps in converting certain nutrients into energy. It also plays an important role in the health of your hair, skin, and nails. | Hair Loss; Vitamin B9 (Folic acid) | Essential for reproduction, growth and development of body | Loss of Leucocytes (WBC); Vitamin B12 (Cobalamin) | Plays an essential role in the production of Red blood cells and DNA, as well as the proper functioning of nervous system. | Anemia; Vitamin C | Helps in healing the wounds, increase metabolic rate, helpful in absorbing calcium.......... | Scurvy; (One function and one deficiency disease of any 2 vitamins from the list provided/ or any relevant function or disease))*
 
-## Nutritive and non-nutritive components of diet (4)
+## Nutritive and non-nutritive components of diet (3)
 
 **Board 2023 · 75 · Q10 · 1 mark · MCQ**
 
 Role of water in human body is to ____ (A) regulate body temperature · (B) give energy · (C) repair cell · (D) protect from disease  
 
 - (A) regulate body temperature **[1]**
-
-**Compartment 2025 · 75/S · Q21 · 2 marks · explain**
-
-'Roughage is an essential component for our body.' Explain this statement by enumerating the functions of roughage.  
-
-- 1. Roughage improves digestion **[1]**
-- 2. Promotes gut health **[1]** *(Any 2 of the 9 functions. Also paid: 3. Reduces risk factor of heart disease; 4. Manages weight and blood sugar; 5. Reduces bowel irritation; 6. Helps in keeping the digestive system clean.; 7. Prevents constipation and helps release faecal matter.; 8. Satisfies appetite; 9. Softens stool; (Any 2 functions))*
 
 **Compartment 2024 · 75/S · Q23 · 2 marks · define, name**
 

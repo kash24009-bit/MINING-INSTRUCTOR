@@ -21,7 +21,7 @@
 - **Most-asked types** (question parts): asana: procedure, benefits 25, MCQ 16, define, name 3, explain 1.
 - **New sample paper 2026-27:** Q5 (1 mark), Q6 (1 mark), Q34 (5 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 18 of the 39 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 21 of the 39 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Obesity: procedure, benefits and contraindications of its asanas and pranayama
@@ -31,7 +31,7 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Board 2022 (Term 2, compartment) · 75 · Q15 [4]: *What is obesity ? Describe the process and benefits of Vajrasana.* · Obesity is a condition in which excess body fat accumulates to such an extent that health may be affected. It is commonly defined as Body Mass Index (BMI) of 30 kg/m² or higher. **[1]** *((Or) Obesity, in absolute terms, is an … · Vajarasana: Procedure: 1. Kneel on the ground on floor with your knees, ankles and toes touching the ground. 2. Toes should be stretched backwards. 3. Place palms of both the hands on your knees. 4. Upper body must be straight. … · Benefits: 1. Vajrasana increases flexibility in the ankles. 2. Folding of knees and thighs stretches the quadriceps muscles and improves blood circulation. 3. Elevating the spine from the floor, alters the flow of blood in the …
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Board 2024 · 75 · Q1: Which of the following pranayama is helpful to reduce obesity ? (A) Kapalbhati Pranayama · (B) Anulom Vilom Pranayama · (C) Suryabhedan Pranayama · (D) Sitili Pranayama
+    - **MCQ, 1 mark** · Compartment 2023 · 75 · Q3: Which of the following asana is not used to cure obesity ? (A) Pavanmuktasana · (B) Halasana · (C) Shavasana · (D) Paschimottanasana
     - **define, name, 4 marks** · Board 2022 (Term 2) · 75 · Q18: What is Obesity ? Draw stick diagrams of any two asanas recommended to control obesity and explain their procedure.
 5. **Traps:** The schemes split a written answer point by point (1 + 1½ + 1½), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2022 (Term 2) · 75 · Q18 [4]: What is Obesity ? Draw stick diagrams of any two asanas recommended to control obesity and explain their procedure.
@@ -42,7 +42,7 @@
 7. **2027 watch: MEDIUM** · 1.1 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (5).
+10. **Every free question on it:** in the Bank (3).
 
 ## 2 · Diabetes: procedure, benefits and contraindications of its asanas and kriya
 
@@ -70,12 +70,12 @@
 ## 3 · Asthma: procedure, benefits and contraindications of its asanas and pranayama
 
 1. **Weight:** 4 questions, 6 marks, in 3 of 5 mined years (2023, 2024, 2026), 4 of 10 board papers; sizes: MCQ × 2, 2 marks × 2.
-2. **The board's words:** "Enlist".
+2. **The board's words:** "Enlist", "Explain the procedure of".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - see the model question.
+    - Compartment 2024 · 75/S · Q21 [2]: Procedure of Dhanurasana: 1. Take prone position, legs together, and hands straight by the side of the thighs, chin resting on the ground. 2. Fold the legs at the knee and bring them to the thighs. Knees must remain together. 3. …
 4. **Twists**, one real example each, smallest first:
     - **asana: procedure, benefits, 2 marks** · Board 2024 · 75 · Q22: Enlist four asanas those help to control asthma.
-5. **Traps:** The schemes split a written answer point by point (½ + ½ + ½ + ½), so a point left out is a mark or half a mark gone.
+5. **Traps:** The schemes split a written answer point by point (½ + ½ + ½ + ½; 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2024 · 75 · Q22 [2]: Enlist four asanas those help to control asthma.
     - Tadasana **[½]**
     - Urdhwahastottansana **[½]**
@@ -84,7 +84,7 @@
 7. **2027 watch: LOW** · 0.7 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (1).
+10. **Every free question on it:** in the Bank (2).
 
 ## 4 · Hypertension: procedure, benefits and contraindications of its asanas and pranayama
 
@@ -131,7 +131,7 @@
     - Board 2022 (Term 2) · 75 · Q1 [2]: Asanas strengthen the Immune System; Improve blood circulation; Efficient working of Respiratory System; Improves Digestive System **[2]** *(Any 4 of the 9 points. Also paid: Efficiency of the Nervous System increases.; Excretory …
     - Board 2022 (Term 2, compartment) · 75 · Q1 [2]: Beneficial in curing Diabetes. **[½]** · Tones the legs, arms and shoulder muscles, strengthens thigh muscles, back and abdominal muscles **[½]** · Improves the blood circulation. **[½]** · Improves digestion. **[½]** *(Any 4 of the 8 points. Also paid: Helps in releasing the unwanted gas/wind accumulated at various parts around the abdomen thus relieving constipation and flatulence.; Joint pains are cured by doing …
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q4: Identify the asana : [figure] (A) Vakrasana · (B) Gomukhasana · (C) Shalabhasana · (D) Urdhva Hastottanasana *(figure in the paper: Greyscale line drawing of a man seated on the floor in dark shorts: one leg stretched out straight to the …)*
+    - **MCQ, 1 mark** · Board 2023 · 75 · Q1: Identify the Asana : (A) Bhujangasana · (B) Halasana · (C) Vajrasana · (D) Dhanurasana *(figure in the paper: Line drawing in a box: a person lying prone (face down), hips and legs on the floor, legs stretched straight …)*
     - **explain, 2 marks** · Board 2022 (Term 2) · 75 · Q1: "Asanas can be used as a preventive measures." Comment.
     - **asana: procedure, benefits, 2 marks** · Board 2022 (Term 2, compartment) · 75 · Q1: Enlist any four benefits of Pavanmuktasana.
     - **asana: procedure, benefits, 3 marks** · Compartment 2023 · 75 · Q30: Describe the procedure and any two benefits of Pavanmuktasana.
@@ -143,7 +143,7 @@
 7. **2027 watch: MEDIUM** · 1.0 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (8).
+10. **Every free question on it:** in the Bank (6).
 
 ## For the whole unit
 
@@ -151,6 +151,6 @@
 - Obesity: Obesity is a condition in which excess body fat accumulates to such an extent that health may be affected. It is commonly defined as a Body Mass Index (BMI) of 30kg/m^2 or higher. *(Board 2022 (Term 2) · 75 · Q18)*
 - Diabetes: Diabetes Mellitus is a chronic metabolic disorder in which the body is unable to regulate blood glucose (sugar) levels due to: insufficient production of insulin, or improper utilization of insulin by body. As a result, the level of glucose in the blood becomes abnormally high (hyperglycaemia). Type 1 Diabetes; Type 2 Diabetes *(Sample paper 2026-27 · Q34)*
 
-**MCQ and assertion-reason:** 16 MCQs and 0 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 9 free ones turns the question round (NOT, except): underline that word first.
+**MCQ and assertion-reason:** 16 MCQs and 0 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 5 free ones turns the question round (NOT, except): underline that word first.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

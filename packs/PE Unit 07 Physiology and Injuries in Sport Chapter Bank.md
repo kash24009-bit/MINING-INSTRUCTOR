@@ -1,8 +1,8 @@
 # Physical Education (048) · Unit VII · Physiology and Injuries in Sport · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 19 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 24 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Physiological factors determining the components of physical fitness (6)
+## Physiological factors determining the components of physical fitness (4)
 
 **Compartment 2025 · 75/S · Q10 · 1 mark · MCQ**
 
@@ -16,25 +16,12 @@ The ability to tolerate higher concentration of ____ can help in improving endur
 
 - (A) Lactic acid **[1]**
 
-**Compartment 2025 · 75/S · Q24 · 2 marks · define, name**
-
-Write any two physiological factors to determine strength.  
-
-- Physiological factors to determine strength: 1.Muscle composition (Slow and Fast Twitch fibres); 2. Size of muscle **[2]** *(Any 2 of the 5 factors. Also paid: 3. Body weight; 4. Intensity of nerve impulse; 5.Muscle coordination; (Any 02 points))*
-
 **Board 2023 · 75 · Q19 · 2 marks · explain**
 
 Briefly explain any two factors determining endurance.  
 
 - Factors determining Endurance: 1.Aerobic capacity a. Oxygen intake b. Oxygen uptake c. Oxygen transport d. Energy reserve **[1]**
 - 2.Anaerobic capacity **[1]** *(Any 2 of the 5 factors. Also paid: 3.Movement Economy; 4.Muscle Composition; 5.Lactic acid tolerance; (Explanation of any two))*
-
-**Compartment 2023 · 75 · Q23 · 2 marks · define, name**
-
-Write any two physiological factors determining speed.  
-
-- 1.Nervous system and its mobility **[1]**
-- 2. Composition of muscle Fibers- larger the Fast twitch fibers more the speed **[1]** *(Any 2 of the 4 factors. Also paid: 3. Flexibility -Better flexibility gives/helps in generating better speed.; 4.Phosphogen stores-Energy store in the muscle determines speed movement.)*
 
 **Board 2022 (Term 2) · 75 · Q8 · 2 marks · explain**
 
@@ -73,19 +60,13 @@ Discuss in detail 2 long term and 2 short term effects of exercise on cardio res
 - Short-term effects of exercise on cardiorespiratory: 1. Increased heart rate 2. Increased blood circulation **[2]** *(Any 2 of the 8 short-term effects. Also paid: 3. Increased blood pressure; 4. Increased stroke volume; 5. Increased cardiac output; 6. Increased breath rate; 7. Increased tidal volume; 8. Oxygen up-take increase)*
 - Long-term effects of exercise on cardiovascular system: 1. Increased size and strength of heart 2. Low level of accumulation of lactic acid **[2]** *(Any 2 of the 14 long-term effects. Also paid: 3. Decrease in resting heart rate; 4. Normal blood pressure.; 5. Increase in stroke volume and cardiac output; 6. Increase strength of intercostal muscles; 7. Diaphragm muscles strengthen; 8. Lungs volume increases; 9. Vital capacity increases; 10. No of RBC & WBC increases; 11. Diffusion of gases increases; 12. Unused Alveoli become active; 13. Delay in Second wind.; 14. Increase in Residual volume; (Explain any 2 points from each category))*
 
-## Sports injuries: classification (soft tissue injuries: abrasion, contusion, laceration, incision, sprain and strain; bone and joint injuries: dislocation, fractures: green stick, comminuted, transverse, oblique and impacted) (8)
+## Sports injuries: classification (soft tissue injuries: abrasion, contusion, laceration, incision, sprain and strain; bone and joint injuries: dislocation, fractures: green stick, comminuted, transverse, oblique and impacted) (7)
 
 **Compartment 2023 · 75 · Q11 · 1 mark · MCQ**
 
 Match List I with List II and select the correct answer from the codes given below : List I: A. Abrasion; B. Fracture; C. Dislocation; D. Strain | List II: (i) Joint; (ii) Bone; (iii) Muscle; (iv) Skin. Choose the correct option : (A) A-(iv), B-(ii), C-(i), D-(iii) · (B) A-(iv), B-(ii), C-(iii), D-(i) · (C) A-(iv), B-(i), C-(iii), D-(ii) · (D) A-(iii), B-(iv), C-(ii), D-(i)  
 
 - (A) A-(iv), B-(ii), C-(i), D-(iii) **[1]**
-
-**Sample paper 2026-27 · Q12 · 1 mark · MCQ**
-
-Overstretching of the ligaments near the joints is known as ________. (A) Contusion · (B) Sprain · (C) Laceration · (D) Fracture  
-
-- (B) Sprain **[1]**
 
 **Board 2023 · 75 · Q22 · 2 marks · explain**
 
@@ -151,7 +132,7 @@ Classify bone injuries. Explain preventive measures to avoid sports injuries.
 - Preventive measures: 5.Knowledge of sports skills **[½]**
 - Preventive measures: 6.Nutrition **[½]** *(Any 6 of the 10 measures. Also paid: 7.Proper sports facility; 8.Avoid overtraining; 9.Obeying the sports rule; 10.Proper cooling down; (any 6 relevant points))*
 
-## First aid: aims and objectives (PRICE) (3)
+## First aid: aims and objectives (PRICE) (2)
 
 **Board 2022 (Term 2) · 75 · Q5 · 2 marks · explain**
 
@@ -159,12 +140,6 @@ Describe any 2 objectives of first aid.
 
 - 1 Preserves Life **[1]**
 - 2 Promotes recovery **[1]** *(Any 2 of the 6 points. Also paid: 3 Protects from unconsciousness; 4 Prevents the escalation of the illness or Injury; 5 Pain relief; 6 To make the victim comfortable till he is transported to a medical facility as per necessity.; (explain any 2 points))*
-
-**Sample paper 2026-27 · Q22 · 2 marks · define, name**
-
-What is PRICE?  
-
-- What is PRICE? P - Protection; R - Rest; I - Ice; C - Compression; E - Elevation **[2]**
 
 **Sample paper 2026-27 · Q33 · 4 marks · case**
 
@@ -180,7 +155,7 @@ In relation to the pictures, answer the following questions: [pictures] (a) Whil
 - (d) 4. Preventive Measures: Proper warm-up and stretching before play. Wearing appropriate footwear and protective gear. **[1]** *(OR: Possible Effects: Chronic pain, joint instability, ligament tear, or repeated injuries)*
 - *Note: The sample paper's scheme answers a different set of sub-questions for Q33: (a)–(d) below are as printed and do not all match the questions.*
 
-## Physiological changes due to ageing (2)
+## Physiological changes due to ageing (1)
 
 **Sample paper 2026-27 · Q21 · 2 marks · benefits, effects**
 
@@ -188,12 +163,4 @@ What changes come in our senses with advancing age?
 
 - 1. Changes in senses with advancing age: Decline in vision and hearing **[1]**
 - Reduced taste and smell **[1]** *(Any 2 of the 3 points. Also paid: Slower response to stimuli; With advancing age, the efficiency of sensory organs gradually decreases. Vision becomes weaker due to reduced elasticity of the eye lens. Hearing ability declines, making it difficult to hear high-frequency sounds. Sense of taste and smell also reduces, affecting appetite. Reaction time becomes slower, which may affect balance, coordination, and overall physical performance)*
-
-**Board 2024 · 75 · Q30 · 3 marks · explain**
-
-Describe any three physiological changes due to ageing.  
-
-- Physiological changes due to ageing: - 1.Changes in metabolism and body composition **[1]**
-- 2.Changes in respiratory system **[1]**
-- 3.Changes in brain and nervous system **[1]** *(Any 3 of the 13 changes. Also paid: 4. Changes in digestive system; 5. Changes in excretory system; 6. Changes in sensory organs; 7. Changes in endocrine system; 8. Decline in muscle strength; 9. Diminishes memory; 10.Decrease in cardiovascular function; 11.Loss of bone density; 12.Decrease in body mass; 13.Decrease in mobility; (Explain any 3 points out of the above mentioned point, or any other relevant points))*
 

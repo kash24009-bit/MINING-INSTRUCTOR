@@ -1,26 +1,14 @@
 # Physical Education (048) · Unit III · Yoga as Preventive Measure for Lifestyle Disease · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 18 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 21 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Obesity: procedure, benefits and contraindications of its asanas and pranayama (5)
-
-**Board 2024 · 75 · Q1 · 1 mark · MCQ**
-
-Which of the following pranayama is helpful to reduce obesity ? (A) Kapalbhati Pranayama · (B) Anulom Vilom Pranayama · (C) Suryabhedan Pranayama · (D) Sitili Pranayama  
-
-- (C) Suryabhedan Pranayama **[1]**
+## Obesity: procedure, benefits and contraindications of its asanas and pranayama (3)
 
 **Compartment 2023 · 75 · Q3 · 1 mark · MCQ**
 
 Which of the following asana is not used to cure obesity ? (A) Pavanmuktasana · (B) Halasana · (C) Shavasana · (D) Paschimottanasana  
 
 - (C) Shavasana **[1]**
-
-**Compartment 2023 · 75 · Q15 · 1 mark · MCQ**
-
-Suryabhedi Pranayam is performed to control : (A) Obesity · (B) Diabetes · (C) Asthma · (D) Hypertension  
-
-- (A) Obesity **[1]**
 
 **Board 2022 (Term 2) · 75 · Q18 · 4 marks · define, name**
 
@@ -77,7 +65,7 @@ What is Diabetes and its types. Draw stick diagram of Gomukhasana and mention it
 - *and mention its benefits.*
 - Benefits - any four: Controls diabetes; Improves digestion; Improves posture; Strengthens muscles **[2]** *(Any 4 of the 5 points. Also paid: Reduces stress)*
 
-## Asthma: procedure, benefits and contraindications of its asanas and pranayama (1)
+## Asthma: procedure, benefits and contraindications of its asanas and pranayama (2)
 
 **Board 2024 · 75 · Q22 · 2 marks · asana: procedure, benefits**
 
@@ -87,6 +75,12 @@ Enlist four asanas those help to control asthma.
 - Urdhwahastottansana **[½]**
 - Uttan Mandukasana **[½]**
 - Ushtrasana **[½]** *(Any 4 of the 9 asanas. Also paid: Vakrasana; Matsyasana; Gomukhasana; Dhanurasana; Bhujangasana; (any four asanas out of the above mentioned asanas))*
+
+**Compartment 2024 · 75/S · Q21 · 2 marks · asana: procedure, benefits**
+
+Explain the procedure of Dhanurasana as a preventive measure for Asthma.  
+
+- Procedure of Dhanurasana: 1. Take prone position, legs together, and hands straight by the side of the thighs, chin resting on the ground. 2. Fold the legs at the knee and bring them to the thighs. Knees must remain together. 3. Bring hands backward and hold the toes of respective legs with the thumb and forefinger of the respective hands. 4. Raise legs up a bit and simultaneously raise the head and chest. 5. Holding the toes, pull the legs towards the ears. Gaze in front. 6. While returning to the original position loosen your hands, take legs backward, let the thighs touch the ground, leave the toes and ultimately bring the legs and hands to the first position. **[2]**
 
 ## Hypertension: procedure, benefits and contraindications of its asanas and pranayama (1)
 
@@ -116,14 +110,7 @@ Explain the procedure and benefits of any one asana for back pain.
 - Benefits of the same asana: **[1]**
 - *Note: The scheme prints no procedure and no benefits here, only the list of back-pain asanas. Use NCERT for the procedure.*
 
-## Asanas on no single disease (8)
-
-**Compartment 2025 · 75/S · Q4 · 1 mark · MCQ**
-
-Identify the asana : [figure] (A) Vakrasana · (B) Gomukhasana · (C) Shalabhasana · (D) Urdhva Hastottanasana  
-*Figure: Greyscale line drawing of a man seated on the floor in dark shorts: one leg stretched out straight to the left, the other knee bent and raised with its foot on the floor beside the straight leg; trunk turned to the right, head turned to look over the right shoulder; one arm behind the hips with the palm on the floor, the other arm hanging down beside the raised knee with the hand on the floor near its foot. No label printed.*
-
-- (A) Vakrasana **[1]**
+## Asanas on no single disease (6)
 
 **Board 2023 · 75 · Q1 · 1 mark · MCQ**
 
@@ -131,13 +118,6 @@ Identify the Asana : (A) Bhujangasana · (B) Halasana · (C) Vajrasana · (D) Dh
 *Figure: Line drawing in a box: a person lying prone (face down), hips and legs on the floor, legs stretched straight back to the right with the toes pointed; chest and head raised high and arched back, head tilted back with the face upward; both arms straight, hands on the floor at the left in front of the shoulders; a curved double-headed arrow beside the head and upper back; two lines across the waist (garment). No label or name printed.*
 
 - (A) Bhujangasana **[1]**
-
-**Sample paper 2026-27 · Q5 · 1 mark · MCQ**
-
-Identify the yoga asana below. [figure] (A) Vakrasana · (B) Tadasana · (C) Vajrasana · (D) Ardha Matsyendrasna  
-*Figure: Grey halftone picture of a woman seated on a mat: one leg stretched straight along the mat to the viewer's left, the other knee bent and raised; trunk twisted to the viewer's right, one arm passing outside the raised knee with the hand at the stretched leg's ankle, the other arm straight behind with the palm on the mat; head turned to the viewer's right. No label printed.*
-
-- (A) Vakrasana **[1]**
 
 **Sample paper 2026-27 · Q6 · 1 mark · MCQ**
 

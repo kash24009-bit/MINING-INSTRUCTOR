@@ -36,7 +36,7 @@ def typeset(q):
             if nz(c) not in nz(st) and nz(re.sub(r'[()]', '', x['stem'])) != nz(full): st += ' ' + c
     if ' | Column II' in st: h, a, b = re.match(r'(.*?)Column I: (.*?) \| Column II: (.*)', st).groups(); st = h + ''.join(f'<br>Column {n}: ' + x for n, x in (('I', a), ('II', b)))
     o = K.options(r); ho = '<div class="opts">' + ''.join(f'<div><b>({a})</b>{esc(t)}</div>' for a, t in o.items()) + '</div>' if o else ''
-    st = re.sub(r'\s*(Assertion \(A\)|Reason \(R\))', r'<br>\1', esc(st)).replace('&lt;br&gt;', '<br>'); return f'<p>{st}</p>{ho}'
+    st = re.sub(r'\s*((?:Assertion \(A\)|Reason \(R\))\s*:|In (?:the )?context of the above)', r'<br>\1', esc(st)).replace('&lt;br&gt;', '<br>'); return f'<p>{st}</p>{ho}'
 
 def bank():
     title = 'PE 2027 · The most likely questions'; order = [BY[u] for u in PLAN['bank']]; T = K.FC; n = 0; by = collections.defaultdict(list)
@@ -44,7 +44,7 @@ def bank():
     star = {q.uid: len(K.wording(q)) >= 3 for q in order}; stars = sum(star.values()); sq = sum(q.kind == 'SQP' for q in order); none = [t for t in T if not by[t]]; want = sum(min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))) for r in T.values())
     b = [f'<h1>Kashvi · {title}</h1><p class="lead">{len(order)} real questions, topic by topic, the topic that brings the most marks first. Nothing here is promised to come: a topic is likely, a single question never is. All the answers stand in the second half, from page … on.</p>',
          f'<p class="note">Every question is the board\'s own print, cut from its paper; {sq} come from the sample paper 2026-27 and are typed from it. <span class="star">★</span> marks a wording the board has asked in three or more different years ({stars} here). '
-         f'By the rule (expected marks × 1.2, one to six a topic) the bank would hold {want}; PE has one main paper a year, so it holds {len(order)} real questions, and {len(none)} of the {len(T)} topics are left to the Pack.</p>']; a = ['<h1 class="newpage">The answers</h1><p class="note">Every line of the board\'s marking scheme with its marks, then what usually loses marks.</p>']
+         f'By the rule (expected marks × 1.2, one to six a topic) the bank would hold {want}; PE has one main paper a year, and what your prediction papers and mocks ask is left out here, in other words too. So it holds {len(order)} real questions, and {len(none)} of the {len(T)} topics are left to the Pack.</p>']; a = ['<h1 class="newpage">The answers</h1><p class="note">Every line of the board\'s marking scheme with its marks, then what usually loses marks.</p>']
     for t, r in sorted(T.items(), key=lambda x: int(x[1]['rank'])):
         lv = r['level']; b.append(f'<div class="topic"><span class="chip {lv}">{lv}</span> <b>{r["rank"]} · {esc(K.FP_name(t))}</b><div class="meta">Unit {K.ROMAN[r["chapter"]]} · {float(r["marks_expected"]):.1f} marks expected · chance on the paper {r["chance_on_one_paper"]} · asked in {r["years_asked"]} of {r["of_years"]} years</div></div>')
         if not by[t]: b.append('<p class="note">Learn this topic from the Pack.</p>')

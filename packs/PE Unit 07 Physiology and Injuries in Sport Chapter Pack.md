@@ -21,28 +21,26 @@
 - **Most-asked types** (question parts): MCQ 27, define, name 13, explain 11, benefits, effects 5, assertion-reason 1, compare 1.
 - **New sample paper 2026-27:** Q11 (1 mark), Q12 (1 mark), Q21 (2 marks), Q22 (2 marks), Q33 (4 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 19 of the 42 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 24 of the 42 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Physiological factors determining the components of physical fitness
 
 1. **Weight:** 10 questions, 14 marks, in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), 7 of 10 board papers; sizes: MCQ × 5, 2 marks × 4, case part × 1.
-2. **The board's words:** "Write any two", "Briefly explain", "Write", "Explain any 2".
+2. **The board's words:** "Briefly explain", "Explain any 2".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - Board 2023 · 75 · Q19 [2]: Factors determining Endurance: 1.Aerobic capacity a. Oxygen intake b. Oxygen uptake c. Oxygen transport d. Energy reserve **[1]** · 2.Anaerobic capacity **[1]** *(Any 2 of the 5 factors. Also paid: 3.Movement Economy; 4.Muscle Composition; 5.Lactic acid tolerance; (Explanation of any two))*
-    - Compartment 2023 · 75 · Q23 [2]: 1.Nervous system and its mobility **[1]** · 2. Composition of muscle Fibers- larger the Fast twitch fibers more the speed **[1]** *(Any 2 of the 4 factors. Also paid: 3. Flexibility -Better flexibility gives/helps in generating better speed.; 4.Phosphogen stores-Energy …
     - Board 2022 (Term 2) · 75 · Q8 [2]: 1. Aerobic capacity **[1]** · 2. Oxygen Intake **[1]** *(Any 2 of the 9 points. Also paid: 3. Oxygen uptake; 4. Energy reserve; 5. Lactic acid tolerance; 6. Anaerobic capacity; 7. Movement Economy; 8. Vo2 max; 9. Muscle composition; (Explain any 2 points))*
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q10: Match List I with List II : List I: a. Size of muscle; b. Fast Twitch Fibre; c. Aerobic capacity; d. Joint structure | List II: i. Determines endurance; ii. Determines strength; iii. Determines speed; iv. Determines flexibility. Choose the correct option from the following : (A) a-iii, b-iv, c-ii, d-i · (B) a-ii, b-iii, c-i, d-iv · (C) a-i, b-ii, c-iv, d-iii · (D) a-iv, b-i, c-iii, d-ii
-    - **define, name, 2 marks** · Compartment 2025 · 75/S · Q24: Write any two physiological factors to determine strength.
     - **explain, 2 marks** · Board 2023 · 75 · Q19: Briefly explain any two factors determining endurance.
-5. **Traps:** The schemes split a written answer point by point (1 + 1; 2), so a point left out is a mark or half a mark gone.
-6. **Model question** · Compartment 2025 · 75/S · Q24 [2]: Write any two physiological factors to determine strength.
-    - Physiological factors to determine strength: 1.Muscle composition (Slow and Fast Twitch fibres); 2. Size of muscle **[2]** *(Any 2 of the 5 factors. Also paid: 3. Body weight; 4. Intensity of nerve impulse; 5.Muscle coordination; (Any 02 points))*
+5. **Traps:** The schemes split a written answer point by point (1 + 1), so a point left out is a mark or half a mark gone.
+6. **Model question** · Board 2023 · 75 · Q19 [2]: Briefly explain any two factors determining endurance.
+    - Factors determining Endurance: 1.Aerobic capacity a. Oxygen intake b. Oxygen uptake c. Oxygen transport d. Energy reserve **[1]**
+    - 2.Anaerobic capacity **[1]** *(Any 2 of the 5 factors. Also paid: 3.Movement Economy; 4.Muscle Composition; 5.Lactic acid tolerance; (Explanation of any two))*
 7. **2027 watch: HIGH** · 1.2 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
-9. **Twins** (nearly the same question in two years): Compartment 2023 · 75 · Q23 “Write any two physiological factors determining speed.” and Compartment 2025 · 75/S · Q24 “Write any two physiological factors to determine strength.”.
-10. **Every free question on it:** in the Bank (6).
+9. **Twins** (nearly the same question in two years): none among the free questions.
+10. **Every free question on it:** in the Bank (4).
 
 ## 2 · Effect of exercise on the muscular system
 
@@ -103,45 +101,42 @@
 7. **2027 watch: HIGH** · 2.5 marks expected, chance 90% (main papers: 4 of 4 years). A probability, never a promise.
 8. **Case passages so far:** A school handball player, Rohit, is injured early in a semifinal after his team gets no time to warm up, and the coach gives first aid · Two pictures show sports injuries: (A) a foot rolling over at the ankle with a labelled tear, (B) a long bone with a crack across its shaft.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (8).
+10. **Every free question on it:** in the Bank (7).
 
 ## 5 · First aid: aims and objectives (PRICE)
 
 1. **Weight:** 2 questions, 4 marks, in 2 of 5 mined years (2022, 2024), 2 of 10 board papers; sizes: 2 marks × 2; also in the sample paper.
-2. **The board's words:** "Describe any 2 objectives of", "What is", "What is the importance of", "What is the duration of", "First aid is focused on what are called".
+2. **The board's words:** "Describe any 2 objectives of", "What is the importance of", "What is the duration of", "First aid is focused on what are called".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - Sample paper 2026-27 · Q22 [2]: What is PRICE? P - Protection; R - Rest; I - Ice; C - Compression; E - Elevation **[2]**
+    - see the model question.
 4. **Twists**, one real example each, smallest first:
     - **explain, 2 marks** · Board 2022 (Term 2) · 75 · Q5: Describe any 2 objectives of first aid.
-    - **define, name, 2 marks** · Sample paper 2026-27 · Q22: What is PRICE?
     - **case, 4 marks** · Sample paper 2026-27 · Q33: In relation to the pictures, answer the following questions: [pictures] (a) While playing in school ground Aman got injured. The injury is stretching in ligaments. What should be the first step to provide him the first aid? / (b) What is the importance of Elevation? / …
-5. **Traps:** The sample paper's scheme answers a different set of sub-questions for Q33: (a)–(d) below are as printed and do not all match the questions. (Sample paper 2026-27 · Q33). The schemes split a written answer point by point (1 + 1; 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** The sample paper's scheme answers a different set of sub-questions for Q33: (a)–(d) below are as printed and do not all match the questions. (Sample paper 2026-27 · Q33). The schemes split a written answer point by point (1 + 1), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2022 (Term 2) · 75 · Q5 [2]: Describe any 2 objectives of first aid.
     - 1 Preserves Life **[1]**
     - 2 Promotes recovery **[1]** *(Any 2 of the 6 points. Also paid: 3 Protects from unconsciousness; 4 Prevents the escalation of the illness or Injury; 5 Pain relief; 6 To make the victim comfortable till he is transported to a medical facility as per necessity.; (explain any 2 points))*
 7. **2027 watch: LOW** · 0.7 marks expected, chance 7% (main papers: 0 of 4 years). A probability, never a promise.
 8. **Case passages so far:** Four pictures show first aid for an ankle injury: a pad, ice, a compression bandage and the leg raised.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (3).
+10. **Every free question on it:** in the Bank (2).
 
 ## 6 · Physiological changes due to ageing
 
 1. **Weight:** 2 questions, 6 marks, in 2 of 5 mined years (2024, 2026), 2 of 10 board papers; sizes: 3 marks × 2; also in the sample paper.
-2. **The board's words:** "Describe any three", "What changes come in".
+2. **The board's words:** "What changes come in".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - Sample paper 2026-27 · Q21 [2]: 1. Changes in senses with advancing age: Decline in vision and hearing **[1]** · Reduced taste and smell **[1]** *(Any 2 of the 3 points. Also paid: Slower response to stimuli; With advancing age, the efficiency of sensory organs gradually decreases. Vision becomes weaker due to reduced elasticity of the eye …
+    - see the model question.
 4. **Twists**, one real example each, smallest first:
     - **benefits, effects, 2 marks** · Sample paper 2026-27 · Q21: What changes come in our senses with advancing age?
-    - **explain, 3 marks** · Board 2024 · 75 · Q30: Describe any three physiological changes due to ageing.
-5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1; 1 + 1), so a point left out is a mark or half a mark gone.
-6. **Model question** · Board 2024 · 75 · Q30 [3]: Describe any three physiological changes due to ageing.
-    - Physiological changes due to ageing: - 1.Changes in metabolism and body composition **[1]**
-    - 2.Changes in respiratory system **[1]**
-    - 3.Changes in brain and nervous system **[1]** *(Any 3 of the 13 changes. Also paid: 4. Changes in digestive system; 5. Changes in excretory system; 6. Changes in sensory organs; 7. Changes in endocrine system; 8. Decline in muscle strength; 9. Diminishes memory; 10.Decrease in cardiovascular function; 11.Loss of bone density; 12.Decrease in body mass; 13.Decrease in mobility; (Explain any 3 points out of the above mentioned point, or any other relevant points))*
+5. **Traps:** The schemes split a written answer point by point (1 + 1), so a point left out is a mark or half a mark gone.
+6. **Model question** · Sample paper 2026-27 · Q21 [2]: What changes come in our senses with advancing age?
+    - 1. Changes in senses with advancing age: Decline in vision and hearing **[1]**
+    - Reduced taste and smell **[1]** *(Any 2 of the 3 points. Also paid: Slower response to stimuli; With advancing age, the efficiency of sensory organs gradually decreases. Vision becomes weaker due to reduced elasticity of the eye lens. Hearing ability declines, making it difficult to hear high-frequency sounds. Sense of taste and smell also reduces, affecting appetite. Reaction time becomes slower, which may affect balance, coordination, and overall physical performance)*
 7. **2027 watch: MEDIUM** · 1.0 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (2).
+10. **Every free question on it:** in the Bank (1).
 
 ## For the whole unit
 

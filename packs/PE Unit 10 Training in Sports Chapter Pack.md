@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): explain 18, define, name 17, MCQ 15, apply to a case 2, compare 1.
 - **New sample paper 2026-27:** Q18 (1 mark), Q24 (2 marks), Q36 (5 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 23 of the 41 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 24 of the 41 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Concept of talent identification and talent development in sports
@@ -97,7 +97,7 @@
     - Board 2022 (Term 2) · 75 · Q2 [2]: 1. Active Flexibility: It is the ability of joints to do movements without any external help. The stretching is done to its full range without the help of a partner. It is further divided into two categories- Static and Dynamic … · 2. Passive Flexibility: It is the ability of joints to do movements with external help. E.g. performing stretching exercise with the help of partner. **[1]**
     - Board 2022 (Term 2) · 75 · Q6 [2]: 1 Reaction Ability: It is ability to react against the signal. It is of 2 types - simple reaction ability and complex reaction ability. E.g. 100 Mts. start **[1]** · 2 Balance Ability It is the ability to maintain the balance during static and moving condition. E.g. Water-skiing or performing on balancing beam. **[1]** *(Any 2 of the 7 types. Also paid: 3 Rhythm Ability: It is the ability to …
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q18: In which method is stretching done rhythmically ? (A) Slow stretch · (B) Slow stretch and hold · (C) Ballistic method · (D) PNF
+    - **MCQ, 1 mark** · Board 2023 · 75 · Q6: Which type of coordinative ability is required in games like judo and wrestling ? (A) Orientation ability · (B) Coupling ability · (C) Adaptation ability · (D) Differentiation ability
     - **define, name, 2 marks** · Board 2023 · 75 · Q21: Define Flexibility and list down its types.
     - **explain, 2 marks** · Board 2022 (Term 2) · 75 · Q6: Elucidate any 2 types of coordinative ability with suitable example.
     - **define, name, 3 marks** · Board 2022 (Term 2, compartment) · 75 · Q14: Define flexibility. Explain any one method to develop it.
@@ -109,7 +109,7 @@
 7. **2027 watch: MEDIUM** · 1.1 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (6).
+10. **Every free question on it:** in the Bank (5).
 
 ## 5 · Circuit training: introduction and its importance
 

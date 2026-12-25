@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): MCQ 28, calculate 9, define, name 7, explain 6, compare 3, read a table 3, make a fixture 1.
 - **New sample paper 2026-27:** Q1 (1 mark), Q2 (1 mark), Q25 (3 marks), Q31 (4 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 24 of the 36 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 23 of the 36 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Functions of sports events management (planning, organising, staffing, directing and controlling)
@@ -30,13 +30,14 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - no written question on it is free; the MCQs below show the facts asked.
 4. **Twists**, one real example each, smallest first:
-    - every question on it is kept for her papers.
+    - **MCQ, 1 mark** · Board 2024 · 75 · Q5: Given below are functions of Sports Management in List-I and their Explanation in List-II : List-I: I. Planning; II. Controlling; III. Directing; IV. Staffing | List-II: 1. It is a function of guiding, inspiring and instructing people to accomplish organizational goals.; 2. Preparing a layout for the future course of action.; 3. Ensuring that proper talent is serving that specific job.; 4. Establishing performance …
 5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question:** none free.
+6. **Model question** · Board 2024 · 75 · Q5 [1]: Given below are functions of Sports Management in List-I and their Explanation in List-II : List-I: I. Planning; II. Controlling; III. Directing; IV. Staffing | List-II: 1. It is a function of guiding, inspiring and instructing people to accomplish organizational goals.; 2. Preparing a layout for the future course of action.; 3. Ensuring that proper talent is serving that specific job.; 4. Establishing performance standards, measuring actual performance and comparing them for irregularities. Match the items of List-I with List-II and choose the correct option from the following : (A) I-1, II-2, III-3, IV-4 · (B) I-1, II-2, III-4, IV-3 · (C) I-2, II-4, III-1, IV-3 · (D) I-2, II-4, III-3, IV-1
+    - (C) I-2, II-4, III-1, IV-3 **[1]**
 7. **2027 watch: MEDIUM** · 0.9 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (0).
+10. **Every free question on it:** in the Bank (1).
 
 ## 2 · Various committees and their responsibilities (pre, during and post event)
 
@@ -45,6 +46,7 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - see the model question.
 4. **Twists**, one real example each, smallest first:
+    - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q13: Preparing budget of the tournament and maintaining a record of income and expenditure of the tournament are the responsibilities of which committee ? (A) Technical · (B) Finance · (C) Transport · (D) Medical
     - **explain, 3 marks** · Board 2024 · 75 · Q27: Explain the responsibilities of any two committees during sports competition.
 5. **Traps:** Note: the scheme says “any one committee”, the paper asks “any two”; marks follow the paper. (Board 2024 · 75 · Q27). MCQ and case parts are all or nothing.
 6. **Model question** · Board 2024 · 75 · Q27 [3]: Explain the responsibilities of any two committees during sports competition.
@@ -53,7 +55,7 @@
 7. **2027 watch: MEDIUM** · 1.0 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (1).
+10. **Every free question on it:** in the Bank (2).
 
 ## 3 · Fixtures and their procedures: knock-out (bye and seeding), league (staircase, cyclic and tabular method) and combination tournaments
 
@@ -61,21 +63,21 @@
 2. **The board's words:** "League Tournament is also known as ____", "How many rounds will be played", "How any (sic) matches are played", "Discuss how".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Compartment 2025 · 75/S · Q31 [4]: (i) (B) Knock-out Tournament **[1]** · (ii) (C) 21 **[1]** · (iii) (A) It takes less time **[1]** · (iv) (D) (NB-1)/2 **[1]**
-    - Board 2024 · 75 · Q33 [4]: (a) 4 (four) **[1]** · (b) Serial no 15 **[1]** · (c) No of matches =N-1 where N=Number of teams **[1]** · (d) If the number of participating team is 16, the answer will be 0(zero) byes; If the number of participating team is 19, the answer will be 13 byes **[1]** · (d) second choice No. of byes = (Next higher Power of 2- Number of Teams) **[1]**
     - Compartment 2024 · 75/S · Q31 [4]: (a) League Tournament is also known as Round Robin. **[1]** · (b) Cyclic Method **[1]** · (c) 5 Rounds **[1]** · (d) 21 matches **[1]**
     - Sample paper 2026-27 · Q31 [4]: (i) (A) Single knockout **[1]** · (ii) (B) N-1 **[1]** · (iii) (A) 42 **[1]** · (iv) (C) Elimination **[1]** · (iv) second choice (C) 12 **[1]**
+    - Sample paper 2026-27 · Q25 [3]: *Discuss how League tournament is a better way to judge the best team of any tournament.* · 1. League tournament is considered the best method to judge the strongest team because every team gets equal opportunities to play against all other teams. 2. It eliminates the factor of luck as no team is eliminated after a … · *Also explain one of its methods to declare the winner* · The winner is declared using British Method that is point system. Generally, a team gets 2 points for a win, 1 point for a draw, and 0 points for a loss. The team with maximum points is declared the winner. **[1]**
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q1: Seeding is decided on the basis of : (A) Previous Performance · (B) Future Performance · (C) Current Performance · (D) Bad Performance
     - **assertion-reason, 1 mark** · Sample paper 2026-27 · Q2: Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): In this type of tournament, a team once defeated gets eliminated only the winners continue in the competition. Reason (R): Good team once lost cannot make a comeback. In context of the above two statements, which one of the following is correct? (A) A is true, but R is false · (B) A is false, but R is true · (C) Both A and R are …
     - **explain, 3 marks** · Sample paper 2026-27 · Q25: Discuss how League tournament is a better way to judge the best team of any tournament. Also explain one of its methods to declare the winner
     - **case, 4 marks** · Compartment 2025 · 75/S · Q31: In a badminton competition, there were 7 players. In the first round, 3 players were eliminated after they lost their matches. Based on this information and your prior knowledge, answer the following questions : (i) What type of tournament is mentioned above ? (A) Round Robin Tournament · (B) Knock-out Tournament · (C) Challenge Tournament · (D) Knock-out Cum League Tournament / (ii) How many total matches will be …
     - **make a fixture, 5 marks** · Compartment 2023 · 75 · Q34: Prepare a knockout fixture of 15 teams mentioning all the steps involved.
-5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1 + 1; 1 + 1 + 1 + 1 + 1; 3 + 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1 + 1; 3 + 2; 2 + 1), so a point left out is a mark or half a mark gone.
 6. **Model question** · Compartment 2023 · 75 · Q34 [5]: Prepare a knockout fixture of 15 teams mentioning all the steps involved.
     - Knockout fixture of 15 teams: Step 1 - Total no of teams (N)=15; Total no of matches to be played=(N-1) =15-1=14; Step 2 - No of byes (NB) = (Next highest no of power of two - N); NB = 2⁴ - N = 16 - 15 =1; Step 3 -Teams in upper half = (N+1)/2 = (15+1)/2 = 16/2 =8 teams; Teams in lower half = (N-1)/2 = (15-1)/2 = 14/2 =7 teams; Step 4 - No of Byes in upper half = (NB-1)/2 = (1-1)/2 = 0 Byes; No of Byes in lower half = (NB+1)/2 = (1+1)/2 = 2/2 =1 Byes; The first Bye is given to the last team of lower half **[3]**
     - Fixture: columns headed 1st round, 2nd round, 3rd round, 4th round; a horizontal line splits upper half (teams 1-8) from lower half (teams 9-15); 1st round 1 v 2, 3 v 4, 5 v 6, 7 v 8, 9 v 10, 11 v 12, 13 v 14, team 15 marked "15 1st Bye"; 2nd round winners (1,2) v (3,4), (5,6) v (7,8), (9,10) v (11,12), (13,14) v 15; 3rd round the two upper-half winners and the two lower-half winners; 4th round the final between the halves (drawn as brackets) **[2]**
 7. **2027 watch: HIGH** · 5.0 marks expected, chance 90% (main papers: 4 of 4 years). A probability, never a promise.
-8. **Case passages so far:** A badminton competition had 7 players, and 3 players were eliminated after losing their first-round matches · A printed knock-out fixture of 15 teams, with one bye for team 15, is to be studied · A printed league fixture table gives 7 teams in seven rounds, one team getting a bye each round, with arrows showing how the team numbers rotate.
+8. **Case passages so far:** A badminton competition had 7 players, and 3 players were eliminated after losing their first-round matches · The sub-parts ask another name for a league tournament, the method used, the rounds for 6 teams and the matches in the fixture. · A knock-out fixture of 19 teams is, upper and lower halves, quarters Q.1 to Q.4 and matches numbered 1 to 18 over five rounds.
 9. **Twins** (nearly the same question in two years): none among the free questions.
 10. **Every free question on it:** in the Bank (10).
 
@@ -86,14 +88,13 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - no written question on it is free; the MCQs below show the facts asked.
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Board 2024 · 75 · Q11: Which of the following is the objective of Intramural competition ? (A) To achieve high performance · (B) To provide career opportunities · (C) To promote health and fitness · (D) To promote cultural and economic development
+    - every question on it is kept for her papers.
 5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question** · Board 2024 · 75 · Q11 [1]: Which of the following is the objective of Intramural competition ? (A) To achieve high performance · (B) To provide career opportunities · (C) To promote health and fitness · (D) To promote cultural and economic development
-    - (C) To promote health and fitness **[1]**
+6. **Model question:** none free.
 7. **2027 watch: LOW** · 0.8 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (1).
+10. **Every free question on it:** in the Bank (0).
 
 ## 5 · Community sports programmes (Sports Day, Health Run, Run for Fun, Run for Specific Cause and Run for Unity)
 

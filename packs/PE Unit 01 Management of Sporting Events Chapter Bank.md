@@ -1,12 +1,22 @@
 # Physical Education (048) · Unit I · Management of Sporting Events · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 24 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 23 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Functions of sports events management (planning, organising, staffing, directing and controlling) (0)
+## Functions of sports events management (planning, organising, staffing, directing and controlling) (1)
 
-No free question.
+**Board 2024 · 75 · Q5 · 1 mark · MCQ**
 
-## Various committees and their responsibilities (pre, during and post event) (1)
+Given below are functions of Sports Management in List-I and their Explanation in List-II : List-I: I. Planning; II. Controlling; III. Directing; IV. Staffing | List-II: 1. It is a function of guiding, inspiring and instructing people to accomplish organizational goals.; 2. Preparing a layout for the future course of action.; 3. Ensuring that proper talent is serving that specific job.; 4. Establishing performance standards, measuring actual performance and comparing them for irregularities. Match the items of List-I with List-II and choose the correct option from the following : (A) I-1, II-2, III-3, IV-4 · (B) I-1, II-2, III-4, IV-3 · (C) I-2, II-4, III-1, IV-3 · (D) I-2, II-4, III-3, IV-1  
+
+- (C) I-2, II-4, III-1, IV-3 **[1]**
+
+## Various committees and their responsibilities (pre, during and post event) (2)
+
+**Compartment 2024 · 75/S · Q13 · 1 mark · MCQ**
+
+Preparing budget of the tournament and maintaining a record of income and expenditure of the tournament are the responsibilities of which committee ? (A) Technical · (B) Finance · (C) Transport · (D) Medical  
+
+- (B) Finance **[1]**
 
 **Board 2024 · 75 · Q27 · 3 marks · explain**
 
@@ -36,6 +46,12 @@ Given below are the options for number of participating teams in a tournament. W
 
 - (A) 17 **[1]**
 
+**Board 2023 · 75 · Q13 · 1 mark · MCQ**
+
+How many total matches will be played in a knock-out fixture of 19 teams ? (A) 18 · (B) 17 · (C) 20 · (D) 16  
+
+- (A) 18 **[1]**
+
 **Sample paper 2026-27 · Q2 · 1 mark · assertion-reason**
 
 Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): In this type of tournament, a team once defeated gets eliminated only the winners continue in the competition. Reason (R): Good team once lost cannot make a comeback. In context of the above two statements, which one of the following is correct? (A) A is true, but R is false · (B) A is false, but R is true · (C) Both A and R are true and R is the correct explanation of A · (D) Both A and R are true, but R is not the correct explanation of A  
@@ -64,28 +80,13 @@ In a badminton competition, there were 7 players. In the first round, 3 players 
 - (iii) (A) It takes less time **[1]**
 - (iv) (D) (NB-1)/2 **[1]**
 
-**Board 2024 · 75 · Q33 · 4 marks · case**
-
-(a) According to the above fixture total number of rounds will be ____.  
-(b) As shown in the fixture if the winner team plays least number of matches, then which number of team is the winner ?  
-(c) What is the formula for calculating number of matches in a knockout tournament ?  
-(d) If 16 teams are participating in a knockout tournament, then how many byes will be given to draw a knockout fixture ?  
-OR (d) What is the formula for calculating total number of byes in a knockout tournament ?  
-*Passage or picture in short (read it in the paper): A printed knock-out fixture of 15 teams, with one bye for team 15, is to be studied. The sub-parts ask its rounds, the winner playing the fewest matches and the formulae for matches and byes.*
-
-- (a) 4 (four) **[1]**
-- (b) Serial no 15 **[1]**
-- (c) No of matches =N-1 where N=Number of teams **[1]**
-- (d) If the number of participating team is 16, the answer will be 0(zero) byes; If the number of participating team is 19, the answer will be 13 byes **[1]**
-- (d) second choice No. of byes = (Next higher Power of 2- Number of Teams) **[1]**
-
 **Compartment 2024 · 75/S · Q31 · 4 marks · case**
 
 Study the table given below : [table] Based on the above study and your knowledge, answer the following questions : (a) League Tournament is also known as ____.  
 (b) Identify the method used in the above fixture.  
 (c) How many rounds will be played if 6 teams are participating in a league tournament ?  
 (d) How any (sic) matches are played is (sic) the above fixture ?  
-*Passage or picture in short (read it in the paper): A printed league fixture table gives 7 teams in seven rounds, one team getting a bye each round, with arrows showing how the team numbers rotate. The sub-parts ask another name for a league tournament, the method used, the rounds for 6 teams and the matches in the fixture.*
+*Passage or picture in short (read it in the paper): The sub-parts ask another name for a league tournament, the method used, the rounds for 6 teams and the matches in the fixture.*
 
 - (a) League Tournament is also known as Round Robin. **[1]**
 - (b) Cyclic Method **[1]**
@@ -99,7 +100,7 @@ Study the table given below : [table] Based on the above study and your knowledg
 (iii) If 7 teams participate in a double league tournament such as in IPL, how many matches will be conducted in the first phase of the league? (A) 42 · (B) 45 · (C) 54 · (D) 58  
 (iv) In this type of tournament, a team once defeated get (A) Rematch · (B) Consolationaward · (C) Elimination · (D) Bye  
 OR (iv) Which no. of team in the above given fixture will be given the 7th bye? (A) 2 · (B) 5 · (C) 12 · (D) 18  
-*Passage or picture in short (read it in the paper): A knock-out fixture of 19 teams is printed with 13 byes, upper and lower halves, quarters Q.1 to Q.4 and matches numbered 1 to 18 over five rounds. The sub-parts ask the method, the match formula, a double-league count and what a defeated team gets or which team gets the 7th bye.*
+*Passage or picture in short (read it in the paper): A knock-out fixture of 19 teams is, upper and lower halves, quarters Q.1 to Q.4 and matches numbered 1 to 18 over five rounds. The sub-parts ask the method, the match formula, a double-league count and what a defeated team gets or which team gets the 7th bye.*
 
 - (i) (A) Single knockout **[1]**
 - (ii) (B) N-1 **[1]**
@@ -114,13 +115,9 @@ Prepare a knockout fixture of 15 teams mentioning all the steps involved.
 - Knockout fixture of 15 teams: Step 1 - Total no of teams (N)=15; Total no of matches to be played=(N-1) =15-1=14; Step 2 - No of byes (NB) = (Next highest no of power of two - N); NB = 2⁴ - N = 16 - 15 =1; Step 3 -Teams in upper half = (N+1)/2 = (15+1)/2 = 16/2 =8 teams; Teams in lower half = (N-1)/2 = (15-1)/2 = 14/2 =7 teams; Step 4 - No of Byes in upper half = (NB-1)/2 = (1-1)/2 = 0 Byes; No of Byes in lower half = (NB+1)/2 = (1+1)/2 = 2/2 =1 Byes; The first Bye is given to the last team of lower half **[3]**
 - Fixture: columns headed 1st round, 2nd round, 3rd round, 4th round; a horizontal line splits upper half (teams 1-8) from lower half (teams 9-15); 1st round 1 v 2, 3 v 4, 5 v 6, 7 v 8, 9 v 10, 11 v 12, 13 v 14, team 15 marked "15 1st Bye"; 2nd round winners (1,2) v (3,4), (5,6) v (7,8), (9,10) v (11,12), (13,14) v 15; 3rd round the two upper-half winners and the two lower-half winners; 4th round the final between the halves (drawn as brackets) **[2]**
 
-## Intramural and extramural tournaments: meaning, objectives and significance (1)
+## Intramural and extramural tournaments: meaning, objectives and significance (0)
 
-**Board 2024 · 75 · Q11 · 1 mark · MCQ**
-
-Which of the following is the objective of Intramural competition ? (A) To achieve high performance · (B) To provide career opportunities · (C) To promote health and fitness · (D) To promote cultural and economic development  
-
-- (C) To promote health and fitness **[1]**
+No free question.
 
 ## Community sports programmes (Sports Day, Health Run, Run for Fun, Run for Specific Cause and Run for Unity) (0)
 

@@ -153,7 +153,7 @@ def answer(q):
     if os.path.exists(pic):                                  # what the scheme draws, cut from it by scheme_figs_pe.py
         from PIL import Image
         out.append(f'<div class="fig" style="break-inside:avoid;break-before:avoid;margin:1.5mm 0">{sheet.img(pic, f"{min(118, Image.open(pic).width * 25.4 / 200 * .8):.0f}mm")}<div class="acc">The pictures as the scheme prints them.</div></div>')
-    if thin and (not os.path.exists(pic) or any(re.search(r'no (procedure|benefits)', s['step_text']) for r in q.rows for s in V.steps[r['instance_id']])): out.append('<div class="slip">The scheme prints only the name or a picture for a part of this answer, not the words it pays for. Take those from your textbook.</div>')
+    if thin and not q.slip and (not os.path.exists(pic) or any(re.search(r'no (procedure|benefits)', s['step_text']) for r in q.rows for s in V.steps[r['instance_id']])): out.append('<div class="slip">The scheme prints only the name or a picture for a part of this answer, not the words it pays for. Take those from your textbook.</div>')
     elif q.sec in 'BCE' and re.search(r'\b(explain|discuss|describe|elaborate|comment|justify)\b', q.text, re.I) and (words < 9 * q.marks or paid and sum(paid) / len(paid) <= 7): out.append('<div class="slip">The scheme prints only the bare points, but the question asks you to explain: write a line on each.</div>')
     if q.sec == 'A': lose = 'All or nothing: the right letter, one mark.'
     elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark.'

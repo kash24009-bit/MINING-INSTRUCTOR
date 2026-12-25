@@ -20,20 +20,20 @@
 - **Most-asked types** (question parts): define, name 14, MCQ 10, explain 10, assertion-reason 4, compare 4.
 - **New sample paper 2026-27:** Q16 (1 mark), Q23 (2 marks), Q30 (3 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 16 of the 36 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 19 of the 36 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Personality: definition and types (Jung's classification and the Big Five theory)
 
 1. **Weight:** 13 questions, 22 marks, in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), 10 of 10 board papers; sizes: MCQ × 7, 2 marks × 3, 4 marks × 2, assertion-reason × 1; also in the sample paper.
-2. **The board's words:** "According to 'Big Five Theory', write", "What are", "Define".
+2. **The board's words:** "Differentiate between", "What are", "Define".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Board 2022 (Term 2, compartment) · 75 · Q17 [4]: *Define personality. Describe endomorph and mesomorph in detail.* · Personality: Personalityis the sum total of the actual or potential behaviour pattern of the organism; Personality is the integrated organisation of all cognitive, conative, affective and physical characteristics that are imposed …
-    - Compartment 2023 · 75 · Q24 [2]: Traits of personality (Big five theory): 1. Openness-Imaginative, Insightful, creative, Intellectual, Curious, open to learn new things, Independent. **[1]** · 2.Conscientiousness-Competence, Self discipline, Goal driven, Thoughtfulness, Hardworking, Organized, Responsible, Laborious **[1]** *(Any 2 of the 5 traits. Also paid: 3.Extraversion- Energetic, Talkative, Erective, Interactive, …
+    - Compartment 2025 · 75/S · Q23 [2]: Extroverts | Introverts: 1. Social, outgoing, confident, lively and make friends easily. | 1. Reserved, too self-conscious, more interested in own thoughts and ideas. **[1]** · 2. They are generous, supportive and courageous. | 2. They are self-centred unable to adjust easily in society. **[1]** *(Any 2 of the 4 differences. Also paid: 3. They are action oriented. | 3. They think before acting.; 4. …
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q15: Which one of the following is not a trait of Big Five Theory ? (A) Openness to new ideas · (B) Neuroticism · (C) Extraversion · (D) Submissiveness
     - **assertion-reason, 1 mark** · Sample paper 2026-27 · Q16: Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): Introverts are more comfortable living alone and being by themselves. Reason (R): They are actively involved in the world of people and things. In context of the above two statements, which one of the following is correct? (A) (A) is false, but (R) is true. · (B) (A) is true, but (R) is false · (C) Both (A) and (R) are true and …
-    - **define, name, 2 marks** · Compartment 2023 · 75 · Q24: According to 'Big Five Theory', write any two traits of personality.
+    - **compare, 2 marks** · Compartment 2025 · 75/S · Q23: Differentiate between extroverts and introverts.
     - **define, name, 4 marks** · Board 2022 (Term 2) · 75 · Q15: What are the personality traits according to the Big Five theory ?
 5. **Traps:** The schemes split a written answer point by point (1 + 1; 1 + 1 + 1 + 1; 1), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2022 (Term 2) · 75 · Q15 [4]: What are the personality traits according to the Big Five theory ?
@@ -43,8 +43,8 @@
     - Agreeableness - Kind loving and compassionate; Agree with others and compatible; Co- operative and polite.; Empathetic and affectionate; Trustworthy and honest **[1]** *(Any 4 of the 5 traits. Also paid: Neuroticism - Emotionally unstable; Unsuccessful in maintaining inter personal relationships.; Sad and moody; Feeling of self-doubt; Anxiety and irritability; Unable to handle stress; Self-conscious and shy; a chart (Low Score | Trait | High Score) gives the five traits O, C, E, A, N; (explain any 4 traits))*
 7. **2027 watch: HIGH** · 1.3 marks expected, chance 90% (main papers: 4 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
-9. **Twins** (nearly the same question in two years): Compartment 2023 · 75 · Q24 “According to 'Big Five Theory', write any two traits of personality.” and Compartment 2025 · 75/S · Q15 “Which one of the following is not a trait of Big Five Theory ? (A) Openness to new ideas ·”.
-10. **Every free question on it:** in the Bank (9).
+9. **Twins** (nearly the same question in two years): none among the free questions.
+10. **Every free question on it:** in the Bank (6).
 
 ## 2 · Meaning, concept and types of aggression in sports
 
@@ -75,19 +75,20 @@
 1. **Weight:** 6 questions, 14 marks, in 4 of 5 mined years (2023, 2024, 2025, 2026), 5 of 10 board papers; sizes: 3 marks × 2, MCQ × 1, assertion-reason × 1, case part × 1, 2 marks × 1; also in the sample paper.
 2. **The board's words:** "What do you understand by", "What is", "How ... enhances".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
+    - Board 2023 · 75 · Q20 [2]: Goal setting is a mental technique that can be used to increase an individual's commitment towards achieving a specific standard of proficiency on a task within a specified time. **[2]** *(Or The process of establishing a level …
     - Sample paper 2026-27 · Q30 [3]: *What is self-esteem?* · Self-esteem: Feeling of self-worth **[1]** · *How participation in physical activities enhances self-esteem among children?* · Enhancement: Success in sports; Social interaction; Confidence building; Peer recognition **[2]**
 4. **Twists**, one real example each, smallest first:
-    - **assertion-reason, 1 mark** · Compartment 2024 · 75/S · Q15: Given below are two statements labelled Assertion (A) and Reason (R) : Assertion (A) : Self-esteem is centred around a belief in the self and respect for the self. Reason (R) : Mental imagery is a psychological skill, that can be created in the mind in the absence of any external stimuli. In the context of the above two statements which one of the following is correct ? (A) Both Assertion (A) and Reason (R) are true …
     - **define, name, 2 marks** · Board 2023 · 75 · Q20: What do you understand by "Goal Setting" ?
     - **define, name, 3 marks** · Sample paper 2026-27 · Q30: What is self-esteem? How participation in physical activities enhances self-esteem among children?
-5. **Traps:** The schemes split a written answer point by point (2; 1 + 2), so a point left out is a mark or half a mark gone.
-6. **Model question** · Sample paper 2026-27 · Q30 [3]: What is self-esteem? How participation in physical activities enhances self-esteem among children?
-    - *What is self-esteem?*
-    - Self-esteem: Feeling of self-worth **[1]**
-    - *How participation in physical activities enhances self-esteem among children?*
-    - Enhancement: Success in sports; Social interaction; Confidence building; Peer recognition **[2]**
+    - **case, 4 marks** · Compartment 2023 · 75 · Q33: Psychological attributes have an important role in an athlete's life and can influence the athlete's performance, behaviour and psychological well-being. A wise coach can use these techniques and may enhance the performance of the athlete. [photograph] (i) An image can be created in the mind in the absence of any external stimuli, and this is known as ____. / (ii) ____ is an effective technique to control thoughts …
+5. **Traps:** The schemes split a written answer point by point (2; 1 + 1 + 1 + 1; 1 + 2), so a point left out is a mark or half a mark gone.
+6. **Model question** · Compartment 2023 · 75 · Q33 [4]: Psychological attributes have an important role in an athlete's life and can influence the athlete's performance, behaviour and psychological well-being. A wise coach can use these techniques and may enhance the performance of the athlete. [photograph] (i) An image can be created in the mind in the absence of any external stimuli, and this is known as ____. / (ii) ____ is an effective technique to control thoughts and to influence feelings. / (iii) ____ is necessary to achieve the target within a specified time. / (iv) ____ is centred around a belief in the self, respect for self and confidence for self.
+    - (i) An image can be created in the mind in the absence of any external stimuli, and this is known as mental imagery **[1]**
+    - (ii) Self talk is an effective technique to control thoughts and to influence feelings. **[1]**
+    - (iii) Goal setting is necessary to achieve the target within a specified time. **[1]**
+    - (iv) Self esteem is centered around a belief in the self, respect for self and confidence for self. **[1]**
 7. **2027 watch: HIGH** · 1.6 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
-8. **Case passages so far:** none in the free questions.
+8. **Case passages so far:** A passage says psychological attributes influence an athlete's performance, behaviour and well-being and a wise coach can use them, with a photograph of two athletes..
 9. **Twins** (nearly the same question in two years): none among the free questions.
 10. **Every free question on it:** in the Bank (3).
 
@@ -138,7 +139,7 @@
 - Personality: Personality: Personalityis the sum total of the actual or potential behaviour pattern of the organism; Personality is the integrated organisation of all cognitive, conative, affective and physical characteristics that are imposed on individuals and their uniqueness. *(Board 2022 (Term 2, compartment) · 75 · Q17)*
 - Meaning, concept and types of aggression in sports: Aggression is a type of behaviour aimed at causing physical or psychological harm to another person. *(Board 2024 · 75 · Q34)*
 
-**MCQ and assertion-reason:** 10 MCQs and 4 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 8 free ones turns the question round (NOT, except): underline that word first.
-Answers of the free assertion-reason questions: both true, but no explanation 1, both true and the reason explains it 1, the reason false 1. Check each statement alone, then ask "because?". The order of the four options changes from paper to paper, so read them every time.
+**MCQ and assertion-reason:** 10 MCQs and 4 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 4 free ones turns the question round (NOT, except): underline that word first.
+Answers of the free assertion-reason questions: both true and the reason explains it 1, the reason false 1. Check each statement alone, then ask "because?". The order of the four options changes from paper to paper, so read them every time.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

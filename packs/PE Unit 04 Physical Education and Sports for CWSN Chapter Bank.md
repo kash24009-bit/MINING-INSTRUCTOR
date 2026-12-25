@@ -60,7 +60,7 @@ The 10th 'Asia Pacific Deaf Games' were held in Kuala Lumpur, Malaysia. The tabl
 (ii) How many athletes participated in the Judo tournament ? (A) 2 · (B) 4 · (C) 6 · (D) 8  
 (iii) How many silver medals were clinched in the wrestling competition ? (A) 1 · (B) 2 · (C) 6 · (D) 3  
 (iv) In which year was the logo of Deaflympics designed ? (A) 2001 · (B) 2002 · (C) 2003 · (D) 2005  
-*Passage or picture in short (read it in the paper): India's medals at the 10th Asia Pacific Deaf Games in Kuala Lumpur are printed as a medal table by discipline. The sub-parts ask the first Deaflympics year, the Judo athletes, the wrestling silver medals and the year of the Deaflympics logo.*
+*Passage or picture in short (read it in the paper): India's medals at the 10th Asia Pacific Deaf Games in Kuala Lumpur are. The sub-parts ask the first Deaflympics year, the Judo athletes, the wrestling silver medals and the year of the Deaflympics logo.*
 
 - (i) (A) 1924 **[1]**
 - (ii) (C) 6 **[1]**

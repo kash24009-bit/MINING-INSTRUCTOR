@@ -156,15 +156,15 @@ def pe_mend(write=True, tol=.05):
     s = total(N); print('   the same demand by section', dict(collections.Counter(BY[u].sec for n, u in enumerate(N.values()) if 'S' in clash(u, mock) + clash(u, set(list(N.values())[:n]))))); um = lambda p, c: sum(dict(B.UM[u]).get(c, 0) for (q, i), u in N.items() if q == p); off = max(abs(um(p, c) - told[c]) for p in 'AB' for c in told); lo = max(abs(sum(B.LM[u].get(l, 0) for (q, i), u in N.items() if q == p) / 70 - g) for p in 'AB' for l, g in B.GOAL.items()); assert len(set(N.values())) == 74 and off <= 1.01 and lo <= tol + .001
     print(f'after ({"the best there is" if r == cp_model.OPTIMAL else "best found in 45 seconds"}): the same demand {s[0]} times, one inside the other {s[1]}; units off by at most {off:.2f}, levels by {100 * lo:.1f} in 100; changed', sum(N[k] != A[k] for k in A), 'of 74')
     for (p, i), u in N.items(): P['papers'][p][i] = u
-    P['bank'] = pe_bank(B, P, R, mock); L = [u for x in P['papers'].values() for u in x] + P['bank']; assert len(L) == len(set(L)) and not set(L) & mock
+    P['bank'] = pe_bank(B, P, R, mock, BADQ - {'SQP2627-048-Q02'}); L = [u for x in P['papers'].values() for u in x] + P['bank']; assert len(L) == len(set(L)) and not set(L) & mock
     if write: P['mended'] = '2026-12-26 mend_pe_eng.py, seed 2031'; keep('PHE', P)
     return {k: N[k] for k in A if N[k] != A[k]}
 
-def pe_bank(B, P, R, mock, strict=('S',)):
+def pe_bank(B, P, R, mock, out_=(), strict=('S',)):
     """the bank by its old rule (expected marks x 1.2, newest first, each size once before a second), with nothing in it that a paper, a mock or another bank question asks in the same or in other words. A smaller demand that stands inside a bigger answer elsewhere (P) stays: without them PE would keep 26 questions"""
     K = B.K; taken = set(mock) | {u for x in P['papers'].values() for u in x}; out = []; short = 0; ord_ = lambda q: (q.kind == 'SQP', -q.year, q.kind != 'MAIN', int(q.no))
     for t, r in sorted(K.FC.items(), key=lambda x: int(x[1]['rank'])):
-        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in B.free if q.topic == t and q.uid not in taken and q.uid != 'SQP2627-048-Q33' and not any(R[q.uid].get(x) in strict for x in taken) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []; sizes = sorted({q.marks for q in have}, key=lambda m: ({3: 0, 5: 1, 1: 2, 2: 3, 4: 4}[m]))
+        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in B.free if q.topic == t and q.uid not in taken and q.uid not in out_ and q.uid != 'SQP2627-048-Q33' and not any(R[q.uid].get(x) in strict for x in taken) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []; sizes = sorted({q.marks for q in have}, key=lambda m: ({3: 0, 5: 1, 1: 2, 2: 3, 4: 4}[m]))
         while have and len(pick) < want:
             for m in sizes:
                 q = next((q for q in have if q.marks == m), None)
@@ -225,4 +225,11 @@ if __name__ == '__main__':
     c = sys.argv[1]
     if c == 'eng': eng_mend(write='--dry' not in sys.argv)
     if c == 'pe-pairs': pe_pairs()
+    if c == 'pe-bank':                                       # the bank alone, on the plan as it stands
+        import plan_pe as B
+        P = plan('PHE'); R, _ = relations('PHE'); mock = {q.uid for q in B.K.QS if q.pid in B.K.MOCKS.values()}; ix = {r['part']: r['uid'] for r in csv.DictReader(open(os.path.join(D, 'SECRET-parts-PE.csv')))}
+        for k, v in judged('PHE').items():
+            if v == 'SAME': a, b = tuple(k); R[a][b] = R[b][a] = 'S'
+        X = [[z.strip() for z in l[2:].split('|')] for l in open(os.path.join(D, 'SECRET-relations-PE.txt')) if l.startswith('X ')]; bad = {ix[x[0]] for x in X if x[1] == 'wrong' or x[1] == 'doubtful' and B.K.BY[ix[x[0]]].sec == 'A'} - {'SQP2627-048-Q02'}
+        P['bank'] = pe_bank(B, P, R, mock, bad); keep('PHE', P)
     if c == 'pe': pe_mend(write='--dry' not in sys.argv, tol=float(sys.argv[sys.argv.index('--tol') + 1]) if '--tol' in sys.argv else .05)

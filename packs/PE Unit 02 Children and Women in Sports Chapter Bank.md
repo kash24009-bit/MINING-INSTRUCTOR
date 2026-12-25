@@ -1,22 +1,24 @@
 # Physical Education (048) · Unit II · Children and Women in Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 20 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 23 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Exercise guidelines of WHO for different age groups (1)
+## Exercise guidelines of WHO for different age groups (0)
 
-**Compartment 2025 · 75/S · Q13 · 1 mark · MCQ**
+No free question.
 
-Children aged 3 - 4 years should engage in physical activities for : (A) 120 minutes · (B) 60 minutes · (C) 180 minutes · (D) 45 minutes  
-
-- (C) 180 minutes **[1]**
-
-## Common postural deformities (knock knee, bow legs, flat foot, round shoulders, lordosis, kyphosis, scoliosis) and their corrective measures (5)
+## Common postural deformities (knock knee, bow legs, flat foot, round shoulders, lordosis, kyphosis, scoliosis) and their corrective measures (6)
 
 **Board 2024 · 75 · Q6 · 1 mark · assertion-reason**
 
 Given below are two statements labelled Assertion (A) and Reason (R). Assertion (A) : In a normal standing posture, both knees touch each other, while there is a gap of 3-4 inches between the ankles. Reason (R) : It is due to Genu Valgum and it can develop due to an injury or infection in the knee or leg, rickets, severe lack of vitamin D and calcium, obesity, or arthritis in the knee. In the context of the above two statements, which one of the following option is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). · (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.  
 
 - (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). **[1]**
+
+**Board 2023 · 75 · Q16 · 1 mark · MCQ**
+
+Match the following : List - I: I. Knock Knee / Genu Valgum; II. Kyphosis; III. Lordosis; IV. Bow legs | List - II: 1. Increase exaggeration of backward curve; 2. Wide gap between the knees when standing with feet together; 3. Knees touch each other in normal standing position.; 4. Inward curvature of the spine. Choose the correct option from the following : (A) I-3, II-1, III-4, IV-2 · (B) I-1, II-3, III-4, IV-2 · (C) I-4, II-2, III-1, IV-3 · (D) I-2, II-3, III-4, IV-1  
+
+- (A) I-3, II-1, III-4, IV-2 **[1]**
 
 **Sample paper 2026-27 · Q3 · 1 mark · MCQ**
 
@@ -58,19 +60,7 @@ A girl is participating in sports for 2 years. Identify the psychological benefi
 
 - (C) Helps to improve self-esteem **[1]**
 
-## Special consideration: menarche and menstrual dysfunction (3)
-
-**Board 2023 · 75 · Q18 · 1 mark · MCQ**
-
-Menarche is related to : (A) Ending of menstrual period in women · (B) Beginning of menstrual period in women · (C) Time of pregnancy · (D) Spinal deformity  
-
-- (B) Beginning of menstrual period in women **[1]**
-
-**Compartment 2025 · 75/S · Q20 · 2 marks · define, name**
-
-What do you understand by menstrual dysfunction ? Write in brief.  
-
-- Menstrual dysfunction is an abnormal condition in a woman's menstrual cycle. Normal range of menstrual cycle is 21 to 35 days. If it happens earlier than 21 days or after more than 35 days then it's a problem. **[2]** *(OR It can also include missing 3 or more periods, heavier or lighter menstrual flow in comparison to usual, cycle happening longer than 07 days, painful menstruation or bleeding after menopause.)*
+## Special consideration: menarche and menstrual dysfunction (1)
 
 **Board 2024 · 75 · Q21 · 2 marks · explain**
 
@@ -78,7 +68,7 @@ Write a short note on 'Menarche'.
 
 - First menstruation cycle of a girl -Point of sexual maturity of girl -Average age for a girl to get her first period ranges from 8-15yrs.age. **[2]** *((Or any other relevant description))*
 
-## Female athlete triad (osteoporosis, amenorrhoea, eating disorders) (2)
+## Female athlete triad (osteoporosis, amenorrhoea, eating disorders) (1)
 
 **Sample paper 2026-27 · Q19 · 2 marks · define, name**
 
@@ -88,12 +78,4 @@ What is Osteoporosis. Mention the factors responsible for it in women.
 - Osteoporosis is a bone disorder in which bone density decreases, causing bones to become weak and fragile. **[1]**
 - *Mention the factors responsible for it in women.*
 - 1.Especially after menopause, due to reduced estrogen levels that accelerate bone loss. 2.Hormonal imbalance, calcium and vitamin D deficiency, 3.lack of physical activity, aging 4.Poor nutrition, and smoking. **[1]**
-
-**Compartment 2023 · 75 · Q27 · 3 marks · explain**
-
-Discuss about the female athlete triad.  
-
-- female athlete triad: 1.Osteoporosis-Weak bones **[1]**
-- 2. Amenorrhea: -Primary amenorrhea; -Secondary amenorrhea **[1]**
-- 3.Eating disorder: -Anorexia nervosa; -bulimia nervosa **[1]**
 

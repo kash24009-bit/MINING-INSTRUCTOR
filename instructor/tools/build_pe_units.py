@@ -12,6 +12,11 @@ half = K.half; mk = lambda n: f'{half(n)} mark{"s" if n > 1 else ""}'; one = lam
 WORDS = dict(MCQ='MCQ', AR='assertion-reason', DEF='define, name', CON='explain', PRD='benefits, effects', TST='test: purpose, procedure', ASN='asana: procedure, benefits', CMP='compare', APP='apply to a case', NUM='calculate', DGM='draw', FIX='make a fixture', GRF='read a table')
 
 def runs(t, n=5): w = re.findall(r'[a-z0-9]{2,}', re.sub(r'given below are.*?(?=assertion)|in the context of the.*$|\([^()]*\bsic\b[^()]*\)', ' ', t.lower())); return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
+import mend_pe_eng as _M                                     # the reader's relations: S = the same demand in the same or in other words
+_REL = _M.relations('PHE')[0]; whole = lambda u: u in K.BY and len(K.BY[u].rows) == 1
+def same_ask(u):
+    """a one-part question whose whole demand a kept one-part question asks too, in the same or in other words"""
+    return whole(u) and any(k == 'S' and x in SU and whole(x) for x, k in _REL[u].items())
 KEPT = [runs(r['stem'] + ' ' + (r['options'] if r['q_type'] != 'AR' else '')) for q in SECRET for r in q.rows]
 def copied(rows):
     """a part that reads like a part of a kept question: three fifths of its runs of five words stand there"""
@@ -21,7 +26,7 @@ class Block:
     def __init__(s, rows, q=None):
         s.rows, s.q = rows, q; r = rows[0]; s.pid, s.no, s.year, s.exam = r['paper_id'], r['q_no'], r['year'], r['exam']; s.uid = f'{s.pid}-Q{int(s.no):02d}'; s.sec = r['section']
         s.marks = q.marks if q else {'A': 2, 'B': 3, 'C': 4}[s.sec]; t = collections.Counter(x['topic_id'] or f'U-{x["chapter"]}' for x in rows); s.topics = t; s.topic = q.topic if q else t.most_common(1)[0][0]
-        s.unit = rows[0]['chapter'] if not q else q.unit; s.free = s.uid not in SU and not (q and any(K.sim(q, x) >= K.SAME for x in SECRET)) and not copied(rows); s.type = r['q_type']; s.case = s.year != '2022' and s.sec == 'D'
+        s.unit = rows[0]['chapter'] if not q else q.unit; s.free = s.uid not in SU and not (q and any(K.sim(q, x) >= K.SAME for x in SECRET)) and not copied(rows) and not same_ask(s.uid); s.type = r['q_type']; s.case = s.year != '2022' and s.sec == 'D'
         s.src = q.src if q else f"Board 2022 (Term 2{', compartment' if 'C' in s.pid.split('-')[1] else ''}) · 75 · Q{s.no}"; s.slip = next((K.AUDIT[x['instance_id']] for x in rows if x['instance_id'] in K.AUDIT), None)
     def text(s):
         rows = s.rows
@@ -114,7 +119,7 @@ def build(u):
         elif fr: b = fr[0]; used.append(b.uid); w(f"6. **Model question** · {b.src} [{b.marks}]: {' / '.join(b.text())}"); [w(f'    - {x}') for x in b.scheme()]
         else: w('6. **Model question:** none free.')
         w(f'7. **2027 watch: {lev(t)}** · {evid(t)}. A probability, never a promise.')
-        cs = [V.cases[x['case_id']]['context'] for b in fr if b.case for x in b.rows[:1] if x['case_id'] in V.cases]; w('8. **Case passages so far:** ' + (' · '.join(one(c).split('. ')[0] for c in cs[:3]) if cs else 'none in the free questions') + '.')
+        cs = [ST.context(V.cases[x['case_id']]['context']) for b in fr if b.case for x in b.rows[:1] if x['case_id'] in V.cases]; w('8. **Case passages so far:** ' + (' · '.join(one(c).split('. ')[0] for c in cs[:3]) if cs else 'none in the free questions') + '.')
         tw = []; pool = [b for b in fr if b.q and not b.case]
         for a in pool:
             for b in pool:
@@ -143,7 +148,7 @@ def build(u):
         if not fr: Q.append('No free question.\n')
         for b in sorted(fr, key=lambda b: (b.marks, ORDER(b))):
             used.append(b.uid); Q.append(f"**{b.src} · {mk(b.marks)} · {'case' if b.case else WORDS.get(b.type, b.type)}**\n"); Q += [x + '  ' for x in b.text()]
-            if b.case and b.rows[0]['case_id'] in V.cases: Q.append(f"*Passage or picture in short (read it in the paper): {one(V.cases[b.rows[0]['case_id']]['context'])}*")
+            if b.case and b.rows[0]['case_id'] in V.cases: Q.append(f"*Passage or picture in short (read it in the paper): {one(ST.context(V.cases[b.rows[0]['case_id']]['context']))}*")
             elif b.figs(): Q.append('*Figure: ' + ' '.join(one(f) for f in b.figs()[:2]) + '*')
             Q.append(''); Q += [f'- {x}' for x in b.scheme()]
             if XI[(b.pid, b.no)]: Q.append(f"- *The other {mk(XI[(b.pid, b.no)])} of this question pay for Class XI content, which is not in the 2026-27 syllabus.*")
