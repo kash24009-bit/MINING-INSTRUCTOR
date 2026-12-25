@@ -133,7 +133,7 @@ def question(v, rows, side=''):
 @functools.lru_cache(None)
 def _log():
     p = os.path.join(ROOT, 'work', 'crops', 'log.csv')
-    return {(r.get('sub') or r.get('subject'), r['figure_id']): r for r in csv.DictReader(open(p, encoding='utf-8'))}
+    return {r['figure_id']: r for r in csv.DictReader(open(p, encoding='utf-8'))}
 
 
 @functools.lru_cache(None)
@@ -149,7 +149,7 @@ def sharp(sub, fid, up=2):
     import numpy as np, pymupdf
     from PIL import Image
     from scipy import ndimage
-    low = np.asarray(Image.open(low_p).convert('L')); r = _log().get((sub, fid)); pid = re.match(r'QN-(.*)-Q\d+[AB]?$', fid).group(1); doc = _index()[sub].get(pid)
+    low = np.asarray(Image.open(low_p).convert('L')); r = _log().get(fid); pid = re.match(r'QN-(.*)-Q\d+[AB]?$', fid).group(1); doc = _index()[sub].get(pid)
     os.makedirs(os.path.dirname(out), exist_ok=True)
 
     def plain():

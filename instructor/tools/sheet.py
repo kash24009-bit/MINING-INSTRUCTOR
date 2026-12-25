@@ -99,8 +99,9 @@ def pdfs(docs):
     if r.returncode:
         raise SystemExit('sheet: ' + r.stderr[-1500:])
     reps = json.load(open(rep))
-    for r in reps:
-        slim(r['pdf'])
+    for r, d in zip(reps, docs):
+        if not d.get('draft'):                                    # draft: a first pass only for the page numbers
+            slim(r['pdf'])
     return reps
 
 

@@ -91,7 +91,7 @@ def build(s):
     lost = [t for t in T.values() if not G[t['topic_id']]]
 
     def front(P):
-        pg = lambda k: str(P.get(k, '')) or '000'
+        pg = lambda k: f'<a href="#{k}">{P.get(k) or "000"}</a>'
         rows = ''.join(f'<tr><td class="n">{t["rank"]}</td><td>' + (f'<a href="#t{t["rank"]}">{priority.tname(s, t["topic"])}</a>' if G[t['topic_id']] else priority.tname(s, t['topic'])) + f'</td><td class="n">{t["chapter"]}</td><td><span class="chip {t["level"]}">{t["level"]}</span></td>'
                        f'<td class="n">{float(t["marks_expected"]):.1f}</td><td class="n">{t["chance_on_one_paper"]}</td><td class="n">{len(G[t["topic_id"]]) or "–"}</td><td class="n">{pg("t" + t["rank"]) if G[t["topic_id"]] else ""}</td><td class="n">{pg("at" + t["rank"]) if G[t["topic_id"]] else ""}</td><td><span class="box"></span></td></tr>'
                        for t in sorted(T.values(), key=lambda t: int(t['rank'])))
@@ -102,13 +102,18 @@ def build(s):
                 f'<table class="list map"><thead><tr><th class="n">rank</th><th>topic</th><th class="n">chapter</th><th>level</th><th class="n">marks<br>expected</th><th class="n">chance on<br>one paper</th><th class="n">questions</th><th class="n">page</th><th class="n">answers<br>on page</th><th>done</th></tr></thead><tbody>{rows}</tbody></table>'
                 + (f'<p class="small sans">No question is printed for {len(lost)} LOW topics (rank {", ".join(sorted((t["rank"] for t in lost), key=int))}). Learn them from NCERT.</p>' if lost else ''))
     out = os.path.join('instructor', 'predictions', '2027', name + '.pdf'); P = {}
-    for _ in range(2):
+    for draft in (True, False):
         body = CSS + front(P) + '<div class="newpage"></div>' + ''.join(qs) + ('<h1 class="newpage" id="answers">Answers</h1><p class="how sans">Every line of the board’s marking scheme, with its marks on the right. '
                'A line with * has marks the board printed only as a total; the split is worked out. Small grey notes tell where the board’s own print has a slip.</p>') + ''.join(an)
-        rep = sheet.pdf(body, out, kind='bank', cls='schola', left=name, right='', head_left='', head_right='', title=name); P = pages(os.path.join(ROOT, out))
+        rep = sheet.pdf(body, out, kind='bank', cls='schola', left=name, right='', head_left='', head_right='', title=name, draft=draft); P = pages(os.path.join(ROOT, out))
     sheet.require(rep)
-    print(name, dict(stat), 'pages', rep.get('pages'), 'answers from page', P.get('answers'), '| MB', round(os.path.getsize(os.path.join(ROOT, out)) / 1e6, 1))
+    print(name, dict(stat), 'pages', count(os.path.join(ROOT, out)), 'answers from page', P.get('answers'), '| MB', round(os.path.getsize(os.path.join(ROOT, out)) / 1e6, 1))
     return out
+
+
+def count(path):
+    import pymupdf
+    return len(pymupdf.open(path))
 
 
 def pages(path):
