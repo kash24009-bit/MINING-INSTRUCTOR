@@ -8,12 +8,12 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Students on Ice as a programme for future policy makers | short answer (2) | 24 | 12 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 22% of the marks here, 18 of 57 papers |
+| Students on Ice as a programme for future policy makers | short answer (2) | 22 | 11 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 20% of the marks here, 18 of 57 papers |
 | Antarctica as a warning of climate change | long answer (5) | 20 | 4 questions in 2 of 3 years (2025, 2026) | **HIGH** · 18% of the marks here, 8 of 57 papers |
 | Facts an extract states | part of an extract (1) | 10 | 10 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 9% of the marks here, 21 of 57 papers |
 | Reasons for what people do or for how things are in an extract | part of an extract (1) | 7 | 7 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 6% of the marks here, 18 of 57 papers |
-| Human dominance over nature and the damage it does | short answer (2) | 6 | 3 questions in 2 of 3 years (2025, 2026) | **HIGH** · 5% of the marks here, 5 of 57 papers |
-| Human dominance over nature and the damage it does | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 5% of the marks here, 1 of 57 papers |
+| Human dominance over nature and the damage it does | short answer (2) | 6 | 3 questions in 2 of 3 years (2025, 2026) | **HIGH** · 6% of the marks here, 5 of 57 papers |
+| Human dominance over nature and the damage it does | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **HIGH** · 5% of the marks here, 1 of 57 papers |
 | Students on Ice as a programme for future policy makers | long answer (5) | 5 | 1 question in 1 of 3 years (2026) | **MEDIUM** · 5% of the marks here, 3 of 57 papers |
 | The Earth's geological past kept in Antarctica | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 5% of the marks here, 1 of 57 papers |
 | The endless white landscape as the author feels it | short answer (2) | 4 | 2 questions in 2 of 3 years (2024, 2025) | **MEDIUM** · 4% of the marks here, 4 of 57 papers |
@@ -34,12 +34,12 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2024 | 18 | 18 | 3 | 6 | 0 |
-| 2025 | 21 | 21 | 4 | 12 | 5 |
+| 2025 | 21 | 21 | 4 | 11 | 5 |
 | 2026 | 18 | 18 | 2 | 2 | 2 |
 
 - **New sample paper 2026-27:** Q11(iii).
-- **Kept for her papers and mocks:** 5 of the 36 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** earth (16), global (12), students (10), understanding (10), future (9), changing (8), change (8), experience (8), human (8), planet (8), respect (8), burning (7), climate (7), fossil (7).
+- **Kept for her papers and mocks:** 5 of the 35 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** earth (15), global (12), students (9), understanding (9), changing (8), change (8), experience (8), future (8), human (8), planet (8), burning (7), climate (7), fossil (7), fuels (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -77,8 +77,8 @@
 
 ## 2 · Students on Ice as a programme for future policy makers · short answer (2)
 
-1. **Weight:** asked 12 times in 3 of 3 years (2024, 2025, 2026), 24 marks, 18 of 57 papers.
-2. **The board's words:** "What was the aim of" (2), "Explain with reference to the text", "Why did ... start", "How was ... significant", "How did ... provide", "Why did ... get tired of".
+1. **Weight:** asked 11 times in 3 of 3 years (2024, 2025, 2026), 22 marks, 18 of 57 papers.
+2. **The board's words:** "Explain with reference to the text", "Why did ... start", "How was ... significant", "How did ... provide", "What was the aim of", "Why did ... get tired of".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/1/3 · Q11(i): Content: Geoff Green found that celebrities could give back only in a limited way (any one)
     - Board 2025 · 1/4/1 · Q11(i): Content: gave opportunity to students to face reality and understand that global warming is real (any one)
@@ -90,7 +90,6 @@
     - Board 2025 · 1/4/1 · Q11(i): How was the 'Students on Ice' programme significant in giving an awakening call to the younger generation ? (Journey to the end of the Earth)
     - Board 2025 · 1/4/2 · Q11(i): How did the 'Students on Ice' programme provide a unique educational opportunity ? (Journey to the end of the Earth)
     - Board 2025 · 1/4/3 · Q11(i): What was the aim of the 'Students on Ice' programme ? (Journey to end of the Earth)
-    - Board 2025 · 1/5/2 · Q11(iii): What was the aim of the project 'Students on Ice' ? (Journey to the end of the Earth)
     - Board 2025 · 1/6/2 · Q11(i): Why did Geoff Green get tired of carting celebrities and the retired ? (Journey to the end of the Earth)
     - Board 2024 · 1/2/1 · Q11(iii): Tishani Doshi considered the programme 'Students on Ice' a success. Do you agree with her ? Why/Why not ? (Journey to the End of the Earth)
     - Board 2024 · 1/3/1 · Q11(ii): What are Geoff Green's reasons for including high school students in the 'Students on Ice' expedition ? (Journey to the End of the Earth)
@@ -152,7 +151,7 @@
     - Content **[3]** *((any other relevant point))*
     - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 
 ## 6 · Students on Ice as a programme for future policy makers · long answer (5)
 

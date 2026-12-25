@@ -47,6 +47,10 @@ US = units(); BY = {u.uid: u for u in US}
 def grams(t):
     t = ' ' + re.sub(r'\d+', '#', re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]+', ' ', t.lower()))).strip() + ' '; return collections.Counter(t[i:i + n] for n in (3, 4, 5) for i in range(len(t) - n + 1))
 SAME = .72
+_FEW = set('the a an of and or to in is are was were be been being for its it as by on with that this from at he she his her they their them him who which what how why not no into but any two three one given following words answer question questions context poem story chapter lesson explain describe discuss comment does did do has have had will would can could'.split())
+def _content(u):
+    t = re.sub(r'(Attempt|Answer) any (one )?of the (two|following)[^.:]*[.:]|\([^()]*\)', ' ', ' '.join(r['stem'] for r in u.rows), flags=re.I)
+    return {re.sub(r'(ing|ed|es|s)$', '', w) if len(w) > 5 else w for w in re.findall(r'[a-z]{2,}', t.lower().replace("’", "'").replace("'s", ''))} - _FEW
 def _twins():
     """units of one question number that read nearly the same (numbers blanked, letter groups of 3 to 5, similarity 0.72)"""
     tw = {}
@@ -56,6 +60,11 @@ def _twins():
             for k, c in g.items(): M[i, ix[k]] = (1 + math.log(c)) * (math.log((1 + len(L)) / (1 + df[k])) + (q not in (3, 4, 5, 6)))   # a writing task's set phrases ("write a comprehensive report") weigh nothing, its situation does
         M /= np.linalg.norm(M, axis=1, keepdims=True); S = M @ M.T
         for i, u in enumerate(L): tw[u.uid] = {L[j].uid for j in np.nonzero(S[i] >= (SAME if q > 2 else .5))[0]}
+        if q >= 10:                                          # short questions: the same demand with a word or two changed ("the aim of the project", "the aim of the programme")
+            W = [_content(u) for u in L]
+            for i, u in enumerate(L):
+                for j in range(i):
+                    if len(W[i] & W[j]) >= .6 * max(1, len(W[i] | W[j])): tw[u.uid].add(L[j].uid); tw[L[j].uid].add(u.uid)
     return tw
 TW = _twins(); near = lambda u, S: any(x.uid in TW[u.uid] for x in S)
 def groups(L):

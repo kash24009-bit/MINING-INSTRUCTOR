@@ -20,7 +20,7 @@
 | Sophie's world of fantasy against reality | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 5% of the marks here, 1 of 57 papers |
 | Fear itself, not death, is what Douglas learns to face | short answer (2) | 4 | 2 questions in 1 of 3 years (2026) | **MEDIUM** · 4% of the marks here, 2 of 57 papers |
 | What the fear of water took from Douglas's life | short answer (2) | 4 | 2 questions in 2 of 3 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 4 of 57 papers |
-| Will and perseverance that carry Douglas to his goal | short answer (2) | 4 | 2 questions in 1 of 3 years (2026) | **MEDIUM** · 4% of the marks here, 5 of 57 papers |
+| Will and perseverance that carry Douglas to his goal | short answer (2) | 4 | 2 questions in 2 of 3 years (2024, 2026) | **MEDIUM** · 4% of the marks here, 5 of 57 papers |
 | Facts an extract states | part of an extract (1) | 2 | 2 questions in 1 of 3 years (2024) | **LOW** · 2% of the marks here, 3 of 57 papers |
 | Fear overcome and the freedom it brings | short answer (2) | 2 | 1 question in 1 of 3 years (2025) | **LOW** · 2% of the marks here, 3 of 57 papers |
 | Shame at his body before entering the pool | short answer (2) | 2 | 1 question in 1 of 3 years (2024) | **LOW** · 2% of the marks here, 1 of 57 papers |
@@ -264,14 +264,14 @@
 
 ## 14 · Will and perseverance that carry Douglas to his goal · short answer (2)
 
-1. **Weight:** asked 2 times in 1 of 3 years (2026), 4 marks, 5 of 57 papers.
+1. **Weight:** asked 2 times in 2 of 3 years (2024, 2026), 4 marks, 5 of 57 papers.
 2. **The board's words:** "What qualities made".
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2026 · 1/2/2 · Q10(iii) [2]: What qualities made Douglas overcome his fear of water ? (Deep Water)
     - its scheme lines stand in the Bank.
 6. **Traps:** Two qualities are needed for the full content mark when the question asks what made him overcome his fear (2026, paper 122).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 15 · Fear overcome and the freedom it brings · short answer (2)
 

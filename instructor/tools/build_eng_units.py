@@ -8,7 +8,15 @@ import eng_core as E, scheme_text as ST
 import priority_eng as PE_                                   # examples and "words that earn" use the same reading of the schemes
 TODAY = '2026-12-25'; YS = ('2024', '2025', '2026'); PLAN = json.load(open(os.path.join(E.ROOT, 'instructor/predictions/2027/eng-plan.json')))
 SECRET = [E.BY[x] for p in PLAN['papers'].values() for v in p.values() for x in v] + [u for u in E.US if u.pid in PLAN['mocks'].values()]
-HID = set().union(*(E.TW[u.uid] for u in SECRET)) | {u.uid for u in SECRET}; NP = {y: len({u.pid for u in E.US if u.year == y and u.exam != 'SQP'}) for y in YS}; ALL = sum(NP.values())
+def runs(r, n=5):
+    w = re.findall(r'[a-z0-9]{2,}', re.sub(r"(attempt|answer) any (one )?of the (two|following)[^.:]*[.:]|choose the correct option|select the (correct|most appropriate)? ?option[^.:]*[.:]?|complete the (following )?(sentence|statement)[^.:]*[.:]|read the assertion.*?(?=assertion\s*:)", ' ', (r['stem'] + ' ' + (r['options'] or '')).lower().replace("’", "'"))); return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
+KEPT = collections.defaultdict(list)                        # by chapter: what the kept questions print
+for u in SECRET:
+    for r in u.rows: KEPT[r['chapter']].append(runs(r))
+def copied(u):
+    """a part or question that reads like one of a kept question of the same chapter: three fifths of its runs of five words"""
+    return u.exam != 'SQP' and u.q > 2 and any(len(a & b) >= .6 * min(len(a), len(b)) for r in u.rows for a in [runs(r)] for b in KEPT[r['chapter']])
+HID = set().union(*(E.TW[u.uid] for u in SECRET)) | {u.uid for u in SECRET} | {u.uid for u in E.US if copied(u)}; NP = {y: len({u.pid for u in E.US if u.year == y and u.exam != 'SQP'}) for y in YS}; ALL = sum(NP.values())
 one = lambda t: re.sub(r'\s+', ' ', t or '').strip(); fam = lambda r: re.sub(r'^FAM-\S+\s*', '', E.code(r).get('family', '')) or 'Other questions'; half = E.half
 FORM = {7: 'poem extract', 8: 'extract', 9: 'extract', 10: 'short answer (2)', 11: 'short answer (2)', 12: 'long answer (5)', 13: 'long answer (5)', 1: 'part of the passage', 2: 'part of the passage', 3: 'notice (4)', 4: 'invitation or reply (4)', 5: 'letter (5)', 6: 'article or report (5)'}
 cap = lambda t: t[:1].upper() + t[1:]
@@ -48,7 +56,7 @@ def build(key, full=99, asks=14):
         else: ideas.setdefault((cap(fam(u.rows[0])) if u.q > 6 else cap(u.kind), FORM[u.q]), []).append((u, None, u.marks))
     tot = {k: sum(m for _, _, m in v) for k, v in ideas.items()}; order = sorted(ideas, key=lambda k: (-tot[k], k)); S = sum(tot.values()); lev = {}; cum = 0
     for k in order: lev[k] = 'HIGH' if cum < .6 * S else 'MEDIUM' if cum < .85 * S else 'LOW'; cum += tot[k]
-    yr = lambda v: sorted({u.year for u, _, _ in v}); pap = lambda v: len({x for u, _, _ in v for x in E.TW[u.uid] for x in [E.BY[x].pid] if E.BY[[y for y in E.TW[u.uid] if E.BY[y].pid == x][0]].exam != 'SQP'})
+    yr = lambda v: sorted({y for u, r, _ in v for y in ({E.BY[x].year for x in E.TW[u.uid] if E.BY[x].exam != 'SQP'} if r is None else {u.year})}); pap = lambda v: len({x for u, _, _ in v for x in E.TW[u.uid] for x in [E.BY[x].pid] if E.BY[[y for y in E.TW[u.uid] if E.BY[y].pid == x][0]].exam != 'SQP'})
     w(f'# English Core (301) · {title} · Chapter Pack\n')
     w(f"*Built by the Mining Instructor on {TODAY}; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: {ALL} board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. {'Extracts and passages' if key != 'writing' else 'Advertisements in letter tasks'} are kept only in short: read them in the {'book' if chs else 'paper'}.*\n")
     w('## Priorities\n'); w(('*Every kind of question this chapter has brought, the most marks first. HIGH, MEDIUM and LOW rank the kinds inside the chapter only' if chs else '*Every kind of question, the most marks first. HIGH, MEDIUM and LOW rank the kinds against each other') + ': HIGH down to 60% of the marks carried, MEDIUM down to 85%, LOW the rest.' + (' The chapter itself is never ranked: which chapter stands in which question can\'t be told, so every chapter must be ready.*\n' if chs else ' This is where to start, not what to leave out.*\n'))

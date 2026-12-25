@@ -108,7 +108,7 @@
 - (iv) What is the reaction of human beings when they come to Antarctica ?
     - wonder (any one) **[1]** *(Any 1 of the 2 points. Also paid: amazement; (any other relevant point))*
 
-## Question 11 · Short answers, Vistas (18)
+## Question 11 · Short answers, Vistas (17)
 
 **Board 2025 · 1/1/1 · Q11(ii) · 2 marks**
 
@@ -150,13 +150,6 @@ How did the 'Students on Ice' programme provide a unique educational opportunity
 What was the aim of the 'Students on Ice' programme ? (Journey to end of the Earth)
 
 - Content: to provide students with inspiring educational opportunity (any one) **[1]** *(Any 1 of the 5 points. Also paid: foster a new understanding and respect for our planet; make them face reality and understand that global warming is real; urged them to act with responsibility and make policies to save earth; offered a life changing experience at an age when they were ready to absorb, learn and act)*
-- Expression **[1]**
-
-**Board 2025 · 1/5/2 · Q11(iii) · 2 marks**
-
-What was the aim of the project 'Students on Ice' ? (Journey to the end of the Earth)
-
-- Content: educational opportunity for students – impressionable/future policy makers (any one) **[1]** *(Any 1 of the 3 points. Also paid: create understanding of Earth's past, present and future; encourage respect for environment/ promote sustainable practices)*
 - Expression **[1]**
 
 **Board 2025 · 1/5/3 · Q11(iii) · 2 marks**

@@ -17,7 +17,7 @@
 | Freedom from fear and the courage it brings | short answer (2) | 8 | 4 questions in 2 of 3 years (2024, 2026) | **HIGH** · 6% of the marks here, 6 of 57 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 7 | 7 questions in 2 of 3 years (2024, 2026) | **HIGH** · 5% of the marks here, 12 of 57 papers |
 | How Gandhi was received on his way to Champaran | short answer (2) | 6 | 3 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 4% of the marks here, 6 of 57 papers |
-| The refund that cost the landlords their prestige | short answer (2) | 6 | 3 questions in 1 of 3 years (2026) | **MEDIUM** · 4% of the marks here, 6 of 57 papers |
+| The refund that cost the landlords their prestige | short answer (2) | 6 | 3 questions in 2 of 3 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 6 of 57 papers |
 | Fear overcome and the freedom it brings | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 57 papers |
 | Oppression in marriage and how a woman answers it | long answer (5) | 5 | 1 question in 1 of 3 years (2026) | **MEDIUM** · 4% of the marks here, 3 of 57 papers |
 | Peace, not war, as the way to settle issues | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 4% of the marks here, 1 of 57 papers |
@@ -163,7 +163,7 @@
 
 ## 8 · The refund that cost the landlords their prestige · short answer (2)
 
-1. **Weight:** asked 3 times in 1 of 3 years (2026), 6 marks, 6 of 57 papers.
+1. **Weight:** asked 3 times in 2 of 3 years (2025, 2026), 6 marks, 6 of 57 papers.
 2. **The board's words:** "... Explain", "Why did ... agree to".
 3. **Value points** (content lines of the schemes):
     - Compartment 2026 · 1/7/3 · Q10(vi): Content: to break the deadlock between the peasants and the British landlords / to let peasants know that they had rights and defenders / to show peasants that the British were not above law
@@ -173,7 +173,7 @@
 5. **Model question** · Board 2026 · 1/4/2 · Q10(ii) [2]: Gandhi felt that the surrender of part of the money to the peasants by the landlords was significant. Explain. (Indigo)
     - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 9 · Fear overcome and the freedom it brings · long answer (5)
 

@@ -12,13 +12,13 @@
 | Old-style money needed for the world of 1894 | short answer (2) | 8 | 4 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 9% of the marks here, 6 of 57 papers |
 | Reasons for what people do or for how things are in an extract | part of an extract (1) | 8 | 8 questions in 2 of 3 years (2024, 2026) | **HIGH** · 9% of the marks here, 15 of 57 papers |
 | The peaceful, leisurely Galesburg of 1894 | short answer (2) | 8 | 4 questions in 2 of 3 years (2024, 2025) | **HIGH** · 9% of the marks here, 4 of 57 papers |
-| The third level as Charley's escape from the modern world | short answer (2) | 8 | 4 questions in 1 of 3 years (2025) | **HIGH** · 9% of the marks here, 4 of 57 papers |
+| The third level as Charley's escape from the modern world | short answer (2) | 6 | 3 questions in 1 of 3 years (2025) | **HIGH** · 7% of the marks here, 4 of 57 papers |
 | Louisa's care for Charley | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **HIGH** · 6% of the marks here, 3 of 57 papers |
 | Reality and fantasy woven together | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **HIGH** · 6% of the marks here, 3 of 57 papers |
 | The third level as Charley's escape from the modern world | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 6% of the marks here, 1 of 57 papers |
-| Grand Central as a maze that keeps growing | short answer (2) | 4 | 2 questions in 1 of 3 years (2025) | **MEDIUM** · 4% of the marks here, 2 of 57 papers |
-| Louisa's care for Charley | short answer (2) | 4 | 2 questions in 1 of 3 years (2024) | **MEDIUM** · 4% of the marks here, 2 of 57 papers |
-| The old newspaper that proves the year is 1894 | short answer (2) | 4 | 2 questions in 2 of 3 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 4 of 57 papers |
+| Grand Central as a maze that keeps growing | short answer (2) | 4 | 2 questions in 1 of 3 years (2025) | **MEDIUM** · 5% of the marks here, 2 of 57 papers |
+| Louisa's care for Charley | short answer (2) | 4 | 2 questions in 1 of 3 years (2024) | **MEDIUM** · 5% of the marks here, 2 of 57 papers |
+| The old newspaper that proves the year is 1894 | short answer (2) | 4 | 2 questions in 2 of 3 years (2025, 2026) | **MEDIUM** · 5% of the marks here, 4 of 57 papers |
 | A hobby as a refuge from reality | short answer (2) | 2 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 2% of the marks here, 1 of 57 papers |
 | Charley as an ordinary man | short answer (2) | 2 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 2% of the marks here, 1 of 57 papers |
 | Facts an extract states | part of an extract (1) | 2 | 2 questions in 2 of 3 years (2024, 2026) | **LOW** · 2% of the marks here, 6 of 57 papers |
@@ -36,12 +36,12 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2024 | 18 | 14 | 2 | 5 | 2 |
-| 2025 | 21 | 20 | 0 | 19 | 1 |
+| 2025 | 21 | 20 | 0 | 18 | 1 |
 | 2026 | 18 | 18 | 3 | 3 | 0 |
 
 - **New sample paper 2026-27:** Q11(i).
-- **Kept for her papers and mocks:** 6 of the 35 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** level (10), world (9), peaceful (7), psychiatrist (7), currency (6), escape (6), fear (6), looking (6), modern (6), worry (6), long (5), time (5), found (4), insecurity (4).
+- **Kept for her papers and mocks:** 6 of the 34 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** level (10), world (8), peaceful (7), psychiatrist (7), currency (6), looking (6), escape (5), fear (5), long (5), modern (5), time (5), worry (5), found (4), insecurity (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -129,15 +129,13 @@
 
 ## 5 · The third level as Charley's escape from the modern world · short answer (2)
 
-1. **Weight:** asked 4 times in 1 of 3 years (2025), 8 marks, 4 of 57 papers.
-2. **The board's words:** "Substantiate", "What aspects ... have led to", "What is the significance of", "What, according to ..., was".
+1. **Weight:** asked 3 times in 1 of 3 years (2025), 6 marks, 4 of 57 papers.
+2. **The board's words:** "Substantiate", "What is the significance of", "What, according to ..., was".
 3. **Value points** (content lines of the schemes):
-    - Board 2025 · 1/1/2 · Q11(i): Content: the insecurities of the modern world, fear, war, competition and worry make him want to escape (any one)
     - Board 2025 · 1/2/2 · Q11(i): Content: a medium of escape from stressful world/modern world full of fear, war, worry, insecurity, etc. (any one)
     - Board 2025 · 1/7/1 · Q11(iii): Content: waking dream wish fulfilment (any one)
 4. **Every free asking** (newest first):
     - Board 2025 · 1/1/1 · Q11(i): Charlie's desperate attempt to find the third level reflects his frustration with the modern world. Substantiate the above statement with evidence from the story. (The Third Level)
-    - Board 2025 · 1/1/2 · Q11(i): Charlie's desperate attempt to find the third level reflects his frustration with the modern world. What aspects of the modern world have led to Charlie's frustration ? (The Third Level)
     - Board 2025 · 1/2/2 · Q11(i): What is the significance of the third level ? ('The Third Level')
     - Board 2025 · 1/7/1 · Q11(iii): What, according to the psychiatrist, was Charley's problem ? (The Third Level)
 5. **Model question** · Board 2025 · 1/1/1 · Q11(i) [2]: Charlie's desperate attempt to find the third level reflects his frustration with the modern world. Substantiate the above statement with evidence from the story. (The Third Level)

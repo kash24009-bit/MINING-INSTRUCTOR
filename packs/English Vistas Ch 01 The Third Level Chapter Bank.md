@@ -30,7 +30,7 @@
 - (iv) Give one reason why the writing style of the extract can be called autobiographical.
     - The writer uses personal pronoun i.e. 'I' and connects the narration to his personal life. (his plans with Louisa, his wife) **[1]**
 
-## Question 11 · Short answers, Vistas (27)
+## Question 11 · Short answers, Vistas (26)
 
 **Board 2026 · 1/3/1 · Q11(i) · 2 marks**
 
@@ -51,13 +51,6 @@ Why does Sam urge Charley and Louisa to keep looking for the Third Level ? (The 
 Charlie's desperate attempt to find the third level reflects his frustration with the modern world. Substantiate the above statement with evidence from the story. (The Third Level)
 
 - Content: according to his psychiatrist, Charley is unhappy due to the insecurities, fear, worry and war of the modern world (any one) **[1]** *(Any 1 of the 4 points. Also paid: longs for the past/ his nostalgia about life in Galesburg in 1894; his effort to convert the currency; finding the note from Sam is a manifestation of innermost desire for the past and disillusionment with the present modern times; (any other relevant point))*
-- Expression **[1]**
-
-**Board 2025 · 1/1/2 · Q11(i) · 2 marks**
-
-Charlie's desperate attempt to find the third level reflects his frustration with the modern world. What aspects of the modern world have led to Charlie's frustration ? (The Third Level)
-
-- Content: the insecurities of the modern world, fear, war, competition and worry make him want to escape (any one) **[1]** *(Any 1 of the 2 points. Also paid: finds the cost of living in the modern world high)*
 - Expression **[1]**
 
 **Board 2025 · 1/2/1 · Q11(i) · 2 marks**

@@ -98,8 +98,18 @@ def picture(q, full=163.0):
     return f'<div class="crop">{"".join(out)}</div>'
 PCSS = '<style>.sec{break-inside:avoid}.ans .note{break-before:avoid}.q .crop{margin-bottom:1.4mm}.q>.qn:has(+.crop){top:-.8mm}.q .crop img.cut{margin:0;break-inside:avoid}.q .crop{margin-right:-13mm}.q .crop img{max-width:none}.ans{margin:0 0 3.4mm}.ans .hd{break-after:avoid;font-family:Inter,sans-serif;font-size:9.6pt;margin-bottom:.6mm}.ans .hd .src{display:inline;margin-left:2mm}.part{font-weight:bold}.acc{font-size:9.6pt;color:#333;margin:.4mm 0 .6mm 0}.oneline{break-inside:avoid}</style>'
 
+_opt = lambda t: {m[1].upper(): m[2].strip() for o in t.split('|') for m in [re.match(r'\s*\(?([A-Da-d])\)\s*(.*)', o.strip())] if m}
+ARSET = {}                                                  # the four options of the assertion-reason questions, printed once a paper; their order differs from paper to paper
+for _r in V.I:
+    _m = re.search(r'ARSET=([^;]*)', _r['extra'] or '')
+    if _r['q_type'] == 'AR' and _m: ARSET.setdefault(_r['paper_id'], _opt(_m[1]))
 def options(r):
-    return {m[1].upper(): m[2].strip() for o in r['options'].split('|') for m in [re.match(r'\s*\(?([A-Da-d])\)\s*(.*)', o.strip())] if m}
+    """a question's printed options; an assertion-reason question has its paper's set, the sample paper's second one its own order"""
+    o = _opt(r['options'])
+    if o or r['q_type'] != 'AR': return o
+    m = re.search(r"in another order than Q\d+'s ARSET: (.*?); options run", r['note'] or '')
+    if m: return {a.upper(): re.sub(r'^A\) is', '(A) is', re.sub(r'\s*\[[^\]]*\]', '', b)).strip() for a, b in re.findall(r'\(([a-d])\) (.*?)(?= \([a-d]\) |$)', m[1])}
+    return ARSET.get(r['paper_id'], {})
 def half(x): return {.25: '¼', .75: '¾', .5: '½', 1.5: '1½', 2.5: '2½'}.get(x, f'{x:g}')
 KIND = dict(point='point', definition='definition', procedure='procedure', reason='reason', formula='formula', result='result', diagram='drawing', fixture='fixture', other='part', key='answer')
 def asked(r):

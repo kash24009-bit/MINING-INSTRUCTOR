@@ -12,7 +12,7 @@
 | The peddler's hard life and bitterness set beside another man's | long answer (5) | 10 | 2 questions in 1 of 3 years (2025) | **HIGH** · 11% of the marks here, 4 of 57 papers |
 | Theft for money and the fear and regret it brings | long answer (5) | 10 | 2 questions in 2 of 3 years (2025, 2026) | **HIGH** · 11% of the marks here, 4 of 57 papers |
 | The quality, feeling or wish of people in an extract | part of an extract (1) | 8 | 8 questions in 2 of 3 years (2025, 2026) | **HIGH** · 9% of the marks here, 12 of 57 papers |
-| The crofter's welcome and trust, and how the peddler repays it | short answer (2) | 6 | 3 questions in 1 of 3 years (2026) | **HIGH** · 6% of the marks here, 4 of 57 papers |
+| The crofter's welcome and trust, and how the peddler repays it | short answer (2) | 6 | 3 questions in 2 of 3 years (2024, 2026) | **HIGH** · 6% of the marks here, 4 of 57 papers |
 | The world as a rattrap of temptation | short answer (2) | 6 | 3 questions in 2 of 3 years (2024, 2026) | **HIGH** · 6% of the marks here, 5 of 57 papers |
 | What quoted words mean in an extract | part of an extract (1) | 6 | 6 questions in 2 of 3 years (2025, 2026) | **HIGH** · 6% of the marks here, 12 of 57 papers |
 | Edla's kindness that changes the peddler | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 5% of the marks here, 1 of 57 papers |
@@ -23,7 +23,7 @@
 | What a line or scene shows about life in an extract | part of an extract (1) | 4 | 4 questions in 2 of 3 years (2025, 2026) | **LOW** · 4% of the marks here, 9 of 57 papers |
 | Edla's kindness that changes the peddler | short answer (2) | 2 | 1 question in 1 of 3 years (2026) | **LOW** · 2% of the marks here, 1 of 57 papers |
 | The line or instance of an extract that supports an idea | part of an extract (1) | 2 | 2 questions in 2 of 3 years (2025, 2026) | **LOW** · 2% of the marks here, 6 of 57 papers |
-| Theft for money and the fear and regret it brings | short answer (2) | 2 | 1 question in 1 of 3 years (2026) | **LOW** · 2% of the marks here, 2 of 57 papers |
+| Theft for money and the fear and regret it brings | short answer (2) | 2 | 1 question in 2 of 3 years (2024, 2026) | **LOW** · 2% of the marks here, 2 of 57 papers |
 | A device the question names in an extract | part of an extract (1) | 1 | 1 question in 1 of 3 years (2025) | **LOW** · 1% of the marks here, 3 of 57 papers |
 | The purpose of a line in an extract | part of an extract (1) | 1 | 1 question in 1 of 3 years (2025) | **LOW** · 1% of the marks here, 3 of 57 papers |
 
@@ -139,7 +139,7 @@
 
 ## 5 · The crofter's welcome and trust, and how the peddler repays it · short answer (2)
 
-1. **Weight:** asked 3 times in 1 of 3 years (2026), 6 marks, 4 of 57 papers.
+1. **Weight:** asked 3 times in 2 of 3 years (2024, 2026), 6 marks, 4 of 57 papers.
 2. **The board's words:** "Why was ... happy to welcome", "Did ... respect ... Explain", "Why did ... show ... to".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/2/3 · Q10(ii): Content: No, betrayed his trust by robbing the thirty kronors from his home
@@ -152,7 +152,7 @@
     - Content: need for company /was lonely /wanted someone to talk to **[1]**
     - Expression **[1]**
 6. **Traps:** One paper asks why he respected the confidence, and its scheme also accepts that he did not (2024 compartment, paper 1S2).
-7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 6 · The world as a rattrap of temptation · short answer (2)
 
@@ -249,7 +249,7 @@
 
 ## 12 · Theft for money and the fear and regret it brings · short answer (2)
 
-1. **Weight:** asked 1 time in 1 of 3 years (2026), 2 marks, 2 of 57 papers.
+1. **Weight:** asked 1 time in 2 of 3 years (2024, 2026), 2 marks, 2 of 57 papers.
 2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
 
 ## Lines of the text the board has quoted in its questions

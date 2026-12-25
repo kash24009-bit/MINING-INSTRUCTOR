@@ -2285,7 +2285,7 @@ You are Ranjay Thakur, a resident of 12, Mall Road, Shimla. You recently saw the
 - Content **[2]**
 - Accuracy: of Spelling and Grammar - 1 **[1]**
 
-## Question 6 · Article or report (78)
+## Question 6 · Article or report (82)
 
 **Board 2026 · 1/3/1 · Q6(A) · 5 marks**
 
@@ -2543,6 +2543,14 @@ Write a comprehensive report detailing the activities undertaken by students as 
 - Content: [Suggested value points: day, date, venue; chief guest, invitees; description of activities/ events –such as - songs/skits/ assembly / debate/ essay writing / inviting women achievers to school etc.; participation details; impact of the activities on school community/varied stakeholders; (inputs given in the question to be included)] **[2]** *((any other relevant point))*
 - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
+**Board 2025 · 1/6/2 · Q6(A) · 5 marks**
+
+You are Rajat/Rohini Sharma of Class XI and a member of the school magazine editorial board. Write a comprehensive report detailing the activities undertaken by students as part of the World Environment Day celebrations, including description of the events, participation details and the overall impact of these activities on the school community. Use the following cues along with your own ideas. You may organize your report by using the following cues : Who – What – When – Where – Why – How
+
+- Format: [Format -1 - Title and byline; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
+- Content: [Suggested value points: details of the programme; details of the chief guest; participation details – classes involved; activities such as speeches, cultural items, quiz, nature walk etc; impact of the activities organized (create awareness / sensitise children / making them responsible towards the environment); (inputs given in the question to be included)] **[2]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
 **Board 2025 · 1/6/2 · Q6(B) · 5 marks**
 
 In an era of globalization, it is important that children are exposed to knowledge about world affairs and global social concerns. Schools today continue to sensitize and make students aware through various intra and inter-school activities. Write an article exploring the role of educational institutions in creating an informed youth. Provide examples to illustrate your points wherever necessary. You may use some of the given cues along with your own ideas. You are Akshita/Akshat Bali of Class XII-B. (i) Importance of being an informed youth; (ii) Activities in school – MUN, debates, declamations, celebration of international days; (iii) Newspaper readings and discussions; (iv) Creates well aware, responsible and sensitive youth
@@ -2557,6 +2565,14 @@ With the increasing popularity of social media, there is a threat, a new form of
 
 - Format: [Format -1 - Title and byline; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
 - Content: [Suggested value points: increases connectivity; helps in disseminating information; used as a marketing tool; impactful and has a huge reach; reduces face-to-face interaction; adversely affects health; (inputs given in the question to be included); (any four points)] **[2]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Board 2025 · 1/6/3 · Q6(B) · 5 marks**
+
+You are Anirudh/Aarushi, a Class XI student and member of the school magazine editorial board. Write a comprehensive report detailing the activities undertaken by students as part of the International Volunteer's Day celebrations including description of the events, participation details, and the overall impact of these activities on the school community. You may organise you report by using the following cues : Who – What – When – Where – Why – How
+
+- Format: [Format -1 - Title and byline; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
+- Content: [Suggested value points: day, date, venue; chief guest, invitees; description of activities and events such as speeches, cultural events, presentation, etc.; impact of the activities on school community/varied stakeholders; (inputs given in the question to be included)] **[2]** *((any other relevant point))*
 - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
 **Board 2025 · 1/7/1 · Q6(A) · 5 marks**
@@ -2583,12 +2599,28 @@ Road safety is essential for the safety of commuters and pedestrians. It is impo
 - Content: [Suggested value points: road safety – critical isssue; importance - safe driving, etc.; methods of spreading awareness- sensitisation programmes, etc.; engaging communities, embracing principles of road safety, etc.; role of media to spread awareness – documentary films etc.; (inputs given in the question to be included); (any four)] **[2]** *((any other relevant point))*
 - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
+**Board 2025 · 1/7/2 · Q6(B) · 5 marks**
+
+You are Radha/Rahul Sharma, a Class XII student and a member of the school magazine editorial board. Write a comprehensive report detailing the activities undertaken by students as part of an English Literary Programme, including description of the event, participation details and overall impact of these activities on the students. You may organize your report by using the following cues. Who – What – When – Where – Why – How
+
+- Format: [FORMAT - Title and byline; No mark for format if content is irrelevant or missing.] **[1]**
+- Content: [Suggested value points: name of the event; day, date, venue; chief guest and invitees – such as famous authors, Guest lecturers, cartoonists, film directors etc.; participation details of the students - songs/ skits/ exhibition/ debate/ declamation etc.; impact on the students; (inputs given in the question to be included)] **[2]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
 **Board 2025 · 1/7/3 · Q6(A) · 5 marks**
 
 Rapid urbanization is taking over parks and green spaces meant for young children to play in. This is leading to children staying indoors and getting addicted to gadgets and social media. Write an article exploring the phenomenon of lost playgrounds in metro cities. Provide examples to illustrate your points wherever necessary. You may use some of the given cues along with your own ideas. You are Sangeeta/Saket, a concerned citizen. (i) playgrounds shape character, foster friendships, ignite creativity.; (ii) opportunities for physical activity and social interaction.; (iii) vanishing playgrounds resulting in sedentary activities and lifestyle.; (iv) rise of obesity and related health issues, addiction to social media.; (v) government should make policies to save parks and green spaces.
 
 - Format: [FORMAT -Title and byline; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
 - Content: [Suggested value points: builds healthy community / people enjoy each-others' company; social interaction- important for children and senior citizens; rise in lifestyle diseases; collaborative efforts necessary to save parks/green spaces, etc.; (inputs given in the question to be included); (any four)] **[2]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Board 2025 · 1/7/3 · Q6(B) · 5 marks**
+
+You are Aarushi/Aarav, a Class XI student and a member of the school magazine editorial board. Write a comprehensive report detailing the activities undertaken by students as part of the Road Safety Awareness Campaign, including descriptions of the events, participation details, and the overall impact of these activities on the school community. You may organize your report by using following cues. Who – What – When – Where – Why – How
+
+- Format: [FORMAT -Title and byline; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
+- Content: [Suggested value points: day, date, venue; chief guest and invitees; road safety volunteers; participation details of the students – songs, skits, exhibition, debate, declamation, etc.; overall impact- safer roads, etc.; (inputs given in the question to be included)] **[2]** *((any other relevant point))*
 - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
 **Compartment 2025 · 1/S/1 · Q6(A) · 5 marks**

@@ -11,16 +11,21 @@ SECRET = [q for q in K.QS if q.pid in PLAN['mocks'].values()] + [K.BY[u] for p i
 half = K.half; mk = lambda n: f'{half(n)} mark{"s" if n > 1 else ""}'; one = lambda t: re.sub(r'\s+', ' ', t or '').strip()
 WORDS = dict(MCQ='MCQ', AR='assertion-reason', DEF='define, name', CON='explain', PRD='benefits, effects', TST='test: purpose, procedure', ASN='asana: procedure, benefits', CMP='compare', APP='apply to a case', NUM='calculate', DGM='draw', FIX='make a fixture', GRF='read a table')
 
+def runs(t, n=5): w = re.findall(r'[a-z0-9]{2,}', re.sub(r'given below are.*?(?=assertion)|in the context of the.*$|\([^()]*\bsic\b[^()]*\)', ' ', t.lower())); return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
+KEPT = [runs(r['stem'] + ' ' + (r['options'] if r['q_type'] != 'AR' else '')) for q in SECRET for r in q.rows]
+def copied(rows):
+    """a part that reads like a part of a kept question: three fifths of its runs of five words stand there"""
+    return any(len(a & b) >= .6 * min(len(a), len(b)) for r in rows for a in [runs(r['stem'] + ' ' + (r['options'] if r['q_type'] != 'AR' else ''))] for b in KEPT)
 class Block:
     """one printed question, from 2022 Term 2 too"""
     def __init__(s, rows, q=None):
         s.rows, s.q = rows, q; r = rows[0]; s.pid, s.no, s.year, s.exam = r['paper_id'], r['q_no'], r['year'], r['exam']; s.uid = f'{s.pid}-Q{int(s.no):02d}'; s.sec = r['section']
         s.marks = q.marks if q else {'A': 2, 'B': 3, 'C': 4}[s.sec]; t = collections.Counter(x['topic_id'] or f'U-{x["chapter"]}' for x in rows); s.topics = t; s.topic = q.topic if q else t.most_common(1)[0][0]
-        s.unit = rows[0]['chapter'] if not q else q.unit; s.free = s.uid not in SU and not (q and any(K.sim(q, x) >= K.SAME for x in SECRET)); s.type = r['q_type']; s.case = s.year != '2022' and s.sec == 'D'
+        s.unit = rows[0]['chapter'] if not q else q.unit; s.free = s.uid not in SU and not (q and any(K.sim(q, x) >= K.SAME for x in SECRET)) and not copied(rows); s.type = r['q_type']; s.case = s.year != '2022' and s.sec == 'D'
         s.src = q.src if q else f"Board 2022 (Term 2{', compartment' if 'C' in s.pid.split('-')[1] else ''}) · 75 · Q{s.no}"; s.slip = next((K.AUDIT[x['instance_id']] for x in rows if x['instance_id'] in K.AUDIT), None)
     def text(s):
         rows = s.rows
-        if all(x['part'].startswith('d') for x in rows) and len(rows) > 1:
+        if all(x['part'].startswith('d') for x in rows):
             nz = lambda t: re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip(); st = full = one(re.sub(r'[()]', '', rows[0]['stem']))
             for x in rows[1:]:
                 c = K.asked(x)
@@ -33,7 +38,7 @@ class Block:
         return out
     def figs(s): return [f['description'] for x in s.rows for f in V.figs.get(x['instance_id'], []) if f['printed_or_demanded'] == 'printed' and f['description']]
     def scheme(s):
-        out = []; heads = set(); demand = len(s.rows) > 1 and all(x['part'].startswith('d') for x in s.rows)
+        out = []; heads = set(); demand = all(x['part'].startswith('d') for x in s.rows)
         for x in s.rows:
             lab = ''
             if demand and K.asked(x) not in heads: out.append(f'*{K.asked(x)}*'); heads.add(K.asked(x))
@@ -45,9 +50,11 @@ class Block:
                 a = ST.plain(ST.also(st['alt_accepted'])) if st['alt_accepted'].strip() else ''; out.append(f'{lab}{t}{f" **[{half(n)}]**" if n else ""}{f" *({a})*" if a else ""}'); lab = ''
         return out
 
+XI = collections.Counter()                                  # marks of a question's parts that are Class XI content, not in the 2026-27 syllabus
 def blocks():
     g = collections.OrderedDict()
     for r in V.I:
+        if r['vi_alt'] != 'y' and r['chapter'] == 'X11': XI[(r['paper_id'], r['q_no'])] += sum(K.num(x['marks']) or 0 for x in V.steps[r['instance_id']])
         if r['vi_alt'] != 'y' and r['chapter'] != 'X11': g.setdefault((r['paper_id'], r['q_no']), []).append(r)
     return [Block(rs, K.BY.get(f'{p}-Q{int(n):02d}')) for (p, n), rs in g.items()]
 BL = blocks(); ORDER = lambda b: (b.exam == 'SQP', -int(b.year), b.exam == 'COMPT', int(b.no))
@@ -121,9 +128,13 @@ def build(u):
         d = next(((b, one(ST.strip(s['step_text']))) for b, _ in sorted(ask[t], key=lambda x: ORDER(x[0])) if b.free and b.topic == t for x in b.rows for s in V.steps[x['instance_id']] if s['step_kind'] == 'definition' and len(s['step_text']) > 40), None)
         if d: w(f'- {name(t).split(":")[0].split("(")[0].strip()}: {d[1][:330]} *({d[0].src})*')
     if len(P) == n0: w('- no definition stands in a free scheme; take them from the textbook.')
-    neg = [b for b in mc if re.search(r'\bnot\b|except|incorrect', b.rows[0]['stem'], re.I)]; w(f"\n**MCQ and assertion-reason:** {sum(b.marks == 1 and b.type != 'AR' and b.exam != 'SQP' for b in B)} MCQs and {len(ar)} assertion-reason question{'' if len(ar) == 1 else 's'} in the board papers of 2023 to 2026." + (f" {len(neg)} of the {len(mc)} free ones turn the question round (NOT, except): underline that word first." if neg else ''))
-    akey = collections.Counter(re.sub(r'[^A-D]', '', ST.strip(V.steps[b.rows[0]['instance_id']][0]['step_text']).upper()[:4])[:1] for b in ar if b.free and V.steps[b.rows[0]['instance_id']]); 
-    if akey: w('Keys of the free assertion-reason questions: ' + ', '.join(f'({k}) {n}' for k, n in sorted(akey.items()) if k) + '. (A) both true and the reason explains; (B) both true, no explanation; (C) reason false; (D) assertion false: check each statement alone, then ask "because?".')
+    neg = [b for b in mc if re.search(r'\bnot\b|except|incorrect', b.rows[0]['stem'], re.I)]; w(f"\n**MCQ and assertion-reason:** {sum(b.marks == 1 and b.type != 'AR' and b.exam != 'SQP' for b in B)} MCQs and {len(ar)} assertion-reason question{'' if len(ar) == 1 else 's'} in the board papers of 2023 to 2026." + (f" {len(neg)} of the {len(mc)} free ones turn{'s' if len(neg) == 1 else ''} the question round (NOT, except): underline that word first." if neg else ''))
+    akey = collections.Counter()
+    for b in ar + [b for b in B if b.type == 'AR' and b.exam == 'SQP']:
+        if b.free and V.steps[b.rows[0]['instance_id']]:
+            t = K.options(b.rows[0]).get(re.sub(r'[^A-D]', '', ST.strip(V.steps[b.rows[0]['instance_id']][0]['step_text']).upper()[:4])[:1], '').lower(); akey['the reason false' if re.search(r'reason \(r\) is false|\br\)? is false', t) else 'the assertion false' if re.search(r'assertion \(a\) is false|\ba\)? is false', t) else 'both true, but no explanation' if ' not ' in t else 'both true and the reason explains it' if t else ''] += 1
+    akey.pop('', 0)
+    if akey: w('Answers of the free assertion-reason questions: ' + ', '.join(f'{k} {n}' for k, n in akey.most_common()) + '. Check each statement alone, then ask "because?". The order of the four options changes from paper to paper, so read them every time.')
     w('\n**Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.')
     # the Bank
     Q = [f'# Physical Education (048) · Unit {rn} · {uname} · Chapter Bank\n', f"*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built {TODAY} by `instructor/tools/build_pe_units.py`. {len(kept)} more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*\n"]
@@ -135,7 +146,8 @@ def build(u):
             if b.case and b.rows[0]['case_id'] in V.cases: Q.append(f"*Passage or picture in short (read it in the paper): {one(V.cases[b.rows[0]['case_id']]['context'])}*")
             elif b.figs(): Q.append('*Figure: ' + ' '.join(one(f) for f in b.figs()[:2]) + '*')
             Q.append(''); Q += [f'- {x}' for x in b.scheme()]
-            if b.slip: Q.append('- *Note: ' + re.sub(r"\s*\(?miners' Q-\d+\)?|[*⚠]|Found by this audit.*?\)\. |Queued in the vault as Q-\d+\. |official ", '', b.slip).strip() + '*')
+            if XI[(b.pid, b.no)]: Q.append(f"- *The other {mk(XI[(b.pid, b.no)])} of this question pay for Class XI content, which is not in the 2026-27 syllabus.*")
+            if b.slip: Q.append('- *Note: ' + re.sub(r'^Note:\s*', '', re.sub(r"\s*\(?miners' Q-\d+\)?|[*⚠]|Found by this audit.*?\)\. |Queued in the vault as Q-\d+\. |official ", '', b.slip).strip()) + '*')
             Q.append('')
     return f'PE Unit {u} {uname}'.replace(' (Children With Special Needs - Divyang)', ''), '\n'.join(P) + '\n', '\n'.join(Q) + '\n', list(dict.fromkeys(used)), B
 

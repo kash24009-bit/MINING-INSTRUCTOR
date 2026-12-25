@@ -12,8 +12,8 @@
 | Facts an extract states | part of an extract (1) | 10 | 10 questions in 2 of 3 years (2025, 2026) | **HIGH** · 8% of the marks here, 15 of 57 papers |
 | Many-sided talent, Eco set beside another man | long answer (5) | 10 | 2 questions in 1 of 3 years (2025) | **HIGH** · 8% of the marks here, 2 of 57 papers |
 | What quoted words mean in an extract | part of an extract (1) | 9 | 9 questions in 2 of 3 years (2025, 2026) | **HIGH** · 8% of the marks here, 15 of 57 papers |
-| Eco the professor who came to novels late | short answer (2) | 8 | 4 questions in 2 of 3 years (2024, 2026) | **HIGH** · 7% of the marks here, 9 of 57 papers |
-| The interview felt as an assault on the person | short answer (2) | 8 | 4 questions in 2 of 3 years (2025, 2026) | **HIGH** · 7% of the marks here, 7 of 57 papers |
+| Eco the professor who came to novels late | short answer (2) | 8 | 4 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 7% of the marks here, 9 of 57 papers |
+| The interview felt as an assault on the person | short answer (2) | 8 | 4 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 7% of the marks here, 7 of 57 papers |
 | The unexpected success of a serious novel | short answer (2) | 8 | 4 questions in 2 of 3 years (2024, 2026) | **HIGH** · 7% of the marks here, 5 of 57 papers |
 | The worth and the power of the interview | short answer (2) | 8 | 4 questions in 2 of 3 years (2024, 2026) | **HIGH** · 7% of the marks here, 4 of 57 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 7 | 7 questions in 2 of 3 years (2025, 2026) | **MEDIUM** · 6% of the marks here, 12 of 57 papers |
@@ -124,7 +124,7 @@
 
 ## 4 · Eco the professor who came to novels late · short answer (2)
 
-1. **Weight:** asked 4 times in 2 of 3 years (2024, 2026), 8 marks, 9 of 57 papers.
+1. **Weight:** asked 4 times in 3 of 3 years (2024, 2025, 2026), 8 marks, 9 of 57 papers.
 2. **The board's words:** "Why does he still have apprehensions of".
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/2/1 · Q10(vi): Content: Umberto Eco was bothered by being called a novelist (any one)
@@ -136,11 +136,11 @@
     - SPELLING AND GRAMMAR- ½ **[½]**
     - COHERENCE OF IDEAS- ½ **[½]**
 6. **Traps:** One scheme prints under this question the value points of another question, so no answer is printed for it (2024, paper 113).
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 5 · The interview felt as an assault on the person · short answer (2)
 
-1. **Weight:** asked 4 times in 2 of 3 years (2025, 2026), 8 marks, 7 of 57 papers.
+1. **Weight:** asked 4 times in 3 of 3 years (2024, 2025, 2026), 8 marks, 7 of 57 papers.
 2. **The board's words:** "Comment", "What is the belief in ... about", "What valid reason does".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/4/2 · Q10(v): Content: photographing steals the soul of the person being photographed
@@ -153,7 +153,7 @@
     - Content: painful/ intrusive/an uncomfortable/ stifling experience that feels like a physical assault/ causes discomfort **[1]**
     - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 6 · The unexpected success of a serious novel · short answer (2)
 

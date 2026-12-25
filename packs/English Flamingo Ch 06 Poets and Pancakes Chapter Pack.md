@@ -11,7 +11,7 @@
 | Reasons for what people do in an extract | part of an extract (1) | 12 | 12 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 12% of the marks here, 18 of 57 papers |
 | What quoted words mean in an extract | part of an extract (1) | 11 | 11 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 11% of the marks here, 21 of 57 papers |
 | Facts an extract states | part of an extract (1) | 8 | 8 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 8% of the marks here, 18 of 57 papers |
-| Subbu's talents and rise in the studio | short answer (2) | 8 | 4 questions in 2 of 3 years (2025, 2026) | **HIGH** · 8% of the marks here, 7 of 57 papers |
+| Subbu's talents and rise in the studio | short answer (2) | 8 | 4 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 8% of the marks here, 7 of 57 papers |
 | The English poet's visit that baffled the studio | short answer (2) | 8 | 4 questions in 2 of 3 years (2025, 2026) | **HIGH** · 8% of the marks here, 9 of 57 papers |
 | How the visitor was identified years later | short answer (2) | 6 | 3 questions in 2 of 3 years (2024, 2026) | **HIGH** · 6% of the marks here, 8 of 57 papers |
 | National integration in the make-up department | short answer (2) | 6 | 3 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 6% of the marks here, 7 of 57 papers |
@@ -75,7 +75,7 @@
 
 ## 2 · Subbu's talents and rise in the studio · short answer (2)
 
-1. **Weight:** asked 4 times in 2 of 3 years (2025, 2026), 8 marks, 7 of 57 papers.
+1. **Weight:** asked 4 times in 3 of 3 years (2024, 2025, 2026), 8 marks, 7 of 57 papers.
 2. **The board's words:** "... Comment", "... Justify the statement with reference to", "What advantage did ... think ... had", "Why was ... considered".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/4/2 · Q10(iii): Content: he would come up with various solutions for any problem (Tigress-rat example) (any one)
@@ -91,7 +91,7 @@
     - Content: resourceful and innovative - could solve problems easily (any two points) **[½]** *(Any 2 of the 5 points. Also paid: gifted story writer, poet and novelist - composed original stories and wrote a sprawling novel; good actor whose acting in subsidiary roles was better than that of main actors; social and friendly, house was a permanent residence of near and far acquaintances)*
     - Expression **[1]**
 6. **Traps:** Two points are needed when the scheme halves the content mark or prints any two (2026, paper 123; 2024 compartment, paper 1S3).
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 3 · The English poet's visit that baffled the studio · short answer (2)
 
