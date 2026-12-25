@@ -72,3 +72,41 @@ add,CHE,05,idea:Spectrochemical series: strong field and weak field ligands,5.5.
 add,CHE,05,idea:Colour of complexes by crystal field theory,5.5.5,Colour in Coordination Compounds
 add,CHE,05,idea:Bonding in metal carbonyls,5.6,Bonding in Metal Carbonyls
 add,CHE,05,idea:Uses of coordination compounds,5.7,Importance and Applications of Coordination Compounds
+add,CHE,06,T-06-01,6.2,Nomenclature
+add,CHE,06,T-06-02,6.3,Nature of C-X Bond
+add,CHE,06,T-06-03,6.4,Methods of Preparation of Haloalkanes
+add,CHE,06,T-06-04,6.6,Physical Properties
+add,CHE,06,T-06-05,6.7.1,Reactions of Haloalkanes
+add,CHE,06,T-06-06,6.7.1,Reactions of Haloalkanes
+add,CHE,06,T-06-07,6.7.2,Reactions of Haloarenes
+add,CHE,06,T-06-08,6.8,Polyhalogen Compounds
+add,CHE,06,"idea:Classes of halides: alkyl, allylic, benzylic, vinylic and aryl",6.1,Classification
+add,CHE,06,idea:IUPAC names and structures of halogen compounds,6.2,Nomenclature
+add,CHE,06,"idea:The C–X bond: length, polarity and dipole moment",6.3,Nature of C-X Bond
+add,CHE,06,"idea:Haloalkanes from alcohols: the reagents, and why thionyl chloride is preferred",6.4.1,From Alcohols
+add,CHE,06,idea:Free radical halogenation: allylic and benzylic bromination,6.4.2,From Hydrocarbons
+add,CHE,06,idea:Adding HX to alkenes: Markovnikov's rule and the peroxide effect,6.4.2,From Hydrocarbons
+add,CHE,06,idea:Halogen exchange: Finkelstein and Swarts reactions,6.4.3,Halogen Exchange
+add,CHE,06,idea:Preparation of haloarenes,6.5,Preparation of Haloarenes
+add,CHE,06,idea:Boiling points of haloalkanes,6.6,Physical Properties
+add,CHE,06,idea:Melting points of the dichlorobenzenes: why the para isomer melts highest,6.6,Physical Properties
+add,CHE,06,idea:Solubility of haloalkanes in water,6.6,Physical Properties
+add,CHE,06,idea:Substitution products of haloalkanes with nucleophiles,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Ambident nucleophiles: KCN and AgCN, KNO₂ and AgNO₂",6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:SN1 and SN2 compared: rate law, steps and stereochemistry",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Which halide is faster by SN2: steric hindrance,6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Which halide is faster by SN1: stability of the carbocation,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:The leaving group: iodide, bromide and chloride compared",6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Chiral carbon, chiral molecules and optical activity",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Enantiomers and racemic mixtures,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Inversion in SN2, racemisation in SN1",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Elimination with alcoholic KOH: Saytzeff's rule,6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Grignard reagents: how they are made and why they must stay dry,6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Wurtz reaction,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Several steps: sequences, conversions and structures from clues",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Why haloarenes resist nucleophilic substitution,6.7.2,Reactions of Haloarenes
+add,CHE,06,idea:Nitro groups make haloarenes react with nucleophiles: where they work and why,6.7.2,Reactions of Haloarenes
+add,CHE,06,"idea:Electrophilic substitution of haloarenes: ortho and para products, and why",6.7.2,Reactions of Haloarenes
+add,CHE,06,idea:Fittig and Wurtz-Fittig reactions,6.7.2,Reactions of Haloarenes
+add,CHE,06,"idea:Chloroform: oxidation to phosgene, and how it is stored",6.8.2,Trichloromethane (Chloroform)
+add,CHE,06,"idea:Other polyhalogen compounds: iodoform, carbon tetrachloride, freons, DDT",6.8.3,"Triiodomethane, Tetrachloromethane, Freons and DDT (6.8.3 to 6.8.6)"
