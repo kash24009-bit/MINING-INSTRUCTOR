@@ -1,10 +1,10 @@
-# Lane P3 · where it stands (saved 25 Dec 2026, before the stop)
-Nothing is built or checked yet. Saved: the rules files of Maths Ch 1, 2 and 12, new lines in the rules file of Ch 7, and the NCERT sections
-(`instructor/ledgers/incoming/P3-ncert_sections.csv`; put them back into `ncert_sections.csv` if they are missing there). Every question of the four
-chapters was read once to write these rules; `python3 instructor/tools/idea_list.py MAT 01 02 12 07 [--full]` shows where each lands.
-
-Next, in this order: newest shared tools (LANES rule 5), then Ch 1, 2, 12, 7, each: `idea_list.py --full` by eye, `pack.py`, gate, read-through,
-a fresh helper's check of 15 quotes and 15 numbers, `lane.py save P3`, one message to lane ONE.
+# Lane P3 · where it stands (25 Dec 2026)
+| Chapter | Idea map | Pack and Bank | Read through | Checked by a fresh helper |
+|---|---|---|---|---|
+| Maths 1 | done | built, gate passed | no | no |
+| Maths 2 | done | built, gate passed | no | no |
+| Maths 12 | done | built, gate passed | no | no |
+| Maths 7 (update) | new rules lines | not rebuilt yet | no | no |
 
 To look at while building:
 - The section names were not checked against NCERT's own file (its site is blocked from here).
