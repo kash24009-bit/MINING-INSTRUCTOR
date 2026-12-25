@@ -1,0 +1,30 @@
+topic_id,keywords,idea
+*,uid:2023-6511-Q37-ii,"Cones filling or emptying: write V in one variable, then differentiate"
+*,code:MA-06-001 cone|conical|slant|funnel|juice,"Cones filling or emptying: write V in one variable, then differentiate"
+*,code:MA-06-001|MA-06-035|MA-06-044,"Related rates: a length, area or volume changing with time"
+*,code:MA-06-016 with respect to,"Rate of change dy/dx of a given formula: dV/dr, velocity dS/dt"
+*,code:MA-06-016,"Related rates: a length, area or volume changing with time"
+*,code:MA-06-015|MA-06-018,"Rate of change dy/dx of a given formula: dV/dr, velocity dS/dt"
+*,code:MA-06-012,"Two quantities changing together: ladder on a wall, cylinder"
+*,code:MA-06-013,Show how one rate varies when another rate is constant
+*,code:MA-06-014|MA-06-036,How fast the slope of a curve changes
+*,code:MA-06-017|MA-06-034|MA-06-041,Find the point or value where rates are in a given ratio
+*,code:MA-06-042,"First steps of a case on rates: the relation, the formula, its values"
+*,code:MA-06-002|MA-06-009 \b(sin|cos|tan|cot|sec|cosec)\b,"Intervals of increase and decrease: functions with sin, cos, tan"
+*,code:MA-06-002|MA-06-009 \blog\b|\be ?\^|x ?\^ ?x|/ ?x|/ ?\(|\^\(\d|sqrt,"Intervals of increase and decrease: log, eˣ, quotients, roots"
+*,code:MA-06-002|MA-06-009,Intervals of increase and decrease: polynomials
+*,code:MA-06-003|MA-06-021|MA-06-022|MA-06-037,Sign of f′(x): show that f is increasing or decreasing
+*,code:MA-06-019|MA-06-020,Find a constant that makes f increasing or decreasing
+*,code:MA-06-032 \|x,"Greatest and least values read off directly: −|x + 1| + 5, 5 + sin 2x"
+*,code:MA-06-043,"Greatest and least values read off directly: −|x + 1| + 5, 5 + sin 2x"
+*,code:MA-06-010|MA-06-027|MA-06-040,"Critical (stationary) points, and constants found from one"
+*,code:MA-06-004|MA-06-005|MA-06-031|MA-06-032|MA-06-038|MA-06-039,"Local maxima and minima: first and second derivative test, inflexion"
+*,code:MA-06-028|MA-06-029,Greatest slope of a curve: maximise f′(x)
+*,code:MA-06-007|MA-06-008,"Word problems of maxima and minima, worked from start to end"
+*,code:MA-06-026|MA-06-011,"Find where a case's quantity is greatest or least, and its value"
+*,code:MA-06-033 maximum|minimum|greatest|least,"Find where a case's quantity is greatest or least, and its value"
+*,code:MA-06-006|MA-06-030,Absolute maximum and minimum on a closed interval
+T-06-01,.,"First steps of a case on rates: the relation, the formula, its values"
+T-06-02,.,Sign of f′(x): show that f is increasing or decreasing
+T-06-03,.,"Set up a max-min case: the relation, one variable, the derivative"
+T-06-04,.,"Set up a max-min case: the relation, one variable, the derivative"

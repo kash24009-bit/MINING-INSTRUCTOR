@@ -81,3 +81,4 @@ Use a section number with digits and dots only.
 
 # Round two, where it stands
 - **Sat 26 Dec, 2:20 am:** merged `pack.py` taken in (623a2a8). Ch 13 rules and NCERT sections written (20 taught ideas and the deleted topic, 243 questions, each split read by eye). NCERT's own headings seen in a web search: 6.4.1, 13.2.1, 13.5.1, 13.5.2 (the NCERT site itself can't be opened from here). Next: rebuild 3 and 4, build 13, read, check; then the rules for Ch 6.
+- **Sat 26 Dec, 2:35 am:** Ch 3, 4 and 13 built with the merged tool, read from top to bottom, mended (`pack_p2.py` holds six small changes for the shared `pack.py`; `MAT-pack-notes.csv` the data lines of the case parts and two chosen model questions). A fresh check of the three is running. Ch 6: rules and sections written (21 ideas, 265 questions, each open one read by eye). Next: build Ch 6, read, mend what the check finds, second check for Ch 6.

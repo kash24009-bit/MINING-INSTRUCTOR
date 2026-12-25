@@ -77,3 +77,28 @@ add,MAT,13,idea:Total probability when balls are moved from one bag to another f
 add,MAT,13,"idea:Bayes' theorem: the probability of a cause, P(E₁|A)",13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
 add,MAT,13,"idea:Bayes' theorem with a guess, a lie or a lost card",13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
 add,MAT,13,"idea:Random variable, its probability distribution and mean (not in the 2026-27 syllabus)",13.6,Random Variables and its Probability Distributions (left out of the rationalised printing)
+add,MAT,06,T-06-01,6.2,Rate of Change of Quantities
+add,MAT,06,T-06-02,6.3,Increasing and Decreasing Functions
+add,MAT,06,T-06-03,6.4,Maxima and Minima
+add,MAT,06,T-06-04,6.4,Maxima and Minima
+add,MAT,06,"idea:Rate of change dy/dx of a given formula: dV/dr, velocity dS/dt",6.2,Rate of Change of Quantities
+add,MAT,06,"idea:Related rates: a length, area or volume changing with time",6.2,Rate of Change of Quantities
+add,MAT,06,"idea:Two quantities changing together: ladder on a wall, cylinder",6.2,Rate of Change of Quantities
+add,MAT,06,idea:Find the point or value where rates are in a given ratio,6.2,Rate of Change of Quantities
+add,MAT,06,"idea:Cones filling or emptying: write V in one variable, then differentiate",6.2,Rate of Change of Quantities
+add,MAT,06,"idea:First steps of a case on rates: the relation, the formula, its values",6.2,Rate of Change of Quantities
+add,MAT,06,idea:Show how one rate varies when another rate is constant,6.2,Rate of Change of Quantities
+add,MAT,06,idea:How fast the slope of a curve changes,6.2,Rate of Change of Quantities
+add,MAT,06,idea:Sign of f′(x): show that f is increasing or decreasing,6.3,Increasing and Decreasing Functions
+add,MAT,06,idea:Intervals of increase and decrease: polynomials,6.3,Increasing and Decreasing Functions
+add,MAT,06,"idea:Intervals of increase and decrease: functions with sin, cos, tan",6.3,Increasing and Decreasing Functions
+add,MAT,06,"idea:Intervals of increase and decrease: log, eˣ, quotients, roots",6.3,Increasing and Decreasing Functions
+add,MAT,06,idea:Find a constant that makes f increasing or decreasing,6.3,Increasing and Decreasing Functions
+add,MAT,06,"idea:Greatest and least values read off directly: −|x + 1| + 5, 5 + sin 2x",6.4,Maxima and Minima
+add,MAT,06,"idea:Critical (stationary) points, and constants found from one",6.4,Maxima and Minima
+add,MAT,06,"idea:Local maxima and minima: first and second derivative test, inflexion",6.4,Maxima and Minima
+add,MAT,06,idea:Greatest slope of a curve: maximise f′(x),6.4,Maxima and Minima
+add,MAT,06,"idea:Set up a max-min case: the relation, one variable, the derivative",6.4,Maxima and Minima
+add,MAT,06,"idea:Find where a case's quantity is greatest or least, and its value",6.4,Maxima and Minima
+add,MAT,06,"idea:Word problems of maxima and minima, worked from start to end",6.4,Maxima and Minima
+add,MAT,06,idea:Absolute maximum and minimum on a closed interval,6.4.1,Maximum and Minimum Values of a Function in a Closed Interval
