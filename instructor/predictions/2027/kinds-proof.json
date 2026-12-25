@@ -37,7 +37,7 @@
   },
   "pairs": 1131,
   "kinds_in_two_topics": 107,
-  "filed_under_the_smaller_topic": 43,
+  "filed_under_the_smaller_topic": 42,
   "no_code_marks": 0.05,
   "sums_off_by_at_most": 0.0
  },
@@ -89,7 +89,7 @@
   },
   "pairs": 978,
   "kinds_in_two_topics": 57,
-  "filed_under_the_smaller_topic": 27,
+  "filed_under_the_smaller_topic": 30,
   "no_code_marks": 0.45,
   "sums_off_by_at_most": 0.0
  },

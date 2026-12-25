@@ -1,5 +1,5 @@
-2026-12-25T05:58:51Z
-Kinds of question inside their topic, with a chance tested for kinds (kinds.py); the Pack builder reads it
+2026-12-25T10:43:06Z
+Three lists mended after the second-helper checks (kinds in their own topic with tested chances, one wrong date in the Physics input put right, map of 2027), bank picks, first draw of the prediction papers, Chemistry typesetter
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

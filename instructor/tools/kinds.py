@@ -12,29 +12,25 @@ usage: python3 instructor/tools/kinds.py physics chemistry maths"""
 import collections, csv, json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
-_av, sys.argv = sys.argv, ['forecast.py']                # forecast.py reads its options at import
-import forecast as fc                                    # noqa: E402
-sys.argv = _av
+
+from fcfix import fc                                     # her program, with one input date put right  # noqa: E402
+
 fc.IDX = os.path.join(ROOT, 'instructor', 'index'); PRED = os.path.join(ROOT, 'instructor', 'predictions', '2027')
 rd = lambda p: list(csv.DictReader(open(p, encoding='utf-8')))
-
 
 def pairs(P):
     """the papers with (topic, kind) in the place of the kind"""
     return {pid: dict(kind=p['kind'], year=p['year'], q={n: dict(sec=q['sec'], parts=[(v[0], v[1], (v[1], v[2]), *v[3:]) for v in q['parts']]) for n, q in p['q'].items()}) for pid, p in P.items()}
-
 
 def frequency(F, Y):
     """{pair: mean share of the main papers of a full year before Y that asked it}"""
     ys = [y for k, y in F if k == 'MAIN' and 2022 < y < Y]
     return {c: fc.mean([F[('MAIN', y)].get(c, 0) for y in ys]) for c in {c for (k, y), v in F.items() if y < Y or (k == 'SQP' and y == Y) for c in v} if c[1]}
 
-
 def line(sets):
     """least squares, every test year the same weight: came = a + b x frequency"""
     x = np.concatenate([a for a, _ in sets]); y = np.concatenate([b for _, b in sets]); w = np.concatenate([np.full(len(a), 1 / len(a)) for a, _ in sets])
     mx, my = np.average(x, weights=w), np.average(y, weights=w); b = np.average((x - mx) * (y - my), weights=w) / np.average((x - mx) ** 2, weights=w); return my - b * mx, b
-
 
 def build(s):
     P, T, K = fc.load(s); Q = pairs(P); F = fc.table(s, Q, 2)[1]; name = {}
@@ -69,7 +65,6 @@ def build(s):
                no_code_marks=round(sum(bare.values()), 2), sums_off_by_at_most=round(float(worst), 9))
     print(s, json.dumps(res)); assert worst < 1e-6
     return res
-
 
 if __name__ == '__main__':
     p = os.path.join(PRED, 'kinds-proof.json'); proof = json.load(open(p)) if os.path.exists(p) else {}

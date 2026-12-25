@@ -18,11 +18,12 @@ import collections, functools, html as _h, re, sys
 GREEK = dict(alpha='α', beta='β', gamma='γ', Gamma='Γ', delta='δ', Delta='Δ', epsilon='ε', eta='η', theta='θ', Theta='Θ', kappa='κ', Lambda='Λ', mu='μ', nu='ν', xi='ξ', pi='π',
              rho='ρ', sigma='σ', Sigma='Σ', tau='τ', phi='φ', Phi='Φ', chi='χ', psi='ψ', Psi='Ψ', omega='ω', Omega='Ω', **{'lambda': 'λ'})
 GTEX = {g: '\\' + g for g in GREEK}; GTEX['epsilon'] = '\\varepsilon'
+GSIGN = {v: GTEX[g] + ' ' for g, v in GREEK.items()}
 GN = '|'.join(sorted(GREEK, key=len, reverse=True))
 METAL = set('Li Na K Rb Cs Be Mg Ca Sr Ba Sc Ti V Cr Mn Fe Co Ni Cu Zn Y Zr Nb Mo Ru Rh Pd Ag Cd W Re Ir Pt Au Hg Al Ga Tl Sn Pb Bi La Ce Pr Nd Sm Eu Gd Lu Th U'.split())
 ELEM = METAL | set('H He B C N O F Ne Si P S Cl Ar As Se Br Kr Sb Te I Xe Os'.split()); GROUP = {'R', 'X', 'Ph', 'Et', 'Me', 'Nu', 'M', 'L'}
 WORDY = {'He', 'As', 'I', 'Os', 'Be'}                       # a lone one is a word or a numeral, not an element
-ATOM = re.compile('|'.join(sorted(ELEM | GROUP, key=len, reverse=True))); LIG = re.compile(r'(?:acac|edta|dmg|gly|en|ox|py)(?![a-z])')
+ATOM = re.compile('|'.join(sorted(ELEM | GROUP, key=len, reverse=True))); LIG = re.compile(r'(?:acac|edta|EDTA|dmg|gly|en|ox|py)(?![a-z])')
 STOP = set('II III IV VI VII VIII IX XI XII UV UNK NOW HOW WHO BM OF ON IN IS SO SIC RBC HIS OUR VBT XV'.split())
 ANION = set('CN OH HCOO CH3COO Cl Br I F NO3 NO2 MnO4 COO SCN HSO4'.split())
 STATE = re.compile(r'\s?\((s|l|g|aq\.?)\)')
@@ -79,7 +80,7 @@ def body(s, i, shut=''):
         c = s[k]
         if shut and c == shut:
             return (k, x, n, strong) if n else None
-        a = ATOM.match(s, k); lig = shut and LIG.match(s, k)
+        a = ATOM.match(s, k); lig = LIG.match(s, k) if shut else re.compile(r'EDTA(?=\^\d-)').match(s, k)
         if c in '([' and not (c == '(' and last != 'start' and STATE.match(s, k)):
             r = body(s, k + 1, ')' if c == '(' else ']')
             if r is None:
@@ -320,6 +321,7 @@ def mixed(s):
 
 def intext(v):
     v = re.sub(r'([%#&_${}])', r'\\\1', v.replace('\\', '\\textbackslash '))
+    v = re.sub('[%s×≤≥≠±⇒]' % ''.join(GREEK.values()), lambda m: '}%s\\text{' % {'×': '\\times ', '≤': '\\le ', '≥': '\\ge ', '≠': '\\ne ', '±': '\\pm ', '⇒': '\\Rightarrow '}.get(m.group(), GSIGN.get(m.group())), v)
     return v.replace('^', '\\textasciicircum ').replace('~', '\\textasciitilde ')
 
 
@@ -382,8 +384,10 @@ def lex(s):
             r = re.compile(r' ?deg(?: ?C)?(?![a-z])').match(s, m.end())
             if r:
                 t.v, t.x = s[j:r.end()], t.x + ('\\,^{\\circ}\\mathrm{C}' if r.group().endswith('C') else '^{\\circ}')
+        if t is None and re.compile(r'deg ?C(?![A-Za-z])').match(s, j) and free:
+            t = T('unit', re.compile(r'deg ?C').match(s, j).group(), sp, '{}^{\\circ}\\mathrm{C}')
         if t is None and c.isalpha():
-            m = re.compile(r"[A-Za-z]+").match(s, j); v = m.group(); one = len(v) == 1 and (free or p.isdigit()) and not word
+            m = re.compile(r"[A-Za-z]+").match(s, j); v = m.group(); one = len(v) == 1 and (free or p.isdigit() or p in '^_') and not word
             t = T('let' if one else 'word', v, sp, v)
         if t is None:
             m = re.compile(r'<=|>=|!=|=>|\+-|\|\|').match(s, j); v = m.group() if m else c; t = T('op' if v in OPS else 'pun', v, sp, OPS.get(v, v))
@@ -441,13 +445,13 @@ class Conv:
             return None
         if t.k == 'pun':
             if t.v in ('(', '[') and 0 <= t.m < hi and not self.label(i):
-                chem = self.chem; self.chem = chem or t.v == '[' and t.m <= i + 3; r = self.expr(i + 1, t.m); self.chem = chem
+                chem = self.chem; self.chem = chem or t.v == '[' and t.m <= i + 3 or t.v == '(' and self.tok(i - 1).k == 'sym' and self.tok(i - 1).v[0] == 'E'; r = self.expr(i + 1, t.m); self.chem = chem
                 if r is None or r.j != t.m:
                     return None
                 big = 'dfrac' in r.x; a, b = ('\\left' + t.v, '\\right' + self.tok(t.m).v) if big else (t.v, self.tok(t.m).v)
                 n = N(a + r.x + b, t.m + 1, 'grp', r.s or r.f and not r.nf, r.x if t.v == '(' else None, r.f, r.nf, t.sp)
             elif t.v == '|' and not self.tok(i + 1).sp:
-                r = self.factor(i + 1, hi); e = self.tok(r.j) if r else END
+                chem = self.chem; self.chem = True; r = self.factor(i + 1, hi); self.chem = chem; e = self.tok(r.j) if r else END
                 if not r or e.v != '|' or e.sp:
                     return None
                 n = N('|%s|' % r.x, r.j + 1, 'grp', r.s, sp=t.sp)
@@ -500,9 +504,9 @@ class Conv:
         if t.k in ('spe', 'conc'):
             return p.k in ('num', 'let', 'sym') and t.k == 'conc' or p.k == 'num' or p.k == 'grp' and p.nf
         if t.k in ('let', 'prod', 'el', 'greek'):
-            n = self.tok(j + 1); return t.v not in ('a', 'A') and not (n.k == 'word' and n.sp) and t.k != 'el' and not (p.k == 'let' and n.k not in ('op', 'pun', 'let', 'prod', 'end') and not self.is_x(j + 1))
+            n = self.tok(j + 1); return p.k in ('sym', 'conc', 'prod') and t.v in 'xmcnRT' and n.k == 'word' or t.v not in ('a', 'A') and not (n.k == 'word' and n.sp) and t.k != 'el' and not (p.k == 'let' and n.k not in ('op', 'pun', 'let', 'prod', 'end') and not self.is_x(j + 1))
         if t.v in ('(', '['):
-            return not self.label(j) and p.k != 'num' or t.v == '(' and p.k == 'num' and t.m > j + 2
+            return not self.label(j) and p.k != 'num' or t.v == '(' and p.k == 'num' and (t.m > j + 2 or '.' in self.tok(j + 1).v)
         return True
 
     def chain(self, j, hi):
@@ -605,12 +609,12 @@ class Conv:
             r = N(t.x, i + 1, t.k, True)
         prev = self.tok(i - 1).k == 'arr'
         if r is None:
-            return (t.x.strip(), i + 1) if t.k == 'arr' else None
+            return ('\\,' + t.x.strip() + '\\,', i + 1) if t.k == 'arr' else None
         z = self.tok(r.j); arr = z.k == 'arr' and self.runs
         if (arr or prev or r.chem) and self.runs:
             self.chem = True; r = self.expr(i, len(self.t), True); self.chem = False
         if arr:
-            return r.x + '\\;' + z.x.strip(), r.j + 1
+            return r.x + z.x.strip() + '\\,', r.j + 1
         bar = r.k == 'el' and r.j == i + 1 and ('|' in self.tok(i - 1).v or '|' in z.v)
         if r.s and not (r.k == 'greek' and r.j == i + 1) or prev and r.k in ('let', 'el', 'num', 'term') or bar or r.rel and (r.let or r.nf) and r.j > i + 2 and not self.tok(i).k == 'el':
             return r.x, r.j
@@ -624,10 +628,10 @@ class Conv:
             if r:
                 out += [('t', t.sp), ('x', r[0])]; i = r[1]; continue
             v = GREEK[t.v] if t.k == 'greek' else '×' if t.v == 'x' and self.is_x(i) else t.v
-            v = re.sub(r' ?deg ?C$', ' °C', re.sub(r' ?deg$', '°', v)) if t.k == 'num' else {'<=': '≤', '>=': '≥', '!=': '≠', '=>': '⇒', '+-': '±'}.get(v, v) if t.k == 'op' else v
+            v = re.sub(r' ?deg ?C$', ' °C' if t.k == 'num' else '°C', re.sub(r' ?deg$', '°', v)) if t.k in ('num', 'unit') else {'<=': '≤', '>=': '≥', '!=': '≠', '=>': '⇒', '+-': '±'}.get(v, v) if t.k == 'op' else v
             if v == '-' and (self.tok(i + 1).k == 'num' and not self.tok(i + 1).sp and (t.sp or not i or self.tok(i - 1).v in ('(', '[', '='))):
                 v = '−'
-            elif v == '-' and t.sp and self.tok(i + 1).sp and i:
+            elif v == '-' and t.sp and self.tok(i + 1).sp and i and {self.tok(i - 1).k, self.tok(i + 1).k} != {'num', 'word'}:      # 1 - chloro keeps its hyphen
                 v = '–'
             out.append(('t', t.sp + v)); i += 1
         res = []
@@ -677,7 +681,7 @@ def how(text):
 
 
 # -------------------------------------------------------------------------------------------- nothing lost: a reading of its own, not the converter's
-SIGN = {'−': '-', '–': '-', '≡': '#', '⇌': '<=>', '′': "'", '·': '.', '½': '½'}
+SIGN = {'−': '-', '–': '-', '≡': '#', '′': "'", '·': '.', '×': 'x'}                  # the vault types a times sign as the letter x
 
 
 def _vault(s):
@@ -700,8 +704,8 @@ def _vault(s):
     s = re.sub(r'-(\([^()]*\))->', r'→\1', s); s = s.replace('<=>', '⇌').replace('<->', '↔').replace('->', '→'); s = re.sub(r'<-(?!\d)', '←', s).replace('=>', '⇒')
     s = re.sub(r'(?<![\d.])1e\+?(-?\d+)', r'10\1', s); s = re.sub(r'(?<![\d.])1e(?=\()', '10', s); s = re.sub(r'(\d)e\+?(-?\d+)', r'\1×10\2', s)
     s = re.sub(r'(?<![A-Za-z])(%s)(?![a-z])' % GN, lambda m: GREEK[m.group(1)], s); s = re.sub(r'\^delta(?=[+-])', '^δ', s); s = re.sub(r'(?<![A-Za-z])sqrt\(', '√(', s)
-    s = re.sub(r'(?<![a-z])([EGHSTpP]|Λ|λ)0(?!\d|\.\d)', r'\1°', s); s = re.sub(r' ?\bdeg\b', '°', s).replace('+-', '±').replace('!=', '≠').replace('<=', '≤').replace('>=', '≥')
-    s = re.sub(r'(?<=\d)x(?=\d)|(?<=\d )x(?=\d)|(?<=½ )x(?=\d)', '×', s); return re.sub(r'\*(?=\d)', '×', re.sub(r'(?<=[\w)\]])\*(?=[a-zΔ(\[]|[A-Z][_^*)0]|[A-Z]\w*_)', '', s))
+    s = re.sub(r'(?:(?<![a-z])|(?<=(?<![A-Za-z])n))([EGHSTpP]|Λ|λ)0(?!\d|\.\d)', r'\1°', s); s = re.sub(r'(?<=\d) ?deg\b|\bdeg(?= ?C\b)', '°', s); s = re.sub(r'(?<!\^)\+-', '±', s).replace('!=', '≠').replace('<=', '≤').replace('>=', '≥')
+    return re.sub(r'\*(?=\d)', '×', re.sub(r'(?<=[\w)\]])\*(?=[a-zΔ√(\[]|[A-Z][_^*)0]|[A-Z]\w*_)', '', s))
 
 
 def _untex(s):

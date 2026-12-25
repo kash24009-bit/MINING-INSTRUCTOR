@@ -6,7 +6,7 @@ Selection and data only: no question text is written, only uids, labels and numb
   python3 instructor/tools/bankpick.py --check physics ...         -> reads the files back and tests every rule on the vault
 
 How many   expected marks x 1.2, rounded up, one at least, six at most.
-Which      down the topic's kinds in the order of <subject>-kinds.csv, one question each, then a second round; a kind that already
+Which      down the topic's kinds in the order of <subject>-kinds-in-topic.csv (a kind asked in two topics stands in both), one question each, then a second round; a kind that already
            stands in the bank as a part of another item of the topic counts as asked. Of a kind first the questions a Pack quotes
            or she was served, then free ones; among them the newest year, main paper before compartment, then the one with the
            larger share of the topic. Where the topic has carried 3 or 5 marks one item has that size, and one is an MCQ or
@@ -17,8 +17,8 @@ Never      a reserved question (any copy), a paper for the visually impaired onl
            paper, a question without printed scheme lines, one that cannot be shown completely, two copies of one question; two
            questions that read the same (similarity 0.72) only when nothing else is left.
 Star       the wording stood in three or more different board years: part labels off, numbers blanked, letter groups of 3 to 5
-           (tf-idf, groups seen twice at least), cosine 0.72 or more. The same measure gives 11, 27 and 17% of the marks of 2026
-           an older near-twin, the figures of her order (37a, 0d). Reserved papers count for the years, their uids are not printed.
+           (tf-idf, groups seen twice at least), cosine 0.72 or more. The same measure gives 12, 27 and 17% of the marks of 2026
+           an older near-twin; her order (37a, 0d) says 11, 27 and 17. Reserved papers count for the years, their uids are not printed.
 Half mark  in this order: a deduction printed in the question's own scheme, a loss named in the registry's note on the kind
            (pack.clean_trap), the lines that carry 1/2 in the scheme. Blank when the data shows nothing.
 Needs scipy (pip install scipy)."""
@@ -31,7 +31,7 @@ from milib import LEDGERS, Vault, is_vi, kind, label, read_csv, reserved_familie
 from pack import CITE, clean_trap                         # noqa: E402
 
 PRED = os.path.join(ROOT, 'instructor', 'predictions', '2027'); SUB = dict(physics='PHY', chemistry='CHE', maths='MAT'); ASKED = dict(physics=143, chemistry=127, maths=124)
-COLS = ('topic_rank topic_id item_no pattern_code kind uids scheme_uids side label marks type source_from star_years star_uids kind_years_asked of_years has_figure needs_whole_side '
+COLS = ('topic_rank topic_id item_no pattern_code kind uids scheme_uids side label marks type source_from star_years star_uids star_on kind_years_asked of_years has_figure needs_whole_side '
         'half_mark half_mark_basis round why marks_topic also_codes display why_whole paper_id q_no near_same').split()
 NUM = re.compile(r'^\d+(?:\.\d+)?$'); SIM = .72; OBJ = ('MCQ', 'AR')
 want = lambda m: min(6, max(1, math.ceil(float(m) * 1.2 - 1e-9)))
@@ -107,7 +107,7 @@ def half_mark(v, rows, code, res):
             t = re.sub(r'\s*\([^()]*(?:\([^()]*\)[^()]*)*\)', lambda m: '' if CITE.search(m.group(0)) or re.search(r'20\d\d|SQP', m.group(0)) else m.group(0), seg).strip(' .')
             t = re.sub(r'^\s*(?:Note\s*)?(?:(?:SQP )?20\d\d\S*(?: \w+)? [\w/]+ )?Q\w+(?:\(\w+\))*\s*:\s*', '', t)
             if not t or NOLOSS.search(t) or CITE.search(t) or re.search(r'20\d\d', t) or not (LOSS.search(t) or GERUND.match(t)): continue
-            t = re.sub(r"(?<![\d/])1/2(?![\d/])|\b0\.5\b|\bhalf a mark\b", '½', t); t = t[:1].upper() + t[1:] + '.'
+            t = re.sub(r"(?<![\d/])1/2(?![\d/])|\b0\.5\b|\bhalf a mark\b", '½', t); t = re.sub(r'^Deduct ½', 'Schemes of this kind take off ½', re.sub(r'^½ (?:is )?deducted', 'Schemes of this kind take off ½', t)); t = t[:1].upper() + t[1:] + '.'
             if 3 <= len(t.split()) <= 25: return t, f'registry note on {code}'
     H = [(r, s, k) for r in rows for k, s in enumerate(v.scheme(r)[0], 1) if s['marks'] in ('0.5', '.5') and r['q_type'] not in OBJ]
     if not H: return '', ''
@@ -115,13 +115,17 @@ def half_mark(v, rows, code, res):
     for r, s, k in H:
         last = k == len(v.scheme(r)[0]); t = re.split(r'\s*(?:;|=>)\s*', bare(s['step_text']).rstrip(' .'))[-1]
         if s['step_kind'] == 'result':
-            e = 'the value with its unit' if TAIL.search(t) else 'the last line with its constant C' if last and v.sub == 'MAT' and re.search(r'\+ ?[cC]\b', t) else 'the final result' if last else 'a result on the way'
+            talk = r['q_type'] not in ('NUM', 'DRV', 'APP', 'PRF', 'SLV', 'EVL') and not TAIL.search(t)
+            e = 'the answer itself' if talk else 'the value with its unit' if TAIL.search(t) else 'the last line with its constant C' if last and v.sub == 'MAT' and re.search(r'\+ ?[cC]\b', t) else 'the final result' if last else 'the result in the middle'
         elif s['step_kind'] in EL: e = EL[s['step_kind']]
         else: method += 1; continue
         if e not in el: el.append(e)
     basis = '½ lines of the scheme: ' + ' '.join(s['award_id'] for _, s, _ in H[:8])
     if not el: return (f"{method} working line{'s carry' if method > 1 else ' carries'} ½ {'each' if method > 1 else 'alone'}: write every step down.", basis) if method else ('', '')
     if len(el) == 1 and not method: return f'½ stands on {el[0]} alone: leave it out and it is lost.', basis
+    if 'the value with its unit' in el: el = [e for e in el if e not in ('the final result', 'the result in the middle')]
+    if 'the final result' in el: el = [e for e in el if e != 'the result in the middle']
+    if el == ['the answer itself'] and not method: return '', ''   # says nothing she could use
     if len(el) > 3: el = [*el[:2], el[-1]]
     if method and len(el) < 3: el.append('the working lines')
     return ('½ each for ' + ', '.join(el[:-1]) + (' and ' if len(el) > 1 else '') + el[-1] + ': skip one and its ½ is lost.') if len(el) > 1 else f'½ for {el[0]}: leave it out and it is lost.', basis
@@ -134,9 +138,8 @@ class Bank:
         fam = lambda name: {v.family(v.by[r['uid']]) for r in read_csv(os.path.join(LEDGERS, name)) if r['uid'] in v.by}
         self.pack, self.served = fam('pack_used.csv'), fam('served.csv')
         self.crop = {r['figure_id']: r['ok'] for r in read_csv(os.path.join(ROOT, 'work', 'crops', 'log.csv'))}
-        self.T = read_csv(os.path.join(PRED, s + '-topics.csv')); self.K = collections.defaultdict(list)
-        for k in read_csv(os.path.join(PRED, s + '-kinds.csv')):
-            if k['pattern_code']: self.K[k['topic_id']].append(k)
+        self.over = collections.Counter(); self.T = read_csv(os.path.join(PRED, s + '-topics.csv')); self.K = collections.defaultdict(list)
+        for k in read_csv(os.path.join(PRED, s + '-kinds-in-topic.csv')): self.K[k['topic_id']].append(k)   # one row per topic and kind, in order
         self.W = Wording([r for r in v.I if kind(r) in ('MAIN', 'COMPT', 'VI')])
         q = collections.defaultdict(list)                 # one side of one printed question; a case keeps its common parts on both sides
         for r in v.I:
@@ -163,7 +166,10 @@ class Bank:
     def item(self, g, r, topic):
         """the item that shows row r of side g for a topic, or the reason why it cannot stand in a bank"""
         v, rs = self.v, self.G[g]; mine = [x for x in rs if x['topic_id'] == topic or x is r]; rest = [x for x in rs if x not in mine]; why = ''
-        printed = lambda xs: any(x['has_figure'] == 'y' or x['case_id'] or re.search(r'\.\.\.|…|\bdrawn\b|\bUNK\b', x['stem'] + x['options']) or x['q_type'] == 'MCQ' and not x['options'] for x in xs)
+        table = lambda x: re.search(r'\b(?:figure|fig\.|diagram|circuit|graph|table|map)\b.{0,30}\b(?:shown|given|below|above|alongside)\b|\b(?:shown|given)\b.{0,24}\b(?:figure|fig\.|diagram|circuit|graph|table)\b|\bshown (?:below|above|alongside)\b', x['stem'], re.I)
+        four = lambda x: x['q_type'] == 'MCQ' and len(re.findall(r'(?:^|\|)\s*[A-Da-d]\)', x['options'])) != 4
+        note = lambda x: re.search(r'\([^()]*\b(?:arrow|ring|bond(?:ed)?|pasted|picture|struck|circled|handwritten|hexagon|written (?:above|below|under)|(?:above|below|under|over) the|to the (?:left|right)|vertical|horizontal|line through|drawn|column|row \d|printed)\b[^()]*\)', x['stem'] + ' ' + x['options'], re.I)
+        printed = lambda xs: any(table(x) or four(x) or note(x) or x['has_figure'] == 'y' or x['case_id'] or re.search(r'\.\.\.|…|\bdrawn\b|\bUNK\b', x['stem'] + x['options']) for x in xs)
         crop = printed(mine)
         if rest:
             if any(x['case_id'] for x in rs): why = 'case'
@@ -191,7 +197,7 @@ class Bank:
                     codes=[c for c in dict.fromkeys(v.code_of(x) for x in mine) if c])
 
     def candidates(self, topic, code):
-        rows = [r for r in self.bycode[code] if r['topic_id'] == topic] or self.bycode[code]; best, no = {}, collections.Counter()
+        rows = [r for r in self.bycode[code] if r['topic_id'] == topic]; best, no = {}, collections.Counter()
         for r in rows:
             gs = self.of[r['instance_id']]
             for g in gs:
@@ -239,19 +245,22 @@ class Bank:
                         i = take(c, test, skip=(p,))
                         if i: P[P.index(p)] = dict(i, code=c, round=1 + sum(q['code'] == c for q in P if q is not p), why='size 3 or 5' if name == 'size' else 'MCQ'); done = True; break
                     if done: break
-            state[name] = 'met' if done else 'one question only' if n == 1 and P else 'no free question of that kind left' if not any(test(i) for c in C.values() for i in c) else 'only by breaking the other'
-        P.sort(key=lambda p: (p['round'], order[p['code']])); return P, n, state, why_not
+            state[name] = 'met by exchange' if done else 'one question only' if n == 1 and P else 'no free question of that kind left' if not any(test(i) for c in C.values() for i in c) else 'only by breaking the other'
+        P.sort(key=lambda p: (p['round'], order[p['code']])); low = max([order[p['code']] for p in P if p['why'] == 'order'] or [-1]); got = {c for p in P for c in [p['code'], *p['codes']]}
+        for c in C:                                       # the kinds passed over above the lowest one reached
+            if order[c] < low and c not in got: self.over['no usable question' if not C[c] else 'its question stands under another topic, or place exchanged'] += 1
+        return P, n, state, why_not
 
     def star(self, it):
-        best = ([], [])
+        best = ([], [], '')
         for x in it['mine']:
             near = [(r, s) for r, s in self.W.like(x['instance_id'])]; ys = sorted({r['year'] for r, _ in near})
             if len(ys) > len(best[0]) and len(re.findall('[a-z]', unlabel(x['stem']).lower())) >= 25:
                 fams = {}
                 for r, s in sorted(near, key=lambda a: -a[1]):
                     if self.v.family(r) not in self.rfam: fams.setdefault((r['year'], self.v.family(r)), r['instance_id'])
-                best = (ys, [fams[k] for k in sorted(fams)])
-        return best if len(best[0]) >= 3 else ([], [])
+                best = (ys, [fams[k] for k in sorted(fams)], x['instance_id'])
+        return best if len(best[0]) >= 3 else ([], [], '')
 
     def build(self):
         v = self.v; out, used, chosen = [], set(), []; short, st, need = [], collections.defaultdict(collections.Counter), 0; tell = collections.defaultdict(list)
@@ -260,16 +269,17 @@ class Bank:
             if len(P) < n: short.append((t['topic_id'], t['level'], n, len(P), dict(no)))
             for k, x in state.items(): st[k][x] += 1; tell[(k, x)].append(t['topic_id'])
             for i, p in enumerate(P, 1):
-                k = next(k for k in self.K[t['topic_id']] if k['pattern_code'] == p['code']); ys, us = self.star(p); hm, hb = half_mark(v, p['mine'], p['code'], self.res); used |= p['fam']; chosen += [x['instance_id'] for x in p['mine']]
-                one = p['show'][0] if len(p['show']) == 1 else dict(p['show'][0], part='', side=p['g'][2])
+                k = next(k for k in self.K[t['topic_id']] if k['pattern_code'] == p['code']); ys, us, on = self.star(p); hm, hb = half_mark(v, p['mine'], p['code'], self.res); used |= p['fam']; chosen += [x['instance_id'] for x in p['mine']]
+                one = dict(p['show'][0], part=re.sub(r'-?d\d+$', '', p['show'][0]['part'])) if len(p['show']) == 1 else dict(p['show'][0], part='', side=p['g'][2])   # d1, d2 are the miner's own split
                 out.append(dict(topic_rank=t['rank'], topic_id=t['topic_id'], item_no=i, pattern_code=p['code'], kind=k['kind'], uids=' '.join(x['instance_id'] for x in p['show']), scheme_uids=' '.join(p['scheme']), side=p['g'][2], label=label(one),
-                                marks=f1(p['marks']), type=p['type'], source_from=p['src'], star_years=' '.join(ys), star_uids=' '.join(us), kind_years_asked=k['years_asked'], of_years=k['of_years'], has_figure='y' if any(x['has_figure'] == 'y' for x in p['show']) else 'n',
+                                marks=f1(p['marks']), type=p['type'], source_from=p['src'], star_years=' '.join(ys), star_uids=' '.join(us), star_on=on, kind_years_asked=k['years_asked'], of_years=k['of_years'], has_figure='y' if any(x['has_figure'] == 'y' for x in p['show']) else 'n',
                                 needs_whole_side='y' if p['why_whole'] else 'n', half_mark=hm, half_mark_basis=hb, round=p['round'], why=p['why'], marks_topic=f1(p['size']), also_codes=' '.join(c for c in p['codes'] if c != p['code']),
                                 display='crop' if p['crop'] else 'text', why_whole=p['why_whole'], paper_id=p['g'][0], q_no=p['g'][1], near_same=p.get('near', '')))
         write_csv(os.path.join(PRED, f'bank-{self.s}.csv'), COLS, out); c = lambda k: dict(collections.Counter(r[k] for r in out).most_common())
         print(f"{self.s}: {len(out)} questions for {len(self.T)} topics; the rule gives {need}, her order says about {ASKED[self.s]}")
+        print('   kinds passed over on the way down:', dict(self.over))
         for x in short: print('   short:', *x[:2], f'needs {x[2]}, has {x[3]}; its kinds without a usable question:', x[4])
-        for k, nm in (('size', '3 or 5 marks'), ('mcq', 'MCQ or assertion-reason')): print(f'   {nm}:', dict(st[k])); [print('      ', x, ' '.join(tell[(k, x)])) for x in st[k] if x not in ('met', 'does not apply')]
+        for k, nm in (('size', '3 or 5 marks'), ('mcq', 'MCQ or assertion-reason')): print(f'   {nm}:', dict(st[k])); [print('      ', x, ' '.join(tell[(k, x)])) for x in st[k] if x not in ('met', 'met by exchange', 'does not apply')]
         print('   from', c('source_from'), '| year', dict(sorted(collections.Counter(r['paper_id'].split('-')[1][:4] if r['paper_id'].startswith('T2') else r['paper_id'][:4] for r in out).items())), '| why', c('why'), '| round', c('round'))
         print('   stars', sum(bool(r['star_years']) for r in out), collections.Counter(len(r['star_years'].split()) for r in out if r['star_years']), '| shown as', c('display'), '| whole side', c('why_whole'), '| near-same', sum(r['near_same'] == 'y' for r in out))
         print('   half mark: filled', sum(bool(r['half_mark']) for r in out), collections.Counter(r['half_mark_basis'].split(',')[0].split(':')[0].split(' on ')[0] for r in out), '| marks shown', f1(sum(float(r['marks']) for r in out)), 'on the topic', f1(sum(float(r['marks_topic']) for r in out)))
