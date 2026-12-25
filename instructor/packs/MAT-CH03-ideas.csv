@@ -1,0 +1,22 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,3.2,Matrix,Elements a_ij of a matrix: build the matrix (or its transpose) from a rule,Elements a_ij of a matrix: build the matrix (or its transpose) from a rule,T-03-01 T-03-03,MA-03-018,6
+2,3.3,Types of Matrices,"Types of matrices: row, column, square, diagonal, scalar, identity, zero","Types of matrices: row, column, square, diagonal, scalar, identity, zero",T-03-01,MA-03-012 MA-03-013 MA-03-014 MA-03-015,11
+3,3.3,Types of Matrices,Equality of matrices: equate corresponding elements to find unknowns,Equality of matrices: equate corresponding elements to find unknowns,T-03-01,MA-03-002 MA-03-017,9
+4,3.3,Types of Matrices,Count the matrices or the orders possible with given elements,Count the matrices or the orders possible with given elements,T-03-01 T-03-03,MA-03-016 MA-03-040 MA-03-041,5
+5,3.4.2,Addition of Matrices (3.4.1); Multiplication of a Matrix by a Scalar,"Add matrices and multiply by a scalar, then solve for the unknown","Add matrices and multiply by a scalar, then solve for the unknown",T-03-02,MA-03-002 MA-03-017 MA-03-023,6
+6,3.4.5,Multiplication of Matrices,"When a product AB is defined, and its order","When a product AB is defined, and its order",T-03-02 T-03-03,MA-03-009 MA-03-022,16
+7,3.4.5,Multiplication of Matrices,Find a product of matrices or one of its elements,Find a product of matrices or one of its elements,T-03-02,MA-03-019 MA-03-021 MA-03-046,6
+8,3.4.5,Multiplication of Matrices,Find an unknown element from a product or a square of matrices,Find an unknown element from a product or a square of matrices,T-03-02,MA-03-008 MA-03-020 MA-03-025,13
+9,3.4.5,Multiplication of Matrices,Find an unknown matrix X from AX = B or XA = B,Find an unknown matrix X from AX = B or XA = B,T-03-02 T-03-05,MA-03-006 MA-03-043,4
+10,3.4.6,Properties of Multiplication of Matrices,AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero,AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero,T-03-04,MA-03-033 MA-03-034,8
+11,3.4.6,Properties of Multiplication of Matrices,"Powers and polynomials of a square matrix: A², A³ − 6A² + 7A + 2I = O","Powers and polynomials of a square matrix: A², A³ − 6A² + 7A + 2I = O",T-03-02,MA-03-004 MA-03-026 MA-03-045,15
+12,3.4.6,Properties of Multiplication of Matrices,"Find k, or a and b, so that A² = kA or A² + aA + bI = O","Find k, or a and b, so that A² = kA or A² + aA + bI = O",T-03-02,MA-03-024 MA-03-042,7
+13,3.4.6,Properties of Multiplication of Matrices,Simplify with a given relation such as A² = A,Simplify with a given relation such as A² = A,T-03-02,MA-03-027,4
+14,3.4.6,Properties of Multiplication of Matrices,"Real-life situations: write the matrices, multiply for the totals","Real-life situations: write the matrices, multiply for the totals",T-03-01 T-03-02,MA-03-007 MA-03-011,10
+15,3.5,Transpose of a Matrix,"Transpose and its properties: (A + B)′ = A′ + B′, (AB)′ = B′A′","Transpose and its properties: (A + B)′ = A′ + B′, (AB)′ = B′A′",T-03-03,MA-03-021 MA-03-030 MA-03-032,5
+16,3.5,Transpose of a Matrix,Find the angle from A + A′ = I,Find the angle from A + A′ = I,T-03-03,MA-03-031,9
+17,3.6,Symmetric and Skew Symmetric Matrices,"Symmetric and skew symmetric matrices: definition, unknown elements","Symmetric and skew symmetric matrices: definition, unknown elements",T-03-03,MA-03-010 MA-03-012 MA-03-015 MA-03-029,14
+18,3.6,Symmetric and Skew Symmetric Matrices,"Which expressions are symmetric or skew symmetric: A + A′, AB − BA, BAB′","Which expressions are symmetric or skew symmetric: A + A′, AB − BA, BAB′",T-03-03,MA-03-028 MA-03-044,15
+19,3.6,Symmetric and Skew Symmetric Matrices,Write a matrix as the sum of a symmetric and a skew symmetric matrix,Write a matrix as the sum of a symmetric and a skew symmetric matrix,T-03-03,MA-03-003 MA-03-047,3
+20,3.7,Invertible Matrices,Invertible matrices: A⁻¹ from AB = I or from A² − 3A + I = O,Invertible matrices: A⁻¹ from AB = I or from A² − 3A + I = O,T-03-05,MA-03-035 MA-03-038 MA-03-039,6
+21,3.7,Invertible Matrices,"Properties of the inverse: (kA)⁻¹ = (1/k)A⁻¹, inverse of a diagonal matrix","Properties of the inverse: (kA)⁻¹ = (1/k)A⁻¹, inverse of a diagonal matrix",T-03-05,MA-03-036 MA-03-037,3

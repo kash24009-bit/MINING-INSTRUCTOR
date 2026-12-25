@@ -1,0 +1,27 @@
+op,subject,chapter,topic_id,section_no,section_name
+add,MAT,03,T-03-01,3.2,Matrix
+add,MAT,03,T-03-02,3.4,Operations on Matrices
+add,MAT,03,T-03-03,3.5,Transpose of a Matrix
+add,MAT,03,T-03-04,3.4.6,Properties of Multiplication of Matrices
+add,MAT,03,T-03-05,3.7,Invertible Matrices
+add,MAT,03,idea:Elements a_ij of a matrix: build the matrix (or its transpose) from a rule,3.2,Matrix
+add,MAT,03,"idea:Types of matrices: row, column, square, diagonal, scalar, identity, zero",3.3,Types of Matrices
+add,MAT,03,idea:Equality of matrices: equate corresponding elements to find unknowns,3.3,Types of Matrices
+add,MAT,03,idea:Count the matrices or the orders possible with given elements,3.3,Types of Matrices
+add,MAT,03,"idea:Add matrices and multiply by a scalar, then solve for the unknown",3.4.2,Addition of Matrices (3.4.1); Multiplication of a Matrix by a Scalar
+add,MAT,03,"idea:When a product AB is defined, and its order",3.4.5,Multiplication of Matrices
+add,MAT,03,idea:Find a product of matrices or one of its elements,3.4.5,Multiplication of Matrices
+add,MAT,03,idea:Find an unknown element from a product or a square of matrices,3.4.5,Multiplication of Matrices
+add,MAT,03,idea:Find an unknown matrix X from AX = B or XA = B,3.4.5,Multiplication of Matrices
+add,MAT,03,idea:AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero,3.4.6,Properties of Multiplication of Matrices
+add,MAT,03,"idea:Powers and polynomials of a square matrix: A², A³ − 6A² + 7A + 2I = O",3.4.6,Properties of Multiplication of Matrices
+add,MAT,03,"idea:Find k, or a and b, so that A² = kA or A² + aA + bI = O",3.4.6,Properties of Multiplication of Matrices
+add,MAT,03,idea:Simplify with a given relation such as A² = A,3.4.6,Properties of Multiplication of Matrices
+add,MAT,03,"idea:Real-life situations: write the matrices, multiply for the totals",3.4.6,Properties of Multiplication of Matrices
+add,MAT,03,"idea:Transpose and its properties: (A + B)′ = A′ + B′, (AB)′ = B′A′",3.5,Transpose of a Matrix
+add,MAT,03,idea:Find the angle from A + A′ = I,3.5,Transpose of a Matrix
+add,MAT,03,"idea:Symmetric and skew symmetric matrices: definition, unknown elements",3.6,Symmetric and Skew Symmetric Matrices
+add,MAT,03,"idea:Which expressions are symmetric or skew symmetric: A + A′, AB − BA, BAB′",3.6,Symmetric and Skew Symmetric Matrices
+add,MAT,03,idea:Write a matrix as the sum of a symmetric and a skew symmetric matrix,3.6,Symmetric and Skew Symmetric Matrices
+add,MAT,03,idea:Invertible matrices: A⁻¹ from AB = I or from A² − 3A + I = O,3.7,Invertible Matrices
+add,MAT,03,"idea:Properties of the inverse: (kA)⁻¹ = (1/k)A⁻¹, inverse of a diagonal matrix",3.7,Invertible Matrices

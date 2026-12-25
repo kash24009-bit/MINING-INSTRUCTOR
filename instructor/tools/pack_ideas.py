@@ -10,13 +10,8 @@ A question reserved for a mock or held for a prediction paper is never shown (MI
 placed it, so nothing of those papers reaches a chat or a command's output."""
 import collections, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from milib import label, fmt, kind, read_csv, LEDGERS
+from milib import label, fmt, kind
 import pack
-
-
-def held(v):
-    h = {r.get('uid') for r in read_csv(os.path.join(LEDGERS, 'held-2027.csv'))} - {None, ''}
-    return {v.family(v.by[u]) for u in h if u in v.by}
 
 
 def why(C, f):
@@ -24,12 +19,15 @@ def why(C, f):
     v, r = C.v, C.v.by[f]
     text, c = r['stem'] + ' ' + r['options'], C.v.code_of(C.v.by[f])
     for n, ru in enumerate(C.rules, 1):
+        if ru['keywords'].startswith('uid:') and re.fullmatch(ru['keywords'][4:], f):
+            return n, ru['keywords']
+    for n, ru in enumerate(C.rules, 1):
         if ru['keywords'].startswith('code:'):
             cre, _, kre = ru['keywords'][5:].partition(' ')
             if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text, re.I)):
                 return n, ru['keywords']
     for n, ru in enumerate(C.rules, 1):
-        if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:') and re.search(ru['keywords'], text, re.I):
+        if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith(('code:', 'uid:')) and re.search(ru['keywords'], text, re.I):
             return n, ru['keywords']
     return 0, 'no rule'
 
@@ -50,7 +48,7 @@ def line(C, f, secret, n=330):
 def main():
     sub, ch = sys.argv[1], sys.argv[2]
     C = pack.Chapter(sub, ch); v = C.v
-    secret = set(C.rfam) | held(v)
+    secret = {f for f in C.fams if C.reserved(f)}               # pack.py counts the held ones with the reserved
     print(f"{sub} Ch {ch} {C.name}: {len(C.fams)} questions (each once), {sum(f in secret for f in C.fams)} reserved or held, {len(C.rules)} rules")
     if '--codes' in sys.argv:
         g = collections.defaultdict(list)
@@ -68,7 +66,7 @@ def main():
     def place(k):
         cnt = collections.Counter((s, n) for s, n, _ in ideas[k]); (s, n), _ = max(cnt.items(), key=lambda x: (x[1], x[0]))
         return s, n
-    order = sorted(ideas, key=lambda k: (pack.sec_key(place(k)[0]) if place(k)[0] != '?' else [99], -len(ideas[k])))
+    order = sorted(ideas, key=lambda k: (pack.sec_key(place(k)[0]) if place(k)[0] != '?' else [99], C.order.get(k, 10**6), -len(ideas[k])))
     for i, k in enumerate(order, 1):
         fs = [f for _, _, f in ideas[k]]
         secs = collections.Counter(s for s, _, _ in ideas[k])
