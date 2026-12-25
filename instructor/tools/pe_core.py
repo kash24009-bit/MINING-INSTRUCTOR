@@ -1,0 +1,144 @@
+"""pe_core.py - PE (048) questions as whole printed questions, for the 2027 bank, prediction papers and mocks (MI-00 D17, D18).
+A question is printed as the board's own picture (crops_pe.py); its answer is the scheme's lines from the vault, the mine's own
+reading notes taken out. Topics, levels and weights are forecast_pe.py's."""
+import collections, csv, html, json, math, os, re, sys
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
+import vaults_pe_eng, forecast_pe as FP, sheet  # noqa: E402,F401
+from milib import Vault  # noqa: E402
+from sheet import esc  # noqa: E402
+F = FP.F; V = Vault('PHE'); SEC = FP.SEC; CROPS = os.path.join(ROOT, 'work', 'crops', 'PHE'); C = json.load(open(os.path.join(CROPS, 'crops.json')))
+MOCKS = {'1': '2026-75', '2': '2026C-757', '3': '2025-75'}          # the three newest whole board papers (she ordered three mocks)
+WGT = dict(MAIN=1.0, COMPT=.35, SQP=.1); num = FP.num
+P, TT = FP.load(); FC = {t['topic_id']: t for t in csv.DictReader(open(os.path.join(ROOT, 'instructor/predictions/2027/pe-topics.csv'), encoding='utf-8'))}
+UNITS = {t['chapter']: t['chapter_name'] for t in FC.values()}; ROMAN = dict(zip(sorted(UNITS), 'I II III IV V VI VII VIII IX X'.split()))
+LEVEL = {t: r['level'] for t, r in FC.items()}
+# slips in the board's own scheme, checked against the paper by the audit of 15 Dec 2026 (build_pe_pack.py keeps the full list)
+_src = open(os.path.join(HERE, 'build_pe_pack.py'), encoding='utf-8').read(); _g = {}
+exec(_src[_src.index('AUDIT = {'):_src.index('\n}\n', _src.index('AUDIT = {')) + 2], _g); AUDIT = _g['AUDIT']
+NOTE = re.compile(r'\s*\((?:the )?(?:marks?|printed|1·|sic;|the scheme (?:restates|prints)|drawn|no key|OR side)(?:[^()]|\([^()]*\))*\)')
+
+def clean(t):
+    t = NOTE.sub('', ' ' + t).strip(); t = re.sub(r'^(Ans\.?|Answer:?)\s*[-:]?\s*', '', t); return re.sub(r'\s+', ' ', t)
+
+class Q:
+    """one printed question: every part and side of it, without the part for visually impaired candidates"""
+    def __init__(s, pid, no, rows):
+        s.pid, s.no, s.rows = pid, no, rows; s.sec = rows[0]['section']; s.marks = SEC[s.sec][0]; s.uid = f'{pid}-Q{int(no):02d}'; s.year = int(rows[0]['year'])
+        s.kind = 'SQP' if rows[0]['exam'] == 'SQP' else rows[0]['exam']; s.parts = P[pid]['q'][no]['parts']; s.type = rows[0]['q_type']
+        s.xi = any(r['chapter'] == 'X11' for r in rows); s.fig = any(r['has_figure'] == 'y' for r in rows); s.crop = C.get(s.uid)
+        e = collections.Counter()
+        for q, v in FP.one_question('pe', dict(year=s.year, q={'1': P[pid]['q'][no]}), 1).items(): e[q] += v
+        s.top = e; s.topic = max(sorted(e), key=lambda t: e[t]) if e else None; s.unit = TT[s.topic][0] if s.topic else None
+        s.share = SEC[s.sec][2] / SEC[s.sec][1]             # any 5 of 6, any 3 of 4
+        s.slip = next((AUDIT[r['instance_id']] for r in rows if r['instance_id'] in AUDIT), None)
+        s.text = ' '.join(r['stem'] + ' ' + r['options'] for r in rows)
+        code = {'2026C-757': '75/7', '2025C-75S': '75/S', '2024C-75S': '75/S'}.get(pid, '75'); s.src = f'Sample paper 2026-27 · Q{no}' if s.kind == 'SQP' else f"{'Compartment' if s.kind == 'COMPT' else 'Board'} {s.year} · {code} · Q{no}"
+        s.instance = rows[0]['instance_id']
+    def unitmarks(s):
+        u = collections.Counter()
+        for t, v in s.top.items(): u[TT[t][0]] += v * s.share
+        return u
+    def levelmarks(s):
+        u = collections.Counter()
+        for t, v in s.top.items(): u[LEVEL[t]] += v * s.share
+        return u
+    def sides(s):
+        return [x for x in ('', 'A', 'B') if any(r['side'] == x for r in s.rows)]
+    def total(s):
+        """the scheme's marks, the better-paid reading of a choice once"""
+        f = lambda x: sum(num(st['marks']) or 0 for r in s.rows if r['side'] == x for st in V.steps[r['instance_id']])
+        return f('') + max(f('A'), f('B'))
+
+def questions():
+    g = collections.OrderedDict()
+    for r in V.I:
+        if r['year'] != '2022' and r['vi_alt'] != 'y': g.setdefault((r['paper_id'], r['q_no']), []).append(r)
+    return [Q(p, n, rs) for (p, n), rs in g.items()]
+QS = questions(); BY = {q.uid: q for q in QS}
+
+def grams(t):
+    t = re.sub(r'\d+', '#', re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]+', ' ', re.sub(r'\[[^\]]*\]|\(sic[^)]*\)', ' ', t.lower())))).strip(); t = f' {t} '
+    return collections.Counter(t[i:i + n] for n in (3, 4, 5) for i in range(len(t) - n + 1))
+def _sims(texts):                                          # numbers blanked, letter groups of 3 to 5 compared, rare groups weigh more
+    G = [grams(t) for t in texts]; df = collections.Counter(k for g in G for k in g); ix = {k: i for i, k in enumerate(df)}; M = np.zeros((len(G), len(ix)), np.float32)
+    for i, g in enumerate(G):
+        for k, c in g.items(): M[i, ix[k]] = (1 + math.log(c)) * (math.log((1 + len(G)) / (1 + df[k])) + 1)
+    M /= np.linalg.norm(M, axis=1, keepdims=True); return M @ M.T
+POS = {q.uid: i for i, q in enumerate(QS)}; SAME = .72
+SIM, STEM = _sims([q.text for q in QS]), _sims([' '.join(r['stem'] for r in q.rows) for q in QS])
+sim = lambda a, b: float(SIM[POS[a.uid], POS[b.uid]])       # the whole question, options too: is it the same question?
+def wording(q):
+    """years in which the board (main or compartment) printed almost the same wording"""
+    return sorted({x.year for x in QS if x.kind != 'SQP' and STEM[POS[q.uid], POS[x.uid]] >= SAME})
+
+WEIGHT = {s: collections.Counter() for s in SEC}            # section -> topic -> marks it has carried there, weighed as the forecast weighs
+for q in QS:
+    for t, v in q.top.items(): WEIGHT[q.sec][t] += v * q.share * WGT[q.kind]
+
+# ---------------------------------------------------------------- printing
+_W = collections.defaultdict(int)
+for u, c in C.items(): _W[u.rsplit('-Q', 1)[0]] = max(_W[u.rsplit('-Q', 1)[0]], c['w'])
+def picture(q, full=163.0):
+    """the board's own print; a tall one is cut at its white rows so that it can run over a page end"""
+    from PIL import Image
+    k = full / _W[q.pid]; im = Image.open(os.path.join(CROPS, q.crop['file'])).convert('L'); H = im.height; mm = lambda px: px * k
+    if mm(H) < 120: return f'<div class="crop">{sheet.img(os.path.join(CROPS, q.crop["file"]), f"{im.width * k:.1f}mm")}</div>'
+    r = (np.asarray(im) < 170).any(axis=1); cuts, y, last = [0], 0, 0
+    while y < H:
+        if not r[y]:
+            z = y
+            while z < H and not r[z]: z += 1
+            if z - y >= 9 and mm((y + z) // 2 - last) >= 22 and mm(H - y) > 14: last = (y + z) // 2; cuts.append(last)
+            y = z
+        else: y += 1
+    cuts.append(H); out = []; d = os.path.join(CROPS, 'cut'); os.makedirs(d, exist_ok=True)
+    for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
+        f = os.path.join(d, f'{q.uid}-{i}.png'); im.crop((0, a, im.width, b)).quantize(16).save(f, optimize=True); out.append(sheet.img(f, f'{im.width * k:.1f}mm', 'cut'))
+    return f'<div class="crop">{"".join(out)}</div>'
+PCSS = '<style>.q .crop{margin-bottom:1.4mm}.q>.qn:has(+.crop){top:-.8mm}.q .crop img.cut{margin:0;break-inside:avoid}.q .crop{margin-right:-13mm}.q .crop img{max-width:none}.ans{margin:0 0 3.4mm}.ans .hd{break-after:avoid;font-family:Inter,sans-serif;font-size:9.6pt;margin-bottom:.6mm}.ans .hd .src{display:inline;margin-left:2mm}.part{font-weight:bold}.acc{font-size:9.6pt;color:#333;margin:.4mm 0 .6mm 0}.oneline{break-inside:avoid}</style>'
+
+def options(r):
+    return {m[1].upper(): m[2].strip() for o in r['options'].split('|') for m in [re.match(r'\s*\(?([A-Da-d])\)\s*(.*)', o.strip())] if m}
+def half(x): return {.5: '½', 1.5: '1½', 2.5: '2½'}.get(x, f'{x:g}')
+KIND = dict(point='point', definition='definition', procedure='procedure', reason='reason', formula='formula', result='result', diagram='drawing', fixture='fixture', other='part', key='answer')
+def asked(r):
+    """the words of one demand of a question the mine split into parts: 'What is speed ?'"""
+    t = re.sub(r'\([^()]*\)', ' ', r['stem']); return re.sub(r'\s+', ' ', t).strip()
+def answer(q):
+    """(html of every scheme line with its marks, the line on what loses marks)"""
+    out, pays = [], []; sides = q.sides(); demand = all(r['part'].startswith('d') for r in q.rows) and len(q.rows) > 1
+    for r in q.rows:
+        lab = ''
+        if demand: lab = f'<span class="part">{esc(asked(r))}</span>'
+        elif r['part']: lab = f'<span class="part">({esc(r["part"])}){" either" if r["side"] == "A" else " or" if r["side"] == "B" else ""}</span>'
+        elif r['side'] == 'B': lab = '<span class="part">OR</span>'
+        om = options(r); st = V.steps[r['instance_id']]
+        if lab and (demand or len(st) > 1): out.append(f'<div class="hd2 oneline" style="break-after:avoid;margin-top:.8mm">{lab}</div>'); lab = ''
+        for s in st:
+            t = clean(s['step_text']); m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t); mk = num(s['marks']) or 0
+            if om and m and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else f'{t} · option ({m[1].upper()}) {om[m[1].upper()]}'
+            if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)\s*', '', t)
+            out.append(f'<div class="step"><div class="t">{lab + " " if lab else ""}{esc(t)}</div><div class="mk">{half(mk) if mk else ""}</div></div>'); lab = ''
+            if s['alt_accepted'].strip():
+                a = clean(s['alt_accepted']); a = re.sub(r'^(any \w+ of the \d+ printed[^;]*);\s*also accepted:\s*', lambda z: f'{z[1][0].upper()}{z[1][1:]}. Also paid: ', a); out.append(f'<div class="acc">{esc(a)}</div>')
+            if mk: pays.append((mk, KIND.get(s['step_kind'], 'part')))
+    if q.slip: out.append(f'<div class="slip">{esc(re.sub(r"[*⚠◇]", "", q.slip).replace("  ", " ").strip())}</div>')
+    if q.sec == 'A': lose = 'All or nothing: one letter, one mark. Write the letter and the words of the option.'
+    elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark; no part is paid half in the scheme.'
+    else:
+        c = collections.Counter(pays); parts = ' + '.join((f'{n} × {half(m)} ({k}{"s" if n > 1 else ""})' if n > 1 else f'{half(m)} ({k})') for (m, k), n in c.items()); small = min(m for m, _ in pays)
+        lose = f'The scheme pays {parts}. ' + (f'Each thing you leave out costs {half(small)}.' if len(pays) > 1 else 'One block for the whole answer: write every point of it, not only the first line.')
+    return ''.join(out), lose
+def key_block(q, no):
+    a, l = answer(q); return f'<div class="ans"><div class="hd"><b>{no}</b> · {q.marks} mark{"s" if q.marks > 1 else ""}<span class="src">{esc(q.src)} · {esc(FP_name(q.topic))}</span></div>{a}<div class="note small">{esc(l)}</div></div>'
+def FP_name(t):
+    n = FC[t]['topic']; n = re.sub(r'\s*\((asana list|test items) as the syllabus prints (it|them)\)|\s*\(printed: .*\)$', '', n); return ('Asanas on no single disease' if n.startswith('other questions') else n[:1].upper() + n[1:])
+
+if __name__ == '__main__':
+    bad = [(q.uid, q.marks, q.total()) for q in QS if abs(q.total() - q.marks) > 1e-6]; print(len(QS), 'questions; scheme marks differ from the printed marks:', bad)
+    print('slips', sum(bool(q.slip) for q in QS), 'Class XI', sum(q.xi for q in QS), 'no crop', collections.Counter(q.pid for q in QS if not q.crop))
+    pool = [q for q in QS if q.pid not in MOCKS.values()]; print('pool', collections.Counter(q.sec for q in pool), collections.Counter((q.pid, q.sec) for q in pool if q.kind == 'SQP'))
+    need = {t: min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2))) for t, r in FC.items()}; print('bank asks', sum(need.values()))
+    h = collections.Counter(q.topic for q in pool); print({t: (n, h[t]) for t, n in need.items() if h[t] < n + 1}); print('starred', sum(len(wording(q)) >= 3 for q in QS))
+    print('sections weights', {s: len(w) for s, w in WEIGHT.items()}, 'answer notes left', sum(bool(re.search(r'printed', answer(q)[0])) for q in QS))
