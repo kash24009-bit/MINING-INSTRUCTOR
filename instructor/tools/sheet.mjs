@@ -1,0 +1,43 @@
+// sheet.mjs - the HTML to PDF half of sheet.py. usage: node sheet.mjs <job.json>
+// job: {root, out, footer, header, margin, docs: [{html, pdf, left, right}]}; KaTeX for every <tex>…</tex>, then Chromium.
+import fs from 'fs'; import path from 'path'; import { createRequire } from 'module';
+const job = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const need = createRequire(path.join(job.node, 'x.js'));
+const katex = need('katex'); try { need('katex/contrib/mhchem'); } catch (e) { }
+const { chromium } = createRequire('/')('playwright');
+const un = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&amp;/g, '&');
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const browser = await chromium.launch(); const reports = [];
+for (const d of job.docs) {
+  const rep = { pdf: d.pdf, tex: 0, texErrors: [], wide: [], images: 0, badImages: [] };
+  let h = fs.readFileSync(d.html, 'utf8');
+  h = h.replace(/<tex( d)?>([\s\S]*?)<\/tex>/g, (_, dd, t) => {
+    rep.tex++; const src = un(t);
+    try { return katex.renderToString(src, { displayMode: !!dd, throwOnError: true, strict: 'ignore', trust: false, output: 'html' }); }
+    catch (e) { rep.texErrors.push([src.slice(0, 160), String(e.message).slice(0, 120)]); return '<code class="texbad">' + esc(src) + '</code>'; }
+  });
+  const f = d.html.replace(/\.html$/, '') + '.rendered.html'; fs.writeFileSync(f, h);
+  const m = d.margin, W = Math.round((210 - m.left - m.right) * 96 / 25.4);
+  const page = await browser.newPage({ viewport: { width: W, height: 1000 } });
+  await page.emulateMedia({ media: 'print' }); await page.goto('file://' + f, { waitUntil: 'load' }); await page.evaluate(() => document.fonts.ready);
+  const chk = await page.evaluate(W => {
+    const wide = [], bad = []; let n = 0;
+    for (const e of document.querySelectorAll('body *')) {
+      const r = e.getBoundingClientRect(); if (!r.width || e.closest('svg') && e.tagName !== 'svg') continue;
+      if (r.right > W + 1.5 && !e.closest('.katex-mathml')) wide.push([e.tagName, (e.className && e.className.baseVal === undefined ? e.className : '').toString().slice(0, 40), Math.round(r.right - W), (e.closest('[data-id]') || {}).dataset ? e.closest('[data-id]').dataset.id : '']);
+    }
+    for (const i of document.images) { n++; if (!i.complete || !i.naturalWidth) bad.push(i.getAttribute('src')); }
+    return { wide, bad, n };
+  }, W);
+  rep.images = chk.n; rep.badImages = chk.bad; const seen = new Set();
+  rep.wide = chk.wide.filter(w => { const k = w[3] || w[0] + w[1]; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 40);
+  const st = "font-family:'Inter',sans-serif;font-size:7.4pt;color:#555;width:100%;margin:0 " + m.right + "mm 0 " + m.left + "mm;display:flex;justify-content:space-between;align-items:baseline";
+  await page.pdf({
+    path: d.pdf, format: 'A4', printBackground: true, displayHeaderFooter: true, tagged: false,
+    margin: { top: m.top + 'mm', bottom: m.bottom + 'mm', left: m.left + 'mm', right: m.right + 'mm' },
+    headerTemplate: `<div style="${st}"><span>${d.head_left || ''}</span><span>${d.head_right || ''}</span></div>`,
+    footerTemplate: `<div style="${st}"><span>${d.left || ''}</span><span>${d.right || ''}</span><span>page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>`
+  });
+  await page.close(); reports.push(rep);
+}
+await browser.close(); fs.writeFileSync(job.report, JSON.stringify(reports));

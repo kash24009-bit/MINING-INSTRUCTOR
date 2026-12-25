@@ -1,5 +1,5 @@
-2026-12-25T05:14:20Z
-Two sessions side by side at her suggestion: split by subject, one writer for the ledgers (MI-00 D18); loader for the PE and English vaults
+2026-12-25T05:17:36Z
+One look for every PDF of the 2027 prediction: sheet.py and sheet.mjs (HTML, KaTeX, Chromium; stops at a broken formula, a missing picture or anything cut off)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
