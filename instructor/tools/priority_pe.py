@@ -60,7 +60,7 @@ def build():
          f'<p class="small" style="margin-top:2.5mm"><span class="chip HIGH">HIGH</span> the first {n["HIGH"]} topics, {tot["HIGH"]:.0f} of the 70 marks expected &nbsp; <span class="chip MEDIUM">MEDIUM</span> the next {n["MEDIUM"]}, {tot["MEDIUM"]:.0f} marks &nbsp; '
          f'<span class="chip LOW">LOW</span> the last {n["LOW"]}, {tot["LOW"]:.0f} marks. <b>Expected marks</b> is an average: a topic told 1.7 marks may bring 0 in one paper and 5 in another. “Any 5 of 6” and “any 3 of 4” questions count with 5/6 and 3/4 of their marks. <b>Chance</b> is the chance that the topic stands on the paper.</p>',
          '<h2 class="newpage">Every topic, the most marks first</h2>']
-    b.append('<table class="list big"><thead><tr><th class="n">rank</th><th>topic, and the sizes it was asked in, 2023 to 2026</th><th>unit</th><th class="n">marks<br>expected</th><th class="n">chance on<br>the paper</th><th class="n">years asked,<br>2023 to 2026</th><th></th><th></th></tr></thead>')
+    b.append('<table class="list big"><thead><tr><th class="n">rank</th><th>topic, and the sizes it was asked in, 2023 to 2026</th><th>unit</th><th class="n">marks<br>expected</th><th class="n">chance on<br>the paper</th><th class="n">main papers<br>that asked it</th><th></th><th></th></tr></thead>')
     for t in T:
         s = m[t['topic_id']]; ks = ' · '.join(f'{lab} × {s[k]}' for k, lab in ASK if s[k]) or 'new sample paper only'
         b.append(f'<tbody class="t"><tr><td class="n"><b>{t["rank"]}</b></td><td><b>{esc(clean(t["topic"]))}</b></td><td>{ROMAN[int(t["chapter"]) - 1]} · {esc(SHORT[t["chapter"]])}</td><td class="n"><b>{pr.few(float(t["marks_expected"]))}</b></td>'
