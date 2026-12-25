@@ -1019,11 +1019,10 @@ def trim(g, ids, ws, box):
             rest = [t for r, t, y in whole if r is not q and y > z] + [g.words[w] for w in ws]
             d = min([gap(b, t) for t in rest], default=0)
             if len(q) <= 3 and (z < 60 and d > 8 * S or z < 110 and d > 16 * S):
-                r = np.array([t for r, t, y in whole if r is not q] + [g.words[w][:4] for w in ws])
-                if b[0] < r[:, 0].min() or b[1] < r[:, 1].min() or b[2] > r[:, 2].max() or b[3] > r[:, 3].max():
-                    lone.append((q, z))              # a mark inside the drawing is a part of it
-        if len(lone) < 5:                            # many of one kind are no specks but the crosses and dots of a field
-            for q, z in lone:
+                lone.append((q, b, z))
+        r = np.array([t for q, t, _ in whole if not any(q is o[0] for o in lone)] + [g.words[w][:4] for w in ws])
+        for q, b, z in lone:                         # a mark inside the drawing is a part of it; five and more of a size are the crosses and dots of a field
+            if (len(lone) < 5 or z < 30) and len(r) and (b[0] < r[:, 0].min() or b[1] < r[:, 1].min() or b[2] > r[:, 2].max() or b[3] > r[:, 3].max()):
                 ids.difference_update(q)
     for x0, y0, x1, y1 in g.imgs:                    # a caption cut through by the edge of the pasted picture
         cutoff = [j for j in ids if g.box[j][3] >= y1 - 3 and x0 <= g.cx[j] <= x1 and g.h[j] < 2.6 * S and g.w[j] < 12 * S]
@@ -1213,7 +1212,8 @@ def scheme_pictures(sub, uids, redo=False):
                 if re.fullmatch(rf'figures/{sub}/MS-{re.escape(w)}-\d+\.png', r['path']) and os.path.exists(os.path.join(ROOT, r['path'])):
                     os.remove(os.path.join(ROOT, r['path']))
             write_log(sub, w, [])
-    todo = [w for w in dict.fromkeys(need.values()) if needs(sub, [w]) and (redo or w not in have or any(r['path'] and not os.path.exists(os.path.join(ROOT, r['path'])) for r in have[w]))]
+    todo = [w for w in dict.fromkeys(need.values()) if needs(sub, [w]) and (redo or w not in have or any(
+        r['path'] and not (r['path'].startswith(f'figures/{sub}/MS-{w}-') and os.path.exists(os.path.join(ROOT, r['path']))) for r in have[w]))]
     v = vault(sub)
     todo.sort(key=lambda w: (v.steps[w][0]['file_id'], v.by[w]['paper_id'], int(v.by[w]['q_no']), w))
     for w in todo:
@@ -1222,7 +1222,11 @@ def scheme_pictures(sub, uids, redo=False):
         for path in old - {r['path'] for r in have[w]}:      # a picture that is no longer one of this uid's
             if re.fullmatch(rf'figures/{sub}/MS-{re.escape(w)}-\d+\.png', path) and os.path.exists(os.path.join(ROOT, path)):
                 os.remove(os.path.join(ROOT, path))
-    if todo:
+    other = [(u, [dict(r, uid=u) for r in have[w]]) for u, w in need.items() if u != w and have.get(w)]
+    other = [(u, rows) for u, rows in other if todo or [r['path'] for r in have.get(u, [])] != [r['path'] for r in rows]]
+    for u, rows in other:                                    # a uid that shows another row's scheme is found in the log by its own name too
+        write_log(sub, u, rows)
+    if todo or other:
         twins()
     for u, w in need.items():
         if have.get(w):
