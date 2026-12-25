@@ -29,13 +29,14 @@ def paper(name, title, order, out_dir, kind='Prediction paper'):
 def typeset(q):
     """a sample-paper question (its PDF is not in a repository): the vault's words"""
     rows = q.rows; r = rows[0]; st = re.sub(r'\s*\((sic)[^()]*\)', '', r['stem'])
-    if len(rows) > 1:
-        st = re.sub(r'^\(([^()]*)\)', r'\1', re.sub(r'\s*\(([^()]*)\)\s*$', r' \1', st)); nz = lambda t: re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()
+    if len(rows) > 1:                                        # the mine split the question; each row keeps the other parts in brackets
+        nz = lambda t: re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip(); full = re.sub(r'\s+', ' ', re.sub(r'[()]', '', st)).strip(); st = full
         for x in rows[1:]:
             c = K.asked(x)
-            if nz(c) not in nz(st): st += ' ' + c
+            if nz(c) not in nz(st) and nz(re.sub(r'[()]', '', x['stem'])) != nz(full): st += ' ' + c
+    if ' | Column II' in st: h, a, b = re.match(r'(.*?)Column I: (.*?) \| Column II: (.*)', st).groups(); st = h + ''.join(f'<br>Column {n}: ' + x for n, x in (('I', a), ('II', b)))
     o = K.options(r); ho = '<div class="opts">' + ''.join(f'<div><b>({a})</b>{esc(t)}</div>' for a, t in o.items()) + '</div>' if o else ''
-    st = re.sub(r'\s*(Assertion \(A\)|Reason \(R\))', r'<br>\1', esc(st)); return f'<p>{st}</p>{ho}'
+    st = re.sub(r'\s*(Assertion \(A\)|Reason \(R\))', r'<br>\1', esc(st)).replace('&lt;br&gt;', '<br>'); return f'<p>{st}</p>{ho}'
 
 def bank():
     title = 'PE 2027 · The most likely questions'; order = [BY[u] for u in PLAN['bank']]; T = K.FC; n = 0; by = collections.defaultdict(list)

@@ -4,7 +4,7 @@ reading notes taken out. Topics, levels and weights are forecast_pe.py's."""
 import collections, csv, html, json, math, os, re, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
-import vaults_pe_eng, forecast_pe as FP, sheet  # noqa: E402,F401
+import vaults_pe_eng, forecast_pe as FP, scheme_text, sheet  # noqa: E402,F401
 from milib import Vault  # noqa: E402
 from sheet import esc  # noqa: E402
 F = FP.F; V = Vault('PHE'); SEC = FP.SEC; CROPS = os.path.join(ROOT, 'work', 'crops', 'PHE'); C = json.load(open(os.path.join(CROPS, 'crops.json')))
@@ -16,10 +16,7 @@ LEVEL = {t: r['level'] for t, r in FC.items()}
 # slips in the board's own scheme, checked against the paper by the audit of 15 Dec 2026 (build_pe_pack.py keeps the full list)
 _src = open(os.path.join(HERE, 'build_pe_pack.py'), encoding='utf-8').read(); _g = {}
 exec(_src[_src.index('AUDIT = {'):_src.index('\n}\n', _src.index('AUDIT = {')) + 2], _g); AUDIT = _g['AUDIT']
-NOTE = re.compile(r'\s*\((?:the )?(?:marks?|printed|1·|sic;|the scheme (?:restates|prints)|drawn|no key|OR side)(?:[^()]|\([^()]*\))*\)')
-
-def clean(t):
-    t = NOTE.sub('', ' ' + t).strip(); t = re.sub(r'^(Ans\.?|Answer:?)\s*[-:]?\s*', '', t); return re.sub(r'\s+', ' ', t)
+clean = scheme_text.strip
 
 class Q:
     """one printed question: every part and side of it, without the part for visually impaired candidates"""
@@ -66,6 +63,9 @@ def _sims(texts):                                          # numbers blanked, le
         for k, c in g.items(): M[i, ix[k]] = (1 + math.log(c)) * (math.log((1 + len(G)) / (1 + df[k])) + 1)
     M /= np.linalg.norm(M, axis=1, keepdims=True); return M @ M.T
 POS = {q.uid: i for i, q in enumerate(QS)}; SAME = .72
+_bare = lambda t: re.sub(r'Given below are.*?(?=Assertion|Column|List)|In the context of.*$|Read both.*?(?=Assertion)|Assertion \(A\)|Reason \(R\)|Which (one )?of the following( statements?)?|based on the above.*?questions ?:?|Match .*?:|Choose the correct option.*$|Identify the asana', ' ', t, flags=re.I)
+_R = [(i, _bare(r['stem'])) for i, q in enumerate(QS) for r in q.rows]; _S = _sims([t for _, t in _R]); _of = np.array([i for i, _ in _R]); PART = np.zeros((len(QS), len(QS)), np.float32)
+np.maximum.at(PART, (_of[:, None].repeat(len(_R), 1), _of[None, :].repeat(len(_R), 0)), _S)      # the two closest parts of two questions: does one ask what the other asks?
 SIM, STEM = _sims([q.text for q in QS]), _sims([' '.join(r['stem'] for r in q.rows) for q in QS])
 sim = lambda a, b: float(SIM[POS[a.uid], POS[b.uid]])       # the whole question, options too: is it the same question?
 def wording(q):
@@ -84,51 +84,54 @@ def picture(q, full=163.0):
     from PIL import Image
     k = full / _W[q.pid]; im = Image.open(os.path.join(CROPS, q.crop['file'])).convert('L'); H = im.height; mm = lambda px: px * k
     if mm(H) < 120: return f'<div class="crop">{sheet.img(os.path.join(CROPS, q.crop["file"]), f"{im.width * k:.1f}mm")}</div>'
-    r = (np.asarray(im) < 170).any(axis=1); cuts, y, last = [0], 0, 0
+    ik = np.asarray(im) < 170; r = ik.any(axis=1); left = int(np.argmax(ik.any(axis=0))); cuts, y, last = [0], 0, 0
     while y < H:
         if not r[y]:
             z = y
             while z < H and not r[z]: z += 1
-            if z - y >= 9 and mm((y + z) // 2 - last) >= 22 and mm(H - y) > 14: last = (y + z) // 2; cuts.append(last)
+            if z - y >= 9 and z < H and int(np.argmax(ik[z:z + 12].any(axis=0))) <= left + 18 and mm((y + z) // 2 - last) >= 22 and mm(H - y) > 14: last = (y + z) // 2; cuts.append(last)
             y = z
         else: y += 1
     cuts.append(H); out = []; d = os.path.join(CROPS, 'cut'); os.makedirs(d, exist_ok=True)
     for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
         f = os.path.join(d, f'{q.uid}-{i}.png'); im.crop((0, a, im.width, b)).quantize(16).save(f, optimize=True); out.append(sheet.img(f, f'{im.width * k:.1f}mm', 'cut'))
     return f'<div class="crop">{"".join(out)}</div>'
-PCSS = '<style>.q .crop{margin-bottom:1.4mm}.q>.qn:has(+.crop){top:-.8mm}.q .crop img.cut{margin:0;break-inside:avoid}.q .crop{margin-right:-13mm}.q .crop img{max-width:none}.ans{margin:0 0 3.4mm}.ans .hd{break-after:avoid;font-family:Inter,sans-serif;font-size:9.6pt;margin-bottom:.6mm}.ans .hd .src{display:inline;margin-left:2mm}.part{font-weight:bold}.acc{font-size:9.6pt;color:#333;margin:.4mm 0 .6mm 0}.oneline{break-inside:avoid}</style>'
+PCSS = '<style>.sec{break-inside:avoid}.ans .note{break-before:avoid}.q .crop{margin-bottom:1.4mm}.q>.qn:has(+.crop){top:-.8mm}.q .crop img.cut{margin:0;break-inside:avoid}.q .crop{margin-right:-13mm}.q .crop img{max-width:none}.ans{margin:0 0 3.4mm}.ans .hd{break-after:avoid;font-family:Inter,sans-serif;font-size:9.6pt;margin-bottom:.6mm}.ans .hd .src{display:inline;margin-left:2mm}.part{font-weight:bold}.acc{font-size:9.6pt;color:#333;margin:.4mm 0 .6mm 0}.oneline{break-inside:avoid}</style>'
 
 def options(r):
     return {m[1].upper(): m[2].strip() for o in r['options'].split('|') for m in [re.match(r'\s*\(?([A-Da-d])\)\s*(.*)', o.strip())] if m}
-def half(x): return {.5: '½', 1.5: '1½', 2.5: '2½'}.get(x, f'{x:g}')
+def half(x): return {.25: '¼', .75: '¾', .5: '½', 1.5: '1½', 2.5: '2½'}.get(x, f'{x:g}')
 KIND = dict(point='point', definition='definition', procedure='procedure', reason='reason', formula='formula', result='result', diagram='drawing', fixture='fixture', other='part', key='answer')
 def asked(r):
     """the words of one demand of a question the mine split into parts: 'What is speed ?'"""
     t = re.sub(r'\([^()]*\)', ' ', r['stem']); return re.sub(r'\s+', ' ', t).strip()
 def answer(q):
     """(html of every scheme line with its marks, the line on what loses marks)"""
-    out, pays = [], []; sides = q.sides(); demand = all(r['part'].startswith('d') for r in q.rows) and len(q.rows) > 1
+    out, pays = [], []; heads = set(); thin = False; sides = q.sides(); demand = all(r['part'].startswith('d') for r in q.rows) and len(q.rows) > 1
     for r in q.rows:
         lab = ''
-        if demand: lab = f'<span class="part">{esc(asked(r))}</span>'
-        elif r['part']: lab = f'<span class="part">({esc(r["part"])}){" either" if r["side"] == "A" else " or" if r["side"] == "B" else ""}</span>'
+        if demand: lab = '' if asked(r) in heads else f'<span class="part">{esc(asked(r))}</span>'; heads.add(asked(r))
+        elif r['part']: lab = f'<span class="part">({esc(r["part"])}){" first choice" if r["side"] == "A" else " second choice" if r["side"] == "B" else ""}</span>'
         elif r['side'] == 'B': lab = '<span class="part">OR</span>'
         om = options(r); st = V.steps[r['instance_id']]
         if lab and (demand or len(st) > 1): out.append(f'<div class="hd2 oneline" style="break-after:avoid;margin-top:.8mm">{lab}</div>'); lab = ''
         for s in st:
-            t = clean(s['step_text']); m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t); mk = num(s['marks']) or 0
+            t = clean(s['step_text']); thin |= bool(re.search(r'figures? captioned|pictures? of a|no (procedure|benefits|answer)[^.;]* printed|^Diagram|Figure\b', s['step_text']))
+            t = re.sub(r'^OR\s+(?=[(\w])', '', t) if r['side'] == 'B' else t; t = re.sub(r';\s*\w+ figures captioned [^;]*', '', t); t = re.sub(r'^Draw any one of the following: thirteen printed stick figures captioned', 'Draw any one of these:', t); t = re.sub(r'^Nine pictures of a person in a pose, each captioned:', 'Any two of these:', t); t = re.sub(r';?\s*(no (procedure|benefits)[^;.]*printed[^;.]*)', '', t); m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t); mk = num(s['marks']) or 0
             if om and m and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else f'{t} · option ({m[1].upper()}) {om[m[1].upper()]}'
-            if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)\s*', '', t)
+            if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)+\s*', '', t)
             out.append(f'<div class="step"><div class="t">{lab + " " if lab else ""}{esc(t)}</div><div class="mk">{half(mk) if mk else ""}</div></div>'); lab = ''
             if s['alt_accepted'].strip():
-                a = clean(s['alt_accepted']); a = re.sub(r'^(any \w+ of the \d+ printed[^;]*);\s*also accepted:\s*', lambda z: f'{z[1][0].upper()}{z[1][1:]}. Also paid: ', a); out.append(f'<div class="acc">{esc(a)}</div>')
+                a = scheme_text.also(s['alt_accepted'])
+                if a: out.append(f'<div class="acc">{esc(a)}</div>')
             if mk: pays.append((mk, KIND.get(s['step_kind'], 'part')))
-    if q.slip: out.append(f'<div class="slip">{esc(re.sub(r"[*⚠◇]", "", q.slip).replace("  ", " ").strip())}</div>')
-    if q.sec == 'A': lose = 'All or nothing: one letter, one mark. Write the letter and the words of the option.'
-    elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark; no part is paid half in the scheme.'
+    if q.slip: out.append(f'<div class="slip">{esc(re.sub(r" ?[(]?miners' Q-[0-9]+[)]?(: |[.])?", " ", re.sub(r"[*⚠◇]", "", q.slip)).replace("official ", "").replace("Queued in the vault as Q-038. ", "").replace("Found by this audit and now recorded in the vault (ER-B06-001, Q-037). ", "").replace(" (settles the )", "").replace("  ", " ").strip())}</div>')
+    if thin: out.append('<div class="slip">The scheme prints only names or pictures for a part of this answer, not the words or the drawing it pays for. Take those from your textbook.</div>')
+    if q.sec == 'A': lose = 'All or nothing: the right letter, one mark.'
+    elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark.'
     else:
-        c = collections.Counter(pays); parts = ' + '.join((f'{n} × {half(m)} ({k}{"s" if n > 1 else ""})' if n > 1 else f'{half(m)} ({k})') for (m, k), n in c.items()); small = min(m for m, _ in pays)
-        lose = f'The scheme pays {parts}. ' + (f'Each thing you leave out costs {half(small)}.' if len(pays) > 1 else 'One block for the whole answer: write every point of it, not only the first line.')
+        c = collections.Counter(pays); parts = ' + '.join((f'{n} × {half(m)} ({k}{"s" if n > 1 else ""})' if n > 1 else f'{half(m)} ({k})') for (m, k), n in c.items())
+        lose = f'The scheme pays {parts}. ' + ('Leave one of these out and its marks are gone, however good the rest is.' if len(pays) > 1 else 'One block for the whole answer: write every point of it, not only the first line.')
     return ''.join(out), lose
 def key_block(q, no):
     a, l = answer(q); return f'<div class="ans"><div class="hd"><b>{no}</b> · {q.marks} mark{"s" if q.marks > 1 else ""}<span class="src">{esc(q.src)} · {esc(FP_name(q.topic))}</span></div>{a}<div class="note small">{esc(l)}</div></div>'

@@ -4,19 +4,22 @@ kept for the mocks (MI-00 D17 parts 3 and 4). Code draws, nobody picks. Writes i
 prints counts only: what stands in a prediction paper is never shown.
 rules: blueprint of the 2026-27 sample paper (A 18 with 2 assertion-reason, B 6, C 6, D 3, E 4); unit marks within 1 of the forecast;
 marks by level within 5 in 100 of 60 / 27 / 13; no question or near copy (0.72) twice anywhere; no question whose scheme has a slip;
-every topic keeps one question for the bank; a topic is drawn by the marks it has carried in that size of question."""
+every topic keeps one question for the bank as long as a draw fits so; a topic is drawn by the marks it has carried in that size of question."""
 import collections, json, math, os, random, sys
 import pe_core as K
-QS, SEC = K.QS, K.SEC; LIMIT = 9001; STEER = 0                              # the plain odds; units and levels are met by drawing again
+QS, SEC = K.QS, K.SEC; LIMIT = 12001; STEER = 0                              # the plain odds; units and levels are met by drawing again
 PLACES = dict(D=3, E=4, C=6, B=6, A=18); GOAL = dict(HIGH=.60, MEDIUM=.27, LOW=.13)
 told = collections.Counter()
 for t in K.FC.values(): told[t['chapter']] += float(t['marks_expected'])
-kept = [q for q in QS if q.pid in K.MOCKS.values()]; _N = {q.uid: {QS[j].uid for j in (K.SIM[i] >= K.SAME).nonzero()[0]} for i, q in enumerate(QS)}; near = lambda q, S: any(x.uid in _N[q.uid] for x in S)
+kept = [q for q in QS if q.pid in K.MOCKS.values()]; _N = {q.uid: {QS[j].uid for j in ((K.SIM[i] >= K.SAME) | (K.PART[i] >= .6) & (K.STEM[i] < .97)).nonzero()[0]} for i, q in enumerate(QS)}; near = lambda q, S: any(x.uid in _N[q.uid] for x in S)
+copy = lambda q, S: any(K.sim(q, x) >= K.SAME for x in S)      # word for word nearly the same: what the bank may not share with a mock
+_T = {q.uid: {QS[j].uid for j in (K.PART[i] >= .28).nonzero()[0] if K.PART[i][j] >= .4 or q.sec + QS[j].sec != "AA"} for i, q in enumerate(QS)}; twice = lambda q, S: any(x.uid in _T[q.uid] or x.sec == q.sec and x.topic == q.topic and q.sec != 'A' for x in S) or sum(x.topic == q.topic for x in S) >= 3   # inside one paper
+DOUBT = '2023-75-Q06 2023-75-Q09 2023-75-Q35 2023C-75-Q34 2023C-75-Q35 2024-75-Q35 2024-75-Q36'.split()   # the check of 25 Dec found their scheme doubtful or thin
 UM = {q.uid: list(q.unitmarks().items()) for q in QS}; LM = {q.uid: q.levelmarks() for q in QS}; WHY = collections.Counter()
 free = [q for q in QS if q.pid not in K.MOCKS.values() and not q.xi and q.topic]
-good = [q for q in free if q.crop and not q.slip and q.kind != 'SQP' and not near(q, kept)]
+good = [q for q in free if q.crop and not q.slip and q.kind != 'SQP' and q.uid not in DOUBT and not near(q, kept)]
 
-def draw(rng, pool, taken, left):
+def draw(rng, pool, taken, left, keep):
     """one try: the big questions first, so that the 1-mark places can even out the units"""
     got, unit, topics = [], collections.Counter(), collections.Counter()
     for sec, n in PLACES.items():
@@ -27,8 +30,8 @@ def draw(rng, pool, taken, left):
             must = sec == 'A' and short == n - i
             for q in pool:
                 if must and q.unit not in need: continue
-                if q.sec != sec or q in got or sec == 'A' and (q.type == 'AR') != ar or left[q.topic] - topics[q.topic] <= 1: continue
-                if any(unit[u] + m > told[u] + 1 for u, m in UM[q.uid]) or near(q, got): continue
+                if q.sec != sec or q in got or sec == 'A' and (q.type == 'AR') != ar or left[q.topic] - topics[q.topic] <= keep: continue
+                if any(unit[u] + m > told[u] + 1 for u, m in UM[q.uid]) or near(q, got) or twice(q, got): continue
                 can[q.topic].append(q)
             if not can: WHY[f'no {sec} {i}'] += 1; return None
             ts = sorted(can); t = rng.choices(ts, [max(K.WEIGHT[sec][t], .05) * max(.02, told[K.TT[t][0]] - unit[K.TT[t][0]]) ** STEER for t in ts])[0]; q = rng.choice(sorted(can[t], key=lambda q: q.uid))
@@ -42,23 +45,23 @@ def draw(rng, pool, taken, left):
 def paper(seed, taken):
     pool = [q for q in good if q not in taken and not near(q, taken)]; left = collections.Counter(q.topic for q in free if q not in taken); rng = random.Random(seed)
     for n in range(1, LIMIT):
-        r = draw(rng, pool, taken, left)
+        r = draw(rng, pool, taken, left, 0 if n > 4000 else 1)   # after 4000 tries a topic may give its last question
         if r: return (*r, n)
     raise SystemExit(f'seed {seed}: no draw fits {WHY}')
 
 def bank(taken):
     """per topic: expected marks x 1.2, rounded up, 1 to 6; newest board question first, each size the topic has carried once before a second"""
-    out, short = [], {}; used = list(taken) + kept
+    out, short = [], {}; used = list(kept)
     ord_ = lambda q: (q.kind == 'SQP', -q.year, q.kind != 'MAIN', int(q.no))
     for t, r in sorted(K.FC.items(), key=lambda x: int(x[1]['rank'])):
-        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in free if q.topic == t and not near(q, used) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []
+        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in free if q.topic == t and q.uid != 'SQP2627-048-Q33' and not copy(q, used) and not near(q, taken) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []
         sizes = sorted({q.marks for q in have}, key=lambda m: ({3: 0, 5: 1, 1: 2, 2: 3, 4: 4}[m]))
         while have and len(pick) < want:                     # rounds over the sizes: 3 or 5 marks, MCQ, 2 marks, case
             for m in sizes:
                 q = next((q for q in have if q.marks == m), None)
                 if q and len(pick) < want:
                     have.remove(q)
-                    if not near(q, pick): pick.append(q)
+                    if not copy(q, pick): pick.append(q)
         out += pick; used += pick
         if len(pick) < want: short[t] = (want, len(pick))
     return out, short
