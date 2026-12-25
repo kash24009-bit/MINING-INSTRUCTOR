@@ -50,3 +50,30 @@ add,MAT,04,idea:Write a situation as linear equations and as AX = B,4.6,Applicat
 add,MAT,04,idea:Word problems solved by the matrix method,4.6,Applications of Determinants and Matrices
 add,MAT,04,idea:Use a product such as AB = kI to solve a system,4.6,Applications of Determinants and Matrices
 add,MAT,04,idea:Solve a system whose coefficients form the transpose A′,4.6,Applications of Determinants and Matrices
+add,MAT,13,T-13-01,13.2,Conditional Probability
+add,MAT,13,T-13-02,13.3,Multiplication Theorem on Probability
+add,MAT,13,T-13-03,13.4,Independent Events
+add,MAT,13,T-13-04,13.5.2,Theorem of Total Probability
+add,MAT,13,T-13-05,13.5.2,Bayes' Theorem (13.5; stated right after the theorem of total probability)
+add,MAT,13,T-13-06,13.6,Random Variables and its Probability Distributions (left out of the rationalised printing)
+add,MAT,13,idea:Probability of one event: favourable outcomes over all outcomes,13.1,Introduction (the probability rules of Class 11)
+add,MAT,13,"idea:P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams",13.1,Introduction (the probability rules of Class 11)
+add,MAT,13,idea:Conditional probability by counting: P(E|F) = n(E ∩ F)/n(F),13.2,Conditional Probability
+add,MAT,13,"idea:The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities",13.2,Conditional Probability
+add,MAT,13,idea:P(A ∪ B) together with a conditional probability: first find P(A ∩ B),13.2,Conditional Probability
+add,MAT,13,idea:What a relation between P(A|B) and P(B|A) tells about A and B,13.2,Conditional Probability
+add,MAT,13,idea:Read P(E|F) or its complement off the data of a case,13.2,Conditional Probability
+add,MAT,13,"idea:Properties of conditional probability: P(E′|F) = 1 − P(E|F), P(E′|F′)",13.2.1,Properties of Conditional Probability
+add,MAT,13,idea:Multiplication theorem P(E ∩ F) = P(E)·P(F|E): draws without replacement,13.3,Multiplication Theorem on Probability
+add,MAT,13,"idea:Check whether two events are independent, or mutually exclusive",13.4,Independent Events
+add,MAT,13,idea:Independent events that all happen: multiply their probabilities,13.4,Independent Events
+add,MAT,13,idea:Properties of independent events: their complements are independent too,13.4,Independent Events
+add,MAT,13,"idea:At least one, or none, of several independent events",13.4,Independent Events
+add,MAT,13,"idea:Exactly one, exactly two, at most one: add the separate cases",13.4,Independent Events
+add,MAT,13,idea:Find an unknown probability of independent events,13.4,Independent Events
+add,MAT,13,idea:Two players take turns until one wins: an infinite geometric series,13.4,Independent Events
+add,MAT,13,"idea:Name the events E₁, E₂, … of a case and write their probabilities",13.5.1,Partition of a Sample Space
+add,MAT,13,idea:Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …,13.5.2,Theorem of Total Probability
+add,MAT,13,idea:Total probability when balls are moved from one bag to another first,13.5.2,Theorem of Total Probability
+add,MAT,13,"idea:Bayes' theorem: the probability of a cause, P(E₁|A)",13.5.2,Bayes' Theorem (13.5; stated right after the theorem of total probability)
+add,MAT,13,"idea:Random variable, its probability distribution and mean (not in the 2026-27 syllabus)",13.6,Random Variables and its Probability Distributions (left out of the rationalised printing)

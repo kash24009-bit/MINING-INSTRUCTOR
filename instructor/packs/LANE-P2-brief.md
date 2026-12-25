@@ -76,3 +76,8 @@ Use a section number with digits and dots only.
    in the vault looks wrong (its label, unreserved ones only); anything in a stem or scheme line that looks like a mistake in the vault (label, what, why), unreserved only; what the
    gate said and the Pack's size; anything in the Pack that reads badly because of the tool itself (say which line and what you would change); anything you are unsure about.
    Also say that both files are written and valid.
+
+---
+
+# Round two, where it stands
+- **Sat 26 Dec, 2:20 am:** merged `pack.py` taken in (623a2a8). Ch 13 rules and NCERT sections written (20 taught ideas and the deleted topic, 243 questions, each split read by eye). NCERT's own headings seen in a web search: 6.4.1, 13.2.1, 13.5.1, 13.5.2 (the NCERT site itself can't be opened from here). Next: rebuild 3 and 4, build 13, read, check; then the rules for Ch 6.
