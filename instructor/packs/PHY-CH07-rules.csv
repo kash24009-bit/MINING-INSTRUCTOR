@@ -1,5 +1,11 @@
 topic_id,keywords,idea
 *,uid:2023-5552-Q27-iii,"A coil on dc, then on ac: finding Z and L"
+*,uid:2026-55B-Q32B-b-ii,Nature and equation of an alternating current
+*,uid:2024-5531-Q24-b,Pure capacitor: its current and reactance
+*,uid:2025-55B-Q25-a,How reactance changes with frequency: graphs and claims
+*,"code:PH-07-012 ^.{0,40}ideal inductor",Pure inductor: the current lags by a quarter cycle
+*,code:PH-07-034 \bbulb\b,"How a bulb's glow or the current changes with L, C, R or frequency"
+*,code:PH-07-015 \(ii+\) (?:the )?power (?:factor|supplied|consumed|dissipated|transferred),Average power and power factor
 *,code:PH-07-009|PH-07-056|PH-07-057,"AC generator: principle, parts and working"
 *,code:PH-07-051|PH-07-052|PH-07-053|PH-07-055,Instantaneous emf of a rotating coil
 *,code:PH-07-013|PH-07-014|PH-07-054,Peak emf of an ac generator
