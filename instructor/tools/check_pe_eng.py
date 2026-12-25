@@ -279,7 +279,9 @@ def side(name):
         if h and h[1] in P and h[1] not in K: cur = K[h[1]] = []
         elif re.match(r'Section [A-E]( ·.*)?$', t): cur = None
         if cur is not None: w = ws[-1]; cur.append(' '.join(x[4] for x in ws[:-1]) + f'   [{w[4]}]' if w[0] > 500 and val(w[4]) is not None and len(ws) > 1 else ('   ' if how else '') + t)
-    with ThreadPoolExecutor(4) as ex: txt = dict(zip([p for p, _ in places], ex.map(lambda p: ocr(got[p]) if p in got else '', [p for p, _ in places])))
+    txt = cached(f)
+    if not txt:
+        with ThreadPoolExecutor(4) as ex: txt = dict(zip([p for p, _ in places], ex.map(lambda p: ocr(got[p]) if p in got else '', [p for p, _ in places])))
     o = os.path.join(OUT, f'side {name}.txt')
     with open(o, 'w') as h:
         for p, u in places:
@@ -317,17 +319,17 @@ def twice_eng():
     def add(k, sc, a, b, x, y): pairs.append((k, round(sc, 2), a, b, x, y)); kinds[(k, ' x '.join(sorted({a[0].split()[0], b[0].split()[0]})) if a[0] != b[0] else 'inside ' + a[0].split()[0])] += 1
     chdf = collections.defaultdict(collections.Counter); chn = collections.Counter()
     for r in V.I:
-        if r['rel'] == 'origin' and int(r['q_no']) > 6: chdf[r['chapter']].update(set(toks(r['stem']))); chn[r['chapter']] += 1
+        if r['rel'] == 'origin' and int(r['q_no']) > 2: c = r['chapter'] if int(r['q_no']) > 6 else ('task', int(r['q_no'])); chdf[c].update(set(toks(r['stem']))); chn[c] += 1
     for i, a in enumerate(flat):
         for b in flat[:i]:
             if a[0] == b[0] and a[0][0] == 'M': continue
             qa, qb = Q(a[2]), Q(b[2])
             if qa in (1, 2, 7, 8, 9) and qb in (1, 2, 7, 8, 9):
                 o = sh[a[2]] & sh[b[2]]; r = len(o) / max(1, min(len(sh[a[2]]), len(sh[b[2]])))
-                if r > .05: add('lines', r, a, b, V.case.get(V.rows(a[2])[0]['case_id'], {}).get('context', '')[:300], V.case.get(V.rows(b[2])[0]['case_id'], {}).get('context', '')[:300]); continue
+                if r > .12: add('lines', r, a, b, V.case.get(V.rows(a[2])[0]['case_id'], {}).get('context', '')[:300], V.case.get(V.rows(b[2])[0]['case_id'], {}).get('context', '')[:300]); continue
             if qa == qb and 3 <= qa <= 6:
-                A, B = set(W[a[2]][0][0]), set(W[b[2]][0][0]); r = len(A & B) / max(1, min(len(A), len(B)))
-                if r >= .5: add('task', r, a, b, W[a[2]][0][1][:380], W[b[2]][0][1][:380])
+                A, B = set(toks(printed(*a))) | set(W[a[2]][0][0]), set(toks(printed(*b))) | set(W[b[2]][0][0]); w_ = lambda x: math.log((chn['task', qa] + 1) / (chdf['task', qa][x] + .5)); r = sum(w_(x) for x in A & B) / max(1e-9, min(sum(w_(x) for x in A), sum(w_(x) for x in B)))
+                if r >= .42: add('task', r, a, b, W[a[2]][0][1][:380], W[b[2]][0][1][:380])
             if qa > 6 and qb > 6 and chap(V, a[2]) & chap(V, b[2]) and not (qa in (7, 8, 9) and qb in (7, 8, 9)):
                 c = min(chap(V, a[2]) & chap(V, b[2])); idf = lambda w: math.log((chn[c] + 1) / (chdf[c][w] + .5)); best = (0, None, None)
                 for x in W[a[2]]:
