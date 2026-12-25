@@ -2,7 +2,19 @@
 
 *Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 19 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Physiological factors determining the components of physical fitness (4)
+## Physiological factors determining the components of physical fitness (6)
+
+**Compartment 2025 · 75/S · Q10 · 1 mark · MCQ**
+
+Match List I with List II : List I: a. Size of muscle; b. Fast Twitch Fibre; c. Aerobic capacity; d. Joint structure | List II: i. Determines endurance; ii. Determines strength; iii. Determines speed; iv. Determines flexibility. Choose the correct option from the following : (A) a-iii, b-iv, c-ii, d-i · (B) a-ii, b-iii, c-i, d-iv · (C) a-i, b-ii, c-iv, d-iii · (D) a-iv, b-i, c-iii, d-ii  
+
+- (B) a-ii, b-iii, c-i, d-iv **[1]**
+
+**Board 2023 · 75 · Q7 · 1 mark · MCQ**
+
+The ability to tolerate higher concentration of ____ can help in improving endurance performance. (A) Lactic acid · (B) Hydrochloric acid · (C) Acetic acid · (D) Sulphuric acid  
+
+- (A) Lactic acid **[1]**
 
 **Compartment 2025 · 75/S · Q24 · 2 marks · define, name**
 
@@ -31,7 +43,7 @@ Explain any 2 physiological factors, help in determining endurance.
 - 1. Aerobic capacity **[1]**
 - 2. Oxygen Intake **[1]** *(Any 2 of the 9 points. Also paid: 3. Oxygen uptake; 4. Energy reserve; 5. Lactic acid tolerance; 6. Anaerobic capacity; 7. Movement Economy; 8. Vo2 max; 9. Muscle composition; (Explain any 2 points))*
 
-## Effect of exercise on the muscular system (3)
+## Effect of exercise on the muscular system (2)
 
 **Compartment 2024 · 75/S · Q4 · 1 mark · MCQ**
 
@@ -45,21 +57,7 @@ Which of the following is an effect of exercise on muscular system? (A) Cardiac 
 
 - (B) Hypertrophy of muscles **[1]**
 
-**Board 2022 (Term 2, compartment) · 75 · Q12 · 3 marks · benefits, effects**
-
-Explain any three effects of exercise on the muscular system.  
-
-- 1.Muscular hypertrophy **[1]**
-- 2.Delayed fatigue **[1]**
-- 3.Strengthening of ligament and tendons **[1]** *(Any 3 of the 7 points. Also paid: 4.Increase in lactic acid tolerance; 5.Increase muscle flexibility; 6.Increase in size and number of mitochondria; 7.Increase in glycogen storage; (Explanation of any three points))*
-
-## Effect of exercise on the cardio-respiratory system (3)
-
-**Compartment 2025 · 75/S · Q3 · 1 mark · MCQ**
-
-Which of the following is the short-term effect of Exercise on cardio-vascular system ? (A) Size and strength of heart increases · (B) Increase in heart rate · (C) Blood volume increases · (D) Resting heart rate decreases  
-
-- (B) Increase in heart rate **[1]**
+## Effect of exercise on the cardio-respiratory system (2)
 
 **Board 2022 (Term 2, compartment) · 75 · Q4 · 2 marks · benefits, effects**
 
@@ -77,11 +75,11 @@ Discuss in detail 2 long term and 2 short term effects of exercise on cardio res
 
 ## Sports injuries: classification (soft tissue injuries: abrasion, contusion, laceration, incision, sprain and strain; bone and joint injuries: dislocation, fractures: green stick, comminuted, transverse, oblique and impacted) (8)
 
-**Compartment 2023 · 75 · Q7 · 1 mark · MCQ**
+**Compartment 2023 · 75 · Q11 · 1 mark · MCQ**
 
-Sprain is related to ____. (A) Muscle · (B) Ligament · (C) Bone · (D) Tendon  
+Match List I with List II and select the correct answer from the codes given below : List I: A. Abrasion; B. Fracture; C. Dislocation; D. Strain | List II: (i) Joint; (ii) Bone; (iii) Muscle; (iv) Skin. Choose the correct option : (A) A-(iv), B-(ii), C-(i), D-(iii) · (B) A-(iv), B-(ii), C-(iii), D-(i) · (C) A-(iv), B-(i), C-(iii), D-(ii) · (D) A-(iii), B-(iv), C-(ii), D-(i)  
 
-- (B) Ligament **[1]**
+- (A) A-(iv), B-(ii), C-(i), D-(iii) **[1]**
 
 **Sample paper 2026-27 · Q12 · 1 mark · MCQ**
 
@@ -125,18 +123,20 @@ A handball team from XYZ School reached the semifinals of the CBSE cluster-based
 - (iii) (C) Contusion **[1]**
 - (iv) (D) Green stick fracture **[1]**
 
-**Board 2024 · 75 · Q32 · 4 marks · case**
+**Compartment 2024 · 75/S · Q33 · 4 marks · case**
 
-(a) Which type of fracture you see in image-1 ?  
-(b) When a bone breaks diagonally as shown in image-2, it is known as ____.  
-(c) ____ fracture occurs when the broken ends of the bones are jammed together by the force of the injury.  
-(d) In which type of fracture bone is broken, splinted (sic), or crushed into number of pieces ?  
-*Passage or picture in short (read it in the paper): Three drawings of a long bone, Image-1 to Image-3, show different kinds of fracture. The sub-parts ask the names of fracture types from the images and from descriptions.*
+Study the picture given below : [figure: (A) (B)] Based on the above study and your knowledge, answer the following questions : (a) Identify the injury shown in picture 'A'.  
+(b) The injury shown in picture 'A' occurs due to overstretching of ____.  
+(c) Identify the type of fracture shown in picture 'B'.  
+OR (c) Fracture is a ____ tissue injury.  
+(d) ____ is a joint injury that forces the ends of bones out of position.  
+*Passage or picture in short (read it in the paper): Two pictures show sports injuries: (A) a foot rolling over at the ankle with a labelled tear, (B) a long bone with a crack across its shaft. The sub-parts ask the injury in (A), the tissue overstretched, the fracture type in (B) or the tissue class of a fracture, and the joint injury that displaces bone ends.*
 
-- (a) Transverse fracture **[1]**
-- (b) Oblique fracture **[1]**
-- (c) Impacted fracture **[1]**
-- (d) Comminuted fracture **[1]**
+- (a) Sprain **[1]**
+- (b) Ligaments. **[1]**
+- (c) Oblique **[1]**
+- (c) second choice Fracture is a Hard tissue injury. **[1]**
+- (d) Dislocation is a joint injury that forces the ends of bones out of position. **[1]**
 
 **Board 2022 (Term 2, compartment) · 75 · Q16 · 4 marks · define, name**
 

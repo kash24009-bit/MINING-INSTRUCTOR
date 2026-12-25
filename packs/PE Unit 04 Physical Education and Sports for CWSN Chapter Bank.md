@@ -1,14 +1,14 @@
 # Physical Education (048) · Unit IV · Physical Education and Sports for CWSN (Children With Special Needs - Divyang) · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 18 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 20 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Organisations promoting disability sports (Special Olympics, Paralympics, Deaflympics) (10)
+## Organisations promoting disability sports (Special Olympics, Paralympics, Deaflympics) (11)
 
-**Board 2024 · 75 · Q14 · 1 mark · MCQ**
+**Compartment 2025 · 75/S · Q5 · 1 mark · MCQ**
 
-Which is the main governing body responsible for the organization of Deaflympics ? (A) World Deaf Champions Committee · (B) National Sports Federation · (C) International Co-ordinating Committee Sports for Disabled · (D) International Committee of Sports for the Deaf  
+Dr. Ludwig Guttmann is related to : (A) Paralympic Games · (B) Olympic Games · (C) Asian Games · (D) Commonwealth Games  
 
-- (D) International Committee of Sports for the Deaf **[1]**
+- (A) Paralympic Games **[1]**
 
 **Compartment 2024 · 75/S · Q1 · 1 mark · MCQ**
 
@@ -21,6 +21,12 @@ As per the division process of age in Special Olympics, which of the following i
 There are ____ different types of physical impairment in Paralympics. (A) Seven · (B) Six · (C) Eight · (D) Nine  
 
 - (C) Eight **[1]**
+
+**Board 2023 · 75 · Q15 · 1 mark · MCQ**
+
+First Deaflympic Games was organized in the year ____. (A) 1896 · (B) 1960 · (C) 1924 · (D) 1951  
+
+- (C) 1924 **[1]**
 
 **Compartment 2023 · 75 · Q4 · 1 mark · MCQ**
 
@@ -48,6 +54,19 @@ Write a short note on 'Paralympic' Games.
 
 - The Paralympic Games is a periodic series of international multisport events involving athletes with a range of disabilities. These were held for the first time in 1960 in Rome. They are held following the respective summer and winter Olympic games. All Paralympic games are governed by the international Paralympic Committee. The Paralympic athletes compete in six different disability groups- Amputee, cerebral palsy, visual impairment, spinal cord injuries, intellectual disability and 'Les autres' i.e. Dwarfism **[3]** *((or any other relevant points.))*
 
+**Compartment 2025 · 75/S · Q32 · 4 marks · case**
+
+The 10th 'Asia Pacific Deaf Games' were held in Kuala Lumpur, Malaysia. The table given below shows the medals won by India in the tournament : Medal Table [table] Answer the following questions based on the above case and your prior knowledge : (i) The first Deaflympic Games were held in the year __________. (A) 1924 · (B) 1984 · (C) 1948 · (D) 1954  
+(ii) How many athletes participated in the Judo tournament ? (A) 2 · (B) 4 · (C) 6 · (D) 8  
+(iii) How many silver medals were clinched in the wrestling competition ? (A) 1 · (B) 2 · (C) 6 · (D) 3  
+(iv) In which year was the logo of Deaflympics designed ? (A) 2001 · (B) 2002 · (C) 2003 · (D) 2005  
+*Passage or picture in short (read it in the paper): India's medals at the 10th Asia Pacific Deaf Games in Kuala Lumpur are printed as a medal table by discipline. The sub-parts ask the first Deaflympics year, the Judo athletes, the wrestling silver medals and the year of the Deaflympics logo.*
+
+- (i) (A) 1924 **[1]**
+- (ii) (C) 6 **[1]**
+- (iii) (A) 1 **[1]**
+- (iv) (C) 2003 **[1]**
+
 **Compartment 2024 · 75/S · Q32 · 4 marks · case**
 
 Study the picture given below : [figure: Deaflympics] Based on the above study and your knowledge, answer the following questions : (a) The above logo incorporates four colours, red, blue, yellow and ____.  
@@ -63,21 +82,6 @@ OR (d) First Deaflympics Games were also known as ____.
 - (d) The first Deaflympics were held in the year 1924 in Paris. **[1]**
 - (d) second choice First Deaflympics Games were also known as International Silent Games. **[1]**
 
-**Board 2023 · 75 · Q33 · 4 marks · case**
-
-In relation to the pictures, answer the following questions : [three logos] (a) Logo shown in picture ____ refers to Special Olympic.  
-(b) Who was the founder of Special Olympics ?  
-(c) According to figure 'B', the hand shapes of 'OK', 'Good' and 'Great' that overlap each other in a circle, represent the original sign for ____.  
-(d) How many countries participated in the first Paralympic Games in Rome (Italy) in 1960 ?  
-OR (d) The moto (sic) of Paralympics is ____.  
-*Passage or picture in short (read it in the paper): Three logos, (A) to (C), of disability sports organisations are printed without names. The sub-parts ask which logo is the Special Olympics one, its founder, what the hand shapes of logo B stand for and the countries in the first Paralympics, or the motto of the Paralympics.*
-
-- (a) C **[1]**
-- (b) Eunice kennedy shriver **[1]**
-- (c) Deaf Olympics/Deaflympics **[1]**
-- (d) 23 **[1]**
-- (d) second choice or Spirit in motion **[1]**
-
 **Sample paper 2026-27 · Q32 · 4 marks · case**
 
 Read the given case study carefully and answer the questions that follow: The International Paralympic Committee is the global governing body of the Paralympic Movement. Its purpose is to organize the summer and winter Paralympic Games and act as the International Federation for ten sports, supervising and coordinating World Championships and other competitions. (a) IPC in sports stands for _______.  
@@ -91,55 +95,18 @@ Read the given case study carefully and answer the questions that follow: The In
 - (c) Governing body: IPC **[1]**
 - (d) Formed: 1989 **[1]**
 
-## Advantages of physical activities for children with special needs (0)
+## Advantages of physical activities for children with special needs (1)
+
+**Board 2024 · 75 · Q23 · 2 marks · benefits, effects**
+
+Write any two advantages of physical activities for Children With Special Needs (CWSN).  
+
+- Advantages of physical activities for children with special needs: 1.Physical benefits **[1]**
+- 2.Fun and recreation **[1]** *(Any 2 of the 10 advantages. Also paid: 3.Improved emotional health; 4.Active lifestyle; 5.Behavioural benefits; 6.Increased independence; 7.Psychological benefits; 8.Improvement in cognitive and intellectual ability; 9.Increase in sleep and appetite; 10.Improvement in social skill; (any 2 relevant advantages))*
+
+## Strategies to make physical activities accessible for children with special needs (0)
 
 No free question.
-
-## Strategies to make physical activities accessible for children with special needs (4)
-
-**Compartment 2024 · 75/S · Q24 · 2 marks · explain**
-
-Suggest any two strategies to make physical activities accessible for CWSN.  
-
-- Any two strategies from the following: Medical check up **[1]**
-- To Create Specific Environment **[1]** *(Any 2 of the 11 strategies. Also paid: To assess physical and mental ability; To assess the interest of child; Plan activity as per need; Plan different strategies for instruction; Modified Rules; Use of modified equipment; Plan for implementation from easy to difficult; Extra Care or Concern for safety; Plan for additional support of parents and trained assistants; (any 2 relevant strategies))*
-
-**Board 2022 (Term 2, compartment) · 75 · Q11 · 3 marks · explain**
-
-Interpret any six strategies to make physical activities accessible for children with special needs.  
-
-- Pre Activity Medical Check-up **[½]**
-- Interest **[½]**
-- Capability **[½]**
-- Modified equipment **[½]**
-- Suitable Environment **[½]**
-- Modified Rules **[½]** *(Any 6 of the 10 points. Also paid: Variety in Instruction; Simple to Complex; Involvement of various Body parts; Extra care to avoid Accident; (any 6 points))*
-
-**Board 2024 · 75 · Q31 · 4 marks · case**
-
-(a) As per the above table, in ____ event, there is no participation of Special Child.  
-(b) Participation of students with disabilities in regular physical education classes is known as ____.  
-(c) Enlist any two strategies to make physical activities accessible for children with special needs.  
-(d) Motto of Special Olympic is ____.  
-OR (d) The motto of Paralympic is ____.  
-*Passage or picture in short (read it in the paper): A survey in an inclusive school compares participation of 150 normal and 10 special children across five events of the annual sports meet. A table gives the counts per event (100 Mtr., 400 Mtr., Long Jump, High Jump, Relay Race).*
-
-- (a) Long Jump **[1]**
-- (b) Inclusion/ Adaptive Physical Education. **[1]**
-- (c) Any two strategies from the following: (0.5 X 2=01) To Create Specific Environment **[½]**
-- To assess physical and mental ability **[½]** *(Any 2 of the 10 strategies. Also paid: To assess the interest of child; Plan for different strategies for instruction; Modified Rules; Use of modified equipment; Plan activity as per need; Plan for implementation from easy to difficult; Extra Care or Concern for safety; Plan for additional support of parents and trained assistants)*
-- (d) c) "Let me win. But if I cannot win, let me be brave in the attempt." **[1]** *((OR) "Joy and Happiness for all the children of the world.")*
-- (d) second choice "Spirit in motion." **[1]**
-
-**Compartment 2023 · 75 · Q37 · 5 marks · explain**
-
-Suggest any five strategies to make physical activities accessible for children with special needs.  
-
-- Strategies to make Physical Activities accessible for Children with Special Needs: The following Strategies should be taken into consideration to make physical activities accessible for the children with Special needs 1. Medical Checkup- To assess type of disability. **[1]**
-- 2. Physical Activities must be based on interests of Children. **[1]**
-- 3. Equipment related to physical activities should be according to the needs of children. **[1]**
-- 4. Specific Environment and space should be provided. The playing area should be easily accessible. **[1]**
-- 5. Variety of different Instructional strategies should be used in verbal, visual and peer teaching form. **[1]** *(Any 5 of the 10 strategies. Also paid: 6. Rules should be modified according to the needs of Children with disabilities.; 7. Children's Previous Experience must be taken into Consideration.; 8. Graded Activities.; 9. Inclusive strategies.; 10. Psychological strategies - motivation, Learning new skills; (Any relevant 5 strategies))*
 
 ## Concept of classification and divisioning in sports (0)
 

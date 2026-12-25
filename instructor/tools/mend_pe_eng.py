@@ -93,12 +93,26 @@ def relations(sub):
         if l.startswith('P ') and '<' in t: x, y = t[2:].split('<')[:2]; [put(i, j, 'P') for i in x.split() for j in y.split()]
     return R, lost
 
-def pe_mend(write=True):
+def part_marks():
+    """{(kind, question, other question): marks of the first one's parts that the other one asks too}, from the reader's lines"""
+    V = C.vault('PHE'); rows = list(csv.DictReader(open(os.path.join(D, 'SECRET-parts-PE.csv')))); ix = {r['part']: (r['uid'], r['instance']) for r in rows}; M = collections.defaultdict(set)
+    def m(i): r = V.by[i]; return C.num(r['marks_part']) or sum(C.num(x['marks']) for x in V.steps(r)) or 1.
+    for l in open(os.path.join(D, 'SECRET-relations-PE.txt')):
+        t = l.split('|')[0].replace(',', ' ')
+        if l.startswith('S '): x = [ix[z] for z in t[2:].split() if z in ix]; [M['S', a[0], b[0]].add(a[1]) for a in x for b in x if a[0] != b[0]]
+        if l.startswith('P ') and '<' in t:
+            x, y = ([ix[z] for z in q.split() if z in ix] for q in t[2:].split('<')[:2])
+            for a in x:
+                for b in y:
+                    if a[0] != b[0]: M['P', a[0], b[0]].add(a[1]); M['P', b[0], a[0]].add(b[1] + '~')
+    return M, lambda parts: sum(.5 * m(i[:-1]) if i.endswith('~') else m(i) for i in parts)
+def pe_mend(write=True, tol=.05):
     import plan_pe as B
-    K = B.K; BY = K.BY; P = plan('PHE'); R, lost = relations('PHE'); mock = {q.uid for q in K.QS if q.pid in K.MOCKS.values()}
+    K = B.K; BY = K.BY; PM, mk_ = part_marks(); P = plan('PHE'); R, lost = relations('PHE'); mock = {q.uid for q in K.QS if q.pid in K.MOCKS.values()}
     for k, v in judged('PHE').items():
         if v in ('SAME', 'PART'): a, b = tuple(k); R[a].setdefault(b, 'S' if v == 'SAME' else 'P'); R[b].setdefault(a, R[a][b])
-    BADQ = {l.split('|')[0][2:].strip() for l in open(os.path.join(D, 'SECRET-relations-PE.txt')) if l.startswith('X ')}; ix = {r['part']: r['uid'] for r in csv.DictReader(open(os.path.join(D, 'SECRET-parts-PE.csv')))}; BADQ = {ix[x] for x in BADQ if x in ix}
+    ix = {r['part']: r['uid'] for r in csv.DictReader(open(os.path.join(D, 'SECRET-parts-PE.csv')))}; XL = [[z.strip() for z in l[2:].split('|')] for l in open(os.path.join(D, 'SECRET-relations-PE.txt')) if l.startswith('X ')]
+    BADQ = {ix[x[0]] for x in XL if x[0] in ix and (x[1] == 'wrong' or x[1] == 'doubtful' and BY[ix[x[0]]].sec == 'A')}; SOFT = {ix[x[0]] for x in XL if x[0] in ix} - BADQ       # a wrong key is out; a thin or doubtful one only where nothing better is free
     clash = lambda u, S: [R[u][x] for x in R[u] if x in S]; cost = lambda c: 100 * c.count('S') + 10 * c.count('P'); size = {}
     old = [(p, i, u) for p, L in P['papers'].items() for i, u in enumerate(L)]; A = {(p, i): u for p, i, u in old}
     def total(A):
@@ -121,7 +135,7 @@ def pe_mend(write=True):
         for sec, n in B.PLACES.items(): m.add(sum(x[p, u] for u in Q if Q[u].sec == sec) == n)
         m.add(sum(x[p, u] for u in Q if Q[u].sec == 'A' and Q[u].type == 'AR') == 2)
         for c in told: e = sum(round(1000 * dict(B.UM[u]).get(c, 0)) * x[p, u] for u in Q); m.add(e <= round(1000 * (told[c] + 1))); m.add(e >= round(1000 * (told[c] - 1)))
-        for l, g in B.GOAL.items(): e = sum(round(1000 * B.LM[u].get(l, 0)) * x[p, u] for u in Q); m.add(e <= round(70000 * (g + .05))); m.add(e >= round(70000 * (g - .05)))
+        for l, g in B.GOAL.items(): e = sum(round(1000 * B.LM[u].get(l, 0)) * x[p, u] for u in Q); m.add(e <= round(70000 * (g + tol))); m.add(e >= round(70000 * (g - tol)))
         by = collections.defaultdict(list); bs = collections.defaultdict(list)
         for u in Q: by[Q[u].topic].append(u); bs[Q[u].sec, Q[u].topic].append(u)
         for t, L in by.items(): m.add(sum(x[p, u] for u in L) <= 3)
@@ -129,33 +143,34 @@ def pe_mend(write=True):
             if sec != 'A' and len(L) > 1: m.add(sum(x[p, u] for u in L) <= 1)
     use = {u: x['A', u] + x['B', u] for u in Q}; goal = []
     for u in Q:
-        c = clash(u, mock); goal.append((100000 * c.count('S') + 3000 * c.count('P')) * use[u]); goal.append(rng.randrange(20) * use[u])
+        rs = set().union(*(PM['S', u, v] for v in mock)); rp = set().union(*(PM['P', u, v] for v in mock)) - rs; c = clash(u, mock)
+        a_ = mk_(rs) or (Q[u].marks if 'S' in c else 0); b_ = mk_(rp) or (.5 * Q[u].marks if 'P' in c and not a_ else 0); goal.append(round(20000 * min(a_, Q[u].marks) + 1500 * min(b_, Q[u].marks)) * use[u]); goal.append((rng.randrange(20) + 900 * (u in SOFT)) * use[u])
         goal.append((0 if u not in inp else -100) * x[inp[u][0], u] if u in inp else 0)
         for v, k in R[u].items():
-            if v in Q and u < v: y = m.new_bool_var(f'y{u}{v}'); m.add(y >= use[u] + use[v] - 1); goal.append((100000 if k == 'S' else 3000) * y)
+            if v in Q and u < v: y = m.new_bool_var(f'y{u}{v}'); m.add(y >= use[u] + use[v] - 1); w_ = min(mk_(PM[k, u, v]) or Q[u].marks, mk_(PM[k, v, u]) or Q[v].marks); goal.append(round((20000 if k == 'S' else 1500) * w_) * y)
     m.minimize(sum(goal)); sv = cp_model.CpSolver(); sv.parameters.max_time_in_seconds = 45; sv.parameters.num_workers = 4; sv.parameters.random_seed = 2031; r = sv.solve(m)
     if r not in (cp_model.OPTIMAL, cp_model.FEASIBLE): raise SystemExit('no draw fits the unit marks')
     N = dict(A); new = {p: [u for u in Q if sv.value(x[p, u]) and not (u in inp and inp[u][0] == p)] for p in 'AB'}; [rng.shuffle(L) for L in new.values()]
     for k, u in A.items():
         if u not in Q or not sv.value(x[k[0], u]): L = new[k[0]]; v = next(v for v in L if BY[v].sec == BY[u].sec); L.remove(v); N[k] = v
-    s = total(N); um = lambda p, c: sum(dict(B.UM[u]).get(c, 0) for (q, i), u in N.items() if q == p); off = max(abs(um(p, c) - told[c]) for p in 'AB' for c in told); lo = max(abs(sum(B.LM[u].get(l, 0) for (q, i), u in N.items() if q == p) / 70 - g) for p in 'AB' for l, g in B.GOAL.items()); assert len(set(N.values())) == 74 and off <= 1.01 and lo <= .051
+    s = total(N); print('   the same demand by section', dict(collections.Counter(BY[u].sec for n, u in enumerate(N.values()) if 'S' in clash(u, mock) + clash(u, set(list(N.values())[:n]))))); um = lambda p, c: sum(dict(B.UM[u]).get(c, 0) for (q, i), u in N.items() if q == p); off = max(abs(um(p, c) - told[c]) for p in 'AB' for c in told); lo = max(abs(sum(B.LM[u].get(l, 0) for (q, i), u in N.items() if q == p) / 70 - g) for p in 'AB' for l, g in B.GOAL.items()); assert len(set(N.values())) == 74 and off <= 1.01 and lo <= tol + .001
     print(f'after ({"the best there is" if r == cp_model.OPTIMAL else "best found in 45 seconds"}): the same demand {s[0]} times, one inside the other {s[1]}; units off by at most {off:.2f}, levels by {100 * lo:.1f} in 100; changed', sum(N[k] != A[k] for k in A), 'of 74')
     for (p, i), u in N.items(): P['papers'][p][i] = u
     P['bank'] = pe_bank(B, P, R, mock); L = [u for x in P['papers'].values() for u in x] + P['bank']; assert len(L) == len(set(L)) and not set(L) & mock
     if write: P['mended'] = '2026-12-26 mend_pe_eng.py, seed 2031'; keep('PHE', P)
     return {k: N[k] for k in A if N[k] != A[k]}
 
-def pe_bank(B, P, R, mock):
-    """the bank by its old rule (expected marks x 1.2, newest first, each size once before a second), with nothing in it that a paper, a mock or another bank question asks"""
+def pe_bank(B, P, R, mock, strict=('S',)):
+    """the bank by its old rule (expected marks x 1.2, newest first, each size once before a second), with nothing in it that a paper, a mock or another bank question asks in the same or in other words. A smaller demand that stands inside a bigger answer elsewhere (P) stays: without them PE would keep 26 questions"""
     K = B.K; taken = set(mock) | {u for x in P['papers'].values() for u in x}; out = []; short = 0; ord_ = lambda q: (q.kind == 'SQP', -q.year, q.kind != 'MAIN', int(q.no))
     for t, r in sorted(K.FC.items(), key=lambda x: int(x[1]['rank'])):
-        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in B.free if q.topic == t and q.uid not in taken and q.uid != 'SQP2627-048-Q33' and not any(x in R[q.uid] for x in taken) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []; sizes = sorted({q.marks for q in have}, key=lambda m: ({3: 0, 5: 1, 1: 2, 2: 3, 4: 4}[m]))
+        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in B.free if q.topic == t and q.uid not in taken and q.uid != 'SQP2627-048-Q33' and not any(R[q.uid].get(x) in strict for x in taken) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []; sizes = sorted({q.marks for q in have}, key=lambda m: ({3: 0, 5: 1, 1: 2, 2: 3, 4: 4}[m]))
         while have and len(pick) < want:
             for m in sizes:
                 q = next((q for q in have if q.marks == m), None)
                 if q and len(pick) < want:
                     have.remove(q)
-                    if not any(x in R[q.uid] for x in out + [p.uid for p in pick]): pick.append(q)
+                    if not any(R[q.uid].get(x) in strict for x in out + [p.uid for p in pick]): pick.append(q)
         out += [q.uid for q in pick]; short += want - len(pick)
     was = set(P['bank']); print('bank', len(out), 'questions, before', len(was), '; the same as before', len(was & set(out)), '; short of its rule by', short, '; topics without one', sum(not any(K.BY[u].topic == t for u in out) for t in K.FC)); return out
 
@@ -210,4 +225,4 @@ if __name__ == '__main__':
     c = sys.argv[1]
     if c == 'eng': eng_mend(write='--dry' not in sys.argv)
     if c == 'pe-pairs': pe_pairs()
-    if c == 'pe': pe_mend(write='--dry' not in sys.argv)
+    if c == 'pe': pe_mend(write='--dry' not in sys.argv, tol=float(sys.argv[sys.argv.index('--tol') + 1]) if '--tol' in sys.argv else .05)

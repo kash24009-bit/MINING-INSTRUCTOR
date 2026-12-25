@@ -137,7 +137,7 @@ def answer(q):
         om = options(r); st = V.steps[r['instance_id']]
         if lab and (demand or len(st) > 1): out.append(f'<div class="hd2 oneline" style="break-after:avoid;margin-top:.8mm">{lab}</div>'); lab = ''
         for s in st:
-            t = clean(s['step_text']); thin |= bool(re.search(r'figures? captioned|pictures? of a|no (procedure|benefits|answer)[^.;]* printed|^Diagram|Figure\b', s['step_text']))
+            t = clean(s['step_text']); thin |= bool(re.search(r'figures? captioned|pictures? of a|no (procedure|benefits|answer)[^.;]* printed', s['step_text']) or len(s['step_text'].split()) < 12 and re.search(r'^Diagram|Figure\b', s['step_text']))
             t = re.sub(r'^\(?(OR|Or)\)?\s+(?=[(\w])', '', t) if r['side'] == 'B' else t; t = re.sub(r'\s*\([^()]*image provided above\)', '', t).replace('^2', '²').replace(':>', ':').lstrip('. '); t = re.sub(r';\s*\w+ figures captioned [^;]*', '', t); t = re.sub(r'^Draw any one of the following: thirteen printed stick figures captioned', 'Draw any one of these:', t); t = re.sub(r'^Nine pictures of a person in a pose, each captioned:', 'Any two of these:', t); t = re.sub(r';?\s*(no (procedure|benefits)[^;.]*printed[^;.]*)', '', t); m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t); mk = num(s['marks']) or 0
             if om and m and not q.slip and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else f'{t} · option ({m[1].upper()}) {om[m[1].upper()]}'
             if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)+[\s.:]*', '', t)
@@ -149,7 +149,11 @@ def answer(q):
             words += len(t.split())
             if mk: pays.append((mk, KIND.get(s['step_kind'], 'part')))
     if q.slip: out.append(f'<div class="slip">{esc(re.sub(r" ?[(]?miners' Q-[0-9]+[)]?", "", re.sub(r"[*⚠◇]", "", q.slip)).replace("official ", "").replace("Queued in the vault as Q-038. ", "").replace("Found by this audit and now recorded in the vault (ER-B06-001, Q-037). ", "").replace(" (settles the)", "").replace(" (settles the )", "").replace(" (settles the", "").replace("  ", " ").strip())}</div>')
-    if thin: out.append('<div class="slip">The scheme prints only names or pictures for a part of this answer, not the words or the drawing it pays for. Take those from your textbook.</div>')
+    pic = os.path.join(CROPS, 'scheme', f'{q.uid}.png')
+    if os.path.exists(pic):                                  # what the scheme draws, cut from it by scheme_figs_pe.py
+        from PIL import Image
+        out.append(f'<div class="fig" style="break-inside:avoid;break-before:avoid;margin:1.5mm 0">{sheet.img(pic, f"{min(118, Image.open(pic).width * 25.4 / 200 * .8):.0f}mm")}<div class="acc">The pictures as the scheme prints them.</div></div>')
+    if thin and (not os.path.exists(pic) or any(re.search(r'no (procedure|benefits)', s['step_text']) for r in q.rows for s in V.steps[r['instance_id']])): out.append('<div class="slip">The scheme prints only the name or a picture for a part of this answer, not the words it pays for. Take those from your textbook.</div>')
     elif q.sec in 'BCE' and re.search(r'\b(explain|discuss|describe|elaborate|comment|justify)\b', q.text, re.I) and (words < 9 * q.marks or paid and sum(paid) / len(paid) <= 7): out.append('<div class="slip">The scheme prints only the bare points, but the question asks you to explain: write a line on each.</div>')
     if q.sec == 'A': lose = 'All or nothing: the right letter, one mark.'
     elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark.'

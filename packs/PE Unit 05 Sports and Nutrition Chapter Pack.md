@@ -30,19 +30,18 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - no written question on it is free; the MCQs below show the facts asked.
 4. **Twists**, one real example each, smallest first:
-    - **assertion-reason, 1 mark** · Compartment 2025 · 75/S · Q7: Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Balanced diet is the diet which contains all the essential nutrients in adequate quantity and proportion. Reason (R) : Requirement of food depends upon age, type of work, etc. In the context of the above two statements, which one of the following is correct ?
+    - every question on it is kept for her papers.
 5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question** · Compartment 2025 · 75/S · Q7 [1]: Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Balanced diet is the diet which contains all the essential nutrients in adequate quantity and proportion. Reason (R) : Requirement of food depends upon age, type of work, etc. In the context of the above two statements, which one of the following is correct ?
-    - (B) **[1]**
+6. **Model question:** none free.
 7. **2027 watch: LOW** · 0.2 marks expected, chance 28% (main papers: 1 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (1).
+10. **Every free question on it:** in the Bank (0).
 
 ## 2 · Macro and micro nutrients: food sources and functions
 
 1. **Weight:** 14 questions, 27 marks, in 4 of 5 mined years (2023, 2024, 2025, 2026), 7 of 10 board papers; sizes: MCQ × 8, 3 marks × 2, 2 marks × 2, 5 marks × 1, case part × 1; also in the sample paper.
-2. **The board's words:** "List down", "What are".
+2. **The board's words:** "Enlist them", "List down", "What are".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Compartment 2023 · 75 · Q22 [2]: Sources of proteins: 1.Plant sources proteins: Pulses, Beans, Nuts, grain **[½]** · 2.Animal sources proteins:Eggs, meat, Fish, Milk and its products (Any 2 sources) **[½]** · Function of proteins: 1.Drives metabolic reactions **[½]** · 2.Strengthen the immune system **[½]** *(Any 2 of the 8 functions. Also paid: 3.Helps in repair and builds body tissues; 4.Transport and store nutrients and can act as an energy source; 5.Forms antibodies; 6.Regulate balance of …
     - Sample paper 2026-27 · Q28 [3]: *What are proteins?* · Proteins: Body-building nutrients **[1]** · *Write their functions along with their daily requirement.* · Functions (any two): Growth and repair; Muscle development; Enzyme formation; Daily requirement: ~1 g/kg body weight **[2]**
@@ -50,57 +49,57 @@
     - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q5: Which of the following is a macro mineral ? (A) Iodine · (B) Copper · (C) Iron · (D) Sodium
     - **define, name, 2 marks** · Compartment 2023 · 75 · Q22: List down any two sources and two functions of protein.
     - **define, name, 3 marks** · Sample paper 2026-27 · Q28: What are proteins? Write their functions along with their daily requirement.
-    - **case, 4 marks** · Compartment 2023 · 75 · Q31: Vitamins and minerals are essential nutrients which protect us from various diseases and are helpful for general development of the body. [photograph] (i) ____ is a group of 8 water-soluble vitamins which are important for cellular metabolism. / (ii) ____ disease is caused due to lack of Vitamin C. / …
-5. **Traps:** The schemes split a written answer point by point (½ + ½ + ½ + ½; 1 + 1 + 1 + 1 + 1; 1 + 2), so a point left out is a mark or half a mark gone.
-6. **Model question** · Compartment 2023 · 75 · Q31 [4]: Vitamins and minerals are essential nutrients which protect us from various diseases and are helpful for general development of the body. [photograph] (i) ____ is a group of 8 water-soluble vitamins which are important for cellular metabolism. / (ii) ____ disease is caused due to lack of Vitamin C. / (iii) Vitamin ____ is important for healthy bones and teeth. / (iv) Vitamin ____ is needed for blood-clotting. / OR (iv) Night blindness occurs due to the deficiency of Vitamin ____.
-    - (i) Vitamin B is a group of 8 water-soluble vitamins which are important for cellular metabolism. **[1]**
-    - (ii) Scurvy disease is caused due to lack of Vitamin C. **[1]**
-    - (iii) Vitamin D is important for healthy bones and teeth. **[1]**
-    - (iv) Vitamin K is needed for blood-clotting. **[1]**
-    - (iv) second choice Night blindness occurs due to the deficiency of Vitamin A **[1]**
+    - **define, name, 5 marks** · Compartment 2025 · 75/S · Q34: Vitamins are divided into two different categories. Enlist them and explain any two vitamins with their deficiency diseases.
+5. **Traps:** The schemes split a written answer point by point (1 + 2 + 2; ½ + ½ + ½ + ½; 1 + 2), so a point left out is a mark or half a mark gone.
+6. **Model question** · Compartment 2025 · 75/S · Q34 [5]: Vitamins are divided into two different categories. Enlist them and explain any two vitamins with their deficiency diseases.
+    - *Vitamins are divided into two different categories. Enlist them*
+    - Vitamins: Fat Soluble: Vitamin A, Vitamin D, Vitamin E, Vitamin K; Water Soluble: Vitamin B and Vitamin C **[1]**
+    - *explain any two vitamins with their deficiency diseases.*
+    - Vitamin | Function | Deficiency: Vitamin A | Helpful in formation of bones and teeth, promote normal vision | Night blindness, Keratomalacia, Xerophthalmia **[2]**
+    - Vitamin D | Helps in absorption of calcium and phosphorus | Rickets, Osteomalacia, Osteoporosis, Tetnay, Dental Cavities. **[2]** *(Any 2 of the 13 vitamins. Also paid: Vitamin E | Keep skin healthy, maintain normal functioning of reproductive organs. | Alzheimer's Paralysis, Slow Growth; Vitamin K | Prevention of hemorrhage and excessive bleeding in wounds | Anemia, Blood Does Not Clot; Vitamin B1 (Thiamin) | Helps in metabolizing carbohydrate, maintain health of liver, kidney etc. | Beri-Beri; Vitamin B2 (Riboflavin) | Helps in preserving and maintaining the characteristics of youth, tightness and smoothness of skin. | Cheilosis; Vitamin B3 (Niacin) | Helps on the growth of the body | Pellagra, Grey Hair; Vitamin B5 (Pantothenic acid) | Helps in maintaining the body weight | Burning Feet; Vitamin B6 (Pyridoxine | Formation of haemoglobin and keeps the skin healthy | Dermatitis, Glossitis; Vitamin B7 (Biotin) | Helps in converting certain nutrients into energy. It also plays an important role in the health of your hair, skin, and nails. | Hair Loss; Vitamin B9 (Folic acid) | Essential for reproduction, growth and development of body | Loss of Leucocytes (WBC); Vitamin B12 (Cobalamin) | Plays an essential role in the production of Red blood cells and DNA, as well as the proper functioning of nervous system. | Anemia; Vitamin C | Helps in healing the wounds, increase metabolic rate, helpful in absorbing calcium.......... | Scurvy; (One function and one deficiency disease of any 2 vitamins from the list provided/ or any relevant function or disease))*
 7. **2027 watch: HIGH** · 2.7 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
-8. **Case passages so far:** A short passage says vitamins and minerals protect us from diseases and help the general development of the body, with a photograph of fruits.
+8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): Compartment 2024 · 75/S · Q17 “Fat soluble vitamins include the following vitamins except ____. (A) Vitamin-B · (B) Vitam” and Sample paper 2026-27 · Q9 “From the following find water soluble vitamins. (A) A, D · (B) E, K · (C) C, A · (D) B, C” · Board 2023 · 75 · Q11 “Which of the following are water soluble vitamins ? (A) Vitamin D & K · (B) Vitamin B & C ” and Compartment 2024 · 75/S · Q17 “Fat soluble vitamins include the following vitamins except ____. (A) Vitamin-B · (B) Vitam” · Board 2023 · 75 · Q11 “Which of the following are water soluble vitamins ? (A) Vitamin D & K · (B) Vitamin B & C ” and Sample paper 2026-27 · Q9 “From the following find water soluble vitamins. (A) A, D · (B) E, K · (C) C, A · (D) B, C”.
 10. **Every free question on it:** in the Bank (8).
 
 ## 3 · Nutritive and non-nutritive components of diet
 
 1. **Weight:** 5 questions, 9 marks, in 3 of 5 mined years (2023, 2024, 2025), 5 of 10 board papers; sizes: 2 marks × 2, assertion-reason × 1, 3 marks × 1, MCQ × 1; also in the sample paper.
-2. **The board's words:** "Enlist", "Briefly explain", "What do you mean by", "Mention its importance also".
+2. **The board's words:** "Enlist", "What do you mean by", "Mention its importance also".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - Compartment 2025 · 75/S · Q21 [2]: 1. Roughage improves digestion **[1]** · 2. Promotes gut health **[1]** *(Any 2 of the 9 functions. Also paid: 3. Reduces risk factor of heart disease; 4. Manages weight and blood sugar; 5. Reduces bowel irritation; 6. Helps in keeping the digestive system clean.; 7. …
     - Compartment 2024 · 75/S · Q23 [2]: Fibre or Roughage **[½]** · - water **[½]** · - Colour Compounds **[½]** · - Flavour Compounds **[½]** *(Any 4 of the 9 items. Also paid: - Plant compounds; - Artificial sweeteners; - Preservatives; - Spices; - coffee; (Enlist any 4 relevant components))*
     - Sample paper 2026-27 · Q20 [2]: *What do you mean by roughage?* · Roughage: Indigestible part of food (dietary fibre) **[1]** · *Mention its importance also.* · Importance (any one): Roughage consists of water and improves intestinal function by adding bulk to food **[1]** *(Any 1 of the 5 points. Also paid: It helps correct the disorder of large intestine.; It prevents constipation; …
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Board 2023 · 75 · Q10: Role of water in human body is to ____ (A) regulate body temperature · (B) give energy · (C) repair cell · (D) protect from disease
     - **explain, 2 marks** · Compartment 2025 · 75/S · Q21: 'Roughage is an essential component for our body.' Explain this statement by enumerating the functions of roughage.
     - **define, name, 2 marks** · Compartment 2024 · 75/S · Q23: Enlist four non-nutritive food items.
-    - **explain, 3 marks** · Compartment 2023 · 75 · Q26: Briefly explain the non-nutritive components of diet.
-5. **Traps:** The schemes split a written answer point by point (1 + 1; ½ + ½ + ½ + ½; 1 + 1 + 1), so a point left out is a mark or half a mark gone.
-6. **Model question** · Compartment 2023 · 75 · Q26 [3]: Briefly explain the non-nutritive components of diet.
-    - Non-nutritive components of diet: 1. Fiber/Roughage-The undigested part of the food which can't be absorbed by human intestinal tract. Add bulk to food. Source-Whole cereals, Fresh fruits/vegetable **[1]**
-    - 2. Water-An essential component of diet. Helps in transportation of nutrients to body cells. Helps in excretion of waste products **[1]**
-    - 3. Flavouring Agents-Derived from both nutritive and non nutritive components of food, enhance taste of food **[1]** *(Any 3 of the 4 components. Also paid: 4. Colour Compound-Make food more attractive and appealing. Derived from natural/artificial pigments. Natural are derived from plants and animal compounds.; (any relevant 3 points))*
+5. **Traps:** The schemes split a written answer point by point (1 + 1; ½ + ½ + ½ + ½), so a point left out is a mark or half a mark gone.
+6. **Model question** · Compartment 2025 · 75/S · Q21 [2]: 'Roughage is an essential component for our body.' Explain this statement by enumerating the functions of roughage.
+    - 1. Roughage improves digestion **[1]**
+    - 2. Promotes gut health **[1]** *(Any 2 of the 9 functions. Also paid: 3. Reduces risk factor of heart disease; 4. Manages weight and blood sugar; 5. Reduces bowel irritation; 6. Helps in keeping the digestive system clean.; 7. Prevents constipation and helps release faecal matter.; 8. Satisfies appetite; 9. Softens stool; (Any 2 functions))*
 7. **2027 watch: MEDIUM** · 0.9 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (5).
+10. **Every free question on it:** in the Bank (4).
 
 ## 4 · Eating for weight control: a healthy weight, the pitfalls of dieting, food intolerance and food myths
 
 1. **Weight:** 6 questions, 12 marks, in 3 of 5 mined years (2024, 2025, 2026), 5 of 10 board papers; sizes: 3 marks × 2, 2 marks × 2, MCQ × 2.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** "Describe".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - see the model question.
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Board 2024 · 75 · Q15: Body Mass Index is one of the common way of assessing healthy body weight. Which of the following BMI range is considered for healthy weight ? (A) 25.0 - 29.0 · (B) 30.0 - 34.9 · (C) 18.5 - 24.9 · (D) 35.0 - 39.9
-5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question** · Board 2024 · 75 · Q15 [1]: Body Mass Index is one of the common way of assessing healthy body weight. Which of the following BMI range is considered for healthy weight ? (A) 25.0 - 29.0 · (B) 30.0 - 34.9 · (C) 18.5 - 24.9 · (D) 35.0 - 39.9
-    - (C) 18.5 - 24.9 **[1]**
+    - **MCQ, 1 mark** · Board 2024 · 75 · Q3: Which of the following is NOT the cause of Food Intolerance ? (A) Toxins formation due to food poisoning · (B) Absence of an enzyme · (C) Roughage · (D) Gluten
+    - **explain, 3 marks** · Compartment 2024 · 75/S · Q29: Describe three food myths and their related facts.
+5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1), so a point left out is a mark or half a mark gone.
+6. **Model question** · Compartment 2024 · 75/S · Q29 [3]: Describe three food myths and their related facts.
+    - 1.Food myth: The fewer the carbohydrates, healthier you are- Related facts: Choosing the healthiest carbohydrates, especially whole grains, is important for health and well-being. **[1]**
+    - 2.Food myth: Oils/Margarine have fewer calories than Ghee/butter- Related facts: Ghee/Butter and Oils/ Margarine have about the same amount of calories. **[1]**
+    - 3.Food myth: Apples and brinjals are rich in iron because they turn brown when cut- Related facts: They are an excellent source of fibre but not of iron. **[1]** *(Any 3 of the 5 myths. Also paid: 4.Food myth: Milk should be avoided after eating fish- Related facts: Drinking milk right after consuming fish causes skin disease like leukoderma, or white patches on skin. This is not true.; 5.Food myth: Drinking water in between meals affects digestion- Related fact: Drinking water simply fills up stomach and as a result, one tends to eat less, which is especially good when someone is trying to lose weight.; (or any other three relevant myths with their related facts))*
 7. **2027 watch: HIGH** · 1.3 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (1).
+10. **Every free question on it:** in the Bank (3).
 
 ## 5 · Importance of diet in sports: pre, during and post competition requirements
 
@@ -130,7 +129,6 @@
 - Importance of diet in sports: A Balanced diet consists of all the essential food elements i.e. Proteins, Carbohydrates, Vitamins, Fats, minerals and water in correct proportion. *(Board 2024 · 75 · Q35)*
 - Nutritive and non-nutritive components of diet: Roughage: Indigestible part of food (dietary fibre) *(Sample paper 2026-27 · Q20)*
 
-**MCQ and assertion-reason:** 11 MCQs and 2 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 9 free ones turn the question round (NOT, except): underline that word first.
-Keys of the free assertion-reason questions: (B) 1. (A) both true and the reason explains; (B) both true, no explanation; (C) reason false; (D) assertion false: check each statement alone, then ask "because?".
+**MCQ and assertion-reason:** 11 MCQs and 2 assertion-reason questions in the board papers of 2023 to 2026. 2 of the 9 free ones turn the question round (NOT, except): underline that word first.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

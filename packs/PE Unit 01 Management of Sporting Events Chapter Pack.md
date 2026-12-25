@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): MCQ 28, calculate 9, define, name 7, explain 6, compare 3, read a table 3, make a fixture 1.
 - **New sample paper 2026-27:** Q1 (1 mark), Q2 (1 mark), Q25 (3 marks), Q31 (4 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 23 of the 36 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 24 of the 36 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Functions of sports events management (planning, organising, staffing, directing and controlling)
@@ -61,21 +61,21 @@
 2. **The board's words:** "League Tournament is also known as ____", "How many rounds will be played", "How any (sic) matches are played", "Discuss how".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Compartment 2025 · 75/S · Q31 [4]: (i) (B) Knock-out Tournament **[1]** · (ii) (C) 21 **[1]** · (iii) (A) It takes less time **[1]** · (iv) (D) (NB-1)/2 **[1]**
+    - Board 2024 · 75 · Q33 [4]: (a) 4 (four) **[1]** · (b) Serial no 15 **[1]** · (c) No of matches =N-1 where N=Number of teams **[1]** · (d) If the number of participating team is 16, the answer will be 0(zero) byes; If the number of participating team is 19, the answer will be 13 byes **[1]** · (d) second choice No. of byes = (Next higher Power of 2- Number of Teams) **[1]**
     - Compartment 2024 · 75/S · Q31 [4]: (a) League Tournament is also known as Round Robin. **[1]** · (b) Cyclic Method **[1]** · (c) 5 Rounds **[1]** · (d) 21 matches **[1]**
     - Sample paper 2026-27 · Q31 [4]: (i) (A) Single knockout **[1]** · (ii) (B) N-1 **[1]** · (iii) (A) 42 **[1]** · (iv) (C) Elimination **[1]** · (iv) second choice (C) 12 **[1]**
-    - Sample paper 2026-27 · Q25 [3]: *Discuss how League tournament is a better way to judge the best team of any tournament.* · 1. League tournament is considered the best method to judge the strongest team because every team gets equal opportunities to play against all other teams. 2. It eliminates the factor of luck as no team is eliminated after a … · *Also explain one of its methods to declare the winner* · The winner is declared using British Method that is point system. Generally, a team gets 2 points for a win, 1 point for a draw, and 0 points for a loss. The team with maximum points is declared the winner. **[1]**
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q1: Seeding is decided on the basis of : (A) Previous Performance · (B) Future Performance · (C) Current Performance · (D) Bad Performance
-    - **assertion-reason, 1 mark** · Sample paper 2026-27 · Q2: Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): In this type of tournament, a team once defeated gets eliminated only the winners continue in the competition. Reason (R): Good team once lost cannot make a comeback. In context of the above two statements, which one of the following is correct?
+    - **assertion-reason, 1 mark** · Sample paper 2026-27 · Q2: Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): In this type of tournament, a team once defeated gets eliminated only the winners continue in the competition. Reason (R): Good team once lost cannot make a comeback. In context of the above two statements, which one of the following is correct? (A) A is true, but R is false · (B) A is false, but R is true · (C) Both A and R are …
     - **explain, 3 marks** · Sample paper 2026-27 · Q25: Discuss how League tournament is a better way to judge the best team of any tournament. Also explain one of its methods to declare the winner
     - **case, 4 marks** · Compartment 2025 · 75/S · Q31: In a badminton competition, there were 7 players. In the first round, 3 players were eliminated after they lost their matches. Based on this information and your prior knowledge, answer the following questions : (i) What type of tournament is mentioned above ? (A) Round Robin Tournament · (B) Knock-out Tournament · (C) Challenge Tournament · (D) Knock-out Cum League Tournament / (ii) How many total matches will be …
     - **make a fixture, 5 marks** · Compartment 2023 · 75 · Q34: Prepare a knockout fixture of 15 teams mentioning all the steps involved.
-5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1 + 1; 3 + 2; 2 + 1), so a point left out is a mark or half a mark gone.
+5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1 + 1; 1 + 1 + 1 + 1 + 1; 3 + 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Compartment 2023 · 75 · Q34 [5]: Prepare a knockout fixture of 15 teams mentioning all the steps involved.
     - Knockout fixture of 15 teams: Step 1 - Total no of teams (N)=15; Total no of matches to be played=(N-1) =15-1=14; Step 2 - No of byes (NB) = (Next highest no of power of two - N); NB = 2⁴ - N = 16 - 15 =1; Step 3 -Teams in upper half = (N+1)/2 = (15+1)/2 = 16/2 =8 teams; Teams in lower half = (N-1)/2 = (15-1)/2 = 14/2 =7 teams; Step 4 - No of Byes in upper half = (NB-1)/2 = (1-1)/2 = 0 Byes; No of Byes in lower half = (NB+1)/2 = (1+1)/2 = 2/2 =1 Byes; The first Bye is given to the last team of lower half **[3]**
     - Fixture: columns headed 1st round, 2nd round, 3rd round, 4th round; a horizontal line splits upper half (teams 1-8) from lower half (teams 9-15); 1st round 1 v 2, 3 v 4, 5 v 6, 7 v 8, 9 v 10, 11 v 12, 13 v 14, team 15 marked "15 1st Bye"; 2nd round winners (1,2) v (3,4), (5,6) v (7,8), (9,10) v (11,12), (13,14) v 15; 3rd round the two upper-half winners and the two lower-half winners; 4th round the final between the halves (drawn as brackets) **[2]**
 7. **2027 watch: HIGH** · 5.0 marks expected, chance 90% (main papers: 4 of 4 years). A probability, never a promise.
-8. **Case passages so far:** A badminton competition had 7 players, and 3 players were eliminated after losing their first-round matches · A printed league fixture table gives 7 teams in seven rounds, one team getting a bye each round, with arrows showing how the team numbers rotate · A knock-out fixture of 19 teams is printed with 13 byes, upper and lower halves, quarters Q.1 to Q.4 and matches numbered 1 to 18 over five rounds.
+8. **Case passages so far:** A badminton competition had 7 players, and 3 players were eliminated after losing their first-round matches · A printed knock-out fixture of 15 teams, with one bye for team 15, is to be studied · A printed league fixture table gives 7 teams in seven rounds, one team getting a bye each round, with arrows showing how the team numbers rotate.
 9. **Twins** (nearly the same question in two years): none among the free questions.
 10. **Every free question on it:** in the Bank (10).
 
@@ -98,18 +98,17 @@
 ## 5 · Community sports programmes (Sports Day, Health Run, Run for Fun, Run for Specific Cause and Run for Unity)
 
 1. **Weight:** 3 questions, 6 marks, in 3 of 5 mined years (2024, 2025, 2026), 3 of 10 board papers; sizes: MCQ × 1, 3 marks × 1, 2 marks × 1.
-2. **The board's words:** "Briefly explain".
+2. **The board's words:** only MCQ wording in the free questions.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - see the model question.
+    - no written question on it is free; the MCQs below show the facts asked.
 4. **Twists**, one real example each, smallest first:
-    - **explain, 2 marks** · Compartment 2024 · 75/S · Q19: Briefly explain 'Health Run'.
-5. **Traps:** The schemes split a written answer point by point (2), so a point left out is a mark or half a mark gone.
-6. **Model question** · Compartment 2024 · 75/S · Q19 [2]: Briefly explain 'Health Run'.
-    - Health runs are generally conducted for the purpose of improving the health standards in society and creating awareness about the importance of physical activities for maintaining good health or for raising charity. The purpose of the runners is not to win, but to participate in the events. To get its full impact, a large number of registrations are required. There is no age bar for participants. It is not a professional race so there is no need to run a long distance. These runs are conducted by NGOs or health departments to spread awareness about health related issues. **[2]**
+    - every question on it is kept for her papers.
+5. **Traps:** MCQ and case parts are all or nothing.
+6. **Model question:** none free.
 7. **2027 watch: LOW** · 0.7 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (1).
+10. **Every free question on it:** in the Bank (0).
 
 ## For the whole unit
 
@@ -117,5 +116,6 @@
 - no definition stands in a free scheme; take them from the textbook.
 
 **MCQ and assertion-reason:** 16 MCQs and 0 assertion-reason questions in the board papers of 2023 to 2026.
+Answers of the free assertion-reason questions: both true and the reason explains it 1. Check each statement alone, then ask "because?". The order of the four options changes from paper to paper, so read them every time.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

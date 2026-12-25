@@ -1,8 +1,8 @@
 # Physical Education (048) · Unit II · Children and Women in Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 21 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 20 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Exercise guidelines of WHO for different age groups (2)
+## Exercise guidelines of WHO for different age groups (1)
 
 **Compartment 2025 · 75/S · Q13 · 1 mark · MCQ**
 
@@ -10,13 +10,13 @@ Children aged 3 - 4 years should engage in physical activities for : (A) 120 min
 
 - (C) 180 minutes **[1]**
 
-**Board 2024 · 75 · Q12 · 1 mark · MCQ**
+## Common postural deformities (knock knee, bow legs, flat foot, round shoulders, lordosis, kyphosis, scoliosis) and their corrective measures (5)
 
-According to W.H.O. (World Health Organisation) recommendations, children of ____ should be engaged in physical activities for 180 minutes and should have 10-13 hours of good quality sleep per day. (A) Less than 1 year · (B) 1 - 2 year · (C) 3 - 4 year · (D) 5 - 17 year  
+**Board 2024 · 75 · Q6 · 1 mark · assertion-reason**
 
-- (C) 3 - 4 year **[1]**
+Given below are two statements labelled Assertion (A) and Reason (R). Assertion (A) : In a normal standing posture, both knees touch each other, while there is a gap of 3-4 inches between the ankles. Reason (R) : It is due to Genu Valgum and it can develop due to an injury or infection in the knee or leg, rickets, severe lack of vitamin D and calcium, obesity, or arthritis in the knee. In the context of the above two statements, which one of the following option is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). · (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.  
 
-## Common postural deformities (knock knee, bow legs, flat foot, round shoulders, lordosis, kyphosis, scoliosis) and their corrective measures (4)
+- (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). **[1]**
 
 **Sample paper 2026-27 · Q3 · 1 mark · MCQ**
 
@@ -58,19 +58,25 @@ A girl is participating in sports for 2 years. Identify the psychological benefi
 
 - (C) Helps to improve self-esteem **[1]**
 
-## Special consideration: menarche and menstrual dysfunction (2)
-
-**Compartment 2025 · 75/S · Q6 · 1 mark · MCQ**
-
-If the menstrual cycle does not began at puberty, the condition is called : (A) Primary Amenorrhea · (B) Secondary Amenorrhea · (C) Oligomenorrhea · (D) Menarche  
-
-- (A) Primary Amenorrhea **[1]**
+## Special consideration: menarche and menstrual dysfunction (3)
 
 **Board 2023 · 75 · Q18 · 1 mark · MCQ**
 
 Menarche is related to : (A) Ending of menstrual period in women · (B) Beginning of menstrual period in women · (C) Time of pregnancy · (D) Spinal deformity  
 
 - (B) Beginning of menstrual period in women **[1]**
+
+**Compartment 2025 · 75/S · Q20 · 2 marks · define, name**
+
+What do you understand by menstrual dysfunction ? Write in brief.  
+
+- Menstrual dysfunction is an abnormal condition in a woman's menstrual cycle. Normal range of menstrual cycle is 21 to 35 days. If it happens earlier than 21 days or after more than 35 days then it's a problem. **[2]** *(OR It can also include missing 3 or more periods, heavier or lighter menstrual flow in comparison to usual, cycle happening longer than 07 days, painful menstruation or bleeding after menopause.)*
+
+**Board 2024 · 75 · Q21 · 2 marks · explain**
+
+Write a short note on 'Menarche'.  
+
+- First menstruation cycle of a girl -Point of sexual maturity of girl -Average age for a girl to get her first period ranges from 8-15yrs.age. **[2]** *((Or any other relevant description))*
 
 ## Female athlete triad (osteoporosis, amenorrhoea, eating disorders) (2)
 
@@ -83,9 +89,11 @@ What is Osteoporosis. Mention the factors responsible for it in women.
 - *Mention the factors responsible for it in women.*
 - 1.Especially after menopause, due to reduced estrogen levels that accelerate bone loss. 2.Hormonal imbalance, calcium and vitamin D deficiency, 3.lack of physical activity, aging 4.Poor nutrition, and smoking. **[1]**
 
-**Board 2024 · 75 · Q29 · 3 marks · explain**
+**Compartment 2023 · 75 · Q27 · 3 marks · explain**
 
-Write short note on Female Athlete Triad.  
+Discuss about the female athlete triad.  
 
-- Female athlete triad: 1.Eating disorders (Low Energy Availability). Eating disorders are mainly of two types: Anorexia nervosa: Anorexia nervosa is one type of eating disorder in which a person severely limits the amount of food he or she eats to prevent weight gain or lose weight. Bulimia nervosa: Bulimia nervosa is an eating disorder in which a person eats a large amount of food in a short amount of time and gets rid of the food consumed. This may be done by vomiting or taking laxatives. 2.Amenorrhea (Disruption of Menstrual and Endocrine Function): Long absence of no menstrual periods is called amenorrhea. It is the state of a woman, where there is no monthly cycle despite reproductive age, or absence of menstrual cycle for three or more months. There are two main types of amenorrhea: Primary amenorrhea. When the first menstrual bleeding at puberty does not start by the age 15 years. Secondary amenorrhea. When normal menstrual bleeding stops for 3 months or more. 3.Osteoporosis (Loss of Bone Mineral Density): This is the condition when bones lose minerals such as calcium, more quickly than the body can replace them leading to a loss of bone thickness (bone density). Any bone can be affected by osteoporosis but the most common sites are the hip, spine, wrist, upper arm, forearm or ribs. (Explain all 3) **[3]**
+- female athlete triad: 1.Osteoporosis-Weak bones **[1]**
+- 2. Amenorrhea: -Primary amenorrhea; -Secondary amenorrhea **[1]**
+- 3.Eating disorder: -Anorexia nervosa; -bulimia nervosa **[1]**
 

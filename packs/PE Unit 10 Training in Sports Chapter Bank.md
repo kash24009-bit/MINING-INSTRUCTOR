@@ -1,17 +1,24 @@
 # Physical Education (048) · Unit X · Training in Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 24 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 23 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Concept of talent identification and talent development in sports (1)
+## Concept of talent identification and talent development in sports (0)
 
-**Board 2024 · 75 · Q26 · 3 marks · explain**
+No free question.
 
-Comment on the concept of Talent Identification and Talent Development.  
+## Introduction to the sports training cycle: micro, meso and macro cycle (4)
 
-- Talent Identification: Recognizing participants with the potential at an earlier age to become elite performers in the future. For the talent identification process Physiological, Physical Fitness, Psychological, and Technical Components are taken into consideration. For the identification, various methods such as drills, test batteries, electronic gadgets, parameters, standard norms, performance and other techniques are adopted. **[1½]**
-- Talent Development: Providing athletes with a suitable learning environment to accelerate or realize their potential. It is a complete systematic, scientific and long-term process. **[1½]**
+**Compartment 2025 · 75/S · Q17 · 1 mark · MCQ**
 
-## Introduction to the sports training cycle: micro, meso and macro cycle (2)
+The duration of micro cycle is : (A) 3 to 6 weeks · (B) 3 to 10 days · (C) 3 to 12 months · (D) 3 to 10 years  
+
+- (B) 3 to 10 days **[1]**
+
+**Compartment 2023 · 75 · Q5 · 1 mark · MCQ**
+
+The duration of micro plan in sports training may be ____. (A) 3 - 7 days · (B) 3 - 7 weeks · (C) 3 - 4 months · (D) 3 - 4 years  
+
+- (A) 3 - 7 days **[1]**
 
 **Compartment 2024 · 75/S · Q22 · 2 marks · define, name**
 
@@ -28,7 +35,7 @@ What is Sports training cycle? Explain micro cycle, meso cycle and macro cycle.
 - *Explain micro cycle, meso cycle and macro cycle.*
 - 1. Micro Cycle: The shortest unit of the training cycle. Usually lasts for one week (5-7 days). Includes daily training sessions, rest, and recovery. Focuses on specific training objectives like strength, speed, or skill improvement. 2. Meso Cycle: The medium-term training phase. Generally, lasts for 3 to 6 weeks. Consists of several micro cycles combined together. Aims at development of a particular fitness component, such as endurance or strength. 3. Macro Cycle: The longest phase of the training cycle. Usually covers one full season or one year. Includes pre-season, competitive season, and transition period. Main aim is to achieve peak performance during major competitions. **[4]**
 
-## Types of and methods to develop strength, endurance and speed (10)
+## Types of and methods to develop strength, endurance and speed (8)
 
 **Sample paper 2026-27 · Q18 · 1 mark · MCQ**
 
@@ -82,15 +89,6 @@ Define Endurance and discuss the methods of endurance development.
 - Endurance - Ability to Sustain an Activity. **[1]** *(Or Physiologic capacity of an individual to sustain movement over a period of time.; Or Ability to resist fatigue; (Any one relevant definition and explain 3 methods))*
 - Methods of Endurance development 1.Continuous training method. 2. Interval training method 3. Fartlek training method. 1. Continuous Method: Best method. Exercise is performed without break. Intensity remains low but exercise is done for a longer period. Best example: Cross country race. Rate of heart beat remains btw 140 - 160 beats per minute Total duration of exercise is not less than 30 minute Duration can be increased according to ability of athlete. It can be either slow or fast continuous. 2. Interval Method: Based on effect and recovery principle. Recovery period is given to athlete after each speedy workout. Recovery period can be adjusted according to efficiency of athlete. Load can be increased by reducing the recovery period or by increasing the workout eg: 1. 400 mts race with 80% speed 2. Working or jogging till heart rate comes down to 120-140 beats/min 3. 400 mts race with 80% speed Repetitions depend on experience or capacity of athlete 3. Fartlek method: It means speed play Blending of continuous and interval training Lays emphasise on both aerobic & anaerobic systems Pace or speed is not pre planned and is left on discretion of individual. Speed can be changed as per surroundings. (Hills, Rivers, Forest, Muddy roads etc.) Heart rate ranges between 140-180 beats/min and the duration of training depends upon the experience of athlete. **[3]** *((Any one relevant definition and explain 3 methods))*
 
-**Board 2022 (Term 2, compartment) · 75 · Q18 · 4 marks · define, name**
-
-Define strength and explain any two methods to develop it.  
-
-- *Define strength and explain any two methods to develop it.*
-- The ability of muscles to overcome resistance is called strength. **[1]** *((OR) Strength is the force generated by the muscles of body so that person is able to do work; (any one definition))*
-- Methods to develop strength: 1.Isometric exercise **[1½]**
-- 2.Isotonic exercise **[1½]** *(Any 2 of the 3 methods. Also paid: 3.Isokinetic exercise; (Explanation of any two methods))*
-
 **Compartment 2025 · 75/S · Q37 · 5 marks · define, name**
 
 What is speed ? Explain any two methods of speed development.  
@@ -101,23 +99,27 @@ What is speed ? Explain any two methods of speed development.
 - Method of Speed Development: 1.Acceleration runs: Method used to develop speed while attaining maximum speed from a static position. A sports person is required to run a specific distance, gain maximum speed at the earliest and finish the specified distance at that speed. These runs are repeated with sufficient rest in between. No of acceleration runs should be set as per age, capacity and fitness of the athlete. **[2]**
 - 2. Pace runs: Running a set distance at uniform speed. Usually includes races of 800mts and above. It is important to keep pace in mind when running middle and long distance races. In the beginning of the race, the race should not be too high and pace should be maintained throughout. Repetition of pace runs can be done as per level of athlete. **[2]** *((Any relevant definition and explain 2 methods))*
 
-**Board 2024 · 75 · Q37 · 5 marks · define, name**
+## Types of and methods to develop flexibility and coordinative ability (6)
 
-What is Endurance ? Explain any two types of Endurance on the basis of duration of the activity with suitable examples from sports.  
+**Compartment 2025 · 75/S · Q18 · 1 mark · MCQ**
 
-- *What is Endurance ?*
-- Endurance is the ability of the body to sustain a physical activity for longer duration of time. **[1]** *(Or Endurance is the ability of resist fatigue.; Or The result of physiological capabilities of an individual to sustain movement over a period of time.; (any other relevant definition))*
-- *Explain any two types of Endurance on the basis of duration of the activity with suitable examples from sports.*
-- Following are the types of endurance on the basis of duration of activity: 1. Speed Endurance: This is the ability to resist fatigue in cyclic activities that last up to 45 seconds. The classic example of this endurance type is a 400 m sprint in track and field. This type of endurance is majorly dependent on the power and capacity to produce energy. **[2]**
-- 2. Short-term Endurance: This ability is needed for activities lasting from 45 seconds to about 2 minutes. The most appropriate example for short-term endurance is an 800 m run. This endurance depends majorly on speed endurance and strength endurance. **[2]** *(Any 2 of the 4 types. Also paid: 3. Medium-term Endurance: Medium-term endurance is needed to resist fatigue in activities lasting from 2 minutes to about 11 minutes. The most common example of this type is 1500 m and 3000 m run and 100 m rowing. As in short- term endurance, this type of endurance also depends on speed and strength endurance, but to a limited extent.; 4. Long-term Endurance: This type of endurance is needed for activities that last for more than 11 minutes. This type of endurance is required in events like marathons, cross-country, etc.; (Any two types))*
+In which method is stretching done rhythmically ? (A) Slow stretch · (B) Slow stretch and hold · (C) Ballistic method · (D) PNF  
 
-## Types of and methods to develop flexibility and coordinative ability (4)
+- (C) Ballistic method **[1]**
 
 **Board 2023 · 75 · Q6 · 1 mark · MCQ**
 
 Which type of coordinative ability is required in games like judo and wrestling ? (A) Orientation ability · (B) Coupling ability · (C) Adaptation ability · (D) Differentiation ability  
 
 - (B) Coupling ability **[1]**
+
+**Board 2023 · 75 · Q21 · 2 marks · define, name**
+
+Define Flexibility and list down its types.  
+
+- *Define Flexibility and list down its types.*
+- Flexibility is the maximum range of movement of a joint **[1]** *(Or Flexibility is the quality of the muscles, ligaments and tendons that enables the joint of the body to move easily through a complete range of movement.; (Or any relevant definition))*
+- There are mainly two types of flexibility 1. Active Flexibility- Ability of an individual to do the joint movement without any external help- (a)Static Flexibility (b) Dynamic Flexibility 2. Passive Flexibility- The ability to do joint movement with a greater range with an external help or partner. (Only types listed one mark to be given) **[1]**
 
 **Board 2022 (Term 2) · 75 · Q2 · 2 marks · define, name**
 

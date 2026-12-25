@@ -2,13 +2,9 @@
 
 *Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 16 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Concept of balanced diet and nutrition (1)
+## Concept of balanced diet and nutrition (0)
 
-**Compartment 2025 · 75/S · Q7 · 1 mark · assertion-reason**
-
-Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Balanced diet is the diet which contains all the essential nutrients in adequate quantity and proportion. Reason (R) : Requirement of food depends upon age, type of work, etc. In the context of the above two statements, which one of the following is correct ?  
-
-- (B) **[1]**
+No free question.
 
 ## Macro and micro nutrients: food sources and functions (8)
 
@@ -60,22 +56,17 @@ What are proteins? Write their functions along with their daily requirement.
 - *Write their functions along with their daily requirement.*
 - Functions (any two): Growth and repair; Muscle development; Enzyme formation; Daily requirement: ~1 g/kg body weight **[2]**
 
-**Compartment 2023 · 75 · Q31 · 4 marks · case**
+**Compartment 2025 · 75/S · Q34 · 5 marks · define, name**
 
-Vitamins and minerals are essential nutrients which protect us from various diseases and are helpful for general development of the body. [photograph] (i) ____ is a group of 8 water-soluble vitamins which are important for cellular metabolism.  
-(ii) ____ disease is caused due to lack of Vitamin C.  
-(iii) Vitamin ____ is important for healthy bones and teeth.  
-(iv) Vitamin ____ is needed for blood-clotting.  
-OR (iv) Night blindness occurs due to the deficiency of Vitamin ____.  
-*Passage or picture in short (read it in the paper): A short passage says vitamins and minerals protect us from diseases and help the general development of the body, with a photograph of fruits. The sub-parts are fill-in blanks on the group of 8 water-soluble vitamins, the disease of vitamin C deficiency, the vitamin for bones and teeth and the vitamin for blood clotting or night blindness.*
+Vitamins are divided into two different categories. Enlist them and explain any two vitamins with their deficiency diseases.  
 
-- (i) Vitamin B is a group of 8 water-soluble vitamins which are important for cellular metabolism. **[1]**
-- (ii) Scurvy disease is caused due to lack of Vitamin C. **[1]**
-- (iii) Vitamin D is important for healthy bones and teeth. **[1]**
-- (iv) Vitamin K is needed for blood-clotting. **[1]**
-- (iv) second choice Night blindness occurs due to the deficiency of Vitamin A **[1]**
+- *Vitamins are divided into two different categories. Enlist them*
+- Vitamins: Fat Soluble: Vitamin A, Vitamin D, Vitamin E, Vitamin K; Water Soluble: Vitamin B and Vitamin C **[1]**
+- *explain any two vitamins with their deficiency diseases.*
+- Vitamin | Function | Deficiency: Vitamin A | Helpful in formation of bones and teeth, promote normal vision | Night blindness, Keratomalacia, Xerophthalmia **[2]**
+- Vitamin D | Helps in absorption of calcium and phosphorus | Rickets, Osteomalacia, Osteoporosis, Tetnay, Dental Cavities. **[2]** *(Any 2 of the 13 vitamins. Also paid: Vitamin E | Keep skin healthy, maintain normal functioning of reproductive organs. | Alzheimer's Paralysis, Slow Growth; Vitamin K | Prevention of hemorrhage and excessive bleeding in wounds | Anemia, Blood Does Not Clot; Vitamin B1 (Thiamin) | Helps in metabolizing carbohydrate, maintain health of liver, kidney etc. | Beri-Beri; Vitamin B2 (Riboflavin) | Helps in preserving and maintaining the characteristics of youth, tightness and smoothness of skin. | Cheilosis; Vitamin B3 (Niacin) | Helps on the growth of the body | Pellagra, Grey Hair; Vitamin B5 (Pantothenic acid) | Helps in maintaining the body weight | Burning Feet; Vitamin B6 (Pyridoxine | Formation of haemoglobin and keeps the skin healthy | Dermatitis, Glossitis; Vitamin B7 (Biotin) | Helps in converting certain nutrients into energy. It also plays an important role in the health of your hair, skin, and nails. | Hair Loss; Vitamin B9 (Folic acid) | Essential for reproduction, growth and development of body | Loss of Leucocytes (WBC); Vitamin B12 (Cobalamin) | Plays an essential role in the production of Red blood cells and DNA, as well as the proper functioning of nervous system. | Anemia; Vitamin C | Helps in healing the wounds, increase metabolic rate, helpful in absorbing calcium.......... | Scurvy; (One function and one deficiency disease of any 2 vitamins from the list provided/ or any relevant function or disease))*
 
-## Nutritive and non-nutritive components of diet (5)
+## Nutritive and non-nutritive components of diet (4)
 
 **Board 2023 · 75 · Q10 · 1 mark · MCQ**
 
@@ -108,21 +99,27 @@ What do you mean by roughage? Mention its importance also.
 - *Mention its importance also.*
 - Importance (any one): Roughage consists of water and improves intestinal function by adding bulk to food **[1]** *(Any 1 of the 5 points. Also paid: It helps correct the disorder of large intestine.; It prevents constipation; Soluble roughage reduces blood sugar level; Insoluble roughage is a good stool softener)*
 
-**Compartment 2023 · 75 · Q26 · 3 marks · explain**
+## Eating for weight control: a healthy weight, the pitfalls of dieting, food intolerance and food myths (3)
 
-Briefly explain the non-nutritive components of diet.  
+**Board 2024 · 75 · Q3 · 1 mark · MCQ**
 
-- Non-nutritive components of diet: 1. Fiber/Roughage-The undigested part of the food which can't be absorbed by human intestinal tract. Add bulk to food. Source-Whole cereals, Fresh fruits/vegetable **[1]**
-- 2. Water-An essential component of diet. Helps in transportation of nutrients to body cells. Helps in excretion of waste products **[1]**
-- 3. Flavouring Agents-Derived from both nutritive and non nutritive components of food, enhance taste of food **[1]** *(Any 3 of the 4 components. Also paid: 4. Colour Compound-Make food more attractive and appealing. Derived from natural/artificial pigments. Natural are derived from plants and animal compounds.; (any relevant 3 points))*
+Which of the following is NOT the cause of Food Intolerance ? (A) Toxins formation due to food poisoning · (B) Absence of an enzyme · (C) Roughage · (D) Gluten  
 
-## Eating for weight control: a healthy weight, the pitfalls of dieting, food intolerance and food myths (1)
+- (C) Roughage **[1]**
 
 **Board 2024 · 75 · Q15 · 1 mark · MCQ**
 
 Body Mass Index is one of the common way of assessing healthy body weight. Which of the following BMI range is considered for healthy weight ? (A) 25.0 - 29.0 · (B) 30.0 - 34.9 · (C) 18.5 - 24.9 · (D) 35.0 - 39.9  
 
 - (C) 18.5 - 24.9 **[1]**
+
+**Compartment 2024 · 75/S · Q29 · 3 marks · explain**
+
+Describe three food myths and their related facts.  
+
+- 1.Food myth: The fewer the carbohydrates, healthier you are- Related facts: Choosing the healthiest carbohydrates, especially whole grains, is important for health and well-being. **[1]**
+- 2.Food myth: Oils/Margarine have fewer calories than Ghee/butter- Related facts: Ghee/Butter and Oils/ Margarine have about the same amount of calories. **[1]**
+- 3.Food myth: Apples and brinjals are rich in iron because they turn brown when cut- Related facts: They are an excellent source of fibre but not of iron. **[1]** *(Any 3 of the 5 myths. Also paid: 4.Food myth: Milk should be avoided after eating fish- Related facts: Drinking milk right after consuming fish causes skin disease like leukoderma, or white patches on skin. This is not true.; 5.Food myth: Drinking water in between meals affects digestion- Related fact: Drinking water simply fills up stomach and as a result, one tends to eat less, which is especially good when someone is trying to lose weight.; (or any other three relevant myths with their related facts))*
 
 ## Importance of diet in sports: pre, during and post competition requirements (2)
 

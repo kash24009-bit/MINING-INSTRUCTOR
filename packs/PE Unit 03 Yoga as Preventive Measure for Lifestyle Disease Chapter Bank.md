@@ -1,8 +1,8 @@
 # Physical Education (048) · Unit III · Yoga as Preventive Measure for Lifestyle Disease · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 17 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 18 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Obesity: procedure, benefits and contraindications of its asanas and pranayama (4)
+## Obesity: procedure, benefits and contraindications of its asanas and pranayama (5)
 
 **Board 2024 · 75 · Q1 · 1 mark · MCQ**
 
@@ -15,6 +15,12 @@ Which of the following pranayama is helpful to reduce obesity ? (A) Kapalbhati P
 Which of the following asana is not used to cure obesity ? (A) Pavanmuktasana · (B) Halasana · (C) Shavasana · (D) Paschimottanasana  
 
 - (C) Shavasana **[1]**
+
+**Compartment 2023 · 75 · Q15 · 1 mark · MCQ**
+
+Suryabhedi Pranayam is performed to control : (A) Obesity · (B) Diabetes · (C) Asthma · (D) Hypertension  
+
+- (A) Obesity **[1]**
 
 **Board 2022 (Term 2) · 75 · Q18 · 4 marks · define, name**
 
@@ -34,7 +40,7 @@ What is obesity ? Describe the process and benefits of Vajrasana.
 - Vajarasana: Procedure: 1. Kneel on the ground on floor with your knees, ankles and toes touching the ground. 2. Toes should be stretched backwards. 3. Place palms of both the hands on your knees. 4. Upper body must be straight. 5. Keep control on breath, take a long breath, hold and exhale. 6. For mental peace, keep your eyes closed and focus on breath. 7. Retain the position for the maximum duration you can **[1½]**
 - Benefits: 1. Vajrasana increases flexibility in the ankles. 2. Folding of knees and thighs stretches the quadriceps muscles and improves blood circulation. 3. Elevating the spine from the floor, alters the flow of blood in the pelvicregion and pelvic muscles are strengthened. **[1½]** *(Any 3 of the 8 benefits. Also paid: 4.Vajrasana can be practised even after a meal. In fact, it increases the efficiency of the digestive system and aids digestion.; 5. It increases the blood circulation in the abdominal area.; 6. This asana helps people suffering from sciatica and severe infections.; 7. It is beneficial for those suffering from stomach ailments such as peptic ulcer or hyper acidity.; 8. It strengthens the pelvic muscles which help prevent hernia and aids women in childbirth.; (any 3 benefits))*
 
-## Diabetes: procedure, benefits and contraindications of its asanas and kriya (3)
+## Diabetes: procedure, benefits and contraindications of its asanas and kriya (4)
 
 **Board 2024 · 75 · Q13 · 1 mark · MCQ**
 
@@ -42,7 +48,7 @@ Identify the asana shown in the picture given below and choose the correct optio
 *Figure: Line drawing in a box: a person lying prone (face down) with the head at the right, face towards the floor; arms held straight under the body along the thighs; one leg raised straight and high, pointing up and back to the left; the other leg on the floor; a horizontal line crosses the box at hip height. No label or name printed.*
 
 - (D) **[1]**
-- *Note: Note: the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes (settles the.*
+- *Note: the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes (settles the.*
 
 **Compartment 2024 · 75/S · Q14 · 1 mark · MCQ**
 
@@ -50,6 +56,15 @@ Which of the following asana is performed in a sitting position ? (A) Bhujangasa
 
 - (D) **[1]**
 - *Note: Doubtful key: Matsyendrasana (B) is also performed sitting; the scheme keys (D) Mandukasana.*
+
+**Compartment 2023 · 75 · Q21 · 2 marks · asana: procedure, benefits**
+
+State any four benefits of Kapalbhati.  
+
+- Benefit of kapalbhati: 1.Increase the capacity of lungs **[½]**
+- 2.Massages abdominal organs and improves digestion **[½]**
+- 3.Purifies the frontal air sinuses and stimulates the brain **[½]**
+- 4.Useful in treating cold, sinusitis and bronchial infection like asthma **[½]** *(Any 4 of the 12 benefits. Also paid: 5. Increase the metabolic rate and aids in weight loss.; 6.Improve blood circulation and adds radiance to face; 7.Removes acidity and gas related problems; 8.Removes toxins; 9.Reduce CO2 levels in the blood; 10.Relieves anxiety and tension; 11.Beneficial in curing insomnia; 12. Increases endorphins, is a mood elevator.; (or Any other relevant 4 points))*
 
 **Sample paper 2026-27 · Q34 · 5 marks · define, name**
 
@@ -62,7 +77,7 @@ What is Diabetes and its types. Draw stick diagram of Gomukhasana and mention it
 - *and mention its benefits.*
 - Benefits - any four: Controls diabetes; Improves digestion; Improves posture; Strengthens muscles **[2]** *(Any 4 of the 5 points. Also paid: Reduces stress)*
 
-## Asthma: procedure, benefits and contraindications of its asanas and pranayama (2)
+## Asthma: procedure, benefits and contraindications of its asanas and pranayama (1)
 
 **Board 2024 · 75 · Q22 · 2 marks · asana: procedure, benefits**
 
@@ -73,12 +88,6 @@ Enlist four asanas those help to control asthma.
 - Uttan Mandukasana **[½]**
 - Ushtrasana **[½]** *(Any 4 of the 9 asanas. Also paid: Vakrasana; Matsyasana; Gomukhasana; Dhanurasana; Bhujangasana; (any four asanas out of the above mentioned asanas))*
 
-**Compartment 2024 · 75/S · Q21 · 2 marks · asana: procedure, benefits**
-
-Explain the procedure of Dhanurasana as a preventive measure for Asthma.  
-
-- Procedure of Dhanurasana: 1. Take prone position, legs together, and hands straight by the side of the thighs, chin resting on the ground. 2. Fold the legs at the knee and bring them to the thighs. Knees must remain together. 3. Bring hands backward and hold the toes of respective legs with the thumb and forefinger of the respective hands. 4. Raise legs up a bit and simultaneously raise the head and chest. 5. Holding the toes, pull the legs towards the ears. Gaze in front. 6. While returning to the original position loosen your hands, take legs backward, let the thighs touch the ground, leave the toes and ultimately bring the legs and hands to the first position. **[2]**
-
 ## Hypertension: procedure, benefits and contraindications of its asanas and pranayama (1)
 
 **Board 2022 (Term 2, compartment) · 75 · Q10 · 3 marks · asana: procedure, benefits**
@@ -88,13 +97,7 @@ Hypertension may be prevented by practising Tadasana and Shavasana. Describe the
 - Tadasana: Stand erect with feet together, heels and big toes touching each other.; Inhale and raise the hands straight above the head with palms facing each other.; Lift the heels and stretch your body.; Remain in this posture for as long as you can.; Slowly come back to normal position. **[1½]**
 - Shavasana: Lie down on the back with the hands comfortably away from the body.; Keep distance of one to two feet between the feet with toes pointing outward.; Hands should be comfortably away from the body.; Gently close your eyes, breathe normally; Focus on the flow of the breath.; Try to relax the body by diffusing the tension in each part of the body.; Slowly come back to the normal position. **[1½]**
 
-## Back pain and arthritis: procedure, benefits and contraindications of its asanas and pranayama (3)
-
-**Compartment 2025 · 75/S · Q11 · 1 mark · MCQ**
-
-In Ardha Chakrasana, which is the correct pose ? (A) Back bend in standing position · (B) Forward bend in standing position · (C) Leg raised in sitting position · (D) Head raised in lying position  
-
-- (A) Back bend in standing position **[1]**
+## Back pain and arthritis: procedure, benefits and contraindications of its asanas and pranayama (2)
 
 **Compartment 2025 · 75/S · Q28 · 3 marks · asana: procedure, benefits**
 
@@ -113,7 +116,7 @@ Explain the procedure and benefits of any one asana for back pain.
 - Benefits of the same asana: **[1]**
 - *Note: The scheme prints no procedure and no benefits here, only the list of back-pain asanas. Use NCERT for the procedure.*
 
-## Asanas on no single disease (9)
+## Asanas on no single disease (8)
 
 **Compartment 2025 · 75/S · Q4 · 1 mark · MCQ**
 
@@ -121,13 +124,6 @@ Identify the asana : [figure] (A) Vakrasana · (B) Gomukhasana · (C) Shalabhasa
 *Figure: Greyscale line drawing of a man seated on the floor in dark shorts: one leg stretched out straight to the left, the other knee bent and raised with its foot on the floor beside the straight leg; trunk turned to the right, head turned to look over the right shoulder; one arm behind the hips with the palm on the floor, the other arm hanging down beside the raised knee with the hand on the floor near its foot. No label printed.*
 
 - (A) Vakrasana **[1]**
-
-**Compartment 2024 · 75/S · Q8 · 1 mark · MCQ**
-
-Identify the asana shown in the picture given below : [figure] (A) Tadasana · (B) Katichakrasana · (C) Pawanmuktasana · (D) Garudasana  
-*Figure: Black-and-white line drawing of a man in dark shorts standing upright on a mat (a dark stripe across the mat near its right end), seen from behind, feet apart and turned out; trunk and head twisted so his face looks back over one shoulder towards the viewer; one hand rests on the opposite shoulder in front of the chest, the other arm is bent behind the back at waist level. No label printed.*
-
-- (B) Katichakrasana **[1]**
 
 **Board 2023 · 75 · Q1 · 1 mark · MCQ**
 

@@ -1,8 +1,8 @@
 # Physical Education (048) · Unit VI · Test and Measurement in Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 17 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 18 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Fitness test: SAI Khelo India fitness test in school (age 5-8 / classes 1-3 and age 9-18 / classes 4-12 test items, BMI included) (8)
+## Fitness test: SAI Khelo India fitness test in school (age 5-8 / classes 1-3 and age 9-18 / classes 4-12 test items, BMI included) (6)
 
 **Board 2024 · 75 · Q16 · 1 mark · MCQ**
 
@@ -28,14 +28,6 @@ The purpose of Plate Tapping Test is : (A) To know the strength of hands · (B) 
 
 - (C) To know hand-eye quickness and co-ordination **[1]**
 
-**Board 2023 · 75 · Q23 · 2 marks · define, name**
-
-What is BMI ? Calculate BMI of a child whose weight is 72 kg and height 1.68 mt.  
-
-- *What is BMI ? Calculate BMI of a child whose weight is 72 kg and height 1.68 mt.*
-- Body mass index (BMI) is a measure of body fat, based on height and weight of a person. **[1]**
-- Calculation of BMI if: Weight= 72 kgs. Height= 1.68 mts. BMI = Weight (kg)/[Height(m)]²; BMI= 72/(1.68 x 1.68) = 25.51 **[1]**
-
 **Compartment 2025 · 75/S · Q27 · 3 marks · test: purpose, procedure**
 
 What is the purpose of conducting the Sit and Reach test ? Write the procedure for conducting this test.  
@@ -52,15 +44,7 @@ Explain the purpose and procedure of 'Flamingo Balance Test'.
 - Purpose: Ability to balance successfully on a single leg. This single leg balance test assesses the strength of the leg, pelvic, and trunk muscles as well as Static balance. (for age group 5-8 yrs., classes 1-3) **[1]**
 - Procedure: Stand on the beam. Keep balance by holding the instructor's hand (if required to start). While balancing on the preferred leg, the free leg is flexed at the knee and the foot of this leg held close to the buttocks. Start the watch as the instructor lets go of the participant/subject. Pause the stopwatch each time the subject loses balance (either by falling off the beam or letting go of the foot being held). Resume over, again timing until they lose balance. Count the number of falls in 60 seconds of balancing. If there are more than 15 falls in the first 30 seconds, the test is terminated. **[2]**
 
-**Compartment 2023 · 75 · Q28 · 3 marks · test: purpose, procedure**
-
-Write the purpose and procedure of Sit-and-Reach Test as per 'SAI Khelo India Fitness' Test.  
-
-- *Write the purpose and procedure of Sit-and-Reach Test as per 'SAI Khelo India Fitness' Test.*
-- SIT AND REACH: Purpose: Common measure of flexibility, and specifically measures the flexibility of the lower back and hamstring muscles. **[1]**
-- Procedure: 1. This test involves sitting on the floor with legs stretched out straight ahead. 2. Shoes should be removed. 3. The soles of the feet are placed flat against the Sit and Reach box. 3. Both knees should be locked and pressed flat to the floor - the tester may assist by holding them down. 3. With the palms facing downwards, and hands on top of each other, the subject reaches forward along the measuring line as far as possible. 4. Ensure that the hands remain at the same level, not one reaching further forward than the other. 5. After some practice, the subject reaches out and holds that position for one-two seconds while the distance is recorded. Make sure there are no jerky movements. **[2]**
-
-## Measurement of cardio-vascular fitness: Harvard step test (1)
+## Measurement of cardio-vascular fitness: Harvard step test (2)
 
 **Sample paper 2026-27 · Q10 · 1 mark · MCQ**
 
@@ -69,17 +53,22 @@ Which of the following is an aerobic endurance test. (A) Rockport · (B) Harvard
 - (D) **[1]**
 - *Note: Scheme slip. The scheme prints “D. Harvard”, but Harvard is option (B) in the paper (D is 100 m run). Take (B) Harvard.*
 
-## Computing basal metabolic rate (BMR) (0)
+**Board 2024 · 75 · Q25 · 3 marks · calculate**
 
-No free question.
+Mr. X performs the Harvard step test for 275 seconds and his pulse in 1 - 1.5 min after exercise was 100. Write the formula of fitness index score for Harvard step test and calculate the fitness index score of Mr. X.  
 
-## Rikli and Jones senior citizen fitness test (chair stand, arm curl, chair sit and reach, back scratch, eight-foot up and go, six-minute walk) (5)
+- Harvard step test fitness index score: Duration of exercise = 275 seconds pulse count of 1-1.5 min after exercise = 100; Formula = Duration of the exercise in seconds x 100/5.5 x pulse count of 1-1.5 min after exercise **[1]**
+- = (275x100) / (5.5x100) = 27500 / 550 = 50 **[2]**
 
-**Compartment 2025 · 75/S · Q8 · 1 mark · MCQ**
+## Computing basal metabolic rate (BMR) (1)
 
-In arm curl test, weight of the dumbbell for women is _________. (A) 2.5 kg · (B) 2.3 kg · (C) 2.8 kg · (D) 2.1 kg  
+**Board 2024 · 75 · Q4 · 1 mark · assertion-reason**
 
-- (B) 2.3 kg **[1]**
+Given below are two statements labelled Assertion (A) and Reason (R). Assertion (A) : The Basal Metabolic Rate (BMR) is the number of calories needed to maintain body function at resting condition. Reason (R) : A person who does not engage in any work, still requires energy for the functioning of their internal organs. In the context of the above two statements, which of the following option is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). · (B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.  
+
+- (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). **[1]**
+
+## Rikli and Jones senior citizen fitness test (chair stand, arm curl, chair sit and reach, back scratch, eight-foot up and go, six-minute walk) (4)
 
 **Compartment 2025 · 75/S · Q9 · 1 mark · MCQ**
 

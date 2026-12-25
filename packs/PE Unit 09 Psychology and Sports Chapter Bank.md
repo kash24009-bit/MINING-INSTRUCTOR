@@ -1,8 +1,8 @@
 # Physical Education (048) · Unit IX · Psychology and Sports · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 14 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 16 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
-## Personality: definition and types (Jung's classification and the Big Five theory) (10)
+## Personality: definition and types (Jung's classification and the Big Five theory) (9)
 
 **Compartment 2025 · 75/S · Q15 · 1 mark · MCQ**
 
@@ -36,16 +36,9 @@ Traits like sadness, mood swings and emotional instability are related with ____
 
 **Sample paper 2026-27 · Q16 · 1 mark · assertion-reason**
 
-Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): Introverts are more comfortable living alone and being by themselves. Reason (R): They are actively involved in the world of people and things. In context of the above two statements, which one of the following is correct?  
+Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): Introverts are more comfortable living alone and being by themselves. Reason (R): They are actively involved in the world of people and things. In context of the above two statements, which one of the following is correct? (A) (A) is false, but (R) is true. · (B) (A) is true, but (R) is false · (C) Both (A) and (R) are true and (R) is the correct explanation of (A). · (D) Both (A) and (R) are true, but (R) is not the correct explanation of (A).  
 
-- (B) **[1]**
-
-**Compartment 2025 · 75/S · Q23 · 2 marks · compare**
-
-Differentiate between extroverts and introverts.  
-
-- Extroverts | Introverts: 1. Social, outgoing, confident, lively and make friends easily. | 1. Reserved, too self-conscious, more interested in own thoughts and ideas. **[1]**
-- 2. They are generous, supportive and courageous. | 2. They are self-centred unable to adjust easily in society. **[1]** *(Any 2 of the 4 differences. Also paid: 3. They are action oriented. | 3. They think before acting.; 4. Group leaders, politicians, heads, actors are extroverts generally. | 4. Poets, artists, philosophers, writers etc. are usually introverts; (Any 02 differences))*
+- (B) (A) is true, but (R) is false **[1]**
 
 **Compartment 2023 · 75 · Q24 · 2 marks · define, name**
 
@@ -65,23 +58,19 @@ What are the personality traits according to the Big Five theory ?
 
 **Board 2022 (Term 2, compartment) · 75 · Q17 · 4 marks · define, name**
 
-(d1) Define personality. Describe endomorph and mesomorph in detail.  
+Define personality. Describe endomorph and mesomorph in detail.  
 
-- (d1) Personality: Personalityis the sum total of the actual or potential behaviour pattern of the organism; Personality is the integrated organisation of all cognitive, conative, affective and physical characteristics that are imposed on individuals and their uniqueness. **[1]**
+- *Define personality. Describe endomorph and mesomorph in detail.*
+- Personality: Personalityis the sum total of the actual or potential behaviour pattern of the organism; Personality is the integrated organisation of all cognitive, conative, affective and physical characteristics that are imposed on individuals and their uniqueness. **[1]**
+- *The other 3 marks of this question pay for Class XI content, which is not in the 2026-27 syllabus.*
 
-## Meaning, concept and types of aggression in sports (5)
+## Meaning, concept and types of aggression in sports (4)
 
 **Board 2023 · 75 · Q9 · 1 mark · assertion-reason**
 
-Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A) : Aggression is part of human behaviour and is necessary for an individual to live and struggle for higher achievements. Reason (R) : Aggression is inevitable and inseparable in sport activities. In the context of the above two statements, which one of the following is correct ?  
+Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A) : Aggression is part of human behaviour and is necessary for an individual to live and struggle for higher achievements. Reason (R) : Aggression is inevitable and inseparable in sport activities. In the context of the above two statements, which one of the following is correct ? (A) Both (A) and (R) are true and (R) is the correct explanation of (A). · (B) Both (A) and (R) are true, but (R) is not the correct explanation of (A). · (C) (A) is true, but (R) is false. · (D) (A) is false, but (R) is true.  
 
-- (A) **[1]**
-
-**Compartment 2023 · 75 · Q10 · 1 mark · assertion-reason**
-
-Given below are two statements labelled Assertion (A) and Reason (R). Assertion (A) : Aggression is a type of hostile behaviour aimed to harm other persons. Reason (R) : Aggression is unintentional. In the context of the above two statements, which one of the following is correct ?  
-
-- (C) **[1]**
+- (A) Both (A) and (R) are true and (R) is the correct explanation of (A). **[1]**
 
 **Board 2022 (Term 2, compartment) · 75 · Q6 · 2 marks · compare**
 
@@ -112,9 +101,9 @@ What do you understand by Aggression in sports ? Explain any 2 types of Aggressi
 
 **Compartment 2024 · 75/S · Q15 · 1 mark · assertion-reason**
 
-Given below are two statements labelled Assertion (A) and Reason (R) : Assertion (A) : Self-esteem is centred around a belief in the self and respect for the self. Reason (R) : Mental imagery is a psychological skill, that can be created in the mind in the absence of any external stimuli. In the context of the above two statements which one of the following is correct ?  
+Given below are two statements labelled Assertion (A) and Reason (R) : Assertion (A) : Self-esteem is centred around a belief in the self and respect for the self. Reason (R) : Mental imagery is a psychological skill, that can be created in the mind in the absence of any external stimuli. In the context of the above two statements which one of the following is correct ? (A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). · (B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). · (C) Assertion (A) is true, but Reason (R) is false. · (D) Assertion (A) is false, but Reason (R) is true.  
 
-- (B) **[1]**
+- (B) Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation of the Assertion (A). **[1]**
 
 **Board 2023 · 75 · Q20 · 2 marks · define, name**
 
@@ -132,12 +121,6 @@ What is self-esteem? How participation in physical activities enhances self-este
 - Enhancement: Success in sports; Social interaction; Confidence building; Peer recognition **[2]**
 
 ## Motivation: its types and techniques (4)
-
-**Board 2024 · 75 · Q17 · 1 mark · MCQ**
-
-Goal setting is a ____ approach, under motivational technique. (A) Cognitive · (B) Pedagogical · (C) Social · (D) Facilitation  
-
-- (A) Cognitive **[1]**
 
 **Board 2022 (Term 2) · 75 · Q3 · 2 marks · explain**
 
@@ -158,6 +141,16 @@ Explain any three techniques of motivation used in sports.
 - 1.Positive environment **[1]**
 - 2.Fun based activity **[1]**
 - 3.Well-designed equipment **[1]** *(Any 3 of the 10 techniques. Also paid: 4.Cash, prize, scholarship; 5.Feedback/Knowledge of progress; 6.Role of spectators; 7.Verbal encouragement; 8.Positive inspiration; 9.Determining goal; 10.Load and intensity; (Explain any three))*
+
+**Compartment 2024 · 75/S · Q37 · 5 marks · define, name**
+
+Define Motivation. Differentiate between Intrinsic and Extrinsic Motivation.  
+
+- *Define Motivation.*
+- Motivation can be defined simply as the direction and intensity of effort. **[1]** *(OR Motivation is a process of inspiring, guiding the organism to move in a particular direction.; OR Motivation is the process of arousing action, sustaining the activities in progress and regulating the patterns of activity.; (any other relevant definition))*
+- *Differentiate between Intrinsic and Extrinsic Motivation.*
+- Difference between Intrinsic and Extrinsic Motivation: Intrinsic Motivation: Definition | Driving force to pursue an action for fun, joy or any other inner satisfaction; Factors | Internal factors like joy, enjoyment; Method | Goal Setting strategies, Family and Community support; Benefits | Long term benefit of maintaining a behaviour **[2]**
+- Extrinsic Motivation: Definition | Driving force to pursue an action due to reward, trophy, money, promotions or praise; Factors | External factors like reward, promotion, praise; Method | Associating success with future benefits, awards, promotions; Benefits | Helpful to initiate or create a drive towards a desired behaviour when internal factors are missing. **[2]**
 
 ## Exercise adherence: reasons, benefits and strategies for enhancing it (0)
 

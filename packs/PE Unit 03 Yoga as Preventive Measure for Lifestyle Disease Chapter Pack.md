@@ -21,7 +21,7 @@
 - **Most-asked types** (question parts): asana: procedure, benefits 25, MCQ 16, define, name 3, explain 1.
 - **New sample paper 2026-27:** Q5 (1 mark), Q6 (1 mark), Q34 (5 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 17 of the 39 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Kept for her papers and mocks:** 18 of the 39 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Obesity: procedure, benefits and contraindications of its asanas and pranayama
@@ -42,18 +42,19 @@
 7. **2027 watch: MEDIUM** · 1.1 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (4).
+10. **Every free question on it:** in the Bank (5).
 
 ## 2 · Diabetes: procedure, benefits and contraindications of its asanas and kriya
 
 1. **Weight:** 5 questions, 8 marks, in 3 of 5 mined years (2023, 2024, 2026), 4 of 10 board papers; sizes: MCQ × 3, 3 marks × 1, 2 marks × 1; also in the sample paper.
-2. **The board's words:** "What is", "Draw stick diagram of", "mention its benefits".
+2. **The board's words:** "State", "What is", "Draw stick diagram of", "mention its benefits".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - see the model question.
+    - Sample paper 2026-27 · Q34 [5]: *What is Diabetes and its types.* · Diabetes Mellitus is a chronic metabolic disorder in which the body is unable to regulate blood glucose (sugar) levels due to: insufficient production of insulin, or improper utilization of insulin by body. As a result, the level … · *Draw stick diagram of Gomukhasana* · Diagram - 1 mark **[1]** · *and mention its benefits.* · Benefits - any four: Controls diabetes; Improves digestion; Improves posture; Strengthens muscles **[2]** *(Any 4 of the 5 points. Also paid: Reduces stress)*
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Board 2024 · 75 · Q13: Identify the asana shown in the picture given below and choose the correct option from the following : (A) Bhujangasana · (B) Katichakrasana · (C) Pawanmuktasana · (D) Shalbhasana *(figure in the paper: Line drawing in a box: a person lying prone (face down) with the head at the right, face towards the floor; …)*
+    - **asana: procedure, benefits, 2 marks** · Compartment 2023 · 75 · Q21: State any four benefits of Kapalbhati.
     - **define, name, 5 marks** · Sample paper 2026-27 · Q34: What is Diabetes and its types. Draw stick diagram of Gomukhasana and mention its benefits.
-5. **Traps:** Note: the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes (settles the. (Board 2024 · 75 · Q13); Doubtful key: Matsyendrasana (B) is also performed sitting; the scheme keys (D) Mandukasana. (Compartment 2024 · 75/S · Q14). The schemes split a written answer point by point (2 + 1 + 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** Note: the scheme keys Shalabhasana. The 2026-27 syllabus prints it only in the Diabetes list, so it sits under Diabetes (settles the. (Board 2024 · 75 · Q13); Doubtful key: Matsyendrasana (B) is also performed sitting; the scheme keys (D) Mandukasana. (Compartment 2024 · 75/S · Q14). The schemes split a written answer point by point (½ + ½ + ½ + ½; 2 + 1 + 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Sample paper 2026-27 · Q34 [5]: What is Diabetes and its types. Draw stick diagram of Gomukhasana and mention its benefits.
     - *What is Diabetes and its types.*
     - Diabetes Mellitus is a chronic metabolic disorder in which the body is unable to regulate blood glucose (sugar) levels due to: insufficient production of insulin, or improper utilization of insulin by body. As a result, the level of glucose in the blood becomes abnormally high (hyperglycaemia). Type 1 Diabetes; Type 2 Diabetes **[2]**
@@ -64,17 +65,17 @@
 7. **2027 watch: MEDIUM** · 0.9 marks expected, chance 28% (main papers: 1 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (3).
+10. **Every free question on it:** in the Bank (4).
 
 ## 3 · Asthma: procedure, benefits and contraindications of its asanas and pranayama
 
 1. **Weight:** 4 questions, 6 marks, in 3 of 5 mined years (2023, 2024, 2026), 4 of 10 board papers; sizes: MCQ × 2, 2 marks × 2.
-2. **The board's words:** "Enlist", "Explain the procedure of".
+2. **The board's words:** "Enlist".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - Compartment 2024 · 75/S · Q21 [2]: Procedure of Dhanurasana: 1. Take prone position, legs together, and hands straight by the side of the thighs, chin resting on the ground. 2. Fold the legs at the knee and bring them to the thighs. Knees must remain together. 3. …
+    - see the model question.
 4. **Twists**, one real example each, smallest first:
     - **asana: procedure, benefits, 2 marks** · Board 2024 · 75 · Q22: Enlist four asanas those help to control asthma.
-5. **Traps:** The schemes split a written answer point by point (½ + ½ + ½ + ½; 2), so a point left out is a mark or half a mark gone.
+5. **Traps:** The schemes split a written answer point by point (½ + ½ + ½ + ½), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2024 · 75 · Q22 [2]: Enlist four asanas those help to control asthma.
     - Tadasana **[½]**
     - Urdhwahastottansana **[½]**
@@ -83,7 +84,7 @@
 7. **2027 watch: LOW** · 0.7 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (2).
+10. **Every free question on it:** in the Bank (1).
 
 ## 4 · Hypertension: procedure, benefits and contraindications of its asanas and pranayama
 
@@ -109,7 +110,6 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - see the model question.
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q11: In Ardha Chakrasana, which is the correct pose ? (A) Back bend in standing position · (B) Forward bend in standing position · (C) Leg raised in sitting position · (D) Head raised in lying position
     - **asana: procedure, benefits, 3 marks** · Compartment 2025 · 75/S · Q28: Enlist any two asanas for back pain and explain the procedure of any one asana.
 5. **Traps:** The scheme prints no procedure and no benefits here, only the list of back-pain asanas. Use NCERT for the procedure. (Board 2024 · 75 · Q28). The schemes split a written answer point by point (1 + 2), so a point left out is a mark or half a mark gone.
 6. **Model question** · Compartment 2025 · 75/S · Q28 [3]: Enlist any two asanas for back pain and explain the procedure of any one asana.
@@ -120,7 +120,7 @@
 7. **2027 watch: LOW** · 0.6 marks expected, chance 28% (main papers: 1 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): Board 2024 · 75 · Q28 “Explain the procedure and benefits of any one asana for back pain.” and Compartment 2025 · 75/S · Q28 “Enlist any two asanas for back pain and explain the procedure of any one asana.”.
-10. **Every free question on it:** in the Bank (3).
+10. **Every free question on it:** in the Bank (2).
 
 ## 6 · Asanas on no single disease
 
@@ -143,7 +143,7 @@
 7. **2027 watch: MEDIUM** · 1.0 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (9).
+10. **Every free question on it:** in the Bank (8).
 
 ## For the whole unit
 
@@ -151,6 +151,6 @@
 - Obesity: Obesity is a condition in which excess body fat accumulates to such an extent that health may be affected. It is commonly defined as a Body Mass Index (BMI) of 30kg/m^2 or higher. *(Board 2022 (Term 2) · 75 · Q18)*
 - Diabetes: Diabetes Mellitus is a chronic metabolic disorder in which the body is unable to regulate blood glucose (sugar) levels due to: insufficient production of insulin, or improper utilization of insulin by body. As a result, the level of glucose in the blood becomes abnormally high (hyperglycaemia). Type 1 Diabetes; Type 2 Diabetes *(Sample paper 2026-27 · Q34)*
 
-**MCQ and assertion-reason:** 16 MCQs and 0 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 10 free ones turn the question round (NOT, except): underline that word first.
+**MCQ and assertion-reason:** 16 MCQs and 0 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 9 free ones turns the question round (NOT, except): underline that word first.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

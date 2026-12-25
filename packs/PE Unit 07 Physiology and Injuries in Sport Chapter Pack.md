@@ -33,6 +33,7 @@
     - Compartment 2023 · 75 · Q23 [2]: 1.Nervous system and its mobility **[1]** · 2. Composition of muscle Fibers- larger the Fast twitch fibers more the speed **[1]** *(Any 2 of the 4 factors. Also paid: 3. Flexibility -Better flexibility gives/helps in generating better speed.; 4.Phosphogen stores-Energy …
     - Board 2022 (Term 2) · 75 · Q8 [2]: 1. Aerobic capacity **[1]** · 2. Oxygen Intake **[1]** *(Any 2 of the 9 points. Also paid: 3. Oxygen uptake; 4. Energy reserve; 5. Lactic acid tolerance; 6. Anaerobic capacity; 7. Movement Economy; 8. Vo2 max; 9. Muscle composition; (Explain any 2 points))*
 4. **Twists**, one real example each, smallest first:
+    - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q10: Match List I with List II : List I: a. Size of muscle; b. Fast Twitch Fibre; c. Aerobic capacity; d. Joint structure | List II: i. Determines endurance; ii. Determines strength; iii. Determines speed; iv. Determines flexibility. Choose the correct option from the following : (A) a-iii, b-iv, c-ii, d-i · (B) a-ii, b-iii, c-i, d-iv · (C) a-i, b-ii, c-iv, d-iii · (D) a-iv, b-i, c-iii, d-ii
     - **define, name, 2 marks** · Compartment 2025 · 75/S · Q24: Write any two physiological factors to determine strength.
     - **explain, 2 marks** · Board 2023 · 75 · Q19: Briefly explain any two factors determining endurance.
 5. **Traps:** The schemes split a written answer point by point (1 + 1; 2), so a point left out is a mark or half a mark gone.
@@ -41,26 +42,23 @@
 7. **2027 watch: HIGH** · 1.2 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): Compartment 2023 · 75 · Q23 “Write any two physiological factors determining speed.” and Compartment 2025 · 75/S · Q24 “Write any two physiological factors to determine strength.”.
-10. **Every free question on it:** in the Bank (4).
+10. **Every free question on it:** in the Bank (6).
 
 ## 2 · Effect of exercise on the muscular system
 
 1. **Weight:** 5 questions, 12 marks, in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), 5 of 10 board papers; sizes: case part × 2, 3 marks × 2, MCQ × 1; also in the sample paper.
-2. **The board's words:** "Explain any three effects of".
+2. **The board's words:** only MCQ wording in the free questions.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - see the model question.
+    - no written question on it is free; the MCQs below show the facts asked.
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q4: Which of the following is a short term effect of exercise on the muscular system ? (A) Hypertrophy of muscles · (B) Increase in glycogen storage · (C) Increase in muscle temperature · (D) Increase in lactic acid tolerance
-    - **benefits, effects, 3 marks** · Board 2022 (Term 2, compartment) · 75 · Q12: Explain any three effects of exercise on the muscular system.
-5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1), so a point left out is a mark or half a mark gone.
-6. **Model question** · Board 2022 (Term 2, compartment) · 75 · Q12 [3]: Explain any three effects of exercise on the muscular system.
-    - 1.Muscular hypertrophy **[1]**
-    - 2.Delayed fatigue **[1]**
-    - 3.Strengthening of ligament and tendons **[1]** *(Any 3 of the 7 points. Also paid: 4.Increase in lactic acid tolerance; 5.Increase muscle flexibility; 6.Increase in size and number of mitochondria; 7.Increase in glycogen storage; (Explanation of any three points))*
+5. **Traps:** MCQ and case parts are all or nothing.
+6. **Model question** · Compartment 2024 · 75/S · Q4 [1]: Which of the following is a short term effect of exercise on the muscular system ? (A) Hypertrophy of muscles · (B) Increase in glycogen storage · (C) Increase in muscle temperature · (D) Increase in lactic acid tolerance
+    - (C) Increase in muscle temperature **[1]**
 7. **2027 watch: MEDIUM** · 1.0 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): Compartment 2024 · 75/S · Q4 “Which of the following is a short term effect of exercise on the muscular system ? (A) Hyp” and Sample paper 2026-27 · Q11 “Which of the following is an effect of exercise on muscular system? (A) Cardiac output · (”.
-10. **Every free question on it:** in the Bank (3).
+10. **Every free question on it:** in the Bank (2).
 
 ## 3 · Effect of exercise on the cardio-respiratory system
 
@@ -69,7 +67,6 @@
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - Board 2022 (Term 2, compartment) · 75 · Q4 [2]: Increased Size and Strength of Heart **[1]** · Low Level of Accumulation of Lactic Acid **[1]** *(Any 2 of the 11 points. Also paid: Decrease in Resting Heart Rate; Normal Blood Pressure; Increase in Stroke Volume and Cardiac Output; Increase in Capillaries Network; …
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Compartment 2025 · 75/S · Q3: Which of the following is the short-term effect of Exercise on cardio-vascular system ? (A) Size and strength of heart increases · (B) Increase in heart rate · (C) Blood volume increases · (D) Resting heart rate decreases
     - **benefits, effects, 2 marks** · Board 2022 (Term 2, compartment) · 75 · Q4: Elucidate any two effects of exercise on the cardio-respiratory system.
     - **benefits, effects, 4 marks** · Board 2022 (Term 2) · 75 · Q16: Discuss in detail 2 long term and 2 short term effects of exercise on cardio respiratory system.
 5. **Traps:** The schemes split a written answer point by point (2 + 2; 1 + 1), so a point left out is a mark or half a mark gone.
@@ -79,32 +76,32 @@
 7. **2027 watch: HIGH** · 1.2 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
-10. **Every free question on it:** in the Bank (3).
+10. **Every free question on it:** in the Bank (2).
 
 ## 4 · Sports injuries: classification (soft tissue injuries: abrasion, contusion, laceration, incision, sprain and strain; bone and joint injuries: dislocation, fractures: green stick, comminuted, transverse, oblique and impacted)
 
 1. **Weight:** 11 questions, 30 marks, in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), 9 of 10 board papers; sizes: case part × 4, MCQ × 3, 2 marks × 2, 3 marks × 1, 4 marks × 1; also in the sample paper.
-2. **The board's words:** "Elucidate", "Differentiate between ... (any two)", "Classify", "Explain preventive measures to avoid".
+2. **The board's words:** "Fracture is a ____ tissue injury", "Elucidate", "Differentiate between ... (any two)", "Classify", "Explain preventive measures to avoid".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - Board 2024 · 75 · Q32 [4]: (a) Transverse fracture **[1]** · (b) Oblique fracture **[1]** · (c) Impacted fracture **[1]** · (d) Comminuted fracture **[1]**
+    - Compartment 2024 · 75/S · Q33 [4]: (a) Sprain **[1]** · (b) Ligaments. **[1]** · (c) Oblique **[1]** · (c) second choice Fracture is a Hard tissue injury. **[1]** · (d) Dislocation is a joint injury that forces the ends of bones out of position. **[1]**
     - Board 2022 (Term 2, compartment) · 75 · Q16 [4]: *Classify bone injuries. Explain preventive measures to avoid sports injuries.* · Classification of Bone injuries: a. Green stick fracture; b. Comminuted fracture **[1]** *(Any 2 of the 6 fractures. Also paid: c. Impacted fracture; d. Transverse fracture; e. Oblique fracture; f. Stress fracture; (Any two and … · Preventive measures: 1.warming up **[½]** · Preventive measures: 2.Appropriate conditioning **[½]** · Preventive measures: 3.Protective gears **[½]** · Preventive measures: 4.Right techniques **[½]**
     - Board 2022 (Term 2) · 75 · Q12 [3]: Diagram and management of Stress fracture; Management of Bone Injuries a. Stress Fracture: 1. Rest while the bone heals itself. 2. Apply ice for 24 to 48 hours. (Every 2 hrs. for 15-20 mins.) 3. Give painkillers with the consent … · Diagram and management of Greenstick fracture(a long bone with a break on one side only); b. Greenstick Fracture: 1. Immobilization with the help of a removable splint 2. swelling can be reduced with medicine 3. Use painkillers …
     - Board 2023 · 75 · Q22 [2]: (a) Green Stick-Incomplete break of soft bones of children. **[½]** · (b) Comminuted- A bone breaks into number of pieces. **[½]** · (c) Transverse- It is a straight break right across a bone. **[½]** · (d) Oblique-A bone breaks diagonally. **[½]** *(Any 4 of the 5 types. Also paid: (e) Impacted-When the broken ends of bones are jammed together by force of injury.; (Any 4 types))*
 4. **Twists**, one real example each, smallest first:
-    - **MCQ, 1 mark** · Compartment 2023 · 75 · Q7: Sprain is related to ____. (A) Muscle · (B) Ligament · (C) Bone · (D) Tendon
+    - **MCQ, 1 mark** · Compartment 2023 · 75 · Q11: Match List I with List II and select the correct answer from the codes given below : List I: A. Abrasion; B. Fracture; C. Dislocation; D. Strain | List II: (i) Joint; (ii) Bone; (iii) Muscle; (iv) Skin. Choose the correct option : (A) A-(iv), B-(ii), C-(i), D-(iii) · (B) A-(iv), B-(ii), C-(iii), D-(i) · (C) A-(iv), B-(i), C-(iii), D-(ii) · (D) A-(iii), B-(iv), C-(ii), D-(i)
     - **explain, 2 marks** · Board 2023 · 75 · Q22: Elucidate any four types of fractures.
     - **compare, 2 marks** · Board 2022 (Term 2, compartment) · 75 · Q5: Differentiate between sprain and strain. (any two)
     - **explain, 3 marks** · Board 2022 (Term 2) · 75 · Q12: Draw diagram and explain the management of any 2 types of bone injury.
     - **case, 4 marks** · Compartment 2025 · 75/S · Q33: A handball team from XYZ School reached the semifinals of the CBSE cluster-based tournament. The team reached the venue at the scheduled time of the match, so they did not get sufficient time for warming-up. As soon as the match started, Rohit took his place to reach the opponent's court to make a goal but suddenly he fell prey to an injury and fell on the ground. His coach had some knowledge of first aid. He …
     - **define, name, 4 marks** · Board 2022 (Term 2, compartment) · 75 · Q16: Classify bone injuries. Explain preventive measures to avoid sports injuries.
-5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1 + 1; ½ + ½ + ½ + ½; 1½ + 1½), so a point left out is a mark or half a mark gone.
+5. **Traps:** The schemes split a written answer point by point (1 + 1 + 1 + 1; 1 + 1 + 1 + 1 + 1; ½ + ½ + ½ + ½), so a point left out is a mark or half a mark gone.
 6. **Model question** · Compartment 2025 · 75/S · Q33 [4]: A handball team from XYZ School reached the semifinals of the CBSE cluster-based tournament. The team reached the venue at the scheduled time of the match, so they did not get sufficient time for warming-up. As soon as the match started, Rohit took his place to reach the opponent's court to make a goal but suddenly he fell prey to an injury and fell on the ground. His coach had some knowledge of first aid. He immediately rushed to him to avoid any serious injury. Answer the following questions based on the above case and your prior knowledge : (i) What was the cause of injury ? (A) Lack of warming-up · (B) Improper equipment · (C) Collision with another player · (D) Improper coaching / (ii) Which of the following injury occurs due to tear of ligament ? (A) Contusion · (B) Strain · (C) Sprain · (D) Abrasion / (iii) Which of the following refers to any collection of blood outside of a vessel ? (A) Incision · (B) Abrasion · (C) Contusion · (D) Laceration / (iv) Fracture of a bone without breaking is called __________. (A) Oblique fracture · (B) Impacted fracture · (C) Comminuted fracture · (D) Green stick fracture
     - (i) (A) Lack of warming-up **[1]**
     - (ii) (C) Sprain **[1]**
     - (iii) (C) Contusion **[1]**
     - (iv) (D) Green stick fracture **[1]**
 7. **2027 watch: HIGH** · 2.5 marks expected, chance 90% (main papers: 4 of 4 years). A probability, never a promise.
-8. **Case passages so far:** A school handball player, Rohit, is injured early in a semifinal after his team gets no time to warm up, and the coach gives first aid · Three drawings of a long bone, Image-1 to Image-3, show different kinds of fracture.
+8. **Case passages so far:** A school handball player, Rohit, is injured early in a semifinal after his team gets no time to warm up, and the coach gives first aid · Two pictures show sports injuries: (A) a foot rolling over at the ankle with a labelled tear, (B) a long bone with a crack across its shaft.
 9. **Twins** (nearly the same question in two years): none among the free questions.
 10. **Every free question on it:** in the Bank (8).
 

@@ -1,6 +1,6 @@
 # Physical Education (048) · Unit I · Management of Sporting Events · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 23 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 24 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
 
 ## Functions of sports events management (planning, organising, staffing, directing and controlling) (0)
 
@@ -14,7 +14,7 @@ Explain the responsibilities of any two committees during sports competition.
 
 - Committees during sport competition: 1.Reception committee **[1½]**
 - 2.First aid committee **[1½]** *(Any 2 of the 10 committees. Also paid: 3.Refreshment committee; 4.Technical committee; 5. Media reporting committee; 6. Announcement committee; 7. Ground and equipment committee; 8.Transportation committee; 9. Finance committee; 10.Boarding and loading committee; (Explanation of any 2 from the above /relevant committees))*
-- *Note: Note: the scheme says “any one committee”, the paper asks “any two”; marks follow the paper.*
+- *Note: the scheme says “any one committee”, the paper asks “any two”; marks follow the paper.*
 
 ## Fixtures and their procedures: knock-out (bye and seeding), league (staircase, cyclic and tabular method) and combination tournaments (10)
 
@@ -24,29 +24,23 @@ Seeding is decided on the basis of : (A) Previous Performance · (B) Future Perf
 
 - (A) Previous Performance **[1]**
 
+**Compartment 2025 · 75/S · Q2 · 1 mark · MCQ**
+
+In a knock-out tournament, if byes are in odd numbers, then number of byes in lower half is calculated by : (A) (NB+1)/2 · (B) (NB-1)/2 · (C) NB/2 · (D) NB-1  
+
+- (A) (NB+1)/2 **[1]**
+
 **Compartment 2024 · 75/S · Q6 · 1 mark · MCQ**
 
 Given below are the options for number of participating teams in a tournament. Which option will have highest number of 'Byes' while drawing a fixture ? (A) 17 · (B) 18 · (C) 19 · (D) 20  
 
 - (A) 17 **[1]**
 
-**Board 2023 · 75 · Q13 · 1 mark · MCQ**
-
-How many total matches will be played in a knock-out fixture of 19 teams ? (A) 18 · (B) 17 · (C) 20 · (D) 16  
-
-- (A) 18 **[1]**
-
-**Compartment 2023 · 75 · Q13 · 1 mark · MCQ**
-
-How many matches will be played in the 2nd round of a knockout tournament if 17 teams are participating ? (A) 6 · (B) 7 · (C) 8 · (D) 5  
-
-- (C) 8 **[1]**
-
 **Sample paper 2026-27 · Q2 · 1 mark · assertion-reason**
 
-Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): In this type of tournament, a team once defeated gets eliminated only the winners continue in the competition. Reason (R): Good team once lost cannot make a comeback. In context of the above two statements, which one of the following is correct?  
+Given below are the two statements labelled Assertion (A) and Reason (R). Assertion (A): In this type of tournament, a team once defeated gets eliminated only the winners continue in the competition. Reason (R): Good team once lost cannot make a comeback. In context of the above two statements, which one of the following is correct? (A) A is true, but R is false · (B) A is false, but R is true · (C) Both A and R are true and R is the correct explanation of A · (D) Both A and R are true, but R is not the correct explanation of A  
 
-- (C) **[1]**
+- (C) Both A and R are true and R is the correct explanation of A **[1]**
 
 **Sample paper 2026-27 · Q25 · 3 marks · explain**
 
@@ -69,6 +63,21 @@ In a badminton competition, there were 7 players. In the first round, 3 players 
 - (ii) (C) 21 **[1]**
 - (iii) (A) It takes less time **[1]**
 - (iv) (D) (NB-1)/2 **[1]**
+
+**Board 2024 · 75 · Q33 · 4 marks · case**
+
+(a) According to the above fixture total number of rounds will be ____.  
+(b) As shown in the fixture if the winner team plays least number of matches, then which number of team is the winner ?  
+(c) What is the formula for calculating number of matches in a knockout tournament ?  
+(d) If 16 teams are participating in a knockout tournament, then how many byes will be given to draw a knockout fixture ?  
+OR (d) What is the formula for calculating total number of byes in a knockout tournament ?  
+*Passage or picture in short (read it in the paper): A printed knock-out fixture of 15 teams, with one bye for team 15, is to be studied. The sub-parts ask its rounds, the winner playing the fewest matches and the formulae for matches and byes.*
+
+- (a) 4 (four) **[1]**
+- (b) Serial no 15 **[1]**
+- (c) No of matches =N-1 where N=Number of teams **[1]**
+- (d) If the number of participating team is 16, the answer will be 0(zero) byes; If the number of participating team is 19, the answer will be 13 byes **[1]**
+- (d) second choice No. of byes = (Next higher Power of 2- Number of Teams) **[1]**
 
 **Compartment 2024 · 75/S · Q31 · 4 marks · case**
 
@@ -113,11 +122,7 @@ Which of the following is the objective of Intramural competition ? (A) To achie
 
 - (C) To promote health and fitness **[1]**
 
-## Community sports programmes (Sports Day, Health Run, Run for Fun, Run for Specific Cause and Run for Unity) (1)
+## Community sports programmes (Sports Day, Health Run, Run for Fun, Run for Specific Cause and Run for Unity) (0)
 
-**Compartment 2024 · 75/S · Q19 · 2 marks · explain**
-
-Briefly explain 'Health Run'.  
-
-- Health runs are generally conducted for the purpose of improving the health standards in society and creating awareness about the importance of physical activities for maintaining good health or for raising charity. The purpose of the runners is not to win, but to participate in the events. To get its full impact, a large number of registrations are required. There is no age bar for participants. It is not a professional race so there is no need to run a long distance. These runs are conducted by NGOs or health departments to spread awareness about health related issues. **[2]**
+No free question.
 
