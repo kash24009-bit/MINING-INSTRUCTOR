@@ -53,7 +53,7 @@ def _twins():
     for q in MARKS:
         L = [u for u in US if u.q == q]; G = [grams(u.text) for u in L]; df = collections.Counter(k for g in G for k in g); ix = {k: i for i, k in enumerate(df)}; M = np.zeros((len(L), len(ix)), np.float32)
         for i, g in enumerate(G):
-            for k, c in g.items(): M[i, ix[k]] = (1 + math.log(c)) * (math.log((1 + len(L)) / (1 + df[k])) + 1)
+            for k, c in g.items(): M[i, ix[k]] = (1 + math.log(c)) * (math.log((1 + len(L)) / (1 + df[k])) + (q not in (3, 4, 5, 6)))   # a writing task's set phrases ("write a comprehensive report") weigh nothing, its situation does
         M /= np.linalg.norm(M, axis=1, keepdims=True); S = M @ M.T
         for i, u in enumerate(L): tw[u.uid] = {L[j].uid for j in np.nonzero(S[i] >= (SAME if q > 2 else .5))[0]}
     return tw

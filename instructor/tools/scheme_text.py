@@ -40,24 +40,34 @@ def also(t):
     t = re.sub(r'^(any \w+ (?:and \w+ )?of the \d+ [^;]*?);?\s*also accepted[^:;]*:\s*', lambda z: f'{z[1]}. Also paid: ', t, flags=re.I); t = re.sub(r';?\s*also accepted[^:;]*:\s*', '. Also paid: ', t, flags=re.I)
     t = re.sub(r';?\s*\balso\s*:\s*', '; ', t); t = re.sub(r'^[.;:\s]+|[;:\s]+$', '', t); return t[:1].upper() + t[1:]
 
-def cutview(path, k, outdir, tall=120):
-    """the board's own print as HTML, k mm per pixel; a tall one is cut at the white rows above a line that starts at the left edge
-    (a new part, a new paragraph), so that a page may end there"""
+def cutview(path, k, outdir, tall=90, most=62):
+    """the board's own print as HTML, k mm per pixel; a tall one is cut at white rows so that a page may end there: first above a
+    line that starts at the left edge (a new part, a new paragraph), then, where a piece is still longer than `most` mm, between
+    two lines of one paragraph (same left edge). A table or a chart is never cut, and no page end can go through a line of print."""
     import os
     import numpy as np
     from PIL import Image
     import sheet
     im = Image.open(path).convert('L'); H = im.height; mm = lambda px: px * k
     if mm(H) < tall: return f'<div class="crop">{sheet.img(path, f"{im.width * k:.1f}mm")}</div>'
-    ik = np.asarray(im) < 170; r = ik.any(axis=1); left = int(np.argmax(ik.any(axis=0))); cuts, y, last = [0], 0, 0
+    ik = np.asarray(im) < 170; r = ik.any(axis=1); left = int(np.argmax(ik.any(axis=0))); bands, y = [], 0        # bands of ink: (top, bottom, left edge)
     while y < H:
-        if not r[y]:
+        if r[y]:
             z = y
-            while z < H and not r[z]: z += 1
-            if z - y >= 8 and z < H and int(np.argmax(ik[z:z + 12].any(axis=0))) <= left + 18 and mm((y + z) // 2 - last) >= 18 and mm(H - y) > 12: last = (y + z) // 2; cuts.append(last)
-            y = z
+            while z < H and r[z]: z += 1
+            bands.append((y, z, int(np.argmax(ik[y:z].any(axis=0))))); y = z
         else: y += 1
-    cuts.append(H); out = []; os.makedirs(outdir, exist_ok=True)
-    for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
-        f = os.path.join(outdir, f'{os.path.basename(path)[:-4]}-{i}.png'); im.crop((0, a, im.width, b)).quantize(16).save(f, optimize=True); out.append(sheet.img(f, f'{im.width * k:.1f}mm', 'cut'))
-    return f'<div class="crop">{"".join(out)}</div>'
+    lines = [b for b in bands if mm(b[1] - b[0]) > 1.1]; gaps = [((a[1] + b[0]) // 2, b[0] - a[1], a, b) for a, b in zip(lines, lines[1:])]; cuts = [0]
+    for m, g, a, b in gaps:
+        if g >= 8 and int(np.argmax(ik[b[0]:b[0] + 12].any(axis=0))) <= left + 18 and mm(m - cuts[-1]) >= 18 and mm(H - m) > 12: cuts.append(m)
+    same = [m for m, g, a, b in gaps if g >= 3 and abs(a[2] - b[2]) <= 7 and mm(a[1] - a[0]) < 6 and mm(b[1] - b[0]) < 6]; cuts.append(H); out = [0]
+    for c in cuts[1:]:
+        while mm(c - out[-1]) > most:
+            can = [m for m in same if mm(m - out[-1]) >= 14 and mm(c - m) >= 9]
+            if not can: break
+            out.append(min(can, key=lambda m: abs(mm(m - out[-1]) - .8 * most)))
+        out.append(c)
+    html = []; os.makedirs(outdir, exist_ok=True)
+    for i, (a, b) in enumerate(zip(out, out[1:])):
+        f = os.path.join(outdir, f'{os.path.basename(path)[:-4]}-{i}.png'); im.crop((0, a, im.width, b)).quantize(16).save(f, optimize=True); html.append(sheet.img(f, f'{im.width * k:.1f}mm', 'cut'))
+    return f'<div class="crop">{"".join(html)}</div>'
