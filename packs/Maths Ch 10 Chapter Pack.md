@@ -70,7 +70,7 @@
 2. **The board's words:** "if ... is equally inclined to the coordinate axes, then the ..." (1), "if ... then the angle which it makes with ... is" (1).
 3. **Value points:** Find a vector from its direction angles and its magnitude (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (5): SQP 2026-27 · Q14
+    - MCQ (5): Board 2026 · 65/2/1 · Q14
     - numerical (3): all reserved for mocks
 7. **Model question:** Board 2026 · 65/2/1 · Q14 [1]: Vector of magnitude 3 making equal angles with x and y axes and perpendicular to z axis is — A) i^ + 2*sqrt(2) j^ | B) 3k^ | C) (3*sqrt(2))/2 i^ + (3*sqrt(2))/2 j^ | D) sqrt(3) i^ + sqrt(3) j^ + sqrt(3) k^
     - (C) **[1]**
@@ -88,7 +88,7 @@
 4. **Twists:**
     - MCQ (3): Board 2023 · 65/2/2 · Q5
     - draw a diagram (1): all reserved for mocks
-    - numerical (4): SQP 2026-27 · Q23B
+    - numerical (4): Board 2026 · 65/1/1 · Q24
 5. **Traps:** accepted (2026 65/1/1 Q24): each diagonal vector with either sign.
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/1/1 · Q24 [2]: Vectors vec(a) = 3i^ - 2j^ + 2k^ and vec(b) = i^ + 2k^ represent the two adjacent sides of a parallelogram. Find the ... (scheme lines in the Bank)
@@ -135,8 +135,7 @@
     - MCQ (4): Compartment 2024 · 65/S/3 · Q16
     - assertion-reason (1): Board 2026 · 65/3/1 · Q20
     - numerical (1): all reserved for mocks
-7. **Model question:** Compartment 2024 · 65/S/3 · Q16 [1]: The vectors vec(a) = 2i^ - 4j^ + lambda k^ and vec(b) = 3i^ - 6j^ + k^ are collinear if value of lambda is : — A) -30 | B) 30 | C) 3/2 | D) 2/3
-    - (D) **[1]**
+7. **Model question:** Compartment 2024 · 65/S/3 · Q16 [1]: The vectors vec(a) = 2i^ - 4j^ + lambda k^ and vec(b) = 3i^ - 6j^ + k^ are collinear if value of lambda is : (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 26 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q13: vec(a) = a_1 i^ + a_2 j^ + a_3 k^; vec(b) = b_1 i^ + ...
 
@@ -434,12 +433,12 @@
 - **§10.2** MCQ: Board 2026 · 65/2/1 · Q14.
 - **§10.4** MCQ: Board 2023 · 65/2/2 · Q5; numerical: Board 2026 · 65/1/1 · Q24.
 - **§10.5** MCQ: Board 2026 · 65/2/1 · Q13.
-- **§10.5.1** assertion-reason: Board 2026 · 65/3/1 · Q20; MCQ: Board 2026 · 65/5/1 · Q16; numerical: Board 2026 · 65/1/1 · Q23.
+- **§10.5.1** assertion-reason: Board 2026 · 65/3/1 · Q20; MCQ: Compartment 2024 · 65/S/3 · Q16; numerical: Board 2026 · 65/1/1 · Q23.
 - **§10.5.2** application: Board 2026 · 65/5/1 · Q30A; assertion-reason: Compartment 2026 · 65/7/1 · Q20; MCQ: Board 2026 · 65/1/1 · Q14; proof: Board 2023 · 65/2/3 · Q21.
 - **§10.5.3** MCQ: Board 2024 · 65/5/1 · Q15; numerical: Board 2026 · 65/4/2 · Q24; proof: Board 2026 · 65/2/1 · Q24.
 - **§10.6.1** assertion-reason: Board 2024 · 65/5/1 · Q20; MCQ: Board 2026 · 65/1/1 · Q13; numerical: Board 2026 · 65/3/1 · Q24; proof: Board 2026 · 65/5/1 · Q30B.
 - **§10.6.2** MCQ: Compartment 2024 · 65/S/1 · Q15; numerical: Board 2026 · 65/1/2 · Q21.
-- **§10.6.3** assertion-reason: Board 2026 · 65/2/1 · Q19; MCQ: Board 2026 · 65/4/1 · Q16; numerical: Board 2026 · 65/1/3 · Q24; proof: Compartment 2023 · 65/C/1 · Q21.
+- **§10.6.3** assertion-reason: Board 2026 · 65/2/1 · Q19; MCQ: Board 2026 · 65/1/1 · Q15; numerical: Board 2023 · 65/4/2 · Q25; proof: Compartment 2023 · 65/C/1 · Q21.
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 

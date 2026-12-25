@@ -80,8 +80,7 @@
 4. **Twists:**
     - MCQ (1): Board 2023 · 65/3/2 · Q6
 6. **Not asked in:** 2024, 2025, 2026.
-7. **Model question:** Board 2023 · 65/3/2 · Q6 [1]: The direction cosines of vector vec(BA), where coordinates of A and B are (1, 2, -1) and (3, 4, 0) respectively, are : — A) -2, -2, -1 | B) -2/3, -2/3, -1/3 | C) 2, 2, 1 | D) 2/3, 2/3, 1/3
-    - (b) **[1]**
+7. **Model question:** Board 2023 · 65/3/2 · Q6 [1]: The direction cosines of vector vec(BA), where coordinates of A and B are (1, 2, -1) and (3, 4, 0) respectively, are : (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 38, this idea under 0.1 marks, in 1 of 4 years).
 
 
@@ -94,7 +93,7 @@
 3. **Value points:** Write the vector and Cartesian equations of a line: direction of the line from a given vector, a parallel line or the join of two points (1, where printed); vector equation through the point (1); Cartesian equation through the point (1).
 4. **Twists:**
     - MCQ (10): Board 2024 · 65/5/1 · Q17
-    - numerical (4): Compartment 2026 · 65/7/1 · Q36(ii)
+    - numerical (4): Board 2023 · 65/5/1 · Q25
 7. **Model question:** Board 2023 · 65/5/1 · Q25 [2]: Find the vector and the cartesian equations of a line that passes through the point A(1, 2, -1) and parallel to the ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 3 is HIGH, this idea 0.3 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2026 · 65/7/1 · Q36(ii).
@@ -147,7 +146,7 @@
 3. **Value points:** Find the point on a line meeting a condition on its coordinates: general point of the line in terms of a parameter (1/2 to 1); the stated condition on its coordinates solved for the parameter (1/2, or with the general point); the point (1/2 to 1).
 4. **Twists:**
     - MCQ (2): Board 2023 · 65/3/2 · Q9
-    - numerical (8): Board 2026 · 65/2/1 · Q25
+    - numerical (8): Board 2023 · 65/2/1 · Q24
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/4/1 · Q30A [3]: (a) Find a point on the line (x - 2)/3 = (1 - y)/2 = (z - 3)/2 at a distance of sqrt(2) units from the point (1, 2, 3). (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 3 is HIGH, this idea 0.4 marks, in 3 of 4 years).
@@ -162,9 +161,12 @@
 2. **The board's words:** "find the angle between the lines" (4), "if the angle between the lines ... is ... find the relation ..." (1).
 3. **Value points:** Find the angle between two lines: second line rewritten in standard form, giving its direction ratios (1/2); cos theta as the sum of products of the direction ratios over the product of their magnitudes, and the angle as an inverse cosine (1).
 4. **Twists:**
-    - MCQ (3): Board 2026 · 65/3/1 · Q16
+    - MCQ (3): Board 2023 · 65/5/1 · Q16
     - numerical (8): SQP 2026-27 · Q30B(d1)
-7. **Model question:** Board 2026 · 65/5/1 · Q25 [2]: Find the angle between the following pair of lines : (x - 2)/3 = (y + 5)/2 = (1 - z)/(-6) and (x - 7)/1 = y/2 = (6 - ... (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 65/5/1 · Q25 [2]: Find the angle between the following pair of lines : (x - 2)/3 = (y + 5)/2 = (1 - z)/(-6) and (x - 7)/1 = y/2 = (6 - z)/(-2)
+    - Drs of given lines are <3, 2, 6> and <1, 2, 2> **[0.5]**
+    - Let theta be angle between given lines, therefore cos theta = (3 x 1 + 2 x 2 + 6 x 2)/(7 x 3) **[1]**
+    - Thus, theta = cos^-1 (19/21) **[0.5]**
 8. **2027 watch:** MEDIUM (topic 27, this idea 0.5 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2025 · 65/S/1 · Q25: vec(r) = (3 + 2 lambda) i^ - (2 - 2 lambda) j^ + (6 + ...
 
@@ -315,7 +317,7 @@
     - Find the shortest distance between two skew lines: difference of the position vectors and cross product of the direction vectors worked out (1); their scalar product shown non-zero, so the lines are skew (1); shortest distance as the modulus of that product over the modulus of the cross product (no mark printed).
     - Find an unknown from the shortest distance between two lines: position vectors, directions and the difference of the position vectors (1); cross product of the directions (1 1/2); shortest distance formula set equal to the given value, with both signs of the modulus (1 1/2); the unknown, both values (1).
 4. **Twists:**
-    - numerical (10): SQP 2026-27 · Q36A(iii) [2]: (a) Find the shortest distance between the lines l_1 and l_2. *(figure in the paper: ask the instructor)*
+    - numerical (10): Board 2026 · 65/4/1 · Q30B [3]: (b) Find the shortest distance between the lines vec(r) = (4 + ...
     - proof (1): Board 2023 · 65/4/1 · Q35A [5]: (a) Show that the following lines do not intersect each other : (x - ...
 7. **Model question:** Board 2024 · 65/5/1 · Q34B [5]: (b) Find the shortest distance between the lines L_1 & L_2 given below : L_1 : The line passing through (2, -1, 1) and parallel to x/1 = y/1 = z/3 L_2 : vec(r) = i^ + (2 mu + 1) j^ - (mu + 2) k^.
     - (b) Equation of L_1 : vec(r) = 2i^ - j^ + k^ + lambda(i^ + j^ + 3k^) **[1]**
@@ -336,7 +338,7 @@
 2. **The board's words:** "find the distance between the lines" (1), "find the shortest distance between the lines ... given by" (1), "show that ... are parallel. Also, find" (1), "find the area of the square if" (1).
 3. **Value points:** Find the shortest distance between two parallel lines: both lines in vector form with the common direction vector (1); formula for parallel lines, modulus of the direction crossed with the join of the fixed points over the modulus of the direction (1); distance worked out with unit (no mark printed).
 4. **Twists:**
-    - numerical (9): SQP 2026-27 · Q36B(iii) [2]: (b) Find the shortest distance between the lines l_1 and l_3. *(figure in the paper: ask the instructor)*
+    - numerical (9): Board 2023 · 65/5/1 · Q31 [3]: Find the distance between the lines : vec(r) = (i^ + 2j^ - 4k^) + ...
     - proof (1): Board 2026 · 65/1/3 · Q32 [5]: Show that line AB passing through points A(0, 4, 1), B(2, 3, -1) and ...
 7. **Model question:** Board 2026 · 65/1/3 · Q32 [5]: Show that line AB passing through points A(0, 4, 1), B(2, 3, -1) and the line CD passing through points C(4, 5, 0), D(2, 6, 2) are parallel. Also, find distance between them.
     - Drs of AB are <2, -1, -2> **[0.5]**
@@ -354,11 +356,11 @@
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
 - **§11.2** assertion-reason: Board 2026 · 65/2/1 · Q20; MCQ: Board 2023 · 65/1/2 · Q7; proof: Compartment 2023 · 65/C/1 · Q25B.
-- **§11.3** assertion-reason: Board 2023 · 65/1/1 · Q20; MCQ: Board 2026 · 65/2/1 · Q15; numerical: Board 2023 · 65/4/1 · Q25B(d2).
-- **§11.4** assertion-reason: Board 2023 · 65/3/1 · Q20; explain or give reason: Board 2023 · 65/1/1 · Q23B; MCQ: Board 2026 · 65/3/1 · Q16; numerical: Board 2026 · 65/3/1 · Q35B(d2).
+- **§11.3** assertion-reason: Board 2023 · 65/1/1 · Q20; MCQ: Board 2024 · 65/5/1 · Q17; numerical: Board 2023 · 65/4/1 · Q25B(d2).
+- **§11.4** assertion-reason: Board 2023 · 65/3/1 · Q20; explain or give reason: Board 2023 · 65/1/1 · Q23B; MCQ: Board 2026 · 65/1/1 · Q16; numerical: Board 2026 · 65/3/1 · Q35B(d2).
 - **§11.5** explain or give reason: Board 2026 · 65/3/1 · Q35A; numerical: Compartment 2023 · 65/C/1 · Q33A(d2); proof: Compartment 2023 · 65/C/1 · Q33A(d1).
 - **§11.5.1** numerical: Board 2026 · 65/4/1 · Q30B; proof: Board 2023 · 65/4/1 · Q35A.
-- **§11.5.2** numerical: Compartment 2026 · 65/7/1 · Q36B(iii); proof: Board 2026 · 65/1/3 · Q32.
+- **§11.5.2** numerical: Board 2023 · 65/5/1 · Q31; proof: Board 2026 · 65/1/3 · Q32.
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 

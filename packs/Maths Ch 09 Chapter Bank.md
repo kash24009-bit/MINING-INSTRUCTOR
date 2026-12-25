@@ -238,7 +238,7 @@
     - The given equation becomes v + x dv/dx = v - e^v => -e^-v dv = dx/x *[note: the first line is printed with no mark of its own]* **[0.5]**
     - Integrating both sides, we get e^-v = log|x| + C *[note: the words are printed with no mark of their own]* **[1]**
     - => e^(-y/x) = log|x| + C **[0.5]**
-- **Board 2023 · 65/5/1 · Q38(II) [2]: (II) Solve the above equation to find its general solution.** (also in 2 other sets)
+- **Board 2023 · 65/5/1 · Q38(II) [2]: (II) Solve the above equation to find its general solution. *[note: given above this part in the paper: (x^2 - y^2) dx + 2xy dy = 0, the equation of part (I)]*** (also in 2 other sets)
     - (II) y = vx => dy/dx = v + x dy/dx *[note: sic; v + x dv/dx]* **[0.5]**
     - v + x dv/dx = (v^2 - 1)/(2v) - v = (-1 - v^2)/(2v) *[note: sic; x dv/dx = (v^2 - 1)/(2v) - v = (-1 - v^2)/(2v), from v + x dv/dx = (v^2 - 1)/(2v)]* => int 2v/(1 + v^2) dv = -int dx/x **[1]**
     - => log |1 + v^2| + log |x| = log C or x(1 + y^2/x^2) = C or x^2 + y^2 = Cx **[0.5]**

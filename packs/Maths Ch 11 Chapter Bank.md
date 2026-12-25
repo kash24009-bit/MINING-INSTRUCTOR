@@ -34,7 +34,7 @@
 
 ## 3. Equation of a line through a point along a given direction: r = a + λb (§11.3)
 
-- **Compartment 2026 · 65/7/1 · Q36(ii) [1]: (ii) Write the vector equation of the path of student B swimming parallel to the path of student A, if at a certain instant he passes through the point with coordinates (2, 4, -1).** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36(ii) [1]: (ii) Write the vector equation of the path of student B swimming parallel to the path of student A, if at a certain instant he passes through the point with coordinates (2, 4, -1). *[note: given above this part in the paper: the path of student A is (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), with p from part (i)]*** (also in 2 other sets)
     - (ii) Vector equation of student B's path: vec(r) = (2i^ + 4j^ - k^) + lambda(i^ + 4j^ - 9k^) *[note: step label printed II, continuing from (i)]* **[1]**
 - **Compartment 2026 · 65/B/7 · Q25 (VI paper) [2]: Find the vector equation of a line, passing through the point with position vector i^ - 2j^ - 3k^ and parallel to the line joining the points with position vectors i^ - j^ + 4k^ and 2i^ + j^ + 2k^. Also, write its cartesian equation.**
     - Vector equation is vec(r) = i^ - 2j^ - 3k^ + lambda(i^ + 2j^ - 2k^) **[1]**
@@ -58,9 +58,9 @@
 
 ## 4. Equation of a line through two points: r = a + λ(b − a) (§11.3)
 
-- **Compartment 2026 · 65/B/7 · Q38(i) (VI paper) [1]: (i) Write the cartesian equation of diagonal AC'.**
+- **Compartment 2026 · 65/B/7 · Q38(i) (VI paper) [1]: (i) Write the cartesian equation of diagonal AC'. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6)]***
     - (i) Cartesian equation of diagonal AC' is (x - 1)/(2 - 1) = (y - 2)/(4 - 2) = (z - 3)/(6 - 3) => (x - 1)/1 = (y - 2)/2 = (z - 3)/3 **[1]**
-- **Compartment 2026 · 65/B/7 · Q38(ii) (VI paper) [1]: (ii) Write the cartesian equation of diagonal A'C.**
+- **Compartment 2026 · 65/B/7 · Q38(ii) (VI paper) [1]: (ii) Write the cartesian equation of diagonal A'C. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6)]***
     - (ii) Cartesian equation of diagonal A'C is (x - 1)/(2 - 1) = (y - 2)/(4 - 2) = (z - 6)/(3 - 6) => (x - 1)/1 = (y - 2)/2 = (z - 6)/(-3) **[1]**
 - **Compartment 2024 · 65/S/2 · Q17 [1]: The vector equation of the line passing through the points (0, 0, 2) and (3, -2, 5) is : — A) vec(r) = 2k^ + lambda (3i^ + 2j^ - 5k^) | B) vec(r) = 2k^ + lambda (3i^ - 2j^ + 5k^) | C) vec(r) = 2k^ + lambda (3i^ - 2j^ + 3k^) | D) vec(r) = 3i^ - 2j^ + 5k^ + lambda (2k^)**
     - (C) **[1]**
@@ -206,7 +206,7 @@
     - (b) Required eq. of line AC: (x - 3)/1 = (y + 4)/5 = (z - 2)/(-3) OR (x - 4)/1 = (y - 1)/5 = (z + 1)/(-3) **[1]**
     - Required eq. of line BD: (x + 1)/5 = (y + 2)/2 = z/5 OR (x - 4)/5 = y/2 = (z - 5)/5 **[1]**
     - Since, 1 x 5 + 5 x 2 + (-3) x 5 = 5 + 10 - 15 = 0. Therefore, the lines AC and BD are perpendicular to each other. **[1]**
-- **Compartment 2026 · 65/7/1 · Q36(i) [1]: (i) If the path of student A is represented by line (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), find the value of p.** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36(i) [1]: (i) If the path of student A is represented by line (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), find the value of p. *[note: given above this part in the paper: the breadth of the pool lies along (-x + 2)/(-5) = y = z - 3, the path of student A along its length]*** (also in 2 other sets)
     - (i) 5 x 1 + 1 x 4 + 1 x (-3p) = 0 => p = 3 **[1]**
 - **Compartment 2026 · 65/B/7 · Q12 (VI paper) [1]: The value of lambda for which the lines (x - 3)/(3*lambda) = (y + 2)/1 = (3 - z)/7 and (4 - x)/3 = (y - 5)/(2*lambda) = (z - 1)/2 are perpendicular to each other, is : — A) -2 | B) 2 | C) 1/2 | D) -1/2**
     - (A) **[1]**
@@ -234,9 +234,9 @@
     - Given points A(2,6,5), B(3,p,7), C(-4,3,4), D(-1,0,q); direction ratios of AB <1, p - 6, 2> and of CD <3, -3, q - 4>; as the lines are parallel, 1/3 = (p - 6)/(-3) = 2/(q - 4) **[1]**
     - => -1 = p - 6 and q - 4 = 3 x 2 => p = -1 + 6 = 5, q = 6 + 4 = 10 **[0.5]**
     - Thus, q/p = 10/5 = 2 **[0.5]**
-- **SQP 2026-27 · Q36(i) [1]: (i) Show that the lines l_1 and l_2 are not parallel to each other. *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36(i) [1]: (i) Show that the lines l_1 and l_2 are not parallel to each other. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_2: vec(r) = 2(mu + 1)i^ + (3*mu - 1)j^ + (mu + 1)k^]* *(figure in the paper: ask the instructor)***
     - l_1: vec(r) = i^ + 2j^ + 3k^ + lambda(i^ + 3j^ - k^) = vec(a) + lambda vec(b) and l_2: vec(r) = 2i^ - j^ + k^ + mu(2i^ + 3j^ + k^) = vec(c) + mu vec(d); for direction vectors vec(b) = i^ + 3j^ - k^ and vec(d) = 2i^ + 3j^ + k^, vec(b) != lambda vec(d) for any lambda in R => vec(b) is not parallel to vec(d); so, lines are not parallel **[1]**
-- **SQP 2026-27 · Q36(ii) [1]: (ii) Show that the lines l_1 and l_3 are parallel to each other. *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36(ii) [1]: (ii) Show that the lines l_1 and l_3 are parallel to each other. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_3: vec(r) = (gamma + 3)i^ + (3*gamma - 1)j^ + (1 - gamma)k^]* *(figure in the paper: ask the instructor)***
     - l_1: vec(r) = i^ + 2j^ + 3k^ + lambda(i^ + 3j^ - k^) = vec(a) + lambda vec(b) and l_3: vec(r) = 3i^ - j^ + k^ + gamma(i^ + 3j^ - k^) = vec(e) + gamma vec(f); since vec(b) = vec(f), the lines l_1 and l_3 are parallel *[note: statement runs onto p12]* **[1]**
 - **Board 2026 · 65/3/2 · Q10 [1]: Direction ratios of lines l_1 and l_2 respectively are <1, -2, 3> and <-2, p, -6>. The value of p for which l_1 || l_2, is — A) -4 | B) 4 | C) -10 | D) 10**
     - (B) **[1]**
@@ -299,7 +299,7 @@
     - As lines are perpendicular, therefore 5(5 lambda - 3) + 2(2 lambda - 1) + 3(3 lambda - 7) = 0 gives, lambda = 1 **[1]**
     - Therefore coordinates of foot of perpendicular are (2, 3, -1) **[1]**
     - length of perpendicular = sqrt(21) **[1]**
-- **Compartment 2026 · 65/7/1 · Q36A(iii) [2]: (iii) (a) Find the foot of the perpendicular drawn from (2, 4, -1) to the path represented by student A.** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36A(iii) [2]: (iii) (a) Find the foot of the perpendicular drawn from (2, 4, -1) to the path represented by student A. *[note: given above this part in the paper: the path of student A is (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), with p from part (i)]*** (also in 2 other sets)
     - (iii) (a) Let the point be Q(2, 4, -1). Let P(lambda - 5, 4 lambda - 3, -9 lambda + 6) be the foot of the perpendicular **[0.5]**
     - So, drs of PQ = <lambda - 7, 4 lambda - 7, -9 lambda + 7> **[0.5]**
     - Since PQ is perpendicular to path of student A, so lambda - 7 + 16 lambda - 28 + 81 lambda - 63 = 0 => 98 lambda = 98 => lambda = 1 **[0.5]**
@@ -398,10 +398,10 @@
     - vec(b_1) x vec(b_2) = det[[i^, j^, k^], [-3, 1, 5], [-1, 2, 5]] = -5i^ + 10j^ - 5k^ **[1]**
     - Since (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 0 **[0.5]**
     - Therefore Both lines are intersecting. **[0.5]**
-- **Compartment 2026 · 65/B/7 · Q38A(iii) (VI paper) [2]: (iii) (a) Show that AC' and A'C are intersecting lines.**
+- **Compartment 2026 · 65/B/7 · Q38A(iii) (VI paper) [2]: (iii) (a) Show that AC' and A'C are intersecting lines. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6); AC' and A'C from (i) and (ii)]***
     - (iii) (a) To check AC' and A'C are intersecting lines or not: A point on the line AC' is (k + 1, 2k + 2, 3k + 3). A point on the line A'C is (m + 1, 2m + 2, -3m + 6). For common points k + 1 = m + 1, 2k + 2 = 2m + 2, 3k + 3 = -3m + 6 **[1]**
     - => k = m and k + m = 1 => k = m = 1/2. And these values satisfy all the three relations. Thus lines AC' and A'C are intersecting. **[1]**
-- **Compartment 2026 · 65/B/7 · Q38B(iii) (VI paper) [2]: (iii) (b) Find the point of intersection of lines AC' and A'C.**
+- **Compartment 2026 · 65/B/7 · Q38B(iii) (VI paper) [2]: (iii) (b) Find the point of intersection of lines AC' and A'C. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6); AC' and A'C from (i) and (ii)]***
     - (iii) (b) To check AC' and A'C are intersecting lines or not: A point on the line AC' is (k + 1, 2k + 2, 3k + 3). A point on the line A'C is (m + 1, 2m + 2, -3m + 6). For common points k + 1 = m + 1 k + 1 = m + 1 *[note: sic; printed twice]*, 2k + 2 = 2m + 2, 3k + 3 = -3m + 6 => k = m and k + m = 1 => k = m = 1/2 **[1]**
     - Point of Intersection of AC' and A'C is (3/2, 3, 9/2) **[1]**
 - **Compartment 2025 · 65/B/S · Q35B (VI paper) [5]: (b) Show that the lines vec(r) = (2j^ - 3k^) + lambda(i^ + 2j^ + 3k^) and vec(r) = (2i^ + 6j^ + 3k^) + mu(2i^ + 3j^ + 4k^) intersect. Also find their point of intersection.**
@@ -474,7 +474,7 @@
 
 ## 17. Shortest distance between two skew lines: |(a₂ − a₁)·(b₁ × b₂)|/|b₁ × b₂| (§11.5.1)
 
-- **SQP 2026-27 · Q36A(iii) [2]: (a) Find the shortest distance between the lines l_1 and l_2. *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36A(iii) [2]: (a) Find the shortest distance between the lines l_1 and l_2. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_2: vec(r) = 2(mu + 1)i^ + (3*mu - 1)j^ + (mu + 1)k^]* *(figure in the paper: ask the instructor)***
     - vec(c) - vec(a) = 2i^ - j^ + k^ - (i^ + 2j^ + 3k^) = i^ - 3j^ - 2k^; vec(b) x vec(d) = det[[i^, j^, k^], [1, 3, -1], [2, 3, 1]] = 6i^ - 3j^ - 3k^ = 3(2i^ - j^ - k^) **[1]**
     - (vec(c) - vec(a)).(vec(b) x vec(d)) = (i^ - 3j^ - 2k^).3(2i^ - j^ - k^) = 3(2 + 3 + 2) = 21 != 0; so, the lines are skew lines **[1]**
     - |vec(b) x vec(d)| = 3 sqrt(2^2 + (-1)^2 + (-1)^2) = 3sqrt(6); thus the shortest distance D = |((vec(c) - vec(a)).(vec(b) x vec(d)))/|vec(b) x vec(d)|| = |21/(3sqrt(6))| = 7/sqrt(6) = (7sqrt(6))/6 units *[note: printed with no mark of its own]* **[0]**
@@ -546,7 +546,7 @@
 
 ## 18. Distance between two parallel lines: |b × (a₂ − a₁)|/|b| (§11.5.2)
 
-- **SQP 2026-27 · Q36B(iii) [2]: (b) Find the shortest distance between the lines l_1 and l_3. *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36B(iii) [2]: (b) Find the shortest distance between the lines l_1 and l_3. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_3: vec(r) = (gamma + 3)i^ + (3*gamma - 1)j^ + (1 - gamma)k^]* *(figure in the paper: ask the instructor)***
     - l_1: vec(r) = i^ + 2j^ + 3k^ + lambda(i^ + 3j^ - k^) = vec(a) + lambda vec(b) and l_3: vec(r) = 3i^ - j^ + k^ + gamma(i^ + 3j^ - k^) = vec(e) + gamma vec(b) **[1]**
     - Since the lines are parallel, the shortest distance = |vec(b) x (vec(e) - vec(a))|/|vec(b)| **[1]**
     - = (1/sqrt(11)) |det[[i^, j^, k^], [1, 3, -1], [2, -3, -2]]| = |-9i^ - 9k^|/sqrt(11) = (9sqrt(22))/11 units *[note: printed with no mark of its own]* **[0]**
@@ -563,7 +563,7 @@
     - |(vec(a_2) - vec(a_1)) x vec(b)| = sqrt(293) **[0.5]**
     - Distance between given parallel lines = |(vec(a_2) - vec(a_1)) x vec(b)|/|vec(b)| = sqrt(293)/7 **[0.5]**
     - Therefore Length of side of square = distance between parallel lines = sqrt(293)/7 or sqrt(293)/7 units; Area of square = 293/49 or 293/49 square units **[1]**
-- **Compartment 2026 · 65/7/1 · Q36B(iii) [2]: (iii) (b) If a bird flies across the top of the swimming pool with its path represented by (x + 4)/2 = (y + 3)/8 = (z - 5)/(-18), then find the shortest distance between its path and the path of student A.** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36B(iii) [2]: (iii) (b) If a bird flies across the top of the swimming pool with its path represented by (x + 4)/2 = (y + 3)/8 = (z - 5)/(-18), then find the shortest distance between its path and the path of student A. *[note: given above this part in the paper: the path of student A is (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), with p from part (i)]*** (also in 2 other sets)
     - (iii) (b) As, drs of bird path and drs of student A's path are proportional So, both paths (line) are parallel. **[0.5]**
     - Here, vec(a_1) = -5i^ - 3j^ + 6k^, vec(a_2) = -4i^ - 3j^ + 5k^, vec(b) = i^ + 4j^ - 9k^ *[note: foot of p20]*. Now, (vec(a_2) - vec(a_1)) x vec(b) = det[[i^, j^, k^], [1, 0, -1], [1, 4, -9]] = 4i^ + 8j^ + 4k^ **[1]**
     - Thus, required shortest distance = sqrt(96)/sqrt(98) or 4 sqrt(3)/7 **[0.5]**

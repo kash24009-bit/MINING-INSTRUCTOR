@@ -76,7 +76,7 @@
     - vec(QP) = 2i^ + 3j^ - 6k^ **[0.5]**
     - |vec(QP)| = sqrt(4 + 9 + 36) = 7 **[0.5]**
     - The unit vector in the direction of vec(QP) = vec(QP)/|vec(QP)| = (2/7)i^ + (3/7)j^ - (6/7)k^; the required vector = 14(vec(QP)/|vec(QP)|) = 4i^ + 6j^ - 12k^ **[1]**
-- **Board 2024 · 65/B · Q37(ii) (VI paper) [1]: (ii) Write a unit vector in the direction of vec(CD).**
+- **Board 2024 · 65/B · Q37(ii) (VI paper) [1]: (ii) Write a unit vector in the direction of vec(CD). *[note: given above this part in the paper: A(3, 4, 0), B(5, 3, 3), C(6, -4, 1), D(13, -5, -4); the players of the clubs P and Q stand along AB and CD]***
     - (ii) vec(CD) = 7i^ - j^ - 5k^, **[0.5]**
     - CD^ = (7/(5 sqrt(3))) i^ - (1/(5 sqrt(3))) j^ - (5/(5 sqrt(3))) k^ **[0.5]**
 - **Board 2023 · 65/1/1 · Q22 [2]: Find all the vectors of magnitude 3 sqrt(3) which are collinear to vector i^ + j^ + k^.** (also in 1 other set)
@@ -90,7 +90,7 @@
 
 ## 7. Vector joining two points: PQ = q − p, its length, and the figure the points form (§10.5.2)
 
-- **Board 2024 · 65/B · Q37(i) (VI paper) [1]: (i) Write the direction ratios of vector vec(AB).**
+- **Board 2024 · 65/B · Q37(i) (VI paper) [1]: (i) Write the direction ratios of vector vec(AB). *[note: given above this part in the paper: A(3, 4, 0), B(5, 3, 3), C(6, -4, 1), D(13, -5, -4); the players of the clubs P and Q stand along AB and CD]***
     - (i) vec(AB) = vec(b) - vec(a) = 2i^ - j^ + 3k^ therefore DRs of vector vec(AB) are 2, -1, 3 **[1]**
 - **Board 2023 · 65/2/3 · Q21 [2]: If points A, B and C have position vectors 2i^, j^ and 2k^ respectively, then show that triangle ABC is an isosceles triangle.**
     - vec(BA) = 2i^ - j^; vec(BC) = 2k^ - j^ **[1]**
@@ -157,7 +157,7 @@
     - Let alpha, beta, gamma be the angle which (vec(a) + vec(b) + vec(c)) makes with vec(a), vec(b) and vec(c) repectively *[note: sic]*. Now, cos alpha = ((vec(a) + vec(b) + vec(c)).vec(a))/(|vec(a) + vec(b) + vec(c)| |vec(a)|) = |vec(a)|/|vec(a) + vec(b) + vec(c)| **[1]**
     - Similarly, cos beta = |vec(b)|/|vec(a) + vec(b) + vec(c)| and cos gamma = |vec(c)|/|vec(a) + vec(b) + vec(c)| **[0.5]**
     - Since, |vec(a)| = |vec(b)| = |vec(c)| => cos alpha = cos beta = cos gamma; Thus, (vec(a) + vec(b) + vec(c)) is equally inclined to vec(a), vec(b) and vec(c). **[0.5]**
-- **Board 2024 · 65/B · Q37A(iii) (VI paper) [2]: (iii) (a) Find the angle between vectors vec(AB) and vec(CD).**
+- **Board 2024 · 65/B · Q37A(iii) (VI paper) [2]: (iii) (a) Find the angle between vectors vec(AB) and vec(CD). *[note: given above this part in the paper: A(3, 4, 0), B(5, 3, 3), C(6, -4, 1), D(13, -5, -4); the players of the clubs P and Q stand along AB and CD]***
     - (iii) (a) vec(AB). vec(CD) = 14 + 1 - 15 = 0 **[1.5]**
     - vec(AB) perpendicular to vec(CD) => theta = 90 deg **[0.5]**
 
@@ -344,7 +344,7 @@
     - vec(d) = lambda(i^ + 5j^ + 3k^) **[0.5]**
     - vec(c).vec(d) = 3 => 2lambda + 5lambda - 6lambda = 3 => lambda = 3 **[1]**
     - => vec(d) = 3i^ + 15j^ + 9k^ **[0.5]**
-- **Board 2024 · 65/B · Q37B(iii) (VI paper) [2]: (iii) (b) Write a vector perpendicular to both vec(AB) and vec(CD).**
+- **Board 2024 · 65/B · Q37B(iii) (VI paper) [2]: (iii) (b) Write a vector perpendicular to both vec(AB) and vec(CD). *[note: given above this part in the paper: A(3, 4, 0), B(5, 3, 3), C(6, -4, 1), D(13, -5, -4); the players of the clubs P and Q stand along AB and CD]***
     - (iii) (b) vec(AB) x vec(CD) = det[[i^, j^, k^], [2, -1, 3], [7, -1, -5]] **[1]**
     - = 8i^ + 31j^ + 5k^ **[1]**
 - **Compartment 2024 · 65/S/3 · Q30 [3]: Find all vectors of magnitude 8 sqrt(14) units that are perpendicular to the vectors 2i^ - k^ and 2j^ + 3k^.**

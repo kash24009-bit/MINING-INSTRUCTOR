@@ -202,7 +202,7 @@
 2. **The board's words:** "find the general solution of the differential equation" (3), "solve the following differential equation" (2), "find the general solution of" (2), "solve the differential equation given by" (1).
 3. **Value points:** Solve a homogeneous differential equation: dy/dx (or dx/dy) written as a function of y/x (1/2); y = vx (or x = vy) substituted with dy/dx = v + x dv/dx (1/2 to 1); equation reduced to separable form in v and x (1/2 to 1); both sides integrated, by partial fractions where needed (1 to 2); v replaced by y/x to give the general solution (1/2).
 4. **Twists:**
-    - numerical (15): Board 2023 · 65/5/1 · Q38(II) [2]: (II) Solve the above equation to find its general solution.
+    - numerical (15): Board 2026 · 65/1/1 · Q29A [3]: Find the general solution of the following differential equation : ...
 7. **Model question:** Board 2026 · 65/1/1 · Q29A [3]: Find the general solution of the following differential equation : x^2 dy/dx = x^2 + xy + y^2
     - Given differential equation is dy/dx = 1 + y/x + (y/x)^2 **[0.5]**
     - Put y = vx => dy/dx = v + x dv/dx **[0.5]**
@@ -330,8 +330,8 @@
 - **§9.2** MCQ: Board 2026 · 65/4/1 · Q12.
 - **§9.3** assertion-reason: Board 2026 · 65/3/1 · Q19; MCQ: Compartment 2024 · 65/S/1 · Q14.
 - **§9.4.1** MCQ: Board 2026 · 65/2/1 · Q11; numerical: Board 2026 · 65/1/1 · Q29B.
-- **§9.4.2** MCQ: Board 2026 · 65/3/1 · Q13; numerical: Board 2023 · 65/5/1 · Q38(II); proof: Board 2023 · 65/5/1 · Q38(I).
-- **§9.4.3** MCQ: Board 2026 · 65/4/1 · Q13; numerical: Board 2026 · 65/3/2 · Q27B.
+- **§9.4.2** MCQ: Board 2026 · 65/3/1 · Q13; numerical: Board 2026 · 65/1/1 · Q29A; proof: Board 2023 · 65/5/1 · Q38(I).
+- **§9.4.3** MCQ: Board 2026 · 65/1/1 · Q11; numerical: Board 2026 · 65/3/2 · Q27B.
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 
