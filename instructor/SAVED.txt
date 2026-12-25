@@ -1,5 +1,5 @@
-2026-12-25T19:20:13Z
-D17 part 4: first builds of the nine prediction papers with their KEYs (code checks pass: marks, blueprint, nothing cut off); pages and second helper's check still to come
+2026-12-25T19:23:14Z
+D17 parts 3 and 4: banks and prediction papers entered in served.csv (599 + 605 parts), plans kept, layout mended; draw checks 20 of 20 in each subject
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

@@ -46,9 +46,16 @@ CSS = qrender.CSS + """<style>
 </style>"""
 
 
-def choice(q, rows):
-    """the two sides of a choice, as (a) and (b)"""
-    return ''.join((f'<div class="or">OR</div>' if i else '') + f'<div class="side"><b class="l">({"ab"[i]})</b>{h}</div>' for i, h in enumerate(rows))
+def named(sides):
+    """does the board name the two sides "(a) … OR (b) …"? In some papers only the word OR stands between them"""
+    first = [re.match(r'\(([a-zA-Z]+)\)', sides[k][0]['stem'].strip()) for k in 'AB']
+    return all(m and m.group(1).lower() == x for m, x in zip(first, 'ab'))
+
+
+def choice(sides, html):
+    """the two sides of a choice, as the board names them"""
+    lab = named(sides)
+    return '<div class="or">OR</div>'.join(f'<div class="side"><b class="l">({x})</b>{html[k]}</div>' if lab else f'<div>{html[k]}</div>' for x, k in zip('ab', 'AB'))
 
 
 def qhtml(v, q):
@@ -57,7 +64,7 @@ def qhtml(v, q):
     H = {k: None if q['crop'] else qrender.question(v, r, k) for k, r in sides.items()}
     if any(h is None for h in H.values()) or set(H) not in ({''}, {'A', 'B'}):
         return qrender.crop(v.sub, f"QN-{q['paper_id']}-Q{int(q['q_no']):02d}"), 'picture'
-    return (H[''] if '' in H else choice(q, [H['A'], H['B']])), 'typeset'
+    return (H[''] if '' in H else choice(sides, H)), 'typeset'
 
 
 def front(sub, a, P):
@@ -65,7 +72,7 @@ def front(sub, a, P):
     for p in P:
         sec.setdefault(p['section'], []).append(p)
     ar = [p['no'] for p in P if p['type'] == 'AR']; ch = [p['no'] for p in P if p['choice'] or p['inside']]
-    L = [f'There are {n} questions in five sections, A to E. All are compulsory.']
+    L = [f'Read the paper for 15 minutes first, then write for 3 hours. There are {n} questions in five sections, A to E. All are compulsory.']
     kind = {1: 'multiple choice', 2: 'very short answers', 3: 'short answers', 4: 'case-based', 5: 'long answers'}
     L.append('. '.join(f'Section {k}: questions {spans([p["no"] for p in x if p["type"] != "AR"])}, {kind[x[0]["marks"]]}' + (f', and {spans(ar)}, assertion and reason' if k == 'A' else '') + f', {x[0]["marks"]} mark{"s" if x[0]["marks"] > 1 else ""} each' for k, x in sec.items()) + '.')
     L.append(f'There is no choice between questions. Inside questions {spans(ch)} stands a choice: answer one side of it only.')
@@ -74,7 +81,7 @@ def front(sub, a, P):
         L.append('You may use these values where you need them: ' + '; '.join(qrender.tx(sub, c) for c in CONST) + '.')
     if sub == 'MAT':
         L.append('Take ' + qrender.tx(sub, 'pi = 22/7') + ' where a value is needed, unless the question says otherwise.')
-    head = sheet.front(f'Prediction paper {name} {a} · probabilities, not promises', f'{name} ({code}) · Class 12 · 2027', '3 hours, after 15 minutes of reading', str(total))
+    head = sheet.front(f'Prediction paper {name} {a} · probabilities, not promises', f'{name} ({code}) · Class 12 · 2027', '3 hours', str(total))
     return head + '<ol class="ins">' + ''.join(f'<li>{x if "<" in x else esc(x)}</li>' for x in L) + '</ol>'
 
 
@@ -124,7 +131,7 @@ def keybody(sub, a, P, v, T, pics):
         for i, (k, rows) in enumerate(seg):
             if k == 'B' and i and seg[i - 1][0] == 'A':
                 html.append('<div class="or">OR</div>')
-            if set(p['sides']) == {'A', 'B'}:
+            if set(p['sides']) == {'A', 'B'} and named({x: [v.by[u] for u in us] for x, us in p['sides'].items()}):
                 html.append(f'<div class="sd">({"ab"["AB".index(k)]})</div>')
             html.append(qrender.key(v, rows, pics))
         m = qrender.marks(p['marks'])

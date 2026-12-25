@@ -84,7 +84,10 @@ def is_drawn(sub, l):
     """'y' the line itself is or holds a drawing, 'alt' only its accepted alternative is one, '' neither"""
     if l['step_kind'] in KINDS or speaks(sub, l['step_text']):
         return 'y'
-    return 'alt' if speaks('PHY' if sub == 'MAT' else sub, l.get('alt_accepted')) and re.search(r'alternativ|\bor\b', l['alt_accepted'], re.I) else ''
+    a = l.get('alt_accepted') or ''
+    if re.search(r'\balternativ\w*\W+(?:an? |the |its )?' + _T + r'\b', a, re.I):
+        return 'alt'
+    return 'alt' if speaks('PHY' if sub == 'MAT' else sub, a) and re.search(r'alternativ|\bor\b', a, re.I) else ''
 
 
 _V = {}
@@ -197,6 +200,9 @@ NUM = re.compile(r'^(?:Q\s*\.?\s*(?:No\.?)?)?\s*(\d{1,2})\s*[.):]*\s*(?:\(?\s*[A
 LAB = re.compile(r'^[(\[]?(i{1,3}|iv|v|vi{0,3}|ix|x|I{1,3}|IV|V|[a-hA-H]|\d)[)\].:]+$')
 
 
+LABS = re.compile(r'^(?:[(\[]?(?:i{1,3}|iv|v|vi{0,3}|ix|x|I{1,3}|IV|V|[a-hA-H]|\d)[)\].:]+)+$')      # one or more labels typed as one word
+
+
 class Page:
     """One page at 300 dpi; every x and y in pixels."""
 
@@ -218,6 +224,12 @@ class Page:
                 x0, y0, x1, y1 = max(0, int(b[0] * S)), max(0, int(b[1] * S)), min(self.W, int(np.ceil(b[2] * S))), min(self.H, int(np.ceil(b[3] * S)))
                 if x1 - x0 > 3 and y1 - y0 > 3 and (x1 - x0) * (y1 - y0) < 0.55 * self.W * self.H:
                     self.imgs.append((x0, y0, x1, y1))
+        for x0, y0, x1, y1 in self.imgs:                    # the pale border line of a pasted picture is no part of the drawing
+            for v in (self.im[y0:y1, x0:x1], self.im[y0:y1, x0:x1].T):
+                for q in list(range(min(9, v.shape[0]))) + list(range(max(0, v.shape[0] - 9), v.shape[0])):
+                    r = v[q]
+                    if ((r > 140) & (r < 246)).mean() > 0.6 and (r < 140).mean() < 0.02:
+                        v[q] = 255
         self.ink = self.im < DARK
         self.table()
         self.components(ws)
@@ -335,18 +347,69 @@ class Page:
 
     # ---- the drawings
 
-    def near(self, a, b, dx, dy):
+    @staticmethod
+    def near(a, b, dx, dy):
         return a[0] - dx <= b[2] and b[0] <= a[2] + dx and a[1] - dy <= b[3] and b[1] <= a[3] + dy
 
+    def shape(self, i):
+        """what a stroke is: 'bar' a level line, 'post' an upright line or bracket, 'root' a root sign, 'frame' the box round the scheme's own
+        list of marks, 'arrow' a level arrow, 'big' a part of a drawing, 'small' a letter or a dot"""
+        b = self.box[i]
+        W, H = (b[2] - b[0]) / S, (b[3] - b[1]) / S
+        if H <= 2.2 and W >= 5:
+            return 'bar'
+        if W < 9 and H > 12 and W < 0.35 * H:
+            return 'post'
+        if W >= 14 and H < 8:
+            return 'arrow'
+        if max(W, H) < 14 or min(W, H) < 4.5:
+            return 'small'
+        a = self.lab[b[1]:b[3], b[0]:b[2]] == i + 1
+        if W >= 0.3 * (self.x1 - self.x0) / S and H >= 14:
+            if a[14:-14, 14:-14].sum() < 0.04 * self.area[i]:
+                ws = [w for w in self.words if self.inside(w, b)]
+                if len(ws) >= 2 and any(re.match(r'^[\d½¼¾⅓+x×./()=\s]+$', w[4]) and w[0] > (b[0] + b[2]) / 2 for w in ws):
+                    return 'frame'
+        if H <= 60:
+            low = np.where(a[a.shape[0] // 2:].any(0))[0]
+            if a[:max(3, int(0.14 * a.shape[0]))].any(0).mean() >= 0.55 and (not len(low) or low.max() < 0.4 * a.shape[1]):
+                return 'root'
+        return 'big'
+
+    def pale(self, b, t):
+        """the box t of an image's dark ink widened to its pale ink (a line drawn in light grey belongs to the drawing)"""
+        x0, y0, x1, y1 = max(b[0], self.x0), max(b[1], self.top), min(b[2], self.x1), min(b[3], self.bot)
+        if x1 - x0 < 4 or y1 - y0 < 4:
+            return t
+        m = (self.im[y0:y1, x0:x1] < 232) & ~ndimage.binary_dilation(self.rule[y0:y1, x0:x1], iterations=2)
+        for w in self.words:
+            if w[0] < x1 and x0 < w[2] and w[1] < y1 and y0 < w[3]:
+                m[max(0, w[1] - 3 - y0):max(0, w[3] + 3 - y0), max(0, w[0] - 3 - x0):max(0, w[2] + 3 - x0)] = False
+        lab, n = ndimage.label(m, structure=np.ones((3, 3)))
+        if not n:
+            return t
+        size = np.bincount(lab.ravel(), minlength=n + 1)
+        for k, o in enumerate(ndimage.find_objects(lab)):
+            if size[k + 1] >= 30:
+                t = self.join(t, [x0 + o[1].start, y0 + o[0].start, x0 + o[1].stop, y0 + o[0].stop])
+        return t
+
     def drawings(self, sub):
-        """[dict(box, w, ids, ws)] what is drawn on the page: images that hold ink of their own and strokes that are no letters.
-        box: tight round the ink; w: how sure it is a drawing (0..1); ids: components; ws: printed words that belong to it"""
-        n = len(self.box)
-        free = (self.own < 0)
+        """[dict(box, w, ids, ws, img, inline)] what is drawn on the page: images that hold ink of their own and strokes that are no letters.
+        box: tight round the ink; w: how sure it is a drawing (0..1); ids: components; ws: printed words that belong to it;
+        inline: the text line it is a sign of (an arrow pasted between two typed formulas)"""
+        W, H = self.w / S, self.h / S
+        self.kind = [self.shape(i) if self.area[i] >= 4 else 'dot' for i in range(len(self.box))]
+        frames = [i for i, k in enumerate(self.kind) if k == 'frame']
+        self.framed = {k for k, w in enumerate(self.words) if any(self.inside(w, self.box[i]) for i in frames)}
+        bad = set(frames)
         seeds = []
+
+        def seed(box, w, ids, ws=(), img=-1):
+            seeds.append({'box': [int(x) for x in box], 'w': w, 'ids': set(int(i) for i in ids), 'ws': set(ws), 'img': img >= 0, 'raw': [self.imgs[img]] if img >= 0 else []})
         for i, b in enumerate(self.imgs):
-            ids = np.where((self.img == i) & (self.area >= 4))[0]
-            if not len(ids):
+            ids = [j for j in np.where((self.img == i) & (self.area >= 4))[0] if j not in bad]
+            if not ids:
                 continue
             bx = self.box[ids]
             t = [int(bx[:, 0].min()), int(bx[:, 1].min()), int(bx[:, 2].max()), int(bx[:, 3].max())]
@@ -354,54 +417,109 @@ class Page:
             inside = [k for k, x in enumerate(self.words) if b[0] <= (x[0] + x[2]) / 2 <= b[2] and b[1] <= (x[1] + x[3]) / 2 <= b[3]]
             if h < 6 or w < 6 or len(ids) < 3 and h < 12:
                 continue
-            sure = 1.0 if h >= 28 and w >= 28 else 0.8 if h >= 11 and w >= 45 else 0.35
+            if sub == 'CHE':
+                sure = 1.0 if h >= 28 and w >= 28 else 0.8 if h >= 11 and w >= 45 else 0.35
+            else:
+                sure = 0.2 if not any(self.kind[j] == 'big' and max(W[j], H[j]) >= 22 for j in ids) else 1.0 if h >= 24 and w >= 24 else 0.6
             if len(inside) >= 3 and self.area[ids].sum() < 0.35 * sum(int(self.area[self.own == k].sum()) for k in inside):
                 sure = min(sure, 0.3)
-            seeds.append({'box': t, 'w': sure, 'ids': set(ids.tolist()), 'ws': set(inside), 'img': True})
-        W, H = self.w / S, self.h / S
-        loose = free & (self.img < 0) & (self.area >= 4)
-        for i in np.where(loose & (np.maximum(W, H) >= 14) & (np.minimum(W, H) >= 4.5))[0]:
+            seed(self.pale(b, t), sure, ids, inside, i)
+        loose = [int(i) for i in np.where((self.own < 0) & (self.img < 0) & (self.area >= 4))[0] if i not in bad and int(i) not in bad]
+        for i in loose:
             b = self.box[i]
-            if W[i] < 9 and H[i] > 14 and W[i] < 0.35 * H[i]:
-                continue                                    # a bracket, a brace, an integral sign
-            inside = [k for k, x in enumerate(self.words) if b[0] <= (x[0] + x[2]) / 2 <= b[2] and b[1] <= (x[1] + x[3]) / 2 <= b[3]]
+            if self.kind[i] == 'arrow' and sub != 'CHE' and H[i] >= 2.6:
+                if not any(w[1] >= b[1] and w[1] - b[3] < 4 * S and min(w[2], b[2]) - max(w[0], b[0]) > 0.4 * (b[2] - b[0]) for w in self.words):
+                    seed(b, 0.5, [i])                       # not the arrow over a vector's name
+            if self.kind[i] != 'big':
+                continue
+            inside = [k for k, x in enumerate(self.words) if self.inside(x, b)]
             cover = sum((self.words[k][2] - self.words[k][0]) * (self.words[k][3] - self.words[k][1]) for k in inside) / max(1, (b[2] - b[0]) * (b[3] - b[1]))
             if H[i] < 48 and cover > 0.22:
-                continue                                    # a root sign over its number
-            if W[i] > 0.5 * (self.x1 - self.x0) / S and cover > 0.12 and self.area[i] < 0.06 * W[i] * H[i] * S * S:
-                continue                                    # the frame round the scheme's own summary of the marks
-            seeds.append({'box': [int(x) for x in b], 'w': 1.0 if W[i] >= 40 and H[i] >= 28 else 0.75 if H[i] >= 14 and W[i] >= 14 else 0.5, 'ids': {int(i)}, 'ws': set(), 'img': False})
-        if sub == 'CHE':                                    # bonds between typed letters: C over C joined by an upright or slanting stroke
-            for i in np.where(loose & (W <= 2.2) & (H >= 5) & (H <= 30))[0]:
-                b = self.box[i]
-                up = [x for x in self.words if x[3] <= b[1] + 6 and b[1] - x[3] < 7 * S and x[0] - 2 * S <= (b[0] + b[2]) / 2 <= x[2] + 2 * S]
-                dn = [x for x in self.words if x[1] >= b[3] - 6 and x[1] - b[3] < 7 * S and x[0] - 2 * S <= (b[0] + b[2]) / 2 <= x[2] + 2 * S]
-                if up and dn:
-                    seeds.append({'box': [int(x) for x in b], 'w': 0.7, 'ids': {int(i)}, 'ws': set(), 'img': False})
-        cl = self.merge(seeds, 5 * S, 5 * S)
+                continue                                    # a bracket or root of an unusual form round typed words
+            seed(b, 1.0 if W[i] >= 40 and H[i] >= 28 else 0.75 if H[i] >= 14 and W[i] >= 14 else 0.5, [i])
+        if sub == 'CHE':                                    # structures and reactions typed as outlines: strokes and letters without a text layer
+            for ids in self.clumps([i for i in loose if self.kind[i] != 'bar' or not self.underline(i)], 9 * S, 5 * S):
+                bx = self.box[ids]
+                b = [bx[:, 0].min(), bx[:, 1].min(), bx[:, 2].max(), bx[:, 3].max()]
+                if len(ids) >= 5 and b[2] - b[0] >= 25 * S and b[3] - b[1] >= 8 * S:
+                    seed(b, 0.8 if any(max(W[j], H[j]) >= 14 for j in ids) else 0.55, ids)
+            for i in loose:                                 # bonds between typed letters: C over C joined by an upright or slanting stroke
+                if W[i] <= 2.2 and 5 <= H[i] <= 30:
+                    b = self.box[i]
+                    m = (b[0] + b[2]) / 2
+                    if any(x[3] <= b[1] + 6 and b[1] - x[3] < 7 * S and x[0] - 2 * S <= m <= x[2] + 2 * S for x in self.words) and \
+                            any(x[1] >= b[3] - 6 and x[1] - b[3] < 7 * S and x[0] - 2 * S <= m <= x[2] + 2 * S for x in self.words):
+                        seed(b, 0.7, [i])
+        cl = self.merge(seeds, sub)
         runline = {k for l in self.lines if l['running'] for k in l['ws']}
-        rest = [int(i) for i in np.where(loose)[0]]
         for _ in range(6):                                  # small strokes, arrows and labels that touch a drawing
             grown = False
             for c in cl:
-                for i in rest:
-                    if i not in c['ids'] and self.near(c['box'], self.box[i], 4 * S, 4 * S) and not (self.w[i] > 0.6 * (self.x1 - self.x0) and self.h[i] < 8):
-                        if W[i] < 9 and H[i] > 14 and W[i] < 0.35 * H[i] and not c['img'] and c['w'] < 0.6:
+                g = (1 if sub != 'CHE' else 3) * S if c['img'] else 4 * S
+                for i in loose:
+                    if i not in c['ids'] and self.near(c['box'], self.box[i], g, g) and not (self.kind[i] == 'bar' and self.w[i] > 0.6 * (self.x1 - self.x0)):
+                        if self.kind[i] in ('post', 'root') and c['w'] < 0.6:
                             continue
                         c['ids'].add(i)
                         c['box'] = self.join(c['box'], self.box[i])
                         grown = True
                 for k, x in enumerate(self.words):
-                    if k in c['ws'] or k in runline and not self.inside(x, c['box']):
+                    if k in c['ws'] or k in self.framed or k in runline and not self.inside(x, c['box']):
                         continue
-                    if self.inside(x, c['box']) or not c['img'] and self.near(c['box'], x, 3 * S, 2.5 * S) and not LAB.match(x[4]):
+                    if self.inside(x, c['box']) or not c['img'] and self.near(c['box'], x, 3 * S, 2.5 * S) and not LABS.match(x[4]):
                         c['ws'].add(k)
                         c['box'] = self.join(c['box'], x)
                         grown = True
-            cl = self.merge(cl, 3 * S, 3 * S)
+                if sub != 'CHE' and c['box'][3] - c['box'][1] < 30 * S:      # v ---> B : a line of nothing but labels beside an arrow
+                    for l in self.lines:
+                        if l['y0'] < c['box'][3] and c['box'][1] < l['y1'] and len(l['ws']) <= 4 and all(len(self.words[k][4]) <= 3 for k in l['ws']):
+                            for k in l['ws']:
+                                if k not in c['ws'] and self.near(c['box'], self.words[k], 45 * S, 0) and k not in self.framed and not LABS.match(self.words[k][4]):
+                                    c['ws'].add(k)
+                                    c['box'] = self.join(c['box'], self.words[k])
+                                    grown = True
+            cl = self.merge(cl, sub)
             if not grown:
                 break
-        return sorted(cl, key=lambda c: (c['box'][1], c['box'][0]))
+        out = []
+        for c in cl:
+            out += self.by_labels(c)
+        for c in out:
+            c['inline'] = None
+            b = c['box']
+            if b[3] - b[1] < 14 * S:
+                for li, l in enumerate(self.lines):
+                    ws = [self.words[k] for k in l['ws'] if k not in c['ws']]
+                    if min(l['y1'], b[3]) - max(l['y0'], b[1]) > 0.5 * min(b[3] - b[1], l['y1'] - l['y0']) and any(x[0] - b[2] < 12 * S and b[0] - x[2] < 12 * S for x in ws) \
+                            and (sub == 'CHE' or len(ws) > 4 or any(len(x[4]) > 3 for x in ws)):
+                        c['inline'] = li
+        return sorted(out, key=lambda c: (c['box'][1], c['box'][0]))
+
+    def underline(self, i):
+        """is a level stroke the line under or over a typed word, or a fraction bar?"""
+        b = self.box[i]
+        return any(min(w[2], b[2]) - max(w[0], b[0]) > 0.5 * (b[2] - b[0]) and (abs(w[3] - b[1]) < 4 * S or abs(b[3] - w[1]) < 4 * S) for w in self.words)
+
+    def clumps(self, ids, dx, dy):
+        """the components ids in groups that lie nearer than dx, dy to one another"""
+        ids = sorted(ids, key=lambda i: self.box[i][0])
+        root = {i: i for i in ids}
+
+        def find(i):
+            while root[i] != i:
+                root[i] = root[root[i]]
+                i = root[i]
+            return i
+        for a, i in enumerate(ids):
+            for j in ids[a + 1:]:
+                if self.box[j][0] > self.box[i][2] + dx and self.box[j][0] > self.box[i][0] + 400:
+                    break
+                if self.near(self.box[i], self.box[j], dx, dy):
+                    root[find(j)] = find(i)
+        out = collections.defaultdict(list)
+        for i in ids:
+            out[find(i)].append(i)
+        return list(out.values())
 
     @staticmethod
     def join(a, b):
@@ -416,7 +534,32 @@ class Page:
         lo, hi = (a, b) if a[1] < b[1] else (b, a)
         return any(lo[3] - 3 <= (r0 + r1) / 2 <= hi[1] + 3 for r0, r1 in self.rows)
 
-    def merge(self, cs, dx, dy):
+    def touch(self, o, c, sub):
+        """do two finds belong to one drawing?"""
+        a, b = o['box'], c['box']
+        if self.parted(a, b):
+            return False
+        if o['img'] and c['img']:
+            if self.near(a, b, -2, -2):
+                return True
+            for r in o['raw']:                              # one picture stored in strips
+                for q in c['raw']:
+                    if abs(r[0] - q[0]) < 2 * S and abs(r[2] - q[2]) < 2 * S and self.near(r, q, 0, 1.5 * S) or abs(r[1] - q[1]) < 2 * S and abs(r[3] - q[3]) < 2 * S and self.near(r, q, 1.5 * S, 0) and sub != 'CHE':
+                        return True
+        elif o['img'] or c['img']:
+            if self.near(a, b, 3 * S, 1.5 * S):
+                return True
+        elif self.near(a, b, 5 * S, (5 if sub != 'CHE' else 3) * S):
+            return True
+        if sub == 'CHE':                                    # one row of a reaction, from the start to the product
+            ov = min(a[3], b[3]) - max(a[1], b[1])
+            l, r = (a, b) if a[0] < b[0] else (b, a)
+            if ov > 0.4 * min(a[3] - a[1], b[3] - b[1]) and r[0] - l[2] < 70 * S:
+                y0, y1 = max(a[1], b[1]), min(a[3], b[3])
+                return not any(LABS.match(w[4]) and l[2] - 4 <= w[0] and w[2] <= r[0] + 4 and w[1] < y1 and y0 < w[3] for w in self.words)
+        return False
+
+    def merge(self, cs, sub):
         cs = [dict(c) for c in cs]
         again = True
         while again:
@@ -424,10 +567,11 @@ class Page:
             out = []
             for c in cs:
                 for o in out:
-                    if self.near(o['box'], c['box'], dx, dy) and not self.parted(o['box'], c['box']):
+                    if o['ids'] & c['ids'] or self.touch(o, c, sub):
                         o['box'] = self.join(o['box'], c['box'])
                         o['ids'] = o['ids'] | c['ids']
                         o['ws'] = o['ws'] | c['ws']
+                        o['raw'] = o['raw'] + c['raw']
                         o['w'], o['img'] = max(o['w'], c['w']), o['img'] or c['img']
                         again = True
                         break
@@ -435,6 +579,38 @@ class Page:
                     out.append(c)
             cs = out
         return cs
+
+    def by_labels(self, c):
+        """a find that stands beside two part labels, (b) and (c), cut at the white between them"""
+        b = c['box']
+        at = []
+        for l in self.lines:
+            w = self.words[l['ws'][0]]
+            if LABS.match(w[4]) and w[0] < b[0] + 6 * S and b[1] < l['c'] < b[3] and l['ws'][0] not in c['ws'] and l['ws'][0] not in self.framed:
+                at.append(l['c'])
+        if len(at) < 2:
+            return [c]
+        ids = sorted(c['ids'])
+        full = np.zeros(b[3] - b[1] + 1, bool)
+        for bx in [self.box[i] for i in ids] + [self.words[k] for k in c['ws']]:
+            full[max(0, int(bx[1]) - b[1]):max(0, int(bx[3]) - b[1])] = True
+        cuts = []
+        for y0, y1 in zip(sorted(at), sorted(at)[1:]):
+            best, run = None, 0
+            for y in range(int(y0) - b[1], int(y1) - b[1] + 1):
+                run = 0 if full[y] else run + 1
+                if run >= 3 and (best is None or run > best[0]):
+                    best = (run, y - run // 2 + b[1])
+            if best:
+                cuts.append(best[1])
+        out = []
+        for y0, y1 in zip([-1] + cuts, cuts + [10 ** 6]):
+            i2 = [i for i in ids if y0 <= self.cy[i] < y1]
+            w2 = [k for k in c['ws'] if y0 <= (self.words[k][1] + self.words[k][3]) / 2 < y1]
+            if i2:
+                bx = np.array([self.box[i] for i in i2] + [self.words[k][:4] for k in w2])
+                out.append(dict(c, ids=set(i2), ws=set(w2), box=[int(bx[:, 0].min()), int(bx[:, 1].min()), int(bx[:, 2].max()), int(bx[:, 3].max())]))
+        return out or [c]
 
     def numbers(self):
         """[(y of the row's top, number)] the question numbers printed in the first column"""
@@ -543,16 +719,20 @@ class Question:
                 break
         for p, (a, b) in self.region.items():
             g = page(self.sub, self.fid, p)
-            cl = [c for c in g.drawings(self.sub) if a - 3 <= (c['box'][1] + c['box'][3]) / 2 <= b + 3]
-            took = set().union(*[c['ws'] for c in cl]) if cl else set()
+            every = [c for c in g.drawings(self.sub) if a - 3 <= (c['box'][1] + c['box'][3]) / 2 <= b + 3]
+            cl = [c for c in every if c['inline'] is None]
+            took = set().union(*[c['ws'] for c in cl]) | g.framed if cl else set(g.framed)
             it = []
-            for l in g.lines:
+            for li, l in enumerate(g.lines):
                 if a - 3 <= l['c'] <= b + 3:
                     ws = [k for k in l['ws'] if k not in took]
                     if ws:
-                        it.append({'p': p, 'y': l['y0'], 'y1': l['y1'], 'x0': g.words[ws[0]][0], 'x1': max(g.words[k][2] for k in ws), 'text': ' '.join(g.words[k][4] for k in ws), 'ws': ws, 'run': l['running']})
+                        it.append({'p': p, 'y': l['y0'], 'y1': l['y1'], 'x0': g.words[ws[0]][0], 'x1': max(g.words[k][2] for k in ws), 'text': ' '.join(g.words[k][4] for k in ws), 'ws': ws, 'run': l['running'],
+                                   'more': [c for c in every if c['inline'] == li]})
             for c in cl:
-                it.append({'p': p, 'y': c['box'][1], 'y1': c['box'][3], 'draw': c})
+                bx = c['box']
+                near = [labels(x['text']) for x in it if 'draw' not in x and labels(x['text']) and bx[1] - 8 * S <= (x['y'] + x['y1']) / 2 <= bx[3] + 2 * S and x['x0'] < bx[0] + 30 * S]
+                it.append({'p': p, 'y': c['box'][1], 'y1': c['box'][3], 'draw': c, 'lab': {t for n in near for t in n}})
             it.sort(key=lambda t: t['y'])
             self.items += it
 
@@ -567,12 +747,15 @@ class Question:
         df = collections.Counter(t for c in T for t in c)
         lab = [labels(l['step_text']) for l in L]
         pg = [int(l['source_page']) for l in L]
+        want = [set(next((lab[j] for j in range(i, -1, -1) if lab[j]), [])) for i in range(m)]
         sc = np.zeros((n, m))
         for j, x in enumerate(X):
             if 'draw' in x:
                 w = x['draw']['w']
                 for i in range(m):
                     sc[j, i] = (5 * w if self.d[i] == 'y' else 3 * w if self.d[i] else -2 * w) - (0 if pg[i] == x['p'] else 1.2 if pg[i] == x['p'] - 1 else 6)
+                    if x['lab'] and want[i]:
+                        sc[j, i] += 3 if x['lab'] & want[i] else -4
             else:
                 t = toks(x['text'])
                 lj = labels(x['text'])
@@ -580,7 +763,7 @@ class Question:
                     s = sum(1.2 / df[k] ** 0.5 for k in set(t) if k in T[i]) - 0.15 * sum(k not in T[i] for k in set(t))
                     s = max(-1.2, min(4, s))
                     if lj:
-                        s += 2.5 if lab[i] and lab[i][-len(lj):] == lj or lab[i][:len(lj)] == lj else -1.2 if lab[i] else -0.8
+                        s += 2.5 if lab[i] and lab[i][-len(lj):] == lj or lab[i][:len(lj)] == lj else -2 if lab[i] else -0.8
                     sc[j, i] = s - (0 if pg[i] == x['p'] else 0.6 if pg[i] == x['p'] - 1 else 5)
         # state (i, got): line i, has it its drawing yet
         NEG = -1e9
@@ -604,7 +787,7 @@ class Question:
                 for v0, pr, g in cand:
                     if dr:
                         s = sc[j, i] if not g or not self.d[i] else min(sc[j, i], 1.0 * x['draw']['w'])
-                        ng = 1 if self.d[i] else g
+                        ng = 1 if self.d[i] and x['draw']['w'] >= 0.5 else g
                     else:
                         s, ng = sc[j, i], g
                     if v0 + s > best[j, i, ng]:
@@ -622,7 +805,18 @@ class Question:
     # ---- the picture of a line
 
     def found(self, i):
-        return [x for x, a in zip(self.items, self.at) if a == i and 'draw' in x and (x['draw']['w'] >= 0.5 or self.sub == 'CHE')]
+        xs = [x for x, a in zip(self.items, self.at) if a == i and 'draw' in x]
+        return [x for x in xs if x['draw']['w'] >= 0.5] or xs
+
+    def beside(self, i, p, box):
+        """does the part label printed beside a drawing agree with line i? -> '' or what is wrong"""
+        lab = [labels(l['step_text']) for l in self.L]
+        want = next((lab[j] for j in range(i, -1, -1) if lab[j]), [])
+        g = page(self.sub, self.fid, p)
+        near = [labels(x['text']) for x in self.items if 'draw' not in x and x['p'] == p and labels(x['text']) and box[1] - 8 * S <= (x['y'] + x['y1']) / 2 <= box[3] + 2 * S and x['x0'] < box[0] + 30 * S]
+        if want and near and not any(set(n) & set(want) for n in near):
+            return f"label ({'), ('.join(sorted({t for n in near for t in n}))}) stands beside it, ({')('.join(want)}) is wanted"
+        return ''
 
     def groups(self, i):
         """the drawings of line i, those that belong together joined: [(page, [drawings])]"""
@@ -636,6 +830,16 @@ class Question:
         return [(p, ds) for p, ds, _ in out]
 
 
+def prose(t):
+    return len(re.findall(r'\b[a-z]{4,}\b', t)) >= 2
+
+
+def slash(a):
+    """is a component the stroke of '/' that parts two accepted answers?"""
+    ys, xs = np.where(a)
+    return len(ys) > 20 and 1.2 * a.shape[1] < a.shape[0] < 5 * a.shape[1] and a.shape[0] > 8 * S and abs(np.corrcoef(xs, ys)[0, 1]) > 0.96
+
+
 def cut(sub, Q, i, p, ds):
     """(image, box, problems, notes) of the drawings ds of line i on page p"""
     g = page(sub, Q.fid, p)
@@ -645,25 +849,41 @@ def cut(sub, Q, i, p, ds):
         ws |= d['ws']
         box = g.join(box, d['box'])
     bad, note = [], []
+
+    def take(x, words):
+        nonlocal box
+        ws.update(words)
+        for w in words:
+            box = g.join(box, g.words[w])
+        for c in x['more']:
+            ids.update(c['ids'])
+            box = g.join(box, c['box'])
     if sub == 'CHE':                                 # what stands on the same printed row belongs to the reaction: "CH3CN +", "A =", "or"
-        band = [x for x in Q.items if 'draw' not in x and x['p'] == p and not x['run']]
-        for x in band:
+        mine = [(n, x) for n, x in enumerate(Q.items) if 'draw' not in x and x['p'] == p and Q.at[n] == i]
+        core = list(box)
+        for n, x in mine:
             mid = (x['y'] + x['y1']) / 2
-            if box[1] + 2 <= mid <= box[3] - 2:
-                k = [w for w in x['ws']]
-                while k and LAB.match(g.words[k[0]][4]):
-                    k.pop(0)
-                if k and Q.at[Q.items.index(x)] == i:
-                    ws |= set(k)
-                    for w in k:
-                        box = g.join(box, g.words[w])
+            k = list(x['ws'])
+            while k and LABS.match(g.words[k[0]][4]):
+                k.pop(0)
+            if core[1] + 2 <= mid <= core[3] - 2:
+                first = [w for w in k if g.words[w][2] <= core[0] + 4]
+                up = [t for _, t in mine if t['run'] and 0 < x['y'] - t['y'] < 2.2 * (t['y1'] - t['y']) + 12]
+                if up and first or first and prose(' '.join(g.words[w][4] for w in first)) and first == k:
+                    k = [w for w in k if w not in first]     # the end of a sentence that began on the line above
+                if k and not x['run'] or k and first == [] and k:
+                    take(x, k)
+            elif k and not x['run'] and not prose(x['text']) and min(abs(x['y'] - core[3]), abs(core[1] - x['y1'])) < 14 * S and re.search(r'[A-Z][A-Za-z]?\d|[+→=]', x['text']):
+                take(x, k)
     for _ in range(4):                               # nothing that the box cuts through stays outside
-        more = [j for j in range(len(g.box)) if g.own[j] < 0 and j not in ids and g.area[j] >= 4 and g.near(box, g.box[j], 0, 0)]
+        more = [j for j in range(len(g.box)) if g.own[j] < 0 and j not in ids and g.area[j] >= 4 and g.kind[j] != 'frame' and g.near(box, g.box[j], 0, 0)]
         if not more:
             break
         for j in more:
             ids.add(j)
             box = g.join(box, g.box[j])
+    box = trim(g, ids, ws, box)
+    box = light(g, ids, ws, box)
     keep = np.zeros(len(g.box) + 1, bool)
     keep[[j + 1 for j in ids]] = True
     for w in ws:
@@ -676,19 +896,16 @@ def cut(sub, Q, i, p, ds):
         im[ndimage.binary_dilation(foreign, iterations=3) & ~keep[lab]] = 255
     im[ndimage.binary_dilation(g.rule[y0:y1, x0:x1], iterations=1) & ~keep[lab]] = 255
     im[im >= 250] = 255
-    ink = g.lab[y0:y1, x0:x1] > 0
-    if not ink.any():
+    if not ((lab > 0) & keep[lab]).any():
         bad.append('no ink inside')
     wide = np.where(keep)[0] - 1
     wide = wide[wide >= 0]
     if len(wide) and (g.box[wide, 0].min() < x0 or g.box[wide, 2].max() > x1 or g.box[wide, 1].min() < y0 or g.box[wide, 3].max() > y1):
         bad.append('ink cut at an edge')
-    if (g.ink[y0:y1, min(g.W - 1, g.x1 + 1):min(g.W, g.x1 + 6)].any() and x1 >= g.x1 - 1) or (x0 <= g.x0 and g.ink[y0:y1, max(0, g.x0 - 6):g.x0 - 1].any()):
-        note.append('reaches the rule of the column')
     w_mm, h_mm = (x1 - x0) * MM, (y1 - y0) * MM
-    if w_mm < 6 or h_mm < 3 or w_mm > 175 or h_mm > 240:
+    if w_mm < 6 or h_mm < 2.5 or w_mm > 175 or h_mm > 240:
         bad.append(f'size {w_mm:.0f} x {h_mm:.0f} mm')
-    # the right row: the number printed in the first column, or the scheme's words round the drawing
+    # the right row: the number printed in the first column, or the scheme's words round the drawing; the right part: the label beside it
     seen = row_of(sub, Q.fid, p, (y0 + y1) / 2)
     words = [x for x, a in zip(Q.items, Q.at) if 'draw' not in x and a is not None and len(set(toks(x['text'])) & set(toks(bare(Q.L[a]['step_text'])))) >= 2]
     if seen == Q.q:
@@ -697,7 +914,59 @@ def cut(sub, Q, i, p, ds):
         note.append(f'number {seen if seen else "not"} read, row known by its words')
     else:
         bad.append(f'the row reads question {seen}' if seen else 'row not proved: no number, no words of the scheme found')
+    t = Q.beside(i, p, box)
+    if t:
+        bad.append(t)
     return np.pad(im, 12, constant_values=255), box, bad, note
+
+
+def trim(g, ids, ws, box):
+    """the box without specks and without a '/' that stand alone at its edge"""
+    for _ in range(6):
+        have = [(j, g.box[j]) for j in ids] + [(None, g.words[w]) for w in ws]
+        if len(have) < 4:
+            break
+        out = None
+        for side in range(4):
+            j, b = (min if side < 2 else max)(have, key=lambda t: t[1][side])
+            rest = [t[1] for t in have if t[0] is not j or j is None and t[1] is not b]
+            edge = (min if side < 2 else max)(t[side] for t in rest)
+            gap = abs(edge - b[side]) - (b[2 + side] - b[side] if side < 2 else b[side] - b[side - 2])
+            if j is not None and gap > 5 * S and g.img[j] < 0 and (g.area[j] < 60 or slash(g.lab[b[1]:b[3], b[0]:b[2]] == j + 1)):
+                out = j
+            elif j is not None and gap > 5 * S and g.area[j] < 40:
+                out = j
+        if out is None:
+            break
+        ids.discard(out)
+        b = np.array([g.box[j] for j in ids] + [g.words[w][:4] for w in ws])
+        box = [int(b[:, 0].min()), int(b[:, 1].min()), int(b[:, 2].max()), int(b[:, 3].max())]
+    return box
+
+
+def light(g, ids, ws, box):
+    """the box widened to the pale strokes that begin inside it (axes and grids in light grey), never over foreign words"""
+    if not hasattr(g, 'plab'):
+        m = (g.im < 236) & ~ndimage.binary_dilation(g.rule, iterations=2)
+        m[:, :g.x0 + 2] = False
+        m[:, g.x1 - 2:] = False
+        g.plab, _ = ndimage.label(m, structure=np.ones((3, 3)))
+        g.pbox = ndimage.find_objects(g.plab)
+    others = [w for k, w in enumerate(g.words) if k not in ws]
+    for _ in range(3):
+        new = box
+        for j in np.unique(g.plab[box[1]:box[3], box[0]:box[2]]):
+            if j:
+                o = g.pbox[j - 1]
+                b = [o[1].start, o[0].start, o[1].stop, o[0].stop]
+                if b[0] < new[0] or b[1] < new[1] or b[2] > new[2] or b[3] > new[3]:
+                    n = g.join(new, b)
+                    if (n[2] - n[0]) * (n[3] - n[1]) < 1.5 * (box[2] - box[0]) * (box[3] - box[1]) and not any(g.near(n, w, 0, 0) and not g.near(new, w, 0, 0) for w in others):
+                        new = n
+        if new == box:
+            break
+        box = new
+    return box
 
 
 def row_of(sub, fid, p, y):

@@ -207,8 +207,11 @@ def quarantined(sub):
     return bad
 
 
+OWN = ('prediction paper', 'bank 2027')        # lines of served.csv this job entered itself: a second run must give the same draw
+
+
 def uids_of(path, sub, col='uid'):
-    return [u for r in read_csv(path) if r.get('subject', sub) in (sub, NAMES[sub], NAMES[sub].lower()) for u in re.split(r'[\s;]+', r.get(col) or '') if u]
+    return [u for r in read_csv(path) if not (r.get('paper') or '').startswith(OWN) and r.get('subject', sub) in (sub, NAMES[sub], NAMES[sub].lower()) for u in re.split(r'[\s;]+', r.get(col) or '') if u]
 
 
 class Subject:

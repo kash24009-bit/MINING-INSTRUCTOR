@@ -49,7 +49,7 @@ table.list{border-collapse:collapse;width:100%%;font-size:8.3pt;line-height:1.32
 table.list td{border-top:.18mm solid #d9d9d9;padding:1.15mm 1.4mm 1.15mm 0;vertical-align:top} table.list tr{break-inside:avoid} thead{display:table-header-group} .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .front{border:.35mm solid #191919;border-radius:1.6mm;padding:5mm 6mm 4.5mm;margin:0 0 5mm} .front .who{font-size:12pt;font-weight:600;margin:0 0 1mm} .front h1{font-size:17pt;margin:0 0 1.5mm}
 .front .meta{display:flex;flex-wrap:wrap;gap:1.6mm 6mm;font-size:9.4pt;margin-top:2.6mm} .front .line{display:inline-block;border-bottom:.25mm solid #444;width:27mm;height:4mm}
-.sec{font-weight:600;font-size:10.6pt;text-align:center;margin:6mm 0 3mm;padding:1.4mm 0;border-top:.3mm solid #191919;border-bottom:.3mm solid #191919;break-after:avoid}
+.sec{font-weight:600;font-size:10.6pt;text-align:center;margin:6mm 0 3mm;padding:1.4mm 0;border-top:.3mm solid #191919;border-bottom:.3mm solid #191919;break-after:avoid;break-inside:avoid}
 .sec small{display:block;font-weight:400;font-size:8.4pt;color:#444;margin-top:.5mm}
 .q{position:relative;padding:0 13mm 0 9.5mm;margin:0 0 4.6mm;break-inside:avoid} .q.long{break-inside:auto} .q>.qn{position:absolute;left:0;top:0;font-weight:bold;min-width:8mm} .q>.m{position:absolute;right:0;top:0;font-weight:bold}
 .q p{margin:0 0 1.6mm} .q img,.fig img{max-width:100%%;height:auto;display:block;margin:1mm 0} .crop{margin:0 -13mm 0 0}

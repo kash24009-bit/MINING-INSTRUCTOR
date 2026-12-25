@@ -102,7 +102,7 @@ def options(sub, s):
     if len(o) != 4 or not all(o):
         return None
     size = max(len(re.sub(r'<[^>]*>|[\\{}^_]', '', x.group(2))) for x in o); frac = any('/' in x.group(2) for x in o)
-    cls = ('four' if size <= 15 else 'two' if size <= 46 else 'one') + (' tall' if frac else '')
+    cls = ('four' if size <= 12 else 'two' if size <= 46 else 'one') + (' tall' if frac else '')
     return f'<div class="opts {cls}">' + ''.join(f'<div><b>({x.group(1)})</b>{tx(sub, x.group(2))}</div>' for x in o) + '</div>'
 
 
@@ -120,7 +120,8 @@ def own(t):
             out.append(t[i:a].rstrip()); i = b
         elif DESCRIBED.search(x):
             return None
-    return (''.join(out) + t[i:]).strip()
+    t = (''.join(out) + t[i:]).strip(); m = re.match(rf'(?:{LAB}\s*)+', t)
+    return re.sub(r'\)\(', ') (', m.group(0)) + t[m.end():] if m else t       # "(a)(i) Draw" -> "(a) (i) Draw"
 
 
 def misprint(rows):
