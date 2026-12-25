@@ -1,5 +1,5 @@
-2026-12-25T05:56:53Z
-Pack builder: the front page Priorities with the tested 2027 levels, held questions never quoted, uid rules, code rules with keywords in Physics, NCERT order of ideas
+2026-12-25T05:58:51Z
+Kinds of question inside their topic, with a chance tested for kinds (kinds.py); the Pack builder reads it
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

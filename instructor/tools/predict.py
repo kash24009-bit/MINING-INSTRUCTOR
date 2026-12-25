@@ -25,8 +25,9 @@ Pool       regular papers 2023 to 2026, main and compartment. First the reserved
            Pack hasn't quoted, then quoted ones. Never: a question, shuffle or variant (family) that a mock prints, that stands
            in served.csv, in the bank (instructor/predictions/2027/bank-<subject>.csv) or in another of these papers, or that
            reads nearly like one of them; a visually impaired row; a deleted topic; a sample paper; a quarantined paper; a
-           question whose scheme isn't complete and doesn't add to its marks on every side; one whose PDF isn't here or whose
-           picture failed (work/crops/).
+           question whose scheme isn't complete or doesn't add to its marks on some side. A question with a figure, a case
+           passage or "..." in its stem needs a picture from the board's PDF ("crop": true): it is left out when its PDF isn't
+           here or the cut failed (work/crops/). Every other question is typeset, so a missing picture never bars it.
 Nearly the same words: numbers blanked out, letter groups of 3 to 5 compared (tf-idf, cosine), 0.72 or more, side by side and
            part by part, inside a chapter.
 Inside one paper no two questions share a family or a pattern code or read nearly the same."""
@@ -133,9 +134,9 @@ def grams(t):
 
 class Near:
     """tf-idf of letter groups over every question of the subject; like(a, b) -> pairs of owners that read nearly the same"""
-    def __init__(self, owners):                       # {owner: (chapters, [texts])}
+    def __init__(self, owners, corpus):               # {owner: (chapters, [texts])}, every text of the subject
         from scipy import sparse
-        T = sorted({t for _, ts in owners.values() for t in ts}); self.row = {t: i for i, t in enumerate(T)}; col, I, J, V = {}, [], [], []
+        T = sorted(corpus); self.row = {t: i for i, t in enumerate(T)}; col, I, J, V = {}, [], [], []
         for i, t in enumerate(T):
             for g, n in grams(t).items():
                 I.append(i); J.append(col.setdefault(g, len(col))); V.append(n)
@@ -190,7 +191,7 @@ class Subject:
             self.want[r['chapter']] += float(r['marks_expected'])
         self.chs = sorted(self.want); self.f = np.array([self.want[c] for c in self.chs]); self.why = collections.Counter()
         fam = lambda us: {v.family(v.by[u]) for u in us if u in v.by}
-        self.bank_file = os.path.join(PRED, f'bank-{self.s}.csv'); self.mock = {v.family(r) for r in v.I if r['paper_id'] in mock_papers(sub)}
+        self.bank_file = os.path.join(PRED, f'bank-{self.s}.csv'); mp = mock_papers(sub); self.mock = {v.family(r) for r in v.I if r['paper_id'] in mp}
         self.served = fam(uids_of(os.path.join(LEDGERS, 'served.csv'), sub)); self.bank = fam(uids_of(self.bank_file, sub, 'uids'))
         self.quoted = fam(uids_of(os.path.join(LEDGERS, 'pack_used.csv'), sub)); self.res = fam(uids_of(os.path.join(LEDGERS, 'reserve.csv'), sub))
         self.Q = gather(v.I); self.odds(); self.pool()
@@ -230,13 +231,13 @@ class Subject:
                 continue
             need = any(r['has_figure'] == 'y' or r['case_id'] or '...' in r['stem'] or '…' in r['stem'] for r in rs)
             no = ('a deleted topic' if any(v.deleted(r) for r in rs) else 'a quarantined paper' if pid in bad else 'marks not printed' if m is None else
-                  'no complete scheme' if not scheme_ok(v, rs, m) else 'its PDF is not here' if idx and pid not in idx else
-                  'its picture failed' if need and log.get(f'QN-{pid}-Q{q:02d}') == 'n' else
+                  'no complete scheme' if not scheme_ok(v, rs, m) else 'needs a picture, its PDF is not here' if need and idx and pid not in idx else
+                  'needs a picture, the cut failed' if need and log.get(f'QN-{pid}-Q{q:02d}') == 'n' else
                   'no options' if m == 1 and typ(rs, m) == 'MCQ' and not rs[0]['options'] and rs[0]['has_figure'] != 'y' else '')
             if no:
                 self.why[no] += 1; continue
             own = all(v.steps.get(r['instance_id']) for r in rs)
-            G[frozenset(v.family(r) for r in rs)].append(((not own, k == 'COMPT', -int(r0['year']), pid), pid, q, rs, m, need, log.get(f'QN-{pid}-Q{q:02d}', '?') if need else ''))
+            G[frozenset(v.family(r) for r in rs)].append(((need, not own, k == 'COMPT', -int(r0['year']), pid), pid, q, rs, m, need, log.get(f'QN-{pid}-Q{q:02d}', '?') if need else ''))
         self.U = []; ban = {'mock': self.mock, 'served': self.served, 'bank': self.bank}; owners = {}
         for f, g in sorted(G.items(), key=lambda x: min(x[0])):
             hit = next((n for n, s in ban.items() if f & s), '')
@@ -257,7 +258,7 @@ class Subject:
                 f = frozenset(v.family(r) for r in rs)
                 if f & s and f not in owners and kind(rs[0]) in ('MAIN', 'COMPT'):
                     owners[f] = ({r['chapter'] for r in rs}, texts(rs))
-        near = Near(owners).pairs(); banned = {f for f in owners if any(f & s for s in ban.values())}; keep = []
+        near = Near(owners, {t for q in self.Q.values() for t in texts(q)}).pairs(); banned = {f for f in owners if any(f & s for s in ban.values())}; keep = []
         for u in self.U:
             if near[u['f']] & banned:
                 self.why['reads nearly like one of those'] += 1
@@ -375,9 +376,23 @@ def draw(subs, redo):
 
 
 # ------------------------------------------------------------------------------------------------ the second look, from the files alone
-def cos(a, b, idf):
-    f = lambda c: {g: n * idf(g) for g, n in c.items()}; A, B = f(a), f(b)
-    return sum(x * B[g] for g, x in A.items() if g in B) / math.sqrt(sum(x * x for x in A.values()) * sum(x * x for x in B.values()))
+class Words:
+    """the same measure as Near, written again with plain dictionaries"""
+    def __init__(self, corpus):
+        self.n = len(corpus); self.df = collections.Counter(g for t in corpus for g in set(grams(t))); self.c = {}
+
+    def vec(self, t):
+        if t not in self.c:
+            d = {g: n * (math.log((1 + self.n) / (1 + self.df[g])) + 1) for g, n in grams(t).items()}; z = math.sqrt(sum(x * x for x in d.values())); self.c[t] = {g: x / z for g, x in d.items()}
+        return self.c[t]
+
+    def near(self, a, b):
+        for x in a:
+            for y in b:
+                p, q = sorted((self.vec(x), self.vec(y)), key=len)
+                if sum(w * q[g] for g, w in p.items() if g in q) >= NEAR + 1e-4:
+                    return True
+        return False
 
 
 def check_one(sub, v=None, say=True):
@@ -407,7 +422,8 @@ def check_one(sub, v=None, say=True):
         if r['vi_alt'] != 'y' and not r['instance_id'].endswith('-VI'):
             whole[(r['paper_id'], int(r['q_no']))].add(r['instance_id'])
     say_('the whole printed question, every side and part', [1 for x, q in allq if {r['instance_id'] for r in rs(x, q)} != whole[(q['paper_id'], q['q_no'])] or any(v.by[u]['side'] != s for s, us in q['sides'].items() for u in us)], N)
-    say_('regular board papers 2023 to 2026, nothing deleted or quarantined', [1 for x, q in allq if any(r['exam'] not in ('MAIN', 'COMPT') or '/B' in r['paper_code'] or r['vi_alt'] == 'y' or not '2023' <= r['year'] <= '2026' or v.deleted(r) for r in rs(x, q)) or q['paper_id'] in quarantined(sub)], N)
+    qu = quarantined(sub)
+    say_('regular board papers 2023 to 2026, nothing deleted or quarantined', [1 for x, q in allq if any(r['exam'] not in ('MAIN', 'COMPT') or '/B' in r['paper_code'] or r['vi_alt'] == 'y' or not '2023' <= r['year'] <= '2026' or v.deleted(r) for r in rs(x, q)) or q['paper_id'] in qu], N)
     bad = 0
     for x, q in allq:
         for s in ('A', 'B') if two(rs(x, q)) else ('',):
@@ -417,18 +433,22 @@ def check_one(sub, v=None, say=True):
     # 3 nothing twice
     fam = {(x, q['no']): {v.family(r) for r in rs(x, q)} for x, q in allq}; c = collections.Counter(f for s in fam.values() for f in s)
     say_('no question, shuffle or variant in two places of the three papers', [f for f, n in c.items() if n > 1], len(c))
-    F = lambda us: {v.family(v.by[u]) for u in us if u in v.by}; bankf = os.path.join(PRED, f'bank-{NAMES[sub].lower()}.csv')
-    ban = {'a mock': {v.family(r) for r in v.I if r['paper_id'] in mock_papers(sub)}, 'served.csv': F(uids_of(os.path.join(LEDGERS, 'served.csv'), sub))}
+    mp = mock_papers(sub); F = lambda us: {v.family(v.by[u]) for u in us if u in v.by}; bankf = os.path.join(PRED, f'bank-{NAMES[sub].lower()}.csv')
+    ban = {'a mock': {v.family(r) for r in v.I if r['paper_id'] in mp}, 'served.csv': F(uids_of(os.path.join(LEDGERS, 'served.csv'), sub))}
     if os.path.exists(bankf):
         ban['the bank'] = F(uids_of(bankf, sub, 'uids'))
     for n, s in ban.items():
         say_('none stands in ' + n, [f for f in c if f in s], len(c))
     code = {(x, q['no']): {v.code_of(r) for r in rs(x, q)} - {''} for x, q in allq}; K = sorted(rows)
     say_('no pattern code twice in one paper', [1 for i, a in enumerate(K) for b in K[:i] if a[0] == b[0] and code[a] & code[b]], N)
-    corpus = {t for s in gather(v.I).values() for t in texts(s)}; df = collections.Counter(g for t in corpus for g in grams(t).keys()); idf = lambda g: math.log((1 + len(corpus)) / (1 + df[g])) + 1
-    G = {k: [grams(t) for t in texts(rows[k])] for k in K}; like = lambda a, b: max(cos(x, y, idf) for x in a for y in b)
-    chap = {k: {r['chapter'] for r in rows[k]} for k in K}
-    say_('no two read nearly the same, in one paper or two', [1 for i, a in enumerate(K) for b in K[:i] if chap[a] & chap[b] and like(G[a], G[b]) >= NEAR + .03], N * (N - 1) // 2)
+    Q = gather(v.I); W = Words({t for s in Q.values() for t in texts(s)}); tx = {k: texts(rows[k]) for k in K}; chap = {k: {r['chapter'] for r in rows[k]} for k in K}
+    say_('no two read nearly the same, in one paper or two', [1 for i, a in enumerate(K) for b in K[:i] if chap[a] & chap[b] and W.near(tx[a], tx[b])], N * (N - 1) // 2)
+    B = collections.defaultdict(set); allban = set().union(*ban.values())
+    for s in Q.values():
+        if kind(s[0]) in ('MAIN', 'COMPT') and any(v.family(r) in allban for r in s):
+            for c_ in {r['chapter'] for r in s}:
+                B[c_] |= set(texts(s))
+    say_('none reads nearly like one of ' + ', '.join(ban), [1 for k in K if W.near(tx[k], set().union(*(B[c_] for c_ in chap[k])))], N)
     # 4 the forecast
     T = read_csv(os.path.join(PRED, f'{NAMES[sub].lower()}-topics.csv')); lev = {r['topic_id']: r['level'] for r in T}; want = collections.Counter(); far = off = 0; most = 0.
     for r in T:

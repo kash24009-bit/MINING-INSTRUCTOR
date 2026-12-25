@@ -11,7 +11,7 @@ the topic's default. "idea:<name>" rows in ncert_sections.csv give an idea its o
 
 The front page "Priorities" (her order of 25 Dec 2026, MI-00 D18): every idea of the chapter in one table, sorted by the marks it has
 carried in the board years. The 2027 level of an idea comes from the tested forecast (instructor/predictions/2027/<subject>-topics.csv
-and -kinds.csv, MI-00 D17), and the idea's own "2027 watch" point prints the same level. The rule (Chapter.levels):
+and -kinds-in-topic.csv, MI-00 D17), and the idea's own "2027 watch" point prints the same level. The rule (Chapter.levels):
   1. an idea has the level of the topic that carries most of its marks;
   2. inside a topic its ideas are ranked by the marks their own kinds (pattern codes) are expected to bring in 2027; the ideas that hold
      the first 60% (the forecast's own cut for HIGH) keep the topic's level, the others stand one level lower;
@@ -255,7 +255,7 @@ class Chapter:
         if not os.path.exists(name + '-topics.csv'):
             return {}
         v, topics = self.v, {r['topic_id']: r for r in read_csv(name + '-topics.csv')}
-        kinds = {(r['topic_id'], r['pattern_code']): float(r['marks_expected']) for r in read_csv(name + '-kinds.csv')}
+        kinds = {(r['topic_id'], r['pattern_code']): float(r['marks_expected']) for r in read_csv(name + '-kinds-in-topic.csv')}   # kinds.py: every kind under each topic it is asked in
         years, pair = self.years_mined(), lambda f: (v.by[f]['topic_id'], v.code_of(v.by[f]))
         total = collections.Counter()
         for f in self.asked(self.fams):
