@@ -1,0 +1,15 @@
+op,subject,chapter,topic_id,section_no,section_name
+add,MAT,01,T-01-01,1.2,Types of Relations
+add,MAT,01,T-01-02,1.3,Types of Functions
+add,MAT,01,"idea:Elements, domain and range of a relation",1.1,Introduction (relations and functions recalled from Class 11)
+add,MAT,01,idea:How many relations and how many functions from A to B,1.1,Introduction (relations and functions recalled from Class 11)
+add,MAT,01,idea:When is a relation a function?,1.1,Introduction (relations and functions recalled from Class 11)
+add,MAT,01,idea:Value of a function; domain of a sum of functions,1.1,Introduction (relations and functions recalled from Class 11)
+add,MAT,02,T-02-01,2.2,Basic Concepts
+add,MAT,02,T-02-02,2.2,Basic Concepts
+add,MAT,02,idea:sin⁻¹(sin x) and its kind: bring the angle back into the principal branch,2.3,Properties of Inverse Trigonometric Functions
+add,MAT,02,"idea:Work from the inside out, as in tan⁻¹[2 cos(2 sin⁻¹ ½)]",2.3,Properties of Inverse Trigonometric Functions
+add,MAT,02,"idea:Write in the simplest form, or prove an identity",2.3,Properties of Inverse Trigonometric Functions
+add,MAT,02,"idea:Trigonometric value of a non-standard inverse, as in sec²(tan⁻¹ ½)",2.3,Properties of Inverse Trigonometric Functions
+add,MAT,12,T-12-01,12.2.1,Mathematical Formulation of the Problem
+add,MAT,12,T-12-02,12.2.2,Graphical Method of Solving Linear Programming Problems
