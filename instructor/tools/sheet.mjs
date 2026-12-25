@@ -9,7 +9,7 @@ const un = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g,
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const browser = await chromium.launch(); const reports = [];
 for (const d of job.docs) {
-  const rep = { pdf: d.pdf, tex: 0, texErrors: [], wide: [], images: 0, badImages: [] };
+  const rep = { pdf: d.pdf, tex: 0, texErrors: [], wide: [], tall: [], images: 0, badImages: [] };
   let h = fs.readFileSync(d.html, 'utf8');
   h = h.replace(/<tex( d)?>([\s\S]*?)<\/tex>/g, (_, dd, t) => {
     rep.tex++; const src = un(t);
@@ -20,16 +20,21 @@ for (const d of job.docs) {
   const m = d.margin, W = Math.round((210 - m.left - m.right) * 96 / 25.4);
   const page = await browser.newPage({ viewport: { width: W, height: 1000 } });
   await page.emulateMedia({ media: 'print' }); await page.goto('file://' + f, { waitUntil: 'load' }); await page.evaluate(() => document.fonts.ready);
-  const chk = await page.evaluate(W => {
-    const wide = [], bad = []; let n = 0;
+  const H = Math.floor((297 - m.top - m.bottom) * 96 / 25.4);
+  const chk = await page.evaluate(([W, H]) => {
+    const wide = [], bad = [], tall = []; let n = 0;
     for (const e of document.querySelectorAll('body *')) {
       const r = e.getBoundingClientRect(); if (!r.width || e.closest('svg') && e.tagName !== 'svg') continue;
       if (r.right > W + 1.5 && !e.closest('.katex-mathml')) wide.push([e.tagName, (e.className && e.className.baseVal === undefined ? e.className : '').toString().slice(0, 40), Math.round(r.right - W), (e.closest('[data-id]') || {}).dataset ? e.closest('[data-id]').dataset.id : '']);
     }
+    // what may not be split over two pages must fit on one
+    for (const e of document.querySelectorAll('img, tr, .q, .kq, .step, .keep, .sec, .topic, .front, .dir')) {
+      const h = e.getBoundingClientRect().height; if (h > H && (e.tagName === 'IMG' || getComputedStyle(e).breakInside.startsWith('avoid'))) tall.push([e.tagName, (e.className || '').toString().slice(0, 40), Math.round((h - H) * 25.4 / 96)]);
+    }
     for (const i of document.images) { n++; if (!i.complete || !i.naturalWidth) bad.push(i.getAttribute('src')); }
-    return { wide, bad, n };
-  }, W);
-  rep.images = chk.n; rep.badImages = chk.bad; const seen = new Set();
+    return { wide, bad, n, tall };
+  }, [W, H]);
+  rep.images = chk.n; rep.badImages = chk.bad; rep.tall = chk.tall; const seen = new Set();
   rep.wide = chk.wide.filter(w => { const k = w[3] || w[0] + w[1]; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 40);
   const st = "font-family:'Inter',sans-serif;font-size:7.4pt;color:#555;width:100%;margin:0 " + m.right + "mm 0 " + m.left + "mm;display:flex;justify-content:space-between;align-items:baseline";
   await page.pdf({

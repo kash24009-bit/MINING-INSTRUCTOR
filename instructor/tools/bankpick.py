@@ -136,7 +136,8 @@ class Bank:
         self.s, self.sub = s, SUB[s]; v = self.v = Vault(self.sub); self.rfam = reserved_families(v); self.res = reserved_uids(self.sub)
         vd, kit = mi.kit(self.sub); self.quar = set(kit.validate(vd)[1])
         fam = lambda name: {v.family(v.by[r['uid']]) for r in read_csv(os.path.join(LEDGERS, name)) if r['uid'] in v.by}
-        self.pack, self.served = fam('pack_used.csv'), fam('served.csv')
+        own = [r for r in read_csv(os.path.join(LEDGERS, 'served.csv')) if r['uid'] in v.by]; line = lambda a: {v.family(v.by[r['uid']]) for r in own if r['paper'].startswith(a)}
+        self.pack, self.served, self.paper = fam('pack_used.csv'), {v.family(v.by[r['uid']]) for r in own if not r['paper'].startswith(('bank 2027', 'prediction paper'))}, line('prediction paper')
         self.crop = {r['figure_id']: r['ok'] for r in read_csv(os.path.join(ROOT, 'work', 'crops', 'log.csv'))}
         self.over = collections.Counter(); self.T = read_csv(os.path.join(PRED, s + '-topics.csv')); self.K = collections.defaultdict(list)
         for k in read_csv(os.path.join(PRED, s + '-kinds-in-topic.csv')): self.K[k['topic_id']].append(k)   # one row per topic and kind, in order
@@ -179,6 +180,7 @@ class Bank:
             elif crop: why = 'figure'
         show = rs if why else mine; crop = printed(show) or len(show) == len(rs) and v.any_k(rs) and len(rs) > 1
         if any(v.family(x) in self.rfam for x in show): return 'reserved'
+        if any(v.family(x) in self.paper for x in show): return 'in a prediction paper'
         if any(v.deleted(x) for x in show): return 'deleted'
         if g[0] in self.quar: return 'quarantined'
         L = [self.lines(x) for x in show]

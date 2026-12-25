@@ -40,9 +40,9 @@
 - D17 and D18 run in two sessions since 25 Dec, 10:45 am (MI-00 D18): this branch builds Physics, Chemistry and Maths; branch claude/pe-english-2027 builds PE and English and is merged here.
 - [x] D17 · 2 · session one · priority lists: Physics, Chemistry, Maths (saved 2026-12-25T05:20:01Z)
 - [x] D17 · 2 · session two · priority lists: PE, English by its 13 questions (saved 2026-12-25T10:43:06Z)
-- [ ] D17 · 3 · session one · banks "The most likely questions", every question in served.csv as "bank 2027": Physics, Chemistry, Maths
+- [x] D17 · 3 · session one · banks "The most likely questions", every question in served.csv as "bank 2027": Physics, Chemistry, Maths (saved 2026-12-25T19:56:20Z)
 - [ ] D17 · 3 · session two · banks "The most likely questions", every question in served.csv as "bank 2027": PE, English
-- [ ] D17 · 4 · session one · prediction papers with KEYs (never write in the chat what is in them): Physics A B C, Chemistry A B C, Maths A B C
+- [x] D17 · 4 · session one · prediction papers with KEYs (never write in the chat what is in them): Physics A B C, Chemistry A B C, Maths A B C (saved 2026-12-25T19:23:14Z)
 - [ ] D17 · 4 · session two · prediction papers with KEYs (never write in the chat what is in them): PE A B, English A B
 - [ ] D17 · 5 · session one · every PDF checked by a second helper: control numbers, 20 questions word for word, marks by code, every prediction question against its scheme, every page looked at: Physics, Chemistry, Maths
 - [ ] D17 · 5 · session two · every PDF checked by a second helper: control numbers, 20 questions word for word, marks by code, every prediction question against its scheme, every page looked at: PE, English

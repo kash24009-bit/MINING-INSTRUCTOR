@@ -43,6 +43,13 @@ Vault read: `CHE-VAULT-B06-20261221-1120-22542r.json` on branch `claude/project-
 - Rows that need a figure: 378. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 <!-- INVENTORY END -->
 
+## THE 2027 PREDICTION AND THE MOCKS (25 and 26 Dec 2026, MI-00 D17 and D18)
+- **What to learn first** (one list a subject, every topic by rank and again in NCERT order, with its proof on page 1) and **The most likely questions** (one bank a subject, the answers in the second half): `instructor/predictions/2027/`. Tables behind them: `<subject>-topics.csv`, `<subject>-kinds-in-topic.csv`, `bank-<subject>.csv`, `proof.json`. Built by `priority.py`, `bankpick.py` and `bank.py`.
+- **Prediction papers** Physics, Chemistry and Maths A, B, C, each with its KEY: `papers/predictions-2027/`. Drawn by `predict.py` (seeds 2027, 2028, 2029; plans in `instructor/predictions/2027/plans/`), built by `papers.py`, every question in `served.csv`.
+- **Mocks** Physics, Chemistry and Maths 1 to 10, each with its KEY: `papers/mocks/`. Built by `mockcut.py` and `mocks.py`; status in `instructor/ledgers/mocks.csv`. A mock enters `served.csv` on the day she sits it.
+- Questions held back from every Pack because a prediction paper or mock prints them: `instructor/ledgers/held-2027.csv`.
+- **On Tue 16 Feb 2027, the day of the Physics paper,** the Physics list is scored the same day (D17 · 7).
+
 ## What is not here
 - **NCERT text, NCERT Exemplar and CFPQ:** no PDF of them in any repository. Packs say so in one line where star lines and NCERT exercises would go, and papers use board items only until she supplies a PDF (MI-02 §6).
 - **Paper PDFs for figures:** the board papers are not in this repository. Physics 2022 to 2025 papers sit in her private `PHY-PHYSICS-*` repositories; no Physics 2026 paper repository exists. A question that needs a figure is served only with its crop (rule 5).
