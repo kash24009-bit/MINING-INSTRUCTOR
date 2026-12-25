@@ -32,7 +32,7 @@ if mode == 'codes':
 else:
     g = collections.OrderedDict()
     for f in C.fams:
-        sec, name, key = C.idea_of(f); g.setdefault((pack.sec_key(sec[0]) if sec[0] != '?' else [99], sec, name), []).append(f)
+        sec, name, key = C.idea_of(f); g.setdefault((tuple(pack.sec_key(sec[0])) if sec[0] != '?' else (99,), sec, name), []).append(f)
     for (k, sec, name), fs in sorted(g.items(), key=lambda x: (x[0][0], -len(x[1]))):
         if not re.search(pat, name, re.I): continue
         mk = sum(v.marks(v.by[f]) for f in fs if C.regular(f))
