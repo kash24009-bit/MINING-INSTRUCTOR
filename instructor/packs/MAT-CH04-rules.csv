@@ -1,0 +1,28 @@
+topic_id,keywords,idea
+*,code:MA-04-001|MA-04-013 singular|invertible,Singular and non-singular matrices: when the inverse exists
+*,code:MA-04-022,Singular and non-singular matrices: when the inverse exists
+*,code:MA-04-014|MA-04-017|MA-04-034|MA-04-042|MA-04-043,Expand a determinant of order 2 or 3 and simplify it
+*,code:MA-04-001|MA-04-013,Find an unknown from the value of a determinant
+*,code:MA-04-015|MA-04-016,"Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B"
+*,code:MA-04-011|MA-04-012,Skew symmetric matrix of odd order: its determinant is zero
+*,code:MA-04-002|MA-04-018|MA-04-045,"Area of a triangle by a determinant, and an unknown vertex from it"
+*,code:MA-04-019|MA-04-020,Collinear points and the equation of a line by a determinant
+*,code:MA-04-021|MA-04-035|MA-04-046,Minors and cofactors; a row with another row's cofactors adds up to zero
+*,code:MA-04-023,"A(adj A) = (det A) I, and what follows from it"
+*,code:MA-04-010,Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹
+*,code:MA-04-004|MA-04-026|MA-04-036|MA-04-037|MA-04-038|MA-04-044,Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A
+*,code:MA-04-024,Determinant of the inverse: det(A⁻¹) = 1/det A
+*,code:MA-04-007|MA-04-025|MA-04-028|MA-04-039|MA-04-041,"Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′"
+*,code:MA-04-027|MA-04-040,Find an unknown matrix with the help of inverses
+*,code:MA-04-006|MA-04-033,Consistent or inconsistent: when a system has a unique solution
+*,code:MA-04-005,Word problems solved by the matrix method
+*,code:MA-04-030,Solve a given system by the matrix method: X = A⁻¹B
+*,code:MA-04-009|MA-04-029,Write a situation as linear equations and as AX = B
+*,code:MA-04-008,Word problems solved by the matrix method
+*,code:MA-04-032|MA-04-047,Use a product such as AB = kI to solve a system
+*,code:MA-04-031,Solve a system whose coefficients form the transpose A′
+T-04-01,.,Expand a determinant of order 2 or 3 and simplify it
+T-04-02,.,"Area of a triangle by a determinant, and an unknown vertex from it"
+T-04-03,.,Minors and cofactors; a row with another row's cofactors adds up to zero
+T-04-04,.,Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A
+T-04-05,.,Solve a given system by the matrix method: X = A⁻¹B

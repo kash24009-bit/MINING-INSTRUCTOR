@@ -25,3 +25,28 @@ add,MAT,03,"idea:Which expressions are symmetric or skew symmetric: A + A′, AB
 add,MAT,03,idea:Write a matrix as the sum of a symmetric and a skew symmetric matrix,3.6,Symmetric and Skew Symmetric Matrices
 add,MAT,03,idea:Invertible matrices: A⁻¹ from AB = I or from A² − 3A + I = O,3.7,Invertible Matrices
 add,MAT,03,"idea:Properties of the inverse: (kA)⁻¹ = (1/k)A⁻¹, inverse of a diagonal matrix",3.7,Invertible Matrices
+add,MAT,04,T-04-01,4.2,Determinant
+add,MAT,04,T-04-02,4.3,Area of a Triangle
+add,MAT,04,T-04-03,4.4,Minors and Cofactors
+add,MAT,04,T-04-04,4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,T-04-05,4.6,Applications of Determinants and Matrices
+add,MAT,04,idea:Expand a determinant of order 2 or 3 and simplify it,4.2,Determinant
+add,MAT,04,idea:Find an unknown from the value of a determinant,4.2,Determinant
+add,MAT,04,"idea:Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B",4.2,Determinant
+add,MAT,04,idea:Skew symmetric matrix of odd order: its determinant is zero,4.2,Determinant
+add,MAT,04,"idea:Area of a triangle by a determinant, and an unknown vertex from it",4.3,Area of a Triangle
+add,MAT,04,idea:Collinear points and the equation of a line by a determinant,4.3,Area of a Triangle
+add,MAT,04,idea:Minors and cofactors; a row with another row's cofactors adds up to zero,4.4,Minors and Cofactors
+add,MAT,04,"idea:A(adj A) = (det A) I, and what follows from it",4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,idea:Singular and non-singular matrices: when the inverse exists,4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,idea:Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹,4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,idea:Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A,4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,"idea:Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′",4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,idea:Determinant of the inverse: det(A⁻¹) = 1/det A,4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,idea:Find an unknown matrix with the help of inverses,4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,idea:Consistent or inconsistent: when a system has a unique solution,4.6,Applications of Determinants and Matrices
+add,MAT,04,idea:Solve a given system by the matrix method: X = A⁻¹B,4.6,Applications of Determinants and Matrices
+add,MAT,04,idea:Write a situation as linear equations and as AX = B,4.6,Applications of Determinants and Matrices
+add,MAT,04,idea:Word problems solved by the matrix method,4.6,Applications of Determinants and Matrices
+add,MAT,04,idea:Use a product such as AB = kI to solve a system,4.6,Applications of Determinants and Matrices
+add,MAT,04,idea:Solve a system whose coefficients form the transpose A′,4.6,Applications of Determinants and Matrices
