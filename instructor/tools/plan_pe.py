@@ -49,12 +49,12 @@ def paper(seed, taken):
         if r: return (*r, n)
     raise SystemExit(f'seed {seed}: no draw fits {WHY}')
 
-def bank(taken):
+def bank(taken, ban=()):
     """per topic: expected marks x 1.2, rounded up, 1 to 6; newest board question first, each size the topic has carried once before a second"""
     out, short = [], {}; used = list(kept)
     ord_ = lambda q: (q.kind == 'SQP', -q.year, q.kind != 'MAIN', int(q.no))
     for t, r in sorted(K.FC.items(), key=lambda x: int(x[1]['rank'])):
-        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in free if q.topic == t and q.uid != 'SQP2627-048-Q33' and not copy(q, used) and not near(q, taken) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []
+        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in free if q.topic == t and q.uid != 'SQP2627-048-Q33' and not copy(q, used) and not near(q, taken) and not any(x.topic == q.topic and x.marks == q.marks for x in ban) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []
         sizes = sorted({q.marks for q in have}, key=lambda m: ({3: 0, 5: 1, 1: 2, 2: 3, 4: 4}[m]))
         while have and len(pick) < want:                     # rounds over the sizes: 3 or 5 marks, MCQ, 2 marks, case
             for m in sizes:
@@ -66,6 +66,7 @@ def bank(taken):
         if len(pick) < want: short[t] = (want, len(pick))
     return out, short
 
+MEND = [('B', 17)]; TWIN = [('B', 30)]
 if __name__ == '__main__':
     taken, plan = [], dict(mocks=K.MOCKS); plan['papers'] = {}
     for name, seed in (('A', 2027), ('B', 2028)):
@@ -74,7 +75,11 @@ if __name__ == '__main__':
         for s in 'ABCDE': x = o[s]; rng.shuffle(x); order += [q.uid for q in x]
         plan['papers'][name] = order
         print(f'paper {name}: seed {seed}, draw {n}, {len(order)} questions, marks to answer {sum(SEC[K.BY[u].sec][0] * SEC[K.BY[u].sec][2] / SEC[K.BY[u].sec][1] for u in order):.0f}, units off by at most {max(abs(unit[u] - told[u]) for u in told):.2f}, by level', {l: f'{100 * lev[l] / 70:.0f}%' for l in GOAL})
-    b, short = bank(taken); plan['bank'] = [q.uid for q in b]
+    for name, i in MEND:                                     # the check found it asking what another question of the paper asks: another draw for that place
+        o = plan['papers'][name]; old = K.BY[o[i - 1]]; rest = [K.BY[u] for p in plan['papers'].values() for u in p if u != old.uid]; mine = [K.BY[u] for u in o if u != old.uid]
+        can = [q for q in good if q.sec == old.sec and q.type == old.type and q.unit == old.unit and q not in taken and not near(q, rest) and not twice(q, mine) and not any(K.PART[K.POS[q.uid]][K.POS[x.uid]] >= .22 for x in mine)]
+        o[i - 1] = random.Random(2030).choice(sorted(can, key=lambda q: q.uid)).uid; taken = [K.BY[u] for p in plan['papers'].values() for u in p]; print('mended', name, 'one place out of', len(can))
+    ban = [K.BY[plan['papers'][n][i - 1]] for n, i in TWIN]; b, short = bank(taken, ban); plan['bank'] = [q.uid for q in b]
     allq = [u for p in plan['papers'].values() for u in p] + plan['bank']; assert len(allq) == len(set(allq))
     json.dump(plan, open(os.path.join(K.ROOT, 'instructor/predictions/2027/pe-plan.json'), 'w'), indent=0)
     print('bank', len(b), 'questions; sample paper', sum(q.kind == 'SQP' for q in b), '; by size', dict(collections.Counter(q.marks for q in b)), '; topics short of their number', len(short), 'by', sum(a - c for a, c in short.values()), '; topics with none', sum(c == 0 for _, c in short.values()))
