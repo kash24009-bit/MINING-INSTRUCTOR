@@ -1,0 +1,39 @@
+topic_id,keywords,idea
+*,uid:2025-5641-Q32B-i-III,"Geometrical isomerism: cis and trans, fac and mer"
+*,uid:2025-5661-Q04,"Geometrical isomerism: cis and trans, fac and mer"
+*,uid:2025-5662-Q04,"Geometrical isomerism: cis and trans, fac and mer"
+*,code:CH-05-001 (?<!structural )formula,Write the formula from the name
+*,code:CH-05-027 The formula of,Write the formula from the name
+*,code:CH-05-004|CH-05-029|CH-05-034|CH-05-035 \]\s*\[(?=Cr|Co|Cu|Pt|Fe|Ni|Zn),Coordination isomerism
+*,code:CH-05-004|CH-05-029|CH-05-034|CH-05-035 \[Cr\(H2O\)6\]|\.\s*2?\s*H2O\b,Solvate (hydrate) isomerism
+*,code:CH-05-004|CH-05-029|CH-05-034|CH-05-035 NO2|ONO|SCN|NCS|ambidentate,Linkage isomerism
+*,code:CH-05-004|CH-05-029|CH-05-034|CH-05-035 SO4,Ionisation isomerism
+*,code:CH-05-004|CH-05-029|CH-05-034|CH-05-035 \(en\)3\]|\(C2O4\)3\]|\(ox\)3\]|Optical isomerism is|optical isomers,Optical isomerism
+*,code:CH-05-037 inner orbital|outer orbital|high spin|low spin,Inner and outer orbital complexes; low spin and high spin
+*,code:CH-05-037 Compare their magnetic,"Magnetic properties: paramagnetic or diamagnetic, and why"
+*,code:CH-05-039 square planar,"Hybridisation, shape and magnetic nature by valence bond theory"
+*,code:CH-05-048 tetrahedral,Splitting in a tetrahedral field; why low spin is rare
+*,code:CH-05-003|CH-05-013|CH-05-014|CH-05-015,Werner's primary and secondary valencies
+*,code:CH-05-016|CH-05-017|CH-05-018|CH-05-063|CH-05-064|CH-05-065|CH-05-074|CH-05-083|CH-05-092,"Ions in solution: the silver chloride test, the formula and the conductivity"
+*,code:CH-05-012|CH-05-059,Double salt and complex
+*,code:CH-05-026|CH-05-055|CH-05-057|CH-05-067|CH-05-070|CH-05-079|CH-05-080|CH-05-081,"Ligands and their denticity: unidentate, didentate, polydentate"
+*,code:CH-05-054|CH-05-056|CH-05-071,Ambidentate ligands
+*,code:CH-05-019|CH-05-020|CH-05-021|CH-05-069,Chelate ligands and the chelate effect
+*,code:CH-05-024|CH-05-025|CH-05-058|CH-05-061|CH-05-062|CH-05-072,Coordination number and oxidation number of the central atom
+*,code:CH-05-022|CH-05-023|CH-05-060|CH-05-066|CH-05-068|CH-05-082,Homoleptic and heteroleptic complexes
+*,code:CH-05-001|CH-05-027|CH-05-028,Write the IUPAC name
+*,code:CH-05-004|CH-05-029|CH-05-030|CH-05-032|CH-05-034|CH-05-035|CH-05-091,"Geometrical isomerism: cis and trans, fac and mer"
+*,code:CH-05-031|CH-05-084,Optical isomerism
+*,code:CH-05-036|CH-05-073,Linkage isomerism
+*,code:CH-05-033|CH-05-086,Ionisation isomerism
+*,code:CH-05-085,Solvate (hydrate) isomerism
+*,code:CH-05-005|CH-05-037|CH-05-040|CH-05-042|CH-05-075,"Hybridisation, shape and magnetic nature by valence bond theory"
+*,code:CH-05-039,Inner and outer orbital complexes; low spin and high spin
+*,code:CH-05-038|CH-05-041|CH-05-043|CH-05-087,"Magnetic properties: paramagnetic or diamagnetic, and why"
+*,code:CH-05-047|CH-05-048|CH-05-049,"Crystal field splitting energy, and the splitting in an octahedral field"
+*,code:CH-05-045|CH-05-052|CH-05-077,Electronic configuration in t2g and eg: high spin or low spin
+*,code:CH-05-046|CH-05-051|CH-05-088|CH-05-089,Splitting in a tetrahedral field; why low spin is rare
+*,code:CH-05-008|CH-05-044|CH-05-050|CH-05-076|CH-05-078,Spectrochemical series: strong field and weak field ligands
+*,code:CH-05-007,Colour of complexes by crystal field theory
+*,code:CH-05-009,Bonding in metal carbonyls
+*,code:CH-05-010|CH-05-053|CH-05-090,Uses of coordination compounds
