@@ -1,6 +1,6 @@
 # Maths · Chapter 8 Application of the Integrals · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-22; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Area of an ellipse or circle (or part of one) (§8.2)
@@ -31,18 +31,12 @@
     - = 2 sqrt(3) int_0^sqrt(2) sqrt(2^2 - x^2) dx = 2 sqrt(3) [(x/2) sqrt(2^2 - x^2) + (2^2/2) sin^-1 (x/2)]_0^sqrt(2) **[1]**
     - = 2 sqrt(3) [(sqrt(2)/2) sqrt(2^2 - (sqrt(2))^2) + 2 sin^-1 (sqrt(2)/2) - 0] **[1]**
     - = 2 sqrt(3) [1 + 2 sin^-1 (1/sqrt(2))] = sqrt(3)(2 + pi) **[0.5]**
-- 2025-6541-Q24: reserved for mocks: don't use
-- 2025-6563-Q33: reserved for mocks: don't use
 - **Compartment 2025 · 65/B/S · Q12 (VI paper) [1]: The area enclosed by the curve y = sqrt(4 - x^2) and the coordinate axes in the first quadrant is : — A) 2pi sq. units | B) pi sq. units | C) pi/2 sq. units | D) 4pi sq. units**
     - (B) **[1]**
 - **Compartment 2025 · 65/B/S · Q34 (VI paper) [5]: Using integration, find the area of the region bounded between the lines x = -2, x = 2 and the circle x^2 + y^2 = 16.**
     - Required Area = 4 int_0^2 sqrt(16 - x^2) dx [figure printed beside, with no mark of its own: circle x^2 + y^2 = 16 crossing the x-axis at -4 and 4, vertical lines x = -2 and x = 2, the part of the disc between them hatched, ticks -4, -2, 0, 2, 4] **[2]**
     - = 4[(x/2) sqrt(4^2 - x^2) + (4^2/2) sin^-1 (x/4)]_0^2 **[2]**
     - = 4[(sqrt(12) - 0) + 8(sin^-1 (1/2) - sin^-1 0)] = 4(2sqrt(3) + 8 x pi/6) = (8sqrt(3) + 16pi/3) **[1]**
-- 2024-6511-Q34: reserved for mocks: don't use
-- 2024-6531-Q34: reserved for mocks: don't use
-- 2024-6533-Q35: reserved for mocks: don't use
-- 2024-6541-Q32B: reserved for mocks: don't use
 - **Board 2024 · 65/5/1 · Q33 [5]: Find the area of the region bounded by the curve 4x^2 + y^2 = 36 using integration.** (also in 2 other sets)
     - The given equation can be written as: x^2/9 + y^2/36 = 1, which is an ellipse. Correct Graph *[note: printed beside the graph]*: the ellipse on axes X, X', Y, Y' with origin O (ticks -7 to 7 on both axes), crossing the x-axis at -3 and 3 and the y-axis at 6 and -6, the part in the first quadrant hatched *[note: the first sentence is printed with no mark of its own]* **[1]**
     - Area of the region bounded by the curve = 4 x (6/3) int_0^3 sqrt(9 - x^2) dx **[1.5]**
@@ -71,15 +65,10 @@
     - Required Area = 2 int_0^2 x dy = 2 int_0^2 sqrt(y) dy **[2]**
     - = 2 (y^(3/2)/(3/2))_0^2 **[1]**
     - = (4/3)(2 sqrt(2)) = 8 sqrt(2)/3 **[1]**
-- 2025-6541-Q17: reserved for mocks: don't use
-- 2025-6551-Q32: reserved for mocks: don't use
-- 2025-6552-Q32: reserved for mocks: don't use
-- 2025-6561-Q17: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/1 · Q8 [1]: The area bounded by the parabola x^2 = y and the line y = 1 is : — A) 2/3 sq unit | B) 1/3 sq unit | C) 4/3 sq units | D) 2 sq units**
     - (C) **[1]**
 - **Compartment 2025 · 65/S/2 · Q8 [1]: The area bounded by the curve x = y^2, y-axis and the lines y = 3 and y = 4 is : — A) 74/3 sq units | B) 37/3 sq units | C) 74 sq units | D) 37 sq units**
     - (B) **[1]**
-- 2024-6521-Q35: reserved for mocks: don't use
 - **Board 2024 · 65/5/1 · Q13 [1]: Area of the region bounded by curve y^2 = 4x and the X-axis between x = 0 and x = 1 is : — A) 2/3 | B) 8/3 | C) 3 | D) 4/3**
     - (D) **[1]**
 - **Board 2024 · 65/5/2 · Q13 [1]: The area of the region bounded by the curve y^2 = 4x and x = 1 is : — A) 4/3 | B) 8/3 | C) 64/3 | D) 32/3**
@@ -115,7 +104,6 @@
     - Area = int_0^8 (sqrt(2x) - x/2) dx **[1]**
     - = [sqrt(2)(2/3) x^(3/2) - x^2/4]_0^8 **[1]**
     - = 64/3 - 16 = 16/3 sq. units **[1]**
-- 2025-6571-Q33: reserved for mocks: don't use
 - **Compartment 2025 · 65/S/1 · Q34 [5]: Using integration, find the area of the region {(x, y): 0 <= y <= x^2, 0 <= y <= x, 0 <= x <= 3}.** (also in 2 other sets)
     - 1 mark for correct figure *[note: printed in the marks cell]*: parabola y = x^2 and line x = y meeting at the origin and above x = 1, vertical lines at x = 1 and x = 3, ticks 0, 1, 3 on the x-axis; region under y = x^2 from 0 to 1 and under y = x from 1 to 3 hatched **[1]**
     - Required Area = int_0^1 x^2 dx + int_1^3 x dx *[note: printed 1+1 in one cell; this row int_0^1 x^2 dx]* **[1]**
@@ -211,11 +199,6 @@
     - Required Area = -int_(-2)^0 x|x| dx + int_0^2 x|x| dx **[1]**
     - Area = int_(-2)^0 -x^2 dx + int_0^2 x^2 dx *[note: sic; -int_(-2)^0 x|x| dx = -int_(-2)^0 (-x^2) dx = int_(-2)^0 x^2 dx = 8/3, so the first term should be int_(-2)^0 x^2 dx; as printed it equals -8/3]* **[1]**
     - Area = -(x^3/3)_(-2)^0 + (x^3/3)_0^2 = 8/3 + 8/3 = 16/3 or 16/3 sq. units (sic; -(x^3/3)_(-2)^0 = -(0 - (-8/3)) = -8/3, so the first term should read (x^3/3)_(-2)^0 = 8/3; the total 16/3 sq. units is right) **[2]**
-- 2025-6511-Q31: reserved for mocks: don't use
-- 2025-6551-Q13: reserved for mocks: don't use
-- 2025-6553-Q32: reserved for mocks: don't use
-- 2025-6561-Q33: reserved for mocks: don't use
-- 2024-6541-Q32A: reserved for mocks: don't use
 
 ## 6. Area under a straight line (§8.2)
 
@@ -251,9 +234,6 @@
     - A = -int_(-1)^(-2/3) (3x + 2) dx + int_(-2/3)^1 (3x + 2) dx (graph beside lines I-II: the line y = 3x + 2 crossing the x-axis left of the origin 0, two vertical lines (unlabelled) on either side of the y-axis, y-axis tick 5, the parts between the line and the x-axis shaded) **[2]**
     - A = -((3x + 2)^2/6)_(-1)^(-2/3) + ((3x + 2)^2/6)_(-2/3)^1 **[2]**
     - therefore Required Area = 1/6 + 25/6 = 13/3 **[1]**
-- 2025-6521-Q32: reserved for mocks: don't use
-- 2025-6562-Q33: reserved for mocks: don't use
-- 2024-6532-Q33: reserved for mocks: don't use
 
 ## 8. Area of a triangle using integration (§8.2)
 
@@ -290,10 +270,6 @@
 
 - **Board 2026 · 65/2/1 · Q10 [1]: Which of the following expressions will give the area of region bounded by the curve y = x^2 and line y = 16 ? — A) int_0^4 x^2 dx | B) 2 int_0^4 x^2 dx | C) int_0^16 sqrt(y) dy | D) 2 int_0^16 sqrt(y) dy** (also in 2 other sets)
     - (D) **[1]**
-- **Board 2026 · 65/3/1 · Q12 [1]: The area of the shaded region of the circle given below is equal to [figure] — A) int_1^3 sqrt(9 - y^2) dy | B) 2 int_1^3 sqrt(9 - y^2) dy | C) int_0^3 sqrt(9 - x^2) dx | D) 2 int_0^3 sqrt(9 - x^2) dx *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (B) **[1]**
-- 2025-6511-Q17: reserved for mocks: don't use
-- 2025-6521-Q15: reserved for mocks: don't use
 
 ## 10. Find an unknown from a given area (or a line that halves it) (§8.2)
 
@@ -308,3 +284,36 @@
     - According to question, int_0^(2/sqrt(1 + m^2)) mx dx + int_(2/sqrt(1 + m^2))^2 sqrt(4 - x^2) dx = pi/2 (printed 1+1 in one cell; this row int_(2/sqrt(1 + m^2))^2 sqrt(4 - x^2) dx) **[1]**
     - => m [x^2/2]_0^(2/sqrt(1 + m^2)) + [(x/2) sqrt(4 - x^2) + 2 sin^-1 (x/2)]_(2/sqrt(1 + m^2))^2 = pi/2 **[0.5]**
     - => 2m/(1 + m^2) + pi - 2m/(1 + m^2) - 2 sin^-1 (1/sqrt(1 + m^2)) = pi/2 => pi/4 = sin^-1 (1/sqrt(1 + m^2)) => 1/sqrt(2) = 1/sqrt(1 + m^2) => m^2 + 1 = 2 => m = 1 (as m > 0) *[note: the first lines are printed with no mark of their own, the first at the foot of p14; the ½ is printed beside the last line on p15]* **[0.5]**
+
+## Reserved for mocks: don't use
+
+- 2024-6511-Q34
+- 2024-6512-Q33
+- 2024-6513-Q35
+- 2024-6521-Q35
+- 2024-6522-Q34
+- 2024-6523-Q32
+- 2024-6531-Q34
+- 2024-6532-Q33
+- 2024-6533-Q35
+- 2024-6541-Q32A, 2024-6541-Q32B
+- 2024-6542-Q35A, 2024-6542-Q35B
+- 2024-6543-Q35A, 2024-6543-Q35B
+- 2025-6511-Q17, 2025-6511-Q31
+- 2025-6512-Q18, 2025-6512-Q31
+- 2025-6513-Q18, 2025-6513-Q29
+- 2025-6521-Q15, 2025-6521-Q32
+- 2025-6522-Q07, 2025-6522-Q35
+- 2025-6523-Q09, 2025-6523-Q34
+- 2025-6541-Q17, 2025-6541-Q24
+- 2025-6542-Q15, 2025-6542-Q23
+- 2025-6543-Q11, 2025-6543-Q23
+- 2025-6551-Q13, 2025-6551-Q32
+- 2025-6552-Q10, 2025-6552-Q32
+- 2025-6553-Q09, 2025-6553-Q32
+- 2025-6561-Q17, 2025-6561-Q33
+- 2025-6562-Q14, 2025-6562-Q33
+- 2025-6563-Q15, 2025-6563-Q33
+- 2025-6571-Q33
+- 2025-6572-Q35
+- 2025-6573-Q35

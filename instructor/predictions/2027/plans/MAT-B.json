@@ -1,0 +1,1438 @@
+{
+ "subject": "MAT",
+ "paper": "B",
+ "seed": 2028,
+ "total": 80,
+ "places": [
+  {
+   "no": 1,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2026-6521",
+   "q_no": 18,
+   "sides": {
+    "": [
+     "2026-6521-Q18"
+    ]
+   },
+   "label": "Board 2026 · 65/2/1 · Q18",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-13-01": 1.0
+   },
+   "chapter": "13",
+   "chapters": {
+    "13": 1.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 1.0
+   },
+   "codes": [
+    "MA-13-021"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 2,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024-6543",
+   "q_no": 14,
+   "sides": {
+    "": [
+     "2024-6543-Q14"
+    ]
+   },
+   "label": "Board 2024 · 65/4/3 · Q14",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-11-02": 1.0
+   },
+   "chapter": "11",
+   "chapters": {
+    "11": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-11-017"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 3,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6552",
+   "q_no": 3,
+   "sides": {
+    "": [
+     "2025-6552-Q03"
+    ]
+   },
+   "label": "Board 2025 · 65/5/2 · Q3",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-03-04": 1.0
+   },
+   "chapter": "03",
+   "chapters": {
+    "03": 1.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 1.0
+   },
+   "codes": [
+    "MA-03-034"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 4,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6553",
+   "q_no": 3,
+   "sides": {
+    "": [
+     "2025-6553-Q03"
+    ]
+   },
+   "label": "Board 2025 · 65/5/3 · Q3",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-04-01": 1.0
+   },
+   "chapter": "04",
+   "chapters": {
+    "04": 1.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 1.0
+   },
+   "codes": [
+    "MA-04-015"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 5,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024-6543",
+   "q_no": 4,
+   "sides": {
+    "": [
+     "2024-6543-Q04"
+    ]
+   },
+   "label": "Board 2024 · 65/4/3 · Q4",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-03-02": 1.0
+   },
+   "chapter": "03",
+   "chapters": {
+    "03": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-03-042"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 6,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6523",
+   "q_no": 5,
+   "sides": {
+    "": [
+     "2025-6523-Q05"
+    ]
+   },
+   "label": "Board 2025 · 65/2/3 · Q5",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-02-01": 1.0
+   },
+   "chapter": "02",
+   "chapters": {
+    "02": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-02-006"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 7,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023-6553",
+   "q_no": 6,
+   "sides": {
+    "": [
+     "2023-6553-Q06"
+    ]
+   },
+   "label": "Board 2023 · 65/5/3 · Q6",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-01-02": 1.0
+   },
+   "chapter": "01",
+   "chapters": {
+    "01": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-01-030"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 8,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023-6523",
+   "q_no": 3,
+   "sides": {
+    "": [
+     "2023-6523-Q03"
+    ]
+   },
+   "label": "Board 2023 · 65/2/3 · Q3",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-13-01": 1.0
+   },
+   "chapter": "13",
+   "chapters": {
+    "13": 1.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 1.0
+   },
+   "codes": [
+    "MA-13-048"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 9,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024C-65S1",
+   "q_no": 9,
+   "sides": {
+    "": [
+     "2024C-65S1-Q09"
+    ]
+   },
+   "label": "Compartment 2024 · 65/S/1 · Q9",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-05-02": 1.0
+   },
+   "chapter": "05",
+   "chapters": {
+    "05": 1.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 1.0
+   },
+   "codes": [
+    "MA-05-023"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 10,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024-6542",
+   "q_no": 6,
+   "sides": {
+    "": [
+     "2024-6542-Q06"
+    ]
+   },
+   "label": "Board 2024 · 65/4/2 · Q6",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-05-05": 1.0
+   },
+   "chapter": "05",
+   "chapters": {
+    "05": 1.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 1.0
+   },
+   "codes": [
+    "MA-05-031"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 11,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024-6543",
+   "q_no": 5,
+   "sides": {
+    "": [
+     "2024-6543-Q05"
+    ]
+   },
+   "label": "Board 2024 · 65/4/3 · Q5",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-03-02": 1.0
+   },
+   "chapter": "03",
+   "chapters": {
+    "03": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-03-008"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 12,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2026-6512",
+   "q_no": 9,
+   "sides": {
+    "": [
+     "2026-6512-Q09"
+    ]
+   },
+   "label": "Board 2026 · 65/1/2 · Q9",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-11-02": 1.0
+   },
+   "chapter": "11",
+   "chapters": {
+    "11": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-11-016"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 13,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023-6531",
+   "q_no": 17,
+   "sides": {
+    "": [
+     "2023-6531-Q17"
+    ]
+   },
+   "label": "Board 2023 · 65/3/1 · Q17",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-12-02": 1.0
+   },
+   "chapter": "12",
+   "chapters": {
+    "12": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-12-016"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 14,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023C-65C3",
+   "q_no": 6,
+   "sides": {
+    "": [
+     "2023C-65C3-Q06"
+    ]
+   },
+   "label": "Compartment 2023 · 65/C/3 · Q6",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-13-01": 1.0
+   },
+   "chapter": "13",
+   "chapters": {
+    "13": 1.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 1.0
+   },
+   "codes": [
+    "MA-13-008"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 15,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023-6531",
+   "q_no": 15,
+   "sides": {
+    "": [
+     "2023-6531-Q15"
+    ]
+   },
+   "label": "Board 2023 · 65/3/1 · Q15",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-05-02": 1.0
+   },
+   "chapter": "05",
+   "chapters": {
+    "05": 1.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 1.0
+   },
+   "codes": [
+    "MA-05-012"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 16,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2026-6521",
+   "q_no": 5,
+   "sides": {
+    "": [
+     "2026-6521-Q05"
+    ]
+   },
+   "label": "Board 2026 · 65/2/1 · Q5",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-03-05": 1.0
+   },
+   "chapter": "03",
+   "chapters": {
+    "03": 1.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 1.0
+   },
+   "codes": [
+    "MA-03-036"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 17,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2026-6521",
+   "q_no": 16,
+   "sides": {
+    "": [
+     "2026-6521-Q16"
+    ]
+   },
+   "label": "Board 2026 · 65/2/1 · Q16",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-12-01": 1.0
+   },
+   "chapter": "12",
+   "chapters": {
+    "12": 1.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 1.0
+   },
+   "codes": [
+    "MA-12-009"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 18,
+   "section": "A",
+   "marks": 1,
+   "type": "MCQ",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6572",
+   "q_no": 10,
+   "sides": {
+    "": [
+     "2025-6572-Q10"
+    ]
+   },
+   "label": "Board 2025 · 65/7/2 · Q10",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-01-01": 1.0
+   },
+   "chapter": "01",
+   "chapters": {
+    "01": 1.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.0
+   },
+   "codes": [
+    "MA-01-009"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 19,
+   "section": "A",
+   "marks": 1,
+   "type": "AR",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2026-6511",
+   "q_no": 20,
+   "sides": {
+    "": [
+     "2026-6511-Q20"
+    ]
+   },
+   "label": "Board 2026 · 65/1/1 · Q20",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-11-03": 1.0
+   },
+   "chapter": "11",
+   "chapters": {
+    "11": 1.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 1.0
+   },
+   "codes": [
+    "MA-11-024"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 20,
+   "section": "A",
+   "marks": 1,
+   "type": "AR",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024C-65S1",
+   "q_no": 20,
+   "sides": {
+    "": [
+     "2024C-65S1-Q20"
+    ]
+   },
+   "label": "Compartment 2024 · 65/S/1 · Q20",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-13-01": 1.0
+   },
+   "chapter": "13",
+   "chapters": {
+    "13": 1.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 1.0
+   },
+   "codes": [
+    "MA-13-041"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 21,
+   "section": "B",
+   "marks": 2,
+   "type": "2",
+   "choice": true,
+   "inside": false,
+   "paper_id": "2026-6551",
+   "q_no": 24,
+   "sides": {
+    "A": [
+     "2026-6551-Q24A"
+    ],
+    "B": [
+     "2026-6551-Q24B"
+    ]
+   },
+   "label": "Board 2026 · 65/5/1 · Q24",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-10-03": 1.0,
+    "T-10-04": 1.0
+   },
+   "chapter": "10",
+   "chapters": {
+    "10": 2.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 2.0
+   },
+   "codes": [
+    "MA-10-004",
+    "MA-10-039"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 22,
+   "section": "B",
+   "marks": 2,
+   "type": "2",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023-6511",
+   "q_no": 24,
+   "sides": {
+    "": [
+     "2023-6511-Q24"
+    ]
+   },
+   "label": "Board 2023 · 65/1/1 · Q24",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-05-03": 2.0
+   },
+   "chapter": "05",
+   "chapters": {
+    "05": 2.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 2.0
+   },
+   "codes": [
+    "MA-05-005"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 23,
+   "section": "B",
+   "marks": 2,
+   "type": "2",
+   "choice": true,
+   "inside": false,
+   "paper_id": "2024-6523",
+   "q_no": 22,
+   "sides": {
+    "A": [
+     "2024-6523-Q22A"
+    ],
+    "B": [
+     "2024-6523-Q22B"
+    ]
+   },
+   "label": "Board 2024 · 65/2/3 · Q22",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-02-01": 2.0
+   },
+   "chapter": "02",
+   "chapters": {
+    "02": 2.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 2.0
+   },
+   "codes": [
+    "MA-02-002",
+    "MA-02-003"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 24,
+   "section": "B",
+   "marks": 2,
+   "type": "2",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6523",
+   "q_no": 24,
+   "sides": {
+    "": [
+     "2025-6523-Q24"
+    ]
+   },
+   "label": "Board 2025 · 65/2/3 · Q24",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-10-03": 2.0
+   },
+   "chapter": "10",
+   "chapters": {
+    "10": 2.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 2.0
+   },
+   "codes": [
+    "MA-10-035"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 25,
+   "section": "B",
+   "marks": 2,
+   "type": "2",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023C-65C2",
+   "q_no": 25,
+   "sides": {
+    "": [
+     "2023C-65C2-Q25"
+    ]
+   },
+   "label": "Compartment 2023 · 65/C/2 · Q25",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-10-04": 2.0
+   },
+   "chapter": "10",
+   "chapters": {
+    "10": 2.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 2.0
+   },
+   "codes": [
+    "MA-10-085"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 26,
+   "section": "C",
+   "marks": 3,
+   "type": "3",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2023-6522",
+   "q_no": 31,
+   "sides": {
+    "": [
+     "2023-6522-Q31"
+    ]
+   },
+   "label": "Board 2023 · 65/2/2 · Q31",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-07-04": 3.0
+   },
+   "chapter": "07",
+   "chapters": {
+    "07": 3.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 3.0
+   },
+   "codes": [
+    "MA-07-006"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 27,
+   "section": "C",
+   "marks": 3,
+   "type": "3",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6522",
+   "q_no": 27,
+   "sides": {
+    "": [
+     "2025-6522-Q27"
+    ]
+   },
+   "label": "Board 2025 · 65/2/2 · Q27",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-01-02": 3.0
+   },
+   "chapter": "01",
+   "chapters": {
+    "01": 3.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 3.0
+   },
+   "codes": [
+    "MA-01-004"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 28,
+   "section": "C",
+   "marks": 3,
+   "type": "3",
+   "choice": true,
+   "inside": false,
+   "paper_id": "2023-6521",
+   "q_no": 26,
+   "sides": {
+    "A": [
+     "2023-6521-Q26A"
+    ],
+    "B": [
+     "2023-6521-Q26B"
+    ]
+   },
+   "label": "Board 2023 · 65/2/1 · Q26",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-07-07": 1.5,
+    "T-07-02": 1.5
+   },
+   "chapter": "07",
+   "chapters": {
+    "07": 3.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 1.5,
+    "MEDIUM": 1.5
+   },
+   "codes": [
+    "MA-07-002",
+    "MA-07-029"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 29,
+   "section": "C",
+   "marks": 3,
+   "type": "3",
+   "choice": true,
+   "inside": false,
+   "paper_id": "2023-6551",
+   "q_no": 27,
+   "sides": {
+    "A": [
+     "2023-6551-Q27A"
+    ],
+    "B": [
+     "2023-6551-Q27B"
+    ]
+   },
+   "label": "Board 2023 · 65/5/1 · Q27",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-05-04": 1.5,
+    "T-05-09": 1.5
+   },
+   "chapter": "05",
+   "chapters": {
+    "05": 3.0
+   },
+   "level": "LOW",
+   "levels": {
+    "LOW": 1.5,
+    "MEDIUM": 1.5
+   },
+   "codes": [
+    "MA-05-011",
+    "MA-05-028"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 30,
+   "section": "C",
+   "marks": 3,
+   "type": "3",
+   "choice": true,
+   "inside": false,
+   "paper_id": "2024C-65S1",
+   "q_no": 28,
+   "sides": {
+    "A": [
+     "2024C-65S1-Q28A"
+    ],
+    "B": [
+     "2024C-65S1-Q28B"
+    ]
+   },
+   "label": "Compartment 2024 · 65/S/1 · Q28",
+   "from": "free",
+   "quoted": true,
+   "repeats": 0.0,
+   "topics": {
+    "T-07-02": 1.5,
+    "T-07-05": 1.5
+   },
+   "chapter": "07",
+   "chapters": {
+    "07": 3.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 3.0
+   },
+   "codes": [
+    "MA-07-007",
+    "MA-07-008"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 31,
+   "section": "C",
+   "marks": 3,
+   "type": "3",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024-6543",
+   "q_no": 30,
+   "sides": {
+    "": [
+     "2024-6543-Q30-i",
+     "2024-6543-Q30-ii"
+    ]
+   },
+   "label": "Board 2024 · 65/4/3 · Q30",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-12-02": 3.0
+   },
+   "chapter": "12",
+   "chapters": {
+    "12": 3.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 3.0
+   },
+   "codes": [
+    "MA-12-007",
+    "MA-12-008"
+   ],
+   "crop": true,
+   "crop_ok": "y",
+   "scheme": "own"
+  },
+  {
+   "no": 32,
+   "section": "D",
+   "marks": 5,
+   "type": "5",
+   "choice": true,
+   "inside": false,
+   "paper_id": "2024-6522",
+   "q_no": 33,
+   "sides": {
+    "A": [
+     "2024-6522-Q33A"
+    ],
+    "B": [
+     "2024-6522-Q33B"
+    ]
+   },
+   "label": "Board 2024 · 65/2/2 · Q33",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-04-04": 2.5,
+    "T-04-05": 2.5
+   },
+   "chapter": "04",
+   "chapters": {
+    "04": 5.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 2.5,
+    "HIGH": 2.5
+   },
+   "codes": [
+    "MA-04-030",
+    "MA-04-039"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 33,
+   "section": "D",
+   "marks": 5,
+   "type": "5",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6562",
+   "q_no": 33,
+   "sides": {
+    "": [
+     "2025-6562-Q33"
+    ]
+   },
+   "label": "Board 2025 · 65/6/2 · Q33",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-08-01": 5.0
+   },
+   "chapter": "08",
+   "chapters": {
+    "08": 5.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 5.0
+   },
+   "codes": [
+    "MA-08-005"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 34,
+   "section": "D",
+   "marks": 5,
+   "type": "5",
+   "choice": true,
+   "inside": false,
+   "paper_id": "2026-6541",
+   "q_no": 34,
+   "sides": {
+    "A": [
+     "2026-6541-Q34A"
+    ],
+    "B": [
+     "2026-6541-Q34B"
+    ]
+   },
+   "label": "Board 2026 · 65/4/1 · Q34",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-09-04": 2.5,
+    "T-09-03": 2.5
+   },
+   "chapter": "09",
+   "chapters": {
+    "09": 5.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 2.5,
+    "MEDIUM": 2.5
+   },
+   "codes": [
+    "MA-09-004",
+    "MA-09-011"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 35,
+   "section": "D",
+   "marks": 5,
+   "type": "5",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2025-6562",
+   "q_no": 35,
+   "sides": {
+    "": [
+     "2025-6562-Q35"
+    ]
+   },
+   "label": "Board 2025 · 65/6/2 · Q35",
+   "from": "reserve",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-11-02": 5.0
+   },
+   "chapter": "11",
+   "chapters": {
+    "11": 5.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 5.0
+   },
+   "codes": [
+    "MA-11-006"
+   ],
+   "crop": false,
+   "crop_ok": "",
+   "scheme": "own"
+  },
+  {
+   "no": 36,
+   "section": "E",
+   "marks": 4,
+   "type": "CASE",
+   "choice": false,
+   "inside": true,
+   "paper_id": "2023-6541",
+   "q_no": 37,
+   "sides": {
+    "": [
+     "2023-6541-Q37-i",
+     "2023-6541-Q37-ii"
+    ],
+    "A": [
+     "2023-6541-Q37A-iii"
+    ],
+    "B": [
+     "2023-6541-Q37B-iii"
+    ]
+   },
+   "label": "Board 2023 · 65/4/1 · Q37",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-13-04": 2.0,
+    "T-13-05": 2.0
+   },
+   "chapter": "13",
+   "chapters": {
+    "13": 4.0
+   },
+   "level": "MEDIUM",
+   "levels": {
+    "MEDIUM": 2.0,
+    "HIGH": 2.0
+   },
+   "codes": [
+    "MA-13-004",
+    "MA-13-005",
+    "MA-13-014"
+   ],
+   "crop": true,
+   "crop_ok": "?",
+   "scheme": "own"
+  },
+  {
+   "no": 37,
+   "section": "E",
+   "marks": 4,
+   "type": "CASE",
+   "choice": false,
+   "inside": true,
+   "paper_id": "2024C-65S1",
+   "q_no": 36,
+   "sides": {
+    "": [
+     "2024C-65S1-Q36-i",
+     "2024C-65S1-Q36-ii"
+    ],
+    "A": [
+     "2024C-65S1-Q36A-iii"
+    ],
+    "B": [
+     "2024C-65S1-Q36B-iii"
+    ]
+   },
+   "label": "Compartment 2024 · 65/S/1 · Q36",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-06-01": 4.0
+   },
+   "chapter": "06",
+   "chapters": {
+    "06": 4.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 4.0
+   },
+   "codes": [
+    "MA-06-015",
+    "MA-06-023",
+    "MA-06-033"
+   ],
+   "crop": true,
+   "crop_ok": "y",
+   "scheme": "own"
+  },
+  {
+   "no": 38,
+   "section": "E",
+   "marks": 4,
+   "type": "CASE",
+   "choice": false,
+   "inside": false,
+   "paper_id": "2024-6551",
+   "q_no": 37,
+   "sides": {
+    "": [
+     "2024-6551-Q37-i",
+     "2024-6551-Q37-ii"
+    ]
+   },
+   "label": "Board 2024 · 65/5/1 · Q37",
+   "from": "free",
+   "quoted": false,
+   "repeats": 0.0,
+   "topics": {
+    "T-06-03": 4.0
+   },
+   "chapter": "06",
+   "chapters": {
+    "06": 4.0
+   },
+   "level": "HIGH",
+   "levels": {
+    "HIGH": 4.0
+   },
+   "codes": [
+    "MA-06-024",
+    "MA-06-026"
+   ],
+   "crop": true,
+   "crop_ok": "y",
+   "scheme": "own"
+  }
+ ]
+}
