@@ -18,6 +18,12 @@ def strip(t):
     t = ''.join(out).replace('\u2060\u203a', ')'); t = re.sub(r'\s+([.,;:])', r'\1', re.sub(r'\s+', ' ', t)).strip()
     t = re.sub(r'^(Ans\.?|Answer\s*[-:])\s*[-:]?\s*', '', t); return re.sub(r'(;\s*)+$', '', t).replace('2^4', '2⁴').strip()
 
+def plain(t):
+    """the mine's words for a picture the scheme prints, turned into plain ones"""
+    t = re.sub(r';\s*\w+ figures captioned [^;]*', '', t); t = re.sub(r'^Draw any one of the following: \w+ printed stick figures captioned', 'Draw any one of these:', t)
+    t = re.sub(r'^\w+ pictures of a person in a pose, each captioned:', 'Any two of these:', t); t = re.sub(r'[;:]?\s*(?:printed )?figures? captioned [\w ]+', '', t); t = re.sub(r'\ba chart p\d+\b', 'a chart', t); t = re.sub(r'\s*\([^()]*image provided above\)', '', t)
+    return re.sub(r';?\s*(no (procedure|benefits)[^;.]*printed[^;.]*)', '', t).replace('^2', '²').replace(':>', ':').lstrip('. ')
+
 def also(t):
     """'any 2 of the 5 printed points; also accepted: ...' in plain words"""
     t = strip(t); t = re.sub(r'also accepted(?: \w+)*:\s*;?\s*$', '', t); t = re.sub(r'\bprinted\b\s*', '', t); t = re.sub(r'\balso \(p\d+\):', '', t)
