@@ -986,7 +986,7 @@ def typed(g, Q, i, p, ds, ids, box):
     lines = [x for x in Q.items if 'draw' not in x and x['p'] == p]
     out = []
     for x in lines:
-        if x['run'] or len(x['ws']) > 3 or NAMELESS.search(x['text']) or LABS.match(g.words[x['ws'][0]][4]) or '=' in x['text']:
+        if x['run'] or len(x['ws']) > 3 or NAMELESS.search(x['text']) or LABS.match(g.words[x['ws'][0]][4]) and x['x0'] < box[0] + 6 * S or '=' in x['text']:
             continue
         b = [x['x0'], x['y'], x['x1'], x['y1']]
         if any(g.parted(b, d['box']) for d in ds):
@@ -1001,7 +1001,7 @@ def typed(g, Q, i, p, ds, ids, box):
             continue                                 # a fraction bar, a root, a bracket
         t = [GREEK.get(w, w).lower() for w in re.findall(r'[A-Za-z]+|[α-ωΩΔΦ]', x['text'].replace('µ', 'μ'))]
         known = bool(t) and all(w in said for w in t)
-        unit = re.match(r'^\S{1,3}\s*[(\[]\s*\S{1,4}\s*[)\]]$', x['text'].strip())
+        unit = re.match(r'^\S{1,3}\s*[(\[]\s*\S{1,4}\s*[)\]]$', x['text'].strip()) or g.scan and len(x['text'].strip()) <= 7 and re.search(r'[()]', x['text'])
         if known and any(len(w) >= 3 for w in t) or unit or aside and (known or len(x['text'].strip()) <= 2):
             out.append(x)
     return out
@@ -1019,12 +1019,14 @@ def trim(g, ids, ws, box):
             rest = [t for r, t, y in whole if r is not q and y > z] + [g.words[w] for w in ws]
             d = min([gap(b, t) for t in rest], default=0)
             if len(q) <= 3 and (z < 60 and d > 8 * S or z < 110 and d > 16 * S):
-                lone.append((q, z))
+                r = np.array([t for r, t, y in whole if r is not q] + [g.words[w][:4] for w in ws])
+                if b[0] < r[:, 0].min() or b[1] < r[:, 1].min() or b[2] > r[:, 2].max() or b[3] > r[:, 3].max():
+                    lone.append((q, z))              # a mark inside the drawing is a part of it
         if len(lone) < 5:                            # many of one kind are no specks but the crosses and dots of a field
             for q, z in lone:
                 ids.difference_update(q)
     for x0, y0, x1, y1 in g.imgs:                    # a caption cut through by the edge of the pasted picture
-        cutoff = [j for j in ids if g.box[j][3] >= y1 - 5 and x0 <= g.cx[j] <= x1 and g.h[j] < 5 * S and g.w[j] < 12 * S]
+        cutoff = [j for j in ids if g.box[j][3] >= y1 - 3 and x0 <= g.cx[j] <= x1 and g.h[j] < 2.6 * S and g.w[j] < 12 * S]
         cutoff = [j for j in cutoff if not any(i not in cutoff and g.h[i] < 12 * S and g.box[i][0] <= g.box[j][2] and g.box[j][0] <= g.box[i][2] and gap(g.box[i], g.box[j]) < 2 * S for i in ids)]
         rest = [g.box[j] for j in ids if j not in cutoff and g.img[j] >= 0]
         if cutoff and rest and max(t[3] for t in rest) < min(g.box[j][1] for j in cutoff) and min(gap(g.box[j], t) for t in rest for j in cutoff) > (1.5 if sum(g.area[j] for j in cutoff) > 120 else 0.4) * S:

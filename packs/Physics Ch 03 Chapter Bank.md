@@ -1,16 +1,12 @@
 # Physics · Chapter 3 Current Electricity · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-22; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Charge and current (§3.2)
 
-- 2026-5521-Q27-a: reserved for mocks: don't use
-- 2026-5541-Q03: reserved for mocks: don't use
-- 2026-5543-Q27-a: reserved for mocks: don't use
 - **Board 2026 · 55/B · Q2 (VI paper) [1]: A lightning strike can transfer 1e20 electrons from the cloud to the ground in 2 minutes. The average electric current flown from cloud to the ground is - — A) 8.0 A | B) 1.96e-2 A | C) 4.0 A | D) 1.33e-1 A**
     - (D) **[1]**
-- 2025-5541-Q22A-ii: reserved for mocks: don't use
 - **Board 2023 · 55/1/3 · Q10 [1]: The number of electrons flowing through a conductor per second is 3.3e19. The current flowing through the conductor is : — A) 2.0 A | B) 3.4 A | C) 4.8 A | D) 5.3 A**
     - (D) **[1]**
 - **Board 2023 · 55/2/2 · Q7 [1]: A steady current of 8 mA flows through a wire. The number of electrons passing through a cross-section of the wire in 10 s is — A) 4.0e16 | B) 5.0e17 | C) 1.6e16 | D) 1.0e17**
@@ -22,14 +18,6 @@
 
 ## 2. Resistor combinations and meters (§3.4)
 
-- 2026-5541-Q29-iii: reserved for mocks: don't use
-- 2025-5521-Q02: reserved for mocks: don't use
-- 2025-5523-Q02: reserved for mocks: don't use
-- 2025-5551-Q03: reserved for mocks: don't use
-- 2025-5553-Q17: reserved for mocks: don't use
-- 2025-5561-Q02: reserved for mocks: don't use
-- 2025-5561-Q17: reserved for mocks: don't use
-- 2025-5563-Q01: reserved for mocks: don't use
 - **Board 2024 · 55/4/3 · Q25(i) [2]: In the given network, calculate : (i) effective resistance between points A and M, and *(figure in the paper: ask the instructor)***
     - i) R_ABC = 10 + 10 = 20 ohm **[0.5]**
     - Equivalent resistance across AC: R_AC = (20 x 20)/(20 + 20) = 10 ohm **[0.5]**
@@ -42,22 +30,14 @@
     - Electric current in the circuit I = V/R = 6/8 = 3/4 A (Note: Full credit of 1.5 marks is to be awarded for part (iii) even if a student does not attempt this part.) **[1]**
 - **Board 2023 · 55/5/1 · Q17 [1]: Assertion (A) : The equivalent resistance between points A and B in the given network is 2R. Reason (R) : All the resistors are connected in parallel *(figure in the paper: ask the instructor)*** (also in 1 other set)
     - (C) **[1]**
-- **SQP 2021-22 · Q14 [0]: The equivalent resistance between A and B is- — A) 3 ohms | B) 5.5 ohms | C) 7.5 ohms | D) 9.5 ohms *(figure in the paper: ask the instructor)***
+- **SQP 2021-22 · Q14 [part marks not printed]: The equivalent resistance between A and B is- — A) 3 ohms | B) 5.5 ohms | C) 7.5 ohms | D) 9.5 ohms *(figure in the paper: ask the instructor)***
     - (C) **[UNK]**
 
 ## 3. How drift, field and current density vary (§3.5)
 
-- 2026-5531-Q22-b: reserved for mocks: don't use
-- 2026-5541-Q29A-iv: reserved for mocks: don't use
-- 2026-5541-Q29B-iv: reserved for mocks: don't use
-- **Compartment 2026 · 55/7/1 · Q31A(a-i) [1]: (a) A potential difference V is applied across the ends of a cylindrical conductor of length l, area of cross-section A and resistance R. It is gradually stretched till its length is tripled. How will (i) the drift speed of electrons in the conductor ... be affected ? Justify your answers.** (also in 2 other sets)
-    - (a)(i) v_d = e*E*tau/m = e*V*tau/(m*l) **[0.5]**
-    - V unchanged and length tripled, so the drift speed becomes one-third: v_d' = v_d/3 **[0.5]**
 - **SQP 2024-25 · Q21(II) [1]: A cylindrical conductor of length l and cross-section area A is connected to a DC source. Under the influence of electric field set up due to source, the free electrons begin to drift in the opposite direction of the electric field. (II) If the DC source is replaced by a source whose current changes its magnitude with time such that I = I_o sin(2*pi*nu*t), where nu is the frequency of variation of current, then determine the average drift velocity of the free electrons over one complete cycle.**
     - (II) Alternating current changes direction every half cycle **[0.5]**
     - So average drift velocity is zero **[0.5]**
-- 2025-5511-Q22B-i-ii: reserved for mocks: don't use
-- 2025-5513-Q02: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q29B(iv) [1]: (iv) (b) A steady current flows in a copper wire of non-uniform cross-section. Consider the following three physical quantities : I. Electric field II. Current density III. Drift speed Then at the different points along the wire : — A) II and III change, but I is constant. | B) I and II change, but III is constant. | C) I and III change, but II is constant. | D) All I, II and III change.** (also in 2 other sets)
     - (D) **[1]**
 - **Compartment 2025 · 55/B/S · Q22A(ii) (VI paper) [1.5]: (a) (ii) A conductor of length L is connected to a battery of emf E. This conductor is replaced by another conductor of the same material and the same cross-sectional area, but of length 2L. How will the drift speed change ?**
@@ -118,18 +98,13 @@
     - (a) V_d = (eV/(ml)) tau **[0.5]**
     - V'_d = (eV/(ml')) tau **[0.5]**
     - l' = 1.25 l; V'_d = (V_d/1.25) = (4/5) V_d **[0.5]**
-- **SQP 2021-22 · Q13 [0]: If the potential difference V applied across a conductor is increased to 2V with its temperature kept constant, the drift velocity of the free electrons in a conductor will - — A) remain the same. | B) become half of its previous value. | C) be double of its initial value. | D) become zero.**
+- **SQP 2021-22 · Q13 [part marks not printed]: If the potential difference V applied across a conductor is increased to 2V with its temperature kept constant, the drift velocity of the free electrons in a conductor will - — A) remain the same. | B) become half of its previous value. | C) be double of its initial value. | D) become zero.**
     - (B) **[UNK]**
-- **SQP 2021-22 · Q34 [0]: A battery is connected to the conductor of non-uniform cross section area. The quantities or quantity which remains constant is- — A) electric field only | B) drift speed and electric field | C) electric field and current | D) current only**
+- **SQP 2021-22 · Q34 [part marks not printed]: A battery is connected to the conductor of non-uniform cross section area. The quantities or quantity which remains constant is- — A) electric field only | B) drift speed and electric field | C) electric field and current | D) current only**
     - (D) **[UNK]**
 
 ## 4. Current and drift (§3.5)
 
-- 2026-5511-Q20-d1: reserved for mocks: don't use
-- 2026-5511-Q20-d2: reserved for mocks: don't use
-- 2026-5521-Q32B-a: reserved for mocks: don't use
-- 2026-5521-Q32B-b-ii: reserved for mocks: don't use
-- 2026-5531-Q22-a: reserved for mocks: don't use
 - **Board 2026 · 55/B · Q22A(i) (VI paper) [2]: (a) (i) An electric field vec(E) is maintained in a conductor of length L and area of cross-section A. Show that the electrons drift with an average velocity vec(v_d) = (-e*vec(E)/m)*tau. Here symbols have their usual meanings.**
     - an electron suffers collisions with the heavy fixed ions and emerges with the same speed in random directions; average velocity of N electrons is zero: (1/N)*Sum(vec(v_i)) = 0 **[0.5]**
     - in an electric field the electron is accelerated: vec(a) = -e*vec(E)/m **[0.5]**
@@ -142,11 +117,6 @@
     - I = n*e*A*v_d **[0.5]**
     - current density j = I/A **[0.5]**
     - j = n*e*v_d (vec(j) = -n*e*vec(v_d), along the field) **[0.5]**
-- 2025-5541-Q02: reserved for mocks: don't use
-- 2025-5551-Q31B-i-II: reserved for mocks: don't use
-- 2025-5562-Q22-a: reserved for mocks: don't use
-- 2025-5563-Q18-a: reserved for mocks: don't use
-- 2025-5563-Q18-b: reserved for mocks: don't use
 - **Board 2025 · 55/7/2 · Q17(i) [1]: Two wires made of the same material have the same length (l) but different cross-sectional areas A_1 and A_2. They are connected together with a cell of voltage V. Find the ratio of the drift velocities of free electrons in the two wires when they are joined in (i) series,**
     - (i) series: I = neAv_d **[0.5]**
     - v_d1/v_d2 = A_2/A_1 **[0.5]**
@@ -169,10 +139,6 @@
 - **Board 2024 · 55/3/3 · Q22(b) [1]: A current of 1.6 A flows through a wire when a potential difference of 1.0 V is applied across it. The length and cross-sectional area of the wire are 1.0 m and 1.0e-7 m^2 respectively. Calculate : ... (b) Current density ... (Number density of free electrons in the wire is 9.0e28 m^-3)**
     - (b) J = I/A **[0.5]**
     - J = 1.6 A/(1.0e-7 m^2) = 1.6e7 A/m^2 **[0.5]**
-- **Board 2024 · 55/5/3 · Q28(i) [1.5]: A potential difference of 1.0 V is applied across a conductor of length 5.0 m and area of cross-section 1.0 mm^2. When current of 4.25 A is passed through the conductor, calculate (i) the drift speed and ..., of electrons. (Given number density of electrons in the conductor, n = 8.5e28 m^-3).**
-    - (i) v_d = I/(enA) *[note: the scheme's description box labels the parts (a) and (b); its answers and the paper use (i) and (ii)]* **[0.5]**
-    - = 4.25/(1.6e-19 x 8.5e28 x 1e-6) m/s **[0.5]**
-    - = 3.125e-4 m/s **[0.5]**
 - **Board 2024 · 55/B · Q22B(d1) (VI paper) [1]: (b) Define 'drift velocity'.**
     - Drift velocity is the average velocity acquired by electrons under the application of external electric field. **[1]**
 - **Compartment 2024 · 55/B/S · Q17 (VI paper) [2]: Two conducting wires of same material have radii r and r/2. The current flowing through them is I and 2I, respectively. Find the ratio of drift velocity of free electrons in the wires.**
@@ -197,15 +163,9 @@
     - (ii) v_d = I/(enA) = (4I/(e pi D^2)) x 1/n **[0.5]**
     - v_d proportional to 1/n for same diameter and current **[0.5]**
     - n_A = 1.5 n_B (Given); v_dA/v_dB = n_B/n_A = 2/3 **[1]**
-- **Compartment 2023 · 55/C/1 · Q32A(i-d1) [2]: (a) (i) Derive the relation between the current and the drift velocity of free electrons in a conductor. Briefly explain the variation of resistance of a conductor with rise in temperature.** (also in 2 other sets)
-    - (a) (i) diagram: conductor of cross-section A, electrons drifting to the right against the field E (arrow to the left), length Delta x = v_d Delta t marked (box: (a) (i) Derivation of relation between I and v_d 2, Explanation 1, (ii) Calculating internal resistance of each battery 2) **[0.5]**
-    - Total charge transported across the area A in time Delta t is Delta Q = -neAV_d Delta t ---(1) **[0.5]**
-    - Also the amount of charge crossing area 'A' in time Delta t is Delta Q = I Delta t ---(2) **[0.5]**
-    - Comparing equation (1) and (2) I = neAV_d **[0.5]**
 
 ## 5. Mobility and relaxation time (§3.5)
 
-- 2026-5543-Q10: reserved for mocks: don't use
 - **Compartment 2026 · 55/7/3 · Q21 [2]: The number of free electrons per unit volume (m^3) in a wire made of copper (resistivity 1.72e-8 ohm m) is 8.5e28. Calculate the average number of collisions made by an electron in one second when an electric field is maintained in the wire.**
     - rho = m_e/(n*e^2*tau), so tau = m_e/(n*e^2*rho); collisions per second = 1/tau **[0.5]**
     - tau = 9.1e-31/(8.5e28 x (1.6e-19)^2 x 1.72e-8) **[0.5]**
@@ -216,7 +176,7 @@
     - tau = m_e/(n*e^2*rho) **[0.5]**
     - tau = 9e-31/(8.0e28 x (1.6e-19)^2 x 2.5e-8) **[0.5]**
     - tau = 1.76e-14 s **[0.5]**
-- **SQP 2024-25 · Q21(I) [0]: A cylindrical conductor of length l and cross-section area A is connected to a DC source. Under the influence of electric field set up due to source, the free electrons begin to drift in the opposite direction of the electric field. (I) Draw the curve showing the dependency of drift velocity on relaxation time.**
+- **SQP 2024-25 · Q21(I) [part marks not printed]: A cylindrical conductor of length l and cross-section area A is connected to a DC source. Under the influence of electric field set up due to source, the free electrons begin to drift in the opposite direction of the electric field. (I) Draw the curve showing the dependency of drift velocity on relaxation time.**
     - (I) The drift velocity is directly proportional to the relaxation time; as relaxation time increases, the drift velocity increases linearly; graph Variation of Drift Velocity with Relaxation Time: straight line v_d = eE*tau/m through the origin, Drift Velocity (v_d) against Relaxation Time (tau), both axes 0 to 10 *[note: printed with no mark of its own; Q21 lines add up to 1 of its 2 marks]* **[0]**
 - **Board 2025 · 55/7/1 · Q29(i) [1]: (i) Consider two cylindrical conductors A and B, made of the same metal connected in series to a battery. The length and the radius of B are twice that of A. If mu_A and mu_B are the mobility of electrons in A and B respectively, then mu_A/mu_B is : — A) 1/2 | B) 1/4 | C) 2 | D) 1** (also in 2 other sets)
     - (D) **[1]**
@@ -224,16 +184,10 @@
     - drift velocity, v_d = e*E*tau/m **[0.5]**
     - using E = V/l and tau = m*v_d*l/(e*V) **[0.5]**
     - tau = 0.8e-3 x 9.1e-31 x 0.20/(1.6e-19 x 4) **[0.5]**
-    - tau = 2.28e-16 s (rounded in the scheme, not a slip; exact: 0.8e-3*9.1e-31*0.20/(1.6e-19*4) = 2.275e-16 s) **[0.5]**
-- **Board 2024 · 55/3/1 · Q17A(d1) [0.5]: (a) What is meant by 'relaxation time' of free electrons in a conductor ?** (also in 2 other sets)
-    - (a) relaxation time: average time between two successive collisions of electron in presence of electric field **[0.5]**
+    - tau = 2.28e-16 s *[note: rounded in the scheme, not a slip; exact: 0.8e-3*9.1e-31*0.20/(1.6e-19*4) = 2.275e-16 s]* **[0.5]**
 - **Board 2024 · 55/3/3 · Q22(c) [1]: A current of 1.6 A flows through a wire when a potential difference of 1.0 V is applied across it. The length and cross-sectional area of the wire are 1.0 m and 1.0e-7 m^2 respectively. Calculate : ... (c) Average relaxation time (tau) (Number density of free electrons in the wire is 9.0e28 m^-3)**
     - (c) tau = (m/(n*e^2))*(J/E) **[0.5]**
     - = 9.1e-31 x 1 x 1.6/(9e28 x (1.6e-19)^2) = 6.31e-14 s (sic; tau = m*J/(n*e^2*E) = 9.1e-31 x 1.6e7/(9e28 x (1.6e-19)^2 x 1.0) = 6.32e-15 s; the printed substitution drops the 1e7 of J and evaluates to 6.32e-22 s) **[0.5]**
-- **Board 2024 · 55/5/3 · Q28(ii) [1.5]: A potential difference of 1.0 V is applied across a conductor of length 5.0 m and area of cross-section 1.0 mm^2. When current of 4.25 A is passed through the conductor, calculate ... (ii) relaxation time, of electrons. (Given number density of electrons in the conductor, n = 8.5e28 m^-3).**
-    - (ii) tau = v_d*m*l/(eV) **[0.5]**
-    - = 3.12e-4 x 9.1e-31 x 5/(1.6e-19 x 1) m/s *[note: sic; tau is a time, its unit is s]* **[0.5]**
-    - = 88.72e-16 s = 8.872e-15 s *[note: rounded in the scheme, not a slip; exact with the printed v_d = 3.12e-4 m/s: 8.8725e-15 s; with v_d = 3.125e-4 m/s: 8.887e-15 s]* **[0.5]**
 - **Compartment 2024 · 55/B/S · Q22A(d1) (VI paper) [1]: (a) Define mobility of free electrons in a conductor.**
     - Mobility of free electrons in a conductor is defined as the magnitude of the drift velocity per unit electric field. **[1]**
 - **Compartment 2024 · 55/B/S · Q22A(d2-i) (VI paper) [1]: (a) ... How does the mobility of electrons in a metal change when : (i) temperature of the conductor is decreased at constant potential difference ?**
@@ -258,13 +212,8 @@
     - a. in the presence of an electric field: free electrons experience a net force opposite to the direction of the field and drift slowly opposite to it (being negatively charged); they still collide frequently with the atoms, giving a zigzag or random motion superimposed with a net drift; this net movement constitutes an electric current **[1]**
 - **SQP 2026-27 · Q18(b) [1]: Write the nature of path of free electrons in a conductor in the b) absence of electric field.**
     - b. in the absence of an electric field: electrons move randomly due to thermal energy; no net movement in any particular direction; the motion is random and chaotic, like that of gas molecules; no electric current flows in the conductor **[1]**
-- 2026-5521-Q32B-b-i: reserved for mocks: don't use
-- 2026-5541-Q33B-i-I: reserved for mocks: don't use
-- 2026-5542-Q03: reserved for mocks: don't use
 - **Board 2026 · 55/B · Q22A(ii) (VI paper) [1]: (a) (ii) Electrons in metals drift due to force experienced by electrons in the electric field inside the conductor. Thus, the motion of electrons should be accelerated. Then why do the electrons acquire a steady average drift speed ?**
     - each free electron accelerates, increasing to its drift speed until it collides with a positive ion of the metal; it loses its drift speed after collision but starts to accelerate and increase its drift speed again only to suffer a collision and so on; on the average, therefore, electrons acquire only a drift speed **[1]**
-- 2025-5511-Q22B-ii: reserved for mocks: don't use
-- 2025-5542-Q02: reserved for mocks: don't use
 - **Compartment 2025 · 55/B/S · Q22A(i) (VI paper) [1.5]: (a) (i) When a potential difference is applied across the ends of a conductor, the free electrons must accelerate along the length of the conductor. But they acquire a steady drift speed. Explain why.**
     - (a)(i) Due to the force exerted by the external electric field, each free electron inside the conductor does accelerate and increases its speed until it collides with a positive ion of the metal. It losses its speed and again starts to accelerate to increase its speed again to suffer a collision again and so on. Therefore electrons acquire on average a drift speed. **[1.5]**
 - **Board 2024 · 55/2/2 · Q17(a) [1]: (a) "The electron drift speed is only a few mm/s for currents in the range of a few amperes for a given conductor." How then is current established almost the instant a circuit is closed ? Explain.**
@@ -278,14 +227,9 @@
 
 - **SQP 2026-27 · Q23(II) [1]: Explain- (II) The resistance of our body is so large, even then one experiences a strong shock (sometimes even fatal)) (sic) when one accidentally touches the live wire of, say 240 V supply.**
     - our body is sensitive to minute currents, even as low as a few mA **[1]**
-- 2026-5541-Q29-i: reserved for mocks: don't use
-- 2026-5541-Q29-ii: reserved for mocks: don't use
-- 2026-5541-Q33B-i-III: reserved for mocks: don't use
 - **SQP 2024-25 · Q31A(a) [2]: (I) a) Write two limitations of ohm's law. Plot their I-V characteristics.**
     - (I) (a) Kirchhoff's I Law: The algebraic sum of all the currents meeting at a point in an electrical circuit is always equal to zero; figure: junction J with I_1 and I_2 in, I_3, I_4 and I_5 out; [+I_1] + [+I_2] + [-I_3] + [-I_4] + [-I_5] = 0 or I_1 + I_2 = I_3 + I_4 + I_5 *[note: sic; the paper's Q31 (I) a]* asks two limitations of Ohm's law and their I-V characteristics, which the scheme does not answer; the answer heading prints 5 Marks) **[1]**
     - Kirchhoff's II Law: The algebraic sum of the changes in potential around any closed resistor loop must be zero; figure: E_1 and R_1 with I_1 in BA, E_2 and R_2 with I_2 in CF, R_3 with I_1 + I_2 in DE; for closed mesh ABCFA [+E_1] [-I_1R_1] + [-E_2] + [+I_2R] = 0 (1) *[note: sic; I_2R_2]*; for closed mesh FCDEF [+E_2] + [-(I_1 + I_2)]R_3 + [-I_2R_2] = 0 (2) **[1]**
-- 2025-5512-Q17-d2: reserved for mocks: don't use
-- 2025-5561-Q01: reserved for mocks: don't use
 - **Board 2024 · 55/1/1 · Q21(a) [1.5]: Plot a graph showing the variation of current with voltage for the material GaAs. On the graph, mark the region where : (a) resistance is negative, and**
     - plotting the graph *[note: one graph for (a) and (b); printed 1 + 1/2 + 1/2 in one cell]*: current I (mA) against voltage V (V) for GaAs, rising linearly from the origin, then to a peak, falling to a valley, then rising again **[1]**
     - (a) marking the region where resistance is negative: between the peak and the valley, labelled "Negative resistance region" *[note: printed 1 + 1/2 + 1/2 in one cell]* **[0.5]**
@@ -301,15 +245,6 @@
 
 - **SQP 2025-26 · Q2 [1]: A coil contains N turns of insulated copper wire of diameter d and resistivity rho wound on a cylinder of diameter D. What is the total resistance between the two ends of the coil of copper wire? (given: D>>d) — A) 4*rho*N*D/d^2 | B) 8*rho*N*D/d^2 | C) 2*rho*N*D/d^2 | D) 12*rho*N*D/d^2**
     - (A) **[1]**
-- 2026-5512-Q03: reserved for mocks: don't use
-- 2026-5513-Q06: reserved for mocks: don't use
-- 2026-5541-Q01: reserved for mocks: don't use
-- 2026-5542-Q01: reserved for mocks: don't use
-- 2026-5551-Q17B: reserved for mocks: don't use
-- 2026-5551-Q31B-i: reserved for mocks: don't use
-- **Compartment 2026 · 55/7/1 · Q31A(a-ii) [1]: (a) A potential difference V is applied across the ends of a cylindrical conductor of length l, area of cross-section A and resistance R. It is gradually stretched till its length is tripled. How will ... (ii) the resistance of the conductor be affected ? Justify your answers.** (also in 2 other sets)
-    - (a)(ii) l' = 3l; A*l = A'*l' = volume of the wire; A*l = A'*(3l); A' = A/3; R = rho*l/A **[0.5]**
-    - R' = rho*l'/A' = rho*(3l)/(A/3); R'/R = 9: the resistance becomes nine times **[0.5]**
 - **Compartment 2026 · 55/7/2 · Q18 [2]: A 2.00 m long wire, ABC made of steel (rho = 20e-8 ohm m at 20 deg C) consists of two parts AB and BC, each of 1.00 m. Part AB has a radius of 0.70 mm while BC has a radius of 0.35 mm. Find the magnitude of electric field at a point in part AB and part BC, at 20 deg C, if a steady current of 1.54 mA passes through the wire.**
     - E = rho*j = rho*I/A, with A = pi*r^2; the same current 1.54 mA flows through both parts **[0.5]**
     - A_AB = pi*(0.70e-3)^2 = 1.54e-6 m^2; E_AB = 20e-8*1.54e-3/1.54e-6 **[0.5]**
@@ -324,19 +259,6 @@
     - relation: R = rho*l/A **[0.5]**
 - **SQP 2024-25 · Q12 [1]: If copper wire is stretched to make its radius decrease by 0.1%, then the percentage change in its resistance is approximately — A) -0.4% | B) +0.8% | C) +0.4% | D) +0.2%**
     - (C) **[1]**
-- 2025-5511-Q02: reserved for mocks: don't use
-- 2025-5511-Q22B-i-i: reserved for mocks: don't use
-- 2025-5512-Q02: reserved for mocks: don't use
-- 2025-5512-Q17-d1: reserved for mocks: don't use
-- 2025-5521-Q17A: reserved for mocks: don't use
-- 2025-5522-Q22-a-d1: reserved for mocks: don't use
-- 2025-5523-Q22-a-d1: reserved for mocks: don't use
-- 2025-5523-Q22-a-d2: reserved for mocks: don't use
-- 2025-5541-Q22A-i: reserved for mocks: don't use
-- 2025-5543-Q02: reserved for mocks: don't use
-- 2025-5551-Q31B-i-I: reserved for mocks: don't use
-- 2025-5552-Q18: reserved for mocks: don't use
-- 2025-5562-Q22-b: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q29(ii) [1]: (ii) A wire of length 0.5 m and cross-sectional area 1.0e-7 m^2 is connected to a battery of 2 V that maintains a current of 1.5 A in it. The conductivity of the material of the wire (in ohm^-1 m^-1) is : — A) 2.5e4 | B) 3.0e5 | C) 3.75e6 | D) 5.0e7** (also in 2 other sets)
     - (C) **[1]**
 - **Board 2025 · 55/B · Q22B(d2) (VI paper) [1.5]: (b) ... Derive the equivalent form of Ohm's law vec(j) = sigma vec(E).**
@@ -349,7 +271,7 @@
     - sigma = 1/rho = l/(RA) **[0.5]**
     - R = V/I = 6/4 = 1.5 ohm **[0.5]**
     - sigma = 4/(1.5 x 8e-6) **[0.5]**
-    - = 3.3e5 ohm^-1 m^-1 (rounded in the scheme, not a slip; exact: 4/(1.5*8e-6) = 3.333e5 ohm^-1 m^-1) **[0.5]**
+    - = 3.3e5 ohm^-1 m^-1 *[note: rounded in the scheme, not a slip; exact: 4/(1.5*8e-6) = 3.333e5 ohm^-1 m^-1]* **[0.5]**
 - **Board 2024 · 55/1/1 · Q23A(d2) [2]: (a) An electric field vec(E) is maintained in a metallic conductor. If n be the number of electrons (mass m, charge -e) per unit volume in the conductor and tau its relaxation time, show that the current density vec(j) = alpha*vec(E), where alpha = (n*e^2/m)*tau.** (also in 2 other sets)
     - figure *[note: no mark of its own]*: conductor of cross-section A, length Delta x = v_d*Delta t, electrons drifting to the right against vec(E) pointing left; the amount of charge crossing the area A in time Delta t is I*Delta t, where I is the magnitude of the current; hence I*Delta t = n*e*A*|v_d|*Delta t **[0.5]**
     - I*Delta t = (e^2*A/m)*tau*n*Delta t*|E| **[0.5]**
@@ -359,8 +281,6 @@
     - as the wire is uniformly stretched; => A*l = A'*l' => A' = l*A/(1.25*l) **[0.5]**
     - A' = (4/5)*A; R' = rho*l'/A' = rho*(1.25*l)/((4/5)*A); R' = (25/16)*R **[1]**
     - % increase = ((R' - R)/R) x 100 = (25/16 - 1) x 100 = 56.25% **[0.5]**
-- **Board 2024 · 55/2/1 · Q17(d1) [1]: Define resistivity of a conductor.**
-    - resistance offered by a material of unit length and having unit cross-sectional area is called resistivity **[1]**
 - **Board 2024 · 55/2/1 · Q17(d2-a) [0.5]: ... How does the resistivity of a conductor depend upon the following : (a) Number density of free electrons in the conductor (n)**
     - rho = m/(n*e^2*tau); (a) rho alpha 1/n *[note: sic; alpha printed for the proportionality sign: rho proportional to 1/n]* **[0.5]**
 - **Board 2024 · 55/2/1 · Q17(d2-b) [0.5]: ... How does the resistivity of a conductor depend upon the following : ... (b) Their relaxation time (tau)**
@@ -370,10 +290,6 @@
     - El = I*rho*l/A (V = El, R = rho*l/A) **[0.5]**
     - E = (I/A)*rho **[0.5]**
     - E = sigma*rho **[0.5]**
-- **Board 2024 · 55/3/1 · Q17A(d2) [1.5]: (a) ... Show that the resistance of a conductor can be expressed by R = m*l/(n*e^2*tau*A), where symbols have their usual meanings.** (also in 2 other sets)
-    - drift velocity of an electron: v_d = (eE/m)*tau ...(i) **[0.5]**
-    - current flowing through a conductor of length l and area of cross section A: I = neA*v_d ...(ii); I = n*e^2*A*E*tau/m = n*e^2*A*tau*V/(m*l) **[0.5]**
-    - R = V/I = m*l/(n*e^2*tau*A) **[0.5]**
 - **Board 2024 · 55/3/3 · Q22(a) [1]: A current of 1.6 A flows through a wire when a potential difference of 1.0 V is applied across it. The length and cross-sectional area of the wire are 1.0 m and 1.0e-7 m^2 respectively. Calculate : (a) Electric field across the wire ... (Number density of free electrons in the wire is 9.0e28 m^-3)**
     - (a) E = V/l **[0.5]**
     - = 1.0 V/1.0 m = 1.0 V/m **[0.5]**
@@ -415,25 +331,11 @@
     - (b) A x l = A' x l' **[0.5]**
     - l' = 1.25 l; A' = A/1.25; R' = rho l'/A' = rho (1.25 x 1.25 l)/A **[0.5]**
     - R' = (25/16) R **[0.5]**
-- **SQP 2021-22 · Q9 [0]: An electric current is passed through a circuit containing two wires of same material, connected in parallel. If the lengths and radii of the wires are in the ratio of 3:2 and 2:3, then the ratio of the current passing through the wire will be — A) 2:3 | B) 3:2 | C) 8:27 | D) 27:8**
+- **SQP 2021-22 · Q9 [part marks not printed]: An electric current is passed through a circuit containing two wires of same material, connected in parallel. If the lengths and radii of the wires are in the ratio of 3:2 and 2:3, then the ratio of the current passing through the wire will be — A) 2:3 | B) 3:2 | C) 8:27 | D) 27:8**
     - (C) **[UNK]**
 
 ## 9. Temperature dependence of resistance (§3.8)
 
-- 2026-5521-Q20: reserved for mocks: don't use
-- 2026-5522-Q18: reserved for mocks: don't use
-- 2026-5523-Q20-a-d1: reserved for mocks: don't use
-- 2026-5523-Q20-a-d2: reserved for mocks: don't use
-- 2026-5523-Q20-b: reserved for mocks: don't use
-- 2026-5543-Q08: reserved for mocks: don't use
-- 2026-5551-Q31B-ii: reserved for mocks: don't use
-- **Compartment 2026 · 55/7/1 · Q31B(b-i) [2]: (b) The resistance of a heating coil is 100 ohm at 25 deg C and 120 ohm at 1025 deg C. (i) Find its resistance at 425 deg C.** (also in 2 other sets)
-    - (b)(i) R_2 = R_1*[1 + alpha*(t_2 - t_1)] **[0.5]**
-    - 120 = 100*[1 + alpha*(1025 - 25)]; alpha = 20/(100*1000) = 2e-4 per deg C **[0.5]**
-    - R = 100*[1 + 2e-4*(425 - 25)] = 100*(1 + 0.08) **[0.5]**
-    - R = 108 ohm **[0.5]**
-- **Compartment 2026 · 55/7/1 · Q31B(b-ii) [1]: (b) The resistance of a heating coil is 100 ohm at 25 deg C and 120 ohm at 1025 deg C. (ii) Draw a plot showing variation of its resistance as a function of increase in temperature.** (also in 2 other sets)
-    - (b)(ii) graph: resistance R (vertical axis) against increase in temperature (horizontal axis), a straight line rising from 100 ohm at zero increase, R = 100*(1 + 2e-4*Delta t) ohm, reaching 120 ohm at an increase of 1000 deg C **[1]**
 - **Compartment 2026 · 55/B/7 · Q17 (VI paper) [2]: The resistance of a metal wire at 0 deg C is 5.00 ohm and is 5.25 ohm at 100 deg C. Calculate the temperature coefficient of resistance of the metal.**
     - alpha = (R_2 - R_1)/[R_1*(T_2 - T_1)] **[0.5]**
     - alpha = (5.25 - 5.00)/[5.00*(100 - 0)] **[0.5]**
@@ -443,13 +345,9 @@
     - (b) I = epsilon/(R_0 + r), where R_0 is resistance at room temperature 20 deg **[0.5]**
     - => R_0 = epsilon/I - 1; OR R_0 = 100/10 - 1 = R_0 = 9 ohm **[0.5]**
     - Now final temperature is 320 deg C; So, R = R_0(1 + alpha*Delta T) **[0.5]**
-    - = 9((1 + 3.7e-4 x 300) = 10 Ohm (rounded in the scheme, not a slip; exact: 9.999 ohm) **[0.5]**
+    - = 9((1 + 3.7e-4 x 300) = 10 Ohm *[note: rounded in the scheme, not a slip; exact: 9.999 ohm]* **[0.5]**
     - Power Consumed by cell (P) = i^2*r **[0.5]**
-    - = (epsilon/(R + r))^2 x r Watt = (100/11)^2 = 82.64 W (rounded in the scheme, not a slip; exact with R = 9.999 ohm: 82.66 W) **[0.5]**
-- 2025-5522-Q22-a-d2: reserved for mocks: don't use
-- 2025-5523-Q22-b: reserved for mocks: don't use
-- 2025-5551-Q21-i: reserved for mocks: don't use
-- 2025-5551-Q21-ii: reserved for mocks: don't use
+    - = (epsilon/(R + r))^2 x r Watt = (100/11)^2 = 82.64 W *[note: rounded in the scheme, not a slip; exact with R = 9.999 ohm: 82.66 W]* **[0.5]**
 - **Board 2025 · 55/7/1 · Q29(iii) [1]: (iii) The temperature coefficient of resistance of nichrome is 1.70e-4 deg C^-1. In order to increase resistance of a nichrome wire by 8.5%, the temperature of the wire should be increased by : — A) 250 deg C | B) 500 deg C | C) 850 deg C | D) 1000 deg C** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2025 · 55/7/1 · Q29A(iv) [1]: (iv) (a) Consider the contribution of the following two factors I and II in resistivity of a metal : I. Relaxation time of electrons II. Number of electrons per unit volume The resistivity of a metal increases with increase in its temperature because : — A) I decreases and II increases. | B) I increases and II is almost constant. | C) Both I and II increase. | D) I decreases and II is almost constant.** (also in 2 other sets)
@@ -465,7 +363,7 @@
 - **SQP 2023-24 · Q20 [2]: A heating element using nichrome connected to a 230 V supply draws an initial current of 3.2 A which settles after a few seconds to a steady value of 2.8 A. What is the steady temperature of the heating element if the room temperature is 27.0 deg C and the temperature coefficient of resistance of nichrome is 1.70e-4 deg C^-1?**
     - Given: V = 230 V, I_0 = 3.2 A, I = 2.8 A, T_0 = 27 deg C, alpha = 1.70e-4 deg C^-1; using equation R = R_0(1 + alpha*Delta T) **[0.5]**
     - i.e. V/I = {V/I_0}[1 + alpha*Delta T] **[0.5]**
-    - and solving Delta T = 840, i.e. T = 840 + 27 = 867 deg C (rounded in the scheme, not a slip; exact: Delta T = (3.2/2.8 - 1)/1.70e-4 = 840.3) **[1]**
+    - and solving Delta T = 840, i.e. T = 840 + 27 = 867 deg C *[note: rounded in the scheme, not a slip; exact: Delta T = (3.2/2.8 - 1)/1.70e-4 = 840.3]* **[1]**
 - **Board 2024 · 55/1/1 · Q17 [2]: Find the temperature at which the resistance of a wire made of silver will be twice its resistance at 20 deg C. Take 20 deg C as the reference temperature and temperature coefficient of resistance of silver at 20 deg C = 4.0e-3 K^-1.**
     - R = R_o*[1 + alpha*(T - T_o)] **[0.5]**
     - R = 2R_o [given]; 2R_o = R_o*[1 + alpha*(T - T_o)] **[0.5]**
@@ -498,11 +396,9 @@
     - (D) **[1]**
 - **Compartment 2023 · 55/C/1 · Q16 [1]: Assertion (A) : The temperature coefficient of resistance is positive for metals and negative for semi-conductors. Reason (R) : The charge carriers in metals are negatively charged whereas in semiconductors they are positively charged.** (also in 2 other sets)
     - (C) **[1]**
-- **Compartment 2023 · 55/C/1 · Q32A(i-d2) [1]: (a) (i) Derive the relation between the current and the drift velocity of free electrons in a conductor. Briefly explain the variation of resistance of a conductor with rise in temperature.** (also in 2 other sets)
-    - With increase in temperature, average speed of electrons increases resulting in more frequent collisions. Hence relaxation time tau decreases. As R = ml/(ne^2 tau A) Resistance increases. **[1]**
-- **SQP 2021-22 · Q10 [0]: By increasing the temperature, the specific resistance of a conductor and a semiconductor- — A) increases for both. | B) decreases for both. | C) increases for a conductor and decreases for a semiconductor. | D) decreases for a conductor and increases for a semiconductor.**
+- **SQP 2021-22 · Q10 [part marks not printed]: By increasing the temperature, the specific resistance of a conductor and a semiconductor- — A) increases for both. | B) decreases for both. | C) increases for a conductor and decreases for a semiconductor. | D) decreases for a conductor and increases for a semiconductor.**
     - (C) **[UNK]**
-- **SQP 2021-22 · Q11 [0]: We use alloys for making standard resistors because they have — A) low temperature coefficient of resistivity and high specific resistance | B) high temperature coefficient of resistivity and low specific resistance | C) low temperature coefficient of resistivity and low specific resistance | D) high temperature coefficient of resistivity and high specific resistance**
+- **SQP 2021-22 · Q11 [part marks not printed]: We use alloys for making standard resistors because they have — A) low temperature coefficient of resistivity and high specific resistance | B) high temperature coefficient of resistivity and low specific resistance | C) low temperature coefficient of resistivity and low specific resistance | D) high temperature coefficient of resistivity and high specific resistance**
     - (A) **[UNK]**
 
 ## 10. Electrical power and energy (§3.9)
@@ -513,10 +409,6 @@
     - (A) **[1]**
 - **SQP 2026-27 · Q23(III) [1]: Explain- (III) Heat is generated continuously in an electric heater but its temperature becomes constant after some time.**
     - when the temperature of the heater becomes greater than that of its surroundings it begins to lose heat to them; a stage is reached when the rate of production of heat equals the rate of loss of heat and the temperature becomes constant **[1]**
-- 2026-5511-Q11: reserved for mocks: don't use
-- 2026-5521-Q16: reserved for mocks: don't use
-- 2026-5551-Q17A-i: reserved for mocks: don't use
-- 2026-5551-Q17A-ii: reserved for mocks: don't use
 - **Compartment 2026 · 55/B/7 · Q31B(i) (VI paper) [3]: (b) (i) Define electric power and give its SI unit. A potential difference V is applied across a resistance R. Find a relation for the power consumed.**
     - (b)(i) electric power: the rate at which electrical energy is consumed (work is done by the source) in a circuit, P = W/t **[1]**
     - SI unit: watt (W), 1 W = 1 J/s **[0.5]**
@@ -529,9 +421,6 @@
 - **Compartment 2026 · 55/B/7 · Q31B(ii-II) (VI paper) [1]: (b) (ii) A 60 W bulb and a 120 W bulb are connected to a 220 V ac mains (I) first in series, and then (II) is (sic) parallel. Which of the bulbs will consume more power in each case ? Justify your answer.**
     - (II) in parallel the 120 W bulb consumes more power (120 W against 60 W) **[0.5]**
     - the potential difference across both bulbs is the same (220 V), P = V^2/R, and R_120 = 403.3 ohm is half of R_60 = 806.7 ohm **[0.5]**
-- 2025-5541-Q17A-i: reserved for mocks: don't use
-- 2025-5541-Q17A-ii: reserved for mocks: don't use
-- 2025-5562-Q01: reserved for mocks: don't use
 - **Board 2025 · 55/7/3 · Q3 [1]: A steady current I is passed through a conductor at room temperature for time t. It is observed that its temperature rises by 0.5 deg C. If 2I current is passed through the conductor (at room temperature) for the same duration, the rise in its temperature will be approximately : — A) 1.0 deg C | B) 1.5 deg C | C) 2.0 deg C | D) 4.0 deg C**
     - (C) **[1]**
 - **Compartment 2025 · 55/B/S · Q2 (VI paper) [1]: A battery of emf 6.0 V and internal resistance 0.40 ohm is connected to an external resistor of resistance 11.6 ohm. The power dissipated in the external resistance is : — A) 1.45 W | B) 2.9 W | C) 5.8 W | D) 11.6 W**
@@ -557,11 +446,11 @@
 - **Board 2023 · 55/2/2 · Q9 [1]: A conductor of 10 ohm is connected across a 6 V ideal source. The power supplied by the source to the conductor is — A) 1.8 W | B) 2.4 W | C) 3.6 W | D) 7.2 W**
     - (C) **[1]**
 - **Board 2023 · 55/3/2 · Q30(a) [1]: A potential difference 'V' is applied across a load resistor of resistance R. V and R can be varied. If the current that flows in the circuit is I, draw a plot showing the variation of power consumed by the resistor as a function of : (a) R, keeping V constant**
-    - (a) P = V^2/R; keeping V constant; graph: P (vertical axis, arrow up) against R (horizontal axis, arrow right): curve falling steeply near the P axis and flattening towards the R axis; no values printed **[1]**
+    - (a) P = V^2/R; keeping V constant; graph: P *[note: vertical axis, arrow up]* against R *[note: horizontal axis, arrow right]*: curve falling steeply near the P axis and flattening towards the R axis; no values printed **[1]**
 - **Board 2023 · 55/3/2 · Q30(b) [1]: A potential difference 'V' is applied across a load resistor of resistance R. V and R can be varied. If the current that flows in the circuit is I, draw a plot showing the variation of power consumed by the resistor as a function of : ... (b) I, keeping R constant**
-    - (b) P = I^2 R; keeping R constant; graph: P (vertical axis, arrow up) against I (horizontal axis, arrow right): curve rising from the origin, concave upward and steepening; no values printed **[1]**
+    - (b) P = I^2 R; keeping R constant; graph: P *[note: vertical axis, arrow up]* against I *[note: horizontal axis, arrow right]*: curve rising from the origin, concave upward and steepening; no values printed **[1]**
 - **Board 2023 · 55/3/2 · Q30(c) [1]: A potential difference 'V' is applied across a load resistor of resistance R. V and R can be varied. If the current that flows in the circuit is I, draw a plot showing the variation of power consumed by the resistor as a function of : ... (c) V, keeping R constant**
-    - (c) P = V^2/R; keeping R constant; graph: P (vertical axis, arrow up) against V (horizontal axis, arrow right): curve rising from the origin, concave upward and steepening; no values printed **[1]**
+    - (c) P = V^2/R; keeping R constant; graph: P *[note: vertical axis, arrow up]* against V *[note: horizontal axis, arrow right]*: curve rising from the origin, concave upward and steepening; no values printed **[1]**
 - **Board 2023 · 55/4/1 · Q16 [1]: Assertion (A) : When three electric bulbs of power 200 W, 100 W and 50 W are connected in series to a source, the power consumed by the 50 W bulb is maximum. Reason (R) : In a series circuit, current is the same through each bulb, but the potential difference across each bulb is different.** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2023 · 55/4/1 · Q31B(iii) [1.5]: (iii) Calculate the total energy supplied by the batteries to the circuit shown in the figure, in one minute. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
@@ -569,16 +458,16 @@
     - Heat energy H = I^2 R t **[0.5]**
     - H = 0.25 x 12 x 60 = 180 J **[0.5]**
 - **Compartment 2023 · 55/C/1 · Q23A [2]: (a) When is more power delivered to a light bulb - just after it is turned on and the glow of the filament is increasing or after the glow becomes steady ? Why ?** (also in 2 other sets)
-    - (a) Power delivered just after it is turned on, will be more because resistance of the bulb is low. (box: (a) For Answer 1, Reason 1) **[1]**
+    - (a) Power delivered just after it is turned on, will be more because resistance of the bulb is low. *[note: box: (a) For Answer 1, Reason 1]* **[1]**
     - After some time temperature of the bulb increases and resistance also increases and therefore power (V^2/R) becomes low. **[1]**
 - **Compartment 2023 · 55/C/1 · Q23B [2]: (b) A battery is connected first across the series combination and then across the parallel combination, of three resistances R, 2R and 3R. In which of the three resistances will power dissipated be maximum in the two cases ? Justify your answer.** (also in 2 other sets)
-    - For series: Power dissipated will be maximum for 3R. (box: For series Answer 0.5, Justification 0.5; For parallel Answer 0.5, Justification 0.5) **[0.5]**
+    - For series: Power dissipated will be maximum for 3R. *[note: box: For series Answer 0.5, Justification 0.5; For parallel Answer 0.5, Justification 0.5]* **[0.5]**
     - Because current is same and power is proportional to resistance. **[0.5]**
     - For parallel: Power dissipated will be maximum for R. **[0.5]**
     - Because voltage is same and power is inversely proportional to resistance. **[0.5]**
-- **SQP 2021-22 · Q12 [0]: A constant voltage is applied between the two ends of a uniform metallic wire, heat 'H' is developed in it. If another wire of the same material, double the radius and twice the length as compared to original wire is used then the heat developed in it will be- — A) H/2 | B) H | C) 2H | D) 4H**
+- **SQP 2021-22 · Q12 [part marks not printed]: A constant voltage is applied between the two ends of a uniform metallic wire, heat 'H' is developed in it. If another wire of the same material, double the radius and twice the length as compared to original wire is used then the heat developed in it will be- — A) H/2 | B) H | C) 2H | D) 4H**
     - (C) **[UNK]**
-- **SQP 2021-22 · Q35 [0]: Three resistors having values R_1, R_2, and R_3 are connected in series to a battery. Suppose R_1 carries a current of 2.0 A, R_2 has a resistance of 3.0 ohms, and R_3 dissipates 6.0 watts of power. Then the voltage across R_3 is- — A) 1 V | B) 2 V | C) 3 V | D) 4 V**
+- **SQP 2021-22 · Q35 [part marks not printed]: Three resistors having values R_1, R_2, and R_3 are connected in series to a battery. Suppose R_1 carries a current of 2.0 A, R_2 has a resistance of 3.0 ohms, and R_3 dissipates 6.0 watts of power. Then the voltage across R_3 is- — A) 1 V | B) 2 V | C) 3 V | D) 4 V**
     - (C) **[UNK]**
 
 ## 11. Cells, emf and internal resistance (§3.10)
@@ -590,30 +479,12 @@
 - **SQP 2025-26 · Q18(II) [2]: The following graph shows the potential difference across the terminals of a cell against its load current. Find, (II) the internal resistance of the cell. *(figure in the paper: ask the instructor)***
     - internal resistance = negative slope of the voltage-current graph; slope = (0 - 6)/(12 - 0) = -0.5 *[note: printed 1 beside this line and 1 beside the next: (II) carries 2 and Q18 totals 3 against the paper's 2]* **[1]**
     - internal resistance r = 0.50 ohm **[1]**
-- 2026-5531-Q17B-i: reserved for mocks: don't use
-- 2026-5531-Q17B-ii: reserved for mocks: don't use
-- 2026-5541-Q33B-i-II: reserved for mocks: don't use
-- **Compartment 2026 · 55/7/1 · Q31B(a-i) [1]: (a) A cell of emf E and internal resistance r is connected across a resistor of variable resistance R. Draw a plot showing the variation of (i) the current (I) in the circuit with R** (also in 2 other sets)
-    - (a)(i) graph: current I (vertical axis) against R (horizontal axis), a curve starting at E/r on the I axis, falling steeply and flattening towards the R axis **[1]**
-- **Compartment 2026 · 55/7/1 · Q31B(a-ii) [1]: (a) A cell of emf E and internal resistance r is connected across a resistor of variable resistance R. Draw a plot showing the variation of ... (ii) the terminal potential difference of the cell with R.** (also in 2 other sets)
-    - (a)(ii) graph: terminal potential difference V (vertical axis) against R (horizontal axis), rising from 0 at the origin and levelling off towards E (dashed line at E) **[1]**
 - **Board 2026 · 55/B · Q17(i) (VI paper) [1]: A battery of emf 6 V and internal resistance 1 ohm is connected to a resistor. The current in the circuit is 0.5 A. Calculate (i) the resistance of the resistor and**
     - E = 6 V, r = 1 ohm, I = 0.5 A; V = E - I*r; I*R = E - I*r; R = (E - I*r)/I = (6 - (0.5)(1))/(0.5) **[0.5]**
     - R = 11 ohm **[0.5]**
 - **Board 2026 · 55/B · Q17(ii) (VI paper) [1]: A battery of emf 6 V and internal resistance 1 ohm is connected to a resistor. The current in the circuit is 0.5 A. Calculate ... (ii) the terminal voltage of the battery.**
     - V = I*R **[0.5]**
     - V = (0.5)(11); V = 5.5 volt **[0.5]**
-- 2025-5511-Q17: reserved for mocks: don't use
-- 2025-5521-Q22-a: reserved for mocks: don't use
-- 2025-5521-Q22-b: reserved for mocks: don't use
-- 2025-5522-Q02: reserved for mocks: don't use
-- 2025-5522-Q22-b-i: reserved for mocks: don't use
-- 2025-5522-Q22-b-ii: reserved for mocks: don't use
-- 2025-5541-Q22B-i-I: reserved for mocks: don't use
-- 2025-5541-Q22B-i-II: reserved for mocks: don't use
-- 2025-5541-Q22B-ii: reserved for mocks: don't use
-- 2025-5561-Q22-d1: reserved for mocks: don't use
-- 2025-5562-Q17: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q17(a) [1]: A cell of emf E and internal resistance r is connected across a resistor of variable resistance R. Show graphically the variation of (a) the terminal voltage across the cell, ... with R as it is increased from 0 to the maximum value.**
     - (a) graph: terminal voltage V (vertical axis) against R (horizontal axis), rising from 0 at the origin and levelling off towards epsilon (dashed line at epsilon) **[1]**
 - **Board 2025 · 55/7/1 · Q17(b) [1]: A cell of emf E and internal resistance r is connected across a resistor of variable resistance R. Show graphically the variation of ... (b) the current supplied by the cell, with R as it is increased from 0 to the maximum value.**
@@ -629,8 +500,6 @@
 - **Compartment 2025 · 55/B/S · Q22B(i-d2) (VI paper) [1]: (b) (i) ... Name any two factors on which it depends.**
     - factors (any two, 1/2 each): nature of electrolyte; r proportional to concentration of electrolyte; r proportional to distance b/w two electrodes; r proportional to 1/(area of electrodes) immersed in electrolyte **[0.5]**
     - r proportional to 1/Temp.; any two factors **[0.5]**
-- **Compartment 2025 · 55/S/2 · Q27(d1) [1]: Define 'emf' of a cell.**
-    - emf: the potential difference between the terminals of the cell when no current is drawn from it (open circuit) **[1]**
 - **Board 2024 · 55/2/1 · Q29(i) [1]: (i) Choose the incorrect statement : — A) The potential difference (V) between the two terminals of a cell in a closed circuit is always less than its emf (epsilon), during discharge of the cell. | B) The internal resistance of a cell decreases with the decrease in temperature of the electrolyte. | C) When current is drawn from the cell then V = epsilon - Ir. | D) The graph between potential difference between the two terminals of the cell (V) and the current (I) through it is a straight line with a negative slope.** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2024 · 55/2/1 · Q29(iii) [1]: (iii) Dipped in the solution, the electrode exchanges charges with the electrolyte. The positive electrode develops a potential V_+ (V_+ > 0), and the negative electrode develops a potential -(V_-) (V_- >= 0), relative to the electrolyte adjacent to it. When no current is drawn from the cell then : — A) epsilon = V_+ + V_- > 0 | B) epsilon = V_+ - V_- > 0 | C) epsilon = V_+ + V_- < 0 | D) epsilon = V_+ + V_- = 0** (also in 2 other sets)
@@ -674,47 +543,29 @@
 - **Board 2023 · 55/4/1 · Q31B(ii) [2]: (ii) High current is to be drawn safely from (1) a low-voltage battery, and (2) a high-voltage battery. What can you say about the internal resistance of the two batteries ?** (also in 2 other sets)
     - (ii) Low voltage Battery- Internal resistance should be low. **[1]**
     - High voltage Battery - Internal resistance should be high. **[1]**
-- **Board 2023 · 55/4/3 · Q22(a) [1]: A cell of emf E and internal resistance r is connected to a variable resistance R. Draw plots showing the variation of (a) terminal voltage V with R, and**
-    - (a) plot: V (vertical axis) against R (horizontal axis): curve rising from O and levelling off towards the dashed line at E **[1]**
-- **Board 2023 · 55/4/3 · Q22(b) [1]: A cell of emf E and internal resistance r is connected to a variable resistance R. Draw plots showing the variation of ... and (b) V with current I, in the circuit.**
-    - (b) plot *[note: hand-drawn]*: V (vertical axis) against I (horizontal axis): straight line falling from epsilon on the V axis to epsilon/r on the I axis **[1]**
 - **Board 2023 · 55/5/1 · Q31B(i-i) [1]: (b) (i) A cell emf of (E) and internal resistance (r) is connected across a variable load resistance (R). Draw plots showing the variation of terminal voltage V with (i) R and** (also in 2 other sets)
-    - graph i.: V (arrow up) against R (arrow right), from the origin O: a curve rising steeply, then flattening towards the dashed line at E **[1]**
+    - graph i.: V *[note: arrow up]* against R *[note: arrow right]*, from the origin O: a curve rising steeply, then flattening towards the dashed line at E **[1]**
 - **Board 2023 · 55/5/1 · Q31B(i-ii) [1]: (b) (i) A cell emf of (E) and internal resistance (r) is connected across a variable load resistance (R). Draw plots showing the variation of terminal voltage V with ... (ii) the current (I) in the load.** (also in 2 other sets)
-    - graph ii.: V (arrow up) against I (arrow right): a straight line falling from E on the V axis to E/r on the I axis **[1]**
+    - graph ii.: V *[note: arrow up]* against I *[note: arrow right]*: a straight line falling from E on the V axis to E/r on the I axis **[1]**
 - **Board 2023 · 55/B · Q19 (VI paper) [2]: The terminal potential difference of a cell is 19 V when a current of 1.0 A flows in the circuit. It reduces to 17 V when the current supplied by the cell is 3.0 A. Find the emf and internal resistance of the cell.**
     - V = E - Ir **[0.5]**
     - 19 = E - 1.r ____(i); 17 = E - 3.r ____(ii) **[0.5]**
     - 2r = 2 => r = 1 ohm **[0.5]**
     - E = 19 + 1 = 20 V **[0.5]**
-- **SQP 2021-22 · Q36 [0]: A straight line plot showing the terminal potential difference (V) of a cell as a function of current (I) drawn from it, is shown in the figure. The internal resistance of the cell would be then- — A) 2.8 ohms | B) 1.4 ohms | C) 1.2 ohms | D) zero *(figure in the paper: ask the instructor)***
+- **SQP 2021-22 · Q36 [part marks not printed]: A straight line plot showing the terminal potential difference (V) of a cell as a function of current (I) drawn from it, is shown in the figure. The internal resistance of the cell would be then- — A) 2.8 ohms | B) 1.4 ohms | C) 1.2 ohms | D) zero *(figure in the paper: ask the instructor)***
     - (A) **[UNK]**
 
 ## 12. Combinations of cells (§3.11)
 
-- 2026-5511-Q31B-a: reserved for mocks: don't use
-- 2026-5511-Q31B-b: reserved for mocks: don't use
-- 2026-5531-Q17A: reserved for mocks: don't use
-- 2026-5541-Q33B-ii: reserved for mocks: don't use
 - **Compartment 2026 · 55/7/1 · Q21 [2]: Find the equivalent emf and the equivalent resistance between points A and B for two cells arranged as shown in the figure. *(figure in the paper: ask the instructor)***
     - cells in parallel facing opposite ways: epsilon_eq = (epsilon_1*r_2 - epsilon_2*r_1)/(r_1 + r_2) **[0.5]**
     - = (6*0.8 - 3*1)/(1 + 0.8) = 1.8/1.8 = 1 V (A at the higher potential) **[0.5]**
     - equivalent internal resistance r_eq = r_1*r_2/(r_1 + r_2) **[0.5]**
     - = 1*0.8/(1 + 0.8) = 4/9 ohm = 0.44 ohm **[0.5]**
-- 2025-5511-Q22A-i: reserved for mocks: don't use
-- 2025-5511-Q22A-ii: reserved for mocks: don't use
-- 2025-5511-Q22A-iii: reserved for mocks: don't use
-- 2025-5513-Q17: reserved for mocks: don't use
-- 2025-5561-Q22-d2: reserved for mocks: don't use
 - **Compartment 2025 · 55/B/S · Q22B(ii) (VI paper) [1.5]: (b) (ii) n identical cells, each of emf E and internal resistance r are connected in series to a resistor of resistance R. If a current I flows through the circuit, derive an expression for the internal resistance 'r' of one cell in terms of E, I, n and R.**
     - (ii) total resistance in the current = R + nr; total emf = n*epsilon; I = n*epsilon/(R + nr) **[0.5]**
     - nr = n*epsilon/I - R **[0.5]**
     - r = epsilon/I - R/n **[0.5]**
-- **Compartment 2025 · 55/S/2 · Q27(d2) [2]: Derive expression for the equivalent emf and the equivalent internal resistance of two cells connected in series.**
-    - figure: cells E_1 (r_1) and E_2 (r_2) in series, positive terminal of the first joined to the negative terminal of the second, between points A, B and C; current I through both **[0.5]**
-    - V_AB = E_1 - I*r_1; V_BC = E_2 - I*r_2 **[0.5]**
-    - V_AC = V_AB + V_BC = (E_1 + E_2) - I*(r_1 + r_2); on comparing with V_AC = E_eq - I*r_eq: E_eq = E_1 + E_2 **[0.5]**
-    - r_eq = r_1 + r_2 **[0.5]**
 - **Compartment 2025 · 55/S/3 · Q27 [3]: Two cells are connected in parallel by connecting their positive terminals together and connecting their negative terminals together. Derive expression for the equivalent emf and the equivalent internal resistance of the combination.**
     - cells (E_1, r_1) and (E_2, r_2) in parallel: I = I_1 + I_2; terminal p.d. of cell E_1: V = E_1 - I_1*r_1 **[0.5]**
     - V = E_2 - I_2*r_2; I = I_1 + I_2 = (E_1 - V)/r_1 + (E_2 - V)/r_2 **[0.5]**
@@ -770,10 +621,6 @@
     - V = ER/(R + r) **[0.5]**
 - **Compartment 2023 · 55/B · Q4 (VI paper) [1]: Two cells, one of emf 2E and internal resistance r and the other of emf E and internal resistance r/2 are connected in parallel, by connecting their positive terminals together and their negative terminals together. The equivalent emf of the combination is : — A) 3E | B) 4E/3 | C) 2E | D) 3E/4**
     - (B) **[1]**
-- **Compartment 2023 · 55/C/1 · Q32A(ii) [2]: (ii) An ammeter, together with an unknown resistance in series is connected across two identical batteries, each of emf 1.5 V, connected (i) in series, and (ii) in parallel. If the current recorded in the two cases be (1/2) A and (1/3) A respectively, calculate the internal resistance of each battery.** (also in 2 other sets)
-    - (ii) For series I = E/(R + r); 1/2 = 3/(R + 2r); R + 2r = 6 ---(1) **[0.5]**
-    - For parallel 1/3 = 1.5/(R + r/2); 2R + r = 9 ---(2) **[0.5]**
-    - After solving r = 1 ohm **[1]**
 
 ## 13. Kirchhoff's rules (§3.12)
 
@@ -781,26 +628,6 @@
     - conservation of electric charge **[1]**
 - **SQP 2025-26 · Q23(I-B) [1]: (I) The current I_1 in a wire is getting divided in two wires with currents I_2 and I_3 at a junction in a circuit. The currents in the three wires are related by I_1 = I_2 + I_3. (B) Explain the validation of law of conservation of energy in Kirchhoff's voltage law?**
     - KVL obeys the law of conservation of energy: the supplied voltage equals the voltage across the components in the loop **[1]**
-- 2026-5521-Q27-b: reserved for mocks: don't use
-- 2026-5541-Q13: reserved for mocks: don't use
-- 2026-5541-Q22-d1: reserved for mocks: don't use
-- 2026-5541-Q22-d2: reserved for mocks: don't use
-- 2026-5542-Q28-a: reserved for mocks: don't use
-- 2026-5542-Q28-b: reserved for mocks: don't use
-- 2026-5551-Q31A-ii: reserved for mocks: don't use
-- **Compartment 2026 · 55/7/1 · Q31A(b) [3]: (b) In the given circuit diagram, find the potential difference between points B and D. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (b) circuit with loop currents marked: I_1 round D-A-B-D, I_2 round B-C-D-B; the 2 ohm arm BD carries (I_1 - I_2) from B to D **[0.5]**
-    - loop DABD: 2 - I_1*1 - 1 - I_1*2 - 2*(I_1 - I_2) = 0, so 5I_1 - 2I_2 = 1 (1) **[0.5]**
-    - loop BCDB: 4 - 3I_2 - 3 - 2I_2 - 2*(I_2 - I_1) = 0, so 7I_2 - 2I_1 = 1 (2) **[0.5]**
-    - solving (1) and (2): I_1 = 9/31 A = 0.290 A, I_2 = 7/31 A = 0.226 A **[0.5]**
-    - current in BD = I_1 - I_2 = 2/31 A = 0.065 A, from B to D **[0.5]**
-    - V_B - V_D = 2*(2/31) = 4/31 V = 0.13 V (B at the higher potential) **[0.5]**
-- 2025-5521-Q17B-i: reserved for mocks: don't use
-- 2025-5521-Q17B-ii: reserved for mocks: don't use
-- 2025-5541-Q17B: reserved for mocks: don't use
-- 2025-5551-Q31A-i: reserved for mocks: don't use
-- 2025-5563-Q26-d1: reserved for mocks: don't use
-- 2025-5563-Q26-d2: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q22 [3]: Three cells A, B and C of emfs 2 V, 3 V and 5 V respectively are connected in parallel to each other. Their internal resistances are 5 ohm, 5 ohm and 1 ohm respectively. Calculate the currents flowing through the cells A, B and C.**
     - figure: circuit with points C, B, A on the left and D, E, F on the right; arm CD: 2V cell and 5 ohm, current (I - I_1); arm BE: 3V cell and 5 ohm, current I_1 from B to E; arm AF: 5V cell and 1 ohm, current I; I down from D through E to F *[note: the scheme's A, B, C are circuit points: its 'cell of 5V(A)' is the paper's cell C, its 'cell of 2V(C)' the paper's cell A]* **[0.5]**
     - in loop ABEFA: 5 - 3 - 5I_1 - I = 0; 2 = 5I_1 + I (1) **[0.5]**
@@ -809,7 +636,7 @@
     - I_1 = 9/35 A in arm BE/through the cell of 3V(B) **[0.5]**
     - I - I_1 = 16/35 A in arm CD/through the cell of 2V(C) **[0.5]**
 - **Board 2024 · 55/2/1 · Q22 [3]: The figure shows a circuit with three ideal batteries. Find the magnitude and direction of currents in the branches AG, BF and CD. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - figure: the circuit with the currents marked: I_3 in AG from A to G (arrows downwards), I_2 in BF from F to B (arrows upwards), I_1 in CD from D to C (arrow upwards), arrows on AB towards A and on FD towards D; by Kirchoff's Laws (at point B) I_1 + I_2 = I_3 ...(1) **[0.5]**
+    - figure: the circuit with the currents marked: I_3 in AG from A to G *[note: arrows downwards]*, I_2 in BF from F to B *[note: arrows upwards]*, I_1 in CD from D to C *[note: arrow upwards]*, arrows on AB towards A and on FD towards D; by Kirchoff's Laws (at point B) I_1 + I_2 = I_3 ...(1) **[0.5]**
     - in the closed loop AGFBA: 3 + 2I_3 - 6 + 4I_2 + 2I_3 = 0; I_2 + I_3 = 3/4 ...(2) **[0.5]**
     - from (i): 2I_1 + I_2 = 3/4 ...(3) *[note: sic; substituting (1) in (2) gives I_1 + 2I_2 = 3/4; the values found are unaffected since I_1 = I_2]* **[0.5]**
     - in closed loop BFDCB: -4I_2 + 6 + 2I_1 - 6 + 2I_1 = 0; I_2 - I_1 = 0; I_2 = I_1 ...(4) **[0.5]**
@@ -842,13 +669,6 @@
 - **Board 2023 · 55/1/1 · Q34A(c) [2]: (c) Find the potential difference across resistance R_3. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - c) V_R3 = (I_1 - I_2) x R_3 = 0.5 x 5 **[1]**
     - = 2.5 V **[1]**
-- **Compartment 2023 · 55/C/1 · Q32B(i-d1) [1]: (b) (i) State Kirchhoff's rules. Use them to obtain the condition of balance for a Wheatstone Bridge.** (also in 2 other sets)
-    - (b) (i) Kirchhoff's junction rule - at any junction, the sum of the current entering the junction is equal to the sum of currents leaving the junction. *[note: box: (i) Statement of Kirchhoff two rules 0.5 + 0.5, Obtaining the balanced condition 2; (ii) Finding current in branches MN, T0 (sic) and SP 2]* **[0.5]**
-    - Kirchhoff second rule: The algebraic sum of changes in potential around any closed loop involving resistors and cells in the loop is zero. **[0.5]**
-- **Compartment 2023 · 55/C/1 · Q32B(ii) [2]: (ii) Use Kirchhoff's rule to determine the currents flowing through the branches MN, TO and SP in the circuit shown in the figure. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (ii) In loop MNOTM 2I + 4I_1 = 8 ---(1) **[0.5]**
-    - Loop OPSTO -I + 5I_1 = -4 ---(2) **[0.5]**
-    - On solving Current in MN, I = 4A; Current in TO, I_1 = 0A; Current in SP, I - I_1 = 4A **[1]**
 
 ## 14. Wheatstone bridge (§3.13)
 
@@ -856,11 +676,6 @@
     - (B) **[1]**
 - **SQP 2025-26 · Q23(II) [1]: (II) How the balancing condition gets affected if you are interchanging the galvanometer and the cell in the Wheat stone bridge?**
     - no change in the balancing condition is observed **[1]**
-- 2026-5511-Q22B-a: reserved for mocks: don't use
-- 2026-5511-Q22B-b: reserved for mocks: don't use
-- 2026-5531-Q13: reserved for mocks: don't use
-- 2026-5543-Q27-b: reserved for mocks: don't use
-- 2026-5551-Q31A-i: reserved for mocks: don't use
 - **Compartment 2026 · 55/7/1 · Q12 [1]: Five resistors are joined as shown in the figure. Between the points A and B, a battery of 6 V is connected. How much current is flowing in arm FC ? — A) 2.0 A | B) 1.5 A | C) 1.0 A | D) 0.5 A *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (C) (inferred: F-C/F-D = 2/1 = C-E/D-E = 4/2, so arm CD carries no current; arm F-C-E = 6 ohm, arm F-D-E = 3 ohm; I_FC = 6/6 = 1.0 A) **[1]**
 - **SQP 2024-25 · Q31B(a) [3]: (II) a) Using Kirchhoff's laws obtain the equation of the balanced state in Wheatstone bridge.**
@@ -872,7 +687,6 @@
 - **SQP 2024-25 · Q31B(b) [2]: b) A wire of uniform cross-section and resistance of 12 ohm is bent in the shape of circle as shown in the figure. A resistance of 10 ohms is connected to diametrically opposite ends C and D. A battery of emf 8V is connected between A and B. Determine the current flowing through arm AD. *(figure in the paper: ask the instructor)***
     - (b) figure: circle with C at the top, D at the bottom, 10 ohm along CD through O, 60 deg and 60 deg at O, A and B, 8 V cell between A and B; This circuit is balanced wheat stone bridge that can be drawn as below: AC 4 ohm, CB 4 ohm, AD 2 ohm, DB 2 ohm, 10 ohm between C and D, 8 V; As it is balanced wheatston bridge, so circuit will be as below (the 10 ohm arm left out) **[1]**
     - V_AB = 8 V, hence Current through ADB = 8/4 = 2 A **[1]**
-- 2025-5551-Q31A-ii: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q2 [1]: The effective resistance between points A and B in the given circuit is : — A) 6 ohm | B) (8/3) ohm | C) (16/3) ohm | D) 2 ohm *(figure in the paper: ask the instructor)*** (also in 1 other set)
     - (C) **[1]**
 - **Board 2025 · 55/7/3 · Q17 [2]: Calculate the value of the current passing through the battery in the given circuit diagram. *(figure in the paper: ask the instructor)***
@@ -895,15 +709,38 @@
     - for loop CBDC: I_4*R_4 - I_3*R_3 - I_g*G = 0 (2) **[0.5]**
     - for balanced wheatstone bridge, I_g = 0; and by applying Kirchoff's junction rule to junction D and B, I_1 = I_3 and I_2 = I_4 **[0.5]**
     - from eqn (1) and (2): I_1/I_2 = R_2/R_1 and I_1/I_2 = R_4/R_3 => R_2/R_1 = R_4/R_3 **[0.5]**
-- **Board 2024 · 55/3/1 · Q17B [2]: (b) Draw the circuit diagram of a Wheatstone bridge. Obtain the condition when no current flows through the galvanometer in it.** (also in 2 other sets)
-    - (b) figure: Wheatstone bridge ABCD with R_2 in AB, R_4 in BC, R_1 in AD, R_3 in DC and galvanometer G between B and D (I_g from B to D); I_2 along A to B to C, I_1 along A to D to C; cell joined across A and C **[0.5]**
-    - by applying Kirchoff's loop rule to closed loops ADBA and CBDC: -I_1R_1 + 0 + I_2R_2 = 0 ...(i) [I_g = 0]; I_2R_4 + 0 - I_1R_3 = 0 ...(ii) **[0.5]**
-    - from eq (i): I_1/I_2 = R_2/R_1 **[0.5]**
-    - from eq (ii): I_1/I_2 = R_4/R_3; hence R_2/R_1 = R_4/R_3 **[0.5]**
 - **Board 2023 · 55/5/3 · Q17 [1]: Assertion (A) : The given figure does not show a balanced Wheatstone bridge. Reason (R) : For a balanced bridge small current should flow through the galvanometer. *(figure in the paper: ask the instructor)***
     - (C) **[1]**
-- **Compartment 2023 · 55/C/1 · Q32B(i-d2) [2]: (b) (i) State Kirchhoff's rules. Use them to obtain the condition of balance for a Wheatstone Bridge.** (also in 2 other sets)
-    - diagram: Wheatstone bridge ABCD, four resistors (arm BC marked 'Unknown', arm DC 'Standard arm'), galvanometer G between B and D, cell between A and C **[0.5]**
-    - In balanced fridge *[note: sic; bridge]* Ig = 0, Hence I_1 = I_3 and I_2 = I_4. Using Kirchhoff's loop rule for closed loops ADBA and CBDC: -I_1R_1 + 0 + I_1R_1 = 0 *[note: sic; -I_1R_1 + 0 + I_2R_2 = 0]* (Ig = 0) ---(1) **[0.5]**
-    - In the second loop I_3 = I_1, I_4 = I_2; I_2R_4 + 0 - I_1R_3 = 0 ---(2) **[0.5]**
-    - From equation (1) and (2) I_1/I_2 = R_2/R_1 and I_1/I_2 = R_4/R_3; R_2/R_1 = R_4/R_3 This is the condition for balanced Wheatstone bridge **[0.5]**
+
+## Reserved for mocks: don't use
+
+- 2025-5511-Q02, 2025-5511-Q17, 2025-5511-Q22A-i, 2025-5511-Q22A-ii, 2025-5511-Q22A-iii, 2025-5511-Q22B-i-i, 2025-5511-Q22B-i-ii, 2025-5511-Q22B-ii
+- 2025-5512-Q02, 2025-5512-Q17-d1, 2025-5512-Q17-d2, 2025-5512-Q22A-i, 2025-5512-Q22A-ii, 2025-5512-Q22A-iii, 2025-5512-Q22B-i-i, 2025-5512-Q22B-i-ii, 2025-5512-Q22B-ii
+- 2025-5513-Q02, 2025-5513-Q17, 2025-5513-Q22A-i, 2025-5513-Q22A-ii, 2025-5513-Q22A-iii, 2025-5513-Q22B-i-i, 2025-5513-Q22B-i-ii, 2025-5513-Q22B-ii
+- 2025-5521-Q02, 2025-5521-Q17A, 2025-5521-Q17B-i, 2025-5521-Q17B-ii, 2025-5521-Q22-a, 2025-5521-Q22-b
+- 2025-5522-Q02, 2025-5522-Q21A, 2025-5522-Q21B-i, 2025-5522-Q21B-ii, 2025-5522-Q22-a-d1, 2025-5522-Q22-a-d2, 2025-5522-Q22-b-i, 2025-5522-Q22-b-ii
+- 2025-5523-Q02, 2025-5523-Q21A, 2025-5523-Q21B-i, 2025-5523-Q21B-ii, 2025-5523-Q22-a-d1, 2025-5523-Q22-a-d2, 2025-5523-Q22-b
+- 2025-5541-Q02, 2025-5541-Q17A-i, 2025-5541-Q17A-ii, 2025-5541-Q17B, 2025-5541-Q22A-i, 2025-5541-Q22A-ii, 2025-5541-Q22B-i-I, 2025-5541-Q22B-i-II, 2025-5541-Q22B-ii
+- 2025-5542-Q02, 2025-5542-Q21A-i, 2025-5542-Q21A-ii, 2025-5542-Q21B, 2025-5542-Q28A-i, 2025-5542-Q28A-ii, 2025-5542-Q28B-i-I, 2025-5542-Q28B-i-II, 2025-5542-Q28B-ii
+- 2025-5543-Q02, 2025-5543-Q21A-i, 2025-5543-Q21A-ii, 2025-5543-Q21B, 2025-5543-Q27A-i, 2025-5543-Q27A-ii, 2025-5543-Q27B-i-I, 2025-5543-Q27B-i-II, 2025-5543-Q27B-ii
+- 2025-5551-Q03, 2025-5551-Q21-i, 2025-5551-Q21-ii, 2025-5551-Q31A-i, 2025-5551-Q31A-ii, 2025-5551-Q31B-i-I, 2025-5551-Q31B-i-II
+- 2025-5552-Q07, 2025-5552-Q18, 2025-5552-Q33A-i, 2025-5552-Q33A-ii, 2025-5552-Q33B-i-I, 2025-5552-Q33B-i-II
+- 2025-5553-Q05, 2025-5553-Q17, 2025-5553-Q32A-i, 2025-5553-Q32A-ii, 2025-5553-Q32B-i-I, 2025-5553-Q32B-i-II
+- 2025-5561-Q01, 2025-5561-Q02, 2025-5561-Q17, 2025-5561-Q22-d1, 2025-5561-Q22-d2
+- 2025-5562-Q01, 2025-5562-Q07, 2025-5562-Q17, 2025-5562-Q22-a, 2025-5562-Q22-b
+- 2025-5563-Q01, 2025-5563-Q08, 2025-5563-Q18-a, 2025-5563-Q18-b, 2025-5563-Q26-d1, 2025-5563-Q26-d2
+- 2026-5511-Q11, 2026-5511-Q20-d1, 2026-5511-Q20-d2, 2026-5511-Q22B-a, 2026-5511-Q22B-b, 2026-5511-Q31B-a, 2026-5511-Q31B-b
+- 2026-5512-Q03, 2026-5512-Q19-d1, 2026-5512-Q19-d2, 2026-5512-Q24B-a, 2026-5512-Q24B-b, 2026-5512-Q32B-a, 2026-5512-Q32B-b
+- 2026-5513-Q06, 2026-5513-Q17-d1, 2026-5513-Q17-d2, 2026-5513-Q25B-a, 2026-5513-Q25B-b, 2026-5513-Q33B-a, 2026-5513-Q33B-b
+- 2026-5521-Q16, 2026-5521-Q20, 2026-5521-Q27-a, 2026-5521-Q27-b, 2026-5521-Q32B-a, 2026-5521-Q32B-b-i, 2026-5521-Q32B-b-ii
+- 2026-5522-Q14, 2026-5522-Q18, 2026-5522-Q28-a, 2026-5522-Q28-b, 2026-5522-Q33B-a, 2026-5522-Q33B-b-i, 2026-5522-Q33B-b-ii
+- 2026-5523-Q13, 2026-5523-Q20-a-d1, 2026-5523-Q20-a-d2, 2026-5523-Q20-b, 2026-5523-Q25-a, 2026-5523-Q25-b, 2026-5523-Q31B-a, 2026-5523-Q31B-b-i, 2026-5523-Q31B-b-ii
+- 2026-5531-Q13, 2026-5531-Q17A, 2026-5531-Q17B-i, 2026-5531-Q17B-ii, 2026-5531-Q22-a, 2026-5531-Q22-b
+- 2026-5532-Q16, 2026-5532-Q19A, 2026-5532-Q19B-i, 2026-5532-Q19B-ii
+- 2026-5533-Q15, 2026-5533-Q20A, 2026-5533-Q20B-i, 2026-5533-Q20B-ii, 2026-5533-Q25-a, 2026-5533-Q25-b
+- 2026-5541-Q01, 2026-5541-Q03, 2026-5541-Q13, 2026-5541-Q22-d1, 2026-5541-Q22-d2, 2026-5541-Q29-i, 2026-5541-Q29-ii, 2026-5541-Q29-iii, 2026-5541-Q29A-iv, 2026-5541-Q29B-iv, 2026-5541-Q33B-i-I, 2026-5541-Q33B-i-II, 2026-5541-Q33B-i-III, 2026-5541-Q33B-ii
+- 2026-5542-Q01, 2026-5542-Q03, 2026-5542-Q14, 2026-5542-Q28-a, 2026-5542-Q28-b, 2026-5542-Q30-i, 2026-5542-Q30-ii, 2026-5542-Q30-iii, 2026-5542-Q30A-iv, 2026-5542-Q30B-iv, 2026-5542-Q31B-i-I, 2026-5542-Q31B-i-II, 2026-5542-Q31B-i-III, 2026-5542-Q31B-ii
+- 2026-5543-Q08, 2026-5543-Q10, 2026-5543-Q15, 2026-5543-Q27-a, 2026-5543-Q27-b, 2026-5543-Q30-i, 2026-5543-Q30-ii, 2026-5543-Q30-iii, 2026-5543-Q30A-iv, 2026-5543-Q30B-iv, 2026-5543-Q32B-i-I, 2026-5543-Q32B-i-II, 2026-5543-Q32B-i-III, 2026-5543-Q32B-ii
+- 2026-5551-Q17A-i, 2026-5551-Q17A-ii, 2026-5551-Q17B, 2026-5551-Q31A-i, 2026-5551-Q31A-ii, 2026-5551-Q31B-i, 2026-5551-Q31B-ii
+- 2026-5552-Q19A-i, 2026-5552-Q19A-ii, 2026-5552-Q19B, 2026-5552-Q33A-i, 2026-5552-Q33A-ii, 2026-5552-Q33B-i, 2026-5552-Q33B-ii
+- 2026-5553-Q21A-i, 2026-5553-Q21A-ii, 2026-5553-Q21B, 2026-5553-Q32A-i, 2026-5553-Q32A-ii, 2026-5553-Q32B-i, 2026-5553-Q32B-ii
