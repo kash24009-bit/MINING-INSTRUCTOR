@@ -5,6 +5,26 @@
 Idea map: Physics from the mining registry (VERIFIED pattern codes, grouped by family under the
 NCERT section of each code's topic); Maths and Chemistry (no pattern phase yet) from the syllabus
 topic of each row and the keyword rules in instructor/packs/<SUB>-CH<nn>-rules.csv.
+A rules file (all three subjects) has topic_id, keywords, idea. "uid:<regex>" places single questions (by the first copy's uid) and goes
+first; "code:<regex>[ <keyword regex>]" places a pattern code; anything else is a keyword regex for its topic, first match wins, "." is
+the topic's default. "idea:<name>" rows in ncert_sections.csv give an idea its own section and the NCERT order inside it.
+
+The front page "Priorities" (her order of 25 Dec 2026, MI-00 D18): every idea of the chapter in one table, sorted by the marks it has
+carried in the board years. The 2027 level of an idea comes from the tested forecast (instructor/predictions/2027/<subject>-topics.csv
+and -kinds.csv, MI-00 D17), and the idea's own "2027 watch" point prints the same level. The rule (Chapter.levels):
+  1. an idea has the level of the topic that carries most of its marks;
+  2. inside a topic its ideas are ranked by the marks their own kinds (pattern codes) are expected to bring in 2027; the ideas that hold
+     the first 60% (the forecast's own cut for HIGH) keep the topic's level, the others stand one level lower;
+  3. an idea asked only once, or in one year only, is never HIGH;
+  4. an idea whose kinds bring under 0.1 marks a paper, or that no board year has asked, is LOW.
+A subject or topic outside the forecast keeps the older watch rule (years asked).
+The front page doesn't count towards the 30 KB of MI-07 §4: it repeats numbers that stand below, and no idea may lose its full entry
+to it. The size loop and the gate measure the Pack without it and print both sizes.
+Held questions (instructor/ledgers/held-2027.csv: subject,uid,why) are treated like reserved ones, with every copy and every question
+of the chapter that has the same words without being linked in the vault; they are counted
+with them and never named, in the Pack, in the Bank or in this tool's output (MI-00 D17, SECRET).
+A chapter built again replaces its own rows in pack_used.csv. A lane of a parallel build (MI_LANE) writes that file locally in the
+same way; the lane tool moves the rows.
 """
 import sys, os, re, csv, collections, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -16,6 +36,8 @@ TYPE = {'MCQ': 'MCQ', 'AR': 'assertion-reason', 'NUM': 'numerical', 'DRV': 'deri
         'APP': 'application', 'PRF': 'proof', 'CNV': 'conversion', 'RXN': 'reaction / product', 'STR': 'structure',
         'DST': 'distinguishing test', 'ORD': 'arrange in order', 'NRX': 'named reaction', 'EVL': 'evaluate', 'SLV': 'solve',
         'CASE': 'case-based', 'EXP': 'experiment or observation', 'DEV': 'device (principle, working)', 'MEC': 'mechanism'}
+BRIEF = {'AR': 'A-R', 'DRV': 'derive or show', 'DEF': 'define or state', 'CON': 'explain', 'DGM': 'draw', 'PRD': 'predict', 'APP': 'apply', 'PRF': 'prove',
+         'CNV': 'convert', 'RXN': 'reaction', 'DST': 'distinguish', 'ORD': 'put in order', 'CASE': 'case', 'EXP': 'experiment', 'DEV': 'device'}   # the front page's short names
 RICH = {'PHY': 5, 'MAT': 6, 'CHE': 6}
 LOCK_TYPES = {'DEF', 'DRV', 'DGM', 'GRF', 'NRX', 'RXN', 'STR', 'PRF'}
 
@@ -40,6 +62,25 @@ def mark_notes(t):
     return NOTE_RE.sub(sub, t)
 
 
+def span(ys):
+    """2023, 2024, 2025 -> 2023–2025"""
+    out, ys = [], sorted(map(int, ys))
+    for y in ys:
+        if out and y == out[-1][1] + 1:
+            out[-1][1] = y
+        else:
+            out.append([y, y])
+    return ', '.join(str(a) if a == b else f'{a}, {b}' if b == a + 1 else f'{a}–{b}' for a, b in out)
+
+
+FRONT = re.compile(r'\n## Priorities\n.*?(?=\n## )', re.S)
+
+
+def body_kb(path):
+    """the Pack's size in KB without its front page (the size rule at the top of this file)"""
+    return len(FRONT.sub('', open(path, encoding='utf-8').read()).encode()) / 1024
+
+
 def sec_key(s):
     return [int(x) if x.isdigit() else x for x in re.split(r'[.]', s)]
 
@@ -52,12 +93,24 @@ class Chapter:
         self.secmap = {r['topic_id']: (r['section_no'], r['section_name'])
                        for r in read_csv(os.path.join(ROOT, 'instructor/packs/ncert_sections.csv'))
                        if r['subject'] == sub and r['chapter'] == ch}
+        # the ideas of a section stand in NCERT order where ncert_sections.csv lists them ("idea:<name>" rows, in the file's order)
+        self.order = {r['topic_id'][5:]: i for i, r in enumerate(read_csv(os.path.join(ROOT, 'instructor/packs/ncert_sections.csv')))
+                      if r['subject'] == sub and r['chapter'] == ch and r['topic_id'].startswith('idea:')}
         res = reserved_uids(sub)
         self.rfam = {v.family(v.by[u]) for u in res if u in v.by}
         rows = [r for r in v.I if r['chapter'] == ch and r.get('vi_alt') != 'y']
         self.rows = rows
         self.fams = sorted({v.family(r) for r in rows})
         self.rules = read_csv(os.path.join(ROOT, f'instructor/packs/{sub}-CH{ch}-rules.csv'))
+        # questions held for her prediction papers: never quoted, never named (HELD)
+        self.hfam = {v.family(v.by[r['uid']]) for r in read_csv(HELD) if r['subject'] in (sub, NAMES[sub]) and r['uid'] in v.by} if os.path.exists(HELD) else set()
+        # the vault doesn't link every repeat: a question of this chapter with a held question's words is held too
+        bare = lambda r: re.sub(r'[^a-z0-9]+', '', (r['stem'] + r['options']).lower())
+        words = {bare(c) for f in self.hfam for c in v.copies[f]}
+        same = lambda x: len(x) > 25 and (x in words or len(x) > 60 and any(len(w) > 60 and (x in w or w in x) for w in words))
+        self.hfam |= {v.family(r) for r in rows if words and same(bare(r))}
+        self.hfam -= self.rfam                      # a reserved one stays on the reserve's own path (listed by uid with all the others)
+        self.kept = {c['instance_id'] for f in self.hfam for c in v.copies[f]}
 
     # -------------------------------------------------- families
     def copies(self, f):
@@ -70,7 +123,7 @@ class Chapter:
         return [c for c in self.copies(f) if kind(c) in ('MAIN', 'COMPT', 'VI')]
 
     def reserved(self, f):
-        return f in self.rfam
+        return f in self.rfam or f in self.hfam
 
     def show(self, f):
         """the row to quote for a family: a regular set first (MI-07 §4), newest first"""
@@ -84,6 +137,9 @@ class Chapter:
 
     def idea_of(self, f):
         v, r = self.v, self.v.by[f]
+        for ru in self.rules:                                     # "uid:<regex>" places a single question, before any other rule
+            if ru['keywords'].startswith('uid:') and re.fullmatch(ru['keywords'][4:], f):
+                return self.sec_of(ru['idea'], self.secmap.get(r['topic_id'], ('?', 'other'))), ru['idea'], ru['idea']
         if self.sub == 'PHY':
             c = v.code_of(r)
             if c:
@@ -91,7 +147,8 @@ class Chapter:
                 sec = self.secmap.get(g['topic_id'], ('?', '?'))
                 # a rules file may split a family that spans two NCERT ideas (Ch 3: Kirchhoff and Wheatstone; L-41)
                 for ru in self.rules:
-                    if ru['keywords'].startswith('code:') and re.fullmatch(ru['keywords'][5:], c):
+                    cre, _, kre = ru['keywords'][5:].partition(' ')   # "code:<regex>[ <keyword regex>]", as in Maths and Chemistry
+                    if ru['keywords'].startswith('code:') and re.fullmatch(cre, c) and (not kre or re.search(kre, r['stem'] + ' ' + r['options'], re.I)):
                         return self.sec_of(ru['idea'], sec), ru['idea'], ru['idea']
                 sec = self.secmap.get(g['family'].split(' ', 1)[0], sec)
                 return sec, g['family'].split(' ', 1)[1] if ' ' in g['family'] else g['family'], g['family']
@@ -107,7 +164,7 @@ class Chapter:
             cre, _, kre = ru['keywords'][5:].partition(' ')
             if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text, re.I)):
                 return self.sec_of(ru['idea'], self.secmap.get(r['topic_id'], ('?', 'other'))), ru['idea'], ru['idea']
-        hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
+        hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith(('code:', 'uid:'))
                     and re.search(ru['keywords'], text, re.I)), None)
         if (hit is None or hit['keywords'] == '.') and 'drawn' in r['stem']:
             # the stem is a drawn scheme the vault cannot write out: read the scheme's own lines for its reaction
@@ -116,7 +173,7 @@ class Chapter:
             if not st:
                 st, _ = v.scheme(v.by[f])
             stext = ' '.join(s['step_text'] for s in st)
-            alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.' and not ru['keywords'].startswith('code:')
+            alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.' and not ru['keywords'].startswith(('code:', 'uid:'))
                         and re.search(ru['keywords'], stext, re.I)), None)
             hit = alt or hit
         if hit and hit['keywords'] != '.':
@@ -144,7 +201,7 @@ class Chapter:
                 if not c:
                     continue
                 text = r['stem'] + ' ' + r['options']
-                ru = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
+                ru = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith(('code:', 'uid:'))
                            and re.search(ru['keywords'], text, re.I)), None)
                 if ru and ru['keywords'] != '.':
                     cnt[c][ru['idea']] += 1
@@ -183,6 +240,65 @@ class Chapter:
                 for y, l in sorted(out.items())}
 
 
+    # -------------------------------------------------- the 2027 level (the rule stands at the top of this file)
+    def worth(self, f):
+        """the marks a question carries, counted once"""
+        return self.v.marks(self.v.by[f]) or self.v.marks(self.show(f)) or 0
+
+    def asked(self, fs):
+        return [f for f in fs if self.regular(f) and not self.v.deleted(self.v.by[f])]
+
+    def levels(self, ideas):
+        """{idea key: (level, evidence for the table, short evidence for the watch point)} from the tested forecast; an idea the
+        forecast can't place is left out and keeps the older watch rule"""
+        name = os.path.join(ROOT, 'instructor/predictions/2027', {'PHY': 'physics', 'MAT': 'maths', 'CHE': 'chemistry'}.get(self.sub, '-'))
+        if not os.path.exists(name + '-topics.csv'):
+            return {}
+        v, topics = self.v, {r['topic_id']: r for r in read_csv(name + '-topics.csv')}
+        kinds = {(r['topic_id'], r['pattern_code']): float(r['marks_expected']) for r in read_csv(name + '-kinds.csv')}
+        years, pair = self.years_mined(), lambda f: (v.by[f]['topic_id'], v.code_of(v.by[f]))
+        total = collections.Counter()
+        for f in self.asked(self.fams):
+            total[pair(f)] += self.worth(f)
+        main, own = {}, {}
+        for k, fs in ideas.items():
+            carried, share = collections.Counter(), collections.Counter()
+            for f in self.asked(fs):
+                carried[v.by[f]['topic_id']] += self.worth(f)
+                share[pair(f)] += self.worth(f)
+            for f in fs if not carried else []:                       # asked in sample or VI papers only: its topic, no marks
+                carried[v.by[f]['topic_id']] += 1
+            best = [t for t, _ in sorted(carried.items(), key=lambda x: (-x[1], x[0])) if t in topics]
+            if best:
+                main[k] = best[0]
+                own[k] = sum(kinds.get(p, 0) * m / total[p] for p, m in share.items() if total[p])   # a kind two ideas share is split by marks
+        out, order = {}, ['HIGH', 'MEDIUM', 'LOW']
+        for t in set(main.values()):
+            ks = sorted((k for k in main if main[k] == t), key=lambda k: (-own[k], k))
+            whole, before, top = sum(own[k] for k in ks), 0.0, topics[t]
+            for k in ks:
+                ys = {c['year'] for f in self.asked(ideas[k]) for c in self.regular(f)}
+                i = order.index(top['level'])
+                low = whole and before >= 0.6 * whole - 1e-9
+                before += own[k]
+                if low or i == 0 and (len(ys) <= 1 or len(self.asked(ideas[k])) <= 1):
+                    i = min(i + 1, 2)
+                if own[k] < 0.1 or not ys:
+                    i = 2
+                lv = order[i]
+                rec = f"in {len(ys)} of {len(years)} years" if ys else 'not yet in a board year'
+                mine = f"{own[k]:.1f}" if own[k] >= 0.1 else 'under 0.1'
+                fc = f"topic {top['rank']} of {len(topics)}"
+                e = float(top['marks_expected'])
+                num = f"{f'{e:.1f}' if e >= .05 else 'under 0.1'} marks expected, on {top['chance_on_one_paper']} of papers"
+                head = f"{fc}: {num}" if lv == top['level'] else f"{fc} is {top['level']} ({num})"
+                less = lv != top['level']
+                out[k] = (lv, f"{head}{', this idea only' if less and own[k] >= 0.1 else ', this idea' if less else '; this idea'} {mine}, {rec}",
+                          f"topic {top['rank']}{' is ' + top['level'] if less else ''}, this idea {mine} marks, {rec}")
+        return out
+
+
+HELD = os.path.join(LEDGERS, 'held-2027.csv')
 _CH = {}
 
 
@@ -205,7 +321,7 @@ def build(sub, ch, nrich=None, nfull=None):
     for ikey, parts in merged.items():
         main = max(parts, key=lambda x: (len(x[1]), [-n for n in sec_key(x[0][0])] if x[0][0] != '?' else [0]))[0]
         ideas[(main[0], main[1], ikey, main[3])] = [f for _, fs in parts for f in fs]
-    keys = sorted(ideas, key=lambda k: (sec_key(k[0]) if k[0] != '?' else [99], -len(ideas[k])))
+    keys = sorted(ideas, key=lambda k: (sec_key(k[0]) if k[0] != '?' else [99], C.order.get(k[3], 10**6), -len(ideas[k])))
     used = set()
     deleted = [f for f in C.fams if v.deleted(v.by[f])]
     # an idea whose every question is on a deleted topic (Ch 3: the potentiometer) is counted in the header, never listed (L-41)
@@ -269,6 +385,16 @@ def build(sub, ch, nrich=None, nfull=None):
             return 'low', f"asked {len(reg)} time{'s' * (len(reg) != 1)}, only in {', '.join(ys)}"
         return 'low', 'not asked in the mined board years'
 
+    LV = C.levels(ideas)
+
+    def level(k):
+        """(level, evidence for the front page, evidence for the watch point): one source for both, so they never disagree"""
+        if k in LV:
+            return LV[k]
+        reg, _, ys, _, _, _ = stats(ideas[k])
+        w, why = watch(reg, ys)
+        return w.upper(), why, why
+
     # ---------- header numbers
     W = C.weight()
     allreg, allvio, allys, allps, allmk, _ = stats(C.fams)
@@ -282,8 +408,11 @@ def build(sub, ch, nrich=None, nfull=None):
     rank = sorted(keys, key=lambda k: -len(stats(ideas[k])[0]))
     syl = [t for t in v.syl.values() if t['chapter'] == ch]
     unasked = [t for t in syl if t['status'] == 'IN' and not any(v.by[f]['topic_id'] == t['topic_id'] for f in allreg)]
-    ruids = reserved_uids(sub)   # read once: reading the ledger per row made a Pack take minutes (L-41)
-    resv = sorted({c['instance_id'] for f in C.fams if C.reserved(f) for c in C.copies(f) if c['instance_id'] in ruids})
+    named = reserved_uids(sub)   # read once: reading the ledger per row made a Pack take minutes (L-41)
+    ruids = named | C.kept
+    resv = sorted({c['instance_id'] for f in C.fams if C.reserved(f) for c in C.copies(f) if c['instance_id'] in named})
+    nresv = sum(1 for f in C.fams if C.reserved(f))
+    mresv = len({c['instance_id'] for f in C.fams if C.reserved(f) for c in C.copies(f) if c['instance_id'] in ruids})
     resq = collections.defaultdict(set)
     for u in resv:
         r = v.by[u]
@@ -291,6 +420,38 @@ def build(sub, ch, nrich=None, nfull=None):
 
     L = []
     L.append(f"# {subj} · Chapter {int(ch)} {C.name} · Chapter Pack\n")
+    # ---------- the front page: Priorities
+    def ways(fs):
+        """how it is asked: how often each type came, with the marks it usually has"""
+        by = collections.defaultdict(collections.Counter)
+        for f in fs:
+            by[v.by[f]['q_type']][C.worth(f)] += 1
+        ts = sorted(by.items(), key=lambda x: (-sum(x[1].values()), x[0]))
+        out = []
+        for ty, c in ts[:3]:
+            m = max(c, key=lambda x: (c[x], x))
+            out.append(f"{sum(c.values())} {BRIEF.get(ty, TYPE.get(ty, ty))}" + (f" ({fmt(m)} m)" if m else ''))
+        rest = sum(sum(c.values()) for _, c in ts[3:])
+        return ', '.join(out) + (f', {rest} in other forms' if rest else '')
+
+    table = []
+    for k in keys:
+        reg, vio, ys, ps, mk, sqp = stats(ideas[k])
+        lv, why, _ = level(k)
+        other = '; '.join([f'VI papers {len(vio)}×'] * bool(vio) + [f'sample papers {len(sqp)}×'] * bool(sqp))
+        table.append((-mk, -len(reg), len(table), k, [f"{k[3]} (§{k[0]})", fmt(mk), f"{len(reg)}× in {len(ps)} paper{'s' * (len(ps) != 1)}" if reg else (other or 'not yet'),
+                                                       span(ys) or 'none', ways(reg or vio or sqp) or 'not yet', f'**{lv}**', why]))
+    table.sort(key=lambda x: x[:3])
+    L.append("## Priorities\n")
+    L.append(f"*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is {len(years)} mined board years ({span(years)}) "
+             f"and {npapers} board papers, main and compartment. \"4 MCQ (1 m)\" means asked four times as an MCQ, usually for 1 mark.*\n")
+    L.append("*2027: an idea has the level of its topic in the tested forecast (\"What to learn first\"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the "
+             "others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW." + (" An idea outside the forecast is judged by the years it was asked in." if any(k not in LV for k in keys) else '') + "*\n" if LV else
+             "*2027: HIGH = asked in three years or more and lately, MEDIUM = in two years, or twice lately, LOW = the rest.*\n")
+    L.append("| # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |\n|---|---|---|---|---|---|---|---|")
+    for n, (_, _, _, k, cells) in enumerate(table, 1):
+        L.append(f"| {n} | " + ' | '.join(x.replace('|', '\\|') for x in cells) + ' |')
+    L.append("\n## How this Pack was built\n")
     L.append(f"*Built by the Mining Instructor on {TODAY}; every number computed by `instructor/tools/pack.py` from the "
              f"{subj} vault. Based on {len(years)} mined board year{'s' * (len(years) != 1)} ({', '.join(years)}), "
              f"{npapers} board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, "
@@ -315,9 +476,10 @@ def build(sub, ch, nrich=None, nfull=None):
     L.append("\n**NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).")
     L.append("\n**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.")
     if resv:
-        L.append(f"\n**Reserved for mocks: don't use:** {len({v.family(v.by[u]) for u in resv})} questions of this chapter (printed {len(resv)} times across the sets) in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series); the Bank lists each by uid.\n")
+        L.append(f"\n**Reserved for mocks: don't use:** {nresv} questions of this chapter (printed {mresv} times across the sets) in " + ', '.join(sorted({k.rsplit('/', 1)[0] for k in resq})) + " (every set of those series)" + (", and any single question held back for her papers" if os.path.exists(HELD) else '') + "; the Bank lists the reserved ones by uid.\n")
     else:
-        L.append("\n**Reserved for mocks:** none of this chapter's mined questions; the reserve years for this subject are not mined yet.\n")
+        L.append("\n**Reserved for mocks:** " + ("no series of this chapter; single questions held back for her papers are left out.\n" if os.path.exists(HELD) else
+                 "none of this chapter's mined questions; the reserve years for this subject are not mined yet.\n"))
 
     # ---------- per section, per idea
     cursec = None
@@ -342,7 +504,7 @@ def build(sub, ch, nrich=None, nfull=None):
                 ex.sort(key=lambda f: (v.marks(C.show(f)) or 9, -int(C.show(f)['year'])))
                 parts.append(f"{TYPE.get(t, t)} ({len(l)})" + (f", e.g. {used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0]))}" if ex else ', all reserved'))
             L.append("2. **Forms asked:** " + '; '.join(parts) + '.')
-            w, why = watch(reg, ys)
+            w, _, why = level(k)
             L.append(f"3. **2027 watch:** {w} ({why}).")
             L.append('')
             continue
@@ -386,7 +548,7 @@ def build(sub, ch, nrich=None, nfull=None):
             L.append("7. **Model question:** " + quote(cand[0], full=False, n=120) + ' (scheme lines in the Bank)')
         else:
             L.append("7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).")
-        w, why = watch(reg, ys)
+        w, _, why = level(k)
         L.append(f"8. **2027 watch:** {w} ({why}).")
         cf = [f for f in reg if v.by[f]['case_id']]   # a reserved passage is counted, never pointed at (L-43)
         cases, nres = sorted({label(C.show(f)) for f in cf if not C.reserved(f)}), sum(1 for f in cf if C.reserved(f))
@@ -468,13 +630,15 @@ def build(sub, ch, nrich=None, nfull=None):
     # ---------- the Bank
     B = [f"# {subj} · Chapter {int(ch)} {C.name} · Chapter Bank\n",
          f"*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word ({TODAY}; based on {len(years)} mined years, {', '.join(years)}). "
-         "Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, "
+         "Reserved questions are listed by uid only" + ("; single questions held back for her own papers are left out" if os.path.exists(HELD) else '') + ". Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, "
          "how its marks were printed), not the board's words.*\n"]
     for n, k in enumerate(keys, 1):
         fs = ideas[k]
         B.append(f"\n## {n}. {k[3]} (§{k[0]})\n")
         for f in sorted(fs, key=lambda f: (-int(C.show(f)['year']), C.show(f)['paper_code'])):
             if v.deleted(v.by[f]):
+                continue
+            if f in C.hfam:                          # held for her papers: left out without a word
                 continue
             if C.reserved(f):
                 B.append(f"- {f}: reserved for mocks: don't use")
@@ -490,12 +654,15 @@ def build(sub, ch, nrich=None, nfull=None):
     open(pk, 'w').write(pack)
     open(bk, 'w').write(bank)
     pu = read_csv(os.path.join(LEDGERS, 'pack_used.csv'))
-    have = {(r['pack'], r['uid']) for r in pu}
-    for u in sorted(used):
-        for name in (f'{subj} Ch {ch} Chapter Pack', f'{subj} Ch {ch} Chapter Bank'):
-            pass
-        if (f'{subj} Ch {ch}', u) not in have:
-            pu.append({'date': TODAY, 'pack': f'{subj} Ch {ch}', 'uid': u})
+    mine = f'{subj} Ch {ch}'
+    first = {}                                   # a uid quoted before keeps the date it was first quoted
+    for r in pu:
+        if r['pack'] == mine:
+            first.setdefault(r['uid'], r['date'])
+    at = next((i for i, r in enumerate(pu) if r['pack'] == mine), len(pu))
+    before = sum(1 for r in pu[:at] if r['pack'] != mine)
+    pu = [r for r in pu if r['pack'] != mine]
+    pu[before:before] = [{'date': first.get(u, TODAY), 'pack': mine, 'uid': u} for u in sorted(used)]
     write_csv(os.path.join(LEDGERS, 'pack_used.csv'), ['date', 'pack', 'uid'], pu)
     return pk, bk, used, C
 
@@ -559,6 +726,7 @@ def gate(sub, ch, pk, used, C):
     """MI-07 §2 step 7"""
     v = C.v
     txt = open(pk).read()
+    bank = open(pk.replace('Chapter Pack', 'Chapter Bank')).read()
     out = []
     res = reserved_uids(sub)
     bad = [u for u in used if u not in v.by or v.family(v.by[u]) in C.rfam or u in res]
@@ -575,8 +743,19 @@ def gate(sub, ch, pk, used, C):
     out.append(('figure questions say "ask the instructor"', not bad, ', '.join(bad[:5])))
     lines = [l for l in txt.splitlines() if re.match(r'1\. \*\*Weight', l)]
     out.append(('every count carries its base', all('of ' in l or 'not asked' in l for l in lines), ''))
-    kb = len(txt.encode()) / 1024
-    out.append((f'size {kb:.1f} KB (about 30 KB; up to 34 KB only to keep the most-asked ideas\' value points, MI-07 §4)', kb <= 34, ''))
+    both = txt + bank                                    # held questions are counted here, never printed: she can read this output
+    bad = [u for u in used if u in C.kept or u in v.by and v.family(v.by[u]) in C.hfam]
+    bad += [x for x in C.kept | {label(v.by[u]) for u in C.kept} if x in both and re.search(r'(?<![\w-])' + re.escape(x) + r'(?![\w(-])', both)]
+    bad += [l for l in txt.splitlines() if l.startswith(('5. **Traps', '- ')) for m, rows in cites(v, l) if any(r['instance_id'] in C.kept for r in rows)]
+    out.append(('no held question quoted or named, in the Pack or the Bank', not bad, f'{len(bad)} places' if bad else ''))
+    rows = [[c.strip().replace('\\|', '|') for c in re.split(r'(?<!\\)\|', l)[1:-1]] for l in (FRONT.search(txt) or [''])[0].splitlines() if re.match(r'\| \d+ \|', l)]
+    heads = dict(re.findall(r'^### \d+\. (.+)$\n(?:(?!^### ).*\n)*?\d\. \*\*2027 watch:\*\* (\w+)', txt, re.M))
+    marks = [float(r[2]) for r in rows]
+    out.append((f'Priorities: all {len(heads)} ideas, the most marks first, each with the level of its 2027 watch',
+                len(rows) == len(heads) == len(re.findall(r'^### \d+\. ', txt, re.M)) and marks == sorted(marks, reverse=True)
+                and all(heads.get(r[1].rsplit(' (§', 1)[0]) == r[6].strip('*') for r in rows), ''))
+    kb = body_kb(pk)
+    out.append((f'size {kb:.1f} KB without the Priorities page, {len(txt.encode()) / 1024:.1f} KB with it (about 30 KB; up to 34 KB only to keep the most-asked ideas\' value points, MI-07 §4)', kb <= 34, ''))
     for n, ok, m in out:
         print(('PASS ' if ok else 'FAIL ') + n + (': ' + m if m else ''))
     return all(ok for _, ok, _ in out), kb
@@ -595,8 +774,10 @@ if __name__ == '__main__':
     for nrich, nfull in tries:
         open(pul, 'w').write(before)
         pk, bk, used, C = build(sub, ch, nrich, nfull)
-        if os.path.getsize(pk) / 1024 <= 34:   # MI-07 §4: keep the value points, trim repetition first, say the size (L-31)
+        if body_kb(pk) <= 34:   # MI-07 §4: keep the value points, trim repetition first, say the size (L-31)
             break
     print(f'full model questions: {nrich} ideas; full entries: {nfull or "all"}')
+    gone = {(r['pack'], r['uid']) for r in csv.DictReader(before.splitlines())} - {(r['pack'], r['uid']) for r in read_csv(pul)}
+    print(f'pack_used.csv: {len(used)} rows for this chapter' + (f'; {len(gone)} rows of its last version are no longer quoted and left the ledger' if gone else ''))
     ok, kb = gate(sub, ch, pk, used, C)
     print('PACK GATE', 'PASS' if ok else 'FAIL', pk, f'{kb:.1f} KB; Bank {os.path.getsize(bk) / 1024:.1f} KB; quoted {len(used)}')
