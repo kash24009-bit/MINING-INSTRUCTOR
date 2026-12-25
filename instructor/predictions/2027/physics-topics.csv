@@ -1,109 +1,109 @@
 rank,level,chapter,chapter_name,topic_id,topic,marks_expected,chance_on_one_paper,years_asked,of_years
-1,HIGH,11,Dual Nature of Radiation and Matter,T-11-03,Einstein's photoelectric equation; particle nature of light,2.82,90%,4,4
-2,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-02,"Intrinsic and extrinsic semiconductors (p-type, n-type)",2.09,84%,4,4
-3,HIGH,09,Ray Optics and Optical Instruments,T-09-03,Total internal reflection; optical fibres,1.72,62%,4,4
-4,HIGH,10,Wave Optics,T-10-04,Young's double-slit experiment; fringe width,1.71,72%,4,4
-5,HIGH,04,Moving Charges and Magnetism,T-04-05,Force on a moving charge in uniform magnetic and electric fields,1.66,78%,4,4
-6,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-04,Semiconductor diode: I-V characteristics in forward and reverse bias,1.60,73%,4,4
-7,HIGH,08,Electromagnetic Waves,T-08-04,"Electromagnetic spectrum (radio, micro, IR, visible, UV, X, gamma) and uses",1.48,67%,4,4
-8,HIGH,10,Wave Optics,T-10-05,Diffraction due to a single slit; width of central maximum,1.47,61%,4,4
-9,HIGH,03,Current Electricity,T-03-02,"Drift velocity, mobility and their relation with current",1.36,73%,4,4
-10,HIGH,11,Dual Nature of Radiation and Matter,T-11-05,Matter waves; de Broglie relation,1.34,60%,4,4
-11,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-01,"Energy bands in conductors, semiconductors and insulators",1.29,33%,3,4
-12,HIGH,09,Ray Optics and Optical Instruments,T-09-06,Lens maker's formula,1.28,62%,4,4
-13,HIGH,09,Ray Optics and Optical Instruments,T-09-08,Refraction of light through a prism,1.27,64%,4,4
-14,HIGH,10,Wave Optics,T-10-03,Interference; coherent sources and sustained interference,1.26,62%,4,4
-15,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-05,Application of junction diode: diode as a rectifier,1.23,59%,4,4
-16,HIGH,08,Electromagnetic Waves,T-08-02,Electromagnetic waves and their characteristics,1.20,68%,4,4
-17,HIGH,09,Ray Optics and Optical Instruments,T-09-10,Astronomical telescopes (refracting and reflecting) and their magnifying powers,1.19,62%,4,4
-18,HIGH,09,Ray Optics and Optical Instruments,T-09-09,Microscopes and their magnifying powers,1.16,46%,4,4
-19,HIGH,12,Atoms,T-12-01,Alpha-particle scattering experiment,1.13,48%,4,4
-20,HIGH,12,Atoms,T-12-03,Bohr model; radius of the nth orbit,1.08,62%,4,4
-21,HIGH,07,Alternating Current,T-07-02,Reactance and impedance,1.06,57%,4,4
-22,HIGH,10,Wave Optics,T-10-02,Reflection and refraction of a plane wave using wavefronts; proof of the laws,1.06,57%,4,4
-23,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-03,p-n junction,0.94,62%,4,4
-24,HIGH,12,Atoms,T-12-05,Hydrogen line spectra,0.93,51%,4,4
-25,HIGH,04,Moving Charges and Magnetism,T-04-02,Biot-Savart law; field on the axis of a circular current loop,0.92,50%,4,4
-26,HIGH,07,Alternating Current,T-07-08,Transformer,0.90,45%,4,4
-27,HIGH,11,Dual Nature of Radiation and Matter,T-11-04,Experimental study of the photoelectric effect,0.89,60%,4,4
-28,HIGH,06,Electromagnetic Induction,T-06-04,Self-induction,0.89,46%,4,4
-29,HIGH,13,Nuclei,T-13-01,Composition and size of the nucleus,0.87,56%,4,4
-30,HIGH,12,Atoms,T-12-04,Velocity and energy of the electron in the nth orbit,0.86,51%,4,4
-31,HIGH,13,Nuclei,T-13-04,Binding energy per nucleon and its variation with mass number,0.84,41%,3,4
-32,HIGH,02,Electrostatic Potential and Capacitance,T-02-12,Parallel-plate capacitor with and without dielectric,0.79,60%,4,4
-33,HIGH,09,Ray Optics and Optical Instruments,T-09-05,Lenses; thin lens formula; magnification,0.79,48%,4,4
-34,HIGH,04,Moving Charges and Magnetism,T-04-11,Conversion of a galvanometer into an ammeter and a voltmeter,0.76,60%,4,4
-35,HIGH,03,Current Electricity,T-03-08,Internal resistance; potential difference and emf of a cell,0.75,52%,4,4
-36,MEDIUM,13,Nuclei,T-13-03,Mass-energy relation; mass defect,0.74,45%,4,4
-37,MEDIUM,09,Ray Optics and Optical Instruments,T-09-01,Reflection of light; spherical mirrors; mirror formula,0.73,62%,4,4
-38,MEDIUM,02,Electrostatic Potential and Capacitance,T-02-06,Potential energy of a system of two point charges,0.73,54%,4,4
-39,MEDIUM,09,Ray Optics and Optical Instruments,T-09-07,Power of a lens; combination of thin lenses in contact,0.72,39%,3,4
-40,MEDIUM,05,Magnetism and Matter,T-05-05,"Para-, dia- and ferromagnetic substances with examples",0.70,55%,4,4
-41,MEDIUM,03,Current Electricity,T-03-05,Electrical energy and power,0.70,39%,4,4
-42,MEDIUM,07,Alternating Current,T-07-07,AC generator,0.70,39%,4,4
-43,MEDIUM,03,Current Electricity,T-03-06,Electrical resistivity and conductivity,0.69,53%,4,4
-44,MEDIUM,06,Electromagnetic Induction,T-06-01,Electromagnetic induction; Faraday's laws,0.69,46%,4,4
-45,MEDIUM,09,Ray Optics and Optical Instruments,T-09-02,Refraction of light,0.65,43%,4,4
-46,MEDIUM,07,Alternating Current,T-07-04,Resonance,0.64,44%,4,4
-47,MEDIUM,04,Moving Charges and Magnetism,T-04-07,Force between two parallel current-carrying conductors; definition of ampere,0.64,50%,4,4
-48,MEDIUM,03,Current Electricity,T-03-10,Kirchhoff's rules,0.62,43%,4,4
-49,MEDIUM,06,Electromagnetic Induction,T-06-02,Induced emf and current,0.61,53%,4,4
-50,MEDIUM,06,Electromagnetic Induction,T-06-03,Lenz's law,0.61,53%,4,4
-51,MEDIUM,07,Alternating Current,T-07-03,LCR series circuit,0.61,51%,4,4
-52,MEDIUM,03,Current Electricity,T-03-09,Combination of cells in series and in parallel,0.58,40%,4,4
-53,MEDIUM,06,Electromagnetic Induction,T-06-05,Mutual induction,0.57,44%,4,4
-54,MEDIUM,04,Moving Charges and Magnetism,T-04-08,Torque on a current loop in a uniform magnetic field,0.56,53%,4,4
-55,MEDIUM,02,Electrostatic Potential and Capacitance,T-02-11,Combination of capacitors in series and in parallel,0.55,41%,4,4
-56,MEDIUM,03,Current Electricity,T-03-11,Wheatstone bridge,0.55,45%,4,4
-57,MEDIUM,08,Electromagnetic Waves,T-08-01,Displacement current,0.54,34%,4,4
-58,MEDIUM,09,Ray Optics and Optical Instruments,T-09-04,Refraction at spherical surfaces,0.53,39%,4,4
-59,MEDIUM,10,Wave Optics,T-10-01,Wavefront and Huygens' principle,0.52,39%,4,4
-60,MEDIUM,03,Current Electricity,T-03-07,Temperature dependence of resistance,0.52,34%,4,4
-61,MEDIUM,04,Moving Charges and Magnetism,T-04-09,Current loop as a magnetic dipole; magnetic dipole moment,0.51,46%,4,4
-62,MEDIUM,04,Moving Charges and Magnetism,T-04-10,Moving coil galvanometer; current sensitivity,0.51,42%,4,4
-63,MEDIUM,02,Electrostatic Potential and Capacitance,T-02-01,Electric potential; potential difference,0.51,40%,4,4
-64,LOW,04,Moving Charges and Magnetism,T-04-03,Ampere's law; field of an infinitely long straight wire,0.50,49%,4,4
-65,LOW,01,Electric Charges and Fields,T-01-05,Electric field; field due to a point charge,0.50,28%,4,4
-66,LOW,13,Nuclei,T-13-02,Nuclear force,0.43,41%,4,4
-67,LOW,01,Electric Charges and Fields,T-01-07,Electric dipole; field due to a dipole,0.41,28%,3,4
-68,LOW,13,Nuclei,T-13-05,Nuclear fission,0.41,28%,4,4
-69,LOW,01,Electric Charges and Fields,T-01-10,Gauss's theorem (statement),0.40,39%,4,4
-70,LOW,04,Moving Charges and Magnetism,T-04-06,Force on a current-carrying conductor in a uniform magnetic field,0.39,37%,4,4
-71,LOW,02,Electrostatic Potential and Capacitance,T-02-08,Conductors and insulators; free and bound charges inside a conductor,0.38,47%,4,4
-72,LOW,02,Electrostatic Potential and Capacitance,T-02-04,Potential due to a system of charges,0.37,27%,3,4
-73,LOW,02,Electrostatic Potential and Capacitance,T-02-05,Equipotential surfaces,0.35,27%,3,4
-74,LOW,02,Electrostatic Potential and Capacitance,T-02-13,Energy stored in a capacitor,0.34,32%,4,4
-75,LOW,02,Electrostatic Potential and Capacitance,T-02-10,Capacitors and capacitance,0.31,21%,3,4
-76,LOW,01,Electric Charges and Fields,T-01-11,Gauss's law: field of an infinitely long straight wire,0.31,33%,4,4
-77,LOW,01,Electric Charges and Fields,T-01-02,Coulomb's law - force between two point charges,0.30,20%,4,4
-78,LOW,03,Current Electricity,T-03-03,Ohm's law,0.29,23%,4,4
-79,LOW,01,Electric Charges and Fields,T-01-08,Torque on a dipole in a uniform electric field,0.29,25%,4,4
-80,LOW,07,Alternating Current,T-07-01,Alternating current; peak and rms values,0.28,40%,4,4
-81,LOW,02,Electrostatic Potential and Capacitance,T-02-02,Potential due to a point charge,0.27,19%,3,4
-82,LOW,13,Nuclei,T-13-06,Nuclear fusion,0.26,19%,3,4
-83,LOW,07,Alternating Current,T-07-05,Power in AC circuits; power factor,0.25,33%,4,4
-84,LOW,01,Electric Charges and Fields,T-01-13,Gauss's law: field of a uniformly charged thin spherical shell (inside and outside),0.25,35%,4,4
-85,LOW,02,Electrostatic Potential and Capacitance,T-02-07,Potential energy of a dipole in an electrostatic field,0.23,28%,3,4
-86,LOW,01,Electric Charges and Fields,T-01-12,Gauss's law: field of a uniformly charged infinite plane sheet,0.22,29%,3,4
-87,LOW,01,Electric Charges and Fields,T-01-03,Forces between multiple charges; superposition principle,0.22,14%,2,4
-88,LOW,01,Electric Charges and Fields,T-01-09,Electric flux,0.20,26%,3,4
-89,LOW,01,Electric Charges and Fields,T-01-01,Electric charges; conservation of charge,0.19,10%,2,4
-90,LOW,11,Dual Nature of Radiation and Matter,T-11-02,Photoelectric effect; Hertz and Lenard's observations,0.18,16%,3,4
-91,LOW,02,Electrostatic Potential and Capacitance,T-02-09,Dielectrics and electric polarisation,0.17,23%,4,4
-92,LOW,12,Atoms,T-12-02,Rutherford's model of the atom,0.17,17%,2,4
-93,LOW,05,Magnetism and Matter,T-05-03,Torque on a magnetic dipole (bar magnet) in a uniform magnetic field,0.17,14%,3,4
-94,LOW,08,Electromagnetic Waves,T-08-03,Transverse nature of EM waves,0.15,19%,4,4
-95,LOW,02,Electrostatic Potential and Capacitance,T-02-03,Potential due to a dipole,0.14,22%,4,4
-96,LOW,05,Magnetism and Matter,T-05-01,Bar magnet; bar magnet as an equivalent solenoid,0.14,7%,0,4
-97,LOW,04,Moving Charges and Magnetism,T-04-04,Straight solenoid,0.12,16%,2,4
-98,LOW,03,Current Electricity,T-03-01,Electric current; flow of charges in a metallic conductor,0.11,22%,3,4
-99,LOW,11,Dual Nature of Radiation and Matter,T-11-01,Dual nature of radiation,0.11,17%,1,4
-100,LOW,05,Magnetism and Matter,T-05-07,Effect of temperature on magnetic properties,0.08,11%,1,4
-101,LOW,01,Electric Charges and Fields,T-01-06,Electric field lines,0.06,10%,1,4
+1,HIGH,11,Dual Nature of Radiation and Matter,T-11-03,Einstein's photoelectric equation; particle nature of light,2.58,90%,4,4
+2,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-02,"Intrinsic and extrinsic semiconductors (p-type, n-type)",1.91,84%,4,4
+3,HIGH,04,Moving Charges and Magnetism,T-04-05,Force on a moving charge in uniform magnetic and electric fields,1.90,78%,4,4
+4,HIGH,09,Ray Optics and Optical Instruments,T-09-03,Total internal reflection; optical fibres,1.58,62%,4,4
+5,HIGH,10,Wave Optics,T-10-04,Young's double-slit experiment; fringe width,1.57,72%,4,4
+6,HIGH,03,Current Electricity,T-03-02,"Drift velocity, mobility and their relation with current",1.51,73%,4,4
+7,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-04,Semiconductor diode: I-V characteristics in forward and reverse bias,1.46,73%,4,4
+8,HIGH,08,Electromagnetic Waves,T-08-04,"Electromagnetic spectrum (radio, micro, IR, visible, UV, X, gamma) and uses",1.36,67%,4,4
+9,HIGH,10,Wave Optics,T-10-05,Diffraction due to a single slit; width of central maximum,1.34,61%,4,4
+10,HIGH,11,Dual Nature of Radiation and Matter,T-11-05,Matter waves; de Broglie relation,1.22,60%,4,4
+11,HIGH,07,Alternating Current,T-07-02,Reactance and impedance,1.22,57%,4,4
+12,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-01,"Energy bands in conductors, semiconductors and insulators",1.18,33%,3,4
+13,HIGH,09,Ray Optics and Optical Instruments,T-09-06,Lens maker's formula,1.17,62%,4,4
+14,HIGH,09,Ray Optics and Optical Instruments,T-09-08,Refraction of light through a prism,1.16,64%,4,4
+15,HIGH,10,Wave Optics,T-10-03,Interference; coherent sources and sustained interference,1.15,62%,4,4
+16,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-05,Application of junction diode: diode as a rectifier,1.13,59%,4,4
+17,HIGH,08,Electromagnetic Waves,T-08-02,Electromagnetic waves and their characteristics,1.10,68%,4,4
+18,HIGH,09,Ray Optics and Optical Instruments,T-09-10,Astronomical telescopes (refracting and reflecting) and their magnifying powers,1.09,62%,4,4
+19,HIGH,09,Ray Optics and Optical Instruments,T-09-09,Microscopes and their magnifying powers,1.06,46%,4,4
+20,HIGH,12,Atoms,T-12-01,Alpha-particle scattering experiment,1.03,48%,4,4
+21,HIGH,04,Moving Charges and Magnetism,T-04-02,Biot-Savart law; field on the axis of a circular current loop,1.03,50%,4,4
+22,HIGH,12,Atoms,T-12-03,Bohr model; radius of the nth orbit,0.99,62%,4,4
+23,HIGH,07,Alternating Current,T-07-08,Transformer,0.98,45%,4,4
+24,HIGH,06,Electromagnetic Induction,T-06-04,Self-induction,0.97,46%,4,4
+25,HIGH,10,Wave Optics,T-10-02,Reflection and refraction of a plane wave using wavefronts; proof of the laws,0.97,57%,4,4
+26,HIGH,02,Electrostatic Potential and Capacitance,T-02-12,Parallel-plate capacitor with and without dielectric,0.89,60%,4,4
+27,HIGH,14,"Semiconductor Electronics: Materials, Devices and Simple Circuits",T-14-03,p-n junction,0.86,62%,4,4
+28,HIGH,12,Atoms,T-12-05,Hydrogen line spectra,0.85,51%,4,4
+29,HIGH,04,Moving Charges and Magnetism,T-04-11,Conversion of a galvanometer into an ammeter and a voltmeter,0.84,60%,4,4
+30,HIGH,02,Electrostatic Potential and Capacitance,T-02-06,Potential energy of a system of two point charges,0.84,54%,4,4
+31,HIGH,03,Current Electricity,T-03-08,Internal resistance; potential difference and emf of a cell,0.83,52%,4,4
+32,HIGH,11,Dual Nature of Radiation and Matter,T-11-04,Experimental study of the photoelectric effect,0.82,60%,4,4
+33,HIGH,07,Alternating Current,T-07-07,AC generator,0.80,39%,4,4
+34,HIGH,13,Nuclei,T-13-01,Composition and size of the nucleus,0.80,56%,4,4
+35,HIGH,03,Current Electricity,T-03-06,Electrical resistivity and conductivity,0.79,53%,4,4
+36,HIGH,12,Atoms,T-12-04,Velocity and energy of the electron in the nth orbit,0.79,51%,4,4
+37,HIGH,13,Nuclei,T-13-04,Binding energy per nucleon and its variation with mass number,0.77,41%,3,4
+38,MEDIUM,06,Electromagnetic Induction,T-06-01,Electromagnetic induction; Faraday's laws,0.76,46%,4,4
+39,MEDIUM,03,Current Electricity,T-03-05,Electrical energy and power,0.73,39%,4,4
+40,MEDIUM,04,Moving Charges and Magnetism,T-04-07,Force between two parallel current-carrying conductors; definition of ampere,0.73,50%,4,4
+41,MEDIUM,09,Ray Optics and Optical Instruments,T-09-05,Lenses; thin lens formula; magnification,0.72,48%,4,4
+42,MEDIUM,03,Current Electricity,T-03-10,Kirchhoff's rules,0.70,43%,4,4
+43,MEDIUM,06,Electromagnetic Induction,T-06-02,Induced emf and current,0.70,53%,4,4
+44,MEDIUM,07,Alternating Current,T-07-03,LCR series circuit,0.69,51%,4,4
+45,MEDIUM,13,Nuclei,T-13-03,Mass-energy relation; mass defect,0.68,45%,4,4
+46,MEDIUM,07,Alternating Current,T-07-04,Resonance,0.68,44%,4,4
+47,MEDIUM,06,Electromagnetic Induction,T-06-03,Lenz's law,0.67,53%,4,4
+48,MEDIUM,09,Ray Optics and Optical Instruments,T-09-01,Reflection of light; spherical mirrors; mirror formula,0.67,62%,4,4
+49,MEDIUM,03,Current Electricity,T-03-09,Combination of cells in series and in parallel,0.66,40%,4,4
+50,MEDIUM,09,Ray Optics and Optical Instruments,T-09-07,Power of a lens; combination of thin lenses in contact,0.66,39%,3,4
+51,MEDIUM,06,Electromagnetic Induction,T-06-05,Mutual induction,0.65,44%,4,4
+52,MEDIUM,05,Magnetism and Matter,T-05-05,"Para-, dia- and ferromagnetic substances with examples",0.64,55%,4,4
+53,MEDIUM,04,Moving Charges and Magnetism,T-04-08,Torque on a current loop in a uniform magnetic field,0.64,53%,4,4
+54,MEDIUM,02,Electrostatic Potential and Capacitance,T-02-11,Combination of capacitors in series and in parallel,0.60,41%,4,4
+55,MEDIUM,03,Current Electricity,T-03-11,Wheatstone bridge,0.60,45%,4,4
+56,MEDIUM,09,Ray Optics and Optical Instruments,T-09-02,Refraction of light,0.59,43%,4,4
+57,MEDIUM,03,Current Electricity,T-03-07,Temperature dependence of resistance,0.59,34%,4,4
+58,MEDIUM,02,Electrostatic Potential and Capacitance,T-02-01,Electric potential; potential difference,0.58,40%,4,4
+59,MEDIUM,04,Moving Charges and Magnetism,T-04-03,Ampere's law; field of an infinitely long straight wire,0.58,49%,4,4
+60,MEDIUM,04,Moving Charges and Magnetism,T-04-09,Current loop as a magnetic dipole; magnetic dipole moment,0.57,46%,4,4
+61,MEDIUM,01,Electric Charges and Fields,T-01-05,Electric field; field due to a point charge,0.57,28%,4,4
+62,MEDIUM,04,Moving Charges and Magnetism,T-04-10,Moving coil galvanometer; current sensitivity,0.57,42%,4,4
+63,MEDIUM,08,Electromagnetic Waves,T-08-01,Displacement current,0.50,34%,4,4
+64,MEDIUM,09,Ray Optics and Optical Instruments,T-09-04,Refraction at spherical surfaces,0.49,39%,4,4
+65,LOW,10,Wave Optics,T-10-01,Wavefront and Huygens' principle,0.48,39%,4,4
+66,LOW,01,Electric Charges and Fields,T-01-07,Electric dipole; field due to a dipole,0.47,28%,3,4
+67,LOW,04,Moving Charges and Magnetism,T-04-06,Force on a current-carrying conductor in a uniform magnetic field,0.45,37%,4,4
+68,LOW,01,Electric Charges and Fields,T-01-10,Gauss's theorem (statement),0.43,39%,4,4
+69,LOW,02,Electrostatic Potential and Capacitance,T-02-08,Conductors and insulators; free and bound charges inside a conductor,0.41,47%,4,4
+70,LOW,13,Nuclei,T-13-02,Nuclear force,0.39,41%,4,4
+71,LOW,02,Electrostatic Potential and Capacitance,T-02-13,Energy stored in a capacitor,0.39,32%,4,4
+72,LOW,02,Electrostatic Potential and Capacitance,T-02-04,Potential due to a system of charges,0.38,27%,3,4
+73,LOW,13,Nuclei,T-13-05,Nuclear fission,0.37,28%,4,4
+74,LOW,02,Electrostatic Potential and Capacitance,T-02-05,Equipotential surfaces,0.36,27%,3,4
+75,LOW,01,Electric Charges and Fields,T-01-11,Gauss's law: field of an infinitely long straight wire,0.35,33%,4,4
+76,LOW,01,Electric Charges and Fields,T-01-02,Coulomb's law - force between two point charges,0.34,20%,4,4
+77,LOW,01,Electric Charges and Fields,T-01-08,Torque on a dipole in a uniform electric field,0.33,25%,4,4
+78,LOW,02,Electrostatic Potential and Capacitance,T-02-10,Capacitors and capacitance,0.33,21%,3,4
+79,LOW,07,Alternating Current,T-07-01,Alternating current; peak and rms values,0.32,40%,4,4
+80,LOW,03,Current Electricity,T-03-03,Ohm's law,0.31,23%,4,4
+81,LOW,07,Alternating Current,T-07-05,Power in AC circuits; power factor,0.29,33%,4,4
+82,LOW,02,Electrostatic Potential and Capacitance,T-02-02,Potential due to a point charge,0.29,19%,3,4
+83,LOW,01,Electric Charges and Fields,T-01-13,Gauss's law: field of a uniformly charged thin spherical shell (inside and outside),0.29,35%,4,4
+84,LOW,02,Electrostatic Potential and Capacitance,T-02-07,Potential energy of a dipole in an electrostatic field,0.26,28%,3,4
+85,LOW,01,Electric Charges and Fields,T-01-12,Gauss's law: field of a uniformly charged infinite plane sheet,0.25,29%,3,4
+86,LOW,01,Electric Charges and Fields,T-01-03,Forces between multiple charges; superposition principle,0.25,14%,2,4
+87,LOW,13,Nuclei,T-13-06,Nuclear fusion,0.24,19%,3,4
+88,LOW,01,Electric Charges and Fields,T-01-09,Electric flux,0.23,26%,3,4
+89,LOW,01,Electric Charges and Fields,T-01-01,Electric charges; conservation of charge,0.22,10%,2,4
+90,LOW,02,Electrostatic Potential and Capacitance,T-02-09,Dielectrics and electric polarisation,0.20,23%,4,4
+91,LOW,11,Dual Nature of Radiation and Matter,T-11-02,Photoelectric effect; Hertz and Lenard's observations,0.17,16%,3,4
+92,LOW,02,Electrostatic Potential and Capacitance,T-02-03,Potential due to a dipole,0.16,22%,4,4
+93,LOW,12,Atoms,T-12-02,Rutherford's model of the atom,0.15,17%,2,4
+94,LOW,05,Magnetism and Matter,T-05-03,Torque on a magnetic dipole (bar magnet) in a uniform magnetic field,0.15,14%,3,4
+95,LOW,04,Moving Charges and Magnetism,T-04-04,Straight solenoid,0.14,16%,2,4
+96,LOW,08,Electromagnetic Waves,T-08-03,Transverse nature of EM waves,0.13,19%,4,4
+97,LOW,03,Current Electricity,T-03-01,Electric current; flow of charges in a metallic conductor,0.13,22%,3,4
+98,LOW,05,Magnetism and Matter,T-05-01,Bar magnet; bar magnet as an equivalent solenoid,0.12,7%,0,4
+99,LOW,11,Dual Nature of Radiation and Matter,T-11-01,Dual nature of radiation,0.10,17%,1,4
+100,LOW,05,Magnetism and Matter,T-05-07,Effect of temperature on magnetic properties,0.07,11%,1,4
+101,LOW,01,Electric Charges and Fields,T-01-06,Electric field lines,0.07,10%,1,4
 102,LOW,05,Magnetism and Matter,T-05-06,Magnetisation of materials,0.06,7%,0,4
 103,LOW,01,Electric Charges and Fields,T-01-04,Continuous charge distribution,0.05,15%,1,4
 104,LOW,03,Current Electricity,T-03-04,V-I characteristics (linear and non-linear),0.05,14%,2,4
-105,LOW,07,Alternating Current,T-07-06,Wattless current,0.03,15%,2,4
+105,LOW,07,Alternating Current,T-07-06,Wattless current,0.04,15%,2,4
 106,LOW,05,Magnetism and Matter,T-05-02,Field of a magnetic dipole (bar magnet) along its axis and perpendicular to it,0.02,10%,2,4
 107,LOW,05,Magnetism and Matter,T-05-04,Magnetic field lines,0.01,8%,1,4
 108,LOW,04,Moving Charges and Magnetism,T-04-01,Concept of magnetic field; Oersted's experiment,0.00,7%,0,4
