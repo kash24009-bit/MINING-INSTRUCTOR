@@ -20,7 +20,7 @@
 - **Compartment 2023 · 65/B/C · Q10 (VI paper) [1]: The rate of change of the volume of a spherical bubble with respect to its radius r at r = 3 cm is : — A) 24 pi cm^3/cm | B) 36 pi cm^2/cm | C) 36 pi cm^3/cm | D) 24 pi cm^2/cm**
     - (c) **[1]**
 
-## 2. Related rates: a length, area or volume changing with time (§6.2)
+## 2. Related rates: a length, area, volume or slope changing with time (§6.2)
 
 - **SQP 2026-27 · Q27 [3]: The circular area of vision on the ground by a surveillance drone fitted with camera increases at the rate of 44 m^2 per metre as it gains vertical height. The radius of the circle on the ground increases at the rate of 6 m/s. Find the rate at which the height of the drone increases with time, at the instant when the radius of the circular area on the ground is 14 m. (Use pi = 22/7) *(figure in the paper: ask the instructor)***
     - Let A be the area of the circular region covered by the drone, r its radius, h the height of the drone at any time t; given dA/dh = 44 m^2 per metre and dr/dt = 6 m/s; to find dh/dt when r = 14 m **[0.5]**
@@ -36,6 +36,11 @@
     - Let side of the equilateral triangle = x. Then area of the triangle = A = (sqrt(3)/4) x^2. According to Question, dx/dt = 3 cm/s **[1]**
     - Now dA/dt = (sqrt(3)/2) x dx/dt **[0.5]**
     - So, (dA/dt)_(x = 10 cm) = 15 sqrt(3) cm^2/s **[0.5]**
+- **Board 2025 · 65/B · Q23 (VI paper) [2]: If y = 7x - x^3 and x increases at the rate of 2 units per second, then how fast is the slope of the curve changing, when x = 5 ?**
+    - y = 7x - x^3; m = 7 - 3x^2 **[1]**
+    - dm/dt = -6x dx/dt; [dm/dt]_(x = 5) = -30(2) = -60 **[1]**
+- **Board 2024 · 65/5/1 · Q10 [1]: Given a curve y = 7x - x^3 and x increases at the rate of 2 units per second. The rate at which the slope of the curve is changing, when x = 5 is : — A) -60 units/sec | B) 60 units/sec | C) -70 units/sec | D) -140 units/sec** (also in 2 other sets)
+    - (A) **[1]**
 - **Board 2024 · 65/5/1 · Q23 [2]: The area of the circle is increasing at a uniform rate of 2 cm^2/sec. How fast is the circumference of the circle increasing when the radius r = 5 cm ?**
     - Let C = 2 pi r, be the circumference of the circle, d(pi r^2)/dt = 2 => dr/dt = 1/(pi r) cm/sec **[1]**
     - dC/dt = 2 pi dr/dt = 2/r = 2/5 cm/sec at r = 5cm **[1]**
@@ -168,15 +173,7 @@
     - Let 'r' be the radius, C the circumference and A the area of the circle. Then, dC/dt = k (Constant), also C = 2 pi r => dC/dt = 2 pi dr/dt => dr/dt = k/(2 pi) *[note: the first line is printed with no mark of its own]* **[1]**
     - A = pi r^2 => dA/dt = 2 pi dr/dt *[note: sic; 2 pi r dr/dt]* = 2 pi r . k/(2 pi) = kr, therefore the rate of change of area is directly proportional to its radius **[1]**
 
-## 8. How fast the slope of a curve changes (§6.2)
-
-- **Board 2025 · 65/B · Q23 (VI paper) [2]: If y = 7x - x^3 and x increases at the rate of 2 units per second, then how fast is the slope of the curve changing, when x = 5 ?**
-    - y = 7x - x^3; m = 7 - 3x^2 **[1]**
-    - dm/dt = -6x dx/dt; [dm/dt]_(x = 5) = -30(2) = -60 **[1]**
-- **Board 2024 · 65/5/1 · Q10 [1]: Given a curve y = 7x - x^3 and x increases at the rate of 2 units per second. The rate at which the slope of the curve is changing, when x = 5 is : — A) -60 units/sec | B) 60 units/sec | C) -70 units/sec | D) -140 units/sec** (also in 2 other sets)
-    - (A) **[1]**
-
-## 9. Sign of f′(x): show that f is increasing or decreasing (§6.3)
+## 8. Sign of f′(x): show that f is increasing or decreasing (§6.3)
 
 - **Board 2026 · 65/B · Q19 (VI paper) [1]: Assertion (A): f(x) = e^-x is a decreasing function, where x in R. Reason (R): If f'(x) < 0, then f(x) is a decreasing function.**
     - (A) **[1]**
@@ -195,7 +192,7 @@
     - dC/dx = 0 gives x = 10; dC/dx > 0 in (10, inf) and dC/dx < 0 in (0, 10). *[note: the second line is printed with no mark of its own]* **[1]**
     - Hence, cost function is neither increasing nor decreasing for x > 0 **[0.5]**
 
-## 10. Intervals of increase and decrease: polynomials (§6.3)
+## 9. Intervals of increase and decrease: polynomials (§6.3)
 
 - **Board 2026 · 65/1/1 · Q36B(iii) [2]: (b) Find the sub-intervals of (0, 5000) in which R(x) is increasing and decreasing. *[note: given above this part in the paper: 5000 subscribers; annual fee Rs 300 per subscriber; for every Rs 1 increase 10 subscribers discontinue; fee increased by Rs x; R(x) = total revenue; interval (0, 5000)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - R'(x) = 2000 - 20x **[0.5]**
@@ -257,7 +254,7 @@
     - f'(x) = 3x^2 - 24x + 36 = 3(x - 2)(x - 6) **[1]**
     - f is strictly increasing, f'(x) > 0; 3(x - 2)(x - 6) > 0 => x in (-inf, 2) U (6, inf) **[1]**
 
-## 11. Intervals of increase and decrease: functions with sin, cos, tan (§6.3)
+## 10. Intervals of increase and decrease: functions with sin, cos, tan (§6.3)
 
 - **SQP 2026-27 · Q9 [1]: If y = a{x + 2a sin(x/a)}, a > 0, x in [0, pi*a]; is a decreasing function, then the interval in which x lies is — A) ((5*pi)/6, pi] | B) ((2*pi)/3, pi] | C) ((5*pi*a)/(-6), pi*a] (sic) | D) ((2*pi*a)/3, pi*a]**
     - (D) **[1]**
@@ -281,7 +278,7 @@
 - **Compartment 2023 · 65/B/C · Q26(b) (VI paper) [1]: Find the intervals in which the function given by f(x) = sin 3x, x in [0, pi/2] is (b) decreasing.**
     - f'(x) <= 0, for all x in [pi/6, pi/2] => f(x) is decreasing on [pi/6, pi/2] **[1]**
 
-## 12. Intervals of increase and decrease: log, eˣ, quotients, roots (§6.3)
+## 11. Intervals of increase and decrease: log, eˣ, quotients, roots (§6.3)
 
 - **Board 2026 · 65/3/2 · Q25 [2]: Find the sub-interval of (0, inf) in which f(x) = x^2 e^-x is increasing.**
     - f(x) = x^2 e^-x => f'(x) = x (2 - x) e^-x **[1]**
@@ -326,7 +323,7 @@
     - f'(x) = 0 => 3(x^6 - 1)/x^4 = 0 => 3(x^3 - 1)(x^3 + 1)/x^4 = 0 => x = -1, 1 (since x != 0) **[1]**
     - therefore f(x) is decreasing when x in [-1, 1] - {0} *[note: as printed; f decreases on [-1, 0]* and on (0, 1] separately, not on their union) **[0.5]**
 
-## 13. Find a constant that makes f increasing or decreasing (§6.3)
+## 12. Find a constant that makes f increasing or decreasing (§6.3)
 
 - **Compartment 2025 · 65/B/S · Q9 (VI paper) [1]: If f(x) = x^2 + ax + 3 is strictly increasing in the interval (3, 4), then the minimum value of a is : — A) -6 | B) -8 | C) 6 | D) 8**
     - (A) **[1]**
@@ -337,16 +334,7 @@
     - f'(x) = -b/x^2 **[0.5]**
     - for b < 0, f'(x) > 0 in (-inf, 0) and (0, inf); therefore f(x) is strictly increasing in both these intervals. *[note: the last line is printed with no mark of its own]* **[0.5]**
 
-## 14. Greatest and least values read off directly: −|x + 1| + 5, 5 + sin 2x (§6.4)
-
-- **Compartment 2026 · 65/7/1 · Q6 [1]: For f(x) = -|x + 1| + 5, which of the following statements is true ? — A) Max f(x) = 0 at x = 4. | B) Max f(x) = 5 at x = -1. | C) Max f(x) = 4 at x = 0. | D) f(x) has no maximum value.** (also in 2 other sets)
-    - (B) **[1]**
-- **Board 2023 · 65/4/1 · Q23 [2]: Find the maximum and minimum values of the function given by f(x) = 5 + sin 2x.**
-    - We know that -1 <= sin 2x <= 1 **[1]**
-    - => 4 <= sin 2x + 5 <= 1 + 5 => 4 <= sin 2x + 5 <= 6 *[note: the first line is printed with no mark of its own]* **[0.5]**
-    - So, maximum value is 6 and minimum value is 4 **[0.5]**
-
-## 15. Critical (stationary) points, and constants found from one (§6.4)
+## 13. Critical (stationary) points, and constants found from one (§6.4)
 
 - **SQP 2026-27 · Q37(i) [1]: (i) Find the value of x at the stationary point for the function W(x). *[note: given above this part in the paper: W(x) = 35 + 1.6x - 0.02x^2 (WQI after an investment of Rs x crore); baseline WQI 35; rest as in the passage]* *(figure in the paper: ask the instructor)***
     - W(x) = 35 + 1.6x - 0.02x^2; W'(x) = 1.6 - 0.04x = 0 => x = 40; therefore, the value of x is 40 crores at the stationary point of W(x) **[1]**
@@ -359,13 +347,15 @@
     - (i) f'(x) = x^2 - 8x + 15 = (x - 3)(x - 5) **[1]**
     - f'(x) = 0 => x = 3, 5 are the critical points. **[1]**
 
-## 16. Local maxima and minima: first and second derivative test, inflexion (§6.4)
+## 14. Maxima and minima of a given function: derivative tests and inflexion (§6.4)
 
 - **SQP 2026-27 · Q37(ii) [1]: (ii) Find the maximum value of the WQI using the second derivative test? *[note: given above this part in the paper: W(x) = 35 + 1.6x - 0.02x^2 (WQI after an investment of Rs x crore); baseline WQI 35; rest as in the passage]* *(figure in the paper: ask the instructor)***
     - W''(x) = -0.04 < 0 => W(x) is maximum at x = 40 by the second derivative test **[0.5]**
     - Thus, the WQI is maximum when Rs 40 crores are spent on the revival; Max. WQI = W(40) = 35 + 64 - 32 = 67 **[0.5]**
 - **Board 2026 · 65/2/1 · Q8 [1]: For f(x) = x + 1/x (x != 0) — A) local maximum value is 2 | B) local minimum value is -2 | C) local maximum value is -2 | D) local minimum value < local maximum value** (also in 2 other sets)
     - (C) **[1]**
+- **Compartment 2026 · 65/7/1 · Q6 [1]: For f(x) = -|x + 1| + 5, which of the following statements is true ? — A) Max f(x) = 0 at x = 4. | B) Max f(x) = 5 at x = -1. | C) Max f(x) = 4 at x = 0. | D) f(x) has no maximum value.** (also in 2 other sets)
+    - (B) **[1]**
 - **Board 2025 · 65/B · Q10 (VI paper) [1]: When x is positive, the minimum value of x^x is — A) e^e | B) 1/e | C) e^(1/e) | D) e^(-1/e)**
     - (D) **[1]**
 - **Board 2024 · 65/5/1 · Q9 [1]: The function f(x) = x/2 + 2/x has a local minima at x equal to : — A) 2 | B) 1 | C) 0 | D) -2** (also in 2 other sets)
@@ -375,11 +365,15 @@
 - **Compartment 2024 · 65/S/1 · Q23 [2]: Given that f(x) = (log x)/x, find the point of local maximum of f(x).** (also in 2 other sets)
     - f'(x) = (1 - log x)/x^2, therefore f'(x) = 0 => log x = 1 => x = e **[1]**
     - f''(x) = (2x log x - 3x)/x^4 => f''(e) = -1/e^3 < 0 i.e. x = e is a point of local maximum. **[1]**
+- **Board 2023 · 65/4/1 · Q23 [2]: Find the maximum and minimum values of the function given by f(x) = 5 + sin 2x.**
+    - We know that -1 <= sin 2x <= 1 **[1]**
+    - => 4 <= sin 2x + 5 <= 1 + 5 => 4 <= sin 2x + 5 <= 6 *[note: the first line is printed with no mark of its own]* **[0.5]**
+    - So, maximum value is 6 and minimum value is 4 **[0.5]**
 - **Compartment 2023 · 65/C/1 · Q38(ii) [2]: (ii) Using second derivative test, find the minimum value of the function. *[note: given above this part in the paper: growth f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10, x = number of days of sunlight (illustration F-2023C-65C1-11)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) Now f''(x) = 2x - 8; f''(3) < 0 and f''(5) > 0; so, mimimum *[note: sic; minimum]* value of f(x) is at x = 5. **[1]**
     - min. value = f(5) = 5^3/3 - 4(5)^2 + 15(5) + 2 = 56/3 (the local minimum; f(0) = 2 < 56/3 on 0 <= x <= 10 is not mentioned) **[1]**
 
-## 17. Greatest slope of a curve: maximise f′(x) (§6.4)
+## 15. Greatest slope of a curve: maximise f′(x) (§6.4)
 
 - **Compartment 2025 · 65/S/1 · Q26 [3]: Find the maximum slope of the curve y = -x^3 + 3x^2 + 9x - 30.** (also in 1 other set)
     - y = -x^3 + 3x^2 + 9x - 30; Slope of the curve, m = dy/dx = -3x^2 + 6x + 9 **[1]**
@@ -388,7 +382,7 @@
     - As d^2m/dx^2 = -6 < 0 therefore m is maximum at x = 1 **[0.5]**
     - Maximum slope = -3(1)^2 + 6(1) + 9 = 12 **[0.5]**
 
-## 18. Set up a max-min case: the relation, one variable, the derivative (§6.4)
+## 16. Set up a max-min case: the relation, one variable, the derivative (§6.4)
 
 - **Board 2026 · 65/1/1 · Q36(i) [1]: (i) How many subscribers will discontinue after an increase of Rs x in annual fee ? *[note: given above this part in the paper: 5000 subscribers; annual fee Rs 300 per subscriber; for every Rs 1 increase 10 subscribers discontinue; fee increased by Rs x]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - 10x **[1]**
@@ -455,7 +449,7 @@
 - **Compartment 2023 · 65/B/C · Q37B(iii) (VI paper) [2]: (iii) (b) How many bulbs is he selling if he is incurring a loss of Rs 18 ? *[note: given above this part in the paper: selling price Rs (300 - x) per bulb; cost price of x bulbs Rs (2x^2 - 60x + 18), as in the passage; loss Rs 18]***
     - (iii) (b) P(x) = -18 => -3x^2 + 360x - 18 = -18 => x = 120 **[2]**
 
-## 19. Find where a case's quantity is greatest or least, and its value (§6.4)
+## 17. Find where a case's quantity is greatest or least, and its value (§6.4)
 
 - **SQP 2026-27 · Q37A(iii) [2]: (a) If the investment is Rs 35 crores, find by how much the WQI is short of its maximum achievable value. *[note: given above this part in the paper: W(x) = 35 + 1.6x - 0.02x^2 (WQI after an investment of Rs x crore); baseline WQI 35; rest as in the passage; investment Rs 35 crores]* *(figure in the paper: ask the instructor)***
     - If the investment is Rs 35 crores, then the WQI = W(35); W(35) = 35 + (1.6)(35) - (0.02)(35)^2 = (2.6)(35) - (0.02)(1225) = 91 - 24.5 = 66.5 **[1]**
@@ -540,7 +534,7 @@
     - (iii) (a) dP/dx = 0 => x = 60; d^2P/dx^2 at x = 60 = -6 < 0 **[1]**
     - => Profit is maximum when he sells 60 bulbs **[1]**
 
-## 20. Word problems of maxima and minima, worked from start to end (§6.4)
+## 18. Word problems of maxima and minima, worked from start to end (§6.4)
 
 - **Board 2026 · 65/2/1 · Q33B [5]: A rectangle of perimeter 36 cm is revolved around one of its sides to sweep out a cylinder of maximum volume. [figure] Find the dimensions of the rectangle. *(figure in the paper: ask the instructor)***
     - Let the lengths of the sides of the rectangle be x and (18 - x). Let it be revolved around the side of length (18 - x), so that x becomes the radius of the cylinder. **[1]**
@@ -587,7 +581,7 @@
     - Showing S is minimum at x = 5/2 **[1]**
     - So, the two numbers are 5/2 and 5/2 => x^2 + y^2 = 25/4 + 25/4 = 25/2 **[1]**
 
-## 21. Absolute maximum and minimum on a closed interval (§6.4.1)
+## 19. Absolute maximum and minimum on a closed interval (§6.4.1)
 
 - **Board 2026 · 65/1/1 · Q7 [1]: The least value of f(x) = x^3 - 12x, x in [0, 3] is — A) -16 | B) -9 | C) 0 | D) 16**
     - (A) **[1]**
