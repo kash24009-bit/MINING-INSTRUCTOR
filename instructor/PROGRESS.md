@@ -33,3 +33,44 @@
 - [ ] Update the Maths Ch 7, Chemistry Ch 8 and Chemistry Ch 9 Packs with 2023 (her order of 15 Dec; the 2023 vaults B06 arrived 21 Dec and passed the audit of 22 Dec; Maths Ch 8 is done). On 22 Dec she asked for no other chapters that day: offered, waiting for her word
 - [ ] Rebuild Physics Ch 1 and Ch 2, Chemistry Ch 9 and Maths Ch 7 Packs at their next update with the L-43 note filter: a few of their trap notes and case pointers still name reserved questions (Physics Ch 1 8 lines, Ch 2 26, Chemistry Ch 9 8, Maths Ch 7 1)
 - [ ] test_gate.py: its sample paper uses a question already served to her (see served.csv: 2026-6511-Q07, 2026-6531-Q21 or 2026-6521-Q23), so every case also fails line 3 'already served'; the gate itself is right. Swap that sample question for an unserved one before the next paper is built
+
+## Fri 25 Dec 2026 · THE 2027 PREDICTION (MI-00 D17; the order: `instructor/orders/2026-12-25 37a …`). Done first, then the long list (D18). Clock: nothing is started 12:50 pm to 9:30 pm or 7:30 to 8:40 am IST
+- [x] D17 · 1a · forecast.py saved as given, run for Physics, Chemistry and Maths; every control number comes out (saved 2026-12-25T05:02:39Z)
+- [ ] D17 · 1b · PE forecast by topic from its own vault (control: 17 HIGH of 51 held 59% of 2026, random 39%)
+- [ ] D17 · 2 · priority lists, one PDF a subject: Physics, Chemistry, Maths, PE; English by its 13 questions
+- [ ] D17 · 3 · banks "The most likely questions", one PDF a subject: Physics, Chemistry, Maths, PE, English; every question in served.csv as "bank 2027"
+- [ ] D17 · 4 · prediction papers with KEYs: Physics A B C, Chemistry A B C, Maths A B C, PE A B, English A B (never write in the chat what is in them)
+- [ ] D17 · 5 · every PDF checked by a second helper: control numbers, 20 questions word for word, marks by code, every prediction question worked against its scheme, every page looked at
+- [ ] D17 · 7 · Tue 16 Feb 2027, the day of the Physics paper: score the list (HIGH, HIGH and MEDIUM, chapters told and come), say it as it is
+
+## Fri 25 Dec 2026 · THE LONG LIST (MI-00 D18; the order: `instructor/orders/2026-12-25 37b …`). Goes on when D17 is done
+- [ ] D18 · 1 · Pack and Bank Maths Ch 9
+- [ ] D18 · 1 · Pack and Bank Maths Ch 10
+- [ ] D18 · 1 · Pack and Bank Maths Ch 11
+- [ ] D18 · 1 · Pack and Bank Maths Ch 3
+- [ ] D18 · 1 · Pack and Bank Maths Ch 4
+- [ ] D18 · 1 · Pack and Bank Maths Ch 13
+- [ ] D18 · 1 · Pack and Bank Maths Ch 1
+- [ ] D18 · 1 · Pack and Bank Maths Ch 2
+- [ ] D18 · 1 · Pack and Bank Maths Ch 12
+- [ ] D18 · 1 · Pack and Bank Chemistry Ch 1
+- [ ] D18 · 1 · Pack and Bank Chemistry Ch 2
+- [ ] D18 · 1 · Pack and Bank Chemistry Ch 3
+- [ ] D18 · 1 · Pack and Bank Chemistry Ch 4
+- [ ] D18 · 1 · Pack and Bank Chemistry Ch 5
+- [ ] D18 · 1 · Pack and Bank Physics Ch 5
+- [ ] D18 · 1 · Pack and Bank Physics Ch 6
+- [ ] D18 · 1 · Pack and Bank Physics Ch 7
+- [ ] D18 · 1 · Pack and Bank Physics Ch 8
+- [ ] D18 · 1 · Pack and Bank Physics Ch 11
+- [ ] D18 · 1 · Pack and Bank Physics Ch 12
+- [ ] D18 · 1 · Pack and Bank Physics Ch 13
+- [ ] D18 · 1 · Pack and Bank Physics Ch 14
+- [ ] D18 · 3 · Mocks Maths 1 to 10 from the reserve, each with its KEY
+- [ ] D18 · 3 · Mocks Chemistry 1 to 10 from the reserve, each with its KEY
+- [ ] D18 · 3 · the gate again on Physics Mocks 1 to 10
+- [ ] D18 · 5 · Packs and Banks for the chapters already taught: Physics 9, 10 · Chemistry 6, 7 · Maths 5, 6
+- [ ] D18 · 5 · brought up to date with the newest vaults and the L-43 filter: Physics 1, 2 · Chemistry 8, 9 · Maths 7
+- [ ] D18 · 6 · English: Pack and Bank for every chapter still missing (Flamingo prose and poems, Vistas), one for reading, one for writing
+- [ ] D18 · 6 · PE: a Pack and a Bank for every unit
+- [ ] D18 · 6 · three mocks each for English and PE, from the newest whole board papers, with their KEY

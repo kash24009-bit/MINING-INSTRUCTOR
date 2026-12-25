@@ -1,0 +1,98 @@
+{
+ "physics": {
+  "2024": {
+   "high": 28,
+   "high_held": 52,
+   "medium": 27,
+   "high_medium_held": 78,
+   "topics": 103,
+   "random_high": 34,
+   "best_high": 62,
+   "chapter_miss": 0.68
+  },
+  "2025": {
+   "high": 30,
+   "high_held": 54,
+   "medium": 30,
+   "high_medium_held": 87,
+   "topics": 107,
+   "random_high": 33,
+   "best_high": 64,
+   "chapter_miss": 0.69
+  },
+  "2026": {
+   "high": 33,
+   "high_held": 59,
+   "medium": 28,
+   "high_medium_held": 87,
+   "topics": 108,
+   "random_high": 36,
+   "best_high": 71,
+   "chapter_miss": 0.66
+  }
+ },
+ "chemistry": {
+  "2024": {
+   "high": 20,
+   "high_held": 64,
+   "medium": 18,
+   "high_medium_held": 89,
+   "topics": 69,
+   "random_high": 33,
+   "best_high": 67,
+   "chapter_miss": 0.15
+  },
+  "2025": {
+   "high": 21,
+   "high_held": 63,
+   "medium": 17,
+   "high_medium_held": 83,
+   "topics": 72,
+   "random_high": 32,
+   "best_high": 66,
+   "chapter_miss": 0.16
+  },
+  "2026": {
+   "high": 21,
+   "high_held": 63,
+   "medium": 19,
+   "high_medium_held": 91,
+   "topics": 73,
+   "random_high": 32,
+   "best_high": 68,
+   "chapter_miss": 0.04
+  }
+ },
+ "maths": {
+  "2024": {
+   "high": 17,
+   "high_held": 57,
+   "medium": 14,
+   "high_medium_held": 83,
+   "topics": 53,
+   "random_high": 37,
+   "best_high": 64,
+   "chapter_miss": 0.62
+  },
+  "2025": {
+   "high": 18,
+   "high_held": 62,
+   "medium": 14,
+   "high_medium_held": 83,
+   "topics": 54,
+   "random_high": 38,
+   "best_high": 66,
+   "chapter_miss": 0.58
+  },
+  "2026": {
+   "high": 17,
+   "high_held": 60,
+   "medium": 16,
+   "high_medium_held": 87,
+   "topics": 54,
+   "random_high": 38,
+   "best_high": 64,
+   "chapter_miss": 0.46
+  }
+ }
+}

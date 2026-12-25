@@ -50,6 +50,19 @@ When two conflict, follow the higher one, write the conflict as one line in `ins
 
 **D16 · The change-over.** Results of Daily Tests and Physics Sheets sat up to 12 Dec that arrive in later slips are filed as usual (`results.csv`, `red.csv`, twins); nothing more of those kinds is built. The Chapter Test Chemistry Ch 7 built on 11 Dec for "end of Block 3, 8:25 to 9:30 pm" on Tue 15 Dec now opens Block 3 (INSTRUCTOR.md §5.5): its front page, its Notice and its `tests.csv` line are corrected before it is delivered (PROGRESS). The tools learn the new papers before the first of them goes out: the morning and evening sheets mix Maths and Physics items in one plan, and the gate must pass its own test on them first (MI-03 §9, PROGRESS).
 
+## 2d · Her decisions of Fri 25 Dec 2026
+**D17 · THE 2027 PREDICTION.** Her word of 25 December 2026, kept word for word in `instructor/orders/2026-12-25 37a The 2027 prediction (as pasted).md`; what it stands on is file 37 beside it. It replaces the parts "THE WATCHLIST" and "THE WATCHLIST PAPERS" of that morning's long prompt (D18), and INSTRUCTOR.md §6.2 and MI-03 §8 wherever they differ from it. In short:
+- **The method is settled, not to be tested again or improved on** (18 ways, nine tests on her own vaults): a plain count, every year weighing the same; compartment and VI papers 0.35, the new sample paper 0.1; no bonus for a gap ("it is due" is a myth) and none for "recent". `instructor/tools/forecast.py` holds it, exactly as she gave it.
+- **The forecast is a list of topics,** HIGH down to 60% of the expected marks, MEDIUM down to 85%, LOW the rest. Kinds of question stand inside their topic, each with its chance. Never print a kind or a question as "will come". English: the form of the 13 questions is certain, the chapter is not, so its chapters are never ranked.
+- **What is built:** a priority list, a bank of the most likely questions, and prediction papers (three each for Physics, Chemistry and Maths, two each for PE and English), drawn by code with the seeds 2027, 2028, 2029, her name on the front.
+- **Whoever built a thing never checks it.** A second helper takes every PDF back to the vault.
+- **Secret:** she sits the prediction papers herself. What is in them is never written in the chat.
+- **After the real paper** (Physics, 16 February): the list is scored the same day. Chemistry and Maths change only if the nine tests, run again with 2027 in them, come out better with another rule.
+
+**D18 · THE LONG LIST.** Her word of the same morning, kept word for word in `instructor/orders/2026-12-25 37b The long list (as pasted).md`; it goes on once D17 is done. For this job it replaces D14 (mocks are built now), the "two chapters ahead" of INSTRUCTOR.md §6.1 (every chapter is built now), the "last fortnight" of §6.2 (prediction papers are built now), the PE and English line of STATUS (she is asking for them), and MI-06 usage rule 6 (at most four helpers at a time; only the main session writes ledgers, runs `mi.py save` and pushes). Everything else in INSTRUCTOR.md stays: real questions only, every number from code, the reserve is sacred, the gate before anything goes out. Every Pack gets a page called "Priorities" in front.
+- **The clock, for D17 and D18:** India time, checked before every new piece of work. Between 12:50 pm and 9:30 pm, and between 7:30 and 8:40 am, nothing is started: save and stop, even if something wakes the session.
+- **Her yes stands until the list is done:** nothing is asked in between.
+
 ## 3 · Where INSTRUCTOR.md meets the repositories (settled)
 | INSTRUCTOR.md | What it means here |
 |---|---|
