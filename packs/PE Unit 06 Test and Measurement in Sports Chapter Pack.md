@@ -125,6 +125,6 @@
 **Lock list** (definitions the schemes print; learn them in these words):
 - Fitness test: Body mass index (BMI) is a measure of body fat, based on height and weight of a person. *(Board 2023 · 75 · Q23)*
 
-**MCQ and assertion-reason:** 14 MCQs and 1 assertion-reason questions in the board papers of 2023 to 2026. 1 of the 9 free ones turn the question round (NOT, except): underline that word first.
+**MCQ and assertion-reason:** 14 MCQs and 1 assertion-reason question in the board papers of 2023 to 2026. 1 of the 9 free ones turn the question round (NOT, except): underline that word first.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

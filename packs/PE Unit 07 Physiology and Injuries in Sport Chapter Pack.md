@@ -151,6 +151,6 @@
 **Lock list** (definitions the schemes print; learn them in these words):
 - no definition stands in a free scheme; take them from the textbook.
 
-**MCQ and assertion-reason:** 12 MCQs and 1 assertion-reason questions in the board papers of 2023 to 2026.
+**MCQ and assertion-reason:** 12 MCQs and 1 assertion-reason question in the board papers of 2023 to 2026.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

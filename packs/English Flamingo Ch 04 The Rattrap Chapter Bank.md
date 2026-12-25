@@ -1,0 +1,252 @@
+# English Core (301) · Flamingo · Chapter 4 · The Rattrap · Chapter Bank
+
+*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+
+## Question 9 · Flamingo prose extract (2)
+
+**Board 2025 · 1/1/1 · Q9(A) · 6 marks**
+
+*In short: Extract from The Rattrap: the morning after the crofter's hospitality the peddler leaves with him, returns half an hour later, smashes a pane and steals the thirty Kronor from the leather pouch, which he hangs back in its place; early in the story.*
+
+- (i) Select the correct option from those given in brackets, to fill in the blank. The behaviour of the peddler as described in the above extract is an act of ______. (deceit / obedience) A) deceit · B) obedience
+    - Deceit **[1]**
+- (ii) "Both men got up in good season". The author uses the expression 'good season' to denote that A) They slept for a long time. · B) They got up in a good mood. · C) They got up early and timely. · D) They got up hurriedly.
+    - (C) They got up early and timely. **[1]**
+- (iii) State the irony in the peddler's response. "The man with the rattraps said good bye and thank you".
+    - because half an hour later he returned to steal the crofter's money, thus betrayed his trust (any one) **[1]** *(Any 1 of the 3 points. Also paid: his actions reflected his ungratefulness for the crofter's generosity and hospitality; he said ‘thankyou’ but turned out to be ‘ungrateful’)*
+- (iv) Choose the correct option : The flaw in the peddler's character as reflected in the above extract is A) He is jealous of rich people. · B) He indulges in self-pity. · C) He can rob his benefactor. · D) He can sleep anywhere without any hesitation.
+    - (C) He can rob his benefactor. **[1]**
+- (v) Complete the following sentence : The role of cow in the crofter's life is ______.
+    - that it is his source of livelihood/ income/ important for his survival **[1]**
+- (vi) Choose one instance from the above extract to show that peddler acted like a well mannered person.
+    - he realized that he should not stay in bed when the head of the house / host had risen (any one) **[1]** *(Any 1 of the 2 points. Also paid: he said ‘good bye’ and ‘thank you’)*
+
+**Board 2025 · 1/4/1 · Q9(A) · 6 marks**
+
+*In short: Extract from The Rattrap: the peddler, thinking of the thirty kronor, wants only to sleep in the forge and sneak away; the ironmaster, assuming he is ashamed of his clothing, tells him Elizabeth is dead and his boys abroad and invites him home for Christmas.*
+
+- (i) What does the narrator mean by the expression 'throwing himself into the lion's den' ?
+    - putting himself in danger/ afraid of being caught and put in jail/afraid of his real identity being revealed **[1]**
+- (ii) What does the expression 'sneak away' reveal about the intention of 'he' in the above extract ?
+    - flee/ move away/escape without being caught/ noticed **[1]**
+- (iii) Select the correct option from those given in brackets to fill in the blank. " ........ there is no one home" indicates that the ironmaster was leading a ______ life. (peaceful/lonely) A) peaceful · B) lonely
+    - lonely **[1]**
+- (iv) "We didn't have any company for Christmas." The essence of Christmas spirit with reference to the above statement is : A) to make a special dish to mark the celebration. · B) to invite guests to join the celebration. · C) to show off his wealth. · D) to conduct communal prayers.
+    - (B) to invite guests to join the celebration. **[1]**
+- (v) Complete the following statement suitably : The peddler was feeling uncomfortable at the ironmaster's invitation because the peddler only wanted to ______.
+    - - to be left alone/be inconspicuous/sleep or rest at the forge/spend the night at the forge and then move away /sneak away as inconspicuously as possible (any one) **[1]**
+- (vi) Select the correct option from those given in brackets to fill in the blank. "Please don't think that I have such a fine home." The ironmaster uttered the above statement to make the peddler feel ______ . (awkward/comfortable) A) awkward · B) comfortable
+    - comfortable **[1]**
+
+## Question 10 · Short answers, Flamingo (13)
+
+**Board 2026 · 1/1/2 · Q10(vi) · 2 marks**
+
+Edla insisted on letting the stranger stay for Christmas despite knowing he could be a thief. Comment. (The Rattrap)
+
+- Content: Edla believed everyone deserves kindness and a chance to experience peace especially during Christmas/ believed in keeping the spirit of Christmas alive (any one) **[1]** *(Any 1 of the 3 points. Also paid: wanted to implement all her plans she had made for him/make it Christmassy for him; they had promised Christmas cheer- kept their promise; (any other relevant point))*
+- Expression **[1]**
+
+**Board 2026 · 1/2/2 · Q10(ii) · 2 marks**
+
+Why was the crofter happy to welcome the stranger into the house ? (The Rattrap)
+
+- Content: need for company /was lonely /wanted someone to talk to **[1]**
+- Expression **[1]**
+
+**Board 2026 · 1/2/3 · Q10(ii) · 2 marks**
+
+Did the peddler respect the confidence reposed in him by the crofter ? Explain. (The Rattrap)
+
+- Content: No, betrayed his trust by robbing the thirty kronors from his home **[1]**
+- Expression **[1]**
+
+**Board 2026 · 1/4/3 · Q10(i) · 2 marks**
+
+What does the ‘rattrap’ symbolise in the peddler’s letter ? (The Rattrap)
+
+- Content: rattrap symbolises temptations of the world that he had overcome (any one) **[1]** *(Any 1 of the 2 points. Also paid: The peddler's redemption and transformation)*
+- Expression **[1]**
+
+**Board 2026 · 1/5/1 · Q10(iii) · 2 marks**
+
+Why do you think that Edla’s kindness had a stronger effect on the peddler than the ironmaster’s hospitality in ‘The Rattrap’ ?
+
+- Content: Edla's compassion was genuine / unconditional. (any one) **[1]** *(Any 1 of the 3 points. Also paid: her kindness transformed the peddler / peddler returns the money he had stolen earlier; the ironmaster's kindness and hospitality was based on a mistaken identity / conditional / wanted to send him away when the truth came out)*
+- Expression **[1]**
+
+**Board 2026 · 1/5/2 · Q10(iii) · 2 marks**
+
+Why did Edla Willmansson come to the forge at night ? (The Rattrap)
+
+- Content: The ironmaster (Edla's father) had asked her to bring the peddler home / Edla came to persuade the peddler to come to the manor **[1]**
+- Expression **[1]**
+
+**Board 2026 · 1/5/3 · Q10(iii) · 2 marks**
+
+How did Edla Willmansson win the confidence of the peddler ? (The Rattrap)
+
+- Content: her kind assurance that he would be allowed to leave just as freely as he came **[1]**
+- Expression **[1]**
+
+**Compartment 2026 · 1/7/2 · Q10(i) · 2 marks**
+
+Why did the crofter show the thirty kronor to the peddler ? (The Rattrap)
+
+- Content: peddler looked doubtful about the crofter's earnings from his cow / wanted to convince the peddler that he had earned that amount of money. **[1]**
+- Expression **[1]**
+
+**Compartment 2026 · 1/7/3 · Q10(i) · 2 marks**
+
+Why did the ironmaster speak kindly to the peddler and invite him home ? (The Rattrap)
+
+- Content: he mistook the peddler for his old acquaintance/regimental comrade/Captain von Stahle **[1]**
+- Expression **[1]**
+
+**Board 2024 · 1/1/1 · Q10(iii) · 2 marks**
+
+What did the peddler say in his defence when it was clear that he was not the person the ironmaster thought him to be ? (The Rattrap)
+
+- Content: made no attempt to hide / cheat (any one) **[1]** *(Any 1 of the 4 points. Also paid: never pretended to be anything but a poor trader; had pleaded and obeyed to be allowed to stay in the forge; was ready to put on his rags and go away; (any other relevant point))*
+- SPELLING AND GRAMMAR- ½ **[½]**
+- COHERENCE OF IDEAS- ½ **[½]**
+
+**Board 2024 · 1/2/1 · Q10(iii) · 2 marks**
+
+The lesson 'The Rattrap' is both entertaining and philosophical. Do you agree with the statement ? Give reasons. (The Rattrap)
+
+- Content: ½: Entertaining – humour- calls himself a rat (any one) **[½]** *(Any 1 of the 3 points. Also paid: takes a comical revenge by imagining others as rats; comical outburst with the ironmaster; (any other relevant point))*
+- Content: ½: Philosophical- calls the entire world a rattrap (any one) **[½]** *(Any 1 of the 2 points. Also paid: life offers baits; (any other relevant point))*
+- SPELLING AND GRAMMAR- ½ **[½]**
+- COHERENCE OF IDEAS- ½ **[½]**
+
+**Compartment 2024 · 1/S/1 · Q10(iii) · 2 marks**
+
+What is the significance of the title ‘The Rattrap’ ? (The Rattrap)
+
+- Content: life is like a rattrap (any one) **[1]** *(Any 1 of the 3 points. Also paid: felt trapped; life offers material temptations as baits; (any other relevant point))*
+- SPELLING AND GRAMMAR- ½ **[½]**
+- COHERENCE OF IDEAS- ½ **[½]**
+
+**Sample paper 2026-27 · Q10(iv) · 2 marks**
+
+How does the Christmas episode influence the peddler's perception of human relationships? (The Rattrap)
+
+- The Christmas episode transforms the peddler's cynical view of relationships as traps. Edla's kindness and trust awaken his conscience, making him realise that compassion can inspire moral responsibility and change, even in someone hardened by suspicion and loneliness. **[2]**
+
+## Question 12 · Long answer, Flamingo (7)
+
+**Board 2026 · 1/3/1 · Q12(A) · 5 marks** · with Going Places
+
+The peddler’s temptation for money and Sophie’s unrealistic dreams were the root cause for the sufferings of both the characters. Analyse the lessons ‘The Rattrap’ and ‘Going Places’ in the light of the above statement.
+
+- Peddler: temptation/greed for money urged him to steal thirty kronors
+- Peddler: act caused him fear, guilt, forcing him to evade public road, ended up trapped/ stuck in forest
+- Peddler: greed to earn a little more, deceived iron master
+- Peddler: ended up in their house, almost handed over to sheriff
+- Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
+- Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
+- In both the cases dissatisfaction with life led to their sufferings
+- Content: [(any three points, with at least one from each text)] **[3]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Board 2025 · 1/1/1 · Q12(A) · 5 marks** · with Poets and Pancakes
+
+How do the peddler from 'The Rattrap' and 'the office boy' from 'Poets and Pancakes' compare in terms of their frustration, status, and grudges against others.
+
+- Peddlar: a poor, homeless vagabond who was treated badly by the society and lived hand to mouth
+- Peddlar: derived pleasure in considering the world as a rattrap and people suffering as rats.
+- Peddlar: took sadistic pleasure in thinking ill of others
+- Office boy: aspired to be an actor, director or a story- writer but ended up being an office boy
+- Office boy: frustrated at his inherent talent being ignored/undervalued/ sidelined and vented out his feeling to Asokamitran
+- Office boy: felt resentment against Subbu, the No. 2, who he felt had an advantage because of his caste and sycophant nature
+- Content: [Both characters are disgruntled with their stations in life. (any three with at least one from each character)] **[3]** *((any other relevant point))*
+- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Board 2025 · 1/2/3 · Q12(B) · 5 marks** · with The Last Lesson
+
+Franz from the 'Last Lesson' and the peddler from the 'Rattrap' learn from their mistakes. Discuss with reference to the above texts, the human tendency to make mistakes and learn from them.
+
+- Franz: made the mistake of missing school
+- Franz: indulged in bird-watching, Prussian soldiers drilling, etc.
+- Franz: postponed learning the language
+- Franz: considered books to be a burden
+- Franz: when Prussians conquered France and German was imposed, he regretted his mistake of not learning his mother tongue
+- Franz: loss of opportunities to learn his language
+- Franz: realised the importance of his language, regretted his negligence, developed keen interest in learning the language, respect for M. Hamel
+- Peddler: indulged in stealing and begging to make ends meet
+- Peddler: stole thirty kronors from crofter's house despite his hospitality
+- Peddler: suffered from feeling of guilt when trapped in the forest
+- Peddler: Edla's kindness reformed him/ changed his manners
+- Peddler: Edla treated him like a captain
+- Peddler: Edla's kindness transformed him/changed his ways, made him confess his act of stealing, returned the Crofter's money, gave a gift instead of stealing, signed as Captain as an indication of his transformation
+- Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Board 2025 · 1/6/1 · Q12(A) · 5 marks** · with The Last Lesson
+
+M. Hamel in 'The Last Lesson' and Edla in 'The Rattrap' are the guiding lights of self-realization to Franz and the peddler respectively. Comment.
+
+- both have positive impact on the transformation of the characters
+- The Rattrap: Edla shows unconditional compassion / corrects his mistakes / catalyst for redemption / rekindles his faith in humanity / brings out his essential goodness /peddler is transformed
+- The Last Lesson: M. Hamel's last lesson transforms Franz / regrets procrastinating / not attending his classes / desires to learn from each lesson / realizes importance of - language, books, his teacher
+- Content: [(any three with at least one point from each text)] **[3]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Compartment 2025 · 1/S/1 · Q12(B) · 5 marks** · with Indigo
+
+In the stories 'The Rattrap' by Selma Lagerlöf and 'Indigo' by Louis Fischer, both the rattrap peddler and Rajkumar Shukla face significant struggles. Compare and contrast their approaches to handling these challenges. How do their differing circumstances and decisions reflect their character and the broader social context ?
+
+- Approaches to Challenges: Peddler: self-centered and opportunistic
+- Approaches to Challenges: Peddler: poverty and desperation lead him to steal
+- Approaches to Challenges: Peddler: robs the crofter
+- Approaches to Challenges: Rajkumar: faces his struggles with determination and perseverance
+- Approaches to Challenges: Rajkumar: follows Gandhi till he agrees.
+- Character Reflection and Social context: Peddler: distrust of others, moral weakness
+- Character Reflection and Social context: Peddler: alienated from society
+- Character Reflection and Social context: Peddler: encounter with Edla transforms him.
+- Character Reflection and Social context: Peddler: returns crofter's money
+- Character Reflection and Social context: Peddler: shifts from selfish to more honorable approach to life.
+- Character Reflection and Social context: Rajkumar: strong will, courage, sense of justice
+- Character Reflection and Social context: Rajkumar: works to bring change for his community
+- Character Reflection and Social context: Rajkumar: commitment not just to his own cause but to welfare of his fellow farmers.
+- Content: [(any 3 points contrasting the two characters)] **[3]** *(Any other relevant point)*
+- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Board 2024 · 1/4/3 · Q12(A) · 5 marks** · with The Last Lesson
+
+Franz from 'The Last Lesson' and the peddler from 'The Rattrap' demonstrate the importance of learning from one's mistakes and rising up to evolve as a better person. Write an article based on the two texts on how a man evolves after learning from his mistakes.
+
+- The Last Lesson: Franz realizes that the books that seemed a nuisance were old friends.
+- The Last Lesson: comprehends his grammar lessons easily
+- The Last Lesson: holds M. Hamel in high esteem
+- The Last Lesson: elderly – all attend the last lesson
+- The Last Lesson: M.Hamel regrets the procrastination
+- The Last Lesson: advocates learning and respecting mother tongue
+- The Rattrap: peddler learns from Edla's goodness
+- The Rattrap: regrets and confesses the theft
+- The Rattrap: returns the thirty kronor
+- The Rattrap: now a reformed person
+- The Rattrap: signs as a dignified Captain (any three)
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- FLUENCY – 1 **[1]**
+- SPELLING – ½ **[½]**
+- GRAMMAR- ½ **[½]**
+
+**Board 2024 · 1/5/1 · Q12(B) · 5 marks** · with Lost Spring
+
+She gave a little cry of joy. She found a small rattrap, ... (The Rattrap) Saheb-e-Alam received a pair of discarded shoes with a hole in one of them. In spite of this he was very happy. (Lost Spring) Compare the joy that both Edla and Saheb experience after receiving their respective gifts.
+
+- EDLA: Edla was happy because the Rattrap signifies the reformation of the Peddler
+- EDLA: return of 30 kronors
+- EDLA: reflects that he has overcome his temptation for money
+- EDLA: gift reflects his gratitude
+- EDLA: his sign as captain promises that he has shed Peddler's manners of life and to live the life of captain
+- SAHEB: his dream comes true
+- SAHEB: wishe for shoes fulfilled
+- SAHEB: a great luxury for a person who has never got a pair of slippers (any three)
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- FLUENCY – 1 **[1]**
+- SPELLING – ½ **[½]**
+- GRAMMAR- ½ **[½]**
+

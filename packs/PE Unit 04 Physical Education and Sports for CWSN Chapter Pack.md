@@ -129,6 +129,6 @@
 - Organisations promoting disability sports: IPC: International Paralympic Committee *(Sample paper 2026-27 · Q32)*
 - Concept of inclusion in sports: Meaning: Participation of all, including CWSN *(Sample paper 2026-27 · Q27)*
 
-**MCQ and assertion-reason:** 12 MCQs and 1 assertion-reason questions in the board papers of 2023 to 2026.
+**MCQ and assertion-reason:** 12 MCQs and 1 assertion-reason question in the board papers of 2023 to 2026.
 
 **Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.

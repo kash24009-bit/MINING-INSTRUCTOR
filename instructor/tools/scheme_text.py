@@ -3,8 +3,18 @@ sometimes brackets in brackets; the board's own brackets, such as "(any three)",
 import re
 NOTE = re.compile(r"print|paper's|question cell|kind (accuracy|organisation|content)|\bsic\b|the scheme|\bcell\b|\bdpi\b|headed '|\bp\d+\b|CONVENTIONS|question on p|question total|written here|captioned|OR side|rounded|miners?'|the paper|letter and words|marks? beside|text layer|value point", re.I)
 
+def MINE(t):
+    """the mine's own remarks that stand without brackets: an answer carried over from another set's scheme, where a line is printed"""
+    t = re.sub(r'TRANSFERRED:\S+\s*(?:p\d+(?:-p?\d+)?)?\s*:?\s*', '', t); t = re.sub(r"[;,.]\s*(?:no (?:answer|Ans\.?|key|Step|mark|format line)\b[^;]*(?:print|this part)|the scheme(?:'s)? (?:reprint|print|restat|answers|gives)|no Ans)[^\]]*$", '', t)
+    t = re.sub(r"no FORMAT list printed for Q ?\d+; the answer is headed '([^']+)'[^\]]*", r'\1', t); t = re.sub(r'\[printed after the four components[^\]]*\]?', '', t); t = re.sub(r'of the (\d+) borrowed points of SA-\S+', r'of the \1 points', t); t = re.sub(r';\s*the same idea in the \d+ scheme[^;]*', '', t); t = t.replace("' printed]", "']")
+    return re.sub(r",?\s*printed (?:after|at|on|beside|below|above|under|as a bullet)\b[^;\])]*?(?:\bp\d+|cell|points|box|answer [AB])[^;\])]*", '', t)
+
+def context(t):
+    """a passage or extract in short, without remarks on how it is printed"""
+    t = strip(t).replace('printed titled', 'titled'); t = re.sub(r",?\s*(?:all )?printed (?:in|as|with|after|before|beside)\b[^,;:.)]*", '', t); return ' '.join(x for x in re.split(r'(?<=[.])\s+', t) if not re.search(r'\bprint(ed|s)\b|elision|ellips', x)) or t
+
 def strip(t):
-    out, d, st = [], 0, 0; t = re.sub(r'(?<=\s)([a-h]|[ivx]+)\)', '\\1\u2060\u203a', ' ' + t)[1:]   # "a) ..." is a label, not a closing bracket
+    out, d, st = [], 0, 0; t = re.sub(r"""(?<=[\s'‘"])([a-h]|[ivx]+)\)""", '\\1\u2060\u203a', ' ' + t)[1:]   # "a) ..." is a label, not a closing bracket
     for i, c in enumerate(t):
         if c == '(':
             if d == 0: st = i
@@ -14,8 +24,8 @@ def strip(t):
             if d == 0:
                 p = t[st:i + 1]; out.append('' if NOTE.search(p) else p)
         elif d == 0: out.append(c)
-    if d: out.append(t[st:])
-    t = ''.join(out).replace('\u2060\u203a', ')'); t = re.sub(r'\s+([.,;:])', r'\1', re.sub(r'\s+', ' ', t)).strip()
+    if d and not NOTE.search(t[st:]): out.append(t[st:])
+    t = ''.join(out).replace('\u2060\u203a', ')'); t = MINE(t); t = re.sub(r'\s+([.,;:])', r'\1', re.sub(r'\s+', ' ', t)).strip()
     t = re.sub(r'^(Ans\.?|Answer\s*[-:])\s*[-:]?\s*', '', t); return re.sub(r'(;\s*)+$', '', t).replace('2^4', '2⁴').strip()
 
 def plain(t):
