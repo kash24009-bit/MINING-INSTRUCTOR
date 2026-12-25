@@ -11,7 +11,8 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
 import crops_pe as CP, mi  # noqa: E402
 OUT = os.path.join(ROOT, 'work', 'crops', 'ENG'); DPI = CP.DPI = 230
-FOOT = re.compile(r'P\.\s?T\.\s?O|P a g e|Page\s+\d+|^\W*(1/\w+/\d)|^\W*\d{1,2}\W*$|^\W*#\W*$'); HEAD = re.compile(r'^\W*SECTION\b|^\W*(Creative Writing Skills|Literature( Text.*)?|Reading Skills)\W*(\(?\d+ marks\)?)?\W*$', re.I)
+FOOT = re.compile(r'P\.\s?T\.\s?O|P a g e|Page\s+\d+|^\W*(1/\w+/\d)'); WEAK = re.compile(r'^\W*\d{1,2}\W*$|^\W*#\W*$')
+isfoot = lambda l, H: l['m'] > H * .7 and FOOT.search(l['t']) or l['m'] > H * .9 and WEAK.search(l['t']); HEAD = re.compile(r'^\W*SECTION\b|^\W*(Creative Writing Skills|Literature( Text.*)?|Reading Skills)\W*(\(?\d+ marks\)?)?\W*$', re.I)
 ROM = 'i ii iii iv v vi vii'.split()
 
 def lay(d):
@@ -20,7 +21,8 @@ def lay(d):
     for i, p in enumerate(d):
         L = CP.lines([w[:5] for w in p.get_text('words')]); H = p.rect.height
         for l in L:
-            if l['m'] > H * .8 and FOOT.search(l['t']): break
+            if isfoot(l, H): break
+            if l['m'] < 40 and re.fullmatch(r'6{2,}', l['t']): continue      # the little wave at the page's head is '666' in a symbol font
             out.append(dict(l, p=i + 1))
     return out
 
@@ -52,8 +54,8 @@ def cut(d, L, U, j):
     q, side, part, i0, xl = U[j]; i1 = U[j + 1][3] if j + 1 < len(U) else len(L); body = []
     for i in range(i0, i1):
         l = L[i]
-        if CP.VI.search(l['t']): break
-        if HEAD.search(l['t']) and i > i0 or l['t'].strip(' ()').upper() == 'OR' and i1 - i <= 2 or re.fullmatch(r'[\W_]*', l['t']) and i1 == len(L) and i1 - i <= 2: continue
+        if CP.VI.search(l['t']) or HEAD.search(l['t'].strip('()')) and i > i0: break
+        if l['t'].strip(' ()').upper() == 'OR' and i1 - i <= 2 or re.fullmatch(r'[\W_]*', l['t']) and i1 == len(L) and i1 - i <= 2: continue
         body.append(l)
     pics, boxes, text = [], [], []
     for p in sorted({l['p'] for l in body}):
@@ -70,17 +72,39 @@ def cut(d, L, U, j):
             while not r[int(end * DPI / 72)] and end < t: end += .5
             while r[int(end * DPI / 72)]: end += .5
             if i1 < len(L) and L[i1 - 1] is not g[-1] or (p != body[-1]['p']): end = max(end, foot(d, p))
-        x0 = xl + 2 if p == body[0]['p'] else min(xl + 2, min(l['x'] for l in g) - 3)
-        pm = d[p - 1].get_pixmap(dpi=DPI, clip=pymupdf.Rect(x0, max(0, top), W, end), colorspace=pymupdf.csGRAY); im = Image.open(io.BytesIO(pm.tobytes('png'))); bb = CP.trim(im)
+        end = min(end, foot(d, p)); first = p == body[0]['p']; low = min([l['x'] for l in (g[1:] if first else g) if re.search(r'\w|•', l['t'])] or [xl + 8])
+        x0 = xl + 2 if first and low > xl + 1 else low - 9      # a boxed advertisement may start left of the label's edge
+        pm = d[p - 1].get_pixmap(dpi=DPI, clip=pymupdf.Rect(x0, max(0, top), W, end), colorspace=pymupdf.csGRAY); im = Image.open(io.BytesIO(pm.tobytes('png'))).convert('L'); a = np.array(im); kk = DPI / 72
+        if first and x0 < xl: a[:int((g[0]['m'] + 9 - top) * kk), :int((xl + 1.5 - x0) * kk)] = 255   # the label itself goes
+        a = tidy(a, [(l['m'] - top) * kk for l in g if re.search(r'\w', l['t'])], (min([l['x'] for l in (g[1:] if first else g) if re.search(r'\w', l['t'])] or [xl + 8]) - x0) * kk, kk); im = Image.fromarray(a); bb = CP.trim(im)
         if bb: pics.append((im.crop((0, bb[1], im.width, bb[3])), x0, bb)); boxes.append([p, round(x0, 1), round(top, 1), round(W, 1), round(end, 1)]); text += [w[4] for l in g for w in l['w'] if w[0] >= x0 - 1]
     k = DPI / 72; L0 = min(x + b[0] / k for _, x, b in pics); R = max(x + b[2] / k for _, x, b in pics); sep = 26
     pic = Image.new('L', (int((R - L0) * k) + 10, sum(a.height for a, _, _ in pics) + sep * (len(pics) - 1)), 255); y = 0
     for a, x, b in pics: pic.paste(a.crop((max(0, int((L0 - x) * k)), 0, min(a.width, int((R - x) * k) + 8), a.height)), (max(0, int((x - L0) * k)), y)); y += a.height + sep
     return pic, ' '.join(text), boxes
 
+def tidy(a, mids, tx, k):
+    """the page's own dashed rules and little waves at its head and foot are no part of a question: bands of ink without words"""
+    ink = a < 170; r = ink.any(axis=1); B = []; y = 0
+    while y < len(r):
+        if r[y]:
+            z = y
+            while z < len(r) and r[z]: z += 1
+            B.append((y, z)); y = z
+        else: y += 1
+    def junk(b):
+        if any(b[0] - 3 <= m <= b[1] + 3 for m in mids): return False
+        x = np.nonzero(ink[b[0]:b[1]].any(axis=0))[0]; w = (x[-1] - x[0]) / k; h = (b[1] - b[0]) / k
+        return h < 4 and w > 250 and ink[b[0]:b[1], x[0]:x[-1]].any(axis=0).mean() < .93 or h < 12 and w < 48 and x[0] < tx
+    for seq in (B, B[::-1]):
+        for b in seq:
+            if not junk(b): break
+            a[max(0, b[0] - 5):b[1] + 5] = 255
+    return a
+
 def foot(d, p):
-    L = CP.lines([w[:5] for w in d[p - 1].get_text('words')]); H = d[p - 1].rect.height; f = [l['m'] for l in L if l['m'] > H * .8 and FOOT.search(l['t'])]
-    return CP.gap(d, p, f[0]) - 6 if f else H * .93
+    L = CP.lines([w[:5] for w in d[p - 1].get_text('words')]); H = d[p - 1].rect.height; f = [l['m'] for l in L if isfoot(l, H)]
+    return CP.gap(d, p, min(f)) if f else H * .93
 
 def name(pid, q, side, part): return f'{pid}-Q{q:02d}{side}' + (f'-{part}' if part else '')
 def one(a):

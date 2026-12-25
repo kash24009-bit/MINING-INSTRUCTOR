@@ -25,6 +25,7 @@ def answer(u):
         for s in st:
             t = ST.strip(s['step_text']); t = re.sub(r'^Step\s*-?\d+\s*[:,]\s*', '', t); mk = E.num(s['marks'])
             if s['step_kind'] in ('format', 'content', 'accuracy', 'organisation'): t = re.sub(r'^((?:Format|Content|Expression|Organisation|Accuracy)[\w &]*)\s*[-–:]?\s*\d?(?:\.5)?\s*(?:marks?)?\s*[:\-–]?\s*', lambda m: m[1].strip() + ': ', t, flags=re.I); t = t.strip(' :') if t.rstrip().endswith(':') else t
+            t = re.sub(r'^(Format|Expression|Content): (?:(?:FORMAT|Format|EXPRESSION|Expression|Content)\b\s*:?\s*[-–]?\s*(?:1\s*[-–])?\s*:?\s*)+', r'\1: ', t)
             m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t)
             if om and m and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else t
             t = re.sub(r'\[\s*|\s*\]$', '', t) if t.count('[') == t.count(']') else t; t = t[:1].upper() + t[1:]
@@ -65,7 +66,7 @@ def bank():
     for u in sorted(L, key=lambda u: (kinds.index((u.q, oth(u))), u.ch if u.q > 6 else [], -int(u.year))):
         k = (u.q, oth(u))
         if u.q != lastq: b.append(f'<h2 class="{"newpage" if lastq else ""}" style="font-size:15pt">Question {u.q} · {QN[u.q]}</h2>'); a.append(f'<h2>Question {u.q} · {QN[u.q]}</h2>')
-        if k != last and sum(x[0] == u.q for x in kinds) > 1: h = f'<div class="topic kd"><b>{esc(k[1][0].upper() + k[1][1:])}</b><div class="meta">{sum((x.q, oth(x)) == k for x in L)} questions</div></div>'; b.append(h)
+        if k != last and sum(x[0] == u.q for x in kinds) > 1: h = f'<div class="topic kd"><b>{esc(k[1][0].upper() + k[1][1:])}</b><div class="meta">{sum((x.q, oth(x)) == k for x in L)} question{"s" if sum((x.q, oth(x)) == k for x in L) > 1 else ""}</div></div>'; b.append(h)
         lastq, last = u.q, k; n += 1; yrs = len({BY[x].year for x in E.TW[u.uid]})
         b.append(f'<div class="q{" long" if u.q in (1, 2, 7, 8, 9) else ""}" data-id="{n}"><span class="qn">{n}.</span>{pic(u)}<div class="src">{"<span class=star>★ asked in " + str(yrs) + " years</span> · " if star[u.uid] else ""}{esc(u.src)} · {u.marks} marks{" · " + esc(names(u)) if names(u) else ""}</div></div>'); a.append(block(u, n))
     out = f'instructor/predictions/2027/Kashvi · {title}.pdf'; doc = lambda f: dict(body=CSS + f + ''.join(b[1:] + a), out=out, kind='bank', left=f'Kashvi · {title}', right='likely, never certain')
