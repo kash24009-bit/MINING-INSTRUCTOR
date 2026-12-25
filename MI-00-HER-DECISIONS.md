@@ -66,6 +66,7 @@ When two conflict, follow the higher one, write the conflict as one line in `ins
   - **Session one** (branch `claude/pensive-ride-9fyc5h`): Physics, Chemistry and Maths, parts D17 · 2 to 5 and D18 · 1, 3, 5. It alone writes the ledgers, PROGRESS, STATUS, LESSONS, MI-00 and SAVED.txt, and it alone runs `mi.py save`.
   - **Session two** (branch `claude/pe-english-2027`): PE and English, the same parts of D17 and then D18 · 6. It pushes its own files on its own branch; its ledger lines wait in `instructor/ledgers/incoming/`. Session one merges the branch and enters the lines.
   - Four helpers at a time in all: two each.
+- **As many side by side as will run** (her word, 25 Dec, 11:00 am: "Divide it more … Run as many as you can, the parallel tasks … go on max … eat my usage, all of it"). It lifts the limit of four helpers and splits the list over many cloud sessions, one lane each; the map and the rules are `instructor/orders/2026-12-25 LANES, who builds what.md`. Still only session one writes the shared files: every other lane saves with `instructor/tools/lane.py save` on its own branch, and session one takes it in with `lane.py merge`. Her "2 hours, 10 minutes" runs to 1:10 pm: nothing new starts after 12:50 pm (the clock above), what is running then is finished and saved by 1:10 pm.
 
 ## 3 · Where INSTRUCTOR.md meets the repositories (settled)
 | INSTRUCTOR.md | What it means here |
