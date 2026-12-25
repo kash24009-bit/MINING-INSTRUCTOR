@@ -52,7 +52,8 @@ def tname(s, raw):
         t = re.sub(r'dy/dx \+ py = q', r'<tex>\\dfrac{dy}{dx}+py=q</tex>', t); t = re.sub(r'dx/dy \+ px = q', r'<tex>\\dfrac{dx}{dy}+px=q</tex>', t)
         t = re.sub(r'int \((dx|px \+ q)\)/(sqrt)?\(([^()]*)\)( dx)?', lambda m: '<tex>\\displaystyle\\int\\!\\dfrac{%s}{%s}%s</tex>' % (m[1], ('\\sqrt{%s}' if m[2] else '%s') % m[3].replace('+/-', '\\pm '), '\\,dx' if m[4] else ''), t)
         t = re.sub(r'int sqrt\(([^()]*)\) dx', lambda m: '<tex>\\displaystyle\\int\\!\\sqrt{%s}\\,dx</tex>' % m[1].replace('+/-', '\\pm '), t); assert 'int ' not in re.sub('<tex>.*?</tex>', '', t), t
-        return t
+        t = t.replace('</tex>, ', ',</tex> ')                # a comma never opens a line
+        return f'<span style="line-height:2.15">{t}</span>' if '\\int' in t else t
     return esc(t)
 
 

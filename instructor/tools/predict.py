@@ -18,7 +18,8 @@ Marks      per topic, chapter and level: the part's marks, each side of a choice
 Draw       for each place a topic, with the odds of the marks it has carried in that size and type of question in the main papers
            2023 to 2026 (rows and years as in forecast.py, every year the same); then a question of that topic from the pool,
            with the odds of the share of its marks that lies on the topic. Then one place after another is drawn again, with the
-           same odds, and kept when the paper comes nearer to the forecast, until every chapter is within one mark of it, the
+           same odds, and kept when the paper comes nearer to the forecast, until every unit carries the board's own marks (the main
+           papers of 2024 to 2026 keep them almost without exception), every chapter is within one mark of the forecast, the
            marks from HIGH, MEDIUM and LOW topics are 60, 27, 13 % within 3 points, and no topic carries more than it ever has
            in one main paper.
 Pool       regular papers 2023 to 2026, main and compartment. First the reserved questions that no mock prints, then free ones a
@@ -36,18 +37,27 @@ Inside one paper no two questions share a family or a pattern code or read nearl
 import collections, csv, glob, json, math, os, random, re, sys, time
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
-_av, sys.argv = sys.argv, ['forecast.py']                # forecast.py reads its options at import
-import forecast as fc                                    # noqa: E402
-sys.argv = _av
+from fcfix import fc                                     # her program, with one input date put right  # noqa: E402
 import blueprint                                         # noqa: E402
 from milib import Vault, kind, label, read_csv, write_csv, LEDGERS, NAMES  # noqa: E402
 
 fc.IDX = os.path.join(ROOT, 'instructor', 'index'); PRED = os.path.join(ROOT, 'instructor', 'predictions', '2027')
 OUT = os.path.join(ROOT, 'work', 'predict'); HELD = os.path.join(LEDGERS, 'held-2027.csv'); CROPS = os.path.join(ROOT, 'work', 'crops')
 SEEDS = dict(A=2027, B=2028, C=2029); LEVELS = ('HIGH', 'MEDIUM', 'LOW'); SHARE = (60., 27., 13.); YEARS = (2023, 2024, 2025, 2026)
-NEAR, AIM, LIMIT, SLACK, WHY = .72, 3., 5., 1., 'prediction 2027'
+NEAR, AIM, LIMIT, SLACK, UNIT, WHY = .72, 3., 5., 1., .01, 'prediction 2027'     # UNIT: a unit's marks may not be off at all
 num = lambda x: float(x) if re.fullmatch(r'\d+(\.\d+)?', x or '') else None
 half = lambda x: ('%.2f' % x).rstrip('0').rstrip('.')
+
+
+def aims(v, told):
+    """{chapter: marks aimed at}, {unit: ([chapters], official marks)}: the forecast's chapter marks, each unit brought to the marks the
+    syllabus gives it (Physics Chapters 1 to 3 together 16, and so on)"""
+    unit = {}
+    for t in v.syl.values():
+        if t['status'] == 'IN' and num(t['group_marks']) and t['chapter'] in told:
+            cs, _ = unit.setdefault(t['mark_group'], (set(), float(t['group_marks']))); cs.add(t['chapter'])
+    unit = {k: (sorted(cs), m) for k, (cs, m) in unit.items()}; assert sorted(c for cs, _ in unit.values() for c in cs) == sorted(told)
+    return {c: told[c] * m / sum(told[x] for x in cs) for cs, m in unit.values() for c in cs}, unit
 
 
 # ------------------------------------------------------------------------------------------------ what a question is
@@ -208,7 +218,8 @@ class Subject:
         self.want = collections.Counter()
         for r in T:
             self.want[r['chapter']] += float(r['marks_expected'])
-        self.chs = sorted(self.want); self.f = np.array([self.want[c] for c in self.chs]); self.why = collections.Counter()
+        self.chs = sorted(self.want); aim, self.unit = aims(v, self.want); self.f = np.array([aim[c] for c in self.chs]); self.why = collections.Counter()
+        self.um = np.array([[c in cs for c in self.chs] for cs, _ in self.unit.values()], float); self.uo = np.array([m for _, m in self.unit.values()])
         fam = lambda us: {v.family(v.by[u]) for u in us if u in v.by}
         self.bank_file = os.path.join(PRED, f'bank-{self.s}.csv'); mp = mock_papers(sub); self.mock = {v.family(r) for r in v.I if r['paper_id'] in mp}
         self.served = fam(uids_of(os.path.join(LEDGERS, 'served.csv'), sub)); self.bank = fam(uids_of(self.bank_file, sub, 'uids'))
@@ -329,7 +340,7 @@ class Subject:
         ch = sum(self.U[i]['ch'] for i in paper); lv = 100 * sum(self.U[i]['lv'] for i in paper) / self.total; top = collections.Counter()
         for i in paper:
             top.update(self.U[i]['top'])
-        return (float(np.maximum(np.abs(ch - self.f) - SLACK, 0).sum()) + sum(max(0., abs(a - b) - AIM) for a, b in zip(lv, SHARE)) * self.total / 100
+        return (float(np.maximum(np.abs(ch - self.f) - SLACK, 0).sum()) + float(np.maximum(np.abs(self.um @ ch - self.uo) - UNIT, 0).sum()) + sum(max(0., abs(a - b) - AIM) for a, b in zip(lv, SHARE)) * self.total / 100
                 + sum(max(0., x - max(self.cap[t], 1.)) for t, x in top.items()))
 
     def draw(self, letter, used, rounds=60, most=2500):
@@ -486,14 +497,15 @@ def check_one(sub, v=None, say=True):
     T = read_csv(os.path.join(PRED, f'{NAMES[sub].lower()}-topics.csv')); lev = {r['topic_id']: r['level'] for r in T}; want = collections.Counter(); far = off = 0; most = 0.
     for r in T:
         want[r['chapter']] += float(r['marks_expected'])
+    want, unit = aims(v, want); wrong = 0
     for x, p in P.items():
         ch, lv = collections.Counter(), collections.Counter()
         for q in p['places']:
             z = rs(x, q); raw = M(z, '') + max(M(z, 'A'), M(z, 'B')); k = min(1, q['marks'] / raw)
             for r in z:
                 y = v.marks(r) * k * (.5 if r['side'] else 1); ch[r['chapter']] += y; lv[lev[r['topic_id']]] += y
-        far += sum(abs(ch[c_] - want[c_]) > SLACK + 1e-6 for c_ in want); d = [abs(100 * lv[k] / p['total'] - s) for k, s in zip(LEVELS, SHARE)]; off += sum(y > LIMIT for y in d); most = max(most, *d)
-    say_('chapter marks within one mark of the forecast', [1] * far, 3 * len(want)); say_('HIGH / MEDIUM / LOW about 60 / 27 / 13 % (never 5 points off)', [1] * off, 9)
+        wrong += sum(abs(sum(ch[c_] for c_ in cs) - m) > .011 for cs, m in unit.values()); far += sum(abs(ch[c_] - want[c_]) > SLACK + 1e-6 for c_ in want); d = [abs(100 * lv[k] / p['total'] - s) for k, s in zip(LEVELS, SHARE)]; off += sum(y > LIMIT for y in d); most = max(most, *d)
+    say_("every unit carries the board's own marks", [1] * wrong, 3 * len(unit)); say_('chapter marks within one mark of the forecast', [1] * far, 3 * len(want)); say_('HIGH / MEDIUM / LOW about 60 / 27 / 13 % (never 5 points off)', [1] * off, 9)
     # 5 where from
     res = F(uids_of(os.path.join(LEDGERS, 'reserve.csv'), sub)); say_("'reserve' and 'free' said right", [1 for x, q in allq if (q['from'] == 'reserve') != bool(fam[(x, q['no'])] & res)], N)
     H = {r['uid'] for r in read_csv(HELD) if r['subject'] == sub}; need = {r['instance_id'] for x, q in allq if q['from'] == 'free' for f in fam[(x, q['no'])] for r in v.copies[f]}
