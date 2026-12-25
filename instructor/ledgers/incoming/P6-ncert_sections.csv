@@ -21,17 +21,34 @@ add,PHY,05,idea:Effect of temperature on magnetic properties; the Curie temperat
 add,PHY,06,T-06-01,6.4,Faraday's Law of Induction
 add,PHY,06,T-06-02,6.4,Faraday's Law of Induction
 add,PHY,06,T-06-03,6.5,Lenz's Law and Conservation of Energy
-add,PHY,06,T-06-05,6.7.1,Mutual Inductance
-add,PHY,06,T-06-04,6.7.2,Self-Inductance
+add,PHY,06,T-06-05,6.7.1,Inductance: Mutual Inductance
+add,PHY,06,T-06-04,6.7.2,Inductance: Self-Inductance
 add,PHY,06,FAM-06-01,6.3,Magnetic Flux
 add,PHY,06,FAM-06-05,6.6,Motional Electromotive Force
 add,PHY,06,FAM-06-06,6.6,Motional Electromotive Force
 add,PHY,06,FAM-06-07,6.8,AC Generator
 add,PHY,06,idea:When a current is induced: the experiments of Faraday and Henry,6.2,The Experiments of Faraday and Henry
+add,PHY,06,idea:Magnetic flux,6.3,Magnetic Flux
 add,PHY,06,idea:Faraday's law: its statement and the negative sign,6.4,Faraday's Law of Induction
 add,PHY,06,idea:Induced emf and current from a changing flux,6.4,Faraday's Law of Induction
-add,PHY,06,"idea:Self-inductance: definition, unit and dimensions",6.7.2,Self-Inductance
-add,PHY,06,idea:Self-inductance of a long solenoid,6.7.2,Self-Inductance
+add,PHY,06,idea:Induced emf and induced current: what each depends on,6.4,Faraday's Law of Induction
+add,PHY,06,idea:Loop crossing a field region,6.4,Faraday's Law of Induction
+add,PHY,06,idea:Induced charge depends only on the change of flux,6.4,Faraday's Law of Induction
+add,PHY,06,idea:Units and dimensions in induction,6.4,Faraday's Law of Induction
+add,PHY,06,idea:Lenz's law and energy conservation,6.5,Lenz's Law and Conservation of Energy
+add,PHY,06,idea:Direction of induced current by Lenz's law,6.5,Lenz's Law and Conservation of Energy
+add,PHY,06,"idea:Forces from induced currents: falling magnet, jumping ring",6.5,Lenz's Law and Conservation of Energy
+add,PHY,06,idea:Motional emf of a sliding or falling rod,6.6,Motional Electromotive Force
+add,PHY,06,idea:Emf of a rotating rod,6.6,Motional Electromotive Force
+add,PHY,06,"idea:Mutual inductance: definition, unit and what it depends on",6.7.1,Inductance: Mutual Inductance
+add,PHY,06,idea:Mutual inductance of a solenoid and a coil,6.7.1,Inductance: Mutual Inductance
+add,PHY,06,idea:Mutual inductance of concentric loops,6.7.1,Inductance: Mutual Inductance
+add,PHY,06,idea:Mutually induced emf,6.7.1,Inductance: Mutual Inductance
+add,PHY,06,"idea:Self-inductance: definition, unit and dimensions",6.7.2,Inductance: Self-Inductance
+add,PHY,06,idea:Self-inductance of a long solenoid,6.7.2,Inductance: Self-Inductance
+add,PHY,06,idea:Self-induced emf and flux linkage,6.7.2,Inductance: Self-Inductance
+add,PHY,06,idea:Energy stored in an inductor,6.7.2,Inductance: Self-Inductance
+add,PHY,06,idea:Coil rotating in a field,6.8,AC Generator
 add,PHY,07,T-07-01,7.2,AC Voltage Applied to a Resistor
 add,PHY,07,FAM-07-02,7.3,Representation of AC Current and Voltage by Rotating Vectors: Phasors
 add,PHY,07,T-07-02,7.4,AC Voltage Applied to an Inductor
