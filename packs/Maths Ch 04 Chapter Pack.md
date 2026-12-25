@@ -210,10 +210,10 @@
 4. **Twists:**
     - MCQ (7): SQP 2026-27 · Q5
 6. **Not asked in:** 2026.
-7. **Model question:** Compartment 2025 · 65/S/3 · Q6 [1]: If A = [[2, 3], [1, 4]], then the value of |adj A| is : — A) 5 | B) 25 | C) -5 | D) -25
-    - (A) **[1]**
+7. **Model question:** Board 2023 · 65/1/1 · Q3 [1]: Let A be a 3 x 3 matrix such that |adj A| = 64. Then |A| is equal to : — A) 8 only | B) -8 only | C) 64 | D) 8 or -8
+    - (d) **[1]**
 8. **2027 watch:** MEDIUM (topic 23, this idea 0.2 marks, in 3 of 4 years).
-11. **Twin lineup:** the model question | Board 2024 · 65/5/1 · Q3: A square matrix of order 3; |adj.A| = 8
+11. **Twin lineup:** Compartment 2025 · 65/S/3 · Q6: A = [[2, 3], [1, 4]] | Board 2024 · 65/5/1 · Q3: A square matrix of order 3; |adj.A| = 8
 
 ### 11. Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A
 

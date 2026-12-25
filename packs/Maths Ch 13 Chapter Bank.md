@@ -142,20 +142,7 @@
 - **Compartment 2023 · 65/B/C · Q31A(ii) (VI paper) [1]: (a) Let A and B be the events such that P(A) = 1/2, P(B) = 7/12 and P(not A or not B) = 1/4. Find whether A and B are (ii) independent.**
     - P(A) . P(B) = (1/2) . (7/12) = 7/24 != P(A intersection B), therefore A and B are not independent. **[1]**
 
-## 11. Independent events that all happen: multiply their probabilities (§13.4)
-
-- **SQP 2026-27 · Q16 [1]: The probability that it rains on a particular day is 1/5. Assuming weather conditions of any two days are independent, find the probability that it rains on three consecutive days. — A) 4/5 | B) 1/5 | C) 1/25 | D) 1/125**
-    - (D) **[1]**
-- **Board 2026 · 65/B · Q17 (VI paper) [1]: The probability of getting an odd prime number on each die, when a pair of dice is rolled, is : — A) 1/18 | B) 1/9 | C) 1/36 | D) 1/6**
-    - (B) **[1]**
-- **Board 2026 · 65/B · Q38(i) (VI paper) [1]: (i) One ball is drawn at random from each of the two bags. Find the probability of getting both red balls. *[note: given above this part in the paper: Bag I: 5 red and 6 black balls; Bag II: 3 red and 4 black balls; one ball drawn at random from each bag]***
-    - (i) P(RR) = (5/11) . (3/7) = 15/77 **[1]**
-- **Compartment 2026 · 65/B/7 · Q17 (VI paper) [1]: A die is thrown once and a card is selected at random from a pack of 52 playing cards. The probability of getting a number greater than 4 and a card of Hearts is : — A) 1/3 | B) 1/4 | C) 7/12 | D) 1/12**
-    - (D) **[1]**
-- **Board 2024 · 65/B · Q38(ii) (VI paper) [1]: (ii) Find the probability that all of them hit the target.**
-    - (ii) P(all hit the target) = (4/5)(3/4)(2/3) = 2/5 **[1]**
-
-## 12. Properties of independent events: their complements are independent too (§13.4)
+## 11. Properties of independent events: their complements are independent too (§13.4)
 
 - **Compartment 2026 · 65/7/1 · Q17 [1]: If two events A and B are independent, then which of the following statements is not correct ? — A) bar(A) and B are independent. | B) Being independent does not indicate that they are mutually exclusive. | C) P(bar(A) n bar(B)) = [1 - P(bar(A))] [1 - P(bar(B))]. | D) P(bar(A) n bar(B)) = [1 - P(A)] [1 - P(B)].** (also in 2 other sets)
     - (C) **[1]**
@@ -168,8 +155,10 @@
 - **Compartment 2023 · 65/B/C · Q20 (VI paper) [1]: Assertion (A): Given two independent events A and B such that P(A) = 0.3 and P(B) = 0.6, then P(A and not B) = 0.12. Reason (R): For two independent events A and B, P(A and B) = P(A) . P(B).**
     - (a) **[1]**
 
-## 13. At least one, or none, of several independent events (§13.4)
+## 12. All, none or at least one of several independent events: multiply (§13.4)
 
+- **SQP 2026-27 · Q16 [1]: The probability that it rains on a particular day is 1/5. Assuming weather conditions of any two days are independent, find the probability that it rains on three consecutive days. — A) 4/5 | B) 1/5 | C) 1/25 | D) 1/125**
+    - (D) **[1]**
 - **Board 2026 · 65/2/1 · Q31A(i) [2]: (a) The probability of hitting the target by a trained sniper is three times the probability of not hitting the target on a stormy day due to high wind speed. [figure] The sniper fired two shots on the target on a stormy day when wind speed was very high. Find the probability that (i) target is hit *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) Let probability of not hitting = p; Therefore Probability of hitting = 3p; p + 3p = 1 => p = 1/4; So, Probability of hitting, P(H) = 3/4, Probability of not hitting, P(bar(H)) = 1/4 **[1]**
     - Now, P(Target is hit) = 1 - P(bar(H) bar(H)) = 1 - (1/4) * (1/4) = 15/16 **[1]**
@@ -181,8 +170,14 @@
     - (B) **[1]**
 - **Board 2026 · 65/4/3 · Q18 [1]: The probability that a particular item is available in three shops A, B and C is 4/5, 3/4 and 2/3 respectively. If a person visits all the three shops to buy the item, then what is the probability that it will be available in at least one of the shops ? — A) 59/60 | B) 1 | C) 1/60 | D) 9/60**
     - (A) **[1]**
+- **Board 2026 · 65/B · Q17 (VI paper) [1]: The probability of getting an odd prime number on each die, when a pair of dice is rolled, is : — A) 1/18 | B) 1/9 | C) 1/36 | D) 1/6**
+    - (B) **[1]**
+- **Board 2026 · 65/B · Q38(i) (VI paper) [1]: (i) One ball is drawn at random from each of the two bags. Find the probability of getting both red balls. *[note: given above this part in the paper: Bag I: 5 red and 6 black balls; Bag II: 3 red and 4 black balls; one ball drawn at random from each bag]***
+    - (i) P(RR) = (5/11) . (3/7) = 15/77 **[1]**
 - **Compartment 2026 · 65/B/7 · Q16 (VI paper) [1]: A coin is tossed 3 times. The probability of getting at least one head is : — A) 1/8 | B) 3/8 | C) 7/8 | D) 1/2**
     - (C) **[1]**
+- **Compartment 2026 · 65/B/7 · Q17 (VI paper) [1]: A die is thrown once and a card is selected at random from a pack of 52 playing cards. The probability of getting a number greater than 4 and a card of Hearts is : — A) 1/3 | B) 1/4 | C) 7/12 | D) 1/12**
+    - (D) **[1]**
 - **Board 2025 · 65/B · Q18 (VI paper) [1]: A and B appeared for an interview for two vacancies. The probability of A's selection is 1/5 and that of B's selection is 1/3. The probability that none of them is selected is : — A) 11/15 | B) 7/15 | C) 8/15 | D) 1/5**
     - (C) **[1]**
 - **Compartment 2025 · 65/B/S · Q38(ii) (VI paper) [2]: If they all try independently, find the probability that : (ii) at least one of them hits the target.**
@@ -192,10 +187,12 @@
     - (B) **[1]**
 - **Board 2024 · 65/B · Q38(i) (VI paper) [1]: (i) Find the probability that all three players miss the target.**
     - (i) P(all will miss the target) = (1/5)(1/4)(1/3) = 1/60 **[1]**
+- **Board 2024 · 65/B · Q38(ii) (VI paper) [1]: (ii) Find the probability that all of them hit the target.**
+    - (ii) P(all hit the target) = (4/5)(3/4)(2/3) = 2/5 **[1]**
 - **Board 2023 · 65/5/1 · Q18 [1]: Five fair coins are tossed simultaneously. The probability of the events that atleast (sic) one head comes up is — A) 27/32 | B) 5/32 | C) 31/32 | D) 1/32** (also in 1 other set)
     - (c) **[1]**
 
-## 14. Exactly one, exactly two, at most one: add the separate cases (§13.4)
+## 13. Exactly one, exactly two, at most one: add the separate cases (§13.4)
 
 - **Board 2026 · 65/1/1 · Q37(iii) [1]: (iii) In another jackpot, Rohan also bought a ticket having a prize money of Rs 5,00,000. The chances of winning the jackpot are 1 in 1,00,000. Find the probability that on exactly one of tickets he wins the jackpot. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - P(Exactly on one of the tickets Rohan wins the jackpot) = P[(He wins first and he loses second) or (He loses first and wins second)] = (6/100000) * (99999/100000) + (99994/100000) * (1/100000) = 699988/1e10 or 174997/2500000000 **[1]**
@@ -224,7 +221,7 @@
 - **Board 2023 · 65/1/3 · Q3 [1]: Ashima can hit a target 2 out of 3 times. She tried to hit the target twice. The probability that she missed the target exactly once is — A) 2/3 | B) 1/3 | C) 4/9 | D) 1/9**
     - (c) **[1]**
 
-## 15. Find an unknown probability of independent events (§13.4)
+## 14. Find an unknown probability of independent events (§13.4)
 
 - **SQP 2026-27 · Q18 [1]: A and B are two independent events such that P(A) = 1/6, P(B) = k. If the probability of occurrence of exactly one of them is 1/3, then find the value of k. — A) 1/4 | B) 2/3 | C) 3/4 | D) 5/6**
     - (A) **[1]**
@@ -246,7 +243,7 @@
 - **Board 2023 · 65/4/3 · Q17 [1]: The events E and F are independent. If P(E) = 0.3 and P(E U F) = 0.5, then P(E/F) - P(F/E) equals : — A) 1/7 | B) 2/7 | C) 3/35 | D) 1/70**
     - (d) **[1]**
 
-## 16. Two players take turns until one wins: an infinite geometric series (§13.4)
+## 15. Two players take turns until one wins: an infinite geometric series (§13.4)
 
 - **Board 2023 · 65/2/1 · Q30B [3]: (b) A and B throw a die alternately till one of them gets a '6' and wins the game. Find their respective probabilities of wining (sic), if A starts the game first.** (also in 1 other set)
     - Or: (b) P(getting a six) = 1/6; P(not getting a six) = 5/6 *[note: printed ½ + ½ in one cell; this row P(getting a six) = 1/6]* **[0.5]**
@@ -254,14 +251,14 @@
     - P(A wins) = 1/6 + (5/6)^2 . 1/6 + (5/6)^4 . 1/6 + ... = (1/6)/(1 - 25/36) = 6/11 **[1.5]**
     - P(B wins) = 1 - P(A wins) = 1 - 6/11 = 5/11 **[0.5]**
 
-## 17. Name the events E₁, E₂, … of a case and write their probabilities (§13.5.1)
+## 16. Name the events E₁, E₂, … of a case and write their probabilities (§13.5.1)
 
 - **Board 2026 · 65/3/1 · Q37(i) [1]: (i) Find the probability that a student selected at random is a regular student. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) Probability that a student selected at random is a regular student = 3/5 **[1]**
 - **Board 2024 · 65/5/1 · Q38(i) [1]: (i) Let E_1 and E_2 respectively denote the event of customer paying or not paying the first month bill in time. Find P(E_1), P(E_2). *[note: given above this part in the paper: 70% of customers pay the first month bill in time; P(pay in time next month | paid in time) = 0.8; P(pay in time next month | not paid in time) = 0.4; E_1, E_2 the events of paying or not paying the first month bill in time]*** (also in 2 other sets)
     - (i) P(E_1) = 7/10 = 0.7, P(E_2) = 3/10 = 0.3 **[1]**
 
-## 18. Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + … (§13.5.2)
+## 17. Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + … (§13.5.2)
 
 - **SQP 2026-27 · Q35(i) [3.5]: A fitness app syncs with four types of smartwatches: Alpha, Beta, Gamma and Delta. 45% of the users use Alpha, 30% use Beta, 15% use Gamma and 10% use Delta. Due to device errors, the probabilities of getting a false heart-rate alert from the Alpha, Beta, Gamma and Delta smartwatches are respectively 0.01, 0.02, 0.05, and 0.01. Based on the given information, answer the following questions: (i) Find the probability that a randomly selected user gets a false alert.**
     - *[note: shared set-up printed before (i)]* Events E_1, E_2, E_3, E_4: user uses Alpha, Beta, Gamma, Delta smartwatch; A: user gets a false heart-rate alert; {E_1, E_2, E_3, E_4} is a partition of the sample space; then P(E_1) = 0.45, P(E_2) = 0.3, P(E_3) = 0.15, P(E_4) = 0.1 **[1]**
@@ -290,7 +287,7 @@
 - **Compartment 2023 · 65/B/C · Q38(i) (VI paper) [2]: (i) What is the probability of a randomly chosen seed to germinate ?**
     - (i) Probability of randomly chosen seed to germinate = (4/10) x (45/100) + (4/10) x (60/100) + (2/10) x (35/100) == 0.49 *[note: sic; the equals sign printed twice; value 0.49 correct]* **[2]**
 
-## 19. Total probability when balls are moved from one bag to another first (§13.5.2)
+## 18. Total probability when balls are moved from one bag to another first (§13.5.2)
 
 - **Board 2026 · 65/B · Q38A(iii) (VI paper) [2]: (iii) (a) One ball is transferred from Bag I to Bag II and then a ball is drawn from Bag II. Find the probability of getting a red ball.**
     - (iii)(a) P(Red from II bag) = P(RR) + P(BR) = (5/11) . (4/8) + (6/11) . (3/8) = 38/88 = 19/44 **[2]**
@@ -301,7 +298,7 @@
     - P(E_1) = 1/7, P(E_2) = 2/7, P(E_3) = 4/7, P(A|E_1) = 7/9, P(A|E_2) = 5/9, P(A|E_3) = 6/9 **[1.5]**
     - P(A) = (1/7).(7/9) + (2/7).(5/9) + (4/7).(6/9) = 41/63 **[1]**
 
-## 20. Bayes' theorem: the probability of a cause, P(E₁|A) (§13.5.2)
+## 19. Bayes' theorem: the probability of a cause, P(E₁|A) (§13.5.2)
 
 - **SQP 2026-27 · Q35(ii) [1.5]: A fitness app syncs with four types of smartwatches: Alpha, Beta, Gamma and Delta. 45% of the users use Alpha, 30% use Beta, 15% use Gamma and 10% use Delta. Due to device errors, the probabilities of getting a false heart-rate alert from the Alpha, Beta, Gamma and Delta smartwatches are respectively 0.01, 0.02, 0.05, and 0.01. Based on the given information, answer the following questions: (ii) If a false alert occurs, what is the probability that it came from a Beta smartwatch?**
     - (ii) By Bayes Theorem, P(E_2|A) = P(E_2)P(A|E_2)/(P(E_1)P(A|E_1) + P(E_2)P(A|E_2) + P(E_3)P(A|E_3) + P(E_4)P(A|E_4)) = (0.3 x 0.02)/0.019 = 0.006/0.019 = 6/19 **[1.5]**
@@ -326,13 +323,6 @@
 - **Compartment 2026 · 65/7/1 · Q38(ii) [2]: (ii) If a part of the newly constructed building falls off, then what is the probability that it was due to the selection of company Y or Z ?** (also in 2 other sets)
     - (ii) P(Defective construction quality) = (1/3) x (20/100) + (2/9) x (40/100) + (4/9) x (30/100) = 260/900 **[1]**
     - So, P(Construction Contract to Y or Z / strong construction quality) *[note: sic; Construction Contract to Y or Z / Defective construction quality]* = 1 - (60/900)/(260/900) = 10/13 **[1]**
-- **Compartment 2026 · 65/B/7 · Q35A (VI paper) [5]: (a) A card from a pack of 52 cards is lost. From the remaining cards of the pack, two cards are drawn randomly and are found to be both Spades. Find the probability of the lost card being a Spade.**
-    - (a) Let the events be E_1: Lost card is of Spade, E_2: Lost card is not of Spade, A: Two drawn cards are of Spade **[1]**
-    - P(E_1) = 1/4, P(E_2) = 3/4, **[1]**
-    - P(A|E_1) = (12/51) x (11/50), , *[note: sic]* P(A|E_2) = (13/51) x (12/50) **[1]**
-    - Probability that lost card is of spade is = P(E_1|A) = P(E_1)P(A|E_1)/(P(E_1)P(A|E_1) + P(E_2)P(A|E_2)) **[0.5]**
-    - = ((1/4) x (12/51) x (11/50))/((1/4) x (12/51) x (11/50) + (3/4) x (13/51) x (12/50)) = 132/600 = 11/50 *[note: printed 1 + ½ in one cell; this row the substitution]* **[1]**
-    - = ((1/4) x (12/51) x (11/50))/((1/4) x (12/51) x (11/50) + (3/4) x (13/51) x (12/50)) = 132/600 = 11/50 *[note: printed 1 + ½ in one cell; this row 132/600 = 11/50]* **[0.5]**
 - **Board 2025 · 65/B · Q37(ii) (VI paper) [2]: (ii) A student selected at random was found to be one who could not get good marks in the final examination. Find the probability, that this student is NOT of category A.**
     - (ii) 1 - P(A|G) = 1 - P(A)P(G|A)/(P(A)P(G|A) + P(B)P(G|B) + P(C)P(G|C)) = 1 - ((1/10) x 0.002)/(511/5000) **[1.5]**
     - = 1 - 1/511 = 510/511 **[0.5]**
@@ -347,6 +337,23 @@
     - A = Head appeared on tossing a selected coin. P(A/E_1) = 1/4, P(A/E_2) = 1/2 *[note: the first line is printed with no mark of its own]* **[1]**
     - By Bayes' Theorem P(E_1/A) = P(E_1) P(A/E_1)/(P(E_1) P(A/E_1) + P(E_2) P(A/E_2)) = ((1/2) . (1/4))/((1/2) . (1/4) + (1/2) . (1/2)) *[note: the theorem line is printed with no mark of its own]* **[1]**
     - = 1/3 **[0.5]**
+- **Compartment 2023 · 65/B/C · Q38(ii) (VI paper) [2]: (ii) What is the probability that the randomly selected seed is of type A_1, given that it germinates ?**
+    - (ii) Probability that the randomly selected seed is of type A_1, given that it germinates = ((4/10) x (45/100))/(490/1000) = 18/49 **[2]**
+- **Compartment 2023 · 65/C/1 · Q28A [3]: (a) Out of two bags, bag A contains 2 white and 3 red balls and bag B contains 4 white and 5 red balls. One ball is drawn at random from one of the bags and is found to be red. Find the probability that it was drawn from bag B.** (also in 2 other sets)
+    - (a) Let E_1 : event of choosing bag A, E_2 : event of choosing bag B, A : red ball is found **[0.5]**
+    - here, P(E_1) = P(E_2) = 1/2; P(A|E_1) = 3/5, P(A|E_2) = 5/9 **[1]**
+    - P(E_2|A) = P(E_2) P(A|E_2)/(P(E_1) P(A|E_1) + P(E_2) P(A|E_2)) = ((5/9) x (1/2))/((3/5) x (1/2) + (5/9) x (1/2)) = 25/52 *[note: the formula line is printed with no mark of its own; printed 1 + ½ in one cell; this row 1]* **[1]**
+    - P(E_2|A) = P(E_2) P(A|E_2)/(P(E_1) P(A|E_1) + P(E_2) P(A|E_2)) = ((5/9) x (1/2))/((3/5) x (1/2) + (5/9) x (1/2)) = 25/52 *[note: the formula line is printed with no mark of its own; printed 1 + ½ in one cell; this row ½]* **[0.5]**
+
+## 20. Bayes' theorem with a guess, a lie or a lost card (§13.5.2)
+
+- **Compartment 2026 · 65/B/7 · Q35A (VI paper) [5]: (a) A card from a pack of 52 cards is lost. From the remaining cards of the pack, two cards are drawn randomly and are found to be both Spades. Find the probability of the lost card being a Spade.**
+    - (a) Let the events be E_1: Lost card is of Spade, E_2: Lost card is not of Spade, A: Two drawn cards are of Spade **[1]**
+    - P(E_1) = 1/4, P(E_2) = 3/4, **[1]**
+    - P(A|E_1) = (12/51) x (11/50), , *[note: sic]* P(A|E_2) = (13/51) x (12/50) **[1]**
+    - Probability that lost card is of spade is = P(E_1|A) = P(E_1)P(A|E_1)/(P(E_1)P(A|E_1) + P(E_2)P(A|E_2)) **[0.5]**
+    - = ((1/4) x (12/51) x (11/50))/((1/4) x (12/51) x (11/50) + (3/4) x (13/51) x (12/50)) = 132/600 = 11/50 *[note: printed 1 + ½ in one cell; this row the substitution]* **[1]**
+    - = ((1/4) x (12/51) x (11/50))/((1/4) x (12/51) x (11/50) + (3/4) x (13/51) x (12/50)) = 132/600 = 11/50 *[note: printed 1 + ½ in one cell; this row 132/600 = 11/50]* **[0.5]**
 - **Board 2023 · 65/5/1 · Q35A [5]: (a) In answering a question on a multiple choice test, a student either knows the answer or guesses. Let 3/5 be the probability that he knows the answer and 2/5 be the probability that he guesses. Assuming that a student who guesses at the answer will be correct with probability 1/3. What is the probability that the student knows the answer, given that he answered it correctly ?** (also in 2 other sets)
     - Let events A, B and E be defined as: A : Student knows the answer; B : Student guesses the answer; E : student answered correctly (one brace over the four lines) **[1]**
     - P(A) = 3/5, P(B) = 2/5 **[0.5]**
@@ -358,13 +365,6 @@
     - here, P(E_1) = 1/4, P(E_2) = 3/4; P(A|E_1) = 3/5, P(A|E_2) = 2/5 *[note: the first equation of this line is printed with no mark of its own]* **[1]**
     - P(E_1|A) = (P(E_1).P(A|E_1))/(P(E_1).P(A|E_1) + P(E_2).P(A|E_2)) = ((1/4) x (3/5))/((1/4) x (3/5) + (3/4) x (2/5)) *[note: the first equation of this line is printed with no mark of its own]* **[1]**
     - = 3/9 or 1/3 **[0.5]**
-- **Compartment 2023 · 65/B/C · Q38(ii) (VI paper) [2]: (ii) What is the probability that the randomly selected seed is of type A_1, given that it germinates ?**
-    - (ii) Probability that the randomly selected seed is of type A_1, given that it germinates = ((4/10) x (45/100))/(490/1000) = 18/49 **[2]**
-- **Compartment 2023 · 65/C/1 · Q28A [3]: (a) Out of two bags, bag A contains 2 white and 3 red balls and bag B contains 4 white and 5 red balls. One ball is drawn at random from one of the bags and is found to be red. Find the probability that it was drawn from bag B.** (also in 2 other sets)
-    - (a) Let E_1 : event of choosing bag A, E_2 : event of choosing bag B, A : red ball is found **[0.5]**
-    - here, P(E_1) = P(E_2) = 1/2; P(A|E_1) = 3/5, P(A|E_2) = 5/9 **[1]**
-    - P(E_2|A) = P(E_2) P(A|E_2)/(P(E_1) P(A|E_1) + P(E_2) P(A|E_2)) = ((5/9) x (1/2))/((3/5) x (1/2) + (5/9) x (1/2)) = 25/52 *[note: the formula line is printed with no mark of its own; printed 1 + ½ in one cell; this row 1]* **[1]**
-    - P(E_2|A) = P(E_2) P(A|E_2)/(P(E_1) P(A|E_1) + P(E_2) P(A|E_2)) = ((5/9) x (1/2))/((3/5) x (1/2) + (5/9) x (1/2)) = 25/52 *[note: the formula line is printed with no mark of its own; printed 1 + ½ in one cell; this row ½]* **[0.5]**
 
 ## Reserved for mocks: don't use
 

@@ -14,13 +14,12 @@ topic_id,keywords,idea
 *,code:MA-13-010|MA-13-019|MA-13-027|MA-13-043|MA-13-051,Find an unknown probability of independent events
 *,code:MA-13-028|MA-13-030,Properties of independent events: their complements are independent too
 *,code:MA-13-018 exactly|only one|at ?most|one red and one,"Exactly one, exactly two, at most one: add the separate cases"
-*,code:MA-13-018 at ?least|none|no one|miss|target is hit,"At least one, or none, of several independent events"
-*,code:MA-13-009|MA-13-018,Independent events that all happen: multiply their probabilities
-*,code:MA-13-026,"At least one, or none, of several independent events"
+*,code:MA-13-009|MA-13-018|MA-13-026,"All, none or at least one of several independent events: multiply"
 *,code:MA-13-029|MA-13-050,"Exactly one, exactly two, at most one: add the separate cases"
 *,code:MA-13-049,Two players take turns until one wins: an infinite geometric series
 *,code:MA-13-004 transfer|\bput into\b,Total probability when balls are moved from one bag to another first
 *,code:MA-13-004,Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …
+*,code:MA-13-005 guess|truth|\blies?\b|\blost\b,"Bayes' theorem with a guess, a lie or a lost card"
 *,code:MA-13-005,"Bayes' theorem: the probability of a cause, P(E₁|A)"
 T-13-01,P\([^)]*[/|]|given that|known that,"The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities"
 T-13-01,.,Probability of one event: favourable outcomes over all outcomes

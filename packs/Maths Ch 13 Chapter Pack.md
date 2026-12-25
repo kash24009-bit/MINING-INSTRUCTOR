@@ -8,25 +8,25 @@
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | Bayes' theorem: the probability of a cause, P(E₁\|A) (§13.5.2) | 66 | 30× in 69 papers | 2023–2026 | 30 apply (2 m) | **HIGH** | topic 17 of 54: 1.8 marks expected, on 82% of papers; this idea 1.8, in 4 of 4 years |
+| 1 | Bayes' theorem: the probability of a cause, P(E₁\|A) (§13.5.2) | 58 | 28× in 63 papers | 2023–2026 | 28 apply (2 m) | **HIGH** | topic 17 of 54: 1.8 marks expected, on 82% of papers; this idea 1.5, in 4 of 4 years |
 | 2 | Theorem of total probability: P(A) = P(E₁)P(A\|E₁) + P(E₂)P(A\|E₂) + … (§13.5.2) | 34 | 17× in 42 papers | 2023–2026 | 17 apply (2 m) | **MEDIUM** | topic 25 of 54: 1.3 marks expected, on 57% of papers; this idea 1.1, in 4 of 4 years |
 | 3 | Exactly one, exactly two, at most one: add the separate cases (§13.4) | 15.5 | 10× in 15 papers | 2023–2026 | 7 apply (1.5 m), 3 MCQ (1 m) | **HIGH** | topic 16 of 54: 1.8 marks expected, on 69% of papers; this idea 0.5, in 4 of 4 years |
 | 4 | Conditional probability by counting: P(E\|F) = n(E ∩ F)/n(F) (§13.2) | 14 | 8× in 11 papers | 2023, 2025, 2026 | 3 apply (3 m), 3 MCQ (1 m), 2 numerical (1.5 m) | **MEDIUM** | topic 21 of 54: 1.5 marks expected, on 73% of papers; this idea 0.4, in 3 of 4 years |
-| 5 | P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams (§13.1) | 12 | 8× in 13 papers | 2023, 2025, 2026 | 6 apply (1 m), 1 MCQ (1 m), 1 prove (3 m) | **MEDIUM** | topic 21 of 54: 1.5 marks expected, on 73% of papers; this idea 0.2, in 3 of 4 years |
-| 6 | The definition P(E\|F) = P(E ∩ F)/P(F), with given probabilities (§13.2) | 11 | 10× in 18 papers | 2023–2026 | 4 MCQ (1 m), 3 apply (1 m), 2 A-R (1 m), 1 in other forms | **MEDIUM** | topic 21 of 54: 1.5 marks expected, on 73% of papers; this idea 0.2, in 4 of 4 years |
-| 7 | At least one, or none, of several independent events (§13.4) | 11 | 10× in 14 papers | 2023–2026 | 7 MCQ (1 m), 3 apply (1 m) | **HIGH** | topic 16 of 54: 1.8 marks expected, on 69% of papers; this idea 0.3, in 4 of 4 years |
+| 5 | All, none or at least one of several independent events: multiply (§13.4) | 13.5 | 12× in 17 papers | 2023–2026 | 8 MCQ (1 m), 4 apply (1 m) | **HIGH** | topic 16 of 54: 1.8 marks expected, on 69% of papers; this idea 0.5, in 4 of 4 years |
+| 6 | P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams (§13.1) | 12 | 8× in 13 papers | 2023, 2025, 2026 | 6 apply (1 m), 1 MCQ (1 m), 1 prove (3 m) | **MEDIUM** | topic 21 of 54: 1.5 marks expected, on 73% of papers; this idea 0.2, in 3 of 4 years |
+| 7 | The definition P(E\|F) = P(E ∩ F)/P(F), with given probabilities (§13.2) | 11 | 10× in 18 papers | 2023–2026 | 4 MCQ (1 m), 3 apply (1 m), 2 A-R (1 m), 1 in other forms | **MEDIUM** | topic 21 of 54: 1.5 marks expected, on 73% of papers; this idea 0.2, in 4 of 4 years |
 | 8 | Find an unknown probability of independent events (§13.4) | 10 | 6× in 12 papers | 2023, 2024, 2026 | 4 MCQ (1 m), 2 numerical (3 m) | **MEDIUM** | topic 16 of 54 is HIGH (1.8 marks expected, on 69% of papers), this idea only 0.2, in 3 of 4 years |
 | 9 | Read P(E\|F) or its complement off the data of a case (§13.2) | 9 | 8× in 18 papers | 2023, 2024, 2026 | 8 apply (1 m) | **MEDIUM** | topic 21 of 54: 1.5 marks expected, on 73% of papers; this idea 0.2, in 3 of 4 years |
-| 10 | Check whether two events are independent, or mutually exclusive (§13.4) | 9 | 3× in 7 papers | 2023, 2025, 2026 | 2 explain (3 m), 1 apply (3 m) | **HIGH** | topic 16 of 54: 1.8 marks expected, on 69% of papers; this idea 0.3, in 3 of 4 years |
+| 10 | Check whether two events are independent, or mutually exclusive (§13.4) | 9 | 3× in 7 papers | 2023, 2025, 2026 | 2 explain (3 m), 1 apply (3 m) | **MEDIUM** | topic 16 of 54 is HIGH (1.8 marks expected, on 69% of papers), this idea only 0.3, in 3 of 4 years |
 | 11 | Properties of conditional probability: P(E′\|F) = 1 − P(E\|F), P(E′\|F′) (§13.2.1) | 8 | 7× in 15 papers | 2023–2026 | 6 MCQ (1 m), 1 numerical (2 m) | **LOW** | topic 21 of 54 is MEDIUM (1.5 marks expected, on 73% of papers), this idea only 0.2, in 4 of 4 years |
-| 12 | P(A ∪ B) together with a conditional probability: first find P(A ∩ B) (§13.2) | 7 | 7× in 11 papers | 2023–2026 | 7 MCQ (1 m) | **LOW** | topic 21 of 54 is MEDIUM (1.5 marks expected, on 73% of papers), this idea only 0.2, in 4 of 4 years |
-| 13 | Total probability when balls are moved from one bag to another first (§13.5.2) | 6 | 2× in 2 papers | 2024, 2025 | 2 apply (3 m) | **LOW** | topic 25 of 54 is MEDIUM (1.3 marks expected, on 57% of papers), this idea only 0.2, in 2 of 4 years |
-| 14 | Multiplication theorem P(E ∩ F) = P(E)·P(F\|E): draws without replacement (§13.3) | 5 | 3× in 9 papers | 2025, 2026 | 3 apply (2 m) | **LOW** | topic 51 of 54: 0.2 marks expected, on 19% of papers; this idea 0.1, in 2 of 4 years |
-| 15 | What a relation between P(A\|B) and P(B\|A) tells about A and B (§13.2) | 4 | 4× in 10 papers | 2023, 2024 | 3 MCQ (1 m), 1 A-R (1 m) | **LOW** | topic 21 of 54 is MEDIUM (1.5 marks expected, on 73% of papers), this idea only 0.1, in 2 of 4 years |
-| 16 | Properties of independent events: their complements are independent too (§13.4) | 4 | 4× in 9 papers | 2023, 2025, 2026 | 3 MCQ (1 m), 1 A-R (1 m) | **MEDIUM** | topic 16 of 54 is HIGH (1.8 marks expected, on 69% of papers), this idea only 0.2, in 3 of 4 years |
-| 17 | Name the events E₁, E₂, … of a case and write their probabilities (§13.5.1) | 4 | 4× in 12 papers | 2023, 2024, 2026 | 4 apply (1 m) | **LOW** | topic 25 of 54 is MEDIUM (1.3 marks expected, on 57% of papers), this idea only 0.1, in 3 of 4 years |
-| 18 | Two players take turns until one wins: an infinite geometric series (§13.4) | 3 | 1× in 2 papers | 2023 | 1 apply (3 m) | **LOW** | topic 16 of 54 is HIGH (1.8 marks expected, on 69% of papers), this idea under 0.1, in 1 of 4 years |
-| 19 | Independent events that all happen: multiply their probabilities (§13.4) | 2.5 | 2× in 4 papers | 2025 | 1 apply (1.5 m), 1 MCQ (1 m) | **MEDIUM** | topic 16 of 54 is HIGH (1.8 marks expected, on 69% of papers), this idea only 0.2, in 1 of 4 years |
+| 12 | Bayes' theorem with a guess, a lie or a lost card (§13.5.2) | 8 | 2× in 6 papers | 2023, 2024 | 2 apply (5 m) | **MEDIUM** | topic 17 of 54 is HIGH (1.8 marks expected, on 82% of papers), this idea only 0.2, in 2 of 4 years |
+| 13 | P(A ∪ B) together with a conditional probability: first find P(A ∩ B) (§13.2) | 7 | 7× in 11 papers | 2023–2026 | 7 MCQ (1 m) | **LOW** | topic 21 of 54 is MEDIUM (1.5 marks expected, on 73% of papers), this idea only 0.2, in 4 of 4 years |
+| 14 | Total probability when balls are moved from one bag to another first (§13.5.2) | 6 | 2× in 2 papers | 2024, 2025 | 2 apply (3 m) | **LOW** | topic 25 of 54 is MEDIUM (1.3 marks expected, on 57% of papers), this idea only 0.2, in 2 of 4 years |
+| 15 | Multiplication theorem P(E ∩ F) = P(E)·P(F\|E): draws without replacement (§13.3) | 5 | 3× in 9 papers | 2025, 2026 | 3 apply (2 m) | **LOW** | topic 51 of 54: 0.2 marks expected, on 19% of papers; this idea 0.1, in 2 of 4 years |
+| 16 | What a relation between P(A\|B) and P(B\|A) tells about A and B (§13.2) | 4 | 4× in 10 papers | 2023, 2024 | 3 MCQ (1 m), 1 A-R (1 m) | **LOW** | topic 21 of 54 is MEDIUM (1.5 marks expected, on 73% of papers), this idea only 0.1, in 2 of 4 years |
+| 17 | Properties of independent events: their complements are independent too (§13.4) | 4 | 4× in 9 papers | 2023, 2025, 2026 | 3 MCQ (1 m), 1 A-R (1 m) | **MEDIUM** | topic 16 of 54 is HIGH (1.8 marks expected, on 69% of papers), this idea only 0.2, in 3 of 4 years |
+| 18 | Name the events E₁, E₂, … of a case and write their probabilities (§13.5.1) | 4 | 4× in 12 papers | 2023, 2024, 2026 | 4 apply (1 m) | **LOW** | topic 25 of 54 is MEDIUM (1.3 marks expected, on 57% of papers), this idea only 0.1, in 3 of 4 years |
+| 19 | Two players take turns until one wins: an infinite geometric series (§13.4) | 3 | 1× in 2 papers | 2023 | 1 apply (3 m) | **LOW** | topic 16 of 54 is HIGH (1.8 marks expected, on 69% of papers), this idea under 0.1, in 1 of 4 years |
 | 20 | Probability of one event: favourable outcomes over all outcomes (§13.1) | 2 | 2× in 6 papers | 2023, 2026 | 2 apply (1 m) | **LOW** | topic 21 of 54 is MEDIUM (1.5 marks expected, on 73% of papers), this idea under 0.1, in 2 of 4 years |
 
 ## How this Pack was built
@@ -52,7 +52,7 @@
 
 **Most-asked question types:** application 91, MCQ 42, numerical 6, assertion-reason 4, explain or give reason 2, proof 1.
 
-**Most-asked ideas:** Bayes' theorem: the probability of a cause, P(E₁|A) (30); Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + … (17); The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities (10); At least one, or none, of several independent events (10); Exactly one, exactly two, at most one: add the separate cases (10); P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams (8).
+**Most-asked ideas:** Bayes' theorem: the probability of a cause, P(E₁|A) (28); Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + … (17); All, none or at least one of several independent events: multiply (12); The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities (10); Exactly one, exactly two, at most one: add the separate cases (10); P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams (8).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -83,7 +83,7 @@
 4. **Twists:**
     - application (6): all reserved for mocks
     - MCQ (1): all reserved for mocks
-    - proof (1): Board 2026 · 65/1/1 · Q31B
+    - proof (1): Board 2026 · 65/1/1 · Q31B [3]: The probability of simultaneous occurrence of atleast (sic) one of ...
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/1/1 · Q31B [3]: The probability of simultaneous occurrence of atleast (sic) one of the two events X and Y is a. If the probability that exactly one of the events X, Y occurs is b, prove that P(X') + P(Y') = 2 - 2a + b.
     - P(X U Y) = a **[0.5]**
@@ -213,12 +213,10 @@
 
 1. **Weight:** asked 3 times in 3 of 4 mined years (2023, 2025, 2026), in 7 of 75 papers, 9 marks in all; VI papers only: 4.
 2. **The board's words:** "find whether ... are independent events or not" (1), "find ... and find whether the events A and B are ..." (1).
-3. **Value points:**
-    - Check whether two events are independent from the sample space: sample space and the outcomes of each event listed or counted (1/2 to 1 1/2); probabilities of each event and of their intersection (1/2 to 1); product of the two probabilities compared with that of the intersection, with the conclusion independent or not, for each pair (1/2 to 1).
-    - Check whether two events are independent or mutually exclusive: outcomes of the event listed and the probabilities of both events (1); probability of the intersection (1/2); product compared with the intersection, with the conclusion not independent (1); intersection not empty, so not mutually exclusive (1/2).
+3. **Value points:** Check whether two events are independent from the sample space: sample space and the outcomes of each event listed or counted (1/2 to 1 1/2); probabilities of each event and of their intersection (1/2 to 1); product of the two probabilities compared with that of the intersection, with the conclusion independent or not, for each pair (1/2 to 1).
 4. **Twists:**
-    - explain or give reason (2): Board 2023 · 65/2/3 · Q31B [3]: (b) A fair coin and an unbiased die are tossed. Let A be the event, ...
-    - application (1): Board 2026 · 65/5/1 · Q31B [3]: (b) A box contains 6 cards numbered 1 to 6. A student is asked to ...
+    - explain or give reason (2): Board 2023 · 65/2/3 · Q31B
+    - application (1): Board 2026 · 65/5/1 · Q31B
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/5/1 · Q31B [3]: (b) A box contains 6 cards numbered 1 to 6. A student is asked to pick up two cards, one by one after replacement and note down the numbers on the cards. Let A be the event of getting sum of the numbers on two cards as 10, and B, the event of a number other than 4 on the first card selected. Find P(A and B) and find whether the events A and B are independent events or not.
     - (b) A = {(4, 6), (6, 4), (5, 5)} or n(A) = 3 **[0.5]**
@@ -227,24 +225,10 @@
     - P(A) = 3/36 = 1/12, P(B) = 30/36 = 5/6 **[0.5]**
     - P(A).P(B) = 5/72 != P(A n B) **[0.5]**
     - Hence A and B are not independent **[0.5]**
-8. **2027 watch:** HIGH (topic 16, this idea 0.3 marks, in 3 of 4 years).
-11. **Twin lineup:** the model question | Board 2023 · 65/2/3 · Q31B: a fair coin and an unbiased die tossed; A = head appears on the coin; ...
+8. **2027 watch:** MEDIUM (topic 16 is HIGH, this idea 0.3 marks, in 3 of 4 years).
+11. **Twin lineup:** the model question | Board 2023 · 65/2/3 · Q31B: a fair coin and an unbiased die tossed; A = head ...
 
-### 11. Independent events that all happen: multiply their probabilities
-
-1. **Weight:** asked 2 times in 1 of 4 mined years (2025), in 4 of 75 papers, 2.5 marks in all; VI papers only: 4; sample papers: 1.
-2. **The board's words:** "find the probability that" (1).
-3. **Value points:** Combine independent events for exactly, at least or at most cases: probability of success and of failure of each independent event (1/2 to 1, where printed); required probability as the sum of the products over the cases, or as one minus the product for the complementary case (1 to 2 1/2); value (1/2 to 1).
-4. **Twists:**
-    - MCQ (2): SQP 2026-27 · Q16
-    - application (1): all reserved for mocks
-6. **Not asked in:** 2023, 2024, 2026.
-7. **Model question:** Board 2026 · 65/B · Q38(i) (VI paper) [1]: (i) One ball is drawn at random from each of the two bags. Find the probability of getting both red balls. *[note: given above this part in the paper: Bag I: 5 red and 6 black balls; Bag II: 3 red and 4 black balls; one ball drawn at random from each bag]*
-    - (i) P(RR) = (5/11) . (3/7) = 15/77 **[1]**
-8. **2027 watch:** MEDIUM (topic 16 is HIGH, this idea 0.2 marks, in 1 of 4 years).
-11. **Twin lineup:** SQP 2026-27 · Q16: P(rain on a day) = 1/5; weather on any two days ... | the model question
-
-### 12. Properties of independent events: their complements are independent too
+### 11. Properties of independent events: their complements are independent too
 
 1. **Weight:** asked 4 times in 3 of 4 mined years (2023, 2025, 2026), in 9 of 75 papers, 4 marks in all; VI papers only: 3.
 2. **The board's words:** "if ... then ... is" (1), "if ..., then which of the following statements is not ..." (1).
@@ -258,21 +242,21 @@
 8. **2027 watch:** MEDIUM (topic 16 is HIGH, this idea 0.2 marks, in 3 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 65/5/2 · Q18: A and B independent events; P(A) = 1/3; P(B) = 1/4
 
-### 13. At least one, or none, of several independent events
+### 12. All, none or at least one of several independent events: multiply
 
-1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 14 of 75 papers, 11 marks in all; VI papers only: 5.
-2. **The board's words:** "find the probability that" (2), "the probability of ... is" (1), "if ..., what is the probability that" (1), "the probability that ... is" (1).
+1. **Weight:** asked 12 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 17 of 75 papers, 13.5 marks in all; VI papers only: 9; sample papers: 1.
+2. **The board's words:** "find the probability that" (3), "the probability of ... is" (1), "if ..., what is the probability that" (1), "the probability that ... is" (1).
 3. **Value points:** Combine independent events for exactly, at least or at most cases: probability of success and of failure of each independent event (1/2 to 1, where printed); required probability as the sum of the products over the cases, or as one minus the product for the complementary case (1 to 2 1/2); value (1/2 to 1).
 4. **Twists:**
-    - MCQ (7): Board 2026 · 65/4/1 · Q18 [1]: A box contains 4 red, 5 blue and 1 green marble. A child randomly ...
-    - application (3): Board 2026 · 65/2/1 · Q31A(ii) [1]: (a) The probability of hitting the target by a trained sniper is ... *(figure in the paper: ask the instructor)*
-7. **Model question:** Board 2026 · 65/4/1 · Q18 [1]: A box contains 4 red, 5 blue and 1 green marble. A child randomly takes out a marble from the box, notes down the colour and puts it back in the box. If the activity is repeated 3 times, what is the probability that at least one marble is red ? — A) 27/125 | B) 8/125 | C) 2/125 | D) 98/125
-    - (D) **[1]**
-8. **2027 watch:** HIGH (topic 16, this idea 0.3 marks, in 4 of 4 years).
+    - MCQ (9): SQP 2026-27 · Q16 [1]: The probability that it rains on a particular day is 1/5. Assuming ...
+    - application (4): Board 2026 · 65/2/1 · Q31A(ii) [1]: (a) The probability of hitting the target by a trained sniper is ... *(figure in the paper: ask the instructor)*
+7. **Model question:** Board 2026 · 65/2/1 · Q31A(i) [2]: (a) The probability of hitting the target by a trained sniper is three times the probability of not hitting the target on a stormy day due to high wind speed. [figure] The sniper fired two shots on the target on a stormy day when wind speed was very high. Find the probability that (i) target is hit *(figure in the paper: ask the instructor)*
+    - (i) Let probability of not hitting = p; Therefore Probability of hitting = 3p; p + 3p = 1 => p = 1/4; So, Probability of hitting, P(H) = 3/4, Probability of not hitting, P(bar(H)) = 1/4 **[1]**
+    - Now, P(Target is hit) = 1 - P(bar(H) bar(H)) = 1 - (1/4) * (1/4) = 15/16 **[1]**
+8. **2027 watch:** HIGH (topic 16, this idea 0.5 marks, in 4 of 4 years).
 10. **Case passages on it:** all reserved for mocks.
-11. **Twin lineup:** the model question | Board 2026 · 65/4/2 · Q18: P(rain tomorrow in A) = 60%; P(rain tomorrow in B) = 70%; P(rain ... | Board 2026 · 65/4/3 · Q18: P(item available in shop A) = 4/5; P(available in shop B) = 3/4; ...
 
-### 14. Exactly one, exactly two, at most one: add the separate cases
+### 13. Exactly one, exactly two, at most one: add the separate cases
 
 1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 15.5 marks in all; VI papers only: 4.
 2. **The board's words:** "find the probability that" (4), "the probability that ... is" (1), "the probability of getting ... is" (1).
@@ -287,7 +271,7 @@
 10. **Case passages on it:** Board 2026 · 65/1/1 · Q37(iii).
 11. **Twin lineup:** Board 2026 · 65/1/1 · Q37(iii): one first prize Rs 3,00,000; two second prizes Rs 2,00,000 each; ... | Board 2026 · 65/3/1 · Q31(i): robotic knee replacement surgeries have 90% success rate; surgery ... | the model question
 
-### 15. Find an unknown probability of independent events
+### 14. Find an unknown probability of independent events
 
 1. **Weight:** asked 6 times in 3 of 4 mined years (2023, 2024, 2026), in 12 of 75 papers, 10 marks in all; VI papers only: 1; sample papers: 1.
 2. **The board's words:** "find" (1), "... are independent events such that ... Then ... is equal ..." (1).
@@ -304,7 +288,7 @@
 8. **2027 watch:** MEDIUM (topic 16 is HIGH, this idea 0.2 marks, in 3 of 4 years).
 11. **Twin lineup:** Board 2026 · 65/3/1 · Q18: E and F independent events; P(E) = 3/10; P(E U F) = 1/2 | Compartment 2026 · 65/7/1 · Q18: A, B independent; P(A) = 0.45; P(A U B) = 0.5
 
-### 16. Two players take turns until one wins: an infinite geometric series
+### 15. Two players take turns until one wins: an infinite geometric series
 
 1. **Weight:** asked 1 time in 1 of 4 mined years (2023), in 2 of 75 papers, 3 marks in all.
 2. **The board's words:** "find their respective probabilities of" (1).
@@ -318,7 +302,7 @@
 
 ## §13.5.1 Partition of a Sample Space
 
-### 17. Name the events E₁, E₂, … of a case and write their probabilities
+### 16. Name the events E₁, E₂, … of a case and write their probabilities
 
 1. **Weight:** asked 4 times in 3 of 4 mined years (2023, 2024, 2026), in 12 of 75 papers, 4 marks in all.
 2. **The board's words:** "let ... denote ... Find" (1), "find the probability that" (1).
@@ -333,9 +317,9 @@
 11. **Twin lineup:** Board 2026 · 65/3/1 · Q37(i): 40% of students appearing were dropouts, the rest ... | the model question
 
 
-## §13.5.2 Theorem of Total Probability
+## §13.5.2 Theorem of Total Probability, then Bayes' Theorem
 
-### 18. Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …
+### 17. Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …
 
 1. **Weight:** asked 17 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 42 of 75 papers, 34 marks in all; VI papers only: 2; sample papers: 1.
 2. **The board's words:** "find the probability that" (2), "find the probability of" (1), "if ..., then find the probability that" (1), "what is the probability that" (1).
@@ -351,7 +335,7 @@
 10. **Case passages on it:** Board 2024 · 65/5/1 · Q38A(iii); Board 2026 · 65/4/1 · Q38(i); Board 2026 · 65/5/1 · Q37(ii).
 11. **Twin lineup:** the model question | Board 2026 · 65/4/1 · Q31: P(debate) = 1/3; P(quiz) = 2/3; team A: 4 girls and 6 boys; team B: 7 ... | Board 2026 · 65/5/1 · Q37(ii): vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; ...
 
-### 19. Total probability when balls are moved from one bag to another first
+### 18. Total probability when balls are moved from one bag to another first
 
 1. **Weight:** asked 2 times in 2 of 4 mined years (2024, 2025), in 2 of 75 papers, 6 marks in all; VI papers only: 2.
 2. **The board's words:** "find the probability that" (1).
@@ -365,20 +349,36 @@
     - P(A) = (1/7).(7/9) + (2/7).(5/9) + (4/7).(6/9) = 41/63 **[1]**
 8. **2027 watch:** LOW (topic 25 is MEDIUM, this idea 0.2 marks, in 2 of 4 years).
 
-### 20. Bayes' theorem: the probability of a cause, P(E₁|A)
+### 19. Bayes' theorem: the probability of a cause, P(E₁|A)
 
-1. **Weight:** asked 30 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 69 of 75 papers, 66 marks in all; VI papers only: 4; sample papers: 1.
-2. **The board's words:** "find the probability that" (5), "if ..., then what is the probability that" (2), "if ... then find the probability that" (1), "what is the probability that ... given that" (1).
-3. **Value points:** Use Bayes' theorem to find the probability of a cause: Bayes' theorem: probability of the chosen cause times the conditional probability of the event under it, over the total probability of the event, evaluated to the fraction (1 1/2); in SQP2627-041-Q35 the events, their probabilities and the total probability are marked in the shared set-up and part (i).
+1. **Weight:** asked 28 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 63 of 75 papers, 58 marks in all; VI papers only: 2; sample papers: 1.
+2. **The board's words:** "find the probability that" (5), "if ..., then what is the probability that" (2), "if ... then find the probability that" (1), "find the probability of ... if it is found that" (1).
+3. **Value points:** Use Bayes' theorem to find the probability of a cause: Bayes' theorem: probability of the chosen cause times the conditional probability of the event under it, over the total probability of the event, evaluated to the fraction (1 1/2).
 4. **Twists:**
-    - application (31): SQP 2026-27 · Q35(ii) [1.5]: A fitness app syncs with four types of smartwatches: Alpha, Beta, ...
+    - application (29): SQP 2026-27 · Q35(ii) [1.5]: A fitness app syncs with four types of smartwatches: Alpha, Beta, ...
 7. **Model question:** Compartment 2024 · 65/S/1 · Q31 [3]: It is known that 20% of the students in a school have above 90% attendance and 80% of the students are irregular. Past year results show that 80% of students who have above 90% attendance and 20% of irregular students get 'A' grade in their annual examination. At the end of a year, a student is chosen at random from the school and is found to have an 'A' grade. What is the probability that the student is irregular ?
     - Let B : Student getting 'A' grade; E_1 : Student having above 90% attendance; E_2 : Student being irregular *[note: printed ½ with a brace over these lines]* **[0.5]**
     - P(E_1) = 20/100; P(E_2) = 80/100; P(B|E_1) = 80/100; P(B|E_2) = 20/100 **[1.5]**
     - P(E_2|B) = P(E_2) P(B|E_2)/(P(E_1) P(B|E_1) + P(E_2) P(B|E_2)) = (0.8 x 0.2)/(0.2 x 0.8 + 0.8 x 0.2) = 1/2 *[note: printed ½ + ½ in one cell beside the last line]* **[0.5 + 0.5]**
-8. **2027 watch:** HIGH (topic 17, this idea 1.8 marks, in 4 of 4 years).
+8. **2027 watch:** HIGH (topic 17, this idea 1.5 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2024 · 65/5/1 · Q38B(iii); Board 2026 · 65/3/1 · Q37A(iii); Board 2026 · 65/3/1 · Q37B(iii); Board 2026 · 65/4/1 · Q38(ii).
 11. **Twin lineup:** Board 2026 · 65/3/1 · Q37A(iii): 40% of students appearing were dropouts, the rest regular students of ... | Board 2026 · 65/4/1 · Q38(ii): Box I: 30 red caps; Box II: 20 red and 10 green caps; Box III: 30 ... | Board 2026 · 65/5/1 · Q37A(iii): vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; ...
+
+### 20. Bayes' theorem with a guess, a lie or a lost card
+
+1. **Weight:** asked 2 times in 2 of 4 mined years (2023, 2024), in 6 of 75 papers, 8 marks in all; VI papers only: 2.
+2. **The board's words:** "what is the probability that ... given that" (1).
+3. **Value points:** Use Bayes' theorem to find the probability of a cause: Bayes' theorem: probability of the chosen cause times the conditional probability of the event under it, over the total probability of the event, evaluated to the fraction (1 1/2).
+4. **Twists:**
+    - application (2): Board 2023 · 65/5/1 · Q35A
+6. **Not asked in:** 2025, 2026.
+7. **Model question:** Board 2023 · 65/5/1 · Q35A [5]: (a) In answering a question on a multiple choice test, a student either knows the answer or guesses. Let 3/5 be the probability that he knows the answer and 2/5 be the probability that he guesses. Assuming that a student who guesses at the answer will be correct with probability 1/3. What is the probability that the student knows the answer, given that he answered it correctly ?
+    - Let events A, B and E be defined as: A : Student knows the answer; B : Student guesses the answer; E : student answered correctly (one brace over the four lines) **[1]**
+    - P(A) = 3/5, P(B) = 2/5 **[0.5]**
+    - Here, P(E/A) = 1 and P(E/B) = 1/3 **[1]**
+    - By Bayes' Theorem P(A/E) = P(A) . P(E/A)/(P(A) . P(E/A) + P(B) . P(E/B)) = (3/5 x 1)/((3/5 x 1) + (2/5 x 1/3)) *[note: begins on p19; the mark is printed on p20]* **[1.5]**
+    - = 9/11 **[1]**
+8. **2027 watch:** MEDIUM (topic 17 is HIGH, this idea 0.2 marks, in 2 of 4 years).
 
 
 ## Practice sets by section
@@ -398,11 +398,11 @@
 
 ## MCQ and assertion-reason patterns
 
-- MCQs asked: 42; assertion-reason: 4, keys of those not kept for mocks: (C) 1.
+- MCQs asked: 42; assertion-reason: 4, keys of those not kept for mocks: (A) 1, (C) 1.
 
 ## Derivations and their syllabus limits (questions kept for mocks aren't counted here)
 
-- Random variable and its probability distribution; mean: syllabus: not printed in the 2026-27 syllabus (p9); kept for the method layer.
+- Random variable and its probability distribution; mean: not in the 2026-27 syllabus, so it isn't taught.
 
 ## Question types and their marks
 

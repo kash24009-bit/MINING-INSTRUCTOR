@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pack_p2.py - the shared pack.py with two changes to how the model question is picked (lane P2, 26 Dec 2026), until pack.py has them itself.
+"""pack_p2.py - the shared pack.py with six small changes (lane P2, 26 Dec 2026), until pack.py has them itself.
 
   python3 instructor/tools/pack_p2.py MAT 13        (same arguments, same files, same gate as pack.py)
 
@@ -8,6 +8,12 @@
 2. An idea whose regular questions are all kept for papers, or stand on a figure, took none, although a question of a visually-impaired
    paper or of the sample paper was free (Ch 13 "Independent events that all happen", Ch 3 real-life totals). Now that one is shown; its
    label says which paper it is.
+3. The keys of assertion-reason questions were counted only when printed in capitals; the 2023 schemes print "(a)", so those were missed.
+4. A deleted topic stood under "syllabus limits" with the miner's words "kept for the method layer". It now says that it isn't taught.
+5. A value point could name the sample paper by its vault number ("in SQP2627-041-Q35 the events ..."). Such a piece is left out, as pieces
+   about one paper already are.
+6. The Professor's eye may pick a better model than the newest question: a line "model,<uid>," in <SUB>-pack-notes.csv puts that question
+   first in its idea, also when the paper prints a figure beside it that the answer doesn't need (the label still says so).
 Nothing of pack.py is copied: its own text is read, changed in memory and run. A change pack.py already has is skipped; if pack.py has
 moved on so far that a place can't be found, this stops and says so."""
 import os, sys
@@ -15,9 +21,17 @@ P = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pack.py')
 FIX = [
     ("C.show(f)['q_type'] in PICK, C.show(f)['stem'].lstrip().startswith('...'), C.worth(f) < 1,",
      "C.show(f)['q_type'] in PICK, C.show(f)['stem'].lstrip().startswith('...'), bool(C.show(f)['case_id']), C.worth(f) < 1,"),
+    ("        self.lead = {r['key']:", "        self.first = {r['key'] for r in read_csv(os.path.join(ROOT, f'instructor/packs/{sub}-pack-notes.csv')) if r['kind'] == 'model'}\n        self.lead = {r['key']:"),
     ("return sorted((f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] != 'none'), key=lambda f: (",
-     "free = lambda fs: [f for f in fs if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] != 'none']\n"
-     "        return sorted(free(reg) or free(fs), key=lambda f: ("),
+     "first = lambda f: C.show(f)['instance_id'] in C.first\n"
+     "        free = lambda fs: [f for f in fs if usable(f) and (first(f) or C.show(f)['has_figure'] != 'y') and v.scheme(C.show(f))[1] != 'none']\n"
+     "        return sorted(free(reg) or free(fs), key=lambda f: (not first(f), "),
+    ("m = re.search(r'\\(([A-D])\\)', next(", "m = re.search(r'\\(([A-Da-d])\\)', next("),
+    ("ar[m.group(1)] += 1", "ar[m.group(1).upper()] += 1"),
+    ("        if t['limitation'] or nd:\n            L.append(f\"- {t['topic']}: \"",
+     "        if t['status'] == 'DELETED':\n            L.append(f\"- {t['topic']}: not in the 2026-27 syllabus, so it isn't taught.\")\n"
+     "        elif t['limitation'] or nd:\n            L.append(f\"- {t['topic']}: \""),
+    ("'; '.join(s for s in segments(t) if not CITE.search(s))", "'; '.join(s for s in segments(t) if not (CITE.search(s) or re.search(r'\\bSQP\\d{4}-\\d{3}', s)))"),
 ]
 src = open(P, encoding='utf-8').read()
 for old, new in FIX:

@@ -14,7 +14,7 @@ rnd = random.Random(f'{os.path.basename(path)} {seed}')
 pack = open(path, encoding='utf-8').read().splitlines()
 bank = open(path.replace('Chapter Pack', 'Chapter Bank'), encoding='utf-8').read().splitlines()
 QUOTE = re.compile(r'^(?:- \*\*|7\. \*\*Model question:\*\* )(.+? · Q\w+(?:\(\w+\))*(?: \(VI paper\))?) \[([\d.]+)\]: (.*?)(?:\*\* ?\(also in (\d+) other sets?\)|\*\*)?$')
-STEP = re.compile(r'^    - (.*) \*\*\[([\d.]*)\]\*\*$')
+STEP = re.compile(r'^    - (.*) \*\*\[([\d. +]*)\]\*\*$')
 CUT = ' (scheme lines in the Bank)'
 qs, st, idea = [], [], ''
 for name, lines in (('Pack', pack), ('Bank', bank)):
