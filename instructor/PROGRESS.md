@@ -39,7 +39,7 @@
 - [x] D17 · 1b · PE forecast by topic from its own vault (control: 17 HIGH of 51 held 59% of 2026, random 39%) (saved 2026-12-25T05:05:24Z)
 - D17 and D18 run in two sessions since 25 Dec, 10:45 am (MI-00 D18): this branch builds Physics, Chemistry and Maths; branch claude/pe-english-2027 builds PE and English and is merged here.
 - [x] D17 · 2 · session one · priority lists: Physics, Chemistry, Maths (saved 2026-12-25T05:20:01Z)
-- [ ] D17 · 2 · session two · priority lists: PE, English by its 13 questions
+- [x] D17 · 2 · session two · priority lists: PE, English by its 13 questions (saved 2026-12-25T10:43:06Z)
 - [ ] D17 · 3 · session one · banks "The most likely questions", every question in served.csv as "bank 2027": Physics, Chemistry, Maths
 - [ ] D17 · 3 · session two · banks "The most likely questions", every question in served.csv as "bank 2027": PE, English
 - [ ] D17 · 4 · session one · prediction papers with KEYs (never write in the chat what is in them): Physics A B C, Chemistry A B C, Maths A B C

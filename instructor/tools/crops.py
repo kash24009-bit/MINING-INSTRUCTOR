@@ -8,7 +8,7 @@ Nothing is retyped, so nothing can be reworded.
                                                           FILES.csv by sha256, write work/crops/index.json
   python3 -I instructor/tools/crops.py crop <jobs.json>   jobs: [{"sub":"PHY","paper_id":"2026-5511","q_no":"21","side":""}]
                                                           -> figures/<SUB>/QN-<paper_id>-Q<nn><side>.png
-  python3 -I instructor/tools/crops.py all [PHY|MAT|CHE] [year] [--redo] [--minutes 2]
+  python3 -I instructor/tools/crops.py all [PHY|MAT|CHE] [year] [--main] [--redo] [--minutes 2]
                                                           every question of the regular papers 2023-2026 that needs a crop,
                                                           with its sides, into the ready store work/crops/ready/<SUB>/
                                                           (not saved to git); `crop` then only copies what is ready
@@ -30,8 +30,11 @@ section heading or instruction line, so figures, which have no words, stay with 
 import collections
 import csv
 import datetime
+import difflib
+import fcntl
 import glob
 import hashlib
+import io
 import json
 import os
 import re
@@ -72,7 +75,8 @@ DARK = 160                              # a pixel darker than this is ink
 MINSHARE = 0.85
 SYMBOLS = set('''alpha beta gamma delta epsilon zeta theta iota kappa lambda sigma upsilon omega sqrt cosec cosech integral infinity
 infty degree degrees times cdot approx equal equals subset union intersect angstrom ohms neq leq geq vec hat bar frac prime
-nabla arrow rightarrow dagger double triple bond ring benzene drawn printed figure structure scheme shown'''.split())
+nabla arrow rightarrow dagger double triple bond ring benzene drawn printed figure structure scheme shown iii vii viii xii xiii
+microc microf microm micros microa microt microv'''.split())
 
 
 # ------------------------------------------------------------------ index
@@ -186,6 +190,29 @@ def tokens(s):
     return [w.lower() for w in re.findall(r'[A-Za-z]{3,}', s) if w.lower() not in SYMBOLS]
 
 
+def align(a, b):
+    """(share of the words a found in order at the best place of b, index in b where that place starts)"""
+    k, places = min(len(a), 9), []
+    for i in range(-2, len(b)):
+        n = sum(a[j] == b[i + j] for j in range(k) if 0 <= i + j < len(b))
+        if n:
+            places.append((-n, i))
+    best = (0.0, 0)
+    for n, i in sorted(places)[:14]:
+        lo = max(0, i - 3)
+        ms = difflib.SequenceMatcher(None, a, b[lo:lo + int(1.4 * len(a)) + 12], autojunk=False).get_matching_blocks()
+        sh = sum(m.size for m in ms) / max(1, len(a))
+        if sh > best[0] + 1e-9:
+            m = next(m for m in ms if m.size)
+            best = (sh, max(0, lo + m.b - m.a) if m.a < 4 else lo + m.b)
+    return best
+
+
+def matched(a, b):
+    """share of the words a that the words b hold in order"""
+    return sum(m.size for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()) / max(1, len(a))
+
+
 def letters(ws):
     return re.sub(r'[^a-z]', '', ''.join(w[4] for w in ws).lower())
 
@@ -254,7 +281,7 @@ HEADING = re.compile(r'''^\W*(SECTION|Section)\s*[-–—:]*\s*[\[(]?[A-E]\b|^\W
   |^\W*(Directions?|DIRECTIONS?)\b
   |^\W*Given\s+below\s+are\s+two\s+statements\s+label
   |^\W*Two\s+statements\s+are\s+given
-  |^\W*Note\s*[:–-]
+  |^\W*Note\s*[:–-]\s*(For|In|Questions?|Q\.)\s
   |^\W*This\s+[Ss]ection\s+(comprises|contains|consists|has)
   |^\W*There\s+are\s+\d+\s+.{0,40}questions?\s+in\s+this
   |^\W*The\s+following\s+questions?\s+(are|is)\s+(case|Case)
@@ -263,6 +290,13 @@ HEADING = re.compile(r'''^\W*(SECTION|Section)\s*[-–—:]*\s*[\[(]?[A-E]\b|^\W
 NUMBER = re.compile(r'^\W?(\d{1,2})[.,:;]?$')
 CODE = re.compile(r'\d\d/[A-Z0-9]|P\.?\s?T\.?\s?O|^Page$')
 OPTION = re.compile(r'^\(?([A-Da-d]|[ivxIVX]{1,4})[).]')
+CHOICE = re.compile(r'^\W?([A-Da-d])[).]')
+LABEL = re.compile(r'^\(?([a-hA-H]|[ivxIVX]{1,4}|\d)\)$')
+PRED = {}
+for _r in ('abcdefgh', 'ABCDEFGH', ('i', 'ii', 'iii', 'iv', 'v', 'vi'), ('I', 'II', 'III', 'IV', 'V', 'VI')):
+    PRED.update(zip(_r[1:], _r))
+SUCC = {v: k for k, v in PRED.items()}
+FUNCTIONS = set('sin cos tan cot sec cosec log lim max min mol'.split())
 DEVA = re.compile('[\u0900-\u097f]')
 
 
@@ -303,8 +337,8 @@ def furniture(ims):
 # ------------------------------------------------------------------ a paper
 
 class Paper:
-    def __init__(self, sub, pid, path, rows, vocab):
-        self.sub, self.pid, self.path, self.rows, self.vocab = sub, pid, path, rows, vocab
+    def __init__(self, sub, pid, path, rows, vocab, cases=None):
+        self.sub, self.pid, self.path, self.rows, self.vocab, self.cases = sub, pid, path, rows, vocab, cases or {}
         self.doc = pymupdf.open(path)
         self.sha = sha_of(path)
         self.qnos = sorted({int(r['q_no']) for r in rows})
@@ -321,39 +355,37 @@ class Paper:
         self.pages = list(range(lo, min(n, hi + 2) + 1)) if self.mixed else [p for p in range(lo, min(n, hi + 2) + 1) if p % 2 == par]
         texts = [len(self.doc[p - 1].get_text()) for p in self.pages]
         self.outline = sorted(texts)[len(texts) // 2] < 150
-        self.pg = {}
-        ims = []
-        for p in self.pages:
-            pm = self.doc[p - 1].get_pixmap(dpi=DPI, colorspace=pymupdf.csGRAY)
-            ims.append(np.frombuffer(pm.samples, np.uint8).reshape(pm.height, pm.stride)[:, :pm.width].copy())
-        shape = collections.Counter(im.shape for im in ims).most_common(1)[0][0]
-        same = [im for im in ims if im.shape == shape]
-        mask, head, self.boxes = furniture(same)
-        feet = []
-        for p, im in zip(self.pages, ims):
-            if self.outline or len(self.doc[p - 1].get_text()) < 150:
-                ws = ocr_page(self.doc, pid, p)
-            else:
-                ws = [w[:5] for w in self.doc[p - 1].get_text('words')]
-            g = Pg(p, im, ws)
-            feet += [w[1] for w in g.raw if w[1] > 0.6 * g.H and CODE.search(w[4])]
-            self.pg[p] = g
-        H = shape[0]
+        self.pg = {p: self.load(p) for p in self.pages}
+        self.shape = collections.Counter(g.im.shape for g in self.pg.values()).most_common(1)[0][0]
+        self.mask, self.top, self.boxes = furniture([g.im for g in self.pg.values() if g.im.shape == self.shape])
+        feet = [w[1] for g in self.pg.values() for w in g.raw if w[1] > 0.6 * g.H and CODE.search(w[4])]
         if feet:
-            foot = int(np.median(feet)) - 2
+            self.bottom = int(np.median(feet)) - 2
         else:
-            foot = min([b[0] for b in self.boxes if b[0] > 0.6 * H], default=int(0.93 * H)) - 2
-        # furniture that stands in the footer's own row but higher (a QR code) is painted out by its box already
+            self.bottom = min([b[0] for b in self.boxes if b[0] > 0.6 * self.shape[0]], default=int(0.93 * self.shape[0])) - 2
         for g in self.pg.values():
-            if g.im.shape == shape:
-                g.im[mask] = 255
-            g.im[g.im >= 205] = 255          # a pale watermark, and the paper's own tint
-            g.head = head + 1 if g.im.shape == shape else 0
-            g.foot = min(foot, g.H)
-            g.im[:g.head] = 255
-            g.im[g.foot:] = 255
-            g.settle()
+            self.clean(g)
         self.find_starts()
+
+    def load(self, p):
+        pm = self.doc[p - 1].get_pixmap(dpi=DPI, colorspace=pymupdf.csGRAY)
+        im = np.frombuffer(pm.samples, np.uint8).reshape(pm.height, pm.stride)[:, :pm.width].copy()
+        if self.outline or len(self.doc[p - 1].get_text()) < 150:
+            ws = ocr_page(self.doc, self.pid, p)
+        else:
+            ws = [w[:5] for w in self.doc[p - 1].get_text('words')]
+        return Pg(p, im, ws)
+
+    def clean(self, g):
+        """paint out the furniture, the header and the footer"""
+        if g.im.shape == self.shape:
+            g.im[self.mask] = 255
+        g.im[g.im >= 205] = 255              # a pale watermark, and the paper's own tint
+        g.head = self.top + 1 if g.im.shape == self.shape else 0
+        g.foot = min([self.bottom, g.H] + [int(w[1]) - 2 for w in g.raw if w[1] > 0.8 * g.H and re.match(r'^P\.?\s?T\.?\s?O', w[4])])
+        g.im[:g.head] = 255
+        g.im[g.foot:] = 255
+        g.settle()
 
     # ---- where the questions start
 
@@ -373,15 +405,16 @@ class Paper:
         # two digit numbers start further left than one digit numbers only where the board right-aligns them
         self.col = col.most_common(1)[0][0] if col else int(0.05 * self.pg[self.pages[0]].W)
         near = [c for c in cand if abs(c[1][0] - self.col) <= 5 * S]
+        self.chunks = self.english_chunks() if self.mixed else None
+        if self.mixed:
+            near = [c for c in near if self.chunk_of(c[0], c[1][1])]
         self.xnum = max([c[1][2] for c in near if c[3]] or [self.col + 14 * S])
         ev = []                                      # boundaries in reading order: (page, y, kind, value)
         for p in self.pages:
             g = self.pg[p]
             for l in g.lines:
-                if HEADING.search(l['t']) and not NUMBER.match(l['ws'][0][4]):
+                if HEADING.search(l['t']) and not NUMBER.match(l['ws'][0][4]) and (not self.mixed or self.chunk_of(p, l['y0'])):
                     ev.append((p, l['y0'], 'head', l))
-                elif self.mixed and DEVA.search(l['t']):
-                    ev.append((p, l['y0'], 'hindi', l))
         order = {p: i for i, p in enumerate(self.pages)}
         nums = sorted(((order[p], w[1], p, w, q, dot) for p, w, q, dot in near), key=lambda t: (t[0], t[1]))
         # the numbers of the vault in rising order along the stream (longest chain that also fits the vault's pages)
@@ -394,10 +427,10 @@ class Paper:
         for n in good:
             q, p = n[4], n[2]
             lo, hi = want[q]
-            s = 3 if lo - 2 <= p <= hi else 0.5 if lo - 4 <= p <= hi + 2 else 0
-            s += 0.5 if n[5] else 0
-            if s and self.mixed:
-                s += 4 * self.fit(q, n)
+            f = self.fit(q, self.pg[p], n[1])
+            s = 3 if lo - 2 <= p <= hi else 0.5 if lo - 4 <= p <= hi + 2 and f >= 0.6 else 0
+            if s:
+                s += 4 * f + (0.5 if n[5] else 0)
             score.append(s)
         best, back = [], []
         for i, n in enumerate(good):
@@ -419,13 +452,16 @@ class Paper:
                 self.guess(q, order)
         for q, (p, w) in self.start.items():
             ev.append((p, w[1], 'num', q))
-        for n in nums:                               # any other number in the column: in a mixed paper the Hindi copy
-            if self.mixed and n[4] in self.byq and self.start.get(n[4], (0, 0))[1] is not n[3]:
-                ev.append((n[2], n[1], 'num', -n[4]))
+        for n in nums:                               # the next number printed too early (over a Hindi line on the English page)
+            q = n[4]
+            if q in self.start and q - 1 in self.start and self.start[q][1] is not n[3]:
+                a, z = self.start[q - 1], self.start[q]
+                if (order[a[0]], a[1][1]) < (n[0], n[1]) < (order[z[0]], z[1][1]):
+                    ev.append((n[2], n[1], 'num', -q))
         self.repeat = collections.defaultdict(list)  # "24. (b)" after OR: the same number printed again
         for n in nums:
             q = n[4]
-            if not self.mixed and q in self.start and self.start[q][1] is not n[3]:
+            if q in self.start and self.start[q][1] is not n[3]:
                 a = (order[self.start[q][0]], self.start[q][1][1])
                 nx = self.start.get(q + 1)
                 if (n[0], n[1]) > a and (nx is None or (n[0], n[1]) < (order[nx[0]], nx[1][1])):
@@ -433,20 +469,73 @@ class Paper:
         self.order = order
         self.ev = sorted(ev, key=lambda e: (order[e[0]], e[1]))
 
-    def fit(self, q, n):
-        """share of the question's opening words found just after this number (mixed papers: English copy or Hindi copy)"""
-        g = self.pg[n[2]]
-        ws = [w for w in g.words if n[1] - 40 <= w[1] <= n[1] + 260]
-        t = letters(ws)
-        ask = [x for r in self.byq[q] for x in tokens(r['stem'])][:12]
-        if not ask:
-            return 0.0 if any(DEVA.search(w[4]) for w in ws if w[1] < n[1] + 40) else 1.0
-        return sum(x in t for x in ask) / len(ask)
+    def fit(self, q, g, y):
+        """share of the question's opening words (or of its case passage) found just after the number at height y"""
+        t = letters([w for w in g.words if y - 40 <= w[1] <= y + 260])
+        asks = [[x for r in self.byq[q] for x in tokens(r['stem']) if len(x) > 3][:12]]
+        asks += [[x for x in tokens(self.passage(q)) if len(x) > 3][:12]]
+        got = [sum(x in t for x in ask) / len(ask) for ask in asks if len(ask) >= 2]
+        return max(got) if got else 0.7
+
+    def passage(self, q):
+        c = next((r['case_id'] for r in self.byq[q] if r['case_id']), None)
+        return (self.cases.get(c) or {}).get('context', '') if c else ''
+
+    def english(self, l):
+        """'H', 'E' or None (a formula, a figure's labels) for a printed line of a mixed paper"""
+        if DEVA.search(l['t']):
+            return 'H'
+        ts = [t for t in re.findall(r'[a-z]{3,}', l['t'].lower()) if t in self.vocab and t not in FUNCTIONS]
+        return 'E' if len(ts) >= 2 or any(len(t) >= 4 for t in ts) or re.fullmatch(r'\W*OR\W*', l['t']) else None
+
+    def english_chunks(self):
+        """[(page, y0, y1)]: the English stretches of a paper that prints both languages in one stream; lines without words of either
+        language, and figures, belong to the stretch they stand in"""
+        out, cur = [], 'H'
+        for p in self.pages:
+            g = self.pg[p]
+            a = last = g.head
+            for l in g.lines:
+                lang = self.english(l)
+                if lang and lang != cur:
+                    c, _ = self.cut_above(g, l['y0'], l['y1'], last)
+                    if cur == 'E' and c > a:
+                        out.append((p, a, c))
+                    a, cur = c, lang
+                last = max(last, int(l['y1']))
+            if cur == 'E':
+                out.append((p, a, g.foot))
+        return out
+
+    def chunk_of(self, p, y):
+        return next((c for c in self.chunks if c[0] == p and c[1] - 3 <= y <= c[2]), None)
 
     def guess(self, q, order):
         """a number the reading missed: the line that opens with the vault's first words, with ink in the number column"""
         pgs = [int(r['source_page']) for r in self.byq[q] if r['source_page'].isdigit()]
         rows = sorted(self.byq[q], key=lambda r: (r['side'], r['part']))
+        a, z = self.start.get(q - 1), self.start.get(q + 1)
+        lo = (order[a[0]], a[1][3] + 20) if a else (order.get(min(pgs) if pgs else 0, 0), 0)
+        hi = (order[z[0]], z[1][1] - 10) if z else (order.get(max(pgs) if pgs else 0, len(order)), 1e9)
+        marks = []
+        for p in self.pages:
+            g = self.pg[p]
+            h = g.box[:, 1] - g.box[:, 0]
+            m = (g.box[:, 2] >= self.col - 4 * S) & (g.box[:, 3] <= self.xnum + 2 * S) & (h >= 12) & (h <= 40)
+            for b in g.box[m][np.argsort(g.box[m][:, 0])]:
+                if lo < (order[p], b[0]) < hi:
+                    if marks and marks[-1][0] == p and abs(marks[-1][1][1] - b[0]) < 10:
+                        w = marks[-1][1]
+                        marks[-1] = (p, [min(w[0], b[2]), min(w[1], b[0]), max(w[2], b[3]), max(w[3], b[1]), f'{q}.'])
+                    else:
+                        marks.append((p, [b[2], b[0], b[3], b[1], f'{q}.']))
+        if marks:
+            fits = [self.fit(q, self.pg[p], w[1]) for p, w in marks]
+            i = int(np.argmax(fits))
+            if len(marks) == 1 or fits[i] >= 0.6:
+                self.start[q] = marks[i]
+                self.guessed.add(q)
+                return
         best = (0, None)
         for r in rows:
             ask = tokens(r['stem'])[:8]
@@ -533,6 +622,8 @@ class Paper:
         if before:
             e = before[-1]
             limit = int(e[3]['y1'] if e[2] != 'num' else e[1] + 5)
+        if self.mixed:
+            limit = max(limit, int(self.chunk_of(p0, w0[1])[1]))
         cut, top = self.cut_above(g, w0[1], w0[3], limit)
         key = (self.order[p0], w0[1])
         after = [e for e in self.ev if (self.order[e[0]], e[1]) > (key[0], key[1] + 3) and not (e[2] == 'num' and e[3] == q)]
@@ -547,39 +638,106 @@ class Paper:
                 segs.append((pp, a, c))
                 break
             segs.append((pp, a, g.foot))
+        if self.mixed:
+            segs = [(p, max(a, c[1]), min(b, c[2])) for p, a, b in segs for c in self.chunks if c[0] == p and min(b, c[2]) > max(a, c[1])]
+        elif self.fit(q, self.pg[p0], w0[1]) < 0.3:
+            segs = self.stray_opening(q, segs)
         out = []
         for pp, a, b in segs:
             if self.pg[pp].rows[a:b].any():
                 out.append((pp, int(a), int(b)))
         return out, end
 
+    def stray_opening(self, q, segs):
+        """the board once printed the English opening line at the foot of the Hindi page and the Hindi one at the foot of the English
+        page: when the line at the number is not English, the number on the next page is tried"""
+        p0, w0 = self.start[q]
+        for p in (p0 + 1, p0 - 1):
+            if not 1 <= p <= len(self.doc) or p in self.pg:
+                continue
+            g = self.load(p)
+            self.clean(g)
+            for w in g.words:
+                m = NUMBER.match(w[4])
+                if m and int(m.group(1)) == q and abs(w[0] - self.col) <= 12 * S and self.fit(q, g, w[1]) >= 0.5:
+                    rest = [l for l in self.pg[p0].lines if l['y0'] > w0[3] and segs[0][1] <= l['y0'] < segs[0][2] and self.texty(self.pg[p0], l['y0'], l['y1'])]
+                    if rest:
+                        return segs
+                    self.pg[p] = g
+                    self.order[p] = self.order[p0] + 0.5
+                    self.start[q] = (p, w)
+                    c, _ = self.cut_above(g, w[1], w[3], g.head)
+                    return [(p, c, g.foot)] + segs[1:]
+        return segs
+
     # ---- sides
 
     def seg_lines(self, segs):
         return [(p, l) for p, a, b in segs for l in self.pg[p].lines if a <= (l['y0'] + l['y1']) / 2 < b]
 
-    def place(self, stem, L):
-        """index of the printed line of L that opens a vault row, or None"""
-        ask = tokens(stem)[:9]
-        if not ask:
-            return None
-        T = [(t, i) for i, (p, l) in enumerate(L) for w in l['ws'] for t in tokens(w[4])]
-        best = (0, None)
-        for i in range(len(T)):
-            s = sum(a == T[i + k][0] for k, a in enumerate(ask) if i + k < len(T)) / len(ask)
-            if s > best[0] + 1e-9:
-                best = (s, T[i][1])
-        return best[1] if best[0] >= 0.45 else None
+    def own(self, q):
+        """{instance_id: words of the row}, without a lead that the parts share ("Based on the above, answer the following :")"""
+        rows, out = self.byq[q], {}
+        for r in rows:
+            n = max([len(os.path.commonprefix([r['stem'], o['stem']])) for o in rows if o is not r] or [0])
+            k = max([m.end() for m in re.finditer(r'[:?.](?=\s)', r['stem'][:n])] or [0])
+            t = tokens(r['stem'][k:]) if k >= 10 else []
+            out[r['instance_id']] = t or tokens(r['stem'])
+        return out
 
-    def split(self, q, segs, side):
+    def place(self, words, L):
+        """index of the printed line of L that opens a vault row, or None"""
+        T = [(t, i) for i, (p, l) in enumerate(L) for w in l['ws'] for t in tokens(w[4])]
+        if not words or not T:
+            return None
+        sh, i = align(words, [t for t, _ in T])
+        return T[min(i, len(T) - 1)][1] if sh >= 0.6 else None
+
+    def leads(self, l):
+        """the labels a printed line opens with, [(label, x)]: "(iii) (a) Find" -> iii, a; the question number is passed over"""
+        out = []
+        for w in l['ws'][:4]:
+            t = w[4]
+            if not out and NUMBER.match(t):
+                continue
+            m = re.match(r'^[(\[{]?([A-Ha-h]|[ivxIVXl1]{1,4}|Gi{0,2})[)\]}]$', t)
+            if not m:
+                break
+            x = m.group(1)
+            x = 'i' + x[1:] if x[0] == 'G' else re.sub('[l1]', 'i', x) if len(x) > 1 or x == '1' else x
+            out.append((x, w[0]))
+        return out
+
+    def opening_of_a(self, L, o):
+        """the line above the OR line L[o] where alternative A begins, read from the labels alone"""
+        def above(want, x):
+            for i in range(o - 1, -1, -1):
+                if any(t == want and abs(u - x) <= 7 * S for t, u in self.leads(L[i][1])):
+                    return i
+        bl = self.leads(L[o + 1][1]) if o + 1 < len(L) else []
+        if not bl:
+            return None
+        if len(bl) > 1 and bl[1][0] in ('b', 'B', 'ii', 'II'):
+            i = above(PRED[bl[1][0]], bl[1][1])
+            if i is not None:
+                return i
+        t, x = bl[0]
+        for want in ((PRED.get(t), t) if t in ('b', 'B', 'ii', 'II') else (t, PRED.get(t))):
+            i = above(want, x) if want else None
+            if i is not None:
+                return i
+        return None
+
+    def split(self, q, segs, side, how='label'):
         """the region without the other alternative and without the word OR; -> (segs, problem)"""
         rows = self.byq[q]
         L = self.seg_lines(segs)
         ors = [i for i, (p, l) in enumerate(L) if re.fullmatch(r'\W*(OR|0R|Or)\W*', l['t'])
                and not any(p2 == p and l2 is not l and min(l['y1'], l2['y1']) - max(l['y0'], l2['y0']) > 0.5 * (l['y1'] - l['y0'])
                            for p2, l2 in L)]
-        A = [self.place(r['stem'], L) for r in rows if r['side'] == 'A']
-        B = [self.place(r['stem'], L) for r in rows if r['side'] == 'B']
+        own = self.own(q)
+        A = [self.place(own[r['instance_id']], L) for r in rows if r['side'] == 'A']
+        B = [self.place(own[r['instance_id']], L) for r in rows if r['side'] == 'B']
         if not ors:
             return None, 'no OR line found'
         if len(ors) > 1:
@@ -591,36 +749,37 @@ class Paper:
             o = fit[0]
         else:
             o = ors[0]
+        # what stands above the opening of A (a passage, common parts, a lead line) and what follows B is common to both sides
         common = [r for r in rows if r['side'] == '']
-        # where alternative A begins: the first of its rows; the start of the question when nothing is common
-        a0 = None
-        if common:
-            xs = [x for x in A if x is not None and x < o]
-            if not xs:
+        xs = [x for x in A if x is not None and x < o]
+        words = min(xs) if xs else None
+        label = self.opening_of_a(L, o)
+        a0 = label if how == 'label' and label is not None else words if words is not None else label
+        if a0 is None:
+            if common:
                 return None, 'alternative A not placed'
-            a0 = min(xs)
-            C = [self.place(r['stem'], L) for r in common]
-            before = [x for x in C if x is not None and x < a0]
-            if not before and not any(r['case_id'] for r in rows) and any(x is not None and a0 < x < o for x in C):
-                return None, 'common part inside alternative A'
+            a0 = 0
+        b1 = None
+        if common:
+            C = [self.place(own[r['instance_id']], L) for r in common]
             nxt = [x for x in C if x is not None and x > o]
             b1 = min(nxt) if nxt else None
-        else:
-            b1 = None
+            al = self.leads(L[a0][1])
+            if how == 'label' and al and SUCC.get(al[0][0]):
+                b1 = next((i for i in range(o + 2, len(L)) if any(t == SUCC[al[0][0]] and abs(x - al[0][1]) <= 7 * S for t, x in self.leads(L[i][1])[:1])), b1)
         po, lo = L[o]
         out = []
+        if side == 'B' and o + 1 < len(L):    # "(iii) (a) ... OR (b) ...": (b) gets its "(iii)" back
+            (pa, la), (pb, lb) = L[a0], L[o + 1]
+            wa, wb = la['ws'], lb['ws'][0]
+            if len(wa) > 2 and all(LABEL.match(w[4]) for w in (wa[0], wa[1], wb)) and abs(wb[0] - wa[1][0]) < 6 * S and wb[0] - wa[0][2] > 0:
+                self.stamp = (pa, wa[0], pb, int(wb[1] - (wa[1][1] - wa[0][1])))
         for p, a, b in segs:
             g = self.pg[p]
-            pieces = [(a, b)]
             def cut_at(line, first):
                 c, _ = self.cut_above(g, line['y0'], line['y1'], first)
                 return c
             if side == 'A':          # drop from the OR line to the end of B
-                i0, i1 = o, b1
-            else:                    # drop from the start of A to the OR line
-                i0, i1 = (a0 if a0 is not None else 0), None
-            if side == 'A':
-                lo_key = (self.order[po], None)
                 if self.order[p] < self.order[po]:
                     keep = [(a, b)]
                 elif p == po:
@@ -638,7 +797,9 @@ class Paper:
                 keep = []
                 if a0 is not None:
                     pa, la = L[a0]
-                    if self.order[p] < self.order[pa]:
+                    if a0 == 0:
+                        pass
+                    elif self.order[p] < self.order[pa]:
                         keep = [(a, b)]
                     elif p == pa:
                         keep = [(a, cut_at(la, a))]
@@ -669,6 +830,11 @@ class Paper:
             for pn, w in nums:
                 if pn == p:
                     own &= ~((g.cx >= w[0] - 2) & (g.cx <= w[2] + 2) & (g.cy >= w[1] - 3) & (g.cy <= w[3] + 3))
+            if q == self.qnos[-1] and own.any() and (p, a, b) == segs[-1]:      # the rule that closes the paper
+                low = own & (g.box[:, 0] >= g.box[own, 1].max() - 10)
+                up = own & ~low
+                if low.any() and (g.box[low, 1] - g.box[low, 0]).max() <= 9 and np.ptp(g.box[low, 2:4]) >= 50 and up.any() and g.box[low, 0].min() - g.box[up, 1].max() >= 8:
+                    own = up
             touch = (g.box[:, 1] > a) & (g.box[:, 0] < b)
             ids = np.where(own)[0]
             if not len(ids):
@@ -691,6 +857,13 @@ class Paper:
             kill = foreign[lab] | (foreign_rows[lab] & out[:, None])
             kill = ndimage.binary_dilation(kill, iterations=2) & ~np.isin(lab, ids + 1)
             piece[kill] = 255
+            if self.stamp and self.stamp[2] == p and y0 <= self.stamp[3] < y1:
+                pa, w, _, y = self.stamp
+                lab = self.pg[pa].im[int(w[1]):int(w[3]) + 1, int(w[0]):int(w[2]) + 1]
+                spot = piece[y - y0:y - y0 + lab.shape[0], int(w[0]):int(w[0]) + lab.shape[1]]
+                if spot.shape == lab.shape and spot.min() > 200:
+                    spot[:] = lab
+                    x0 = min(x0, int(w[0]))
             parts.append((p, y0, y1, x0, x1, piece))
         if not parts:
             return None, None, 0
@@ -711,33 +884,79 @@ class Paper:
 
     # ---- the check
 
+    def look(self, q, side, ws, more=()):
+        """compare the words ws with the vault's rows -> (share, words asked, problems, notes)"""
+        rows = [r for r in self.byq[q] if side == '' or r['side'] in ('', side)]
+        own, text = self.own(q), letters(ws)
+        seq = [t for w in ws for t in tokens(w[4])]
+        near = {}
+
+        def inside(t):                               # OCR may misread one letter of a long word
+            if t not in near:
+                near[t] = t in text or (len(t) >= 5 and bool(difflib.get_close_matches(t, seq, 1, 0.8)))
+            return near[t]
+        seen = max(sum(bool(CHOICE.match(w[4])) for w in x) for x in (ws, more))
+        num = den = want = 0
+        drawn, bad, note = [], [], []
+        for r in rows:
+            a, opts = tokens(r['stem']), r['options'] or ''
+            num, den = num + sum(map(inside, a)), den + len(a)
+            if not opts or re.search(r'Both\s+\(?(Assertion|A)\b', opts):         # the four answers of Assertion-Reason stand elsewhere
+                continue
+            b, n = tokens(opts), len(re.split(r'\s\|\s', opts))
+            k = sum(map(inside, b))
+            want += n
+            if b and k / len(b) < 0.6:
+                drawn.append((k, len(b)))                                       # described by the miner, drawn by the board
+            else:
+                num, den = num + k, den + len(b)
+        if want and seen < 0.7 * want:
+            bad.append(f'only {seen} of {want} options')
+            num, den = num + sum(k for k, _ in drawn), den + sum(n for _, n in drawn)
+        elif drawn:
+            note.append('options are drawn')
+        share = num / den if den else 1.0
+        if share < MINSHARE:
+            bad.append(f'only {share:.0%} of {den} words')
+        at = {}
+        for r in self.byq[q]:
+            t = own[r['instance_id']]
+            if len(t) < 4:
+                continue
+            sh, i = align(t, seq)
+            if r in rows:
+                if sh < 0.6:
+                    bad.append(f'part {r["side"]}{r["part"]} not found')
+                elif any(i == j and sh <= matched(t, u) + 0.1 and matched(t, u) < 0.9 for j, u in at.values()):
+                    bad.append(f'part {r["side"]}{r["part"]} not found at a place of its own')
+                else:
+                    at[r['instance_id']] = (i, t)
+        for r in self.byq[q]:
+            t = own[r['instance_id']]
+            if r not in rows and len(t) >= 5:
+                sh, i = align(t, seq)
+                have = tokens(self.passage(q)) + [x for o in rows for x in tokens(o['stem'])]
+                if sh >= 0.8 and sh > matched(t, have) + 0.2 and all(abs(i - j) > 2 for j, _ in at.values()):
+                    bad.append('the other alternative inside')
+        ps = [t for t in tokens(self.passage(q)) if len(t) > 4] if side != 'B' or any(r['side'] == '' for r in rows) else []
+        if ps and sum(map(inside, ps)) / len(ps) < 0.35:
+            bad.append(f'only {sum(map(inside, ps)) / len(ps):.0%} of the case passage')
+        return share, den, bad, note
+
     def check(self, q, side, segs, img):
         rows = [r for r in self.byq[q] if side == '' or r['side'] in ('', side)]
-        ws = [w for p, l in self.seg_lines(segs) for w in l['ws']]
+        L = self.seg_lines(segs)
+        ws = [w for p, l in L for w in l['ws']]
         text = letters(ws)
-        def share_in(text):
-            ask = [t for r in rows for t in tokens(r['stem'] + ' ' + (r['options'] or ''))]
-            return (sum(t in text for t in ask) / len(ask), len(ask)) if ask else (1.0, 0)
-        share, n = share_in(text)
-        note = []
-        if share < MINSHARE or (n == 0 and self.outline):
-            buf = Image.fromarray(img)
-            buf = buf.resize((int(buf.width * 1.5), int(buf.height * 1.5)), Image.LANCZOS)
-            import io
+        share, n, bad, note = self.look(q, side, ws)
+        if bad or (n == 0 and self.outline):         # second look: the finished picture read by OCR
+            buf = Image.fromarray(np.pad(img, 20, constant_values=255))
             b = io.BytesIO()
-            Image.fromarray(np.pad(np.array(buf), 30, constant_values=255)).save(b, 'png')
-            s2, _ = share_in(letters(ocr_words(b.getvalue())) + '|' + text)
-            if s2 > share:
-                share = s2
-                note.append('words read by OCR')
-        bad = []
-        if share < MINSHARE:
-            bad.append(f'only {share:.0%} of {n} words')
-        # every row of the vault must be there, not only most words of the question
-        for r in rows:
-            t = tokens(r['stem'])
-            if len(t) >= 6 and share >= MINSHARE and sum(x in text for x in t) / len(t) < 0.5 and 'words read by OCR' not in note:
-                bad.append(f'part {r["side"]}{r["part"]} not found')
+            buf.resize((int(buf.width * 1.5), int(buf.height * 1.5)), Image.LANCZOS).save(b, 'png')
+            b = b.getvalue()
+            s2, n, bad2, note2 = self.look(q, side, ocr_words(b), ocr_words(b, psm=11) if any('options' in x for x in bad) else ())
+            if len(bad2) < len(bad) or (len(bad2) == len(bad) and s2 > share):
+                share, bad, note = s2, bad2, note2 + ['words read by OCR']
         nx = [x for x in self.qnos if x > q]
         if nx:
             ask = [t for r in sorted(self.byq[nx[0]], key=lambda r: (r['side'], r['part']))[:1] for t in tokens(r['stem'])][:6]
@@ -746,24 +965,31 @@ class Paper:
                 bad.append('next question inside')
         if any(DEVA.search(w[4]) for w in ws):
             bad.append('Hindi inside')
-        al = [t for w in ws for t in re.findall(r'[a-z]{4,}', w[4].lower())]
-        if len(al) >= 12 and sum(t in self.vocab for t in al) / len(al) < 0.6:
-            bad.append('not English')
-        if re.search(r'P\.?T\.?O\.|General Instructions', ' '.join(w[4] for w in ws)) or any(HEADING.search(l['t']) for p, l in self.seg_lines(segs)):
+        for p, l in L:
+            al = [t for w in l['ws'] for t in re.findall(r'[a-z]{3,}', w[4].lower())]
+            b, c = self.pg[p].box, (l['y0'] + l['y1']) / 2
+            if ((b[:, 0] < c) & (b[:, 1] > c) & (b[:, 1] - b[:, 0] > 60) & (b[:, 3] - b[:, 2] > 60)).any():
+                continue                         # words inside a picture or a table
+            if len(al) >= 4 and l['x1'] - l['x0'] > 0.4 * self.pg[p].W and sum(t in self.vocab for t in al) / len(al) < 0.35:
+                bad.append('a line that is not English')
+                break
+        if re.search(r'P\.?T\.?O\.|General Instructions', ' '.join(w[4] for w in ws)) or any(HEADING.search(l['t']) for p, l in L):
             bad.append('page or section matter inside')
         if any(r['has_figure'] == 'y' for r in rows) and not self.drawing(segs):
             bad.append('the vault records a figure, no drawing found')
         if q in self.guessed:
-            note.append('number placed by its words')
+            note.append('number not read, placed by its mark or words')
+        if not n:
+            note.append('no words to check')
         return share, bad, note
 
     def drawing(self, segs):
-        """ink that is no letter: a component wider than 60 px or higher than 45 px"""
+        """ink that is no letter: a component wider than 60 px or higher than 45 px, or the upright stroke of a bond"""
         for p, a, b in segs:
             g = self.pg[p]
             m = (g.cy >= a) & (g.cy < b)
             h, w = g.box[m, 1] - g.box[m, 0], g.box[m, 3] - g.box[m, 2]
-            if ((h > 45) | (w > 60)).any():
+            if ((h > 45) | (w > 60) | ((w <= 4) & (h >= 13))).any():
                 return True
         return False
 
@@ -777,20 +1003,33 @@ class Paper:
         if q not in self.start:
             r['note'] = 'number not found on the page'
             return r
+        self.stamp = None
         segs, end = self.region(q)
         if side:
             if not {'A', 'B'} <= {x['side'] for x in self.byq[q]}:
                 r['note'] = 'the vault records no alternative ' + side
                 return r
-            segs, why = self.split(q, segs, side)
-            if not segs:
-                r['note'] = why
+            whole, tried = segs, []
+            for how in ('label', 'words'):
+                self.stamp = None
+                segs, why = self.split(q, whole, side, how)
+                if not segs or segs in [t[0] for t in tried]:
+                    continue
+                img, boxes, _ = self.picture(q, segs)
+                if img is not None:
+                    tried.append((segs, img, boxes) + self.check(q, side, segs, img))
+                    if not tried[-1][4]:
+                        break
+            if not tried:
+                r['note'] = why or 'empty'
                 return r
-        img, boxes, sliced = self.picture(q, segs)
-        if img is None:
-            r['note'] = 'empty'
-            return r
-        share, bad, note = self.check(q, side, segs, img)
+            segs, img, boxes, share, bad, note = min(tried, key=lambda t: len(t[4]))
+        else:
+            img, boxes, _ = self.picture(q, segs)
+            if img is None:
+                r['note'] = 'empty'
+                return r
+            share, bad, note = self.check(q, side, segs, img)
         pp = list(dict.fromkeys(p for p, _, _ in segs))
         if len(pp) > 3:
             bad.append(f'runs over {len(pp)} pages')
@@ -824,15 +1063,17 @@ def vault(sub):
         for r in v.I:
             by[r['paper_id']].append(r)
             voc |= set(re.findall(r'[a-z]{3,}', (r['stem'] + ' ' + (r['options'] or '')).lower()))
+        for c in v.cases.values():
+            voc |= set(re.findall(r'[a-z]{3,}', (c['context'] or '').lower()))
         _V[sub] = (v, by, voc)
     return _V[sub]
 
 
 def do_paper(a):
-    sub, pid, path, rows, voc, jobs, out = a
+    sub, pid, path, rows, voc, cases, jobs, out = a
     res = []
     try:
-        P = Paper(sub, pid, path, rows, voc)
+        P = Paper(sub, pid, path, rows, voc, cases)
     except Exception as e:                                       # one damaged file must not stop the batch
         return [{'figure_id': f'QN-{pid}-Q{q:02d}{s}', 'sub': sub, 'paper_id': pid, 'q_no': str(q), 'side': s, 'file sha256': '', 'page': '',
                  'crop box': '', 'date': datetime.date.today().isoformat(), 'share': '', 'ok': 'n',
@@ -861,17 +1102,19 @@ def read_log():
 
 def write_log(rows):
     """add or replace rows; the whole file is written new, so a stopped run leaves a good log"""
-    have = read_log()
-    for r in rows:
-        have[r['figure_id']] = {c: r.get(c, '') for c in LOG_COLS}
     os.makedirs(WORK, exist_ok=True)
-    tmp = f'{LOG}.{os.getpid()}'
-    with open(tmp, 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, LOG_COLS)
-        w.writeheader()
-        for k in sorted(have):
-            w.writerow(have[k])
-    os.replace(tmp, LOG)
+    with open(LOG + '.lock', 'w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        have = read_log()
+        for r in rows:
+            have[r['figure_id']] = {c: r.get(c, '') for c in LOG_COLS}
+        tmp = f'{LOG}.{os.getpid()}'
+        with open(tmp, 'w', newline='', encoding='utf-8') as f:
+            w = csv.DictWriter(f, LOG_COLS)
+            w.writeheader()
+            for k in sorted(have):
+                w.writerow(have[k])
+        os.replace(tmp, LOG)
 
 
 def make(jobs, out, procs=3, until=None):
@@ -888,24 +1131,25 @@ def make(jobs, out, procs=3, until=None):
                 f = f'QN-{pid}-Q{q:02d}{s}'
                 res[f] = {'figure_id': f, 'sub': sub, 'paper_id': pid, 'q_no': str(q), 'side': s, 'ok': 'n', 'path': '',
                           'date': datetime.date.today().isoformat(), 'note': 'no PDF of this paper here'}
+                write_log([res[f]])
             continue
-        _, by, voc = vault(sub)
-        args.append((sub, pid, path, by[pid], voc, js, out))
+        v, by, voc = vault(sub)
+        args.append((sub, pid, path, by[pid], voc, {k: c for k, c in v.cases.items() if c['paper_id'] == pid}, js, out))
     if len(args) <= 1 or procs <= 1:
         for a in args:
-            for r in do_paper(a):
-                res[r['figure_id']] = r
+            rows = do_paper(a)
+            write_log(rows)
+            res.update((r['figure_id'], r) for r in rows)
     else:
         from multiprocessing import Pool
         with Pool(min(procs, len(args))) as pool:
             it = pool.imap_unordered(do_paper, args)
             for rows in it:
-                for r in rows:
-                    res[r['figure_id']] = r
+                write_log(rows)
+                res.update((r['figure_id'], r) for r in rows)
                 if until and time.time() > until:
                     pool.terminate()
                     break
-    write_log(res.values())
     return res
 
 
@@ -919,7 +1163,8 @@ def norm_job(j):
 def crop_many(jobs, procs=3, redo=False):
     """jobs: [{'sub','paper_id','q_no','side'}] -> one dict per job, in order: figure_id, path (in figures/<SUB>/), ok ('y'/'n'),
     share, page, 'crop box', 'file sha256', note. A crop that is ready in work/crops/ready is copied, any other is made now.
-    A failed crop is never written to figures/; its picture (if any) is in work/crops/ready/<SUB>/failed-*.png, to look at."""
+    A failed crop is never written to figures/; its picture (if any) is in work/crops/ready/<SUB>/failed-*.png, to look at.
+    A file of the same name in figures/ that this tool did not write (cut and checked by hand earlier) is kept as it is."""
     keys = [norm_job(j) for j in jobs]
     log = read_log()
     todo = []
@@ -931,27 +1176,37 @@ def crop_many(jobs, procs=3, redo=False):
         make(todo, READY, procs)
         log = read_log()
     out = []
+    ours = os.path.join(WORK, 'copied.json')
+    copied = json.load(open(ours)) if os.path.exists(ours) else {}
     for sub, pid, q, s in keys:
         f = f'QN-{pid}-Q{q:02d}{s}'
         r = dict(log.get(f) or {'figure_id': f, 'ok': 'n', 'note': 'not made'})
         r.update({'sub': sub, 'paper_id': pid, 'q_no': str(q), 'side': s, 'path': ''})
         if r['ok'] == 'y':
             dst = os.path.join(FIGURES, sub, f + '.png')
+            src = os.path.join(READY, sub, f + '.png')
             os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.copyfile(os.path.join(READY, sub, f + '.png'), dst)
+            if os.path.exists(dst) and sha_of(dst) not in (copied.get(f), sha_of(src)):
+                r['note'] = '; '.join(x for x in (r['note'], 'an earlier file of this name in figures/ is kept') if x)
+            else:
+                shutil.copyfile(src, dst)
+                copied[f] = sha_of(dst)
             r['path'] = dst
         out.append(r)
+    with open(ours + '.tmp', 'w') as f:
+        json.dump(copied, f)
+    os.replace(ours + '.tmp', ours)
     return out
 
 
-def needed(sub, year=None):
+def needed(sub, year=None, kinds=('MAIN', 'COMPT')):
     """every question of a regular paper 2023-2026 that cannot be typeset: has_figure, a case, or '...' in a stem; with its sides"""
     from milib import kind
     _, by, _ = vault(sub)
     out = []
     for pid in sorted(by):
         rs = by[pid]
-        if kind(rs[0]) not in ('MAIN', 'COMPT') or not '2023' <= rs[0]['year'] <= '2026' or (year and rs[0]['year'] != str(year)):
+        if kind(rs[0]) not in kinds or not '2023' <= rs[0]['year'] <= '2026' or (year and rs[0]['year'] != str(year)):
             continue
         qs = collections.defaultdict(list)
         for r in rs:
@@ -1005,7 +1260,7 @@ def main(a):
         mins = float(a[a.index('--minutes') + 1]) if '--minutes' in a else 0
         log = read_log()
         for sub in subs:
-            jobs = [j for j in needed(sub, year) if '--redo' in a or f'QN-{j[1]}-Q{j[2]:02d}{j[3]}' not in log]
+            jobs = [j for j in needed(sub, year, ('MAIN',) if '--main' in a else ('MAIN', 'COMPT')) if '--redo' in a or f'QN-{j[1]}-Q{j[2]:02d}{j[3]}' not in log]
             t = time.time()
             res = make(jobs, READY, until=t + 60 * mins if mins else None)
             print(f"{sub} {year or 'all years'}: {len(res)} of {len(jobs)} jobs done in {time.time() - t:.0f} s, "
