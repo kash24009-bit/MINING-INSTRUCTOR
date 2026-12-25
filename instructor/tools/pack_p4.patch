@@ -1,5 +1,5 @@
 diff --git a/instructor/tools/pack.py b/instructor/tools/pack.py
-index 3acf05e..eecaf60 100644
+index 3acf05e..ec73115 100644
 --- a/instructor/tools/pack.py
 +++ b/instructor/tools/pack.py
 @@ -39,7 +39,8 @@ TYPE = {'MCQ': 'MCQ', 'AR': 'assertion-reason', 'NUM': 'numerical', 'DRV': 'deri
@@ -86,8 +86,8 @@ index 3acf05e..eecaf60 100644
 -        traps = [t for t in (clean_trap(v, v.reg[c].get('traps'), set(fs), ruids) for c in codes) if t]
 -        L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none in the schemes yet') + '.')
 +        traps = [t for t in (clean_trap(v, v.reg[c].get('traps'), set(fs), ruids) for c in codes if seen_in[c]) if t]
-+        traps = list({re.sub(r'\([^()]*\)|\W+', ' ', t).strip().lower(): t for t in reversed(traps)}.values())[::-1]
-+        L.append("5. **Traps:** " + (re.sub(r' ?\.+$', '', short(' · '.join(traps), 220 if k in rich else 120)) + ('' if len(' · '.join(traps)) <= (220 if k in rich else 120) else ' ...') if traps else 'none in the schemes yet') + '.')
++        traps = list({' '.join(re.sub(r'\W+', ' ', NOTE_RE.sub(' ', t)).lower().split()): t for t in reversed(traps)}.values())[::-1]
++        L.append("5. **Traps:** " + (re.sub(r'\.$', '', short(' · '.join(traps), 220 if k in rich else 120).replace(' ...', ' …')) if traps else 'none in the schemes yet') + '.')
          missing = [y for y in years if y not in ys]
          L.append("6. **Not asked in:** " + (', '.join(missing) if missing else 'asked in every mined year') + '.')
          cand = [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] == 'own']
