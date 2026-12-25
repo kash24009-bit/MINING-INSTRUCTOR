@@ -75,3 +75,27 @@ add,CHE,02,idea:Lead storage battery,2.6.2,Secondary Batteries
 add,CHE,02,idea:Fuel cells and their advantages,2.7,Fuel Cells
 add,CHE,02,idea:Corrosion (rusting) of iron,2.8,Corrosion
 add,CHE,02,idea:Protecting iron with a more reactive metal,2.8,Corrosion
+add,CHE,03,idea:Average and instantaneous rate of a reaction,3.1,Rate of a Chemical Reaction
+add,CHE,03,idea:Rate in terms of each reactant and product,3.1,Rate of a Chemical Reaction
+add,CHE,03,idea:Factors that change the rate of a reaction,3.2,Factors Influencing Rate of a Reaction
+add,CHE,03,idea:Rate law and rate constant,3.2.2,Rate Expression and Rate Constant
+add,CHE,03,idea:Order of a reaction: its meaning and finding it from the rate law,3.2.3,Order of a Reaction
+add,CHE,03,idea:Order and rate law from initial rate data,3.2.3,Order of a Reaction
+add,CHE,03,idea:How the rate changes when a concentration or the volume changes,3.2.3,Order of a Reaction
+add,CHE,03,idea:Units of the rate constant,3.2.3,Order of a Reaction
+add,CHE,03,"idea:Molecularity, and how order differs from it",3.2.4,Molecularity of a Reaction
+add,CHE,03,idea:Complex reactions: the slowest step decides the rate,3.2.4,Molecularity of a Reaction
+add,CHE,03,idea:Zero order reactions,3.3.1,Zero Order Reactions
+add,CHE,03,idea:First order reactions: the integrated rate equation,3.3.2,First Order Reactions
+add,CHE,03,idea:First order reactions: comparing the times for two extents,3.3.2,First Order Reactions
+add,CHE,03,idea:Graphs of zero and first order reactions,3.3.2,First Order Reactions
+add,CHE,03,idea:First order gas reactions: the rate constant from total pressure,3.3.2,First Order Reactions
+add,CHE,03,idea:Half-life of a first order reaction,3.3.3,Half-Life of a Reaction
+add,CHE,03,idea:Half-life and the initial concentration: zero order against first order,3.3.3,Half-Life of a Reaction
+add,CHE,03,idea:Pseudo first order reactions: one reactant in large excess,3.3.3,Half-Life of a Reaction
+add,CHE,03,idea:How temperature changes the rate: the Arrhenius equation,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Activation energy,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Activation energy from the graph of ln k against 1/T,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Activation energy from rate constants at two temperatures,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Effect of a catalyst,3.4.1,Effect of Catalyst
+add,CHE,03,idea:Collision theory: collision frequency and effective collisions,3.5,Collision Theory of Chemical Reactions
