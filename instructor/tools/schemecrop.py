@@ -203,6 +203,8 @@ NUM = re.compile(r'^(?:Q\s*\.?\s*(?:No\.?)?)?\s*(\d{1,2})\s*[.):]*\s*(?:\(?\s*[A
 LAB = re.compile(r'^[(\[]?(i{1,3}|iv|v|vi{0,3}|ix|x|I{1,3}|IV|V|[a-hA-H]|\d)[)\].:]+$')
 
 
+GREEK = {'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'Δ': 'delta', 'ε': 'epsilon', 'θ': 'theta', 'λ': 'lambda', 'μ': 'mu', 'ν': 'nu', 'π': 'pi', 'ρ': 'rho', 'σ': 'sigma',
+         'τ': 'tau', 'φ': 'phi', 'Φ': 'phi', 'ψ': 'psi', 'ω': 'omega', 'Ω': 'ohm'}
 NAMELESS = re.compile(r'[=∴⇒→½]|\b(?:alternat\w*|or|and|correct|fig\w*|graph|diagram|hence|therefore|thus|where|from|so|now|as|for|let|since|here|given|if|we|by|when|section|sol\w*|ans\w*)\b', re.I)
 LABS = re.compile(r'^(?:[(\[]?(?:i{1,3}|iv|v|vi{0,3}|ix|x|I{1,3}|IV|V|[a-hA-H]|\d)[)\].:]+)+$')      # one or more labels typed as one word
 
@@ -276,8 +278,9 @@ class Page:
             self.top, self.bot = int(ys[0]), int(ys[-1])
         hor = runs(self.ink, max(60, int(0.9 * (self.x1 - self.x0))))
         full = hor[:, self.x0:self.x1].sum(1) > 0.88 * (self.x1 - self.x0)
+        ys = [y for y in np.where(full)[0] if not self.cols or self.ink[max(0, y - 6):y + 7, self.x0 + 1:self.x0 + 10].any(0).all() and self.ink[max(0, y - 6):y + 7, self.x1 - 9:self.x1].any(0).all()]
         self.rows = []
-        for y in np.where(full)[0]:
+        for y in ys:
             if self.rows and y - self.rows[-1][1] <= 3:
                 self.rows[-1][1] = int(y)
             else:
@@ -924,6 +927,15 @@ def cut(sub, Q, i, p, ds):
                     take(x, k)
             elif k and not x['run'] and not prose(x['text']) and min(abs(x['y'] - core[3]), abs(core[1] - x['y1'])) < 14 * S and re.search(r'[A-Z][A-Za-z]?\d|[+→=]', x['text']):
                 take(x, k)
+    if sub != 'CHE':                                 # the names of the axes typed beside a pasted graph: words of the vault's own description
+        said = set(re.findall(r'[a-z]+', Q.L[i]['step_text'].lower()))
+        for x in Q.items:
+            if 'draw' in x or x['p'] != p or x['run'] or len(x['ws']) > 3 or NAMELESS.search(x['text']):
+                continue
+            t = [GREEK.get(w, w).lower() for w in re.findall(r'[A-Za-z]+|[α-ωΩΔΦ]', x['text'])]
+            b = [x['x0'], x['y'], x['x1'], x['y1']]
+            if t and all(w in said for w in t) and g.near(box, b, 25 * S, 18 * S) and not any(g.parted(b, d['box']) for d in ds):
+                take(x, x['ws'])
     for _ in range(4):                               # nothing that the box cuts through stays outside
         more = [j for j in range(len(g.box)) if g.own[j] < 0 and j not in ids and g.area[j] >= 4 and g.kind[j] != 'frame' and g.near(box, g.box[j], 0, 0)]
         if not more:
@@ -976,10 +988,14 @@ def trim(g, ids, ws, box):
     groups = g.clumps(sorted(ids), 6 * S, 6 * S)
     whole = [(q, [min(g.box[j][0] for j in q), min(g.box[j][1] for j in q), max(g.box[j][2] for j in q), max(g.box[j][3] for j in q)], sum(int(g.area[j]) for j in q)) for q in groups]
     if len(whole) > 1:
+        lone = []
         for q, b, z in whole:
             rest = [t for r, t, y in whole if r is not q and y > z] + [g.words[w] for w in ws]
             d = min([gap(b, t) for t in rest], default=0)
-            if z < 150 and len(q) <= 3 and d > 8 * S:
+            if len(q) <= 3 and (z < 60 and d > 8 * S or z < 110 and d > 16 * S):
+                lone.append((q, z))
+        if len(lone) < 5:                            # many of one kind are no specks but the crosses and dots of a field
+            for q, z in lone:
                 ids.difference_update(q)
     for x0, y0, x1, y1 in g.imgs:                    # a caption cut through by the edge of the pasted picture
         cutoff = [j for j in ids if g.box[j][3] >= y1 - 5 and x0 <= g.cx[j] <= x1 and g.h[j] < 5 * S and g.w[j] < 12 * S]

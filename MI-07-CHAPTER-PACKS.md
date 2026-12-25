@@ -5,7 +5,7 @@
 ## 1 · What goes out
 | File | What it is | Where she puts it |
 |---|---|---|
-| `packs/<Subject> Ch <nn> Chapter Pack.md` | The board lens of the chapter, in NCERT teaching order, at most about 30 KB (INSTRUCTOR.md §6.1) | That subject's project knowledge (one file per chapter: LESSONS L-09) |
+| `packs/<Subject> Ch <nn> Chapter Pack.md` | The board lens of the chapter, in NCERT teaching order, at most about 30 KB (up to 40 where four model answers and twelve full entries don't fit). In front of it the page **Priorities** (MI-00 D18): every idea in one table by the marks it has carried, how often and in which years it was asked, how it is asked, HIGH, MEDIUM or LOW for 2027 with the evidence in half a line; LOW ideas stand in it too | That subject's project knowledge (one file per chapter: LESSONS L-09) |
 | `packs/<Subject> Ch <nn> Chapter Bank.md` | Every usable board question of the chapter with its scheme lines word for word, grouped by idea | Only if a Professor asks |
 | `instructor/packs/<SUB>-CH<nn>-ideas.csv` | The idea map the Pack was built from: idea, NCERT section, topic_id, pattern codes | Stays here; the next update starts from it |
 | `instructor/ledgers/pack_used.csv` | Every uid a Pack or Bank quotes (date, pack, uid) | Stays here; such a uid never enters the reserve (MI-00 D11) |
@@ -31,4 +31,4 @@ When a new year is mined: re-run steps 1–3 and 7 from the saved idea map, add 
 - **Size.** A chapter with many ideas may not fit about 30 KB with every value point; keep the value points, trim repetition first, and tell her the size plainly.
 
 ## 5 · What a Pack never holds
-A reserved question's wording or answer; an invented or altered question; a number typed by hand; a prediction without its evidence and confidence; NCERT text from memory (MI-00 D12); a lesson (teaching is the Professors' work; the Pack gives them the board's facts).
+A reserved question's wording or answer, or its command words (LESSONS L-48); a question of `instructor/ledgers/held-2027.csv` or a copy of it (her prediction papers and mocks print them); an invented or altered question; a number typed by hand; a prediction without its evidence and confidence; NCERT text from memory (MI-00 D12); a lesson (teaching is the Professors' work; the Pack gives them the board's facts).
