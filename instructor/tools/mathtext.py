@@ -24,7 +24,8 @@ UNITS = set("""m cm mm km nm pm fm um s ms ns us min h g kg mg K J kJ mJ eV keV 
 sec hr amu dioptre diopter volt watt tesla weber henry farad coulomb newton joule kelvin ampere hertz Angstrom Ang microF microC microA microV microm microT microH microJ microW microS micros degC kohm Mohm units""".split())
 MAT_UNITS = set('m cm mm km s kg g h min units'.split())
 UOUT = {'ohm': 'Ω', 'kohm': 'kΩ', 'Mohm': 'MΩ', 'Angstrom': 'Å', 'Ang': 'Å', 'um': 'μm', 'uA': 'μA', 'uF': 'μF', 'us': 'μs', 'degC': '°C'}
-LEX = re.compile(r"""(?P<sp>\s*)(?:(?P<num>\d+(?:\.\d+)?(?:e[+-]?\d+)?|\.\d+)|(?P<arrow>=>|<=>|->|=/=|!=|<=|>=|\+/-|\+-|~=|==)|(?P<dots>\.\.\.+|…)|(?P<abbr>(?:[A-Za-z]\.){2,}(?:[A-Za-z](?![A-Za-z]))?)|(?P<id>[A-Za-z]+)|(?P<ch>.))""", re.S)
+FACTORS = set('area length breadth depth height width base speed velocity time distance force displacement rate cost price mass charge voltage current power resistance density volume pressure perimeter work torque field'.split())
+LEX = re.compile(r"""(?P<sp>\s*)(?:(?P<num>\d+(?:\.\d+)?(?:e[+-]?\d+)?|\.\d+)|(?P<arrow>=>|<=>|->|=/=|!=|<=|>=|\+/-|\+-|~=|==)|(?P<dots>\.\.\.+|…)|(?P<abbr>(?:[A-Za-z]\.){2,}(?:[A-Za-z](?![A-Za-z]))?)|(?P<poss>[A-Za-z]{2,}'(?:s|t|re|ll|ve)(?![A-Za-z]))|(?P<id>[A-Za-z]+)|(?P<ch>.))""", re.S)
 REL = {'=': '=', '<': '<', '>': '>', '=>': '\\Rightarrow ', '<=>': '\\Leftrightarrow ', '->': '\\to ', '!=': '\\neq ', '=/=': '\\neq ', '<=': '\\le ', '>=': '\\ge ', '~=': '\\approx ', '==': '\\equiv ', '≡': '\\equiv '}
 OPS = {'+': '+', '-': '-', '+/-': '\\pm ', '+-': '\\pm ', '±': '\\pm ', '×': '\\times ', '·': '\\cdot ', '÷': '\\div '}
 OPEN, CLOSE = '([{', ')]}'
@@ -90,6 +91,8 @@ class Conv:
         n = self.tok(i + 1); p = self.tok(i - 1)
         if n.v in ('_', '^') and not n.sp and v not in SMALL and len(v) <= 5 or n.v == "'" and not n.sp and len(v) <= 2 and v.isupper():
             return False
+        if re.fullmatch(r'[A-Z]x[A-Z]', v):
+            return False
         if v in SMALL or len(v) > 4:
             return True
         if p.k == 'num' and not t.sp and v.lower() not in ('st', 'nd', 'rd', 'th'):
@@ -140,7 +143,7 @@ class Conv:
         if not (len(v) == 1 and v.isalpha() or ROMAN.match(v) or v.isdigit() and len(v) == 1):
             return False
         if i and not self.tok(i).sp:
-            return False
+            return p.k == 'id' and len(p.v) > 2 and self.word(i - 1) or p.v == ')' and p.m >= 0 and self.label(p.m)
         if p.k in ('arrow',) or p.v in ('=', '+', '-', '*', '/', '.', '^', '_', '<', '>') and i and not (p.v == '.' and self.tok(i).sp and not p.sp):
             return False
         n = self.tok(j + 1)
@@ -213,6 +216,8 @@ class Conv:
                 n = N('\\in ' if v == 'in' and self.member(i) else '\\text{ %s }' % v, k='r')
             elif re.fullmatch(r'[A-Z]{3,}|KE|PE|TE|emf|EMF', v) and self.sub == 'PHY' and not self.pts(v):
                 n = N('\\text{%s}' % v)
+            elif re.fullmatch(r'[A-Z]x[A-Z]', v):
+                n = N(v[0] + '\\times ' + v[2])
             else:
                 n = N(v)
         elif v in OPEN and t.k == 'ch':
@@ -401,7 +406,7 @@ class Conv:
         if self.sub == 'PHY':
             return True
         nx = n.v in ('vec',) or n.v in ('(', '[') or n.k == 'id' and len(n.v) == 1 and self.tok(i + 2).v == '^' and self.tok(i + 3).sp != '' or n.v == 'P' and self.tok(i + 2).v == '('
-        return bool(nx and (prev.grp is not None or 'vec' in prev.x or 'hat' in prev.x or prev.tall or prev.num or prev.x.endswith(')')) or re.fullmatch('[mnpqrk]', prev.x) and re.fullmatch('[mnpqrk]', n.v) and not self.sign(i + 2))
+        return bool(nx and (prev.grp is not None or 'vec' in prev.x or 'hat' in prev.x or prev.tall or prev.num or prev.x.endswith(')')) or (re.fullmatch('[mnpqrk]', prev.x) and re.fullmatch('[mnpqrk]', n.v) or re.fullmatch('[A-Z]', prev.x) and re.fullmatch('[A-Z]', n.v)) and not self.sign(i + 2))
 
     def step(self, i, prev, inside, hi):
         """one node at i for a maths run, or None: the run ends here"""
@@ -430,6 +435,10 @@ class Conv:
             return None
         if v == '.' and prev is not None and prev.num and t.sp and self.tok(i + 1).sp and (self.tok(i + 1).k in ('num',) or self.tok(i + 1).v in ('(', 'vec') or self.tok(i + 1).k == 'id' and not self.word(i + 1)):
             return N('\\cdot ', k='o', sp=t.sp), i + 1
+        if inside and t.k == 'id' and prev is not None and prev.num and v in self.units and not (len(v) == 1 and not t.sp and v not in 'VAJNCTWFHK'):
+            u = self.unittex(i)
+            if u:
+                return N(('\\,' if t.sp else '') + u[0], sp='', num=True), u[1]
         if v == 'deg' and prev is not None and prev.num and inside:
             return N('^{\\circ}', sp=''), i + 1
         if v == '%' and prev is not None and prev.num:
@@ -538,34 +547,56 @@ class Conv:
         return self.tex(ns).strip() if k == j else None
 
     # ---------------------------------------------------------------- words and formulae together
+    def units_at(self, i):
+        """the unit expression at i: ([(name, exponent, joined by)], next token) or None"""
+        def one(k):
+            t = self.tok(k)
+            if t.k != 'id' or t.v not in self.units or self.article(k):
+                return None
+            e, q = '', k + 1
+            if self.tok(q).v == '^' and not self.tok(q).sp:
+                q += 1; sg = ''
+                if self.tok(q).v == '-' and not self.tok(q).sp:
+                    sg = '-'; q += 1
+                if self.tok(q).k != 'num' or self.tok(q).sp:
+                    return None
+                e = sg + self.tok(q).v; q += 1
+            return t.v, e, q
+
+        def ends(q):
+            t = self.tok(q); return t.k in ('end', 'arrow', 'dots') or t.k == 'ch' and t.v in '.,;:)]}=+|?/<>' or t.k == 'id' and self.word(q)
+
+        def more(k):
+            """a further unit after a space: with an exponent, long, or followed by the end or by one more unit"""
+            r = one(k)
+            if r is None or not self.tok(k).sp:
+                return None
+            return r if r[1] or len(r[0]) > 1 or ends(r[2]) or more(r[2]) else None
+        out, r, j = [], one(i), ''
+        if r is None:
+            return None
+        while r:
+            out.append((r[0], r[1], j)); k = r[2]; n = self.tok(k)
+            if n.v == '/' and not n.sp and not self.tok(k + 1).sp and one(k + 1):
+                j, r = '/', one(k + 1); continue
+            if n.v == '.' and not n.sp and not self.tok(k + 1).sp and one(k + 1):
+                j, r = '.', one(k + 1); continue
+            j, r = ' ', (more(k) if self.sub != 'MAT' else None)
+        return out, k
+
     def unit(self, i):
         """a unit expression after a number: (html, next token) or None"""
-        out, k, first = [], i, True
-        while True:
-            t = self.tok(k)
-            if t.k != 'id' or t.v not in self.units and not (t.v == 'deg'):
-                break
-            if t.v == 'deg':
-                if not first:
-                    break
-                n = self.tok(k + 1); return ('°C', k + 2) if n.v == 'C' and n.sp else ('°', k + 1)
-            if not first and out[-1] != '/' and len(t.v) == 1 and self.word(k):
-                break
-            n = self.tok(k + 1); out.append(('' if first or out[-1] in ('/',) else ' ') + self.uname(t.v)); k += 1
-            if n.v == '^' and not n.sp:
-                a = self.tok(k + 1); sg = ''
-                if a.v == '-' and not a.sp:
-                    sg = '−'; k += 1; a = self.tok(k + 1)
-                if a.k != 'num' or a.sp:
-                    return None
-                out[-1] += f'<sup>{sg}{a.v}</sup>'; k += 2
-            first = False; n = self.tok(k)
-            if n.v == '/' and not n.sp and self.tok(k + 1).v in self.units and not self.tok(k + 1).sp:
-                out.append('/'); k += 1; continue
-            if n.k == 'id' and n.sp and n.v in self.units and (self.tok(k + 1).v == '^' or len(n.v) > 1 or out and n.v in 'mACsKT' and self.tok(k - 1).v in ('N', 'T', 'ohm', 'V', 'kg', 'C', 'A') and self.tok(k + 1).v in ('.', ',', ')', '', ';', '^', 'and', '=', '|') and not self.article(k)) and self.sub != 'MAT':
-                continue
-            break
-        return (''.join(out), k) if out else None
+        t = self.tok(i)
+        if t.v == 'deg':
+            n = self.tok(i + 1); return ('°C', i + 2) if n.v == 'C' and n.sp else ('°', i + 1)
+        r = self.units_at(i)
+        return r and (''.join(j + self.uname(u) + (f"<sup>{e.replace('-', '−')}</sup>" if e else '') for u, e, j in r[0]), r[1])
+
+    def unittex(self, i):
+        r = self.units_at(i)
+        if not r or not (self.tok(r[1]).k in ('end', 'arrow') or self.tok(r[1]).k == 'ch' and self.tok(r[1]).v in '.,;:)]}=+-*/|<>' or self.tok(r[1]).k == 'id' and self.word(r[1])):
+            return None
+        return ''.join({' ': '\\,', '.': '\\cdot '}.get(j, j) + '\\text{%s}' % self.uname(u) + ('^{%s}' % e if e else '') for u, e, j in r[0]), r[1]
 
     @staticmethod
     def uname(v):
@@ -583,7 +614,7 @@ class Conv:
                 u = self.unit(i)
                 if u:
                     out.append(self.gap(t.sp) + u[0]); i = u[1]; continue
-            if not (t.k == 'id' and self.word(i)) and not self.hyphen(i) and not (t.v in OPEN and t.k == 'ch' and self.label(i)) and not (t.k == 'ch' and t.v in ',;:.?!%"&') and not (t.k == 'dots') and not (t.k in ('ch',) and t.v in '-/' and not self.starts(i)):
+            if not (t.k == 'id' and self.word(i)) and not self.hyphen(i) and not self.cross(i) and not (t.v in OPEN and t.k == 'ch' and self.label(i)) and not (t.k == 'ch' and t.v in ',;:.?!%"&') and not (t.k == 'dots') and not (t.k in ('ch',) and t.v in '-/' and not self.starts(i)):
                 ns, k = self.nodes(i, L, False)
                 if ns and self.sub == 'PHY':                       # a unit behind a number inside the run ends it
                     ns, k = self.cutunit(i, L)
@@ -599,8 +630,10 @@ class Conv:
             m = self.hyphen(i)
             if m:
                 out.append(self.gap(t.sp) + ''.join(self.tok(q).v for q in range(i, m))); i = m; continue
-            out.append(self.gap(t.sp) + self.plain(t)); i += 1
-        return re.sub(r' +([,.;:?])(?=\s|$|<)', r' \1', ''.join(out)).replace('</tex> <tex>', '</tex> <tex>')
+            out.append(self.gap(t.sp) + self.plain(t, i)); i += 1
+        s = ''.join(out)                                          # a full stop or a bracket never slips to another line
+        s = re.sub(r'</tex>([.,;:?!)\]"%]+)(?=\s|$)', lambda m: '\\text{%s}</tex>' % m.group(1).replace('%', '\\%'), s)
+        return re.sub(r'(^|\s)([(\[]+)<tex>', lambda m: m.group(1) + '<tex>\\text{%s}' % m.group(2), s)
 
     def hyphen(self, i):
         """p-n, n-p-n, I-V, U-tube: letters joined by hyphens are words, not a difference"""
@@ -636,7 +669,7 @@ class Conv:
         out, k = [], i
         while k < L:
             t = self.tok(k); p = self.tok(k - 1)
-            if k > i and t.k == 'id' and p.k == 'num' and (t.v in self.units or t.v == 'deg') and (t.sp or len(t.v) > 1 or t.v in 'VAJNCTWFHKm' and self.tok(k + 1).v in ('', ',', '.', ';', ')', '=') and not (self.tok(k + 1).v == '=')):
+            if k > i and t.k == 'id' and p.k == 'num' and (t.v in self.units or t.v == 'deg') and (t.sp or len(t.v) > 1 or t.v in 'VAJNCTWFHKm' and (self.tok(k + 1).v in ('', ',', '.', ';', ')') or self.word(k + 1))):
                 u = self.unit(k)
                 if u and not (self.tok(u[1]).v in ('_', "'", '(') and not self.tok(u[1]).sp):
                     if out and out[-1].num and k < L:
@@ -652,7 +685,12 @@ class Conv:
     def gap(sp):
         return ' ' if sp else ''
 
-    def plain(self, t):
+    def cross(self, i):
+        t = self.tok(i); return t.v in ('x', 'X') and t.sp and self.tok(i + 1).sp and self.tok(i - 1).v.lower() in FACTORS and self.tok(i + 1).k == 'id'
+
+    def plain(self, t, i=-1):
+        if i > 0 and self.cross(i):
+            return '×'
         if t.k == 'arrow':
             return {'->': '→', '=>': '⇒', '<=': '≤', '>=': '≥', '!=': '≠', '+/-': '±', '+-': '±'}.get(t.v, _h.escape(t.v, quote=False))
         if t.v in UOUT and t.v in ('ohm', 'Angstrom', 'kohm', 'Mohm') or t.k == 'id' and re.fullmatch('micro[A-Z]', t.v):
@@ -678,9 +716,9 @@ def bag(s, vault):
         s = s.replace('+-', '+/-').replace('½', '12').replace('¼', '14').replace('¾', '34').replace('…', '...').replace('==', '≡').replace('=/=', '!=').replace('micrometre', 'microm')
         s = re.sub(r'\beps(?=\b|\d|_)', 'epsilon', s)
     else:
-        s = re.sub(r'<sup>(.*?)</sup>', r'^\1', s); s = _h.unescape(re.sub(r'</?tex>', '', s))
+        s = re.sub(r'<sup>(.*?)</sup>', r'^\1', s); s = _h.unescape(re.sub(r'</?tex>', '', s)).replace('×', 'x')
         s = re.sub(r'\\begin\{[bv]matrix\}', '⊞', s); s = re.sub(r'\\begin\{cases\}|\\end\{\w+\}|\[2pt\]|\\\\', ' ', s); s = s.replace('\\sqrt[3]', '3√').replace('\\sqrt', '√').replace('\\overrightarrow', '⃗').replace('\\vec', '⃗').replace('\\hat', '^').replace('\\overline', '¯')
-        s = s.replace('\\times{}', ' ')
+        s = s.replace('\\times{}', ' '); s = re.sub(r'\\text\{([^{}]*)\}', r'\1', s)
         for a, b in (('\\Leftrightarrow', '<=>'), ('\\Rightarrow', '=>'), ('\\to ', '->'), ('\\neq', '!='), ('\\le ', '<='), ('\\ge ', '>='), ('\\approx', '~='), ('\\equiv', '≡'), ('\\pm', '+/-'), ('\\times', 'x'), ('\\cdot', '.'), ('\\div', '÷'), ('\\ldots', '...'), ('\\infty', 'inf'), ('\\in ', 'in'), ('\\cup', 'U'), ('\\cap', 'n'), ('\\bmod', 'mod'),
                      ('\\langle', '<'), ('\\rangle', '>'), ('\\mid', '|'), ('\\Big|', '|'), ('\\varnothing', '∅'), ('\\circ', '°'), ('\\int', 'int'), ('\\oint', 'oint'), ('\\lim', 'lim'), ('\\sum', 'sum'), ('\\varepsilon', 'epsilon')):
             s = s.replace(a, b)
