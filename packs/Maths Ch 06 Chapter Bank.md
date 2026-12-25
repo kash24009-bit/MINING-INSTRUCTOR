@@ -116,36 +116,36 @@
     - v = (1/3) pi r^2 h = (1/3) pi (h^3/3) **[0.5]**
     - => dv/dt = (pi/9) 3h^2 dh/dt **[0.5]**
     - => dh/dt = -3/(pi h^2) => (dh/dt)_(h=10) = -3/(100 pi); the level of perfume is dropping at the rate of 3/(100 pi) mm/min **[0.5]**
-- **Board 2026 · 65/4/1 · Q36(ii) [1]: (ii) At what rate is the juice level in the cup rising when the juice is 6 cm deep ? *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; figure F-2026-6541-04 prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q36(ii) [1]: (ii) At what rate is the juice level in the cup rising when the juice is 6 cm deep ? *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) Volume, V = (1/27) pi h^3 => dV/dt = (1/9) pi h^2 dh/dt => dh/dt = 1/(40 pi) cm/sec **[1]**
-- **Board 2026 · 65/4/1 · Q36A(iii) [2]: (iii) (a) When the juice is 6 cm deep, then find at what rate is the upper surface area of juice increasing ? *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; figure F-2026-6541-04 prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q36A(iii) [2]: (iii) (a) When the juice is 6 cm deep, then find at what rate is the upper surface area of juice increasing ? *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) (a) Upper surface area of juice, A = pi r^2 = pi h^2/9 **[1]**
     - dA/dt = (2 pi h/9) dh/dt = 1/30 cm^2/sec **[1]**
-- **Board 2026 · 65/4/1 · Q36B(iii) [2]: (iii) (b) When the juice is 6 cm deep, then find the rate at which the wetted surface area of the cup is increasing. *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; figure F-2026-6541-04 prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q36B(iii) [2]: (iii) (b) When the juice is 6 cm deep, then find the rate at which the wetted surface area of the cup is increasing. *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) (b) Wetted surface area, S = pi r l = sqrt(10) pi h^2/9 **[1]**
     - dS/dt = (2 sqrt(10) pi h/9) dh/dt = sqrt(10)/30 cm^2/sec **[1]**
 - **Board 2024 · 65/5/2 · Q23 [2]: Sand is pouring from a pipe at the rate of 15 cm^3/minute. The falling sand forms a cone on the ground such that the height of the cone is always one-third of the radius of the base. How fast is the height of the sand cone increasing at the instant when the height is 4 cm ?**
     - Let 'V' be the volume, 'h' and 'r' be the height and radius of the cone, therefore h = r/3, dV/dt = 15 cm^3/min *[note: the first sentence is printed with no mark of its own]* **[0.5]**
     - V = (1/3) pi r^2 h = 3 pi h^3 **[0.5]**
     - => d/dt((pi/3) r^2 h) = 15 => 3 pi d(h^3)/dt = 15 => dh/dt]_(h=4) = 5/(3 pi h^2)]_(h=4) = 5/(48 pi) cm/min **[1]**
-- **Board 2023 · 65/1/1 · Q37(ii) [1]: (ii) Find rate of change of radius at an instant when r = 2 sqrt(2) cm. *[note: given above this part in the paper: tank: cylinder over a cone (photograph F-2023-6511-11); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; r = 2 sqrt(2) cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/1/1 · Q37(ii) [1]: (ii) Find rate of change of radius at an instant when r = 2 sqrt(2) cm. *[note: given above this part in the paper: tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; r = 2 sqrt(2) cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) dv/dt = pi r^2 dr/dt **[0.5]**
     - => (dr/dt)_(r = 2 sqrt(2)) = -1/(4pi) cm/sec **[0.5]**
-- **Board 2023 · 65/1/1 · Q37A(iii) [2]: (iii) (a) Find the rate at which the wet surface of the conical tank is decreasing at an instant when radius r = 2 sqrt(2) cm. *[note: given above this part in the paper: tank: cylinder over a cone (photograph F-2023-6511-11); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; r = 2 sqrt(2) cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/1/1 · Q37A(iii) [2]: (iii) (a) Find the rate at which the wet surface of the conical tank is decreasing at an instant when radius r = 2 sqrt(2) cm. *[note: given above this part in the paper: tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; r = 2 sqrt(2) cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(a) C = pi r l = pi r sqrt(2) r = sqrt(2) pi r^2 **[1]**
     - dC/dt = sqrt(2) pi 2r dr/dt **[0.5]**
     - (dC/dt)_(r = 2 sqrt(2)) = -2 cm^2/sec **[0.5]**
-- **Board 2023 · 65/1/1 · Q37B(iii) [2]: (iii) (b) Find the rate of change of height 'h' at an instant when slant height is 4 cm. *[note: given above this part in the paper: tank: cylinder over a cone (photograph F-2023-6511-11); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; slant height 4 cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/1/1 · Q37B(iii) [2]: (iii) (b) Find the rate of change of height 'h' at an instant when slant height is 4 cm. *[note: given above this part in the paper: tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; slant height 4 cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(b) l^2 = h^2 + r^2; l = 4 => r = h = 2 sqrt(2) **[1]**
     - h = r => dh/dt = dr/dt = -1/(4pi) cm/sec **[1]**
 
 ## 6. First steps of a case on rates: the relation, the formula, its values (§6.2)
 
-- **Board 2026 · 65/4/1 · Q36(i) [1]: (i) Establish a relation between the height h of the juice in the cup and radius r of the surface of the juice in the cup, if the semi-vertical angle of the cone is alpha. *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; figure F-2026-6541-04 prints R = 5 cm, H = 15 cm, h, r, l, alpha, O]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q36(i) [1]: (i) Establish a relation between the height h of the juice in the cup and radius r of the surface of the juice in the cup, if the semi-vertical angle of the cone is alpha. *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) tan alpha = r/h = 5/15 => r = h/3 **[1]**
-- **Board 2023 · 65/1/1 · Q37(i) [1]: (i) Find the volume of water in the tank in terms of its radius r. *[note: given above this part in the paper: tank: cylinder over a cone (photograph F-2023-6511-11); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/1/1 · Q37(i) [1]: (i) Find the volume of water in the tank in terms of its radius r. *[note: given above this part in the paper: tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (*[note: sic]* (i) v = (1/3) pi r^2 h = (1/3) pi r^3 [as theta = 45 deg gives r = h] **[1]**
-- **Board 2023 · 65/2/1 · Q38(i) [2]: (i) Can the above function be used to estimate number of vehicles in the year 2000 ? Justify. *[note: given above this part in the paper: V(t) = (1/5) t^3 - (5/2) t^2 + 25t - 2 (electric vehicles in use; photograph F-2023-6521-11); t = 1, 2, 3, ... for the years 2001, 2002, 2003, ...]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/2/1 · Q38(i) [2]: (i) Can the above function be used to estimate number of vehicles in the year 2000 ? Justify. *[note: given above this part in the paper: V(t) = (1/5) t^3 - (5/2) t^2 + 25t - 2 (electric vehicles in use; the photograph); t = 1, 2, 3, ... for the years 2001, 2002, 2003, ...]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) For the year 2000, t = 0 & V(0) = -2 and the number of vehicles cannot be negative therefore the given function V(t) cannot be used. **[2]**
 - **Board 2023 · 65/B · Q36(ii) (VI paper) [1]: (ii) Write the expressions for the surface area (S) and the volume (V) of the balloon at any time 't' in terms of radius 'r' at that instant. *[note: given above this part in the paper: spherical balloon inflated by an air pump; radius, surface area and volume all increasing, as in the passage]***
     - (ii) S = 4 pi r^2, V = (4/3) pi r^3 **[1]**
@@ -181,13 +181,13 @@
     - f'(x) = (16[4 + cos x] cos x + 16 sin^2 x)/(4 + cos x)^2 - 1 **[1]**
     - = cos x (56 - cos x)/(4 + cos x)^2 **[0.5]**
     - in (pi/2, pi), cos x < 0 => f'(x) < 0; therefore f(x) in *[note: sic; is]* strictly decreasing in (pi/2, pi) *[note: the conclusion is printed below with no mark of its own]* **[0.5]**
-- **Board 2023 · 65/2/1 · Q38(ii) [2]: (ii) Prove that the function V(t) is an increasing function. *[note: given above this part in the paper: V(t) = (1/5) t^3 - (5/2) t^2 + 25t - 2 (electric vehicles in use; photograph F-2023-6521-12); t = 1, 2, 3, ... for the years 2001, 2002, 2003, ...]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/2/1 · Q38(ii) [2]: (ii) Prove that the function V(t) is an increasing function. *[note: given above this part in the paper: V(t) = (1/5) t^3 - (5/2) t^2 + 25t - 2 (electric vehicles in use; the photograph); t = 1, 2, 3, ... for the years 2001, 2002, 2003, ...]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) V'(t) = (3/5) t^2 - 5t + 25 = (3/5)[(t - 25/6)^2 + 875/36] > 0, therefore V(t) is an increasing function. **[2]**
 - **Board 2023 · 65/3/1 · Q23 [2]: If f(x) = a(tan x - cot x), where a > 0, then find whether f(x) is increasing or decreasing function in its domain.**
     - f'(x) = a(sec^2 x + cosec^2 x) **[1]**
     - As a > 0 and sec^2 x, cosec^2 x are squares, f'(x) > 0 **[0.5]**
     - therefore f(x) is an increasing function in its domain. **[0.5]**
-- **Board 2023 · 65/3/1 · Q37B(iii) [2]: (iii) (b) Check whether the cost function C(x) expressed in terms of x is increasing or not, where x > 0. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration F-2023-6531-08); C as in (i); x > 0]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q37B(iii) [2]: (iii) (b) Check whether the cost function C(x) expressed in terms of x is increasing or not, where x > 0. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i); x > 0]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - Or: (iii)(b) dC/dx = (-160000 (250)^2)/x^4 + 10000x (sic; dC/dx = (-160000 (250)^2)/x^5 + 10000x, as printed in (ii)) **[0.5]**
     - dC/dx = 0 gives x = 10; dC/dx > 0 in (10, inf) and dC/dx < 0 in (0, 10). *[note: the second line is printed with no mark of its own]* **[1]**
     - Hence, cost function is neither increasing nor decreasing for x > 0 **[0.5]**
@@ -206,7 +206,7 @@
 - **Compartment 2026 · 65/B/7 · Q27A (VI paper) [3]: (a) Find the intervals in which the function f(x) = 1 - 12x - 9x^2 - 2x^3 is strictly increasing or decreasing.**
     - (a) Given function f(x) = 1 - 12x - 9x^2 - 2x^3. For critical points f'(x) = -12 - 18x - 6x^2 = 0 => -6(x^2 + 3x + 2) = 0 **[0.5]**
     - => x = -2, -1. So, intervals to be considered are (-inf, -2), (-2, -1), (-1, inf) or (-inf, -2], [-2, -1], [-1, inf) **[0.5]**
-    - (sign chart on -inf, -2, -1, inf: -ve on the left of -2, +ve between -2 and -1, -ve on the right of -1; open circles at -2 and -1) **[1]**
+    - *[note: sign chart on -inf, -2, -1, inf: -ve on the left of -2, +ve between -2 and -1, -ve on the right of -1; open circles at -2 and -1]* **[1]**
     - Thus f(x) is strictly increasing in (-2, -1) or [-2, -1] **[0.5]**
     - And f(x) is strictly decreasing in (-inf, -2) U (-1, inf) or (-inf, -2] U [-1, inf) **[0.5]**
 - **Board 2025 · 65/B · Q26(a) (VI paper) [2.5]: Find the intervals in which the function f(x) = 3x^4 - 4x^3 - 12x^2 + 5 is (a) strictly increasing**
@@ -261,19 +261,19 @@
 - **Board 2026 · 65/2/1 · Q33A [5]: Find the sub intervals in which f(x) = cot^-1 (sin x + cos x), x in (0, pi) is increasing and decreasing.**
     - f(x) = cot^-1(sin x + cos x), x in (0, pi); f'(x) = -(cos x - sin x)/(1 + (sin x + cos x)^2) = (sin x - cos x)/(1 + (sin x + cos x)^2) **[2]**
     - For critical points of f(x), put f'(x) = 0 => sin x = cos x => x = pi/4 **[1]**
-    - (sign chart on 0, pi/4, pi: - on the left of pi/4, + on the right) f'(x) > 0 when x in (pi/4, pi) => f(x) is increasing in (pi/4, pi). **[1]**
+    - *[note: sign chart on 0, pi/4, pi: - on the left of pi/4, + on the right]* f'(x) > 0 when x in (pi/4, pi) => f(x) is increasing in (pi/4, pi). **[1]**
     - f'(x) < 0 when x in (0, pi/4) => f(x) is decreasing in (0, pi/4). **[1]**
 - **Board 2026 · 65/2/3 · Q32A [5]: Find the sub-interval of (0, pi/2) in which f(x) = log (sin x + cos x) is increasing and decreasing.**
     - f(x) = log(sin x + cos x), x in (0, pi/2) => f'(x) = (cos x - sin x)/(sin x + cos x) **[2]**
     - For critical points of f(x), put f'(x) = 0 => (cos x - sin x)/(sin x + cos x) = 0 => cos x = sin x => tan x = 1 => x = pi/4 in (0, pi/2) **[1]**
-    - (sign chart on 0, pi/4, pi/2: + on the left of pi/4, - on the right) f'(x) > 0 when x in (0, pi/4) => f(x) is increasing in (0, pi/4). **[1]**
+    - *[note: sign chart on 0, pi/4, pi/2: + on the left of pi/4, - on the right]* f'(x) > 0 when x in (0, pi/4) => f(x) is increasing in (0, pi/4). **[1]**
     - f'(x) < 0 when x in (pi/4, pi/2) => f(x) is decreasing in (pi/4, pi/2). **[1]**
 - **Board 2026 · 65/3/1 · Q22 [2]: Find the sub-interval(s) of (0, pi/2) in which f(x) = tan x - 4x is increasing.**
     - f'(x) = sec^2 x - 4 **[1]**
     - Put f'(x) = 0 => x = pi/3 **[0.5]**
-    - (sign chart on 0, pi/3, pi/2: - on the left of pi/3, + on the right) Hence f is increasing in (pi/3, pi/2). **[0.5]**
+    - *[note: sign chart on 0, pi/3, pi/2: - on the left of pi/3, + on the right]* Hence f is increasing in (pi/3, pi/2). **[0.5]**
 - **Compartment 2023 · 65/B/C · Q26(a) (VI paper) [2]: Find the intervals in which the function given by f(x) = sin 3x, x in [0, pi/2] is (a) increasing**
-    - (a) f(x) = sin 3x => f'(x) = 0 => 3 cos 3x = 0 => x = pi/6, pi/2 (the scheme labels this line (a); it serves both parts) **[1]**
+    - (a) f(x) = sin 3x => f'(x) = 0 => 3 cos 3x = 0 => x = pi/6, pi/2 *[note: the scheme labels this line (a); it serves both parts]* **[1]**
     - f'(x) >= 0, for all x in [0, pi/6] => f(x) is increasing on [0, pi/6] **[1]**
 - **Compartment 2023 · 65/B/C · Q26(b) (VI paper) [1]: Find the intervals in which the function given by f(x) = sin 3x, x in [0, pi/2] is (b) decreasing.**
     - f'(x) <= 0, for all x in [pi/6, pi/2] => f(x) is decreasing on [pi/6, pi/2] **[1]**
@@ -283,11 +283,11 @@
 - **Board 2026 · 65/3/2 · Q25 [2]: Find the sub-interval of (0, inf) in which f(x) = x^2 e^-x is increasing.**
     - f(x) = x^2 e^-x => f'(x) = x (2 - x) e^-x **[1]**
     - Put f'(x) = 0 => x = 0, 2 **[0.5]**
-    - (sign chart on 0, 2: + between 0 and 2, - on the right of 2) Hence, f(x) is increasing in (0, 2). **[0.5]**
+    - *[note: sign chart on 0, 2: + between 0 and 2, - on the right of 2]* Hence, f(x) is increasing in (0, 2). **[0.5]**
 - **Board 2026 · 65/3/3 · Q23 [2]: Find the sub-interval of (0, inf) in which f(x) = x log x is increasing.**
     - f(x) = x log x => f'(x) = 1 + log x **[1]**
     - Put 1 + log x = 0 => x = 1/e **[0.5]**
-    - (sign chart on 0, 1/e: - between 0 and 1/e, + on the right of 1/e) Since f'(x) > 0 for all x in (1/e, inf) => f(x) is increasing in (1/e, inf). **[0.5]**
+    - *[note: sign chart on 0, 1/e: - between 0 and 1/e, + on the right of 1/e]* Since f'(x) > 0 for all x in (1/e, inf) => f(x) is increasing in (1/e, inf). **[0.5]**
 - **Board 2026 · 65/4/1 · Q23 [2]: Find the values of x for which f(x) = x^x, x > 0 is increasing.**
     - f'(x) = x^x (1 + log x) **[1]**
     - Put, f'(x) = 0 => x^x (1 + log x) = 0; As x^x > 0 for x > 0, (1 + log x) = 0 => x = 1/e **[0.5]**
@@ -307,11 +307,11 @@
 - **Board 2026 · 65/5/2 · Q23 [2]: Determine the interval(s) in which f(x) = 5x^(3/2) - 3x^(5/2), x > 0 is increasing.**
     - f'(x) = 15x^(1/2)/2 - 15x^(3/2)/2 **[1]**
     - f'(x) = 0 gives x = 1 as x > 0 **[0.5]**
-    - Sign of f'(x) (number line: open circle at 0, dot at 1; + between 0 and 1, - beyond 1); f(x) is increasing in (0, 1) or (0, 1] **[0.5]**
+    - Sign of f'(x) *[note: number line: open circle at 0, dot at 1; + between 0 and 1, - beyond 1]*; f(x) is increasing in (0, 1) or (0, 1] **[0.5]**
 - **Board 2026 · 65/5/3 · Q23 [2]: Determine the interval(s) in which f(x) = x/3 + 3/x, x != 0 is increasing.**
     - f'(x) = 1/3 - 3/x^2 **[1]**
     - f'(x) = 0 gives x = 3, -3 **[0.5]**
-    - Sign of f'(x) (number line marked -3, 0, 3: filled dots at -3 and 3, a small open mark near 0; + left of -3, - between -3 and 0, - between 0 and 3, + right of 3); f(x) is increasing in (-inf, -3) U (3, inf) or (-inf, -3] U [3, inf) **[0.5]**
+    - Sign of f'(x) *[note: number line marked -3, 0, 3: filled dots at -3 and 3, a small open mark near 0; + left of -3, - between -3 and 0, - between 0 and 3, + right of 3]*; f(x) is increasing in (-inf, -3) U (3, inf) or (-inf, -3] U [3, inf) **[0.5]**
 - **Board 2026 · 65/B · Q5 (VI paper) [1]: The interval in which y = x^3 . e^(-3x) is an increasing function is : — A) (-1, 2) | B) (-inf, 2) | C) (1, inf) | D) (0, 1)**
     - (D) **[1]**
 - **Board 2023 · 65/1/2 · Q23 [2]: Find the sub-intervals in which f(x) = log (2 + x) - x/(2 + x), x > -2 is increasing or decreasing.**
@@ -343,7 +343,7 @@
     - Now dy/dx = ((x - 1)(x - 4)(a) - (ax - b)(2x - 5))/((x - 1)^2 (x - 4)^2) **[1]**
     - Since (3,1) is a critical point, dy/dx = 0 => b = 5a ...(ii) **[0.5]**
     - solving (i) and (ii) a = 1 and b = 5 **[0.5]**
-- **Compartment 2023 · 65/C/1 · Q38(i) [2]: (i) What are the critical points of the function f(x) ? *[note: given above this part in the paper: growth f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10, x = number of days of sunlight (illustration F-2023C-65C1-11)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2023 · 65/C/1 · Q38(i) [2]: (i) What are the critical points of the function f(x) ? *[note: given above this part in the paper: growth f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10, x = number of days of sunlight (illustration)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) f'(x) = x^2 - 8x + 15 = (x - 3)(x - 5) **[1]**
     - f'(x) = 0 => x = 3, 5 are the critical points. **[1]**
 
@@ -369,9 +369,9 @@
     - We know that -1 <= sin 2x <= 1 **[1]**
     - => 4 <= sin 2x + 5 <= 1 + 5 => 4 <= sin 2x + 5 <= 6 *[note: the first line is printed with no mark of its own]* **[0.5]**
     - So, maximum value is 6 and minimum value is 4 **[0.5]**
-- **Compartment 2023 · 65/C/1 · Q38(ii) [2]: (ii) Using second derivative test, find the minimum value of the function. *[note: given above this part in the paper: growth f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10, x = number of days of sunlight (illustration F-2023C-65C1-11)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2023 · 65/C/1 · Q38(ii) [2]: (ii) Using second derivative test, find the minimum value of the function. *[note: given above this part in the paper: growth f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10, x = number of days of sunlight (illustration)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) Now f''(x) = 2x - 8; f''(3) < 0 and f''(5) > 0; so, mimimum *[note: sic; minimum]* value of f(x) is at x = 5. **[1]**
-    - min. value = f(5) = 5^3/3 - 4(5)^2 + 15(5) + 2 = 56/3 (the local minimum; f(0) = 2 < 56/3 on 0 <= x <= 10 is not mentioned) **[1]**
+    - min. value = f(5) = 5^3/3 - 4(5)^2 + 15(5) + 2 = 56/3 *[note: the local minimum; f(0) = 2 < 56/3 on 0 <= x <= 10 is not mentioned]* **[1]**
 
 ## 15. Greatest slope of a curve: maximise f′(x) (§6.4)
 
@@ -388,17 +388,17 @@
     - 10x **[1]**
 - **Board 2026 · 65/1/1 · Q36(ii) [1]: (ii) If R(x) denotes the total revenue collected after the increase of Rs x in subscription fee, express R(x) as a function of x. *[note: given above this part in the paper: 5000 subscribers; annual fee Rs 300 per subscriber; for every Rs 1 increase 10 subscribers discontinue; fee increased by Rs x; R(x) = total revenue after the increase]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - R(x) = (5000 - 10x)(300 + x) **[1]**
-- **Board 2026 · 65/3/1 · Q36(i) [1]: (i) Express p(x) = l_1 + l_2 in terms of x. *[note: given above this part in the paper: light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; figure F-2026-6531-06 prints 20 m, x, A, B, C, D, R, l_1, l_2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q36(i) [1]: (i) Express p(x) = l_1 + l_2 in terms of x. *[note: given above this part in the paper: light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; the figure prints 20 m, x, A, B, C, D, R, l_1, l_2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) p(x) = sqrt(22^2 + (20 - x)^2) + sqrt(16^2 + x^2) or p(x) = sqrt(x^2 - 40x + 884) + sqrt(x^2 + 256) **[1]**
-- **Board 2026 · 65/5/1 · Q38(i) [2]: If for a tumbler, V is its volume, h the height and r the radius of the circular base, then : (i) Differentiate its volume with respect to radius of the base, where the surface area is constant. *[note: given above this part in the paper: cylindrical tumbler open at the top with fixed surface area; V volume, h height, r radius of the circular base; figure F-2026-6551-03 prints labels Tumbler, h, r, O]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/5/1 · Q38(i) [2]: If for a tumbler, V is its volume, h the height and r the radius of the circular base, then : (i) Differentiate its volume with respect to radius of the base, where the surface area is constant. *[note: given above this part in the paper: cylindrical tumbler open at the top with fixed surface area; V volume, h height, r radius of the circular base; the figure prints labels Tumbler, h, r, O]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) Surface area S = 2 pi r h + pi r^2 **[0.5]**
     - V = pi r^2 h = (pi r^2 (S - pi r^2))/(2 pi r) = (Sr - pi r^3)/2 **[1]**
     - dV/dr = (S - 3 pi r^2)/2 **[0.5]**
-- **Compartment 2026 · 65/7/1 · Q37(i) [1]: (i) If the perimeter of the window is 18 m, write the relation between x and y. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length; perimeter 18 m; figure F-2026C-6571-05 prints labels x (both slanting sides, the shared side, the bottom side) and y (both vertical sides)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q37(i) [1]: (i) If the perimeter of the window is 18 m, write the relation between x and y. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length; perimeter 18 m; the figure prints labels x (both slanting sides, the shared side, the bottom side) and y (both vertical sides)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) Perimeter = 18 = 3x + 2y **[1]**
-- **Compartment 2026 · 65/7/1 · Q37(ii) [1]: (ii) From (i), write an expression for the area of the window as a function of x only. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, as in the passage; relation from (i); figure F-2026C-6571-06]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q37(ii) [1]: (ii) From (i), write an expression for the area of the window as a function of x only. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, as in the passage; relation from (i); the figure]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) Area, A = xy + (sqrt(3) x^2)/4 = (9x - (3x^2)/2) + (sqrt(3) x^2)/4 **[1]**
-- **Compartment 2026 · 65/7/1 · Q37B(iii) [2]: (iii) (b) If it is given that the area of the window is 100 m^2, then find the expression for its perimeter in terms of x. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, as in the passage; area of the window 100 m^2; figure F-2026C-6571-08]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q37B(iii) [2]: (iii) (b) If it is given that the area of the window is 100 m^2, then find the expression for its perimeter in terms of x. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, as in the passage; area of the window 100 m^2; the figure]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) (b) xy + (sqrt(3) x^2)/4 = 100 => y = 100/x - (sqrt(3) x)/4 **[1]**
     - So, Perimeter = 3x + 2y = (3x - (sqrt(3) x)/2 + 200/x) m **[1]**
 - **Compartment 2026 · 65/B/7 · Q37(i) (VI paper) [1]: (i) If x denotes the length of the side of the garden perpendicular to the brick wall and y denotes the length of the side parallel to the wall, then find the relation, representing the total length of the fencing wall. *[note: given above this part in the paper: rectangular garden behind the house, back wall as one side, wire fencing on the other three sides; 300 m of wire; x = side perpendicular to the wall, y = side parallel to the wall]***
@@ -426,16 +426,16 @@
     - (iii)(b) xy + (sqrt(3)/4) x^2 = 50 **[0.5]**
     - => y = 50/x - (sqrt(3)/4) x **[1]**
     - Now, P = 3x + 2y = 3x + 2(50/x - (sqrt(3)/4) x) m **[0.5]**
-- **Board 2023 · 65/2/1 · Q36(i) [1]: (i) If the radius of cylinder is r cm and height is h cm, then write the volume V of cylinder in terms of radius r. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration F-2023-6521-03); radius r cm, height h cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/2/1 · Q36(i) [1]: (i) If the radius of cylinder is r cm and height is h cm, then write the volume V of cylinder in terms of radius r. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) pi r^2 + 2 pi r h = 75 pi => h = (75 - r^2)/(2r), therefore V = pi r^2 h = (pi/2)(75r - r^3) **[1]**
-- **Board 2023 · 65/2/1 · Q36(ii) [1]: (ii) Find dV/dr. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration F-2023-6521-04); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/2/1 · Q36(ii) [1]: (ii) Find dV/dr. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) dV/dr = (pi/2)(75 - 3r^2) **[1]**
-- **Board 2023 · 65/3/1 · Q37(i) [1]: (i) Find the total cost C of digging the tank in terms of x. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration F-2023-6531-08)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q37(i) [1]: (i) Find the total cost C of digging the tank in terms of x. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) C = 40000h^2 + 5000x^2 as x^2h = 250 *[note: the first line is printed with no mark of its own]* **[0.5]**
     - => C = (40000 (250)^2)/x^4 + 5000x^2 **[0.5]**
-- **Board 2023 · 65/3/1 · Q37(ii) [1]: (ii) Find dC/dx. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration F-2023-6531-08); C as in (i)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q37(ii) [1]: (ii) Find dC/dx. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) dC/dx = (-160000 (250)^2)/x^5 + 10000x **[1]**
-- **Board 2023 · 65/4/1 · Q38(i) [2]: (i) Let 'x' metres denote the length of the side of the garden perpendicular to the brick wall and 'y' metres denote the length of the side parallel to the brick wall. Determine the relation representing the total length of fencing wire and also write A(x), the area of the garden. *[note: given above this part in the paper: brick wall on one side, wire fencing on the other three sides (photograph F-2023-6541-02); 200 m of fencing wire; x m the side perpendicular to the wall, y m the side parallel to it]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/4/1 · Q38(i) [2]: (i) Let 'x' metres denote the length of the side of the garden perpendicular to the brick wall and 'y' metres denote the length of the side parallel to the brick wall. Determine the relation representing the total length of fencing wire and also write A(x), the area of the garden. *[note: given above this part in the paper: brick wall on one side, wire fencing on the other three sides (photograph); 200 m of fencing wire; x m the side perpendicular to the wall, y m the side parallel to it]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) (a) 2x + y = 200 **[1]**
     - (b) A(x) = xy = x(200-x) *[note: sic; y = 200 - 2x, so A(x) = x(200 - 2x), as (ii) uses]* *[note: printed below it with no mark of its own: a rectangle with "y Brick Wall" on its left side, y on its right side and x on its top and bottom sides]* **[1]**
 - **Board 2023 · 65/B · Q37(i) (VI paper) [1]: (i) Let (x, y) be the position of the jet at any instant. Express the distance between the soldier and the jet as the function f(x). *[note: given above this part in the paper: (x, y) position of the jet; jet on the path 4y = x^2; soldier at (0, 5), shooting when the jet is nearest, as in the passage]***
@@ -462,21 +462,21 @@
     - R'(x) = 0 => x = 100 **[0.5]**
     - R''(x) = -20 < 0 at x = 100 **[0.5]**
     - At x = 100, R(x) is maximum **[0.5]**
-- **Board 2026 · 65/3/1 · Q36A(iii) [2]: (iii) (a) Find the value of x for which l_1^2 + l_2^2 is minimum. *[note: given above this part in the paper: light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; figure F-2026-6531-06 prints 20 m, x, A, B, C, D, R, l_1, l_2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q36A(iii) [2]: (iii) (a) Find the value of x for which l_1^2 + l_2^2 is minimum. *[note: given above this part in the paper: light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; the figure prints 20 m, x, A, B, C, D, R, l_1, l_2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(a) Let q(x) = l_1^2 + l_2^2 = 2x^2 - 40x + 1140 **[0.5]**
     - q'(x) = 4x - 40 **[0.5]**
     - Put q'(x) = 0 => x = 10 **[0.5]**
     - q''(x = 10) = 4 > 0 => q(x) is minimum at x = 10. **[0.5]**
-- **Board 2026 · 65/3/1 · Q36B(iii) [2]: (iii) (b) If the 22 m long pole is also replaced by a 16 m long pole, at what distance from either pole should the ladders be kept so that the sum of squares of lengths of ladders needed to reach the top of the pole is minimum ? *[note: given above this part in the paper: light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; figure F-2026-6531-06 prints 20 m, x, A, B, C, D, R, l_1, l_2; the 22 m pole replaced by a 16 m pole]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q36B(iii) [2]: (iii) (b) If the 22 m long pole is also replaced by a 16 m long pole, at what distance from either pole should the ladders be kept so that the sum of squares of lengths of ladders needed to reach the top of the pole is minimum ? *[note: given above this part in the paper: light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; the figure prints 20 m, x, A, B, C, D, R, l_1, l_2; the 22 m pole replaced by a 16 m pole]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(b) Let, ladder is kept at y m distance from one pole. Suppose, r(y) = sum of squares of lengths of ladders => r(y) = (16^2 + y^2) + [16^2 + (20 - y)^2] => r(y) = 2y^2 - 40y + 912 **[0.5]**
     - On diff. wrt y, we get r'(y) = 4y - 40 **[0.5]**
     - Put r'(y) = 0 => y = 10 **[0.5]**
     - r''(y) = 4 > 0 => r(y) is minimum at y = 10. Hence, the required distance of the ladder from each pole = 10 m **[0.5]**
-- **Board 2026 · 65/5/1 · Q38(ii) [2]: If for a tumbler, V is its volume, h the height and r the radius of the circular base, then : (ii) If the company wants to maximize the volume of each tumbler, then establish a relation between its height and the radius of the base. *[note: given above this part in the paper: cylindrical tumbler open at the top with fixed surface area; V volume, h height, r radius of the circular base; figure F-2026-6551-03 prints labels Tumbler, h, r, O]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/5/1 · Q38(ii) [2]: If for a tumbler, V is its volume, h the height and r the radius of the circular base, then : (ii) If the company wants to maximize the volume of each tumbler, then establish a relation between its height and the radius of the base. *[note: given above this part in the paper: cylindrical tumbler open at the top with fixed surface area; V volume, h height, r radius of the circular base; the figure prints labels Tumbler, h, r, O]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) dV/dr = 0 gives S = 3 pi r^2 **[1]**
     - d^2V/dr^2 = -3 pi r < 0 **[0.5]**
     - V is maximum when S = 3 pi r^2. Thus, h = (3 pi r^2 - pi r^2)/(2 pi r) = r **[0.5]**
-- **Compartment 2026 · 65/7/1 · Q37A(iii) [2]: (iii) (a) Find the dimensions of the rectangle that will allow the maximum light through the window. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, perimeter 18 m, as in the passage; area A(x) from (ii); figure F-2026C-6571-07]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q37A(iii) [2]: (iii) (a) Find the dimensions of the rectangle that will allow the maximum light through the window. *[note: given above this part in the paper: window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, perimeter 18 m, as in the passage; area A(x) from (ii); the figure]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) (a) dA/dx = 9 - 3x + (sqrt(3) x)/2 = 0 => 9 = 3x - (sqrt(3) x)/2 **[1]**
     - So, x = 18/(6 - sqrt(3)) m **[0.5]**
     - Now, d^2A/dx^2 = -3 + sqrt(3)/2 < 0 *[note: foot of p21]*. Thus, area is maximum when x = 18/(6 - sqrt(3)) m, y = (27 - 9 sqrt(3))/(6 - sqrt(3)) m **[0.5]**
@@ -510,17 +510,17 @@
     - (ii) For maximum height, dy/dx = 0 => x = 4 days and d^2y/dx^2 < 0 *[note: printed 1½ + ½ in one cell]* **[1.5 + 0.5]**
 - **Board 2024 · 65/B · Q36(iii) (VI paper) [1]: (iii) What is the maximum height of the plant ? *[note: given above this part in the paper: height of a plant y cm; y = 4x - (1/2) x^2; x the number of days of exposure to sunlight, as in the passage]***
     - (iii) Maximum height = y(4) = 16 - (1/2)(16) = 8 cm **[1]**
-- **Board 2023 · 65/2/1 · Q36A(iii) [2]: (iii) (a) Find the radius of cylinder when its volume is maximum. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration F-2023-6521-05); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/2/1 · Q36A(iii) [2]: (iii) (a) Find the radius of cylinder when its volume is maximum. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) dV/dr = 0 => r = 5, d^2V/dr^2]_(r=5) = (pi/2)(-6r) < 0 therefore volume is maximum when r = 5 **[2]**
-- **Board 2023 · 65/2/1 · Q36B(iii) [2]: (iii) (b) For maximum volume, h > r. State true or false and justify. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration F-2023-6521-06); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/2/1 · Q36B(iii) [2]: (iii) (b) For maximum volume, h > r. State true or false and justify. *[note: given above this part in the paper: cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - Or: False, **[0.5]**
     - dV/dr = 0 => r = 5, d^2V/dr^2]_(r=5) = (pi/2)(-6r) < 0 therefore volume is maximum when r = 5 **[1]**
     - As volume is maximum at r = 5 => h = (75 - 5^2)/(2(5)) = 5 => h = r **[0.5]**
-- **Board 2023 · 65/3/1 · Q37A(iii) [2]: (iii) (a) Find the value of x for which cost C is minimum. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration F-2023-6531-08); C as in (i)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q37A(iii) [2]: (iii) (a) Find the value of x for which cost C is minimum. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(a) For minimum cost dC/dx = 0 **[0.5]**
     - => 10000x^6 = 250 * 250 * 160000 => x = 10 *[note: the first line is printed with no mark of its own]* **[1]**
     - showing d^2C/dx^2 > 0 at x = 10 therefore cost is minimum when x = 10 *[note: the last line is printed with no mark of its own]* **[0.5]**
-- **Board 2023 · 65/4/1 · Q38(ii) [2]: (ii) Determine the maximum value of A(x). *[note: given above this part in the paper: A(x) = area of the garden; 2x + y = 200 m of fencing (as in the passage; photograph F-2023-6541-03)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/4/1 · Q38(ii) [2]: (ii) Determine the maximum value of A(x). *[note: given above this part in the paper: A(x) = area of the garden; 2x + y = 200 m of fencing (as in the passage; the photograph)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) From (a) and (b) of (i) we have A(x) = x (200 - 2x) = 200x - 2x^2; From max./min of A(x) dA/dx = 0 i.e., 200 - 4x = 0 => x = 50. d^2A/dx^2 = -4; (d^2A/dx^2)_(x=50) < 0; Hence, A(x) is maximum at x = 50 *[note: the first lines are printed with no mark of their own]* **[1]**
     - Thus, Max A(x) = 200(50) - 2(50)^2 = 10000 - 5000 = 5000 sqm. *[note: the first lines are printed with no mark of their own]* **[1]**
 - **Board 2023 · 65/B · Q37A(iii) (VI paper) [2]: (iii) (a) What will be the position of the jet when the soldier shoots it down ? *[note: given above this part in the paper: jet on the path 4y = x^2; soldier at (0, 5), shooting when the jet is nearest, as in the passage]***
@@ -558,7 +558,7 @@
     - => d^2S/dr^2 = 4 pi (200/(pi r^3) + 1) = 12 pi > 0 when r = (100/pi)^(1/3). **[0.5]**
     - therefore Surface area is minimum when r = (100/pi)^(1/3) cm and h = 2 (100/pi)^(1/3) cm **[0.5]**
 - **Board 2026 · 65/B · Q33B (VI paper) [5]: (b) Show that the height of the right circular cone of maximum volume that can be inscribed in a sphere of radius r is 4r/3.**
-    - Let V and R be the volume and radius of the cone respectively. Let us assume OC = x so, Height of the cone, H = (r + x) and x^2 + R^2 = r^2 (figure beside lines I-II: a cone inscribed in a circle with centre O, vertex A on the circle, base diameter through B and C; OA and OB labelled r, OC labelled x, the base radius labelled R) **[1]**
+    - Let V and R be the volume and radius of the cone respectively. Let us assume OC = x so, Height of the cone, H = (r + x) and x^2 + R^2 = r^2 *[note: figure beside lines I-II: a cone inscribed in a circle with centre O, vertex A on the circle, base diameter through B and C; OA and OB labelled r, OC labelled x, the base radius labelled R]* **[1]**
     - V = (1/3) pi R^2 H = (1/3) pi (r^2 - x^2)(r + x); V = (1/3) pi (r + x)^2 (r - x) **[1]**
     - => dV/dx = (1/3) pi (r + x)(r - 3x) = 0 => x = r/3 (since r + x != 0) **[1]**
     - Now, d^2V/dx^2 = (1/3) pi [-2r - 6x]; (d^2V/dx^2)_(x = r/3) = -2 pi r < 0 *[note: sic; (1/3) pi [-2r - 6(r/3)] = -4 pi r/3 < 0, so the maximum stands]* **[1]**

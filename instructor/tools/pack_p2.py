@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pack_p2.py - the shared pack.py with seven small changes (lane P2, 26 Dec 2026), until pack.py has them itself.
+"""pack_p2.py - the shared pack.py with eight small changes (lane P2, 26 Dec 2026), until pack.py has them itself.
 
   python3 instructor/tools/pack_p2.py MAT 13        (same arguments, same files, same gate as pack.py)
 
@@ -16,6 +16,8 @@
    first in its idea, also when the paper prints a figure beside it that the answer doesn't need (the label still says so).
 7. Value points that stand word for word under an earlier idea are pointed at ("as under idea 10") and not printed again: MI-07 §4, trim
    repetition first. In Ch 6 the same 370 letters stood under three ideas, while eleven ideas had no room for their scheme lines.
+8. Descriptions the miner gives of a drawing in the scheme ("(sign chart on 0, 2: + between 0 and 2 ...)", "(one brace over the four lines)")
+   print as *[note: ...]* like its other notes; they stood there as the board's own words.
 Nothing of pack.py is copied: its own text is read, changed in memory and run. A change pack.py already has is skipped; if pack.py has
 moved on so far that a place can't be found, this stops and says so."""
 import os, sys
@@ -36,6 +38,7 @@ ONCE = '''    def once(new, before):
 
 '''
 FIX = [
+    (r"|^read as\b|^see the first\b', re.I)", r"|^read as\b|^see the first\b|\bsign chart\b|^number line\b|\bbrace\b|\bnot a slip\b|\blabelled\b|\bscheme labels\b|\bis not mentioned\b|\bbeside\b', re.I)"),
     ("C.show(f)['q_type'] in PICK, C.show(f)['stem'].lstrip().startswith('...'), C.worth(f) < 1,",
      "C.show(f)['q_type'] in PICK, C.show(f)['stem'].lstrip().startswith('...'), bool(C.show(f)['case_id']), C.worth(f) < 1,"),
     ("        self.lead = {r['key']:", "        self.first = {r['key'] for r in read_csv(os.path.join(ROOT, f'instructor/packs/{sub}-pack-notes.csv')) if r['kind'] == 'model'}\n        self.lead = {r['key']:"),

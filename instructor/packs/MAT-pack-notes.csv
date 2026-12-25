@@ -1,20 +1,20 @@
 kind,key,text
-lead,2023-6511-Q37-i,
-lead,2023-6511-Q37-ii,
-lead,2023-6511-Q37A-iii,
-lead,2023-6511-Q37B-iii,
-lead,2023-6521-Q36-i,
-lead,2023-6521-Q36-ii,
-lead,2023-6521-Q36A-iii,
-lead,2023-6521-Q36B-iii,
-lead,2023-6521-Q38-i,
-lead,2023-6521-Q38-ii,
-lead,2023-6531-Q37-i,
-lead,2023-6531-Q37-ii,
-lead,2023-6531-Q37A-iii,
-lead,2023-6531-Q37B-iii,
-lead,2023-6541-Q38-i,
-lead,2023-6541-Q38-ii,
+lead,2023-6511-Q37-i,tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg
+lead,2023-6511-Q37-ii,tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; r = 2 sqrt(2) cm
+lead,2023-6511-Q37A-iii,tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; r = 2 sqrt(2) cm
+lead,2023-6511-Q37B-iii,tank: cylinder over a cone (photograph); conical part full of water; water drips out at the bottom at the uniform rate 2 cm^3/s; semi-vertical angle of the cone 45 deg; slant height 4 cm
+lead,2023-6521-Q36-i,"cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm"
+lead,2023-6521-Q36-ii,"cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))"
+lead,2023-6521-Q36A-iii,"cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))"
+lead,2023-6521-Q36B-iii,"cylinder bore: circular cylinder open at the top, made from a metal sheet of area 75pi cm^2 (illustration); radius r cm, height h cm; V = (pi/2)(75r - r^3) (from (i))"
+lead,2023-6521-Q38-i,"V(t) = (1/5) t^3 - (5/2) t^2 + 25t - 2 (electric vehicles in use; the photograph); t = 1, 2, 3, ... for the years 2001, 2002, 2003, ..."
+lead,2023-6521-Q38-ii,"V(t) = (1/5) t^3 - (5/2) t^2 + 25t - 2 (electric vehicles in use; the photograph); t = 1, 2, 3, ... for the years 2001, 2002, 2003, ..."
+lead,2023-6531-Q37-i,"tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration)"
+lead,2023-6531-Q37-ii,"tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i)"
+lead,2023-6531-Q37A-iii,"tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i)"
+lead,2023-6531-Q37B-iii,"tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i); x > 0"
+lead,2023-6541-Q38-i,"brick wall on one side, wire fencing on the other three sides (photograph); 200 m of fencing wire; x m the side perpendicular to the wall, y m the side parallel to it"
+lead,2023-6541-Q38-ii,A(x) = area of the garden; 2x + y = 200 m of fencing (as in the passage; the photograph)
 lead,2023-6551-Q37-I,
 lead,2023-6551-Q37-II,
 lead,2023-6551-Q37A-III,
@@ -39,10 +39,10 @@ lead,2023C-65BC-Q37A-iii,
 lead,2023C-65BC-Q37B-iii,
 lead,2023C-65BC-Q38-i,
 lead,2023C-65BC-Q38-ii,
-lead,2023C-65C1-Q36-i,
-lead,2023C-65C1-Q36B-iii,
-lead,2023C-65C1-Q38-i,
-lead,2023C-65C1-Q38-ii,
+lead,2023C-65C1-Q36-i,"ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph)"
+lead,2023C-65C1-Q36B-iii,"ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph); the selected student's age is greater than 15 years"
+lead,2023C-65C1-Q38-i,"growth f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10, x = number of days of sunlight (illustration)"
+lead,2023C-65C1-Q38-ii,"growth f(x) = (1/3)x^3 - 4x^2 + 15x + 2, 0 <= x <= 10, x = number of days of sunlight (illustration)"
 lead,2024-6551-Q38-i,
 lead,2024-6551-Q38-ii,
 lead,2024-6551-Q38A-iii,
@@ -81,17 +81,17 @@ lead,2026-6511-Q36-ii,
 lead,2026-6511-Q36A-iii,
 lead,2026-6511-Q36B-iii,
 lead,2026-6511-Q37-iii,
-lead,2026-6531-Q36-i,
-lead,2026-6531-Q36A-iii,
-lead,2026-6531-Q36B-iii,
-lead,2026-6531-Q37-i,
-lead,2026-6531-Q37-ii,
-lead,2026-6531-Q37A-iii,
-lead,2026-6531-Q37B-iii,
-lead,2026-6541-Q36-i,
-lead,2026-6541-Q36-ii,
-lead,2026-6541-Q36A-iii,
-lead,2026-6541-Q36B-iii,
+lead,2026-6531-Q36-i,"light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; the figure prints 20 m, x, A, B, C, D, R, l_1, l_2"
+lead,2026-6531-Q36A-iii,"light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; the figure prints 20 m, x, A, B, C, D, R, l_1, l_2"
+lead,2026-6531-Q36B-iii,"light poles of height 22 m and 16 m on opposite sides of a 20 m wide road; ladders of length l_1 and l_2 from a common point R on the road at x m from the smaller pole; the figure prints 20 m, x, A, B, C, D, R, l_1, l_2; the 22 m pole replaced by a 16 m pole"
+lead,2026-6531-Q37-i,"40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify"
+lead,2026-6531-Q37-ii,"40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify"
+lead,2026-6531-Q37A-iii,"40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify"
+lead,2026-6531-Q37B-iii,"40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify"
+lead,2026-6541-Q36-i,"conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O"
+lead,2026-6541-Q36-ii,"conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep"
+lead,2026-6541-Q36A-iii,"conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep"
+lead,2026-6541-Q36B-iii,"conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O; juice 6 cm deep"
 lead,2026-6541-Q37-i,
 lead,2026-6541-Q37-ii,
 lead,2026-6541-Q37A-iii,
@@ -102,16 +102,16 @@ lead,2026-6551-Q37-i,
 lead,2026-6551-Q37-ii,
 lead,2026-6551-Q37A-iii,
 lead,2026-6551-Q37B-iii,
-lead,2026-6551-Q38-i,
-lead,2026-6551-Q38-ii,
+lead,2026-6551-Q38-i,"cylindrical tumbler open at the top with fixed surface area; V volume, h height, r radius of the circular base; the figure prints labels Tumbler, h, r, O"
+lead,2026-6551-Q38-ii,"cylindrical tumbler open at the top with fixed surface area; V volume, h height, r radius of the circular base; the figure prints labels Tumbler, h, r, O"
 lead,2026-65B-Q38-i,
 lead,2026-65B-Q38-ii,
 lead,2026-65B-Q38A-iii,
 lead,2026-65B-Q38B-iii,
-lead,2026C-6571-Q37-i,
-lead,2026C-6571-Q37-ii,
-lead,2026C-6571-Q37A-iii,
-lead,2026C-6571-Q37B-iii,
+lead,2026C-6571-Q37-i,"window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length; perimeter 18 m; the figure prints labels x (both slanting sides, the shared side, the bottom side) and y (both vertical sides)"
+lead,2026C-6571-Q37-ii,"window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, as in the passage; relation from (i); the figure"
+lead,2026C-6571-Q37A-iii,"window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, perimeter 18 m, as in the passage; area A(x) from (ii); the figure"
+lead,2026C-6571-Q37B-iii,"window: rectangle of length x and breadth y (in metres) surmounted by an equilateral triangle on its length, as in the passage; area of the window 100 m^2; the figure"
 lead,2026C-6571-Q38-i,
 lead,2026C-6571-Q38-ii,
 lead,2026C-65B7-Q36-i,
@@ -129,6 +129,6 @@ lead,SQP2627-041-Q37B-iii,
 lead,SQP2627-041-Q38-i,
 lead,SQP2627-041-Q38-ii,
 model,2023-6511-Q03,
+model,2026-6511-Q36-ii,
 model,2026-6521-Q31A-i,
 model,2026-6541-Q36-i,
-model,2026-6511-Q36-ii,

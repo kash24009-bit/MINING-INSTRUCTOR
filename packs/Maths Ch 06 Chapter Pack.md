@@ -147,7 +147,7 @@
     - numerical (1): all reserved for mocks
     - explain or give reason (1): Board 2023 · 65/2/1 · Q38(i)
 6. **Not asked in:** 2025.
-7. **Model question:** Board 2026 · 65/4/1 · Q36(i) [1]: (i) Establish a relation between the height h of the juice in the cup and radius r of the surface of the juice in the cup, if the semi-vertical angle of the cone is alpha. *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; figure F-2026-6541-04 prints R = 5 cm, H = 15 cm, h, r, l, alpha, O]* *(figure in the paper: ask the instructor)*
+7. **Model question:** Board 2026 · 65/4/1 · Q36(i) [1]: (i) Establish a relation between the height h of the juice in the cup and radius r of the surface of the juice in the cup, if the semi-vertical angle of the cone is alpha. *[note: given above this part in the paper: conical cup 15 cm deep with radius 5 cm; juice poured in at 0.1 cm^3/s; the figure prints R = 5 cm, H = 15 cm, h, r, l, alpha, O]* *(figure in the paper: ask the instructor)*
     - (i) tan alpha = r/h = 5/15 => r = h/3 **[1]**
 8. **2027 watch:** HIGH (topic 10, this idea 0.3 marks, in 3 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/1/1 · Q37(i); Board 2023 · 65/2/1 · Q38(i); Board 2026 · 65/4/1 · Q36(i).
@@ -218,7 +218,7 @@
 7. **Model question:** Board 2026 · 65/2/1 · Q33A [5]: Find the sub intervals in which f(x) = cot^-1 (sin x + cos x), x in (0, pi) is increasing and decreasing.
     - f(x) = cot^-1(sin x + cos x), x in (0, pi); f'(x) = -(cos x - sin x)/(1 + (sin x + cos x)^2) = (sin x - cos x)/(1 + (sin x + cos x)^2) **[2]**
     - For critical points of f(x), put f'(x) = 0 => sin x = cos x => x = pi/4 **[1]**
-    - (sign chart on 0, pi/4, pi: - on the left of pi/4, + on the right) f'(x) > 0 when x in (pi/4, pi) => f(x) is increasing in (pi/4, pi). **[1]**
+    - *[note: sign chart on 0, pi/4, pi: - on the left of pi/4, + on the right]* f'(x) > 0 when x in (pi/4, pi) => f(x) is increasing in (pi/4, pi). **[1]**
     - f'(x) < 0 when x in (0, pi/4) => f(x) is decreasing in (0, pi/4). **[1]**
 8. **2027 watch:** MEDIUM (topic 14 is HIGH, this idea 0.3 marks, in 2 of 4 years).
 11. **Twin lineup:** the model question | Board 2026 · 65/2/3 · Q32A: f(x) = log(sin x + cos x); x in (0, pi/2)
@@ -233,7 +233,7 @@
 7. **Model question:** Board 2026 · 65/3/2 · Q25 [2]: Find the sub-interval of (0, inf) in which f(x) = x^2 e^-x is increasing.
     - f(x) = x^2 e^-x => f'(x) = x (2 - x) e^-x **[1]**
     - Put f'(x) = 0 => x = 0, 2 **[0.5]**
-    - (sign chart on 0, 2: + between 0 and 2, - on the right of 2) Hence, f(x) is increasing in (0, 2). **[0.5]**
+    - *[note: sign chart on 0, 2: + between 0 and 2, - on the right of 2]* Hence, f(x) is increasing in (0, 2). **[0.5]**
 8. **2027 watch:** HIGH (topic 14, this idea 0.5 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2026 · 65/3/3 · Q23: f(x) = x log x on (0, inf) | Board 2026 · 65/4/1 · Q23: f(x) = x^x, x > 0
 
