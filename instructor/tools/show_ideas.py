@@ -20,7 +20,7 @@ def sk(s):
     return [int(x) if x.isdigit() else 0 for x in s.split('.')] if s != '?' else [99]
 def main(l):
     c = collections.Counter(x[0] for x in l); return sorted(c, key=lambda s: (-c[s], sk(s)))[0]
-order = sorted(g, key=lambda k: (sk(main(g[k])), -len(g[k])))
+order = sorted(g, key=lambda k: (sk(main(g[k])), C.order.get(k[0], 10**6), -len(g[k])))
 for n, k in enumerate(order, 1):
     l = g[k]; sec = main(l); sn = next(x[1] for x in l if x[0] == sec)
     secs = collections.Counter(x[0] for x in l)
@@ -33,7 +33,7 @@ for n, k in enumerate(order, 1):
         if C.reserved(f) or f in heldf or v.deleted(v.by[f]):
             rs['deleted topic' if v.deleted(v.by[f]) else 'reserved or held'] += 1; continue
         t = ' '.join(r['stem'].split()); o = ' '.join((r['options'] or '').split())
-        print(f"  {f} {c} {v.by[f]['topic_id']} {r['q_type']} [{fmt(v.marks(r) or v.marks(v.by[f]))}]{' FIG' if r['has_figure'] == 'y' else ''}: {t[:260]}" + (f" || {o[:170]}" if o else ''))
+        print(f"  {f} {c} {v.by[f]['topic_id']} {r['q_type']} [{fmt(v.marks(r) or v.marks(v.by[f]))}]{' FIG' if r['has_figure'] == 'y' else ''}: {t[:190]}" + (f" || {o[:110]}" if o else ''))
     for w, m in rs.items():
         print(f"  ({w}: {m})")
 print('\nquestions in all', len(C.fams), '| ideas', len(order))
