@@ -1,0 +1,51 @@
+op,subject,chapter,topic_id,section_no,section_name
+add,PHY,13,T-13-01,13.2,Atomic Masses and Composition of Nucleus
+add,PHY,13,T-13-02,13.5,Nuclear Force
+add,PHY,13,T-13-03,13.4.2,Nuclear Binding Energy
+add,PHY,13,T-13-04,13.4.2,Nuclear Binding Energy
+add,PHY,13,T-13-05,13.7.1,Fission
+add,PHY,13,T-13-06,13.7.2,Nuclear Fusion: Energy Generation in Stars
+add,PHY,13,idea:Atomic mass unit,13.2,Atomic Masses and Composition of Nucleus
+add,PHY,13,"idea:Isotopes, isobars and isotones",13.2,Atomic Masses and Composition of Nucleus
+add,PHY,13,idea:Composition of the nucleus,13.2,Atomic Masses and Composition of Nucleus
+add,PHY,13,idea:Discovery of the neutron,13.2.1,Discovery of Neutron
+add,PHY,13,idea:Nuclear radius,13.3,Size of the Nucleus
+add,PHY,13,idea:Nuclear density,13.3,Size of the Nucleus
+add,PHY,13,idea:Mass-energy relation,13.4.1,Mass-Energy
+add,PHY,13,idea:Mass defect and binding energy,13.4.2,Nuclear Binding Energy
+add,PHY,13,idea:Binding energy per nucleon curve and nuclear stability,13.4.2,Nuclear Binding Energy
+add,PHY,13,idea:Properties of the nuclear force,13.5,Nuclear Force
+add,PHY,13,idea:Potential energy of a pair of nucleons,13.5,Nuclear Force
+add,PHY,13,idea:Energy released in a nuclear reaction,13.7,Nuclear Energy
+add,PHY,13,idea:Why fission and fusion release energy,13.7,Nuclear Energy
+add,PHY,13,idea:Balancing a nuclear reaction,13.7,Nuclear Energy
+add,PHY,13,idea:Fission and fusion compared,13.7,Nuclear Energy
+add,PHY,13,idea:Nuclear fission,13.7.1,Fission
+add,PHY,13,idea:Nuclear fusion and energy generation in stars,13.7.2,Nuclear Fusion: Energy Generation in Stars
+add,PHY,14,T-14-01,14.2,"Classification of Metals, Conductors and Semiconductors"
+add,PHY,14,T-14-02,14.4,Extrinsic Semiconductor
+add,PHY,14,T-14-03,14.5.1,p-n Junction Formation
+add,PHY,14,T-14-04,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics
+add,PHY,14,T-14-05,14.7,Application of Junction Diode as a Rectifier
+add,PHY,14,idea:Advantages of semiconductor devices,14.1,Introduction
+add,PHY,14,"idea:Metals, insulators and semiconductors by energy bands",14.2,"Classification of Metals, Conductors and Semiconductors"
+add,PHY,14,"idea:Valence band, conduction band and energy band gap",14.2,"Classification of Metals, Conductors and Semiconductors"
+add,PHY,14,idea:Intrinsic semiconductor and temperature,14.3,Intrinsic Semiconductor
+add,PHY,14,idea:Donor and acceptor energy levels,14.4,Extrinsic Semiconductor
+add,PHY,14,idea:Doping: n-type and p-type semiconductors,14.4,Extrinsic Semiconductor
+add,PHY,14,idea:Majority and minority carriers,14.4,Extrinsic Semiconductor
+add,PHY,14,idea:Intrinsic and extrinsic semiconductors compared,14.4,Extrinsic Semiconductor
+add,PHY,14,idea:Carrier concentrations: n_e n_h = n_i^2,14.4,Extrinsic Semiconductor
+add,PHY,14,idea:Neutrality of doped semiconductors,14.4,Extrinsic Semiconductor
+add,PHY,14,idea:Depletion region and barrier potential,14.5.1,p-n Junction Formation
+add,PHY,14,idea:Why two joined slabs do not make a p-n junction,14.5.1,p-n Junction Formation
+add,PHY,14,idea:Effect of bias on the barrier and the depletion region,14.6.1,p-n Junction Diode under Forward Bias; under Reverse Bias (14.6.2)
+add,PHY,14,idea:Currents in a biased junction,14.6.1,p-n Junction Diode under Forward Bias; under Reverse Bias (14.6.2)
+add,PHY,14,idea:V-I characteristics of a junction diode,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics
+add,PHY,14,"idea:Threshold voltage, breakdown voltage and reverse saturation current",14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics
+add,PHY,14,idea:Dynamic resistance of a diode,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics
+add,PHY,14,idea:Diode circuits,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics
+add,PHY,14,idea:Half-wave and full-wave rectifiers,14.7,Application of Junction Diode as a Rectifier
+add,PHY,14,idea:Why a diode can rectify,14.7,Application of Junction Diode as a Rectifier
+add,PHY,14,idea:Output frequency of a rectifier,14.7,Application of Junction Diode as a Rectifier
+add,PHY,14,idea:Capacitor with a rectifier,14.7,Application of Junction Diode as a Rectifier
