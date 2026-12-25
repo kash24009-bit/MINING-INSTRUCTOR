@@ -1,6 +1,6 @@
 topic_id,keywords,idea
 *,uid:2025-6521-Q13,General point of a line: a point on it that meets a condition or lies at a given distance
-*,code:MA-11-028 intersecting,Do two lines meet? Equate their general points and find the meeting point
+*,code:MA-11-028 intersecting,"Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0"
 *,code:MA-11-017 lies on the line,General point of a line: a point on it that meets a condition or lies at a given distance
 *,code:MA-11-017 making \d+ deg,"Line from the angles it makes with the axes: find l, m, n first"
 *,code:MA-11-002|MA-11-017 parallel to,Equation of a line through a point along a given direction: r = a + λb
@@ -19,7 +19,7 @@ topic_id,keywords,idea
 *,code:MA-11-006|MA-11-041,"Foot of the perpendicular from a point to a line, and the perpendicular's length"
 *,code:MA-11-016,Perpendicular from a point to a coordinate axis: its foot and its length
 *,code:MA-11-019|MA-11-034,Image of a point in a line: the foot of the perpendicular is the mid-point
-*,code:MA-11-005|MA-11-007|MA-11-033,Do two lines meet? Equate their general points and find the meeting point
+*,code:MA-11-005|MA-11-007|MA-11-033,"Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0"
 *,code:MA-11-021|MA-11-029,A line through the meeting point of two lines
 *,code:MA-11-004|MA-11-028,Shortest distance between two skew lines: |(a₂ − a₁)·(b₁ × b₂)|/|b₁ × b₂|
 *,code:MA-11-011,Distance between two parallel lines: |b × (a₂ − a₁)|/|b|

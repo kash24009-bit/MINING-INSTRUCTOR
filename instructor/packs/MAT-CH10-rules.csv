@@ -1,7 +1,7 @@
 topic_id,keywords,idea
 *,uid:2024-6541-Q37-i,"Vector joining two points: PQ = q − p, its length, and the figure the points form"
-*,code:MA-10-032 direction ratios,Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1
-*,code:MA-10-009|MA-10-013|MA-10-014|MA-10-015|MA-10-075,Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1
+*,code:MA-10-032 direction ratios,"Vector joining two points: PQ = q − p, its length, and the figure the points form"
+*,code:MA-10-009|MA-10-013|MA-10-014|MA-10-015|MA-10-075,Direction cosines of a vector: cos²α + cos²β + cos²γ = 1
 *,code:MA-10-010|MA-10-029|MA-10-031|MA-10-032|MA-10-077,"Triangle and parallelogram laws: sides, diagonals and the fourth vertex"
 *,code:MA-10-025,Magnitude of a scalar multiple: |λa| = |λ||a|
 *,code:MA-10-074 unit vector,"Unit vector a/|a|, and a vector of given length along or against a"

@@ -1,10 +1,10 @@
 topic_id,keywords,idea
-*,code:MA-09-009 (sin|cos|tan|log|e\^)\s*\(+(dy/dx|y'|d\^\dy),"Degree not defined: a derivative inside sin, cos, log or e"
+*,code:MA-09-009 (sin|cos|tan|log|e\^)\s*\(+(dy/dx|y'|d\^\dy),"A derivative inside sin, cos, log or e: the order exists, the degree is not defined"
 *,code:MA-09-009 d/dx\s*\(,"Work out the outer d/dx first, then read the order and degree"
 *,code:MA-09-001|MA-09-009,Order and degree of a differential equation
 *,code:MA-09-008|MA-09-013|MA-09-020,"General and particular solutions: the arbitrary constants, and how many solutions"
-*,code:MA-09-007|MA-09-012,"Rate equations from real life: growth, decay and cooling"
-*,code:MA-09-003 function of 't',"Rate equations from real life: growth, decay and cooling"
+*,code:MA-09-007|MA-09-012,"Rate equations from real life: growth and decay"
+*,code:MA-09-003 function of 't',"Rate equations from real life: growth and decay"
 *,code:MA-09-003|MA-09-014 e\^\(|log \(dy/dx\)|- xy,"Make it separable first: split e^(x + y), factorise, or use a trig identity"
 *,code:MA-09-006 sin\(x \+ y\)|x\^2 y\^2,"Make it separable first: split e^(x + y), factorise, or use a trig identity"
 *,code:MA-09-006|MA-09-021,Variables separable: the particular solution from a given value

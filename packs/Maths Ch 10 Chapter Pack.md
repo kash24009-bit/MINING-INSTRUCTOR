@@ -17,7 +17,7 @@
 | 7 | Area of a triangle ½\|a × b\| and of a parallelogram \|a × b\| (§10.6.3) | 15 | 7× in 17 papers | 2023–2026 | 5 numerical (2 m), 2 MCQ (1 m) | **MEDIUM** | topic 12 of 54 is HIGH (2.2 marks expected, on 74% of papers), this idea only 0.4, in 4 of 4 years |
 | 8 | Three vectors, mostly with a + b + c = 0: square the sum (§10.6.1) | 14 | 6× in 15 papers | 2023–2026 | 4 numerical (3 m), 1 MCQ (1 m), 1 prove (3 m) | **MEDIUM** | topic 13 of 54 is HIGH (2.0 marks expected, on 72% of papers), this idea only 0.3, in 4 of 4 years |
 | 9 | Perpendicular vectors: a·b = 0 (§10.6.1) | 12 | 9× in 21 papers | 2023–2026 | 6 MCQ (1 m), 1 apply (2 m), 1 numerical (2 m), 1 in other forms | **HIGH** | topic 13 of 54: 2.0 marks expected, on 72% of papers; this idea 0.3, in 4 of 4 years |
-| 10 | Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1 (§10.2) | 10 | 7× in 15 papers | 2023–2026 | 4 MCQ (1 m), 3 numerical (2 m) | **LOW** | topic 41 of 54: 0.7 marks expected, on 47% of papers; this idea 0.2, in 4 of 4 years |
+| 10 | Direction cosines of a vector: cos²α + cos²β + cos²γ = 1 (§10.2) | 10 | 7× in 15 papers | 2023–2026 | 4 MCQ (1 m), 3 numerical (2 m) | **LOW** | topic 41 of 54: 0.7 marks expected, on 47% of papers; this idea 0.2, in 4 of 4 years |
 | 11 | Angle between two vectors: cos θ = a·b/(\|a\|\|b\|) (§10.6.1) | 10 | 5× in 9 papers | 2024, 2025 | 3 numerical (2 m), 1 apply (2 m), 1 MCQ (1 m) | **MEDIUM** | topic 13 of 54 is HIGH (2.0 marks expected, on 72% of papers), this idea only 0.3, in 2 of 4 years |
 | 12 | Triangle and parallelogram laws: sides, diagonals and the fourth vertex (§10.4) | 9 | 7× in 12 papers | 2023, 2025, 2026 | 3 MCQ (1 m), 3 numerical (2 m), 1 draw (1 m) | **MEDIUM** | topic 26 of 54: 1.3 marks expected, on 75% of papers; this idea 0.2, in 3 of 4 years |
 | 13 | Unit vector a/\|a\|, and a vector of given length along or against a (§10.5.1) | 9 | 6× in 15 papers | 2023–2026 | 4 numerical (2 m), 2 MCQ (1 m) | **MEDIUM** | topic 26 of 54: 1.3 marks expected, on 75% of papers; this idea 0.2, in 4 of 4 years |
@@ -64,15 +64,16 @@
 
 ## §10.2 Some Basic Concepts
 
-### 1. Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1
+### 1. Direction cosines of a vector: cos²α + cos²β + cos²γ = 1
 
-1. **Weight:** asked 7 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 10 marks in all; VI papers only: 3; sample papers: 1.
+1. **Weight:** asked 7 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 10 marks in all; VI papers only: 2; sample papers: 1.
 2. **The board's words:** "if ... is equally inclined to the coordinate axes, then the ..." (1), "if ... then the angle which it makes with ... is" (1).
-3. **Value points:** Find a vector joining two points from their position vectors: each vector as terminal minus initial position vector (1/2 each).
+3. **Value points:** Find a vector from its direction angles and its magnitude (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
     - MCQ (5): SQP 2026-27 · Q14
     - numerical (3): all reserved for mocks
-7. **Model question:** Board 2026 · 65/2/1 · Q14 [1]: Vector of magnitude 3 making equal angles with x and y axes and perpendicular to z axis is (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 65/2/1 · Q14 [1]: Vector of magnitude 3 making equal angles with x and y axes and perpendicular to z axis is — A) i^ + 2*sqrt(2) j^ | B) 3k^ | C) (3*sqrt(2))/2 i^ + (3*sqrt(2))/2 j^ | D) sqrt(3) i^ + sqrt(3) j^ + sqrt(3) k^
+    - (C) **[1]**
 8. **2027 watch:** LOW (topic 41, this idea 0.2 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2024 · 65/S/2 · Q16: a vector makes equal angles with the positive ...
 
@@ -121,8 +122,7 @@
     - MCQ (4): SQP 2026-27 · Q13
     - numerical (1): all reserved for mocks
 6. **Not asked in:** 2024.
-7. **Model question:** Board 2026 · 65/5/1 · Q16 [1]: If position vector vec(p) of a point (24, n) is such that |vec(p)| = 25, then the value of n is : — A) +/- 49 | B) +/- 5 | C) +/- 1 | D) +/- 7
-    - (D) **[1]**
+7. **Model question:** Board 2026 · 65/5/1 · Q16 [1]: If position vector vec(p) of a point (24, n) is such that |vec(p)| = 25, then the value of n is : (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 26, this idea 0.2 marks, in 3 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 65/1/1 · Q10: vec(a) + vec(b) = i^; vec(a) = 2i^ - 2j^ + 2k^
 
@@ -135,10 +135,10 @@
     - MCQ (4): Compartment 2024 · 65/S/3 · Q16
     - assertion-reason (1): Board 2026 · 65/3/1 · Q20
     - numerical (1): all reserved for mocks
-7. **Model question:** Board 2026 · 65/3/1 · Q20 [1]: Assertion (A): The vectors vec(a) and (-2 vec(a)), where vec(a) != vec(0) are collinear vectors. Reason (R): vec(a).(-2 vec(a)) = 0.
-    - (C) **[1]**
+7. **Model question:** Compartment 2024 · 65/S/3 · Q16 [1]: The vectors vec(a) = 2i^ - 4j^ + lambda k^ and vec(b) = 3i^ - 6j^ + k^ are collinear if value of lambda is : — A) -30 | B) 30 | C) 3/2 | D) 2/3
+    - (D) **[1]**
 8. **2027 watch:** LOW (topic 26 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Compartment 2024 · 65/S/3 · Q16: vec(a) = 2i^ - 4j^ + lambda k^; vec(b) = 3i^ - 6j^ + k^
+11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q13: vec(a) = a_1 i^ + a_2 j^ + a_3 k^; vec(b) = b_1 i^ + ...
 
 ### 6. Unit vector a/|a|, and a vector of given length along or against a
 
@@ -158,7 +158,7 @@
 
 ### 7. Vector joining two points: PQ = q − p, its length, and the figure the points form
 
-1. **Weight:** asked 6 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 14 of 75 papers, 8 marks in all.
+1. **Weight:** asked 6 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 14 of 75 papers, 8 marks in all; VI papers only: 1.
 2. **The board's words:** "show that" (1).
 3. **Value points:** Show that three given points form an isosceles triangle: three side vectors from the position vectors (1); their magnitudes, two equal (1/2); conclusion, the sides forming a triangle (1/2).
 4. **Twists:**
@@ -304,9 +304,9 @@
     - MCQ (1): all reserved for mocks
     - numerical (4): Compartment 2023 · 65/C/1 · Q25A
     - proof (1): Board 2026 · 65/5/1 · Q30B
-7. **Model question:** Board 2026 · 65/5/1 · Q30B [3]: (b) If vec(a), vec(b) and vec(c) are unit vectors, then prove that |vec(a) - vec(b)|^2 + |vec(b) - vec(c)|^2 + |vec(c) ... (scheme lines in the Bank)
+7. **Model question:** Board 2023 · 65/5/1 · Q30B [3]: (b) Three vectors vec(a), vec(b) and vec(c) satisfy the condition vec(a) + vec(b) + vec(c) = vec(0). Evaluate the ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 13 is HIGH, this idea 0.3 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q30B: vec(a) + vec(b) + vec(c) = vec(0); |vec(a)| = 3, ...
+11. **Twin lineup:** the model question | Compartment 2023 · 65/C/1 · Q25A: |vec(a)| = 7; |vec(b)| = 24; |vec(c)| = 25; vec(a) + ...
 
 
 ## §10.6.2 Projection of a Vector on a Line
@@ -377,12 +377,15 @@
     - numerical (8): Board 2023 · 65/4/2 · Q25 [2]: If vec(a) = 4i^ - j^ + k^ and vec(b) = 2i^ - 2j^ + k^, then find a ...
     - application (1): all reserved for mocks
 5. **Traps:** accepted (2026 65/B Q24): the answer with either sign · Accepted alternative: the opposite vector, printed in brackets (2024 65/5/1).
-7. **Model question:** Compartment 2024 · 65/S/3 · Q30 [3]: Find all vectors of magnitude 8 sqrt(14) units that are perpendicular to the vectors 2i^ - k^ and 2j^ + 3k^.
-    - Vector parallel to the required vector is det[[i, j, k], [2, 0, -1], [0, 2, 3]] = 2i^ - 6j^ + 4k^, |2i^ - 6j^ + 4k^| = 2 sqrt(14) *[note: printed 1½ + ½ in one cell]* **[1.5 + 0.5]**
-    - The required vectors are = +-8 sqrt(14) ((-2i^ - 6j^ + 4k^)/(2 sqrt(14))) = +-(8i^ + 24j^ - 16k^) (sic; +-8 sqrt(14) (2i^ - 6j^ + 4k^)/(2 sqrt(14)) = +-(8i^ - 24j^ + 16k^): the printed -2i^ - 6j^ + 4k^ and 8i^ + 24j^ - 16k^ have dot products -8 and 32 with 2i^ - k^, so neither is perpendicular to it; checked in Python) **[1]**
+7. **Model question:** Board 2023 · 65/5/3 · Q28B [3]: (b) If vec(a) = i^ + j^ + k^ and vec(b) = i^ + 2j^ + 3k^ then find a unit vector perpendicular to both vec(a) + vec(b) and vec(a) - vec(b).
+    - vec(a) + vec(b) = 2i^ + 3j^ + 4k^ **[0.5]**
+    - vec(a) - vec(b) = -j^ - 2k^ **[0.5]**
+    - therefore perpendicular vector, vec(c) = det[[i^, j^, k^], [2, 3, 4], [0, -1, -2]] **[1]**
+    - vec(c) = -2i^ + 4j^ - 2k^, |vec(c)| = sqrt(24) = 2 sqrt(6) **[0.5]**
+    - Unit vector = (-2/(2 sqrt(6))) i^ + (4/(2 sqrt(6))) j^ - (2/(2 sqrt(6))) k^ or -(1/sqrt(6)) i^ + (2/sqrt(6)) j^ - (1/sqrt(6)) k^ **[0.5]**
 8. **2027 watch:** HIGH (topic 12, this idea 0.6 marks, in 4 of 4 years).
 10. **Case passages on it:** all reserved for mocks.
-11. **Twin lineup:** the model question | Board 2023 · 65/4/2 · Q25: vec(a) = 4i^ - j^ + k^; vec(b) = 2i^ - 2j^ + k^ | Board 2023 · 65/5/3 · Q28B: vec(a) = i^ + j^ + k^; vec(b) = i^ + 2j^ + 3k^
+11. **Twin lineup:** Compartment 2024 · 65/S/3 · Q30: magnitude 8 sqrt(14) units; vectors 2i^ - k^ and 2j^ + 3k^ | Board 2023 · 65/4/2 · Q25: vec(a) = 4i^ - j^ + k^; vec(b) = 2i^ - 2j^ + k^ | the model question
 
 ### 21. Area of a triangle ½|a × b| and of a parallelogram |a × b|
 

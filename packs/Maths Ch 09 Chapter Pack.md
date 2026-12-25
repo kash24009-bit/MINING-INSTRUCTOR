@@ -17,8 +17,8 @@
 | 7 | The integrating factor: e^(∫P dx), or e^(∫P dy) for dx/dy + Px = Q (§9.4.3) | 18 | 18× in 28 papers | 2023–2026 | 18 MCQ (1 m) | **HIGH** | topic 18 of 54: 1.7 marks expected, on 78% of papers; this idea 0.4, in 4 of 4 years |
 | 8 | Order and degree of a differential equation (§9.2) | 16 | 16× in 29 papers | 2023–2026 | 15 MCQ (1 m), 1 numerical (1 m) | **LOW** | topic 39 of 54: 0.8 marks expected, on 67% of papers; this idea 0.4, in 4 of 4 years |
 | 9 | Variables separable: the general solution (§9.4.1) | 15 | 11× in 16 papers | 2023–2026 | 9 MCQ (1 m), 2 numerical (3 m) | **MEDIUM** | topic 32 of 54: 1.1 marks expected, on 60% of papers; this idea 0.4, in 4 of 4 years |
-| 10 | Rate equations from real life: growth, decay and cooling (§9.4.1) | 13 | 7× in 9 papers | 2024, 2025 | 4 numerical (2 m), 3 apply (2 m) | **LOW** | topic 32 of 54 is MEDIUM (1.1 marks expected, on 60% of papers), this idea only 0.3, in 2 of 4 years |
-| 11 | Degree not defined: a derivative inside sin, cos, log or e (§9.2) | 9 | 9× in 13 papers | 2023–2025 | 9 MCQ (1 m) | **LOW** | topic 39 of 54: 0.8 marks expected, on 67% of papers; this idea 0.2, in 3 of 4 years |
+| 10 | Rate equations from real life: growth and decay (§9.4.1) | 13 | 7× in 9 papers | 2024, 2025 | 4 numerical (2 m), 3 apply (2 m) | **LOW** | topic 32 of 54 is MEDIUM (1.1 marks expected, on 60% of papers), this idea only 0.3, in 2 of 4 years |
+| 11 | A derivative inside sin, cos, log or e: the order exists, the degree is not defined (§9.2) | 9 | 9× in 13 papers | 2023–2025 | 9 MCQ (1 m) | **LOW** | topic 39 of 54: 0.8 marks expected, on 67% of papers; this idea 0.2, in 3 of 4 years |
 | 12 | Make it separable first: split e^(x + y), factorise, or use a trig identity (§9.4.1) | 7 | 5× in 10 papers | 2023–2026 | 4 MCQ (1 m), 1 numerical (3 m) | **LOW** | topic 32 of 54 is MEDIUM (1.1 marks expected, on 60% of papers), this idea only 0.1, in 4 of 4 years |
 | 13 | Homogeneous in x/y: write dx/dy and put x = vy (§9.4.2) | 6 | 2× in 2 papers | 2023, 2026 | 2 numerical (3 m) | **LOW** | topic 19 of 54 is MEDIUM (1.6 marks expected, on 70% of papers), this idea under 0.1, in 2 of 4 years |
 | 14 | Work out the outer d/dx first, then read the order and degree (§9.2) | 5 | 5× in 8 papers | 2023, 2025, 2026 | 5 MCQ (1 m) | **LOW** | topic 39 of 54: 0.8 marks expected, on 67% of papers; this idea 0.1, in 3 of 4 years |
@@ -49,7 +49,7 @@
 
 **Most-asked question types:** MCQ 70, numerical 68, application 3, proof 1, assertion-reason 1.
 
-**Most-asked ideas:** The integrating factor: e^(∫P dx), or e^(∫P dy) for dx/dy + Px = Q (18); Order and degree of a differential equation (16); Homogeneous equation: put y = vx, the general solution (15); Homogeneous equation: the particular solution from a given value (12); Variables separable: the general solution (11); Degree not defined: a derivative inside sin, cos, log or e (9).
+**Most-asked ideas:** The integrating factor: e^(∫P dx), or e^(∫P dy) for dx/dy + Px = Q (18); Order and degree of a differential equation (16); Homogeneous equation: put y = vx, the general solution (15); Homogeneous equation: the particular solution from a given value (12); Variables separable: the general solution (11); A derivative inside sin, cos, log or e: the order exists, the degree is not defined (9).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -72,7 +72,7 @@
 10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2026 · 65/4/2 · Q12: 4 [d^2y/dx^2]^2 + 3 [1 + (dy/dx)^2 - y] = 0
 
-### 2. Degree not defined: a derivative inside sin, cos, log or e
+### 2. A derivative inside sin, cos, log or e: the order exists, the degree is not defined
 
 1. **Weight:** asked 9 times in 3 of 4 mined years (2023, 2024, 2025), in 13 of 75 papers, 9 marks in all.
 2. **The board's words:** "degree of ... is" (1), "the order and degree (if defined) of the differential ..." (1).
@@ -110,10 +110,10 @@
     - MCQ (4): Compartment 2024 · 65/S/1 · Q14
     - assertion-reason (2): SQP 2026-27 · Q20
 6. **Not asked in:** 2025.
-7. **Model question:** Board 2026 · 65/3/1 · Q19 [1]: Assertion (A): One of the particular solutions of the differential equation dy/dx = e^(x+y) can be e^x + e^-y = -2. Reason (R): e^x + e^-y = C is the general solution of the differential equation dy/dx = e^(x+y).
-    - (D) **[1]**
+7. **Model question:** Compartment 2024 · 65/S/1 · Q14 [1]: The number of arbitrary constants in the general solution of the differential equation dy/dx + y = 0 is : — A) 0 | B) 1 | C) 2 | D) 3
+    - (B) **[1]**
 8. **2027 watch:** LOW (topic 39, this idea under 0.1 marks, in 3 of 4 years).
-11. **Twin lineup:** the model question | Compartment 2024 · 65/S/1 · Q14: dy/dx + y = 0
+11. **Twin lineup:** the model question | Board 2023 · 65/4/2 · Q13: dy/dx = (y + 1)/(x - 1); y(1) = 2
 
 
 ## §9.4.1 Differential Equations with Variables Separable
@@ -165,7 +165,7 @@
 8. **2027 watch:** MEDIUM (topic 32, this idea 0.3 marks, in 3 of 4 years).
 11. **Twin lineup:** the model question | Board 2026 · 65/1/2 · Q27B: dy/dx = y tan x; y = 2 if x = 0
 
-### 8. Rate equations from real life: growth, decay and cooling
+### 8. Rate equations from real life: growth and decay
 
 1. **Weight:** asked 7 times in 2 of 4 mined years (2024, 2025), in 9 of 75 papers, 13 marks in all.
 2. **The board's words:** all reserved for mocks.
@@ -190,7 +190,7 @@
     - MCQ (3): Board 2026 · 65/3/1 · Q13
     - proof (1): Board 2023 · 65/5/1 · Q38(I)
 7. **Model question:** Board 2023 · 65/5/1 · Q38(I) [2]: (I) Show that (x^2 - y^2) dx + 2xy dy = 0 is a differential equation of the type dy/dx = g(y/x).
-    - (I) (x^2 - y^2) dx + 2xy dy = 0 => dy/dx = (y^2 - x^2)/(2xy) (the scheme marks Q38 as 2 + 2: (I) 1 + 1, (II) ½ + 1 + ½) **[1]**
+    - (I) (x^2 - y^2) dx + 2xy dy = 0 => dy/dx = (y^2 - x^2)/(2xy) *[note: the scheme marks Q38 as 2 + 2: (I) 1 + 1, (II) ½ + 1 + ½]* **[1]**
     - = ((y/x)^2 - 1)/(2(y/x)) = g(y/x) **[1]**
 8. **2027 watch:** LOW (topic 19 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/5/1 · Q38(I).

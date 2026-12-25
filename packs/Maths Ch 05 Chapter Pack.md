@@ -145,8 +145,7 @@
 4. **Twists:**
     - MCQ (14): Board 2026 · 65/4/1 · Q8
     - assertion-reason (1): Compartment 2025 · 65/S/1 · Q20
-7. **Model question:** Board 2026 · 65/4/1 · Q8 [1]: The greatest integer function, f(x) = [x], 0 < x < 3 is not differentiable at how many points ? — A) At only one point | B) At only two points | C) At no point | D) At three points
-    - (B) **[1]**
+7. **Model question:** Board 2026 · 65/4/1 · Q8 [1]: The greatest integer function, f(x) = [x], 0 < x < 3 is not differentiable at how many points ? (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 35, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2024 · 65/S/2 · Q8: f(x) = |x| - x, x in R
 
@@ -238,8 +237,7 @@
     - MCQ (6): Board 2026 · 65/3/1 · Q8
     - proof (1): all reserved for mocks
 6. **Not asked in:** 2023, 2025.
-7. **Model question:** Board 2026 · 65/3/1 · Q8 [1]: If sin^-1 x = y, then dy/dx is — A) cos^-1 x | B) cos y | C) 1/(1 - x^2) | D) sec y
-    - (D) **[1]**
+7. **Model question:** Board 2026 · 65/3/1 · Q8 [1]: If sin^-1 x = y, then dy/dx is (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 40, this idea 0.2 marks, in 2 of 4 years).
 10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2026 · 65/3/2 · Q1: tan^-1 x = y
@@ -270,7 +268,10 @@
     - MCQ (7): Board 2026 · 65/4/1 · Q5
     - numerical (2): all reserved for mocks
     - proof (2): Compartment 2026 · 65/7/1 · Q27
-7. **Model question:** Compartment 2026 · 65/7/1 · Q27 [3]: Differentiate y = e^(cos^-1 sqrt(1 - x^2)) with respect to x and hence show that dy/dx = y/sqrt(1 - x^2). (scheme lines in the Bank)
+7. **Model question:** Compartment 2026 · 65/7/1 · Q27 [3]: Differentiate y = e^(cos^-1 sqrt(1 - x^2)) with respect to x and hence show that dy/dx = y/sqrt(1 - x^2).
+    - y = e^(cos^-1 sqrt(1 - x^2)); dy/dx = e^(cos^-1 sqrt(1 - x^2)) x (-1)/sqrt(1 - (sqrt(1 - x^2))^2) x 1/(2 sqrt(1 - x^2)) x (-2x) **[1.5]**
+    - => dy/dx = e^(cos^-1 sqrt(1 - x^2)) x 1/sqrt(1 - x^2) *[note: no interval printed: sqrt(1 - (sqrt(1 - x^2))^2) = |x| is taken as x, so this holds for 0 < x < 1; for -1 < x < 0 the chain rule gives -e^(cos^-1 sqrt(1 - x^2))/sqrt(1 - x^2)]* **[1]**
+    - => dy/dx = y/sqrt(1 - x^2) **[0.5]**
 8. **2027 watch:** LOW (topic 42, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2026 · 65/7/3 · Q27: y = sqrt(log {sin ((x^2)/3 + 1)})
 
@@ -338,12 +339,13 @@
 4. **Twists:**
     - MCQ (9): SQP 2026-27 · Q7 [1]: The derivative of cos^-1(2x^2 - 1) with respect to cos^-1(x) is
     - numerical (7): Board 2026 · 65/5/1 · Q22A [2]: (a) Differentiate x^x with respect to x log x.
-7. **Model question:** Board 2026 · 65/4/1 · Q28B [3]: (b) Differentiate tan^-1 ((sqrt(1 + x^2) - sqrt(1 - x^2))/(sqrt(1 + x^2) + sqrt(1 - x^2))) with respect to cos^-1 x^2.
-    - Let y = tan^-1 ((sqrt(1 + x^2) - sqrt(1 - x^2))/(sqrt(1 + x^2) + sqrt(1 - x^2))) & put x^2 = cos theta; y = tan^-1 ((sqrt(1 + cos theta) - sqrt(1 - cos theta))/(sqrt(1 + cos theta) + sqrt(1 - cos theta))) **[0.5]**
-    - y = tan^-1 ((cos (theta/2) - sin (theta/2))/(cos (theta/2) + sin (theta/2))) = tan^-1 (tan (pi/4 - theta/2)) **[1.5]**
-    - Thus, y = (pi/4 - theta/2) => dy/dtheta = -1/2 **[1]**
+7. **Model question:** Board 2026 · 65/5/1 · Q22A [2]: (a) Differentiate x^x with respect to x log x.
+    - (a) Let u = x^x and v = x log x **[0.5]**
+    - du/dx = x^x (1 + log x) **[0.5]**
+    - dv/dx = 1 + log x **[0.5]**
+    - Therefore du/dv = x^x **[0.5]**
 8. **2027 watch:** LOW (topic 40, this idea 0.4 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Board 2026 · 65/5/1 · Q22A: x^x; x log x | Compartment 2026 · 65/7/3 · Q14: log sin x; sqrt(cos x)
+11. **Twin lineup:** the model question | Board 2026 · 65/4/1 · Q28B: tan^-1 ((sqrt(1 + x^2) - sqrt(1 - x^2))/(sqrt(1 + x^2) + sqrt(1 - ... | Compartment 2026 · 65/7/3 · Q14: log sin x; sqrt(cos x)
 
 
 ## §5.7 Second Order Derivative

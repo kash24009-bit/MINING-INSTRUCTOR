@@ -9,7 +9,7 @@
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
 | 1 | Foot of the perpendicular from a point to a line, and the perpendicular's length (§11.4) | 46 | 12× in 24 papers | 2023–2026 | 12 numerical (5 m) | **HIGH** | topic 3 of 54: 3.7 marks expected, on 87% of papers; this idea 0.8, in 4 of 4 years |
-| 2 | Do two lines meet? Equate their general points and find the meeting point (§11.5) | 45 | 12× in 22 papers | 2023–2026 | 7 numerical (5 m), 3 prove (5 m), 2 explain (5 m) | **HIGH** | topic 3 of 54: 3.7 marks expected, on 87% of papers; this idea 0.8, in 4 of 4 years |
+| 2 | Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0 (§11.5) | 45 | 12× in 22 papers | 2023–2026 | 7 numerical (5 m), 3 prove (5 m), 2 explain (5 m) | **HIGH** | topic 3 of 54: 3.7 marks expected, on 87% of papers; this idea 0.8, in 4 of 4 years |
 | 3 | Shortest distance between two skew lines: \|(a₂ − a₁)·(b₁ × b₂)\|/\|b₁ × b₂\| (§11.5.1) | 41 | 10× in 29 papers | 2023–2026 | 9 numerical (5 m), 1 prove (5 m) | **HIGH** | topic 11 of 54: 2.2 marks expected, on 62% of papers; this idea 1.2, in 4 of 4 years |
 | 4 | Distance between two parallel lines: \|b × (a₂ − a₁)\|/\|b\| (§11.5.2) | 37 | 9× in 25 papers | 2023–2026 | 8 numerical (5 m), 1 prove (5 m) | **MEDIUM** | topic 11 of 54 is HIGH (2.2 marks expected, on 62% of papers), this idea only 0.7, in 4 of 4 years |
 | 5 | A line through the meeting point of two lines (§11.5) | 35 | 7× in 13 papers | 2024, 2026 | 6 numerical (5 m), 1 prove (5 m) | **HIGH** | topic 3 of 54: 3.7 marks expected, on 87% of papers; this idea 0.5, in 2 of 4 years |
@@ -50,7 +50,7 @@
 
 **Most-asked question types:** numerical 95, MCQ 49, assertion-reason 7, proof 7, explain or give reason 4.
 
-**Most-asked ideas:** Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes (14); Equation of a line through a point along a given direction: r = a + λb (14); Perpendicular lines: a₁a₂ + b₁b₂ + c₁c₂ = 0 (14); Foot of the perpendicular from a point to a line, and the perpendicular's length (12); Do two lines meet? Equate their general points and find the meeting point (12); Read a line's equation: standard form first, then direction ratios, direction cosines and a point (11).
+**Most-asked ideas:** Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes (14); Equation of a line through a point along a given direction: r = a + λb (14); Perpendicular lines: a₁a₂ + b₁b₂ + c₁c₂ = 0 (14); Foot of the perpendicular from a point to a line, and the perpendicular's length (12); Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0 (12); Read a line's equation: standard form first, then direction ratios, direction cosines and a point (11).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -95,10 +95,10 @@
 4. **Twists:**
     - MCQ (10): Board 2024 · 65/5/1 · Q17
     - numerical (4): Compartment 2026 · 65/7/1 · Q36(ii)
-7. **Model question:** Compartment 2026 · 65/7/1 · Q36(ii) [1]: (ii) Write the vector equation of the path of student B swimming parallel to the path of student A, if at a certain ... (scheme lines in the Bank)
+7. **Model question:** Board 2023 · 65/5/1 · Q25 [2]: Find the vector and the cartesian equations of a line that passes through the point A(1, 2, -1) and parallel to the ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 3 is HIGH, this idea 0.3 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2026 · 65/7/1 · Q36(ii).
-11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q25: point A(1, 2, -1); line 5x - 25 = 14 - 7y = 35z
+11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q36(ii): B swims parallel to the path of A, (x + 5)/1 = (y + ... | the model question
 
 ### 4. Equation of a line through two points: r = a + λ(b − a)
 
@@ -220,15 +220,16 @@
 3. **Value points:** Find the foot of the perpendicular from a point to a line: general point of the line in terms of a parameter (1/2); direction ratios of the line and of the join of the given point to the general point (1/2); perpendicularity: sum of products of direction ratios set to zero, giving the parameter (1/2); foot of the perpendicular (1/2); direction ratios of the perpendicular (1/2); its equation through the given point (1/2); length of the perpendicular by the distance formula (1/2 to 1); when only the distance is asked, the cross product of the join with the line's direction over the modulus of the direction is printed instead.
 4. **Twists:**
     - numerical (13): Board 2026 · 65/2/2 · Q23 [2]: Find the co-ordinates of foot of perpendicular drawn from (0, 0, 0) ...
-7. **Model question:** Board 2026 · 65/4/3 · Q35 [5]: Find the length of the perpendicular drawn from the point P(1, 2, 3) to the line (x - 6)/3 = (y - 7)/2 = (z - 7)/(-2). Also, find the equation of the perpendicular line joining P and the foot of the perpendicular.
-    - Let (x - 6)/3 = (y - 7)/2 = (z - 7)/(-2) = k; So any general point on the given line is Q(3k + 6, 2k + 7, -2k + 7). **[1]**
-    - Direction ratio's *[note: sic]* of PQ are <3k + 5, 2k + 5, -2k + 4>; Direction ratio's of line are <3, 2, -2>; => 3(3k + 5) + 2(2k + 5) - 2(-2k + 4) = 0 => k = -1 *[note: figure printed between step I and these lines, with no mark: P(1, 2, 3) joined perpendicularly to Q(3k + 6, 2k + 7, -2k + 7) on the line (x - 6)/3 = (y - 7)/2 = (z - 7)/(-2)]* **[1]**
-    - So, Foot of the perpendicular Q(3, 5, 9) **[1]**
-    - Required distance (PQ) = sqrt(4 + 9 + 36) = 7 units **[1]**
-    - Required equation of line PQ: vec(r) = (i^ + 2j^ + 3k^) + lambda (2i^ + 3j^ + 6k^) or (x - 1)/2 = (y - 2)/3 = (z - 3)/6 **[1]**
+7. **Model question:** Board 2026 · 65/5/1 · Q35A [5]: (a) Find the foot of the perpendicular from the point (0, 2, 3) on the line (-x - 3)/(-5) = (1 - y)/(-2) = (3z + 12)/9 and hence find the length of the perpendicular.
+    - (a) Given line is (x + 3)/5 = (y - 1)/2 = (z + 4)/3 = lambda **[1]**
+    - Any general point on line l is (5 lambda - 3, 2 lambda + 1, 3 lambda - 4) **[0.5]**
+    - Drs of given line are <5, 2, 3>; Drs of perpendicular line are <5 lambda - 3, 2 lambda - 1, 3 lambda - 7> **[0.5]**
+    - As lines are perpendicular, therefore 5(5 lambda - 3) + 2(2 lambda - 1) + 3(3 lambda - 7) = 0 gives, lambda = 1 **[1]**
+    - Therefore coordinates of foot of perpendicular are (2, 3, -1) **[1]**
+    - length of perpendicular = sqrt(21) **[1]**
 8. **2027 watch:** HIGH (topic 3, this idea 0.8 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2026 · 65/7/1 · Q36A(iii).
-11. **Twin lineup:** Board 2026 · 65/2/2 · Q23: point (0, 0, 0); line x/1 = (y + 1)/(-1) = (z - 3)/(-2) | the model question | Board 2026 · 65/5/1 · Q35A: point (0, 2, 3); line (-x - 3)/(-5) = (1 - y)/(-2) = (3z + 12)/9
+11. **Twin lineup:** Board 2026 · 65/2/2 · Q23: point (0, 0, 0); line x/1 = (y + 1)/(-1) = (z - 3)/(-2) | Board 2026 · 65/4/3 · Q35: point P(1, 2, 3); line (x - 6)/3 = (y - 7)/2 = (z - 7)/(-2) | the model question
 
 ### 13. Perpendicular from a point to a coordinate axis: its foot and its length
 
@@ -261,7 +262,7 @@
 
 ## §11.5 Shortest Distance between Two Lines
 
-### 15. Do two lines meet? Equate their general points and find the meeting point
+### 15. Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0
 
 1. **Weight:** asked 12 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 22 of 75 papers, 45 marks in all; VI papers only: 3.
 2. **The board's words:** "find the equations of ... Use these equations to find" (1), "find the value of ... so that the lines ... are ..." (1), "also, find the point of intersection of" (1), "show that the lines ... intersect" (1).
@@ -316,14 +317,15 @@
 4. **Twists:**
     - numerical (10): SQP 2026-27 · Q36A(iii) [2]: (a) Find the shortest distance between the lines l_1 and l_2. *(figure in the paper: ask the instructor)*
     - proof (1): Board 2023 · 65/4/1 · Q35A [5]: (a) Show that the following lines do not intersect each other : (x - ...
-7. **Model question:** Board 2026 · 65/5/1 · Q35B [5]: (b) Find the value of p if the shortest distance between the lines vec(r) = (i^ + 2j^ + k^) + lambda (i^ - j^ + k^) and vec(r) = (pi^ - j^ - k^) + mu (2i^ + j^ + 2k^) is 3/sqrt(2) units.
-    - (b) Let vec(a_1) = i^ + 2j^ + k^, vec(a_2) = pi^ - j^ - k^, and vec(b_1) = i^ - j^ + k^, vec(b_2) = 2i^ + j^ + 2k^. Here (vec(a_2) - vec(a_1)) = (p - 1)i^ - 3j^ - 2k^ **[1]**
-    - vec(b_1) x vec(b_2) = -3i^ + 3k^ **[1.5]**
-    - S.D. = |((vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)))/|vec(b_1) x vec(b_2)||; (-3p - 3)/(3 sqrt(2)) = +/- 3/sqrt(2) **[1.5]**
-    - gives p = -4, 2 **[1]**
+7. **Model question:** Board 2024 · 65/5/1 · Q34B [5]: (b) Find the shortest distance between the lines L_1 & L_2 given below : L_1 : The line passing through (2, -1, 1) and parallel to x/1 = y/1 = z/3 L_2 : vec(r) = i^ + (2 mu + 1) j^ - (mu + 2) k^.
+    - (b) Equation of L_1 : vec(r) = 2i^ - j^ + k^ + lambda(i^ + j^ + 3k^) **[1]**
+    - Equation of L_2 : vec(r) = (i^ + j^ - 2k^) + mu(2j^ - k^) **[0.5]**
+    - Taking vec(a)_1 = 2i^ - j^ + k^, vec(b)_1 = i^ + j^ + 3k^; vec(a)_2 = i^ + j^ - 2k^, vec(b)_2 = 2j^ - k^ (one ½ beside the brace) **[0.5]**
+    - vec(a)_2 - vec(a)_1 = -i^ + 2j^ - 3k^, vec(b)_1 x vec(b)_2 = -7i^ + j^ + 2k^ *[note: printed ½ + 1 in one cell]* **[0.5 + 1]**
+    - Shortest Distance = |(vec(a)_2 - vec(a)_1).(vec(b)_1 x vec(b)_2)|/|vec(b)_1 x vec(b)_2| = 1/sqrt(6) **[1.5]**
 8. **2027 watch:** HIGH (topic 11, this idea 1.2 marks, in 4 of 4 years).
 10. **Case passages on it:** all reserved for mocks.
-11. **Twin lineup:** the model question | Board 2026 · 65/4/1 · Q30B: vec(r) = (4 + lambda)i^ + (2*lambda - 1)j^ - 3*lambda k^; vec(r) = (1 ... | Compartment 2026 · 65/7/1 · Q29A: point (1, -1, 2); line parallel to the x-axis; vec(r) = 2i^ + j^ - k^ ...
+11. **Twin lineup:** Board 2026 · 65/4/1 · Q30B: vec(r) = (4 + lambda)i^ + (2*lambda - 1)j^ - 3*lambda k^; vec(r) = (1 ... | Compartment 2026 · 65/7/1 · Q29A: point (1, -1, 2); line parallel to the x-axis; vec(r) = 2i^ + j^ - k^ ... | the model question
 
 
 ## §11.5.2 Distance between Parallel Lines
@@ -360,7 +362,7 @@
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 
-- Do two lines meet? Equate their general points and find the meeting point · proof · 2×
+- Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0 · proof · 2×
 - Shortest distance between two skew lines: |(a₂ − a₁)·(b₁ × b₂)|/|b₁ × b₂| · proof · 1×
 - Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes · proof · 1×
 - A line through the meeting point of two lines · proof · 1×

@@ -1,11 +1,11 @@
 idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
-1,10.2,Some Basic Concepts,Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1,Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1,T-10-01,MA-10-009 MA-10-013 MA-10-014 MA-10-032 MA-10-075,11
+1,10.2,Some Basic Concepts,Direction cosines of a vector: cos²α + cos²β + cos²γ = 1,Direction cosines of a vector: cos²α + cos²β + cos²γ = 1,T-10-01,MA-10-009 MA-10-013 MA-10-014 MA-10-075,10
 2,10.4,Addition of Vectors,"Triangle and parallelogram laws: sides, diagonals and the fourth vertex","Triangle and parallelogram laws: sides, diagonals and the fourth vertex",T-10-02,MA-10-010 MA-10-029 MA-10-031 MA-10-032 MA-10-077,9
 3,10.5,Multiplication of a Vector by a Scalar,Magnitude of a scalar multiple: |λa| = |λ||a|,Magnitude of a scalar multiple: |λa| = |λ||a|,T-10-02,MA-10-025,3
 4,10.5.1,Components of a Vector,"Magnitude from components: |r| = √(x² + y² + z²), and an unknown component","Magnitude from components: |r| = √(x² + y² + z²), and an unknown component",T-10-01 T-10-02,MA-10-008 MA-10-030 MA-10-074,6
 5,10.5.1,Components of a Vector,"Collinear (parallel) vectors: b = λa, components in proportion","Collinear (parallel) vectors: b = λa, components in proportion",T-10-01 T-10-02,MA-10-016 MA-10-020 MA-10-021,6
 6,10.5.1,Components of a Vector,"Unit vector a/|a|, and a vector of given length along or against a","Unit vector a/|a|, and a vector of given length along or against a",T-10-01 T-10-02,MA-10-001 MA-10-074,7
-7,10.5.2,Vector Joining Two Points,"Vector joining two points: PQ = q − p, its length, and the figure the points form","Vector joining two points: PQ = q − p, its length, and the figure the points form",T-10-01 T-10-02,MA-10-001 MA-10-006 MA-10-024 MA-10-073,6
+7,10.5.2,Vector Joining Two Points,"Vector joining two points: PQ = q − p, its length, and the figure the points form","Vector joining two points: PQ = q − p, its length, and the figure the points form",T-10-01 T-10-02,MA-10-001 MA-10-006 MA-10-024 MA-10-032 MA-10-073,7
 8,10.5.2,Vector Joining Two Points,Three points in a straight line: AB is a multiple of BC,Three points in a straight line: AB is a multiple of BC,T-10-02,MA-10-017 MA-10-018 MA-10-019,6
 9,10.5.3,Section Formula,"Section formula: internal and external division, and the mid-point","Section formula: internal and external division, and the mid-point",T-10-02,MA-10-002 MA-10-022 MA-10-023 MA-10-060,12
 10,10.5.3,Section Formula,Median of a triangle from two sides: AD = ½(AB + AC),Median of a triangle from two sides: AD = ½(AB + AC),T-10-02,MA-10-026 MA-10-027 MA-10-028,4

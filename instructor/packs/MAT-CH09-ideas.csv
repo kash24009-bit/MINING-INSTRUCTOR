@@ -1,12 +1,12 @@
 idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
 1,9.2,Basic Concepts: Order and Degree of a Differential Equation,Order and degree of a differential equation,Order and degree of a differential equation,T-09-01,MA-09-001 MA-09-009,20
-2,9.2,Basic Concepts: Order and Degree of a Differential Equation,"Degree not defined: a derivative inside sin, cos, log or e","Degree not defined: a derivative inside sin, cos, log or e",T-09-01,MA-09-009,9
+2,9.2,Basic Concepts: Order and Degree of a Differential Equation,"A derivative inside sin, cos, log or e: the order exists, the degree is not defined","A derivative inside sin, cos, log or e: the order exists, the degree is not defined",T-09-01,MA-09-009,9
 3,9.2,Basic Concepts: Order and Degree of a Differential Equation,"Work out the outer d/dx first, then read the order and degree","Work out the outer d/dx first, then read the order and degree",T-09-01,MA-09-009,5
 4,9.3,General and Particular Solutions of a Differential Equation,"General and particular solutions: the arbitrary constants, and how many solutions","General and particular solutions: the arbitrary constants, and how many solutions",T-09-01 T-09-02,MA-09-008 MA-09-013 MA-09-020,6
 5,9.4.1,Differential Equations with Variables Separable,Variables separable: the general solution,Variables separable: the general solution,T-09-02,MA-09-003 MA-09-014,12
 6,9.4.1,Differential Equations with Variables Separable,"Make it separable first: split e^(x + y), factorise, or use a trig identity","Make it separable first: split e^(x + y), factorise, or use a trig identity",T-09-02,MA-09-003 MA-09-006 MA-09-014,11
 7,9.4.1,Differential Equations with Variables Separable,Variables separable: the particular solution from a given value,Variables separable: the particular solution from a given value,T-09-02,MA-09-006 MA-09-021,11
-8,9.4.1,Differential Equations with Variables Separable,"Rate equations from real life: growth, decay and cooling","Rate equations from real life: growth, decay and cooling",T-09-02,MA-09-003 MA-09-007 MA-09-012,7
+8,9.4.1,Differential Equations with Variables Separable,Rate equations from real life: growth and decay,Rate equations from real life: growth and decay,T-09-02,MA-09-003 MA-09-007 MA-09-012,7
 9,9.4.2,Homogeneous Differential Equations,Recognise a homogeneous differential equation: dy/dx = F(y/x),Recognise a homogeneous differential equation: dy/dx = F(y/x),T-09-03,MA-09-015 MA-09-016 MA-09-022,5
 10,9.4.2,Homogeneous Differential Equations,"Homogeneous equation: put y = vx, the general solution","Homogeneous equation: put y = vx, the general solution",T-09-03,MA-09-004,21
 11,9.4.2,Homogeneous Differential Equations,Homogeneous in x/y: write dx/dy and put x = vy,Homogeneous in x/y: write dx/dy and put x = vy,T-09-03,MA-09-004,2

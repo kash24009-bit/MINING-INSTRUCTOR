@@ -383,7 +383,7 @@
     - Let P'(alpha, beta, gamma) be the image of the point P such that M is the mid-point of PP'. (alpha + 2)/2 = 1; (beta - 1)/2 = 2; (gamma + 5)/2 = 3; *[note: the first line is printed with no mark of its own]* **[1]**
     - => alpha = 0, beta = 5, gamma = 1; Hence, image of P(2, -1, 5) is P'(0, 5, 1) *[note: the first line is printed with no mark of its own]* **[1]**
 
-## 15. Do two lines meet? Equate their general points and find the meeting point (§11.5)
+## 15. Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0 (§11.5)
 
 - **Board 2026 · 65/1/1 · Q35 [5]: Check whether the lines given by (x - 1)/2 = (y - 2)/3 = (z - 3)/4 and (x - 4)/5 = (y - 1)/2 = z are parallel or not. If parallel, find the distance between them, otherwise find their point of intersection, if the lines are intersecting.**
     - Drs of first line are <2, 3, 4>; Drs of second line are <5, 2, 1> **[1]**
@@ -534,7 +534,7 @@
 - **Compartment 2023 · 65/B/C · Q35A (VI paper) [5]: (a) Show that the lines vec(r) = i^ + 2j^ + k^ + lambda(i^ - j^ + k^) and vec(r) = i^ + j^ + k^ + mu(i^ - j^ + 2k^) do not intersect.**
     - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(a_2) - vec(a_1) = -j^]* **[1]**
     - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(b_1) x vec(b_2) = -i^ - j^]* **[1]**
-    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting (printed 2+1 in one cell; this row (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0) **[2]**
+    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting *[note: printed 2+1 in one cell; this row (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0]* **[2]**
     - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting *[note: printed 2+1 in one cell; this row Lines are not intersecting]* **[1]**
 - **Compartment 2023 · 65/C/1 · Q33B [5]: (b) Find the shortest distance between the pair of lines (x - 1)/2 = (y + 1)/3 = z and (x + 1)/5 = (y - 2)/1; z = 2.** (also in 2 other sets)
     - (b) Given lines are (x - 1)/2 = (y + 1)/3 = (z - 0)/1 and (x + 1)/5 = (y - 2)/1 = (z - 2)/0 **[1]**

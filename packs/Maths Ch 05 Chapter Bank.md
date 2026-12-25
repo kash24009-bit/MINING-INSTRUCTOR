@@ -42,7 +42,7 @@
     - => lambda^2 = 1 => lambda = +/-1 **[0.5]**
 - **Board 2023 · 65/5/3 · Q21A [2]: (a) Find the value of k for which the function f given as f(x) = {(1 - cos x)/(2x^2), if x != 0; k, if x = 0} is continuous at x = 0.**
     - Here, f(x) = (1 - cos x)/(2x^2) = (2 sin^2 (x/2))/(2x^2) = ((sin (x/2))/(2 (x/2)))^2 **[1]**
-    - => lim(x->0) f(x) = lim(x->0) (1/4) ((sin (x/2))/(x/2)) = 1/4 (sic; (1/4) ((sin (x/2))/(x/2))^2: the square of the line above is dropped; the limit 1/4 is right) **[0.5]**
+    - => lim(x->0) f(x) = lim(x->0) (1/4) ((sin (x/2))/(x/2)) = 1/4 *[note: sic; (1/4) ((sin (x/2))/(x/2))^2: the square of the line above is dropped; the limit 1/4 is right]* **[0.5]**
     - So, if f is continuous at x = 0, then f(0) = lim(x->0) f(x) => k = 1/4 *[note: the condition line is printed with no mark of its own; the 1/2 is beside k = 1/4]* **[0.5]**
 - **Board 2023 · 65/B · Q7 (VI paper) [1]: The value of k for which the function f given by f(x) = {k cos x/(pi - 2x), if x != pi/2; 5, if x = pi/2} is continuous at x = pi/2, is : — A) 6 | B) 5 | C) 5/2 | D) 10**
     - (d) **[1]**
@@ -281,7 +281,7 @@
     - (C) **[1]**
 - **Compartment 2026 · 65/7/1 · Q27 [3]: Differentiate y = e^(cos^-1 sqrt(1 - x^2)) with respect to x and hence show that dy/dx = y/sqrt(1 - x^2).**
     - y = e^(cos^-1 sqrt(1 - x^2)); dy/dx = e^(cos^-1 sqrt(1 - x^2)) x (-1)/sqrt(1 - (sqrt(1 - x^2))^2) x 1/(2 sqrt(1 - x^2)) x (-2x) **[1.5]**
-    - => dy/dx = e^(cos^-1 sqrt(1 - x^2)) x 1/sqrt(1 - x^2) (no interval printed: sqrt(1 - (sqrt(1 - x^2))^2) = |x| is taken as x, so this holds for 0 < x < 1; for -1 < x < 0 the chain rule gives -e^(cos^-1 sqrt(1 - x^2))/sqrt(1 - x^2)) **[1]**
+    - => dy/dx = e^(cos^-1 sqrt(1 - x^2)) x 1/sqrt(1 - x^2) *[note: no interval printed: sqrt(1 - (sqrt(1 - x^2))^2) = |x| is taken as x, so this holds for 0 < x < 1; for -1 < x < 0 the chain rule gives -e^(cos^-1 sqrt(1 - x^2))/sqrt(1 - x^2)]* **[1]**
     - => dy/dx = y/sqrt(1 - x^2) **[0.5]**
 - **Compartment 2026 · 65/7/3 · Q27 [3]: If y = sqrt(log {sin ((x^2)/3 + 1)}), then show that dy/dx = (x cot ((x^2)/3 + 1))/(3y).**
     - (a) dy/dx = 1/(2 sqrt(log {sin(x^2/3 + 1)})) . d/dx log {sin(x^2/3 + 1)} *[note: the label (a) is printed although Q27 has no parts]* **[1]**
@@ -397,7 +397,7 @@
     - (ii) dx/dt = 1 - 1/t^2, dy/dt = 1 + 1/t^2 => dy/dx = (t^2 + 1)/(t^2 - 1) **[1]**
 - **Board 2026 · 65/B · Q37A(iii) (VI paper) [2]: (iii) (a) If x = 2 sin t + sin 2t and y = 2 cos t + cos 2t, then find dy/dx at t = pi/6.**
     - (iii)(a) dx/dt = 2 cos t + 2 cos 2t, dy/dt = -2 sin t - 2 sin 2t => dy/dx = -(sin 2t + sin t)/(cos t + cos 2t) **[1]**
-    - (dy/dx)_(t = pi/6) = (sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3)) (sic; the minus sign is missing: -(sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3))) => dy/dx = -(sqrt(3)/2 + 1/2)/(sqrt(3)/2 + 1/2) = -1 **[1]**
+    - (dy/dx)_(t = pi/6) = (sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3)) *[note: sic; the minus sign is missing: -(sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3))]* => dy/dx = -(sqrt(3)/2 + 1/2)/(sqrt(3)/2 + 1/2) = -1 **[1]**
 - **Board 2026 · 65/B · Q37B(iii) (VI paper) [2]: (iii) (b) If x = a (cos t + log tan (t/2)), y = a sin t, then find dy/dx.**
     - (iii)(b) dx/dt = a(-sin t + (sec^2 (t/2))/(tan (t/2)) . (1/2)) = a(-sin t + 1/sin t) = a (cos^2 t)/(sin t) **[1]**
     - dy/dt = a cos t; dy/dx = sin t/cos t = tan t **[1]**

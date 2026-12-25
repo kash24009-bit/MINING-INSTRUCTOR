@@ -3,7 +3,7 @@
 *Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
-## 1. Direction cosines and direction ratios: cos²α + cos²β + cos²γ = 1 (§10.2)
+## 1. Direction cosines of a vector: cos²α + cos²β + cos²γ = 1 (§10.2)
 
 - **SQP 2026-27 · Q14 [1]: Angle made by the vector i^ + j^ + sqrt(2) k^ with positive direction of z-axis is — A) pi/6 | B) pi/4 | C) pi/3 | D) pi/2**
     - (B) **[1]**
@@ -11,8 +11,6 @@
     - (C) **[1]**
 - **Compartment 2026 · 65/B/7 · Q9 (VI paper) [1]: If A(3, 5, 1) and B(1, 1, 5) are the end points of the vector vec(AB), then the direction cosines of vec(AB) are : — A) -2, -4, 4 | B) -1/3, -2/3, 2/3 | C) -1/2, -1, 1 | D) 1/3, 2/3, 2/3**
     - (B) **[1]**
-- **Board 2024 · 65/B · Q37(i) (VI paper) [1]: (i) Write the direction ratios of vector vec(AB).**
-    - (i) vec(AB) = vec(b) - vec(a) = 2i^ - j^ + 3k^ therefore DRs of vector vec(AB) are 2, -1, 3 **[1]**
 - **Compartment 2024 · 65/S/2 · Q16 [1]: A vector makes equal angles with positive directions of x, y and z axes. The direction cosines of the vector are : — A) 1/sqrt(3), 1/sqrt(3), 1/sqrt(3) | B) -1/sqrt(3), -1/sqrt(3), 1/sqrt(3) | C) -1/2, 1/2, -1/2 | D) 1/sqrt(6), 1/sqrt(6), -2/sqrt(6)**
     - (A) **[1]**
 - **Board 2023 · 65/1/2 · Q5 [1]: If the vector i^ - bj^ + k^ is equally inclined to the coordinate axes, then the value of b is : — A) -1 | B) 1 | C) -sqrt(3) | D) -1/sqrt(3)**
@@ -92,6 +90,8 @@
 
 ## 7. Vector joining two points: PQ = q − p, its length, and the figure the points form (§10.5.2)
 
+- **Board 2024 · 65/B · Q37(i) (VI paper) [1]: (i) Write the direction ratios of vector vec(AB).**
+    - (i) vec(AB) = vec(b) - vec(a) = 2i^ - j^ + 3k^ therefore DRs of vector vec(AB) are 2, -1, 3 **[1]**
 - **Board 2023 · 65/2/3 · Q21 [2]: If points A, B and C have position vectors 2i^, j^ and 2k^ respectively, then show that triangle ABC is an isosceles triangle.**
     - vec(BA) = 2i^ - j^; vec(BC) = 2k^ - j^ **[1]**
     - |vec(BA)| = |vec(BC)| = sqrt(5) => Delta ABC is an isosceles triangle **[1]**
@@ -349,7 +349,7 @@
     - = 8i^ + 31j^ + 5k^ **[1]**
 - **Compartment 2024 · 65/S/3 · Q30 [3]: Find all vectors of magnitude 8 sqrt(14) units that are perpendicular to the vectors 2i^ - k^ and 2j^ + 3k^.**
     - Vector parallel to the required vector is det[[i, j, k], [2, 0, -1], [0, 2, 3]] = 2i^ - 6j^ + 4k^, |2i^ - 6j^ + 4k^| = 2 sqrt(14) *[note: printed 1½ + ½ in one cell]* **[1.5 + 0.5]**
-    - The required vectors are = +-8 sqrt(14) ((-2i^ - 6j^ + 4k^)/(2 sqrt(14))) = +-(8i^ + 24j^ - 16k^) (sic; +-8 sqrt(14) (2i^ - 6j^ + 4k^)/(2 sqrt(14)) = +-(8i^ - 24j^ + 16k^): the printed -2i^ - 6j^ + 4k^ and 8i^ + 24j^ - 16k^ have dot products -8 and 32 with 2i^ - k^, so neither is perpendicular to it; checked in Python) **[1]**
+    - The required vectors are = +-8 sqrt(14) ((-2i^ - 6j^ + 4k^)/(2 sqrt(14))) = +-(8i^ + 24j^ - 16k^) *[note: sic; +-8 sqrt(14) (2i^ - 6j^ + 4k^)/(2 sqrt(14)) = +-(8i^ - 24j^ + 16k^): the printed -2i^ - 6j^ + 4k^ and 8i^ + 24j^ - 16k^ have dot products -8 and 32 with 2i^ - k^, so neither is perpendicular to it; checked in Python]* **[1]**
 - **Board 2023 · 65/4/2 · Q25 [2]: If vec(a) = 4i^ - j^ + k^ and vec(b) = 2i^ - 2j^ + k^, then find a unit vector along the vector vec(a) x vec(b).**
     - vec(a) x vec(b) = det[[i^, j^, k^], [4, -1, 1], [2, -2, 1]] = i^ - 2j^ - 6k^ **[1]**
     - |vec(a) x vec(b)| = sqrt(41) **[0.5]**
