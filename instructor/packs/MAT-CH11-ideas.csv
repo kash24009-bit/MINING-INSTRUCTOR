@@ -1,0 +1,19 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,11.2,Direction Cosines and Direction Ratios of a Line,"Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes","Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes",T-11-01,MA-11-012 MA-11-015 MA-11-039 MA-11-042,16
+2,11.2,Direction Cosines and Direction Ratios of a Line,Direction cosines of the line joining two points,Direction cosines of the line joining two points,T-11-01,MA-11-038,2
+3,11.3,Equation of a Line in Space,Equation of a line through a point along a given direction: r = a + λb,Equation of a line through a point along a given direction: r = a + λb,T-11-02,MA-11-002 MA-11-017,15
+4,11.3,Equation of a Line in Space,Equation of a line through two points: r = a + λ(b − a),Equation of a line through two points: r = a + λ(b − a),T-11-02,MA-11-002 MA-11-017 MA-11-037,10
+5,11.3,Equation of a Line in Space,"Read a line's equation: standard form first, then direction ratios, direction cosines and a point","Read a line's equation: standard form first, then direction ratios, direction cosines and a point",T-11-01 T-11-02,MA-11-001 MA-11-013,14
+6,11.3,Equation of a Line in Space,"Line from the angles it makes with the axes: find l, m, n first","Line from the angles it makes with the axes: find l, m, n first",T-11-02,MA-11-017 MA-11-030,3
+7,11.3,Equation of a Line in Space,General point of a line: a point on it that meets a condition or lies at a given distance,General point of a line: a point on it that meets a condition or lies at a given distance,T-11-02,MA-11-017 MA-11-018 MA-11-020,10
+8,11.4,Angle between Two Lines,Angle between two lines: cos θ = |b₁·b₂|/(|b₁||b₂|),Angle between two lines: cos θ = |b₁·b₂|/(|b₁||b₂|),T-11-03,MA-11-003 MA-11-025 MA-11-035,15
+9,11.4,Angle between Two Lines,Perpendicular lines: a₁a₂ + b₁b₂ + c₁c₂ = 0,Perpendicular lines: a₁a₂ + b₁b₂ + c₁c₂ = 0,T-11-03,MA-11-022 MA-11-023 MA-11-024 MA-11-027 MA-11-031,17
+10,11.4,Angle between Two Lines,Parallel lines: a₁/a₂ = b₁/b₂ = c₁/c₂,Parallel lines: a₁/a₂ = b₁/b₂ = c₁/c₂,T-11-01 T-11-03,MA-11-008 MA-11-010 MA-11-014 MA-11-036,8
+11,11.4,Angle between Two Lines,A line perpendicular to two given lines: its direction is b₁ × b₂,A line perpendicular to two given lines: its direction is b₁ × b₂,T-11-02 T-11-03,MA-11-009 MA-11-026 MA-11-032 MA-11-040,11
+12,11.4,Angle between Two Lines,"Foot of the perpendicular from a point to a line, and the perpendicular's length","Foot of the perpendicular from a point to a line, and the perpendicular's length",T-11-02,MA-11-006,16
+13,11.4,Angle between Two Lines,Perpendicular from a point to a coordinate axis: its foot and its length,Perpendicular from a point to a coordinate axis: its foot and its length,T-11-01 T-11-02,MA-11-016,7
+14,11.4,Angle between Two Lines,Image of a point in a line: the foot of the perpendicular is the mid-point,Image of a point in a line: the foot of the perpendicular is the mid-point,T-11-02,MA-11-019 MA-11-034,10
+15,11.5,Shortest Distance between Two Lines,Do two lines meet? Equate their general points and find the meeting point,Do two lines meet? Equate their general points and find the meeting point,T-11-02 T-11-04,MA-11-005 MA-11-007 MA-11-028 MA-11-033,15
+16,11.5,Shortest Distance between Two Lines,A line through the meeting point of two lines,A line through the meeting point of two lines,T-11-02,MA-11-021 MA-11-029,7
+17,11.5.1,Distance between Two Skew Lines,Shortest distance between two skew lines: |(a₂ − a₁)·(b₁ × b₂)|/|b₁ × b₂|,Shortest distance between two skew lines: |(a₂ − a₁)·(b₁ × b₂)|/|b₁ × b₂|,T-11-04,MA-11-004 MA-11-028,16
+18,11.5.2,Distance between Parallel Lines,Distance between two parallel lines: |b × (a₂ − a₁)|/|b|,Distance between two parallel lines: |b × (a₂ − a₁)|/|b|,T-11-04,MA-11-011,11
