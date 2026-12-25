@@ -110,7 +110,7 @@ Explain the procedure and benefits of any one asana for back pain.
 - Benefits of the same asana: **[1]**
 - *Note: The scheme prints no procedure and no benefits here, only the list of back-pain asanas. Use NCERT for the procedure.*
 
-## Asanas on no single disease (6)
+## Asanas: the name, pose or type of an asana (6)
 
 **Board 2023 · 75 · Q1 · 1 mark · MCQ**
 

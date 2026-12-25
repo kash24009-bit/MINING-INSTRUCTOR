@@ -1,7 +1,7 @@
 """scheme_text.py - the board's scheme lines without the mine's own reading notes (L-33), for print. The notes stand in brackets,
 sometimes brackets in brackets; the board's own brackets, such as "(any three)", stay."""
 import re
-NOTE = re.compile(r"print|paper's|question cell|kind (accuracy|organisation|content)|\bsic\b|the scheme|\bcell\b|\bdpi\b|headed '|\bp\d+\b|CONVENTIONS|question on p|question total|written here|captioned|OR side|rounded|miners?'|the paper|letter and words|marks? beside|text layer|value point", re.I)
+NOTE = re.compile(r"print|paper's|question cell|kind (accuracy|organisation|content)|\bsic\b|the scheme|\bcell\b|\bdpi\b|headed '|\bp\d+\b|CONVENTIONS|question on p|question total|written here|captioned|OR side|rounded|miners?'|the paper|letter and words|marks? beside|text layer|value point|marks column|mark in the", re.I)
 
 def MINE(t):
     """the mine's own remarks that stand without brackets: an answer carried over from another set's scheme, where a line is printed"""

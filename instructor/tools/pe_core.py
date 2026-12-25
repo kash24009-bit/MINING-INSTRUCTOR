@@ -24,6 +24,9 @@ for _f in ('notes-PE.csv', 'SECRET-notes-PE.csv'):
     if os.path.exists(_f):
         for _r in csv.DictReader(open(_f, encoding='utf-8')):
             if _r.get('verdict', 'confirmed') == 'confirmed' and _r['note'].strip(): NOTES[_r['instance'].strip()] = _r['note'].strip()
+def wrong_letter(r):
+    """the scheme's letter and its words disagree: its letter is printed alone, the note below says which answer to learn"""
+    return bool(re.search(r'scheme (slip|prints)|instead of|in the paper', (NOTES.get(r['instance_id'], '') + ' ' + AUDIT.get(r['instance_id'], '')), re.I))
 def note_of(rows):
     """what is printed under an answer when its scheme has a slip: the second look's words, else the audit's"""
     out = [(r, NOTES.get(r['instance_id']) or (slip_text(AUDIT[r['instance_id']]) if r['instance_id'] in AUDIT else '')) for r in rows]; out = [(r, t) for r, t in out if t]
@@ -132,12 +135,20 @@ def slip_text(t):
     """the audit's note on a slip of the scheme, without its marks and its references to the mine"""
     t = re.sub(r"\s*\((?:settles the )?miners' Q-\d+\)|[*⚠◇]|\bofficial |Queued in the vault as Q-\d+\. |Found by this audit[^.]*\(ER-[^)]*\)\. |Found by this audit and now recorded in the vault[^.]*\. ", '', t)
     t = re.sub(r"\s*\(settles the[^)]*\)", '', t); return re.sub(r'\s+', ' ', re.sub(r'^\s*Note:\s*', '', t)).strip()
+def joined(st):
+    out = []
+    for s in st:
+        if out and re.search(r'second 0?\.5 of the same line', s['step_text']): out[-1] = dict(out[-1], marks=f"{num(out[-1]['marks']) + num(s['marks']):g}")
+        else: out.append(s)
+    return out
 def grid(t):
     """a line the scheme prints as a table: 'Head | Head: cell | cell', 'A: ... | B: ...', 'Table: a | b; c | d'"""
     if '|' not in t: return esc(t)
     cell = lambda L, b=False: '<div class="two" style="grid-template-columns:repeat(%d,minmax(0,1fr))">' % len(L) + ''.join(f'<div>{"<b>" if b else ""}{esc(x.strip())}{"</b>" if b else ""}</div>' for x in L) + '</div>'
     m = re.match(r'^(.*?):\s*((?:[^|;]+\|[^|;]+)(?:;[^|;]+\|[^|;]+)+)$', t)
-    if m: return (esc(m[1].strip()) + ':' if m[1].strip().lower() != 'table' else '') + ''.join(cell(x.split('|')) for x in m[2].split(';'))
+    if m:
+        h = re.sub(r'^Table\s*:?\s*', '', m[1].strip()); n = re.search(r'\s*\((any [^()]*)\)$', h); h = h[:n.start()] if n else h
+        return (f'<div>{esc(n[1])}</div>' if n else '') + (cell(h.split('|'), True) if h.count('|') == m[2].split(';')[0].count('|') else esc(h) + ':' if h else '') + ''.join(cell(x.split('|')) for x in m[2].split(';'))
     m = re.match(r'^((?:[^|:]{2,45}\|)+[^|:]{2,45}): (.+\|.+)$', t)
     if m and m[1].count('|') == m[2].count('|'): return cell(m[1].split('|'), True) + cell(m[2].split('|'))
     return cell(t.split('|'))
@@ -149,13 +160,15 @@ def answer(q):
         if demand: lab = '' if asked(r) in heads else f'<span class="part">{esc(asked(r))}</span>'; heads.add(asked(r))
         elif r['part']: lab = f'<span class="part">({esc(r["part"])}){" first choice" if r["side"] == "A" else " second choice" if r["side"] == "B" else ""}</span>'
         elif r['side'] == 'B': lab = '<span class="part">OR</span>'
-        om = options(r); st = V.steps[r['instance_id']]
+        om = options(r); st = joined(V.steps[r['instance_id']])
         if lab and (demand or len(st) > 1): out.append(f'<div class="hd2 oneline" style="break-after:avoid;margin-top:.8mm">{lab}</div>'); lab = ''
         for s in st:
             t = clean(s['step_text']); thin |= bool(re.search(r'figures? captioned|pictures? of a|no (procedure|benefits|answer)[^.;]* printed', s['step_text']) or len(s['step_text'].split()) < 12 and re.search(r'^Diagram|Figure\b', s['step_text']))
-            t = re.sub(r'^\(?(OR|Or)\)?\s+(?=[(\w])', '', t) if r['side'] == 'B' else t; t = re.sub(r'\s*\([^()]*image provided above\)', '', t).replace('^2', '²').replace(':>', ':').lstrip('. '); t = re.sub(r';\s*\w+ figures captioned [^;]*', '', t); t = re.sub(r'^Draw any one of the following: thirteen printed stick figures captioned', 'Draw any one of these:', t); t = re.sub(r'^Nine pictures of a person in a pose, each captioned:', 'Any two of these:', t); t = re.sub(r';?\s*(no (procedure|benefits)[^;.]*printed[^;.]*)', '', t); m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t); mk = num(s['marks']) or 0
-            if om and m and not q.slip and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else f'{t} · option ({m[1].upper()}) {om[m[1].upper()]}'
+            t = re.sub(r'^\(?or\)?\s+(?=[(\w])', '', t, flags=re.I) if r['side'] == 'B' or num(s['marks']) and len(st) > 1 else t; t = re.sub(r'\s*\([^()]*image provided above\)', '', t).replace('^2', '²').replace(':>', ':').lstrip('. '); t = re.sub(r';\s*\w+ figures captioned [^;]*', '', t); t = re.sub(r'^Draw any one of the following: thirteen printed stick figures captioned', 'Draw any one of these:', t); t = re.sub(r'^Nine pictures of a person in a pose, each captioned:', 'Any two of these:', t); t = re.sub(r';?\s*(no (procedure|benefits)[^;.]*printed[^;.]*)', '', t); m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t); mk = num(s['marks']) or 0
+            t = re.sub(r'^Figure:', 'Labelled drawing:', t)
+            if om and m and not wrong_letter(r) and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else f'{t} · option ({m[1].upper()}) {om[m[1].upper()]}'
             if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)+[\s.:]*', '', t)
+            if r['part'] and not r['part'].startswith('d') and s is st[0] and not om: t = re.sub(r'^(?:Ans(?:wer)?\.?\s*\d*\s*[:.\-]\s*)?\(?(?:[a-e]|[ivx]{1,4}|\d)[).](?:\s*\(?(?:[a-e]|[ivx]{1,4})\))?\s+(?=\S)', '', t)
             if r['part'].startswith('d') and re.match(r'^\(?[a-e]\)\s*\.', t): t = re.sub(r'^\(?([a-e])\)\s*\.\s*', r'(\1) ', t)
             out.append(f'<div class="step"><div class="t">{lab + " " if lab else ""}{grid(t)}</div><div class="mk">{half(mk) if mk else ""}</div></div><!--e-->'); lab = ''; paid += [len(t.split())] * bool(mk)
             if s['alt_accepted'].strip():
@@ -170,7 +183,7 @@ def answer(q):
         from PIL import Image
         out.append(f'<div class="fig" style="break-inside:avoid;break-before:avoid;margin:1.5mm 0">{sheet.img(pic, f"{min(118, Image.open(pic).width * 25.4 / 200 * .8):.0f}mm")}<div class="acc">The pictures as the scheme prints them.</div></div>')
     if thin and not nt and (not os.path.exists(pic) or any(re.search(r'no (procedure|benefits)', s['step_text']) for r in q.rows for s in V.steps[r['instance_id']])): out.append('<div class="slip">The scheme prints only the name or a picture for a part of this answer, not the words it pays for. Take those from your textbook.</div>')
-    elif q.sec in 'BCE' and re.search(r'\b(explain|discuss|describe|elaborate|comment|justify)\b', q.text, re.I) and (words < 9 * q.marks or paid and sum(paid) / len(paid) <= 7): out.append('<div class="slip">The scheme prints only the bare points, but the question asks you to explain: write a line on each.</div>')
+    elif q.sec in 'BCE' and re.search(r'\b(explain|discuss|describe|elaborate|comment|justify)\b', q.text, re.I) and words < 15 * q.marks: out.append('<div class="slip">The scheme prints only the bare points, but the question asks you to explain: write a line on each.</div>')
     if q.sec == 'A': lose = 'All or nothing: the right letter, one mark.'
     elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark.'
     else:
@@ -180,7 +193,7 @@ def answer(q):
 def key_block(q, no):
     a, l = answer(q); i = a.find('<!--e-->') + 8; return f'<div class="ans"><div class="keep"><div class="hd"><b>{no}</b> · {q.marks} mark{"s" if q.marks > 1 else ""}<span class="src">{esc(q.src)} · {esc(FP_name(q.topic))}</span></div>{a[:i]}</div>{a[i:]}<div class="note small">{esc(l)}</div></div>'
 def FP_name(t):
-    n = FC[t]['topic']; n = re.sub(r'\s*\((asana list|test items) as the syllabus prints (it|them)\)|\s*\(printed: .*\)$', '', n); return ('Asanas on no single disease' if n.startswith('other questions') else n[:1].upper() + n[1:])
+    n = FC[t]['topic']; n = re.sub(r'\s*\((asana list|test items) as the syllabus prints (it|them)\)|\s*\(printed: .*\)$', '', n); return ('Asanas: the name, pose or type of an asana' if n.startswith('other questions') else n[:1].upper() + n[1:])
 
 if __name__ == '__main__':
     bad = [(q.uid, q.marks, q.total()) for q in QS if abs(q.total() - q.marks) > 1e-6]; print(len(QS), 'questions; scheme marks differ from the printed marks:', bad)

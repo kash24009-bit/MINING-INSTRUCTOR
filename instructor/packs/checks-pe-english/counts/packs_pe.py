@@ -21,7 +21,7 @@ for (p,q),rs in Q.items():
         d['n']+=1; d['m']+=v; d['y'].add(y); d['p'].add(p)
 half=lambda x: {.25:'¼',.75:'¾',.5:'½',1.5:'1½',2.5:'2½'}.get(x,f'{x:g}'); ok=bad=0; names=collections.defaultdict(list)
 def nm(t):
-    n=FC[t]['topic'] if t in FC else V.syl[t]['topic']; n=re.sub(r'\s*\((asana list|test items) as the syllabus prints (it|them)\)|\s*\(printed: .*\)$','',n); return 'Asanas on no single disease' if n.startswith('other questions') else n[:1].upper()+n[1:]
+    n=FC[t]['topic'] if t in FC else V.syl[t]['topic']; n=re.sub(r'\s*\((asana list|test items) as the syllabus prints (it|them)\)|\s*\(printed: .*\)$','',n); return 'Asanas: the name, pose or type of an asana' if n.startswith('other questions') else n[:1].upper()+n[1:]
 for t in set(FC)|{t for t,r in V.syl.items() if r['status']=='IN'}: names[(FC[t]['chapter'] if t in FC else V.syl[t]['chapter'],clean(nm(t)))].append(t)
 for f in sorted(glob.glob('packs/PE Unit * Chapter Pack.md')):
     u=re.search(r'Unit (\d\d)',f)[1]; t=open(f).read()

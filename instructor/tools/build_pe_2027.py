@@ -12,19 +12,29 @@ RULES = '<p class="note" style="margin:0 0 3mm">This paper has 37 questions in f
 WORDS = dict(MCQ='MCQ', AR='assertion-reason', DEF='define or name', CON='explain', PRD='benefits or effects', TST='test (purpose, procedure)', ASN='asana (procedure, benefits)', CMP='compare', APP='apply to a case', NUM='calculate', DGM='draw', FIX='make a fixture', GRF='read a table')
 
 def paper(name, title, order, out_dir, kind='Prediction paper'):
-    """paper and KEY; returns the marks the scheme pays"""
-    b = [sheet.front(title, 'Physical Education (048) · Class 12', '3 hours', '70'), RULES]; k = [f'<h1>KEY · {esc(title)}</h1><p class="note">For your teacher: attach with your photographed answers. Don\'t open it before.</p><p class="note">Every line is the board\'s own marking scheme with its marks. “Also paid” lists other points the scheme accepts.</p>']; sec = None; total = 0
+    """paper and KEY; the paper is laid out four ways (cases whole or cut between their parts, wide or narrow gaps) and the shortest one
+    is kept; returns the marks the scheme pays"""
+    import pymupdf, tempfile
+    k = [f'<h1>KEY · {esc(title)}</h1><p class="note">For your teacher: attach with your photographed answers. Don\'t open it before.</p><p class="note">Every line is the board\'s own marking scheme with its marks. “Also paid” lists other points the scheme accepts.</p>']; sec = None; total = 0
     for no, u in enumerate(order, 1):
         q = BY[u]
-        if q.sec != sec:
-            sec = q.sec; h = f'<div class="sec">{SECT[sec][0]}<small>{SECT[sec][1]}</small></div>'; b.append(h); k.append(f'<h2>{SECT[sec][0]}</h2>')
-        assert abs(q.total() - q.marks) < 1e-6 and q.crop; total += q.marks * K.SEC[sec][2] / K.SEC[sec][1]
-        long = ' long' if K.tall(q) else ''
-        b.append(f'<div class="q{long}" data-id="{no}"><span class="qn">{no}.</span>{K.picture(q)}</div>'); k.append(K.key_block(q, no))
+        if q.sec != sec: sec = q.sec; k.append(f'<h2>{SECT[sec][0]}</h2>')
+        assert abs(q.total() - q.marks) < 1e-6 and q.crop; total += q.marks * K.SEC[sec][2] / K.SEC[sec][1]; k.append(K.key_block(q, no))
     assert [sum(BY[u].sec == s for u in order) for s in 'ABCDE'] == [18, 6, 6, 3, 4] and round(total) == 70
-    P = f'{out_dir}/{name}.pdf'; Q = f'{out_dir}/{name} KEY.pdf'
-    for r in sheet.pdfs([dict(body=K.PCSS + ''.join(b), out=P, kind='paper', left=title, right='Kashvi'), dict(body=K.PCSS + ''.join(k), out=Q, kind='key', left=f'KEY · {title}', right='Kashvi')]): sheet.require(r)
-    print(f'{name}: {len(order)} questions, {round(total)} marks to answer, scheme lines for every question; paper and KEY rendered, no fault'); return P, Q
+    def body(whole, gap):
+        K.WHOLE = whole; b = [sheet.front(title, 'Physical Education (048) · Class 12', '3 hours', '70'), RULES, f'<style>.q{{margin-bottom:{gap}mm}}</style>']; sec = None
+        for no, u in enumerate(order, 1):
+            q = BY[u]
+            if q.sec != sec: sec = q.sec; b.append(f'<div class="sec">{SECT[sec][0]}<small>{SECT[sec][1]}</small></div>')
+            b.append(f'<div class="q{" long" if K.tall(q) else ""}" data-id="{no}"><span class="qn">{no}.</span>{K.picture(q)}</div>')
+        return ''.join(b)
+    P = f'{out_dir}/{name}.pdf'; Q = f'{out_dir}/{name} KEY.pdf'; best = None; tmp = os.path.join(tempfile.mkdtemp(), 'x.pdf'); keep = K.WHOLE
+    for w, g in ((236, 4.6), (236, 3.2), (150, 4.6), (150, 3.2)):
+        h = body(w, g); sheet.require(sheet.pdf(K.PCSS + h, tmp, 'paper', left=title, right='Kashvi')); d = pymupdf.open(tmp); last = max([i['bbox'][3] for i in d[-1].get_image_info()] or [0]); n = len(d) - (.4 if last > 300 else 0)      # a last page with a few lines only counts as a bad end
+        if best is None or n < best[0]: best = (n, h)
+    K.WHOLE = keep
+    for r in sheet.pdfs([dict(body=K.PCSS + best[1], out=P, kind='paper', left=title, right='Kashvi'), dict(body=K.PCSS + ''.join(k), out=Q, kind='key', left=f'KEY · {title}', right='Kashvi')]): sheet.require(r)
+    print(f'{name}: {len(order)} questions, {round(total)} marks to answer, {len(pymupdf.open(os.path.join(K.ROOT, P)))} pages, scheme lines for every question; paper and KEY rendered, no fault'); return P, Q
 
 def typeset(q):
     """a sample-paper question (its PDF is not in a repository): the vault's words"""

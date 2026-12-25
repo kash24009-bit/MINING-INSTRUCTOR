@@ -18,8 +18,8 @@ def band(p, q):
     return a - 4, next((y for y, n in N if y > a + 6 and n in (q + 1, q + 2)), H - 40)
 
 if __name__ == '__main__':
-    os.makedirs(OUT, exist_ok=True); src = sys.argv[1]; F = {r['file_id']: r for r in mi.load_table('PHE', 'l1/FILES.csv')}; I = {r['instance_id']: r for r in mi.load_table('PHE', 'l1/INSTANCES.csv')}; n = 0; seen = set()
-    for s in mi.load_table('PHE', 'l1/STEP-AWARDS.csv'):
+    os.makedirs(OUT, exist_ok=True); src = sys.argv[1]; F = {r['file_id']: r for r in mi.load_table('PHE', 'l1/FILES.csv')}; I = {r['instance_id']: r for r in mi.load_table('PHE', 'l1/INSTANCES.csv')}; n = 0; seen = set(); ALL = mi.load_table('PHE', 'l1/STEP-AWARDS.csv')
+    for s in ALL:
         r = I[s['instance_id']]
         if not WANT.search(s['step_text']) or r['year'] < '2023' or r['exam'] == 'SQP': continue
         u = f"{r['paper_id']}-Q{int(r['q_no']):02d}"; f = os.path.join(src, F[s['file_id']]['sha256'] + '.pdf')
@@ -28,9 +28,13 @@ if __name__ == '__main__':
         box = [pymupdf.Rect(i['bbox']) for i in p.get_image_info() if i['bbox'][1] >= y0 - 2 and i['bbox'][3] <= y1 + 6 and 12 < i['bbox'][2] - i['bbox'][0] < .8 * W]
         if not box: box = [g['rect'] for g in p.get_drawings() if g['rect'].y0 >= y0 and g['rect'].y1 <= y1 and g['rect'].width < .45 * W and g['rect'].height < .6 * (y1 - y0) and (g['rect'].width > 1.5 and g['rect'].height > 1.5 or g['type'] == 's' and max(g['rect'].width, g['rect'].height) < 120)]
         if not box: print('no picture found for one question'); continue
+        if '|' in ' '.join(z['step_text'] for z in ALL if I[z['instance_id']]['paper_id'] == r['paper_id'] and I[z['instance_id']]['q_no'] == r['q_no']) and len({tuple(map(round, b)) for b in box}) == 2: box = [max(box, key=lambda b: b.y0)]   # a table picture above belongs to another part of the answer
         R = box[0]
         for b in box[1:]: R = R | b
-        cap = [w for w in p.get_text('words') if R.y0 - 3 <= (w[1] + w[3]) / 2 <= R.y1 + 13 and w[2] > R.x0 - 25 and w[0] < R.x1 + 25]
-        for w in cap: R = R | pymupdf.Rect(w[:4])
-        R = pymupdf.Rect(max(0, R.x0 - 3), R.y0 - 3, min(W, R.x1 + 3), R.y1 + 3); pm = p.get_pixmap(dpi=200, clip=R, colorspace=pymupdf.csGRAY); pm.save(os.path.join(OUT, u + '.png')); seen.add(u); n += 1
+        rows = collections.defaultdict(list)                  # names under the last row of pictures: short rows just below it, never the marks column
+        for w in p.get_text('words'):
+            if R.y1 - 2 < w[1] < R.y1 + 14 and w[0] < R.x1 + 4: rows[round(w[1])].append(w)
+        cap = [w for L in rows.values() if len(L) <= 6 for w in L]
+        for w in cap: R = R | pymupdf.Rect(w[0], w[1], min(w[2], R.x1 + 2), w[3])
+        R = pymupdf.Rect(max(0, R.x0 - 2), R.y0 - 2, min(W, R.x1 + 2), R.y1 + 2); pm = p.get_pixmap(dpi=200, clip=R, colorspace=pymupdf.csGRAY); pm.save(os.path.join(OUT, u + '.png')); seen.add(u); n += 1
         print(f'question {n}: {len(box)} pieces, {R.width:.0f} x {R.height:.0f} points, {len(cap)} words around them')

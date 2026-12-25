@@ -51,7 +51,7 @@ Friction can be increased by using ____. (A) Lubricant · (B) Polishing · (C) M
 ______ refers to the resistance to the motion at the contact of two surfaces. (A) Attraction · (B) Friction · (C) Reaction · (D) Acceleration  
 
 - (C) **[1]**
-- *Note: Doubtful key. The scheme prints “C. Reaction”, but resistance to motion at the contact of two surfaces is friction, option (B).*
+- *Note: The scheme's letter is (C) Reaction, but resistance to motion where two surfaces touch is friction. Learn (B) Friction.*
 
 **Sample paper 2026-27 · Q29 · 3 marks · define, name**
 

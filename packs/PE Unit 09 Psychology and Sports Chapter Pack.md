@@ -58,7 +58,7 @@
     - **compare, 2 marks** · Board 2022 (Term 2, compartment) · 75 · Q6: Distinguish between hostile aggression and instrumental aggression.
     - **define, name, 3 marks** · Board 2022 (Term 2) · 75 · Q10: Define aggression. Discuss any 2 types of aggression.
     - **define, name, 5 marks** · Board 2024 · 75 · Q34: What do you understand by Aggression in sports ? Explain any 2 types of Aggression by giving suitable examples from sports.
-5. **Traps:** The board's key is (A). (B) can be defended too, because the reason speaks of sport only (Board 2023 · 75 · Q9). The schemes split a written answer point by point (1 + 2 + 2; 1 + 2; 1 + 1), so a point left out is a mark or half a mark gone.
+5. **Traps:** The board's key is (A); (B) is also defensible, because R speaks only of sport and gives no reason why aggression is part of human behaviour in general (Board 2023 · 75 · Q9). The schemes split a written answer point by point (1 + 2 + 2; 1 + 2; 1 + 1), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2024 · 75 · Q34 [5]: What do you understand by Aggression in sports ? Explain any 2 types of Aggression by giving suitable examples from sports.
     - *What do you understand by Aggression in sports ?*
     - Aggression is a type of behaviour aimed at causing physical or psychological harm to another person. **[1]** *(Or The term aggression refers to a range of behaviour that can result in both physical and psychological harm to one self, others or objects in the environment.; (any other relevant definition))*

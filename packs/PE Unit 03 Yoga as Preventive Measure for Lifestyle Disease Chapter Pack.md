@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | Obesity: procedure, benefits and contraindications of its asanas and pranayama | 20 | 8 questions in 5 of 5 years (2022, 2023, 2024, 2025, 2026) | MCQ × 4, 4 marks × 2, 3 marks × 1, 5 marks × 1 | **MEDIUM** · 1.1 marks expected, chance 69% (main papers: 3 of 4 years) |
 | Hypertension: procedure, benefits and contraindications of its asanas and pranayama | 19 | 6 questions in 4 of 5 years (2022, 2023, 2025, 2026) | 2 marks × 3, 5 marks × 2, 3 marks × 1 | **HIGH** · 1.7 marks expected, chance 69% (main papers: 3 of 4 years) |
-| Asanas on no single disease | 16 | 10 questions in 5 of 5 years (2022, 2023, 2024, 2025, 2026) | MCQ × 6, 3 marks × 2, 2 marks × 2 | **MEDIUM** · 1.0 marks expected, chance 69% (main papers: 3 of 4 years) |
+| Asanas: the name, pose or type of an asana | 16 | 10 questions in 5 of 5 years (2022, 2023, 2024, 2025, 2026) | MCQ × 6, 3 marks × 2, 2 marks × 2 | **MEDIUM** · 1.0 marks expected, chance 69% (main papers: 3 of 4 years) |
 | Diabetes: procedure, benefits and contraindications of its asanas and kriya | 8 | 5 questions in 3 of 5 years (2023, 2024, 2026) | MCQ × 3, 3 marks × 1, 2 marks × 1 | **MEDIUM** · 0.9 marks expected, chance 28% (main papers: 1 of 4 years) |
 | Back pain and arthritis: procedure, benefits and contraindications of its asanas and pranayama | 7 | 3 questions in 2 of 5 years (2024, 2025) | 3 marks × 2, MCQ × 1 | **LOW** · 0.6 marks expected, chance 28% (main papers: 1 of 4 years) |
 | Asthma: procedure, benefits and contraindications of its asanas and pranayama | 6 | 4 questions in 3 of 5 years (2023, 2024, 2026) | MCQ × 2, 2 marks × 2 | **LOW** · 0.7 marks expected, chance 69% (main papers: 3 of 4 years) |
@@ -122,7 +122,7 @@
 9. **Twins** (nearly the same question in two years): Board 2024 · 75 · Q28 “Explain the procedure and benefits of any one asana for back pain.” and Compartment 2025 · 75/S · Q28 “Enlist any two asanas for back pain and explain the procedure of any one asana.”.
 10. **Every free question on it:** in the Bank (2).
 
-## 6 · Asanas on no single disease
+## 6 · Asanas: the name, pose or type of an asana
 
 1. **Weight:** 10 questions, 16 marks, in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), 9 of 10 board papers; sizes: MCQ × 6, 3 marks × 2, 2 marks × 2; also in the sample paper.
 2. **The board's words:** "Describe the procedure ... of", "Describe ... any two benefits of", "Comment", "Enlist any four benefits of".

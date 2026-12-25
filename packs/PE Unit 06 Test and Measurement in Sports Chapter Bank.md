@@ -39,7 +39,7 @@ Explain the purpose and procedure of 'Flamingo Balance Test'.
 Which of the following is an aerobic endurance test. (A) Rockport · (B) Harvard · (C) 6 min walk · (D) 100 m run  
 
 - (D) **[1]**
-- *Note: The scheme prints "D. Harvard", but Harvard is option (B) in the paper; (D) is the 100 m run. Learn (B). The 6 minute walk (C) also tests aerobic endurance.*
+- *Note: The scheme prints “D. Harvard”, but Harvard is option (B) and (D), 100 m run, is a speed test. Learn (C), the Rikli and Jones aerobic endurance test; (B) is also defensible.*
 
 **Board 2024 · 75 · Q25 · 3 marks · calculate**
 

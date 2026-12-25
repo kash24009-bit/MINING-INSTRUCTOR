@@ -74,7 +74,7 @@
     - **MCQ, 1 mark** · Compartment 2023 · 75 · Q17: Friction can be increased by using ____. (A) Lubricant · (B) Polishing · (C) Magnesium Powder · (D) Ball Bearing
     - **define, name, 3 marks** · Sample paper 2026-27 · Q29: List down any three advantages of friction.
     - **define, name, 5 marks** · Board 2023 · 75 · Q37: What is Friction ? Write the advantages and disadvantages of friction by giving suitable examples from sports.
-5. **Traps:** Doubtful key. The scheme prints “C. Reaction”, but resistance to motion at the contact of two surfaces is friction, option (B) (Sample paper 2026-27 · Q13). The schemes split a written answer point by point (1 + 2 + 2; 1 + 1 + 1), so a point left out is a mark or half a mark gone.
+5. **Traps:** The scheme's letter is (C) Reaction, but resistance to motion where two surfaces touch is friction. Learn (B) Friction (Sample paper 2026-27 · Q13). The schemes split a written answer point by point (1 + 2 + 2; 1 + 1 + 1), so a point left out is a mark or half a mark gone.
 6. **Model question** · Board 2023 · 75 · Q37 [5]: What is Friction ? Write the advantages and disadvantages of friction by giving suitable examples from sports.
     - *What is Friction ? Write the advantages and disadvantages of friction by giving suitable examples from sports.*
     - Friction is a force acting over the area of contact between two surfaces in the direction opposite to that of motion. **[1]** *(Or Friction is a force that acts parallel to the two surfaces.; Or In other words, it is a force that resists the movement.; Or (Similar kind of explanation))*
