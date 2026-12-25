@@ -9,7 +9,8 @@
 
 body is HTML. Words are plain text escaped with sheet.esc(); a formula is <tex>…</tex> (KaTeX, inline) or <tex d>…</tex> (on its
 own line), its TeX escaped the same way. Pictures: sheet.img(path, width) keeps the board's own print, never stretched.
-kinds: 'list' (priority list: Inter, tight tables), 'bank', 'paper', 'key' (TeX Gyre Termes, the board's own kind of type).
+kinds: 'list' (priority list: Inter, tight tables), 'bank', 'paper', 'key' (TeX Gyre Termes); with cls='schola' they stand in TeX Gyre
+Schola, the type of the board's own Physics, Chemistry and Maths papers, so that typeset questions and pictures of the board's print match.
 Classes the stylesheet knows:
   .q (a question; never split over a page unless .long)  .qn (its number)  .m (its marks, right)  .src (source line)  .opts > div
   .or (the OR line)  .sec (section heading)  .note  .step (.t text, .mk marks)  .slip (what loses the half mark)  .star
@@ -29,8 +30,13 @@ CSS = """
 @font-face{font-family:Termes;font-weight:bold;src:url('file://%(f)stexgyretermes-bold.otf')}
 @font-face{font-family:Termes;font-style:italic;src:url('file://%(f)stexgyretermes-italic.otf')}
 @font-face{font-family:Termes;font-weight:bold;font-style:italic;src:url('file://%(f)stexgyretermes-bolditalic.otf')}
+@font-face{font-family:Schola;src:url('file://%(f)stexgyreschola-regular.otf')}
+@font-face{font-family:Schola;font-weight:bold;src:url('file://%(f)stexgyreschola-bold.otf')}
+@font-face{font-family:Schola;font-style:italic;src:url('file://%(f)stexgyreschola-italic.otf')}
+@font-face{font-family:Schola;font-weight:bold;font-style:italic;src:url('file://%(f)stexgyreschola-bolditalic.otf')}
 *{box-sizing:border-box} html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{margin:0;color:#191919;background:#fff;font:11.2pt/1.42 Termes,'Noto Serif',serif;overflow-wrap:break-word}
+body.schola{font:10.1pt/1.43 Schola,'Noto Serif',serif} body.schola .katex{font-family:Schola,KaTeX_Main,serif;font-size:1.06em}
 body.list{font:8.9pt/1.36 Inter,'Noto Sans',sans-serif}
 h1,h2,h3,.sans,.src,.front,.chip,table.list,.sec,.meta{font-family:Inter,'Noto Sans',sans-serif}
 h1{font-size:19pt;line-height:1.2;margin:0 0 2mm;letter-spacing:-.01em} h2{font-size:12.5pt;margin:7mm 0 2mm;break-after:avoid}
@@ -53,7 +59,7 @@ table.list td{border-top:.18mm solid #d9d9d9;padding:1.15mm 1.4mm 1.15mm 0;verti
 .step{display:flex;gap:5mm;padding:.7mm 0;border-top:.15mm solid #e3e3e3;break-inside:avoid} .step .t{flex:1;min-width:0} .step .mk{width:12mm;text-align:right;font-weight:bold;font-family:Inter,sans-serif;font-size:9pt}
 .note{font-size:9.4pt;color:#444} .slip{font-size:9.6pt;border-left:.8mm solid #84b9f3;padding:.4mm 0 .4mm 2.6mm;margin:1.2mm 0}
 .topic{border-top:.5mm solid #1757ac;padding-top:1.4mm;margin:6mm 0 2.6mm;break-inside:avoid;break-after:avoid;font-family:Inter,sans-serif} .topic b{font-size:10.6pt} .topic .meta{font-size:8pt;color:#555;margin-top:.5mm}
-.katex{font-size:1.13em;text-indent:0} body.list .katex{font-size:1.1em} .katex-display{margin:1.6mm 0} .up{font-family:inherit} .texbad{background:#ffd9d9}
+.katex{font-size:1.13em;text-indent:0} body.schola .katex .mathnormal{font-size:1.07em} body.list .katex{font-size:1.1em} .katex-display{margin:1.6mm 0} .up{font-family:inherit} .texbad{background:#ffd9d9}
 """ % dict(f=FONT)
 
 
@@ -68,10 +74,10 @@ def front(title, subject, time, marks, extra=''):
             f'<span>Maximum marks: <b>{esc(marks)}</b></span><span>Date: <span class="line"></span></span><span>Marks: <span class="line"></span></span></div>{extra}</div>')
 
 
-def page(body, kind='bank', title=''):
+def page(body, kind='bank', title='', cls=''):
     css = os.path.join(NODE, 'node_modules', 'katex', 'dist', 'katex.min.css')
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{esc(title)}</title><link rel="stylesheet" href="file://{css}">'
-            f'<style>{CSS}</style></head><body class="{kind}">{body}</body></html>')
+            f'<style>{CSS}</style></head><body class="{kind}{' ' + cls if cls else ''}">{body}</body></html>')
 
 
 def ensure():
@@ -85,14 +91,34 @@ def pdfs(docs):
     ensure(); tmp = tempfile.mkdtemp(prefix='sheet-'); jobs = []
     for i, d in enumerate(docs):
         out = d['out'] if os.path.isabs(d['out']) else os.path.join(ROOT, d['out']); os.makedirs(os.path.dirname(out), exist_ok=True)
-        h = os.path.join(tmp, f'{i}.html'); open(h, 'w', encoding='utf-8').write(page(d['body'], d.get('kind', 'bank'), d.get('title') or os.path.basename(out)[:-4]))
+        h = os.path.join(tmp, f'{i}.html'); open(h, 'w', encoding='utf-8').write(page(d['body'], d.get('kind', 'bank'), d.get('title') or os.path.basename(out)[:-4], d.get('cls', '')))
         jobs.append(dict(html=h, pdf=out, margin=MARGIN[d.get('kind', 'bank')], **{k: esc(d.get(k, '')) for k in ('left', 'right', 'head_left', 'head_right')}))
     job = os.path.join(tmp, 'job.json'); rep = os.path.join(tmp, 'report.json')
     json.dump(dict(node=NODE, report=rep, docs=jobs), open(job, 'w'))
     r = subprocess.run(['node', os.path.join(ROOT, 'instructor', 'tools', 'sheet.mjs'), job], capture_output=True, text=True)
     if r.returncode:
         raise SystemExit('sheet: ' + r.stderr[-1500:])
-    return json.load(open(rep))
+    reps = json.load(open(rep))
+    for r in reps:
+        slim(r['pdf'])
+    return reps
+
+
+def slim(path):
+    """Chromium stores every black and white picture in full colour; stored as 16 greys the file is ten times lighter and looks the same"""
+    import numpy as np, pymupdf
+    d = pymupdf.open(path); done = 0
+    for x in sorted({i[0] for p in d for i in p.get_images(full=True)}):
+        m = pymupdf.Pixmap(d, x)
+        if m.width * m.height < 20000 or m.n - m.alpha not in (1, 3) or (d.xref_get_key(x, 'SMask')[0] == 'xref'):
+            continue
+        a = np.frombuffer(m.samples, np.uint8).reshape(m.height, m.width, m.n)[:, :, :m.n - m.alpha]
+        if a.shape[2] == 3 and (np.ptp(a[::3, ::3].astype(np.int16), axis=2) > 6).any():
+            continue                                              # a picture in colour stays as it is
+        g = np.round(a[:, :, 0] / 17).astype(np.uint8); g = np.pad(g, ((0, 0), (0, m.width % 2)))
+        d.update_stream(x, (g[:, ::2] << 4 | g[:, 1::2]).tobytes(), compress=True); d.xref_set_key(x, 'ColorSpace', '/DeviceGray'); d.xref_set_key(x, 'BitsPerComponent', '4'); d.xref_set_key(x, 'DecodeParms', 'null'); done += 1
+    if done:
+        d.save(path + '.tmp', garbage=3, deflate=True); d.close(); os.replace(path + '.tmp', path)
 
 
 def pdf(body, out, kind='bank', **k):
