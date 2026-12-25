@@ -1,0 +1,37 @@
+topic_id,keywords,idea
+*,code:CH-07-001|CH-07-088,"IUPAC names and structures of alcohols, phenols and ethers"
+*,code:CH-07-014|CH-07-015,"Bond angles and C–O bond lengths in alcohols, phenols and ethers"
+*,code:CH-07-019|CH-07-070|CH-07-071,"Alcohols from alkenes: acid catalysed hydration, with its mechanism"
+*,code:CH-07-017|CH-07-091,Alcohols from alkenes: hydroboration-oxidation
+*,code:CH-07-018,"Alcohols by reduction of aldehydes, ketones and acids"
+*,code:CH-07-002|CH-07-016,Alcohols from Grignard reagents
+*,code:CH-07-020|CH-07-021|CH-07-069,"Preparation of phenol: from cumene, chlorobenzene and others"
+*,code:CH-07-022|CH-07-025|CH-07-026|CH-07-082|CH-07-083|CH-07-092,Boiling points of alcohols: hydrogen bonding and branching
+*,code:CH-07-003|CH-07-081,Solubility of alcohols in water
+*,code:CH-07-027|CH-07-036,"Alcohols as Bronsted acids and bases, nucleophiles and electrophiles"
+*,code:CH-07-034|CH-07-039|CH-07-075,Acidic nature: alcohols and phenols with active metals and alkali
+*,code:CH-07-005|CH-07-042|CH-07-050|CH-07-054,Why phenol is a stronger acid than alcohols and water
+*,code:CH-07-004|CH-07-041|CH-07-043|CH-07-047|CH-07-077,Acidity of substituted phenols
+*,code:CH-07-048|CH-07-052|CH-07-053|CH-07-090,Acetylation: salicylic acid to aspirin
+*,code:CH-07-007|CH-07-031|CH-07-085,Lucas reagent and other tests for alcohols and phenols
+*,code:CH-07-046 bond length,"Bond angles and C–O bond lengths in alcohols, phenols and ethers"
+*,code:CH-07-045|CH-07-046|CH-07-076,The C–O bond of phenol: why it is hard to break
+*,code:CH-07-037 413,"Ethers by dehydration of alcohols, with its mechanism"
+*,code:CH-07-006|CH-07-029|CH-07-030|CH-07-037|CH-07-089,"Dehydration of alcohols to alkenes, with its mechanism"
+*,code:CH-07-010|CH-07-028|CH-07-032|CH-07-033|CH-07-072|CH-07-074|CH-07-087,"Oxidation of alcohols, and hot copper"
+*,code:CH-07-013|CH-07-038|CH-07-073,Several steps: sequences and conversions of alcohols and phenols
+*,code:CH-07-040|CH-07-044,The –OH group activates the ring and directs to ortho and para
+*,code:CH-07-056,Nitration of phenol: dilute and concentrated nitric acid
+*,code:CH-07-008|CH-07-049 ^(?!.*(phenol (reacts )?with (dil|conc)|HNO_?3)).*(brom|Br_?2),Bromination of phenol: bromine water and bromine in CS₂
+*,code:CH-07-008|CH-07-049,Nitration of phenol: dilute and concentrated nitric acid
+*,code:CH-07-023|CH-07-024,o- and p-Nitrophenol: steam volatility and separation
+*,code:CH-07-051|CH-07-066,Kolbe's reaction
+*,code:CH-07-065,Reimer-Tiemann reaction
+*,code:CH-07-055,Phenol with zinc dust
+*,code:CH-07-084,Oxidation of phenol to benzoquinone
+*,code:CH-07-035|CH-07-079,"Ethers by dehydration of alcohols, with its mechanism"
+*,code:CH-07-062|CH-07-063|CH-07-078,Williamson synthesis: the reaction and its equation
+*,code:CH-07-011|CH-07-067|CH-07-068|CH-07-086|CH-07-093,"Williamson synthesis: which halide and alkoxide work, and why a tertiary halide gives an alkene"
+*,code:CH-07-057|CH-07-060,Boiling points of ethers and their miscibility with water
+*,code:CH-07-012|CH-07-058|CH-07-059|CH-07-061,Cleavage of ethers by HI and HBr: which bond breaks
+*,code:CH-07-064,Electrophilic substitution of anisole

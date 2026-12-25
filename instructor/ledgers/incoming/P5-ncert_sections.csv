@@ -110,3 +110,44 @@ add,CHE,06,"idea:Electrophilic substitution of haloarenes: ortho and para produc
 add,CHE,06,idea:Fittig and Wurtz-Fittig reactions,6.7.2,Reactions of Haloarenes
 add,CHE,06,"idea:Chloroform: oxidation to phosgene, and how it is stored",6.8.2,Trichloromethane (Chloroform)
 add,CHE,06,"idea:Other polyhalogen compounds: iodoform, carbon tetrachloride, freons, DDT",6.8.3,"Triiodomethane, Tetrachloromethane, Freons and DDT (6.8.3 to 6.8.6)"
+add,CHE,07,T-07-01,7.2,Nomenclature
+add,CHE,07,T-07-02,7.3,Structures of Functional Groups
+add,CHE,07,T-07-03,7.4.1,Preparation of Alcohols
+add,CHE,07,T-07-04,7.4.3,Physical Properties
+add,CHE,07,T-07-05,7.4.4,Chemical Reactions
+add,CHE,07,T-07-06,7.4.4,Chemical Reactions
+add,CHE,07,T-07-07,7.5,Some Commercially Important Alcohols
+add,CHE,07,T-07-08,7.6,Ethers
+add,CHE,07,"idea:IUPAC names and structures of alcohols, phenols and ethers",7.2,Nomenclature
+add,CHE,07,"idea:Bond angles and C–O bond lengths in alcohols, phenols and ethers",7.3,Structures of Functional Groups
+add,CHE,07,"idea:Alcohols from alkenes: acid catalysed hydration, with its mechanism",7.4.1,Preparation of Alcohols
+add,CHE,07,idea:Alcohols from alkenes: hydroboration-oxidation,7.4.1,Preparation of Alcohols
+add,CHE,07,"idea:Alcohols by reduction of aldehydes, ketones and acids",7.4.1,Preparation of Alcohols
+add,CHE,07,idea:Alcohols from Grignard reagents,7.4.1,Preparation of Alcohols
+add,CHE,07,"idea:Preparation of phenol: from cumene, chlorobenzene and others",7.4.2,Preparation of Phenols
+add,CHE,07,idea:Boiling points of alcohols: hydrogen bonding and branching,7.4.3,Physical Properties
+add,CHE,07,idea:Solubility of alcohols in water,7.4.3,Physical Properties
+add,CHE,07,"idea:Alcohols as Bronsted acids and bases, nucleophiles and electrophiles",7.4.4,Chemical Reactions
+add,CHE,07,idea:Acidic nature: alcohols and phenols with active metals and alkali,7.4.4,Chemical Reactions
+add,CHE,07,idea:Why phenol is a stronger acid than alcohols and water,7.4.4,Chemical Reactions
+add,CHE,07,idea:Acidity of substituted phenols,7.4.4,Chemical Reactions
+add,CHE,07,idea:Acetylation: salicylic acid to aspirin,7.4.4,Chemical Reactions
+add,CHE,07,idea:Lucas reagent and other tests for alcohols and phenols,7.4.4,Chemical Reactions
+add,CHE,07,idea:The C–O bond of phenol: why it is hard to break,7.4.4,Chemical Reactions
+add,CHE,07,"idea:Dehydration of alcohols to alkenes, with its mechanism",7.4.4,Chemical Reactions
+add,CHE,07,"idea:Oxidation of alcohols, and hot copper",7.4.4,Chemical Reactions
+add,CHE,07,idea:The –OH group activates the ring and directs to ortho and para,7.4.4,Chemical Reactions
+add,CHE,07,idea:Nitration of phenol: dilute and concentrated nitric acid,7.4.4,Chemical Reactions
+add,CHE,07,idea:o- and p-Nitrophenol: steam volatility and separation,7.4.4,Chemical Reactions
+add,CHE,07,idea:Bromination of phenol: bromine water and bromine in CS₂,7.4.4,Chemical Reactions
+add,CHE,07,idea:Kolbe's reaction,7.4.4,Chemical Reactions
+add,CHE,07,idea:Reimer-Tiemann reaction,7.4.4,Chemical Reactions
+add,CHE,07,idea:Phenol with zinc dust,7.4.4,Chemical Reactions
+add,CHE,07,idea:Oxidation of phenol to benzoquinone,7.4.4,Chemical Reactions
+add,CHE,07,idea:Several steps: sequences and conversions of alcohols and phenols,7.4.4,Chemical Reactions
+add,CHE,07,"idea:Ethers by dehydration of alcohols, with its mechanism",7.6.1,Preparation of Ethers
+add,CHE,07,idea:Williamson synthesis: the reaction and its equation,7.6.1,Preparation of Ethers
+add,CHE,07,"idea:Williamson synthesis: which halide and alkoxide work, and why a tertiary halide gives an alkene",7.6.1,Preparation of Ethers
+add,CHE,07,idea:Boiling points of ethers and their miscibility with water,7.6.2,Physical Properties
+add,CHE,07,idea:Cleavage of ethers by HI and HBr: which bond breaks,7.6.3,Chemical Reactions
+add,CHE,07,idea:Electrophilic substitution of anisole,7.6.3,Chemical Reactions
