@@ -73,4 +73,137 @@ def pe_pairs():
         for n, (a, b, v) in enumerate(todo, 1):
             x, y = S.A[a][v[1]], S.A[b][v[2]]; w.writerow([n, a, b]); f.write(f'### pair {n} | {a} part {v[1] + 1} | {b} part {v[2] + 1} | {v[0]:.2f}\n1: {x[2][:420]}\n   -> {x[3][:260]}\n2: {y[2][:420]}\n   -> {y[3][:260]}\n')
 
-if __name__ == '__main__': {'pe-pairs': pe_pairs}[sys.argv[1]]()
+
+# ---------------------------------------------------------------------------------------------- the reader's relations, all PE questions
+def relations(sub):
+    """{question: {question: 'S' or 'P'}} from the one reading of every question: S = the same demand or the same deciding fact stands in both, P = one demand is answered inside the other"""
+    w = 'PE' if sub == 'PHE' else 'English'; ix = {r['part' if sub == 'PHE' else 'n']: r['uid'] for r in csv.DictReader(open(os.path.join(D, f'SECRET-parts-{w}.csv')))}; R = collections.defaultdict(dict); lost = 0
+    def put(a, b, k):
+        nonlocal lost
+        a, b = ix.get(a), ix.get(b)
+        if not a or not b: lost += 1; return
+        if a != b and R[a].get(b) != 'S': R[a][b] = R[b][a] = k
+    for l in open(os.path.join(D, f'SECRET-relations-{w}.txt')):
+        t = l.split('|')[0].replace(',', ' ')
+        if l.startswith('S '): x = t[2:].split(); [put(i, j, 'S') for n, i in enumerate(x) for j in x[:n]]
+        if l.startswith('P ') and '<' in t: x, y = t[2:].split('<')[:2]; [put(i, j, 'P') for i in x.split() for j in y.split()]
+    return R, lost
+
+def pe_mend(write=True):
+    import plan_pe as B
+    K = B.K; BY = K.BY; P = plan('PHE'); R, lost = relations('PHE'); mock = {q.uid for q in K.QS if q.pid in K.MOCKS.values()}
+    for k, v in judged('PHE').items():
+        if v in ('SAME', 'PART'): a, b = tuple(k); R[a].setdefault(b, 'S' if v == 'SAME' else 'P'); R[b].setdefault(a, R[a][b])
+    BADQ = {l.split('|')[0][2:].strip() for l in open(os.path.join(D, 'SECRET-relations-PE.txt')) if l.startswith('X ')}; ix = {r['part']: r['uid'] for r in csv.DictReader(open(os.path.join(D, 'SECRET-parts-PE.csv')))}; BADQ = {ix[x] for x in BADQ if x in ix}
+    clash = lambda u, S: [R[u][x] for x in R[u] if x in S]; cost = lambda c: 100 * c.count('S') + 10 * c.count('P'); size = {}
+    old = [(p, i, u) for p, L in P['papers'].items() for i, u in enumerate(L)]; A = {(p, i): u for p, i, u in old}
+    def total(A):
+        L = list(A.values()); c = collections.Counter()
+        for n, u in enumerate(L): c['S'] += clash(u, mock).count('S') + clash(u, set(L[:n])).count('S'); c['P'] += clash(u, mock).count('P') + clash(u, set(L[:n])).count('P')
+        return c['S'], c['P']
+    print('relations lost', lost, '| before: the same demand', total(A)[0], 'times, one inside the other', total(A)[1])
+    X = [k for k, u in A.items() if clash(u, mock) or u in BADQ]
+    for k, u in A.items():
+        if k not in X and any(x in R[u] and j not in X for j, x in A.items() if j != k and (j[0] != k[0] or True)) and k[0] == 'B': X.append(k)
+    for k, u in A.items():
+        if k not in X and any(x in R[u] and j not in X for j, x in A.items() if j != k): X.append(k)
+    pool = [q for q in B.free if q.crop and not q.slip and q.kind != 'SQP' and q.uid not in B.DOUBT and q.uid not in BADQ and 'S' not in clash(q.uid, mock)]
+    print('places to be changed', len(X), dict(sorted(collections.Counter(BY[A[k]].sec for k in X).items())), '| free questions that ask nothing a mock asks', dict(sorted(collections.Counter(q.sec for q in pool if not clash(q.uid, mock)).items())), 'that touch one', dict(sorted(collections.Counter(q.sec for q in pool if clash(q.uid, mock)).items())))
+    # the best draw there is, found by a solver: first no demand asked twice, then no demand inside another, then as few changes as possible; ties fall by lot (seed 2031)
+    from ortools.sat.python import cp_model
+    told = B.told; rng = random.Random(2031); m = cp_model.CpModel(); inp = {u: k for k, u in A.items()}; Q = {q.uid: q for q in pool}; Q.update({u: BY[u] for u in inp if u not in BADQ}); x = {(p, u): m.new_bool_var(f'{p}{u}') for p in 'AB' for u in Q}
+    for u in Q: m.add(x['A', u] + x['B', u] <= 1)
+    for p in 'AB':
+        for sec, n in B.PLACES.items(): m.add(sum(x[p, u] for u in Q if Q[u].sec == sec) == n)
+        m.add(sum(x[p, u] for u in Q if Q[u].sec == 'A' and Q[u].type == 'AR') == 2)
+        for c in told: e = sum(round(1000 * dict(B.UM[u]).get(c, 0)) * x[p, u] for u in Q); m.add(e <= round(1000 * (told[c] + 1))); m.add(e >= round(1000 * (told[c] - 1)))
+        for l, g in B.GOAL.items(): e = sum(round(1000 * B.LM[u].get(l, 0)) * x[p, u] for u in Q); m.add(e <= round(70000 * (g + .05))); m.add(e >= round(70000 * (g - .05)))
+        by = collections.defaultdict(list); bs = collections.defaultdict(list)
+        for u in Q: by[Q[u].topic].append(u); bs[Q[u].sec, Q[u].topic].append(u)
+        for t, L in by.items(): m.add(sum(x[p, u] for u in L) <= 3)
+        for (sec, t), L in bs.items():
+            if sec != 'A' and len(L) > 1: m.add(sum(x[p, u] for u in L) <= 1)
+    use = {u: x['A', u] + x['B', u] for u in Q}; goal = []
+    for u in Q:
+        c = clash(u, mock); goal.append((100000 * c.count('S') + 3000 * c.count('P')) * use[u]); goal.append(rng.randrange(20) * use[u])
+        goal.append((0 if u not in inp else -100) * x[inp[u][0], u] if u in inp else 0)
+        for v, k in R[u].items():
+            if v in Q and u < v: y = m.new_bool_var(f'y{u}{v}'); m.add(y >= use[u] + use[v] - 1); goal.append((100000 if k == 'S' else 3000) * y)
+    m.minimize(sum(goal)); sv = cp_model.CpSolver(); sv.parameters.max_time_in_seconds = 45; sv.parameters.num_workers = 4; sv.parameters.random_seed = 2031; r = sv.solve(m)
+    if r not in (cp_model.OPTIMAL, cp_model.FEASIBLE): raise SystemExit('no draw fits the unit marks')
+    N = dict(A); new = {p: [u for u in Q if sv.value(x[p, u]) and not (u in inp and inp[u][0] == p)] for p in 'AB'}; [rng.shuffle(L) for L in new.values()]
+    for k, u in A.items():
+        if u not in Q or not sv.value(x[k[0], u]): L = new[k[0]]; v = next(v for v in L if BY[v].sec == BY[u].sec); L.remove(v); N[k] = v
+    s = total(N); um = lambda p, c: sum(dict(B.UM[u]).get(c, 0) for (q, i), u in N.items() if q == p); off = max(abs(um(p, c) - told[c]) for p in 'AB' for c in told); lo = max(abs(sum(B.LM[u].get(l, 0) for (q, i), u in N.items() if q == p) / 70 - g) for p in 'AB' for l, g in B.GOAL.items()); assert len(set(N.values())) == 74 and off <= 1.01 and lo <= .051
+    print(f'after ({"the best there is" if r == cp_model.OPTIMAL else "best found in 45 seconds"}): the same demand {s[0]} times, one inside the other {s[1]}; units off by at most {off:.2f}, levels by {100 * lo:.1f} in 100; changed', sum(N[k] != A[k] for k in A), 'of 74')
+    for (p, i), u in N.items(): P['papers'][p][i] = u
+    P['bank'] = pe_bank(B, P, R, mock); L = [u for x in P['papers'].values() for u in x] + P['bank']; assert len(L) == len(set(L)) and not set(L) & mock
+    if write: P['mended'] = '2026-12-26 mend_pe_eng.py, seed 2031'; keep('PHE', P)
+    return {k: N[k] for k in A if N[k] != A[k]}
+
+def pe_bank(B, P, R, mock):
+    """the bank by its old rule (expected marks x 1.2, newest first, each size once before a second), with nothing in it that a paper, a mock or another bank question asks"""
+    K = B.K; taken = set(mock) | {u for x in P['papers'].values() for u in x}; out = []; short = 0; ord_ = lambda q: (q.kind == 'SQP', -q.year, q.kind != 'MAIN', int(q.no))
+    for t, r in sorted(K.FC.items(), key=lambda x: int(x[1]['rank'])):
+        want = min(6, max(1, math.ceil(float(r['marks_expected']) * 1.2 - 1e-9))); have = sorted([q for q in B.free if q.topic == t and q.uid not in taken and q.uid != 'SQP2627-048-Q33' and not any(x in R[q.uid] for x in taken) and (q.crop or not q.fig and q.sec != 'D')], key=ord_); pick = []; sizes = sorted({q.marks for q in have}, key=lambda m: ({3: 0, 5: 1, 1: 2, 2: 3, 4: 4}[m]))
+        while have and len(pick) < want:
+            for m in sizes:
+                q = next((q for q in have if q.marks == m), None)
+                if q and len(pick) < want:
+                    have.remove(q)
+                    if not any(x in R[q.uid] for x in out + [p.uid for p in pick]): pick.append(q)
+        out += [q.uid for q in pick]; short += want - len(pick)
+    was = set(P['bank']); print('bank', len(out), 'questions, before', len(was), '; the same as before', len(was & set(out)), '; short of its rule by', short, '; topics without one', sum(not any(K.BY[u].topic == t for u in out) for t in K.FC)); return out
+
+# ---------------------------------------------------------------------------------------------------------------- English
+def lines_shared(L):
+    """extracts and passages that print the same lines: {uid: {uid: share of the shorter one's runs of four words}}, read by OCR from the cut pictures (kept in work/check/ocr-crops.json)"""
+    from concurrent.futures import ThreadPoolExecutor
+    from PIL import Image
+    F = os.path.join(ROOT, 'work/crops/ENG'); J = json.load(open(os.path.join(F, 'crops.json'))); G = os.path.join(C.OUT, 'ocr-crops.json'); T = json.load(open(G)) if os.path.exists(G) else {}; need = [u for u in L if u not in T and u in J]
+    with ThreadPoolExecutor(4) as ex: T.update(zip(need, ex.map(lambda u: C.ocr([Image.open(os.path.join(F, J[u]['file'])).convert('L')]), need)))
+    json.dump(T, open(G, 'w')); sh = {}
+    for u in L: w = C.words(T.get(u, '')); w = w[:len(w) if re.search(r'-Q0[12]', u) else 140]; sh[u] = {tuple(w[i:i + 4]) for i in range(len(w) - 3)}
+    R = collections.defaultdict(dict)
+    for i, u in enumerate(L):
+        for v in L[:i]:
+            r = len(sh[u] & sh[v]) / max(1, min(len(sh[u]), len(sh[v])))
+            if r >= .2: R[u][v] = R[v][u] = r
+    return R
+
+def eng_mend(write=True):
+    import eng_core as E
+    R, lost = relations('ENG'); P = plan('ENG'); old_near = E.near; ex = sorted({u.uid for u in E.US if u.q in (7, 8, 9) and u.exam != 'SQP' and u.crop and min(E.TW[u.uid]) == u.uid} | {u.uid for u in E.US if u.uid in {x for p in P['papers'].values() for v in p.values() for x in v} | set(P['bank']) and u.q in (7, 8, 9)} | {u.uid for u in E.US if u.pid in P['mocks'].values() and u.q in (7, 8, 9)}); LS = lines_shared(ex)
+    for u, d in LS.items():
+        for v in d: R[u].setdefault(v, 'S' if d[v] >= .5 else 'P')
+    rep = {}                                                 # a relation read on one copy holds for all of them
+    for u in E.US: rep[u.uid] = E.TW[u.uid]
+    def rel(u, v): return next((R[a][b] for k in 'SP' for a in rep[u] for b in rep[v] if R.get(a, {}).get(b) == k), None)
+    hit = lambda u, L: [k for v in L if v != u for k in [rel(u, v)] if k]
+    E.near = lambda u, S: old_near(u, S) or any(rel(u.uid, x.uid) for x in S)
+    import plan_eng as B
+    mock = [u.uid for u in E.US if u.pid in P['mocks'].values()]; BY = E.BY; rng = random.Random(2031); X11 = {l.split('|')[0][2:].strip() for l in open(os.path.join(D, 'SECRET-relations-English.txt')) if l.startswith('X ')}; ix = {r['n']: r['uid'] for r in csv.DictReader(open(os.path.join(D, 'SECRET-parts-English.csv')))}; BADQ = {ix[re.match(r'\d+', x)[0]] for x in X11 if re.match(r'\d+', x) and re.match(r'\d+', x)[0] in ix}
+    L = [(p, q, i, u) for p, g in P['papers'].items() for q, v in g.items() for i, u in enumerate(v)]; now = {(p, q, i): u for p, q, i, u in L}
+    def total(N):
+        x = list(N.values()); h = [k for n, u in enumerate(x) for k in hit(u, mock) + hit(u, x[:n])]; return h.count('S'), h.count('P')
+    print('relations lost', lost, '| before: the same demand', total(now)[0], 'times, one inside the other', total(now)[1]); go = [k for k, u in now.items() if hit(u, mock) or u in BADQ]
+    for k, u in reversed(list(now.items())):
+        if k not in go and any(rel(u, v) and j not in go for j, v in now.items() if j != k): go.append(k)
+    print('places to be changed', len(go), dict(sorted(collections.Counter(int(q) for _, q, _ in go).items()))); N = {k: u for k, u in now.items() if k not in go}; left = 0; other = 0
+    for p, q, i in sorted(go, key=lambda k: (-int(k[1]), k)):
+        o = BY[now[p, q, i]]; have = [BY[u] for u in N.values()]; same_q = [BY[u] for (a, b, j), u in N.items() if a == p and b == q]; can = [u for u in B.good if u.q == o.q and u.uid not in BADQ and u.uid not in N.values() and not E.near(u, have) and (o.q not in (3, 4, 5, 6) or u.side == o.side and u.kind == o.kind) and (o.q not in (7, 8, 9, 10, 11, 13) or not any(set(u.ch) & set(x.ch) for x in same_q))]
+        if o.q == 10: can = [u for u in can if (u.ch[0] in E.POEM) == (o.ch[0] in E.POEM)]
+        c = [u for u in can if o.q > 6 and set(u.ch) & set(o.ch)] or can; other += bool(can) and not [u for u in can if set(u.ch) & set(o.ch)] and o.q > 6
+        if not c: left += 1; N[p, q, i] = o.uid; continue
+        g = E.groups(c); N[p, q, i] = min(rng.choice(sorted(g, key=lambda x: x[0].uid)), key=B.rank).uid
+    s = total(N); print(f'after: the same demand {s[0]} times, one inside the other {s[1]}; changed', sum(N[k] != now[k] for k in now), 'of', len(now), '; without another question', left, '; on another chapter', other)
+    for (p, q, i), u in N.items(): P['papers'][p][q][i] = u
+    b, note = B.bank([BY[u] for u in N.values()]); was = set(P['bank']); P['bank'] = [u.uid for u in b if u.uid not in BADQ]; allu = list(N.values()) + P['bank']; assert len(allu) == len(set(allu)); inside = sum(bool(rel(u, v)) for i, u in enumerate(P['bank']) for v in P['bank'][:i])
+    print('bank', len(P['bank']), 'questions, before', len(was), '; the same as before', len(was & set(P['bank'])), '; asked twice inside it', inside, '; kinds under ten', sum(x[2] < 10 for x in note), 'of', len(note))
+    if write: P['mended'] = '2026-12-26 mend_pe_eng.py, seed 2031'; keep('ENG', P)
+
+if __name__ == '__main__':
+    c = sys.argv[1]
+    if c == 'eng': eng_mend(write='--dry' not in sys.argv)
+    if c == 'pe-pairs': pe_pairs()
+    if c == 'pe': pe_mend(write='--dry' not in sys.argv)

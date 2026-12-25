@@ -79,11 +79,13 @@ for q in QS:
 # ---------------------------------------------------------------- printing
 _W = collections.defaultdict(int)
 for u, c in C.items(): _W[u.rsplit('-Q', 1)[0]] = max(_W[u.rsplit('-Q', 1)[0]], c['w'])
+WHOLE = 236                                                # mm: up to this height a question stands whole on one page
+def tall(q, full=163.0): return q.crop['h'] * full / _W[q.pid] >= WHOLE
 def picture(q, full=163.0):
     """the board's own print; a tall one is cut at its white rows so that it can run over a page end"""
     from PIL import Image
     k = full / _W[q.pid]; im = Image.open(os.path.join(CROPS, q.crop['file'])).convert('L'); H = im.height; mm = lambda px: px * k
-    if mm(H) < 190: return f'<div class="crop">{sheet.img(os.path.join(CROPS, q.crop["file"]), f"{im.width * k:.1f}mm")}</div>'
+    if mm(H) < WHOLE: return f'<div class="crop">{sheet.img(os.path.join(CROPS, q.crop["file"]), f"{im.width * k:.1f}mm")}</div>'
     ik = np.asarray(im) < 170; r = ik.any(axis=1); left = int(np.argmax(ik.any(axis=0))); cuts, y, last = [0], 0, 0
     while y < H:
         if not r[y]:
@@ -96,7 +98,7 @@ def picture(q, full=163.0):
     for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
         f = os.path.join(d, f'{q.uid}-{i}.png'); im.crop((0, a, im.width, b)).quantize(16).save(f, optimize=True); out.append(sheet.img(f, f'{im.width * k:.1f}mm', 'cut'))
     return f'<div class="crop">{"".join(out)}</div>'
-PCSS = '<style>.sec{break-inside:avoid}.ans .note{break-before:avoid}.q .crop{margin-bottom:1.4mm}.q>.qn:has(+.crop){top:-.8mm}.q .crop img.cut{margin:0;break-inside:avoid}.q .crop{margin-right:-13mm}.q .crop img{max-width:none}.ans{margin:0 0 3.4mm}.ans .hd{break-after:avoid;font-family:Inter,sans-serif;font-size:9.6pt;margin-bottom:.6mm}.ans .hd .src{display:inline;margin-left:2mm}.part{font-weight:bold}.acc{font-size:9.6pt;color:#333;margin:.4mm 0 .6mm 0}.oneline{break-inside:avoid}</style>'
+PCSS = '<style>.sec{break-inside:avoid}.ans .note{break-before:avoid}.q .crop{margin-bottom:1.4mm}.q>.qn:has(+.crop){top:-.8mm}.q .crop img.cut{margin:0;break-inside:avoid}.q .crop{margin-right:-13mm}.q .crop img{max-width:none}.ans{margin:0 0 3.4mm}.ans .hd{break-after:avoid;font-family:Inter,sans-serif;font-size:9.6pt;margin-bottom:.6mm}.ans .hd .src{display:inline;margin-left:2mm}.part{font-weight:bold}.acc{font-size:9.6pt;color:#333;margin:.4mm 0 .6mm 0}.oneline{break-inside:avoid}.acc,.slip{break-before:avoid;break-inside:avoid}.two{display:grid;gap:0 4mm}.two+.two{border-top:.15mm solid #e3e3e3;margin-top:.5mm;padding-top:.5mm}</style>'
 
 _opt = lambda t: {m[1].upper(): m[2].strip() for o in t.split('|') for m in [re.match(r'\s*\(?([A-Da-d])\)\s*(.*)', o.strip())] if m}
 ARSET = {}                                                  # the four options of the assertion-reason questions, printed once a paper; their order differs from paper to paper
@@ -115,9 +117,18 @@ KIND = dict(point='point', definition='definition', procedure='procedure', reaso
 def asked(r):
     """the words of one demand of a question the mine split into parts: 'What is speed ?'"""
     t = re.sub(r'\([^()]*\)', ' ', r['stem']); return re.sub(r'\s+', ' ', t).strip()
+def grid(t):
+    """a line the scheme prints as a table: 'Head | Head: cell | cell', 'A: ... | B: ...', 'Table: a | b; c | d'"""
+    if '|' not in t: return esc(t)
+    cell = lambda L, b=False: '<div class="two" style="grid-template-columns:repeat(%d,1fr)">' % len(L) + ''.join(f'<div>{"<b>" if b else ""}{esc(x.strip())}{"</b>" if b else ""}</div>' for x in L) + '</div>'
+    m = re.match(r'^(.*?):\s*((?:[^|;]+\|[^|;]+)(?:;[^|;]+\|[^|;]+)+)$', t)
+    if m: return (esc(m[1].strip()) + ':' if m[1].strip().lower() != 'table' else '') + ''.join(cell(x.split('|')) for x in m[2].split(';'))
+    m = re.match(r'^((?:[^|:]{2,45}\|)+[^|:]{2,45}): (.+\|.+)$', t)
+    if m and m[1].count('|') == m[2].count('|'): return cell(m[1].split('|'), True) + cell(m[2].split('|'))
+    return cell(t.split('|'))
 def answer(q):
     """(html of every scheme line with its marks, the line on what loses marks)"""
-    out, pays = [], []; heads = set(); thin = False; words = 0; sides = q.sides(); demand = all(r['part'].startswith('d') for r in q.rows) and len(q.rows) > 1
+    out, pays, paid = [], [], []; heads = set(); thin = False; words = 0; sides = q.sides(); demand = all(r['part'].startswith('d') for r in q.rows) and len(q.rows) > 1
     for r in q.rows:
         lab = ''
         if demand: lab = '' if asked(r) in heads else f'<span class="part">{esc(asked(r))}</span>'; heads.add(asked(r))
@@ -129,16 +140,17 @@ def answer(q):
             t = clean(s['step_text']); thin |= bool(re.search(r'figures? captioned|pictures? of a|no (procedure|benefits|answer)[^.;]* printed|^Diagram|Figure\b', s['step_text']))
             t = re.sub(r'^\(?(OR|Or)\)?\s+(?=[(\w])', '', t) if r['side'] == 'B' else t; t = re.sub(r'\s*\([^()]*image provided above\)', '', t).replace('^2', '²').replace(':>', ':').lstrip('. '); t = re.sub(r';\s*\w+ figures captioned [^;]*', '', t); t = re.sub(r'^Draw any one of the following: thirteen printed stick figures captioned', 'Draw any one of these:', t); t = re.sub(r'^Nine pictures of a person in a pose, each captioned:', 'Any two of these:', t); t = re.sub(r';?\s*(no (procedure|benefits)[^;.]*printed[^;.]*)', '', t); m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t); mk = num(s['marks']) or 0
             if om and m and not q.slip and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else f'{t} · option ({m[1].upper()}) {om[m[1].upper()]}'
-            if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)+\s*', '', t)
-            out.append(f'<div class="step"><div class="t">{lab + " " if lab else ""}{esc(t)}</div><div class="mk">{half(mk) if mk else ""}</div></div>'); lab = ''
+            if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)+[\s.:]*', '', t)
+            if r['part'].startswith('d') and re.match(r'^\(?[a-e]\)\s*\.', t): t = re.sub(r'^\(?([a-e])\)\s*\.\s*', r'(\1) ', t)
+            out.append(f'<div class="step"><div class="t">{lab + " " if lab else ""}{grid(t)}</div><div class="mk">{half(mk) if mk else ""}</div></div>'); lab = ''; paid += [len(t.split())] * bool(mk)
             if s['alt_accepted'].strip():
-                a = scheme_text.also(s['alt_accepted'])
+                a = re.sub(r'\s*\|\s*', ' / ', scheme_text.also(s['alt_accepted']))
                 if a: out.append(f'<div class="acc">{esc(a)}</div>')
             words += len(t.split())
             if mk: pays.append((mk, KIND.get(s['step_kind'], 'part')))
     if q.slip: out.append(f'<div class="slip">{esc(re.sub(r" ?[(]?miners' Q-[0-9]+[)]?", "", re.sub(r"[*⚠◇]", "", q.slip)).replace("official ", "").replace("Queued in the vault as Q-038. ", "").replace("Found by this audit and now recorded in the vault (ER-B06-001, Q-037). ", "").replace(" (settles the)", "").replace(" (settles the )", "").replace(" (settles the", "").replace("  ", " ").strip())}</div>')
     if thin: out.append('<div class="slip">The scheme prints only names or pictures for a part of this answer, not the words or the drawing it pays for. Take those from your textbook.</div>')
-    elif q.sec in 'BCE' and words < 9 * q.marks: out.append('<div class="slip">The scheme prints only the bare points. Where the question says explain, discuss or describe, write a line on each.</div>')
+    elif q.sec in 'BCE' and re.search(r'\b(explain|discuss|describe|elaborate|comment|justify)\b', q.text, re.I) and (words < 9 * q.marks or paid and sum(paid) / len(paid) <= 7): out.append('<div class="slip">The scheme prints only the bare points, but the question asks you to explain: write a line on each.</div>')
     if q.sec == 'A': lose = 'All or nothing: the right letter, one mark.'
     elif q.sec == 'D': lose = 'Four separate parts of 1 mark: a blank part is a lost mark.'
     else:

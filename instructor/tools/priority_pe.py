@@ -5,7 +5,7 @@ Every number comes from forecast_pe.py (its functions and pe-topics.csv). usage:
 import collections, csv, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
 _av, sys.argv = sys.argv, ['priority.py']
-import priority as pr, forecast_pe as pe, sheet  # noqa: E402
+import priority_base as pr, forecast_pe as pe, sheet  # noqa: E402
 from sheet import esc  # noqa: E402
 sys.argv = _av; fc = pr.fc
 P, TT = pe.load(); fc.load = lambda s: (P, TT, {}); fc.TOT['pe'] = 70
@@ -44,7 +44,10 @@ def calib():
     return [(round(100 * fc.mean([c for c, _ in v])), round(100 * fc.mean([y for _, y in v])), len(v)) for _, v in sorted(b.items())]
 
 def build():
-    p = pr.proof('pe'); T = pr.rd(os.path.join(pr.PRED, 'pe-topics.csv')); m = sizes(); title = 'PE 2027 · What to learn first'
+    json.dump({'pe': {str(Y): pe.proof(P, TT, Y) for Y in (2024, 2025, 2026)}}, open(os.path.join(pr.PRED, 'proof-pe.json'), 'w'), indent=1)
+    p = pr.proof('pe'); T = pr.rd(os.path.join(pr.PRED, 'pe-topics.csv')); sc = fc.tell('pe', P, {t: v[0] for t, v in TT.items()}, 2027, 1)[0]
+    for t in T: t['marks_expected'] = repr(sc[t['topic_id']])          # rounded once, when it is printed
+    m = sizes(); title = 'PE 2027 · What to learn first'
     n = collections.Counter(t['level'] for t in T); tot = {l: sum(float(t['marks_expected']) for t in T if t['level'] == l) for l in n}; cal = calib()
     rows = [(f'{ROMAN[int(c) - 1]} {SHORT[c]}', p['told'][c], p['came'][c]) for c in p['told']]; big = max(rows, key=lambda r: abs(r[1] - r[2])); low = 100 - p['high_medium_held']
     b = [f'<h1>Kashvi · {title}</h1><p class="lead">Every topic of Physical Education (048), in the order that brings the most marks first. It counts what the board really asked from 2023 to 2026 and in the new sample paper. '

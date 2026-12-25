@@ -19,7 +19,7 @@ def paper(name, title, order, out_dir, kind='Prediction paper'):
         if q.sec != sec:
             sec = q.sec; h = f'<div class="sec">{SECT[sec][0]}<small>{SECT[sec][1]}</small></div>'; b.append(h); k.append(f'<h2>{SECT[sec][0]}</h2>')
         assert abs(q.total() - q.marks) < 1e-6 and q.crop; total += q.marks * K.SEC[sec][2] / K.SEC[sec][1]
-        long = ' long' if q.sec == 'D' else ''
+        long = ' long' if K.tall(q) else ''
         b.append(f'<div class="q{long}" data-id="{no}"><span class="qn">{no}.</span>{K.picture(q)}</div>'); k.append(K.key_block(q, no))
     assert [sum(BY[u].sec == s for u in order) for s in 'ABCDE'] == [18, 6, 6, 3, 4] and round(total) == 70
     P = f'{out_dir}/{name}.pdf'; Q = f'{out_dir}/{name} KEY.pdf'
@@ -50,7 +50,7 @@ def bank():
         if not by[t]: b.append('<p class="note">Learn this topic from the Pack.</p>')
         for q in by[t]:
             n += 1; body = K.picture(q) if q.crop else typeset(q); m = '' if q.crop else f'<span class="m">{q.marks}</span>'
-            b.append(f'<div class="q{" long" if q.sec == "D" else ""}" data-id="{n}"><span class="qn">{n}.</span>{m}{body}<div class="src">{"<span class=star>★ asked in " + str(len(K.wording(q))) + " years</span> · " if star[q.uid] else ""}{esc(q.src)} · {q.marks} mark{"s" if q.marks > 1 else ""} · {"case" if q.sec == "D" else WORDS.get(q.type, q.type)}</div></div>'); a.append(K.key_block(q, n))
+            b.append(f'<div class="q{" long" if q.crop and K.tall(q) else ""}" data-id="{n}"><span class="qn">{n}.</span>{m}{body}<div class="src">{"<span class=star>★ asked in " + str(len(K.wording(q))) + " years</span> · " if star[q.uid] else ""}{esc(q.src)} · {q.marks} mark{"s" if q.marks > 1 else ""} · {"case" if q.sec == "D" else WORDS.get(q.type, q.type)}</div></div>'); a.append(K.key_block(q, n))
     out = f'instructor/predictions/2027/Kashvi · {title}.pdf'; docs = lambda b0: dict(body=K.PCSS + ''.join([b0] + b[1:] + a), out=out, kind='bank', left=f'Kashvi · {title}', right='likely, never certain')
     r = sheet.pdfs([docs(b[0])])[0]; import pymupdf                 # the page on which the answers begin, read from the first print
     pg = next(i for i, p in enumerate(pymupdf.open(os.path.join(K.ROOT, out)), 1) if p.get_text().strip().startswith('The answers') or '\nThe answers\n' in p.get_text())
