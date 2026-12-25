@@ -1,5 +1,5 @@
-2026-12-25T19:23:14Z
-D17 parts 3 and 4: banks and prediction papers entered in served.csv (599 + 605 parts), plans kept, layout mended; draw checks 20 of 20 in each subject
+2026-12-25T19:25:55Z
+D17 part 2: the three lists mended after their first check: topics in NCERT's own section order, 'told' explained, wording exact, the syllabus's unit marks beside the list's
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

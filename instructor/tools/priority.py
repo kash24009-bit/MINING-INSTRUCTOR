@@ -17,6 +17,9 @@ fc.IDX = os.path.join(ROOT, 'instructor', 'index'); PRED = os.path.join(ROOT, 'i
 NAME = dict(physics='Physics', chemistry='Chemistry', maths='Maths'); CODE = dict(physics='Physics (042)', chemistry='Chemistry (043)', maths='Mathematics (041)')
 VAULT = dict(physics='PHY', chemistry='CHE', maths='MAT')
 LINE = 'This is where to start, not what to leave out.'
+# the marks the syllabus of 2026-27 gives its units, as (first chapter, last chapter, marks)
+UNITS = {'physics': ((1, 3, 16), (4, 7, 17), (8, 10, 18), (11, 13, 12), (14, 14, 7)), 'chemistry': tuple((i + 1, i + 1, m) for i, m in enumerate((7, 9, 7, 7, 7, 6, 6, 8, 6, 7))),
+         'maths': ((1, 2, 8), (3, 4, 10), (5, 9, 35), (10, 11, 14), (12, 12, 5), (13, 13, 8))}
 TOLD = ((10, 14), (30, 36), (49, 49), (70, 66), (91, 81))   # her order 37a, 2a: chance told and what came, nine tests, three subjects
 BLUE, ORANGE, AQUA, GREY, INK, SOFT, GRID = '#257de0', '#f47230', '#00b894', '#8a8a8a', '#191919', '#555555', '#e3e3e3'
 LEVEL = dict(HIGH='#1757ac', MEDIUM='#84b9f3', LOW='#dfe3e8'); W = 249                       # a chart is 88 mm wide, one unit = one point
@@ -98,6 +101,18 @@ def usual(s):
         base = next(b for b in ('board', 'VI', 'SQP27', 'SQP') if c.get(b)); top = c[base].most_common(); a = top[0]; b = [x for x in top[1:] if x[1] >= .5 * a[1]][:1]
         out[k] = one(' or '.join(half(x) for x in sorted([a[0]] + [x[0] for x in b]))) + {'board': '', 'VI': ', papers for the visually impaired only', 'SQP27': ', new sample paper only', 'SQP': ', sample paper only'}[base]
     return out
+
+
+def units(s, T):
+    """the syllabus's own marks by unit beside this list's, in one sentence"""
+    m = collections.defaultdict(float)
+    for t in T:
+        m[int(t['chapter'])] += t['m']
+    L = [(f'{a}' if a == b else f'{a} and {b}' if b == a + 1 else f'{a} to {b}', w, sum(m[c] for c in range(a, b + 1))) for a, b, w in UNITS[s]]; assert sum(w for _, w, _ in L) == fc.TOT[s], s
+    far = max(abs(round(x, 1) - w) for _, w, x in L)
+    if far < .25 and all(a == b for a, b, _ in UNITS[s]):
+        return 'The syllabus gives the chapters ' + ', '.join(str(w) for _, w, _ in L[:-1]) + f' and {L[-1][1]} marks; no bar is more than {max(far, .1):.1f} away from that.'
+    return 'By units, the syllabus gives and this list expects: Chapters ' + ' · '.join(f'{k}: {w} and {x:.1f}' for k, w, x in L) + '.'
 
 
 # ------------------------------------------------------------------------------------------------ the charts (one unit = one point)
@@ -188,12 +203,12 @@ def build(s):
     b = [f'<h1>Kashvi · {title}</h1><p class="lead" style="margin-bottom:1mm">Every topic of {CODE[s]}, in the order that brings the most marks first. It counts what the board really asked from {p["first"]} to 2026 and in the new sample paper, '
          'and it was tested by hiding the papers of 2026 and telling them only from the years before.</p>',
          '<div class="two"><div>',
-         f'<h3>The map of 2027: the {fc.TOT[s]} marks, chapter by chapter</h3>{chart_map(map27, rh)}<p>Each bar is the marks expected from a chapter, split into its HIGH, MEDIUM and LOW topics.</p></div><div>',
+         f'<h3>The map of 2027: the {fc.TOT[s]} marks, chapter by chapter</h3>{chart_map(map27, rh)}<p>Each bar is the marks expected from a chapter, split into its HIGH, MEDIUM and LOW topics. {units(s, T)}</p></div><div>',
          f'<h3>The papers of 2026: how much the list held</h3>{chart_held(p)}<p>The first {p["A"]} topics, out of {p["topics"]}, held <b>{p["high_held"]}%</b> of the marks of 2026; the same number at random held {p["random_high"]}%, a perfect list {p["best_high"]}%.</p></div><div>',
-         f'<h3>Every chapter in 2026: marks told and came</h3>{bars(rows, 104, row_h=15.4 if len(rows) > 12 else 18.5)}<p>A chapter was missed by {p["chapter_miss"]:g} marks on average; {farthest}.</p></div><div>',
+         f'<h3>Every chapter in 2026: marks told and came</h3>{bars(rows, 104, row_h=15.4 if len(rows) > 12 else 18.5)}<p>Told is the plain average of the main papers of 2023 to 2025. A chapter was missed by {p["chapter_miss"]:g} marks on average; {farthest}.</p></div><div>',
          f'<h3>Chance of a topic: told, and how often it came</h3>{bars([(f"told {a}%", a, c) for a, c in TOLD], 44, 17, vmax=100, unit="%")}<p>Physics, Chemistry and Maths together, tests of 2024 to 2026: topics told as 70% sure came in 66 papers of 100.</p>',
          f'<h3>Chance of a kind of question ({NAME[s]})</h3>{bars(kt, 44, 17, vmax=100, unit="%")}<p>Single kinds are far less sure than topics: the surest group was told {sure[0]}% and came {sure[1]}%.</p></div></div>',
-         f'<div class="slip" style="margin-top:3mm;font-size:9.2pt"><b>What it missed.</b> {low}% of the marks of 2026 came from topics it had called LOW, and {round(p["new"])}% from kinds of question never asked before. So LOW is learnt last, never left out.</div>',
+         f'<div class="slip" style="margin-top:3mm;font-size:9.2pt"><b>What it missed.</b> {low}% of the marks of 2026 came from topics it had called LOW, and {round(p["new"])}% from kinds of question that stand in none of the papers of {p["first"]} to 2025. So LOW is learnt last, never left out.</div>',
          f'<p class="small" style="margin-top:2mm"><span class="chip HIGH">HIGH</span> the first {n["HIGH"]} topics, {tot["HIGH"]:.0f} of the {fc.TOT[s]} marks &nbsp; <span class="chip MEDIUM">MEDIUM</span> the next {n["MEDIUM"]}, {tot["MEDIUM"]:.0f} marks &nbsp; '
          f'<span class="chip LOW">LOW</span> the last {n["LOW"]}, {tot["LOW"]:.0f} marks. <b>Marks expected</b> is an average over many papers: a topic told 1.7 marks may bring 0 in one paper and 3 in another. <b>Chance</b> is the chance to stand on one given main paper.</p>',
          '<h2 class="newpage">Every topic, the most marks first</h2>',
@@ -208,11 +223,11 @@ def build(s):
     b.append('</table>')
     if none:
         b.append('<div class="slip keep" style="margin-top:4mm;font-size:8.9pt"><b>In the syllabus, but with no question in any paper read:</b> ' + '; '.join(f'{tname(s, x["topic"])} (Chapter {int(x["chapter"])})' for x in none) + '. They can still be asked: read them once in NCERT.</div>')
-    b.append('<h2 class="newpage">The same topics in NCERT order</h2>'); by = collections.defaultdict(list)
+    b.append('<h2 class="newpage">The same topics in NCERT order</h2>'); by = collections.defaultdict(list); order = {r['topic_id']: [int(x) for x in r['section_no'].split('.')] for r in rd(os.path.join(PRED, 'ncert-order.csv')) if r['subject'] == VAULT[s]}
     for t in T:
         by[t['chapter']].append(t)
     for c in sorted(by):
-        ts = sorted(by[c], key=lambda t: t['topic_id']); m = sum(t['m'] for t in ts)
+        ts = sorted(by[c], key=lambda t: (order[t['topic_id']], t['topic_id'])); m = sum(t['m'] for t in ts)
         b.append(f'<div class="chap"><h3>Chapter {int(c)} · {esc(chapter(ts[0]["chapter_name"]))} <span class="soft">· {m:.1f} marks expected</span></h3><table class="list"><thead><tr><th>topic</th><th class="n">marks expected</th><th class="n">chance</th><th class="n">rank</th><th></th><th></th></tr></thead><tbody>')
         b += [f'<tr><td>{tname(s, t["topic"])}</td><td class="n" style="width:20mm">{few(t["m"])}</td><td class="n" style="width:13mm">{t["chance_on_one_paper"]}</td><td class="n" style="width:12mm">{t["rank"]}</td>'
               f'<td style="width:19mm;padding-left:3mm"><span class="chip {t["level"]}">{t["level"]}</span></td><td style="width:6mm"><span class="box"></span></td></tr>' for t in ts]

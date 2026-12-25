@@ -368,8 +368,12 @@ class Page:
         if W >= 0.3 * (self.x1 - self.x0) / S and H >= 14:
             if a[14:-14, 14:-14].sum() < 0.04 * self.area[i]:
                 ws = [w for w in self.words if self.inside(w, b)]
-                if len(ws) >= 2 and any(re.match(r'^[\d½¼¾⅓+x×./()=\s]+$', w[4]) and w[0] > (b[0] + b[2]) / 2 for w in ws):
+                if len(ws) >= 2 and any(re.match(r'^[\d½¼¾⅓+x×./()=\s]+$', w[4]) and w[0] > (b[0] + b[2]) / 2 for w in ws) or sum(len(w[4]) > 3 for w in ws) >= 4:
                     return 'frame'
+        if W >= 60 and H >= 24:
+            ws = [w for w in self.words if self.inside(w, b)]
+            if len(ws) >= 4 and (runs(a, int(8 * S)) | runs(a.T, int(6 * S)).T).sum() > 0.95 * self.area[i]:
+                return 'frame'                              # a table of values
         if H <= 60:
             low = np.where(a[a.shape[0] // 2:].any(0))[0]
             if a[:max(3, int(0.14 * a.shape[0]))].any(0).mean() >= 0.55 and (not len(low) or low.max() < 0.4 * a.shape[1]):
@@ -389,9 +393,15 @@ class Page:
         if not n:
             return t
         size = np.bincount(lab.ravel(), minlength=n + 1)
-        for k, o in enumerate(ndimage.find_objects(lab)):
-            if size[k + 1] >= 30:
-                t = self.join(t, [x0 + o[1].start, y0 + o[0].start, x0 + o[1].stop, y0 + o[0].stop])
+        bs = [([x0 + o[1].start, y0 + o[0].start, x0 + o[1].stop, y0 + o[0].stop], size[k + 1]) for k, o in enumerate(ndimage.find_objects(lab)) if size[k + 1] >= 30]
+        for _ in range(4):
+            new = t
+            for q, z in bs:
+                if self.near(new, q, 5 * S, 5 * S) and (z >= 90 or self.near(new, q, 1, 1)):
+                    new = self.join(new, q)
+            if new == t:
+                break
+            t = new
         return t
 
     def drawings(self, sub):
@@ -415,6 +425,9 @@ class Page:
             t = [int(bx[:, 0].min()), int(bx[:, 1].min()), int(bx[:, 2].max()), int(bx[:, 3].max())]
             w, h = (t[2] - t[0]) / S, (t[3] - t[1]) / S
             inside = [k for k, x in enumerate(self.words) if b[0] <= (x[0] + x[2]) / 2 <= b[2] and b[1] <= (x[1] + x[3]) / 2 <= b[3]]
+            if sub == 'PHY' and any(self.kind[j] == 'arrow' for j in ids) and h < 12:
+                seed(t, 0.5, ids, (), i)
+                continue
             if h < 6 or w < 6 or len(ids) < 3 and h < 12:
                 continue
             if sub == 'CHE':
@@ -470,7 +483,7 @@ class Page:
                         c['ws'].add(k)
                         c['box'] = self.join(c['box'], x)
                         grown = True
-                if sub != 'CHE' and c['box'][3] - c['box'][1] < 30 * S:      # v ---> B : a line of nothing but labels beside an arrow
+                if sub != 'CHE' and c['box'][3] - c['box'][1] < 30 * S and any(self.kind[i] == 'arrow' for i in c['ids']):      # v ---> B : a line of nothing but labels beside an arrow
                     for l in self.lines:
                         if l['y0'] < c['box'][3] and c['box'][1] < l['y1'] and len(l['ws']) <= 4 and all(len(self.words[k][4]) <= 3 for k in l['ws']):
                             for k in l['ws']:
@@ -539,6 +552,8 @@ class Page:
         a, b = o['box'], c['box']
         if self.parted(a, b):
             return False
+        if max(a[3] - a[1], b[3] - b[1]) < 9 * S and self.near(a, b, 5 * S, 5 * S):
+            return True                                     # two arrows one below the other
         if o['img'] and c['img']:
             if self.near(a, b, -2, -2):
                 return True
@@ -747,7 +762,7 @@ class Question:
         df = collections.Counter(t for c in T for t in c)
         lab = [labels(l['step_text']) for l in L]
         pg = [int(l['source_page']) for l in L]
-        want = [set(next((lab[j] for j in range(i, -1, -1) if lab[j]), [])) for i in range(m)]
+        want = [set(self.wanted(i)) for i in range(m)]
         sc = np.zeros((n, m))
         for j, x in enumerate(X):
             if 'draw' in x:
@@ -808,10 +823,15 @@ class Question:
         xs = [x for x, a in zip(self.items, self.at) if a == i and 'draw' in x]
         return [x for x in xs if x['draw']['w'] >= 0.5] or xs
 
+    def wanted(self, i):
+        """the part labels that may be printed beside line i: its own, that of the line above it in the same part, and those of its uid"""
+        u = self.L[i]['instance_id']
+        own = next((labels(self.L[j]['step_text']) for j in range(i, -1, -1) if self.L[j]['instance_id'] == u and labels(self.L[j]['step_text'])), [])
+        return own + [t for t in re.sub(r'^.*-Q\d+[AB]?', '', u).split('-') if t and not re.match(r'd\d', t) and t not in own]
+
     def beside(self, i, p, box):
         """does the part label printed beside a drawing agree with line i? -> '' or what is wrong"""
-        lab = [labels(l['step_text']) for l in self.L]
-        want = next((lab[j] for j in range(i, -1, -1) if lab[j]), [])
+        want = self.wanted(i)
         g = page(self.sub, self.fid, p)
         near = [labels(x['text']) for x in self.items if 'draw' not in x and x['p'] == p and labels(x['text']) and box[1] - 8 * S <= (x['y'] + x['y1']) / 2 <= box[3] + 2 * S and x['x0'] < box[0] + 30 * S]
         if want and near and not any(set(n) & set(want) for n in near):
@@ -921,27 +941,35 @@ def cut(sub, Q, i, p, ds):
 
 
 def trim(g, ids, ws, box):
-    """the box without specks and without a '/' that stand alone at its edge"""
-    for _ in range(6):
+    """the box without specks, without the cut-off top of a caption at the lower edge of a pasted picture, without a '/' that stands alone at its edge"""
+    def gap(a, b):
+        return max(0, a[0] - b[2], b[0] - a[2], a[1] - b[3], b[1] - a[3])
+    groups = g.clumps(sorted(ids), 6 * S, 6 * S)
+    whole = [(q, [min(g.box[j][0] for j in q), min(g.box[j][1] for j in q), max(g.box[j][2] for j in q), max(g.box[j][3] for j in q)], sum(int(g.area[j]) for j in q)) for q in groups]
+    if len(whole) > 1:
+        for q, b, z in whole:
+            rest = [t for r, t, y in whole if r is not q and y > z] + [g.words[w] for w in ws]
+            d = min([gap(b, t) for t in rest], default=0)
+            if z < 150 and len(q) <= 3 and d > 8 * S:
+                ids.difference_update(q)
+    for x0, y0, x1, y1 in g.imgs:                    # a caption cut through by the edge of the pasted picture
+        cutoff = [j for j in ids if g.box[j][3] >= y1 - 5 and x0 <= g.cx[j] <= x1 and g.h[j] < 5 * S and g.w[j] < 12 * S]
+        rest = [g.box[j] for j in ids if j not in cutoff and g.img[j] >= 0]
+        if cutoff and rest and max(t[3] for t in rest) < min(g.box[j][1] for j in cutoff) and min(gap(g.box[j], t) for t in rest for j in cutoff) > (1.5 if sum(g.area[j] for j in cutoff) > 120 else 0.4) * S:
+            ids.difference_update(cutoff)
+    for _ in range(4):
         have = [(j, g.box[j]) for j in ids] + [(None, g.words[w]) for w in ws]
-        if len(have) < 4:
-            break
         out = None
-        for side in range(4):
-            j, b = (min if side < 2 else max)(have, key=lambda t: t[1][side])
-            rest = [t[1] for t in have if t[0] is not j or j is None and t[1] is not b]
-            edge = (min if side < 2 else max)(t[side] for t in rest)
-            gap = abs(edge - b[side]) - (b[2 + side] - b[side] if side < 2 else b[side] - b[side - 2])
-            if j is not None and gap > 5 * S and g.img[j] < 0 and (g.area[j] < 60 or slash(g.lab[b[1]:b[3], b[0]:b[2]] == j + 1)):
-                out = j
-            elif j is not None and gap > 5 * S and g.area[j] < 40:
-                out = j
+        for j, b in have:
+            if j is not None and len(have) > 3 and (b[0] <= box[0] + 3 or b[2] >= box[2] - 3 or g.kind[j] == 'post') and slash(g.lab[b[1]:b[3], b[0]:b[2]] == j + 1):
+                rest = [t for i, t in have if i is not j]
+                if (all(t[2] <= b[0] for t in rest) or all(t[0] >= b[2] for t in rest)) and min(gap(b, t) for t in rest) > 4 * S:
+                    out = j
         if out is None:
             break
         ids.discard(out)
-        b = np.array([g.box[j] for j in ids] + [g.words[w][:4] for w in ws])
-        box = [int(b[:, 0].min()), int(b[:, 1].min()), int(b[:, 2].max()), int(b[:, 3].max())]
-    return box
+    b = np.array([g.box[j] for j in ids] + [g.words[w][:4] for w in ws])
+    return [int(b[:, 0].min()), int(b[:, 1].min()), int(b[:, 2].max()), int(b[:, 3].max())] if len(b) else box
 
 
 def light(g, ids, ws, box):
