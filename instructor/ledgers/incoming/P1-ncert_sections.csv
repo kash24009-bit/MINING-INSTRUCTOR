@@ -1,0 +1,22 @@
+op,subject,chapter,topic_id,section_no,section_name
+add,MAT,09,T-09-01,9.2,Basic Concepts: Order and Degree of a Differential Equation
+add,MAT,09,T-09-02,9.4.1,Differential Equations with Variables Separable
+add,MAT,09,T-09-03,9.4.2,Homogeneous Differential Equations
+add,MAT,09,T-09-04,9.4.3,Linear Differential Equations
+add,MAT,10,T-10-01,10.2,Some Basic Concepts; Types of Vectors (10.3)
+add,MAT,10,T-10-02,10.5,Multiplication of a Vector by a Scalar
+add,MAT,10,T-10-03,10.6.1,Scalar (or Dot) Product of Two Vectors
+add,MAT,10,T-10-04,10.6.3,Vector (or Cross) Product of Two Vectors
+add,MAT,11,T-11-01,11.2,Direction Cosines and Direction Ratios of a Line
+add,MAT,11,T-11-02,11.3,Equation of a Line in Space
+add,MAT,11,T-11-03,11.4,Angle between Two Lines
+add,MAT,11,T-11-04,11.5,Shortest Distance between Two Lines
+add,MAT,05,T-05-01,5.2,Continuity
+add,MAT,05,T-05-02,5.3,Differentiability
+add,MAT,05,T-05-03,5.3.1,Derivatives of Composite Functions
+add,MAT,05,T-05-05,5.3.2,Derivatives of Implicit Functions
+add,MAT,05,T-05-04,5.3.3,Derivatives of Inverse Trigonometric Functions
+add,MAT,05,T-05-06,5.4,Exponential and Logarithmic Functions
+add,MAT,05,T-05-07,5.5,Logarithmic Differentiation
+add,MAT,05,T-05-08,5.6,Derivatives of Functions in Parametric Forms
+add,MAT,05,T-05-09,5.7,Second Order Derivative
