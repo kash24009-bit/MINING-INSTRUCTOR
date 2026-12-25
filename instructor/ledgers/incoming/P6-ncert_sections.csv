@@ -1,0 +1,43 @@
+op,subject,chapter,topic_id,section_no,section_name
+add,PHY,05,T-05-04,5.2.1,The Magnetic Field Lines
+add,PHY,05,T-05-01,5.2.2,Bar Magnet as an Equivalent Solenoid
+add,PHY,05,T-05-03,5.2.3,The Dipole in a Uniform Magnetic Field
+add,PHY,05,T-05-02,5.2.4,The Electrostatic Analog
+add,PHY,05,T-05-D2,5.3,Magnetism and Gauss's Law
+add,PHY,05,T-05-06,5.4,Magnetisation and Magnetic Intensity
+add,PHY,05,T-05-05,5.5,Magnetic Properties of Materials
+add,PHY,05,T-05-07,5.5.3,Ferromagnetism
+add,PHY,05,idea:Magnetic field lines are not lines of force,5.2.1,The Magnetic Field Lines
+add,PHY,05,idea:Pole strength and magnetic moment when a magnet is cut or bent,5.2.2,Bar Magnet as an Equivalent Solenoid
+add,PHY,05,idea:Torque on a magnetic dipole; stable and unstable equilibrium,5.2.3,The Dipole in a Uniform Magnetic Field
+add,PHY,05,idea:Potential energy of a magnetic dipole and the work to turn it,5.2.3,The Dipole in a Uniform Magnetic Field
+add,PHY,05,idea:Field of a bar magnet on its axis and on its equator,5.2.4,The Electrostatic Analog
+add,PHY,05,"idea:Magnetisation, magnetic intensity, susceptibility and permeability",5.4,Magnetisation and Magnetic Intensity
+add,PHY,05,"idea:Dia-, para- and ferromagnetic substances: susceptibility and permeability",5.5,Magnetic Properties of Materials
+add,PHY,05,"idea:Field lines through a dia-, para- or ferromagnetic substance",5.5,Magnetic Properties of Materials
+add,PHY,05,idea:How a substance moves near a magnet,5.5,Magnetic Properties of Materials
+add,PHY,05,idea:Ferromagnetic substances and their domains,5.5.3,Ferromagnetism
+add,PHY,05,idea:Effect of temperature on magnetic properties; the Curie temperature,5.5.3,Ferromagnetism
+add,PHY,06,T-06-01,6.4,Faraday's Law of Induction
+add,PHY,06,T-06-02,6.4,Faraday's Law of Induction
+add,PHY,06,T-06-03,6.5,Lenz's Law and Conservation of Energy
+add,PHY,06,T-06-05,6.7.1,Mutual Inductance
+add,PHY,06,T-06-04,6.7.2,Self-Inductance
+add,PHY,06,FAM-06-01,6.3,Magnetic Flux
+add,PHY,06,FAM-06-05,6.6,Motional Electromotive Force
+add,PHY,06,FAM-06-06,6.6,Motional Electromotive Force
+add,PHY,06,FAM-06-07,6.8,AC Generator
+add,PHY,06,idea:When a current is induced: the experiments of Faraday and Henry,6.2,The Experiments of Faraday and Henry
+add,PHY,06,idea:Faraday's law: its statement and the negative sign,6.4,Faraday's Law of Induction
+add,PHY,06,idea:Induced emf and current from a changing flux,6.4,Faraday's Law of Induction
+add,PHY,06,"idea:Self-inductance: definition, unit and dimensions",6.7.2,Self-Inductance
+add,PHY,06,idea:Self-inductance of a long solenoid,6.7.2,Self-Inductance
+add,PHY,07,T-07-01,7.2,AC Voltage Applied to a Resistor
+add,PHY,07,FAM-07-02,7.3,Representation of AC Current and Voltage by Rotating Vectors: Phasors
+add,PHY,07,T-07-02,7.4,AC Voltage Applied to an Inductor
+add,PHY,07,T-07-03,7.6,AC Voltage Applied to a Series LCR Circuit
+add,PHY,07,T-07-04,7.6.2,Resonance
+add,PHY,07,T-07-05,7.7,Power in AC Circuit: The Power Factor
+add,PHY,07,T-07-06,7.7,Power in AC Circuit: The Power Factor
+add,PHY,07,T-07-08,7.8,Transformers
+add,PHY,07,T-07-07,6.8,AC Generator
