@@ -3,23 +3,23 @@ add,PHY,08,T-08-01,8.2,Displacement Current
 add,PHY,08,T-08-02,8.3.2,Nature of Electromagnetic Waves
 add,PHY,08,T-08-03,8.3.2,Nature of Electromagnetic Waves
 add,PHY,08,T-08-04,8.4,Electromagnetic Spectrum
+add,PHY,08,idea:Displacement current: what it is and where it exists,8.2,Displacement Current
+add,PHY,08,idea:Conduction current and displacement current compared,8.2,Displacement Current
+add,PHY,08,idea:The current is continuous through a charging capacitor,8.2,Displacement Current
 add,PHY,08,idea:How electromagnetic waves are produced,8.3.1,Sources of Electromagnetic Waves
+add,PHY,08,"idea:Drawing the wave: E, B and the direction of travel",8.3.2,Nature of Electromagnetic Waves
+add,PHY,08,"idea:Directions and phase of E, B and travel",8.3.2,Nature of Electromagnetic Waves
+add,PHY,08,idea:The equation of a plane wave: reading and writing it,8.3.2,Nature of Electromagnetic Waves
+add,PHY,08,"idea:Amplitudes, wavelength and frequency (E0 = c B0)",8.3.2,Nature of Electromagnetic Waves
 add,PHY,08,idea:Speed of electromagnetic waves in vacuum and in a medium,8.3.2,Nature of Electromagnetic Waves
+add,PHY,08,idea:Properties of electromagnetic waves,8.3.2,Nature of Electromagnetic Waves
+add,PHY,08,"idea:Energy, momentum and pressure of electromagnetic waves",8.3.2,Nature of Electromagnetic Waves
+add,PHY,08,"idea:Order of the spectrum: wavelength, frequency and photon energy",8.4,Electromagnetic Spectrum
+add,PHY,08,"idea:Wavelength, the size of the source and how a wave meets matter",8.4,Electromagnetic Spectrum
+add,PHY,08,"idea:Several bands in one question: uses, sources and detection",8.4,Electromagnetic Spectrum
 add,PHY,08,"idea:Radio waves: uses, production and wavelength",8.4.1,Radio Waves
 add,PHY,08,"idea:Microwaves: uses, production and wavelength",8.4.2,Microwaves
 add,PHY,08,"idea:Infrared waves: uses, production and wavelength",8.4.3,Infrared Waves
 add,PHY,08,"idea:Ultraviolet rays: uses, production and wavelength",8.4.5,Ultraviolet Rays
 add,PHY,08,"idea:X-rays: uses, production and wavelength",8.4.6,X-rays
 add,PHY,08,"idea:Gamma rays: uses, production and wavelength",8.4.7,Gamma Rays
-add,PHY,11,T-11-02,11.3,Photoelectric Effect
-add,PHY,11,T-11-04,11.4,Experimental Study of Photoelectric Effect
-add,PHY,11,T-11-03,11.6,Einstein's Photoelectric Equation: Energy Quantum of Radiation
-add,PHY,11,T-11-01,11.7,Particle Nature of Light: The Photon
-add,PHY,11,FAM-11-05,11.7,Particle Nature of Light: The Photon
-add,PHY,11,FAM-11-06,11.7,Particle Nature of Light: The Photon
-add,PHY,11,T-11-05,11.8,Wave Nature of Matter
-add,PHY,12,T-12-01,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
-add,PHY,12,T-12-02,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
-add,PHY,12,T-12-03,12.4,Bohr Model of the Hydrogen Atom
-add,PHY,12,T-12-04,12.4,Bohr Model of the Hydrogen Atom
-add,PHY,12,T-12-05,12.5,The Line Spectra of the Hydrogen Atom
