@@ -5,6 +5,9 @@
 Idea map: Physics from the mining registry (VERIFIED pattern codes, grouped by family under the
 NCERT section of each code's topic); Maths and Chemistry (no pattern phase yet) from the syllabus
 topic of each row and the keyword rules in instructor/packs/<SUB>-CH<nn>-rules.csv.
+A rules file (all three subjects) has topic_id, keywords, idea. "uid:<regex>" places single questions (by the first copy's uid) and goes
+first; "code:<regex>[ <keyword regex>]" places a pattern code; anything else is a keyword regex for its topic, first match wins, "." is
+the topic's default. "idea:<name>" rows in ncert_sections.csv give an idea its own section and the NCERT order inside it.
 
 The front page "Priorities" (her order of 25 Dec 2026, MI-00 D18): every idea of the chapter in one table, sorted by the marks it has
 carried in the board years. The 2027 level of an idea comes from the tested forecast (instructor/predictions/2027/<subject>-topics.csv
@@ -90,6 +93,9 @@ class Chapter:
         self.secmap = {r['topic_id']: (r['section_no'], r['section_name'])
                        for r in read_csv(os.path.join(ROOT, 'instructor/packs/ncert_sections.csv'))
                        if r['subject'] == sub and r['chapter'] == ch}
+        # the ideas of a section stand in NCERT order where ncert_sections.csv lists them ("idea:<name>" rows, in the file's order)
+        self.order = {r['topic_id'][5:]: i for i, r in enumerate(read_csv(os.path.join(ROOT, 'instructor/packs/ncert_sections.csv')))
+                      if r['subject'] == sub and r['chapter'] == ch and r['topic_id'].startswith('idea:')}
         res = reserved_uids(sub)
         self.rfam = {v.family(v.by[u]) for u in res if u in v.by}
         rows = [r for r in v.I if r['chapter'] == ch and r.get('vi_alt') != 'y']
@@ -131,6 +137,9 @@ class Chapter:
 
     def idea_of(self, f):
         v, r = self.v, self.v.by[f]
+        for ru in self.rules:                                     # "uid:<regex>" places a single question, before any other rule
+            if ru['keywords'].startswith('uid:') and re.fullmatch(ru['keywords'][4:], f):
+                return self.sec_of(ru['idea'], self.secmap.get(r['topic_id'], ('?', 'other'))), ru['idea'], ru['idea']
         if self.sub == 'PHY':
             c = v.code_of(r)
             if c:
@@ -138,7 +147,8 @@ class Chapter:
                 sec = self.secmap.get(g['topic_id'], ('?', '?'))
                 # a rules file may split a family that spans two NCERT ideas (Ch 3: Kirchhoff and Wheatstone; L-41)
                 for ru in self.rules:
-                    if ru['keywords'].startswith('code:') and re.fullmatch(ru['keywords'][5:], c):
+                    cre, _, kre = ru['keywords'][5:].partition(' ')   # "code:<regex>[ <keyword regex>]", as in Maths and Chemistry
+                    if ru['keywords'].startswith('code:') and re.fullmatch(cre, c) and (not kre or re.search(kre, r['stem'] + ' ' + r['options'], re.I)):
                         return self.sec_of(ru['idea'], sec), ru['idea'], ru['idea']
                 sec = self.secmap.get(g['family'].split(' ', 1)[0], sec)
                 return sec, g['family'].split(' ', 1)[1] if ' ' in g['family'] else g['family'], g['family']
@@ -154,7 +164,7 @@ class Chapter:
             cre, _, kre = ru['keywords'][5:].partition(' ')
             if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text, re.I)):
                 return self.sec_of(ru['idea'], self.secmap.get(r['topic_id'], ('?', 'other'))), ru['idea'], ru['idea']
-        hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
+        hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith(('code:', 'uid:'))
                     and re.search(ru['keywords'], text, re.I)), None)
         if (hit is None or hit['keywords'] == '.') and 'drawn' in r['stem']:
             # the stem is a drawn scheme the vault cannot write out: read the scheme's own lines for its reaction
@@ -163,7 +173,7 @@ class Chapter:
             if not st:
                 st, _ = v.scheme(v.by[f])
             stext = ' '.join(s['step_text'] for s in st)
-            alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.' and not ru['keywords'].startswith('code:')
+            alt = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and ru['keywords'] != '.' and not ru['keywords'].startswith(('code:', 'uid:'))
                         and re.search(ru['keywords'], stext, re.I)), None)
             hit = alt or hit
         if hit and hit['keywords'] != '.':
@@ -191,7 +201,7 @@ class Chapter:
                 if not c:
                     continue
                 text = r['stem'] + ' ' + r['options']
-                ru = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith('code:')
+                ru = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith(('code:', 'uid:'))
                            and re.search(ru['keywords'], text, re.I)), None)
                 if ru and ru['keywords'] != '.':
                     cnt[c][ru['idea']] += 1
@@ -311,7 +321,7 @@ def build(sub, ch, nrich=None, nfull=None):
     for ikey, parts in merged.items():
         main = max(parts, key=lambda x: (len(x[1]), [-n for n in sec_key(x[0][0])] if x[0][0] != '?' else [0]))[0]
         ideas[(main[0], main[1], ikey, main[3])] = [f for _, fs in parts for f in fs]
-    keys = sorted(ideas, key=lambda k: (sec_key(k[0]) if k[0] != '?' else [99], -len(ideas[k])))
+    keys = sorted(ideas, key=lambda k: (sec_key(k[0]) if k[0] != '?' else [99], C.order.get(k[3], 10**6), -len(ideas[k])))
     used = set()
     deleted = [f for f in C.fams if v.deleted(v.by[f])]
     # an idea whose every question is on a deleted topic (Ch 3: the potentiometer) is counted in the header, never listed (L-41)

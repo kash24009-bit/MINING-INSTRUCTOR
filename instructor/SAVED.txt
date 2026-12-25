@@ -1,5 +1,5 @@
-2026-12-25T05:53:39Z
-Tools so far: typeset maths and physics (mathtext.py, 24,000 formulas, none broken), question crops, the draw engine, the Priorities page of the Packs (the last two still to be finished)
+2026-12-25T05:56:53Z
+Pack builder: the front page Priorities with the tested 2027 levels, held questions never quoted, uid rules, code rules with keywords in Physics, NCERT order of ideas
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

@@ -8,7 +8,7 @@ Nothing is retyped, so nothing can be reworded.
                                                           FILES.csv by sha256, write work/crops/index.json
   python3 -I instructor/tools/crops.py crop <jobs.json>   jobs: [{"sub":"PHY","paper_id":"2026-5511","q_no":"21","side":""}]
                                                           -> figures/<SUB>/QN-<paper_id>-Q<nn><side>.png
-  python3 -I instructor/tools/crops.py all [PHY|MAT|CHE] [year] [--redo] [--minutes 2]
+  python3 -I instructor/tools/crops.py all [PHY|MAT|CHE] [year] [--main] [--redo] [--minutes 2]
                                                           every question of the regular papers 2023-2026 that needs a crop,
                                                           with its sides, into the ready store work/crops/ready/<SUB>/
                                                           (not saved to git); `crop` then only copies what is ready
@@ -31,6 +31,7 @@ import collections
 import csv
 import datetime
 import difflib
+import fcntl
 import glob
 import hashlib
 import io
@@ -410,10 +411,10 @@ class Paper:
         for n in good:
             q, p = n[4], n[2]
             lo, hi = want[q]
-            s = 3 if lo - 2 <= p <= hi else 0.5 if lo - 4 <= p <= hi + 2 else 0
-            s += 0.5 if n[5] else 0
+            f = self.fit(q, self.pg[p], n[1])
+            s = 3 if lo - 2 <= p <= hi else 0.5 if lo - 4 <= p <= hi + 2 and f >= 0.6 else 0
             if s:
-                s += 4 * self.fit(q, self.pg[p], n[1])
+                s += 4 * f + (0.5 if n[5] else 0)
             score.append(s)
         best, back = [], []
         for i, n in enumerate(good):
@@ -620,7 +621,7 @@ class Paper:
             self.clean(g)
             for w in g.words:
                 m = NUMBER.match(w[4])
-                if m and int(m.group(1)) == q and abs(w[0] - self.col) <= 12 * S and self.fit(q, g, w[1]) >= 0.6:
+                if m and int(m.group(1)) == q and abs(w[0] - self.col) <= 12 * S and self.fit(q, g, w[1]) >= 0.5:
                     rest = [l for l in self.pg[p0].lines if l['y0'] > w0[3] and segs[0][1] <= l['y0'] < segs[0][2] and self.texty(self.pg[p0], l['y0'], l['y1'])]
                     if rest:
                         return segs
@@ -777,7 +778,7 @@ class Paper:
             if q == self.qnos[-1] and own.any() and (p, a, b) == segs[-1]:      # the rule that closes the paper
                 low = own & (g.box[:, 0] >= g.box[own, 1].max() - 10)
                 up = own & ~low
-                if (g.box[low, 1] - g.box[low, 0]).max() <= 9 and np.ptp(g.box[low, 2:4]) >= 50 and up.any() and g.box[low, 0].min() - g.box[up, 1].max() >= 8:
+                if low.any() and (g.box[low, 1] - g.box[low, 0]).max() <= 9 and np.ptp(g.box[low, 2:4]) >= 50 and up.any() and g.box[low, 0].min() - g.box[up, 1].max() >= 8:
                     own = up
             touch = (g.box[:, 1] > a) & (g.box[:, 0] < b)
             ids = np.where(own)[0]
@@ -828,12 +829,12 @@ class Paper:
 
     # ---- the check
 
-    def look(self, q, side, ws):
+    def look(self, q, side, ws, more=()):
         """compare the words ws with the vault's rows -> (share, words asked, problems, notes)"""
         rows = [r for r in self.byq[q] if side == '' or r['side'] in ('', side)]
         own, text = self.own(q), letters(ws)
         seq = [t for w in ws for t in tokens(w[4])]
-        seen = sum(bool(CHOICE.match(w[4])) for w in ws)
+        seen = max(sum(bool(CHOICE.match(w[4])) for w in x) for x in (ws, more))
         num = den = want = 0
         drawn, bad, note = [], [], []
         for r in rows:
@@ -876,7 +877,7 @@ class Paper:
                 if sh >= 0.8 and all(abs(i - j) > 2 for j, _ in at.values()) and not any(difflib.SequenceMatcher(None, t, u).ratio() > 0.8 for _, u in at.values()):
                     bad.append('the other alternative inside')
         ps = [t for t in tokens(self.passage(q)) if len(t) > 4]
-        if ps and sum(t in text for t in ps) / len(ps) < 0.6:
+        if ps and sum(t in text for t in ps) / len(ps) < 0.35:
             bad.append(f'only {sum(t in text for t in ps) / len(ps):.0%} of the case passage')
         return share, den, bad, note
 
@@ -890,7 +891,8 @@ class Paper:
             buf = Image.fromarray(np.pad(img, 20, constant_values=255))
             b = io.BytesIO()
             buf.resize((int(buf.width * 1.5), int(buf.height * 1.5)), Image.LANCZOS).save(b, 'png')
-            s2, n, bad2, note2 = self.look(q, side, ocr_words(b.getvalue()))
+            b = b.getvalue()
+            s2, n, bad2, note2 = self.look(q, side, ocr_words(b), ocr_words(b, psm=11) if any('options' in x for x in bad) else ())
             if len(bad2) < len(bad) or (len(bad2) == len(bad) and s2 > share):
                 share, bad, note = s2, bad2, note2 + ['words read by OCR']
         nx = [x for x in self.qnos if x > q]
@@ -903,6 +905,9 @@ class Paper:
             bad.append('Hindi inside')
         for p, l in L:
             al = [t for w in l['ws'] for t in re.findall(r'[a-z]{3,}', w[4].lower())]
+            b, c = self.pg[p].box, (l['y0'] + l['y1']) / 2
+            if ((b[:, 0] < c) & (b[:, 1] > c) & (b[:, 1] - b[:, 0] > 60) & (b[:, 3] - b[:, 2] > 60)).any():
+                continue                         # words inside a picture or a table
             if len(al) >= 4 and l['x1'] - l['x0'] > 0.4 * self.pg[p].W and sum(t in self.vocab for t in al) / len(al) < 0.35:
                 bad.append('a line that is not English')
                 break
@@ -1023,17 +1028,19 @@ def read_log():
 
 def write_log(rows):
     """add or replace rows; the whole file is written new, so a stopped run leaves a good log"""
-    have = read_log()
-    for r in rows:
-        have[r['figure_id']] = {c: r.get(c, '') for c in LOG_COLS}
     os.makedirs(WORK, exist_ok=True)
-    tmp = f'{LOG}.{os.getpid()}'
-    with open(tmp, 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, LOG_COLS)
-        w.writeheader()
-        for k in sorted(have):
-            w.writerow(have[k])
-    os.replace(tmp, LOG)
+    with open(LOG + '.lock', 'w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        have = read_log()
+        for r in rows:
+            have[r['figure_id']] = {c: r.get(c, '') for c in LOG_COLS}
+        tmp = f'{LOG}.{os.getpid()}'
+        with open(tmp, 'w', newline='', encoding='utf-8') as f:
+            w = csv.DictWriter(f, LOG_COLS)
+            w.writeheader()
+            for k in sorted(have):
+                w.writerow(have[k])
+        os.replace(tmp, LOG)
 
 
 def make(jobs, out, procs=3, until=None):
@@ -1050,24 +1057,25 @@ def make(jobs, out, procs=3, until=None):
                 f = f'QN-{pid}-Q{q:02d}{s}'
                 res[f] = {'figure_id': f, 'sub': sub, 'paper_id': pid, 'q_no': str(q), 'side': s, 'ok': 'n', 'path': '',
                           'date': datetime.date.today().isoformat(), 'note': 'no PDF of this paper here'}
+                write_log([res[f]])
             continue
         v, by, voc = vault(sub)
         args.append((sub, pid, path, by[pid], voc, {k: c for k, c in v.cases.items() if c['paper_id'] == pid}, js, out))
     if len(args) <= 1 or procs <= 1:
         for a in args:
-            for r in do_paper(a):
-                res[r['figure_id']] = r
+            rows = do_paper(a)
+            write_log(rows)
+            res.update((r['figure_id'], r) for r in rows)
     else:
         from multiprocessing import Pool
         with Pool(min(procs, len(args))) as pool:
             it = pool.imap_unordered(do_paper, args)
             for rows in it:
-                for r in rows:
-                    res[r['figure_id']] = r
+                write_log(rows)
+                res.update((r['figure_id'], r) for r in rows)
                 if until and time.time() > until:
                     pool.terminate()
                     break
-    write_log(res.values())
     return res
 
 
@@ -1081,7 +1089,8 @@ def norm_job(j):
 def crop_many(jobs, procs=3, redo=False):
     """jobs: [{'sub','paper_id','q_no','side'}] -> one dict per job, in order: figure_id, path (in figures/<SUB>/), ok ('y'/'n'),
     share, page, 'crop box', 'file sha256', note. A crop that is ready in work/crops/ready is copied, any other is made now.
-    A failed crop is never written to figures/; its picture (if any) is in work/crops/ready/<SUB>/failed-*.png, to look at."""
+    A failed crop is never written to figures/; its picture (if any) is in work/crops/ready/<SUB>/failed-*.png, to look at.
+    A file of the same name in figures/ that this tool did not write (cut and checked by hand earlier) is kept as it is."""
     keys = [norm_job(j) for j in jobs]
     log = read_log()
     todo = []
@@ -1093,27 +1102,37 @@ def crop_many(jobs, procs=3, redo=False):
         make(todo, READY, procs)
         log = read_log()
     out = []
+    ours = os.path.join(WORK, 'copied.json')
+    copied = json.load(open(ours)) if os.path.exists(ours) else {}
     for sub, pid, q, s in keys:
         f = f'QN-{pid}-Q{q:02d}{s}'
         r = dict(log.get(f) or {'figure_id': f, 'ok': 'n', 'note': 'not made'})
         r.update({'sub': sub, 'paper_id': pid, 'q_no': str(q), 'side': s, 'path': ''})
         if r['ok'] == 'y':
             dst = os.path.join(FIGURES, sub, f + '.png')
+            src = os.path.join(READY, sub, f + '.png')
             os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.copyfile(os.path.join(READY, sub, f + '.png'), dst)
+            if os.path.exists(dst) and sha_of(dst) not in (copied.get(f), sha_of(src)):
+                r['note'] = '; '.join(x for x in (r['note'], 'an earlier file of this name in figures/ is kept') if x)
+            else:
+                shutil.copyfile(src, dst)
+                copied[f] = sha_of(dst)
             r['path'] = dst
         out.append(r)
+    with open(ours + '.tmp', 'w') as f:
+        json.dump(copied, f)
+    os.replace(ours + '.tmp', ours)
     return out
 
 
-def needed(sub, year=None):
+def needed(sub, year=None, kinds=('MAIN', 'COMPT')):
     """every question of a regular paper 2023-2026 that cannot be typeset: has_figure, a case, or '...' in a stem; with its sides"""
     from milib import kind
     _, by, _ = vault(sub)
     out = []
     for pid in sorted(by):
         rs = by[pid]
-        if kind(rs[0]) not in ('MAIN', 'COMPT') or not '2023' <= rs[0]['year'] <= '2026' or (year and rs[0]['year'] != str(year)):
+        if kind(rs[0]) not in kinds or not '2023' <= rs[0]['year'] <= '2026' or (year and rs[0]['year'] != str(year)):
             continue
         qs = collections.defaultdict(list)
         for r in rs:
@@ -1167,7 +1186,7 @@ def main(a):
         mins = float(a[a.index('--minutes') + 1]) if '--minutes' in a else 0
         log = read_log()
         for sub in subs:
-            jobs = [j for j in needed(sub, year) if '--redo' in a or f'QN-{j[1]}-Q{j[2]:02d}{j[3]}' not in log]
+            jobs = [j for j in needed(sub, year, ('MAIN',) if '--main' in a else ('MAIN', 'COMPT')) if '--redo' in a or f'QN-{j[1]}-Q{j[2]:02d}{j[3]}' not in log]
             t = time.time()
             res = make(jobs, READY, until=t + 60 * mins if mins else None)
             print(f"{sub} {year or 'all years'}: {len(res)} of {len(jobs)} jobs done in {time.time() - t:.0f} s, "
