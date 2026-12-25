@@ -1,0 +1,20 @@
+topic_id,keywords,idea
+*,code:MA-09-009 (sin|cos|tan|log|e\^)\s*\(+(dy/dx|y'|d\^\dy),"Degree not defined: a derivative inside sin, cos, log or e"
+*,code:MA-09-009 d/dx\s*\(,"Work out the outer d/dx first, then read the order and degree"
+*,code:MA-09-001|MA-09-009,Order and degree of a differential equation
+*,code:MA-09-008|MA-09-013|MA-09-020,"General and particular solutions: the arbitrary constants, and how many solutions"
+*,code:MA-09-007|MA-09-012,"Rate equations from real life: growth, decay and cooling"
+*,code:MA-09-003 function of 't',"Rate equations from real life: growth, decay and cooling"
+*,code:MA-09-003|MA-09-014 e\^\(|log \(dy/dx\)|- xy,"Make it separable first: split e^(x + y), factorise, or use a trig identity"
+*,code:MA-09-006 sin\(x \+ y\)|x\^2 y\^2,"Make it separable first: split e^(x + y), factorise, or use a trig identity"
+*,code:MA-09-006|MA-09-021,Variables separable: the particular solution from a given value
+*,code:MA-09-003|MA-09-014,Variables separable: the general solution
+*,code:MA-09-015|MA-09-016|MA-09-022,Recognise a homogeneous differential equation: dy/dx = F(y/x)
+*,code:MA-09-004 dx/dy = \(e\^\(x/y\)|y\^2 dx \+ \(x\^2 - xy,Homogeneous in x/y: write dx/dy and put x = vy
+*,code:MA-09-004,"Homogeneous equation: put y = vx, the general solution"
+*,code:MA-09-010,Homogeneous equation: the particular solution from a given value
+*,code:MA-09-018,Recognise a linear differential equation: dy/dx + Py = Q
+*,code:MA-09-017,"The integrating factor: e^(∫P dx), or e^(∫P dy) for dx/dy + Px = Q"
+*,code:MA-09-005|MA-09-011 dx/dy|y\^3|2y\^2\) dy|tan\^-1 y - x|x - sin y,Linear in x: write the equation as dx/dy + Px = Q
+*,code:MA-09-011,Linear equation dy/dx + Py = Q: the particular solution from a given value
+*,code:MA-09-005,Linear equation dy/dx + Py = Q: the general solution

@@ -1,8 +1,4 @@
 op,subject,chapter,topic_id,section_no,section_name
-add,MAT,09,T-09-01,9.2,Basic Concepts: Order and Degree of a Differential Equation
-add,MAT,09,T-09-02,9.4.1,Differential Equations with Variables Separable
-add,MAT,09,T-09-03,9.4.2,Homogeneous Differential Equations
-add,MAT,09,T-09-04,9.4.3,Linear Differential Equations
 add,MAT,10,T-10-01,10.2,Some Basic Concepts; Types of Vectors (10.3)
 add,MAT,10,T-10-02,10.5,Multiplication of a Vector by a Scalar
 add,MAT,10,T-10-03,10.6.1,Scalar (or Dot) Product of Two Vectors
@@ -20,3 +16,25 @@ add,MAT,05,T-05-06,5.4,Exponential and Logarithmic Functions
 add,MAT,05,T-05-07,5.5,Logarithmic Differentiation
 add,MAT,05,T-05-08,5.6,Derivatives of Functions in Parametric Forms
 add,MAT,05,T-05-09,5.7,Second Order Derivative
+add,MAT,09,T-09-01,9.2,Basic Concepts: Order and Degree of a Differential Equation
+add,MAT,09,-,9.3,General and Particular Solutions of a Differential Equation
+add,MAT,09,T-09-02,9.4.1,Differential Equations with Variables Separable
+add,MAT,09,T-09-03,9.4.2,Homogeneous Differential Equations
+add,MAT,09,T-09-04,9.4.3,Linear Differential Equations
+add,MAT,09,idea:Order and degree of a differential equation,9.2,Basic Concepts: Order and Degree of a Differential Equation
+add,MAT,09,"idea:Degree not defined: a derivative inside sin, cos, log or e",9.2,Basic Concepts: Order and Degree of a Differential Equation
+add,MAT,09,"idea:Work out the outer d/dx first, then read the order and degree",9.2,Basic Concepts: Order and Degree of a Differential Equation
+add,MAT,09,"idea:General and particular solutions: the arbitrary constants, and how many solutions",9.3,General and Particular Solutions of a Differential Equation
+add,MAT,09,idea:Variables separable: the general solution,9.4.1,Differential Equations with Variables Separable
+add,MAT,09,"idea:Make it separable first: split e^(x + y), factorise, or use a trig identity",9.4.1,Differential Equations with Variables Separable
+add,MAT,09,idea:Variables separable: the particular solution from a given value,9.4.1,Differential Equations with Variables Separable
+add,MAT,09,"idea:Rate equations from real life: growth, decay and cooling",9.4.1,Differential Equations with Variables Separable
+add,MAT,09,idea:Recognise a homogeneous differential equation: dy/dx = F(y/x),9.4.2,Homogeneous Differential Equations
+add,MAT,09,"idea:Homogeneous equation: put y = vx, the general solution",9.4.2,Homogeneous Differential Equations
+add,MAT,09,idea:Homogeneous in x/y: write dx/dy and put x = vy,9.4.2,Homogeneous Differential Equations
+add,MAT,09,idea:Homogeneous equation: the particular solution from a given value,9.4.2,Homogeneous Differential Equations
+add,MAT,09,idea:Recognise a linear differential equation: dy/dx + Py = Q,9.4.3,Linear Differential Equations
+add,MAT,09,"idea:The integrating factor: e^(∫P dx), or e^(∫P dy) for dx/dy + Px = Q",9.4.3,Linear Differential Equations
+add,MAT,09,idea:Linear equation dy/dx + Py = Q: the general solution,9.4.3,Linear Differential Equations
+add,MAT,09,idea:Linear equation dy/dx + Py = Q: the particular solution from a given value,9.4.3,Linear Differential Equations
+add,MAT,09,idea:Linear in x: write the equation as dx/dy + Px = Q,9.4.3,Linear Differential Equations
