@@ -11,16 +11,16 @@ topic_id,keywords,idea
 *,code:PH-14-022,Intrinsic and extrinsic semiconductors compared
 *,code:PH-14-003|PH-14-030|PH-14-038|PH-14-039,Carrier concentrations: n_e n_h = n_i^2
 *,code:PH-14-027|PH-14-036,Neutrality of doped semiconductors
-*,code:PH-14-004|PH-14-040|PH-14-041|PH-14-044|PH-14-045,Depletion region and barrier potential
-*,code:PH-14-042|PH-14-043,Why two joined slabs do not make a p-n junction
-*,code:PH-14-046|PH-14-047|PH-14-048|PH-14-052,Effect of bias on the barrier and the depletion region
-*,code:PH-14-053|PH-14-056,Currents in a biased junction
+*,code:PH-14-004|PH-14-040|PH-14-041|PH-14-044|PH-14-045,p-n junction formation: depletion region and barrier potential
+*,code:PH-14-042|PH-14-043,p-n junction formation: depletion region and barrier potential
+*,code:PH-14-046|PH-14-047|PH-14-048|PH-14-052,"Forward and reverse bias: barrier, depletion region and currents"
+*,code:PH-14-053|PH-14-056,"Forward and reverse bias: barrier, depletion region and currents"
 *,code:PH-14-005|PH-14-049|PH-14-050|PH-14-054|PH-14-055,V-I characteristics of a junction diode
 *,code:PH-14-051,"Threshold voltage, breakdown voltage and reverse saturation current"
 *,code:PH-14-058|PH-14-059,Dynamic resistance of a diode
 *,code:PH-14-007|PH-14-009|PH-14-057,Diode circuits
 *,code:PH-14-006|PH-14-060|PH-14-062|PH-14-063|PH-14-066,Half-wave and full-wave rectifiers
 *,code:PH-14-061,Why a diode can rectify
-*,code:PH-14-065,Output frequency of a rectifier
-*,code:PH-14-064|PH-14-067,Capacitor with a rectifier
+*,code:PH-14-065,Rectifier output: ripple frequency and filter capacitor
+*,code:PH-14-064|PH-14-067,Rectifier output: ripple frequency and filter capacitor
 *,code:PH-14-0(?:6[89]|7[0-7]),Special purpose diodes (deleted topic)

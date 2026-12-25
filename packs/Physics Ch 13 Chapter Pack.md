@@ -8,10 +8,10 @@
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | Energy released in a nuclear reaction (§13.7) | 28.5 | 13× in 19 papers | 2022, 2024–2026 | 13 numerical (2 m) | **LOW** | topic 36 of 108 is MEDIUM (0.7 marks expected, on 45% of papers), this idea only 0.4, in 4 of 5 years |
+| 1 | Energy released in a nuclear reaction (§13.7) | 28.5 | 13× in 19 papers | 2022, 2024–2026 | 13 numerical (2 m) | **MEDIUM** | topic 36 of 108: 0.7 marks expected, on 45% of papers; this idea 0.4, in 4 of 5 years |
 | 2 | Mass defect and binding energy (§13.4.2) | 26 | 19× in 34 papers | 2023–2026 | 6 numerical (2 m), 4 define or state (1 m), 4 MCQ (1 m), 5 in other forms | **MEDIUM** | topic 36 of 108: 0.7 marks expected, on 45% of papers; this idea 0.7, in 4 of 5 years |
 | 3 | Potential energy of a pair of nucleons (§13.5) | 23.5 | 21× in 21 papers | 2022–2026 | 16 graph (1 m), 3 explain (1 m), 2 MCQ (1 m) | **LOW** | topic 66 of 108: 0.4 marks expected, on 41% of papers; this idea 0.3, in 5 of 5 years |
-| 4 | Nuclear density (§13.3) | 19 | 15× in 25 papers | 2022–2026 | 7 derive or show (1 m), 4 MCQ (1 m), 3 numerical (1 m), 1 in other forms | **HIGH** | topic 29 of 108: 0.9 marks expected, on 56% of papers; this idea 0.4, in 5 of 5 years |
+| 4 | Nuclear density (§13.3) | 18 | 14× in 25 papers | 2022–2026 | 7 derive or show (1 m), 4 MCQ (1 m), 3 numerical (1 m) | **HIGH** | topic 29 of 108: 0.9 marks expected, on 56% of papers; this idea 0.3, in 5 of 5 years |
 | 5 | Binding energy per nucleon curve and nuclear stability (§13.4.2) | 15.5 | 13× in 23 papers | 2023–2026 | 5 graph (2 m), 3 explain (1.5 m), 3 MCQ (1 m), 2 in other forms | **HIGH** | topic 31 of 108: 0.8 marks expected, on 41% of papers; this idea 0.4, in 4 of 5 years |
 | 6 | Nuclear fission (§13.7.1) | 12 | 6× in 8 papers | 2023–2026 | 5 numerical (2 m), 1 define or state (1 m) | **LOW** | topic 68 of 108: 0.4 marks expected, on 28% of papers; this idea 0.2, in 4 of 5 years |
 | 7 | Nuclear fusion and energy generation in stars (§13.7.2) | 11 | 7× in 13 papers | 2022–2026 | 2 A-R (1 m), 2 explain (2 m), 2 numerical (2 m), 1 in other forms | **LOW** | topic 82 of 108: 0.3 marks expected, on 19% of papers; this idea 0.2, in 5 of 5 years |
@@ -20,9 +20,9 @@
 | 10 | Isotopes, isobars and isotones (§13.2) | 8 | 7× in 13 papers | 2022, 2024–2026 | 3 MCQ (1 m), 2 compare (2 m), 1 explain (1 m), 1 in other forms | **MEDIUM** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea only 0.2, in 4 of 5 years |
 | 11 | Nuclear radius (§13.3) | 6 | 7× in 11 papers | 2022, 2023, 2025, 2026 | 4 MCQ (1 m), 2 explain (1.5 m), 1 define or state | **HIGH** | topic 29 of 108: 0.9 marks expected, on 56% of papers; this idea 0.2, in 4 of 5 years |
 | 12 | Why fission and fusion release energy (§13.7) | 5 | 7× in 13 papers | 2023, 2025 | 6 explain (1 m), 1 predict (0.5 m) | **LOW** | topic 82 of 108: 0.3 marks expected, on 19% of papers; this idea under 0.1, in 2 of 5 years |
-| 13 | Atomic mass unit (§13.2) | 3 | 2× in 4 papers | 2024, 2025 | 1 define or state (1 m), 1 numerical (2 m) | **LOW** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea under 0.1, in 2 of 5 years |
-| 14 | Discovery of the neutron (§13.2.1) | 2.5 | 2× in 4 papers | 2022, 2026 | 1 A-R (1 m), 1 explain (1.5 m) | **LOW** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea under 0.1, in 2 of 5 years |
-| 15 | Composition of the nucleus (§13.2) | 2 | 2× in 3 papers | 2023, 2024 | 1 define or state (1 m), 1 MCQ (1 m) | **LOW** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea under 0.1, in 2 of 5 years |
+| 13 | Composition and basic properties of the nucleus (§13.2) | 3 | 3× in 3 papers | 2023, 2024 | 1 explain (1 m), 1 define or state (1 m), 1 MCQ (1 m) | **LOW** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea under 0.1, in 2 of 5 years |
+| 14 | Atomic mass unit (§13.2) | 3 | 2× in 4 papers | 2024, 2025 | 1 define or state (1 m), 1 numerical (2 m) | **LOW** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea under 0.1, in 2 of 5 years |
+| 15 | Discovery of the neutron (§13.2.1) | 2.5 | 2× in 4 papers | 2022, 2026 | 1 A-R (1 m), 1 explain (1.5 m) | **LOW** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea under 0.1, in 2 of 5 years |
 | 16 | Balancing a nuclear reaction (§13.7) | 2 | 2× in 2 papers | 2023, 2026 | 1 MCQ (1 m), 1 numerical (1 m) | **LOW** | topic 29 of 108 is HIGH (0.9 marks expected, on 56% of papers), this idea under 0.1, in 2 of 5 years |
 | 17 | Mass-energy relation (§13.4.1) | 1 | 1× in 1 paper | 2026 | 1 derive or show (1 m) | **LOW** | topic 36 of 108 is MEDIUM (0.7 marks expected, on 45% of papers), this idea under 0.1, in 1 of 5 years |
 
@@ -48,7 +48,7 @@
 
 **Most-asked question types:** numerical 31, MCQ 24, explain or give reason 23, graph 21, define or state 13, compare 8.
 
-**Most-asked ideas:** Potential energy of a pair of nucleons (21); Mass defect and binding energy (19); Nuclear density (15); Binding energy per nucleon curve and nuclear stability (13); Energy released in a nuclear reaction (13); Isotopes, isobars and isotones (7).
+**Most-asked ideas:** Potential energy of a pair of nucleons (21); Mass defect and binding energy (19); Nuclear density (14); Binding energy per nucleon curve and nuclear stability (13); Energy released in a nuclear reaction (13); Isotopes, isobars and isotones (7).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -91,15 +91,16 @@
 7. **Model question:** Board 2022 (Term 2) · 55/3/1 · Q2A(i) [1]: (a) (i) Distinguish between isotopes and isobars. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 29 is HIGH, this idea 0.2 marks, in 4 of 5 years).
 
-### 3. Composition of the nucleus
+### 3. Composition and basic properties of the nucleus
 
-1. **Weight:** asked 2 times in 2 of 5 mined years (2023, 2024), in 3 of 93 papers, 2 marks in all; VI papers only: 2.
+1. **Weight:** asked 3 times in 2 of 5 mined years (2023, 2024), in 3 of 93 papers, 3 marks in all; VI papers only: 2.
 2. **The board's words:** "the atomic number of an atom represents" (1), "state any two properties" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Identify the nucleons and the class of a nuclide (MCQ): key: 1 mark for the correct option (only the key is printed)
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (1): all reserved for mocks
     - define or state (1): Board 2024 · 55/1/1 · Q28(a)
+    - explain or give reason (1): Board 2024 · 55/1/1 · Q28(b)
 5. **Traps:** Any two of the four listed properties earn the marks (2024, 5511).
 6. **Not asked in:** 2022, 2025, 2026.
 7. **Model question:** Board 2024 · 55/1/1 · Q28(a) [1]: (a) State any two properties of a nucleus. (scheme lines in the Bank)
@@ -137,13 +138,13 @@
     - define or state (1): Board 2023 · 55/2/1 · Q30B(i-d2)
 5. **Traps:** none in the schemes yet.
 6. **Not asked in:** 2024.
-7. **Model question:** Board 2023 · 55/2/1 · Q30B(i-d1) [0.5]: (b) (i) How is the size of a nucleus found experimentally ? Write the relation between the radius and mass number of a ... (scheme lines in the Bank)
+7. **Model question:** Board 2022 (Term 2) · 55/3/3 · Q10(b) [1.5]: (b) Two nuclei may have the same radius, even though they contain different number of protons and neutrons. Explain. (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 29, this idea 0.2 marks, in 4 of 5 years).
-11. **Twin lineup:** Board 2023 · 55/2/1 · Q30B(i-d2): nucleus of mass number A | Board 2022 (Term 2) · 55/3/3 · Q10(b): two nuclei of the same radius containing different ...
+11. **Twin lineup:** Board 2023 · 55/2/1 · Q30B(i-d2): nucleus of mass number A | Board 2022 (Term 2) · 55/3/3 · Q10(b) (the model question)
 
 ### 6. Nuclear density
 
-1. **Weight:** asked 15 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 25 of 93 papers, 19 marks in all; VI papers only: 3; sample papers: 1.
+1. **Weight:** asked 14 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 25 of 93 papers, 18 marks in all; VI papers only: 3; sample papers: 1.
 2. **The board's words:** "prove that" (3), "what is the ratio of the nuclear density" (3), "show that" (2), "the mass density of a nucleus of mass number a is" (1).
 3. **Value points** (what the scheme marks, from the mining registry's skeletons):
     - Show that nuclear density is independent of mass number: volume of nucleus (4/3) pi (R0 A^(1/3))^3 = (4/3) pi R0^3 A (1/2 + 1/2); density = mass/volume with mass m A (1/2); rho = 3m/(4 pi R0^3), independent of A (1/2)
@@ -151,14 +152,13 @@
 4. **Twists** (each form, simplest first, one real example):
     - MCQ (5): SQP 2025-26 · Q11 [1]: The ratio of the nuclear densities of two nuclei having the mass ...
     - derivation / show that (7): Board 2024 · 55/1/1 · Q28(c) [1]: (c) Show that the density of the nuclear matter is the same for all ...
-    - explain or give reason (1): Board 2024 · 55/1/1 · Q28(b) [1]: (b) Why is the density of a nucleus much more than that of an atom ?
     - numerical (3): Compartment 2022 · 55/6/1 · Q9(b) [1]: (b) What is the ratio of the nuclear density of the gold isotope ...
-5. **Traps:** Taking the ratio of mass numbers or of radii (SQP 2025-26 Q11) · Any two of the four listed properties earn the marks (2024, 5511).
+5. **Traps:** Taking the ratio of mass numbers or of radii (SQP 2025-26 Q11).
 6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2024 · 55/1/1 · Q28(b) [1]: (b) Why is the density of a nucleus much more than that of an atom ?
-    - b) atoms have large amount of empty spaces; mass is concentrated in nucleus **[1]**
-8. **2027 watch:** HIGH (topic 29, this idea 0.4 marks, in 5 of 5 years).
-11. **Twin lineup:** Board 2024 · 55/1/1 · Q28(c): (c) Show that the density of the nuclear matter is the same for all ... | Board 2023 · 55/2/1 · Q30B(ii): nucleus of mass number A | Board 2023 · 55/3/1 · Q30A(i): nuclei of different mass numbers
+7. **Model question:** Board 2024 · 55/1/1 · Q28(c) [1]: (c) Show that the density of the nuclear matter is the same for all nuclei.
+    - c) density = mass/volume = m*A/((4/3)*pi*R^3) = m*A/((4/3)*pi*R_o^3*A) = m/((4/3)*pi*R_o^3); so, density is independent of mass number **[1]**
+8. **2027 watch:** HIGH (topic 29, this idea 0.3 marks, in 5 of 5 years).
+11. **Twin lineup:** Board 2024 · 55/1/1 · Q28(c) (the model question) | Board 2023 · 55/2/1 · Q30B(ii): nucleus of mass number A | Board 2023 · 55/3/1 · Q30A(i): nuclei of different mass numbers
 
 
 ## §13.4.1 Mass-Energy
@@ -281,7 +281,7 @@
     - = (2.014102 + 3.016049) - (4.002603 + 1.008665) = 5.030151 - 5.011268 = 0.018883 u **[0.5]**
     - Q = Delta m x 930 MeV = 0.018883 x 930 MeV **[0.5]**
     - Q = 17.56 MeV **[0.5]**
-8. **2027 watch:** LOW (topic 36 is MEDIUM, this idea 0.4 marks, in 4 of 5 years).
+8. **2027 watch:** MEDIUM (topic 36, this idea 0.4 marks, in 4 of 5 years).
 11. **Twin lineup:** Compartment 2025 · 55/S/3 · Q26(d2) (the model question) | Board 2024 · 55/2/2 · Q20: 12/6 C + 12/6 C -> 20/10 Ne + 4/2 He; m(12/6 C) = 12.000000 u; ... | Board 2022 (Term 2) · 55/1/1 · Q6: 2/1 H + 3/1 H -> 4/2 He + n; m(2/1 H) = 2.014102 u; m(3/1 H) = ...
 
 ### 13. Why fission and fusion release energy
@@ -370,7 +370,7 @@
 ## Practice sets by section
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
-- **§13.2** compare: Board 2022 (Term 2) · 55/3/1 · Q2A(i); explain or give reason: Board 2022 (Term 2) · 55/3/1 · Q2A(ii); define or state: Board 2024 · 55/3/1 · Q27(a); MCQ: Compartment 2024 · 55/S/1 · Q3.
+- **§13.2** compare: Board 2022 (Term 2) · 55/3/1 · Q2A(i); explain or give reason: Board 2024 · 55/1/1 · Q28(b); define or state: Board 2024 · 55/3/1 · Q27(a); MCQ: Compartment 2024 · 55/S/1 · Q3.
 - **§13.2.1** assertion-reason: Compartment 2026 · 55/7/1 · Q15; explain or give reason: Board 2022 (Term 2) · 55/3/3 · Q10(a).
 - **§13.3** explain or give reason: Board 2023 · 55/2/1 · Q30B(i-d1); define or state: Board 2023 · 55/2/1 · Q30B(i-d2); derivation / show that: Board 2024 · 55/1/1 · Q28(c); MCQ: Board 2025 · 55/7/2 · Q10; numerical: Compartment 2022 · 55/6/1 · Q9(b).
 - **§13.4.1** no unreserved figure-free board question yet.

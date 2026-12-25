@@ -1,0 +1,20 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,14.1,Introduction,Advantages of semiconductor devices,Advantages of semiconductor devices,T-14-01,PH-14-015,1
+2,14.2,"Classification of Metals, Conductors and Semiconductors","Metals, insulators and semiconductors by energy bands","Metals, insulators and semiconductors by energy bands",T-14-01,PH-14-001 PH-14-008 PH-14-010 PH-14-013 PH-14-014,26
+3,14.2,"Classification of Metals, Conductors and Semiconductors","Valence band, conduction band and energy band gap","Valence band, conduction band and energy band gap",T-14-01,PH-14-011 PH-14-012,6
+4,14.3,Intrinsic Semiconductor,Intrinsic semiconductor and temperature,Intrinsic semiconductor and temperature,T-14-01 T-14-02,PH-14-016 PH-14-017 PH-14-018 PH-14-019 PH-14-020 PH-14-021 PH-14-035,10
+5,14.4,Extrinsic Semiconductor,Donor and acceptor energy levels,Donor and acceptor energy levels,T-14-01 T-14-02,PH-14-028 PH-14-031 PH-14-032 PH-14-034 PH-14-035,20
+6,14.4,Extrinsic Semiconductor,Doping: n-type and p-type semiconductors,Doping: n-type and p-type semiconductors,T-14-02,PH-14-002 PH-14-023 PH-14-024 PH-14-025 PH-14-026 PH-14-033,31
+7,14.4,Extrinsic Semiconductor,Majority and minority carriers,Majority and minority carriers,T-14-02,PH-14-029 PH-14-035 PH-14-037,14
+8,14.4,Extrinsic Semiconductor,Intrinsic and extrinsic semiconductors compared,Intrinsic and extrinsic semiconductors compared,T-14-02,PH-14-022,6
+9,14.4,Extrinsic Semiconductor,Carrier concentrations: n_e n_h = n_i^2,Carrier concentrations: n_e n_h = n_i^2,T-14-02,PH-14-003 PH-14-030 PH-14-038 PH-14-039,14
+10,14.4,Extrinsic Semiconductor,Neutrality of doped semiconductors,Neutrality of doped semiconductors,T-14-02,PH-14-027 PH-14-036,6
+11,14.5.1,p-n Junction Formation,p-n junction formation: depletion region and barrier potential,p-n junction formation: depletion region and barrier potential,T-14-03,PH-14-004 PH-14-040 PH-14-041 PH-14-042 PH-14-043 PH-14-044 PH-14-045,34
+12,14.6.1,p-n Junction Diode under Forward Bias; under Reverse Bias (14.6.2),"Forward and reverse bias: barrier, depletion region and currents","Forward and reverse bias: barrier, depletion region and currents",T-14-03 T-14-04,PH-14-046 PH-14-047 PH-14-048 PH-14-052 PH-14-053 PH-14-056,33
+13,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics,V-I characteristics of a junction diode,V-I characteristics of a junction diode,T-14-04,PH-14-005 PH-14-049 PH-14-050 PH-14-054 PH-14-055,37
+14,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics,"Threshold voltage, breakdown voltage and reverse saturation current","Threshold voltage, breakdown voltage and reverse saturation current",T-14-04,PH-14-051,6
+15,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics,Dynamic resistance of a diode,Dynamic resistance of a diode,T-14-04,PH-14-058 PH-14-059,5
+16,14.6.2,p-n Junction Diode under Reverse Bias: V-I Characteristics,Diode circuits,Diode circuits,T-14-04,PH-14-007 PH-14-009 PH-14-057,18
+17,14.7,Application of Junction Diode as a Rectifier,Half-wave and full-wave rectifiers,Half-wave and full-wave rectifiers,T-14-05,PH-14-006 PH-14-060 PH-14-062 PH-14-063 PH-14-066,33
+18,14.7,Application of Junction Diode as a Rectifier,Why a diode can rectify,Why a diode can rectify,T-14-05,PH-14-061,9
+19,14.7,Application of Junction Diode as a Rectifier,Rectifier output: ripple frequency and filter capacitor,Rectifier output: ripple frequency and filter capacitor,T-14-05,PH-14-064 PH-14-065 PH-14-067,6

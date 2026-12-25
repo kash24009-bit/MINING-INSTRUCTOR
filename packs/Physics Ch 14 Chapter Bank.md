@@ -1,0 +1,676 @@
+# Physics · Chapter 14 Semiconductor Electronics: Materials, Devices and Simple Circuits · Chapter Bank
+
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+
+
+## 1. Advantages of semiconductor devices (§14.1)
+
+- **SQP 2026-27 · Q29(I) [1]: (I) Which advantage of semiconductors makes them ideal for wearable devices like smart shirts? — A) High voltage operation (~100 V) | B) Bulky design and short life | C) Low power consumption and reliability | D) Requirement of external heating**
+    - (C) **[1]**
+
+## 2. Metals, insulators and semiconductors by energy bands (§14.2)
+
+- **SQP 2026-27 · Q22(I) [0]: Compare the energy band diagrams of metals, insulators, and semiconductors. (I) Explain how the band gap determines conductivity.**
+    - conclusion: band gap magnitude controls room-temperature carrier availability and hence conductivity *[note: printed after the diamond-tin lines, inside the block of their 1, with no mark of its own; the scheme gives (I) no separate line or mark]* **[0]**
+- **SQP 2026-27 · Q22(II) [1]: Compare the energy band diagrams of metals, insulators, and semiconductors. (II) Apply this reasoning to justify why diamond (C) is an insulator while tin (Sn) is a conductor, though both are the elements of group IV.**
+    - diamond vs tin: diamond (C): strong network, large gap (~ 5.4 eV); insulator at room temperature; tin (Sn): metallic bonding with overlapping bands; conductor due to available states at Fermi level **[1]**
+- **SQP 2026-27 · Q22(d1) [2]: Compare the energy band diagrams of metals, insulators, and semiconductors.**
+    - metals: overlapping bands or partially filled conduction band; free electrons yield high conductivity; insulators: large band gap; negligible thermal excitation at room temperature; poor conductivity *[note: no band diagram is drawn in the scheme; it labels no part I or II and prints 1, 1, 1 down this answer]* **[1]**
+    - semiconductors: moderate band gap; thermally/optically excited carriers; conductivity can be varied with doping **[1]**
+- **SQP 2026-27 · Q29(II) [1]: (II) Carbon (diamond) has a band gap of 5.4 eV, while silicon has 1.1 eV. Why is silicon used in electronic devices but not the diamond? — A) Diamond has too many free electrons. | B) Diamond's band gap is too large for thermal excitation at room temperature. | C) Silicon has weaker covalent bonds than diamond. | D) Diamond cannot form covalent bonds.**
+    - (B) **[1]**
+- 2025-5541-Q11: reserved for mocks: don't use
+- 2025-5551-Q22-a-d1: reserved for mocks: don't use
+- 2025-5551-Q22-b: reserved for mocks: don't use
+- **Compartment 2025 · 55/S/1 · Q30(iii) [1]: (iii) The energy band gap in Ge at 0 K is about : — A) 0.72 eV | B) 1.1 eV | C) 3.0 eV | D) 5.4 eV** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/3/1 · Q13 [1]: Assertion (A) : In a semiconductor, the electrons in the conduction band have lesser energy than those in the valence band. Reason (R) : Donor energy level is just above the valence band in a semiconductor.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/3/1 · Q28B(i) [1]: (b) On the basis of energy band diagrams, distinguish between (i) an insulator, ...** (also in 2 other sets)
+    - (b) (i) energy band diagram of an insulator: empty conduction band (E_C) above the valence band (E_V), E_g > 3 eV, electron energies upwards **[1]**
+- **Board 2024 · 55/3/1 · Q28B(ii) [1]: (b) On the basis of energy band diagrams, distinguish between ... (ii) a semiconductor, and ...** (also in 2 other sets)
+    - (ii) energy band diagram of a semiconductor: conduction band (E_C) above the valence band (E_V), E_g < 3 eV **[1]**
+- **Board 2024 · 55/3/1 · Q28B(iii) [1]: (b) On the basis of energy band diagrams, distinguish between ... (iii) a conductor.** (also in 2 other sets)
+    - (iii) (box: a metal) energy band diagram: overlapping conduction band and valence band, E_V above E_C, (E_g ~ 0) **[1]**
+- **Compartment 2024 · 55/B/S · Q28(b-i) (VI paper) [0.5]: (b) Discuss the difference between energy bands of (i) a metal, ...**
+    - (b) (i) In case of metals the conduction band and valence band overlap. **[0.5]**
+- **Compartment 2024 · 55/B/S · Q28(b-ii) (VI paper) [0.5]: (b) Discuss the difference between energy bands of ... (ii) an insulator, and ...**
+    - (ii) In case of of *[note: sic]* insulators, a large band gap E_g > 3eV exists between the conduction and valence bands. **[0.5]**
+- **Compartment 2024 · 55/B/S · Q28(b-iii) (VI paper) [0.5]: (b) Discuss the difference between energy bands of ... (iii) a semiconductor.**
+    - (iii) In case of of *[note: sic]* semiconductors, a finite but small band gap E_g < 3eV exists between the conduction and valence bands. **[0.5]**
+- **Board 2023 · 55/2/2 · Q8 [1]: Which one of the following elements will require the highest energy to take out an electron from them ? Pb, Ge, C and Si — A) Ge | B) C | C) Si | D) Pb**
+    - (B) **[1]**
+- **Board 2023 · 55/5/2 · Q16 [1]: Assertion (A) : In insulators, the forbidden gap is very large. Reason (R) : The valence electrons in an atom of an insulator are very tightly bound to the nucleus.**
+    - (A) **[1]**
+- **Board 2023 · 55/5/3 · Q9 [1]: The energy required by an electron to jump the forbidden band in silicon at room temperature is about — A) 0.01 eV | B) 0.05 eV | C) 0.7 eV | D) 1.1 eV**
+    - (D) **[1]**
+- **Board 2023 · 55/B · Q14 (VI paper) [1]: Which of the following is not a semiconductor ? — A) Ge | B) Si | C) Sn | D) CdS**
+    - (C) **[1]**
+- **Board 2023 · 55/B · Q17 (VI paper) [1]: Assertion (A) : Silicon is preferred over Germanium for making semiconductor devices. Reason (R) : Silicon can be used at a higher temperature as compared to Germanium.**
+    - (A) **[1]**
+- **Compartment 2023 · 55/C/1 · Q18 [1]: Assertion (A) : Silicon is preferred over germanium for making semiconductor devices. Reason (R) : The energy gap for germanium is more than the energy gap for silicon.** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2023 · 55/C/1 · Q33B(i) [4]: (b) (i) Briefly describe the classification of solids into metals, insulators and semi-conductors on the basis of energy level diagrams.** (also in 2 other sets)
+    - (b) (i) energy band diagram of a metal: overlapping conduction band (E_g ~ 0) over the valence band, electron energies upward *[note: box: (i) Energy bond (sic) diagrams 1.5, Description 1.5; (ii) Calculation of dynamic resistance 2; the lines print Description 2.5 and (ii) 1]* **[0.5]**
+    - energy band diagram of an insulator: empty conduction band E_C above the valence band E_V, gap E_g > 3 eV *[note: printed 0.5 + 0.5 in one cell beside the insulator and semiconductor diagrams]* **[0.5]**
+    - energy band diagram of a semiconductor: conduction band E_C above the valence band E_V, gap E_g < 3 eV *[note: printed 0.5 + 0.5 in one cell beside the insulator and semiconductor diagrams]* **[0.5]**
+    - For Eg > 3eV material is insulate *[note: sic; insulator]* *[note: printed 0.5 + 0.5 + 0.5 in one cell at the head of the three statements]* **[0.5]**
+    - For Eg < 3eV material is semiconductor *[note: printed 0.5 + 0.5 + 0.5 in one cell at the head of the three statements]* **[0.5]**
+    - For Eg = 0 or overlapping of conduction and valence band material is conductor. *[note: printed 0.5 + 0.5 + 0.5 in one cell at the head of the three statements]* **[0.5]**
+    - For Eg = 0 or overlapping of conduction and valence band material is conductor. *[note: printed 0.5 + 0.5 in one cell beside this statement]* **[0.5]**
+    - For Eg = 0 or overlapping of conduction and valence band material is conductor. *[note: printed 0.5 + 0.5 in one cell beside this statement]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q8(d1) [1.5]: Draw the energy band diagrams for conductors, semiconductors and insulators. Which band determines the electrical conductivity of a solid ? How is the electrical conductivity of a semiconductor affected with rise in its temperature ? Explain.**
+    - energy band diagram, not labelled conductor (box: energy band diagrams for three cases 1 1/2, bandwidth determination for conductivity 1/2, effect of temperature 1): Electron energies axis upwards; Overlapping conduction band drawn over the Valence band, E_V marked above E_C, (E_g ~= 0) **[0.5]**
+    - energy band diagram, not labelled insulator: Empty conduction band with its lower edge E_C, gap E_g > 3 eV down to E_V at the top of the Valence band; Electron energies axis upwards *[note: printed 1/2 + 1/2 in one cell beside the two lower diagrams]* **[0.5]**
+    - energy band diagram, not labelled semiconductor: conduction band edge E_C, gap E_g < 3 eV down to the valence band edge E_V; Electron energies axis upwards *[note: printed 1/2 + 1/2 in one cell beside the two lower diagrams]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q1(d2) [1.5]: What is meant by energy band gap in a solid ? Draw the energy band diagrams for a conductor, an insulator and a semiconductor.** (also in 2 other sets)
+    - diagram (b), ENERGY BAND DIAGRAM FOR INSULATOR: Electron energies axis; Empty conduction band at E_C, E_g > 3 eV, Valence band at E_V **[0.5]**
+    - ENERGY BAND DIAGRAM FOR CONDUCTOR: Electron energies axis; Overlapping conduction band, (E_g approx 0), E_V above E_C, Valence band **[0.5]**
+    - ENERGY BAND DIAGRAM FOR SEMICONDUCTOR: Electron energies axis; E_C, E_g < 3 eV, E_V **[0.5]**
+- **Compartment 2022 · 55/6/3 · Q2(a) [1]: (a) C and Si both have the same lattice structure, but C is an insulator while Si is a semiconductor. Justify.**
+    - (a) Energy required to liberate an electron (i.e ionisation energy) of C is greater than S_i. Hence number of free electrons for conduction in S_i is more than C. **[1]**
+
+## 3. Valence band, conduction band and energy band gap (§14.2)
+
+- **Board 2024 · 55/B · Q28(d1) (VI paper) [2]: Explain the formation of energy bands in solids**
+    - According to Bohr atomic model, in an isolated atom, the energy of any of the electrons is decided by the orbit in which it revolves. But when the atoms come together to form a solid, they are close to each other so outer orbits of electrons from neighbouring atoms would come close or even could overlap. **[1]**
+    - Because of this each electron will have unique position inside the crystal and have different energy level. This different energy level with continuous energy variations forms energy bands. **[1]**
+- **Board 2024 · 55/B · Q28(d2) (VI paper) [1]: ... and hence define conduction band and valence band.**
+    - The energy band which includes the energy level of valence electrons & is completely occupied at 0K is called Valence Band. **[0.5]**
+    - The energy band which contains free electrons that participate in process of conduction (or conduction electrons) & is completely vacant at 0K is called Conduction Band. **[0.5]**
+- **Compartment 2024 · 55/B/S · Q28(a) (VI paper) [1.5]: (a) Explain the formation of valence and conduction band in a crystal.**
+    - (a) When the atoms come together to form a crystal, the filled energy levels having valence electrons come together to form the valence band and unfilled energy levels come together to form the conductor band *[note: sic; conduction band]* above the energy gap. **[1.5]**
+- **Compartment 2023 · 55/B · Q24 (VI paper) [2]: Briefly explain how the valence band and conduction band are formed in a crystal.**
+    - In a crystal, the atoms are close to each other and therefore the electrons interact with each other and also with neighboring atomic cores. This interaction of electrons causes the formation of energy bands. The energy band which includes the energy level of electrons is called valence band. **[1.5]**
+    - The energy band above the valence band is called conduction band. **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q8(d2) [0.5]: Draw the energy band diagrams for conductors, semiconductors and insulators. Which band determines the electrical conductivity of a solid ? How is the electrical conductivity of a semiconductor affected with rise in its temperature ? Explain.**
+    - Conduction band determines electrical conductivity **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q1(d1) [0.5]: What is meant by energy band gap in a solid ? Draw the energy band diagrams for a conductor, an insulator and a semiconductor.** (also in 2 other sets)
+    - The gap between the top of the valence band and bottom of the conduction band is called the energy band gap. **[0.5]**
+
+## 4. Intrinsic semiconductor and temperature (§14.3)
+
+- **SQP 2026-27 · Q29(III) [1]: (III) In an intrinsic semiconductor at room temperature — A) only electrons contribute to conduction. | B) only holes contribute to conduction. | C) number of electrons equals number of holes. | D) no conduction occurs at all.**
+    - (C) **[1]**
+- 2026-5531-Q21: reserved for mocks: don't use
+- 2025-5551-Q22-a-d2: reserved for mocks: don't use
+- **Compartment 2025 · 55/B/S · Q28(b) (VI paper) [2]: (b) The mobility of an electron in the conduction band of a semiconductor is more than the mobility of a hole (or electron) in the valance (sic) band. Explain why.**
+    - (b) Electron in conduction band are almost free and get easily accelerated by an E-field. Electrons in V.B. are bound between the atoms of a semiconductor, less accelerated by an E-field. So acquire lesser drift velocity than that of electrons in the C.B. The mobility of electrons in the V.B. is less than the mobility of the electrons in CB. As the motion of an e^- in the VB is equivalent to the motion of a hole in opposite direction, hence the mobility of hole in the V.B. is smaller than mobility of an electrons in CB. **[2]**
+- **Compartment 2025 · 55/S/1 · Q16 [1]: Assertion (A) : The electrical conductivity of a pure Ge crystal increases with increase in its temperature. Reason (R) : The number of electrons excited by thermal excitation from the valence band to the conduction band, in a semiconductor, increases with increase in temperature.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/1/2 · Q21 [2]: How does the conductivity of an intrinsic semiconductor vary with temperature ? Explain. Show the variation in a plot.**
+    - conductivity will increase **[0.5]**
+    - as the temperature increase, more thermal energy becomes available to these electrons and some of these electrons may break-away (becoming free electrons contributing to conduction) **[0.5]**
+    - graph: conductivity against temperature; the curve rises from the origin, steeply at first, then more and more slowly, levelling off at higher temperatures **[1]**
+- **Board 2023 · 55/3/2 · Q5 [1]: At 0 K, the resistivity of an intrinsic semiconductor is : — A) same as that at 0 deg C | B) same as that at 300 K | C) zero | D) infinite**
+    - (D) **[1]**
+- **Board 2023 · 55/5/1 · Q16 [1]: Assertion (A) : The resistance of an intrinsic semiconductor decreases with increase in its temperature. Reason (R) : The number of conduction electrons as well as hole increase in an intrinsic semiconductor with rise in its temperature.** (also in 1 other set)
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/3/2 · Q8(d3) [1]: Draw the energy band diagrams for conductors, semiconductors and insulators. Which band determines the electrical conductivity of a solid ? How is the electrical conductivity of a semiconductor affected with rise in its temperature ? Explain.**
+    - As temperature of a semiconductor rises, the carrier concentration (electron-hole pair) increases due to breaking of covalent bonds and the conductivity of the semiconductor increases. **[1]**
+
+## 5. Donor and acceptor energy levels (§14.4)
+
+- 2026-5512-Q27-c: reserved for mocks: don't use
+- 2026-5521-Q29B-iv: reserved for mocks: don't use
+- **SQP 2024-25 · Q25(I-i) [1]: (I) Draw the energy band diagram for P-type semiconductor at (i) T=0K**
+    - (a). T = 0 K: figure: Conduction Band (empty box) above Valence Band (box with dots), energy axis upward **[1]**
+- **SQP 2024-25 · Q25(I-ii) [1]: (I) Draw the energy band diagram for P-type semiconductor at ... (ii) room temperature.**
+    - (b) T = Room Temperature: figure: conduction band E_C with one electron; gap E_g; acceptor level E_A (dashed) just above E_V, about 0.01 - 0.05 eV; valence band E_V with holes (open circles) and electrons **[1]**
+- 2025-5561-Q30-ii: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q20 [2]: Draw energy band diagrams of n-type and p-type semiconductors at temperature T > 0 K. Show the donor/acceptor energy levels with the order of difference of their energies from the bands.** (also in 2 other sets)
+    - figure (a) T > 0K (cell 1+1; box: n type semiconductor 1/2, showing donor energy level 1/2): electron energy axis upward; conduction band E_C with many electrons, donor level E_D dashed just below E_C, gap marked approx 0.01 eV; E_g arrow between E_C and E_V; valence band E_V filled with electrons and one hole **[1]**
+    - figure (b) T > 0K (cell 1+1; box: p type semiconductor 1/2, showing acceptor energy level 1/2): conduction band E_C with one electron; E_g arrow between E_C and E_V; acceptor level E_A dashed just above E_V, gap marked approx 0.01 - 0.05 eV; valence band with many holes and some electrons **[1]**
+- **Board 2024 · 55/2/1 · Q21(a) [1]: How does the energy gap of an intrinsic semiconductor effectively change when doped with a (a) trivalent impurity, and ... Justify your answer in each case.** (also in 2 other sets)
+    - (i) decreases *[note: the scheme numbers the paper's (a) and (b) as (i) and (ii)]* **[0.5]**
+    - justification: an acceptor energy level is formed just above the top of the valence band **[0.5]**
+- **Board 2024 · 55/2/1 · Q21(b) [1]: How does the energy gap of an intrinsic semiconductor effectively change when doped with a ... (b) pentavalent impurity ? Justify your answer in each case.** (also in 2 other sets)
+    - (ii) decreases **[0.5]**
+    - justification: a donor level is formed just below the bottom of conduction band **[0.5]**
+- **Board 2024 · 55/3/1 · Q12 [1]: Si is doped with a pentavalent element. The energy required to set the additional electron free is about : — A) 0.01 eV | B) 0.05 eV | C) 0.72 eV | D) 1.1 eV** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/4/1 · Q29(i) [1]: (i) When Ge is doped with pentavalent impurity, the energy required to free the weakly bound electron from the dopant is about — A) 0.001 eV | B) 0.01 eV | C) 0.72 eV | D) 1.1 eV** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/B · Q12 (VI paper) [1]: The doping of a semiconductor with donor impurity results in : — A) formation of a p-type semiconductor | B) formation of a new energy level just above the filled valence band | C) decrease in the concentration of electrons | D) formation of a new energy level just below the conduction band**
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/2 · Q20(d2) [1]: ... Draw energy band diagrams of p-type and n-type semiconductors at temperature T > 0 K. Mark the donor and acceptor energy levels, showing the energy difference from the respective bands.**
+    - figure (a) T > 0K *[note: printed 1/2 + 1/2 in one cell; box: Energy band diagram p-type 1/2, n-type 1/2]*: electron energy axis upward; conduction band E_C with many electrons, donor level E_D dashed just below E_C, gap marked approx 0.01eV; E_g arrow between E_C and E_V; valence band E_V with electrons and one hole; caption: one thermally generated electron-hole pair + 9 electrons from donor atoms (the n-type diagram) **[0.5]**
+    - figure (b) T > 0K *[note: printed 1/2 + 1/2 in one cell]*: conduction band E_C with one electron; E_g arrow between E_C and E_V; acceptor level E_A dashed just above E_V, gap marked approx 0.01 - 0.05 eV; valence band E_V with many holes and some electrons (the p-type diagram) **[0.5]**
+- **Board 2023 · 55/1/1 · Q15 [1]: In the energy-band diagram of n-type Si, the gap between the bottom of the conduction band E_C and the donor energy level E_D is of the order of : — A) 10 eV | B) 1 eV | C) 0.1 eV | D) 0.01 eV** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2023 · 55/2/1 · Q24 [2]: Draw energy band diagram for an n-type and p-type semiconductor at T > 0 K.** (also in 2 other sets)
+    - diagram *[note: printed 1+1 in one cell]*: (a) n-type semiconductor, T > 0K: electron energy axis upwards; conduction band E_C with electrons, donor level E_D (dashed) about 0.01eV below E_C *[note: printed approx 0.01eV]*, band gap E_g, valence band E_V with a few holes **[1]**
+    - diagram *[note: printed 1+1 in one cell]*: (b) p-type semiconductor, T > 0K: conduction band E_C with one electron, band gap E_g, acceptor level E_A (dashed) above E_V *[note: printed approx 0.01 - 0.05 eV]*, valence band E_V with holes **[1]**
+- **SQP 2021-22 · Q1(d2) [1]: In a pure semiconductor crystal of Si, if antimony is added then what type of extrinsic semiconductor is obtained. Draw the energy band diagram of this extrinsic semiconductor so formed.**
+    - Energy level diagram of n-type semiconductor: conduction band E_C with electrons, donor energy level *[note: dashed, printed 'Donar Energy level' (sic)]* ~0.01 eV below E_C, band gap E_g, valence band E_V with one hole, 'Electron energy' axis upwards, caption '(a) T > 0K' **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q1(d1) [1]: Draw energy band diagrams of n-type and p-type semiconductors at temperature T > 0K, depicting the donor and acceptor energy levels. Mention the significance of these levels.** (also in 2 other sets)
+    - energy band diagrams at T > 0K *[note: printed 1/2 + 1/2 in one cell]*: n-type, conduction band E_C with electrons, donor level E_D (dashed) ~0.01 eV below E_C, band gap E_g, valence band E_V, caption '(a) T > 0K one thermally generated electron-hole pair + 9 electrons from donor atoms'; p-type, acceptor level E_A (dashed) ~0.01 - 0.05 eV above E_V, caption '(b) T > 0K'; vertical axis Electron energy **[0.5]**
+    - second diagram of the pair (n-type, p-type) described in the line above *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q1(d2) [1]: Draw energy band diagrams of n-type and p-type semiconductors at temperature T > 0K, depicting the donor and acceptor energy levels. Mention the significance of these levels.** (also in 2 other sets)
+    - Significance: n-type semiconductors - small energy gap between donor level and conduction band which can be easily covered by thermally excited electrons. **[0.5]**
+    - p- type semiconductors - small energy gap between acceptor level and valence band which can be easily covered by thermally excited electrons. **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q3(d2) [1]: Name the extrinsic semiconductors formed when a pure germanium is doped with (i) a trivalent and (ii) pentavalent impurity. Draw the energy band diagrams of extrinsic semiconductors so formed.**
+    - b) energy band diagram (a) T > 0K, not labelled n-type: Electron energy axis upwards; conduction band edge E_C, donor level E_D dashed just below E_C, ~=0.01eV; gap E_g down to the valence band edge E_V; caption 'one thermally generated electron-hole pair + 9 electrons from donor atoms' *[note: printed 1/2 + 1/2 in one cell beside the two diagrams; the n-type diagram is printed first, though (a) names the p-type first]* **[0.5]**
+    - b) energy band diagram (b) T > 0K, not labelled p-type: conduction band edge E_C; gap E_g; acceptor level E_A dashed just above the valence band edge E_V, ~=0.01 - 0.05 eV; holes in the valence band *[note: printed 1/2 + 1/2 in one cell beside the two diagrams]* **[0.5]**
+- **Compartment 2022 · 55/6/3 · Q11(d1) [2]: Draw the energy band diagrams (at T > 0 K) for n-type and p-type semiconductors. Using diagram, explain why in n-type semiconductor the conduction band has most electrons from the donor impurities.**
+    - Energy Band Diagram of n-type: figure (a) T > 0K: electron energy axis upward; conduction band E_C with many electrons; donor level E_D dashed just below E_C, gap marked approx 0.01 eV; E_g arrow between E_C and E_V; valence band E_V filled with electrons and one hole (box: Diagram of energy band (at T > 0K) n- type 1, p- type 1, Explanation 1) **[1]**
+    - Energy Band Diagram of p- type: figure (b) T > 0K: conduction band E_C with one electron; E_g arrow between E_C and E_V; acceptor level E_A dashed just above E_V, gap marked approx 0.01 - 0.05 eV; valence band E_V with many holes and some electrons **[1]**
+- **Compartment 2022 · 55/6/3 · Q11(d2) [1]: Draw the energy band diagrams (at T > 0 K) for n-type and p-type semiconductors. Using diagram, explain why in n-type semiconductor the conduction band has most electrons from the donor impurities.**
+    - In the energy band of n- type semiconductors, donor energy level E_D is formed slightly below the bottom of E_C of the conduction band. Hence electrons from this level move into the conduction band easily. **[1]**
+
+## 6. Doping: n-type and p-type semiconductors (§14.4)
+
+- 2026-5512-Q27-a: reserved for mocks: don't use
+- 2026-5521-Q29-i: reserved for mocks: don't use
+- **Board 2026 · 55/B · Q11 (VI paper) [1]: A n-type semiconductor is obtained by doping silicon with — A) Boron | B) Arsenic | C) Indium | D) Aluminium**
+    - (B) **[1]**
+- **Board 2026 · 55/B · Q21 (VI paper) [2]: Differentiate between n-type and p-type semiconductors.**
+    - first difference, n-type: impurity/dopant atoms are pentavalent; printed (1/2)x4 **[0.5]**
+    - first difference, p-type: impurity/dopant atoms are trivalent; printed (1/2)x4 **[0.5]**
+    - second difference, n-type: electrons are the majority charge carriers and holes are the minority charge carriers, or n_e >> n_h; printed (1/2)x4 **[0.5]**
+    - second difference, p-type: holes are the majority charge carriers and electrons are the minority charge carriers, or n_h >> n_e; printed (1/2)x4 **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q12 (VI paper) [1]: Which of the following element can be used as dopant in Si crystal to obtain a p-type semiconductor ? — A) Phosphorus | B) Arsenic | C) Boron | D) Antimony**
+    - (C) (inferred: a p-type semiconductor needs a trivalent acceptor; boron is trivalent, while phosphorus, arsenic and antimony are pentavalent donors) **[1]**
+- 2025-5511-Q21-d2: reserved for mocks: don't use
+- 2025-5541-Q21-a-i: reserved for mocks: don't use
+- 2025-5541-Q21-a-ii: reserved for mocks: don't use
+- 2025-5561-Q30-i: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q12 (VI paper) [1]: Which of the following impurity atoms when doped in silicon, would produce a p-type semiconductor ? — A) Phosphorus | B) Arsenic | C) Antimony | D) Boron**
+    - (D) **[1]**
+- **Compartment 2025 · 55/B/S · Q11 (VI paper) [1]: Which of the following impurity atoms, when doped in silicon, would produce an n-type semiconductor ? — A) Arsenic | B) Aluminium | C) Boron | D) Indium**
+    - (A) **[1]**
+- **Compartment 2025 · 55/B/S · Q28(a) (VI paper) [1]: (a) Differentiate between the two types of extrinsic semiconductors.**
+    - (a) n-type semiconductor: 1. it is formed by doping with group 15 elements. 2. majority charge carriers are electrons. p-type semiconductor: 1. it is formed by doping with group 13 elements. 2. majority charge carriers are holes. **[1]**
+- **Compartment 2025 · 55/S/1 · Q30(ii) [1]: (ii) The impurity atoms with which pure Ge should be doped to convert it into an n-type semiconductor, is : — A) Boron | B) Phosphorous (sic) | C) Aluminium | D) Indium** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/2/1 · Q11 [1]: An n-type semiconducting Si is obtained by doping intrinsic Si with : — A) Al | B) B | C) P | D) In** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/B · Q21 (VI paper) [2]: What are the important considerations for choosing dopants for silicon or germanium ? Justify your answer.**
+    - The important consideration for choosing dopants are (i) The dopants atoms must be either trivalent or pentavalent. (ii) The size of the dopants must be comparable to the size of the atom of the semiconductor. **[1]**
+    - Justification: (i) Trivalent or pentavalent dopants belong to nearby fourth group of periodic table to which Si and Ge belong. (ii) The size of the dopant should not distort the lattice structure of the semiconductor. **[1]**
+- **Compartment 2024 · 55/S/2 · Q20(d1-a) [0.5]: Name the impurity atoms which are doped in an intrinsic semiconductor to convert it into (a) p-type, ... semiconductor.**
+    - (a) Impurity atom of p-type is trivalent or group 13 (acceptor impurity atom) **[0.5]**
+- **Compartment 2024 · 55/S/2 · Q20(d1-b) [0.5]: Name the impurity atoms which are doped in an intrinsic semiconductor to convert it into ... and (b) n-type semiconductor.**
+    - (b) Impurity atom of n-type is pentavalent or group 15 (donor impurity atom) **[0.5]**
+- **Board 2023 · 55/B · Q25B (VI paper) [2]: (b) Briefly explain doping of a semiconductor and its necessity.**
+    - (b) Doping is the process of adding impurity atom in an intrinsic semiconductor deliberately. **[1]**
+    - An intrinsic semiconductor has low conductivity. By doping, conductivity of semiconductor is increased **[1]**
+- **Compartment 2023 · 55/B · Q13 (VI paper) [1]: Which of the following dopants in silicon will make it a p-type semiconductor ? — A) As | B) Al | C) Sb | D) P**
+    - (B) **[1]**
+- **SQP 2021-22 · Q1(d1) [1]: In a pure semiconductor crystal of Si, if antimony is added then what type of extrinsic semiconductor is obtained. Draw the energy band diagram of this extrinsic semiconductor so formed.**
+    - As given in the statement antimony is added to pure Si crystal, then a n -type extrinsic semiconductor would be so obtained, Since antimony(Sb) is a pentavalent impurity. **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q1(d1) [1]: What is meant by doping of an intrinsic semiconductor ? Name the two types of atoms used for doping of Ge/Si.**
+    - Doping is the process of adding some external impurity atoms in an intrinsic semiconductor to increase its conductivity. **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q1(d2) [1]: What is meant by doping of an intrinsic semiconductor ? Name the two types of atoms used for doping of Ge/Si.**
+    - Dopant atoms may be pentavalent or trivalent: pentavalent *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - trivalent, the second dopant type in the same line *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q3(i) [0.5]: Name the extrinsic semiconductors formed when a pure germanium is doped with (i) a trivalent and ... impurity.**
+    - a) (i) p-type semiconductor (box: (a) Naming of semiconductor 1/2 + 1/2, (b) Drawing of energy band diagram 1/2 + 1/2) **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q3(ii) [0.5]: Name the extrinsic semiconductors formed when a pure germanium is doped with ... (ii) pentavalent impurity.**
+    - (ii) n-type semiconductor **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q5(b) [1]: Answer the following, giving reason : (b) Doping of intrinsic semiconductors is a necessity for making electronic devices.** (also in 2 other sets)
+    - b) Conductivity of intrinsic semi-conductors is very low. Hence, no electronic device can be developed using them. Dopping *[note: sic; doping]* increases conductivity, hence makes intrinsic semiconductor suitable for making electronic devices. **[1]**
+- **Board 2022 (Term 2) · 55/5/2 · Q1(i) [1]: Two crystals C_1 and C_2, made of pure silicon, are doped with arsenic and aluminium respectively. (i) Identify the extrinsic semiconductors so formed.**
+    - i) C_1 n-type **[0.5]**
+    - C_2 p-type **[0.5]**
+- **Board 2022 (Term 2) · 55/5/2 · Q1(ii) [1]: Two crystals C_1 and C_2, made of pure silicon, are doped with arsenic and aluminium respectively. ... (ii) Why is doping of intrinsic semiconductors necessary ?**
+    - ii) To have higher and regulated conductivity **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q3(a) [1]: How are (a) n-type semiconductor, ... obtained from an intrinsic semiconductor ? Name the majority charge carriers in each of the semiconductors.**
+    - n- type semiconductors are obtained when the intrinsic semiconductor are dopped *[note: sic]* with a pentavalent impurity. **[0.5]**
+    - Majority charge carriers in (i) n-type----electrons **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q3(b) [1]: How are ... and (b) p-type semiconductor obtained from an intrinsic semiconductor ? Name the majority charge carriers in each of the semiconductors.**
+    - p- type semiconductors are obtained when the intrinsic semiconductors are dopped *[note: sic]* with a trivalent impurity. **[0.5]**
+    - Majority charge carriers in ... (ii) p-type----holes **[0.5]**
+
+## 7. Majority and minority carriers (§14.4)
+
+- **SQP 2026-27 · Q29(IV) [1]: (IV) How will you use the concept of majority and minority carriers to explain the efficiency of polymer semiconductors in wearable technology?**
+    - in polymer semiconductors conduction mainly occurs due to majority carriers (electrons in n-type or holes in p-type materials); controlling their concentration and mobility lets polymer semiconductors conduct efficiently even when bent or stretched; minority carriers play a role in recombination processes and stability; this balance gives reliable low-power operation, suited to flexible, lightweight wearable technologies such as smart clothing and medical patches **[1]**
+- 2026-5541-Q16: reserved for mocks: don't use
+- **SQP 2024-25 · Q11 [1]: The number of electrons made available for conduction by dopant atoms depends strongly upon — A) doping level | B) increase in ambient temperature | C) energy gap | D) options (A) and (B) both**
+    - (A) **[1]**
+- 2025-5521-Q28-a: reserved for mocks: don't use
+- 2025-5541-Q28-a: reserved for mocks: don't use
+- 2025-5551-Q13: reserved for mocks: don't use
+- 2025-5561-Q14: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q9 [1]: Germanium crystal is doped at room temperature with a minute quantity of boron. The charge carriers in the doped semiconductors will be : — A) electrons only | B) holes only | C) holes and few electrons | D) electrons and few holes** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2025 · 55/S/1 · Q30A(i) [1]: (i) (a) Which of the following statements is not true ? — A) The resistance of an intrinsic semiconductor decreases with the increase of temperature. | B) Doping pure Si with trivalent impurities gives p-type semiconductors. | C) The majority charge carriers in n-type semiconductors are holes. | D) A p-n junction can act as a semiconductor diode.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/1/1 · Q10 [1]: Ge is doped with As. Due to doping, — A) the structure of Ge lattice is distorted. | B) the number of conduction electrons increases. | C) the number of holes increases. | D) the number of conduction electrons decreases.** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2024 · 55/B/S · Q11 (VI paper) [1]: The majority and the minority charge carriers inside a p-type semiconductor are respectively : — A) electrons, holes | B) holes, electrons | C) holes, holes | D) electrons, electrons**
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/1 · Q30(iii) [1]: (iii) In a p-n junction diode, the majority charge carriers on p-side and on n-side are, respectively : — A) electrons, electrons | B) electrons, holes | C) holes, holes | D) holes, electrons** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2023 · 55/1/1 · Q14 [1]: When an intrinsic semiconductor is doped with a small amount of trivalent impurity, then : — A) its resistance increases. | B) it becomes a p-type semiconductor. | C) there will be more free electrons than holes in the semiconductor. | D) dopant atoms become donor atoms.** (also in 2 other sets)
+    - (B) **[1]**
+
+## 8. Intrinsic and extrinsic semiconductors compared (§14.4)
+
+- 2026-5521-Q17: reserved for mocks: don't use
+- 2026-5533-Q17: reserved for mocks: don't use
+- **Compartment 2026 · 55/B/7 · Q21 (VI paper) [2]: Write two points of difference between intrinsic semiconductors and extrinsic semiconductors.**
+    - first difference (any two of: (1) intrinsic n_e = n_h, extrinsic n_e != n_h (n_e >> n_h in n-type, n_e << n_h in p-type); (2) low conductivity / high conductivity; (3) pure semiconductor without impurity atoms / semiconductor doped with impurity atoms; (4) conductivity depends only on temperature / depends on temperature and the dopant concentration; (5) naturally occurring / manufactured) **[1]**
+    - second difference (any two of the five listed) **[1]**
+- **Board 2023 · 55/1/1 · Q24A [2]: (a) Differentiate between intrinsic and extrinsic semiconductors.** (also in 2 other sets)
+    - first mark of the difference between intrinsic and extrinsic semiconductor *[note: printed 1 + 1 in one cell]*: Intrinsic: 1. pure semiconductor; 2. low conductivity at room temperature; 3. n_e = n_h | Extrinsic: semiconductor is doped with impurities; high conductivity at room temperature; n_e != n_h; (Any one) printed below the table **[1]**
+    - second mark of the same difference *[note: printed 1 + 1 in one cell]*: Intrinsic: 1. pure semiconductor; 2. low conductivity at room temperature; 3. n_e = n_h | Extrinsic: semiconductor is doped with impurities; high conductivity at room temperature; n_e != n_h; (Any one) printed below the table **[1]**
+- **Board 2022 (Term 2) · 55/1/3 · Q2(d1) [1]: Distinguish between intrinsic and extrinsic semiconductors. Although in an extrinsic semiconductor n_e != n_h, yet it is electrically neutral. Why ?**
+    - Intrinsic semiconductors are pure semiconductors while extrinsic semiconductors are doped with either trivalent or pentavalent impurities. **[1]**
+- **Compartment 2022 · 55/B/6 · Q1 (VI paper) [2]: Distinguish between the intrinsic semiconductor and the extrinsic semiconductor.**
+    - 1. These are pure semiconductors having no impurity. | 1. These are the semiconductors doped either with pentavalent or trivalent impurity atoms. **[1]**
+    - 2. They have low electrical conductivity. | 2. Their conductivity is greater than that of intrinsic semiconductors. **[1]**
+
+## 9. Carrier concentrations: n_e n_h = n_i^2 (§14.4)
+
+- 2026-5512-Q27-b: reserved for mocks: don't use
+- 2026-5521-Q29-ii: reserved for mocks: don't use
+- 2026-5541-Q21: reserved for mocks: don't use
+- 2026-5551-Q21: reserved for mocks: don't use
+- 2025-5511-Q21-d1: reserved for mocks: don't use
+- 2025-5541-Q21-b: reserved for mocks: don't use
+- 2025-5561-Q21: reserved for mocks: don't use
+- **Compartment 2025 · 55/B/S · Q21 (VI paper) [2]: In a p-type Si semiconductor sample the hole concentration is 2.25e15 cm^-3. If the intrinsic carrier concentration is 1.5e10 cm^-3, calculate the electron concentration in the sample.**
+    - n_e*n_h = n_i^2 **[0.5]**
+    - = 2 x 1.5e-2 x 540e-9/(0.09e-2) *[note: sic; this is the working of Q25(b), 2*D*lambda/a, printed inside Q21; n_e = n_i^2/n_h needs no such step]* **[0.5]**
+    - = 1.5e10 x 1.5e10/(2.25e15) **[0.5]**
+    - = 1e5 cm^-3 **[0.5]**
+- **Board 2024 · 55/3/1 · Q21 [2]: Suppose a pure Si crystal has 5e28 atoms m^-3. It is doped by 1 ppm concentration of boron. Calculate the concentration of holes and electrons, given that n_i = 1.5e16 m^-3. Is the doped crystal n-type or p-type ?** (also in 2 other sets)
+    - n_e*n_h = n_i^2; n_h ~ 5e22 /m^3 **[0.5]**
+    - n_e = n_i^2/n_h; n_e = (1.5e16)^2/(5e22) **[0.5]**
+    - n_e = 4.5e9 /m^3 **[0.5]**
+    - n_h > n_e, it is a p-type crystal **[0.5]**
+- **Board 2024 · 55/4/1 · Q29(ii) [1]: (ii) At a given temperature, the number of intrinsic charge carriers in a semiconductor is 2.0e10 cm^-3. It is doped with pentavalent impurity atoms. As a result, the number of holes in it becomes 8e3 cm^-3. The number of electrons in the semiconductor is — A) 2e24 m^-3 | B) 4e23 m^-3 | C) 1e22 m^-3 | D) 5e22 m^-3** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/5/1 · Q12 [1]: A pure Si crystal having 5e28 atoms m^-3 is dopped (sic) with 1 ppm concentration of antimony. If the concentration of holes in the doped crystal is found to be 4.5e9 m^-3, the concentration (in m^-3) of intrinsic charge carriers in Si crystal is about — A) 1.2e15 | B) 1.5e16 | C) 3.0e15 | D) 2.0e16** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q13 [1]: At a certain temperature in an intrinsic semiconductor, the electrons and holes concentration is 1.5e16 m^-3. When it is doped with a trivalent dopant, hole concentration increases to 4.5e22 m^-3. In the doped semiconductor, the concentration of electrons (n_e) will be : — A) 3e6 m^-3 | B) 5e7 m^-3 | C) 5e9 m^-3 | D) 6.75e38 m^-3** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/B · Q15 (VI paper) [1]: In an intrinsic semiconductor, the intrinsic carrier concentration (n_i), electron concentration (n_e) and hole concentration (n_h) are related as : — A) n_e + n_h = n_i | B) n_i = sqrt(n_e*n_h) | C) n_e = n_h = n_i | D) n_e + n_h = n_i/2**
+    - (C) **[1]**
+
+## 10. Neutrality of doped semiconductors (§14.4)
+
+- 2025-5541-Q13: reserved for mocks: don't use
+- **Board 2024 · 55/5/1 · Q28(a) [1]: Explain the following, giving reasons : (a) A doped semiconductor is electrically neutral.** (also in 2 other sets)
+    - (a) charge of additional charge carriers is just equal and opposite to that of the ionised cores in the lattice **[1]**
+- **Board 2023 · 55/4/1 · Q18 [1]: Assertion (A) : In 'n' type semiconductor, number density of electrons is greater than the number density of holes but the crystal maintains an overall charge neutrality. Reason (R) : The charge of electrons donated by donor atoms is just equal and opposite to that of the ionised donor.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/1/3 · Q2(d2) [1]: Distinguish between intrinsic and extrinsic semiconductors. Although in an extrinsic semiconductor n_e != n_h, yet it is electrically neutral. Why ?**
+    - Extrinsic semiconductor maintains an overall charge neutrality as the charge of additional charge carriers is just equal and opposite to that of the ionised cores in the lattice. **[1]**
+- **Compartment 2022 · 55/6/1 · Q3(a) [1]: (a) A p-type semiconductor is electrically neutral although it has holes as the majority carriers. Justify.**
+    - a) The crystal maintains an overall charge neutrality as the charge of additional charge carriers is just equal and opposite to that of the ionised cores in the lattice. **[1]**
+- **Compartment 2022 · 55/6/2 · Q1(a) [1]: (a) In n-type semiconductor, explain how the crystal is electrically neutral although electrons are the majority carriers in it.**
+    - a) Crystal is electrically neutral as the charge of additional electrons provided by donor impurity is just equal and opposite to that of the ionised cores in the lattice. **[1]**
+
+## 11. p-n junction formation: depletion region and barrier potential (§14.5.1)
+
+- 2026-5511-Q12: reserved for mocks: don't use
+- 2026-5511-Q26: reserved for mocks: don't use
+- 2026-5532-Q18: reserved for mocks: don't use
+- **Compartment 2026 · 55/B/7 · Q11 (VI paper) [1]: The value of potential barrier across a depletion region 2.0 micrometre wide is 0.4 V. The value of the electric field in this region is : — A) 5e6 V/m | B) 5e-6 V/m | C) 0.8e6 V/m | D) 2.0e5 V/m**
+    - (D) (inferred: E = V_B/d = 0.4/2.0e-6 = 2.0e5 V/m) **[1]**
+- 2025-5511-Q15: reserved for mocks: don't use
+- 2025-5541-Q28-b: reserved for mocks: don't use
+- 2025-5561-Q30-iii: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q28(d1) [2]: Explain the process of formation of 'depletion layer' and 'potential barrier' in a p-n junction region of a diode, with the help of a suitable diagram.** (also in 2 other sets)
+    - when an electron diffuses from n-side to p-side, it leaves behind an ionized donor on n side; similarly when a hole diffuses from p-side to n-side, it leaves behind an ionized acceptor on p side; this space charge region consisting of immobile ions on either side of the junction is known as depletion layer **[1]**
+    - as diffusion process continues, width of depletion layer increases and consequently strength of electric field increases across the junction and thus the drift current; the potential that prevents the movement of electron from n region into p region is called potential barrier **[1]**
+- **Compartment 2025 · 55/B/S · Q12 (VI paper) [1]: Which of the following statements is correct during formation of a p-n junction ? — A) Initially the diffusion current is small and the drift current is large. | B) Initially the diffusion current and the drift current are equal to each other. | C) Finally, the diffusion current and the drift current are equal to each other. | D) Electrons move from p-region to n-region.**
+    - (C) **[1]**
+- **Compartment 2025 · 55/S/1 · Q30B(i) [1]: (i) (b) In a unbiased p-n junction : — A) the diffusion current is zero everywhere. | B) the drift current is zero everywhere. | C) the electric potential is zero everywhere. | D) the drift current and the diffusion current cancel each other.** (also in 2 other sets)
+    - (D) **[1]**
+- **SQP 2023-24 · Q14 [1]: Assertion (A): Putting p type semiconductor slab directly in physical contact with n type semiconductor slab cannot form the pn junction. Reason (R): The roughness at contact will be much more than inter atomic crystal spacing and continuous flow of charge carriers is not possible.**
+    - (A) **[1]**
+- **Board 2024 · 55/1/3 · Q21(d1) [1]: Differentiate between 'diffusion current' and 'drift current'.**
+    - Diffusion current: it is due to the flow of majority charge carriers. Drift current: it is due to the flow of minority charge carriers. **[1]**
+- **Board 2024 · 55/1/3 · Q21(d2) [1]: Differentiate between 'diffusion current' and 'drift current'. Explain their role in the formation of p-n junction.**
+    - due to the concentration gradient across p-, and n- sides, holes diffuse from p- side to n- side & electrons diffuse from n-side to p- side; this motion of charge carriers gives rise to diffusion current across the junction. Due to the positive space-charge region on n-side and negative space-charge region on p-side, an electric field directed from positive charge towards negative charge develops; due to this field, motion of charge carriers comes into play giving rise to drift current **[1]**
+- **Board 2024 · 55/4/1 · Q29A(iii) [1]: (iii) (a) During the formation of a p-n junction - — A) electrons diffuse from p-region into n-region and holes diffuse from n-region into p-region. | B) both electrons and holes diffuse from n-region into p-region. | C) electrons diffuse from n-region into p-region and holes diffuse from p-region into n-region. | D) both electrons and holes diffuse from p-region into n-region.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/4/1 · Q29B(iii) [1]: (iii) (b) Initially during the formation of a p-n junction - — A) diffusion current is large and drift current is small. | B) diffusion current is small and drift current is large. | C) both the diffusion and the drift currents are large. | D) both the diffusion and the drift currents are small.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/5/1 · Q28(b) [1]: Explain the following, giving reasons : ... (b) In a p-n junction under equilibrium, there is no net current.** (also in 2 other sets)
+    - (b) under equilibrium, the diffusion current is equal to the drift current **[1]**
+- **Compartment 2024 · 55/B/S · Q21(d1) (VI paper) [1]: Explain the formation of potential barrier across an unbiased p-n junction.**
+    - Due to the positive space-charge region on the n-side of the junction & negative space-charge region on the p-side of the junction a potential difference is developed across the junction of the two regions, which is called potential barrier. **[1]**
+- **Compartment 2024 · 55/S/3 · Q17 [2]: Explain the terms depletion layer and potential barrier for a junction diode and their formation.**
+    - Depletion layer: during the formation of p-n junction due to the concentration gradient holes diffuse from p- side to n-side leaving behind an immobile ionized acceptor (negative charge), hence forming a layer of negative charge (negative space-charge region) on p- side; similarly, a layer of positive charge is developed on the n-side of the junction (positive space-charge region); this space-charge region on either side of the junction together is known as depletion layer **[1]**
+    - Potential barrier: due to the positive space-charge region on the n-side of the junction & negative space-charge region on the p-side of the junction a potential difference is developed across the junction of the two regions, which is called potential barrier **[1]**
+- **Board 2023 · 55/1/1 · Q25 [2]: Briefly explain how the diffusion and drift currents contribute to the formation of potential barrier in a p-n junction diode.** (also in 2 other sets)
+    - The diffusion current due to concentration gradient at the junction forms a space charge region consisting of immobile charge carriers. Due to this an electric field is generated at the junction giving rise to drift current in a direction opposite to diffusion current. The potential at which diffusion current becomes equal to drift current is called potential barrier. **[2]**
+- **Board 2023 · 55/2/1 · Q15 [1]: The formation of depletion region in a p-n junction diode is due to — A) movement of dopant atoms | B) diffusion of both electrons and holes | C) drift of electrons only | D) drift of holes only** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q24 [2]: Explain the roles of diffusion current and drift current in the formation of the depletion layer in a p-n junction diode.**
+    - diffusion *[note: printed 1 + 1 in the box]*: During the formation of p-n junction, and due to the concentration gradient across p- and n-sides, holes diffuse from p-side to n-side (p -> n) and electrons diffuse from n-side to p-side (n -> p). When an electron diffuses from (n -> p), it leaves behind an ionized donor (positive charge) on n-side which is immobile. Similarly, when a hole diffuses from (p -> n) due to the concentration gradient, it leaves behind an ionised acceptor (negative charge) which is immobile. This space-charge region on either side of the junction together is known as depletion region. **[1]**
+    - drift: As a result, an electric field is developed across the junction. Due to this field, an electron on p-side of the junction moves to n-side and a hole on n-side of the junction moves to p-side. The motion of charge carriers due to the electric field is called drift. Initially, diffusion current is large and drift current is small. As the diffusion process continues, the electric field strength & hence drift current increases. This process continues till diffusion & drift current becomes equal. **[1]**
+- **Board 2023 · 55/5/1 · Q9 [1]: During the formation of a p-n junction : — A) diffusion current keeps increasing. | B) drift current remains constant. | C) both the diffusion current and drift current remain constant. | D) diffusion current remains almost constant but drift current increases till both currents become equal.** (also in 1 other set)
+    - (D) **[1]**
+- **Board 2023 · 55/5/1 · Q32B(d1) [1]: (b) Name two important processes involved in the formation of a p-n junction diode.** (also in 2 other sets)
+    - (a) Diffusion *[note: halves printed one line high: one above and one beside "(a) Diffusion", none beside "Drift"; the box prints (0.5 + 0.5) for naming the two processes]* **[0.5]**
+    - Drift **[0.5]**
+- **Compartment 2023 · 55/B · Q25 (VI paper) [2]: Explain how a depletion region is formed in a p-n junction.**
+    - When a hole diffuses from p -> n due to the concentration gradient, it leaves behind an ionized acceptor (negative charge) which is immobile. As the holes continue to diffuse, a layer of negative charge (or negative space charge region) on the p-side of the junction is developed. The space charge region on either side of the junction together is known as depletion region. **[2]**
+- **Board 2022 (Term 2) · 55/1/2 · Q1 [2]: Explain the formation of depletion layer and barrier potential in a p-n junction diode.**
+    - Formation of depletion region: During formation of p-n junction a hole diffuses from p to n region and electron diffuses from n to p region due to concentration gradient. It leaves behind immobile ions at the junction on both sides. This space charge region at the junction is together called depletion region. **[1]**
+    - Potential Barrier: The immobile ions on p side are negative and on n side are positive. They create a potential difference preventing the further flow of majority charge carriers. This potential is called as barrier potential. **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q1 [2]: Explain the formation of depletion region in a p-n junction.** (also in 2 other sets)
+    - When p-type semiconductor is chipped *[note: sic; read: joined]* with n-type semiconductor, e^- from the n-side diffuse towards p-side and holes from p-side diffuse towards n-side leaving behind a layer of immobile +ve ions on n-side and immobile -ve ions on p-side leading to formation of depletion layer. **[2]**
+- **Board 2022 (Term 2) · 55/3/1 · Q3 [2]: Explain the formation of the barrier potential in a p-n junction.** (also in 2 other sets)
+    - The diffusion of electrons from n-region to p-region and that of the holes from p-region to n-region creates positive charge on the n-side and negative charge on the p-side which causes a difference of potential across the junction. **[1]**
+    - This potential, setup across the junction tends to prevent the movement of electrons from the n-region to p-region. This is called barrier potential. **[1]**
+- **Board 2022 (Term 2) · 55/4/3 · Q3(d1) [1]: Define barrier potential. Why does the thickness of the depletion layer in a p-n junction diode vary with increase in reverse bias ?**
+    - (i) It is the potential developed across the p-n junction which tends to prevent the movement of majority charge carriers from both sides. **[1]**
+- **Compartment 2022 · 55/6/1 · Q11(a) [2]: (a) Explain the formation of a p-n junction.** (also in 1 other set)
+    - a) diagram: p and n regions with the depletion region between them (dotted boundaries), negative ions next to p and positive ions next to n; arrows: Electron diffusion to the left, Electron drift to the right, Hole diffusion to the right, Hole drift to the left; label Depletion region **[0.5]**
+    - During the formation of p-n junction due to concentration gradient across p and n sides, holes diffuse from p side to n side and electrons diffuse from n side to p side This motion of charge carriers gives rise to diffusion current across the junction. **[0.5]**
+    - Diffusion of electrons develops a layer of positive charge on n side of the junction and diffusion of holes develops a layer of negative charge on p side of the junction. Due to this space charge region on either side of the junction an electric field is developed. This electric field drifts charge carriers across the junction and sets up drift current in a direction opposite to diffusion current. **[0.5]**
+    - This process continues until the diffusion current is equal to drift current. Thus p-n junction is formed. **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q11(b) [1]: (b) Can we take one slab of p-type semiconductor and physically join it to another n-type semiconductor to get a p-n junction ? Explain.** (also in 1 other set)
+    - c) No, Any slab, howsoever flat, will have roughness much larger than the inter-atomic spacing (~2 to 3 angstrom) and hence continuous contact at the atomic level will not be possible. The junction will behave as a discontinuity for the flowing charge carriers. *[note: printed c]* for the paper's (b), which the scheme's box calls b)) **[1]**
+- **Compartment 2022 · 55/6/2 · Q11(d1) [1]: Explain how the barrier potential is formed in a p-n junction.**
+    - In a p-n-junction diode, the loss of electrons from the n- region and the gain of electrons by the p-region causes a difference of potential across the junction of the two regions. This potential tends to prevent the movement of electrons from the n region to the p region. Hence a potential barrier is created across the junction. **[1]**
+- **Compartment 2022 · 55/B/6 · Q3(d1) (VI paper) [1]: Differentiate between drift current and diffusion current in a p-n junction diode. What is the net current at the p-n junction in equilibrium ?**
+    - Drift Current: Movement of minority charge carriers (electrons and holes) due to the electric field generated across the junction, constitutes drift current. **[0.5]**
+    - Diffusion current: Due to the concentration gradient across p-side & n -side, holes diffuse from p-side to n-side & electrons diffuse from n-side to p-side. The current so formed is diffusion current. **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q3(d2) (VI paper) [1]: Differentiate between drift current and diffusion current in a p-n junction diode. What is the net current at the p-n junction in equilibrium ?**
+    - Net current at p-n junction in equilibrium is zero. **[1]**
+
+## 12. Forward and reverse bias: barrier, depletion region and currents (§14.6.1)
+
+- 2026-5513-Q27-b-i: reserved for mocks: don't use
+- 2026-5521-Q14: reserved for mocks: don't use
+- 2026-5521-Q29-iii: reserved for mocks: don't use
+- 2026-5531-Q12: reserved for mocks: don't use
+- 2026-5531-Q28: reserved for mocks: don't use
+- 2026-5533-Q07: reserved for mocks: don't use
+- 2026-5541-Q12: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q11 [1]: In forward and reverse biased silicon p-n junction, the dominant mechanisms for the motion of charge carriers are : — A) diffusion in forward bias, drift in reverse bias | B) drift in both forward bias and in reverse bias | C) drift in forward and diffusion in reverse bias | D) diffusion in both forward and reverse bias** (also in 2 other sets)
+    - (A) (inferred: forward bias: majority carriers diffuse across the lowered barrier; reverse bias: the small current is the drift of minority carriers) **[1]**
+- **Board 2026 · 55/B · Q12 (VI paper) [1]: When a forward biasing is applied across a junction diode, it - — A) raises the potential barrier height. | B) decreases the depletion layer width. | C) increases the resistance of the p-n junction. | D) reduces the majority carrier current to zero.**
+    - (B) **[1]**
+- 2025-5511-Q12: reserved for mocks: don't use
+- 2025-5521-Q13: reserved for mocks: don't use
+- 2025-5521-Q28-b: reserved for mocks: don't use
+- 2025-5561-Q30A-iv: reserved for mocks: don't use
+- **Board 2025 · 55/7/1 · Q11 [1]: A p-n junction diode is forward biased. As a result, — A) both the potential barrier height and the width of depletion layer decrease. | B) both the potential barrier height and the width of depletion layer increase. | C) the potential barrier height decreases and the width of depletion layer increases. | D) the potential barrier height increases and the width of depletion layer decreases.** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2025 · 55/S/1 · Q30(iv) [1]: (iv) In a p-n junction diode under reverse bias, the barrier height : — A) is reduced and the depletion layer width decreases. | B) is reduced and the depletion layer width increases. | C) increases and the depletion layer width also increases. | D) increases and the depletion layer width decreases.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/B · Q11 (VI paper) [1]: The effect on width of depletion layer and height of the potential barrier of a p-n junction, when it is forward biased, are respectively : — A) decreases, decreases | B) increases, increases | C) decreases, increases | D) increases, decreases**
+    - (A) **[1]**
+- **Compartment 2024 · 55/B/S · Q21(d2-a) (VI paper) [0.5]: ... Write the effect on height of the barrier when a p-n junction is (a) forward biased, and ...**
+    - (a) Barrier height reduces on forward biasing **[0.5]**
+- **Compartment 2024 · 55/B/S · Q21(d2-b) (VI paper) [0.5]: ... Write the effect on height of the barrier when a p-n junction is ... and (b) reverse biased.**
+    - (b) Barrier height increases on reverse biasing **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q17(a) [1]: Two halves of a silicon crystal (A and B) are doped with arsenic and boron respectively, forming a p-n junction in it. A battery is connected across it as shown in the figure. (a) Will the junction be forward biased or reverse biased ? Give reason. *(figure in the paper: ask the instructor)***
+    - (a) p-n junction is reverse biased. **[0.5]**
+    - Crystal A is doped with arsenic which is pentavalent. Hence it is n-type. Crystal B is doped with boron which is trivalent. Hence it is p-type. **[0.5]**
+- **Board 2023 · 55/3/1 · Q14 [1]: If a p-n junction diode is reverse biased, — A) the potential barrier is lowered. | B) the potential barrier remains unaffected. | C) the potential barrier is raised. | D) the current is mainly due to majority carriers.**
+    - (C) **[1]**
+- **Board 2023 · 55/3/2 · Q19(i) [1]: How is the width of depletion layer of a p-n junction diode affected when it is (i) forward biased, and (ii) reverse biased ? Justify your answers.**
+    - (i) Forward Bias- Decreases **[0.5]**
+    - The direction of the applied voltage (V) is opposite to the built-in potential V_o **[0.5]**
+- **Board 2023 · 55/3/2 · Q19(ii) [1]: How is the width of depletion layer of a p-n junction diode affected when it is (i) forward biased, and (ii) reverse biased ? Justify your answers.**
+    - (ii) Reverse Bias- Increases **[0.5]**
+    - The direction of the applied voltage (V) is same as the built-in potential V_o **[0.5]**
+- **Board 2023 · 55/3/3 · Q7 [1]: For the forward biasing of a p-n junction diode, which of the following statements is not correct ? — A) The potential barrier decreases. | B) Minority carrier injection occurs. | C) Width of depletion layer increases. | D) Forward current is due to the diffusion of both holes and electrons.**
+    - (C) **[1]**
+- **Board 2023 · 55/5/1 · Q32A(d3-i) [1]: Describe briefly the following terms : (i) minority carrier injection in forward biasing and** (also in 2 other sets)
+    - Minority carrier injection: Under forward bias electrons from n-side cross the depletion region and reach p-side. Similarly, holes from p-side cross the junction and reach the n-side. **[1]**
+- **Board 2023 · 55/B · Q25A(i) (VI paper) [1]: (a) How are the potential barrier and width of the depletion region affected when a p-n junction diode is (i) forward-biased, and (ii) reverse-biased ?**
+    - (a) (i) In forward bias: Potential barrier decreases *[note: the two halves of (i) are printed between the lines, each a little below the forward-bias heading and the barrier line; the box gives (i) Forward bias 0.5 + 0.5 for the barrier and the width]* **[0.5]**
+    - Width of depletion layer decreases **[0.5]**
+- **Board 2023 · 55/B · Q25A(ii) (VI paper) [1]: (a) How are the potential barrier and width of the depletion region affected when a p-n junction diode is (i) forward-biased, and (ii) reverse-biased ?**
+    - (ii) In reverse bias: Potential barrier increases *[note: the two halves of (ii) are printed between the lines, each a little below the reverse-bias heading and the barrier line; the box gives (ii) Reverse bias 0.5 + 0.5 for the barrier and the width]* **[0.5]**
+    - Width of depletion layer increases **[0.5]**
+- **Compartment 2023 · 55/B · Q15 (VI paper) [1]: When a p-n junction diode is forward biased : — A) the depletion layer width increases and the barrier height is reduced. | B) the depletion layer width decreases and the barrier height is reduced. | C) both the depletion layer width and the barrier height increase. | D) the depletion layer width decreases and the barrier height increases.**
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/4/3 · Q3(d2) [1]: Define barrier potential. Why does the thickness of the depletion layer in a p-n junction diode vary with increase in reverse bias ?**
+    - (ii) Under reverse bias, direction of applied voltage is same as the direction of barrier potential. As a result barrier height increase & the depletion region widens due to change in electric field. **[1]**
+- **Compartment 2022 · 55/6/2 · Q11(a) [1]: How is it affected in (a) forward bias, and**
+    - (a) In forward bias, the barrier potential is reduced. **[1]**
+- **Compartment 2022 · 55/6/2 · Q11(b) [1]: How is it affected in ... (b) reverse bias ?**
+    - (b) In reverse bias, the barrier potential increases. **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q1(d1) [1]: How is the forward biasing different from the reverse biasing in a p-n junction diode ? Name one device each which works under forward and reverse biasing.**
+    - In forward biasing the p-side of the junction is connected to the +ve terminal and n-side to the -ve terminal of the battery. **[0.5]**
+    - In reverse biasing the p-side of the junction is connected to the -ve terminal and n-side to the +ve terminal of the battery. **[0.5]**
+
+## 13. V-I characteristics of a junction diode (§14.6.2)
+
+- 2026-5513-Q27-a: reserved for mocks: don't use
+- 2026-5521-Q29A-iv: reserved for mocks: don't use
+- 2026-5551-Q11: reserved for mocks: don't use
+- 2025-5511-Q28-a: reserved for mocks: don't use
+- 2025-5511-Q28-b: reserved for mocks: don't use
+- 2025-5511-Q28-c: reserved for mocks: don't use
+- 2025-5521-Q12: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q11 (VI paper) [1]: The general purpose diode is normally used in - — A) beyond cut-in voltage region | B) before cut-in voltage region. | C) beyond the reverse saturation current region. | D) before the reverse saturation current region.**
+    - (D) **[1]**
+- **Compartment 2025 · 55/S/1 · Q20 [2]: With the help of a circuit diagram, describe the method to obtain p-n junction diode characteristic when it is forward biased. Draw the shape of the characteristic.** (also in 2 other sets)
+    - circuit diagram: p-n junction diode (+ on the left, - on the right) in series with a rheostat whose slider is taken to the right-hand wire; voltmeter V between the left and right wires, across the diode-rheostat branch; milliammeter mA in the left wire; cell and key in the loop **[1]**
+    - a very small current flows till the applied voltage reaches the barrier potential in the forward bias p-n junction diode. Diode current increases significantly when applied voltage becomes greater than barrier potential. **[0.5]**
+    - graph: I (mA) against V (Volts), current almost zero at first and then rising steeply (forward characteristic) **[0.5]**
+- **SQP 2023-24 · Q29A(iii) [1]: Based on the V-I characteristics of the diode, we can classify diode as — A) bilateral device | B) ohmic device | C) non-ohmic device | D) passive element**
+    - (C) **[1]**
+- **Board 2024 · 55/3/1 · Q28A(d1) [1]: (a) Draw the circuit diagrams for obtaining the V - I characteristics of a p-n junction diode.** (also in 2 other sets)
+    - (a) circuit diagrams for V-I characteristics: (a) forward bias: p-n diode with voltmeter (V) across it, milliammeter (mA) and switch in series, battery with a variable arrow, + terminal towards the p side; (b) reverse bias: the same with a microammeter (microA) and the battery reversed (- towards the p side) [any one circuit diagram] **[1]**
+- **Board 2024 · 55/3/1 · Q28A(d2-i) [1]: (a) ... Explain briefly the salient features of the V - I characteristics in (i) forward biasing, and ...** (also in 2 other sets)
+    - salient features: (i) forward biasing: after threshold voltage or cut in voltage diode current increases significantly (exponentially), even for a small increase in the diode bias voltage **[1]**
+- **Board 2024 · 55/3/1 · Q28A(d2-ii) [1]: (a) ... Explain briefly the salient features of the V - I characteristics in ... (ii) reverse biasing.** (also in 2 other sets)
+    - (ii) reverse biasing: current is very small (~microA) and almost remains constant and it increases rapidly after breakdown voltage **[1]**
+- **Board 2024 · 55/4/1 · Q17(d1-i) [0.5]: Draw the circuit diagram of a p-n junction diode in (i) forward biasing and ...** (also in 2 other sets)
+    - drawing of circuit diagram of p-n junction diode (i) forward bias: figure (a): diode with p on the left and n on the right, voltmeter (V) across it, milliammeter (mA) and switch in series, variable battery with its + terminal on the p side **[0.5]**
+- **Board 2024 · 55/4/1 · Q17(d1-ii) [0.5]: Draw the circuit diagram of a p-n junction diode in ... (ii) reverse biasing.** (also in 2 other sets)
+    - (ii) reverse bias: figure (b): the same circuit with a microammeter (microA) in place of the milliammeter and the battery reversed, its + terminal on the n side **[0.5]**
+- **Board 2024 · 55/4/1 · Q17(d2) [1]: Draw the circuit diagram of a p-n junction diode in (i) forward biasing and (ii) reverse biasing. Also draw its I-V characteristics in the two cases.** (also in 2 other sets)
+    - I-V characteristics in forward and reverse bias *[note: printed 1/2 + 1/2 in one cell]*: forward bias: I (mA) against V (V) in the first quadrant, close to zero and then rising steeply **[0.5]**
+    - reverse bias *[note: printed 1/2 + 1/2 in one cell]*: I (microA) in the third quadrant, a small nearly constant current, then a steep fall at large reverse voltage **[0.5]**
+- **Board 2024 · 55/5/1 · Q28(c) [1]: Explain the following, giving reasons : ... (c) In a diode, the reverse current is practically not dependent on the applied voltage.** (also in 2 other sets)
+    - (c) reverse current is limited due to concentration of minority charge carriers on either side of the junction **[1]**
+- **Compartment 2024 · 55/S/1 · Q11 [1]: Which of the following statements is not true for a p-n junction diode under reverse bias ? — A) The current is almost independent of the applied voltage. | B) Holes flow from p-side to n-side. | C) Electric field in the depletion region increases. | D) n-side of the junction is connected to +ve terminal and p-side to -ve terminal of the battery.** (also in 1 other set)
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/1 · Q17(b) [1]: Two halves of a silicon crystal (A and B) are doped with arsenic and boron respectively, forming a p-n junction in it. A battery is connected across it as shown in the figure. ... (b) Draw V-I graph for this arrangement. *(figure in the paper: ask the instructor)***
+    - (b) V-I graph (reverse bias): V (V) axis to the left with marks 100, 80, 60, 40, 20; I (microA) axis downward with marks 10, 20, 30; the current stays almost zero from the origin to the breakdown voltage V_br (arrow and dotted line between the 100 and 80 marks), then rises steeply (curve turning vertically downward) **[1]**
+- **Board 2023 · 55/1/1 · Q24B(d1) [1]: (b) Draw the circuit arrangement for studying the V - I characteristics of a p-n junction diode in forward bias and reverse bias. Show the plot of V - I characteristic of a silicon diode.** (also in 2 other sets)
+    - circuit diagram, forward bias *[note: printed 1/2 + 1/2 in one cell]*: diode (p, n) with voltmeter (V) across it, milliammeter (mA), switch and variable battery **[0.5]**
+    - circuit diagram, reverse bias *[note: printed 1/2 + 1/2 in one cell]*: diode (p, n) with voltmeter (V) across it, microammeter (microA), switch and variable battery reversed **[0.5]**
+- **Board 2023 · 55/1/1 · Q24B(d2) [1]: (b) Draw the circuit arrangement for studying the V - I characteristics of a p-n junction diode in forward bias and reverse bias. Show the plot of V - I characteristic of a silicon diode.** (also in 2 other sets)
+    - V-I characteristic of silicon diode, forward bias *[note: printed 1/2 + 1/2 in one cell]*: I (mA) against V (V), current rising sharply beyond 0.6 **[0.5]**
+    - V-I characteristic of silicon diode, reverse bias *[note: printed 1/2 + 1/2 in one cell]*: I (microA) small and nearly constant, then rising sharply at the breakdown voltage *[note: labelled V with a subscript blurred in the embedded image]* **[0.5]**
+- **Board 2023 · 55/2/3 · Q4 [1]: A semiconductor device is connected in series with a battery, an ammeter and a resisitor (sic). A current flows in the circuit. If the polarity of the battery is reversed, the current in the circuit almost becomes zero. The device is a/an — A) intrinsic semiconductor | B) p-type semiconductor | C) n-type semiconductor | D) p-n junction diode**
+    - (D) **[1]**
+- **Board 2023 · 55/3/3 · Q25(d1-a) [0.5]: Draw a circuit diagram of a p-n junction diode in (a) forward biasing, and (b) reverse biasing. Draw the V - I characteristics for each case.**
+    - circuit diagram (a) Forward Bias: p-n junction diode (p on the left, n on the right, arrow from p to n) with Voltmeter(V) connected across it; Milliammeter (mA) and Switch in series; variable battery with its + terminal on the p side and - on the n side **[0.5]**
+- **Board 2023 · 55/3/3 · Q25(d1-b) [0.5]: Draw a circuit diagram of a p-n junction diode in (a) forward biasing, and (b) reverse biasing. Draw the V - I characteristics for each case.**
+    - circuit diagram (b) Reverse Bias: p-n junction diode (p on the left, n on the right, arrow from p to n) with Voltmeter(V) connected across it; Microammeter (microA) and Switch in series; variable battery with its - terminal on the p side and + on the n side **[0.5]**
+- **Board 2023 · 55/3/3 · Q25(d2) [1]: Draw a circuit diagram of a p-n junction diode in (a) forward biasing, and (b) reverse biasing. Draw the V - I characteristics for each case.**
+    - VI Characteristics *[note: printed 0.5 + 0.5 in one cell; box: VI characteristics for each case]*: graph with I (mA) up, I (microA) down and V (V) to the right; forward current rising steeply after 0.6 on the V axis; reverse current nearly zero until it falls sharply at V_br (dotted line, arrow) **[0.5]**
+    - VI Characteristics *[note: printed 0.5 + 0.5 in one cell; box: VI characteristics for each case]*: graph with I (mA) up, I (microA) down and V (V) to the right; forward current rising steeply after 0.6 on the V axis; reverse current nearly zero until it falls sharply at V_br (dotted line, arrow) **[0.5]**
+- **Board 2023 · 55/5/1 · Q32A(d1-i) [1]: (a) Draw the circuit arrangement for studying V-I characteristics of a p-n junction diode in (i) forward biasing and** (also in 2 other sets)
+    - circuit (i) (a), forward bias: battery with variable tapping, + towards the p side; diode p (left) to n (right), arrow pointing right; voltmeter (V) across the diode; milliammeter (mA) and switch in series **[1]**
+- **Board 2023 · 55/5/1 · Q32A(d1-ii) [1]: (a) Draw the circuit arrangement for studying V-I characteristics of a p-n junction diode in ... (ii) reverse biasing.** (also in 2 other sets)
+    - circuit (b), reverse bias: battery with variable tapping, - towards the p side; diode p (left) to n (right); voltmeter (V) across the diode; microammeter (microA) and switch in series **[1]**
+- **Board 2023 · 55/5/1 · Q32A(d2) [1]: Draw the typical V-I characteristics of a silicon diode.** (also in 2 other sets)
+    - graph (c): I (mA) upward, ticks 20 to 100, against V (V), ticks 0.2 to 1.0; forward current near zero, then rising steeply beyond the 0.6 tick; reverse side: V ticks 100, 80, 60, 40, 20 to the left and I (microA) ticks 10, 20, 30 downward; reverse current small until V_br, then falling steeply (Note: Please do not deduct marks for not showing values.) **[1]**
+- **Compartment 2023 · 55/C/1 · Q33A(i-d1) [1]: (a) (i) Draw the circuit diagram used to study I - V characteristics of a p-n junction diode in conducting mode. Mark on the graph the threshold voltage of the diode. Explain the significance of this voltage.** (also in 2 other sets)
+    - (a) (i) circuit diagram (a): p-n junction diode (p and n marked) with a voltmeter (V) across it, a milliammeter (mA) and a switch in series, and a battery (+ and - marked) with a variable-voltage arrow *[note: box: (a) (i) Circuit diagram 1, I-V characteristics 1, Moving (sic) of threshold voltage 0.5, Significance of threshold voltage 0.5; (ii) Finding voltage difference between A and B 2]* **[1]**
+- **Compartment 2023 · 55/C/1 · Q33A(i-d2) [1.5]: (a) (i) Draw the circuit diagram used to study I - V characteristics of a p-n junction diode in conducting mode. Mark on the graph the threshold voltage of the diode. Explain the significance of this voltage.** (also in 2 other sets)
+    - graph: I-V characteristic, I (mA) upward and V (V) to the right, the forward current rising steeply beyond the knee; reverse current on a downward I (microA) axis with a sharp rise at breakdown on the far left **[1]**
+    - marking of the threshold voltage on the graph *[note: the half is printed level with the graph's V axis; no threshold-voltage label is legible on the printed graph; box: Moving (sic) of threshold voltage 0.5]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q5(a) [1]: Answer the following, giving reason : (a) The resistance of a p-n junction is low when it is forward biased and is high when it is reversed biased (sic).** (also in 2 other sets)
+    - a) When a p-n junction is forward biased, the junction width decreases and as a result, its resistance also decreases. **[0.5]**
+    - On the other hand, when a p-n junction is reverse biased, the junction width increases hence resistance increases. **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q5(i) [1]: (i) Draw V-I characteristics of a p-n Junction diode.** (also in 2 other sets)
+    - i) graph: V-I characteristics: I (mA) axis 20 to 100 and V (V) axis 0.2 to 1.0 in forward bias; reverse voltage axis 20 to 100 and I (microA) axis 10 to 30; forward current rising steeply, reverse current small until it rises sharply at V_br *[note: subscript blurred in the pasted figure, arrow]* **[1]**
+- **Compartment 2022 · 55/6/1 · Q10(a) [1]: (a) Why is the reverse bias current almost independent of applied voltage up to breakdown voltage ?** (also in 1 other set)
+    - a) The current is not limited by the magnitude of the applied voltage but is limited due to the concentration of the minority carriers on either side of the junction. **[1]**
+- **Compartment 2022 · 55/6/1 · Q10(b) [1]: (b) Why does the reverse current show a sudden increase at breakdown voltage ?** (also in 1 other set)
+    - b) At the breakdown voltage, a large number of covalent bonds break, resulting in the increase of large number of charge carriers. Hence current increases suddenly. **[1]**
+- **Compartment 2022 · 55/6/1 · Q10(d1) [1]: Draw V - I characteristics of a p-n junction diode. Answer the following giving reasons :** (also in 1 other set)
+    - graph: V-I characteristics: I (mA) axis upward with marks 20, 40, 60, 80, 100 and V (V) axis to the right with marks 0.2, 0.4, 0.6, 0.8, 1.0; reverse voltage marks 100, 80, 60, 40, 20 to the left and I (microA) axis downward with marks 10, 20, 30; forward current rising steeply after the knee; reverse current small and nearly constant until it rises sharply at the breakdown point, marked by an arrow labelled V with a subscript unreadable in the pasted figure (UNK) and a dotted line **[1]**
+
+## 14. Threshold voltage, breakdown voltage and reverse saturation current (§14.6.2)
+
+- 2026-5513-Q27-b-ii: reserved for mocks: don't use
+- **Board 2023 · 55/5/1 · Q32A(d3-ii) [1]: Describe briefly the following terms : ... (ii) breakdown voltage in reverse biasing.** (also in 2 other sets)
+    - Breakdown voltage: It is the voltage under reverse bias for which reverse current increases sharply. **[1]**
+- **Board 2023 · 55/B · Q24(i) (VI paper) [1]: Define the following terms in relation to the working of a p-n junction diode : (i) Knee voltage**
+    - (i) In forward bias of a p-n junction diode the external applied voltage beyond which the current begins to flow rapidly is called Knee Voltage. **[1]**
+- **Board 2023 · 55/B · Q24(ii) (VI paper) [1]: Define the following terms in relation to the working of a p-n junction diode : (ii) Reverse saturation current**
+    - (ii) In reverse bias of a p-n junction diode the current is due to minority carriers which is not very much dependent on the applied voltage. This current is called reverse saturation current. **[1]**
+- **Compartment 2023 · 55/C/1 · Q33A(i-d3) [0.5]: (a) (i) Draw the circuit diagram used to study I - V characteristics of a p-n junction diode in conducting mode. Mark on the graph the threshold voltage of the diode. Explain the significance of this voltage.** (also in 2 other sets)
+    - Beyond threshold voltage in forward bias diode current increases significantly even for very small increases in diode bias voltage. **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q5(ii) [1]: (ii) Differentiate between the threshold voltage and the breakdown voltage for a diode.** (also in 2 other sets)
+    - ii) Threshold Voltage: Forward bias voltage at which the current increases significantly (exponentially) even for a very small increase in voltage. *[note: the 1/2 is printed between this line and the first 'Alternatively:']* **[0.5]**
+    - Break down voltage: Reverse bias voltage at which current increases suddenly **[0.5]**
+
+## 15. Dynamic resistance of a diode (§14.6.2)
+
+- 2026-5531-Q11: reserved for mocks: don't use
+- 2025-5521-Q28-c: reserved for mocks: don't use
+- **Board 2025 · 55/B · Q21 (VI paper) [2]: When the voltage across a p-n junction diode is increased from 0.90 V to 0.95 V, the diode current changes by 0.005 A. Find the dynamic resistance of the diode.**
+    - dynamic resistance r_d = Delta V/Delta I **[0.5]**
+    - r_d = (0.95 - 0.90)/0.005 = 0.05/0.005 **[1]**
+    - r_d = 10 ohm **[0.5]**
+- **SQP 2023-24 · Q29(iv) [1]: The V-I characteristic of a diode is shown in the figure. The ratio of the resistance of the diode at I = 15 mA to the resistance at V = -10 V is — A) 100 | B) 1e6 | C) 10 | D) 1e-6 *(figure in the paper: ask the instructor)***
+    - (D) **[1]**
+- **Compartment 2023 · 55/C/1 · Q33B(ii) [1]: (ii) In a silicon diode, the current increases from 10 mA to 20 mA when the voltage changes from 0.6 V to 0.7 V. Calculate the dynamic resistance of the diode.** (also in 2 other sets)
+    - (ii) r_d = Delta V/Delta I = (0.7 - 0.6)/((20 - 10) x 1e-3); r_d = 10 ohm *[note: the 1 is printed beside the first line; r_d = 10 ohm has no mark of its own; box: (ii) Calculation of dynamic resistance 2]* **[1]**
+
+## 16. Diode circuits (§14.6.2)
+
+- **SQP 2025-26 · Q29(I) [1]: (I) Ge and Si diodes start conducting at 0.3 V and 0.7 V respectively. In the following figure if Ge diode connection are reversed, the value of V_0 changes by (assume that the Ge diode has large breakdown voltage) — A) 0.2 V | B) 0.4 V | C) 0.6 V | D) 0.8 V *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
+- **SQP 2025-26 · Q29(II) [1]: (II.) The value of V_0 and I_d for the network are : — A) 13 V, 2.32 mA | B) 11.7 V, 2.08 mA | C) 11.3 V, 2.01 mA | D) 11 V, 1.96 mA *(figure in the paper: ask the instructor)***
+    - (D) **[1]**
+- **SQP 2025-26 · Q29(III) [1]: (III.) The circuit shown below contains two ideal diodes, each with a forward resistance of 50 ohm. If the battery voltage is 6 V, the current through the 100 ohm resistance (in amperes) is — A) 0.036 | B) 0.020 | C) 0.030 | D) 0.027 *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
+- **SQP 2025-26 · Q29(IV) [1]: (IV) In the figure, potential difference between A and B is — A) Zero | B) 5 V | C) 10 V | D) 15 V *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- 2026-5511-Q25-a: reserved for mocks: don't use
+- 2026-5511-Q25-b: reserved for mocks: don't use
+- 2026-5511-Q25-c: reserved for mocks: don't use
+- 2026-5532-Q08: reserved for mocks: don't use
+- **SQP 2024-25 · Q25(II-a) [0.5]: (II) In the given diagram considering an ideal diode, in which condition will the bulb glow (a) when the switch is open ... Justify your answer. *(figure in the paper: ask the instructor)***
+    - (ii) Answer will be (a) when switch is open **[0.5]**
+- **SQP 2024-25 · Q25(II-b) [0.5]: (II) In the given diagram considering an ideal diode, in which condition will the bulb glow (b) when the switch is closed. Justify your answer. *(figure in the paper: ask the instructor)***
+    - as when switch is closed diode will be forward biased and current will by-pass the bulb **[0.5]**
+- 2025-5521-Q21: reserved for mocks: don't use
+- **SQP 2023-24 · Q29(i) [1]: In the given figure, a diode D is connected to an external resistance R = 100 ohm and an emf of 3.5 V. If the barrier potential developed across the diode is 0.5 V, the current in the circuit will be: — A) 40 mA | B) 20 mA | C) 35 mA | D) 30 mA *(figure in the paper: ask the instructor)***
+    - (D) **[1]**
+- **SQP 2023-24 · Q29(ii) [1]: In which of the following figures, the pn diode is reverse biased? — A) circuit (a): -12V terminal, diode with its bar towards -12V, R to -5V | B) circuit (b): ground, diode pointing away from ground, R to -10V | C) circuit (c): ground, diode pointing away from ground, R to +5V | D) circuit (d): +5V terminal, diode with its bar towards +5V, R to +10V *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **SQP 2023-24 · Q29B(iii) [1]: Two identical PN junctions can be connected in series by three different methods as shown in the figure. If the potential difference in the junctions is the same, then the correct connections will be — A) in the circuits (1) and (2) | B) in the circuits (2) and (3) | C) in the circuits (1) and (3) | D) only in the circuit (1) *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/1 · Q30(i) [1]: (i) Which bulb/bulbs will glow in the given circuit ? — A) B_1 only | B) B_2 only | C) Both B_1 and B_2 | D) Neither B_1 nor B_2 *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2023 · 55/4/1 · Q15 [1]: The threshold voltage for a p-n junction diode used in the circuit is 0.7 V. The type of biasing and current in the circuit are : — A) Forward biasing, 0 A | B) Reverse biasing, 0 A | C) Forward biasing, 5 mA | D) Reverse biasing, 2 mA *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2023 · 55/C/1 · Q33A(ii) [2]: (ii) In the circuit shown in the figure, the forward voltage drop across the diode is 0.3 V. Find the voltage difference between A and B. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) V_A - 5e3 x 0.2e-3 - 0.3 - 5e3 x 0.2e-3 - V_B = 0; V_A - V_B = 2.3 volt (the 2 sits between the significance sentence and this line; the box gives (ii) 2) **[2]**
+
+## 17. Half-wave and full-wave rectifiers (§14.7)
+
+- **SQP 2025-26 · Q22 [3]: With the help of circuit diagram explain working of the full wave rectifier.**
+    - D_1 and D_2 conduct only in forward bias; in one half cycle D_1 is forward biased (potential at Q above P) and D_2 does not conduct; in the other half cycle D_2 conducts and D_1 does not **[1]**
+    - hence DC output as shown: diagram of full wave rectifier (primary AB, centre-tapped secondary CD, D_1, D_2, load R_L between P and Q) with input and output waveforms **[2]**
+- 2026-5541-Q28: reserved for mocks: don't use
+- 2026-5551-Q28: reserved for mocks: don't use
+- **Compartment 2026 · 55/7/1 · Q25 [3]: Draw a labelled diagram of a full wave rectifier circuit. State its working principle and show the input-output waveforms.** (also in 2 other sets)
+    - labelled circuit diagram: centre-tap transformer, diode D_1 from end A and diode D_2 from end B joined at X, load R_L between X and Y, Y to the centre tap, output across XY **[1]**
+    - working principle: a diode conducts only when forward biased; when A is positive with respect to the centre tap, B is negative, D_1 is forward biased and conducts while D_2 is reverse biased; in the next half cycle B is positive, D_2 conducts and D_1 does not; in both half cycles the current through R_L flows in the same direction **[1]**
+    - input waveform: sinusoidal ac voltage against t (at A and at B, in antiphase) **[0.5]**
+    - output waveform across R_L: unidirectional pulses in every half cycle, due to D_1 and due to D_2 alternately, against t **[0.5]**
+- **Board 2026 · 55/B · Q28(a) (VI paper) [2]: (a) Explain the working of a junction diode as a half-wave rectifier.**
+    - if an alternating voltage is applied across a diode in series with a load, the diode is forward biased only during the half cycles of the a.c input; in the positive half cycle there is a current through the load resistor and an output voltage, whereas there is no output current in the negative half cycle; the output voltage, though still varying, is restricted to only one direction and is said to be rectified; since the rectified output is only for half of the input a.c wave, it is called a half-wave rectifier **[2]**
+- **Board 2026 · 55/B · Q28(b) (VI paper) [1]: (b) The efficiency of a half-wave rectifier is 40%. What happens to the remaining 60% power ?**
+    - a half wave rectifier utilizes only one half of the a.c cycle, resulting in a pulsating d.c output; the other half of a.c is discarded or blocked; discarded power during half cycle is 60%, which is not converted into d.c **[1]**
+- **Compartment 2026 · 55/B/7 · Q28(d1) (VI paper) [2]: Explain the working of a full-wave rectifier.**
+    - a full-wave rectifier uses a centre-tap transformer and two p-n junction diodes D_1 and D_2 connected to the two ends of the secondary, their outputs joined and taken through the load R_L to the centre tap; in the half cycle when end A is positive with respect to the centre tap, D_1 is forward biased and conducts while D_2 is reverse biased, and current flows through R_L **[1]**
+    - in the next half cycle end B is positive: D_2 conducts and D_1 is reverse biased, and the current through R_L flows in the same direction as before **[0.5]**
+    - hence output is obtained in both half cycles of the input, as unidirectional (pulsating dc) voltage across R_L **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q28(d2) (VI paper) [1]: Differentiate between a half-wave rectifier and a full-wave rectifier.**
+    - the half-wave rectifier gives output only for one half of the input cycle; the full-wave rectifier gives output for both halves of the input cycle **[1]**
+- **SQP 2024-25 · Q22(I) [2]: (I) Identify the circuit elements X and Y as shown in the given block diagram and draw the output waveforms of X and Y. *(figure in the paper: ask the instructor)***
+    - (I) X = Full wave rectifier **[0.5]**
+    - Y = Filter **[0.5]**
+    - figure (Output Waveform for X): full-wave signal, V_out against t, equal half-sine humps of peak V_p **[0.5]**
+    - figure (Output Waveform for Y): output with capacitor input filter, a nearly steady level with small ripples above the dotted full-wave humps **[0.5]**
+- **SQP 2024-25 · Q22(II) [1]: (II) If the centre tapping is shifted towards Diode D1 as shown in the diagram, draw the output waveform of the given circuit. *(figure in the paper: ask the instructor)***
+    - (ii) figure: Output waveform (across R_L) against t: smaller humps Due to D_1 alternating with larger humps Due to D_2 **[1]**
+- 2025-5551-Q25-d1: reserved for mocks: don't use
+- 2025-5551-Q25-d2: reserved for mocks: don't use
+- **SQP 2023-24 · Q17(b) [1]: (b) Draw the circuit diagram of full wave rectifier.**
+    - (b) Circuit diagram of full wave rectifier: centre-tap transformer (primary on the left, secondary with centre tap); diode 1 (D_1) from end A and diode 2 (D_2) from end B, each pointing towards the common junction; load R_L between X and Y, Y joined to the centre tap and earthed; output across X and Y **[1]**
+- **Board 2024 · 55/2/1 · Q28 [3]: With the help of a circuit diagram, explain the working of a p-n junction diode as a full wave rectifier. Draw its input and output waveforms.** (also in 2 other sets)
+    - circuit diagram: centre-tap transformer; diode 1 (D_1) from A and diode 2 (D_2) from B joined at X; load R_L between X and Y (output); centre tap to Y (earthed) **[1]**
+    - when input voltage at A with respect to the centre tap at any instant is positive, at that instant voltage at B, being out of phase will be negative; during the positive half cycle diode D_1 gets forward biased and conducts while diode D_2 gets reverse biased and does not conduct; hence during positive half cycle an output current and output voltage across R_L is obtained **[0.5]**
+    - during second half of the cycle when voltage at A becomes negative with respect to centre tap, the voltage at B would be positive hence D_1 would not conduct but D_2 would be giving an output current and output voltage; we get output voltage in both positive and negative half cycles **[0.5]**
+    - waveforms: waveform at A; waveform at B (opposite in phase); output waveform across R_L with one hump in every half cycle, marked due to D_1, due to D_2, due to D_1, due to D_2 **[1]**
+- **Board 2024 · 55/5/1 · Q27(b) [2]: (b) With the help of a circuit diagram, explain the working of a full wave rectifier.** (also in 2 other sets)
+    - (b) circuit diagram: centre-tap transformer, primary on the left; secondary ends A and B, centre tap earthed; Diode 1 (D_1) from A and Diode 2 (D_2) from B, both pointing towards X where their outputs join; load R_L from X to Y, Y returned to the centre tap; output across X and Y **[1]**
+    - when input voltage to A, with respect to the centre tap at any instant is positive, at that instant voltage at B, being out of phase will be negative, diode D_1 gets forward biased and conducts while D_2 being reverse biased does not conduct; hence during this half cycle an output current and output voltage across R_L is obtained; during second half of the cycle when voltage at A becomes negative with respect to centre tap, the voltage at B would be positive; hence D_1 would not conduct but D_2 would be giving an output current and output voltage; thus output voltage is obtained during both halves of the cycle **[1]**
+- **Compartment 2024 · 55/B/S · Q12 (VI paper) [1]: The output of a full-wave rectifier is : — A) steady | B) continuous with ripple | C) continuous without any ripple | D) zero during alternate half cycles of input**
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/1 · Q30A(ii) [1]: (ii) (a) A full-wave rectifier circuit is shown in the figure. The contribution in output waveform from junction diode D_1 is : — A) A, D | B) A, C | C) B, D | D) B, C *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/1 · Q30B(ii) [1]: (ii) (b) The output in a half-wave rectifier is : — A) unidirectional without ripple | B) steady and continuous | C) unidirectional with ripple | D) steady but discontinuous** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/1/1 · Q13 [1]: An ac source of voltage is connected in series with a p-n junction diode and a load resistor. The correct option for output voltage across load resistance will be : — A) full sine wave, positive and negative half cycles | B) only positive half cycles, one after another with no gap | C) positive half cycles separated by zero intervals | D) constant (horizontal line) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/3/1 · Q25(d2) [1]: Explain the property of a p-n junction which makes it suitable for rectifying alternating voltages. Differentiate between a half-wave and a full-wave rectifier.** (also in 2 other sets)
+    - The half-wave rectifier gives output only for half of the input cycle. The full-wave rectifier gives output for both the halves of the input cycles. **[1]**
+- **Board 2023 · 55/5/1 · Q32B(d2) [2]: With the help of a circuit diagram, explain the working of junction diode as a full wave rectifier.** (also in 2 other sets)
+    - circuit: centre-tap transformer; Diode 1 (D_1) from end A and Diode 2 (D_2) from end B, both pointing to the junction X; load R_L from X to Y; Y to the centre tap; output across X and Y **[1]**
+    - Suppose the input voltage to A with respect to the centre-tap at any instant is positive. At that instant, voltage at B being out of phase will be negative. So, diode D_1 gets forward biased and conducts (while D_2 being reverse biased is not conducting). Hence, during this positive half cycle we get an output current (and a output voltage across the load resistor R_L). In the course of ac cycle when the voltage at A becomes negative with respect to centre tap, the voltage at B would be positive. In this part of the cycle diode D_1 would not conduct but diode D_2 would, giving an output current and output voltage (across R_L) during the negative half cycle of the input ac. **[1]**
+- **Board 2023 · 55/5/1 · Q32B(d3) [1]: Draw its input and output waveforms.** (also in 2 other sets)
+    - waveforms (i) at A and (ii) at B: sinusoids against t, out of phase **[0.5]**
+    - output waveform (across R_L): a positive hump in every half cycle, marked due to D_1, D_2, D_1, D_2 in turn **[0.5]**
+- **SQP 2021-22 · Q5 [3]: Explain with a proper diagram how an ac signal can be converted into dc (pulsating) signal with output frequency as double than the input frequency using pn junction diode. Give its input and output waveforms.**
+    - A junction diode allows current to pass only when it is forward biased. So, if an alternating voltage is applied across a diode the current flows only in that part of the cycle when the diode is forward biased. This property is used to rectify alternating voltages and the circuit used for this purpose is called a rectifier. **[1]**
+    - Circuit Diagram: Centre-Tap Transformer; Diode 1 (D_1) from end A and Diode 2 (D_2) from end B, both pointing towards X; load R_L between X and Y (Output); Centre Tap joined to Y and earthed **[1]**
+    - Working with input and output waveforms: (i) input sine wave, (ii) Waveform at B in opposite phase, (b); Output waveform (across R_L): one positive half-cycle pulse per half-cycle, labelled Due to D_1, Due to D_2, Due to D_1, Due to D_2 **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q11(d1) [2]: With the help of a circuit diagram, explain the working of a p-n junction diode as a full-wave rectifier. Also draw its input and output waveforms.** (also in 2 other sets)
+    - circuit diagram of a full wave rectifier: Centre-Tap Transformer (dashed box), secondary ends A and B; Diode 1 (D_1) from A and Diode 2 (D_2) from B, both pointing towards X; load R_L from X to Y (arrows X to Y); Output across X and Y; Centre Tap joined to Y and earthed **[1]**
+    - Let input voltage at A w.r.t. the centre tap at any instant is positive, then voltage at B will be negative. So, diode D_1 gets forwarded biased & D_2 gets reverse biased. Hence output current is obtained. When voltage at A becomes -ve; then voltage at B would be +ve, hence D_1, gets reverse biased & D_2 gets forwarded biased. So output current is again obtained as shown in the figure. **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q11(d2) [1]: With the help of a circuit diagram, explain the working of a p-n junction diode as a full-wave rectifier. Also draw its input and output waveforms.** (also in 2 other sets)
+    - Input Waveform: sine wave against t **[0.5]**
+    - Output waveform: full-wave rectified pulses against t, all on one side of the axis, labelled Due to D_1, Due to D_2, Due to D_1, Due to D_2 **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q1 [2]: With the help of a circuit diagram, explain briefly how a p-n junction diode works as a half-wave rectifier.**
+    - Circuit diagram of p-n junction diode as half wave rectifier: Transformer (dashed box) with Primary across an ac source and Secondary; secondary terminal A to a diode pointing towards X; load R_L between X and Y; Y joined to the other secondary terminal B (arrows on the secondary leads) **[1]**
+    - When voltage at A is positive, diode is forward biased and it conducts and when voltage at A is negative, diode is reverse biased and it does not conduct, so output is zero. *[note: the 1 is printed beside the 'Alternatively:' heading just below this line]* **[1]**
+- **Board 2022 (Term 2) · 55/5/3 · Q1 [2]: Give two differences between a half wave rectifier and a full wave rectifier.**
+    - Half Wave Rectifier / Full Wave Rectifier: 1. Only one half of signal is rectified. / 1. Both halves of the signal are rectified. *[note: the 1 is printed level with the table's header row, just above difference 1]* **[1]**
+    - 2. Frequency of output is same as of input frequency. / 2. Frequency of output is double that of the input frequency **[1]**
+
+## 18. Why a diode can rectify (§14.7)
+
+- **Board 2025 · 55/7/1 · Q28(d2) [1]: ... Which feature of junction diode makes it suitable for its use as a rectifier ?** (also in 2 other sets)
+    - diode allows current to pass only when it is forward biased as resistance is small, whereas in reverse bias, its resistance is very large **[1]**
+- **SQP 2023-24 · Q17(a) [1]: (a) Name the device which utilizes unilateral action of a pn diode to convert ac into dc.**
+    - (a) Rectifier **[1]**
+- **Board 2024 · 55/5/1 · Q27(a) [1]: (a) Explain the characteristics of a p-n junction diode that makes it suitable for its use as a rectifier.** (also in 2 other sets)
+    - (a) p-n junction diode allows current to pass only when it is forward biased **[1]**
+- **Board 2023 · 55/3/1 · Q25(d1) [1]: Explain the property of a p-n junction which makes it suitable for rectifying alternating voltages. Differentiate between a half-wave and a full-wave rectifier.** (also in 2 other sets)
+    - pn-junction conducts in forward bias. **[1]**
+- **Board 2023 · 55/5/1 · Q32B(d4) [1]: State the characteristic property of a junction diode that makes it suitable for rectification.** (also in 2 other sets)
+    - Property Junction diode allows current to pass only when it is forward biased. **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q3 [2]: Write the characteristics of a p-n junction which make it suitable for rectification.**
+    - The unidirectional property of a diode makes it suitable for rectification. **[2]**
+- **Board 2022 (Term 2) · 55/4/2 · Q2 [2]: Name the device which converts an ac input signal into a dc output signal. Write the principle of working of the device.**
+    - Rectifier **[1]**
+    - The unidirectional property of a diode makes it suitable for reflection *[note: sic; rectification]*. **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q5(iii) [1]: (iii) Write the property of a junction diode which makes it suitable for rectification of ac voltages.** (also in 2 other sets)
+    - iii) Junction Diode conducts when it is forward biased and does not conduct when reverse biased. **[1]**
+
+## 19. Rectifier output: ripple frequency and filter capacitor (§14.7)
+
+- 2025-5561-Q30B-iv: reserved for mocks: don't use
+- **Board 2024 · 55/4/1 · Q29(iv) [1]: (iv) An ac voltage V = 0.5 sin (100 pi t) volt is applied, in turn, across a half-wave rectifier and a full-wave rectifier. The frequency of the output voltage across them respectively will be — A) 25 Hz, 50 Hz | B) 25 Hz, 100 Hz | C) 50 Hz, 50 Hz | D) 50 Hz, 100 Hz** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/1 · Q30(iv) [1]: (iv) If the frequency of the half-wave rectifier is 50 Hz, the frequency of full-wave rectifier is : — A) 25 Hz | B) 50 Hz | C) 100 Hz | D) 200 Hz** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2023 · 55/C/1 · Q15 [1]: In which of the following diagrams is the capacitor 'C' connected correctly to provide smooth output of a half-wave rectifier ? — A) C in series in the top wire before the diode; load on the right arm | B) C across the source, before the diode; load on the right arm | C) C across the load, after the diode | D) C in series with the load on the right arm, after the diode *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) **[1]**

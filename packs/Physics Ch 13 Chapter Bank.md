@@ -25,13 +25,15 @@
     - (ii) No **[0.5]**
     - the mass number of a nucleus is the sum of number of proton(Z) and number of neutrons (N) / A = Z + N / Two nuclei with different mass numbers A_1 and A_2, may have , have *[note: sic]* different Z. **[0.5]**
 
-## 3. Composition of the nucleus (§13.2)
+## 3. Composition and basic properties of the nucleus (§13.2)
 
 - **Board 2026 · 55/B · Q8 (VI paper) [1]: Which of the following particles do not exist in _92U^238 nucleus ? — A) 92 protons | B) 92 electrons | C) 146 neutrons | D) 238 nucleons**
     - (B) **[1]**
 - **Board 2024 · 55/1/1 · Q28(a) [1]: (a) State any two properties of a nucleus.** (also in 1 other set)
     - first property (a) (Any TWO): (i) the nucleus is positively charged / (ii) the nucleus consists of protons and neutrons / (iii) the nuclear density is independent of mass number / (iv) the radius of the nucleus, R = R_o*A^(1/3)); printed 1/2 + 1/2 **[0.5]**
     - second property (any two of the four listed); printed 1/2 + 1/2 **[0.5]**
+- **Board 2024 · 55/1/1 · Q28(b) [1]: (b) Why is the density of a nucleus much more than that of an atom ?** (also in 1 other set)
+    - b) atoms have large amount of empty spaces; mass is concentrated in nucleus **[1]**
 - **Board 2023 · 55/B · Q13 (VI paper) [1]: The number of neutrons in 237/91 Pa is : — A) 91 | B) 146 | C) 237 | D) 164**
     - (B) **[1]**
 
@@ -85,8 +87,6 @@
     - density of nucleus rho = M/V = A/((4/3)*pi*R_o^3*A) **[0.5]**
     - rho = 3/(4*pi*R_o^3) = constant **[0.5]**
     - the nuclear density is independent of A **[0.5]**
-- **Board 2024 · 55/1/1 · Q28(b) [1]: (b) Why is the density of a nucleus much more than that of an atom ?** (also in 1 other set)
-    - b) atoms have large amount of empty spaces; mass is concentrated in nucleus **[1]**
 - **Board 2024 · 55/1/1 · Q28(c) [1]: (c) Show that the density of the nuclear matter is the same for all nuclei.** (also in 1 other set)
     - c) density = mass/volume = m*A/((4/3)*pi*R^3) = m*A/((4/3)*pi*R_o^3*A) = m/((4/3)*pi*R_o^3); so, density is independent of mass number **[1]**
 - **Board 2023 · 55/1/1 · Q12 [1]: The mass density of a nucleus of mass number A is : — A) proportional to A^(1/3) | B) proportional to A^(2/3) | C) proportional to A^3 | D) independent of A**
