@@ -18,7 +18,7 @@
     - (a) **[1]**
 - **Board 2023 · 65/4/2 · Q5 [1]: The value of the determinant det[[2, 7, 1], [1, 1, 1], [10, 8, 1]] is : — A) 47 | B) -79 | C) 49 | D) -51**
     - (a) **[1]**
-- **Board 2023 · 65/5/1 · Q37(II) [1]: (II) Find |A|.** (also in 2 other sets)
+- **Board 2023 · 65/5/1 · Q37(II) [1]: (II) Find |A|. *[note: given above this part in the paper: Gautam: 5 pens, 3 bags, 1 instrument box, Rs 160; Vikram: 2 pens, 1 bag, 3 instrument boxes, Rs 190; Ankur: 1 pen, 2 bags, 4 instrument boxes, Rs 250; A the coefficient matrix of (I)]*** (also in 2 other sets)
     - (II) |A| = 5(4 - 6) - 3(8 - 3) + 1(4 - 1) = -22 **[1]**
 - **Board 2023 · 65/5/2 · Q5 [1]: The value of the determinant det[[6, 0, -1], [2, 1, 4], [1, 1, 3]] is — A) 10 | B) 8 | C) 7 | D) -7**
     - (d) **[1]**
@@ -27,7 +27,7 @@
     - = -x^3 - x + x sin^2 theta + sin theta cos theta - cos theta sin theta + x cos^2 theta = -x^3 - x + x = -x^3, independent of theta *[note: the first two forms are printed with no mark of their own]* **[1.5]**
 - **Compartment 2023 · 65/B/C · Q3 (VI paper) [1]: If A = [[4, -3], [9, -3]], then |A| is equal to : — A) 15 | B) -42 | C) 0 | D) 25**
     - (a) **[1]**
-- **Compartment 2023 · 65/B/C · Q36A(iii) (VI paper) [2]: (iii) (a) Find |A|.**
+- **Compartment 2023 · 65/B/C · Q36A(iii) (VI paper) [2]: (iii) (a) Find |A|. *[note: given above this part in the paper: A as in (ii); Rs 200 for 8 English and 4 Hindi pages; Rs 275 for 5 English and 10 Hindi pages, as in the passage]***
     - (iii)(a) |A| = 60 **[2]**
 
 ## 2. Find an unknown from the value of a determinant (§4.2)
@@ -144,7 +144,7 @@
     - => 4sin^3 x + 4sin^2 x - 3sin x = 0 **[1]**
     - => sin x(4sin^2 x + 4sin x - 3) = 0 => sin x(2sin x - 1)(2sin x + 3) = 0 **[1]**
     - Solving to get x = 0, pi/6 **[1]**
-- **Board 2026 · 65/4/1 · Q37(ii) [1]: (ii) Find if A^-1 exists. Justify your answer.** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q37(ii) [1]: (ii) Find if A^-1 exists. Justify your answer. *[note: given above this part in the paper: A of AX = B from (i); cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*** (also in 2 other sets)
     - (ii) |A| = -8 != 0, so A^-1 exists. **[1]**
 - **Board 2024 · 65/5/3 · Q2 [1]: For the matrix A = [[2, -1, 1], [lambda, 2, 0], [1, -2, 3]] to be invertible, the value of lambda is : — A) 0 | B) 10 | C) R - {10} | D) R - {-10}**
     - (D) **[1]**
@@ -174,12 +174,12 @@
     - (C) **[1]**
 - **Board 2024 · 65/5/1 · Q4 [1]: If inverse of matrix [[7, -3, -3], [-1, 1, 0], [-1, 0, 1]] is the matrix [[1, 3, 3], [1, lambda, 3], [1, 3, 4]], then value of lambda is : — A) -4 | B) 1 | C) 3 | D) 4** (also in 2 other sets)
     - (D) **[1]**
-- **Board 2023 · 65/5/1 · Q37A(III) [2]: (III) Find A^-1.** (also in 2 other sets)
+- **Board 2023 · 65/5/1 · Q37A(III) [2]: (III) Find A^-1. *[note: given above this part in the paper: Gautam: 5 pens, 3 bags, 1 instrument box, Rs 160; Vikram: 2 pens, 1 bag, 3 instrument boxes, Rs 190; Ankur: 1 pen, 2 bags, 4 instrument boxes, Rs 250; A the coefficient matrix of (I)]*** (also in 2 other sets)
     - (III) adj (A) = [[-2, -5, 3], [-10, 19, -7], [8, -13, -1]]' = [[-2, -10, 8], [-5, 19, -13], [3, -7, -1]] **[1]**
     - => A^-1 = (1/(-22)) [[-2, -10, 8], [-5, 19, -13], [3, -7, -1]] **[1]**
 - **Board 2023 · 65/B · Q4 (VI paper) [1]: If A = [[1, 2], [3, 5]], then A^-1 is given by : — A) [[5, -2], [-3, 1]] | B) [[-5, 2], [3, -1]] | C) [[-5, 3], [2, -1]] | D) [[5, 3], [1, 2]]**
     - (b) **[1]**
-- **Compartment 2023 · 65/B/C · Q36B(iii) (VI paper) [2]: (iii) (b) Find (adj A).**
+- **Compartment 2023 · 65/B/C · Q36B(iii) (VI paper) [2]: (iii) (b) Find (adj A). *[note: given above this part in the paper: A as in (ii); Rs 200 for 8 English and 4 Hindi pages; Rs 275 for 5 English and 10 Hindi pages, as in the passage]***
     - (iii)(b) adj A = [[10, -4], [-5, 8]] **[2]**
 
 ## 12. Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′ (§4.5)
@@ -295,24 +295,24 @@
 
 ## 17. Write a situation as linear equations and as AX = B (§4.6)
 
-- **SQP 2026-27 · Q38(i) [2]: (i) Write the matrix form of the equations involved in this situation and find the adjoint of the coefficient matrix involved. *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q38(i) [2]: (i) Write the matrix form of the equations involved in this situation and find the adjoint of the coefficient matrix involved. *[note: given above this part in the paper: Basket A: 5 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket B: 10 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket C: 8 kg Apples, 15 kg Oranges, 7 kg Pomegranate; cost of A, B, C = Rs 2750, Rs 3500, Rs 4100]* *(figure in the paper: ask the instructor)***
     - Taking price of each kg of apples, oranges and pomegranate as Rs x, Rs y, Rs z respectively, matrix form is AX = B, where A = [[5, 10, 5], [10, 10, 5], [8, 15, 7]], X = [[x], [y], [z]], B = [[2750], [3500], [4100]] **[1]**
     - Here |A| = 25 != 0, so the system is consistent and has unique solution; adjoint of the matrix A = adj A = [[-5, 5, 0], [-30, -5, 25], [70, 5, -50]] **[1]**
 - **Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B. *[note: given above this part in the paper: box as in the passage: cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*** (also in 2 other sets)
     - (i) [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] [[l], [b], [h]] = [[3], [10], [-1]], i.e. A X = B **[1]**
-- **Compartment 2024 · 65/S/1 · Q38(i) [2]: (i) Formulate the linear equations in x and y to represent the given information. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2024 · 65/S/1 · Q38(i) [2]: (i) Formulate the linear equations in x and y to represent the given information. *[note: given above this part in the paper: rectangular plot with sides x and y (figure); length decreased by 25 m and breadth increased by 25 m: area increases by 625 m^2; length decreased by 20 m and breadth increased by 10 m: area decreases by 200 m^2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) (x - 25)(y + 25) = xy + 625 => x - y = 50 **[1]**
     - (x - 20)(y + 10) = xy - 200 => x - 2y = 0 **[1]**
-- **Board 2023 · 65/5/1 · Q37(I) [1]: (I) Convert the given above situation into a matrix equation of the form AX = B.** (also in 2 other sets)
+- **Board 2023 · 65/5/1 · Q37(I) [1]: (I) Convert the given above situation into a matrix equation of the form AX = B. *[note: given above this part in the paper: Gautam: 5 pens, 3 bags, 1 instrument box, Rs 160; Vikram: 2 pens, 1 bag, 3 instrument boxes, Rs 190; Ankur: 1 pen, 2 bags, 4 instrument boxes, Rs 250]*** (also in 2 other sets)
     - (I) Matrix equation is AX = B, where A = [[5, 3, 1], [2, 1, 3], [1, 2, 4]], X = [[x], [y], [z]], B = [[160], [190], [250]], where x is the number of pens bought, y the number of bags and z the number of instrument boxes. **[1]**
-- **Compartment 2023 · 65/B/C · Q36(i) (VI paper) [1]: (i) If he charges Rs x for one page of English and Rs y for one page of Hindi, express the above as a pair of linear equations.**
+- **Compartment 2023 · 65/B/C · Q36(i) (VI paper) [1]: (i) If he charges Rs x for one page of English and Rs y for one page of Hindi, express the above as a pair of linear equations. *[note: given above this part in the paper: Rs x per English page; Rs y per Hindi page; Rs 200 for 8 English and 4 Hindi pages; Rs 275 for 5 English and 10 Hindi pages, as in the passage]***
     - (i) 8x + 4y = 200; 5x + 10y = 275 **[1]**
-- **Compartment 2023 · 65/B/C · Q36(ii) (VI paper) [1]: (ii) Express the information in terms of matrix equation AX = B.**
+- **Compartment 2023 · 65/B/C · Q36(ii) (VI paper) [1]: (ii) Express the information in terms of matrix equation AX = B. *[note: given above this part in the paper: x, y as in (i); Rs 200 for 8 English and 4 Hindi pages; Rs 275 for 5 English and 10 Hindi pages, as in the passage]***
     - (ii) [[8, 4], [5, 10]] [[x], [y]] = [[200], [275]] **[1]**
 
 ## 18. Word problems solved by the matrix method (§4.6)
 
-- **SQP 2026-27 · Q38(ii) [2]: (ii) Using inverse of the matrix, calculate the price of each fruit per kg. *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q38(ii) [2]: (ii) Using inverse of the matrix, calculate the price of each fruit per kg. *[note: given above this part in the paper: Basket A: 5 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket B: 10 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket C: 8 kg Apples, 15 kg Oranges, 7 kg Pomegranate; cost of A, B, C = Rs 2750, Rs 3500, Rs 4100]* *(figure in the paper: ask the instructor)***
     - Unique solution of the system is given by X = A^-1 B = (1/25) [[-5, 5, 0], [-30, -5, 25], [70, 5, -50]] [[2750], [3500], [4100]] => [[x], [y], [z]] = [[150], [100], [200]] => x = 150, y = 100, z = 200 **[1]**
     - So the price of Apples, Oranges and Pomegranate are respectively Rs 150 per kg, Rs 100 per kg, Rs 200 per kg **[1]**
 - **Board 2026 · 65/5/1 · Q32 [5]: A man goes to buy fruits from the market. The shopkeeper informs him that 4 apples, 3 oranges and 2 bananas cost Rs 60; 2 apples, 4 oranges and 6 bananas cost Rs 90; whereas 6 apples, 2 oranges and 3 bananas cost Rs 70. Using matrix method, find the cost of one fruit of each kind.**
@@ -333,7 +333,7 @@
     - System becomes AX = B. So, X = A^-1 B; adj A = [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] **[1.5]**
     - A^-1 = (1/(-5)) [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] **[0.5]**
     - X = (1/(-5)) [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] [[21], [60], [70]]; X = [[5], [8], [8]]; therefore cost of one art book, one story book, one puzzle solving book is Rs 5, Rs 8 and Rs 8 respectively **[1]**
-- **Compartment 2024 · 65/S/1 · Q38(ii) [2]: (ii) Find the dimensions of the plot of land by matrix method. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2024 · 65/S/1 · Q38(ii) [2]: (ii) Find the dimensions of the plot of land by matrix method. *[note: given above this part in the paper: rectangular plot with sides x and y (figure); length decreased by 25 m and breadth increased by 25 m: area increases by 625 m^2; length decreased by 20 m and breadth increased by 10 m: area decreases by 200 m^2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) The system of linear equations can be written in matrix form as [[1, -1], [1, -2]] [[x], [y]] = [[50], [0]] **[0.5]**
     - => [[x], [y]] = [[1, -1], [1, -2]]^-1 [[50], [0]] = -[[-2, 1], [-1, 1]] [[50], [0]] = [[100], [50]] **[1]**
     - x = 100m, y = 50m **[0.5]**

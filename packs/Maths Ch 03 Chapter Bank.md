@@ -159,7 +159,7 @@
     - A^2 = [[3, 2, 0], [1, 4, 0], [0, 0, 5]] [[3, 2, 0], [1, 4, 0], [0, 0, 5]] = [[11, 14, 0], [7, 18, 0], [0, 0, 25]] *[note: 0.5 for any three correct elements: printed in the marks cell with the 1.5]* **[1.5]**
     - A^2 - 7A + 10I = [[11, 14, 0], [7, 18, 0], [0, 0, 25]] - [[21, 14, 0], [7, 28, 0], [0, 0, 35]] + [[10, 0, 0], [0, 10, 0], [0, 0, 10]] **[1]**
     - A^2 - 7A + 10I = [[0, 0, 0], [0, 0, 0], [0, 0, 0]] **[0.5]**
-- **Board 2026 · 65/4/1 · Q37B(iii) [2]: (iii) (b) Find A^2 + 7 I.** (also in 2 other sets)
+- **Board 2026 · 65/4/1 · Q37B(iii) [2]: (iii) (b) Find A^2 + 7 I. *[note: given above this part in the paper: A of AX = B from (i); cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*** (also in 2 other sets)
     - (iii) (b) A^2 = [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] = [[6, 3, -7], [5, 12, 8], [-22, 7, 53]] **[1.5]**
     - Thus, A^2 + 7I = [[13, 3, -7], [5, 19, 8], [-22, 7, 60]] **[0.5]**
 - **Board 2026 · 65/4/2 · Q27 [3]: If A = [[1, 2, 2], [2, 1, 2], [2, 2, 1]], then compute A^2 - 4A - 5 I.**
@@ -186,7 +186,7 @@
     - Getting A^3 = [[63, 46, 69], [69, -6, 23], [92, 46, 63]] **[1]**
     - A^3 - 23A - 40I = [[63, 46, 69], [69, -6, 23], [92, 46, 63]] - [[23, 46, 69], [69, -46, 23], [92, 46, 23]] - [[40, 0, 0], [0, 40, 0], [0, 0, 40]] **[0.5]**
     - = [[0, 0, 0], [0, 0, 0], [0, 0, 0]] = O **[0.5]**
-- **Board 2023 · 65/5/1 · Q37B(III) [2]: (III) Determine P = A^2 - 5A.** (also in 2 other sets)
+- **Board 2023 · 65/5/1 · Q37B(III) [2]: (III) Determine P = A^2 - 5A. *[note: given above this part in the paper: Gautam: 5 pens, 3 bags, 1 instrument box, Rs 160; Vikram: 2 pens, 1 bag, 3 instrument boxes, Rs 190; Ankur: 1 pen, 2 bags, 4 instrument boxes, Rs 250; A the coefficient matrix of (I)]*** (also in 2 other sets)
     - OR (III) P = A^2 - 5A = [[32, 20, 18], [15, 13, 17], [13, 13, 23]] - [[25, 15, 5], [10, 5, 15], [5, 10, 20]] *[note: printed 1 + ½ in one cell; this row the 1]* **[1]**
     - OR (III) P = A^2 - 5A = [[32, 20, 18], [15, 13, 17], [13, 13, 23]] - [[25, 15, 5], [10, 5, 15], [5, 10, 20]] *[note: printed 1 + ½ in one cell; this row the ½]* **[0.5]**
     - = [[7, 5, 13], [5, 8, 2], [8, 3, 3]] **[0.5]**
@@ -216,25 +216,25 @@
 
 ## 14. Real-life situations: write the matrices, multiply for the totals (§3.4.6)
 
-- **Compartment 2026 · 65/B/7 · Q36(i) (VI paper) [1]: (i) Write the matrix representing the sales of the two dealers in 2022 : [[-, -], [-, -]] (rows P, Q; columns A, B)**
+- **Compartment 2026 · 65/B/7 · Q36(i) (VI paper) [1]: (i) Write the matrix representing the sales of the two dealers in 2022 : [[-, -], [-, -]] (rows P, Q; columns A, B) *[note: given above this part in the paper: dealer P: 160 of type A and 70 of type B in 2022, 300 of type A and 150 of type B in 2023; dealer Q: 100 of type A and 40 of type B in 2022, 200 of type A and 60 of type B in 2023]***
     - (i) Matrix representing sales of two dealers in 2022 = S_1 = [[160, 70], [100, 40]] **[1]**
-- **Compartment 2026 · 65/B/7 · Q36(ii) (VI paper) [1]: (ii) Write the matrix representing the sales of the two dealers in 2023 : [[-, -], [-, -]] (rows P, Q; columns A, B)**
+- **Compartment 2026 · 65/B/7 · Q36(ii) (VI paper) [1]: (ii) Write the matrix representing the sales of the two dealers in 2023 : [[-, -], [-, -]] (rows P, Q; columns A, B) *[note: given above this part in the paper: dealer P: 160 of type A and 70 of type B in 2022, 300 of type A and 150 of type B in 2023; dealer Q: 100 of type A and 40 of type B in 2022, 200 of type A and 60 of type B in 2023]***
     - (ii) Matrix representing sales of two dealers in 2023 = S_2 = [[300, 150], [200, 60]] **[1]**
 - **Compartment 2026 · 65/B/7 · Q36A(iii) (VI paper) [2]: (iii) (a) If dealers P and Q each earned a profit of Rs 30,000 on one motorcycle A and Rs 20,000 on one motorcycle B in the year 2022, then find the total profit earned by each, using the matrix multiplication. *[note: given above this part in the paper: dealer P: 160 of type A and 70 of type B in 2022, 300 of type A and 150 of type B in 2023; dealer Q: 100 of type A and 40 of type B in 2022, 200 of type A and 60 of type B in 2023; profit Rs 30,000 on one motorcycle A and Rs 20,000 on one motorcycle B in 2022 for each dealer]***
     - (iii) (a) Profit matrix = P_1 = [[30000], [20000]]. So, profit earned by both in 2022 = S_1 P_1 = [[160, 70], [100, 40]] [[30000], [20000]] = [[6200000], [3800000]] **[1]**
     - Profit earned by dealer P in 2022 = Rs 62,00,000. Profit earned by dealer Q in 2022 = Rs 38,00,000 **[1]**
-- **Compartment 2026 · 65/B/7 · Q36B(iii) (VI paper) [2]: (iii) (b) If dealers P and Q each earned a profit of Rs 40,000 on one motorcycle A and Rs 30,000 on one motorcycle B in the year 2023, then using the matrix multiplication find the total profit of each in the year 2023.**
+- **Compartment 2026 · 65/B/7 · Q36B(iii) (VI paper) [2]: (iii) (b) If dealers P and Q each earned a profit of Rs 40,000 on one motorcycle A and Rs 30,000 on one motorcycle B in the year 2023, then using the matrix multiplication find the total profit of each in the year 2023. *[note: given above this part in the paper: dealer P: 160 of type A and 70 of type B in 2022, 300 of type A and 150 of type B in 2023; dealer Q: 100 of type A and 40 of type B in 2022, 200 of type A and 60 of type B in 2023; profit Rs 40,000 on one motorcycle A and Rs 30,000 on one motorcycle B in 2023 for each dealer]***
     - (iii) (b) Profit matrix = P_2 = [[40000], [30000]]. So, profit earned by both in 2023 = S_2 P_2 = [[300, 150], [200, 60]] [[40000], [30000]] = [[16500000], [9800000]] **[1]**
     - Profit earned by dealer P in 2023 = Rs 1,65,00,000. Profit earned by dealer Q in 2023 = Rs 98,00,000 **[1]**
-- **Compartment 2025 · 65/B/S · Q36(i) (VI paper) [1]: (i) Write A, the matrix for cost per visit/communication.**
+- **Compartment 2025 · 65/B/S · Q36(i) (VI paper) [1]: (i) Write A, the matrix for cost per visit/communication. *[note: given above this part in the paper: cost per visit/communication (Rs): house calls 15, letters 10, announcements 25 (table in the passage)]***
     - (i) A = (15 10 25) **[1]**
-- **Compartment 2025 · 65/B/S · Q36(ii) (VI paper) [1]: (ii) Write B, the matrix representing number of contacts in two villages, X and Y.**
+- **Compartment 2025 · 65/B/S · Q36(ii) (VI paper) [1]: (ii) Write B, the matrix representing number of contacts in two villages, X and Y. *[note: given above this part in the paper: contacts: village X 100 houses visited, 150 letters sent, 110 announcements; village Y 150, 200, 150 (table in the passage)]***
     - (ii) B = [[100, 150], [150, 200], [110, 150]] **[1]**
-- **Compartment 2025 · 65/B/S · Q36A(iii) (VI paper) [2]: (iii) (a) Find the cost (in Rs) incurred by the NGO for village X.**
+- **Compartment 2025 · 65/B/S · Q36A(iii) (VI paper) [2]: (iii) (a) Find the cost (in Rs) incurred by the NGO for village X. *[note: given above this part in the paper: costs Rs 15, 10, 25 per house call, letter, announcement; village X: 100, 150, 110 contacts]***
     - (iii)(a) AB = (15 10 25)[[100, 150], [150, 200], [110, 150]] = (5750 8000) *[note: printed 1 + ½ in one cell beside the AB and BA lines; this row the 1]* **[1]**
     - (iii)(a) AB = (15 10 25)[[100, 150], [150, 200], [110, 150]] = (5750 8000) *[note: printed 1 + ½ in one cell beside the AB and BA lines; this row the ½]* **[0.5]**
     - Cost incurred by the NGO for village X = Rs 5750 **[0.5]**
-- **Compartment 2025 · 65/B/S · Q36B(iii) (VI paper) [2]: (iii) (b) Find the cost (in Rs) incurred by the NGO for village Y.**
+- **Compartment 2025 · 65/B/S · Q36B(iii) (VI paper) [2]: (iii) (b) Find the cost (in Rs) incurred by the NGO for village Y. *[note: given above this part in the paper: costs Rs 15, 10, 25 per house call, letter, announcement; village Y: 150, 200, 150 contacts]***
     - (iii)(b) AB = (15 10 25)[[100, 150], [150, 200], [110, 150]] = (5750 8000) *[note: printed 1 + ½ in one cell beside the AB and BA lines; this row the 1]* **[1]**
     - (iii)(b) AB = (15 10 25)[[100, 150], [150, 200], [110, 150]] = (5750 8000) *[note: printed 1 + ½ in one cell beside the AB and BA lines; this row the ½]* **[0.5]**
     - Cost incurred by the NGO for village Y = Rs 8000 **[0.5]**
