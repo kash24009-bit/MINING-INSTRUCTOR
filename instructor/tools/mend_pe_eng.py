@@ -78,11 +78,15 @@ def pe_pairs():
 def relations(sub):
     """{question: {question: 'S' or 'P'}} from the one reading of every question: S = the same demand or the same deciding fact stands in both, P = one demand is answered inside the other"""
     w = 'PE' if sub == 'PHE' else 'English'; ix = {r['part' if sub == 'PHE' else 'n']: r['uid'] for r in csv.DictReader(open(os.path.join(D, f'SECRET-parts-{w}.csv')))}; R = collections.defaultdict(dict); lost = 0
+    eng = sub == 'ENG'; cnt = collections.Counter()
     def put(a, b, k):
         nonlocal lost
-        a, b = ix.get(a), ix.get(b)
-        if not a or not b: lost += 1; return
-        if a != b and R[a].get(b) != 'S': R[a][b] = R[b][a] = k
+        x, y = (re.match(r'\d+', a), re.match(r'\d+', b)) if eng else (a, b); u, v = (ix.get(x[0]) if x else None, ix.get(y[0]) if y else None) if eng else (ix.get(a), ix.get(b))
+        if not u or not v: lost += 1; return
+        if u == v: return
+        if eng and k == 'S' and (a[-1:].isalpha() or b[-1:].isalpha()):      # one part of an extract against one part or a short answer: two such parts and more make it the same question
+            cnt[frozenset((u, v))] += 1; k = 'S' if cnt[frozenset((u, v))] >= 2 and a[-1:].isalpha() and b[-1:].isalpha() else 'P'
+        if R[u].get(v) != 'S': R[u][v] = R[v][u] = k
     for l in open(os.path.join(D, f'SECRET-relations-{w}.txt')):
         t = l.split('|')[0].replace(',', ' ')
         if l.startswith('S '): x = t[2:].split(); [put(i, j, 'S') for n, i in enumerate(x) for j in x[:n]]

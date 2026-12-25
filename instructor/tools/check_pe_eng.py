@@ -104,7 +104,7 @@ def paper(name):
     sub, places = plan(name); V = vault(sub); f = path(name); log = []; bad = collections.Counter(); T = 70 if sub == 'PHE' else 80
     d = pymupdf.open(f); one = d[0].get_text(); allt = ''.join(p.get_text() for p in d); k = pymupdf.open(f[:-4] + ' KEY.pdf'); kt = ''.join(p.get_text() for p in k)
     need = ['Kashvi', 'Physical Education (048)' if sub == 'PHE' else 'English Core (301)', name, 'Time allowed: 3 hours', f'Maximum marks: {T}', 'Date:', 'Marks:']; flat = re.sub(r'\s+', ' ', one)
-    miss = [x for x in need if x not in flat]; off = sum('official' in x.lower() for x in (allt, kt)); logo = sum(i['bbox'][3] < 190 for i in d[0].get_image_info())
+    miss = [x for x in need if x not in flat]; told = ' '.join(x['step_text'] + ' ' + x['alt_accepted'] for _, u in places for r in V.rows(u) for x in V.steps(r)).lower(); off = ('official' in allt.lower()) + (kt.lower().count('official') > told.count('official')); logo = sum(i['bbox'][3] < 190 for i in d[0].get_image_info())
     if not name.startswith('Mock') and 'probabilities, not promises' not in flat: miss.append('title line')
     bad['front'] = len(miss) + off + logo; log += [f'front lacks {miss}, official {off}, picture in the front {logo}'] * bool(bad['front'])
     if 'For your teacher: attach with your photographed answers. Don\'t open it before.' not in re.sub(r'\s+', ' ', kt).replace('’', "'"): bad['front'] += 1; log.append('KEY top line')
@@ -168,10 +168,10 @@ def compare(sub, V, places, d, k, bad, log, M, seen_before=None):
                 if dep == 0: o.append(c)
                 else: inn.append(c)
                 if c in ')]' and dep: dep -= 1
-            ow = [w for w in words(''.join(o)) if w not in ('ans', 'step') and not near_word(w, KS, kb)]; iw = [w for w in words(''.join(inn)) if not near_word(w, KS, kb)]
+            ow = [w for w in words(''.join(o)) if w not in ('ans', 'step', 'or') and not re.fullmatch(r'\d?marks?', w) and not near_word(w, KS, kb)]; iw = [w for w in words(''.join(inn)) if not near_word(w, KS, kb)]
             if ow: wr.append(p); log.append(f'KEY {p} {u} step {x["step_no"]}: outside brackets lost {ow} | {t[:300]}')
             if iw: log.append(f'  (brackets) KEY {p} step {x["step_no"]}: {iw} | {t[:300]}')
-        allv = ' '.join(x['step_text'] + ' ' + x['alt_accepted'] for x in st) + ' ' + ' '.join(r['stem'] + ' ' + r['options'] for r in R); AV = set(words(allv)); ab = re.sub(r'[^a-z0-9]', '', fold(allv)); al = [w for w in words(re.sub(r'\bAlso paid\b|\((?:[a-d]|[ivx]+)\) (?:first|second) choice|\((?:i|ii|iii|iv|v|vi|vii|viii|ix|x)\)', ' ', b['body'])) if not near_word(w, AV, ab)]
+        allv = ' '.join(x['step_text'] + ' ' + x['alt_accepted'] for x in st) + ' ' + ' '.join(r['stem'] + ' ' + r['options'] + (' '.join(z['extra'] + ' ' + z['note'] for z in V.I if z['paper_id'] == r['paper_id'] and z['q_type'] == 'AR') if r['q_type'] == 'AR' and sub == 'PHE' else '') for r in R); AV = set(words(allv)); ab = re.sub(r'[^a-z0-9]', '', fold(allv)); al = [w for w in words(re.sub(r'\bAlso paid\b|\((?:[a-d]|[ivx]+)\) (?:first|second) choice|\((?:i|ii|iii|iv|v|vi|vii|viii|ix|x)\)', ' ', b['body'])) if not near_word(w, AV, ab)]
         if al: alien.append(p); log.append(f'KEY {p} {u}: words not in the vault {al}')
         lab = label(R[0], u)
         if lab not in b['head_text']: src.append(p); log.append(f'KEY {p}: source line {b["head_text"]!r} should hold {lab!r}')
@@ -258,15 +258,15 @@ def twice(sub):
             f.write(f'### {sc} | {s1} {p1} {u1} part {b[0] + 1} | {s2} {p2} {u2} part {b[1] + 1} | demand {b[2]} with options {b[3]} answer {b[4]}\n1: {x[2][:420]}\n   -> {x[3][:260]}\n2: {y[2][:420]}\n   -> {y[3][:260]}\n')
     print(f'twice {sub}: {len(flat)} places, the same question twice {len(same)}; pairs to be read {len(pairs)}:', dict(cl)); print('by score', {t: sum(p[0] >= t for p in pairs) for t in (.9, .8, .7, .6, .5, .42)})
 
-def sheets(pdf, tag, per=2, dpi=105, first=1, last=None):
-    """pages as pictures, two side by side, for a pair of eyes; returns the files"""
+def sheets(pdf, tag, per=4, dpi=76, first=1, last=None, skip=()):
+    """pages as pictures, four on a sheet (two by two), for a pair of eyes; returns the files"""
     import pymupdf
     from PIL import Image
     d = pymupdf.open(pdf); o = os.path.join(OUT, 'pages'); os.makedirs(o, exist_ok=True); ims = []; out = []
     for p in list(d)[first - 1:last]: x = p.get_pixmap(dpi=dpi); ims.append(Image.frombytes('RGB', (x.width, x.height), x.samples))
     for i in range(0, len(ims), per):
-        g = ims[i:i + per]; w = Image.new('RGB', (sum(a.width for a in g) + 10 * (len(g) - 1), max(a.height for a in g)), '#777'); x = 0
-        for a in g: w.paste(a, (x, 0)); x += a.width + 10
+        g = ims[i:i + per]; w_, h_ = g[0].size; c = min(2, len(g)); r = (len(g) + 1) // 2; w = Image.new('RGB', (c * (w_ + 8) - 8, r * (h_ + 8) - 8), '#777')
+        for j, a in enumerate(g): w.paste(a, ((j % 2) * (w_ + 8), (j // 2) * (h_ + 8)))
         f = os.path.join(o, f'{tag}-p{first + i:03d}.png'); w.quantize(32).save(f, optimize=True); out.append(f)
     return out
 

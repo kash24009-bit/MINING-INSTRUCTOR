@@ -120,7 +120,7 @@ def asked(r):
 def grid(t):
     """a line the scheme prints as a table: 'Head | Head: cell | cell', 'A: ... | B: ...', 'Table: a | b; c | d'"""
     if '|' not in t: return esc(t)
-    cell = lambda L, b=False: '<div class="two" style="grid-template-columns:repeat(%d,1fr)">' % len(L) + ''.join(f'<div>{"<b>" if b else ""}{esc(x.strip())}{"</b>" if b else ""}</div>' for x in L) + '</div>'
+    cell = lambda L, b=False: '<div class="two" style="grid-template-columns:repeat(%d,minmax(0,1fr))">' % len(L) + ''.join(f'<div>{"<b>" if b else ""}{esc(x.strip())}{"</b>" if b else ""}</div>' for x in L) + '</div>'
     m = re.match(r'^(.*?):\s*((?:[^|;]+\|[^|;]+)(?:;[^|;]+\|[^|;]+)+)$', t)
     if m: return (esc(m[1].strip()) + ':' if m[1].strip().lower() != 'table' else '') + ''.join(cell(x.split('|')) for x in m[2].split(';'))
     m = re.match(r'^((?:[^|:]{2,45}\|)+[^|:]{2,45}): (.+\|.+)$', t)
@@ -142,7 +142,7 @@ def answer(q):
             if om and m and not q.slip and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else f'{t} · option ({m[1].upper()}) {om[m[1].upper()]}'
             if r['part'] and re.match(rf'^\(?{re.escape(r["part"])}\)', t): t = re.sub(rf'^\(?{re.escape(r["part"])}\)+[\s.:]*', '', t)
             if r['part'].startswith('d') and re.match(r'^\(?[a-e]\)\s*\.', t): t = re.sub(r'^\(?([a-e])\)\s*\.\s*', r'(\1) ', t)
-            out.append(f'<div class="step"><div class="t">{lab + " " if lab else ""}{grid(t)}</div><div class="mk">{half(mk) if mk else ""}</div></div>'); lab = ''; paid += [len(t.split())] * bool(mk)
+            out.append(f'<div class="step"><div class="t">{lab + " " if lab else ""}{grid(t)}</div><div class="mk">{half(mk) if mk else ""}</div></div><!--e-->'); lab = ''; paid += [len(t.split())] * bool(mk)
             if s['alt_accepted'].strip():
                 a = re.sub(r'\s*\|\s*', ' / ', scheme_text.also(s['alt_accepted']))
                 if a: out.append(f'<div class="acc">{esc(a)}</div>')
@@ -158,7 +158,7 @@ def answer(q):
         lose = f'The scheme pays {parts}. ' + ('Leave one of these out and its marks are gone, however good the rest is.' if len(pays) > 1 else 'One block for the whole answer: write every point of it, not only the first line.')
     return ''.join(out), lose
 def key_block(q, no):
-    a, l = answer(q); i = a.find('</div></div>') + 12; return f'<div class="ans"><div class="keep"><div class="hd"><b>{no}</b> · {q.marks} mark{"s" if q.marks > 1 else ""}<span class="src">{esc(q.src)} · {esc(FP_name(q.topic))}</span></div>{a[:i]}</div>{a[i:]}<div class="note small">{esc(l)}</div></div>'
+    a, l = answer(q); i = a.find('<!--e-->') + 8; return f'<div class="ans"><div class="keep"><div class="hd"><b>{no}</b> · {q.marks} mark{"s" if q.marks > 1 else ""}<span class="src">{esc(q.src)} · {esc(FP_name(q.topic))}</span></div>{a[:i]}</div>{a[i:]}<div class="note small">{esc(l)}</div></div>'
 def FP_name(t):
     n = FC[t]['topic']; n = re.sub(r'\s*\((asana list|test items) as the syllabus prints (it|them)\)|\s*\(printed: .*\)$', '', n); return ('Asanas on no single disease' if n.startswith('other questions') else n[:1].upper() + n[1:])
 
