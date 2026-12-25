@@ -67,7 +67,7 @@ def qhtml(v, q):
     return (H[''] if '' in H else choice(sides, H)), 'typeset'
 
 
-def front(sub, a, P):
+def front(sub, title, P):
     s, name, code, total = SUB[sub]; n = len(P); sec = collections.OrderedDict()
     for p in P:
         sec.setdefault(p['section'], []).append(p)
@@ -81,19 +81,19 @@ def front(sub, a, P):
         L.append('You may use these values where you need them: ' + '; '.join(qrender.tx(sub, c) for c in CONST) + '.')
     if sub == 'MAT':
         L.append('Take ' + qrender.tx(sub, 'pi = 22/7') + ' where a value is needed, unless the question says otherwise.')
-    head = sheet.front(f'Prediction paper {name} {a} · probabilities, not promises', f'{name} ({code}) · Class 12 · 2027', '3 hours', str(total))
+    head = sheet.front(title, f'{name} ({code}) · Class 12 · 2027', '3 hours', str(total))
     return head + '<ol class="ins">' + ''.join(f'<li>{x if "<" in x else esc(x)}</li>' for x in L) + '</ol>'
 
 
-def body(sub, a, P, v):
-    out, stat, now = [front(sub, a, P)], collections.Counter(), None; first_ar = next((p['no'] for p in P if p['type'] == 'AR'), 0)
+def body(sub, title, P, v, draw=qhtml):
+    out, stat, now = [front(sub, title, P)], collections.Counter(), None; first_ar = next((p['no'] for p in P if p['type'] == 'AR'), 0)
     for p in P:
         if p['section'] != now:
             now = p['section']; g = [x for x in P if x['section'] == now]; m = g[0]['marks']
             out.append(f'<div class="sec">Section {now}<small>questions {g[0]["no"]} to {g[-1]["no"]} · {m} mark{"s" if m > 1 else ""} each</small></div>')
         if p['no'] == first_ar:
             out.append(f'<div class="dir">Questions {spans([x["no"] for x in P if x["type"] == "AR"])}: {esc(bank.AR[0][0].lower() + bank.AR[0][1:])}{bank.ar_codes(sub)}</div>')
-        h, how = qhtml(v, p); stat[how] += 1
+        h, how = draw(v, p); stat[how] += 1
         out.append(f'<div class="q"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}</div>')
     return ''.join(out) + f'<p class="or">End of the paper</p>', stat
 
@@ -115,19 +115,22 @@ def awarded(v, rows):
     return sum(float(s['marks']) for r in rows for s in v.scheme(r)[0] if re.fullmatch(r'[\d.]+', s['marks']))
 
 
-def keybody(sub, a, P, v, T, pics):
+def keybody(sub, title, P, v, T, pics):
     s, name, code, total = SUB[sub]; faults = []
-    out = [f'<h1>KEY · Prediction paper {name} {a}</h1><p class="sans" style="font-size:9.4pt;line-height:1.5">For Kashvi, to be opened only when the paper is written. Every line of the board’s marking scheme stands here with its marks: mark your '
+    out = [f'<h1>KEY · {title}</h1><p class="sans" style="font-size:9.4pt;line-height:1.5">For Kashvi, to be opened only when the paper is written. Every line of the board’s marking scheme stands here with its marks: mark your '
            'paper line by line and fill in the table at the end. A line with * has marks the board printed only as a total; the split is worked out. The grey words beside an answer letter repeat that option.</p>']
     tab, chap = [], collections.OrderedDict(); level = collections.Counter()
     for p in P:
         tops = sorted(p['topics'].items(), key=lambda x: -float(x[1] if not isinstance(x[1], dict) else 1)) if isinstance(p['topics'], dict) else [(t, 1) for t in p['topics']]
         tn = [priority.tname(s, T[t]['topic']) for t, _ in tops if t in T][:3]; ch = int(p['chapter']); level[p['level']] += p['marks']
-        src = p['label'] + (f' and its other side' if False else ''); seg = segments(v, p); html = []
+        src = p['label'] + (' · ' + p['note'] if p.get('note') else ''); seg = segments(v, p); html = []
         plain = sum(awarded(v, r) for k, r in seg if k == ''); both = {k: sum(awarded(v, r) for x, r in seg if x == k) for k in 'AB' if k in p['sides']}
+        some = v.any_k([v.by[u] for us in p['sides'].values() for u in us])            # "attempt any five of the following"
         for t in ([plain + x for x in both.values()] or [plain]):
-            if abs(t - p['marks']) > 1e-6:
+            if abs(t - p['marks']) > 1e-6 and not (some and t > p['marks']):
                 faults.append((p['no'], t, p['marks']))
+        if some:
+            html.append(f'<p class="small sans">The board asked for only some of these parts: they count up to {qrender.marks(p["marks"])} marks together.</p>')
         for i, (k, rows) in enumerate(seg):
             if k == 'B' and i and seg[i - 1][0] == 'A':
                 html.append('<div class="or">OR</div>')
@@ -153,7 +156,7 @@ def build(todo):
     for sub, a in todo:
         v = V.setdefault(sub, Vault(sub)); s, name, code, total = SUB[sub]; P = plan(sub, a)['places']; pics = bank.pictures(sub)
         T = {r['topic_id']: r for r in csv.DictReader(open(os.path.join(PRED, f'{s}-topics.csv'), encoding='utf-8'))}
-        q, stat = body(sub, a, P, v); k, faults = keybody(sub, a, P, v, T, pics); po, ko = names(sub, a)
+        q, stat = body(sub, f'Prediction paper {name} {a} · probabilities, not promises', P, v); k, faults = keybody(sub, f'Prediction paper {name} {a}', P, v, T, pics); po, ko = names(sub, a)
         docs.append(dict(body=CSS + q, out=po, kind='paper', cls='schola', left=f'Prediction paper {name} {a}', right='', title=f'Prediction paper {name} {a}'))
         docs.append(dict(body=CSS + k, out=ko, kind='key', cls='schola', left=f'KEY · Prediction paper {name} {a}', right='', title=f'KEY · Prediction paper {name} {a}'))
         info.append((sub, a, stat, faults, P, total))

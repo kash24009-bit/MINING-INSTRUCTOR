@@ -18,8 +18,10 @@ papers = the `sides` of work/predict/<SUB>-<A|B|C>.json; after a new draw run `c
 """
 import collections
 import csv
+import difflib
 import fcntl
 import glob
+import hashlib
 import json
 import os
 import re
@@ -66,6 +68,7 @@ DRAWN = {
             r"[(\[][^)\]]{8,}\bdrawn beside\b", r"\[(?:\w+ )?(?:figure|graph|diagram|number line)\b", r"\bhand-?drawn\b"],
     'CHE': [r"\bdrawn\b", r"\bpasted\b", r"\bdrawings?\b", r"\bflowchart\b", r"\bstructures? drawn\b", r"\b" + _T + _B + r"\s*:", r"\bpictures?\b"],
 }
+FIG = re.compile(r'\b' + _T + _B + r'\s*:', re.I)            # the line is a figure, not a formula
 NOTDRAWN = [r"\bno (?:band |ray |circuit )?(?:figure|diagram|graph|drawing|picture|structure)s? (?:is |are |was )?(?:drawn|printed|given|shown)", r"prints? no (?:graph|figure|diagram)",
             r"\bthe (?:diagram|figure|graph)(?:'s)? (?:labels?|names?|calls?)\b", r"\bnot drawn\b", r"\bas drawn\b"]
 DRAWN = {k: [re.compile(x, re.I) for x in v] for k, v in DRAWN.items()}
@@ -84,7 +87,7 @@ def is_drawn(sub, l):
     """'y' the line itself is or holds a drawing, 'alt' only its accepted alternative is one, '' neither"""
     if l['step_kind'] in KINDS or speaks(sub, l['step_text']):
         return 'y'
-    a = l.get('alt_accepted') or ''
+    a = re.sub(r'[(\[]?\s*pasted pictures?\s*[)\]]?', ' ', l.get('alt_accepted') or '')       # an alternative formula is typeset
     if re.search(r'\balternativ\w*\W+(?:an? |the |its )?' + _T + r'\b', a, re.I):
         return 'alt'
     return 'alt' if speaks('PHY' if sub == 'MAT' else sub, a) and re.search(r'alternativ|\bor\b', a, re.I) else ''
@@ -200,13 +203,14 @@ NUM = re.compile(r'^(?:Q\s*\.?\s*(?:No\.?)?)?\s*(\d{1,2})\s*[.):]*\s*(?:\(?\s*[A
 LAB = re.compile(r'^[(\[]?(i{1,3}|iv|v|vi{0,3}|ix|x|I{1,3}|IV|V|[a-hA-H]|\d)[)\].:]+$')
 
 
+NAMELESS = re.compile(r'[=∴⇒→½]|\b(?:alternat\w*|or|and|correct|fig\w*|graph|diagram|hence|therefore|thus|where|from|so|now|as|for|let|since|here|given|if|we|by|when|section|sol\w*|ans\w*)\b', re.I)
 LABS = re.compile(r'^(?:[(\[]?(?:i{1,3}|iv|v|vi{0,3}|ix|x|I{1,3}|IV|V|[a-hA-H]|\d)[)\].:]+)+$')      # one or more labels typed as one word
 
 
 class Page:
     """One page at 300 dpi; every x and y in pixels."""
 
-    def __init__(self, doc, p, sha):
+    def __init__(self, doc, p, sha, sub=''):
         pg = doc[p - 1]
         self.n = p
         pm = pg.get_pixmap(dpi=DPI, colorspace=pymupdf.csGRAY)
@@ -224,7 +228,7 @@ class Page:
                 x0, y0, x1, y1 = max(0, int(b[0] * S)), max(0, int(b[1] * S)), min(self.W, int(np.ceil(b[2] * S))), min(self.H, int(np.ceil(b[3] * S)))
                 if x1 - x0 > 3 and y1 - y0 > 3 and (x1 - x0) * (y1 - y0) < 0.55 * self.W * self.H:
                     self.imgs.append((x0, y0, x1, y1))
-        for x0, y0, x1, y1 in self.imgs:                    # the pale border line of a pasted picture is no part of the drawing
+        for x0, y0, x1, y1 in self.imgs if sub == 'CHE' else []:       # the pale border line of a pasted picture is no part of the drawing
             for v in (self.im[y0:y1, x0:x1], self.im[y0:y1, x0:x1].T):
                 for q in list(range(min(9, v.shape[0]))) + list(range(max(0, v.shape[0] - 9), v.shape[0])):
                     r = v[q]
@@ -413,10 +417,15 @@ class Page:
         frames = [i for i, k in enumerate(self.kind) if k == 'frame']
         self.framed = {k for k, w in enumerate(self.words) if any(self.inside(w, self.box[i]) for i in frames)}
         bad = set(frames)
+        for l in self.lines:                                # the arrow in a typed row that has a part label of its own is that row's
+            if LABS.match(self.words[l['ws'][0]][4]) and len(l['ws']) > 2:
+                on = np.where((self.own < 0) & (self.cy > l['y0'] - 2) & (self.cy < l['y1'] + 2) & (self.cx > l['x0']) & (self.cx < l['x1']) & (self.h <= 1.3 * l['h']))[0]
+                bad.update(int(i) for i in on)
         seeds = []
 
         def seed(box, w, ids, ws=(), img=-1):
-            seeds.append({'box': [int(x) for x in box], 'w': w, 'ids': set(int(i) for i in ids), 'ws': set(ws), 'img': img >= 0, 'raw': [self.imgs[img]] if img >= 0 else []})
+            plain = not any(self.kind[j] == 'big' and min(W[j], H[j]) >= 12 or self.kind[j] in ('arrow', 'bar') and sub != 'CHE' for j in ids)
+            seeds.append({'plain': plain, 'box': [int(x) for x in box], 'w': w, 'ids': set(int(i) for i in ids), 'ws': set(ws), 'img': img >= 0, 'raw': [self.imgs[img]] if img >= 0 else []})
         for i, b in enumerate(self.imgs):
             ids = [j for j in np.where((self.img == i) & (self.area >= 4))[0] if j not in bad]
             if not ids:
@@ -436,7 +445,8 @@ class Page:
                 sure = 0.2 if not any(self.kind[j] == 'big' and max(W[j], H[j]) >= 22 for j in ids) else 1.0 if h >= 24 and w >= 24 else 0.6
             if len(inside) >= 3 and self.area[ids].sum() < 0.35 * sum(int(self.area[self.own == k].sum()) for k in inside):
                 sure = min(sure, 0.3)
-            seed(self.pale(b, t), sure, ids, inside, i)
+            t = self.pale(b, t)
+            seed(t, sure, ids, [k for k in inside if self.inside(self.words[k], t)], i)
         loose = [int(i) for i in np.where((self.own < 0) & (self.img < 0) & (self.area >= 4))[0] if i not in bad and int(i) not in bad]
         for i in loose:
             b = self.box[i]
@@ -464,7 +474,7 @@ class Page:
                             any(x[1] >= b[3] - 6 and x[1] - b[3] < 7 * S and x[0] - 2 * S <= m <= x[2] + 2 * S for x in self.words):
                         seed(b, 0.7, [i])
         cl = self.merge(seeds, sub)
-        runline = {k for l in self.lines if l['running'] for k in l['ws']}
+        runline = {k for l in self.lines if l['running'] or LABS.match(self.words[l['ws'][0]][4]) for k in l['ws']}
         for _ in range(6):                                  # small strokes, arrows and labels that touch a drawing
             grown = False
             for c in cl:
@@ -491,6 +501,19 @@ class Page:
                                     c['ws'].add(k)
                                     c['box'] = self.join(c['box'], self.words[k])
                                     grown = True
+                if sub != 'CHE' and c['img'] and c['w'] >= 0.5:
+                    b = c['box']
+                    for l in self.lines:
+                        ws = [k for k in l['ws'] if k not in self.framed]
+                        if not ws or any(k in c['ws'] for k in ws) or len(ws) > 3 or l['running'] or NAMELESS.search(l['t']) or LABS.match(self.words[ws[0]][4]):
+                            continue
+                        x = [l['x0'], l['y0'], l['x1'], l['y1']]
+                        over = min(x[2], b[2]) - max(x[0], b[0]) > 0.6 * (x[2] - x[0]) and max(x[1] - b[3], b[1] - x[3]) < 3 * S
+                        aside = b[1] < l['c'] < b[3] and max(x[0] - b[2], b[0] - x[2]) < 8 * S
+                        if (over or aside) and not self.parted(x, b):
+                            c['ws'].update(ws)
+                            c['box'] = b = self.join(b, x)
+                            grown = True
             cl = self.merge(cl, sub)
             if not grown:
                 break
@@ -500,8 +523,10 @@ class Page:
         for c in out:
             c['inline'] = None
             b = c['box']
-            if b[3] - b[1] < 14 * S:
+            if b[3] - b[1] < (14 if not c['plain'] else 30) * S:
                 for li, l in enumerate(self.lines):
+                    if not b[1] < l['c'] < b[3] and b[3] - b[1] >= 14 * S:
+                        continue
                     ws = [self.words[k] for k in l['ws'] if k not in c['ws']]
                     if min(l['y1'], b[3]) - max(l['y0'], b[1]) > 0.5 * min(b[3] - b[1], l['y1'] - l['y0']) and any(x[0] - b[2] < 12 * S and b[0] - x[2] < 12 * S for x in ws) \
                             and (sub == 'CHE' or len(ws) > 4 or any(len(x[4]) > 3 for x in ws)):
@@ -587,7 +612,7 @@ class Page:
                         o['ids'] = o['ids'] | c['ids']
                         o['ws'] = o['ws'] | c['ws']
                         o['raw'] = o['raw'] + c['raw']
-                        o['w'], o['img'] = max(o['w'], c['w']), o['img'] or c['img']
+                        o['w'], o['img'], o['plain'] = max(o['w'], c['w']), o['img'] or c['img'], o['plain'] and c['plain']
                         again = True
                         break
                 else:
@@ -647,7 +672,7 @@ def page(sub, fid, p):
         if len(_P) > 14:
             _P.pop(next(iter(_P)))
         doc = pymupdf.open(path)
-        _P[(fid, p)] = Page(doc, p, crops.sha_of(path)) if 1 <= p <= len(doc) else None
+        _P[(fid, p)] = Page(doc, p, crops.sha_of(path), sub) if 1 <= p <= len(doc) else None
     return _P[(fid, p)]
 
 
@@ -763,12 +788,15 @@ class Question:
         lab = [labels(l['step_text']) for l in L]
         pg = [int(l['source_page']) for l in L]
         want = [set(self.wanted(i)) for i in range(m)]
+        fig = [l['step_kind'] in KINDS or bool(FIG.search(l['step_text'])) for l in L]
         sc = np.zeros((n, m))
         for j, x in enumerate(X):
             if 'draw' in x:
                 w = x['draw']['w']
                 for i in range(m):
                     sc[j, i] = (5 * w if self.d[i] == 'y' else 3 * w if self.d[i] else -2 * w) - (0 if pg[i] == x['p'] else 1.2 if pg[i] == x['p'] - 1 else 6)
+                    if x['draw']['plain']:
+                        sc[j, i] = (-1 if fig[i] else 4 * w if self.d[i] == 'y' else 2 * w if self.d[i] else -0.3) - (0 if pg[i] == x['p'] else 1.2 if pg[i] == x['p'] - 1 else 6)
                     if x['lab'] and want[i]:
                         sc[j, i] += 3 if x['lab'] & want[i] else -4
             else:
@@ -842,7 +870,8 @@ class Question:
         """the drawings of line i, those that belong together joined: [(page, [drawings])]"""
         out = []
         for x in self.found(i):
-            if out and out[-1][0] == x['p'] and not any('draw' not in t and t['run'] and t['p'] == x['p'] and out[-1][2] - 4 <= t['y'] and t['y1'] <= x['y'] + 4 for t in self.items):
+            if out and out[-1][0] == x['p'] and not any('draw' not in t and t['p'] == x['p'] and out[-1][2] - 4 <= t['y'] and t['y1'] <= x['y'] + 4
+                                                        and (t['run'] or self.sub != 'CHE' or re.match(r'\W*(or|alternativ\w*)\W*$', t['text'], re.I)) for t in self.items):
                 out[-1][1].append(x['draw'])
                 out[-1][2] = max(out[-1][2], x['y1'])
             else:
@@ -954,6 +983,7 @@ def trim(g, ids, ws, box):
                 ids.difference_update(q)
     for x0, y0, x1, y1 in g.imgs:                    # a caption cut through by the edge of the pasted picture
         cutoff = [j for j in ids if g.box[j][3] >= y1 - 5 and x0 <= g.cx[j] <= x1 and g.h[j] < 5 * S and g.w[j] < 12 * S]
+        cutoff = [j for j in cutoff if not any(i not in cutoff and g.h[i] < 12 * S and g.box[i][0] <= g.box[j][2] and g.box[j][0] <= g.box[i][2] and gap(g.box[i], g.box[j]) < 2 * S for i in ids)]
         rest = [g.box[j] for j in ids if j not in cutoff and g.img[j] >= 0]
         if cutoff and rest and max(t[3] for t in rest) < min(g.box[j][1] for j in cutoff) and min(gap(g.box[j], t) for t in rest for j in cutoff) > (1.5 if sum(g.area[j] for j in cutoff) > 120 else 0.4) * S:
             ids.difference_update(cutoff)
@@ -1018,6 +1048,15 @@ def read_log():
         return list(csv.DictReader(f))
 
 
+def dump(rows):
+    tmp = f'{LOG}.{os.getpid()}'
+    with open(tmp, 'w', newline='', encoding='utf-8') as f:
+        w = csv.DictWriter(f, LOG_COLS)
+        w.writeheader()
+        w.writerows(rows)
+    os.replace(tmp, LOG)
+
+
 def write_log(sub, uid, rows):
     """the rows of one uid, in place of its old ones; the file is written new each time, so a stopped run leaves a good log"""
     os.makedirs(WORK, exist_ok=True)
@@ -1026,12 +1065,7 @@ def write_log(sub, uid, rows):
         have = [r for r in read_log() if not (r['sub'] == sub and r['uid'] == uid)]
         have += [{c: r.get(c, '') for c in LOG_COLS} for r in rows]
         have.sort(key=lambda r: (r['sub'], r['uid'], int(r['k'] or 0)))
-        tmp = f'{LOG}.{os.getpid()}'
-        with open(tmp, 'w', newline='', encoding='utf-8') as f:
-            w = csv.DictWriter(f, LOG_COLS)
-            w.writeheader()
-            w.writerows(have)
-        os.replace(tmp, LOG)
+        dump(have)
 
 
 def save_png(img, path):
@@ -1044,7 +1078,7 @@ def save_png(img, path):
     os.replace(tmp, path)
 
 
-_Q, _U = {}, {}
+_Q = {}
 
 
 def question(sub, l):
@@ -1069,17 +1103,23 @@ def cut_uid(sub, uid):
         if l is None:
             fail('the board printed no scheme for this question (line worked out by the miner)', l0)
             continue
+        if l is not l0 and difflib.SequenceMatcher(None, l0['step_text'], l['step_text'], autojunk=False).ratio() < 0.7:
+            fail(f"the board printed no scheme for this question; the line was worked out from {l['instance_id']}, whose drawing shows something else", l0)
+            continue
         if l['file_id'] not in index()[sub]:
             fail('the scheme PDF is in no repository here: ' + next((f"{f['year']} {f['exam']} {f['paper_code']}, {f['name']}" for f in load_table(sub, 'l1/FILES.csv') if f['file_id'] == l['file_id']), l['file_id']), l0)
             continue
         Q = question(sub, l)
         i = next(j for j, x in enumerate(Q.L) if x['award_id'] == l['award_id'])
         gs, shared = Q.groups(i), ''
-        if not gs:                                   # one drawing for two lines of one cell
-            near = [j for j in sorted(range(len(Q.L)), key=lambda j: (abs(j - i), j)) if j != i and abs(j - i) <= 2 and Q.d[j] and Q.groups(j) and Q.L[j]['source_page'] == l['source_page']]
-            same = [j for j in near if Q.L[j]['instance_id'] == l['instance_id'] or 'in one cell' in l['step_text'] or 'one graph' in l['step_text'] + Q.L[j]['step_text']]
-            if same:
-                gs, shared, i = Q.groups(same[0]), 'the drawing of the line beside it', same[0]
+        if not gs:                                   # a formula or an arrow pasted into a typed line
+            gs = [(x['p'], x['more']) for x, t in zip(Q.items, Q.at) if t == i and 'draw' not in x and x['more']]
+        if not gs:                                   # one drawing for several lines of one cell
+            near = [j for j in range(len(Q.L)) if j != i and Q.d[j] and abs(j - i) <= 3 and Q.L[j]['source_page'] == l['source_page'] and Q.groups(j)
+                    and (Q.L[j]['instance_id'] == l['instance_id'] or 'in one cell' in l['step_text'] or 'one graph' in l['step_text'] + Q.L[j]['step_text'])]
+            near.sort(key=lambda j: (Q.L[j]['instance_id'] != l['instance_id'], abs(j - i), j))
+            if near:
+                gs, shared, i = Q.groups(near[0]), 'the drawing of the line beside it', near[0]
         if not gs:
             fail('no drawing found on the page', l0)
             continue
@@ -1092,11 +1132,24 @@ def cut_uid(sub, uid):
             path = os.path.join('figures', sub, f'MS-{uid}-{k}.png')
             save_png(img, os.path.join(ROOT, path))
             where[key] = path
-            twin = _U.setdefault((sub,) + key, path)
             rows.append({'sub': sub, 'uid': uid, 'k': str(k), 'path': path, 'page': str(p), 'box': ' '.join(map(str, box)), 'width_mm': f'{img.shape[1] * MM:.1f}',
-                         'height_mm': f'{img.shape[0] * MM:.1f}', 'ok': 'n' if bad else 'y', 'note': '; '.join(bad + note + ([shared] if shared else [])), 'same_as': twin if twin != path else ''})
+                         'height_mm': f'{img.shape[0] * MM:.1f}', 'ok': 'n' if bad else 'y', 'note': '; '.join(bad + note + ([shared] if shared else [])), 'same_as': ''})
     write_log(sub, uid, rows)
     return rows
+
+
+def twins():
+    """write into same_as the first picture of the log that is the same to the last byte"""
+    with open(LOG + '.lock', 'w') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        rows, first = read_log(), {}
+        for r in rows:
+            fn = os.path.join(ROOT, r['path'])
+            if r['path'] and os.path.exists(fn):
+                with open(fn, 'rb') as f:
+                    t = first.setdefault(hashlib.sha1(f.read()).hexdigest(), r['path'])
+                r['same_as'] = t if t != r['path'] else ''
+        dump(rows)
 
 
 def scheme_pictures(sub, uids, redo=False):
@@ -1105,18 +1158,28 @@ def scheme_pictures(sub, uids, redo=False):
     for r in read_log():
         if r['sub'] == sub:
             have[r['uid']].append(r)
-            if r['path'] and r['page']:
-                pass
     out = {}
     need = {}
     for u in uids:
         w, _ = shown(sub, u)
         need[u] = w
+    for w in dict.fromkeys(need.values()):                   # a uid that needs no picture any more leaves the log
+        if w in have and not needs(sub, [w]):
+            for r in have.pop(w):
+                if re.fullmatch(rf'figures/{sub}/MS-{re.escape(w)}-\d+\.png', r['path']) and os.path.exists(os.path.join(ROOT, r['path'])):
+                    os.remove(os.path.join(ROOT, r['path']))
+            write_log(sub, w, [])
     todo = [w for w in dict.fromkeys(need.values()) if needs(sub, [w]) and (redo or w not in have or any(r['path'] and not os.path.exists(os.path.join(ROOT, r['path'])) for r in have[w]))]
     v = vault(sub)
     todo.sort(key=lambda w: (v.steps[w][0]['file_id'], v.by[w]['paper_id'], int(v.by[w]['q_no']), w))
     for w in todo:
+        old = {r['path'] for r in have[w] if r['path']}
         have[w] = cut_uid(sub, w)
+        for path in old - {r['path'] for r in have[w]}:      # a picture that is no longer one of this uid's
+            if re.fullmatch(rf'figures/{sub}/MS-{re.escape(w)}-\d+\.png', path) and os.path.exists(os.path.join(ROOT, path)):
+                os.remove(os.path.join(ROOT, path))
+    if todo:
+        twins()
     for u, w in need.items():
         if have.get(w):
             out[u] = [dict(r, path=os.path.join(ROOT, r['path']) if r['path'] else '', width_mm=float(r.get('width_mm') or 0), height_mm=float(r.get('height_mm') or 0)) for r in have[w]]

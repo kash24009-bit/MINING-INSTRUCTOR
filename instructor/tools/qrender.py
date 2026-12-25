@@ -164,9 +164,17 @@ def _index():
     return json.load(open(os.path.join(ROOT, 'work', 'crops', 'index.json'), encoding='utf-8'))
 
 
+def cut_png(sub, fid):
+    """the crop of crops.py: the one kept in figures/, else the ready one of the mocks (not in git), else the one its check didn't pass"""
+    for p in (os.path.join('figures', sub, fid + '.png'), os.path.join('work', 'crops', 'ready', sub, fid + '.png'), os.path.join('work', 'crops', 'ready', sub, 'failed-' + fid + '.png')):
+        if os.path.exists(os.path.join(ROOT, p)):
+            return os.path.join(ROOT, p)
+    raise FileNotFoundError(fid)
+
+
 def sharp(sub, fid, up=2):
     """the crop again at 400 dpi: same boxes, and ink only where the cleaned 200 dpi crop has ink"""
-    out = os.path.join(ROOT, 'work', 'crops', 'sharp', sub, fid + '.png'); low_p = os.path.join(ROOT, 'figures', sub, fid + '.png')
+    out = os.path.join(ROOT, 'work', 'crops', 'sharp', sub, fid + '.png'); low_p = cut_png(sub, fid)
     if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(low_p):
         return out
     import numpy as np, pymupdf
@@ -205,7 +213,7 @@ def sharp(sub, fid, up=2):
 def crop(sub, fid, scale=.88):
     """the board's print at `scale` of its own size (its type then stands as large as ours)"""
     from PIL import Image
-    w = Image.open(os.path.join(ROOT, 'figures', sub, fid + '.png')).width / 200 * 25.4 * scale
+    w = Image.open(cut_png(sub, fid)).width / 200 * 25.4 * scale
     return f'<div class="crop">{sheet.img(sharp(sub, fid), f"{w:.1f}mm")}</div>'
 
 
