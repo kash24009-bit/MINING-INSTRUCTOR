@@ -1,0 +1,20 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,6.2,Rate of Change of Quantities,"Rate of change dy/dx of a given formula: dV/dr, velocity dS/dt","Rate of change dy/dx of a given formula: dV/dr, velocity dS/dt",T-06-01,MA-06-015 MA-06-016 MA-06-018,10
+2,6.2,Rate of Change of Quantities,"Related rates: a length, area, volume or slope changing with time","Related rates: a length, area, volume or slope changing with time",T-06-01,MA-06-001 MA-06-014 MA-06-016 MA-06-035 MA-06-036 MA-06-044,28
+3,6.2,Rate of Change of Quantities,"Two quantities changing together: ladder on a wall, cylinder","Two quantities changing together: ladder on a wall, cylinder",T-06-01,MA-06-012,5
+4,6.2,Rate of Change of Quantities,Find the point or value where rates are in a given ratio,Find the point or value where rates are in a given ratio,T-06-01,MA-06-017 MA-06-034 MA-06-041,9
+5,6.2,Rate of Change of Quantities,"Cones filling or emptying: write V in one variable, then differentiate","Cones filling or emptying: write V in one variable, then differentiate",T-06-01,MA-06-001,8
+6,6.2,Rate of Change of Quantities,"First steps of a case on rates: the relation, the formula, its values","First steps of a case on rates: the relation, the formula, its values",T-06-01 T-06-02,MA-06-023 MA-06-024 MA-06-025 MA-06-033 MA-06-042,9
+7,6.2,Rate of Change of Quantities,Show how one rate varies when another rate is constant,Show how one rate varies when another rate is constant,T-06-01,MA-06-013,6
+8,6.3,Increasing and Decreasing Functions,Sign of f′(x): show that f is increasing or decreasing,Sign of f′(x): show that f is increasing or decreasing,T-06-02,MA-06-003 MA-06-021 MA-06-022 MA-06-037,15
+9,6.3,Increasing and Decreasing Functions,Intervals of increase and decrease: polynomials,Intervals of increase and decrease: polynomials,T-06-02,MA-06-002 MA-06-009,21
+10,6.3,Increasing and Decreasing Functions,"Intervals of increase and decrease: functions with sin, cos, tan","Intervals of increase and decrease: functions with sin, cos, tan",T-06-02,MA-06-002 MA-06-009,9
+11,6.3,Increasing and Decreasing Functions,"Intervals of increase and decrease: log, eˣ, quotients, roots","Intervals of increase and decrease: log, eˣ, quotients, roots",T-06-02,MA-06-002 MA-06-009,17
+12,6.3,Increasing and Decreasing Functions,Find a constant that makes f increasing or decreasing,Find a constant that makes f increasing or decreasing,T-06-02,MA-06-019 MA-06-020,10
+13,6.4,Maxima and Minima,"Critical (stationary) points, and constants found from one","Critical (stationary) points, and constants found from one",T-06-03 T-06-04,MA-06-010 MA-06-027 MA-06-040,6
+14,6.4,Maxima and Minima,Maxima and minima of a given function: derivative tests and inflexion,Maxima and minima of a given function: derivative tests and inflexion,T-06-03 T-06-04,MA-06-004 MA-06-005 MA-06-031 MA-06-032 MA-06-038 MA-06-039 MA-06-043,18
+15,6.4,Maxima and Minima,Greatest slope of a curve: maximise f′(x),Greatest slope of a curve: maximise f′(x),T-06-03,MA-06-028 MA-06-029,2
+16,6.4,Maxima and Minima,"Set up the function of a max-min case, differentiate it, put values in","Set up the function of a max-min case, differentiate it, put values in",T-06-03 T-06-04,MA-06-023 MA-06-024 MA-06-025 MA-06-033,34
+17,6.4,Maxima and Minima,"Find where a case's quantity is greatest or least, and its value","Find where a case's quantity is greatest or least, and its value",T-06-03 T-06-04,MA-06-011 MA-06-026 MA-06-033,34
+18,6.4,Maxima and Minima,"Word problems of maxima and minima, worked from start to end","Word problems of maxima and minima, worked from start to end",T-06-03 T-06-04,MA-06-007 MA-06-008,12
+19,6.4.1,Maximum and Minimum Values of a Function in a Closed Interval,Absolute maximum and minimum on a closed interval,Absolute maximum and minimum on a closed interval,T-06-03,MA-06-006 MA-06-030,12

@@ -1,0 +1,22 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,4.2,Determinant,Expand a determinant of order 2 or 3 and simplify it,Expand a determinant of order 2 or 3 and simplify it,T-04-01,MA-04-014 MA-04-017 MA-04-034 MA-04-042 MA-04-043,15
+2,4.2,Determinant,Find an unknown from the value of a determinant,Find an unknown from the value of a determinant,T-04-01,MA-04-013,12
+3,4.2,Determinant,Determinant of a multiple: det(kA) = kⁿ det A,Determinant of a multiple: det(kA) = kⁿ det A,T-04-01,MA-04-015,5
+4,4.2,Determinant,Skew symmetric matrix of odd order: its determinant is zero,Skew symmetric matrix of odd order: its determinant is zero,T-04-01,MA-04-011 MA-04-012,4
+5,4.3,Area of a Triangle,"Area of a triangle by a determinant, and an unknown vertex from it","Area of a triangle by a determinant, and an unknown vertex from it",T-04-02,MA-04-002 MA-04-018 MA-04-045,8
+6,4.3,Area of a Triangle,Collinear points and the equation of a line by a determinant,Collinear points and the equation of a line by a determinant,T-04-02,MA-04-019 MA-04-020,4
+7,4.4,Minors and Cofactors,Minors and cofactors; a row with another row's cofactors adds up to zero,Minors and cofactors; a row with another row's cofactors adds up to zero,T-04-03,MA-04-021 MA-04-035 MA-04-046,5
+8,4.5,Adjoint and Inverse of a Matrix,"A(adj A) = (det A) I, and what follows from it","A(adj A) = (det A) I, and what follows from it",T-04-04,MA-04-023,8
+9,4.5,Adjoint and Inverse of a Matrix,Singular and non-singular matrices: when the inverse exists,Singular and non-singular matrices: when the inverse exists,T-04-01 T-04-04 T-04-05,MA-04-001 MA-04-013 MA-04-022,8
+10,4.5,Adjoint and Inverse of a Matrix,Determinant of a product or a power: det(AB) = det A · det B,Determinant of a product or a power: det(AB) = det A · det B,T-04-01,MA-04-015 MA-04-016,6
+11,4.5,Adjoint and Inverse of a Matrix,Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹,Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹,T-04-04,MA-04-010,7
+12,4.5,Adjoint and Inverse of a Matrix,Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A,Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A,T-04-04,MA-04-004 MA-04-026 MA-04-036 MA-04-037 MA-04-038 MA-04-044,10
+13,4.5,Adjoint and Inverse of a Matrix,"Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′","Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′",T-04-04,MA-04-007 MA-04-025 MA-04-028 MA-04-039 MA-04-041,7
+14,4.5,Adjoint and Inverse of a Matrix,Determinant of the inverse: det(A⁻¹) = 1/det A,Determinant of the inverse: det(A⁻¹) = 1/det A,T-04-04,MA-04-024,5
+15,4.5,Adjoint and Inverse of a Matrix,Find an unknown matrix with the help of inverses,Find an unknown matrix with the help of inverses,T-04-04,MA-04-027 MA-04-040,2
+16,4.6,Applications of Determinants and Matrices,Consistent or inconsistent: when a system has a unique solution,Consistent or inconsistent: when a system has a unique solution,T-04-05,MA-04-006 MA-04-033,2
+17,4.6,Applications of Determinants and Matrices,Solve a given system by the matrix method: X = A⁻¹B,Solve a given system by the matrix method: X = A⁻¹B,T-04-05,MA-04-030,17
+18,4.6,Applications of Determinants and Matrices,Write a situation as linear equations and as AX = B,Write a situation as linear equations and as AX = B,T-04-04 T-04-05,MA-04-009 MA-04-029,8
+19,4.6,Applications of Determinants and Matrices,Word problems solved by the matrix method,Word problems solved by the matrix method,T-04-05,MA-04-005 MA-04-008,11
+20,4.6,Applications of Determinants and Matrices,Use a product such as AB = kI to solve a system,Use a product such as AB = kI to solve a system,T-04-05,MA-04-032 MA-04-047,7
+21,4.6,Applications of Determinants and Matrices,Solve a system whose coefficients form the transpose A′,Solve a system whose coefficients form the transpose A′,T-04-05,MA-04-031,5
