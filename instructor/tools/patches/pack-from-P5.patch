@@ -1,0 +1,126 @@
+--- a/instructor/tools/pack.py
++++ b/instructor/tools/pack.py
+@@ -39,6 +39,7 @@
+ BRIEF = {'AR': 'A-R', 'DRV': 'derive or show', 'DEF': 'define or state', 'CON': 'explain', 'DGM': 'draw', 'PRD': 'predict', 'APP': 'apply', 'PRF': 'prove',
+          'CNV': 'convert', 'RXN': 'reaction', 'DST': 'distinguish', 'ORD': 'put in order', 'CASE': 'case', 'EXP': 'experiment', 'DEV': 'device'}   # the front page's short names
+ RICH = {'PHY': 5, 'MAT': 6, 'CHE': 6}
++ONLY_KEY = re.compile(r'(?:the )?(?:key|(?:correct )?(?:option|answer|key))\s*\([\d/. ]+\)\.?$', re.I)   # a skeleton that says no more than "key (1)"
+ LOCK_TYPES = {'DEF', 'DRV', 'DGM', 'GRF', 'NRX', 'RXN', 'STR', 'PRF'}
+ 
+ 
+@@ -406,6 +407,7 @@
+         mm = v.marks(r) or v.marks(v.by[f])
+         tm[r['q_type']][fmt(mm) if mm else '?'] += 1
+     rank = sorted(keys, key=lambda k: -len(stats(ideas[k])[0]))
++    deep = sorted(keys, key=lambda k: (level(k)[0] != 'HIGH', -stats(ideas[k])[4], -len(stats(ideas[k])[0])))   # who gets a full entry: HIGH first, then by the marks carried
+     syl = [t for t in v.syl.values() if t['chapter'] == ch]
+     unasked = [t for t in syl if t['status'] == 'IN' and not any(v.by[f]['topic_id'] == t['topic_id'] for f in allreg)]
+     named = reserved_uids(sub)   # read once: reading the ledger per row made a Pack take minutes (L-41)
+@@ -460,6 +462,10 @@
+              f"comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank.*\n")
+     L.append("**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired "
+              "paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.\n")
++    L.append("**How to read an idea.** 1 weight · 2 the board's own words · 3 value points, what the schemes mark · 4 twists, each form it has taken, simplest first, "
++             "with one real example · 5 traps and accepted alternatives (no point 5: the schemes print none) · 6 the mined years without it (no point 6: every mined year asked it) · "
++             "7 the model question · 8 the 2027 watch · 10 case passages · 11 the same question side by side in other sets and years. The ideas that carry the least have four points only; "
++             "every question on them, with its scheme lines, is in the Bank.\n")
+     L.append("## The chapter at a glance\n")
+     L.append("**Weight** (average marks per main paper; OR = marks on the two sides of an internal choice, of which she answers one):\n")
+     L.append("| Year | Papers | Compulsory | OR side A | OR side B |\n|---|---|---|---|---|")
+@@ -483,7 +489,7 @@
+ 
+     # ---------- per section, per idea
+     cursec = None
+-    rich = {k for k in rank[:(RICH.get(sub, 8) if nrich is None else nrich)]}
++    rich = {k for k in deep[:(RICH.get(sub, 8) if nrich is None else nrich)]}
+     for n, k in enumerate(keys, 1):
+         fs = ideas[k]
+         reg, vio, ys, ps, mk, sqp = stats(fs)
+@@ -491,9 +497,12 @@
+             cursec = k[0]
+             L.append(f"\n## §{k[0]} {k[1]}\n")
+         L.append(f"### {n}. {k[3]}\n")
+-        if nfull is not None and k not in rank[:nfull]:
+-            # short entry: one of the chapter's least-asked ideas; its questions and scheme lines are in the Bank
+-            L.append(f"*Short entry (one of the chapter's least-asked ideas); every question on it, with scheme lines, is in the Bank.*")
++        # the value points: a skeleton that says what earns the mark goes before one that only says "key (1)"
++        codes = collections.Counter(v.code_of(v.by[f]) for f in fs if v.code_of(v.by[f]))
++        codes = collections.Counter({c: n for c, n in codes.items() if v.reg[c].get('skeleton')})
++        points = sorted(codes, key=lambda c: (bool(ONLY_KEY.match(v.reg[c]['skeleton'].strip())), -codes[c], c))
++        if nfull is not None and k not in deep[:nfull]:
++            # short entry: one of the ideas that carry the least; its questions and scheme lines are in the Bank
+             L.append(f"1. **Weight:** {base(reg, ys, ps, mk)}" + (f"; sample papers: {len(sqp)}" if sqp else '') + '.')
+             tw = collections.defaultdict(list)
+             for f in reg + sqp:
+@@ -503,27 +512,30 @@
+                 ex = [f for f in l if usable(f)]
+                 ex.sort(key=lambda f: (v.marks(C.show(f)) or 9, -int(C.show(f)['year'])))
+                 parts.append(f"{TYPE.get(t, t)} ({len(l)})" + (f", e.g. {used.add(C.show(ex[0])['instance_id']) or label(C.show(ex[0]))}" if ex else ', all reserved'))
+-            L.append("2. **Forms asked:** " + '; '.join(parts) + '.')
++            L.append("2. **Value points:** " + (short(v.reg[points[0]]['skeleton'], 150) if points else 'in the Bank') + '.')
++            L.append("3. **Forms asked:** " + ('; '.join(parts) or 'in no paper yet') + '.')
+             w, _, why = level(k)
+-            L.append(f"3. **2027 watch:** {w} ({why}).")
++            L.append(f"4. **2027 watch:** {w} ({why}).")
+             L.append('')
+             continue
+         L.append(f"1. **Weight:** {base(reg, ys, ps, mk)}" + (f"; VI papers only: {len(vio)}" if vio else '') + (f"; sample papers: {len(sqp)}" if sqp else '') + '.')
+-        verbs = collections.Counter(short(v.by[f]['command_verb'], 60).lower() for f in reg + sqp
+-                                    if v.by[f]['command_verb'] and not v.by[f]['command_verb'].startswith('Select the correct'))
+-        L.append(f"2. **The board's words:** " + (', '.join(f'"{w}" ({c})' for w, c in verbs.most_common(4 if k in rich else 2)) if verbs else 'MCQ only ("select the correct answer")') + '.')
+-        codes = collections.Counter(v.code_of(v.by[f]) for f in fs if v.code_of(v.by[f]))
+-        codes = collections.Counter({c: n for c, n in codes.items() if v.reg[c].get('skeleton')})
++        verbs, asis = collections.Counter(), {}
++        for f in reg + sqp:
++            w = short(v.by[f]['command_verb'], 60)
++            if w and not re.match(r'Select the (?:correct|most appropriate)', w):
++                verbs[w.lower()] += 1
++                asis.setdefault(w.lower(), w)
++        L.append(f"2. **The board's words:** " + (', '.join(f'"{asis[w]}" ({c})' for w, c in verbs.most_common(4 if k in rich else 2)) if verbs else 'MCQ only ("select the correct answer")') + '.')
+         if codes:
+-            L.append("3. **Value points** (what the scheme marks, from the mining registry's skeletons):")
+-            for c, _ in codes.most_common(2 if k in rich else 1):
+-                L.append(f"    - {v.reg[c]['name']}: {short(v.reg[c]['skeleton'], 200 if k in rich else 110)}")
++            L.append("3. **Value points:**")
++            for c in points[:2 if k in rich else 1]:
++                L.append(f"    - {v.reg[c]['name']}: {short(v.reg[c]['skeleton'], 240 if k in rich else 170)}")
+         else:
+             L.append("3. **Value points:** no pattern code on this idea yet: " + ("the model question's scheme lines (point 7)." if k in rich else "in the Bank, with the model question."))
+         tw = collections.defaultdict(list)
+         for f in reg + sqp:
+             tw[v.by[f]['q_type']].append(f)
+-        L.append("4. **Twists** (each form, simplest first, one real example):")
++        L.append("4. **Twists:**")
+         forms = sorted(tw.items(), key=lambda x: min(v.marks(C.show(f)) or 9 for f in x[1]))
+         more = forms[3:] if k not in rich and len(forms) > 4 else []
+         for t, l in forms[:len(forms) - len(more)]:
+@@ -533,9 +545,15 @@
+         if more:
+             L.append(f"    - {len(more)} more forms in the Bank: " + ', '.join(f"{TYPE.get(t, t)} ({len(l)})" for t, l in more))
+         traps = [t for t in (clean_trap(v, v.reg[c].get('traps'), set(fs), ruids) for c in codes) if t]
+-        L.append("5. **Traps:** " + (short(' · '.join(dict.fromkeys(traps)), 220 if k in rich else 120) if traps else 'none in the schemes yet') + '.')
++        if traps:                                    # whole notes while they fit, never one cut inside a bracket
++            kept, room = [], 240 if k in rich else 140
++            for t in dict.fromkeys(x.rstrip('.') for x in traps):
++                if not kept or len(' · '.join(kept + [t])) <= room:
++                    kept.append(t if kept or len(t) <= room + 60 else short(t, room))
++            L.append("5. **Traps:** " + ' · '.join(kept) + '.')
+         missing = [y for y in years if y not in ys]
+-        L.append("6. **Not asked in:** " + (', '.join(missing) if missing else 'asked in every mined year') + '.')
++        if missing:
++            L.append("6. **Not asked in:** " + ', '.join(missing) + '.')
+         cand = [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] == 'own']
+         cand += [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and f not in cand and v.scheme(C.show(f))[1] != 'none']
+         # a written answer shows how marks are won; an option letter does not: MCQ and A-R only when nothing else is usable (L-41)
+@@ -545,7 +563,10 @@
+             sl, _ = scheme_lines(cand[0])
+             L.extend(sl)
+         elif cand:
+-            L.append("7. **Model question:** " + quote(cand[0], full=False, n=120) + ' (scheme lines in the Bank)')
++            sl, _ = scheme_lines(cand[0])
++            brief = sum(len(x) for x in sl) <= 330    # one or two scheme lines: print them, they are the answer
++            L.append("7. **Model question:** " + quote(cand[0], full=False, n=170) + ('' if brief else ' (scheme lines in the Bank)'))
++            L.extend(sl if brief else [])
+         else:
+             L.append("7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).")
+         w, _, why = level(k)

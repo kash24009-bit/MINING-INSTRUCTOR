@@ -1,0 +1,27 @@
+# Lane P5 · draft idea maps, Chemistry Ch 4, 5, 6, 7, 9 (25 Dec 2026, 11:24 am)
+DRAFT, made from the registry's code names only; not yet checked against the questions. Every question of these chapters has a VERIFIED code, so each rules file can be `code:` rules, with a keyword split where one code feeds two ideas. NCERT order, rationalised printing. Numbers are the last part of the code (CH-04-011 = 011). View the result with `python3 instructor/tools/show_ideas.py <CH> all`.
+
+## Ch 4
+4.1 transition element, why Zn, Cd, Hg are not: 011 012 013 014 091 · 4.2 configurations, Cr and Cu exceptions: 001 015 078 079 092 095 · 4.3.1 melting points, atomisation: 020 022 023 036 046 · 4.3.2 atomic and ionic sizes: 024 · 4.3.3 ionisation enthalpies: 002 021 081 · 4.3.4 variable oxidation states: 003 019 030 033 037 075 076 · 4.3.5 E(M2+/M): 004 025 026 027, 018 split · 4.3.6 E(M3+/M2+), oxidising and reducing ions: 017 028 029 093 · 4.3.7 highest states in oxides and fluorides: 016 032 077 082; copper(I) and copper(II): 031 038 080 096 · 4.3.9 magnetic: 005 039 040 041 · 4.3.10 colour: 006 042 043 · 4.3.11 complexes: 034 · 4.3.12 catalysts: 007 045 · 4.3.13 interstitial: 035 083 · 4.3.14 alloys: 044 094
+4.4.1 dichromate, preparation: 058 060; chromate and dichromate: 050 051 052 098; structures: 047 097; permanganate and manganate, preparation: 057 059 085; heating, disproportionation, decomposition: 054 055 056; oxidising reactions: 008 053 084 (split dichromate / permanganate); acidic and basic oxides: 048 049 090
+4.5 configurations: 088; contraction, cause and consequences: 009 061 062 066 086 100; oxidation states, Ce4+: 063 064 065 087; misch metal: 067 · 4.6 oxidation states and configurations: 068 069 073 074; contraction: 070 071; comparison with lanthanoids: 010 072 089 101 · 4.7 not asked
+
+## Ch 5
+5.1 primary and secondary valency: 003 013 014 015; AgCl test, ions, conductivity: 016 017 018 063 064 065 074 083 092; double salt and complex: 012 059 · 5.2 ligands and denticity: 026 055 057 067 070 079 080 081; ambidentate: 054 056 071; chelate effect: 019 020 021 069; coordination and oxidation number: 024 025 058 061 062 072; homoleptic, heteroleptic: 022 023 060 066 068 082
+5.3.1 formula from name, 5.3.2 name from formula: 001 split, 027 028 · 5.4.1 to 5.4.6 geometrical, optical, linkage, coordination, ionisation, solvate: 004 029 030 031 032 033 034 035 036 073 084 085 086 091, split by the kind asked
+5.5.1 hybridisation and shape, inner and outer orbital: 005 037 039 040 042 075 · 5.5.2 magnetic: 038 041 043 087 · 5.5.4 octahedral splitting and d configuration: 045 047 048 049 052 077; tetrahedral: 046 051 088 089; spectrochemical series, strong and weak field: 008 044 050 076 · 5.5.5 colour: 007 078 · 5.6 carbonyls: 009 · 5.7 uses: 010 053 090
+
+## Ch 6
+6.1 016 017 · 6.2 001 015 · 6.3 068 · 6.4.1 from alcohols: 002 021 022 023 069 071 080 081 · 6.4.2 free radical, allylic and benzylic: 018 070 083; adding HX: 019 020 · 6.4.3 Finkelstein, Swarts: 012 024 · 6.5 082 · 6.6 boiling points: 003 027 028 029 072; p-dichlorobenzene: 030 084 085; solubility: 031
+6.7.1 substitution products: 007 039; KCN, AgCN, ambident: 042 043 044 045 076; SN1 and SN2 compared: 036 037 038; which halide is faster: 006 032 033 034 035 078 086; chirality, enantiomers, racemic mixture: 051 052 062 063 064 066 079 090; inversion and racemisation: 004 005 065 073; elimination: 008 040 041 088; Grignard: 046 047; Wurtz, Fittig: 025 026; several steps: 014 048 049 050
+6.7.2 low reactivity: 010 053 054; nitro groups: 055 056 057 058; electrophilic substitution: 011 059 · 6.8 chloroform: 013 060 089; others: 061
+
+## Ch 7
+7.2 001 088 · 7.3 014 015 · 7.4.1 hydration and mechanism: 019 070 071; hydroboration: 017 091; reduction: 018; Grignard: 002 016; several steps: 013 · 7.4.2 020 021 069 · 7.4.3 boiling points: 022 025 026 082 083 092; solubility: 003 081
+7.4.4 acidity, phenol and alcohols: 005 027 034 039 042 050 054 075; substituted phenols: 004 041 043 047 077; aspirin: 048 052 053 090; Lucas and other tests: 007 031 085; dehydration and mechanism: 006 029 030 036 037 089; oxidation, hot copper: 010 028 032 033 038 072 073 074 087; C-O bond of phenol: 045 046 076; nitration, bromination: 008 040 044 049 056; o- and p-nitrophenol: 023 024; Kolbe: 051 066; Reimer-Tiemann: 065; zinc dust: 055; benzoquinone: 084 · 7.5 not asked
+7.6.1 dehydration to ethers: 035 079; Williamson: 011 062 063 067 068 078 086 093 · 7.6.2 057 060 · 7.6.3 cleavage by HX: 012 058 059 061; anisole: 064
+
+## Ch 9 (update: keep the saved idea names where they still fit, compare the idea list before saving)
+9.1 to 9.3 001 012 073 094 · 9.4 nitro: 002 019 split, 025 074 095; ammonolysis: 016 017 018 076; nitriles and amides: 022 024 061 078; Gabriel: 013 014 015 075; Hoffmann: 003 020 021 023 026 027 062 077 090 096 097 · 9.5 011 028 029 030 031 032 046 079
+9.6 basic strength in water: 004 005 037 038 039 048 049 058 080 081 098 100; gas phase: 057 089; acylation: 007 050 059 099; carbylamine: 044 045 053; nitrous acid: 054 086 087; Hinsberg: 006 040 051 052 055 060 083 085 091; bromination: 042 084 088 101; nitration: 033 035 047 102; sulphonation: 041 056 103; Friedel-Crafts: 036 082; protecting by acetylation: 008 034 043
+9.7 065 066 · 9.8 stability: 063 064 · 9.9 replacing the diazo group: 009 069 092; coupling: 067 068 093 · 9.10 synthesis: 010 070 071 072 104

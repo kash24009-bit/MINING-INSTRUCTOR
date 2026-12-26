@@ -1,0 +1,33 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,4.1,Position in the Periodic Table,"Transition elements: what counts as one, and why zinc, cadmium and mercury do not","Transition elements: what counts as one, and why zinc, cadmium and mercury do not",T-04-01 T-04-02,CH-04-011 CH-04-012 CH-04-013 CH-04-014 CH-04-033 CH-04-091,20
+2,4.2,Electronic Configurations of the d-Block Elements,Electronic configurations of 3d elements and ions; the exceptions chromium and copper,Electronic configurations of 3d elements and ions; the exceptions chromium and copper,T-04-01,CH-04-001 CH-04-015 CH-04-078 CH-04-079,7
+3,4.3.1,Physical Properties,Melting points and enthalpies of atomisation: the strength of metallic bonding,Melting points and enthalpies of atomisation: the strength of metallic bonding,T-04-02,CH-04-020 CH-04-022 CH-04-023 CH-04-036 CH-04-046,34
+4,4.3.2,Variation in Atomic and Ionic Sizes of Transition Metals,Atomic and ionic sizes across a series,Atomic and ionic sizes across a series,T-04-02,CH-04-024,1
+5,4.3.3,Ionisation Enthalpies,Ionisation enthalpies and their exceptions,Ionisation enthalpies and their exceptions,T-04-02,CH-04-002 CH-04-021 CH-04-081,8
+6,4.3.4,Oxidation States,"Variable oxidation states: which metal shows the most, which shows one","Variable oxidation states: which metal shows the most, which shows one",T-04-02,CH-04-003 CH-04-019 CH-04-030 CH-04-037 CH-04-075 CH-04-076 CH-04-095,32
+7,4.3.5,Trends in the M²⁺/M Standard Electrode Potentials,"E°(M²⁺/M): the irregular trend, copper positive, manganese and zinc very negative","E°(M²⁺/M): the irregular trend, copper positive, manganese and zinc very negative",T-04-02,CH-04-004 CH-04-018 CH-04-025 CH-04-026 CH-04-027,19
+8,4.3.6,Trends in the M³⁺/M²⁺ Standard Electrode Potentials,"E°(M³⁺/M²⁺): which 3d ions oxidise, which reduce, which are stable","E°(M³⁺/M²⁺): which 3d ions oxidise, which reduce, which are stable",T-04-02,CH-04-017 CH-04-028 CH-04-029 CH-04-093,36
+9,4.3.7,Trends in Stability of Higher Oxidation States,Highest oxidation states: oxygen and fluorine bring them out,Highest oxidation states: oxygen and fluorine bring them out,T-04-02,CH-04-016 CH-04-032 CH-04-052 CH-04-077 CH-04-082,9
+10,4.3.7,Trends in Stability of Higher Oxidation States,"Copper(I) and copper(II): stability in water, disproportionation, copper iodide","Copper(I) and copper(II): stability in water, disproportionation, copper iodide",T-04-02,CH-04-031 CH-04-038 CH-04-080 CH-04-096,13
+11,4.3.9,Magnetic Properties,Magnetic properties: unpaired electrons and the spin-only magnetic moment,Magnetic properties: unpaired electrons and the spin-only magnetic moment,T-04-01 T-04-03 T-04-04,CH-04-005 CH-04-039 CH-04-040 CH-04-041 CH-04-092,14
+12,4.3.10,Formation of Coloured Ions,Coloured and colourless ions,Coloured and colourless ions,T-04-03,CH-04-006 CH-04-042 CH-04-043,21
+13,4.3.11,Formation of Complex Compounds,Why transition metals form complex compounds,Why transition metals form complex compounds,T-04-02,CH-04-034,4
+14,4.3.12,Catalytic Properties,Catalytic properties,Catalytic properties,T-04-02 T-04-03,CH-04-007 CH-04-045,17
+15,4.3.13,Formation of Interstitial Compounds,Interstitial compounds,Interstitial compounds,T-04-02 T-04-03,CH-04-035 CH-04-083,5
+16,4.3.14,Alloy Formation,Alloy formation,Alloy formation,T-04-02 T-04-03,CH-04-044 CH-04-094,3
+17,4.4.1,Oxides and Oxoanions of Metals,"Oxides of transition metals: basic, amphoteric or acidic","Oxides of transition metals: basic, amphoteric or acidic",T-04-02 T-04-04,CH-04-048 CH-04-049 CH-04-090,4
+18,4.4.1,Oxides and Oxoanions of Metals,Potassium dichromate: preparation from chromite ore,Potassium dichromate: preparation from chromite ore,T-04-04,CH-04-058 CH-04-060,12
+19,4.4.1,Oxides and Oxoanions of Metals,"Chromate and dichromate: change with pH, and their structures","Chromate and dichromate: change with pH, and their structures",T-04-04,CH-04-050 CH-04-051 CH-04-052 CH-04-097 CH-04-098,12
+20,4.4.1,Oxides and Oxoanions of Metals,Oxidising reactions of potassium dichromate,Oxidising reactions of potassium dichromate,T-04-04,CH-04-008,14
+21,4.4.1,Oxides and Oxoanions of Metals,Potassium permanganate: preparation from pyrolusite,Potassium permanganate: preparation from pyrolusite,T-04-04,CH-04-057 CH-04-059 CH-04-085,13
+22,4.4.1,Oxides and Oxoanions of Metals,"Manganate and permanganate: structure, heating and disproportionation","Manganate and permanganate: structure, heating and disproportionation",T-04-04,CH-04-047 CH-04-054 CH-04-055 CH-04-056,14
+23,4.4.1,Oxides and Oxoanions of Metals,Oxidising reactions of potassium permanganate,Oxidising reactions of potassium permanganate,T-04-04,CH-04-008 CH-04-053 CH-04-084,29
+24,4.5.1,Electronic Configurations,Electronic configurations of the f-block elements,Electronic configurations of the f-block elements,T-04-05,CH-04-088,1
+25,4.5.2,Atomic and Ionic Sizes,Lanthanoid contraction: definition and cause,Lanthanoid contraction: definition and cause,T-04-05,CH-04-062 CH-04-086 CH-04-100,14
+26,4.5.2,Atomic and Ionic Sizes,Consequences of lanthanoid contraction,Consequences of lanthanoid contraction,T-04-05,CH-04-009 CH-04-061 CH-04-066,21
+27,4.5.3,Oxidation States,"Oxidation states of the lanthanoids: cerium +4, europium +2 and others","Oxidation states of the lanthanoids: cerium +4, europium +2 and others",T-04-05,CH-04-063 CH-04-064 CH-04-065 CH-04-087,16
+28,4.5.4,General Characteristics,Misch metal: what it is and its use,Misch metal: what it is and its use,T-04-05,CH-04-067,2
+29,4.6.1,Electronic Configurations,Electronic configurations of the actinoids,Electronic configurations of the actinoids,T-04-06,CH-04-069,4
+30,4.6.2,Ionic Sizes,"Actinoid contraction, greater than lanthanoid contraction","Actinoid contraction, greater than lanthanoid contraction",T-04-06,CH-04-070 CH-04-071,8
+31,4.6.3,Oxidation States,Why actinoids show a wide range of oxidation states,Why actinoids show a wide range of oxidation states,T-04-06,CH-04-068 CH-04-073 CH-04-074,11
+32,4.6.4,General Characteristics and Comparison with Lanthanoids,Actinoids and lanthanoids compared,Actinoids and lanthanoids compared,T-04-06,CH-04-010 CH-04-072 CH-04-089 CH-04-101,7

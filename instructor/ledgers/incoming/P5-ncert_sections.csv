@@ -1,0 +1,153 @@
+op,subject,chapter,topic_id,section_no,section_name
+add,CHE,04,T-04-01,4.2,Electronic Configurations of the d-Block Elements
+add,CHE,04,T-04-02,4.3,General Properties of the Transition Elements (d-Block)
+add,CHE,04,T-04-03,4.3.9,Magnetic Properties
+add,CHE,04,T-04-04,4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,T-04-05,4.5,The Lanthanoids
+add,CHE,04,T-04-06,4.6,The Actinoids
+add,CHE,04,T-04-07,4.7,Some Applications of d- and f-Block Elements
+add,CHE,04,"idea:Transition elements: what counts as one, and why zinc, cadmium and mercury do not",4.1,Position in the Periodic Table
+add,CHE,04,idea:Electronic configurations of 3d elements and ions; the exceptions chromium and copper,4.2,Electronic Configurations of the d-Block Elements
+add,CHE,04,idea:Melting points and enthalpies of atomisation: the strength of metallic bonding,4.3.1,Physical Properties
+add,CHE,04,idea:Atomic and ionic sizes across a series,4.3.2,Variation in Atomic and Ionic Sizes of Transition Metals
+add,CHE,04,idea:Ionisation enthalpies and their exceptions,4.3.3,Ionisation Enthalpies
+add,CHE,04,"idea:Variable oxidation states: which metal shows the most, which shows one",4.3.4,Oxidation States
+add,CHE,04,"idea:E°(M²⁺/M): the irregular trend, copper positive, manganese and zinc very negative",4.3.5,Trends in the M²⁺/M Standard Electrode Potentials
+add,CHE,04,"idea:E°(M³⁺/M²⁺): which 3d ions oxidise, which reduce, which are stable",4.3.6,Trends in the M³⁺/M²⁺ Standard Electrode Potentials
+add,CHE,04,idea:Highest oxidation states: oxygen and fluorine bring them out,4.3.7,Trends in Stability of Higher Oxidation States
+add,CHE,04,"idea:Copper(I) and copper(II): stability in water, disproportionation, copper iodide",4.3.7,Trends in Stability of Higher Oxidation States
+add,CHE,04,idea:Magnetic properties: unpaired electrons and the spin-only magnetic moment,4.3.9,Magnetic Properties
+add,CHE,04,idea:Coloured and colourless ions,4.3.10,Formation of Coloured Ions
+add,CHE,04,idea:Why transition metals form complex compounds,4.3.11,Formation of Complex Compounds
+add,CHE,04,idea:Catalytic properties,4.3.12,Catalytic Properties
+add,CHE,04,idea:Interstitial compounds,4.3.13,Formation of Interstitial Compounds
+add,CHE,04,idea:Alloy formation,4.3.14,Alloy Formation
+add,CHE,04,"idea:Oxides of transition metals: basic, amphoteric or acidic",4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,idea:Potassium dichromate: preparation from chromite ore,4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,"idea:Chromate and dichromate: change with pH, and their structures",4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,idea:Oxidising reactions of potassium dichromate,4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,idea:Potassium permanganate: preparation from pyrolusite,4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,"idea:Manganate and permanganate: structure, heating and disproportionation",4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,idea:Oxidising reactions of potassium permanganate,4.4.1,Oxides and Oxoanions of Metals
+add,CHE,04,idea:Electronic configurations of the f-block elements,4.5.1,Electronic Configurations
+add,CHE,04,idea:Lanthanoid contraction: definition and cause,4.5.2,Atomic and Ionic Sizes
+add,CHE,04,idea:Consequences of lanthanoid contraction,4.5.2,Atomic and Ionic Sizes
+add,CHE,04,"idea:Oxidation states of the lanthanoids: cerium +4, europium +2 and others",4.5.3,Oxidation States
+add,CHE,04,idea:Misch metal: what it is and its use,4.5.4,General Characteristics
+add,CHE,04,idea:Electronic configurations of the actinoids,4.6.1,Electronic Configurations
+add,CHE,04,"idea:Actinoid contraction, greater than lanthanoid contraction",4.6.2,Ionic Sizes
+add,CHE,04,idea:Why actinoids show a wide range of oxidation states,4.6.3,Oxidation States
+add,CHE,04,idea:Actinoids and lanthanoids compared,4.6.4,General Characteristics and Comparison with Lanthanoids
+add,CHE,05,T-05-01,5.1,Werner's Theory of Coordination Compounds
+add,CHE,05,T-05-02,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds
+add,CHE,05,T-05-03,5.3,Nomenclature of Coordination Compounds
+add,CHE,05,T-05-04,5.4,Isomerism in Coordination Compounds
+add,CHE,05,T-05-05,5.5.1,Valence Bond Theory
+add,CHE,05,T-05-06,5.5.4,Crystal Field Theory
+add,CHE,05,T-05-07,5.6,Bonding in Metal Carbonyls
+add,CHE,05,T-05-08,5.7,Importance and Applications of Coordination Compounds
+add,CHE,05,idea:Werner's primary and secondary valencies,5.1,Werner's Theory of Coordination Compounds
+add,CHE,05,"idea:Ions in solution: the silver chloride test, the formula and the conductivity",5.1,Werner's Theory of Coordination Compounds
+add,CHE,05,idea:Double salt and complex,5.1,Werner's Theory of Coordination Compounds
+add,CHE,05,"idea:Ligands and their denticity: unidentate, didentate, polydentate",5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds
+add,CHE,05,idea:Ambidentate ligands,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds
+add,CHE,05,idea:Chelate ligands and the chelate effect,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds
+add,CHE,05,idea:Coordination number and oxidation number of the central atom,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds
+add,CHE,05,idea:Homoleptic and heteroleptic complexes,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds
+add,CHE,05,idea:Write the formula from the name,5.3.1,Formulas of Mononuclear Coordination Entities
+add,CHE,05,idea:Write the IUPAC name,5.3.2,Naming of Mononuclear Coordination Compounds
+add,CHE,05,"idea:Geometrical isomerism: cis and trans, fac and mer",5.4.1,Geometric Isomerism
+add,CHE,05,idea:Optical isomerism,5.4.2,Optical Isomerism
+add,CHE,05,idea:Linkage isomerism,5.4.3,Linkage Isomerism
+add,CHE,05,idea:Coordination isomerism,5.4.4,Coordination Isomerism
+add,CHE,05,idea:Ionisation isomerism,5.4.5,Ionisation Isomerism
+add,CHE,05,idea:Solvate (hydrate) isomerism,5.4.6,Solvate Isomerism
+add,CHE,05,"idea:Hybridisation, shape and magnetic nature by valence bond theory",5.5.1,Valence Bond Theory
+add,CHE,05,idea:Inner and outer orbital complexes; low spin and high spin,5.5.1,Valence Bond Theory
+add,CHE,05,"idea:Magnetic properties: paramagnetic or diamagnetic, and why",5.5.2,Magnetic Properties of Coordination Compounds
+add,CHE,05,"idea:Crystal field splitting energy, and the splitting in an octahedral field",5.5.4,Crystal Field Theory
+add,CHE,05,idea:Electronic configuration in t2g and eg: high spin or low spin,5.5.4,Crystal Field Theory
+add,CHE,05,idea:Splitting in a tetrahedral field; why low spin is rare,5.5.4,Crystal Field Theory
+add,CHE,05,idea:Spectrochemical series: strong field and weak field ligands,5.5.4,Crystal Field Theory
+add,CHE,05,idea:Colour of complexes by crystal field theory,5.5.5,Colour in Coordination Compounds
+add,CHE,05,idea:Bonding in metal carbonyls,5.6,Bonding in Metal Carbonyls
+add,CHE,05,idea:Uses of coordination compounds,5.7,Importance and Applications of Coordination Compounds
+add,CHE,06,T-06-01,6.2,Nomenclature
+add,CHE,06,T-06-02,6.3,Nature of C-X Bond
+add,CHE,06,T-06-03,6.4,Methods of Preparation of Haloalkanes
+add,CHE,06,T-06-04,6.6,Physical Properties
+add,CHE,06,T-06-05,6.7.1,Reactions of Haloalkanes
+add,CHE,06,T-06-06,6.7.1,Reactions of Haloalkanes
+add,CHE,06,T-06-07,6.7.2,Reactions of Haloarenes
+add,CHE,06,T-06-08,6.8,Polyhalogen Compounds
+add,CHE,06,"idea:Classes of halides: alkyl, allylic, benzylic, vinylic and aryl",6.1,Classification
+add,CHE,06,idea:IUPAC names and structures of halogen compounds,6.2,Nomenclature
+add,CHE,06,"idea:The C–X bond: length, polarity and dipole moment",6.3,Nature of C-X Bond
+add,CHE,06,"idea:Haloalkanes from alcohols: the reagents, and why thionyl chloride is preferred",6.4.1,From Alcohols
+add,CHE,06,idea:Free radical halogenation: allylic and benzylic bromination,6.4.2,From Hydrocarbons
+add,CHE,06,idea:Adding HX to alkenes: Markovnikov's rule and the peroxide effect,6.4.2,From Hydrocarbons
+add,CHE,06,idea:Halogen exchange: Finkelstein and Swarts reactions,6.4.3,Halogen Exchange
+add,CHE,06,idea:Preparation of haloarenes,6.5,Preparation of Haloarenes
+add,CHE,06,idea:Boiling points of haloalkanes,6.6,Physical Properties
+add,CHE,06,idea:Melting points of the dichlorobenzenes: why the para isomer melts highest,6.6,Physical Properties
+add,CHE,06,idea:Solubility of haloalkanes in water,6.6,Physical Properties
+add,CHE,06,idea:Substitution products of haloalkanes with nucleophiles,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Ambident nucleophiles: KCN and AgCN, KNO₂ and AgNO₂",6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:SN1 and SN2 compared: rate law, steps and stereochemistry",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Which halide is faster by SN2: steric hindrance,6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Which halide is faster by SN1: stability of the carbocation,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:The leaving group: iodide, bromide and chloride compared",6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Chiral carbon, chiral molecules and optical activity",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Enantiomers and racemic mixtures,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Inversion in SN2, racemisation in SN1",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Elimination with alcoholic KOH: Saytzeff's rule,6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Grignard reagents: how they are made and why they must stay dry,6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Wurtz reaction,6.7.1,Reactions of Haloalkanes
+add,CHE,06,"idea:Several steps: sequences, conversions and structures from clues",6.7.1,Reactions of Haloalkanes
+add,CHE,06,idea:Why haloarenes resist nucleophilic substitution,6.7.2,Reactions of Haloarenes
+add,CHE,06,idea:Nitro groups make haloarenes react with nucleophiles: where they work and why,6.7.2,Reactions of Haloarenes
+add,CHE,06,"idea:Electrophilic substitution of haloarenes: ortho and para products, and why",6.7.2,Reactions of Haloarenes
+add,CHE,06,idea:Fittig and Wurtz-Fittig reactions,6.7.2,Reactions of Haloarenes
+add,CHE,06,"idea:Chloroform: oxidation to phosgene, and how it is stored",6.8.2,Trichloromethane (Chloroform)
+add,CHE,06,"idea:Other polyhalogen compounds: iodoform, carbon tetrachloride, freons, DDT",6.8.3,"Triiodomethane, Tetrachloromethane, Freons and DDT (6.8.3 to 6.8.6)"
+add,CHE,07,T-07-01,7.2,Nomenclature
+add,CHE,07,T-07-02,7.3,Structures of Functional Groups
+add,CHE,07,T-07-03,7.4.1,Preparation of Alcohols
+add,CHE,07,T-07-04,7.4.3,Physical Properties
+add,CHE,07,T-07-05,7.4.4,Chemical Reactions
+add,CHE,07,T-07-06,7.4.4,Chemical Reactions
+add,CHE,07,T-07-07,7.5,Some Commercially Important Alcohols
+add,CHE,07,T-07-08,7.6,Ethers
+add,CHE,07,"idea:IUPAC names and structures of alcohols, phenols and ethers",7.2,Nomenclature
+add,CHE,07,"idea:Bond angles and C–O bond lengths in alcohols, phenols and ethers",7.3,Structures of Functional Groups
+add,CHE,07,"idea:Alcohols from alkenes: acid catalysed hydration, with its mechanism",7.4.1,Preparation of Alcohols
+add,CHE,07,idea:Alcohols from alkenes: hydroboration-oxidation,7.4.1,Preparation of Alcohols
+add,CHE,07,"idea:Alcohols by reduction of aldehydes, ketones and acids",7.4.1,Preparation of Alcohols
+add,CHE,07,idea:Alcohols from Grignard reagents,7.4.1,Preparation of Alcohols
+add,CHE,07,"idea:Preparation of phenol: from cumene, chlorobenzene and others",7.4.2,Preparation of Phenols
+add,CHE,07,idea:Boiling points of alcohols: hydrogen bonding and branching,7.4.3,Physical Properties
+add,CHE,07,idea:Solubility of alcohols in water,7.4.3,Physical Properties
+add,CHE,07,"idea:Alcohols as Bronsted acids and bases, nucleophiles and electrophiles",7.4.4,Chemical Reactions
+add,CHE,07,idea:Acidic nature: alcohols and phenols with active metals and alkali,7.4.4,Chemical Reactions
+add,CHE,07,idea:Why phenol is a stronger acid than alcohols and water,7.4.4,Chemical Reactions
+add,CHE,07,idea:Acidity of substituted phenols,7.4.4,Chemical Reactions
+add,CHE,07,idea:Acetylation: salicylic acid to aspirin,7.4.4,Chemical Reactions
+add,CHE,07,idea:Lucas reagent and other tests for alcohols and phenols,7.4.4,Chemical Reactions
+add,CHE,07,idea:The C–O bond of phenol: why it is hard to break,7.4.4,Chemical Reactions
+add,CHE,07,"idea:Dehydration of alcohols to alkenes, with its mechanism",7.4.4,Chemical Reactions
+add,CHE,07,"idea:Oxidation of alcohols, and hot copper",7.4.4,Chemical Reactions
+add,CHE,07,idea:The –OH group activates the ring and directs to ortho and para,7.4.4,Chemical Reactions
+add,CHE,07,idea:Nitration of phenol: dilute and concentrated nitric acid,7.4.4,Chemical Reactions
+add,CHE,07,idea:o- and p-Nitrophenol: steam volatility and separation,7.4.4,Chemical Reactions
+add,CHE,07,idea:Bromination of phenol: bromine water and bromine in CS₂,7.4.4,Chemical Reactions
+add,CHE,07,idea:Kolbe's reaction,7.4.4,Chemical Reactions
+add,CHE,07,idea:Reimer-Tiemann reaction,7.4.4,Chemical Reactions
+add,CHE,07,idea:Phenol with zinc dust,7.4.4,Chemical Reactions
+add,CHE,07,idea:Oxidation of phenol to benzoquinone,7.4.4,Chemical Reactions
+add,CHE,07,idea:Several steps: sequences and conversions of alcohols and phenols,7.4.4,Chemical Reactions
+add,CHE,07,"idea:Ethers by dehydration of alcohols, with its mechanism",7.6.1,Preparation of Ethers
+add,CHE,07,idea:Williamson synthesis: the reaction and its equation,7.6.1,Preparation of Ethers
+add,CHE,07,"idea:Williamson synthesis: which halide and alkoxide work, and why a tertiary halide gives an alkene",7.6.1,Preparation of Ethers
+add,CHE,07,idea:Boiling points of ethers and their miscibility with water,7.6.2,Physical Properties
+add,CHE,07,idea:Cleavage of ethers by HI and HBr: which bond breaks,7.6.3,Chemical Reactions
+add,CHE,07,idea:Electrophilic substitution of anisole,7.6.3,Chemical Reactions

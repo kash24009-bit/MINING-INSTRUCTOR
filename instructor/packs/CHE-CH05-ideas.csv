@@ -1,0 +1,27 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,5.1,Werner's Theory of Coordination Compounds,Werner's primary and secondary valencies,Werner's primary and secondary valencies,T-05-01,CH-05-003 CH-05-013 CH-05-014 CH-05-015,17
+2,5.1,Werner's Theory of Coordination Compounds,"Ions in solution: the silver chloride test, the formula and the conductivity","Ions in solution: the silver chloride test, the formula and the conductivity",T-05-01 T-05-04,CH-05-016 CH-05-017 CH-05-018 CH-05-063 CH-05-064 CH-05-065 CH-05-074 CH-05-083 CH-05-092,22
+3,5.1,Werner's Theory of Coordination Compounds,Double salt and complex,Double salt and complex,T-05-01 T-05-02,CH-05-012 CH-05-059,4
+4,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds,"Ligands and their denticity: unidentate, didentate, polydentate","Ligands and their denticity: unidentate, didentate, polydentate",T-05-02,CH-05-026 CH-05-055 CH-05-057 CH-05-067 CH-05-070 CH-05-079 CH-05-080 CH-05-081,10
+5,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds,Ambidentate ligands,Ambidentate ligands,T-05-02,CH-05-054 CH-05-056 CH-05-071,12
+6,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds,Chelate ligands and the chelate effect,Chelate ligands and the chelate effect,T-05-02,CH-05-019 CH-05-020 CH-05-021 CH-05-069,21
+7,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds,Coordination number and oxidation number of the central atom,Coordination number and oxidation number of the central atom,T-05-02 T-05-07,CH-05-024 CH-05-025 CH-05-058 CH-05-061 CH-05-062 CH-05-072,17
+8,5.2,Definitions of Some Important Terms Pertaining to Coordination Compounds,Homoleptic and heteroleptic complexes,Homoleptic and heteroleptic complexes,T-05-02,CH-05-022 CH-05-023 CH-05-060 CH-05-066 CH-05-068 CH-05-082,6
+9,5.3.1,Formulas of Mononuclear Coordination Entities,Write the formula from the name,Write the formula from the name,T-05-03,CH-05-001 CH-05-027,11
+10,5.3.2,Naming of Mononuclear Coordination Compounds,Write the IUPAC name,Write the IUPAC name,T-05-03,CH-05-001 CH-05-027 CH-05-028,67
+11,5.4.1,Geometric Isomerism,"Geometrical isomerism: cis and trans, fac and mer","Geometrical isomerism: cis and trans, fac and mer",T-05-04,CH-05-004 CH-05-029 CH-05-030 CH-05-032 CH-05-034 CH-05-091,25
+12,5.4.2,Optical Isomerism,Optical isomerism,Optical isomerism,T-05-04,CH-05-004 CH-05-029 CH-05-031 CH-05-034 CH-05-084,12
+13,5.4.3,Linkage Isomerism,Linkage isomerism,Linkage isomerism,T-05-04,CH-05-029 CH-05-035 CH-05-036 CH-05-073,11
+14,5.4.4,Coordination Isomerism,Coordination isomerism,Coordination isomerism,T-05-04,CH-05-004 CH-05-029 CH-05-035,5
+15,5.4.5,Ionisation Isomerism,Ionisation isomerism,Ionisation isomerism,T-05-04,CH-05-029 CH-05-033 CH-05-035 CH-05-086,9
+16,5.4.6,Solvate Isomerism,Solvate (hydrate) isomerism,Solvate (hydrate) isomerism,T-05-04,CH-05-029 CH-05-035 CH-05-085,3
+17,5.5.1,Valence Bond Theory,"Hybridisation, shape and magnetic nature by valence bond theory","Hybridisation, shape and magnetic nature by valence bond theory",T-05-05 T-05-07,CH-05-005 CH-05-037 CH-05-039 CH-05-040 CH-05-042 CH-05-075,49
+18,5.5.1,Valence Bond Theory,Inner and outer orbital complexes; low spin and high spin,Inner and outer orbital complexes; low spin and high spin,T-05-05,CH-05-037 CH-05-039,11
+19,5.5.2,Magnetic Properties of Coordination Compounds,"Magnetic properties: paramagnetic or diamagnetic, and why","Magnetic properties: paramagnetic or diamagnetic, and why",T-05-05 T-05-06,CH-05-037 CH-05-038 CH-05-041 CH-05-043 CH-05-087,17
+20,5.5.4,Crystal Field Theory,"Crystal field splitting energy, and the splitting in an octahedral field","Crystal field splitting energy, and the splitting in an octahedral field",T-05-06,CH-05-047 CH-05-048 CH-05-049,13
+21,5.5.4,Crystal Field Theory,Electronic configuration in t2g and eg: high spin or low spin,Electronic configuration in t2g and eg: high spin or low spin,T-05-06,CH-05-045 CH-05-052 CH-05-077,35
+22,5.5.4,Crystal Field Theory,Splitting in a tetrahedral field; why low spin is rare,Splitting in a tetrahedral field; why low spin is rare,T-05-06,CH-05-046 CH-05-048 CH-05-051 CH-05-088 CH-05-089,13
+23,5.5.4,Crystal Field Theory,Spectrochemical series: strong field and weak field ligands,Spectrochemical series: strong field and weak field ligands,T-05-06,CH-05-008 CH-05-044 CH-05-050 CH-05-076 CH-05-078,14
+24,5.5.5,Colour in Coordination Compounds,Colour of complexes by crystal field theory,Colour of complexes by crystal field theory,T-05-06,CH-05-007,15
+25,5.6,Bonding in Metal Carbonyls,Bonding in metal carbonyls,Bonding in metal carbonyls,T-05-07,CH-05-009,1
+26,5.7,Importance and Applications of Coordination Compounds,Uses of coordination compounds,Uses of coordination compounds,T-05-08,CH-05-010 CH-05-053 CH-05-090,7
