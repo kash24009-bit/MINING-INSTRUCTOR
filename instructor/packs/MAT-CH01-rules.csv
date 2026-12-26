@@ -1,0 +1,30 @@
+topic_id,keywords,idea
+*,code:MA-01-013|MA-01-029,"Elements, domain and range of a relation"
+*,code:MA-01-014 f :,"Range of a function, and the codomain that makes it onto"
+*,code:MA-01-014,"Elements, domain and range of a relation"
+*,code:MA-01-005|MA-01-027,How many relations and how many functions from A to B
+*,code:MA-01-018,When is a relation a function?
+*,code:MA-01-020|MA-01-030,Value of a function; domain of a sum of functions
+*,code:MA-01-001|MA-01-011,Equivalence relation: check or prove it
+*,code:MA-01-003|MA-01-022|MA-01-024,"Equivalence classes: prove the relation, then write the class of an element"
+*,code:MA-01-007,"Reflexive, symmetric, transitive: a relation on a finite set, pair by pair"
+*,"code:MA-01-002|MA-01-009|MA-01-025 \{1, 2, 3|Roll Numbers|R is reflexive or not|R in B|x = 2y","Reflexive, symmetric, transitive: a relation on a finite set, pair by pair"
+*,code:MA-01-002|MA-01-009|MA-01-025,"Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …)"
+*,code:MA-01-008,Fewest ordered pairs to add for a wanted property
+*,code:MA-01-010,Number of reflexive relations on a finite set
+*,code:MA-01-012|MA-01-028,How many one-one and how many onto functions between two finite sets
+*,code:MA-01-017,"One-one, onto or bijective: functions between finite sets"
+*,code:MA-01-026,"Range of a function, and the codomain that makes it onto"
+*,code:MA-01-0(?:04|06|15|16|19|21|23) R - \{,One-one and onto: rational functions such as (x − 2)/(x − 3)
+*,"code:MA-01-0(?:04|06|15|16|19|21|23) : N ->|: Z ->|Z x Z|Z to Z|\{1, 2, 3, 4 \.",One-one and onto: functions on N or Z
+*,code:MA-01-0(?:04|06|15|16|19|21|23) \dx\^2|x\^2 [+-]|= x\^2,"One-one and onto: quadratic functions, and their pre-images"
+*,code:MA-01-0(?:04|06|15|16|19|21|23) \(5x - 3\)/4|ax \+ b|4x \+ 3|x\^3,One-one and onto: linear and cubic functions on R
+*,code:MA-01-0(?:04|06|15|16|19|21|23),"One-one and onto: other formulas (x/(1 + x²), √(16 − x²), [x], log x)"
+T-01-01,equivalence class|related to,"Equivalence classes: prove the relation, then write the class of an element"
+T-01-01,equivalence,Equivalence relation: check or prove it
+T-01-01,domain and range|elements of R,"Elements, domain and range of a relation"
+T-01-01,.,"Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …)"
+T-01-02,R - \{,One-one and onto: rational functions such as (x − 2)/(x − 3)
+T-01-02,: N ->|: Z ->,One-one and onto: functions on N or Z
+T-01-02,x\^2,"One-one and onto: quadratic functions, and their pre-images"
+T-01-02,.,"One-one and onto: other formulas (x/(1 + x²), √(16 − x²), [x], log x)"

@@ -1,0 +1,11 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,12.2.1,Mathematical Formulation of the Problem,"The terms: objective function, constraints, decision variables, feasible region","The terms: objective function, constraints, decision variables, feasible region",T-12-01,MA-12-009 MA-12-020,6
+2,12.2.2,Graphical Method of Solving Linear Programming Problems,Solution set of an inequation: half-planes and points in them,Solution set of an inequation: half-planes and points in them,T-12-02,MA-12-016,6
+3,12.2.2,Graphical Method of Solving Linear Programming Problems,"Feasible region of a system: corner points, bounded, unbounded or empty","Feasible region of a system: corner points, bounded, unbounded or empty",T-12-02,MA-12-015 MA-12-016,8
+4,12.2.2,Graphical Method of Solving Linear Programming Problems,Shade the feasible region and write its corner points,Shade the feasible region and write its corner points,T-12-02,MA-12-006,5
+5,12.2.2,Graphical Method of Solving Linear Programming Problems,Write the constraints of a region shown in a graph,Write the constraints of a region shown in a graph,T-12-02,MA-12-005 MA-12-017,7
+6,12.2.2,Graphical Method of Solving Linear Programming Problems,"Corner point theorem: where the optimum lies, and when at infinitely many points","Corner point theorem: where the optimum lies, and when at infinitely many points",T-12-02,MA-12-010 MA-12-011 MA-12-012 MA-12-013,8
+7,12.2.2,Graphical Method of Solving Linear Programming Problems,Greatest and least value from given corner points or a given region,Greatest and least value from given corner points or a given region,T-12-02,MA-12-003 MA-12-007 MA-12-018,18
+8,12.2.2,Graphical Method of Solving Linear Programming Problems,"Solve graphically: bounded region, corner point method","Solve graphically: bounded region, corner point method",T-12-02,MA-12-002,42
+9,12.2.2,Graphical Method of Solving Linear Programming Problems,"Solve graphically: unbounded region, tested with the open half-plane","Solve graphically: unbounded region, tested with the open half-plane",T-12-02,MA-12-004 MA-12-014,12
+10,12.2.2,Graphical Method of Solving Linear Programming Problems,Condition on a and b in Z = ax + by,Condition on a and b in Z = ax + by,T-12-02,MA-12-008 MA-12-019,10

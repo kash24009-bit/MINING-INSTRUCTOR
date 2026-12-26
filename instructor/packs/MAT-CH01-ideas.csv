@@ -1,0 +1,19 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,1.1,Introduction (relations and functions recalled from Class 11),"Elements, domain and range of a relation","Elements, domain and range of a relation",T-01-01,MA-01-013 MA-01-014 MA-01-029,7
+2,1.1,Introduction (relations and functions recalled from Class 11),How many relations and how many functions from A to B,How many relations and how many functions from A to B,T-01-01 T-01-02,MA-01-005 MA-01-027,4
+3,1.1,Introduction (relations and functions recalled from Class 11),When is a relation a function?,When is a relation a function?,T-01-02,MA-01-018,3
+4,1.1,Introduction (relations and functions recalled from Class 11),Value of a function; domain of a sum of functions,Value of a function; domain of a sum of functions,T-01-02,MA-01-020 MA-01-030,2
+5,1.2,Types of Relations,"Reflexive, symmetric, transitive: a relation on a finite set, pair by pair","Reflexive, symmetric, transitive: a relation on a finite set, pair by pair",T-01-01,MA-01-002 MA-01-007 MA-01-009,12
+6,1.2,Types of Relations,"Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …)","Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …)",T-01-01,MA-01-002 MA-01-009 MA-01-025,14
+7,1.2,Types of Relations,Number of reflexive relations on a finite set,Number of reflexive relations on a finite set,T-01-01,MA-01-010,2
+8,1.2,Types of Relations,Fewest ordered pairs to add for a wanted property,Fewest ordered pairs to add for a wanted property,T-01-01,MA-01-008,3
+9,1.2,Types of Relations,Equivalence relation: check or prove it,Equivalence relation: check or prove it,T-01-01,MA-01-001 MA-01-011,17
+10,1.2,Types of Relations,"Equivalence classes: prove the relation, then write the class of an element","Equivalence classes: prove the relation, then write the class of an element",T-01-01,MA-01-003 MA-01-022 MA-01-024,9
+11,1.3,Types of Functions,One-one and onto: functions on N or Z,One-one and onto: functions on N or Z,T-01-02,MA-01-004 MA-01-016 MA-01-019 MA-01-021,14
+12,1.3,Types of Functions,One-one and onto: linear and cubic functions on R,One-one and onto: linear and cubic functions on R,T-01-02,MA-01-004 MA-01-019 MA-01-021,8
+13,1.3,Types of Functions,"One-one and onto: quadratic functions, and their pre-images","One-one and onto: quadratic functions, and their pre-images",T-01-02,MA-01-004 MA-01-006 MA-01-015 MA-01-016 MA-01-019 MA-01-021 MA-01-023,14
+14,1.3,Types of Functions,"One-one and onto: other formulas (x/(1 + x²), √(16 − x²), [x], log x)","One-one and onto: other formulas (x/(1 + x²), √(16 − x²), [x], log x)",T-01-02,MA-01-004 MA-01-015,8
+15,1.3,Types of Functions,One-one and onto: rational functions such as (x − 2)/(x − 3),One-one and onto: rational functions such as (x − 2)/(x − 3),T-01-02,MA-01-004 MA-01-016,12
+16,1.3,Types of Functions,"Range of a function, and the codomain that makes it onto","Range of a function, and the codomain that makes it onto",T-01-02,MA-01-014 MA-01-026,3
+17,1.3,Types of Functions,"One-one, onto or bijective: functions between finite sets","One-one, onto or bijective: functions between finite sets",T-01-02,MA-01-017,5
+18,1.3,Types of Functions,How many one-one and how many onto functions between two finite sets,How many one-one and how many onto functions between two finite sets,T-01-02,MA-01-012 MA-01-028,2
