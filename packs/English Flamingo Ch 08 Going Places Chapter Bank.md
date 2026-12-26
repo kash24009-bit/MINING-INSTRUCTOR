@@ -13,7 +13,7 @@
 - (ii) Choose the correct option from those given in the brackets to fill in the blank. "They'll see it from the start." The above statement reflects Sophie's ______ . (modesty/overconfidence) A) modesty · B) overconfidence
     - overconfidence **[1]**
 - (iii) "They don't pay well for the shop work." Jansie's statement depicts Jansie as a : A) happy-go-lucky girl. · B) practical friend of Sophie. · C) casual friend of Sophie. · D) jealous friend.
-    - (B) practical friend of Sophie. happy-go-lucky girl.' without its opening bracket; letter and words agree with the paper's option B) **[1]**
+    - (B) practical friend of Sophie. **[1]**
 - (iv) Complete the following suitably : "Your dad would never allow it ....." The image of Sophie's father as we infer from the above statement is that he ______.
     - is strict /concerned /practical/ realistic/ knows his daughter well (any one) **[1]**
 - (v) What does the following line from the extract showcase about Jansie's emotions ? "Soaf, you really should be sensible." A) indifference · B) concern · C) regret · D) envy

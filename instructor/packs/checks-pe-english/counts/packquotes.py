@@ -1,16 +1,17 @@
 """every line of a Pack that names its source: its words must stand in that source (question, options, scheme, figure, passage); 15 of them and 15 numbers are shown for a pair of eyes"""
 import sys,re,glob,collections,random,os; sys.path[:0]=['instructor/tools','tools']
 sys.argv=[sys.argv[0],sys.argv[1]]; exec(open('work/check/banks_md.py').read().split("if __name__=='__main__':")[0])
-LAB=sorted(by,key=len,reverse=True); num_=re.compile(r'\d'); tot=collections.Counter(); bad=[]; good=[]
+PAT=re.compile(r'(?:Board|Compartment) \d{4}(?: \(Term 2[^)]*\))? · [\w/]+ · Q\d+(?:\([ABivx]+\))?|Sample paper 2026-27 · Q\d+(?:\([ABivx]+\))?'); num_=re.compile(r'\d'); tot=collections.Counter(); bad=[]; good=[]
 AR=collections.defaultdict(str); [AR.__setitem__(r['paper_id'],AR[r['paper_id']]+' '+r['extra']+' '+r['note']) for r in V.I if r['q_type']=='AR']
 def vocab(k):
     R=Q[k]; t=' '.join(' '.join([r['stem'],r['options'],r['extra'] if r['q_type']=='AR' else '',AR[r['paper_id']] if r['q_type']=='AR' else '',FIG[r['instance_id']],V.case.get(r['case_id'],{}).get('context',''),' '.join(s['step_text']+' '+s['alt_accepted'] for s in V.steps(r))]) for r in R); return set(C.words(t)),re.sub(r'[^a-z0-9]','',C.fold(t))
 VC={}
 LAY=set('also paid any second choice first figure in the paper mark marks board compartment sample term short answer question questions explain define name assertion reason mcq case test purpose procedure asana benefits effects compare apply calculate draw make fixture read table extract model passage with part every free long none all or and of from bank its scheme line lines stand here list'.split())
-for f in sorted(glob.glob(f'packs/{w}*Chapter Pack.md')):
+PART=os.environ.get('PART','0/1').split('/')
+for f in sorted(glob.glob(f'packs/{w}*Chapter Pack.md'))[int(PART[0])::int(PART[1])]:
     T=open(f).read().split('\n')
     for i,l in enumerate(T):
-        L=[x for x in LAB if re.search(re.escape(x)+r'(?![\d(])',l)]; L=[x for x in L if not any(x!=y and x in y for y in L)]
+        L=list(dict.fromkeys(x for x in PAT.findall(l) if x in by))
         if not L or l.startswith('|') or 'in all' in l[:12]: continue
         body=l; block=[l]
         if 'Model question' in l or '**Model:**' in l:

@@ -72,6 +72,8 @@ def cut(d, L, U, j):
             while not r[int(end * DPI / 72)] and end < t: end += .5
             while r[int(end * DPI / 72)]: end += .5
             if i1 < len(L) and L[i1 - 1] is not g[-1] or (p != body[-1]['p']): end = max(end, foot(d, p))
+            f_ = foot(d, p); k_ = DPI / 72                    # a last line drawn without a text layer: ink between the last words and the page foot belongs to the question
+            if f_ > end + 6 and (CP.ink(d, p)[int((end + 3) * k_):int((f_ - 2) * k_), int((xl + 1) * k_):int((W - 40) * k_)] < 170).any(axis=1).sum() > 12: end = f_
         end = min(end, foot(d, p)); first = p == body[0]['p']; low = min([l['x'] for l in (g[1:] if first else g) if re.search(r'\w|•', l['t'])] or [xl + 8])
         x0 = xl + 2 if first and low > xl + 1 else low - 9      # a boxed advertisement may start left of the label's edge
         pm = d[p - 1].get_pixmap(dpi=DPI, clip=pymupdf.Rect(x0, max(0, top), W, end), colorspace=pymupdf.csGRAY); im = Image.open(io.BytesIO(pm.tobytes('png'))).convert('L'); a = np.array(im); kk = DPI / 72

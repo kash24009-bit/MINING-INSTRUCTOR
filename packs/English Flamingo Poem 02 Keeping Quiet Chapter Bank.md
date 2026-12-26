@@ -96,7 +96,7 @@
 - (i) Explain with reference to the given extract, "What I want should not be confused with total inactivity."
     - not confused with death / mere stillness / inactivity / mindless living **[1]**
 - (ii) What does the term single-mindedness not imply in the given extract ? A) persistence · B) determination · C) narrow-mindedness · D) tenacity
-    - (C) narrow-mindedness. '-'D)'; letter and word agree with the paper's option C) **[1]**
+    - (C) narrow-mindedness. **[1]**
 - (iii) In the line 'Life is what it is about', the phrase 'it' refers to ______.
     - life **[1]**
 - (iv) The poet has used the phrase 'total inactivity' to illustrate ______ (irony/satire) in the perception that peace means doing nothing. A) irony · B) satire

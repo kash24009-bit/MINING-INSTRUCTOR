@@ -14,7 +14,7 @@ def context(t):
     t = strip(t).replace('printed titled', 'titled'); t = re.sub(r",?\s*(?:all )?printed (?:in|as|with|after|before|beside)\b[^,;:.)]*", '', t); return ' '.join(x for x in re.split(r'(?<=[.])\s+', t) if not re.search(r'\bprint(ed|s)\b|elision|ellips', x)) or t
 
 def strip(t):
-    out, d, st = [], 0, 0; t = re.sub(r"""(?<=[\s'‘"])([a-h]|[ivx]+)\)""", '\\1\u2060\u203a', ' ' + t)[1:]   # "a) ..." is a label, not a closing bracket
+    out, d, st = [], 0, 0; t = re.sub(r"""(?<=[\s'‘"])([a-h]|[ivx]+)\)|(?<=['‘"])([A-H])\)""", lambda m: (m[1] or m[2]) + '\u2060\u203a', ' ' + t)[1:]   # "a) ..." is a label, not a closing bracket
     for i, c in enumerate(t):
         if c == '(':
             if d == 0: st = i
