@@ -4,7 +4,7 @@
     lane.py start <lane>                                                       a lane's fresh session: take in the first session's newest work, put the
                                                                                lane's own ledger lines back into the tables on this disk
     lane.py save <lane> "<message>" --trailer "<line>" --trailer "<line>"     every session but the first: commit and push its own files
-    lane.py merge <branch> <lane>                                              the first session only: take a lane's work in and enter its ledger lines
+    lane.py merge <branch> <lane> --trailer "<line>" --trailer "<line>"        the first session only: take a lane's work in and enter its ledger lines
     lane.py status                                                             the first session only: every lane's newest commit
 
 A lane's tools may write the shared tables on the lane's own disk as they always do. "save" never commits those tables: it compares them
@@ -114,7 +114,7 @@ def cmd_start(a):
 def cmd_merge(a):
     if git('rev-parse', '--abbrev-ref', 'HEAD').stdout.strip() != FIRST:
         sys.exit('REFUSED: only the first session merges lanes')
-    git('fetch', '-q', 'origin', a.branch); r = git('merge', '-q', '--no-edit', '-m', f'Take in {a.lane}: {a.branch}', 'FETCH_HEAD', check=False)
+    git('fetch', '-q', 'origin', a.branch); r = git('merge', '-q', '--no-edit', '-m', '\n'.join([f'Take in {a.lane}: {a.branch}', ''] + a.trailer), 'FETCH_HEAD', check=False)
     if r.returncode:
         sys.exit('MERGE STOPPED: ' + (r.stdout + r.stderr)[-800:])
     print('merged', a.branch, git('rev-parse', '--short', 'FETCH_HEAD').stdout.strip(), '|', ', '.join(apply(a.lane)) or 'no ledger lines')
@@ -132,6 +132,6 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(); s = p.add_subparsers(required=True)
     q = s.add_parser('start'); q.add_argument('lane'); q.set_defaults(f=cmd_start)
     q = s.add_parser('save'); q.add_argument('lane'); q.add_argument('message'); q.add_argument('--trailer', action='append', default=[]); q.set_defaults(f=cmd_save)
-    q = s.add_parser('merge'); q.add_argument('branch'); q.add_argument('lane'); q.set_defaults(f=cmd_merge)
+    q = s.add_parser('merge'); q.add_argument('branch'); q.add_argument('lane'); q.add_argument('--trailer', action='append', default=[]); q.set_defaults(f=cmd_merge)
     q = s.add_parser('status'); q.set_defaults(f=cmd_status)
     a = p.parse_args(); a.f(a)

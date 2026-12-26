@@ -35,6 +35,14 @@ import sys, os, re, csv, collections, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from milib import Vault, label, fmt, read_csv, write_csv, ROOT, LEDGERS, NAMES, kind, reserved_uids, is_vi
 
+_label = label
+
+
+def label(r):
+    """the miner splits one printed question into (d1), (d2); the paper has no such parts"""
+    return re.sub(r'\(d(\d)\)', r' (part \1)', _label(r))
+
+
 TODAY = datetime.date.today().isoformat()
 TYPE = {'MCQ': 'MCQ', 'AR': 'assertion-reason', 'NUM': 'numerical', 'DRV': 'derivation / show that', 'DEF': 'define or state',
         'CON': 'explain or give reason', 'DGM': 'draw a diagram', 'GRF': 'graph', 'PRD': 'predict a change', 'CMP': 'compare',
@@ -67,7 +75,8 @@ def mark_notes(t):
     def sub(m):
         inner = m.group(0)[1:-1].strip()
         return f"*[note: {inner}]*" if NOTE_WORDS.search(inner) else m.group(0)
-    return NOTE_RE.sub(sub, t)
+    t = NOTE_RE.sub(sub, t)
+    return re.sub(r'\[((?:figure|graph|number line|sign chart|sign of|diagram|drawing|curve|sketch)\b[^\[\]]*)\]', r'*[note: \1]*', t)
 
 
 def segments(t):
@@ -148,6 +157,10 @@ class Chapter:
         self.sub, self.ch = sub, ch
         v = self.v = Vault(sub)
         self.name = next((t['chapter_name'] for t in v.syl.values() if t['chapter'] == ch), '')
+        self.name = {'Applications of Derivatives': 'Application of Derivatives', 'Application of the Integrals': 'Application of Integrals',
+                     'Three-dimensional Geometry': 'Three Dimensional Geometry'}.get(self.name, self.name)      # NCERT's own names
+        self.warn = {r['key']: r['text'] for r in read_csv(os.path.join(ROOT, f'instructor/packs/{sub}-pack-notes.csv')) if r['kind'] == 'warn'}
+        self.trap = {r['key']: r['text'] for r in read_csv(os.path.join(ROOT, f'instructor/packs/{sub}-pack-notes.csv')) if r['kind'] == 'trap'}
         secs = [r for r in read_csv(os.path.join(ROOT, 'instructor/packs/ncert_sections.csv')) if r['subject'] == sub and r['chapter'] == ch]
         self.secmap = {r['topic_id']: (r['section_no'], r['section_name']) for r in secs}
         # the ideas of a section stand in NCERT order where ncert_sections.csv lists them ("idea:<name>" rows, in the file's order)
@@ -250,7 +263,7 @@ class Chapter:
             if not ru['keywords'].startswith('code:'):
                 continue
             cre, _, kre = ru['keywords'][5:].partition(' ')
-            if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text, re.I)):
+            if c and re.fullmatch(cre, c) and (not kre or re.search(kre, text + (' ' + r['givens'] if '(?#givens)' in kre else ''), re.I)):
                 return self.sec_of(ru['idea'], self.secmap.get(r['topic_id'], ('?', 'other'))), ru['idea'], ru['idea']
         hit = next((ru for ru in self.rules if ru['topic_id'] == r['topic_id'] and not ru['keywords'].startswith(('code:', 'uid:'))
                     and re.search(ru['keywords'], text, re.I)), None)
@@ -340,7 +353,7 @@ class Chapter:
             pm = max([float(r['q_marks_printed']) for r in rs if re.match(r'^[\d.]+$', r['q_marks_printed'] or '')] or [0])
             share = pm / tot if pm and tot > pm + 1e-9 and v.any_k(rs) else 1.0
             k = 0 if not side else (1 if side == 'A' else 2)
-            main[pid][k] += share * sum(v.marks(r) for r in rs if r['chapter'] == self.ch)
+            main[pid][k] += share * sum(v.marks(r) for r in rs if r['chapter'] == self.ch and not v.deleted(r))
         for pid in pids:
             y = yr[pid]
             out.setdefault(y, []).append(main[pid] if pid in main else [0.0, 0.0, 0.0])
@@ -505,7 +518,7 @@ def build(sub, ch, nrich=None, nfull=None):
         often = collections.Counter(v.code_of(v.by[f]) for f in fs)
         first = lambda f: C.show(f)['instance_id'] in C.first
         free = lambda fs: [f for f in fs if usable(f) and (first(f) or C.show(f)['has_figure'] != 'y') and v.scheme(C.show(f))[1] != 'none']
-        return sorted(free(reg) or free(fs), key=lambda f: (not first(f), 
+        return sorted(dict.fromkeys((free(reg) or free(fs)) + [f for f in free(fs) if first(f)]), key=lambda f: (not first(f), 
             C.show(f)['q_type'] in PICK, C.show(f)['stem'].lstrip().startswith('...'), bool(C.show(f)['case_id']), C.worth(f) < 1, C.worth(f) != usual, -int(C.show(f)['year']),
             -C.worth(f), v.scheme(C.show(f))[1] != 'own', -often[v.code_of(v.by[f])]))
 
@@ -549,7 +562,7 @@ def build(sub, ch, nrich=None, nfull=None):
         """point 5: as many whole notes as fit"""
         new, there = {}, set()
         for c in kinds(fs):
-            t = clean_trap(v, v.reg[c].get('traps'), set(fs), C.secret)
+            t = clean_trap(v, C.trap.get(c) or v.reg[c].get('traps'), set(fs), C.secret)
             if t and plain(t) in told:
                 there.add(told[plain(t)])
             elif t:
@@ -640,8 +653,8 @@ def build(sub, ch, nrich=None, nfull=None):
              f"the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*\n")
     L.append("**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired "
              "paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every "
-             "weight and frequency; their words, kinds and keys are never shown.\n")
-    L.append("**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real "
+             "weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.\n")
+    L.append("**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real "
              "example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · "
              "8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12)."
              + (" An idea with points 1, 3, 4 and 8 only is a short entry, one of those that carry the least: all its questions, with their scheme lines, are in the Bank." if len(full) < len(keys) else '') + "\n")
@@ -693,10 +706,12 @@ def build(sub, ch, nrich=None, nfull=None):
         more = forms[3:] if k not in rich and len(forms) > 4 else []
         for t, l in forms[:len(forms) - len(more)]:
             ex = simplest(l)
-            L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ('all reserved for mocks' if not ex else quote(ex[0], full=False, n=70) if k in rich else tag(ex[0])))
+            L.append(f"    - {TYPE.get(t, t)} ({len(l)}): " + ('all reserved for mocks' if not ex else 'the model question' if ex[0] == (models(fs) or [''])[0] else quote(ex[0], full=False, n=70) if k in rich else tag(ex[0])))
         if more:
             L.append(f"    - {len(more)} more forms in the Bank: " + ', '.join(f"{TYPE.get(t, t)} ({len(l)})" for t, l in more))
         note = traps(n, fs, 300 if k in rich else 200)
+        own = [f"{label(C.show(f))}: {C.warn[C.show(f)['instance_id']]} *(instructor's note)*" for f in fs if usable(f) and C.show(f)['instance_id'] in C.warn]
+        note = ' · '.join([note] * bool(note) + own)
         if note:
             L.append(f"5. **Traps:** {note}.")
         missing = [y for y in years if y not in ys]
@@ -713,7 +728,9 @@ def build(sub, ch, nrich=None, nfull=None):
         L.append(f"8. **2027 watch:** {w} ({why}).")
         cf = [f for f in reg if v.by[f]['case_id']]   # a reserved passage is never pointed at (L-43)
         if cf:
-            L.append('10. **Case passages on it:** ' + ('; '.join(sorted({label(C.show(f)) for f in cf if not C.reserved(f)})[:4]) or 'all reserved for mocks') + '.')
+            cl = sorted({label(C.show(f)) for f in cf if not C.reserved(f)})
+            if cl:
+                L.append('10. **Case passages on it:** ' + '; '.join(cl[:4]) + f"; {len(cl) - 4} more in the Bank" * (len(cl) > 4) + '.')
         # the model question's own kind; where the kind has no second question, any other usable one of the idea
         like = v.code_of(v.by[cand[0]]) if cand else next(iter(kinds(fs)), '')
         twins = [f for f in fs if like and v.code_of(v.by[f]) == like and usable(f) and C.regular(f)]
@@ -779,7 +796,7 @@ def build(sub, ch, nrich=None, nfull=None):
                 ar[m.group(1).upper()] += 1
     L.append(f"- MCQs asked: {tc['MCQ']}; assertion-reason: {tc['AR']}" + (", keys of those not kept for mocks: " + ', '.join(f'({k}) {n}' for k, n in sorted(ar.items())) if ar else '') + '.')
     mqf = {f for f in seen if C.show(f)['q_type'] in PICK}
-    notes = [clean_trap(v, v.reg[c].get('traps'), mqf, C.secret) for c in sorted({v.code_of(C.show(f)) for f in mqf} - {''})]
+    notes = [clean_trap(v, C.trap.get(c) or v.reg[c].get('traps'), mqf, C.secret) for c in sorted({v.code_of(C.show(f)) for f in mqf} - {''})]
     for t in [t for p, t in {plain(t): t for t in notes if t}.items() if p not in told][:6]:
         L.append(f"- {t}.")
     L.append("\n## Derivations and their syllabus limits (questions kept for mocks aren't counted here)\n")
@@ -815,7 +832,7 @@ def build(sub, ch, nrich=None, nfull=None):
         B.append(f"\n## {n}. {k[3]} (§{k[0]})\n")
         fs = sorted((f for f in ideas[k] if usable(f)), key=lambda f: (-int(C.show(f)['year']), C.show(f)['paper_code']))
         for f in fs:
-            B.append(f"- **{quote(f)}**" + (f" (also in {len(C.board(f)) - 1} other set{'s' * (len(C.board(f)) != 2)})" if len(C.board(f)) > 1 else ''))
+            B.append(f"- **{quote(f)}**" + (f" *[instructor's note: {C.warn[C.show(f)['instance_id']]}]*" if C.show(f)['instance_id'] in C.warn else '') + (f" (also in {len(C.board(f)) - 1} other set{'s' * (len(C.board(f)) != 2)})" if len(C.board(f)) > 1 else ''))
             sl, has = scheme_lines(f)
             B.extend(sl if has else ['    - *(no scheme lines in the vault: answer key not yet available)*'])
         if not fs:
