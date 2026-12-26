@@ -1040,8 +1040,31 @@ class Paper:
 
 # ------------------------------------------------------------------ jobs
 
+def tidy(img):
+    """a crop without what the next question has left at its foot: the upper limit of an integral, the top of a fraction with its bar, a speck of a letter
+    (small, far below the last line, not an option or a label); the picture keeps its margin of white"""
+    k = 25.4 / DPI; img = img.copy()
+    for _ in range(3):
+        ink = (img < 140).any(1); e = np.flatnonzero(np.diff(np.r_[False, ink, False].astype(int))); L = []
+        for x in zip(e[::2], e[1::2]):
+            if L and (x[0] - L[-1][1]) * k < 1.2:
+                L[-1][1] = x[1]
+            else:
+                L.append(list(x))
+        if len(L) < 2:
+            return img
+        (a, b), above = L[-1], L[-2][1]; z = img[a:b] < 140; c = np.flatnonzero(z.any(0)); gap = (a - above) * k; wide = (c[-1] - c[0] + 1) * k; ink = z.sum()
+        g = np.split(c, np.flatnonzero(np.diff(c) > 3 / k) + 1); last = z[-3:].any(0)        # its groups of letters; the rows at its very foot
+        bars = (b - a) * k < 3.2 and all((x[-1] - x[0]) * k < 4 and last[x[0]:x[-1] + 1].mean() > .8 for x in g)
+        if not (ink < 25 and gap > 1.5 or gap > 7 and (wide <= 4 or bars)):
+            return img
+        img = np.vstack([img[:above], np.full((min(6, img.shape[0] - above), img.shape[1]), 255, img.dtype)])
+    return img
+
+
 def save_png(img, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    img = tidy(img) if os.path.basename(path).startswith(('QN-', 'failed-QN-')) else img
     lv = 7
     a = np.round(img.astype(float) / 255 * lv).astype(np.uint8)
     im = Image.fromarray(a, 'P')
