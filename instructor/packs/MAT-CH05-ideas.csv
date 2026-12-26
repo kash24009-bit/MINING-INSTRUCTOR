@@ -1,0 +1,22 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,5.2,Continuity,Is it continuous at x = a? Left limit = right limit = f(a),Is it continuous at x = a? Left limit = right limit = f(a),T-05-01,MA-05-001 MA-05-017 MA-05-018,6
+2,5.2,Continuity,Find the value that makes it continuous: work out the limit first,Find the value that makes it continuous: work out the limit first,T-05-01,MA-05-018 MA-05-019,15
+3,5.2,Continuity,Find the constants that join the pieces of a function,Find the constants that join the pieces of a function,T-05-01,MA-05-002 MA-05-020 MA-05-042,11
+4,5.2,Continuity,"Where is a function not continuous? Zero denominators, [x], |x|/x and joints","Where is a function not continuous? Zero denominators, [x], |x|/x and joints",T-05-01 T-05-02,MA-05-003 MA-05-021,10
+5,5.3,Differentiability,Is it differentiable at x = a? Left derivative = right derivative,Is it differentiable at x = a? Left derivative = right derivative,T-05-02,MA-05-004 MA-05-051,15
+6,5.3,Differentiability,"Continuous but not differentiable: |x|, [x] and x|x|","Continuous but not differentiable: |x|, [x] and x|x|",T-05-02,MA-05-022 MA-05-023 MA-05-024,16
+7,5.3,Differentiability,Find the constants that make a piecewise function differentiable,Find the constants that make a piecewise function differentiable,T-05-02,MA-05-012 MA-05-044,4
+8,5.3,Differentiability,"Derivative straight from the rules: powers, and the piece that holds at that x","Derivative straight from the rules: powers, and the piece that holds at that x",T-05-02 T-05-03,MA-05-013 MA-05-025 MA-05-026 MA-05-045,8
+9,5.3.1,Derivatives of Composite Functions,Chain rule: dy/dx = (dy/du) · (du/dx),Chain rule: dy/dx = (dy/du) · (du/dx),T-05-02 T-05-03,MA-05-005 MA-05-027,11
+10,5.3.2,Derivatives of Implicit Functions,"Implicit functions: differentiate both sides, then solve for dy/dx","Implicit functions: differentiate both sides, then solve for dy/dx",T-05-05,MA-05-007 MA-05-015 MA-05-031,23
+11,5.3.2,Derivatives of Implicit Functions,"Implicit proofs that need a step first: solve for one variable, or substitute","Implicit proofs that need a step first: solve for one variable, or substitute",T-05-05,MA-05-032 MA-05-033 MA-05-043,7
+12,5.3.3,Derivatives of Inverse Trigonometric Functions,"Inverse trigonometric functions: the standard derivatives, with the chain rule","Inverse trigonometric functions: the standard derivatives, with the chain rule",T-05-04,MA-05-005 MA-05-029,10
+13,5.3.3,Derivatives of Inverse Trigonometric Functions,"Inverse trigonometric functions: simplify by a substitution or an identity, then differentiate","Inverse trigonometric functions: simplify by a substitution or an identity, then differentiate",T-05-04,MA-05-006 MA-05-030,11
+14,5.4,Exponential and Logarithmic Functions,"Chain rule with eˣ, aˣ and log x: use the log laws first","Chain rule with eˣ, aˣ and log x: use the log laws first",T-05-03 T-05-06,MA-05-005 MA-05-008 MA-05-027 MA-05-034,15
+15,5.5,Logarithmic Differentiation,"Logarithmic differentiation: a function raised to a function, and sums of such terms","Logarithmic differentiation: a function raised to a function, and sums of such terms",T-05-07,MA-05-009 MA-05-047,16
+16,5.5,Logarithmic Differentiation,"Equations with powers in both x and y: take logs of both sides, then differentiate","Equations with powers in both x and y: take logs of both sides, then differentiate",T-05-06 T-05-07,MA-05-037 MA-05-048,11
+17,5.6,Derivatives of Functions in Parametric Forms,Parametric form: dy/dx = (dy/dt) ÷ (dx/dt),Parametric form: dy/dx = (dy/dt) ÷ (dx/dt),T-05-08,MA-05-010 MA-05-046,16
+18,5.6,Derivatives of Functions in Parametric Forms,Derivative of one function with respect to another: (du/dx) ÷ (dv/dx),Derivative of one function with respect to another: (du/dx) ÷ (dv/dx),T-05-03 T-05-04 T-05-06 T-05-07 T-05-08,MA-05-014 MA-05-028 MA-05-035 MA-05-036,16
+19,5.7,Second Order Derivative,"Second derivative: its value, or a relation shown by substituting","Second derivative: its value, or a relation shown by substituting",T-05-09,MA-05-011 MA-05-038 MA-05-041 MA-05-049,13
+20,5.7,Second Order Derivative,"Prove a second order relation: clear the root or fraction in dy/dx, then differentiate again","Prove a second order relation: clear the root or fraction in dy/dx, then differentiate again",T-05-09,MA-05-040,10
+21,5.7,Second Order Derivative,Second derivative in parametric form: d/dt(dy/dx) ÷ (dx/dt),Second derivative in parametric form: d/dt(dy/dx) ÷ (dx/dt),T-05-08 T-05-09,MA-05-016 MA-05-038 MA-05-039,10

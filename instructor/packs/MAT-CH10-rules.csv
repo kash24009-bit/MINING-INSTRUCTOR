@@ -1,0 +1,28 @@
+topic_id,keywords,idea
+*,uid:2024-6541-Q37-i,"Vector joining two points: PQ = q − p, its length, and the figure the points form"
+*,code:MA-10-032 direction ratios,"Vector joining two points: PQ = q − p, its length, and the figure the points form"
+*,code:MA-10-009|MA-10-013|MA-10-014|MA-10-015|MA-10-075,Direction cosines of a vector: cos²α + cos²β + cos²γ = 1
+*,code:MA-10-010|MA-10-029|MA-10-031|MA-10-032|MA-10-077,"Triangle and parallelogram laws: sides, diagonals and the fourth vertex"
+*,code:MA-10-025,Magnitude of a scalar multiple: |λa| = |λ||a|
+*,code:MA-10-074 unit vector,"Unit vector a/|a|, and a vector of given length along or against a"
+*,code:MA-10-008|MA-10-030|MA-10-074,"Magnitude from components: |r| = √(x² + y² + z²), and an unknown component"
+*,code:MA-10-001,"Unit vector a/|a|, and a vector of given length along or against a"
+*,code:MA-10-020 \) x \(,"Basic facts of the cross product: a × b = 0 for parallel vectors, i × j = k"
+*,code:MA-10-016|MA-10-020|MA-10-021,"Collinear (parallel) vectors: b = λa, components in proportion"
+*,code:MA-10-006|MA-10-024|MA-10-073,"Vector joining two points: PQ = q − p, its length, and the figure the points form"
+*,code:MA-10-017|MA-10-018|MA-10-019,Three points in a straight line: AB is a multiple of BC
+*,code:MA-10-002|MA-10-022|MA-10-023|MA-10-060|MA-10-076,"Section formula: internal and external division, and the mid-point"
+*,code:MA-10-026|MA-10-027|MA-10-028,Median of a triangle from two sides: AD = ½(AB + AC)
+*,code:MA-10-042|MA-10-043|MA-10-061|MA-10-078,"Basic facts of the dot product: a number, its sign, and |a·b| ≤ |a||b|"
+*,code:MA-10-003|MA-10-045|MA-10-066,Angle between two vectors: cos θ = a·b/(|a||b|)
+*,code:MA-10-037|MA-10-038|MA-10-039|MA-10-068|MA-10-079|MA-10-081,Perpendicular vectors: a·b = 0
+*,code:MA-10-063|MA-10-064|MA-10-065,Right-angled triangle: two of its sides have dot product 0
+*,code:MA-10-033|MA-10-034|MA-10-035|MA-10-036|MA-10-044 vec\(c\),"Three vectors, mostly with a + b + c = 0: square the sum"
+*,code:MA-10-033|MA-10-034|MA-10-035|MA-10-036|MA-10-046,Square the relation: |a ± b|² = |a|² ± 2a·b + |b|²
+*,code:MA-10-040|MA-10-041|MA-10-047|MA-10-062|MA-10-067|MA-10-080,Projection of a on b: a·b/|b|
+*,code:MA-10-069|MA-10-082|MA-10-083,"Basic facts of the cross product: a × b = 0 for parallel vectors, i × j = k"
+*,code:MA-10-012|MA-10-054|MA-10-055|MA-10-056|MA-10-071|MA-10-084,"Angle from the cross product, dot and cross together: |a × b|² + (a·b)² = |a|²|b|²"
+*,code:MA-10-005|MA-10-011|MA-10-053|MA-10-070,"A vector perpendicular to two given vectors: along a × b, with the length asked"
+*,code:MA-10-004|MA-10-048|MA-10-052,Area of a triangle ½|a × b| and of a parallelogram |a × b|
+*,code:MA-10-049|MA-10-050|MA-10-051,Area of a parallelogram from its diagonals: ½|d₁ × d₂|
+*,code:MA-10-057|MA-10-058|MA-10-059|MA-10-072|MA-10-085,"Proofs with the cross product: perpendicular to both vectors, zero for parallel ones"
