@@ -128,7 +128,7 @@
 
 1. **Weight:** asked 5 times in 3 of 4 mined years (2023, 2024, 2025), in 12 of 75 papers, 9 marks in all; sample papers: 1.
 2. **The board's words:** "evaluate" (1), "find" (1).
-3. **Value points:** Integrate by substitution: integrand rearranged and a substitution chosen with its differential (1/2); integral rewritten in the new variable as a standard form and integrated (1); result back in the original variable with the constant of integration (1/2).
+3. **Value points:** Integrate by substitution: as under idea 3.
 4. **Twists:**
     - MCQ (3): SQP 2026-27 · Q12
     - numerical (3): Board 2024 · 65/5/1 · Q24A
@@ -164,7 +164,7 @@
 
 1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 16 of 75 papers, 24 marks in all; VI papers only: 3.
 2. **The board's words:** "find" (3), "integrate the function obtained in (i) with respect to" (1).
-3. **Value points:** Integrate expressions with a quadratic in the denominator or a root: integrand rewritten, by an identity or by completing the square, so that a square plus or minus a constant appears (1/2); substitution with its differential (1/2); special standard integral applied (1/2); result back in the original variable, simplified, with the constant of integration (1/2).
+3. **Value points:** Integrate expressions with a quadratic in the denominator or a root: as under idea 6.
 4. **Twists:**
     - numerical (8): Board 2026 · 65/2/1 · Q37(ii)
     - MCQ (2): Board 2026 · 65/3/1 · Q10

@@ -57,7 +57,7 @@ def short(t, n=150):
 NOTE_RE = re.compile(r'\((?:[^()]|\([^()]*\))*\)')
 NOTE_WORDS = re.compile(r'\b(printed|drawn|pasted|legible|sic|this row|the paper|crop|image|no equation|names? not)\b'
                         r'|\binferred split|\bof its own\b|\bis written\b|\bthis row\b|\b(above|below) (the arrow|it)\b|\bp\d+\b'
-                        r'|^box\b|\bin the scheme\b|\bthe scheme (?:prints|writes)\b|^figures?: |\barrows?\b|^cell \d|^(?:the \d )?beside\b|^read as\b|^see the first\b', re.I)
+                        r'|^box\b|\bin the scheme\b|\bthe scheme (?:prints|writes)\b|^figures?: |\barrows?\b|^cell \d|^(?:the \d )?beside\b|^read as\b|^see the first\b|\bsign chart\b|^number line\b|\bbrace\b|\bnot a slip\b|\blabelled\b|\bscheme labels\b|\bis not mentioned\b|\bbeside\b', re.I)
 
 
 def mark_notes(t):
@@ -157,6 +157,7 @@ class Chapter:
                      + ('' if 'Chapter' in r['section_name'] else f": its questions are filed under Chapter {int(r['topic_id'][4:])}, see that Pack") + '.')
                     for r in secs if r['topic_id'].startswith('see:')]
         # a part whose lead-in the vault keeps only in `givens` (<subject>-pack-notes.csv, kind "lead": uid, own text or empty)
+        self.first = {r['key'] for r in read_csv(os.path.join(ROOT, f'instructor/packs/{sub}-pack-notes.csv')) if r['kind'] == 'model'}
         self.lead = {r['key']: r['text'] or v.by[r['key']]['givens'] for r in read_csv(os.path.join(ROOT, f'instructor/packs/{sub}-pack-notes.csv')) if r['kind'] == 'lead' and r['key'] in v.by}
         res = reserved_uids(sub)
         self.rfam = {v.family(v.by[u]) for u in res if u in v.by}
@@ -502,8 +503,10 @@ def build(sub, ch, nrich=None, nfull=None):
                 carried[C.worth(f)] += C.worth(f)
         usual = max(carried, key=lambda m: (carried[m], m)) if carried else 0
         often = collections.Counter(v.code_of(v.by[f]) for f in fs)
-        return sorted((f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] != 'none'), key=lambda f: (
-            C.show(f)['q_type'] in PICK, C.show(f)['stem'].lstrip().startswith('...'), C.worth(f) < 1, C.worth(f) != usual, -int(C.show(f)['year']),
+        first = lambda f: C.show(f)['instance_id'] in C.first
+        free = lambda fs: [f for f in fs if usable(f) and (first(f) or C.show(f)['has_figure'] != 'y') and v.scheme(C.show(f))[1] != 'none']
+        return sorted(free(reg) or free(fs), key=lambda f: (not first(f), 
+            C.show(f)['q_type'] in PICK, C.show(f)['stem'].lstrip().startswith('...'), bool(C.show(f)['case_id']), C.worth(f) < 1, C.worth(f) != usual, -int(C.show(f)['year']),
             -C.worth(f), v.scheme(C.show(f))[1] != 'own', -often[v.code_of(v.by[f])]))
 
     def kinds(fs):
@@ -512,12 +515,26 @@ def build(sub, ch, nrich=None, nfull=None):
         n = collections.Counter(v.code_of(v.by[f]) for f in fs if usable(f))
         return sorted((c for c in n if c and v.reg[c].get('skeleton')), key=lambda c: (only_key(v.reg[c]['skeleton']), v.reg[c]['q_type'] in PICK, -n[c], c))
 
+    def once(new, before):
+        """value points already printed under an earlier idea are pointed at, not printed again"""
+        at, head = {}, None
+        for l in '\n'.join(before).splitlines():
+            h, m = re.match(r'### (\d+)\. ', l), re.match(r'(?:3\. \*\*Value points:\*\* |    - )(.{160,})$', l)
+            head = h[1] if h else head
+            if m and head:
+                at.setdefault(m[1], head)
+        out = []
+        for l in new:
+            m = re.match(r'(3\. \*\*Value points:\*\* |    - )(.+)$', l)
+            out.append(f"{m[1]}{m[2].split(':', 1)[0]}: as under idea {at[m[2]]}." if m and m[2] in at else l)
+        return out
+
     def points(k, most):
         """point 3: the value points of the idea's kinds, whole, without the papers they were read from"""
         out, cs = [], kinds(ideas[k])
         for c in cs[:most]:
             t = NOTE_RE.sub(lambda m: '' if CITE.search(m.group(0)) else m.group(0), v.reg[c]['skeleton'])
-            t = ' '.join('; '.join(s for s in segments(t) if not CITE.search(s)).split()).rstrip(' .;')
+            t = ' '.join('; '.join(s for s in segments(t) if not (CITE.search(s) or re.search(r'\bSQP\d{4}-\d{3}', s))).split()).rstrip(' .;')
             if t and not (out and only_key(t)):
                 out.append(f"{v.reg[c]['name']}: {t}.")
         if len(out) > 1:
@@ -660,7 +677,7 @@ def build(sub, ch, nrich=None, nfull=None):
             tw[v.by[f]['q_type']].append(f)
         w, _, why = level(k)
         if k not in full:                        # short entry; its questions and scheme lines are in the Bank
-            L.extend(points(k, 1))
+            L.extend(once(points(k, 1), L))
             L.append("4. **Forms asked:** " + ('; '.join(f"{TYPE.get(t, t)} ({len(l)}), " + (f"e.g. {tag(simplest(l)[0])}" if simplest(l) else 'all reserved for mocks')
                                                          for t, l in sorted(tw.items(), key=lambda x: -len(x[1]))) or 'in VI papers only') + '.')
             L.append(f"8. **2027 watch:** {w} ({why}).\n")
@@ -670,7 +687,7 @@ def build(sub, ch, nrich=None, nfull=None):
         verbs = collections.Counter(as_printed(short(v.by[f]['command_verb'], 60)) for f in sorted(written, key=lambda f: v.by[f]['q_type'] in PICK) if not C.reserved(f))
         L.append("2. **The board's words:** " + (', '.join(f'"{w}" ({c})' for w, c in verbs.most_common(4 if k in rich else 2)) if verbs else
                                                  'all reserved for mocks' if written or reg + sqp and all(C.reserved(f) for f in reg + sqp) else 'MCQ only ("select the correct answer")') + '.')
-        L.extend(points(k, 2 if k in rich else 1))
+        L.extend(once(points(k, 2 if k in rich else 1), L))
         L.append("4. **Twists:**")
         forms = sorted(tw.items(), key=lambda x: min(v.marks(C.show(f)) or 9 for f in x[1]))
         more = forms[3:] if k not in rich and len(forms) > 4 else []
@@ -757,9 +774,9 @@ def build(sub, ch, nrich=None, nfull=None):
         r = C.show(f)
         if r['q_type'] == 'AR':
             st, _ = v.scheme(r)
-            m = re.search(r'\(([A-D])\)', next((s['step_text'] for s in st if s['step_kind'] == 'key'), ''))
+            m = re.search(r'\(([A-Da-d])\)', next((s['step_text'] for s in st if s['step_kind'] == 'key'), ''))
             if m:
-                ar[m.group(1)] += 1
+                ar[m.group(1).upper()] += 1
     L.append(f"- MCQs asked: {tc['MCQ']}; assertion-reason: {tc['AR']}" + (", keys of those not kept for mocks: " + ', '.join(f'({k}) {n}' for k, n in sorted(ar.items())) if ar else '') + '.')
     mqf = {f for f in seen if C.show(f)['q_type'] in PICK}
     notes = [clean_trap(v, v.reg[c].get('traps'), mqf, C.secret) for c in sorted({v.code_of(C.show(f)) for f in mqf} - {''})]
@@ -769,7 +786,9 @@ def build(sub, ch, nrich=None, nfull=None):
     nlim = len(L)
     for t in syl:
         nd = sum(1 for f in seen if C.show(f)['q_type'] == 'DRV' and v.by[f]['topic_id'] == t['topic_id'])
-        if t['limitation'] or nd:
+        if t['status'] == 'DELETED':
+            L.append(f"- {t['topic']}: not in the 2026-27 syllabus, so it isn't taught.")
+        elif t['limitation'] or nd:
             L.append(f"- {t['topic']}: " + '; '.join([f"{nd} derivation question{'s' * (nd != 1)}"] * bool(nd) + [f"syllabus: {t['limitation']}"] * bool(t['limitation'])) + '.')
     if len(L) == nlim:
         L.append("- No derivation among the questions she may see, and the syllabus sets no limit on this chapter's topics.")

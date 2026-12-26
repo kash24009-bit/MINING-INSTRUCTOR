@@ -346,7 +346,7 @@
 - **Compartment 2026 · 56/7/1 · Q33B(ii-I) [1]: (ii) (I) Explain the carbylamine reaction.** (also in 2 other sets)
     - (ii)(I) R-NH2 + CHCl3 + 3KOH -[heat]-> R-NC + 3KCl + 3H2O *[note: pasted picture; downward arrow]* **[1]**
 - **Board 2026 · 56/B · Q27(a) (VI paper) [1]: Explain the following : (a) Carbylamine reaction**
-    - (a) Carbylamine reaction / Primary amine when reacted with chloroform and alcoholic KOH forms foul smelling isocyanide. Ar/R-NH2 (labelled 1° amine) + CHCl3 + 3KOH -[Delta]-> Ar/R-NC + 3KCl + 3H2O *[note: 'alc' printed under the KOH at the start of the arrow; pasted picture]* **[1]**
+    - (a) Carbylamine reaction / Primary amine when reacted with chloroform and alcoholic KOH forms foul smelling isocyanide. Ar/R-NH2 *[note: labelled 1° amine]* + CHCl3 + 3KOH -[Delta]-> Ar/R-NC + 3KCl + 3H2O *[note: 'alc' printed under the KOH at the start of the arrow; pasted picture]* **[1]**
 - **Board 2024 · 56/B · Q27(a) (VI paper) [1]: Explain the following : (a) Carbylamine reaction**
     - a)Carbylamine Reaction: Aliphatic and aromatic primary amines on heating with chloroformand ethanolic potassium hydroxide form isocyanides or carbylamineswhich are foul smelling substances. / R-NH2 + CHCl3 + 3KOH -[Heat]-> R-NC + 3KCl + 3H2O *[note: equation a pasted picture]* **[1]**
 - **Board 2023 · 56/1/1 · Q24(a) [1]: Explain briefly : (a) Carbylamine reaction** (also in 1 other set)

@@ -73,7 +73,7 @@
 2. **The board's words:** "the area bounded by ... is" (2), "using integration, find the area of the region bounded by" (1), "using integration, evaluate the area of the region bounded ..." (1), "using integration, find the area bounded by" (1).
 3. **Value points:**
     - Find the area under a curve between given limits: correct figure of the region, when the scheme credits one (1/2 to 2); curve identified and the region between the curve, the axis and the given lines described (0 to 1/2); area written as the integral of y in x, or of x in y, between the given limits (1 to 2); antiderivative substituted at the limits (1 to 1 1/2); area in square units (1).
-    - Find the area enclosed by a circle, parabola or ellipse: correct sketch of the curve, when the scheme credits one (1/2 to 1 1/2); equation in standard form and y written as a function of x (0 to 1); area written by symmetry as a multiple of the integral over one quadrant or between the given lines (1/2 to 2); standard antiderivative substituted at the limits (1/2 to 1 1/2); area in square units (1/2 to 1).
+    - Find the area enclosed by a circle, parabola or ellipse: as under idea 1.
 4. **Twists:**
     - MCQ (7): Compartment 2025 · 65/S/1 · Q8 [1]: The area bounded by the parabola x^2 = y and the line y = 1 is :
     - numerical (6): Compartment 2026 · 65/7/1 · Q33A [5]: (a) Using integration, find the area bounded by the curve y = x^2 and ...
@@ -109,7 +109,7 @@
 
 1. **Weight:** asked 11 times in 1 of 4 mined years (2026), in 9 of 75 papers, 17 marks in all.
 2. **The board's words:** "using integration, find the area of" (3), "write the equation of" (2).
-3. **Value points:** Find the area enclosed by a circle, parabola or ellipse: correct sketch of the curve, when the scheme credits one (1/2 to 1 1/2); equation in standard form and y written as a function of x (0 to 1); area written by symmetry as a multiple of the integral over one quadrant or between the given lines (1/2 to 2); standard antiderivative substituted at the limits (1/2 to 1 1/2); area in square units (1/2 to 1).
+3. **Value points:** Find the area enclosed by a circle, parabola or ellipse: as under idea 1.
 4. **Twists:**
     - graph (1): Board 2026 · 65/1/1 · Q38(i)
     - numerical (10): Board 2026 · 65/1/1 · Q38(ii)
@@ -132,7 +132,7 @@
 5. **Traps:** (sic) 2026 65/4/2 Q33: the printed working drops a sign in the part below the axis while its answer 16/3 stands.
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/4/1 · Q33 [5]: Using integration, find the area of the region enclosed by the curve y = |x - 6|, the x-axis, and between x = 4 and x = 8.
-    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the lines y = 6 - x and y = x - 6 (labelled) with vertical lines through (4, 0) and (8, 0), region between them above the x-axis down to (6, 0) shaded **[1]**
+    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the lines y = 6 - x and y = x - 6 *[note: labelled]* with vertical lines through (4, 0) and (8, 0), region between them above the x-axis down to (6, 0) shaded **[1]**
     - Required Area = int_4^8 y dx = int_4^8 |x - 6| dx **[1]**
     - Area = -int_4^6 (x - 6) dx + int_6^8 (x - 6) dx **[1]**
     - Area = -((x - 6)^2/2)_4^6 + ((x - 6)^2/2)_6^8 = 2 + 2 = 4 or 4 sq. units **[2]**
@@ -143,7 +143,7 @@
 
 1. **Weight:** asked 5 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 10 of 75 papers, 8 marks in all; VI papers only: 1.
 2. **The board's words:** "sketch the region bounded by ... Hence, obtain its area ..." (1), "using integration, find the area of the region bounded by" (1).
-3. **Value points:** Find the area under a curve between given limits: correct figure of the region, when the scheme credits one (1/2 to 2); curve identified and the region between the curve, the axis and the given lines described (0 to 1/2); area written as the integral of y in x, or of x in y, between the given limits (1 to 2); antiderivative substituted at the limits (1 to 1 1/2); area in square units (1).
+3. **Value points:** Find the area under a curve between given limits: as under idea 2.
 4. **Twists:**
     - MCQ (3): Board 2026 · 65/4/1 · Q11
     - numerical (2): Board 2023 · 65/5/1 · Q23
@@ -159,13 +159,13 @@
 
 1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 9 of 75 papers, 21 marks in all; VI papers only: 1.
 2. **The board's words:** "using integration, find the area of the region bounded by" (1), "area of the surface covered by the ant bounded by ... is" (1).
-3. **Value points:** Find an area where part of the region lies below the x-axis: correct graph with the region shaded (1 to 2); area split at the point where the curve meets the x-axis, the part below the axis taken with a minus sign or a modulus (1 to 2); each part integrated and evaluated at its limits (1 to 2); total area in square units (1 to 2).
+3. **Value points:** Find an area where part of the region lies below the x-axis: as under idea 5.
 4. **Twists:**
     - MCQ (1): Board 2026 · 65/5/1 · Q12 [1]: An ant is observed crawling on a sheet of paper along a straight line ...
     - numerical (4): Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, ...
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, y = 0, x = -1 and x = 1.
-    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the line *[note: no equation printed on it]* and two vertical lines *[note: no equation printed on them]*, the right one meeting the x-axis at the dot labelled (1, 0); dots on the x-axis where the left vertical line meets it and where the line meets it (labelled A); axes marked -2, 0, 2 (x) and 5, 10 (y); the region between the line and the x-axis shaded, a small part below the x-axis left of A and the rest above it from A to (1, 0) **[1]**
+    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the line *[note: no equation printed on it]* and two vertical lines *[note: no equation printed on them]*, the right one meeting the x-axis at the dot labelled (1, 0); dots on the x-axis where the left vertical line meets it and where the line meets it *[note: labelled A]*; axes marked -2, 0, 2 (x) and 5, 10 (y); the region between the line and the x-axis shaded, a small part below the x-axis left of A and the rest above it from A to (1, 0) **[1]**
     - Required Area = |int_(-1)^(-4/5) y dx| + int_(-4/5)^1 y dx **[1]**
     - Area = -int_(-1)^(-4/5) (5x + 4) dx + int_(-4/5)^1 (5x + 4) dx **[1]**
     - Area = -((5x + 4)^2/10)_(-1)^(-4/5) + ((5x + 4)^2/10)_(-4/5)^1 = 1/10 + 81/10 = 41/5 or 41/5 sq. units **[2]**

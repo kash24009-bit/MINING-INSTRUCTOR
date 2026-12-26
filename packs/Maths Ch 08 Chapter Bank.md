@@ -190,7 +190,7 @@
 - **Board 2026 · 65/1/1 · Q10 [1]: The area bounded by the curve y = x|x|, x-axis and the ordinates x = -1 and x = 1 is given by — A) 0 | B) 1/3 | C) 2/3 | D) 4/3** (also in 2 other sets)
     - (C) **[1]**
 - **Board 2026 · 65/4/1 · Q33 [5]: Using integration, find the area of the region enclosed by the curve y = |x - 6|, the x-axis, and between x = 4 and x = 8.**
-    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the lines y = 6 - x and y = x - 6 (labelled) with vertical lines through (4, 0) and (8, 0), region between them above the x-axis down to (6, 0) shaded **[1]**
+    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the lines y = 6 - x and y = x - 6 *[note: labelled]* with vertical lines through (4, 0) and (8, 0), region between them above the x-axis down to (6, 0) shaded **[1]**
     - Required Area = int_4^8 y dx = int_4^8 |x - 6| dx **[1]**
     - Area = -int_4^6 (x - 6) dx + int_6^8 (x - 6) dx **[1]**
     - Area = -((x - 6)^2/2)_4^6 + ((x - 6)^2/2)_6^8 = 2 + 2 = 4 or 4 sq. units **[2]**
@@ -224,14 +224,14 @@
 ## 7. Area with part of the region below the x-axis (§8.2)
 
 - **Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, y = 0, x = -1 and x = 1.**
-    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the line *[note: no equation printed on it]* and two vertical lines *[note: no equation printed on them]*, the right one meeting the x-axis at the dot labelled (1, 0); dots on the x-axis where the left vertical line meets it and where the line meets it (labelled A); axes marked -2, 0, 2 (x) and 5, 10 (y); the region between the line and the x-axis shaded, a small part below the x-axis left of A and the rest above it from A to (1, 0) **[1]**
+    - For correct graph *[note: printed in the marks cell with the 1]*: graph of the line *[note: no equation printed on it]* and two vertical lines *[note: no equation printed on them]*, the right one meeting the x-axis at the dot labelled (1, 0); dots on the x-axis where the left vertical line meets it and where the line meets it *[note: labelled A]*; axes marked -2, 0, 2 (x) and 5, 10 (y); the region between the line and the x-axis shaded, a small part below the x-axis left of A and the rest above it from A to (1, 0) **[1]**
     - Required Area = |int_(-1)^(-4/5) y dx| + int_(-4/5)^1 y dx **[1]**
     - Area = -int_(-1)^(-4/5) (5x + 4) dx + int_(-4/5)^1 (5x + 4) dx **[1]**
     - Area = -((5x + 4)^2/10)_(-1)^(-4/5) + ((5x + 4)^2/10)_(-4/5)^1 = 1/10 + 81/10 = 41/5 or 41/5 sq. units **[2]**
 - **Board 2026 · 65/5/1 · Q12 [1]: An ant is observed crawling on a sheet of paper along a straight line given by equation y = 2x - 4. Area of the surface covered by the ant bounded by y-axis, x-axis and x = 1 is : — A) 1 sq. unit | B) 3 sq. units | C) 2 sq. units | D) 4 sq. units** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2026 · 65/B · Q34 (VI paper) [5]: Find the area of the region bounded by the line y = 3x + 2, the x-axis and the ordinates x = -1 and x = 1.**
-    - A = -int_(-1)^(-2/3) (3x + 2) dx + int_(-2/3)^1 (3x + 2) dx (graph beside lines I-II: the line y = 3x + 2 crossing the x-axis left of the origin 0, two vertical lines (unlabelled) on either side of the y-axis, y-axis tick 5, the parts between the line and the x-axis shaded) **[2]**
+    - A = -int_(-1)^(-2/3) (3x + 2) dx + int_(-2/3)^1 (3x + 2) dx *[note: graph beside lines I-II: the line y = 3x + 2 crossing the x-axis left of the origin 0, two vertical lines (unlabelled) on either side of the y-axis, y-axis tick 5, the parts between the line and the x-axis shaded]* **[2]**
     - A = -((3x + 2)^2/6)_(-1)^(-2/3) + ((3x + 2)^2/6)_(-2/3)^1 **[2]**
     - therefore Required Area = 1/6 + 25/6 = 13/3 **[1]**
 
@@ -250,7 +250,7 @@
     - = (1/8)(4x + 5)^2]_(-1)^0 - (1/2)(5 - x)^2]_0^3 - (1/8)(5 + x)^2]_(-1)^3 **[1]**
     - = 3 + 21/2 - 6 = 15/2 **[0.5]**
 - **Compartment 2023 · 65/C/1 · Q34 [5]: Find the area of the triangle ABC bounded by the lines represented by the equations 5x - 2y - 10 = 0, x - y - 9 = 0 and 3x - 4y - 6 = 0, using integration method.**
-    - Correct figure 1 mark: lines 5x - 2y - 10 = 0, x - y - 9 = 0 and 3x - 4y - 6 = 0 on squared axes x and y, vertices A(2, 0), B(30, 21) and C(-8/3, -35/3) labelled, the triangle ABC shaded (parts labelled a, b, c) **[1]**
+    - Correct figure 1 mark: lines 5x - 2y - 10 = 0, x - y - 9 = 0 and 3x - 4y - 6 = 0 on squared axes x and y, vertices A(2, 0), B(30, 21) and C(-8/3, -35/3) labelled, the triangle ABC shaded *[note: parts labelled a, b, c]* **[1]**
     - solving the given equations, the vertices of triangle are A(2, 0), B(30, 21) and C(-8/3, -35/3) **[3]**
     - ar(triangle ABC) = (3/4) int_2^30 (x - 2) dx - int_9^30 (x - 9) dx + |int_(-8/3)^9 (x - 9) dx| - |(5/2) int_(-8/3)^2 (x - 2) dx| = (3/8)(x - 2)^2]_2^30 - (1/2)(x - 9)^2]_9^30 + |(1/2)(x - 9)^2]_(-8/3)^9| - |(5/4)(x - 2)^2]_(-8/3)^2| = 294 - 441/2 + 1225/18 - 245/9 = 343/3 (one bracket for the three lines) **[1]**
 - **Compartment 2023 · 65/C/2 · Q35 [5]: Using integration, find the area of the region bounded by the triangle ABC when its sides are given by the lines 4x - y + 5 = 0, x + y - 5 = 0 and x - 4y + 5 = 0.**

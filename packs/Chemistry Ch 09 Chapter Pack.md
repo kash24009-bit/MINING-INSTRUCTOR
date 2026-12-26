@@ -87,11 +87,11 @@
     - conversion (8): SQP 2026-27 · Q26(I-b) [1]: Convert the following; b) Benzoic acid to benzylamine
     - reaction / product (1): Board 2026 · 56/2/1 · Q30(a-i) [1]: (a) Complete the following equations : (i) CH3CONH2 -[(i) LiAlH4, ...
 5. **Traps:** Na(Hg)/C2H5OH or LiAlH4 accepted beside H2/Ni (2025 56/B Q20A(i)) · the amine named in words or the equation accepted (2025 56/B Q20B(ii)).
-7. **Model question:** Board 2026 · 56/2/1 · Q30(a-i) [1]: (a) Complete the following equations : (i) CH3CONH2 -[(i) LiAlH4, (ii) H2O]->
-    - (a) (i) CH3CONH2 -[(i) LiAlH4, (ii) H2O]-> CH3CH2NH2 *[note: its 1 is printed about 4 mm below this line, above (ii)]* **[1]**
+7. **Model question:** Board 2023 · 56/3/1 · Q27B(ii) [1]: (b) How will you convert the following : (ii) Ethanoic acid to methanamine
+    - (ii) CH3COOH -[NH3 *[note: above the arrow]*; Delta *[note: below it]*]-> CH3CONH2 -[Br2 / KOH]-> CH3NH2 **[1]**
 8. **2027 watch:** HIGH (topic 12, this idea 0.4 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/2/1 · Q30(a-i).
-11. **Twin lineup:** the model question | Board 2023 · 56/3/1 · Q27B(iii): butanenitrile
+11. **Twin lineup:** Board 2026 · 56/2/1 · Q30(a-i): CH3CONH2; (i) LiAlH4, (ii) H2O | the model question | Board 2023 · 56/5/1 · Q24B(ii): bromoethane
 
 ### 3. Hoffmann bromamide degradation
 
@@ -131,7 +131,7 @@
 
 1. **Weight:** asked 9 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 16 of 75 papers, 9 marks in all; VI papers only: 4.
 2. **The board's words:** "why can aniline not be prepared by the ammonolysis of ..." (1), "how will you convert the following :" (1).
-3. **Value points:** Explain why Gabriel synthesis or ammonolysis cannot make aromatic amines: reason: aryl halides do not undergo nucleophilic substitution, the C-X bond having partial double bond character (1).
+3. **Value points:** Explain why Gabriel synthesis or ammonolysis cannot make aromatic amines: as under idea 4.
 4. **Twists:**
     - assertion-reason (2): Board 2023 · 56/1/3 · Q15
     - explain or give reason (3): Compartment 2025 · 56/S/1 · Q20(b)
@@ -174,11 +174,11 @@
     - assertion-reason (4): all reserved for mocks
     - MCQ (1): Compartment 2025 · 56/S/1 · Q11
 5. **Traps:** (sic) 'Give reactions' printed for the question; the scheme notes a misprint in its English version (2025 56/B Q24).
-7. **Model question:** Board 2026 · 56/2/1 · Q30B(c) [1]: (c) Out of Butan-1-amine and Butan-1-ol, which is more soluble in water ?
-    - (c) Butan-1-ol **[1]**
+7. **Model question:** Compartment 2023 · 56/C/1 · Q29(b) [1]: Answer any three of the following questions : Give reasons for the following : (b) Lower aliphatic amines are soluble in water.
+    - (b) Lower aliphatic amines can form hydrogen bonding with water. *[note: printed 1 x 3 in one cell beside (d), with (any three) printed below (d)]* **[1]**
 8. **2027 watch:** LOW (topic 50, this idea 0.4 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/2/1 · Q30(b); Board 2026 · 56/2/1 · Q30B(c).
-11. **Twin lineup:** the model question | Compartment 2023 · 56/C/1 · Q29(b): lower aliphatic amines, water
+11. **Twin lineup:** Board 2026 · 56/2/1 · Q30B(c): butan-1-amine; butan-1-ol | the model question
 
 
 ## §9.6 Chemical Reactions (amines)
@@ -235,11 +235,12 @@
     - 2 more forms in the Bank: define or state (2), structure (3)
 5. **Traps:** any other suitable chemical test accepted (2025 56/B Q20B(i)) · any other use accepted (2026 compartment 56/7/1 Q33A(i-III)) · formula or name of the amine accepted (2026 56/1/1 Q29A(b)).
 6. **Not asked in:** 2023.
-7. **Model question:** Board 2026 · 56/1/1 · Q29A(b) [1]: Answer the following questions : (b) A compound 'X' with molecular formula C3H9N reacts with Hinsberg reagent to give a product insoluble in alkali. Identify 'X'.
-    - (b) CH3-CH2-NH-CH3 / N-Methylethanamine **[1]**
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(i-III) [1]: (a) (i) (III) What is Hinsberg's reagent ? Mention its one use.
+    - (III) C6H5SO2Cl / Benzene sulphonyl chloride **[0.5]**
+    - It is used for distinction of primary, secondary and tertiary amines. (or any other) **[0.5]**
 8. **2027 watch:** MEDIUM (topic 2 is HIGH, this idea 0.4 marks, in 3 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/1/1 · Q29A(b).
-11. **Twin lineup:** the model question | Compartment 2026 · 56/7/1 · Q33A(i-III): (a) (i) (III) What is Hinsberg's reagent ? Mention its ...
+11. **Twin lineup:** the model question | Board 2026 · 56/1/1 · Q29A(b): C3H9N; Hinsberg product insoluble in alkali
 
 ### 11. Carbylamine reaction
 

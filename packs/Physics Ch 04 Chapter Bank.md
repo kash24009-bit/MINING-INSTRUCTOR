@@ -341,7 +341,7 @@
     - B = 4*pi*1e-7 x 100 x 5/(2 x 0.1) **[0.5]**
     - B = pi*1e-3 T = 3.14e-3 T **[1]**
 - **Board 2025 · 55/7/1 · Q23A(ii) [2]: (a) (ii) Two identical circular coils A and B, each of radius R, carrying currents I and sqrt(3) I respectively, are placed concentrically in XY and YZ planes respectively. Find the magnitude and direction of the net magnetic field at their common centre.** (also in 2 other sets)
-    - (ii) B_1 = mu0*I/(2R); B_2 = mu0*sqrt(3)*I/(2R) (figure beside: flat coil carrying I and upright coil carrying sqrt(3) I; B_1 vertical, B_2 horizontal, resultant B at theta above B_2) **[0.5]**
+    - (ii) B_1 = mu0*I/(2R); B_2 = mu0*sqrt(3)*I/(2R) *[note: figure beside: flat coil carrying I and upright coil carrying sqrt(3) I; B_1 vertical, B_2 horizontal, resultant B at theta above B_2]* **[0.5]**
     - B = sqrt(B_1^2 + B_2^2); B = (mu0*I/(2R))*sqrt(1 + 3) **[0.5]**
     - B = mu0*I/R **[0.5]**
     - tan(theta) = B_1/B_2 = 1/sqrt(3); direction of net magnetic field is 30 deg with direction of B_2 / 60 deg with the direction of B_1 **[0.5]**
@@ -674,7 +674,7 @@
 - **Board 2025 · 55/7/1 · Q23B(ii) [2]: (b) (ii) The loop is placed in a uniform magnetic field vec(B) and is free to rotate about an axis which is perpendicular to vec(B). Prove that the loop experiences no net force, but a torque vec(tau) = vec(m) x vec(B).** (also in 2 other sets)
     - (ii) F_1 = F_2 = IbB; F_1 = force on AB into the plane, F_2 = force on CD out of the plane *[note: figure: loop ABCD between pole pieces N and S, vec(B) from N towards S, vec(m) at theta to vec(B)]* **[0.5]**
     - since forces are equal & opposite so net force = 0 **[0.5]**
-    - both forces form a couple, magnitude of torque acting on the coil is tau = F_1*(l/2)*sin(theta) + F_2*(l/2)*sin(theta) (figure beside: F_1 down and F_2 up at the ends of arms l/2, perpendicular distances (l/2)*sin(theta), vec(m) at theta to vec(B)) **[0.5]**
+    - both forces form a couple, magnitude of torque acting on the coil is tau = F_1*(l/2)*sin(theta) + F_2*(l/2)*sin(theta) *[note: figure beside: F_1 down and F_2 up at the ends of arms l/2, perpendicular distances (l/2)*sin(theta), vec(m) at theta to vec(B)]* **[0.5]**
     - = IbBl*sin(theta) = IAB*sin(theta) = mB*sin(theta); vec(tau) = vec(m) x vec(B) **[0.5]**
 - **Board 2025 · 55/B · Q32B(B) (VI paper) [2.5]: (b) (B) Derive an expression for torque acting as (sic) a rectangular loop carrying a steady current when placed in a uniform magnetic field.**
     - derivation of torque: the magnetic field exerts no force on two arms of length 'a' parallel to magnetic field **[0.5]**
