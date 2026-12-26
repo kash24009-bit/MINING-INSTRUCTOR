@@ -43,6 +43,11 @@ Vault read: `CHE-VAULT-B06-20261221-1120-22542r.json` on branch `claude/project-
 - Rows that need a figure: 378. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 <!-- INVENTORY END -->
 
+## WHERE IT STANDS (Sat 26 Dec 2026, after the lanes were closed)
+- **Packs and Banks:** all 37 chapters of Physics, Chemistry and Maths, ten PE units, 19 English chapters with reading and writing. In `packs/`. What is said further down about "six built on 11 Dec" is history.
+- **Open:** four jobs, `instructor/orders/2026-12-26 ONE DESK, what is left.md`. No prediction paper of Physics, Chemistry or Maths is cleared yet.
+- **Sessions:** one at a time, no wake-ups (MI-00 D19).
+
 ## THE 2027 PREDICTION AND THE MOCKS (25 and 26 Dec 2026, MI-00 D17 and D18)
 - **What to learn first** (one list a subject, every topic by rank and again in NCERT order, with its proof on page 1) and **The most likely questions** (one bank a subject, the answers in the second half): `instructor/predictions/2027/`. Tables behind them: `<subject>-topics.csv`, `<subject>-kinds-in-topic.csv`, `bank-<subject>.csv`, `proof.json`. Built by `priority.py`, `bankpick.py` and `bank.py`.
 - **Prediction papers** Physics, Chemistry and Maths A, B, C, each with its KEY: `papers/predictions-2027/`. Drawn by `predict.py` (seeds 2027, 2028, 2029; plans in `instructor/predictions/2027/plans/`), built by `papers.py`, every question in `served.csv`.

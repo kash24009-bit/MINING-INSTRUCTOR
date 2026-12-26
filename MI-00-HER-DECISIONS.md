@@ -69,6 +69,12 @@ When two conflict, follow the higher one, write the conflict as one line in `ins
 - **As many side by side as will run** (her word, 25 Dec, 11:00 am: "Divide it more … Run as many as you can, the parallel tasks … go on max … eat my usage, all of it"). It lifts the limit of four helpers and splits the list over many cloud sessions, one lane each; the map and the rules are `instructor/orders/2026-12-25 LANES, who builds what.md`. Still only session one writes the shared files: every other lane saves with `instructor/tools/lane.py save` on its own branch, and session one takes it in with `lane.py merge`. Her "2 hours, 10 minutes" runs to 1:10 pm: nothing new starts after 12:50 pm (the clock above), what is running then is finished and saved by 1:10 pm.
 - **"Don't worry about my classes"** (her word, 25 Dec, about 11:30 am, after the 5-hour usage had run out at 11:11 and she had reset it): *"Now resume every lane that you were having … save every work as you go because the usage can run out anytime … at your finest … with the proofs, with the statistics, with the graphs."* So the clock above doesn't stop this job today: it goes on after 12:50 pm, and after a cut by the limit it goes on when the window refills (4:10 pm). Measured that morning: with ten sessions and eight helpers at once a full window lasts about ten minutes, so every lane works alone on one chapter at a time and only its check goes to a fresh helper.
 
+## 2e · Her decision of Sat 26 Dec 2026
+**D19 · One desk.** Her word, 9:59 am: she stopped the long job at about 70% of the week, because the last 30% belong to her classes on Saturday and Sunday; the many open lanes are to be tidied up; she thinks of giving the work to Claude Duet, and may run it here again on Sunday night if something is left. So, from now on, and in place of everything in D18 about sessions side by side:
+- **One session at a time,** one job at a time, at most one helper (the checker). The list is `instructor/orders/2026-12-26 ONE DESK, what is left.md`.
+- **No session wakes itself.** When a limit runs out, nothing goes on without her word (her standing rule for the mining runs).
+- **Her classes come before this job** on the account they run on. The first full paper is needed on 13 January, so nothing here is urgent.
+
 ## 3 · Where INSTRUCTOR.md meets the repositories (settled)
 | INSTRUCTOR.md | What it means here |
 |---|---|
