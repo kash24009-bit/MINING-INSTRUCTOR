@@ -1,0 +1,31 @@
+topic_id,keywords,idea
+*,uid:2023-6533-Q05,Find an unknown probability of independent events
+*,uid:2026-6531-Q37-i,"Name the events E₁, E₂, … of a case and write their probabilities"
+*,code:MA-13-006|MA-13-03[1-9]|MA-13-04[456],"Random variable, its probability distribution and mean (not in the 2026-27 syllabus)"
+*,code:MA-13-015|MA-13-016|MA-13-024|MA-13-047,"P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams"
+*,code:MA-13-001|MA-13-008,Conditional probability by counting: P(E|F) = n(E ∩ F)/n(F)
+*,code:MA-13-011|MA-13-025|MA-13-048,"The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities"
+*,code:MA-13-022,P(A ∪ B) together with a conditional probability: first find P(A ∩ B)
+*,code:MA-13-023|MA-13-041,What a relation between P(A|B) and P(B|A) tells about A and B
+*,code:MA-13-013,Read P(E|F) or its complement off the data of a case
+*,code:MA-13-012|MA-13-021|MA-13-042,"Properties of conditional probability: P(E′|F) = 1 − P(E|F), P(E′|F′)"
+*,code:MA-13-002|MA-13-017,Multiplication theorem P(E ∩ F) = P(E)·P(F|E): draws without replacement
+*,code:MA-13-003|MA-13-020,"Check whether two events are independent, or mutually exclusive"
+*,code:MA-13-010|MA-13-019|MA-13-027|MA-13-043|MA-13-051,Find an unknown probability of independent events
+*,code:MA-13-028|MA-13-030,Properties of independent events: their complements are independent too
+*,code:MA-13-018 exactly|only one|at ?most|one red and one,"Exactly one, exactly two, at most one: add the separate cases"
+*,code:MA-13-009|MA-13-018|MA-13-026,"All, none or at least one of several independent events: multiply"
+*,code:MA-13-029|MA-13-050,"Exactly one, exactly two, at most one: add the separate cases"
+*,code:MA-13-049,Two players take turns until one wins: an infinite geometric series
+*,code:MA-13-004 transfer|\bput into\b,Total probability when balls are moved from one bag to another first
+*,code:MA-13-004,Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …
+*,code:MA-13-005 guess|truth|\blies?\b|\blost\b,"Bayes' theorem with a guess, a lie or a lost card"
+*,code:MA-13-005,"Bayes' theorem: the probability of a cause, P(E₁|A)"
+T-13-01,P\([^)]*[/|]|given that|known that,"The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities"
+T-13-01,.,Probability of one event: favourable outcomes over all outcomes
+T-13-02,.,Multiplication theorem P(E ∩ F) = P(E)·P(F|E): draws without replacement
+T-13-03,.,"Check whether two events are independent, or mutually exclusive"
+T-13-04,probability that|E_1,"Name the events E₁, E₂, … of a case and write their probabilities"
+T-13-04,.,Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …
+T-13-05,.,"Bayes' theorem: the probability of a cause, P(E₁|A)"
+T-13-06,.,"Random variable, its probability distribution and mean (not in the 2026-27 syllabus)"

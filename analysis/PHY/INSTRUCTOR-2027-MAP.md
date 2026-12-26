@@ -1,4 +1,4 @@
-# The 2027 paper as the evidence predicts it · Physics (042) · vault batch B12 · board years 2022, 2023, 2024, 2025, 2026 · years closed: none · PREVIEW (not every year is closed)
+# The 2027 paper as the evidence predicts it · Physics (042) · vault batch B13 · board years 2022, 2023, 2024, 2025, 2026 · years closed: 2022, 2023, 2024, 2025, 2027, 2026
 _TOOL OUTPUT - regenerate with mining_instructor.py analyse; never edit by hand_
 
 This is the menu (which skills, in which section, at what marks), not the wording. Chance = how often patterns with this score came back (backtested on 2024, 2025, 2026).
@@ -22,11 +22,11 @@ Asks, in earlier papers of this blueprint: MCQ 84%, AR 16%
 | PH-04-125 Convert a galvanometer into an ammeter or voltmeter (MCQ) | 04 | 2024 2025 2026 | 66% | Medium |
 | PH-09-069 Judge statements on lens focal length, shape and surrounding medium (A-R) | 09 | 2024 2026 | 66% | Medium |
 | PH-11-029 Judge claims on photocurrent, intensity and stopping potential (A-R) | 11 | 2023 2024 2025 2026 | 66% | Medium |
-| PH-03-015 Find a wire's resistance from its resistivity and dimensions (MCQ) | 03 | 2023 2025 2026 | 46% | Easy |
+| PH-03-015 Find a wire's resistance from its resistivity and dimensions (MCQ) | 03 | 2023 2025 2026 | 47% | Easy |
 
 ## Section B · questions 17-21 · 5 x 2 marks
 
-Asks, in earlier papers of this blueprint: NUM 59%, CON 10%, DRV 7%, GRF 6%, DEF 5%, PRD 5%
+Asks, in earlier papers of this blueprint: NUM 59%, CON 11%, DRV 7%, GRF 6%, DEF 5%, PRD 5%
 
 | pattern | chapter | asked | chance | difficulty |
 |---|---|---|---|---|

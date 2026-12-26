@@ -30,7 +30,7 @@ MAT,07,T-07-02,7.3,Methods of Integration (substitution; trigonometric identitie
 MAT,07,T-07-05,7.4,Integrals of some Particular Functions
 MAT,07,T-07-03,7.5,Integration by Partial Fractions
 MAT,07,T-07-04,7.6,Integration by Parts
-MAT,07,T-07-07,7.7,"Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10)"
+MAT,07,T-07-07,7.7,Definite Integral; Evaluation by Substitution (7.9); Properties of Definite Integrals (7.10)
 MAT,07,T-07-06,7.8,Fundamental Theorem of Calculus
 MAT,08,T-08-01,8.2,Area under Simple Curves
 CHE,08,T-08-01,8.1,Nomenclature and Structure of Carbonyl Group
@@ -47,3 +47,144 @@ CHE,09,T-09-03,9.5,Physical Properties (amines)
 CHE,09,T-09-04,9.6,Chemical Reactions (amines)
 CHE,09,T-09-05,9.7,"Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)"
 CHE,09,T-09-06,9.8,Physical Properties (diazonium salts)
+PHY,03,T-03-01,3.2,Electric Current
+PHY,03,T-03-03,3.4,Ohm's Law
+PHY,03,T-03-02,3.5,Drift of Electrons and the Origin of Resistivity
+PHY,03,T-03-04,3.6,Limitations of Ohm's Law
+PHY,03,T-03-06,3.7,Resistivity of Various Materials
+PHY,03,T-03-07,3.8,Temperature Dependence of Resistivity
+PHY,03,T-03-05,3.9,"Electrical Energy, Power"
+PHY,03,T-03-08,3.10,"Cells, EMF, Internal Resistance"
+PHY,03,T-03-09,3.11,Cells in Series and in Parallel
+PHY,03,T-03-10,3.12,Kirchhoff's Rules
+PHY,03,T-03-11,3.13,Wheatstone Bridge
+PHY,04,T-04-01,4.2,Magnetic Force
+PHY,04,FAM-04-11,4.2,Magnetic Force
+PHY,04,FAM-04-03,4.2,Magnetic Force
+PHY,04,T-04-06,4.2,Magnetic Force
+PHY,04,T-04-05,4.3,Motion in a Magnetic Field
+PHY,04,FAM-04-07,4.4,"Magnetic Field due to a Current Element, Biot-Savart Law"
+PHY,04,T-04-02,4.5,Magnetic Field on the Axis of a Circular Current Loop
+PHY,04,T-04-03,4.6,Ampere's Circuital Law
+PHY,04,T-04-04,4.7,The Solenoid
+PHY,04,T-04-07,4.8,"Force between Two Parallel Currents, the Ampere"
+PHY,04,T-04-08,4.9,"Torque on Current Loop, Magnetic Dipole"
+PHY,04,T-04-09,4.9,"Torque on Current Loop, Magnetic Dipole"
+PHY,04,T-04-10,4.10,The Moving Coil Galvanometer
+PHY,04,T-04-11,4.10,The Moving Coil Galvanometer
+CHE,10,T-10-01,10.1.2,Monosaccharides
+CHE,10,T-10-02,10.1.3,Disaccharides
+CHE,10,T-10-03,10.2.1,Amino Acids
+CHE,10,T-10-04,10.2.3,Structure of Proteins
+CHE,10,T-10-05,10.3,Enzymes
+CHE,10,T-10-06,10.4,Vitamins
+CHE,10,T-10-07,10.5,Nucleic Acids
+CHE,10,T-10-08,10.6,Hormones
+CHE,10,"idea:Classify carbohydrates: mono-, di-, oligo- and polysaccharides",10.1.1,Classification of Carbohydrates
+CHE,10,idea:Reducing and non-reducing sugars,10.1.1,Classification of Carbohydrates
+CHE,10,"idea:Starch (amylose, amylopectin), cellulose and glycogen",10.1.4,Polysaccharides
+CHE,10,idea:Functions and sources of carbohydrates,10.1.5,Importance of Carbohydrates
+CHE,10,"idea:Essential and non-essential, acidic and basic amino acids",10.2.2,Classification of Amino Acids
+CHE,10,idea:Denaturation of proteins,10.2.4,Denaturation of Proteins
+MAT,03,T-03-01,3.2,Matrix
+MAT,03,T-03-02,3.4,Operations on Matrices
+MAT,03,T-03-03,3.5,Transpose of a Matrix
+MAT,03,T-03-04,3.4.6,Properties of Multiplication of Matrices
+MAT,03,T-03-05,3.7,Invertible Matrices
+MAT,03,idea:Elements a_ij of a matrix: build the matrix (or its transpose) from a rule,3.2,Matrix
+MAT,03,"idea:Types of matrices: row, column, square, diagonal, scalar, identity, zero",3.3,Types of Matrices
+MAT,03,idea:Equality of matrices: equate corresponding elements to find unknowns,3.3,Types of Matrices
+MAT,03,idea:Count the matrices or the orders possible with given elements,3.3,Types of Matrices
+MAT,03,"idea:Add matrices and multiply by a scalar, then solve for the unknown",3.4.2,Addition of Matrices (3.4.1); Multiplication of a Matrix by a Scalar
+MAT,03,"idea:When a product AB is defined, and its order",3.4.5,Multiplication of Matrices
+MAT,03,idea:Find a product of matrices or one of its elements,3.4.5,Multiplication of Matrices
+MAT,03,idea:AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero,3.4.5,Multiplication of Matrices
+MAT,03,idea:Find an unknown element from a product or a square of matrices,3.4.5,Multiplication of Matrices
+MAT,03,idea:Find an unknown matrix X from AX = B or XA = B,3.4.5,Multiplication of Matrices
+MAT,03,"idea:Powers and polynomials of a square matrix: A², A³ − 6A² + 7A + 2I = O",3.4.6,Properties of Multiplication of Matrices
+MAT,03,"idea:Find k, or a and b, so that A² = kA or A² + aA + bI = O",3.4.6,Properties of Multiplication of Matrices
+MAT,03,idea:Simplify with a given relation such as A² = A,3.4.6,Properties of Multiplication of Matrices
+MAT,03,"idea:Real-life situations: write the matrices, multiply for the totals",3.4.6,Properties of Multiplication of Matrices
+MAT,03,"idea:Transpose and its properties: (A + B)′ = A′ + B′, (AB)′ = B′A′",3.5,Transpose of a Matrix
+MAT,03,idea:Find the angle from A + A′ = I,3.5,Transpose of a Matrix
+MAT,03,"idea:Symmetric and skew symmetric matrices: definition, unknown elements",3.6,Symmetric and Skew Symmetric Matrices
+MAT,03,"idea:Which expressions are symmetric or skew symmetric: A + A′, AB − BA, BAB′",3.6,Symmetric and Skew Symmetric Matrices
+MAT,03,idea:Write a matrix as the sum of a symmetric and a skew symmetric matrix,3.6,Symmetric and Skew Symmetric Matrices
+MAT,03,idea:Invertible matrices: A⁻¹ from AB = I or from A² − 3A + I = O,3.7,Invertible Matrices
+MAT,03,"idea:Properties of the inverse: (kA)⁻¹ = (1/k)A⁻¹, inverse of a diagonal matrix",3.7,Invertible Matrices
+MAT,04,T-04-01,4.2,Determinant
+MAT,04,T-04-02,4.3,Area of a Triangle
+MAT,04,T-04-03,4.4,Minors and Cofactors
+MAT,04,T-04-04,4.5,Adjoint and Inverse of a Matrix
+MAT,04,T-04-05,4.6,Applications of Determinants and Matrices
+MAT,04,idea:Expand a determinant of order 2 or 3 and simplify it,4.2,Determinant
+MAT,04,idea:Find an unknown from the value of a determinant,4.2,Determinant
+MAT,04,idea:Determinant of a multiple: det(kA) = kⁿ det A,4.2,Determinant
+MAT,04,idea:Skew symmetric matrix of odd order: its determinant is zero,4.2,Determinant
+MAT,04,"idea:Area of a triangle by a determinant, and an unknown vertex from it",4.3,Area of a Triangle
+MAT,04,idea:Collinear points and the equation of a line by a determinant,4.3,Area of a Triangle
+MAT,04,idea:Minors and cofactors; a row with another row's cofactors adds up to zero,4.4,Minors and Cofactors
+MAT,04,"idea:A(adj A) = (det A) I, and what follows from it",4.5,Adjoint and Inverse of a Matrix
+MAT,04,idea:Singular and non-singular matrices: when the inverse exists,4.5,Adjoint and Inverse of a Matrix
+MAT,04,idea:Determinant of a product or a power: det(AB) = det A · det B,4.5,Adjoint and Inverse of a Matrix
+MAT,04,idea:Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹,4.5,Adjoint and Inverse of a Matrix
+MAT,04,idea:Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A,4.5,Adjoint and Inverse of a Matrix
+MAT,04,"idea:Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′",4.5,Adjoint and Inverse of a Matrix
+MAT,04,idea:Determinant of the inverse: det(A⁻¹) = 1/det A,4.5,Adjoint and Inverse of a Matrix
+MAT,04,idea:Find an unknown matrix with the help of inverses,4.5,Adjoint and Inverse of a Matrix
+MAT,04,idea:Consistent or inconsistent: when a system has a unique solution,4.6,Applications of Determinants and Matrices
+MAT,04,idea:Solve a given system by the matrix method: X = A⁻¹B,4.6,Applications of Determinants and Matrices
+MAT,04,idea:Write a situation as linear equations and as AX = B,4.6,Applications of Determinants and Matrices
+MAT,04,idea:Word problems solved by the matrix method,4.6,Applications of Determinants and Matrices
+MAT,04,idea:Use a product such as AB = kI to solve a system,4.6,Applications of Determinants and Matrices
+MAT,04,idea:Solve a system whose coefficients form the transpose A′,4.6,Applications of Determinants and Matrices
+MAT,13,T-13-01,13.2,Conditional Probability
+MAT,13,T-13-02,13.3,Multiplication Theorem on Probability
+MAT,13,T-13-03,13.4,Independent Events
+MAT,13,T-13-04,13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
+MAT,13,T-13-05,13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
+MAT,13,T-13-06,13.6,Random Variables and its Probability Distributions (left out of the rationalised printing)
+MAT,13,idea:Probability of one event: favourable outcomes over all outcomes,13.1,Introduction (the probability rules of Class 11)
+MAT,13,"idea:P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams",13.1,Introduction (the probability rules of Class 11)
+MAT,13,idea:Conditional probability by counting: P(E|F) = n(E ∩ F)/n(F),13.2,Conditional Probability
+MAT,13,"idea:The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities",13.2,Conditional Probability
+MAT,13,idea:P(A ∪ B) together with a conditional probability: first find P(A ∩ B),13.2,Conditional Probability
+MAT,13,idea:What a relation between P(A|B) and P(B|A) tells about A and B,13.2,Conditional Probability
+MAT,13,idea:Read P(E|F) or its complement off the data of a case,13.2,Conditional Probability
+MAT,13,"idea:Properties of conditional probability: P(E′|F) = 1 − P(E|F), P(E′|F′)",13.2.1,Properties of Conditional Probability
+MAT,13,idea:Multiplication theorem P(E ∩ F) = P(E)·P(F|E): draws without replacement,13.3,Multiplication Theorem on Probability
+MAT,13,"idea:Check whether two events are independent, or mutually exclusive",13.4,Independent Events
+MAT,13,idea:Properties of independent events: their complements are independent too,13.4,Independent Events
+MAT,13,"idea:All, none or at least one of several independent events: multiply",13.4,Independent Events
+MAT,13,"idea:Exactly one, exactly two, at most one: add the separate cases",13.4,Independent Events
+MAT,13,idea:Find an unknown probability of independent events,13.4,Independent Events
+MAT,13,idea:Two players take turns until one wins: an infinite geometric series,13.4,Independent Events
+MAT,13,"idea:Name the events E₁, E₂, … of a case and write their probabilities",13.5.1,Partition of a Sample Space
+MAT,13,idea:Theorem of total probability: P(A) = P(E₁)P(A|E₁) + P(E₂)P(A|E₂) + …,13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
+MAT,13,idea:Total probability when balls are moved from one bag to another first,13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
+MAT,13,"idea:Bayes' theorem: the probability of a cause, P(E₁|A)",13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
+MAT,13,"idea:Bayes' theorem with a guess, a lie or a lost card",13.5.2,"Theorem of Total Probability, then Bayes' Theorem"
+MAT,13,"idea:Random variable, its probability distribution and mean (not in the 2026-27 syllabus)",13.6,Random Variables and its Probability Distributions (left out of the rationalised printing)
+MAT,06,T-06-01,6.2,Rate of Change of Quantities
+MAT,06,T-06-02,6.3,Increasing and Decreasing Functions
+MAT,06,T-06-03,6.4,Maxima and Minima
+MAT,06,T-06-04,6.4,Maxima and Minima
+MAT,06,"idea:Rate of change dy/dx of a given formula: dV/dr, velocity dS/dt",6.2,Rate of Change of Quantities
+MAT,06,"idea:Related rates: a length, area, volume or slope changing with time",6.2,Rate of Change of Quantities
+MAT,06,"idea:Two quantities changing together: ladder on a wall, cylinder",6.2,Rate of Change of Quantities
+MAT,06,idea:Find the point or value where rates are in a given ratio,6.2,Rate of Change of Quantities
+MAT,06,"idea:Cones filling or emptying: write V in one variable, then differentiate",6.2,Rate of Change of Quantities
+MAT,06,"idea:First steps of a case on rates: the relation, the formula, its values",6.2,Rate of Change of Quantities
+MAT,06,idea:Show how one rate varies when another rate is constant,6.2,Rate of Change of Quantities
+MAT,06,idea:Sign of f′(x): show that f is increasing or decreasing,6.3,Increasing and Decreasing Functions
+MAT,06,idea:Intervals of increase and decrease: polynomials,6.3,Increasing and Decreasing Functions
+MAT,06,"idea:Intervals of increase and decrease: functions with sin, cos, tan",6.3,Increasing and Decreasing Functions
+MAT,06,"idea:Intervals of increase and decrease: log, eˣ, quotients, roots",6.3,Increasing and Decreasing Functions
+MAT,06,idea:Find a constant that makes f increasing or decreasing,6.3,Increasing and Decreasing Functions
+MAT,06,"idea:Critical (stationary) points, and constants found from one",6.4,Maxima and Minima
+MAT,06,idea:Maxima and minima of a given function: derivative tests and inflexion,6.4,Maxima and Minima
+MAT,06,idea:Greatest slope of a curve: maximise f′(x),6.4,Maxima and Minima
+MAT,06,"idea:Set up the function of a max-min case, differentiate it, put values in",6.4,Maxima and Minima
+MAT,06,"idea:Find where a case's quantity is greatest or least, and its value",6.4,Maxima and Minima
+MAT,06,"idea:Word problems of maxima and minima, worked from start to end",6.4,Maxima and Minima
+MAT,06,idea:Absolute maximum and minimum on a closed interval,6.4.1,Maximum and Minimum Values of a Function in a Closed Interval

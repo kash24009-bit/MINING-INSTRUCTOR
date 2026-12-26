@@ -1,0 +1,26 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,10.1.1,Classification of Carbohydrates,"Classify carbohydrates: mono-, di-, oligo- and polysaccharides","Classify carbohydrates: mono-, di-, oligo- and polysaccharides",T-10-01 T-10-02,CH-10-023 CH-10-041 CH-10-042 CH-10-043 CH-10-044 CH-10-058 CH-10-069,19
+2,10.1.1,Classification of Carbohydrates,Reducing and non-reducing sugars,Reducing and non-reducing sugars,T-10-01 T-10-02,CH-10-021 CH-10-023 CH-10-040 CH-10-045 CH-10-057 CH-10-059,16
+3,10.1.2,Monosaccharides,Reactions of glucose and its open chain structure,Reactions of glucose and its open chain structure,T-10-01,CH-10-002 CH-10-013 CH-10-014 CH-10-015,78
+4,10.1.2,Monosaccharides,What the open chain structure cannot explain: cyclic glucose and anomers,What the open chain structure cannot explain: cyclic glucose and anomers,T-10-01,CH-10-003 CH-10-014 CH-10-015 CH-10-016 CH-10-017 CH-10-046,26
+5,10.1.3,Disaccharides,Hydrolysis products of disaccharides and polysaccharides,Hydrolysis products of disaccharides and polysaccharides,T-10-02,CH-10-024 CH-10-054,19
+6,10.1.3,Disaccharides,Glycosidic linkage,Glycosidic linkage,T-10-02,CH-10-053 CH-10-067,9
+7,10.1.3,Disaccharides,Invert sugar: hydrolysis of sucrose,Invert sugar: hydrolysis of sucrose,T-10-02,CH-10-047 CH-10-068,8
+8,10.1.3,Disaccharides,D and L configuration and optical rotation,D and L configuration and optical rotation,T-10-02,CH-10-022 CH-10-048,3
+9,10.1.4,Polysaccharides,"Starch (amylose, amylopectin), cellulose and glycogen","Starch (amylose, amylopectin), cellulose and glycogen",T-10-02,CH-10-018 CH-10-025,16
+10,10.1.5,Importance of Carbohydrates,Functions and sources of carbohydrates,Functions and sources of carbohydrates,T-10-02,CH-10-019 CH-10-024 CH-10-055,5
+11,10.2.1,Amino Acids,Peptide linkage (and how it differs from other linkages),Peptide linkage (and how it differs from other linkages),T-10-02 T-10-03 T-10-07,CH-10-020 CH-10-029 CH-10-051 CH-10-070,21
+12,10.2.1,Amino Acids,"Amino acids: zwitterion, amphoteric nature and structure","Amino acids: zwitterion, amphoteric nature and structure",T-10-03,CH-10-006 CH-10-026 CH-10-029,20
+13,10.2.2,Classification of Amino Acids,"Essential and non-essential, acidic and basic amino acids","Essential and non-essential, acidic and basic amino acids",T-10-03,CH-10-049 CH-10-050,22
+14,10.2.3,Structure of Proteins,"Primary, secondary, tertiary and quaternary structure","Primary, secondary, tertiary and quaternary structure",T-10-04,CH-10-031 CH-10-032,21
+15,10.2.3,Structure of Proteins,Fibrous and globular proteins,Fibrous and globular proteins,T-10-04,CH-10-030,10
+16,10.2.4,Denaturation of Proteins,Denaturation of proteins,Denaturation of proteins,T-10-04,CH-10-007 CH-10-033,21
+17,10.3,Enzymes,Enzymes and how they act,Enzymes and how they act,T-10-05,CH-10-008,1
+18,10.4,Vitamins,"Vitamins: deficiency diseases, chemical names and sources","Vitamins: deficiency diseases, chemical names and sources",T-10-06,CH-10-009 CH-10-035 CH-10-060 CH-10-061 CH-10-062,31
+19,10.4,Vitamins,Fat-soluble and water-soluble vitamins; storage in the body,Fat-soluble and water-soluble vitamins; storage in the body,T-10-06,CH-10-009 CH-10-034 CH-10-035,19
+20,10.5,Nucleic Acids,Composition and hydrolysis products of nucleic acids,Composition and hydrolysis products of nucleic acids,T-10-03 T-10-07,CH-10-037 CH-10-039 CH-10-052 CH-10-066,20
+21,10.5,Nucleic Acids,DNA and RNA: differences and functions,DNA and RNA: differences and functions,T-10-07,CH-10-010 CH-10-064,17
+22,10.5,Nucleic Acids,Nucleoside and nucleotide,Nucleoside and nucleotide,T-10-07,CH-10-011,13
+23,10.5,Nucleic Acids,DNA double helix: complementary strands and base pairing,DNA double helix: complementary strands and base pairing,T-10-07,CH-10-036 CH-10-038 CH-10-063 CH-10-065,12
+24,10.5,Nucleic Acids,Linkage between nucleotides and the backbone,Linkage between nucleotides and the backbone,T-10-07,CH-10-039 CH-10-056 CH-10-071,4
+25,10.6,Hormones,Hormones and their functions,Hormones and their functions,T-10-08,CH-10-012,1

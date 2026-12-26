@@ -1,0 +1,434 @@
+MAT 2023: 1076 rows, 20 papers; origin 590, copies 486
+kinds: {'MAIN': 15, 'COMPT': 3, 'VI': 2}
+rows with no scheme line (own or origin): []
+rows with no VERIFIED pattern code: []
+rows whose copy text differs from its origin: 0
+rows needing a figure with no FIGURES row (own or origin): []
+empty stems: [] · MCQ without options: []
+questions checked: 760; 'any k of n' questions (every part has its own line): 0; other marks differences: 1
+    2023-6542 Q11: printed 1, scheme lines 0
+depth per main paper, by year (rows · scheme lines on set 1 · figures rows):
+    2023: 15 papers · 54.0 rows · 118.6 scheme lines · 7.6 figure rows
+    2024: 15 papers · 52.3 rows · 118.8 scheme lines · 9.9 figure rows
+    2025: 18 papers · 54.2 rows · 118.3 scheme lines · 7.8 figure rows
+    2026: 15 papers · 54.7 rows · 119.6 scheme lines · 10.7 figure rows
+average marks per main paper by chapter (OR side B left out): 2023 2024 2025 2026
+    Ch 01: 5.5 · 5.4 · 5.2 · 4.4
+    Ch 02: 2.5 · 2.6 · 2.8 · 3.9
+    Ch 03: 4.0 · 3.1 · 3.9 · 3.8
+    Ch 04: 6.0 · 6.9 · 6.1 · 6.2
+    Ch 05: 6.5 · 7.8 · 7.6 · 7.8
+    Ch 06: 7.4 · 8.2 · 8.9 · 7.3
+    Ch 07: 11.1 · 9.0 · 7.9 · 9.0
+    Ch 08: 5.0 · 5.2 · 5.0 · 5.2
+    Ch 09: 4.9 · 4.8 · 5.3 · 5.4
+    Ch 10: 4.9 · 6.1 · 6.7 · 6.0
+    Ch 11: 9.0 · 7.8 · 7.3 · 8.0
+    Ch 12: 5.0 · 5.0 · 5.0 · 5.0
+    Ch 13: 8.0 · 8.0 · 8.3 · 8.0
+CHE 2023: 1572 rows, 20 papers; origin 873, copies 699
+kinds: {'MAIN': 15, 'COMPT': 3, 'VI': 2}
+rows with no scheme line (own or origin): []
+rows with no VERIFIED pattern code: []
+rows whose copy text differs from its origin: 41
+rows needing a figure with no FIGURES row (own or origin): []
+empty stems: [] · MCQ without options: []
+questions checked: 700; 'any k of n' questions (every part has its own line): 20; other marks differences: 1
+    2023-5623 Q19: printed 2, scheme lines 0
+depth per main paper, by year (rows · scheme lines on set 1 · figures rows):
+    2023: 15 papers · 78.8 rows · 107.6 scheme lines · 5.0 figure rows
+    2024: 15 papers · 75.3 rows · 104.0 scheme lines · 5.8 figure rows
+    2025: 18 papers · 76.4 rows · 109.2 scheme lines · 5.8 figure rows
+    2026: 15 papers · 77.7 rows · 111.6 scheme lines · 3.8 figure rows
+average marks per main paper by chapter (OR side B left out): 2023 2024 2025 2026
+    Ch 01: 6.8 · 7.0 · 7.2 · 7.0
+    Ch 02: 9.1 · 8.9 · 8.8 · 9.0
+    Ch 03: 7.1 · 7.0 · 7.0 · 7.0
+    Ch 04: 7.5 · 7.8 · 7.0 · 7.0
+    Ch 05: 6.9 · 8.0 · 7.0 · 7.0
+    Ch 06: 6.3 · 6.0 · 6.0 · 6.0
+    Ch 07: 6.1 · 6.5 · 6.0 · 5.9
+    Ch 08: 7.9 · 8.1 · 8.2 · 8.1
+    Ch 09: 6.1 · 6.4 · 5.8 · 6.0
+    Ch 10: 7.4 · 7.2 · 7.0 · 7.1
+
+### Word-for-word comparison (instructor/tools/vault_accuracy.py)
+== CHE MS 56/B: sha256 matches FILES row: True ('FL-45b793a716', '043_MS_56_(B).pdf') text_chars 21743
+   OCR pages so far 0
+   items 42 · mean word recall 0.848 · median 1.000 · below 0.85: 14 (after a second look by OCR at 15)
+      (0.33, 'SA-2023C-56B-Q25-a-01', 'label below')
+      (0.33, 'SA-2023C-56B-Q29-b-01', 'printed below')
+      (0.33, 'SA-2023C-56B-Q29-c-01', 'printed below')
+      (0.33, 'SA-2023C-56B-Q33-b-01', 'graph against origin ticks axes straight falling steep curve falling towards axis paper prints')
+      (0.38, 'SA-2023C-56B-Q30-c-01', 'bold over arrow product same')
+      (0.54, 'SA-2023C-56B-Q35B-c-01', 'inside side answer cell third part')
+      (0.6, 'SA-2023C-56B-Q29-a-02', 'printed below')
+      (0.6, 'SA-2023C-56B-Q29-c-02', 'printed below')
+      (0.67, 'SA-2023C-56B-Q29-b-02', 'printed below')
+      (0.67, 'SA-2023C-56B-Q29-d-01', 'printed below')
+      (0.67, 'SA-2023C-56B-Q35B-i-1-01', 'side repeats')
+      (0.82, 'SA-2023C-56B-Q32A-iii-01', 'printed below first difference')
+== CHE MS 56/C/2: sha256 matches FILES row: True ('FL-ffcd2ba256', '043_MS_56_C_2.pdf') text_chars 20680
+   OCR pages so far 0
+   items 9 · mean word recall 0.819 · median 0.857 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.0, 'SA-2023C-56C2-Q26-b-01', 'nitroanisole ortho nitroanisole para')
+      (0.8, 'SA-2023C-56C2-Q29-c-01', 'printed below')
+== CHE MS 56/B: sha256 matches FILES row: True ('FL-00d9702065', '043_56_(B)Chemistry (Main paper)new.pdf') text_chars 22953
+   OCR pages so far 0
+   items 45 · mean word recall 0.968 · median 1.000 · below 0.85: 5 (after a second look by OCR at 5)
+      (0.6, 'SA-2023-56B-Q20B-d1-01', 'label further printed empty row top text beside')
+      (0.6, 'SA-2023-56B-Q29-d-01', 'answer three')
+      (0.75, 'SA-2023-56B-Q29-a-01', 'answer three')
+      (0.8, 'SA-2023-56B-Q29-b-01', 'answer three')
+      (0.8, 'SA-2023-56B-Q29-c-01', 'answer three')
+== CHE MS 56/1/2: sha256 matches FILES row: True ('FL-6bd02168a8', '043_56_1_2 Chemistry (Main paper).pdf') text_chars 21172
+   OCR pages so far 0
+   items 14 · mean word recall 0.858 · median 1.000 · below 0.85: 3 (after a second look by OCR at 3)
+      (0.11, 'SA-2023-5612-Q23A-ii-01', 'tribromophenol drawn benzene ring both carbons next opposite')
+      (0.33, 'SA-2023-5612-Q27-a-02', 'above middle name printed')
+      (0.57, 'SA-2023-5612-Q19-03', 'slip without approximation')
+== CHE MS 56/2/1: sha256 matches FILES row: True ('FL-8afb973024', '043_56_2_1 Chemistry (Main paper).pdf') text_chars 21524
+   OCR pages so far 0
+   items 40 · mean word recall 0.935 · median 1.000 · below 0.85: 4 (after a second look by OCR at 4)
+      (0.2, 'SA-2023-5621-Q27-d-01', 'cyclobutyl cyclobutane names printed')
+      (0.33, 'SA-2023-5621-Q31B-c-ii-01', 'name printed')
+      (0.33, 'SA-2023-5621-Q35-b-02', 'mark own')
+      (0.53, 'SA-2023-5621-Q30-a-01', 'drawn adjacent rings above below ring side')
+== CHE MS 56/2/3: sha256 matches FILES row: True ('FL-e450b476cb', '043_56_2_3 Chemistry (Main paper).pdf') text_chars 21274
+   OCR pages so far 0
+   items 2 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE MS 56/3/2: sha256 matches FILES row: True ('FL-dab23c5247', '043_56_3_2 Chemistry (Main paper).pdf') text_chars 22161
+   OCR pages so far 0
+   items 4 · mean word recall 0.250 · median 0.333 · below 0.85: 4 (after a second look by OCR at 4)
+      (0.0, 'SA-2023-5632-Q19-a-01', 'methylcyclohexene methylenecyclohexane methylcyclohexan')
+      (0.33, 'SA-2023-5632-Q26-a-01', 'lone pairs')
+      (0.33, 'SA-2023-5632-Q26-a-02', 'lone pairs')
+      (0.33, 'SA-2023-5632-Q26-a-03', 'lone pairs lone pairs')
+== CHE MS 56/4/1: sha256 matches FILES row: True ('FL-d23567dd2d', '043_56_4_1 Chemistry (Main paper)new.pdf') text_chars 21417
+   OCR pages so far 0
+   items 34 · mean word recall 0.917 · median 1.000 · below 0.85: 4 (after a second look by OCR at 4)
+      (0.25, 'SA-2023-5641-Q24A-ii-01', 'cyclopentylidene five membered')
+      (0.25, 'SA-2023-5641-Q28-a-01', 'five singly filled boxes empty paired paired single empty paired paired single three boxes crossed')
+      (0.28, 'SA-2023-5641-Q28-b-01', 'drawn octahedra top upper right vertex left lower right top bottom left right')
+      (0.38, 'SA-2023-5641-Q33A-ii-01', 'graph against labelled falling steeply near levelling off')
+== CHE MS 56/4/3: sha256 matches FILES row: True ('FL-ca40e0f3a5', '043_56_4_3Chemistry (Main paper)new.pdf') text_chars 20812
+   OCR pages so far 1
+   items 1 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE MS 56/5/2: sha256 matches FILES row: True ('FL-f161cea510', '043_56_5_2 Chemistry (Main paper) (1).pd') text_chars 24317
+   OCR pages so far 1
+   items 8 · mean word recall 0.906 · median 1.000 · below 0.85: 1 (after a second look by OCR at 1)
+      (0.25, 'SA-2023-5652-Q25-01', 'printed though parts')
+== CHE MS 56/C/1: sha256 matches FILES row: True ('FL-5665ce6a2a', '043_MS_56_C_1.pdf') text_chars 21380
+   OCR pages so far 0
+   items 48 · mean word recall 0.914 · median 1.000 · below 0.85: 8 (after a second look by OCR at 8)
+      (0.25, 'SA-2023C-56C1-Q34B-01', 'scheme paper prints')
+      (0.25, 'SA-2023C-56C1-Q34B-02', 'scheme paper prints')
+      (0.25, 'SA-2023C-56C1-Q34B-03', 'scheme paper prints')
+      (0.4, 'SA-2023C-56C1-Q34B-04', 'scheme paper prints')
+      (0.43, 'SA-2023C-56C1-Q21A-i-01', 'cyclohexane top opposite bottom')
+      (0.78, 'SA-2023C-56C1-Q29-d-01', 'printed below')
+      (0.8, 'SA-2023C-56C1-Q29-c-01', 'printed below')
+      (0.83, 'SA-2023C-56C1-Q29-b-01', 'printed below')
+== CHE MS 56/C/3: sha256 matches FILES row: True ('FL-318ecb378d', '043_MS_56_C_3.pdf') text_chars 20857
+   OCR pages so far 0
+   items 12 · mean word recall 0.869 · median 0.873 · below 0.85: 4 (after a second look by OCR at 4)
+      (0.5, 'SA-2023C-56C3-Q26-b-01', 'bromoanisole bromoanisole')
+      (0.71, 'SA-2023C-56C3-Q23-b-01', 'first fuel')
+      (0.78, 'SA-2023C-56C3-Q29-a-01', 'printed below')
+      (0.83, 'SA-2023C-56C3-Q29-d-01', 'printed below')
+== CHE MS 56/1/1: sha256 matches FILES row: True ('FL-389aa3819c', '043_56_1_1 Chemistry (Main paper).pdf') text_chars 23140
+   OCR pages so far 0
+   items 38 · mean word recall 0.917 · median 1.000 · below 0.85: 5 (after a second look by OCR at 6)
+      (0.31, 'SA-2023-5611-Q20A-02', 'graph against origin steep curve falling towards axis straight falling slowly')
+      (0.33, 'SA-2023-5611-Q35B-ii-01', 'name printed')
+      (0.4, 'SA-2023-5611-Q29B-01', 'pasted picture printed')
+      (0.4, 'SA-2023-5611-Q29B-02', 'pasted picture printed')
+      (0.4, 'SA-2023-5611-Q29B-03', 'pasted picture printed')
+== CHE MS 56/1/3: sha256 matches FILES row: True ('FL-b44fb832ab', '043_56_1_3 Chemistry (Main paper).pdf') text_chars 21965
+   OCR pages so far 0
+   items 12 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE MS 56/2/2: sha256 matches FILES row: True ('FL-2deb70f259', '043_56_2_2Chemistry (Main paper).pdf') text_chars 21779
+   OCR pages so far 0
+   items 2 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE MS 56/3/1: sha256 matches FILES row: True ('FL-dd4fff0b60', '043_56_3_1 Chemistry (Main paper).pdf') text_chars 22569
+   OCR pages so far 0
+   items 28 · mean word recall 0.905 · median 1.000 · below 0.85: 4 (after a second look by OCR at 4)
+      (0.25, 'SA-2023-5631-Q26-a-01', 'step lone pairs')
+      (0.25, 'SA-2023-5631-Q30-d-01', 'pasted picture three')
+      (0.4, 'SA-2023-5631-Q31B-iii-2-01', 'carbon name printed')
+      (0.43, 'SA-2023-5631-Q20-a-01', 'own printed round brackets')
+== CHE MS 56/3/3: sha256 matches FILES row: True ('FL-ae87b20c36', '043_56_3_3 Chemistry (Main paper).pdf') text_chars 23031
+   OCR pages so far 0
+   items 4 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE MS 56/4/2: sha256 matches FILES row: True ('FL-4cc3afb775', '043_56_4_2 Chemistry (Main paper)new.pdf') text_chars 22255
+   OCR pages so far 0
+   items 1 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE MS 56/5/1: sha256 matches FILES row: True ('FL-1ea501d6dd', '043_56_5_1 Final Chemistry (Main paper) ') text_chars 24093
+   OCR pages so far 0
+   items 46 · mean word recall 0.967 · median 1.000 · below 0.85: 3 (after a second look by OCR at 3)
+      (0.33, 'SA-2023-5651-Q30B-i-01', 'two lone')
+      (0.67, 'SA-2023-5651-Q33B-ii-04', 'exact')
+      (0.8, 'SA-2023-5651-Q29-a-01', 'three')
+== CHE MS 56/5/3: sha256 matches FILES row: True ('FL-bc90c4f311', '043_56_5_3 Chemistry (Main paper) (1).pd') text_chars 24299
+   OCR pages so far 0
+   items 9 · mean word recall 0.943 · median 1.000 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.67, 'SA-2023-5653-Q35-a-01', 'against split')
+      (0.82, 'SA-2023-5653-Q35-c-i-01', 'beside against whole')
+== CHE QP 56/1/2: sha256 matches FILES row: True ('FL-dc975a3e78', '56_1_2_Chemistry.pdf') text_chars 36032
+   OCR pages so far 0
+   items 74 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 10)
+== CHE QP 56/3/2: sha256 matches FILES row: True ('FL-23902fc794', '56_3_2_Chemistry.pdf') text_chars 42747
+   OCR pages so far 0
+   items 81 · mean word recall 0.998 · median 1.000 · below 0.85: 0 (after a second look by OCR at 5)
+== CHE QP 56/5/2: sha256 matches FILES row: True ('FL-8a2f9c360e', '56_5_2_Chemistry.pdf') text_chars 42506
+   OCR pages so far 1
+   items 76 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE QP 56/1/3: sha256 matches FILES row: True ('FL-2f019d8377', '56_1_3_Chemistry.pdf') text_chars 36003
+   OCR pages so far 0
+   items 76 · mean word recall 0.998 · median 1.000 · below 0.85: 0 (after a second look by OCR at 8)
+== CHE QP 56/3/3: sha256 matches FILES row: True ('FL-db87bc835a', '56_3_3_Chemistry.pdf') text_chars 41335
+   OCR pages so far 0
+   items 81 · mean word recall 0.998 · median 1.000 · below 0.85: 0 (after a second look by OCR at 3)
+== CHE QP 56/5/3: sha256 matches FILES row: True ('FL-0b276c417a', '56_5_3_Chemistry.pdf') text_chars 42525
+   OCR pages so far 1
+   items 74 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE QP 56/2/1: sha256 matches FILES row: True ('FL-2c9c22c61c', '56_2_1_Chemistry.pdf') text_chars 36813
+   OCR pages so far 1
+   items 77 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE QP 56/4/1: sha256 matches FILES row: True ('FL-b3ffd1d51e', '56_4_1_Chemistry.pdf') text_chars 40912
+   OCR pages so far 1
+   items 79 · mean word recall 0.985 · median 1.000 · below 0.85: 2 (after a second look by OCR at 8)
+      (0.1, '2023-5641-Q03', 'haworth ring ring carbon left down ring carbon right haworth ring ring carbon left down ring carbon right haworth ring t')
+      (0.8, '2023-5641-Q24A-ii', 'cyclopentanone')
+== CHE QP 56/C/1: sha256 matches FILES row: True ('FL-72e5ba7889', '56_C_1 Chemistry.pdf') text_chars 40873
+   OCR pages so far 1
+   items 75 · mean word recall 0.983 · median 1.000 · below 0.85: 2 (after a second look by OCR at 6)
+      (0.56, '2023C-56C1-Q11', 'nitrobenzene phthalimide triple bond')
+      (0.6, '2023C-56C1-Q02', 'carbons toluene bromotoluene bromotoluene')
+== CHE QP 56/2/2: sha256 matches FILES row: True ('FL-3649d0723c', '56_2_2_Chemistry.pdf') text_chars 37597
+   OCR pages so far 1
+   items 79 · mean word recall 0.996 · median 1.000 · below 0.85: 1 (after a second look by OCR at 1)
+      (0.8, '2023-5622-Q28-d', 'any')
+== CHE QP 56/4/2: sha256 matches FILES row: True ('FL-d4379c5820', '56_4_2_Chemistry.pdf') text_chars 40126
+   OCR pages so far 1
+   items 79 · mean word recall 0.975 · median 1.000 · below 0.85: 3 (after a second look by OCR at 9)
+      (0.1, '2023-5642-Q06', 'haworth ring ring carbon left down ring carbon right haworth ring ring carbon left down ring carbon right haworth ring t')
+      (0.23, '2023-5642-Q07', 'ring ring carbons ring ring carbons ring ring carbons ring')
+      (0.8, '2023-5642-Q25A-ii', 'cyclopentanone')
+== CHE QP 56/C/2: sha256 matches FILES row: True ('FL-473b2f9949', '56_C_2 Chemistry.pdf') text_chars 40692
+   OCR pages so far 1
+   items 75 · mean word recall 0.984 · median 1.000 · below 0.85: 2 (after a second look by OCR at 6)
+      (0.56, '2023C-56C2-Q14', 'nitrobenzene phthalimide triple bond')
+      (0.6, '2023C-56C2-Q09', 'carbons toluene bromotoluene bromotoluene')
+== CHE QP 56/B: sha256 matches FILES row: True ('FL-00d0074184', '56 B Chemistry for Visually Impaired.pdf') text_chars 35787
+   OCR pages so far 0
+   items 75 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 4)
+== CHE QP 56/2/3: sha256 matches FILES row: True ('FL-96814afca4', '56_2_3_Chemistry.pdf') text_chars 38622
+   OCR pages so far 1
+   items 79 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE QP 56/4/3: sha256 matches FILES row: True ('FL-89b50f6aa4', '56_4_3_Chemistry.pdf') text_chars 40629
+   OCR pages so far 1
+   items 79 · mean word recall 0.976 · median 1.000 · below 0.85: 3 (after a second look by OCR at 10)
+      (0.1, '2023-5643-Q04', 'haworth ring ring carbon left down ring carbon right haworth ring ring carbon left down ring carbon right haworth ring t')
+      (0.5, '2023-5643-Q13', 'bonded closing ring')
+      (0.8, '2023-5643-Q22A-ii', 'cyclopentanone')
+== CHE QP 56/C/3: sha256 matches FILES row: True ('FL-d425dce4a3', '56_C_3 Chemistry.pdf') text_chars 40201
+   OCR pages so far 1
+   items 76 · mean word recall 0.985 · median 1.000 · below 0.85: 2 (after a second look by OCR at 6)
+      (0.56, '2023C-56C3-Q09', 'nitrobenzene phthalimide triple bond')
+      (0.6, '2023C-56C3-Q14', 'carbons toluene bromotoluene bromotoluene')
+== CHE QP 56/1/1: sha256 matches FILES row: True ('FL-da73bc16bb', '56_1_1_Chemistry.pdf') text_chars 35445
+   OCR pages so far 0
+   items 76 · mean word recall 0.998 · median 1.000 · below 0.85: 0 (after a second look by OCR at 9)
+== CHE QP 56/3/1: sha256 matches FILES row: True ('FL-6d2a8eb36d', '56_3_1_Chemistry.pdf') text_chars 41578
+   OCR pages so far 0
+   items 83 · mean word recall 0.998 · median 1.000 · below 0.85: 0 (after a second look by OCR at 2)
+== CHE QP 56/5/1: sha256 matches FILES row: True ('FL-60a6a48311', '56_5_1_Chemistry.pdf') text_chars 42965
+   OCR pages so far 1
+   items 73 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== CHE QP 56/B: sha256 matches FILES row: True ('FL-a308cf4e3f', '56_C_B Chemistry.pdf') text_chars 30745
+   OCR pages so far 1
+   items 77 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 3)
+== MAT MS 65/B: sha256 matches FILES row: True ('FL-76c4a22544', 'MS 041_65(B) Mathematics 2022-23.pdf') text_chars 29358
+   OCR pages so far 0
+   items 23 · mean word recall 0.985 · median 1.000 · below 0.85: 1 (after a second look by OCR at 2)
+      (0.75, 'SA-2023-65B-Q34-01', 'shaded marked')
+== MAT MS 65/1/2: sha256 matches FILES row: True ('FL-58969ba017', 'MS 041_65-1-2 Mathematics 2022-23.pdf') text_chars 33226
+   OCR pages so far 0
+   items 6 · mean word recall 0.722 · median 0.833 · below 0.85: 3 (after a second look by OCR at 3)
+      (0.26, 'SA-2023-6512-Q33-01', 'circle centre radius meeting axes ticks both axes segment chord arc first quadrant shaded')
+      (0.4, 'SA-2023-6512-Q27-01', 'lines through labelled axes ticks ticks labelled pentagon shaded')
+      (0.67, 'SA-2023-6512-Q23-01', 'after')
+== MAT MS 65/2/1: sha256 matches FILES row: True ('FL-7c18bd2d0d', 'MS 041_65-2-1 Mathematics 2022-23.pdf') text_chars 39309
+   OCR pages so far 0
+   items 25 · mean word recall 0.981 · median 1.000 · below 0.85: 1 (after a second look by OCR at 2)
+      (0.67, 'SA-2023-6521-Q34-02', 'arc')
+== MAT MS 65/2/3: sha256 matches FILES row: True ('FL-b5faab8c54', 'MS 041_65-2-3 Mathematics 2022-23.pdf') text_chars 36369
+   OCR pages so far 0
+   items 4 · mean word recall 0.833 · median 1.000 · below 0.85: 1 (after a second look by OCR at 1)
+      (0.33, 'SA-2023-6523-Q35-01', 'between arc first quadrant shaded axes ticked every')
+== MAT MS 65/3/2: sha256 matches FILES row: True ('FL-10ef528abb', 'MS 041_65-3-2 Mathematics 2022-23.pdf') text_chars 32358
+   OCR pages so far 0
+   items 8 · mean word recall 0.906 · median 1.000 · below 0.85: 1 (after a second look by OCR at 1)
+      (0.25, 'SA-2023-6532-Q28-01', 'ticks shaded feasible region quadrilateral corners')
+== MAT MS 65/4/1: sha256 matches FILES row: True ('FL-0fe686e1da', 'MS 041_65-4-1 Mathematics 2022-23 (1).pd') text_chars 39776
+   OCR pages so far 0
+   items 25 · mean word recall 0.927 · median 1.000 · below 0.85: 3 (after a second look by OCR at 4)
+      (0.29, 'SA-2023-6541-Q30-01', 'marked shaded feasible region quadrilateral')
+      (0.4, 'SA-2023-6541-Q34A-02', 'beside bracketed block')
+      (0.5, 'SA-2023-6541-Q31-03', 'row table')
+== MAT MS 65/4/3: sha256 matches FILES row: True ('FL-0e8a98f55c', 'MS 041_65-4-3 Mathematics 2022-23.pdf') text_chars 37109
+   OCR pages so far 0
+   items 11 · mean word recall 0.867 · median 1.000 · below 0.85: 2 (after a second look by OCR at 3)
+      (0.25, 'SA-2023-6543-Q31A-05', 'prints beside result')
+      (0.29, 'SA-2023-6543-Q28-01', 'marked shaded feasible region quadrilateral')
+== MAT MS 65/5/2: sha256 matches FILES row: True ('FL-e526c43cf0', 'MS 041_65-5-2 Mathematics 2022-23.pdf') text_chars 35538
+   OCR pages so far 0
+   items 4 · mean word recall 0.621 · median 0.617 · below 0.85: 2 (after a second look by OCR at 3)
+      (0.25, 'SA-2023-6552-Q21-01', 'decreasing curve height through axis axis marked axis marked')
+      (0.33, 'SA-2023-6552-Q27A-01', 'prints beside')
+== MAT MS 65/B/C: sha256 matches FILES row: True ('FL-22df853e9d', '041  Blind Marking Scheme_.pdf') text_chars 29160
+   OCR pages so far 0
+   items 25 · mean word recall 0.950 · median 1.000 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.0, 'SA-2023C-65BC-Q26-a-01', 'serves both parts')
+      (0.75, 'SA-2023C-65BC-Q31B-03', 'sum')
+== MAT MS 65/C/2: sha256 matches FILES row: True ('FL-a1ca167c28', '041-C-2 Marking Scheme.pdf') text_chars 36736
+   OCR pages so far 0
+   items 6 · mean word recall 0.661 · median 0.731 · below 0.85: 3 (after a second look by OCR at 3)
+      (0.14, 'SA-2023C-65C2-Q34-01', 'expansion along first column not slip')
+      (0.36, 'SA-2023C-65C2-Q35-01', 'lines squared axes labelled shaded ordinates drawn')
+      (0.46, 'SA-2023C-65C2-Q31-01', 'squared axes marked bounded feasible region shaded')
+== MAT MS 65/1/1: sha256 matches FILES row: True ('FL-313b981dd3', 'MS 041_65-1-1 Mathematics 2022-23.pdf') text_chars 35224
+   OCR pages so far 0
+   items 19 · mean word recall 0.931 · median 1.000 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.33, 'SA-2023-6511-Q35-01', 'parabola axes ticks ticks meeting above under under parabola shaded vertical segment')
+      (0.36, 'SA-2023-6511-Q29-01', 'lines axes ticks ticks labelled between shaded')
+== MAT MS 65/1/3: sha256 matches FILES row: True ('FL-fbd46ae668', 'MS 041_65-1-3 Mathematics 2022-23.pdf') text_chars 35364
+   OCR pages so far 1
+   items 7 · mean word recall 0.833 · median 1.000 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.38, 'SA-2023-6513-Q30-01', 'three meeting axes ticks axes ticks ticks labelled coordinates pentagon shaded stray letters printed origin')
+      (0.45, 'SA-2023-6513-Q34-01', 'three axes ticks ticks labelled shaded')
+== MAT MS 65/2/2: sha256 matches FILES row: True ('FL-1afddfea2b', 'MS 041_65-2-2 Mathematics 2022-23.pdf') text_chars 38204
+   OCR pages so far 1
+   items 7 · mean word recall 0.911 · median 1.000 · below 0.85: 1 (after a second look by OCR at 1)
+      (0.38, 'SA-2023-6522-Q33-01', 'perpendiculars axis axes ticked every')
+== MAT MS 65/3/1: sha256 matches FILES row: True ('FL-4c595d54dc', 'MS 041_65-3-1 Mathematics 2022-23.pdf') text_chars 33028
+   OCR pages so far 1
+   items 22 · mean word recall 0.963 · median 1.000 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.44, 'SA-2023-6531-Q24B-d1-01', 'curve through origin axes ticks labels axis axis marked')
+      (0.75, 'SA-2023-6531-Q33-01', 'ticks')
+== MAT MS 65/3/3: sha256 matches FILES row: True ('FL-09f819b18e', 'MS 041_65-3-3 Mathematics 2022-23.pdf') text_chars 33331
+   OCR pages so far 1
+   items 7 · mean word recall 0.832 · median 1.000 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.28, 'SA-2023-6533-Q31-01', 'steeper through shaded unbounded lies right axis above above above axis beyond labels beside axis edge axis edge')
+      (0.55, 'SA-2023-6533-Q04-01', 'option paper reads letter printed')
+== MAT MS 65/4/2: sha256 matches FILES row: True ('FL-2eadec5995', 'MS 041_65-4-2 Mathematics 2022-23.pdf') text_chars 40320
+   OCR pages so far 1
+   items 11 · mean word recall 0.762 · median 1.000 · below 0.85: 5 (after a second look by OCR at 5)
+      (0.0, 'SA-2023-6542-Q15-01', 'option paper reads option gives option scheme keys')
+      (0.36, 'SA-2023-6542-Q13-01', 'doubtful key gives every passes gives option')
+      (0.64, 'SA-2023-6542-Q32-01', 'figure marked first shaded')
+      (0.67, 'SA-2023-6542-Q31-01', 'dashed above shaded')
+      (0.71, 'SA-2023-6542-Q33A-04', 'none beside')
+== MAT MS 65/5/1: sha256 matches FILES row: True ('FL-c7f410399a', 'MS 041_65-5-1 Mathematics 2022-23.pdf') text_chars 36191
+   OCR pages so far 1
+   items 26 · mean word recall 0.936 · median 1.000 · below 0.85: 4 (after a second look by OCR at 5)
+      (0.38, 'SA-2023-6551-Q34-01', 'graph lines feasible region shaded')
+      (0.6, 'SA-2023-6551-Q29-01', 'parabola meeting region shaded')
+      (0.75, 'SA-2023-6551-Q35B-03', 'sum')
+      (0.76, 'SA-2023-6551-Q35A-01', 'brace over four lines')
+== MAT MS 65/5/3: sha256 matches FILES row: True ('FL-6369961f16', 'MS 041_65-5-3 Mathematics 2022-23.pdf') text_chars 37353
+   OCR pages so far 1
+   items 8 · mean word recall 0.686 · median 0.833 · below 0.85: 4 (after a second look by OCR at 4)
+      (0.2, 'SA-2023-6553-Q21A-02', 'above dropped limit right')
+      (0.29, 'SA-2023-6553-Q32-01', 'lines unbounded feasible region beyond both lines first quadrant shaded')
+      (0.33, 'SA-2023-6553-Q30A-01', 'prints beside')
+      (0.67, 'SA-2023-6553-Q27-01', 'through lines under shaded')
+== MAT MS 65/C/1: sha256 matches FILES row: True ('FL-69ef54ed51', '041-C-1 Marking Scheme.pdf') text_chars 38179
+   OCR pages so far 1
+   items 33 · mean word recall 0.916 · median 1.000 · below 0.85: 5 (after a second look by OCR at 5)
+      (0.14, 'SA-2023C-65C1-Q32-01', 'expansion along first column not slip')
+      (0.36, 'SA-2023C-65C1-Q30-01', 'lines dashed squared axes points two lines meet marked unbounded beyond both lines shaded')
+      (0.5, 'SA-2023C-65C1-Q38-ii-02', 'local not mentioned')
+      (0.56, 'SA-2023C-65C1-Q34-01', 'squared axes labelled shaded')
+      (0.67, 'SA-2023C-65C1-Q36A-iii-02', 'sum')
+== MAT MS 65/C/3: sha256 matches FILES row: True ('FL-c22556f38b', '041-C-3 Marking Scheme.pdf') text_chars 36680
+   OCR pages so far 1
+   items 5 · mean word recall 0.694 · median 0.750 · below 0.85: 3 (after a second look by OCR at 3)
+      (0.32, 'SA-2023C-65C3-Q30-01', 'lines dashed squared axes points where two lines meet marked unbounded beyond both lines shaded')
+      (0.4, 'SA-2023C-65C3-Q32-01', 'labelled squared axes shaded ordinates drawn')
+      (0.75, 'SA-2023C-65C3-Q24-03', 'separately')
+== MAT QP 65/B: sha256 matches FILES row: True ('FL-b83bab0744', '65(B) MATHEMATICS FOR VI.pdf') text_chars 37792
+   OCR pages so far 0
+   items 39 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 1)
+== MAT QP 65/2/3: sha256 matches FILES row: True ('FL-e671cc8cc2', '65-2-3 MATHEMATICS.pdf') text_chars 0
+   OCR pages so far 24
+   items 39 · mean word recall 0.993 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/4/3: sha256 matches FILES row: True ('FL-9fddad3666', '65-4-3 MATHEMATICS.pdf') text_chars 38935
+   OCR pages so far 24
+   items 38 · mean word recall 0.997 · median 1.000 · below 0.85: 0 (after a second look by OCR at 1)
+== MAT QP 65/C/1: sha256 matches FILES row: True ('FL-15d15a736e', '65_C_1 Mathematics.pdf') text_chars 42772
+   OCR pages so far 24
+   items 42 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/1/1: sha256 matches FILES row: True ('FL-9463fcaa8b', '65-1-1 MATHEMATICS.pdf') text_chars 40304
+   OCR pages so far 0
+   items 31 · mean word recall 0.996 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/3/1: sha256 matches FILES row: True ('FL-7ddd34f9f1', '65-3-1 MATHEMATICS.pdf') text_chars 42121
+   OCR pages so far 0
+   items 37 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/5/1: sha256 matches FILES row: True ('FL-04492ba05b', '65-5-1 MATHEMATICS.pdf') text_chars 0
+   OCR pages so far 24
+   items 32 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/C/2: sha256 matches FILES row: True ('FL-562fda92c8', '65_C_2 Mathematics.pdf') text_chars 43992
+   OCR pages so far 24
+   items 41 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/1/2: sha256 matches FILES row: True ('FL-aaabed2407', '65-1-2 MATHEMATICS.pdf') text_chars 39200
+   OCR pages so far 0
+   items 32 · mean word recall 0.997 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/3/2: sha256 matches FILES row: True ('FL-88fe39c776', '65-3-2 MATHEMATICS.pdf') text_chars 42727
+   OCR pages so far 0
+   items 37 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 1)
+== MAT QP 65/5/2: sha256 matches FILES row: True ('FL-2134a25bbf', '65-5-2 MATHEMATICS.pdf') text_chars 0
+   OCR pages so far 24
+   items 36 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/C/3: sha256 matches FILES row: True ('FL-3b6e0b57a2', '65_C_3 Mathematics.pdf') text_chars 42900
+   OCR pages so far 24
+   items 41 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/1/3: sha256 matches FILES row: True ('FL-7eabd959ff', '65-1-3 MATHEMATICS.pdf') text_chars 37755
+   OCR pages so far 0
+   items 33 · mean word recall 0.997 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/3/3: sha256 matches FILES row: True ('FL-6f007ab25e', '65-3-3 MATHEMATICS.pdf') text_chars 41857
+   OCR pages so far 0
+   items 37 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/5/3: sha256 matches FILES row: True ('FL-e61395fd55', '65-5-3 MATHEMATICS.pdf') text_chars 0
+   OCR pages so far 24
+   items 31 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/B/C: sha256 matches FILES row: True ('FL-1b3fa4f51a', '65_C_B Mathematics.pdf') text_chars 36659
+   OCR pages so far 24
+   items 39 · mean word recall 1.000 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/2/1: sha256 matches FILES row: True ('FL-dea765bf10', '65-2-1 MATHEMATICS.pdf') text_chars 0
+   OCR pages so far 24
+   items 41 · mean word recall 0.991 · median 1.000 · below 0.85: 0 (after a second look by OCR at 1)
+== MAT QP 65/4/1: sha256 matches FILES row: True ('FL-357b6892e0', '65-4-1 MATHEMATICS.pdf') text_chars 38797
+   OCR pages so far 24
+   items 36 · mean word recall 0.997 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+== MAT QP 65/2/2: sha256 matches FILES row: True ('FL-96a7797528', '65-2-2 MATHEMATICS.pdf') text_chars 42175
+   OCR pages so far 2
+   items 40 · mean word recall 0.958 · median 1.000 · below 0.85: 2 (after a second look by OCR at 2)
+      (0.0, '2023-6522-Q38-ii', 'prove function increasing function')
+      (0.33, '2023-6522-Q38-i', 'can function used estimate number vehicles')
+== MAT QP 65/4/2: sha256 matches FILES row: True ('FL-dbaea03e85', '65-4-2 MATHEMATICS.pdf') text_chars 36979
+   OCR pages so far 2
+   items 35 · mean word recall 0.999 · median 1.000 · below 0.85: 0 (after a second look by OCR at 0)
+
+
+==== SECOND CHECK, 22 Dec 2026 (independent code) ====
+Question numbers: every 2023 Maths paper holds Q1-38, every 2023 Chemistry paper Q1-35 (20 papers each).
+Uploads: 85 of 85 PDFs matched by sha256 to the vaults' FILES.csv; 80 in scope, 5 out of scope (2 Applied Maths, 3 Economics).
+Numbers of 2+ digits, vault text against the PDF text layer plus OCR of every page:
+  Maths papers 522/531 (98.3%), Maths schemes 1152/1164 (99.0%), Chemistry papers 714/728 (98.1%), Chemistry schemes 487/493 (98.8%)
+  The unmatched: figure ids and the miner's own notes, except 15 pages opened by eye, all right in the vault:
+  papers 65/1/1 p9, 65/1/3 p5, 65/3/1 p17, 65/B/C p19; schemes 65/1/1 p10, 65/2/1 p18, 65/4/3 p14, 65/5/1 p18, 65/5/3 p16, 65/C/1 p25, 65/B p14, 56/1/3 p4, 56/3/2 p4, 56/C/2 p4, 56/B (compartment) p7
+Random sample read line by line (random.seed 20261222, pages with 4 or more items): no difference on 12 pages:
+  papers 65/B/C p15, 65/3/1 p9, 65/2/1 p7, 56/5/1 p19, 56/5/2 p11, 56/2/1 p13; schemes 65/B p20, 65/3/1 p16, 65/B p10, 56/C/3 p5, 56/5/1 p5, 56/1/3 p4
+Not covered by code: single digits, signs, powers, drawn structures.

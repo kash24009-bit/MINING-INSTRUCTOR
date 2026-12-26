@@ -1,0 +1,74 @@
+rank,level,chapter,chapter_name,topic_id,topic,marks_expected,chance_on_one_paper,years_asked,of_years
+1,HIGH,08,"Aldehydes, Ketones and Carboxylic Acids",T-08-04,Chemical Reactions (aldehydes and ketones),4.97,90%,4,4
+2,HIGH,09,Amines,T-09-04,Chemical Reactions (amines),2.94,86%,4,4
+3,HIGH,04,d- and f-Block Elements,T-04-02,General properties of the Transition Elements (d-Block),2.70,90%,4,4
+4,HIGH,03,Chemical Kinetics,T-03-03,"factors influencing rate of reaction: rate law and rate constant; order and molecularity [sub-topic, not printed]",2.52,86%,4,4
+5,HIGH,07,"Alcohols, Phenols and Ethers",T-07-06,"Alcohols and Phenols: acidity and chemical reactions of phenols [sub-topic, not printed]",2.29,84%,4,4
+6,HIGH,06,Haloalkanes and Haloarenes,T-06-05,"Chemical Reactions: reactions of haloalkanes: nucleophilic substitution (SN1, SN2), elimination, reactions with metals [sub-topic, not printed]",2.27,90%,4,4
+7,HIGH,01,Solutions,T-01-08,Abnormal Molecular Masses,1.94,75%,4,4
+8,HIGH,03,Chemical Kinetics,T-03-04,integrated rate equations,1.93,81%,4,4
+9,HIGH,02,Electrochemistry,T-02-06,"Conductance of Electrolytic solutions: variation of conductivity with concentration; Kohlrausch's law [sub-topic, not printed]",1.85,75%,4,4
+10,HIGH,10,Biomolecules,T-10-01,"Carbohydrates: classification; monosaccharides glucose and fructose [sub-topic, not printed]",1.77,81%,4,4
+11,HIGH,03,Chemical Kinetics,T-03-06,Temperature Dependence of the rate of a reaction,1.70,70%,4,4
+12,HIGH,09,Amines,T-09-02,Preparation of Amines,1.66,79%,4,4
+13,HIGH,10,Biomolecules,T-10-02,"Carbohydrates: D-L configuration; oligosaccharides and polysaccharides; importance of carbohydrates [sub-topic, not printed]",1.62,63%,4,4
+14,HIGH,05,Coordination Compounds,T-05-06,"Bonding in coordination compounds: crystal field theory; colour and magnetic properties [sub-topic, not printed]",1.62,74%,4,4
+15,HIGH,08,"Aldehydes, Ketones and Carboxylic Acids",T-08-07,Physical Properties and Chemical Reactions (carboxylic acids),1.62,90%,4,4
+16,HIGH,04,d- and f-Block Elements,T-04-04,Some Important Compounds of Transition Elements,1.61,89%,4,4
+17,HIGH,02,Electrochemistry,T-02-03,Nernst Equation,1.59,82%,4,4
+18,HIGH,01,Solutions,T-01-06,Colligative Properties,1.49,75%,4,4
+19,HIGH,01,Solutions,T-01-05,Ideal and Non-Ideal Solutions,1.47,70%,4,4
+20,HIGH,05,Coordination Compounds,T-05-05,"Bonding in coordination compounds: valence bond theory; shapes and magnetic properties [sub-topic, not printed]",1.46,81%,4,4
+21,HIGH,07,"Alcohols, Phenols and Ethers",T-07-08,Ethers,1.26,69%,4,4
+22,MEDIUM,02,Electrochemistry,T-02-07,Electrolytic Cells and Electrolysis,1.16,69%,4,4
+23,MEDIUM,06,Haloalkanes and Haloarenes,T-06-07,"Chemical Reactions: reactions of haloarenes: nucleophilic and electrophilic substitution [sub-topic, not printed]",1.10,72%,4,4
+24,MEDIUM,10,Biomolecules,T-10-03,"Proteins: amino acids, peptide bond, polypeptides [sub-topic, not printed]",1.06,70%,4,4
+25,MEDIUM,07,"Alcohols, Phenols and Ethers",T-07-05,"Alcohols and Phenols: chemical reactions of alcohols; identification of primary, secondary and tertiary alcohols; mechanism of dehydration [sub-topic, not printed]",1.04,65%,4,4
+26,MEDIUM,05,Coordination Compounds,T-05-02,Definition of Some important terms pertaining to Coordination Compounds,1.03,65%,4,4
+27,MEDIUM,08,"Aldehydes, Ketones and Carboxylic Acids",T-08-02,Preparation of Aldehydes and Ketones,1.02,71%,4,4
+28,MEDIUM,10,Biomolecules,T-10-07,Nucleic Acids,1.02,59%,4,4
+29,MEDIUM,05,Coordination Compounds,T-05-04,Isomerism in Coordination Compounds,1.01,82%,4,4
+30,MEDIUM,04,d- and f-Block Elements,T-04-03,"General properties of the Transition Elements (d-Block): colour, magnetic properties, catalytic behaviour, interstitial compounds, alloy formation [sub-topic, not printed]",1.01,66%,4,4
+31,MEDIUM,09,Amines,T-09-05,"Methods of Preparation of Diazonium Salts, Chemical Reactions, Chemical Reactions (sic) Importance of Diazonium Salts in Synthesis of Aromatic Compounds",1.00,72%,4,4
+32,MEDIUM,05,Coordination Compounds,T-05-03,Nomenclature of Coordination Compounds,1.00,78%,4,4
+33,MEDIUM,02,Electrochemistry,T-02-05,Conductance of Electrolytic solutions,0.96,52%,4,4
+34,MEDIUM,01,Solutions,T-01-07,Determination of Molar Mass,0.96,37%,4,4
+35,MEDIUM,02,Electrochemistry,T-02-04,"Nernst Equation: relation between Gibbs energy change and EMF of a cell; equilibrium constant [sub-topic, not printed]",0.92,49%,4,4
+36,MEDIUM,02,Electrochemistry,T-02-08,Batteries,0.90,62%,4,4
+37,MEDIUM,06,Haloalkanes and Haloarenes,T-06-06,"Chemical Reactions: optical activity and stereochemistry of substitution [sub-topic, not printed]",0.88,60%,4,4
+38,MEDIUM,07,"Alcohols, Phenols and Ethers",T-07-03,"Alcohols and Phenols: preparation of alcohols and phenols [sub-topic, not printed]",0.81,60%,4,4
+39,MEDIUM,04,d- and f-Block Elements,T-04-05,The Lanthanoids,0.80,78%,4,4
+40,LOW,10,Biomolecules,T-10-04,"Proteins: structure of proteins: primary, secondary, tertiary, quaternary; denaturation [sub-topic, not printed]",0.80,65%,4,4
+41,LOW,06,Haloalkanes and Haloarenes,T-06-03,"Methods of Preparation of Haloalkanes, Preparation of Haloarenes",0.72,54%,4,4
+42,LOW,10,Biomolecules,T-10-06,Vitamins,0.69,64%,4,4
+43,LOW,05,Coordination Compounds,T-05-01,Werner's Theory of Coordination Compound (sic),0.68,51%,4,4
+44,LOW,02,Electrochemistry,T-02-09,Fuel Cells,0.62,54%,4,4
+45,LOW,01,Solutions,T-01-03,Solubility,0.58,48%,4,4
+46,LOW,03,Chemical Kinetics,T-03-05,"integrated rate equations: pseudo first order reactions [sub-topic, not printed]",0.51,40%,4,4
+47,LOW,04,d- and f-Block Elements,T-04-01,"Position in the Periodic Table, Electronic configuration of the d-Block Elements",0.50,40%,4,4
+48,LOW,04,d- and f-Block Elements,T-04-06,The Actinoids,0.45,47%,4,4
+49,LOW,06,Haloalkanes and Haloarenes,T-06-04,Physical Properties,0.38,37%,4,4
+50,LOW,09,Amines,T-09-03,Physical Properties (amines),0.36,30%,4,4
+51,LOW,08,"Aldehydes, Ketones and Carboxylic Acids",T-08-06,"Nomenclature Structure of Carboxyl Group (sic), Methods of Preparation of Carboxylic Acids",0.36,48%,4,4
+52,LOW,02,Electrochemistry,T-02-02,"Galvanic Cells: standard electrode potential [sub-topic, not printed]",0.35,31%,4,4
+53,LOW,01,Solutions,T-01-04,Vapour Pressure of Liquid Solutions,0.34,37%,4,4
+54,LOW,02,Electrochemistry,T-02-01,"Electrochemical Cells, Galvanic Cells",0.34,30%,4,4
+55,LOW,06,Haloalkanes and Haloarenes,T-06-01,"Classification, Nomenclature",0.34,34%,4,4
+56,LOW,07,"Alcohols, Phenols and Ethers",T-07-04,"Alcohols and Phenols: physical properties of alcohols and phenols [sub-topic, not printed]",0.33,33%,4,4
+57,LOW,02,Electrochemistry,T-02-10,Corrosion,0.29,20%,4,4
+58,LOW,06,Haloalkanes and Haloarenes,T-06-08,Polyhalogen Compounds,0.24,30%,4,4
+59,LOW,03,Chemical Kinetics,T-03-01,Rate of a Chemical reaction,0.21,30%,4,4
+60,LOW,01,Solutions,T-01-02,Expression of Concentration of Solutions,0.21,11%,1,4
+61,LOW,03,Chemical Kinetics,T-03-07,Collision theory of Chemical Reactions,0.11,13%,2,4
+62,LOW,06,Haloalkanes and Haloarenes,T-06-02,Nature of C-X bond,0.10,8%,1,4
+63,LOW,05,Coordination Compounds,T-05-08,Importance and Applications of Coordination Compounds,0.09,17%,2,4
+64,LOW,08,"Aldehydes, Ketones and Carboxylic Acids",T-08-03,Physical Properties (aldehydes and ketones),0.07,23%,4,4
+65,LOW,09,Amines,T-09-01,"Structure of Amines, Classification, Nomenclature",0.07,20%,4,4
+66,LOW,03,Chemical Kinetics,T-03-02,factors influencing rate of reaction,0.05,11%,1,4
+67,LOW,07,"Alcohols, Phenols and Ethers",T-07-02,Structures of Functional Groups,0.05,16%,3,4
+68,LOW,09,Amines,T-09-06,Physical Propeties (sic) (diazonium salts),0.05,7%,0,4
+69,LOW,07,"Alcohols, Phenols and Ethers",T-07-01,"Classification, Nomenclature",0.05,10%,1,4
+70,LOW,05,Coordination Compounds,T-05-07,Bonding in Metal Carbonyls,0.03,12%,2,4
+71,LOW,10,Biomolecules,T-10-08,Hormones,0.02,7%,0,4
+72,LOW,08,"Aldehydes, Ketones and Carboxylic Acids",T-08-01,Nomenclature and Structure of Carbonyl Group,0.02,12%,2,4
+73,LOW,10,Biomolecules,T-10-05,Enzymes,0.02,7%,0,4
