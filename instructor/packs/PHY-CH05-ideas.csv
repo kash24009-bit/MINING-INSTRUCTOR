@@ -1,0 +1,12 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,5.2.1,The Magnetic Field Lines,Magnetic field lines are not lines of force,Magnetic field lines are not lines of force,T-05-04,PH-05-020,1
+2,5.2.2,Bar Magnet as an Equivalent Solenoid,Pole strength and magnetic moment when a magnet is cut or bent,Pole strength and magnetic moment when a magnet is cut or bent,T-05-01,PH-05-010 PH-05-011,3
+3,5.2.3,The Dipole in a Uniform Magnetic Field,Torque on a magnetic dipole; stable and unstable equilibrium,Torque on a magnetic dipole; stable and unstable equilibrium,T-05-02 T-05-03,PH-05-003 PH-05-013 PH-05-016 PH-05-018,7
+4,5.2.3,The Dipole in a Uniform Magnetic Field,Potential energy of a magnetic dipole and the work to turn it,Potential energy of a magnetic dipole and the work to turn it,T-05-03,PH-05-014 PH-05-015 PH-05-017 PH-05-019,6
+5,5.2.4,The Electrostatic Analog,Field of a bar magnet on its axis and on its equator,Field of a bar magnet on its axis and on its equator,T-05-02,PH-05-008 PH-05-012,2
+6,5.4,Magnetisation and Magnetic Intensity,"Magnetisation, magnetic intensity, susceptibility and permeability","Magnetisation, magnetic intensity, susceptibility and permeability",T-05-06,PH-05-007 PH-05-030 PH-05-031 PH-05-032,6
+7,5.5,Magnetic Properties of Materials,"Dia-, para- and ferromagnetic substances: susceptibility and permeability","Dia-, para- and ferromagnetic substances: susceptibility and permeability",T-05-05,PH-05-004 PH-05-021 PH-05-026 PH-05-027,19
+8,5.5,Magnetic Properties of Materials,"Field lines through a dia-, para- or ferromagnetic substance","Field lines through a dia-, para- or ferromagnetic substance",T-05-05,PH-05-009 PH-05-022 PH-05-029,6
+9,5.5,Magnetic Properties of Materials,How a substance moves near a magnet,How a substance moves near a magnet,T-05-05,PH-05-028,7
+10,5.5.3,Ferromagnetism,Ferromagnetic substances and their domains,Ferromagnetic substances and their domains,T-05-05,PH-05-023 PH-05-024 PH-05-025,3
+11,5.5.3,Ferromagnetism,Effect of temperature on magnetic properties; the Curie temperature,Effect of temperature on magnetic properties; the Curie temperature,T-05-07,PH-05-006 PH-05-033 PH-05-034,3
