@@ -1,0 +1,13 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,11.3,Photoelectric Effect,Photoelectric effect,FAM-11-01 Photoelectric effect,T-11-02 T-11-03 T-11-04,PH-11-001 PH-11-010 PH-11-011 PH-11-012 PH-11-013,20
+2,11.4,Experimental Study of Photoelectric Effect,Photocurrent experiment,FAM-11-07 Photocurrent experiment,T-11-03 T-11-04,PH-11-003 PH-11-009 PH-11-027 PH-11-028 PH-11-029,38
+3,11.4,Experimental Study of Photoelectric Effect,Stopping potential against frequency graph,FAM-11-08 Stopping potential against frequency graph,T-11-03 T-11-04,PH-11-004 PH-11-030 PH-11-031 PH-11-032 PH-11-033,29
+4,11.6,Einstein's Photoelectric Equation: Energy Quantum of Radiation,Explaining photoelectric observations,FAM-11-04 Explaining photoelectric observations,T-11-03 T-11-04,PH-11-015 PH-11-016 PH-11-017 PH-11-018 PH-11-019 PH-11-020,33
+5,11.6,Einstein's Photoelectric Equation: Energy Quantum of Radiation,Einstein's equation numericals,FAM-11-03 Einstein's equation numericals,T-11-03,PH-11-002 PH-11-014,73
+6,11.7,Particle Nature of Light: The Photon,Photon energy and momentum,FAM-11-05 Photon energy and momentum,T-11-01 T-11-03,PH-11-021 PH-11-022 PH-11-023,31
+7,11.7,Particle Nature of Light: The Photon,Photons per second in a beam,FAM-11-06 Photons per second in a beam,T-11-01 T-11-03,PH-11-005 PH-11-024 PH-11-026,9
+8,11.8,Wave Nature of Matter,Matter waves,FAM-11-02 Matter waves,T-11-05,PH-11-006 PH-11-034,18
+9,11.8,Wave Nature of Matter,Meaning of matter waves,FAM-11-11 Meaning of matter waves,T-11-05,PH-11-038 PH-11-039 PH-11-040,9
+10,11.8,Wave Nature of Matter,de Broglie wavelength of accelerated particles,FAM-11-10 de Broglie wavelength of accelerated particles,T-11-05,PH-11-008 PH-11-036 PH-11-037,13
+11,11.8,Wave Nature of Matter,Comparing de Broglie wavelengths,FAM-11-09 Comparing de Broglie wavelengths,T-11-05,PH-11-007 PH-11-035,37
+12,11.8,Wave Nature of Matter,Photon and particle wavelengths,FAM-11-12 Photon and particle wavelengths,T-11-03 T-11-05,PH-11-025 PH-11-041,7

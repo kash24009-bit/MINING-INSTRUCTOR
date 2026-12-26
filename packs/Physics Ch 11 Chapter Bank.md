@@ -1,0 +1,703 @@
+# Physics · Chapter 11 Dual Nature of Radiation and Matter · Chapter Bank
+
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+
+
+## 1. Photoelectric effect (§11.3)
+
+- **SQP 2026-27 · Q30(I) [1]: (I) Define the term work function.**
+    - the work function (phi_0) of a metal is the minimum energy required to remove an electron from the surface of the metal so that it just escapes with zero kinetic energy **[1]**
+- **SQP 2026-27 · Q30(IV) [1]: (IV) Which observation/s directly contradicts the classical wave theory of light? — A) Photoelectric current increases with intensity | B) The maximum kinetic energy depends only on the frequency and not on the intensity. | C) The electrons are emitted instantaneously. | D) Both B and C.**
+    - (D) **[1]**
+- **Board 2026 · 55/B · Q16 (VI paper) [1]: Assertion (A) : Photoelectric effect demonstrates particle nature of light. Reason (R) : The number of photoelectrons emitted from a surface depends upon the intensity of radiation.**
+    - (B) **[1]**
+- **Board 2026 · 55/B · Q20 (VI paper) [2]: What is meant by threshold frequency (nu_0) for photoelectric emission ? Does it depends on the intensity of light ? How does photoelectric current vary with the intensities of radiation of frequency nu(>nu_0) ?**
+    - threshold frequency is minimum frequency of the incident radiation required for photoelectric effect to take place **[1]**
+    - threshold frequency is independent of intensity **[0.5]**
+    - photoelectric current increases linearly with the intensity of radiation of the frequency nu (> nu_0) **[0.5]**
+- **SQP 2024-25 · Q30(II) [1]: (II) Photoelectrons are emitted when a zinc plate is — A) Heated | B) hammered | C) Irradiated by ultraviolet light | D) subjected to a high pressure**
+    - (C) **[1]**
+- **SQP 2024-25 · Q30B(IV) [1]: The minimum energy required to remove an electron from a substance is called its — A) work function | B) kinetic energy | C) stopping potential | D) potential energy**
+    - (A) **[1]**
+- **Board 2025 · 55/7/1 · Q26(a-d1) [0.5]: (a) Define 'work function' of a metal.**
+    - minimum energy required by an electron to escape from metal surface **[0.5]**
+- **Board 2024 · 55/3/1 · Q14 [1]: Assertion (A) : Photoelectric effect demonstrates the particle nature of light. Reason (R) : Photoelectric current is proportional to frequency of incident radiation.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/4/1 · Q3 [1]: The quantum nature of light explains the observations on photoelectric effect as - — A) there is a minimum frequency of incident radiation below which no electrons are emitted. | B) the maximum kinetic energy of photoelectrons depends only on the frequency of incident radiation. | C) when the metal surface is illuminated, electrons are ejected from the surface after sometime. | D) the photoelectric current is independent of the intensity of incident radiation.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q13 (VI paper) [1]: Assertion (A) : Work functions of different metals are different. Reason (R) : Metals differ in their conductivity.**
+    - (B) **[1]**
+- **Board 2024 · 55/B · Q8 (VI paper) [1]: In the photoelectric effect, electrons are emitted from a given metal surface when the incident radiation has a certain minimum value of : — A) frequency | B) intensity | C) wavelength | D) angle of incidence**
+    - (A) **[1]**
+- **Board 2023 · 55/1/1 · Q18 [1]: Assertion (A) : Photoelectric effect demonstrates the particle nature of light. Reason (R) : Photoelectric current is proportional to intensity of incident radiation for frequencies more than the threshold frequency.** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/2/1 · Q10 [1]: Which one of the following metals does not exhibit emission of electrons from its surface when irradiated by visible light ? — A) Rubidium | B) Sodium | C) Cadmium | D) Caesium**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q2B(i) [1]: (b) (i) Name the factors on which photoelectric emission from a surface depends.** (also in 2 other sets)
+    - (i) Factors: (a) Frequency of incident radiation **[0.5]**
+    - (b) Work function of the surface **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q2B(ii) [1]: (b) ... (ii) Define the term 'threshold frequency' for a photosensitive material.** (also in 2 other sets)
+    - (ii) The minimum frequency of the incident radiation below which photoelectric emission does not take place. **[1]**
+- **Board 2022 (Term 2) · 55/5/3 · Q7(a) [1]: (a) Give an example each of a metal from which photoelectric emission takes place when irradiated by (i) UV light (ii) visible light.**
+    - (a) (i) UV light --- Zinc, Magnesium, Cadmium **[0.5]**
+    - (ii) Visible light --- Alkali metals like Sodium, Potassium, Lithium (Any one example of each) **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q2B [2]: (b) Explain briefly any two features of photoelectric effect.**
+    - (b) Two features of photoelectric effect (Any two) *[note: printed 1+1 in one cell]*: The photoelectric current is directly proportional to the intensity of radiation incident on the photoelectric surface / for the radiation of particular frequency incident on the surfaces, photo electrons of different kinetic energies are emitted simultaneously / for a photosensitive surface there is a minimum frequency of the incident radiation below which the photoemission is not possible / there is no time lag between the incidence of radiations and the emission of the electron from the surface. **[1]**
+    - second feature from the same list *[note: printed 1+1 in one cell]* **[1]**
+
+## 2. Photocurrent experiment (§11.4)
+
+- **SQP 2025-26 · Q30(II) [1]: (II) In the given diagram, if terminal B is shifted towards the left then how will it affect the reading of the microammeter? *(figure in the paper: ask the instructor)***
+    - photoelectric current decreases with decrease in potential; at a certain potential of plate A all emitted electrons are stopped and the photoelectric current becomes zero **[1]**
+- **SQP 2025-26 · Q30(III) [1]: (III) Plot a graph showing this variation in reading of micrometre (sic) on shifting the terminal B towards the right. *(figure in the paper: ask the instructor)***
+    - graph: photocurrent against collector plate potential, rising from zero at a negative potential to a saturation value **[1]**
+- **SQP 2024-25 · Q30(I) [1]: (I) In a photoelectric experiment plate current is plotted against anode potential. — A) A and B will have same intensities while B and C will have different frequencies | B) B and C will have different intensities while A and B will have different frequencies | C) A and B will have different intensities while B and C will have equal frequencies | D) B and C will have equal intensities while A and B will have same frequencies. *(figure in the paper: ask the instructor)***
+    - (D) **[1]**
+- **Board 2025 · 55/7/1 · Q16 [1]: Assertion (A) : The minimum negative potential applied to the anode in a photoelectric experiment at which photoelectric current becomes zero, is called cut-off voltage. Reason (R) : The threshold frequency for a metal is the minimum frequency of incident radiation below which emission of photoelectrons does not take place.** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2025 · 55/7/2 · Q23(b-d2) [0.5]: (b) ... What will happen if the laser source is brought closer to a distance of 50 cm ?**
+    - No change. **[0.5]**
+- **Board 2025 · 55/7/3 · Q24(b) [1]: Answer the following, giving reasons : ... (b) Photoelectric current increases with the increase in the intensity of the incident radiation.**
+    - (b) with the increase in intensity of incident radiation number of photons increases as a result photoelectric current increase **[1]**
+- **SQP 2023-24 · Q13 [1]: Assertion (A): For the radiation of a frequency greater than the threshold frequency, photoelectric current is proportional to the intensity of the radiation. Reason (R): Greater the number of energy quanta available, greater is the number of electrons absorbing the energy quanta and greater is number of electrons coming out of the metal.**
+    - (A) **[1]**
+- **Board 2024 · 55/1/1 · Q13 [1]: Assertion (A) : In photoelectric effect, the kinetic energy of the emitted photoelectrons increases with increase in the intensity of the incident light. Reason (R) : Photoelectric current depends on the wavelength of the incident light.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/2/1 · Q13 [1]: Assertion (A) : Photoelectric current increases with an increase in intensity of incident radiation, for a given frequency of incident radiation and the accelerating potential. Reason (R) : Increase in the intensity of incident radiation results in an increase in the number of photoelectrons emitted per second and hence an increase in the photocurrent.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q26(c) (VI paper) [1]: Answer the following giving reasons : ... (c) The photoelectric current increases linearly with the intensity of incident radiation, for a given surface.**
+    - (c) As intensity of incident radiation increases, the number of photons incident on the metal surface increases. As a result number of electrons ejected from the metal surface increases. More photoelectrons ejected result in more photoelectric current. Hence photoelectric current increases linearly with increase in intensity. **[1]**
+- **Compartment 2024 · 55/S/1 · Q25(a-d1) [1]: In photoelectric effect experiment, show the variation of (a) photocurrent with collector plate potential for a given surface for different intensities of incident radiation.** (also in 1 other set)
+    - (a) graph: photocurrent against collector plate potential for intensities I_3 > I_2 > I_1: three curves rising from one point -V_o (stopping potential) on the retarding-potential side to different saturation currents, highest for I_3; axis labels Photocurrent, Collector plate potential, Retarding potential, 0 **[1]**
+- **Compartment 2024 · 55/S/1 · Q25(b) [1]: In photoelectric effect experiment, show the variation of ... (b) photocurrent with intensity of radiation incident on a surface keeping the frequency and plate potential fixed.** (also in 1 other set)
+    - (b) graph: photoelectric current against intensity of light, a straight line rising from the origin **[1]**
+- **Compartment 2024 · 55/S/3 · Q10 [1]: Which one of the given graphs correctly represents the variation of photoelectric current with the intensity of incident radiation, keeping other parameters fixed ? — A) curve rising from the origin, getting steeper | B) straight line rising gently from a positive intercept on the current axis | C) straight line rising from the origin | D) curve rising steeply from the origin and levelling off *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **Board 2023 · 55/1/1 · Q29(d2-a) [1]: Plot the variation of photocurrent with : (a) collector plate potential for different intensity of incident radiation, and**
+    - a) graph: photocurrent against collector plate potential for intensities I_3 > I_2 > I_1: three curves saturating at different levels, all meeting the axis at the stopping potential -V_0 on the retarding potential side **[1]**
+- **Board 2023 · 55/1/1 · Q29(d2-b) [1]: Plot the variation of photocurrent with : ... (b) intensity of incident radiation.**
+    - b) graph: photoelectric current against intensity of light, a straight line from the origin **[1]**
+- **Board 2023 · 55/2/1 · Q35(i) [1]: (i) Which light beam has the highest frequency and why ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - identification *[note: printed 1/2 + 1/2 in one cell]*: (i) The light beam B because it requires maximum retarding potential to reduce the photoelectric current to zero. **[0.5]**
+    - reason *[note: printed 1/2 + 1/2 in one cell]*: (i) The light beam B because it requires maximum retarding potential to reduce the photoelectric current to zero. **[0.5]**
+- **Board 2023 · 55/2/1 · Q35(ii) [1]: (ii) Which light beam has the longest wavelength and why ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - identification *[note: printed 1/2 + 1/2 in one cell]*: (ii) The light beam C because it requires minimum retarding potential to reduce photoelectric current to zero. **[0.5]**
+    - reason *[note: printed 1/2 + 1/2 in one cell]*: (ii) The light beam C because it requires minimum retarding potential to reduce photoelectric current to zero. **[0.5]**
+- **Board 2023 · 55/2/1 · Q35A(iii) [2]: (iii) Which light beam ejects photoelectrons with maximum momentum and why ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (iii) The light beam B ejects photoelectrons with maximum momentum. **[1]**
+    - because highest frequency light beam ejects photoelectrons with highest kinetic energy and hence highest momentum. **[1]**
+- **Board 2023 · 55/3/2 · Q7 [1]: In an experiment on photoelectric effect, the intensity of incident radiation is increased, keeping the frequency nu the same. The number of photoelectrons emitted will : — A) increase | B) decrease | C) remain same | D) depend on frequency**
+    - (A) **[1]**
+- **Board 2023 · 55/5/3 · Q19 [2]: Plot a graph showing the variation of photo electric current, as a function of anode potential for two light beams having the same frequency but different intensities I_1 and I_2 (I_1 > I_2). Mention its important features.**
+    - graph: Photocurrent *[note: arrow up]* against Collector plate potential *[note: arrow right]*, Retarding potential to the left of 0; two curves rise from the same point marked 'Stopping potential' on the retarding side and level off, the upper labelled I_2 and the lower I_1, with 'I_2 > I_1' printed *[note: scheme labels: its I_2 is the paper's higher intensity I_1; box: graph 1, important features 1]* **[1]**
+    - Increase in intensity does not change the cut-off potential. The increase in intensity increases the value of saturation current. *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
+- **Compartment 2023 · 55/B · Q18 (VI paper) [1]: Assertion (A) : The photoelectric current increases with increase in intensity of incident radiation, keeping the frequency of the incident radiation and the accelerating potential fixed. Reason (R) : The number of photoelectrons emitted per second is directly proportional to the intensity of incident radiation.**
+    - (A) **[1]**
+- **Compartment 2023 · 55/C/1 · Q10 [1]: Light of frequency 1.5 nu_0 is incident on a photosensitive material of threshold frequency nu_0. If the frequency of the incident radiation is kept constant and intensity is increased, the photo current will : — A) increase | B) decrease | C) not change | D) first decrease and then become zero** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2023 · 55/C/2 · Q25 [2]: The figure shows the variation of photoelectric current (I) versus applied voltage (V) for two photosensitive materials and for two different intensities of the incident radiation. Identify the pairs of curves that correspond to different materials for same intensity of incident radiation. Justify your answers in brief. *(figure in the paper: ask the instructor)***
+    - Curves 1 and 2, 3 and 4 meet at the same point on the voltage axis (same cut off voltage) therefore they belong to same material. *[note: printed 0.5 + 0.5 in one cell]* *[note: box: Identifying the two pairs 0.5 + 0.5, Justification 0.5 + 0.5]* **[0.5]**
+    - Curves 1 and 2, 3 and 4 meet at the same point on the voltage axis (same cut off voltage) therefore they belong to same material. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - For same intensity and different materials curves 1 and 3, 2 and 4 because they have same saturation current and correspond to different materials. *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
+- **SQP 2021-22 · Q2B(i) [1]: Explain how does (i) photoelectric current and (ii) kinetic energy of the photoelectrons emitted in a photocell vary if the frequency of incident radiation is doubled, but keeping the intensity same? Show the graphical variation in the above two cases.**
+    - (i) The increase in the frequency of incident radiation has no effect on photoelectric current. This is because of incident photon of increased energy cannot eject more than one electron from the metal surface. *[note: the 1/2 is printed on p1, the word "mark" on p2]* **[0.5]**
+    - graph: photoelectric current I (vertical) against frequency f of incident radiation: zero below the threshold frequency fo, a horizontal line at constant I from fo onwards *[note: key printed: I = photoelectric current, f = frequency of incident radiation, f0 = threshold frequency]* **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q2B(i) [1]: (b) Plot suitable graphs to show the variation of photoelectric current with the collector plate potential for the incident radiation of (i) the same intensity but different frequencies nu_1, nu_2 and nu_3 (nu_1 < nu_2 < nu_3)** (also in 2 other sets)
+    - (i) graph of Photoelectric current against Collector plate potential for nu_3 > nu_2 > nu_1: three curves reaching the same Saturation current and meeting the axis at -V_03, -V_02, -V_01 on the Retarding potential side *[note: printed 1+1 in one cell with (ii)]* **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q2B(ii) [1]: (b) Plot suitable graphs to show the variation of photoelectric current with the collector plate potential for the incident radiation of ... (ii) the same frequency but different intensities I_1, I_2 and I_3 (I_1 < I_2 < I_3)** (also in 2 other sets)
+    - (ii) graph of Photocurrent against Collector plate potential for I_3 > I_2 > I_1: three curves from the same Stopping potential -V_0 on the Retarding potential side, saturating higher for higher intensity (I_3 top, I_1 bottom) *[note: printed 1+1 in one cell with (i)]* **[1]**
+- **Board 2022 (Term 2) · 55/4/1 · Q9(b-II) [1]: (b) A photosensitive surface is illuminated with a beam of (i) yellow light, and (ii) red light, both of the same intensity. In which case will ... (II) more numbers of electrons be emitted ? Justify your answer in each case.**
+    - (II) Since the number of photons incident on unit area per unit time for same intensity of two lights will be more in Red light (N_R > N_Y) hence more number of photoelectrons will be ejected for Red light. **[1]**
+- **Compartment 2022 · 55/6/1 · Q3(b) [1]: (b) In photon picture of light, what determines the intensity of light ?**
+    - b) It is defined as the energy transmitting per unit area, per unit time. *[note: the 1 is printed level with the last line of the Alternatively]* **[1]**
+- **Compartment 2022 · 55/B/6 · Q2B(i) (VI paper) [1]: (b) How is the photoelectric current affected with (i) the increase of the intensity of the incident radiation, keeping its frequency same ? ... Justify your answer.**
+    - (b) (i) Increases : *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - As the intensity of the incident radiation increases, the number of photons in the beam increases implying the emission of more number of photoelectrons. *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q2B(ii) (VI paper) [1]: (b) How is the photoelectric current affected with ... (ii) the decrease of the frequency of the incident radiation, keeping its intensity same ? Justify your answer.**
+    - (ii) No Effect : *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - As the decrease in frequency will effect the energy of the photon and not the number of photoelectrons. *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+
+## 3. Stopping potential against frequency graph (§11.4)
+
+- **Board 2025 · 55/7/1 · Q26(a-d2) [1]: (a) ... How can its value be determined from a graph between stopping potential and frequency of the incident radiation ?**
+    - the intercept on the y axis for a graph between stopping potential & frequency gives phi_0/e; therefore phi_0 = e x intercept on y-axis **[1]**
+- **Board 2025 · 55/7/3 · Q24(c) [1]: Answer the following, giving reasons : ... (c) The stopping potential V_0 varies linearly with the frequency nu of the incident radiation for a given photosensitive surface.**
+    - (c) with the increase in frequency of incident radiation, the maximum kinetic energy of photoelectrons increases; hence higher value of stopping potential (retarding potential) is required *[note: graph beside: stopping potential (V_o) against frequency of incident radiation (nu) for metal A and metal B, parallel straight lines starting at nu_o and nu_o' on the frequency axis, nu > nu_o]* **[1]**
+- **Compartment 2025 · 55/S/1 · Q4 [1]: The figure shows the variation of maximum kinetic energy (K_max) of emitted electrons as a function of the frequency nu of radiation incident on a photosensitive surface. The slope of the curve is : — A) h | B) h/nu | C) h/e | D) h*e *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/3/1 · Q10 [1]: Which one of the following is the correct graph between the maximum kinetic energy (K_m) of the emitted photoelectrons and the frequency of incident radiation (nu) for a given photosensitive surface ? — A) straight line falling from a point high on the K_m axis to a point on the nu axis | B) straight line rising from a positive intercept on the K_m axis | C) straight line rising steeply from a point a little over halfway along the nu axis, no line above the axis to the left of that point | D) straight line rising from the origin *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **Board 2024 · 55/3/2 · Q10 [1]: The figure shows the variation of stopping potential V_0 with frequency nu of incident radiation, for three materials M_1, M_2 and M_3 with work functions phi_1, phi_2 and phi_3 respectively. Then : — A) phi_1 > phi_2 > phi_3 | B) phi_2 > phi_3 > phi_1 | C) phi_3 > phi_2 > phi_1 | D) phi_2 > phi_1 > phi_3 *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **Board 2024 · 55/5/1 · Q8 [1]: The variation of the stopping potential (V_0) with the frequency (nu) of the incident radiation for four metals A, B, C and D is shown in the figure. For the same frequency of incident radiation producing photo-electrons in all metals, the kinetic energy of photo-electrons will be maximum for metal — A) A | B) B | C) C | D) D *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/5/1 · Q22(a-d2) [part marks not printed]: (a) Write Einstein's photoelectric equation. How did Millikan prove the validity of this equation ?**
+    - by finding the value of Planck's constant using V_0 versus nu *[note: printed as upsilon]* straight line plot for sodium *[note: printed with no mark of its own; the 1 1/2 of (a) is printed level with the equation]* **[0]**
+- **Board 2024 · 55/B · Q26(b) (VI paper) [1]: Answer the following giving reasons : ... (b) The stopping potential (V_0) increases linearly with the frequency of incident radiation, for a given photosensitive surface.**
+    - (b) According to Einstein's photoelectric equation, eV_0 = KE = h*nu - phi_0, V_0 = Stopping potential; For constant phi_0, V_0 proportional to nu *[note: sic; V_0 = (h*nu - phi_0)/e is linear in nu with a negative intercept, not proportional to nu]* **[1]**
+- **Board 2023 · 55/3/1 · Q10 [1]: A graph is plotted between the stopping potential (on y-axis) and the frequency of incident radiation (on x-axis) for a metal. The product of the slope of the straight line obtained and the magnitude of charge on an electron is equal to : — A) h | B) h/c | C) 2h/c | D) h/(2c)**
+    - (A) **[1]**
+- **Board 2023 · 55/4/1 · Q23 [2]: The figure shows v_m^2 versus 1/lambda graph for photoelectrons emitted from a surface where v_m is the maximum speed of electrons and lambda is the wavelength of incident radiation. Using this graph and Einstein's photoelectric equation, obtain the expression for Planck's constant and work function of the surface. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (1/2) m v_m^2 = hc/lambda - phi_0; v_m^2 = (2hc/m)(1/lambda) - (2/m) phi_0 **[0.5]**
+    - According to this equation a plot of v_m^2 versus (1/lambda) is a straight line. Slope of the graph = 2hc/m; Intercept = (2/m) phi_0 **[0.5]**
+    - Slope and intercept can be found from the graph: h = (m/2c) x slope **[0.5]**
+    - phi_0 = (m/2) x intercept **[0.5]**
+- **Board 2023 · 55/5/2 · Q11 [1]: Figure shows a plot of stopping potential (V_0) versus 1/lambda, where lambda is the wavelength of the radiation causing photoelectric emission from a surface. The slope of the line is equal to — A) phi_0 | B) h/e | C) h*c/e | D) h^2*c/e^2 *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **Compartment 2023 · 55/B · Q30A(d2-ii) (VI paper) [1]: (a) Write Einstein's photoelectric equation. Use it to : (ii) show that the stopping potential, V_0 varies linearly with the frequency v of incident radiation.**
+    - (ii) h nu = phi0 + eV_o; eV_o = h nu - phi0; V_o = (h/e) nu - phi0/e, Which is equation of a straight line **[1]**
+- **Compartment 2023 · 55/B · Q30A (part 3) (VI paper) [0.5]: (a) Write Einstein's photoelectric equation. Use it to : (i) explain the existence of threshold frequency for a given photosensitive surface. (ii) show that the stopping potential, V_0 varies linearly with the frequency v of incident radiation. Explain how the value of Planck's constant can be found from the V_0 versus v curve.**
+    - as h/e = m (slope of the line). So by calculating slope of the line Planck's constant can be calculated. **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q24(i) [1.5]: The figure shows the variation of stopping potential V_0 with frequencies of incident monochromatic beam for a metal. Such a graph was first obtained by R.A. Millikan in 1916 for sodium. Explain how, using Einstein's photoelectric equation and the graph, you can obtain the value of (i) Planck's constant, and (ii) work function of the metal, given the value of charge on electron. *(figure in the paper: ask the instructor)***
+    - According to Einstein's equation h nu = Phi_o + eV_o; eV_o = h nu - Phi_o; V_o = (h/e) nu - Phi_o/e *[note: box: Relating Einstein equation to the graph 1, (i) Finding value of Planck's constant from slope of the graph 0.5, (ii) Finding value of work function from intercept of the graph 0.5]* **[0.5]**
+    - This is equation of straight line as shown in figure, where slope is h/e. *[note: its half is printed at the foot of p5 below the V_o equation, beside no text; this line opens p6; the box gives the Einstein relation 1]* **[0.5]**
+    - So from the value of slope from the graph and value of charge on electron value of Planck's constant can be calculated. **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q24(ii) [0.5]: The figure shows the variation of stopping potential V_0 with frequencies of incident monochromatic beam for a metal. Such a graph was first obtained by R.A. Millikan in 1916 for sodium. Explain how, using Einstein's photoelectric equation and the graph, you can obtain the value of (i) Planck's constant, and (ii) work function of the metal, given the value of charge on electron. *(figure in the paper: ask the instructor)***
+    - Extrapolating the graph we get y - intercept Phi_o/e *[note: sic; the V_o-axis intercept is -Phi_o/e]*. From this we can find work function given value of e. **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q9(a) [1]: (a) Use Einstein's photoelectric equation to depict the variation of the maximum kinetic energy (E_k) of electrons emitted, with the frequency (nu) of the incident radiation.**
+    - (a) graph: E_k *[note: vertical axis, arrow upward]* against frequency of incident radiation (nu) *[note: horizontal axis, arrow to the right]*; straight line rising from nu_0 on the frequency axis, its dashed extension meeting the E_k axis at -phi_0 **[1]**
+
+## 4. Explaining photoelectric observations (§11.6)
+
+- **SQP 2026-27 · Q30(II) [1]: (II) Why the increase in the intensity of light does not increase the maximum kinetic energy of photoelectrons?**
+    - increasing light intensity increases the number of photons, not the energy of each photon; photon energy depends only on frequency (E = h*nu), so the maximum kinetic energy of emitted electrons depends only on frequency, not intensity; higher intensity only increases the number of emitted electrons (photoelectric current) **[1]**
+- **Compartment 2026 · 55/7/1 · Q16 [1]: Assertion (A) : Electron emission from surface of zinc occurs when yellow light is incident on it. Reason (R) : Energy of a photon of yellow light is more than the work function of zinc.** (also in 2 other sets)
+    - (D) (inferred: zinc emits photoelectrons only under ultraviolet light; a photon of yellow light has less energy than the work function of zinc, so A and R are both false) **[1]**
+- **Compartment 2026 · 55/7/2 · Q17 [2]: The frequency of the incident light on a metal surface is doubled. Find the new value of the maximum kinetic energy of the electrons and comment on its magnitude in comparison to the initial maximum kinetic energy of electrons.**
+    - Einstein's photoelectric equation: K_max = h*nu - phi_0 **[0.5]**
+    - frequency doubled: K'_max = h*(2*nu) - phi_0 = 2*(h*nu - phi_0) + phi_0 **[0.5]**
+    - K'_max = 2*K_max + phi_0 **[0.5]**
+    - comment: the new maximum kinetic energy is more than double the initial one (greater than 2*K_max by the work function phi_0), since the work function stays the same **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q15 (VI paper) [1]: Assertion (A) : The ultraviolet light is replaced by X-rays in a photoelectric experiment. The kinetic energy of the emitted electrons decreases. Reason (R) : Frequency of X-rays is less than that of ultraviolet light.**
+    - (D) (inferred: X-rays have a higher frequency than ultraviolet, so by K_max = h*nu - phi0 the kinetic energy of the photoelectrons increases: A false and R false) **[1]**
+- **Board 2025 · 55/7/2 · Q23(a) [1]: (a) Briefly explain Einstein's photoelectric equation.**
+    - (a) h*nu = phi_0 + K_max; h*nu = energy of incident radiation; phi_0 = work function or minimum energy required to emit an electron from metal surface; K_max = maximum kinetic energy of emitted electron **[1]**
+- **Board 2025 · 55/7/3 · Q24(a) [1]: Answer the following, giving reasons : (a) The maximum kinetic energy of the photoelectrons is independent of the intensity of incident radiation.**
+    - (a) with the variation in the intensity of incident radiations, there is a change in the number of photons not on the energies of the photons so the maximum kinetic energy of photoelectrons remains same **[1]**
+- **Compartment 2025 · 55/B/S · Q14 (VI paper) [1]: Assertion (A) : If the maximum kinetic energy of an electron in a photoelectric experiment is one-fourth the energy of a photon of wavelength lambda incident on a surface, the work function of the surface is (3/4)*(h*c/lambda). Reason (R) : Photoelectric emission can be explained by Einstein's photoelectric equation.**
+    - (A) **[1]**
+- **Compartment 2025 · 55/B/S · Q27(a) (VI paper) [1.5]: (a) Use Einstein's photoelectron (sic) equation to explain the experimental features of photoelectric emissions.**
+    - (a) Einstein's photoelectric equation K_max = h*nu - h*nu_0 **[0.5]**
+    - 1. if nu > nu_0, K_max of ejected electron increases with frequency of incident radiation **[0.5]**
+    - 2. for nu < nu_0, K_max is negative which is not possible. So, no photoelectric emission takes place below threshold frequency. **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q15 [1]: Assertion (A) : In process of photoelectric emission using a monochromatic light, all emitted electrons do not have the same kinetic energy. Reason (R) : If radiation falling on a photosensitive surface consists of different wavelengths, the energy of emitted photoelectrons by absorbing photons of different wavelengths, shall be different.** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/4/1 · Q13 [1]: Assertion (A) : Electrons are ejected from the surface of zinc when it is irradiated by yellow light. Reason (R) : Energy associated with a photon of yellow light is more than the work function of zinc.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/5/1 · Q22(a-d1) [1.5]: (a) Write Einstein's photoelectric equation. ...**
+    - (a) h*nu = h*nu_0 + K_max = h*nu_0 + e*V_0 *[note: the 1 1/2 is printed level with this line; the scheme box gives (a) 1 1/2 for writing Einstein's photoelectric equation and Milliken's proof for the validity together]* **[1.5]**
+- **Board 2024 · 55/5/1 · Q22(b) [1.5]: (b) Explain the existence of threshold frequency of incident radiation for photoelectric emission from a given surface.**
+    - (b) since K_max must be non-negative therefore photo-electric emission is possible only when h*nu > h*nu_0, which implies the existence of nu_0 **[1.5]**
+- **Board 2024 · 55/B · Q26(a) (VI paper) [1]: Answer the following giving reasons : (a) The speed of emitted electrons depends on the work function of the photosensitive surface, for the incident radiation of a given frequency.**
+    - (a) The kinetic energy of the emitted electron KE = (1/2)*m*v^2 = h*nu - phi_0. From the above relation it is clear that kinetic energy of the emitted electrons depends upon the work function (phi_0). Hence the speed of the emitted electrons depends upon the work function. **[1]**
+- **Compartment 2024 · 55/B/S · Q13 (VI paper) [1]: Assertion (A) : The kinetic energy of the emitted photoelectrons depends upon the work function of the surface. Reason (R) : The maximum value of kinetic energy of photoelectrons is the difference of energy of incident photons and work function of the surface.**
+    - (A) **[1]**
+- **Compartment 2024 · 55/S/1 · Q25(a-d2) [1]: In photoelectric effect experiment, show the variation of (a) photocurrent with collector plate potential for a given surface for different intensities of incident radiation. Do the curves meet at any point ? If so, why ?** (also in 1 other set)
+    - Yes, these curves meet at stopping potential **[0.5]**
+    - For any surface, as the energy of photons does not depend upon intensity of light, at the stopping potential current reduces to zero. **[0.5]**
+- **Board 2023 · 55/1/1 · Q29 (part 1) [1]: How does Einstein's photoelectric equation explain the emission of electrons from a metal surface ? Explain briefly.**
+    - According to Einstein's photoelectric equation an electron absorbs a quantum of energy h*nu of incident radiation. If the energy of absorbed quantum exceeds the minimum energy needed by the electron to escape from the metal surface (work function phi_o), the electron is emitted. K_max = h*nu - phi_o **[1]**
+- **Board 2023 · 55/2/1 · Q35B [2]: (b) What is the effect on threshold frequency and stopping potential on increasing the frequency of incident beam of light ? Justify your answer.** (also in 2 other sets)
+    - first mark of the effect on threshold frequency *[note: printed 1/2 + 1/2 in one cell]*: OR There is no effect on threshold frequency since it is characteristic of the metal. **[0.5]**
+    - second mark of the effect on threshold frequency *[note: printed 1/2 + 1/2 in one cell]*: OR There is no effect on threshold frequency since it is characteristic of the metal. **[0.5]**
+    - first mark of the effect on stopping potential *[note: printed 1/2 + 1/2 in one cell]*: With increase in freqquency *[note: sic]* of incidents *[note: sic]* beam of light, stopping potential increases because to stop the photoelectrons of higher kinetic energy, larger retarding potential is required. **[0.5]**
+    - second mark of the effect on stopping potential *[note: printed 1/2 + 1/2 in one cell]*: With increase in freqquency *[note: sic]* of incidents *[note: sic]* beam of light, stopping potential increases because to stop the photoelectrons of higher kinetic energy, larger retarding potential is required. **[0.5]**
+- **Board 2023 · 55/5/1 · Q20B(i) [1]: (b) How would the stopping potential for a given photosensitive surface change if (i) the frequency of the incident radiation were increased ? and ... Justify your answer.** (also in 2 other sets)
+    - (i) With increase in frequency stopping potential will increase. **[0.5]**
+    - V_0 = (h/e) nu - phi_0/e **[0.5]**
+- **Board 2023 · 55/5/1 · Q20B(ii) [1]: (b) How would the stopping potential for a given photosensitive surface change if ... (ii) the intensity of incident radiation were decreased ? Justify your answer.** (also in 2 other sets)
+    - (ii) Stopping potential remains same. **[0.5]**
+    - Energy of photoelectron ejected is independent of intensity of radiation **[0.5]**
+- **Board 2023 · 55/B · Q29 (VI paper) [3]: Briefly explain how Einstein's photoelectric equation accounts for all observations on photoelectric effect.**
+    - Einstein's Photoelectric equation E_Kmax = h nu - phi_0 = h(nu - nu_0) **[1]**
+    - Observations: (i) Kinetic energy of emitted electron depends upon frequency and is independent of intensity of incident radiation. **[0.5]**
+    - (ii) there exists a threshold energy/cut off frequency below which no electron emission is possible As E_Kmax > 0 therefore nu > nu_0 **[0.5]**
+    - (iii) The photoelectric current depends upon intensity of incident radiation as more the intensity, more is the quanta incident and hence more photoelectrons emitted, thus more is photoelectric current. **[0.5]**
+    - (iv) Photoelectric emission is instantaneous, as absorption of quantum by an electron is instantaneous and therefore the emission of electrons is also instantaneous. **[0.5]**
+- **Compartment 2023 · 55/B · Q30A (part 1) (VI paper) [0.5]: (a) Write Einstein's photoelectric equation. Use it to : (i) explain the existence of threshold frequency for a given photosensitive surface. (ii) show that the stopping potential, V_0 varies linearly with the frequency v of incident radiation. Explain how the value of Planck's constant can be found from the V_0 versus v curve.**
+    - (a) Einstein's photoelectric equation: h nu = phi0 + E_k^max **[0.5]**
+- **Compartment 2023 · 55/B · Q30A(d2-i) (VI paper) [1]: (a) Write Einstein's photoelectric equation. Use it to : (i) explain the existence of threshold frequency for a given photosensitive surface.**
+    - (i) E_k^max = h nu - phi0; E_k^max = h(nu - nu_o); In case nu < nu_o, E_k^max < 0, Which is not possible. So, no frequency is possible below threshold frequency **[1]**
+- **SQP 2021-22 · Q2B(ii) [1]: Explain how does (i) photoelectric current and (ii) kinetic energy of the photoelectrons emitted in a photocell vary if the frequency of incident radiation is doubled, but keeping the intensity same? Show the graphical variation in the above two cases.**
+    - (ii) The kinetic energy of the photoelectron becomes more than the double of its original energy. As the work function of the metal is fixed, so incident photon of higher frequency and hence higher energy will impart more energy to the photoelectrons. **[0.5]**
+    - graph: KE (vertical) against f: a straight line rising from Wo, marked at the foot of the KE axis below the f axis, and cutting the f axis at fo **[0.5]**
+- **SQP 2021-22 · Q9(b) [1]: Light of wavelength 2000 Angstrom falls on a metal surface of work function 4.2 eV. (b) What will be the change in the energy of the emitted electrons if the intensity of light with same wavelength is doubled?**
+    - The energy of the emitted electrons does not depend upon intensity of incident light; hence the energy remains unchanged. **[1]**
+- **Board 2022 (Term 2) · 55/4/1 · Q9(b-I) [1]: (b) A photosensitive surface is illuminated with a beam of (i) yellow light, and (ii) red light, both of the same intensity. In which case will (I) photoelectrons have more E_k ? ... Justify your answer in each case.**
+    - (b) (I) E_K = h nu - phi_0 **[0.5]**
+    - as nu_Y > nu_R, (E_K)_y > (E_K)_R; For a given photosensitive surface, K.E. of photo-electrons will be more for yellow light. *[note: the last sentence is printed below the mark, with none of its own]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q2B [2]: (b) Why it is the frequency and not the intensity of light source that determines whether emission of photoelectrons will occur or not ? Explain.** (also in 2 other sets)
+    - b) According to the photon picture of light the emission of photoelectrons depend on the energy of photon incident on the metal surface which is determined by the frequency not by the intensity. **[2]**
+- **Compartment 2022 · 55/6/1 · Q7(b-d1) [1]: (b) Lights of wavelengths 430 nm, 450 nm and 660 nm are incident on a metal surface whose threshold wavelength is 600 nm. In which case/cases will photoemission take place and why ? Calculate the threshold frequency of the metal surface.** (also in 2 other sets)
+    - b) For photoelectric emission wavelength of radiation must be lesser than the threshold wavelength. **[0.5]**
+    - Thus lights of wavelength 430 nm and 450 nm can cause photoelectric emission **[0.5]**
+
+## 5. Einstein's equation numericals (§11.6)
+
+- **SQP 2026-27 · Q30(III) [1]: (III) A metal surface has a work function of 2 eV. The light of frequency 1.2e15 Hz falls on it. Which statement is correct? — A) No electron is emitted because the intensity is low. | B) Electrons are emitted with maximum kinetic energy less than 2 eV. | C) Electrons are emitted with maximum kinetic energy greater than 0 eV. | D) Electron emission depends only on the intensity of light and not on the frequency.**
+    - (C) **[1]**
+- **SQP 2025-26 · Q30(I) [2]: (I) If infrared radiation of 3 x 10^11 Hz is used as incident radiation, determine the reading of microammeter? Justify mathematically. *(figure in the paper: ask the instructor)***
+    - W_o = h*nu_o **[1]**
+    - threshold frequency nu_o = W_o/h = 6.35 x 1.6e-19/6.63e-34 = 1.5e15 Hz; infrared frequency < nu_o, so no photoelectrons are emitted and the microammeter reading = 0 **[1]**
+- **Board 2026 · 55/B · Q5 (VI paper) [1]: A beam of blue light is incident on a metal surface with a work function of phi0 = hc/(550 nm) and photoelectrons are ejected from the surface. If the blue light is replaced by red light of same intensity, then — A) emitted electrons will be more energetic. | B) emitted electrons will be less energetic. | C) no electrons are emitted. | D) less number of electrons are emitted.**
+    - (C) **[1]**
+- **SQP 2024-25 · Q30(III) [1]: (III) The threshold frequency for photoelectric effect on sodium corresponds to a wavelength of 500 nm. Its work function is about — A) 4e-19 J | B) 1 J | C) 2e-19 J | D) 3e-19 J**
+    - (A) **[1]**
+- **SQP 2024-25 · Q30A(IV) [1]: (IV) The maximum kinetic energy of photoelectrons emitted from a surface when photons of energy 6 eV fall on it is 4 eV. The stopping potential is — A) 2 V | B) 4 V | C) 6 V | D) 10 V**
+    - (B) **[1]**
+- **Board 2025 · 55/7/1 · Q26(b) [1.5]: (b) The work function of a metal is 2.4 eV. A stopping potential of 0.6 V is required to reduce the photocurrent to zero, in a photoelectric experiment. Calculate the wavelength of light used.**
+    - (b) eV_0 = hc/lambda - phi_0 **[0.5]**
+    - 0.6 = hc/lambda - 2.4; 3 = hc/lambda => 3 x 1.6e-19 = 6.63e-34 x 3e8/lambda **[0.5]**
+    - lambda = 1241/3 = 413.6 nm *[note: rounded in the scheme, not a slip; exact: 1241/3 = 413.67 nm; the line's own constants give 6.63e-34 x 3e8/(3 x 1.6e-19) = 414.4 nm]* **[0.5]**
+- **Board 2025 · 55/7/2 · Q23(b-d1) [1.5]: (b) Four metals with their work functions are listed below : K = 2.3 eV, Na = 2.75 eV, Mo = 4.17 eV and Ni = 5.15 eV. The radiation of wavelength 330 nm from a laser source placed 1 m away, falls on these metals. Which of these metals will not show photoelectric emission ?**
+    - (b) lambda = 330 nm; E = hc/lambda = 6.63e-34 x 3e8/(330e-9 x 1.6e-19) **[0.5]**
+    - = 3.77 eV **[0.5]**
+    - Mo and Ni will not show photoelectric emission **[0.5]**
+- **Board 2025 · 55/B · Q30A(iv) (VI paper) [1]: (iv) (a) The work function of a metal is 2.14 eV. When light of frequency 6e14 Hz is incident on the metal surface, photoemission of electrons occurs. The maximum kinetic energy of the emitted electrons is - — A) 0.34e-18 J | B) 0.40e-17 J | C) 0.51e-18 J | D) 0.55e-19 J**
+    - (D) **[1]**
+- **Board 2025 · 55/B · Q30B(iv) (VI paper) [1]: (iv) (b) The work function of a metal is 2.21 eV. The threshold frequency for the metal is — A) 2.1e13 Hz | B) 3.2e13 Hz | C) 5.3e14 Hz | D) 4.1e15 Hz**
+    - (C) **[1]**
+- **Compartment 2025 · 55/B/S · Q27(b) (VI paper) [1.5]: (b) Light of wavelength 450 nm is incident on three metals A, B and C of work functions 3.2 eV, 2.7 eV and 1.75 eV respectively. Which metal(s) will exhibit photoelectric effect ?**
+    - (b) E = hc/lambda = 6.63e-34 x 3e8/(450e-9 x 1.6e-19) eV **[0.5]**
+    - = 2.76 eV **[0.5]**
+    - therefore metal B & C will exhibit photo-electric effect **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q17(a) [1]: The work function of Caesium is 2.14 eV. (a) Find the threshold frequency for Caesium.**
+    - (a) phi_0/h = nu_0 **[0.5]**
+    - = 2.14 x 1.6e-19/6.63e-34 = 5.16e14 Hz **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q17(b) [1]: The work function of Caesium is 2.14 eV. ... (b) Find the wavelength of the incident light if the photocurrent is brought to zero by a stopping potential of 0.86 V.**
+    - (b) hc/lambda = K_max + phi_0 **[0.5]**
+    - lambda = hc/(K_max + phi_0); lambda = 6.63e-34 x 3e8/((2.14 + 0.86) x 1.6e-19); lambda = 4.14e-7 m **[0.5]**
+- **SQP 2023-24 · Q3 [1]: A metallic plate exposed to white light emits electrons. For which of the following colours of light, the stopping potential will be maximum? — A) Blue | B) Yellow | C) Red | D) Violet**
+    - (D) **[1]**
+- **Board 2024 · 55/1/1 · Q11 [1]: Two beams, A and B whose photon energies are 3.3 eV and 11.3 eV respectively, illuminate a metallic surface (work function 2.3 eV) successively. The ratio of maximum speed of electrons emitted due to beam A to that due to beam B is : — A) 3 | B) 9 | C) 1/3 | D) 1/9** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/2/1 · Q8 [1]: The work function for a photosensitive surface is 3.315 eV. The cut-off wavelength for photoemission of electrons from this surface is : — A) 150 nm | B) 200 nm | C) 375 nm | D) 500 nm**
+    - (C) **[1]**
+- **Board 2024 · 55/2/2 · Q8 [1]: A photosensitive surface has a work function of 2.00 eV. The maximum kinetic energy of electrons ejected from this surface by radiation of wavelength 300 nm is : — A) 0.54 eV | B) 1.07 eV | C) 1.61 eV | D) 2.14 eV**
+    - (D) **[1]**
+- **Board 2024 · 55/3/2 · Q20(i) [1.5]: Light of wavelength 500 nm is incident on caesium metal (work function 2.14 eV) and photoemission of electrons occurs. Calculate the (i) kinetic energy (in eV) of the fastest electrons and ... (Take hc = 1240 eV nm)**
+    - (i) using Einstein photoelectric equation: hc/lambda = K.E_max + phi_0 **[0.5]**
+    - K.E_max = hc/lambda - phi_0 = 1240 eV nm/500 nm - 2.14 eV **[0.5]**
+    - K.E_max = 0.34 eV **[0.5]**
+- **Board 2024 · 55/3/2 · Q20(ii) [0.5]: Light of wavelength 500 nm is incident on caesium metal (work function 2.14 eV) and photoemission of electrons occurs. Calculate the ... (ii) stopping potential for this situation. (Take hc = 1240 eV nm)**
+    - (ii) K.E_max = eV_0; therefore V_0 = 0.34 V **[0.5]**
+- **Board 2024 · 55/3/3 · Q20 (part 1) [1]: Light of wavelength 600 nm is incident on potassium (work function 2.3 eV). Will photoemission of electrons occur ? ... (Take hc = 1240 eV nm)**
+    - E = hc/lambda = 1240 eV nm/600 nm **[0.5]**
+    - = 2.06 eV *[note: truncated in the scheme, not a slip; exact: 1240/600 = 2.067 eV]*; since work function phi_0 = 2.3 eV; since E < phi_0 no emission will take place **[0.5]**
+- **Board 2024 · 55/3/3 · Q20 (part 2) [1]: Light of wavelength 600 nm is incident on potassium (work function 2.3 eV). ... What is the longest wavelength that will cause photoemission of electrons ? (Take hc = 1240 eV nm)**
+    - lambda_max = hc/phi = 1240 eV nm/2.3 eV **[0.5]**
+    - lambda_max = 539.13 nm **[0.5]**
+- **Board 2024 · 55/5/2 · Q22(i) [1]: A photosensitive surface of work function 2.1 eV is irradiated by radiation of wavelength 150 nm. Calculate (i) the threshold wavelength, ...**
+    - (a) phi0 = hc/lambda_0 *[note: the scheme prints a label (a) here; the question has no part (a)]* **[0.5]**
+    - (i) lambda_0 = 6.63e-34 x 3e8/(2.1 x 1.6e-19) = 5.92e-7 m *[note: rounded in the scheme, not a slip; exact: 5.9196e-7 m]* **[0.5]**
+- **Board 2024 · 55/5/2 · Q22(iii) [1]: A photosensitive surface of work function 2.1 eV is irradiated by radiation of wavelength 150 nm. Calculate ... and (iii) maximum kinetic energy of emitted photoelectron.**
+    - (iii) using Einstein equation hc/lambda = phi0 + K_max **[0.5]**
+    - K_max = (8.29 - 2.1) eV = 6.2 eV *[note: rounded in the scheme, not a slip; exact: 8.29 - 2.1 = 6.19 eV]* **[0.5]**
+- **Board 2024 · 55/5/3 · Q23(i) [1]: The threshold frequency for a metal is 3.0e14 Hz. A beam of frequency 9.0e14 Hz is incident on the metal. Calculate (i) the work function (in eV) of the metal and ...**
+    - (i) phi0 = h*nu_0 = 6.63e-34 x 3.0e14/1.6e-19 **[0.5]**
+    - = 1.24 eV *[note: rounded in the scheme, not a slip; exact: 1.243 eV]* **[0.5]**
+- **Board 2024 · 55/5/3 · Q23(ii) [2]: The threshold frequency for a metal is 3.0e14 Hz. A beam of frequency 9.0e14 Hz is incident on the metal. Calculate ... and (ii) the maximum speed of photoelectrons.**
+    - (ii) K_max = h*nu - h*nu_0 **[0.5]**
+    - (1/2) m V_max^2 = h(nu - nu_0); V_max = [2h(nu - nu_0)/m]^(1/2) **[0.5]**
+    - V_max = [2 x 6.63e-34 (9 - 3) x 1e14/9.1e-31]^(1/2) **[0.5]**
+    - = 9.35e5 m/s *[note: rounded in the scheme, not a slip; exact: 9.3503e5 m/s]* **[0.5]**
+- **Compartment 2024 · 55/B/S · Q27(a) (VI paper) [1.5]: The threshold frequency for a metal surface for photoelectric emission is 4e14 Hz. When a light of frequency v is incident upon it, the emitted photoelectrons are stopped by a stopping potential of 4.98 V. Calculate : (a) work function of the metal, and**
+    - Work Function (phi_o) = h*nu_0 **[0.5]**
+    - = 6.63e-34 x 4 x 1e14 = 2.65e-19 J *[note: rounded in the scheme, not a slip; exact: 2.652e-19 J]* **[1]**
+- **Compartment 2024 · 55/B/S · Q27(b) (VI paper) [1.5]: The threshold frequency for a metal surface for photoelectric emission is 4e14 Hz. When a light of frequency v is incident upon it, the emitted photoelectrons are stopped by a stopping potential of 4.98 V. Calculate : ... (b) the value of v.**
+    - From the Photoelectric equation:- eV_o = h*nu - h*nu_0 *[note: the box prints (b) as 'The value of the function of the metal' 1 1/2 (sic; the value of nu)]* **[0.5]**
+    - 1.6e-19 x 4.98 = 6.63e-34 [nu - 4 x 1e14]; On solving:- nu = 1.6e15 Hz *[note: rounded in the scheme, not a slip; exact: 1.602e15 Hz]* **[1]**
+- **Compartment 2024 · 55/S/3 · Q25(a) [1.5]: Radiations of frequency 3.0e15 Hz are incident on a photosensitive surface of threshold frequency 1.0e15 Hz. Calculate : (a) work function of the surface**
+    - (a) phi_0 = h*v_0 *[note: the scheme prints v for the paper's nu]* **[0.5]**
+    - = 6.63e-34 x 1.0e15 **[0.5]**
+    - = 6.63e-19 J = 4.14 eV *[note: rounded in the scheme, not a slip; exact: 4.144 eV with 1 eV = 1.6e-19 J]* **[0.5]**
+- **Compartment 2024 · 55/S/3 · Q25(b) [1.5]: Radiations of frequency 3.0e15 Hz are incident on a photosensitive surface of threshold frequency 1.0e15 Hz. Calculate : ... (b) maximum kinetic energy of photoelectrons**
+    - (b) K.E._max = h(v - v_0) *[note: the scheme prints v for the paper's nu]* **[0.5]**
+    - = 6.63e-34 [3.0e15 - 1.0e15] **[0.5]**
+    - = 13.26e-19 J = 8.29 eV *[note: rounded in the scheme, not a slip; exact: 8.2875 eV with 1 eV = 1.6e-19 J]* **[0.5]**
+- **Board 2023 · 55/1/2 · Q4 [1]: A photon of energy 7 eV is incident on a metal surface having the work function of 3.75 eV. The stopping potential is : — A) 1.75 eV | B) 2.45 eV | C) 3.25 eV | D) 3.75 eV**
+    - Since no option is correct award 1 mark even if student does not attempt. **[1]**
+- **Board 2023 · 55/1/2 · Q27 [3]: The threshold wavelength for a metal is 3315 Angstrom. What should be the wavelength of light incident on the metal surface so that the maximum kinetic energy of the emitted photoelectrons be 1.25 eV ?**
+    - lambda_o = 3315 Angstrom; K_max = 1.25 eV = 1.25 x 1.6e-19 J = 2e-19 J = 0.2e-18 J; work function = phi_o = hc/lambda_o **[0.5]**
+    - = 6.63e-34 x 3e8/(3315e-10) = 0.6e-18 J **[0.5]**
+    - using h nu = phi_o + K_max: hc/lambda = phi_o + K_max **[0.5]**
+    - = (0.6e-18 + 0.2e-18) J = 0.8e-18 J **[0.5]**
+    - lambda = hc/(0.8e-18) = 6.63e-34 x 3e8/(0.8e-18) **[0.5]**
+    - = 24.86e-8 m = 2486e-10 m = 2486 Angstrom *[note: rounded in the scheme, not a slip; exact: 2.48625e-7 m = 2486.25 Angstrom]* **[0.5]**
+- **Board 2023 · 55/1/3 · Q6 [1]: In an experiment, photons of energy 7.5 eV are incident on a metal surface. Electrons emitted from the metal surface are stopped by an electrode at a potential of -4.5 V w.r.t. the metal. The work function of the metal is : — A) 3.0 eV | B) 4.5 eV | C) 7.5 eV | D) 12.0 eV**
+    - (A) **[1]**
+- **Board 2023 · 55/2/2 · Q12 [1]: A photon of wavelength 663 nm is incident on a metal surface. The work function of the metal is 1.50 eV. The maximum kinetic energy of the emitted photo electrons is — A) 3.0e-20 J | B) 6.0e-20 J | C) 4.5e-20 J | D) 9.0e-20 J**
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q11 [1]: Light of frequency 6.4e14 Hz is incident on a metal of work function 2.14 eV. The maximum kinetic energy of the emitted electrons is about : — A) 0.25 eV | B) 0.51 eV | C) 1.02 eV | D) 0.10 eV** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/4/1 · Q7 [1]: Photons of energy 3.2 eV are incident on a photosensitive surface. If the stopping potential for the emitted electrons is 1.5 V, the work function for the surface is : — A) 1.5 eV | B) 1.7 eV | C) 3.2 eV | D) 4.7 eV** (also in 1 other set)
+    - (B) **[1]**
+- **Board 2023 · 55/4/2 · Q4 [1]: Photons of energy 4.3 eV are incident on a photosensitive surface of work function 2.3 eV. The stopping potential for photoelectrons is : — A) 2.0 eV | B) 2.3 eV | C) 4.3 eV | D) 6.6 eV**
+    - None of the option is correct. Award 1 mark to each student. **[1]**
+- **Board 2023 · 55/4/3 · Q2 [1]: A light of frequency v is incident on a metal surface whose work function is W_0. The kinetic energy of emitted electron is K. If the frequency of the incident light is doubled then the kinetic energy of emitted electron will be : — A) 2K | B) more than 2K | C) between K and 2K | D) less than K**
+    - (B) **[1]**
+- **Compartment 2023 · 55/B · Q10 (VI paper) [1]: The work function of potassium is 2.3 eV and threshold wavelength for it is 540 nm. The threshold wavelength for a metal whose work function is 4.6 eV will be : — A) 135 nm | B) 270 nm | C) 540 nm | D) 1080 nm**
+    - (B) **[1]**
+- **Compartment 2023 · 55/C/1 · Q21 [2]: Light of wavelength 3500 Angstrom is incident on two metals A and B. Which of them will yield photoelectrons, if their work functions are 4.2 eV and 1.9 eV respectively ? Make the necessary calculations to justify your answer.** (also in 2 other sets)
+    - E = lambda c/lambda *[note: sic; hc/lambda]* = 6.63e-34 x 3e8/(3500e-10 x 1.6e-19) eV *[note: box: Calculation of energy of incident light in 'eV' 1, Conclusion with justification 0.5 + 0.5; the formula line has no mark of its own]* **[0.5]**
+    - E = 3.55 eV **[0.5]**
+    - Metal B **[0.5]**
+    - Since energy of incident light is more than the work function of metal 'B'. **[0.5]**
+- **SQP 2021-22 · Q9(a) [1]: Light of wavelength 2000 Angstrom falls on a metal surface of work function 4.2 eV. (a) What is the kinetic energy (in eV) of the fastest electrons emitted from the surface?**
+    - lambda = 2000 Angstrom = (2000e-10)m; W_o = 4.2eV; h = 6.63e-34 JS; Using Einstein's photoelectric equation K.E. = (6.2 - 4.2) eV = 2.0 eV *[note: rounded in the scheme, not a slip; exact: hc/lambda = 6.63e-34 x 3e8/2000e-10 = 9.945e-19 J = 6.216 eV, K.E. = 2.02 eV]* **[1]**
+- **SQP 2021-22 · Q9(c) [1]: Light of wavelength 2000 Angstrom falls on a metal surface of work function 4.2 eV. (c) If the same light falls on another surface of work function 6.5 eV, what will be the energy of emitted electrons?**
+    - For this surface, electrons will not be emitted as the energy of incident light (6.2 eV) is less than the work function (6.5 eV) of the surface. **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q9(ii) [1.5]: Photoelectrons are emitted from a metal surface when illuminated with UV light of wavelength 330 nm. The minimum amount of energy required to emit the electrons from the surface is 3.5e-19 J. Calculate : ... (ii) the kinetic energy of the photoelectron.**
+    - ii) Kinetic energy of photoelectron K.E. = E - phi_0 **[0.5]**
+    - = (6.027e-19 - 3.5e-19) J **[0.5]**
+    - = 2.527e-19 J **[0.5]**
+- **Board 2022 (Term 2) · 55/1/2 · Q5(a) [1.5]: Ultra-violet light of wavelength 200 nm from a source is incident on a metal surface. If the stopping potential is -2.5 V, (a) calculate the work function of the metal, and ...**
+    - a) lambda = 200 nm, stopping potential = - 2.5V; K.E. = 2.5 x 1.6e-19 J = 4e-19 J *[note: the K.E. line is printed with no mark of its own]*; E = h nu = h c/lambda **[0.5]**
+    - = 6.63e-34 x 3e8 / (200e-9) = 9.945e-19 J *[note: the substitution line is printed with no mark of its own]* **[0.5]**
+    - Work function = E - eV = (9.945e-19 - 4e-19) J = 5.595e-19 J *[note: sic; 9.945e-19 - 4e-19 = 5.945e-19 J]* **[0.5]**
+- **Board 2022 (Term 2) · 55/1/2 · Q5(b) [1.5]: Ultra-violet light of wavelength 200 nm from a source is incident on a metal surface. If the stopping potential is -2.5 V, ... and (b) How would the surface respond to a high intensity red light of wavelength 6328 Angstrom produced by a laser ?**
+    - b) Wavelength of red light = 6328 Angstrom; E = h nu = h c/lambda *[note: printed with no mark of its own]*; = 6.63e-34 x 3e8 / (6328e-10) **[0.5]**
+    - = 0.00314e-16 J = 3.14e-19 J *[note: the 1/2 is printed between these two lines]* **[0.5]**
+    - Energy of red light < work function of metal surface; therefore No emission of photoelectrons takes place. *[note: the 1/2 is printed between these two lines]* **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q2B [2]: (b) Photoelectric emission occurs when a surface is irradiated with the radiation of frequency (i) nu_1, and (ii) nu_2. The maximum kinetic energy of the electrons emitted in the two cases are K and 2K respectively. Obtain the expression for the threshold frequency for the surface.** (also in 2 other sets)
+    - K = h nu_1 - phi0 and 2K = h nu_2 - phi0 *[note: printed 1/2 + 1/2 in one cell; first: K = h nu_1 - phi0]* **[0.5]**
+    - K = h nu_1 - phi0 and 2K = h nu_2 - phi0 *[note: printed 1/2 + 1/2 in one cell; second: 2K = h nu_2 - phi0]* **[0.5]**
+    - => 2(h nu_1 - phi0) = h nu_2 - phi0 *[note: printed at the foot of p3 with no mark of its own]*; => 2h nu_1 - 2 phi0 = h nu_2 - phi0 **[0.5]**
+    - => h(2 nu_1 - nu_2) = phi0 = h nu_0; => (2 nu_1 - nu_2) = phi0 = nu_0 *[note: sic; phi0/h = nu_0]* *[note: these two lines are printed with no mark of their own]*; => nu_0 = 2 nu_1 - nu_2 **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q4(b) [2]: (b) Can this photon cause emission of an electron from the surface of Cs of work function 2.14 eV ? If yes, what will be maximum kinetic energy of the photoelectron ?**
+    - b) Energy of photon in eV: E = 6.5e-19 J = 4.06 eV **[0.5]**
+    - because E > phi_0 There will be photoelectric emission. **[0.5]**
+    - K.E of photoelectron E_k = E - phi_0 **[0.5]**
+    - = 4.06 - 2.14 *[note: printed with no mark of its own]* = 1.92 eV **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q5(ii) [1]: The work function of a metal is 2.31 eV. Photoelectric emission occurs when light of frequency 6.4e14 Hz is incident on the metal surface. Calculate : ... (ii) the maximum kinetic energy of the emitted electron and ...**
+    - ii) K_max = E - phi_0 **[0.5]**
+    - = 2.65 - 2.31 *[note: printed with no mark of its own]* = 0.34eV **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q5(iii) [1]: The work function of a metal is 2.31 eV. Photoelectric emission occurs when light of frequency 6.4e14 Hz is incident on the metal surface. Calculate : ... (iii) the stopping potential of the surface.**
+    - iii) eV_o = K_max **[0.5]**
+    - V_o = 0.34 V **[0.5]**
+- **Board 2022 (Term 2) · 55/5/3 · Q7(b) [2]: (b) The work function of a metal is 4.50 eV. Find the frequency of light to be used to eject electrons from the metal surface with a maximum kinetic energy of 6.06e-19 J.**
+    - (b) From Einstein for equation of photo electric effect: h nu = W_o + KE_max **[0.5]**
+    - = 4.5 x 1.6e-19 + 6.06e-19 *[note: the 1/2 is printed between the line above and this line, nearer this line]* **[0.5]**
+    - = (7.2 + 6.06) x 1e-19 J; = 13.26e-19 J **[0.5]**
+    - nu = 13.26e-19/(6.6e-34); = 2 x 1e15 Hz *[note: rounded in the scheme, not a slip; exact: 2.01e15 Hz]* **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q7(b-d2) [1]: (b) Lights of wavelengths 430 nm, 450 nm and 660 nm are incident on a metal surface whose threshold wavelength is 600 nm. In which case/cases will photoemission take place and why ? Calculate the threshold frequency of the metal surface.** (also in 2 other sets)
+    - Threshold frequency (nu_o): nu_o = c/lambda_o = 3e8/(600e-9) = 5e14 Hz *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q9(a) [1.5]: A beam of light of wavelength 500 nm is incident on a photosensitive surface. If the threshold wavelength for the surface is 663 nm, then calculate : (a) the work function for the surface, and**
+    - (a) E = h nu = h c/lambda **[0.5]**
+    - = 6.63e-34 x 3e8/(500e-9) J **[0.5]**
+    - = 3.99e-19 J = 2.49 eV *[note: sic; this is the energy of the 500 nm photon, not the work function asked in (a): W_0 = hc/lambda_0 = 6.63e-34 x 3e8/663e-9 = 3.0e-19 J = 1.875 eV, which the scheme evaluates only inside (b), as 1.89; also 6.63e-34 x 3e8/500e-9 = 3.978e-19 J, so 3.98e-19 J, not 3.99e-19 J; 2.49 eV is right: 2.486 eV]* **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q9(b) [1.5]: A beam of light of wavelength 500 nm is incident on a photosensitive surface. If the threshold wavelength for the surface is 663 nm, then calculate : ... (b) the maximum kinetic energy (in eV) of the photoelectrons.**
+    - (b) therefore E_k = h nu - W_0 = h nu - hc/lambda_0 **[0.5]**
+    - = 2.49eV - 6.63e-34 x 3e8/(663e-9 x 1.6e-19) eV **[0.5]**
+    - = 2.49 eV - 1.89 = 0.6 eV *[note: sic; hc/lambda_0 = 6.63e-34 x 3e8/(663e-9 x 1.6e-19) eV = 1.875 eV, not 1.89; K_max = 2.486 - 1.875 = 0.611 eV, so the printed 0.6 eV stands to one decimal]* **[0.5]**
+
+## 6. Photon energy and momentum (§11.7)
+
+- **Compartment 2026 · 55/B/7 · Q7 (VI paper) [1]: The momentum of a photon of wavelength 663 nm is : — A) 1e-24 kg m/s | B) 1e-25 kg m/s | C) 1e-27 kg m/s | D) 1e-29 kg m/s**
+    - (C) (inferred: p = h/lambda = 6.63e-34/663e-9 = 1e-27 kg m/s) **[1]**
+- **Board 2025 · 55/7/1 · Q8 [1]: The frequency of a photon of energy 1.326 eV is : — A) 1.18e14 Hz | B) 3.20e14 Hz | C) 4.20e15 Hz | D) 4.80e15 Hz** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2025 · 55/B · Q16 (VI paper) [1]: Assertion (A) : A photon behaves as a particle. Reason (R) : A photon possesses both energy and momentum.**
+    - (A) **[1]**
+- **Board 2025 · 55/B · Q30(i) (VI paper) [1]: (i) The packet of electromagnetic energy is called - — A) Photon | B) Neutron | C) Molecule | D) Quark**
+    - (A) **[1]**
+- **Board 2025 · 55/B · Q30(ii) (VI paper) [1]: (ii) A photon has energy 3.3e-19 J. Its momentum is - — A) 9.9e-11 kg.m/s | B) 9.9e-26 kg.m/s | C) 1.1e-27 kg.m/s | D) 3.3e-25 kg.m/s**
+    - (C) **[1]**
+- **Compartment 2025 · 55/S/2 · Q17(i) [1]: Monochromatic light of frequency 7.0e14 Hz is produced by a laser. The power emitted is 21 mW. Calculate (i) the energy of a photon in the light beam,**
+    - (i) E = h*nu **[0.5]**
+    - = 6.63e-34 x 7.0e14 = 4.64e-19 J (= 2.90 eV) **[0.5]**
+- **Board 2024 · 55/2/3 · Q8 [1]: The momentum (in SI units) associated with a photon of energy 1.5 eV is : — A) 4e-27 | B) 8e-28 | C) 2e-30 | D) 6e-29**
+    - (B) **[1]**
+- **Board 2024 · 55/5/2 · Q22(ii) [1]: A photosensitive surface of work function 2.1 eV is irradiated by radiation of wavelength 150 nm. Calculate ... (ii) energy (in eV) of an incident photon, ...**
+    - (ii) energy of incident photon = hc/lambda **[0.5]**
+    - = 6.63e-34 x 3e8/(150e-19 x 1.6e-19) *[note: sic; lambda = 150 nm = 150e-9 m, and 6.63e-34 x 3e8/(150e-9 x 1.6e-19) = 8.2875 eV, so only the printed exponent is wrong]* = 8.29 eV **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q31A(ii-1) [1]: (a) (ii) Monochromatic light of frequency 5.0e14 Hz is produced by a source of power output 3.315 mW. Calculate : (1) energy of the photon in the beam** (also in 2 other sets)
+    - (ii) (1) E = h*nu **[0.5]**
+    - = 6.63e-34 x 5e14 = 3.315e-19 J **[0.5]**
+- **Board 2023 · 55/2/3 · Q2 [1]: The energy of a photon of wavelength 663 nm is — A) 6.64e-20 J | B) 5.18e-19 J | C) 3.0e-19 J | D) 2.0e-20 J**
+    - (C) **[1]**
+- **Board 2023 · 55/3/3 · Q2 [1]: The momentum of a photon of wavelength lambda is : — A) h lambda/c^2 | B) h lambda/c | C) h/lambda | D) zero**
+    - (C) **[1]**
+- **Board 2023 · 55/5/1 · Q7 [1]: The energy of a photon of wavelength lambda is — A) h*c*lambda | B) h*c/lambda | C) lambda/(h*c) | D) lambda*h/c** (also in 1 other set)
+    - (B) **[1]**
+- **Board 2023 · 55/5/3 · Q7 [1]: E, c and nu represent the energy, velocity and frequency of a photon. Which of the following represents its wavelength ? — A) h*nu/c^2 | B) h*nu | C) h*c/E | D) h*nu/c**
+    - (C) **[1]**
+- **Board 2023 · 55/B · Q11 (VI paper) [1]: The energy of a photon in a beam of red light with a wavelength of 6.60e-7 m is close to : — A) 4.42e-19 J | B) 4.0e-19 J | C) 2.19e-19 J | D) 3.0e-19 J**
+    - (D) **[1]**
+- **Board 2023 · 55/B · Q18 (VI paper) [1]: Assertion (A) : The energy (E) and momentum (p) of a photon are related as p = h/E. Reason (R) : Photons behave as a wave.**
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q9(i) [1.5]: Photoelectrons are emitted from a metal surface when illuminated with UV light of wavelength 330 nm. The minimum amount of energy required to emit the electrons from the surface is 3.5e-19 J. Calculate : (i) the energy of the incident radiation, and**
+    - i) Energy of incident radiation E = h nu = h c/lambda **[0.5]**
+    - = 6.63e-34 x 3e8 / 330e-9 **[0.5]**
+    - = 6.027e-19 J **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q4(a) [1]: (a) Calculate the frequency of a photon of energy 6.5e-19 J.**
+    - a) E = h nu *[note: box: a]* calculation of frequency 1, b) determination of energy for electron emission 2) **[0.5]**
+    - nu = E/h = 6.5e-19 / 6.63e-34 *[note: printed with no mark of its own]* = 9.8e14 Hz **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q5(i) [1]: The work function of a metal is 2.31 eV. Photoelectric emission occurs when light of frequency 6.4e14 Hz is incident on the metal surface. Calculate : (i) the energy of the incident radiation, ...**
+    - i) E = h nu *[note: box: (i) Calculation of energy - 1, (ii) Maximum kinetic energy - 1, (iii) Stopping potential - 1]* **[0.5]**
+    - = 6.63e-34 x 6.4e14 = 4.24e-19 J *[note: printed with no mark of their own]* =2.65 eV **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q9(a) [2]: (a) Calculate the energy and momentum of a photon in a monochromatic beam of wavelength 331.5 nm.**
+    - (a) Energy of photon, E = h nu; E = h c/lambda = 6.63e-34 x 3e8/(331.5e-9) **[0.5]**
+    - E = 6e-19 J **[0.5]**
+    - momentum (p): p = h/lambda **[0.5]**
+    - = 6.63e-34/(331.5e-9); p = 2e-27 kg m s^-1 *[note: the 1/2 is printed between the substitution and the result]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q9(b) [1]: (b) How fast should a hydrogen atom travel in order to have the same momentum as that of the photon in part (a) ?**
+    - (b) Momentum of H atom = momentum of the photon = 2e-27 kg m s^-1; p = mu *[note: the 1/2 is printed between these two lines]* **[0.5]**
+    - u = p/m = 2e-27/(1.67e-27) m s^-1; u = 1.20 m s^-1 **[0.5]**
+
+## 7. Photons per second in a beam (§11.7)
+
+- **Board 2025 · 55/B · Q30(iii) (VI paper) [1]: (iii) Monochromatic light of frequency 5.0e14 Hz is produced by a source. The power emitted is 3.315 mW. The number of photons emitted per second, on an average, by the source is - — A) 5.0e14 | B) 6.0e15 | C) 1.0e16 | D) 2.0e17**
+    - (C) **[1]**
+- **Compartment 2025 · 55/B/S · Q9 (VI paper) [1]: A beam of red light and a beam of blue light have equal intensities. It implies that : — A) Red light beam has higher number of photons than that in blue light beam. | B) Blue light beam has higher number of photons than that in red light beam. | C) Both beams contain the same number of photons. | D) The momentum of a photon of red light beam is more than that of a photon of blue light beam.**
+    - (A) **[1]**
+- **Compartment 2025 · 55/S/2 · Q17(ii) [1]: Monochromatic light of frequency 7.0e14 Hz is produced by a laser. The power emitted is 21 mW. Calculate ... and (ii) the number of photons per second, on an average, emitted by the source.**
+    - (ii) N = P/E **[0.5]**
+    - = 21e-3/4.64e-19 = 4.52e16 photons per second **[0.5]**
+- **Board 2024 · 55/3/1 · Q20 [2]: The minimum intensity of white light that our eyes can perceive is about 0.1 nWm^-2. Calculate the number of photons of this light entering our pupil (area 0.4 cm^2) per second. (Take average wavelength of white light = 500 nm and Planck's constant = 6.6e-34 Js)**
+    - total energy gained per second from photon = IA; E = N h nu **[0.5]**
+    - IA = N x hc/lambda; N = [IA]*lambda/(hc); N = [0.1e-9 x 0.4e-4] x 500e-9/(6.6e-34 x 3e8) **[1]**
+    - N = 1.01e4 **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q31A(ii-2) [1]: (a) (ii) Monochromatic light of frequency 5.0e14 Hz is produced by a source of power output 3.315 mW. Calculate : ... (2) number of photons emitted per second by the source** (also in 2 other sets)
+    - (2) n = P/E **[0.5]**
+    - = 3.315e-3/3.315e-19 = 1e16 s^-1 **[0.5]**
+
+## 8. Matter waves (§11.8)
+
+- **Compartment 2026 · 55/7/1 · Q17 [2]: Calculate the kinetic energy of an electron which has the de Broglie wavelength of 600 nm associated with it.**
+    - lambda = h/sqrt(2*m*K), so K = h^2/(2*m*lambda^2) **[0.5]**
+    - K = (6.63e-34)^2/(2*9.1e-31*(600e-9)^2) **[1]**
+    - K = 6.71e-25 J (= 4.19e-6 eV) **[0.5]**
+- **Board 2023 · 55/3/1 · Q29 (part 1) [2]: Calculate the wavelength of de Broglie waves associated with a proton having (500/1.673) eV energy. How will the wavelength be affected for an alpha particle having the same energy ?**
+    - lambda = h/sqrt(2mK) **[0.5]**
+    - K = (500/1.673) eV = (500 x 1.6e-19/1.673) J **[0.5]**
+    - lambda_p = 6.63e-34/sqrt(2 x 1.673e-27 x (500 x 1.6e-19/1.673)) **[0.5]**
+    - = 1.65e-12 m *[note: rounded in the scheme, not a slip; exact: 6.63e-34/sqrt(1.6e-43) = 6.63e-34/4e-22 = 1.6575e-12 m]* **[0.5]**
+- **Board 2023 · 55/3/2 · Q26(b) [2]: (b) Calculate the energy acquired by and de Broglie wavelength associated with, an electron accelerated through a potential difference of 400 V.**
+    - (b) Energy acquired = qV_o *[note: scheme writes V_o for the paper's V]* **[0.5]**
+    - = 1.6e-19 x 400 = 6.4e-17 J = 400 eV **[0.5]**
+    - lambda = h/sqrt(2mK) **[0.5]**
+    - lambda = 6.63e-34/sqrt(2 x 9.1e-31 x 6.4e-17); lambda = 0.61e-10 m = 0.6145 A0 *[note: sic; 6.63e-34/sqrt(1.1648e-46) = 6.143e-11 m = 0.6143 A0; the 0.61e-10 m is right]* **[0.5]**
+- **Board 2023 · 55/3/3 · Q30(b) [1]: (b) Calculate the momentum of an electron having de Broglie wavelength of 3.0 Angstrom.**
+    - (b) Momentum, p = h/lambda **[0.5]**
+    - = 6.63e-34/(3e-10); p = 2.21e-24 kg m/s **[0.5]**
+- **Board 2022 (Term 2) · 55/1/3 · Q7(a) [1.5]: The de-Broglie wavelength associated with an electron is 0.30 nm. Calculate : (a) the speed, and ...**
+    - a) lambda = h/(mv) **[0.5]**
+    - v = h/(m lambda) = 6.63e-34/(9.1e-31 x 0.30e-9) **[0.5]**
+    - = 2.41e6 m/s *[note: sic; 6.63e-34/(9.1e-31 x 0.30e-9) = 2.43e6 m/s]* **[0.5]**
+- **Board 2022 (Term 2) · 55/1/3 · Q7(b) [1.5]: The de-Broglie wavelength associated with an electron is 0.30 nm. Calculate : ... (b) the kinetic energy (in eV), of the electron.**
+    - b) K.E. = (1/2) m v^2 *[note: the 1/2 is printed between this line and the next]* **[0.5]**
+    - = (1/2) x 9.1e-31 x (2.41e6)^2 J *[note: printed with no mark of its own]*; = 26.42e-19 J *[note: rounded in the scheme, not a slip; exact: 26.427e-19 J from the printed v]* **[0.5]**
+    - K.E in eV = 26.42e-19/1.6e19 = 16.5 eV *[note: sic; the denominator is 1.6e-19 J/eV; 26.42e-19/1.6e-19 = 16.5 eV, but with v = 2.43e6 m/s, K.E. = h^2/(2 m lambda^2) = 2.68e-18 J = 16.8 eV]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q9(i) [1]: An electron is accelerated from rest through a potential difference of 100 V. Find : (i) the wavelength associated with ... the electron.**
+    - (i) lambda = 1.23/sqrt(V) nm = 1.23/sqrt(100) **[0.5]**
+    - = 0.123 nm **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q9(ii) [1]: An electron is accelerated from rest through a potential difference of 100 V. Find : ... (ii) the momentum of and ... the electron.**
+    - (ii) p = h/lambda **[0.5]**
+    - = 6.63e-34 / (0.123e-9) *[note: printed with no mark of its own]* = 5.4e-24 kg m s^-1 **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q9(iii) [1]: An electron is accelerated from rest through a potential difference of 100 V. Find : ... (iii) the velocity required (sic) by, the electron.**
+    - (iii) v = p/m **[0.5]**
+    - v = 5.4e-24 / 9.1e-31 *[note: printed with no mark of its own]* = 5.9e6 m/s **[0.5]**
+- **Board 2022 (Term 2) · 55/4/3 · Q8 (part 2) [1.5]: A proton is accelerated through a potential difference V. After acceleration, the de Broglie wavelength associated with it is lambda. If the proton is replaced by an alpha particle, then find the de Broglie wavelength associated with it if it were accelerated through the same potential difference V. What will be the momentum of the alpha particle ?**
+    - lambda_alpha = h/p_p *[note: sic; lambda_p = h/p_p]*, lambda_alpha = h/p_alpha **[0.5]**
+    - p_alpha/p_p = 1/(2 sqrt(2)) *[note: sic; p_alpha/p_p = lambda_p/lambda_alpha = 2 sqrt(2)]*, **[0.5]**
+    - p_alpha = 2 sqrt(2) p_p **[0.5]**
+- **Board 2022 (Term 2) · 55/5/2 · Q5(i) [1.5]: An alpha particle is accelerated through a potential difference of 100 V. Calculate : (i) The speed acquired by the alpha particle, and**
+    - i) v = sqrt(2qV/m) **[0.5]**
+    - = sqrt(2 x 2 x 1.6e-19 x 100/(6.4e-27)) **[0.5]**
+    - = 1 x 1e5 m/s **[0.5]**
+- **Board 2022 (Term 2) · 55/5/2 · Q5(ii) [1.5]: An alpha particle is accelerated through a potential difference of 100 V. Calculate : ... (ii) The de-Broglie wavelength associated with it. (Take mass of alpha particle = 6.4e-27 kg)**
+    - ii) lambda = h/p = h/(mv) **[0.5]**
+    - = 6.63e-34/(6.4e-27 x 1e5) *[note: the 1/2 is printed level with the numerator]* **[0.5]**
+    - lambda = 1e-12 m *[note: rounded in the scheme, not a slip; exact: 1.04e-12 m]* **[0.5]**
+
+## 9. Meaning of matter waves (§11.8)
+
+- **SQP 2024-25 · Q16 [1]: Assertion (A): de Broglie's wavelength of a freely falling body keeps decreasing with time. Reason (R): The momentum of the freely falling body increases with time.**
+    - (A) **[1]**
+- **Board 2024 · 55/2/2 · Q26(a) [1]: (a) Briefly explain de Broglie hypothesis for wave nature of matter.**
+    - (a) moving particles of matter display wave like properties under suitable conditions; the wavelength lambda associated with a particle of momentum p is given as lambda = h/p = h/(m*v); lambda is the attribute of a wave while momentum is a typical attribute of particle **[1]**
+- **Board 2024 · 55/4/2 · Q18 (part 1) [1]: What are matter waves ?**
+    - The waves associated with every moving particle are called matter waves. **[1]**
+- **Compartment 2024 · 55/S/1 · Q31A(i-d1) [1]: (a) (i) What are matter waves ?** (also in 2 other sets)
+    - (i) Wave associated with a mass in motion is called matter wave. **[1]**
+- **Board 2022 (Term 2) · 55/4/1 · Q2B (part 1) [0.5]: (b) What are matter waves ? A proton and an alpha particle are accelerated through the same potential difference. Find the ratio of the de Broglie wavelength associated with the proton to that with the alpha particle.** (also in 2 other sets)
+    - b) Wave associated with moving material particle **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q9(a) (VI paper) [1]: (a) Write two differences between matter waves and electromagnetic waves.**
+    - (a) (1) Matter waves are associated with every moving mass. | (1) EM waves can only be produced by accelerating charged particles. **[0.5]**
+    - (2) Matter waves associated with moving particle cannot achieve a speed of 3e8 m/s. | (2) Speed of EM wave in free space is 3e8 m/s. *[note: the 1/2 is printed between differences (1) and (2); the box gives 1/2 + 1/2 for the two differences]* **[0.5]**
+
+## 10. de Broglie wavelength of accelerated particles (§11.8)
+
+- **SQP 2025-26 · Q21B [2]: Plot a graph showing variation of de-Broglie wavelength lambda versus 1/sqrt(V), where V is accelerating potential for a particle of mass m and charge q. Obtain the slope of this graph.**
+    - graph: lambda against 1/sqrt(V), straight line through the origin **[1]**
+    - lambda = h/(m*v) = h/sqrt(2*m*q*V); comparing with y = m*x: slope = h/sqrt(2*m*q) **[1]**
+- **Compartment 2025 · 55/S/3 · Q17 [2]: An electron of mass m and charge e is accelerated from rest through a potential V. Prove that, after acceleration, the de Broglie wavelength associated with the electron is proportional to 1/sqrt(V).**
+    - electron accelerated from rest through potential V: (1/2)*m*v^2 = e*V **[0.5]**
+    - v = sqrt(2*e*V/m) **[0.5]**
+    - de Broglie wavelength lambda = h/(m*v) **[0.5]**
+    - lambda = h/(m*sqrt(2*e*V/m)) = h/sqrt(2*m*e*V); for given m and e, lambda proportional to 1/sqrt(V) **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q31A(i-d2) [2]: (a) (i) ... A particle of mass m and charge q is accelerated from rest through a potential difference V. Obtain an expression for de Broglie wavelength associated with the particle.** (also in 2 other sets)
+    - Particle of mass m and charge q gains energy in the form of kinetic energy. (1/2)mv^2 = qV **[0.5]**
+    - (mv)^2 = 2qVm; mv = sqrt(2mqV) **[0.5]**
+    - Accordingly to de-Broglie relation lambda = h/(mv) **[0.5]**
+    - lambda = h/sqrt(2mqV) **[0.5]**
+- **Board 2023 · 55/3/2 · Q26(a) [1]: (a) A particle of mass m and charge q is accelerated through a potential difference V. Plot a graph of de Broglie wavelength lambda associated with it as a function of V.**
+    - graph (a): lambda *[note: vertical axis, arrow up]* against V *[note: horizontal axis, arrow right]*: curve falling steeply near the lambda axis and flattening towards the V axis; no values printed **[1]**
+- **Board 2023 · 55/3/3 · Q30(a-i) [1]: (a) The figure shows de Broglie wavelength (lambda) for two particles A and B having same charges but different masses as a function of 1/sqrt(V), where V is the potential through which the particles are accelerated. (i) Which of them is heavier and why ? *(figure in the paper: ask the instructor)***
+    - (a)(i) B is heavier than A **[0.5]**
+    - Reason- Slope alpha 1/sqrt(m); Slope of A > slope of B; Hence m_B > m_A **[0.5]**
+- **Board 2023 · 55/3/3 · Q30(a-ii) [1]: (a) The figure shows de Broglie wavelength (lambda) for two particles A and B having same charges but different masses as a function of 1/sqrt(V), where V is the potential through which the particles are accelerated. (ii) What does the slope of the line represent ? *(figure in the paper: ask the instructor)***
+    - (ii) lambda = h/sqrt(2 m q V) **[0.5]**
+    - lambda = (h/sqrt(2 m q)) x (1/sqrt(V)); So, slope = h/sqrt(2 m q) **[0.5]**
+- **Board 2023 · 55/5/1 · Q11 [1]: Which of the following graphs correctly represents the variation of a particle momentum with its associated de-Broglie wavelength ? — A) graph: p rises linearly with lambda, line not through the origin | B) graph: p rises ever more steeply with lambda (concave up) | C) graph: p falls linearly with lambda | D) graph: p falls with lambda, a curve flattening towards the lambda axis *(figure in the paper: ask the instructor)*** (also in 1 other set)
+    - (D) **[1]**
+- **Compartment 2023 · 55/C/1 · Q7 [1]: Which of the following figures represents the variation of a particle's momentum with the de Broglie wavelength associated with it ? — A) straight line rising from the origin | B) curve falling from high on the P axis towards the lambda axis, concave upward, levelling off | C) straight line falling from a point on the P axis, ending above the lambda axis | D) curve rising from a positive intercept on the P axis, getting steeper (concave upward) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2023 · 55/C/3 · Q23 (part 2) [part marks not printed]: A beam of high energy photons, each of energy of E is incident on a metal surface and electrons are ejected from the surface. Assuming that the work function of the metal, phi is negligible, find the relation between the de Broglie wavelength lambda associated with photoelectrons and the energy of photons E. Show in a figure, the variation of lambda as a function of E.**
+    - *(no scheme lines in the vault: answer key not yet available)*
+
+## 11. Comparing de Broglie wavelengths (§11.8)
+
+- **Board 2026 · 55/B · Q6 (VI paper) [1]: An electron and a proton are accelerated through the same potential difference. Let lambda_e and lambda_p be the de Broglie wavelength associated with electron and proton respectively. Then lambda_e/lambda_p is — A) m_e/m_p | B) m_p/m_e | C) sqrt(m_e/m_p) | D) sqrt(m_p/m_e)**
+    - (D) **[1]**
+- **Compartment 2026 · 55/B/7 · Q26(a) (VI paper) [1]: (a) A proton and an electron are moving with the same velocity. Which one has a greater de Broglie wavelength and why ?**
+    - (a) de Broglie wavelength lambda = h/(m*v); for the same v, lambda_e/lambda_p = m_p/m_e **[0.5]**
+    - as m_p > m_e (m_p/m_e = 1.673e-27/9.1e-31 = 1838), lambda_e > lambda_p: the electron has the greater de Broglie wavelength **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q26(b) (VI paper) [2]: (b) The de Broglie wavelength associated with an electron when accelerated by a potential difference V is lambda. Find the wavelength of the electron when accelerated by a potential difference 4 V.**
+    - (b) for an electron accelerated through V: e*V = p^2/(2*m), lambda = h/sqrt(2*m*e*V) **[0.5]**
+    - lambda is proportional to 1/sqrt(V) **[0.5]**
+    - lambda'/lambda = sqrt(V/(4V)) = 1/2 **[0.5]**
+    - lambda' = lambda/2 **[0.5]**
+- **Board 2025 · 55/B · Q9 (VI paper) [1]: The de-Broglie wavelengths associated with an electron (mass m_e) and a proton (mass m_p) moving with the same velocity are lambda_e and lambda_p respectively. The value of (lambda_e/lambda_p) is - — A) sqrt(m_p/m_e) | B) m_p/m_e | C) m_e/m_p | D) sqrt(m_e/m_p)**
+    - (B) **[1]**
+- **Board 2024 · 55/1/1 · Q12 [1]: The waves associated with a moving electron and a moving proton have the same wavelength lambda. It implies that they have the same : — A) momentum | B) angular momentum | C) speed | D) energy** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/2/2 · Q26(b-i) [1]: (b) Find the ratio of de Broglie wavelength associated with a proton and an alpha particle when both are (i) accelerated from rest through the same potential difference, and**
+    - (b) (i) lambda = h/sqrt(2meV) **[0.5]**
+    - lambda_p/lambda_a = sqrt(2 x 4m_p x 2e x V)/sqrt(2 x m_p x e x V) *[note: printed on p24 with no mark of its own]* = 2 sqrt(2) **[0.5]**
+- **Board 2024 · 55/2/2 · Q26(b-ii) [1]: (b) Find the ratio of de Broglie wavelength associated with a proton and an alpha particle when both are ... (ii) moving with the same kinetic energy.**
+    - (ii) lambda = h/sqrt(2mK) **[0.5]**
+    - lambda_p/lambda_a = sqrt(2 x 4m_p x K)/sqrt(2 x m_p x K) = 2 **[0.5]**
+- **Board 2024 · 55/3/3 · Q10 [1]: The wavelength of matter wave associated with an electron of kinetic energy K is lambda. If the kinetic energy of the electron is doubled, the associated wavelength becomes : — A) lambda/sqrt(2) | B) lambda/2 | C) sqrt(2)*lambda | D) 2*lambda**
+    - (A) **[1]**
+- **Board 2024 · 55/4/1 · Q18 [2]: A proton and alpha-particle are accelerated through different potentials V_1 and V_2 respectively so that they have the same de Broglie wavelengths. Find V_1/V_2.**
+    - De Broglie wavelength of a proton: lambda_p = h/sqrt(2*m_p*q_p*V_1) = h/sqrt(2meV_1) **[0.5]**
+    - De Broglie wavelength of an alpha particle: lambda_alpha = h/sqrt(2*m_alpha*q_alpha*V_2) = h/sqrt(2(4m)(2e)V_2) **[0.5]**
+    - lambda_p = lambda_alpha; h/sqrt(2meV_1) = h/sqrt(16meV_2) **[0.5]**
+    - V_1/V_2 = 8 **[0.5]**
+- **Board 2024 · 55/4/2 · Q18 (part 2) [1]: ... A proton, an electron and an alpha-particle have the same kinetic energy. Write the de Broglie wavelengths associated with them in increasing order.**
+    - lambda = h/sqrt(2mK); For same kinetic energy, lambda alpha 1/sqrt(m) *[note: sic; alpha printed for the proportionality sign: lambda proportional to 1/sqrt(m)]* **[0.5]**
+    - m_alpha > m_p > m_e; therefore lambda_alpha < lambda_p < lambda_e **[0.5]**
+- **Board 2024 · 55/4/3 · Q18 [2]: The ratio of de Broglie wavelengths of a proton and a deuteron accelerated by potential V_p and V_d respectively, (lambda_p/lambda_d) is 1/2. Find V_p/V_d.**
+    - De Broglie wavelength of proton: lambda_p = h/sqrt(2meV_p) **[0.5]**
+    - De Broglie wavelength of deutron *[note: sic]*: lambda_d = h/sqrt(2(2m)eV_d) **[0.5]**
+    - lambda_p/lambda_d = 1/2 = sqrt(2(2m)eV_d)/sqrt(2meV_p) **[0.5]**
+    - On solving: V_p/V_d = 8 **[0.5]**
+- **Compartment 2024 · 55/B/S · Q9 (VI paper) [1]: The ratio of the de Broglie wavelengths associated with an electron of mass m and of proton of mass M when both are accelerated through a potential difference V is : — A) (M/m)^(3/2) | B) m/M | C) sqrt(M/m) | D) sqrt(m/M)**
+    - (C) **[1]**
+- **Board 2023 · 55/1/3 · Q30 [3]: A particle is associated with a de Broglie wave of wavelength 1.2 nm. The kinetic energy of the particle is made four times. Calculate the new value of the wavelength of the wave.**
+    - lambda = h/sqrt(2mK) **[0.5]**
+    - lambda' = h/sqrt(2m x 4K) **[0.5]**
+    - = (1/2) h/sqrt(2mK) **[1]**
+    - = lambda/2 **[0.5]**
+    - = 1.2 nm/2 = 0.6 nm **[0.5]**
+- **Board 2023 · 55/3/1 · Q29 (part 2) [1]: Calculate the wavelength of de Broglie waves associated with a proton having (500/1.673) eV energy. How will the wavelength be affected for an alpha particle having the same energy ?**
+    - lambda alpha 1/sqrt(m) **[0.5]**
+    - For alpha particle; m_alpha = 4 m_p => lambda_alpha = lambda_p/2 **[0.5]**
+- **Board 2023 · 55/4/1 · Q12 [1]: A proton and an alpha particle have the same kinetic energy. The ratio of de Broglie wavelengths associated with the proton to that with the alpha particle is : — A) 1 | B) 2 | C) 2*sqrt(2) | D) 1/2** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/5/1 · Q20A(i) [1]: (a) How will the De Broglie wavelength associated with an electron be affected when the (i) velocity of the electron decreases ? and ... Justify your answer.** (also in 2 other sets)
+    - (i) lambda = h/mv **[0.5]**
+    - With decrease in velocity, de- Broglie wavelength increases **[0.5]**
+- **Board 2023 · 55/5/1 · Q20A(ii) [1]: (a) How will the De Broglie wavelength associated with an electron be affected when the ... (ii) accelerating potential is increased ? Justify your answer.** (also in 2 other sets)
+    - (ii) lambda = h/sqrt(2meV) **[0.5]**
+    - With increase in accelerating potential, de- Broglie wavelength decreases **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q10(a) [1]: Find the ratio of the de Broglie wavelengths associated with an alpha particle and a proton, if both (a) have the same speeds,** (also in 2 other sets)
+    - (a) lambda = h/p **[0.5]**
+    - lambda_alpha/lambda_p = h/(m_alpha v_alpha) x (m_p v_p)/h = 1/4 **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q10(b) [1]: Find the ratio of the de Broglie wavelengths associated with an alpha particle and a proton, if both ... (b) have the same kinetic energy,** (also in 2 other sets)
+    - (b) p = sqrt(2m(K.E)) **[0.5]**
+    - lambda_alpha/lambda_p = h/sqrt(2 m_alpha (K.E.)_alpha) x sqrt(2 m_p (K.E.)_p)/h = sqrt(m_p/m_alpha) = 1/2 **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q10(c) [1]: Find the ratio of the de Broglie wavelengths associated with an alpha particle and a proton, if both ... (c) are accelerated through the same potential difference.** (also in 2 other sets)
+    - (c) v = sqrt(2qV/m) **[0.5]**
+    - lambda_alpha/lambda_p = h/(m_alpha v_alpha) x (m_p v_p)/h = (m_p/m_alpha) sqrt(2 q_p V/m_p) x sqrt(m_alpha/(2 q_alpha V)) *[note: printed with no mark of its own]*; = (m_p/m_alpha) x sqrt(m_alpha/m_p) x sqrt(q_p/q_alpha) = 1/(2 sqrt(2)) **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q2B (part 2) [1.5]: (b) What are matter waves ? A proton and an alpha particle are accelerated through the same potential difference. Find the ratio of the de Broglie wavelength associated with the proton to that with the alpha particle.** (also in 2 other sets)
+    - lambda = h/sqrt(2qmV) **[0.5]**
+    - therefore lambda_p/lambda_alpha = sqrt(q_alpha m_alpha/(q_p m_p)) **[0.5]**
+    - therefore lambda_p/lambda_alpha = sqrt(2e.4m/(e.m)) *[note: printed with no mark of its own]* = 2 sqrt(2)/1 **[0.5]**
+- **Board 2022 (Term 2) · 55/4/2 · Q8 (part 1) [1.5]: The wavelength of the waves associated with a particle having kinetic energy E is lambda. How and by what factor should its kinetic energy be changed so that the wavelength becomes (lambda/2) ? Also, find the ratio of the final to the initial velocity of the particle.**
+    - lambda = h/sqrt(2mE_1) **[0.5]**
+    - lambda/2 = h/sqrt(2mE_2) **[0.5]**
+    - E_2 = 4E_1 **[0.5]**
+- **Board 2022 (Term 2) · 55/4/2 · Q8 (part 2) [1.5]: The wavelength of the waves associated with a particle having kinetic energy E is lambda. How and by what factor should its kinetic energy be changed so that the wavelength becomes (lambda/2) ? Also, find the ratio of the final to the initial velocity of the particle.**
+    - lambda = h/(mv) **[0.5]**
+    - lambda proportional to 1/v **[0.5]**
+    - v_f/v_i = 2/1 **[0.5]**
+- **Board 2022 (Term 2) · 55/4/3 · Q8 (part 1) [1.5]: A proton is accelerated through a potential difference V. After acceleration, the de Broglie wavelength associated with it is lambda. If the proton is replaced by an alpha particle, then find the de Broglie wavelength associated with it if it were accelerated through the same potential difference V. What will be the momentum of the alpha particle ?**
+    - lambda_p = h/sqrt(2 q_p m_p V), **[0.5]**
+    - lambda_alpha = h/sqrt(2 . 2q_p . 4m_p V) **[0.5]**
+    - lambda_alpha/lambda_p = 1/(2 sqrt(2)) **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q7(a) [1]: (a) A proton and an alpha particle are moving with the same speed. Which one of them has greater value of de Broglie wavelength associated with it ? Justify your answer.** (also in 2 other sets)
+    - a) de- Broglie wavelength, lambda = h/(mv); lambda_alpha/lambda_p = m_p/m_alpha **[0.5]**
+    - As, m_alpha > m_p => lambda_p > lambda_alpha **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q9(b) (VI paper) [2]: (b) Find the ratio of de Broglie wavelengths associated with deuterium and tritium if both have the same kinetic energies.**
+    - (a) lambda = h/(m v) = h/sqrt(2m x E) where E is the kinetic energy of the particle *[note: printed label (a): the answer to part (b); the marks 1/2, 1, 1/2 are printed about half a line above their three lines, taken in order]* **[0.5]**
+    - lambda_D/lambda_T = h/sqrt(2 m_D E) x sqrt(2 m_T E)/h **[1]**
+    - lambda_D/lambda_T = sqrt(3/2) **[0.5]**
+
+## 12. Photon and particle wavelengths (§11.8)
+
+- **SQP 2024-25 · Q17 [2]: A platinum surface having work function 5.63 eV is illuminated by a monochromatic source of 1.6e15 Hz. What will be the minimum wavelength associated with the ejected electron.**
+    - K.E. = h*nu - phi_0 = hc/lambda (given phi_0 = 5.63 eV = 5.63 x 1.6e-19 J; nu = 1.6e15 Hz) **[0.5]**
+    - lambda = hc/(h*nu - phi_0) **[0.5]**
+    - = (6.63e-34 x 3e8)/(6.63e-34 x 1.6e15 - 5.63 x 1.6e-19) **[0.5]**
+    - = 19.89e-26/(1.6e-19 (6.63 - 5.63)) = 19.89e-26/(1.6e15) = 12.4e-7 m *[note: sic; the denominator is 1.6e-19 J, so hc/K = 1.24e-6 m, the wavelength of a photon of energy K = 1.0 eV; the minimum de Broglie wavelength of the ejected electron is h/sqrt(2*m_e*K) = 1.23e-9 m]* **[0.5]**
+- **SQP 2023-24 · Q18 [2]: The wavelength lambda of a photon and the de Broglie wavelength of an electron of mass m have the same value. Show that the energy of the photon is 2*lambda*m*c/h times the kinetic energy of the electron, where c and h have their usual meanings.**
+    - As lambda = h/mv, v = h/(m*lambda) ...(i) **[0.5]**
+    - Energy of photon E = hc/lambda **[0.5]**
+    - & Kinetic energy of electron K = 1/2 mv^2 = 1/2 m*h^2/(m^2*lambda^2) ...(ii) **[0.5]**
+    - Simplifying equation i & ii we get E/K = 2*lambda*m*c/h **[0.5]**
+- **Board 2024 · 55/1/1 · Q20 [2]: Consider a neutron (mass m) of kinetic energy E and a photon of the same energy. Let lambda_n and lambda_p be the de Broglie wavelength of neutron and the wavelength of photon respectively. Obtain an expression for lambda_n/lambda_p.** (also in 2 other sets)
+    - E = h*c/lambda_p => lambda_p = h*c/E **[0.5]**
+    - lambda_n = h/p = h/sqrt(2mE) **[0.5]**
+    - lambda_n/lambda_p = (h/sqrt(2mE)) x (E/(h*c)) **[0.5]**
+    - lambda_n/lambda_p = sqrt(E/(2m*c^2)) **[0.5]**
+- **Compartment 2023 · 55/C/3 · Q23 (part 1) [2]: A beam of high energy photons, each of energy of E is incident on a metal surface and electrons are ejected from the surface. Assuming that the work function of the metal, phi is negligible, find the relation between the de Broglie wavelength lambda associated with photoelectrons and the energy of photons E. Show in a figure, the variation of lambda as a function of E.**
+    - h nu = Phi_o + E_nu^max; As Phi_o is negligible E^max_v = hv; E = hv *[note: its half is printed between the first two of these lines]* *[note: box: Einstein's photoelectric equation 0.5, Relation between momentum and kinetic energy 0.5, de- Broglie relation 0.5, Relation between lambda and E 0.5; the scheme prints no graph of lambda against E for the d2 demand]* **[0.5]**
+    - E = p^2/2m; p = sqrt(2mE) *[note: its half is printed just below this line, level with the numerator of lambda = h/p: the marks column runs about one line low here, and the halves follow the box's order]* **[0.5]**
+    - lambda = h/p *[note: its half is printed in the gap between this line and the next]* **[0.5]**
+    - lambda = h/sqrt(2mE) **[0.5]**
+
+## Reserved for mocks: don't use
+
+- 2025-5511-Q09, 2025-5511-Q10, 2025-5511-Q26-a, 2025-5511-Q26-b, 2025-5511-Q26-c
+- 2025-5512-Q09, 2025-5512-Q12, 2025-5512-Q26-a, 2025-5512-Q26-b-i, 2025-5512-Q26-b-ii
+- 2025-5513-Q09, 2025-5513-Q11, 2025-5513-Q26-a, 2025-5513-Q26-b
+- 2025-5521-Q20, 2025-5521-Q30-i, 2025-5521-Q30-ii, 2025-5521-Q30-iv, 2025-5521-Q30A-iii, 2025-5521-Q30B-iii
+- 2025-5522-Q20, 2025-5522-Q29-i, 2025-5522-Q29-ii, 2025-5522-Q29-iv, 2025-5522-Q29A-iii, 2025-5522-Q29B-iii
+- 2025-5523-Q20-i, 2025-5523-Q20-ii, 2025-5523-Q29-i, 2025-5523-Q29-ii, 2025-5523-Q29-iv, 2025-5523-Q29A-iii, 2025-5523-Q29B-iii
+- 2025-5541-Q09, 2025-5541-Q10, 2025-5541-Q16, 2025-5541-Q27-a, 2025-5541-Q27-b, 2025-5541-Q27-c
+- 2025-5542-Q11, 2025-5542-Q12, 2025-5542-Q13, 2025-5542-Q22-a, 2025-5542-Q22-b, 2025-5542-Q22-c
+- 2025-5543-Q10, 2025-5543-Q11, 2025-5543-Q14, 2025-5543-Q25-a, 2025-5543-Q25-b, 2025-5543-Q25-c
+- 2025-5551-Q09, 2025-5551-Q12, 2025-5551-Q17, 2025-5551-Q30-i, 2025-5551-Q30-ii, 2025-5551-Q30-iii, 2025-5551-Q30A-iv, 2025-5551-Q30B-iv
+- 2025-5552-Q08, 2025-5552-Q09, 2025-5552-Q21, 2025-5552-Q29-i, 2025-5552-Q29-ii, 2025-5552-Q29-iii, 2025-5552-Q29A-iv, 2025-5552-Q29B-iv
+- 2025-5553-Q10, 2025-5553-Q11, 2025-5553-Q21, 2025-5553-Q30-i, 2025-5553-Q30-iii, 2025-5553-Q30-iv, 2025-5553-Q30A-ii, 2025-5553-Q30B-ii
+- 2025-5561-Q10, 2025-5561-Q11, 2025-5561-Q19-i, 2025-5561-Q19-ii
+- 2025-5562-Q10, 2025-5562-Q12, 2025-5562-Q19
+- 2025-5563-Q10, 2025-5563-Q12
+- 2026-5511-Q14, 2026-5511-Q17, 2026-5511-Q30-I, 2026-5511-Q30-II, 2026-5511-Q30-III, 2026-5511-Q30A-IV, 2026-5511-Q30B-IV
+- 2026-5512-Q16, 2026-5512-Q18-a, 2026-5512-Q18-b, 2026-5512-Q29-I, 2026-5512-Q29-II, 2026-5512-Q29-III, 2026-5512-Q29A-IV, 2026-5512-Q29B-IV
+- 2026-5513-Q16, 2026-5513-Q20, 2026-5513-Q30-I, 2026-5513-Q30-II, 2026-5513-Q30-III, 2026-5513-Q30A-IV, 2026-5513-Q30B-IV
+- 2026-5521-Q03, 2026-5521-Q13, 2026-5521-Q18-i, 2026-5521-Q18-ii
+- 2026-5522-Q02, 2026-5522-Q15, 2026-5522-Q21-i, 2026-5522-Q21-ii, 2026-5522-Q23
+- 2026-5523-Q11, 2026-5523-Q16, 2026-5523-Q17-i, 2026-5523-Q17-ii, 2026-5523-Q28-a, 2026-5523-Q28-b
+- 2026-5531-Q08, 2026-5531-Q09, 2026-5531-Q15, 2026-5531-Q20
+- 2026-5532-Q06, 2026-5532-Q11, 2026-5532-Q13, 2026-5532-Q17
+- 2026-5533-Q10, 2026-5533-Q11, 2026-5533-Q14, 2026-5533-Q19
+- 2026-5541-Q08, 2026-5541-Q09, 2026-5541-Q10, 2026-5541-Q26-a, 2026-5541-Q26-b
+- 2026-5542-Q06, 2026-5542-Q11, 2026-5542-Q12, 2026-5542-Q25-a, 2026-5542-Q25-b
+- 2026-5543-Q01, 2026-5543-Q07, 2026-5543-Q12, 2026-5543-Q23-a, 2026-5543-Q23-b
+- 2026-5551-Q07, 2026-5551-Q16, 2026-5551-Q27-a, 2026-5551-Q27-b, 2026-5551-Q27-c
+- 2026-5552-Q02, 2026-5552-Q14, 2026-5552-Q25-a, 2026-5552-Q25-b, 2026-5552-Q25-c, 2026-5552-Q28-d1, 2026-5552-Q28-d2
+- 2026-5553-Q01, 2026-5553-Q15, 2026-5553-Q26-a, 2026-5553-Q26-b, 2026-5553-Q26-c

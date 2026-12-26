@@ -1,0 +1,16 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom,Alpha-scattering observations and conclusions,FAM-12-01 Alpha-scattering observations and conclusions,T-12-01 T-12-02,PH-12-001 PH-12-011 PH-12-019 PH-12-020 PH-12-021 PH-12-022 PH-12-023 PH-12-024 PH-12-027,19
+2,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom,Sizes of the nucleus and the atom,FAM-12-06 Sizes of the nucleus and the atom,T-12-02,PH-12-028 PH-12-029,2
+3,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom,Impact parameter and scattering angle,FAM-12-04 Impact parameter and scattering angle,T-12-01,PH-12-010 PH-12-012 PH-12-026,9
+4,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom,Distance of closest approach,FAM-12-03 Distance of closest approach,T-12-01,PH-12-002 PH-12-013 PH-12-014 PH-12-015 PH-12-016 PH-12-017 PH-12-018 PH-12-025 PH-12-078,34
+5,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom,Limitations of Rutherford's model,FAM-12-05 Limitations of Rutherford's model,T-12-02 T-12-03,PH-12-003 PH-12-034,4
+6,12.4,Bohr Model of the Hydrogen Atom,Bohr's postulates,FAM-12-07 Bohr's postulates,T-12-03,PH-12-033 PH-12-036 PH-12-038,19
+7,12.4,Bohr Model of the Hydrogen Atom,Quantisation of angular momentum,FAM-12-08 Quantisation of angular momentum,T-12-03 T-12-04,PH-12-032 PH-12-035 PH-12-043 PH-12-046,13
+8,12.4,Bohr Model of the Hydrogen Atom,Radius of Bohr orbits,FAM-12-09 Radius of Bohr orbits,T-12-03 T-12-04,PH-12-004 PH-12-039 PH-12-041 PH-12-044 PH-12-045,22
+9,12.4,Bohr Model of the Hydrogen Atom,Speed and period of revolution,FAM-12-10 Speed and period of revolution,T-12-03 T-12-04,PH-12-030 PH-12-040 PH-12-042 PH-12-053 PH-12-054 PH-12-062,12
+10,12.4,Bohr Model of the Hydrogen Atom,Energy of the orbiting electron,FAM-12-11 Energy of the orbiting electron,T-12-03 T-12-04,PH-12-005 PH-12-009 PH-12-048 PH-12-051 PH-12-052 PH-12-055 PH-12-056 PH-12-057 PH-12-058 PH-12-059 PH-12-060 PH-12-063,38
+11,12.4,Bohr Model of the Hydrogen Atom,Level spacing for high orbits,FAM-12-12 Level spacing for high orbits,T-12-04 T-12-05,PH-12-049 PH-12-050 PH-12-061,6
+12,12.5,The Line Spectra of the Hydrogen Atom,Hydrogen spectral series,FAM-12-13 Hydrogen spectral series,T-12-05,PH-12-007 PH-12-065 PH-12-066 PH-12-067 PH-12-068 PH-12-069 PH-12-072 PH-12-074 PH-12-075,34
+13,12.5,The Line Spectra of the Hydrogen Atom,Photon energy and wavelength of hydrogen transitions,FAM-12-02 Photon energy and wavelength of hydrogen transitions,T-12-04 T-12-05,PH-12-006 PH-12-008 PH-12-064 PH-12-070 PH-12-071 PH-12-077,22
+14,12.5,The Line Spectra of the Hydrogen Atom,Counting spectral lines,FAM-12-14 Counting spectral lines,T-12-05,PH-12-073 PH-12-076,3
+15,12.6,De Broglie's Explanation of Bohr's Second Postulate of Quantisation,De Broglie's explanation of Bohr's second postulate,De Broglie's explanation of Bohr's second postulate,T-12-03,PH-12-031,3

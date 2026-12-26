@@ -753,3 +753,52 @@ PHY,12,T-12-02,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of 
 PHY,12,T-12-03,12.4,Bohr Model of the Hydrogen Atom
 PHY,12,T-12-04,12.4,Bohr Model of the Hydrogen Atom
 PHY,12,T-12-05,12.5,The Line Spectra of the Hydrogen Atom
+PHY,09,T-09-01,9.2,Reflection of Light by Spherical Mirrors
+PHY,09,T-09-02,9.3,Refraction
+PHY,09,T-09-03,9.4,Total Internal Reflection
+PHY,09,T-09-04,9.5.1,Refraction at a Spherical Surface
+PHY,09,T-09-05,9.5.2,Refraction by a Lens
+PHY,09,T-09-06,9.5.2,Refraction by a Lens
+PHY,09,T-09-07,9.5.4,Combination of Thin Lenses in Contact
+PHY,09,T-09-08,9.6,Refraction through a Prism
+PHY,09,T-09-09,9.7.1,The Microscope
+PHY,09,T-09-10,9.7.2,Telescope
+PHY,10,T-10-01,10.2,Huygens Principle
+PHY,10,T-10-02,10.3,Refraction and Reflection of Plane Waves using Huygens Principle
+PHY,10,T-10-03,10.4,Coherent and Incoherent Addition of Waves
+PHY,10,T-10-04,10.5,Interference of Light Waves and Young's Experiment
+PHY,10,T-10-05,10.6,Diffraction
+PHY,09,idea:Mirrors,9.2,Reflection of Light by Spherical Mirrors
+PHY,09,idea:Real and virtual images,9.2,Reflection of Light by Spherical Mirrors
+PHY,09,idea:Snell's law at plane surfaces,9.3,Refraction
+PHY,09,idea:Speed and wavelength of light in a medium,9.3,Refraction
+PHY,09,idea:Real and apparent depth,9.3,Refraction
+PHY,09,idea:Refraction at a spherical surface,9.5.1,Refraction at a Spherical Surface
+PHY,09,idea:Lens maker's formula,9.5.2,Refraction by a Lens
+PHY,09,idea:Lenses and mirrors in another medium,9.5.2,Refraction by a Lens
+PHY,09,idea:Lenses,9.5.2,Refraction by a Lens
+PHY,09,idea:Displacement method and least object-image distance,9.5.2,Refraction by a Lens
+PHY,09,idea:Power of a lens and thin lenses in contact,9.5.4,Combination of Thin Lenses in Contact
+PHY,09,idea:Combinations of separated lenses and mirrors,9.5.4,Combination of Thin Lenses in Contact
+PHY,11,idea:Explaining photoelectric observations,11.6,Einstein's Photoelectric Equation: Energy Quantum of Radiation
+PHY,11,idea:Einstein's equation numericals,11.6,Einstein's Photoelectric Equation: Energy Quantum of Radiation
+PHY,11,idea:Matter waves,11.8,Wave Nature of Matter
+PHY,11,idea:Meaning of matter waves,11.8,Wave Nature of Matter
+PHY,11,idea:de Broglie wavelength of accelerated particles,11.8,Wave Nature of Matter
+PHY,11,idea:Comparing de Broglie wavelengths,11.8,Wave Nature of Matter
+PHY,11,idea:Photon and particle wavelengths,11.8,Wave Nature of Matter
+PHY,12,idea:Alpha-scattering observations and conclusions,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
+PHY,12,idea:Sizes of the nucleus and the atom,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
+PHY,12,idea:Impact parameter and scattering angle,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
+PHY,12,idea:Distance of closest approach,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
+PHY,12,idea:Limitations of Rutherford's model,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,idea:Bohr's postulates,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,idea:Quantisation of angular momentum,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,idea:Radius of Bohr orbits,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,idea:Speed and period of revolution,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,idea:Energy of the orbiting electron,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,idea:Level spacing for high orbits,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,idea:Hydrogen spectral series,12.5,The Line Spectra of the Hydrogen Atom
+PHY,12,idea:Photon energy and wavelength of hydrogen transitions,12.5,The Line Spectra of the Hydrogen Atom
+PHY,12,idea:Counting spectral lines,12.5,The Line Spectra of the Hydrogen Atom
+PHY,12,idea:De Broglie's explanation of Bohr's second postulate,12.6,De Broglie's Explanation of Bohr's Second Postulate of Quantisation

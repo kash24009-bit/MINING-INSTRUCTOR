@@ -1,0 +1,1257 @@
+# Physics · Chapter 9 Ray Optics and Optical Instruments · Chapter Bank
+
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+
+
+## 1. Mirrors (§9.2)
+
+- **Compartment 2026 · 55/7/2 · Q24(a) [1.5]: (a) The distance of an object from a concave mirror is increased from 12 cm to 15 cm. It is observed that the new image becomes (2/5)^th the size of the initial image. Calculate the focal length of the mirror.**
+    - (a) concave mirror, u negative, f negative; m = -v/u with 1/v + 1/u = 1/f gives m = f/(f - u) **[0.5]**
+    - u_1 = -12 cm: m_1 = f/(f + 12) *[note: no mark of its own in the inferred split]* **[0]**
+    - u_2 = -15 cm: m_2 = f/(f + 15) *[note: no mark of its own in the inferred split]* **[0]**
+    - m_2/m_1 = 2/5: (f + 12)/(f + 15) = 2/5 **[0.5]**
+    - 5f + 60 = 2f + 30; 3f = -30; f = -10 cm **[0.5]**
+    - focal length of the concave mirror = 10 cm (check: m_1 = -5, m_2 = -2, both images real; m_2/m_1 = 2/5) *[note: no mark of its own in the inferred split]* **[0]**
+- **Board 2026 · 55/B · Q18A (VI paper) [2]: (a) A ray of light travelling along the principal axis is incident on a spherical mirror and reflected back along the same path. Explain, why ?**
+    - when a ray of light travelling along the principal axis is incident on a spherical mirror, the incident light is normal to the surface of the spherical mirror, so it reflects back along the same path **[2]**
+- **Compartment 2026 · 55/B/7 · Q6 (VI paper) [1]: A girl standing 6.0 m from a convex mirror sees her virtual image 1.0 m behind the mirror. The focal length of the mirror is : — A) 6.0 m | B) 1.2 m | C) 2.4 m | D) 0.8 m**
+    - (B) (inferred: convex mirror, u = -6.0 m, v = +1.0 m: 1/f = 1/v + 1/u = 1/1.0 - 1/6.0 = 5/6, f = 1.2 m) **[1]**
+- **Compartment 2026 · 55/B/7 · Q20 (VI paper) [2]: What is meant by linear magnification of an image formed by a spherical mirror ? Write an expression for the magnification produced by a concave mirror in terms of the object distance and the image distance.**
+    - linear magnification: the ratio of the height (size) of the image to the height (size) of the object, m = h_i/h_o **[1]**
+    - for a concave mirror m = h_i/h_o = -v/u, v the image distance and u the object distance (with the sign convention) **[1]**
+- **Board 2025 · 55/7/1 · Q18A [2]: (a) Using the mirror equation and the formula of magnification, deduce that "the virtual image produced by a convex mirror is always diminished in size and is located between the pole and the focus."** (also in 2 other sets)
+    - let u = nf *[note: sic; the working that follows needs u = -nf for a real object before a convex mirror: 1/v = 1/f - 1/u = 1/f + 1/(nf) and m = -v/u = +1/(n+1) hold only for u = -nf]*; from the mirror formula 1/v + 1/u = 1/f **[0.5]**
+    - 1/v = 1/f - 1/u = 1/f + 1/(nf); v = nf/(n+1); n = +ve, therefore v < f **[0.5]**
+    - m = -v/u = 1/(n+1) **[0.5]**
+    - m is always positive & less than 1 **[0.5]**
+- **Board 2025 · 55/B · Q18A (VI paper) [2]: (a) The real image of an object is formed at a distance twice the distance of the object from a concave mirror of focal length 10 cm. Find the distance between the object and the image.**
+    - 1/u + 1/v = 1/f **[0.5]**
+    - u = -x, v = -2x **[0.5]**
+    - 1/(-10) = 1/(-x) + 1/(-2x) = -3/(2x); x = 15 cm **[0.5]**
+    - distance between object and image, d = 2x - x = 30 - 15 = 15 cm **[0.5]**
+- **Board 2024 · 55/1/1 · Q19(i) [1]: An object is placed 30 cm in front of a concave mirror of radius of curvature 40 cm. Find the (i) position of the image formed and** (also in 2 other sets)
+    - (i) 1/v + 1/u = 1/f; 1/v + 1/(-30) = 1/(-20) **[0.5]**
+    - on solving v = -60 cm **[0.5]**
+- **Board 2024 · 55/1/1 · Q19(ii) [1]: An object is placed 30 cm in front of a concave mirror of radius of curvature 40 cm. Find the ... (ii) magnification of the image.** (also in 2 other sets)
+    - (ii) m = -v/u **[0.5]**
+    - = -((-60)/(-30)) = -2 **[0.5]**
+- **Board 2024 · 55/5/1 · Q33B(ii) [2]: (b) (ii) An object is placed between the pole and the focus of a concave mirror. Using mirror formula, prove mathematically that it produces a virtual and an enlarged image.** (also in 2 other sets)
+    - (ii) 1/f = 1/v + 1/u; v = uf/(u - f); following new cartesian sign conversion *[note: sic; convention]* v = (-u)(-f)/(-u - (-f)); v = uf/(f - u) as f > u **[1]**
+    - v is +ve, so image is virtual; m = -v/u = f/(f - u) > 1 i.e. enlarged image **[1]**
+- **Board 2024 · 55/5/2 · Q19 [2]: The radius of curvature of a convex mirror is 30 cm. It forms an image of an object which is half the size of the object. Find the separation between the object and the image.**
+    - m = -v/u = h_I/h_O = 1/2; u = -2v **[0.5]**
+    - 1/f = 1/v + 1/u **[0.5]**
+    - 1/15 = 1/v - 1/(2v); on solving |v| = 7.5 cm, |u| = +15.0 cm; separation = 15.0 + 7.5 **[0.5]**
+    - = 22.5 cm **[0.5]**
+- **Board 2024 · 55/B · Q33A(ii) (VI paper) [2]: (a) (ii) An object is kept 20 cm from a convex mirror of radius of curvature 60 cm. Find the position of the image formed. Will the image be real or virtual ?**
+    - (ii) u = -20 cm; f = R/2 = 30 cm; 1/v + 1/u = 1/f; 1/v + (-1/20) = 1/30 **[0.5]**
+    - 1/v = 1/30 + 1/20 = (3+2)/6 *[note: sic; (2+3)/60]* = 5/60 **[0.5]**
+    - v = 12 cm **[0.5]**
+    - Virtual Image. **[0.5]**
+- **Board 2023 · 55/1/1 · Q9 [1]: For a concave mirror of focal length 'f', the minimum distance between the object and its real image is : — A) zero | B) f | C) 2f | D) 4f**
+    - (A) **[1]**
+- **Board 2023 · 55/B · Q10 (VI paper) [1]: An object is placed at a distance of 10 cm in front of a concave mirror of radius of curvature 15 cm. The nature and position (sic) the image formed is : — A) real and inverted, 30 cm in front of the mirror | B) real and inverted, 15 cm in front of the mirror | C) virtual and erect, 30 cm behind the mirror | D) virtual and erect, 15 cm behind the mirror**
+    - (A) **[1]**
+- **Compartment 2023 · 55/C/2 · Q31A(a) [3]: (a) Draw a ray diagram for formation of a real and diminished image of an object kept in front of a concave mirror. Hence derive the mirror equation.**
+    - (a) ray diagram: concave mirror MPN with object AB on the axis beyond C; points C, F and B' on the axis; rays from A to M parallel to the axis (reflected through F toward D), to the pole P, and through C toward N meet after reflection at A'; real, inverted, diminished image A'B' (dotted) between C and F; f, v and u marked from P *[note: box: (a) Ray diagram 1, Derivation of mirror equation 2; (b) Calculation of distance of object from the mirror 2; the lines of (b) print five halves, 2.5, so the A side prints 5.5 against the total 5: see Q31A-b-02]* **[1]**
+    - Delta A'B'F ~ Delta MPF; B'A'/BA = B'F/FP (since PM = AB) ---(1) **[0.5]**
+    - Also, Delta A'B'P ~ Delta ABP; B'A'/BA = B'P/BP ---(2) **[0.5]**
+    - Comparing eq. (1) and (2): B'F/FP = (B'P - FP)/FP = B'P/BP **[0.5]**
+    - B'P = -v; FP = -f; BP = -u; On solving we get, 1/f = 1/v + 1/u *[note: its half is printed between BP = -u and this line, overlapping the top of this line]* **[0.5]**
+- **Compartment 2023 · 55/C/2 · Q31A(b) [2]: (b) A concave mirror of focal length 10 cm produces a real image which is 3 times the size of the object. Find the distance of the object from the mirror.**
+    - (b) 1/f = 1/v + 1/u *[note: its half is printed level with '(b)', just above this line]* *[note: box: (b) Calculation of distance of object from the mirror 2; the lines of (b) print five halves, 2.5, against the box's 2, and the A side 5.5 against the total 5]* **[0.5]**
+    - 1/u = 1/f - 1/v *[note: a half is printed beside this line; it is one of five halves printed in (b), 2.5 against the box's 2 and the A side's 5.5 against the total 5; the gate allows the side at most 5, so this half, beside a rearrangement of the line above, is written as 0 and reported]* **[0]**
+    - -v/u = -3; v = 3u *[note: its half is printed level with the foot of -v/u = -3]* **[0.5]**
+    - 1/u = 1/f - 1/(3u); 1/u + 1/(3u) = 1/f *[note: its half is printed level with the foot of 1/u + 1/(3u) = 1/f]* **[0.5]**
+    - 4/(3u) = 1/f; u = 4f/3 = -40/3 cm **[0.5]**
+- **Compartment 2023 · 55/C/3 · Q33A(i) [3]: (a) (i) Draw a ray diagram to show the formation of image by a concave mirror when the object is placed between f and 2f. Using this diagram, derive the mirror equation.**
+    - (a) (i) ray diagram: concave mirror MN (pole P, points E and D on it), object AB on the axis between C and F; ray from A parallel to the axis to D, reflected through F; ray from A to P; ray along the radius through C to E, retracing its path; they meet at A', real inverted image A'B' beyond C *[note: box: (a) (i) Ray diagram 1, Derivation of mirror equation 2, (ii) Finding the position of image 1.5, Finding the nature of image 0.5]* **[1]**
+    - From Delta A'B'C' ~ Delta DPF *[note: sic; Delta A'B'F ~ Delta DPF]*; B'A'/BA = B'F/FP (since PD = AB) ---------(1) **[0.5]**
+    - Form *[note: sic; From]* Delta A'B'P ~ Delta ABP; B'A'/BA = B'P/BP ---------(2) *[note: its half is printed level with the foot of this line]* **[0.5]**
+    - Comparing equation (1) and (2) B'F/FP = (B'P - FP)/FP = B'P/BP; Here B'P = -v, FP = -f, BP = -u; (-v + f)/(-f) = (-v)/(-u) *[note: its half is printed level with the top of this last line]* **[0.5]**
+    - (v - f)/f = v/u; v/f = 1 + v/u; On solving we get 1/f = 1/v + 1/u *[note: its half is printed on p14 between 'On solving we get' and 1/f = 1/v + 1/u]* **[0.5]**
+- **Compartment 2023 · 55/C/3 · Q33A(ii) [1.5]: (ii) An object is kept 30 cm in front of a convex mirror of focal length 12 cm. Find the nature and position of the image formed.**
+    - (ii) u = -30 cm; f = + 12 cm; 1/f = 1/v + 1/u; 1/v = 1/f - 1/u; 1/v = 1/12 + 1/30 = 7/60 *[note: its 1 is printed level with the foot of this last line]* *[note: box: (ii) Finding the position of image 1.5, Finding the nature of image 0.5; the lines of (ii) print 1 + 0.5 = 1.5 against the box's 2, so the A side adds up to 4.5 against its total 5]* **[1]**
+    - v = 60/7 cm **[0.5]**
+    - Since v is positive image is virtual and erect. *[note: printed with no mark of its own; the box gives the nature of the image 0.5]* **[0]**
+- **Board 2022 (Term 2) · 55/3/1 · Q8B(b) [1]: (b) A point object is placed at O in front of a glass sphere as shown in figure. Show the formation of image by the sphere. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) ray diagram: point object O on the axis with the label 3r between O and the sphere, radius r labelled; one ray along the axis passes undeviated; an oblique ray from O bends towards the dashed normal at the near surface, crosses the sphere, bends away from the dashed normal at the far surface and crosses the axis at the image I just beyond the sphere; a dashed extension of the ray inside the sphere meets the axis further right; no refractive index printed **[1]**
+
+## 2. Real and virtual images (§9.2)
+
+- **Compartment 2025 · 55/S/1 · Q14 [1]: Assertion (A) : The image of an object placed between f and 2f from a convex lens can be seen on a screen. If the screen is removed, image is not formed. Reason (R) : Rays from a given point on the object placed between f and 2f, after passing through a convex lens, do not converge on a point in space.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/3/1 · Q19(b) [1]: Explain the following : ... (b) Both plane and convex mirrors produce virtual images of objects. Can they produce real images under some circumstances ?**
+    - (b) Yes, **[0.5]**
+    - rays converging to a point behind a plane or convex mirror are reflected to a point in front of the mirror on a screen **[0.5]**
+- **Board 2023 · 55/5/1 · Q34(ii) [1]: (ii) A real image of an object formed by a convex lens is observed on a screen. If the screen is removed, will the image still be formed ? Explain.** (also in 2 other sets)
+    - (ii) Yes **[0.5]**
+    - Rays are still intersecting/ converging at the location of image. **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q10(a) [1]: Answer the following : (a) A convex lens produces a real image of an object. If the upper half of the lens is covered with a black paper, then how will the image be affected ?**
+    - (a) No change in the shape / size and position of the image formed but the intensity of the image decreases *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: but the intensity of the image decreases *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+
+## 3. Snell's law at plane surfaces (§9.3)
+
+- **Board 2024 · 55/B · Q29A(ii) (VI paper) [1]: (ii) (a) A ray of light travelling from air into a medium, is incident on the interface at an angle of 45 deg. If the ray deviates by 15 deg from its initial path, the refractive index of the medium is : — A) 2 | B) sqrt(2) | C) 2*sqrt(2) | D) sqrt(3)**
+    - (B) **[1]**
+- **Compartment 2024 · 55/S/1 · Q28(a) [1]: (a) A ray of light is incident on a surface separating air from a denser medium A of refractive index mu_1. It is then made incident on the parallel surface of another medium B of refractive index mu_2 at the same angle of incidence. If the angle of refraction in the two media are 30 deg and 35 deg respectively, then in which one of the two media (A or B) will light travel faster and why ?** (also in 1 other set)
+    - (a) Light travels faster in medium 'B' **[0.5]**
+    - mu_1 = sin i/sin r_1; mu_2 = sin i/sin r_2; therefore mu_1/mu_2 = sin r_2/sin r_1 = sin 35 deg/sin 30 deg => mu_1/mu_2 = v_2/v_1 > 1; therefore v_2 > v_1 **[0.5]**
+- **Board 2022 (Term 2) · 55/4/2 · Q11(b) [2]: The figure shows a water column BCFE surrounded by two media (1) and (3) of the same refractive index sqrt(2). A ray of light from a point source S is incident on surface BE at an angle of 30 deg. ... (b) Find the angle of emergence at face CG. *(figure in the paper: ask the instructor)***
+    - b) Refraction at Q, sqrt(2) sin 30 deg = (4/3) sin r *[note: printed with no mark of its own]*; sin r = 3/(4 sqrt(2)) **[0.5]**
+    - Refraction from face CF: (4/3) sin r = sqrt(2) sin r_2 **[0.5]**
+    - (4/3) x 3/(4 sqrt(2)) = sqrt(2) sin r_2; r_2 = 30 deg *[note: printed below the mark, with none of its own]* **[0.5]**
+    - angle C + angle CRS + angle CSR = 180 deg; 30 deg + 60 deg + angle CSR = 180 deg; angle CSR = 90 deg; Ray goes perpendicularly out from face CG, e = 0; therefore Ray RS incidents perpendicular to CS; therefore angle of emergence of the ray is zero. *[note: the 1/2 is printed beside 30 deg + 60 deg + angle CSR = 180 deg; the other lines have none of their own]* **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q10(b) [1]: Answer the following : ... (b) The time difference between the apparent sunrise and the actual sunrise is about 2 minutes. Explain.**
+    - (b) Due to atmospheric refraction the light coming from the sun keeps bending towards the normal, hence reaches earlier **[1]**
+
+## 4. Speed and wavelength of light in a medium (§9.3)
+
+- **Board 2026 · 55/B · Q15 (VI paper) [1]: Assertion (A) : When a ray of light enters from air into glass, frequency of light remains the same. Reason (R) : The speed and wavelength of light both changes in glass.**
+    - (B) **[1]**
+- **Board 2024 · 55/2/1 · Q30(ii) [1]: (ii) A ray of light of wavelength 600 nm is incident in water (n = 4/3) on the water-air interface at an angle less than the critical angle. The wavelength associated with the refracted ray is : — A) 400 nm | B) 450 nm | C) 600 nm | D) 800 nm** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/5/1 · Q30(ii) [1]: (ii) When a ray of light of wavelength lambda and frequency nu is refracted into a denser medium — A) lambda and nu both increase. | B) lambda increases but nu is unchanged. | C) lambda decreases but nu is unchanged. | D) lambda and nu both decrease.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/B · Q29 (VI paper) [1]: (i) A ray of monochromatic light of wavelength lambda and speed v travels from air into a glass slab. Inside the glass slab, — A) both lambda and v decrease | B) both lambda and v increase | C) lambda decreases and v increases | D) lambda increases and v decreases**
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q29 (VI paper) [1]: (iv) Light of wavelength lambda travelling with speed c in air, enters a medium of refractive index mu. The frequency of light in the medium is : — A) c/(mu*lambda) | B) mu*c/lambda | C) mu*lambda/c | D) c/lambda**
+    - (D) **[1]**
+- **Board 2023 · 55/1/1 · Q35(b) [1]: (b) Find the velocity of light through the prism.** (also in 2 other sets)
+    - b) n = c/v; v = c/n = 3e8/2.41 = 1.24e8 m/s *[note: rounded in the scheme, not a slip; exact: 1.245e8 m/s]* **[1]**
+- **Board 2023 · 55/2/1 · Q8 [1]: A ray of monochromatic light propagating in air, is incident on the surface of water. Which of the following will be the same for the reflected and refracted rays ? — A) Energy carried | B) Speed | C) Frequency | D) Wavelength** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/2/1 · Q9 [1]: A beam of light travels from air into a medium. Its speed and wavelength in the medium are 1.5e8 m s^-1 and 230 nm respectively. The wavelength of light in air will be — A) 230 nm | B) 345 nm | C) 460 nm | D) 690 nm**
+    - (C) **[1]**
+- **Board 2023 · 55/2/2 · Q14 [1]: A ray of light of wavelength 600 nm propagates from air into a medium. If its wavelength in the medium becomes 400 nm, the refractive index of the medium is — A) 1.4 | B) 1.5 | C) 1.6 | D) 1.8**
+    - (B) **[1]**
+- **Board 2023 · 55/2/3 · Q12 [1]: A ray of light travels a distance of 12.0 m in a transparent sheet in 60 ns. The refractive index of the sheet is — A) 1.33 | B) 1.50 | C) 1.65 | D) 1.75**
+    - (B) **[1]**
+- **Board 2023 · 55/B · Q16 (VI paper) [1]: Assertion (A) : The speed of light decreases when it passes from air into a denser medium. Reason (R) : The speed of light in a denser medium is given by v = c/mu, where c is the speed of light in air and mu is the refractive index of the denser medium.**
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q11A(i) [1]: (a) (i) Monochromatic light is incident on a surface separating two media. The frequency of the light after refraction remains unaffected but its wavelength changes. Why ?** (also in 2 other sets)
+    - i) Refraction arises through interaction of incident light with the atomic constituents of matter. Atoms may be viewed as oscillators which take up the frequency of the external agency causing forced oscillations. Thus the frequency of refracted light equals the frequency of incident light. **[1]**
+- **Board 2022 (Term 2) · 55/2/2 · Q10(a) [1]: (a) Is the speed of light in glass independent of the colour of light ? Give reason.**
+    - a) No *[note: the mark is printed between this line and the next; the box gives Dependence 0.5]* **[0.5]**
+    - mu alpha 1/v_m alpha 1/lambda *[note: alpha printed for 'proportional to']*; Where v_m velocity of light in medium; therefore velocity depends on wavelength **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q5(i) [1]: Monochromatic light of wavelength 600 nm is incident from air on a water surface. The refractive index of water is 1.33. Find the (i) wavelength, ... of reflected and refracted light.**
+    - (a) Reflected high *[note: sic; light]*: lambda' = lambda = 600 nm. No change in wavelength *[note: box: (i) wavelength, frequency and speed of reflected light 1 1/2, (ii) the same for refracted light 1 1/2; mapped by content to the paper's (i) wavelength, (ii) frequency, (iii) speed]* **[0.5]**
+    - Refracted light: lambda' = lambda/mu = 600/1.33 = 451.1 nm ~= 450nm **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q5(ii) [1]: Monochromatic light of wavelength 600 nm is incident from air on a water surface. The refractive index of water is 1.33. Find the ... (ii) frequency and ... of reflected and refracted light.**
+    - upsilon = c/lambda = 3e8 / 5e14 Hz *[note: sic; nu = c/lambda = 3e8 / 600e-9 = 5e14 Hz; the printed quotient 3e8/5e14 = 6e-7 is the wavelength in m, and no value is printed on this line; the scheme prints the same letter upsilon for frequency here and for speed below]* **[0.5]**
+    - = 5e14 Hz *[note: printed with no label below the refracted-light speed; mapped to the frequency by its unit]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q5(iii) [1]: Monochromatic light of wavelength 600 nm is incident from air on a water surface. The refractive index of water is 1.33. Find the ... (iii) speed, of reflected and refracted light.**
+    - c = 3e8 m/s in air *[note: speed of the reflected light; the 1/2 is printed just below this line, at the foot of p12]* **[0.5]**
+    - upsilon = c/mu = 3e8 / 1.33 = 2.26e8 m/s (speed of the refracted light) **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q5(b) [1]: (b) Monochromatic light of wavelength 600 nm is incident from air on a water surface. If the refractive index of water is 4/3, then find the wavelength of the refracted light.**
+    - b) Wavelength of refracted light lambda = lambda_air/n = 3 X 600/4 = 1800/4 **[0.5]**
+    - = 450 nm **[0.5]**
+
+## 5. Real and apparent depth (§9.3)
+
+- **Board 2025 · 55/B · Q24(b) (VI paper) [2]: (b) A glass slab 3.0 cm thick, is placed over a dark ink dot. Find the height through which the image of the dot is raised. The refractive index of the glass is 1.5.**
+    - n = real depth/apparent depth **[0.5]**
+    - apparent depth = real depth/n = 3 cm/1.5 = 2 cm **[0.5]**
+    - the height through which the image of the dot raised (i.e. normal shift) = real depth - apparent depth **[0.5]**
+    - = 3 - 2 = 1 cm **[0.5]**
+- **Compartment 2025 · 55/B/S · Q8 (VI paper) [1]: The depth of a swimming pool (refractive index of water = 4/3) is 1 m. If one looks straight vertically down, the depth of the pool will appear to be : — A) 0.25 m | B) 0.75 m | C) 0.95 m | D) 1.0 m**
+    - (B) **[1]**
+- **Compartment 2024 · 55/B/S · Q18A (part 1) (VI paper) [1]: (a) Why does a water tank appear shallow ? Explain.**
+    - It is due to refraction of light. Light coming out of the water surface deviates away from normal and as a result appear to come from a point above the bottom of water tank. **[1]**
+- **Compartment 2024 · 55/B/S · Q18A (part 2) (VI paper) [1]: (a) ... Write the relation between real depth and apparent depth of the tank with the refractive index of water.**
+    - Relation between real depth, apparent depth and refractive index of water: Refractive index = Real depth/Apparent depth **[1]**
+- **Board 2023 · 55/B · Q21 (VI paper) [2]: A glass jug is filled with water to a height of 9.6 cm. The depth of a coin lying on its bottom as measured by a microscope is 7.2 cm. Find the refractive index of the water and the speed of light in water.**
+    - mu = real depth/apparent depth **[0.5]**
+    - mu = 9.6/7.2 = 4/3 **[0.5]**
+    - v = c/mu **[0.5]**
+    - = (3e8/4) x 3 = 2.25e8 ms^-1 **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q1 [1]: A small object lies at the bottom of a vessel filled with water (refractive index 4/3) up to a height H. When viewed from a point above the surface of water, the object appears raised by n percent of H. The value of n is : — A) 15 | B) 20 | C) 25 | D) 33**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q5(b-i) [1]: (b) A tank is filled with a transparent liquid to height 'H'. A coin suspended by a thread in the liquid is gradually lowered till it touches the bottom. The apparent depth is determined corresponding to different positions of the coin. (i) Plot a graph showing variation of the apparent depth with the real depth of the coin.**
+    - (b) (i) graph of Apparent depth (vertical axis) against Real depth (horizontal axis): a straight line rising from the origin *[note: box: '(b) Graph 1']* **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q5(b-ii) [1]: (b) A tank is filled with a transparent liquid to height 'H'. A coin suspended by a thread in the liquid is gradually lowered till it touches the bottom. The apparent depth is determined corresponding to different positions of the coin. ... (ii) What is the physical significance of the slope of the graph ?**
+    - (ii) The slope will give 1/mu where mu is refractive index as per the graph above. *[note: box: '(c) Significance of slope 1']* **[1]**
+
+## 6. Total internal reflection and optical fibres (§9.4)
+
+- **SQP 2026-27 · Q25(II) [1]: A diamond has a refractive index of 2.42. (II) Explain why diamonds sparkle when cut properly.**
+    - II. a well-cut diamond has facets (the flat faces) angled so that light hitting them reflects back inward (TIR) instead of leaking out of the sides or bottom, so the light gets trapped inside the diamond *[note: no mark printed beside (II): printed with no mark of its own; 25 totals 2 against the paper's 2+1; Q-021]* **[0]**
+- **Board 2026 · 55/B · Q4 (VI paper) [1]: The process that allows light to travel through a tube which is not straight is - — A) reflection of light | B) dispersion of light | C) scattering of light | D) total internal reflection**
+    - (D) **[1]**
+- **Board 2025 · 55/B · Q24(a) (VI paper) [1]: (a) State the conditions under which total internal reflection occurs.**
+    - (i) the ray of light should pass from a denser to a rarer medium **[0.5]**
+    - (ii) the angle of incidence is greater than the critical angle for the pair of media **[0.5]**
+- **SQP 2023-24 · Q16 [1]: Assertion (A): Propagation of light through an optical fibre is due to total internal reflection taking place at the core-cladding interface. Reason (R): Refractive index of the material of the cladding of the optical fibre is greater than that of the core.**
+    - (C) **[1]**
+- **Board 2024 · 55/B · Q16 (VI paper) [1]: Assertion (A) : Signals through an optical fibre can be transmitted without any appreciable loss of energy. Reason (R) : An optical fibre works on the principle of total internal reflection.**
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q29 (VI paper) [1]: (iii) In an optical fiber, the refractive indices of the core and cladding are mu_1 and mu_2 respectively. Then : — A) mu_1 = mu_2 | B) mu_1 < mu_2 | C) mu_1 is slightly greater than mu_2 | D) mu_1 is large compared to mu_2**
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q16 (VI paper) [1]: Assertion (A) : In optical fibres, the refractive index of cladding must be lesser than that of the core. Reason (R) : Total internal reflection takes place only when the ray passes from denser to rarer medium.**
+    - (A) **[1]**
+- **Compartment 2024 · 55/B/S · Q18B (part 1) (VI paper) [0.5]: (b) What are optical fibres ?**
+    - Optical fibres are composite glass/ quartz fibres consisting of a core & a cladding used to transmit audio and video signals through long distances. **[0.5]**
+- **Compartment 2024 · 55/B/S · Q18B (part 2) (VI paper) [0.5]: (b) ... How does a light ray travel through an optical fibre ?**
+    - When a signal in the form of light is directed at one end of the fibre at a suitable angle, it undergoes repeated total internal reflections along the length of the fibre and finally comes out at the other end. **[0.5]**
+- **Compartment 2024 · 55/B/S · Q18B (part 3) (VI paper) [1]: (b) ... Give two applications of optical fibres.**
+    - Two applications of optical fibres- (1) For communication (2) For decorative purpose (3) For examining internal organs (Any two) **[1]**
+- **Board 2023 · 55/1/1 · Q35A(c) [2]: (c) Briefly explain two applications of total internal reflection.** (also in 2 other sets)
+    - c) optical fibre / brilliance of diamond / mirage (any two) *[note: printed 1 + 1 in one cell]*: first application **[1]**
+    - second application from the same list *[note: printed 1 + 1 in one cell]* **[1]**
+- **Board 2023 · 55/1/1 · Q35B(c) [2]: (c) Define total internal reflection of light. Give two conditions for it.** (also in 2 other sets)
+    - c) When light travels from optically denser medium to rarer medium at an interface and gets reflected back into the same medium the phenomenon is called as total internal reflection. **[1]**
+    - conditions for TIR *[note: printed 1/2 + 1/2 in one cell]*: 1. light must travel from optically denser medium to rarer medium. **[0.5]**
+    - 2. angle of incidence at the interface must be greater than the critical angle for the pair of media. *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2023 · 55/2/1 · Q29 (part 1) [2]: Define critical angle for a given pair of media and total internal reflection. Obtain the relation between the critical angle and refractive index of the medium.**
+    - Critical angle - When a ray of light passes from a denser to a rarer medium, the value of angle of incidence for which the angle of refraction becomes 90 deg is called critical angle for that pair of media. **[1]**
+    - Total internal Reflection - When a ray of light passes from a denser to rarer medium and the angle of incidence exceeds the critical angle for pair of media, the ray under goes reflection. This is called total internal reflection. **[1]**
+- **Board 2023 · 55/4/1 · Q32B(i-d1) [1.5]: (b) (i) Explain the working principle of an optical fibre with the help of a diagram. Mention one use of a light pipe.** (also in 2 other sets)
+    - (b) (i) Working Principle: Optical fibre uses the optical principle of total internal reflection to capture the light transmitted in an optical fibre and confine the light to the core of the fibre. **[1]**
+    - diagram: curved fibre, core (High n) inside cladding (Low n); a ray enters one end, is guided along the core by repeated total internal reflection and leaves the other end **[0.5]**
+- **Board 2023 · 55/4/1 · Q32B(i-d2) [0.5]: (b) (i) Explain the working principle of an optical fibre with the help of a diagram. Mention one use of a light pipe.** (also in 2 other sets)
+    - Uses: Transmission of audio and video signal / Examination of internal organs / Endoscopy **[0.5]**
+- **Board 2023 · 55/B · Q33A(i-d1) (VI paper) [2]: (a) (i) What is meant by total internal reflection of light ? Write the two conditions necessary for this phenomenon to occur. Briefly explain one of its technological applications.**
+    - (a) (i) Total internal reflection is the phenomenon in which light waves reflected back in the same medium while travelling from denser to rarer medium without undergoing any refraction. **[1]**
+    - Two conditions:- (i) The incident ray must propagate from denser to rarer medium. (ii) The incident angle must be greater than critical angle. *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
+- **Board 2023 · 55/B · Q33A(i-d2) (VI paper) [1]: (a) (i) What is meant by total internal reflection of light ? Write the two conditions necessary for this phenomenon to occur. Briefly explain one of its technological applications.**
+    - Application: Telecommunication, medical application, data transmission any one or any other relevant technological application. Through optical fibre a signal goes from its one end to another by multiple total internal reflections without any loss in signal. **[1]**
+- **Compartment 2023 · 55/B · Q35(ii) (VI paper) [1]: (ii) Explain how this phenomenon can be used in a prism to deviate a ray of light by 90 deg.**
+    - (ii) For this we take isosceles right angled prism. We allow incident light to fall normally on one of the two mutually perpendicular faces. It will deviated by 90 deg after total internal reflection **[1]**
+- **Compartment 2023 · 55/B · Q35A(iii) (VI paper) [2]: (iii) What is an optical fibre ? Write its two uses.**
+    - (iii) Optical fibres are very fine fibres made of glass. Through these fibres optical signals can be transmitted without appreciable loss of energy, using the phenomena of total internal reflection. **[1]**
+    - Uses *[note: printed 0.5 + 0.5 in one cell]*: Endoscopy **[0.5]**
+    - Communication *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **SQP 2021-22 · Q12(a) [1]: (a) Which of the following phenomena is prominently involved in the formation of mirage in deserts? (i) Refraction, Total internal Reflection (ii) Dispersion and Refraction (iii) Dispersion and scattering of light (iv) Total internal Reflection and diffraction. — A) Refraction, Total internal Reflection | B) Dispersion and Refraction | C) Dispersion and scattering of light | D) Total internal Reflection and diffraction. *(figure in the paper: ask the instructor)***
+    - (A) **[1]**
+- **SQP 2021-22 · Q12(c) [1]: (c) In an optical fibre, if n_1 and n_2 are the refractive indices of the core and cladding, then which among the following, would be a correct equation? (i) n_1 < n_2 (ii) n_1 = n_2 (iii) n_1 << n_2 (iv) n_1 > n_2 — A) n_1 < n_2 | B) n_1 = n_2 | C) n_1 << n_2 | D) n_1 > n_2**
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q7 (part 1) [2]: Explain with the help of a suitable diagram, the phenomenon on which an optical fibre works. Mention any two uses of optical fibres.** (also in 1 other set)
+    - An optical fibre works on the principle of Total internal reflection. **[1]**
+    - diagram of TIR: rays from A in the Denser medium (water) to the Water-air interface at O_1, O_2, O_3, O_4 with normals N; at O_1 and O_2 rays refracted into the Rarer medium (Air) at r and r' with Partially reflected rays; at O_3 angle of incidence i_c, refracted ray along the interface (D); at O_4 i > i_c, Totally reflected ray **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q7 (part 2) [1]: Explain with the help of a suitable diagram, the phenomenon on which an optical fibre works. Mention any two uses of optical fibres.** (also in 1 other set)
+    - Uses of optical fibres (any two) *[note: printed 1/2 + 1/2 in one cell]*: i) Medical and optical examination (endoscopy). ii) Transmission and reception of signals iii) Photometric sensors. **[0.5]**
+    - second use from the same list *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q5(a) [1]: (a) State the conditions for total internal reflection to take place.**
+    - (a) The conditions for total internal reflection to take place are: (i) The light should travel from denser to rarer medium. **[0.5]**
+    - (ii) The angle of incidence should be greater than the critical angle for a given pair of media. **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q8A(a) [2]: (a) Write two necessary conditions for total internal reflection.** (also in 2 other sets)
+    - a) Two conditions: (i) The light must travel from an optically denser medium to a rarer medium. **[1]**
+    - (ii) Angle of incidence should be greater than the critical angle. **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q8B(i-d1) [0.5]: (b) (i) What is meant by total internal reflection of light ? Write the two necessary conditions for total internal reflection to occur.**
+    - (b) I. (i) The phenomenon due to which the light entering from a optically denser to a rarer medium gets reflected to the denser medium. **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q8B(i-d2) [1]: (b) (i) What is meant by total internal reflection of light ? Write the two necessary conditions for total internal reflection to occur.**
+    - (ii) Two conditions: Light should travel from a denser medium to rarer medium **[0.5]**
+    - Angle of incidence should be more than the critical angle. **[0.5]**
+
+## 7. Refraction and total internal reflection (§9.4)
+
+- **SQP 2026-27 · Q25(I) [2]: A diamond has a refractive index of 2.42. (I) A ray of light inside the diamond strikes the surface at an angle of incidence of 30 deg. State whether it will undergo refraction or total internal reflection.**
+    - for diamond, refractive index mu = 2.42; critical angle theta_c = sin^-1(1/2.42), or theta_c < 30 deg *[note: computed: 24.4 deg; 30 printed with a raised 0 for the degree sign, text layer "300"]* **[1]**
+    - I. given incidence angle 30 deg; since 30 deg > theta_c, the ray exceeds the critical angle; hence the ray will undergo total internal reflection (TIR) inside the diamond *[note: the second 1 is printed just below this line, above (II); read as this line's]* **[1]**
+- **SQP 2025-26 · Q14 [1]: Assertion (A): The critical angle of light passing from glass to air is minimum for violet colour. Reason (R): The wavelength of blue light is greater than the light of other colours. — see ARSET (Q13 extra)**
+    - (C) **[1]**
+- **Compartment 2026 · 55/7/3 · Q3 [1]: A ray of light passes from a medium of refractive index sqrt(2) into the medium of refractive index 1. For the ray to just graze along the surface of separation, the angle of incidence should be : — A) pi/3 | B) pi/4 | C) pi/6 | D) 2*pi/3**
+    - (B) (inferred: grazing emergence means i = critical angle C: sin(C) = 1/sqrt(2), C = 45 deg = pi/4) **[1]**
+- **Compartment 2026 · 55/B/7 · Q33A(i) (VI paper) [3]: (a) (i) Explain the phenomenon of total internal reflection. State two conditions that must be satisfied for total internal reflection to occur. Derive the relation between the critical angle and the refractive index of a medium.**
+    - (a)(i) total internal reflection: when light travelling from an optically denser medium to a rarer medium is incident at the interface at an angle greater than the critical angle, no refraction takes place and all of it is reflected back into the denser medium **[1]**
+    - condition 1: light must travel from the optically denser medium to the optically rarer medium **[0.5]**
+    - condition 2: the angle of incidence in the denser medium must be greater than the critical angle for the pair of media **[0.5]**
+    - Snell's law at the critical angle (angle of refraction 90 deg), rarer medium air: n*sin(i_c) = 1 x sin 90 deg **[0.5]**
+    - n = 1/sin(i_c) **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q33A(ii) (VI paper) [2]: (a) (ii) A ray of light is travelling from a denser medium of refractive index 1.5 to a rarer medium of refractive index 1.0. Calculate critical angle for total internal reflection.**
+    - (ii) sin(i_c) = n_2/n_1 **[0.5]**
+    - sin(i_c) = 1.0/1.5 = 2/3 **[0.5]**
+    - i_c = sin^-1(2/3) **[0.5]**
+    - i_c = 41.8 deg **[0.5]**
+- **SQP 2024-25 · Q27(I) [1]: A light ray entering a right-angled prism undergoes refraction at the face AC as shown in Fig. 1. (I) What is the refractive index of the material of the prism in Fig. 1? *(figure in the paper: ask the instructor)***
+    - (I) Since the light ray enters perpendicular to the face AB, the angle of incidence on face AC will be 45 deg **[0.5]**
+    - So, sin(theta_C) = 1/n; sin(45 deg) = 1/n = 1/sqrt(2); So, n = sqrt(2) **[0.5]**
+- **SQP 2024-25 · Q27(II-a) [1]: (II) (a) If the side AC of the above prism is now surrounded by a liquid of refractive index 2/sqrt(3), as shown in Fig. 2, determine if the light ray continues to graze along the interface AC or undergoes total internal reflection or undergoes refraction into the liquid. (b) ... (Given, sin^-1(sqrt(2)/sqrt(3)) = 54.6 deg (sic)) *(figure in the paper: ask the instructor)***
+    - (II) In fig. 2, the face AC of the prism is surrounded by a liquid so n = n_g/n_l = sqrt(2)/(2/sqrt(3)) = sqrt(3)/sqrt(2); sin(theta_C) = 1/n = sqrt(2)/sqrt(3); theta_C = sin^-1(sqrt(2)/sqrt(3)) = 54.6 deg *[note: sic; 54.74 deg, as the paper prints it]*; since the angle of incidence on the surface AC is 45 deg, which is less than the critical angle for the pair of media (glass and the liquid), the ray neither undergoes grazing along surface AC, nor does it suffer total internal reflection **[1]**
+- **Compartment 2025 · 55/B/S · Q33A(ii) (VI paper) [2]: (a) (ii) A ray of light is incident normally on one face of this prism. Find the minimum angle at which the ray must be incident on the adjacent face inside the prism so that the ray experiences total internal reflection at this face.**
+    - (ii) sin(i_c) = 1/n **[0.5]**
+    - i_c = sin^-1(1/n) = sin(1/sqrt(2)) (sic; sin^-1(1/sqrt(2))) **[0.5]**
+    - i_c = 45 deg **[0.5]**
+    - for total internal reflection, angle of incidence > 45 deg **[0.5]**
+- **Board 2024 · 55/2/1 · Q30(i) [1]: (i) For a ray incident at the critical angle, the angle of reflection is : — A) 0 deg | B) < 90 deg | C) > 90 deg | D) 90 deg** (also in 2 other sets)
+    - (i) Since no option is correct, award 1 mark to all students. **[1]**
+- **Board 2024 · 55/2/1 · Q30A(iii) [1]: (iii) (a) The interface AB between the two media A and B is shown in the figure. In the denser medium A, the incident ray PQ makes an angle of 30 deg with the horizontal. The refracted ray is parallel to the interface. The refractive index of medium B w.r.t. medium A is : — A) sqrt(3)/2 | B) sqrt(5)/2 | C) 4/sqrt(3) | D) 2/sqrt(3) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/2/1 · Q30B(iii) [1]: (iii) (b) Two media A and B are separated by a plane boundary. The speed of light in medium A and B is 2e8 ms^-1 and 2.5e8 ms^-1 respectively. The critical angle for a ray of light going from medium A to medium B is : — A) sin^-1(1/2) | B) sin^-1(4/5) | C) sin^-1(3/5) | D) sin^-1(2/5)** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/5/1 · Q30(i) [1]: (i) The critical angle for glass is theta_1 and that for water is theta_2. The critical angle for glass-water surface would be (given a_mu_g = 1.5, a_mu_w = 1.33) — A) less than theta_2 | B) between theta_1 and theta_2 | C) greater than theta_2 | D) less than theta_1** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/5/1 · Q30A(iii) [1]: (iii) (a) The critical angle for a ray of light passing from glass to water is minimum for — A) red colour | B) blue colour | C) yellow colour | D) violet colour** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/1 · Q19(a) [1]: A point light source rests on the bottom of a bucket filled with a liquid of refractive index mu = 1.25 up to height of 10 cm. Calculate : (a) the critical angle for liquid-air interface** (also in 2 other sets)
+    - (a) sin i_c = 1/mu **[0.5]**
+    - sin i_c = 4/5 (since mu = 1.25 = 5/4); i_c = sin^-1(4/5) or i_c = 53 deg *[note: rounded in the scheme, not a slip; exact: 53.13 deg]* **[0.5]**
+- **Board 2023 · 55/1/3 · Q13 [1]: Which of the following pairs of media has the least value of critical angle ? — A) Glass to air | B) Glass to water | C) Diamond to water | D) Diamond to air**
+    - (D) **[1]**
+- **Board 2023 · 55/2/1 · Q29 (part 2) [1]: Define critical angle for a given pair of media and total internal reflection. Obtain the relation between the critical angle and refractive index of the medium.**
+    - From Snell's law sin i/sin r = mu_rd **[0.5]**
+    - When angle of incidence is equal to critical angle (angle i = angle i_c), angle r = 90 deg; therefore sin i_c/sin 90 deg = 1/mu_dr; therefore mu_dr = 1/sin i_c **[0.5]**
+- **Board 2023 · 55/3/1 · Q22 [2]: The refractive indices of two media A and B are 2 and sqrt(2) respectively. What is the critical angle for their interface ?** (also in 2 other sets)
+    - From Snell's law: mu_A sin i_c = mu_B sin 90 deg **[0.5]**
+    - 2 x sin i_c = sqrt(2) x 1 **[0.5]**
+    - sin i_c = 1/sqrt(2) **[0.5]**
+    - i_c = 45 deg **[0.5]**
+- **Compartment 2023 · 55/B · Q35(i) (VI paper) [1]: (i) If the refractive index of the denser medium increases, how will the corresponding value of critical angle for the pair of mediums change ?**
+    - (i) sin i_c = 1/mu. If mu of denser medium increases, critical angle (i_c) decreases. **[1]**
+- **Compartment 2023 · 55/B · Q35B(iii) (VI paper) [2]: (iii) A ray of light travels from an optically denser medium to a rarer medium and is incident at critical angle (i_c). Find the angle of deviation for this ray.**
+    - (iii) Angle of deviation = 90 deg - i_c **[2]**
+- **SQP 2021-22 · Q12(d) [1]: (d) A diamond is immersed in such a liquid which has its refractive index with respect to air as greater than the refractive index of water with respect to air. Then the critical angle of diamond-liquid interface as compared to critical angle of diamond -water interface will (i) depend on the nature of the liquid only (ii) decrease (iii) remain the same (iv) increase. — A) depend on the nature of the liquid only | B) decrease | C) remain the same | D) increase.**
+    - (D) **[1]**
+- **SQP 2021-22 · Q12(e) [1]: (e) The following figure shows a cross-section of a 'light pipe' made of a glass fiber of refractive index 1.68. The outer covering of the pipe is made of a material of refractive index 1.44. What is the range of the angles of the incident rays with the axis of the pipe for the following phenomena to occur. (i) 0 < i < 90 deg (ii) 0 < i < 60 deg (iii) 0 < i < 45 deg (iv) 0 < i < 30 deg — A) 0 < i < 90 deg | B) 0 < i < 60 deg | C) 0 < i < 45 deg | D) 0 < i < 30 deg *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/2/2 · Q11(b) [1]: The refractive index of an equilateral triangular prism kept in air is sqrt(2). Calculate : ... (b) the critical angle for the prism.**
+    - b) sin(theta_c) = 1/mu = 1/sqrt(2) **[0.5]**
+    - theta_c = 45 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/2/3 · Q7(a) [1]: A ray is incident on a prism of material of refractive index sqrt(2) at point M such that it grazes along NC after emerging from the prism, as shown in the figure. Find : (a) the critical angle for the prism. *(figure in the paper: ask the instructor)***
+    - a) mu = 1/sin(i_c) => sqrt(2) = 1/sin(i_c) *[note: printed 0.5 and 0.5 stacked beside this two-level line, one level with its numerators and one with its denominators; first 0.5]* **[0.5]**
+    - a) mu = 1/sin(i_c) => sqrt(2) = 1/sin(i_c) (second 0.5, level with the denominators); i_c = 45 deg *[note: printed below with no mark of its own]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q12(iii) [1]: (iii) For which of the following media, with respect to air, the value of critical angle is maximum ? — A) Crown glass | B) Flint glass | C) Water | D) Diamond** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q12(iv) [1]: (iv) The critical angle for a pair of two media A and B of refractive indices 2.0 and 1.0 respectively is : — A) 0 deg | B) 30 deg | C) 45 deg | D) 60 deg** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q12(v) [1]: (v) The critical angle of pair of a medium and air is 30 deg. The speed of light in the medium is : — A) 1e8 m s^-1 | B) 1.5e8 m s^-1 | C) 2.2e8 m s^-1 | D) 2.8e8 m s^-1** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q8B(ii) [1.5]: (ii) Calculate the speed of light in a medium for which the critical angle with respect to air is 45 deg.**
+    - II. n = 1/sin C = c_o/c **[0.5]**
+    - c = c_o sinC where c_o - speed of light in vacuum (3e8 m/s) *[note: printed with no mark of its own]*; = 3e8 m/s x 1/sqrt(2) = 3/sqrt(2) x 1e8 m/s *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: = 3/sqrt(2) x 1e8 m/s *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+
+## 8. Ray paths through prisms and blocks (§9.4)
+
+- **SQP 2025-26 · Q5 [1]: A glass prism has internal angles of 45 deg, 45 deg and 90 deg. The glass has a critical angle of 45 deg. Which of the following ray diagrams depicts the possible path the (sic) of light through the prism? — A) ray diagram (see figure F-02) | B) ray diagram (see figure F-03) | C) ray diagram (see figure F-04) | D) ray diagram (see figure F-05) *(figure in the paper: ask the instructor)***
+    - (A) **[1]**
+- **Compartment 2026 · 55/7/2 · Q24(b) [1.5]: (b) A light ray is incident on the horizontal upper face of a glass cube making an angle of 45 deg with the face. While emerging, the ray just grazes the vertical face of the cube. Find the refractive index of the glass.**
+    - (b) the ray makes 45 deg with the upper face, so the angle of incidence at that face i = 90 deg - 45 deg = 45 deg *[note: no mark of its own in the inferred split]* **[0]**
+    - Snell's law at the upper face: sin(45 deg) = n*sin(r) **[0.5]**
+    - the ray just grazes the vertical face, so it meets that face at the critical angle C: sin(C) = 1/n **[0.5]**
+    - the normals of the two faces are perpendicular: r + C = 90 deg, so cos(r) = sin(C) = 1/n *[note: no mark of its own in the inferred split]* **[0]**
+    - n*sin(r) = n*sqrt(1 - 1/n^2) = sqrt(n^2 - 1) = 1/sqrt(2) *[note: no mark of its own in the inferred split]* **[0]**
+    - n^2 = 3/2; n = sqrt(3/2) = 1.22 **[0.5]**
+- **SQP 2024-25 · Q27(II-b) [1]: (II) (a) If the side AC of the above prism is now surrounded by a liquid of refractive index 2/sqrt(3), as shown in Fig. 2, determine if the light ray continues to graze along the interface AC or undergoes total internal reflection or undergoes refraction into the liquid. (b) Draw the ray diagram to represent the path followed by the incident ray with the corresponding angle values. (Given, sin^-1(sqrt(2)/sqrt(3)) = 54.6 deg (sic)) *(figure in the paper: ask the instructor)***
+    - Instead it passes through the surface AC and undergoes refraction into the liquid: n_1 sin(i) = n_2 sin(r); n_1*sin(45 deg) = (2/sqrt(3)) sin(r); sin(r) = sqrt(3)/2, r = 60 deg; figure: prism ABC (right angle at B, 45 deg at C) with Liquid n = 2/sqrt(3) beyond AC; the horizontal ray meets AC at 45 deg to the normal and refracts into the liquid at 60 deg **[1]**
+- **Compartment 2025 · 55/S/1 · Q33A (part 2) [1]: (a) ... Write the condition on n for refraction to take place on the opposite face.** (also in 2 other sets)
+    - for refraction to take place on opposite face: r_2 < i_c; n = 1/sin(i_c) *[note: the description box prints this bullet with no mark; 4 for the deduction and 1/2 + 1/2 beside these lines make the 5]* **[0.5]**
+    - i_c = sin^-1(1/n); r_2 < sin^-1(1/n) **[0.5]**
+- **Board 2024 · 55/2/1 · Q30(iv) [1]: (iv) The figure shows the path of a light ray through a triangular prism. In this phenomenon, the angle theta is given by : — A) sin^-1(sqrt(n^2 - 1)) | B) sin^-1(n^2 - 1) | C) sin^-1[1/sqrt(n^2 - 1)] | D) sin^-1[1/(n^2 - 1)] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/3/1 · Q33A(ii) [2]: (a) (ii) In the figure, a ray of light is incident on a transparent liquid contained in a thin glass box at an angle of 45 deg with its one face. The emergent ray passes along the face AB. Find the refractive index of the liquid. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) figure *[note: no mark of its own]*: box ABCD, ray incident at G on face AD at 45 deg with the face, refracted at theta to the normal at G, meeting face AB at E at (90 - theta) to the normal EF and emerging along EB; sin 45 deg/sin theta = mu; 1/sqrt(2) = mu sin theta **[0.5]**
+    - for second surface: sin(90 deg - theta)/sin 90 deg = 1/mu **[0.5]**
+    - (1/sqrt(2))*(cos theta/sin theta) = 1; tan theta = 1/sqrt(2) **[0.5]**
+    - from the triangle GEF: sin theta = 1/sqrt(3); mu = sqrt(3/2) **[0.5]**
+- **Board 2024 · 55/4/1 · Q19 [2]: A ray of light is incident normally on one face of an equilateral glass prism of refractive index mu. When the prism is completely immersed in a transparent medium, it is observed that the emergent ray just grazes the adjacent face. Find the refractive index of the medium.** (also in 2 other sets)
+    - figure: equilateral prism (60 deg at the apex); ray incident normally on one face, passing straight to the adjacent face, angle of incidence 60 deg there; emergent ray grazing that face **[0.5]**
+    - From snell's law, mu.sin i = mu_m.sin r **[0.5]**
+    - mu.sin 60 deg = mu_m.sin 90 deg **[0.5]**
+    - mu_m = mu.sqrt(3)/2 **[0.5]**
+- **Board 2024 · 55/5/1 · Q30(iv) [1]: (iv) A ray of light is incident normally on a prism ABC of refractive index sqrt(2), as shown in figure. After it strikes face AC, it will — A) go straight undeviated | B) just graze along the face AC | C) refract and go out of the prism | D) undergo total internal reflection *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2023 · 55/1/1 · Q35(a) [1]: (a) Trace the path of the ray showing its passage through the prism. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - a) ray diagram: ray incident normally on face AB of prism ABC (60 deg at A) passes undeviated, meets face AC at 30 deg to the face, angle of incidence 60 deg to the normal N, is totally reflected at 60 deg towards face BC; from fig. angle of incidence on second face angle i = 60 deg; critical angle angle i_c = 24.5 deg; (angle i) > (angle i_c), therefore TIR takes place **[1]**
+- **Board 2023 · 55/2/2 · Q27 [3]: A ray of light is incident on a glass prism of refractive index mu and refracting angle A. If it just suffers total internal reflection at the other face, obtain a relation between the angle of incidence, angle of prism and critical angle.**
+    - ray diagram *[note: hand-drawn]*: prism ABC with apex A; ray incident on face AB at angle i to the dashed normal, refracted at angle r_1, meets face AC at angle r_2 to the normal and then travels along face AC towards C (right-angle mark between the normal and face AC) **[1]**
+    - since the light ray just suffers total internal reflection, therefore angle r_2 = angle i_c **[0.5]**
+    - A = r_1 + r_2; A = r_1 + i_c **[0.5]**
+    - From Snell's law at surface AB: sin i = mu.sin r_1 **[0.5]**
+    - sin i = mu.sin(A - i_c) **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q35B(c) [2]: (c) A ray of light passes through a prism of angle 75 deg, as shown in the figure. The refractive index of the material of the prism, with respect to its surrounding is sqrt(2). Find the angle of incidence i. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - sin i/sin r = sqrt(2) *[note: box: Calculation of angle of incident (sic) (i) 2]* **[0.5]**
+    - sin r_2/sin 90 deg = 1/sqrt(2); sin r_2 = 1/sqrt(2); r_2 = 45 deg (grazing emergence taken, e = 90 deg) **[0.5]**
+    - r_1 + r_2 = A; r_1 + 45 deg = 75 deg; r_1 = 30 deg **[0.5]**
+    - sin i/sin r_1 = sqrt(2); sin i/sin 30 deg = sqrt(2); sin i = sqrt(2) x 1/2; sin i = 1/sqrt(2); i = 45 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/2/3 · Q7(b) [2]: A ray is incident on a prism of material of refractive index sqrt(2) at point M such that it grazes along NC after emerging from the prism, as shown in the figure. Find : ... (b) the angle of refraction at face AB. *(figure in the paper: ask the instructor)***
+    - b) r_2 = 45 deg = i_c **[0.5]**
+    - A = r_1 + r_2 **[0.5]**
+    - 60 = r_1 + 45 deg **[0.5]**
+    - r_1 = 15 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q8A(b) [1]: (b) Two prisms ABC and DBC are arranged as shown in figure. The critical angles for the two prisms with respect to air are 41.1 deg and 45 deg respectively. Trace the path of the ray through the combination. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) ray diagram *[note: no vertex letters printed]*: the ray enters the upper prism normally through its vertical face, meets the hypotenuse at an angle of incidence 45 deg (angle at the top vertex 45 deg; dashed normal) and is totally reflected vertically downwards; it crosses the common face undeviated *[note: the upper prism's lower-left angle drawn square, not marked]*, meets the lower prism's left face at an angle of incidence 60 deg (angle of reflection 60 deg; dashed normal), is totally reflected and leaves through the lower prism's right face at right angles (right-angle mark); the lower prism's three angles marked 60 deg **[1]**
+- **Board 2022 (Term 2) · 55/4/2 · Q11(a) [1]: The figure shows a water column BCFE surrounded by two media (1) and (3) of the same refractive index sqrt(2). A ray of light from a point source S is incident on surface BE at an angle of 30 deg. (a) Trace the path of ray through media (2) and (3) as it emerges out of face CG. *(figure in the paper: ask the instructor)***
+    - a) path of the ray traced on the given figure *[note: hand-drawn]*: A, B, C along the top and D, E, F, G along the bottom; media (1), Water (2) and (3); ray from S in medium (1) to Q on BE at 30 deg to the dashed normal, refracted at angle r in water, rising to R on CF (angle r to the dashed normal at R on the water side), refracted into medium (3) at a scribbled angle read as r_2, rising to S on CG and continuing beyond CG *[note: arrow]*; right angle at F, 60 deg at G **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q12(i) [1]: (i) A ray of light travels from a medium into water at an angle of incidence of 18 deg. The refractive index of the medium is more than that of water and the critical angle for the interface between the two media is 20 deg. Which one of the following figures best represents the correct path of the ray of light ? — A) ray diagram (see figure F-T2-2022-5551-07) | B) ray diagram (see figure F-T2-2022-5551-08) | C) ray diagram (see figure F-T2-2022-5551-09) | D) ray diagram (see figure F-T2-2022-5551-10) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (A) **[1]**
+
+## 9. Light escaping from a source under a liquid (§9.4)
+
+- **Compartment 2026 · 55/7/1 · Q33A(a) [3]: (a) A small bulb is placed at the bottom of a tank containing water to a depth of 1.00 m. Find the area of the surface of water through which light from the bulb can emerge from. The refractive index of water is (4/3).** (also in 2 other sets)
+    - (a) figure: bulb at the bottom, cone of rays reaching the surface at the critical angle C, circle of radius r on the surface, depth h = 1.00 m; sin C = 1/mu **[0.5]**
+    - sin C = 3/4 **[0.5]**
+    - sin C = r/sqrt(r^2 + h^2) **[0.5]**
+    - 3/4 = r/sqrt(r^2 + 1) **[0.5]**
+    - r = 3/sqrt(7) m = 1.13 m **[0.5]**
+    - area = pi*r^2 = 9*pi/7 m^2 = 4.04 m^2 **[0.5]**
+- **Board 2025 · 55/7/1 · Q30(i) [1]: (i) A small bulb is placed at the bottom of a tank containing a transparent liquid (refractive index n) to a depth H. The radius of the circular area of the surface of liquid, through which light from the bulb can emerge out, is R. Then (R/H) is : — A) 1/sqrt(n^2 - 1) | B) sqrt(n^2 - 1) | C) 1/sqrt(n^2 + 1) | D) sqrt(n^2 + 1)** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q29B(ii) (VI paper) [1]: (ii) (b) A point source of light is kept at the bottom of a tank filled with a transparent liquid up to a height H. If the radius of the circular patch on the surface from which light can come out is H/sqrt(3), the refractive index of the liquid is close to : — A) 1.3 | B) 1.5 | C) 1.7 | D) 2.0**
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/1 · Q19(b) [1]: A point light source rests on the bottom of a bucket filled with a liquid of refractive index mu = 1.25 up to height of 10 cm. Calculate : ... (b) radius of circular light patch formed on the surface by light emerging from the source.** (also in 2 other sets)
+    - (b) figure *[note: no mark of its own; hand-drawn, scanned]*: liquid surface and bucket bottom as two horizontal lines, h = 10cm between them; ray from the source on the bottom to the surface at distance r from the vertical through the source, angle i_c to the vertical at the source and to the normal at the surface, slant length sqrt(r^2 + h^2), emergent ray along the surface; sin i_c = r/sqrt(r^2 + h^2) **[0.5]**
+    - r^2/(r^2 + h^2) = (4/5)^2; 25r^2 = 16r^2 + 16h^2; 9r^2 = 1600; r = 40/3 cm **[0.5]**
+- **Compartment 2023 · 55/C/2 · Q19 [2]: A bright point source is placed at the bottom of a tank containing a transparent liquid (refractive index mu) to a height H. Let r be the radius of the circular area of the liquid surface through which light can emerge out. Find the ratio (r/H).**
+    - Sin i_c = 1/mu *[note: box: Relation between critical angle and refractive index 0.5, Calculation of cosine of i_c 0.5, Calculation of r/H 1]* **[0.5]**
+    - cos i_c = sqrt(1 - sin^2 i) = sqrt(mu^2 - 1)/mu **[0.5]**
+    - tan i_c = 1/sqrt(mu^2 - 1) **[0.5]**
+    - r/H = 1/sqrt(mu^2 - 1) **[0.5]**
+- **SQP 2021-22 · Q12(b) [1]: (b) A diver at a depth 12 m inside water (a_(mu_omega) = 4/3) sees the sky in a cone of semi- vertical angle (i) sin^-1(4/3) (ii) tan^-1(4/3) (iii) sin^-1(3/4) (iv) 90 deg — A) sin^-1(4/3) | B) tan^-1(4/3) | C) sin^-1(3/4) | D) 90 deg**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/2/2 · Q10(b) [2]: (b) A small bulb is placed at the bottom of a tank containing water to a depth of 70 cm. Find the area of the surface of water through which light from the bulb can emerge out. Given refractive index of water is 4/3.**
+    - b) diagram: bulb at the bottom, depth h (dotted vertical) below the surface, Water below and Air above; two rays from the bulb at theta_c to the vertical reach the surface at distance r on either side and leave along the surface (90 deg marked), arrows outwards **[0.5]**
+    - mu sin(theta_c) = 1 => sin(theta_c) = 1/mu = 3/4 **[0.5]**
+    - tan(theta_c) = r/h = (1/mu) x 1/sqrt(1 - 1/mu^2) = 1/sqrt(mu^2 - 1) *[note: printed with no mark of its own]*; Area A = pi r^2 = pi (h tan(theta_c))^2 **[0.5]**
+    - A = pi h^2/(mu^2 - 1) *[note: printed with no mark of its own]*; A = (pi x 70 x 70)/((4/3)^2 - 1) = 19800 cm^2 *[note: rounded in the scheme, not a slip; exact: 6300 pi = 19792 cm^2; 19800 with pi = 22/7]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/3 · Q11 [3]: A diver looking up through water (mu = 4/3) sees the outside world contained in a circular area on the surface of water. If the diver's eyes are sqrt(7) m below the surface of water, then calculate the area of the circle.**
+    - figure *[note: printed with no mark of its own]*: circle on the water surface with radius R (label blurred), right triangle with vertical side sqrt(7) below the centre and angle c at the eye; Sin C = 1/mu **[0.5]**
+    - Sin C = 3/4 **[0.5]**
+    - Sin C = R/sqrt(R^2 + 7) **[0.5]**
+    - 3/4 = R/sqrt(R^2 + 7) **[0.5]**
+    - R = 3m **[0.5]**
+    - Area = pi R^2 = 3.14 x (3)^2 = 28.26 m^2 *[note: pi taken as 3.14 in the scheme, not a slip; with pi exact: 28.27 m^2]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q12(ii) [1]: (ii) A point source of light is placed at the bottom of a tank filled with water, of refractive index mu, to a depth d. The area of the surface of water through which light from the source can emerge, is : — A) pi*d^2/(2*(mu^2 - 1)) | B) pi*d^2/(mu^2 - 1) | C) pi*d^2/(sqrt(2)*sqrt(mu^2 - 1)) | D) 2*pi*d^2/(mu^2 - 1)** (also in 2 other sets)
+    - (B) **[1]**
+
+## 10. Refraction at a spherical surface (§9.5.1)
+
+- **Compartment 2026 · 55/7/1 · Q10 [1]: A point source in air is placed in front of convex spherical glass surface (n = 1.5 and R = 10 cm). Its real image is formed at the same distance as the surface from the source. The distance of the source from the surface is : — A) 25 cm | B) 50 cm | C) 75 cm | D) 100 cm**
+    - (B) (inferred: n2/v - n1/u = (n2 - n1)/R with u = -x, v = +x: (1.5 + 1)/x = 0.5/10, x = 50 cm) **[1]**
+- **Board 2026 · 55/B · Q19 (VI paper) [2]: A small object is placed in air in front of a convex glass surface (n = 1.5 and radius of curvature 20 cm) at a distance of 50 cm from it. Find the position and nature of the image.**
+    - -n_1/u + n_2/v = (n_2 - n_1)/R **[0.5]**
+    - -1/(-50) + 1.5/v = (1.5 - 1)/20 **[0.5]**
+    - 1/50 + 1.5/v = 0.5/20; 1.5/v = 1/40 - 1/50; v = 300 cm or 3 m **[0.5]**
+    - nature of the image is real and inverted **[0.5]**
+- **SQP 2024-25 · Q9 [1]: A point object is placed at the centre of a glass sphere of radius 6 cm and refractive index 1.5. The distance of virtual image from the surface of the sphere is — A) 2 cm | B) 4 cm | C) 6 cm | D) 12 cm**
+    - (C) **[1]**
+- **Board 2025 · 55/7/1 · Q30(iii) [1]: (iii) An object is placed in front of a convex spherical glass surface (n = 1.5 and radius of curvature R) at a distance of 4R from it. As the object is moved slowly close to the surface, the image formed is : — A) always real | B) always virtual | C) first real and then virtual | D) first virtual and then real** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/5/3 · Q12 [1]: A point object is kept 60 cm in front of a spherical convex surface (n = 1.5, radius of curvature 40 cm). The image formed is — A) real, at a distance 1.8 m from the surface. | B) virtual, at a distance 1.8 m from the surface. | C) real, at a distance 3.6 m from the surface. | D) virtual, at a distance 3.6 m from the surface.**
+    - (D) **[1]**
+- **Compartment 2024 · 55/B/S · Q33A(i-d1) (VI paper) [0.5]: (a) (i) Write the relation between u, v and R for a convex spherical surface when refraction takes place from optically rarer to denser medium.**
+    - (i) For a convex spherical surface, for light going from optically rarer to optically denser medium- n_1/(-u) + n_2/v = (n_2 - n_1)/R **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q9 [1]: A point object is placed in air at a distance of 4R on the principal axis of a convex spherical surface of radius of curvature R separating two mediums, air and glass. As the object is moved towards the surface, the image formed is : — A) always real | B) always virtual | C) first virtual and then real | D) first real and then virtual** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2023 · 55/1/1 · Q33B(i) [3]: (b) (i) A spherical surface of radius of curvature R separates two media of refractive indices n_1 and n_2. A point object is placed in front of the surface at distance u in medium of refractive index n_1 and its image is formed by the surface at distance v, in the medium of refractive index n_2. Derive a relation between u and v.** (also in 2 other sets)
+    - diagram: refraction at a convex spherical surface between n_1 and n_2: object O and image I on the principal axis, pole M, centre C, point N on the surface, angles i and r, distances u, v and R **[1]**
+    - assume that the aperture of the surface is small as compared to other distance involved, so that small angle approximation can be made; for small angles, for triangle NOC, i is the exterior angle; therefore i = angle NOM + angle NCM; i = MN/OM + MN/MC (i) **[0.5]**
+    - similarly r = angle NCM - angle NIM = MN/MC - MN/MI (ii); by Snell's law n_1 sin i = n_2 sin r; for small angles n_1 i = n_2 r **[0.5]**
+    - substituting i and r from (i) and (ii) we get n_1/OM + n_2/MI = (n_2 - n_1)/MC **[0.5]**
+    - applying Cartesian coordinates OM = -u, MI = +v, MC = +R; n_2/v - n_1/u = (n_2 - n_1)/R **[0.5]**
+- **Board 2023 · 55/1/1 · Q33B(ii) [2]: (ii) A solid glass sphere of radius 6.0 cm has a small air bubble trapped at a distance 3.0 cm from its centre C as shown in the figure. The refractive index of the material of the sphere is 1.5. Find the apparent position of this bubble when seen through the surface of the sphere from an outside point E in air. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) n_2/v - n_1/u = (n_2 - n_1)/R; R = -6 cm, u = -3 cm, n_1 = 1.5, n_2 = 1; 1/v + 1.5/3 = (1 - 1.5)/(-6) **[0.5]**
+    - 1/v = 0.5/6 - 1.5/3 **[0.5]**
+    - 1/v = (0.5 - 3)/6 **[0.5]**
+    - 1/v = -2.5/6; v = -2.4 cm from the left surface inside the sphere **[0.5]**
+- **Board 2023 · 55/2/2 · Q25 [2]: A point object in air is placed symmetrically at a distance of 60 cm in front of a concave spherical surface of refractive index 1.5. If the radius of curvature of the surface is 20 cm, find the position of the image formed.**
+    - mu = 1.5, u = -60 cm, R = -20 cm, v = ?; mu/v - 1/u = (mu - 1)/R **[0.5]**
+    - 1.5/v - 1/(-60) = (1.5 - 1)/(-20) **[1]**
+    - v = -36 cm **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q5 [3]: A point source in air is kept 24 cm in front of a concave spherical glass surface (a_mu_g = 1.5) and radius of curvature 60 cm. Find the nature of the image formed and its distance from the point source.**
+    - Relation for concave spherical surface: mu_1/(-u) + mu_2/v = (mu_2 - mu_1)/R **[0.5]**
+    - 1/(-u) + mu/v = (mu - 1)/R **[0.5]**
+    - 1/(-(-24)) + 1.5/v = (1.5 - 1)/(-60); therefore v = -30 cm *[note: the v line is printed below with no mark of its own]* **[0.5]**
+    - Distance of image from point source = -24 - (-30) = 6 cm **[0.5]**
+    - Nature of image = Virtual image **[1]**
+- **Board 2022 (Term 2) · 55/4/1 · Q12(a) [1]: (a) An object is placed at the point B as shown in the figure. The object distance (u) and the image distance (v) are related as — A) 1/v - 1/u = ((n_2 - n_1)/n_1)*(1/R) | B) 1/v - 1/u = ((n_1 - n_2)/n_2)*(1/R) | C) n_2/v - n_1/u = (n_2 - n_1)/R | D) n_1/v - n_2/u = (n_1 - n_2)/R *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/4/1 · Q12(b) [1]: (b) A point object is placed in air at a distance 'R' in front of a convex spherical refracting surface of radius of curvature R. If the medium on the other side of the surface is glass, then the image is : — A) real and formed in glass. | B) real and formed in air. | C) virtual and formed in glass. | D) virtual and formed in air.** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2022 · 55/6/1 · Q4B [3]: (b) Consider a convex spherical surface of radius of curvature R, separating two media of refractive indices n_1 and n_2 (> n_1). A point object is placed at a distance u in front of the surface in medium of refractive index n_1. Its real image is formed at a distance v. Obtain a relation between u and v in terms of n_1, n_2 and R.** (also in 2 other sets)
+    - b) ray diagram: convex spherical surface through M and N separating n_1 (left) from n_2 (right, shaded); ray from the object O on the axis meets the surface at N at angle of incidence i to the normal (dotted line through N and the centre of curvature C) and is refracted at angle r to the image I on the axis; R from M to C, u from O to M, v from M to I **[1]**
+    - for small angles, tan(angle NOM) = MN/OM; tan(angle NCM) = MN/MC **[0.5]**
+    - tan(angle NIM) = MN/MI; Now, for triangle NOC, angle i is the exterior angle. Therefore, angle i = angle NOM + angle NCM; i = MN/OM + MN/MC; Similarly, r = angle NCM - angle NIM **[0.5]**
+    - i.e. r = MN/MC - MN/MI; By Snell's law n_1 sin i = n_2 sin r; or for small angles, sin i ~ i and sin r ~ r; n_1 i = n_2 r; Substituting i and r, we get n_1/OM + n_2/MI = (n_2 - n_1)/MC **[0.5]**
+    - Where OM, MI and MC represent magnitude of distances. Applying the Cartesian sign convention OM = -u, MI = +v, MC = +R. Substituting these in equation, we get n_2/v - n_1/u = (n_2 - n_1)/R **[0.5]**
+
+## 11. Lens maker's formula (§9.5.2)
+
+- **SQP 2025-26 · Q32A(A) [3]: (A) Derive lens maker's formula.**
+    - refraction at LP_1N: mu_1/CO + mu_2/CI_1 = (mu_2 - mu_1)/CC_1 *[note: as if the image is formed in the denser medium]* **[1]**
+    - refraction at LP_2N: mu_2/(-CI_1) + mu_1/CI = (mu_2 - mu_1)/CC_2; combining: mu_1/CO + mu_2/CI *[note: sic; mu_1/CI]* = mu_2 - mu_1 *[note: sic; (mu_2 - mu_1)]**(1/CC_1 + 1/CC_2); with sign convention 1/(-u) + 1/v = ((mu_2 - mu_1)/mu_1)*(1/R_1 - 1/R_2); figure: lens L, O, C_1, C_2, I_1, I, R_1, R_2, u, v **[1]**
+    - mu = mu_2/mu_1: 1/(-u) + 1/v = (mu - 1)*(1/R_1 - 1/R_2); object at infinity, image at the principal focus: u = -infinity, v = +f; 1/f = (mu - 1)*(1/R_1 - 1/R_2), the lens maker's formula **[1]**
+- **SQP 2025-26 · Q32A(B) [2]: (B) Equi-convex lenses are to be manufactured from a glass of refractive index 1.55, with both faces of the same radius of curvature. What is the radius of curvature required if the focal length is to be 10cm?**
+    - mu = 1.55, f = 10 cm *[note: lens called convexo-concave (sic; equi-convex)]*; R_1 = R, R_2 = -R; 1/f = (mu - 1)*[(1/R_1) - (1/R_2)]; 1/10 = (1.55 - 1)*[(1/R) + (1/R)] **[1]**
+    - 1/10 = 0.55 x (2/R); R = 0.55 x 2 x 10 = 11 cm **[1]**
+- **Compartment 2026 · 55/7/2 · Q27 [3]: A thin convex lens with its two surfaces of radii of curvature R_1 and R_2 is made of a material of refractive (sic) mu_2. A medium of refractive index mu_1 (< mu_2) surrounds it. Using a ray diagram, derive the Lens Maker's formula when a point object placed on the principal axis in front of the surface of radius of curvature R_1 produces an image I on the other side of the lens.**
+    - ray diagram: point object O on the principal axis in front of the surface of radius R_1 (medium mu_1), refraction at the first surface ABC forming I_1, refraction at the second surface ADC forming the image I; centres of curvature C_1 and C_2; distances u, v, v_1 **[1]**
+    - first interface ABC: mu_1/OB + mu_2/BI_1 = (mu_2 - mu_1)/BC_1 (1) **[0.5]**
+    - second interface ADC, I_1 as virtual object: -mu_2/DI_1 + mu_1/DI = (mu_2 - mu_1)/DC_2 (2) **[0.5]**
+    - thin lens BI_1 = DI_1; adding (1) and (2) with BC_1 = +R_1, DC_2 = -R_2: -mu_1/u + mu_1/v = (mu_2 - mu_1)*(1/R_1 - 1/R_2) **[0.5]**
+    - object at infinity, image at focus: 1/f = (mu_2/mu_1 - 1)*(1/R_1 - 1/R_2) **[0.5]**
+- **Board 2025 · 55/7/1 · Q30(iv) [1]: (iv) A double-convex lens, made of glass of refractive index 1.5, has focal length 10 cm. The radius of curvature of its each face, is : — A) 10 cm | B) 15 cm | C) 20 cm | D) 40 cm** (also in 2 other sets)
+    - (A) **[1]**
+- **SQP 2023-24 · Q31A(i) [3]: i. Draw a ray diagram for the formation of image of a point object by a thin double convex lens having radii of curvature R_1 and R_2. Hence derive lens maker's formula.**
+    - A31: i. DIAGRAM/S *[note: the 1M is printed in the box at the head of A31: DIAGRAM/S 1M, DERIVATION 2M, NUMERICAL 2M; no mark is printed beside the diagrams]*: Lens maker's Formula: ray diagram of a point object O and its image I by a double convex lens (A, B, C, D, N_1, N_2, u, v); Step 1 figure: the first surface ABC (centre C_1) forms the image I_1 of O (i_1, r_1, n_1, n_2); Step 2 figure: the second surface ADC (centre C_2) forms I (i_2, r_2); combined figure with O, C_2, B, D, C_1, I, I_1 **[1]**
+    - When a ray refracts from a lens (double convex), its image formation can be seen in term of two steps: Step 1: the first refracting surface forms the image I_1 of the object O; Step 2: the image of object O for first surface acts like a virtual object for the second surface. Now for the first surface ABC, ray will move from rarer to denser medium, then n_2/BI_1 + n_1/OB = (n_2 - n_1)/BC_1 ...(i) **[0.5]**
+    - Similarly for the second interface, ADC we can write n_1/DI - n_2/DI_1 = (n_2 - n_1)/DC_2 ...(ii) **[0.5]**
+    - DI_1 is negative as distance is measured against the direction of incident light. Adding equation (1) and equation (2), we get n_2/BI_1 + n_1/OB + n_1/DI - n_2/DI_1 = (n_2 - n_1)/BC_1 + (n_2 - n_1)/DC_2 or n_1/DI + n_1/OB = (n_2 - n_1)(1/BC_1 + 1/DC_2) ...(iii) (for thin lens BI_1 = DI_1); now, if we assume the object to be at infinity i.e. OB -> infinity, then its image will form at focus F (with focal length f), i.e. DI = f **[0.5]**
+    - thus equation (iii) can be rewritten as n_1/f + n_1/infinity = (n_2 - n_1)(1/BC_1 + 1/DC_2) or n_1/f = (n_2 - n_1)(1/BC_1 + 1/DC_2) ...(iv); now according to the sign conventions BC_1 = +R_1 and DC_2 = -R_2 ...(v); substituting equation (v) in equation (iv), n_1/f = (n_2 - n_1)(1/R_1 - 1/R_2); 1/f = (n_2/n_1 - 1)(1/R_1 - 1/R_2); 1/f = (n_21 - 1)(1/R_1 - 1/R_2) **[0.5]**
+- **Board 2024 · 55/4/1 · Q30(ii) [1]: (ii) The radii of curvature of two surfaces of a convex lens are R and 2R. If the focal length of this lens is (4/3)R, the refractive index of the material of the lens is : — A) 5/3 | B) 4/3 | C) 3/2 | D) 7/5** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/B · Q18A (part 1) (VI paper) [1]: (a) Name the factors on which focal length of a lens depends.**
+    - Two factors: first factor: Radius of curvature; printed 1/2 + 1/2 in one cell **[0.5]**
+    - second factor: Refractive index of the material of the lens w.r.t. the surroundings; printed 1/2 + 1/2 in one cell **[0.5]**
+- **Compartment 2024 · 55/B/S · Q33A(i-d2) (VI paper) [1.5]: (a) (i) ... Using it, derive 'lens maker formula' for a double convex lens.**
+    - For the refraction through the first convex surface (light going from rarer to denser medium), the relation will be n_1/(-u) + n_2/v_1 = (n_2 - n_1)/R_1 ...(1) **[0.5]**
+    - For the refraction through the second convex surface (light going from denser to rarer medium), the relation will be -n_2/v_1 + n_1/v = (n_1 - n_2)/R_2 ...(2) **[0.5]**
+    - Adding equation (1) and (2): n_1/v - n_1/u = (n_2 - n_1)(1/R_1 - 1/R_2) ...(3); From lens formula 1/f = 1/v - 1/u; Using equation (3) and (4): 1/f = (n_21 - 1)(1/R_1 - 1/R_2) **[0.5]**
+- **Board 2023 · 55/1/2 · Q24 [2]: A double-convex lens of power 4 D is manufactured from a glass of refractive index 1.5. What is the radius of curvature of each face of this lens if both faces have the same radius of curvature ?**
+    - P = 4 D, n = 1.5; P = 1/f = (n - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - R_1 = R, R_2 = -R; P = 1/f = (n - 1)(2/R) **[0.5]**
+    - 4 = (1.5 - 1)(2/R); 4 = (0.5 x 2/R) **[0.5]**
+    - R = 1/4 = 0.25 m = 25 cm **[0.5]**
+- **Board 2023 · 55/1/3 · Q19 [2]: The radii of curvature of the faces of a double-convex lens are 20 cm and 30 cm. Its power is (25/6) D. What is the refractive index of the glass of the lens ?**
+    - R_1 = 20 cm, R_2 = -30 cm, P = (25/6) D = (25/600) cm^-1; P = (n-1)(1/R_1 - 1/R_2) **[0.5]**
+    - 25/600 = (n-1)(1/20 + 1/30) **[0.5]**
+    - 25/600 = (n-1)(50/(20 x 30)); 25 = (n-1)50 **[0.5]**
+    - n - 1 = 1/2; n = 3/2 **[0.5]**
+- **Board 2023 · 55/4/1 · Q35(a) [1]: (a) How will the power of a lens be affected with an increase of wavelength of light ?** (also in 2 other sets)
+    - (a) P = 1/f = (mu - 1)(1/R_1 - 1/R_2); mu proportional to 1/lambda => P proportional to 1/lambda; So P decreases as lambda increases. **[1]**
+- **Board 2023 · 55/4/1 · Q35(b) [1]: (b) The radius of curvature of two surfaces of a convex lens is R each. For what value of mu of its material will its focal length become equal to R ?** (also in 2 other sets)
+    - (b) 1/f = (mu - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - 1/R = (mu - 1)(2/R) (R_1 = R, R_2 = -R) => mu = 3/2 **[0.5]**
+- **Board 2023 · 55/5/1 · Q34(i) [1]: (i) An object AB is kept in front of a composite convex lens, as shown in figure. Will the lens produce one image ? If not, explain. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (i) No, **[0.5]**
+    - The lens is made up of two materials of different refractive indices. It has two focal lengths. **[0.5]**
+- **Board 2023 · 55/5/1 · Q34A(iii) [2]: (iii) A double convex lens is made of glass of refractive index 1.55 with both faces of the same radius of curvature. Find the radius of curvature required if focal length is 20 cm.** (also in 2 other sets)
+    - (iii) 1/f = (n-1)[1/R_1 - 1/R_2] **[0.5]**
+    - R_1 = +R, R_2 = -R **[0.5]**
+    - 1/f = (n-1)[2/R]; R = 2(n-1)f **[0.5]**
+    - R= 2 (1.55-1) x 20=22 cm **[0.5]**
+- **Compartment 2023 · 55/B · Q22 (VI paper) [2]: An equiconvex lens of focal length f is cut into two equal halves perpendicular to its principal axis. Find the focal length of each half of the lens.**
+    - 1/f = (n-1)(1/R_1 - 1/R_2) **[0.5]**
+    - For equiconvex lens R_1 = R, R_2 = -R; 1/f = (n-1)(1/R + 1/R); 1/f = (n-1)(2/R) ___(i) **[0.5]**
+    - After cutting in two parts: R_1 = R, R_2 = infinity; 1/f' = (n-1)(1/R_1 + 1/infinity); 1/f' = (n-1)(1/R) ___(ii) **[0.5]**
+    - From (i) and (ii): f' = 2f **[0.5]**
+- **Compartment 2023 · 55/B · Q33B(i) (VI paper) [1]: (b) (i) Name the factors on which the focal length of a lens depends.**
+    - (b) (i) Radius of curvature of two faces of lens *[note: box: (i) Factors on which focal length or lens depends 1+1; the second factor below has no mark of its own]* **[1]**
+    - Refractive index of lens with respect to surrounding *[note: printed with no mark of its own]* **[0]**
+- **Compartment 2023 · 55/C/1 · Q31B(ii) [2]: (ii) An equiconvex lens of radius of curvature R and made of glass of refractive index mu is cut into two identical plano-convex lenses. Find the focal length of the plano-convex lenses.**
+    - (ii) 1/f = (n - 1)[1/R_1 - 1/R_2] **[0.5]**
+    - 1/f_1 = (n - 1)[2/R] **[0.5]**
+    - 1/f_1 = (n - 1)[2/R] *[note: second half, printed between this line and 1/f_2 = (n - 1)[1/R]]* **[0.5]**
+    - 1/f_2 = (n - 1)[1/R]; f_2 = 2 f_1 *[note: the half is printed level with the foot of 1/f_2 = (n - 1)[1/R]; f_2 = 2 f_1 has no mark of its own]* **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q8B(i) [1.5]: (b) A thin equiconvex lens of radius of curvature R made of material of refractive index mu_1 is kept coaxially, in contact with an equiconcave lens of the same radius of curvature and refractive index mu_2 (>mu_1). Find : (i) the ratio of their powers, and** (also in 2 other sets)
+    - (i) From P = (mu - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - P_1 = P_convex = (mu - 1)(1/R_1 - (-1/R_2)) = (mu - 1)(2/R) **[0.5]**
+    - P_2 = P_concave = (mu - 1)(-1/R_1 - 1/R_2) = -(mu - 1)(2/R) *[note: the P_2 lines are printed with no mark of their own]*; therefore P_1/P_2 = (mu_1 - 1)/(-(mu_2 - 1)) = (mu_1 - 1)/(1 - mu_2) **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q7(a) [1.5]: A converging lens made of glass (mu = 1.5) has its spherical faces of radii of curvature 10 cm and 20 cm. Find its focal length (a) in air, and**
+    - (a) 1/f_a = (_a mu^g - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - R_1 = 10 cm & R_2 = -20 cm, _a mu^g = 1.5 **[0.5]**
+    - 1/f_a = (1.5 - 1)(1/10 - 1/(-20)) *[note: printed with no mark of its own]*; f_a = 40/3 = 13.3 cm **[0.5]**
+- **Board 2022 (Term 2) · 55/2/3 · Q6 [3]: An equiconvex lens forms a two times enlarged real image when an object is kept 16 cm from it. The lens is cut into two identical plano-convex lenses. If the object is again kept 16 cm in front of one of these lenses, then find the nature and position of the image formed.**
+    - 1/f = 1/v - 1/u **[0.5]**
+    - 1/f = 1/32 + 1/16 = (1 + 2)/32 = 3/32 **[0.5]**
+    - f = 32/3 cm *[note: the 0.5 is printed level with the numerator 32]* **[0.5]**
+    - When lens is cut into two equal halves the new focal length = f' = 2f = 64/3 cm *[note: printed with no mark of its own]*; 1/f' = 1/v - 1/u => 3/64 = 1/v + 1/16 **[0.5]**
+    - 1/v = 3/64 - 1/16 = (3 - 4)/64 = -1/64 *[note: printed with no mark of its own]*; v = -64 cm **[0.5]**
+    - Image formed is virtual & erect. **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q12(e) [1]: (e) An equiconcave lens of focal length 'f' is cut into two identical parts along the dotted line as shown in the figure. The focal length of each part will be : — A) f/4 | B) f/2 | C) f | D) 2f *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q8A(ii-i) [1]: (ii) A plano convex lens is made of glass of refractive index 1.5. The radius of curvature of the convex surface is 25 cm. (ii.i) Calculate the focal length of the lens.** (also in 2 other sets)
+    - 1/f = (mu - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - R_1 = inf, R_2 = -25 cm, mu = 1.5; 1/f = (mu - 1)(1/inf + 1/25); or 1/f = 0.5 x 1/25 or f = 50 cm **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q12(a) [1]: (a) The power of a convex lens — A) increases when the lens is dipped in water. | B) increases when the wavelength of incident light decreases. | C) decreases when another convex lens is placed in contact with it. | D) increases when the lens is cut into two identical plano-convex lenses.** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2022 · 55/6/1 · Q12(d) [1]: (d) Beams of red light, blue light, yellow light and violet light are incident on a convex lens, one-by-one. Which one of them converges nearest to the lens ? — A) Blue light | B) Violet light | C) Red light | D) Yellow light** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2022 · 55/B/6 · Q7(b) (VI paper) [2]: (b) A diverging lens is made of a material of refractive index 1.6. The radii of curvature of its two surfaces are 10 cm and 30 cm. Calculate its power.**
+    - (b) P = 1/f = (mu - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - = (1.6 - 1)(1/(-0.1) + 1/0.3) **[0.5]**
+    - = (0.6)((-3 + 1)/0.3) **[0.5]**
+    - = - 4 D (the scheme takes R_1 = -0.1 m and R_2 = -0.3 m, a concavo-convex diverging lens: 0.6 x (-10 + 3.33) = -4.0 D; a biconcave lens, R_1 = -0.1 m and R_2 = +0.3 m, gives -8 D; the question does not give the shape) **[0.5]**
+
+## 12. Lenses and mirrors in another medium (§9.5.2)
+
+- **SQP 2026-27 · Q14 [1]: A convex lens of focal length 20 cm is used to form a real image of a point object placed 30 cm from the lens. The lens is then immersed in water of refractive index 1.33 (the lens material has refractive index 1.5). Assertion (A): The focal length of the lens increases when it is immersed in water. Reason (R): The focal length of a lens depends on the relative refractive index of the lens material with respect to the surrounding medium, as given by the lens maker's formula.**
+    - (A) **[1]**
+- **Board 2025 · 55/B · Q33B(B) (VI paper) [2.5]: (b) (B) The focal length of a convex lens of refractive index 1.5 is 20 cm. Find the focal length of this lens when immersed in a liquid of refractive index 1.25.**
+    - from lens maker formula: 1/f = (1n2 - 1)*(1/R_1 - 1/R_2) **[0.5]**
+    - 1/f_air = (1.5 - 1)*(1/R_1 - 1/R_2); 1/f_air = 0.5*(1/R_1 - 1/R_2) **[0.5]**
+    - 1/f_liguid = (1.5/1.25 - 1)*(1/R_1 - 1/R_2); 1/f_liguid = 0.2*(1/R_1 - 1/R_2) **[0.5]**
+    - f_l/f_air = 5/2 **[0.5]**
+    - f_l = (5/2) x f_air = (5/2) x 20 = 50 cm **[0.5]**
+- **SQP 2023-24 · Q31A(ii) [2]: ii A converging lens has a focal length of 10 cm in air. It is made of a material of refractive index 1.6. If it is immersed in a liquid of refractive index 1.3, find its new focal length.**
+    - (ii) 1/f_a = (1.6 - 1)(1/R_1 - 1/R_2) ...(1) **[1]**
+    - 1/f_l = [1.6/1.3 - 1](1/R_1 - 1/R_2) ....(2); from equation (1) and (2) f_l/f_a = [0.6/0.3 x 1.3] => f_l = 2.6 x 10 cm => f_l = 26 cm *[note: the result line has no mark of its own]* **[1]**
+- **SQP 2023-24 · Q30(ii) [1]: A spherical air bubble is embedded in a piece of glass. For a ray of light passing through the bubble, it behaves like a — A) converging lens | B) diverging lens | C) mirror | D) thin plane sheet of glass**
+    - (B) **[1]**
+- **Board 2024 · 55/2/1 · Q19 [2]: A convex lens (n = 1.52) has a focal length of 15.0 cm in air. Find its focal length when it is immersed in liquid of refractive index 1.65. What will be the nature of the lens ?** (also in 2 other sets)
+    - for convex lens in air: 1/f_a = (n_g/n_a - 1)(1/R_1 - 1/R_2) *[note: printed on p4 with no mark of its own]*; for convex lens in liquid: 1/f_l = (n_g/n_l - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - f_l/f_a = ((1.52 - 1)/1)/((1.52 - 1.65)/1.65) = -6.6 **[0.5]**
+    - f_l = -6.6 f_a = -99 cm **[0.5]**
+    - nature of the lens: diverging/ behaves like a concave lens **[0.5]**
+- **Board 2024 · 55/3/1 · Q16 [1]: Assertion (A) : A convex lens, when immersed in a liquid, disappears. Reason (R) : The refractive indices of material of the lens and the liquid are equal.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/4/1 · Q30(iii) [1]: (iii) The focal length of an equiconvex lens — A) increases when the lens is dipped in water. | B) increases when the wavelength of incident light decreases. | C) increases with decrease in radius of curvature of its surface. | D) decreases when the lens is cut into two identical parts along its principal axis.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q18A (part 2) (VI paper) [1]: (a) ... How will a thin biconvex glass lens submerged in water behave ? Give reason for your answer.**
+    - Nature of the lens will not change but the focal length will increase **[0.5]**
+    - Reason: Focal length of a lens is inversely proportional to the refractive index of the material of lens w.r.t. the surroundings *[note: sic; by the lens maker's formula 1/f = (n_rel - 1)(1/R_1 - 1/R_2), f is inversely proportional to (n_rel - 1), not to n_rel; the conclusion stands]* **[0.5]**
+- **Compartment 2024 · 55/B/S · Q26 (VI paper) [3]: A glass biconvex lens of focal length 0.6 m and refractive index 1.5 is immersed in a medium of refractive index 2.0. Find the new power of the lens and the nature of lens.**
+    - According to Lens- Makers formula: 1/f = (mu - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - For biconvex lens 1/0.6 = (1.5 - 1)(1/R_1 - 1/R_2) ...(1) **[0.5]**
+    - When immersed in medium:- 1/f = (1.5/2 - 1)(1/R_1 - 1/R_2) ...(2) **[0.5]**
+    - On solving equation (1) and (2):- 1/f = -(5/6) m *[note: sic; unit m^-1: (1/f)/(1/0.6) = (0.75 - 1)/(1.5 - 1) = -0.5, so 1/f = -5/6 m^-1]*; P = -(5/6) D **[1]**
+    - Nature of lens will be concave or diverging. **[0.5]**
+- **Board 2023 · 55/2/3 · Q23 [2]: The power of a thin lens is +5 D. When it is immersed in a liquid, it behaves like a concave lens of focal length 100 cm. Calculate the refractive index of the liquid. Given refractive index of glass = 1.5.**
+    - P = +5 D, f_e = -100 cm, mu_g = 1.5, mu_l = ?; f_a = 1/P = 1/5 = 0.2 m = 20 cm **[0.5]**
+    - 1/f_a = (mu_ga - 1)(1/R_1 - 1/R_2); 1/20 = (1.5 - 1)(1/R_1 - 1/R_2) ---(1) **[0.5]**
+    - 1/f_l = (mu_g/mu_l - 1)(1/R_1 - 1/R_2); 1/(-100) = (1.5/mu_l - 1)(1/R_1 - 1/R_2) ---(2) **[0.5]**
+    - From (1) and (2), on solving mu_l = 5/3 = 1.67 **[0.5]**
+- **Board 2023 · 55/4/1 · Q35A(c) [2]: (c) The focal length of a concave lens of mu = 1.5 is 20 cm in air. It is completely immersed in water of mu = 4/3. Calculate its focal length in water.** (also in 2 other sets)
+    - (c) 1/f = (mu - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - 1/20 = (3/2 - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - When the lens is immersed in water 1/f_unknown = (9/8 - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - (1/20)/(1/f) = (1/2)/(1/8) => f = 80 cm **[0.5]**
+- **Board 2023 · 55/B · Q22(a) (VI paper) [1]: A convex lens is made of the material of refractive index n_1. What will happen if it were immersed in a medium of refractive index n_2 in the following cases ? (a) n_2 > n_1**
+    - Focal length of a lens in a medium 1/f = (n_1/n_2 - 1)(1/R_1 - 1/R_2); n_1 = refractive index od *[note: sic]* lens; n_2 = refractive index of medium. (a) n_2 > n_1: f becomes negative; The convex lens will behave as a concave lens/diverging lens **[1]**
+- **Board 2023 · 55/B · Q22(b) (VI paper) [1]: A convex lens is made of the material of refractive index n_1. What will happen if it were immersed in a medium of refractive index n_2 in the following cases ? (b) n_2 = n_1**
+    - (b) n_2 = n_1: 1/f = 0; f = infinity; Lens will be invisible in the medium / behave as a glass plate. **[1]**
+- **Compartment 2023 · 55/B · Q33B(ii-1) (VI paper) [1]: (ii) A converging lens is immersed in a transparent medium. Explain the condition under which the lens (1) becomes invisible and**
+    - (ii) (1) If the refractive index of material of surrounding medium is equal to refractive index of lens **[1]**
+- **Compartment 2023 · 55/B · Q33B(ii-2) (VI paper) [1]: (ii) A converging lens is immersed in a transparent medium. Explain the condition under which the lens (2) behaves as a diverging lens.**
+    - (2) If the refractive *[note: sic]* of surrounding medium is more than the refractive index of converging lens **[1]**
+- **Compartment 2023 · 55/C/1 · Q31A(ii) [3]: (ii) A biconvex lens of focal length 20 cm is immersed in water, whose refractive index is 4/3. Find the change, if any, in the nature and the focal length of the lens. Refractive index of the material of convex lens is 3/2.**
+    - (ii) 1/f_a = (n_g - 1)[1/R_1 - 1/R_2] (its half sits just above this line) **[0.5]**
+    - 1/f_a *[note: sic; 1/f_w]* = (n_g/n_w - 1)[1/R_1 - 1/R_2]; f_w/f_a = (n_g - 1)/((n_g/n_w) - 1) **[0.5]**
+    - f_w/20 = ((3/2) - 1)/((3/2) x (3/4) - 1) = (1/2)/(1/8) = 4 (half level with its numerators) **[0.5]**
+    - f_w/20 = ... = 4 *[note: second half, printed level with the denominators of this line]*; f_w = 80 cm *[note: printed below with no mark of its own]* **[0.5]**
+    - Changes in focal length Delta f = 80 - 60 = 20 cm *[note: sic; Delta f = 80 - 20 = 60 cm]* *[note: one half sits just above this line, beside no text]* **[0.5]**
+    - *[note: second half, printed level with 'Delta f = 80 - 60']*; Nature of the lense *[note: sic]* is converging because f_w is positive *[note: printed two lines below with no mark of its own; box: Charge (sic) in focal length 0.5, Nature of new lens 0.5]* **[0.5]**
+- **SQP 2021-22 · Q10 (part 1) [2]: The focal length of a convex lens made of glass of refractive index (1.5) is 20 cm. What will be its new focal length when placed in a medium of refractive index 1.25 ? Is focal length positive or negative? What does it signify?**
+    - Given a_mu_g = 1.5; Focal length of the given convex lens when it is placed in air is f = +20 cm; Refractive index of the given medium with respect to air is a_mu_m = 1.25; New focal length of the given convex lens when placed in a medium is f'; 1/f = (a_mu_g - 1)[(1/R_1) + (1/R_2)] ------(A) **[0.5]**
+    - 1/f' = (m_mu_g - 1)[(1/R_1) + (1/R_2)] ------(B) **[0.5]**
+    - Dividing (A) by (B), we get f'/f = (a_mu_g - 1)/(m_mu_g - 1) = (1.5 - 1)/(1.2 - 1) = 0.5/0.2 = 5/2 = 2.5; f' = 2.5f = (2.5 x 20)cm = +50cm as m_mu_g = mu_g/mu_m = 1.5/1.25 = 1.2 **[1]**
+- **SQP 2021-22 · Q10 (part 2) [1]: The focal length of a convex lens made of glass of refractive index (1.5) is 20 cm. What will be its new focal length when placed in a medium of refractive index 1.25 ? Is focal length positive or negative? What does it signify?**
+    - New focal length is positive. *[note: printed with no mark of its own: the first 1/2 below it is level with the next sentence]* **[0]**
+    - The significance of the positive sign of the focal length is that given convex lens is still converging in the given medium. *[note: printed 1/2 + 1/2 beside this sentence: this 1/2 level with its first row]* **[0.5]**
+    - The significance of the positive sign of the focal length is that given convex lens is still converging in the given medium. *[note: printed 1/2 + 1/2 beside this sentence: this 1/2 below its last row, beside no text, above ANS 11]* **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q7(b) [1.5]: A converging lens made of glass (mu = 1.5) has its spherical faces of radii of curvature 10 cm and 20 cm. Find its focal length ... (b) when it is immersed in a liquid of refractive index 1.25.**
+    - b) 1/f_l = (_l mu^g - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - = (1.5/1.25 - 1)(1/10 - 1/(-20)) **[0.5]**
+    - f_l = 100/3 = 33.3 cm **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q12(c) [1]: (c) The focal length of a concave lens (mu_g = 1.5) in air is 20 cm. What should be the refractive index of the surrounding medium so that the lens behaves as a converging lens of focal length 60 cm ? — A) 1.4 | B) 1.8 | C) 1.7 | D) 1.2** (also in 2 other sets)
+    - (B) **[1]**
+
+## 13. Lenses (§9.5.2)
+
+- **SQP 2026-27 · Q32A(I) [2]: A compound microscope consists of an objective lens of focal length 2 cm and an eyepiece lens of focal length 5 cm. The object is placed 2.2 cm from the objective lens. (I) Calculate the position of the image formed by the objective lens.**
+    - I. position of the image formed by the objective lens: lens formula 1/f_o = 1/v_o - 1/u_o; 1/2 = 1/v_o - (1/(-2.2)); 1/v_o = 1/2 - 1/2.2; 1/v_o = (2.2 - 2)/4.4 = 0.2/4.4; v_o = 22 cm; the image formed by the objective lens is at 22 cm from it (32(A) prints only the box 2+2+1, no line marks: (I) takes 2) **[2]**
+- **Board 2026 · 55/B · Q18B (VI paper) [2]: (b) Write all the sign convention followed for a convex lens.**
+    - first convention: all the distances are measured from the optical center of the lens; printed (1/2)x4 **[0.5]**
+    - second convention: distances measured along the direction of the incident ray are taken as positive; printed (1/2)x4 **[0.5]**
+    - third convention: distance measured opposite to the direction of incident ray are taken as negative; printed (1/2)x4 **[0.5]**
+    - fourth convention: height above the principal axis is taken as positive and height below the principal axis is taken as negative; printed (1/2)x4 **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q25(i) (VI paper) [2]: A thin convex lens of focal length 25 cm is cut into two pieces 0.5 cm parallel and above the principal axis. An object is placed at a distance of 50 cm in front of the smaller part. Find : (i) the position of the image, and**
+    - (i) each part has the same focal length (25 cm) and the same principal axis as the whole lens, so the image position is as for the whole lens **[0.5]**
+    - lens formula 1/f = 1/v - 1/u **[0.5]**
+    - 1/25 = 1/v - 1/(-50) **[0.5]**
+    - v = 50 cm: the image is formed 50 cm from the part, on the other side (real) **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q25(ii) (VI paper) [1]: A thin convex lens of focal length 25 cm is cut into two pieces 0.5 cm parallel and above the principal axis. An object is placed at a distance of 50 cm in front of the smaller part. Find : ... (ii) the magnification produced by this part.**
+    - (ii) m = v/u **[0.5]**
+    - m = 50/(-50) = -1: real, inverted image of the same size as the object **[0.5]**
+- **Board 2025 · 55/B · Q18B (VI paper) [2]: (b) An object is placed 1.50 m in front of a lens of power 4.0 D. Find the nature and position of the image formed.**
+    - f = 1/P = 1/4 = 0.25 m = 25 cm **[0.5]**
+    - 1/f = 1/v - 1/u **[0.5]**
+    - 1/25 = 1/v - (1/(-150)); on solving, v = 30 cm **[0.5]**
+    - the image formed is real and inverted **[0.5]**
+- **SQP 2023-24 · Q30A(iv) [1]: The magnification of an image by a convex lens is positive only when the object is placed — A) at its focus F | B) between F and 2F | C) at 2F | D) between F and optical centre**
+    - (D) **[1]**
+- **SQP 2023-24 · Q30B(iv) [1]: A convex lens of 20 cm focal length forms a real image which is three times magnified. The distance of the object from the lens is — A) 13.33 cm | B) 14 cm | C) 26.66 cm | D) 25 cm**
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q33A(ii-2) (VI paper) [2]: (a) (ii) Two thin lenses of power + 25 D and - 5 D are kept in contact with each other. ... (2) An object of 4 cm height is placed at a distance of 25 cm from this combination. What is the position and size of the image formed ?**
+    - (2) From lens formula 1/v - 1/u = 1/f **[0.5]**
+    - 1/v = (5 - 1)/25; on solving v = 25/4 cm **[1]**
+    - Magnification m = I/O = v/u; I = (v/u) x O = 25/(4 x (-25)) x 4; I = -1 cm **[0.5]**
+- **Board 2023 · 55/4/1 · Q35B(c) [2]: (c) An object is placed in front of a lens which forms its erect image of magnification 3. The power of the lens is 5 D. Calculate the distance of the object and the image from the lens.** (also in 2 other sets)
+    - m = 3 = v/u => v = 3u **[0.5]**
+    - f = 100/(+5) = +20 cm **[0.5]**
+    - 1/v - 1/u = 1/f; 1/(3u) - 1/u = 1/20; (1 - 3)/(3u) = 1/20; u = -(40/3) cm **[0.5]**
+    - v = -40 cm **[0.5]**
+- **Compartment 2023 · 55/C/2 · Q31B(b-i) [1]: (b) The figure shows the variation of image distance v with object distance u for a lens. (i) What is the nature of the lens ? *(figure in the paper: ask the instructor)***
+    - (b) (i) From graph we see that as the object moves away from the lens the image comes nearer. Therefore it is a convex lens *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
+- **Compartment 2023 · 55/C/2 · Q31B(b-ii) [1]: (b) The figure shows the variation of image distance v with object distance u for a lens. ... (ii) Using the graph, find the focal length of the lens. *(figure in the paper: ask the instructor)***
+    - (ii) u = -20 cm; v = 40/3 cm; 1/f = 1/v - 1/u *[note: its half is printed between this line and the next]* **[0.5]**
+    - = 3/40 + 1/20; f = 8 cm **[0.5]**
+- **Board 2022 (Term 2) · 55/1/2 · Q10 [3]: Find the two possible positions of an object kept in front of a lens of + 5.0 D, so that the image formed in both cases is four times magnified.**
+    - Power of lens = +5 D; Focal length of lens = 100/5 = 20 cm; Magnification, m = +/- 4 *[note: the 1/2 is printed just below the m line; the power and focal-length lines have no mark of their own]* **[0.5]**
+    - Case I, m = 4 = v/u therefore v = 4u *[note: the 1/2 is printed between this line and the lens formula below]* **[0.5]**
+    - 1/f = 1/v - 1/u; 1/20 = 1/(4u) - 1/u; u = -15cm **[1]**
+    - Case II, m = - 4 = v/u therefore v = - 4u **[0.5]**
+    - 1/f = 1/v - 1/u; 1/20 = 1/(-4u) - 1/u; u = -25cm *[note: the u line is printed with no mark of its own]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q8B(a-i) [1]: (a) An object is placed in front of a converging lens. Obtain the conditions under which the magnification produced by the lens is (i) negative and ...** (also in 2 other sets)
+    - (a) Two conditions m = h'/h = v/u; (i) For real images / when object is placed beyond F, As u is negative and v is positive.. *[note: printed 1/2 + 1/2 in one cell]*; the cell is printed beside the m = h'/h = v/u line and the (i) line has no mark of its own **[0.5]**
+    - second half of the same cell: (i) real images / object beyond F, u negative and v positive *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q8B(a-ii) [1]: (a) An object is placed in front of a converging lens. Obtain the conditions under which the magnification produced by the lens is ... (ii) positive.** (also in 2 other sets)
+    - (ii) for virtual image / when object is kept between F and the optical centre of the lens. As u and v both are negative. *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: (ii) virtual image / object between F and the optical centre, u and v both negative *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q8B(ii-I) [1]: (ii) A small object is placed at a distance of 3.0 cm from a magnifier of focal length 4.0 cm. Find : (I) the position of the image formed, and** (also in 2 other sets)
+    - ii) Given u = -3 cm f = 4 cm *[note: printed with no mark of its own]*; (I) Using 1/v - 1/u = 1/f **[0.5]**
+    - 1/v = 1/u + 1/f = 1/(-3.0) + 1/4.0 *[note: printed with no mark of its own]*; 1/v = (-4 + 3)/12 = -1/12, v = -12 cm **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q8B(ii-II) [1]: (ii) A small object is placed at a distance of 3.0 cm from a magnifier of focal length 4.0 cm. Find : ... (II) the linear magnification produced.** (also in 2 other sets)
+    - (II) Linear magnification m = v/u **[0.5]**
+    - m = -12/-3 = 4 **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q12(c) [1]: (c) An object is kept at 2F in front of an equiconvex lens. The image formed is : — A) real and of the size of the object. | B) virtual and of the size of the object. | C) real and enlarged. | D) virtual and diminished.** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q8A(ii-ii) [1]: (ii) A plano convex lens is made of glass of refractive index 1.5. The radius of curvature of the convex surface is 25 cm. ... (ii.ii) If an object is placed 50 cm in front of the lens, find the nature and position of the image formed.** (also in 2 other sets)
+    - (ii) 1/f = 1/v - 1/u; 1/50 = 1/v - 1/(-50); 1/v = 0; therefore v = inf, *[note: the 1/2 is printed between the last two lines]* **[0.5]**
+    - Thus the image will be real and inverted **[0.5]**
+
+## 14. Displacement method and least object-image distance (§9.5.2)
+
+- **SQP 2023-24 · Q21A [2]: Show that the least possible distance between an object and its real image in a convex lens is 4f, where f is the focal length of the lens.**
+    - Let d be the least distance between object and image for a real image formation; diagram: convex lens with point object O and its real image I on the axis, object distance (d - x), image distance x, O to I = d **[0.5]**
+    - 1/f = 1/v - 1/u, 1/f = 1/x + 1/(d - x) = d/(x(d - x)) **[0.5]**
+    - fd = xd - x^2, x^2 - dx + fd = 0, x = [d +- sqrt(d^2 - 4fd)]/2 **[0.5]**
+    - For real roots of x, d^2 - 4fd >= 0; d >= 4f **[0.5]**
+- **Board 2023 · 55/1/2 · Q3 [1]: The minimum distance between an object and its real image formed by a convex lens of focal length f is : — A) f | B) 2f | C) 3f | D) 4f**
+    - (D) **[1]**
+
+## 15. Combinations of separated lenses and mirrors (§9.5.2)
+
+- **Compartment 2026 · 55/7/1 · Q33A(b) [2]: (b) An object is placed at a distance of 15 cm from a convex lens of focal length 10 cm. On the other side of the lens, a convex mirror is placed coaxially at a distance of 10 cm from the lens. If the image formed by this combination coincides with the object itself, draw the ray diagram and find the focal length of the convex mirror.** (also in 2 other sets)
+    - (b) ray diagram: object O 15 cm left of the convex lens, convex mirror 10 cm to its right; rays from the lens converge towards I_1, 30 cm from the lens and 20 cm behind the mirror, at the mirror's centre of curvature, so they fall normally on the mirror, retrace their path and form the image on O **[1]**
+    - lens: u = -15 cm, f = +10 cm; 1/v - 1/u = 1/f **[0.5]**
+    - 1/v = 1/10 - 1/15; v = 30 cm; the image is 20 cm behind the mirror, so R = 20 cm and f_m = R/2 = 10 cm **[0.5]**
+- **Compartment 2026 · 55/7/3 · Q27(ii) [1]: Two converging lenses L_1 and L_2, of focal lengths 144 cm and 6 cm respectively, are arranged coaxially in a tube 147 cm apart. The arrangement is used to view a far off tree, keeping the eye close to L_2. ... (ii) How far from L_2 will the final image be formed ?**
+    - (ii) object at infinity: L_1 forms the image at its focus, 144 cm from L_1, i.e. 147 - 144 = 3 cm in front of L_2: u = -3 cm **[0.5]**
+    - for L_2: 1/v - 1/u = 1/f_2; 1/v = 1/6 + 1/(-3) = -1/6; v = -6 cm: final (virtual) image 6 cm from L_2, on the same side as L_1 **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q18B [2]: (b) A convex lens is kept coaxially on the left side of a concave mirror at a distance of 5f from it where f is focal length of each of them. An object is kept at a distance of 2f on the left side of the convex lens. Draw the ray diagram showing the formation of the image by the combination. Find the distance of the final image from the mirror.** (also in 2 other sets)
+    - ray diagram: object O at 2f left of the convex lens, lens-mirror distance 5f; inverted image I_1 at 2f right of the lens (3f from the mirror); rays reflected by the concave mirror (C and F marked) form the final image I_2 between C and F, erect, above the axis **[1]**
+    - u = -3f; 1/v + 1/u = 1/f **[0.5]**
+    - -1/f = -1/(3f) + 1/v; v = -(3/2)f **[0.5]**
+- **Board 2024 · 55/4/1 · Q30A(iv) [1]: (iv) (a) A thin convex lens L of focal length 10 cm and a concave mirror M of focal length 15 cm are placed coaxially 40 cm apart as shown in figure. A beam of light coming parallel to the principal axis is incident on the lens. The final image will be formed at a distance of — A) 10 cm, left of lens | B) 10 cm, right of lens | C) 20 cm, left of lens | D) 20 cm, right of lens *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/4/1 · Q30B(iv) [1]: (iv) (b) A beam of light coming parallel to the principal axis of a convex lens L_1 of focal length 16 cm is incident on it. Another convex lens L_2 of focal length 12 cm is placed coaxially at a distance 40 cm from L_1. The nature and distance of the final image from L_2 will be — A) real, 24 cm | B) virtual, 12 cm | C) real, 32 cm | D) virtual, 18 cm** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2023 · 55/2/1 · Q21 [2]: In the given figure the radius of curvature of curved face in the plano-convex and the plano-concave lens is 15 cm each. The refractive index of the material of the lenses is 1.5. Find the final position of the image formed. *(figure in the paper: ask the instructor)***
+    - Using the formula 1/f = (mu - 1)(1/R_1 - 1/R_2) **[0.5]**
+    - Focal length of plano-convex lens = +30 cm; Focal length of plano-concave lens = -30 cm **[0.5]**
+    - For plano-convex lens: As object is at infinity, its real image will be formed at its focus i.e +30 cm, v_1 = +30 cm; For plano-concave lens u = +(30-20) cm = +10 cm; 1/f_2 = (1/v_2 - 1/u_2) **[0.5]**
+    - 1/(-30) = (1/v_2 - 1/10); therefore v_2 = 15 cm **[0.5]**
+- **Board 2023 · 55/4/1 · Q32A(ii) [2]: (ii) Two thin lenses L_1 and L_2, L_1 being a convex lens of focal length 24 cm and L_2 a concave lens of focal length 18 cm are placed coaxially at a separation of 45 cm. A 1 cm tall object is placed in front of the lens L_1 at a distance of 36 cm. Find the location and height of the image formed by the combination.** (also in 2 other sets)
+    - (ii) (diagram: L_1 f = 24 cm, L_2 f = -18 cm, 1 cm object at O, 36 cm from L_1, 45 cm between the lenses) For lens L_1, 1/v - 1/u = 1/f **[0.5]**
+    - 1/v - 1/(-36) = 1/24; 1/v = 1/24 - 1/36; 1/v = (3 - 2)/72 = 1/72; v = 72 cm **[0.5]**
+    - For lens L_2: 1/v' - 1/u' = 1/f'; 1/v' - 1/(72 - 45) = 1/(-18); 1/v' = 1/(-18) + 1/27; 1/v' = (-3 + 2)/54 = -1/54; v' = -54 cm **[0.5]**
+    - Final distance v_1' = -54 - (-45); v_1' = -9 cm (to the left of convex lens); Magnification h_i/h_o = v_1'/u; h_i/1 = -9/-36 => h_i = +1/4 cm *[note: sic; the combination's magnification is m = m_1 x m_2 = (72/-36) x (-54/27) = (-2) x (-2) = +4, so h_i = +4 cm, erect; v_1'/u mixes the final image distance from L_1 with the object distance]* **[0.5]**
+- **Board 2023 · 55/5/1 · Q34B(iii) [2]: (iii) Two convex lenses A and B of focal lengths 15 cm and 10 cm respectively are placed coaxially 'd' distance apart. A point object is kept at a distance of 30 cm in front of lens A. Find the value of 'd' so that the rays emerging from lens B are parallel to its principal axis.** (also in 2 other sets)
+    - For lens A (f = 15 cm): u = -30 cm; 1/v - 1/u = 1/f **[0.5]**
+    - 1/v_1 = 1/15 - 1/30 = 1/30; v_1 = 30 cm **[0.5]**
+    - For lens B: For rays to go parallel to principal axis out of lens B the image formed by lens A must lie at the focus of B. So d= 30+10=40 cm **[1]**
+- **Compartment 2022 · 55/6/1 · Q12(e) [1]: (e) A beam of light coming parallel to the principal axis of a convex lens L_1 of focal length 15 cm is incident on it. Another convex lens L_2 of focal length 25 cm is placed coaxially at a distance d from L_1. For the final image to be formed at infinity, the value of d should be : — A) 10 cm | B) 15 cm | C) 25 cm | D) 40 cm** (also in 2 other sets)
+    - (D) **[1]**
+
+## 16. Power of a lens and thin lenses in contact (§9.5.4)
+
+- **Compartment 2026 · 55/7/3 · Q24 [3]: Two thin converging lenses of focal lengths f_1 and f_2 are placed coaxially in contact. Draw a ray diagram to show the image formation by the combination. Hence, derive the expression for the focal length of the combination.**
+    - ray diagram: two thin converging lenses A (f_1) and B (f_2) in contact at P on the principal axis; object O at distance u; a ray from O refracted by A heads for I_1 *[note: image by A, at v_1, shown dotted]*; refracted again by B it meets the axis at I *[note: final image, at v from P]*; u, v_1, v marked **[1]**
+    - image formed by the first lens A: 1/v_1 - 1/u = 1/f_1 ---(1) **[0.5]**
+    - I_1 acts as the object for the second lens B: 1/v - 1/v_1 = 1/f_2 ---(2) **[0.5]**
+    - adding (1) and (2): 1/v - 1/u = 1/f_1 + 1/f_2 ---(3); the combination as a single lens of focal length f: 1/v - 1/u = 1/f ---(4) **[0.5]**
+    - from (3) and (4): 1/f = 1/f_1 + 1/f_2 (f = f_1*f_2/(f_1 + f_2)) **[0.5]**
+- **Board 2025 · 55/7/1 · Q18B (part 1) [1.5]: (b) A convex lens of focal length 10 cm, a concave lens of focal length 15 cm and a third lens of unknown focal length are placed coaxially in contact. If the focal length of the combination is +12 cm, find the nature and focal length of the third lens, if all lenses are thin.** (also in 2 other sets)
+    - 1/f = 1/f_1 + 1/f_2 + 1/f_3 **[0.5]**
+    - 1/12 = 1/10 - 1/15 + 1/f_3; 1/f_3 = (5 - 6 + 4)/60; f_3 = 20 cm **[0.5]**
+    - nature: convex **[0.5]**
+- **Board 2025 · 55/7/1 · Q18B (part 2) [0.5]: (b) ... Will the answer change if the lenses were thick ?** (also in 2 other sets)
+    - Yes **[0.5]**
+- **Board 2025 · 55/B · Q8 (VI paper) [1]: Two thin lenses of focal lengths +40 cm and -20 cm and (sic) placed coaxially in contact. An object is placed at infinity, in front of the combination. The image formed by the combination will lie - — A) at a distance of 60 cm, in front of the combination. | B) at a distance of 40 cm, in front of the combination. | C) at a distance of 20 cm, behind the combination. | D) at infinity**
+    - (B) **[1]**
+- **Compartment 2025 · 55/S/1 · Q18A [2]: (a) A plano-convex lens of refractive index mu_1 is placed coaxially in contact with a biconcave lens of refractive index mu_2 as shown in the figure. All curved faces are of radius of curvature R each. Obtain the expression for the focal length of the combined lens. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - 1/f = (mu - 1)(1/R_1 - 1/R_2); for plano convex lens: 1/f_1 = (mu_1 - 1)(1/infinity - 1/(-R)); 1/f_1 = (mu_1 - 1)/R **[0.5]**
+    - for concave lens: 1/f_2 = (mu_2 - 1)(1/(-R) - 1/R); 1/f_2 = -2(mu_2 - 1)/R **[0.5]**
+    - 1/f = 1/f_1 + 1/f_2 **[0.5]**
+    - f = R/(mu_1 - 2*mu_2 + 1) **[0.5]**
+- **SQP 2023-24 · Q30(i) [1]: Two thin lenses are kept coaxially in contact with each other and the focal length of the combination is 80 cm. If the focal length of one lens is 20 cm, the focal length of the other would be — A) -26.7 cm | B) 60 cm | C) 80 cm | D) 30 cm**
+    - (A) **[1]**
+- **Board 2024 · 55/4/1 · Q30(i) [1]: (i) A thin converging lens of focal length 20 cm and a thin diverging lens of focal length 15 cm are placed coaxially in contact. The power of the combination is — A) -5/6 D | B) -5/3 D | C) 4/3 D | D) 3/2 D** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/5/3 · Q19 [2]: A thin converging lens of focal length 10 cm is placed coaxially in contact with a thin diverging lens of focal length 15 cm. How will the combination behave ? Justify your answer.**
+    - It will behave like a conversing *[note: sic]* lens **[1]**
+    - Power of converging lens is more than the power of diverging lens. Hence the combination will behave like a conversing *[note: sic]* lens **[1]**
+- **Board 2024 · 55/B · Q19 (VI paper) [2]: The power of the combination of two thin convex lenses L_1 and L_2, kept coaxially in contact, is +10 D. If the focal length of L_1 is four times that of L_2, find their focal lengths.**
+    - 1/f = 1/f_1 + 1/f_2; f_1 = 4f_2 (given) **[0.5]**
+    - P = 1/f = 1/(4f_2) + 1/f_2; 10 = 5/(4f_2) **[0.5]**
+    - f_2 = 50/4 cm **[0.5]**
+    - therefore f_1 = 50 cm **[0.5]**
+- **Compartment 2024 · 55/B/S · Q33A(ii-1) (VI paper) [1]: (a) (ii) Two thin lenses of power + 25 D and - 5 D are kept in contact with each other. (1) Calculate the focal length of the combination.**
+    - (ii) (1) P_1 = +25D => f_1 = 4cm; P_2 = -5D => f_2 = -20cm; f = f_1*f_2/(f_1 + f_2) = 4 x (-20)/(-16); f = 5 cm **[1]**
+- **Compartment 2024 · 55/S/1 · Q33B(ii) [3]: (b) (ii) The figure below shows an equiconvex lens (of refractive index 1.50) in contact with a liquid layer on top of a plane mirror. A small needle with its tip on the principal axis is moved along the axis until its inverted image is found at the position of the needle. The distance of the needle from the lens is measured to be 45.0 cm. When the liquid is removed and the experiment is repeated, the new distance is 30.0 cm. Find the refractive index of the liquid. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) 1/f = (mu - 1)[1/R_1 - 1/R_2] **[0.5]**
+    - Focal length of convex lens, f_1 = 30 cm; 1/30 = (1.5 - 1)[1/R - 1/(-R)]; R = 30 cm **[0.5]**
+    - focal length of combination, f = 45 cm; focal length of plane concave lens of liquid: 1/f_2 = 1/f - 1/f_1 **[0.5]**
+    - 1/f_2 = 1/45 - 1/30; f_2 = -90 cm **[0.5]**
+    - Using lens maker's formula: 1/(-90) = (mu_l - 1)[1/(-30) - 1/infinity] **[0.5]**
+    - mu_l = 4/3 **[0.5]**
+- **Compartment 2024 · 55/S/3 · Q28(b) [2]: (b) Derive the relation for the power of combination of two lenses placed in contact co-axially.**
+    - (b) figure: ray diagram: object O on the axis, thin lenses A and B in contact at P, ray from O to the top of the lenses and on to the image I, dotted continuation to I_1; u (O to P), v (P to I) and v_1 (P to I_1) marked **[0.5]**
+    - For the image formed by first lens A, we get 1/v_1 - 1/u = 1/f_1 ---(1) **[0.5]**
+    - For the image formed by the second lens B, we get 1/v - 1/v_1 = 1/f_2 ---(2) **[0.5]**
+    - Adding eqs (1) and (2) we get 1/v - 1/u = 1/f_1 + 1/f_2 ---(3); if the two lens system is regarded as equivalent to a single lens of focal length f, 1/v - 1/u = 1/f ---(4); from eqs (3) & (4) 1/f = 1/f_1 + 1/f_2; As, P = 1/f; Hence, P = P_1 + P_2 **[0.5]**
+- **Board 2023 · 55/B · Q33A(ii) (VI paper) [2]: (ii) A thin converging lens of focal length 10 cm is placed coaxially in contact with a thin diverging lens of focal length 15 cm. Find the nature and focal length of the combined lens.**
+    - (ii) Focal length of combination of two lenses 1/f = 1/f_1 + 1/f_2 **[0.5]**
+    - f_1 = +10 cm; f_2 = -15 cm; 1/f = 1/10 + 1/(-15) = (3 - 2)/30 = 1/30 **[0.5]**
+    - f = +30 cm **[0.5]**
+    - Nature- Converging **[0.5]**
+- **Compartment 2023 · 55/B · Q8 (VI paper) [1]: A thin concave lens of focal length 2f is put in contact with a thin convex lens of focal length 'f'. The focal length of the combination will be : — A) 2f | B) f/2 | C) -f | D) f**
+    - (A) **[1]**
+- **Compartment 2023 · 55/B · Q33B(iii) (VI paper) [1]: (iii) Is it possible for two lenses in contact to have zero power ? Explain.**
+    - (iii) yes **[0.5]**
+    - If one lens is converging and other is diverging, both having same power. **[0.5]**
+- **Compartment 2023 · 55/C/2 · Q31B(a) [3]: (a) Two converging lenses of focal lengths f_1 and f_2 are placed coaxially in contact. Derive the expression for the focal length of the combination using the ray diagram for the formation of the image of an object by the combination.**
+    - (a) ray diagram: two converging lenses A and B in contact at P on the axis; object O on the axis; a ray from O refracted by the lenses meets the axis at I *[note: image by the combination, at v from P]*; its dotted continuation meets the axis at I_1 *[note: image by the first lens alone, at v_1 from P]*; u marked from O to P *[note: box: (a) Ray diagram 1, Derivation of expression of focal length of combination 2; (b) (i) Identification of nature of lens with justification 0.5 + 0.5, (ii) Finding the focal length 1]* **[1]**
+    - Image formed by the first lens A, 1/v_1 - 1/u = 1/f_1 ---(1) **[0.5]**
+    - Image formed by second lens B, 1/v - 1/v_1 = 1/f_2 ---(2) **[0.5]**
+    - Adding eq (1) and (2), we get, 1/v - 1/u = 1/f_1 + 1/f_2 ---(3); If the two lens system is regarded as equivalent to a single lens of focal length f, we have 1/v - 1/u = 1/f ---(4) **[0.5]**
+    - From equation (3) and (4), we get 1/f = 1/f_1 + 1/f_2 **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q8B(ii) [1.5]: (b) A thin equiconvex lens of radius of curvature R made of material of refractive index mu_1 is kept coaxially, in contact with an equiconcave lens of the same radius of curvature and refractive index mu_2 (>mu_1). Find : ... (ii) the power of the combination and its nature.** (also in 2 other sets)
+    - (ii) P = P_1 + P_2 **[0.5]**
+    - = (mu_1 - 1)(2/R) + (-(mu_2 - 1))(2/R); P = 2(mu_1 - mu_2)/R **[0.5]**
+    - As mu_2 > mu_1, P is negative; therefore Nature is diverging **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q12(d) [1]: (d) A thin converging lens of focal length 10 cm and a thin diverging lens of focal length 20 cm are placed coaxially in contact. The power of the combination is : — A) -5 D | B) +5 D | C) +15 D | D) -15 D** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q8A(i) [1]: (a) (i) Define SI unit of power of a lens.** (also in 2 other sets)
+    - (i) Dioptre is the reciprocal of focal length of lens in metre. **[1]**
+- **Compartment 2022 · 55/6/1 · Q12(b) [1]: (b) The focal length of a concave lens is 40 cm. The power of the lens is : — A) 0.025 D | B) 2.5 D | C) -0.025 D | D) -2.5 D** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2022 · 55/B/6 · Q7(a) (VI paper) [1]: (a) Define the term 'Power of a lens' and mention its SI unit.**
+    - (a) Power of a lens is defined as the tangent of the angle by which it converges and diverges a beam of light falling at unit distance from the optical centre. **[0.5]**
+    - S.I unit is dioptre or m^-1. **[0.5]**
+
+## 17. Prism (§9.6)
+
+- **SQP 2025-26 · Q32B(A) [1]: (A) Define angle of deviation in a prism?**
+    - angle of deviation: the angle by which a light ray is deviated after passing through a prism **[1]**
+- **SQP 2025-26 · Q32B(B) [3]: (B) Obtain the relation A + delta = i + e for a prism where A is the angle of prism, delta is the angle of deviation, i is the angle of incidence and e is the angle of emergence. Write this relation for the minimum deviation?**
+    - figure: refraction through prism ABC (P, Q, O, D, N_1, N_2, i, e, r_1, r_2, delta); quadrilateral APOQ: A + O = 180 deg (1); triangle OPQ: r_1 + r_2 + O = 180 deg (2) **[1]**
+    - triangle DPQ: delta = (i - r_1) + (e - r_2) = (i + e) - (r_1 + r_2) (3); from (1) and (2): A = r_1 + r_2 **[1]**
+    - delta = (i + e) - A; i + e = A + delta *[note: the relation at minimum deviation, also asked, is not printed]* **[1]**
+- **SQP 2025-26 · Q32B(C) [1]: (C) Write the condition for minimum deviation.**
+    - at delta_m: i = e and r_1 = r_2 = r; at minimum deviation refracted ray become parallel to incident ray *[note: sic; the ray inside the prism is parallel to the base]* **[1]**
+- **Compartment 2026 · 55/7/1 · Q9 [1]: A ray of light is incident at an angle of 60 deg on face AB of prism ABC with angle A = 30 deg. The ray emerging out of the prism makes an angle of 30 deg with the incident ray. The angle of emergence (angle e) is equal to : — A) 0 deg | B) 30 deg | C) 60 deg | D) 90 deg**
+    - (A) (inferred: delta = i + e - A: 30 = 60 + e - 30, e = 0 deg) **[1]**
+- **Compartment 2026 · 55/7/1 · Q24 (part 1) [2]: Derive an expression for refractive index of an equilateral prism in terms of the angle of minimum deviation and the angle of the prism.**
+    - ray diagram: prism ABC, incident ray PQ, refracted ray QR, emergent ray RS; normals meeting at N, deviation delta at M; angles i, r_1, r_2, e **[0.5]**
+    - in the quadrilateral AQNR the angles at Q and R are right angles: angle A + angle QNR = 180 deg; from triangle QNR r_1 + r_2 + angle QNR = 180 deg; comparing r_1 + r_2 = A (i) **[0.5]**
+    - total deviation delta = i + e - A (ii); for delta = delta_m, i = e which implies r_1 = r_2 = r **[0.5]**
+    - from (i) and (ii) r = A/2, i = (A + delta_m)/2; mu = sin((A + delta_m)/2)/sin(A/2); for the equilateral prism A = 60 deg: mu = sin((60 deg + delta_m)/2)/sin(30 deg) = 2*sin((60 deg + delta_m)/2) **[0.5]**
+- **Compartment 2026 · 55/7/1 · Q24 (part 2) [1]: Plot a graph to show the variation of the angle of deviation as a function of angle of incidence.**
+    - graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum delta_m marked where i = e, dashed lines from the minimum to both axes **[1]**
+- **Board 2025 · 55/7/1 · Q30A(ii) [1]: (ii) (a) A parallel beam of light is incident on a face of a prism with refracting angle 60 deg. The angle of minimum deviation is found to be 30 deg. The refractive index of the material of the prism is close to : — A) 1.3 | B) 1.4 | C) 1.5 | D) 1.6** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2025 · 55/7/1 · Q30B(ii) [1]: (ii) (b) The angle of minimum deviation for a ray of light incident on a thin prism, made of crown glass (n = 1.52) is D_m. If the prism was made of dense flint glass (n = 1.62) instead of crown glass, the angle of minimum deviation will : — A) decrease by 4% | B) increase by 4% | C) decrease by 19% | D) increase by 19%** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2025 · 55/B · Q33B(A) (VI paper) [2.5]: (b) (A) A ray of light is incident at an angle of incidence, A/2 on face AB of a prism ABC of angle of prism A. The ray emerges normally from the opposite face AC. If the refractive index of the material of the prism be n, find the relation between A and n.**
+    - as refracted ray emerges normally from opposite face AC of the prism, so r_2 = 0 **[0.5]**
+    - r_1 + r_2 = A; r_1 = A **[0.5]**
+    - n = sin(i_1)/sin(r_1) = sin(A/2)/sin(A) **[0.5]**
+    - n = sin(A/2)/(2*sin(A/2)*cos(A/2)) **[0.5]**
+    - n = 1/(2*cos(A/2)) **[0.5]**
+- **Compartment 2025 · 55/B/S · Q33A(i-d1) (VI paper) [2]: (a) (i) An equilateral triangular prism is made of material of refractive index sqrt(2). Find the value of the angle of minimum deviation for the prism.**
+    - (i) n = sqrt(2), A = 60 deg; n = sin((D_m + A)/2)/sin(A/2) **[0.5]**
+    - sqrt(2) = sin((D_m + 60 deg)/2)/sin(60 deg/2) **[0.5]**
+    - sin((D_m + 60 deg)/2) = 1/sqrt(2); sin(D_m/2 + 30 deg) = 45 deg *[note: sic; D_m/2 + 30 deg = 45 deg]* **[0.5]**
+    - D_m = 30 deg **[0.5]**
+- **Compartment 2025 · 55/B/S · Q33A(i-d2) (VI paper) [1]: (a) (i) ... How will this value be affected when the prism is immersed in water ?**
+    - as n < n/n_w, value of D_m decreases in water *[note: sic; n_w > 1 gives n/n_w < n: the relative index in water is smaller, so D_m decreases]* **[1]**
+- **Compartment 2025 · 55/S/1 · Q33A (part 1) [4]: (a) A ray of light is incident on one face of a triangular glass prism of refractive index n and is refracted out from the opposite face. Deduce the expression for refractive index of glass prism in terms of the angle of minimum deviation and angle of the prism.** (also in 2 other sets)
+    - figure: ray PQ incident at i on face AB of prism ABC, refracted at r_1 along QR, meeting face AC at r_2 and emerging along RS at e; the normals meet at N, the deviation delta marked at M **[1]**
+    - A + delta = i + e **[0.5]**
+    - and A = r_1 + r_2 **[0.5]**
+    - at angle of minimum deviation, delta = D_m: i = e, r_1 = r_2 = r **[0.5]**
+    - A + D_m = 2i; i = (A + D_m)/2; A = 2r => r = A/2 **[0.5]**
+    - from Snell's law n = sin(i)/sin(r) **[0.5]**
+    - n = sin((A + D_m)/2)/sin(A/2) **[0.5]**
+- **SQP 2023-24 · Q19 [2]: A ray of monochromatic light passes through an equilateral glass prism in such a way that the angle of incidence is equal to the angle of emergence and each of these angles is 3/4 times the angle of the prism. Determine the angle of deviation and the refractive index of the glass prism.**
+    - Here angle of prism A = 60 deg, angle of incidence i = angle of emergence e and under this condition angle of deviation is minimum; i = e = (3/4)A = (3/4) x 60 deg = 45 deg and i + e = A + D, hence D_m = 2i - A = 2 x 45 deg - 60 deg = 30 deg **[1]**
+    - Refractive index of glass prism n = sin((A + D_m)/2)/sin(A/2) = sin((60 deg + 30 deg)/2)/sin(60 deg/2) = sin 45 deg/sin 30 deg = (1/sqrt(2))/(1/2) = sqrt(2) **[1]**
+- **Board 2024 · 55/1/1 · Q33A(i-d1) [1]: (a) (i) A ray of light passes through a triangular prism. Show graphically, how the angle of deviation varies with the angle of incidence ?** (also in 2 other sets)
+    - (i) graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum delta_m where i = e'; a horizontal dotted line meets the curve at two angles of incidence i and e' **[1]**
+- **Board 2024 · 55/1/1 · Q33A(i-d2) [1]: (a) (i) Hence define the angle of minimum deviation.** (also in 2 other sets)
+    - minimum deviation angle is defined as the angle at which angle of incidence is equal to the angle of emergence **[1]**
+- **Board 2024 · 55/1/1 · Q33A(ii) [1]: (a) (ii) A ray of light is incident normally on a refracting face of a prism of prism angle A and suffers a deviation of angle delta. Prove that the refractive index n of the material of the prism is given by n = sin(A + delta)/sin(A).** (also in 2 other sets)
+    - (ii) figure *[note: no mark of its own]*: prism XYZ with angle A at X; the ray enters face XY normally at M and meets face XZ at N at angle of incidence i (90 - i marked to the face), leaving at angle r to the normal with deviation delta; at the face XZ: mu*sin(i) = 1 x sin(r) (1); r = i + delta [from diagram] (2); in triangle XMN: A + (90 - i) + 90 = 180 => A = i (3) **[0.5]**
+    - putting eq. (3) and (2) in eq. (1): mu*sin(A) = sin(A + delta); mu = sin(A + delta)/sin(A) **[0.5]**
+- **Board 2024 · 55/1/1 · Q33A(iii-1) [1]: (a) (iii) The refractive index of the material of a prism is sqrt(2). If the refracting angle of the prism is 60 deg, find the (1) Angle of minimum deviation, and** (also in 2 other sets)
+    - (iii) (1) mu = sin((A + delta_m)/2)/sin(A/2); sqrt(2) = sin((60 + delta_m)/2)/sin(30 deg) **[0.5]**
+    - => sin((60 + delta_m)/2) = 1/sqrt(2) = sin(45 deg); (60 + delta_m)/2 = 45 deg => delta_m = 30 deg **[0.5]**
+- **Board 2024 · 55/1/1 · Q33A(iii-2) [1]: (a) (iii) The refractive index of the material of a prism is sqrt(2). If the refracting angle of the prism is 60 deg, find the ... (2) Angle of incidence.** (also in 2 other sets)
+    - (2) i = (A + delta_m)/2 **[0.5]**
+    - => i = (60 + 30)/2; i = 45 deg **[0.5]**
+- **Board 2024 · 55/3/1 · Q33A(i-d1) [2]: (a) (i) Trace the path of a ray of light showing refraction through a triangular prism and hence obtain an expression for angle of deviation (delta) in terms of A, i and e, where symbols have their usual meanings.** (also in 2 other sets)
+    - (a) (i) figure: ray PQ incident on face AB of prism ABC at Q, refracted along QR and emerging along RS from face AC; normals at Q and R meeting at N; incident and emergent rays produced meeting at M; angles i, r_1, r_2, e and delta marked **[0.5]**
+    - for quadrilateral AQNR: angle A + angle QNR = 180 deg ...(i) **[0.5]**
+    - for triangle QNR: r_1 + r_2 + angle QNR = 180 deg ...(ii); comparing equation (i) and (ii): r_1 + r_2 = A ...(iii) **[0.5]**
+    - the angle of deviation delta = (i - r_1) + (e - r_2) ...(iv); from equation (iii) and (iv): delta = i + e - A **[0.5]**
+- **Board 2024 · 55/3/1 · Q33A(i-d2) [1]: (a) (i) ... Draw a graph showing the variation of angle of deviation with the angle of incidence.** (also in 2 other sets)
+    - graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum marked i = e and dashed lines from the minimum to both axes **[1]**
+- **Board 2024 · 55/5/1 · Q30B(iii) [1]: (iii) (b) Three beams of red, yellow and violet colours are passed through a prism, one by one under the same condition. When the prism is in the position of minimum deviation, the angles of refraction from the second surface are r_R, r_Y and r_V respectively. Then — A) r_V < r_Y < r_R | B) r_Y < r_R < r_V | C) r_R < r_Y < r_V | D) r_R = r_Y = r_V** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2024 · 55/S/1 · Q33A(ii-1) [1]: (a) (ii) A ray of light is incident at an angle of 45 deg at one face of an equilateral triangular prism and passes symmetrically through the prism. Calculate : (1) the angle of deviation produced by the prism** (also in 2 other sets)
+    - (ii) i + e = D + A; at D = D_m, i = e; 2i = D_m + A; 2 x 45 = D_m + 60 deg; D_m = 30 deg **[1]**
+- **Compartment 2024 · 55/S/1 · Q33A(ii-2) [1]: (a) (ii) A ray of light is incident at an angle of 45 deg at one face of an equilateral triangular prism and passes symmetrically through the prism. Calculate : ... (2) the refractive index of the material of the prism** (also in 2 other sets)
+    - mu = sin((A + D_m)/2)/sin(A/2); mu = sin((60 deg + 30 deg)/2)/sin(60 deg/2) = sqrt(2) **[1]**
+- **Board 2023 · 55/2/3 · Q26 [3]: A ray of light is refracted by a glass prism. Obtain an expression for the refractive index of the glass in terms of the angle of prism A and the angle of minimum deviation delta m.**
+    - diagram: refraction through a prism ABC (apex A, base BC): incident ray PQ, refracted ray QR, emergent ray RS; angles i at Q, r_1, r_2, e at R; normals meeting at N; incident and emergent rays produced meet at M, angle delta **[0.5]**
+    - At minimum deviation, a ray of light passes through a prism symmetrically i.e. angle i = angle e, angle r_1 = angle r_2 = angle r **[0.5]**
+    - We know that i + e = A + delta and r_1 + r_2 = A **[0.5]**
+    - therefore i + i = A + delta m; i = (A + delta m)/2; And also r + r = A => r = A/2 **[0.5]**
+    - Using Snell's law mu = sin i/sin r **[0.5]**
+    - mu = sin((A + delta m)/2)/sin(A/2) **[0.5]**
+- **Board 2023 · 55/4/1 · Q32B(ii-d1) [2]: (ii) A ray of light is incident at an angle of 60 deg on one face of a prism with the prism angle A = 60 deg. The ray passes symmetrically through the prism. Find the angle of minimum deviation (delta_m) and refractive index of the material of the prism. If the prism is immersed in water, how will delta_m be affected ? Justify your answer.** (also in 2 other sets)
+    - (ii) delta_m = i + e - A **[0.5]**
+    - delta_m = 2i - A; delta_m = 60 deg **[0.5]**
+    - Refractive Index mu = sin((A + delta_m)/2)/sin(A/2) **[0.5]**
+    - mu = sin(120 deg/2)/sin(60 deg/2); mu = sin 60 deg/sin 30 deg = (sqrt(3)/2)/(1/2); mu = sqrt(3) **[0.5]**
+- **Board 2023 · 55/4/1 · Q32B(ii-d2) [1]: (ii) A ray of light is incident at an angle of 60 deg on one face of a prism with the prism angle A = 60 deg. The ray passes symmetrically through the prism. Find the angle of minimum deviation (delta_m) and refractive index of the material of the prism. If the prism is immersed in water, how will delta_m be affected ? Justify your answer.** (also in 2 other sets)
+    - If the prism is immersed in water mu decreases and consequently angle of minimum deviation decreases. Since delta_m depends on mu through equation given above. **[1]**
+- **Compartment 2023 · 55/C/1 · Q31B(i) [3]: (b) (i) Draw a ray diagram showing refraction of light through a prism of angle A and obtain the relation between mu, A and the angle of minimum deviation delta_m.**
+    - (i) ray diagram: refraction through a triangular prism ABC, incident ray PQ, ray QR inside the prism, emergent ray RS, the normals at Q and R meeting at N *[note: box: (i) Ray diagram 1, Obtaining the relation between mu, A and delta m 2; (ii) Finding the focal length of plano-convex lens 2]* **[1]**
+    - From the figure angle A + angle QNR = 180 deg; From triangle QNR r_1 + r_2 + angle QNR = 180 deg; comparing the above equations r_1 + r_2 = A ---(1) **[0.5]**
+    - delta = (i - r_1) + (e - r_2); delta = i + e - A ---(2) **[0.5]**
+    - At the minimum derivation *[note: sic; deviation]* D_m: delta = D_m, i = e and r_1 = r_2; From equation (1) 2r = A, r = A/2 *[note: the half is printed level with 'From equation (1)']* **[0.5]**
+    - From equation (2) D_m = 2i - A, i = (A + D_m)/2; The refractive index of the prism is n_21 = sin i/sin r = sin[(A + D_m)/2]/sin[A/2] **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q35(a) [1]: (a) Show in a figure the variation of angle delta with angle of incidence i.** (also in 2 other sets)
+    - (a) graph: angle of deviation (delta) against angle of incidence (i), a curve falling to a minimum (dotted lines drop to both axes there) and rising again *[note: box: (a) Variation of delta with i 1, (b) Derivation of equation for small angle prism 1, (c) Calculation of mu in terms of A 2; OR Calculation of angle of incident (sic) (i) 2]* **[1]**
+- **Compartment 2023 · 55/C/1 · Q35(b) [1]: (b) Show that for a prism of small angle A, the refractive index mu of its material can be written as mu = 1 + delta_m/A.** (also in 2 other sets)
+    - (b) mu = sin((A + delta_m)/2)/sin A/2 **[0.5]**
+    - For small angle mu = ((A + delta_m)/2)/(A/2); mu = (A + delta_m)/A; mu = 1 + delta_m/A (its half sits below this line, at the top edge of '(c) i + e = A', between the parts; the box gives (b) 1) **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q35A(c) [2]: (c) A ray of light passes through an equilateral prism such that both the angle of incidence and the angle of emergence are equal to the angle of prism A. Find the refractive index of the material of the prism, in terms of A.** (also in 2 other sets)
+    - (c) i + e = A *[note: sic; i = e = A]*; r = A/2 **[0.5]**
+    - mu = sin i/sin r **[0.5]**
+    - mu = sin A/sin A/2 **[0.5]**
+    - mu = 2 sin(A/2) cos(A/2)/sin(A/2) = 2 cos(A/2) **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q11B(i) [2.5]: (b) (i) Trace the path of a ray of light PQ which is incident at an angle i on one face of a glass prism of angle A. It then emerges out from the other face at an angle e. Use the ray diagram to prove that the angle through which the ray is deviated is given by angle delta = angle i + angle e - angle A.** (also in 2 other sets)
+    - i) Diagram: ray PQ incident at angle i on face AB of prism ABC, refracted along QR (angles r_1, r_2), emerging along RS at angle e; normals at Q and R meeting at O; incident and emergent rays produced meeting at M, angle of deviation delta **[1]**
+    - delta = (i - r_1) + (e - r_2); delta = (i + e) - (r_1 + r_2) *[note: the 1/2 is printed between these two lines]* **[0.5]**
+    - In Quadrilateral AQOR angle Q = angle R = 90 deg therefore angle A + angle O = 180 deg ---(1) **[0.5]**
+    - In triangle QOR O + r_1 + r_2 = 180 deg ---(2); Comparing (1) and (2) therefore A = r_1 + r_2; therefore delta = (i + e) - A **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q11B(ii) [0.5]: (b) ... (ii) What will be the minimum value of delta if the ray passes symmetrically through the prism ?** (also in 2 other sets)
+    - ii) If a ray passes symmetrically through a prism (parallel to base of prism), the value of angle of deviation is minimum. At this angle angle i = angle e and angle r_1 = angle r_2 **[0.5]**
+- **Board 2022 (Term 2) · 55/1/3 · Q11 (part 1) [2]: For a glass prism of refractive index sqrt(3), the value of angle of minimum deviation delta is equal to the angle of prism A. Find the angle of prism A. How will the angle delta be affected if the prism were immersed in water ?**
+    - mu = sqrt(3), delta = A *[note: printed with no mark of its own]*; mu = sin((A + delta_m)/2)/sin(A/2) **[0.5]**
+    - sqrt(3) = sin((A + A)/2)/sin(A/2) = sin A/sin(A/2) **[0.5]**
+    - sqrt(3) = 2 sin(A/2) cos(A/2)/sin(A/2) = 2 cos(A/2); sqrt(3)/2 = cos(A/2) *[note: the 1/2 is printed between these two lines]* **[0.5]**
+    - A/2 = 30 *[note: printed with no mark of its own]*; therefore A = 60 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/1/3 · Q11 (part 2) [1]: For a glass prism of refractive index sqrt(3), the value of angle of minimum deviation delta is equal to the angle of prism A. Find the angle of prism A. How will the angle delta be affected if the prism were immersed in water ?**
+    - With increase in refractive index of surrounding medium, angle of deviation (delta_m) will decrease **[1]**
+- **Board 2022 (Term 2) · 55/2/2 · Q11(a) [2]: The refractive index of an equilateral triangular prism kept in air is sqrt(2). Calculate : (a) the angle of minimum deviation.**
+    - a) mu = sin((delta_m + A)/2)/sin(A/2) **[0.5]**
+    - sqrt(2) = sin((delta_m + 60 deg)/2)/sin 30 deg => sin((delta_m + 60 deg)/2) = sqrt(2) x 1/2 **[0.5]**
+    - sin((delta_m + 60 deg)/2) = 1/sqrt(2) => (delta_m + 60 deg)/2 = 45 deg **[0.5]**
+    - delta_m = 90 deg - 60 deg => delta_m = 30 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q10(a) [1]: A ray of light is incident on a prism at an angle of 45 deg and passes symmetrically as shown in the figure. Calculate : (a) the angle of minimum deviation, *(figure in the paper: ask the instructor)***
+    - (a) As the ray passes symmetrically angle i = angle e and delta = delta_m; therefore i + e = A + delta **[0.5]**
+    - 2i = A + delta_m; delta_m = 2i - A = 90 deg - 60 deg = 30 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q10(b) [1]: A ray of light is incident on a prism at an angle of 45 deg and passes symmetrically as shown in the figure. Calculate : ... (b) the refractive index of the material of the prism, and *(figure in the paper: ask the instructor)***
+    - (b) mu = sin((A + delta_m)/2)/sin(A/2) **[0.5]**
+    - = sin 45 deg/sin 30 deg = sqrt(2) **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q10(c) [1]: A ray of light is incident on a prism at an angle of 45 deg and passes symmetrically as shown in the figure. Calculate : ... (c) the angle of refraction at the point P. *(figure in the paper: ask the instructor)***
+    - (c) As delta = delta_m, r_1 = r_2 (Alternatively) Hence, r_1 (Angle of refraction at P): 1 x sin 45 = mu sin r_1; 1 x 1/sqrt(2) = sqrt(2) sin r_1 **[0.5]**
+    - therefore angle r_1 = 30 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q10(i) [1.5]: A ray of light passes through a prism of refractive index sqrt(2) as shown in the figure. Find : (i) The angle of incidence (angle r_2) at face AC. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (i) As the emergent ray grazes along the side AC, therefore 1/sqrt(2) = sin r_2/sin 90 deg **[1]**
+    - therefore r_2 = 45 deg **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q10(ii) [1.5]: A ray of light passes through a prism of refractive index sqrt(2) as shown in the figure. Find : ... (ii) The angle of minimum deviation for this prism. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) mu = sin((A + delta m)/2)/sin(A/2) **[0.5]**
+    - sqrt(2) = sin((60 deg + delta m)/2)/sin 30 deg *[note: the 1/2 is printed level with the numerator]* **[0.5]**
+    - therefore delta_m = 30 deg *[note: the 1/2 is printed between the denominator of the line above and this line]* **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q7(a) [1.5]: A ray of light passes through an equilateral triangular prism and suffers minimum deviation of 30 deg. Calculate : (a) the refractive index of the material of the prism.**
+    - (a) mu = sin((A + delta m)/2)/sin(A/2) = sin((60 deg + 30 deg)/2)/sin(60 deg/2) = sin 45 deg/sin 30 deg **[1]**
+    - = (1/sqrt(2))/(1/2) = 2/sqrt(2) = sqrt(2) **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q7(b) [1.5]: A ray of light passes through an equilateral triangular prism and suffers minimum deviation of 30 deg. Calculate : ... (b) the angle at which the ray is incident on the prism.**
+    - (b) angle i = (angle A + angle delta m)/2 = (60 deg + 30 deg)/2 = 45 deg *[note: printed before (a)]* **[1.5]**
+- **Compartment 2022 · 55/B/6 · Q10(a) (VI paper) [1.5]: (a) For an equilateral triangular prism, the angle of minimum deviation is 30 deg. Find the refractive index of the material of the prism.**
+    - (a) mu = sin((A + D_m)/2)/sin(A/2) **[0.5]**
+    - = sin((60 deg + 30 deg)/2)/sin(60/2) **[0.5]**
+    - = sin 45 deg/sin 30 deg = sqrt(2) **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q10(b) (VI paper) [1.5]: (b) The angle of minimum deviation for a prism is found to be equal to the angle of the prism (A). Show that the refractive index of the material of the prism, mu = 2 cos(A/2).**
+    - (b) mu = sin((A + D_m)/2)/sin(A/2) **[0.5]**
+    - = sin((A + A)/2)/sin(A/2) = sin A/sin(A/2) **[0.5]**
+    - mu = 2 sin(A/2) cos(A/2)/sin(A/2) = 2 cos(A/2) **[0.5]**
+
+## 18. Compound and simple microscopes (§9.7.1)
+
+- **SQP 2026-27 · Q32A(II) [2]: A compound microscope consists of an objective lens of focal length 2 cm and an eyepiece lens of focal length 5 cm. The object is placed 2.2 cm from the objective lens. (II) The eyepiece is so placed that the final image is formed at infinity. Find the magnifying power of the microscope.**
+    - II. magnifying power of the microscope *[note: final image at infinity]*: M = (v_o/u_o)(D/f_e), where D = 25 cm (least distance of distinct vision); M = (22/2.2)(25/5) = 10 x 5 = 50 *[note: box 2+2+1: (II) takes 2; D is not printed in 32(A) of the paper, the scheme takes 25 cm]* **[2]**
+- **SQP 2026-27 · Q32A(III) [1]: A compound microscope consists of an objective lens of focal length 2 cm and an eyepiece lens of focal length 5 cm. The object is placed 2.2 cm from the objective lens. (III) Explain briefly why the compound microscope provides much higher magnification compared to a simple magnifier.**
+    - III. a compound microscope uses two lenses: the objective produces a highly magnified real image of a very small object and the eyepiece further magnifies this image; the total magnification is the product of the two, much greater than that of a simple magnifier, which uses a single lens *[note: box 2+2+1: (III) takes 1]* **[1]**
+- **SQP 2025-26 · Q25(I) [2]: A compound microscope consists of an objective lens of focal length 0.82 cm and an eyepiece lens of focal length 2.9 cm. An object is placed 0.91 cm from the objective lens. The image is formed at the near point (25 cm) from the eye. (I) Calculate that (sic) the angular magnification of the microscope.**
+    - 1/v_0 = 1/f_0 - 1/u_0 (magnitudes); v_0 = 8.3 cm **[1]**
+    - M = m_0*m_e = (v_0/u_0)*(D/f_e + 1); M = -(8.3/0.91)*(25/2.9 + 1) = -87.7 **[1]**
+- **SQP 2025-26 · Q25(II) [1]: A compound microscope consists of an objective lens of focal length 0.82 cm and an eyepiece lens of focal length 2.9 cm. An object is placed 0.91 cm from the objective lens. The image is formed at the near point (25 cm) from the eye. (II) Draw the ray diagram of compound microscope in normal adjustment.**
+    - ray diagram of compound microscope in normal adjustment, final image at infinity (u_0, v_0, u_e = f_e); the lens next to the object is labelled Eyepiece and the lens next to the eye Objective *[note: sic; the lens next to the object is the objective]* **[1]**
+- **SQP 2024-25 · Q33B(a) [2.5]: (II) A compound microscope consists of an objective lens of focal length 2.0 cm and an eyepiece of focal length 6.25 cm separated by a distance of 15 cm. How far from the objective should an object be placed in order to obtain the final image at a) the least distance of distinct vision (25 cm) and ... What is the magnifying power of the microscope in each case?**
+    - (II) (a) For eyepiece v_e = -25 cm, f_e = 6.25 cm, u_e = ?; using 1/f = 1/v - 1/u: 1/u_e = 1/v_e - 1/f_e = 1/(-25) - 1/6.25 = -1/5 **[0.5]**
+    - u_e = -5 cm **[0.5]**
+    - Therefore the image formed by the objective is formed at a distance of 10 cm towards the eyepiece; hence for the objective v_0 = +10 cm, f_0 = 2 cm, v_0 = ? *[note: sic; u_0 = ?]*; 1/u_0 = 1/v_0 - 1/f_0 = 1/10 - 1/2 **[0.5]**
+    - u_0 = -2.5 cm **[0.5]**
+    - Therefore the magnifying power M = (v_0/|u_0|)(1 + D/f_e) = (10/2.5)(1 + 25/6.25) = 20 **[0.5]**
+- **SQP 2024-25 · Q33B(b) [2.5]: (II) A compound microscope consists of an objective lens of focal length 2.0 cm and an eyepiece of focal length 6.25 cm separated by a distance of 15 cm. How far from the objective should an object be placed in order to obtain the final image at b) infinity? What is the magnifying power of the microscope in each case?**
+    - (b) When the final image is formed at infinity the object for the eyepiece must lie at its principal focus; therefore the distance of the image formed by the objective from its optical center v_0 = 15 - 6.25 = 8.75 cm **[0.5]**
+    - 1/u_0 = 1/v_0 - 1/f_0 = 1/8.75 - 1/2 = 6.75/17.50 *[note: sic; -6.75/17.50]* **[0.5]**
+    - u_0 = -17.5/6.75 = -2.6 cm *[note: rounded in the scheme, not a slip; exact: -2.59 cm]* **[0.5]**
+    - M = (v_0/|u_0|).(D/f_e) = (8.75/2.6) x (25/6.25) = 13.5 *[note: rounded in the scheme, not a slip; exact: 13.46 with u_0 = -2.6 cm, 13.5 with -2.59 cm]* **[1]**
+- **Board 2025 · 55/7/1 · Q33A(ii) [2]: (a) (ii) The total magnification produced by a compound microscope is 20. The magnification produced by the eyepiece is 5. When the microscope is focussed on a certain object, the distance between the objective and eyepiece is observed to be 14 cm. Calculate the focal lengths of the objective and the eyepiece. (Given that the least distance of distinct vision = 25 cm)** (also in 2 other sets)
+    - (ii) image is formed at least distance of distinct vision; 20 = m_o x m_e; m_o = 20/5 = 4 **[0.5]**
+    - m_e = 1 + D/f_e; f_e = 25/4 cm **[0.5]**
+    - 1/v_e - 1/u_e = 1/f_e; 1/(-25) - 1/u_e = 4/25; u_e = -5 cm; L = v_0 + |u_e|; v_0 = 9 cm **[0.5]**
+    - given, v_0/u_0 = 4; 1/v_0 - 1/u_0 = 1/f_0; 1/f_0 = 1/9 - (-4/9); f_0 = 9/5 cm **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q29(ii) [1]: (ii) A compound microscope consists of an objective of focal length 2 cm and an eyepiece of focal length 10 cm. The eyepiece is kept 20 cm away from the objective. Find the magnifying power of the microscope if the final image is formed at infinity. — A) 7 | B) 10 | C) 14 | D) 16** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2025 · 55/S/1 · Q29(iii) [1]: (iii) The intermediate image formed in a compound microscope is : — A) real, inverted and magnified | B) real, erect and magnified | C) virtual, erect and magnified | D) virtual, inverted and magnified** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2025 · 55/S/1 · Q29(iv) [1]: (iv) The focal lengths of the objective and the eyepiece of a compound microscope are f_o and f_e respectively. Which of the following statements is correct, in normal adjustment ? — A) The object is at a distance less than f_o from the objective. | B) The object is at a distance more than f_o and less than 2*f_o from the objective. | C) The intermediate image is formed at a distance slightly more than f_e from the eyepiece. | D) The intermediate image is formed at 2*f_e from the eyepiece.** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2025 · 55/S/1 · Q29A(i) [1]: (i) (a) A compound microscope consists of an objective lens of focal length f_o = 2.0 cm and an eyepiece of focal length f_e = 6.25 cm separated by a distance of 15 cm. How far should an object be placed from the objective so that the final image is formed at infinity ? — A) 3.45 cm | B) 5 cm | C) 1.29 cm | D) 2.59 cm** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2025 · 55/S/1 · Q29B(i) [1]: (i) (b) A person with normal near point 25 cm, using a compound microscope with an objective of focal length 0.8 cm and eyepiece of focal length 2.5 cm can bring an object placed at 0.9 cm from the objective in sharp focus. If the image formed by the objective is at a distance of 2.27 cm from the eyepiece, the separation between the lenses is : — A) 7.47 cm | B) 8.47 cm | C) 9.47 cm | D) 10.47 cm** (also in 2 other sets)
+    - (C) **[1]**
+- **SQP 2023-24 · Q30(iii) [1]: Lens generally used in magnifying glass is — A) single concave lens | B) single convex lens | C) combination of convex lens of lower power and concave lens of lower focal length | D) Planoconcave lens**
+    - (B) **[1]**
+- **Board 2024 · 55/2/1 · Q16 [1]: Assertion (A) : The magnifying power of a compound microscope is negative. Reason (R) : The final image formed is erect with respect to the object.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/2/1 · Q33B(i) [3]: (b) (i) Draw a labelled ray diagram of a compound microscope showing image formation at least distance of distinct vision. Derive an expression for its magnifying power.** (also in 2 other sets)
+    - (i) figure: labelled ray diagram: object AB (height h) at distance u from the objective O (focal length f_o), image A'B' (height h') inside the focal length f_e of the eyepiece E, final image A''B'' at distance D from the eyepiece, eye at the right **[1]**
+    - the magnification obtained by eye-piece lens m_e = (1 + D/f_e) **[0.5]**
+    - the magnification obtained by objective lens m_0 = v_0/(-u_0) **[0.5]**
+    - hence the total magnifying power is m = m_0 x m_e **[0.5]**
+    - = (v_0/(-u_0))*(1 + D/f_e) **[0.5]**
+- **Board 2024 · 55/3/1 · Q19(a) [1]: Explain the following : (a) For a simple microscope, the angular size of the object equals the angular size of the image. Yet it offers magnification.**
+    - (a) Yes, it offers magnification. **[0.5]**
+    - we can keep the small object much closer to the eye than 25 cm and hence have it subtend a large angle **[0.5]**
+- **Board 2024 · 55/5/1 · Q7 [1]: The focal lengths of the objective and the eyepiece of a compound microscope are 1 cm and 2 cm respectively. If the tube length of the microscope is 10 cm, the magnification obtained by the microscope for most suitable viewing by relaxed eye is : — A) 250 | B) 200 | C) 150 | D) 125** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2024 · 55/B · Q33B(i-2) (VI paper) [1]: (b) (i) Answer the following giving reasons : ... (2) In a compound microscope, both the objective and the eyepiece have small focal lengths.**
+    - (2) To achieve large magnification **[1]**
+- **Board 2023 · 55/5/1 · Q33A(i-d1) [1.5]: (a) (i) Draw a ray diagram to show the working of a compound microscope.** (also in 2 other sets)
+    - ray diagram: object AB (height h) at distance u from the objective O, just beyond f_o; real inverted image A'B' (height h') inside f_e of the eyepiece E; final virtual image A''B'' at distance D from the eyepiece; arrows on the rays; eye at the right (Note: Give full credit of the diagram, if a student draws diagram for normal adjustment. Deduct 0.5 mark for not showing the direction of propagation of light.) **[1.5]**
+- **Board 2023 · 55/5/1 · Q33A(i-d2) [1.5]: Obtain the expression for the total magnification for the final image to be formed at the near point.** (also in 2 other sets)
+    - Linear magnification due to the objective is tan beta = (h/f_0) = (h'/L); m_0 = h'/h = L/f_0 **[0.5]**
+    - Here L is the distance between the second focal point of the objective and the first focal point of the eyepiece. Linear magnification due to eyepiece is m_e = (1 + D/f_e) **[0.5]**
+    - Thus, the total magnification is, m = m_0 x m_e; m = (L/f_0)(1 + D/f_e) **[0.5]**
+- **Board 2023 · 55/5/1 · Q33A(ii) [2]: (ii) In a compound microscope an object is placed at a distance of 1.5 cm from the objective of focal length 1.25 cm. If the eye-piece has a focal length of 5 cm and the final image is formed at the near point, find the magnifying power of the microscope.** (also in 2 other sets)
+    - (ii) Given: u_0 = -1.5 cm, f_0 = 1.25 cm, f_e = 5 cm, D = 25 cm; 1/f_0 = 1/v_0 - 1/u_0; 1/v_0 = 1/1.25 - 1/1.5 = 2/15; v_0 = 15/2 cm **[0.5]**
+    - |m_0| = v_0/u_0 = (15/2) x (1/1.5) = 5 **[0.5]**
+    - |m_e| = (1 + D/f_e); |m_e| = 1 + 25/5 = 6 **[0.5]**
+    - m = m_0 x m_e = 5 x 6 = 30 **[0.5]**
+- **Board 2023 · 55/B · Q33B(i-1) (VI paper) [1]: (b) (i) Answer the following giving reasons : (1) The angular size of the image equals the angular size of the object in a simple microscope, yet it offers magnification.**
+    - (b) (i) 1. Because the image is at minimum distance of distinct vision (D) and object is very close to the eye at distance d (D>d). Angular magnification theta = h_2/h_1 = D/d => h_2 > h_1; h_1 - size of object; h_2 - size of image **[1]**
+- **Board 2023 · 55/B · Q33B(i-2) (VI paper) [1]: (b) (i) Answer the following giving reasons : (2) Both the objective and the eyepiece of a compound microscope have short focal lengths.**
+    - 2. Magnification of a compound microscope m = (L/f_0)(D/f_e) **[0.5]**
+    - To achieve large magnification (m), f_0 and f_e must be short. **[0.5]**
+- **Compartment 2023 · 55/C/3 · Q33B(i) [3]: (b) (i) Draw a ray diagram showing the image formation by a compound microscope. Hence obtain the expression for total magnification when the image is formed at least distance of distinct vision.**
+    - (b) (i) ray diagram: compound microscope, objective O and eyepiece E on one axis; object AB (height h) at distance u from O, f_o and f_e marked, angles beta; real inverted image A'B' (height h') within f_e of E; final virtual image A''B'' at distance D from E; eye at the right *[note: box: (b) (i) Ray diagram 1, Obtaining the expression for total magnification 2, (ii) Finding total magnification 2]* **[1]**
+    - Magnification due to objective m_0 = h'/h = L/f_0 (since tan beta = h/f_0 = h'/L); Magnification due to eye piece when final image is formed at the near point m_e = 1 + D/f_e *[note: its half is printed on p14 beside 'point'; m_e = 1 + D/f_e heads p15]* **[0.5]**
+    - Total magnification m = m_0 m_e **[0.5]**
+    - m = (L/f_0)(1 + D/f_e) **[0.5]**
+    - m = (L/f_0)(1 + D/f_e) *[note: the same line printed a second time, with a half of its own]* **[0.5]**
+- **Compartment 2023 · 55/C/3 · Q33B(ii) [2]: (ii) A compound microscope consists of an objective lens of focal length 2.0 cm and an eyepiece of focal length 6.0 cm. If they are separated by a distance of 24 cm, find the total magnification when the image is formed at infinity.**
+    - (ii) m = LD/(f_o f_e) **[1]**
+    - m = 24 x 25/(2 x 6) = 600/12 = 50 *[note: sic; L in m = LD/(f_o f_e) is the tube length between the focal points, L = 24 - 2.0 - 6.0 = 16 cm, so m = 16 x 25/(2.0 x 6.0) = 33.3; the lens formula agrees: u_e = -6.0 cm, v_o = 18 cm, u_o = -2.25 cm, m_o = -8, m_e = 25/6.0, m = -33.3]* **[1]**
+- **SQP 2021-22 · Q8A(a) [1.5]: (a) Draw a ray diagram of compound microscope for the final image formed at least distance of distinct vision?**
+    - Diagram of Compound Microscope for the final image formed at D: object AB (height h) at distance u from the objective O, beyond f_o; real inverted image A'B' (h') within f_e of the eyepiece E; final virtual image A''B'' at distance D from the eyepiece; angle beta; eye at the right **[1.5]**
+- **SQP 2021-22 · Q8A(b) [1.5]: (b) An angular magnification of 30X is desired using an objective of focal length 1.25 cm and an eye piece of focal length 5 cm. How will you set up the compound microscope for the final image formed at least distance of distinct vision?**
+    - m_o = 30 *[note: sic; the desired total angular magnification m = 30, as the next line uses it: m_o = m/m_e = 5]*, f_o = 1.25 cm, f_e = 5 cm; when image is formed at least distance of distinct vision, D = 25cm; Angular magnification of eyepiece m_e = (1 + D/f_e) = 1 + 25/5 = 6 **[0.5]**
+    - Total Angular magnification, m = m_o*m_e => m_o = m/m_e = 30/6 = 5; As the objective lens forms the real image, m_o = v_o/u_o = -5 => v_o = -5u_o; using lens equation, u_o = -1.5 cm, v_o = -5 x (-1.5)cm = +7.5 cm *[note: the 1/2 is printed between the m_o = v_o/u_o line and the lens-equation line]* **[0.5]**
+    - Given v_e = -D = -25 cm, f_e = +5 cm, u_e = ?; using again lens equation u_e = 25/6 *[note: sic; 1/v_e - 1/u_e = 1/f_e gives u_e = -25/6 cm = -4.17 cm; L uses its magnitude]*; Thus, object is to be placed at 1.5 cm from the objective and separation between the two lenses should be L = v_o + |u_e| = 11.67 cm *[note: |u_e| printed with upright strokes]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q12(I) [1]: I. In a compound microscope the images formed by the objective and the eye-piece are respectively — A) virtual, real | B) real, virtual | C) virtual, virtual | D) real, real** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q12(II) [1]: II. The magnification due to a compound microscope does not depend upon — A) the aperture of the objective and the eye-piece | B) the focal length of the objective and the eye-piece | C) the length of the tube | D) the colour of the light used** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q12(III) [1]: III. Which of the following is not correct in the context of a compound microscope ? — A) Both the lenses are of short focal lengths. | B) The magnifying power increases by decreasing the focal lengths of the two lenses. | C) The distance between the two lenses is more than (fo + fe). | D) The microscope can be used as a telescope by interchanging the two lenses.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q12(IV) [1]: IV. A compound microscope consists of an objective of 10X and an eye-piece of 20X. The magnification due to the microscope would be — A) 2 | B) 10 | C) 30 | D) 200** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q12(V) [1]: V. The focal lengths of objective and eye-piece of a compound microscope are 1.2 cm and 3.0 cm respectively. The object is placed at a distance of 1.25 cm from the objective. If the final image is formed at infinity, the magnifying power of the microscope would be — A) 100 | B) 150 | C) 200 | D) 250** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/4/1 · Q8B(i) [1]: (b) (i) Draw a labelled ray diagram showing the formation of the image at least distance of distinct vision by a compound microscope.** (also in 2 other sets)
+    - b) i) Ray diagram of image formation by a compound microscope: object AB (height h) at distance u from the Objective at O, f_o marked beyond the objective; intermediate image A'B' (height h') within f_e of the Eyepiece at E; final image A''B'' at distance D from the eyepiece, with dotted backward extensions; eye on the right **[1]**
+- **Board 2022 (Term 2) · 55/5/3 · Q6 [3]: With the help of a ray diagram, show how a compound microscope forms a magnified image of a tiny object, at least distance of distinct vision. Hence derive an expression for the magnification produced by it.**
+    - Ray diagram of compound microscope: object AB (height h, upright on the axis at B) at distance u left of the Objective O (focal length f_o); real inverted image A'B' (height h') within f_e of the Eyepiece E; final virtual inverted image A''B'' (dotted) at distance D from E; eye at the right; rays with arrows, angle beta at O **[1.5]**
+    - The linear magnification due to objective lens m_0 = h'/h = L/f_0 ----(i) **[0.5]**
+    - h = size of object; h' = size of first image; As tan beta = h/f_0 = h'/L; magnification due to eye piece m_e = 1 + D/f_e ----(ii) **[0.5]**
+    - Total Magnification m = m_o x m_e; m. = L/f_0 (1 + D/f_e) **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q4A [3]: (a) Draw a ray diagram to show the formation of an image at the least distance of distinct vision, by a compound microscope. Hence, obtain an expression for its angular magnification.** (also in 2 other sets)
+    - a) ray diagram of compound microscope: object AB (height h, upright on the axis at B) at distance u left of the Objective O, focal length f_o marked beside it; real inverted image A'B' (height h') before the Eyepiece E, focal length f_e marked beside it *[note: both focal-length labels blurred in the pasted figure]*; L marked by a double arrow between the f_o and f_e marks; final image A''B'' (dotted) at distance D from E; rays with arrows **[1]**
+    - Linear magnification due to objective (m_o): m_o = h'/h = L/f_o ----(1) **[0.5]**
+    - Linear magnification due to eye piece (m_e) when final image is formed at near point (D): m_e = 1 + D/f_e ----(2) **[0.5]**
+    - Total magnification m = m_o x m_e **[0.5]**
+    - m = (L/f_o)(1 + D/f_e) **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q8A(i) (VI paper) [1]: (a) (i) Both the objective and the eyepiece of a compound microscope have short focal lengths. Explain.**
+    - (a) (i) The magnification produced by a compound microscope is inversely proportional to the focal length of the objective and the eyepiece. Hence short focal length increases magnification. *[note: the 1 is printed level with "Alternatively"]* **[1]**
+- **Compartment 2022 · 55/B/6 · Q8A(ii) (VI paper) [2]: (ii) Two convex lenses of focal lengths 1.25 cm and 5.0 cm are used to design a compound microscope with an angular magnification of 30. Find the required tube length of the microscope for the final image to form at infinity.**
+    - (ii) m = m_0 x m_e = L x D/(f_0 x f_e) **[1]**
+    - 30 = L x (25)/(1.25 x 5) **[0.5]**
+    - therefore L = 7.5 cm (L as in m = L D/(f_0 f_e), with D = 25 cm, which the question does not print; the lens separation would be L + f_0 + f_e = 13.75 cm) **[0.5]**
+
+## 19. Optical instruments (§9.7.1)
+
+- **Board 2024 · 55/B · Q33B(i-1) (VI paper) [1]: (b) (i) Answer the following giving reasons : (1) In modern microscopes, multicomponent lenses are used for both the objective and the eyepiece.**
+    - (1) To improve image quality by minimizing various optical aberrations in lenses. **[1]**
+- **Board 2024 · 55/B · Q33B(i-3) (VI paper) [1]: (b) (i) Answer the following giving reasons : ... (3) When viewing through a compound microscope, our eyes should be positioned not on the eyepiece, but a short distance away from it for best viewing.**
+    - (3) Because of this position our eye will collect all the light refracted by the objective which results in relaxation of the eye. **[1]**
+- **Board 2023 · 55/B · Q33B(i-3) (VI paper) [1]: (b) (i) Answer the following giving reasons : (3) A microscope and a telescope play different roles with respect to resolution and magnification of the image.**
+    - 3. Microscope - magnifies *[note: the two halves are printed between the lines, each just below its item]* **[0.5]**
+    - Telescope - Resolves **[0.5]**
+
+## 20. Refracting telescopes (§9.7.2)
+
+- **SQP 2026-27 · Q32B(I) [2]: An astronomical telescope uses an objective lens of focal length 100 cm and an eyepiece of focal length 5 cm. (I) Calculate the magnifying power of the telescope when the final image is formed at infinity.**
+    - given f_o = 100 cm, f_e = 5 cm, D = 25 cm; I. final image at infinity (normal adjustment): M = f_o/f_e = 100/5 = 20 *[note: 32(B) prints its own box 2+2+1 and no line marks: (I) takes 2; the paper prints the split once, beside 32(A)]* **[2]**
+- **SQP 2026-27 · Q32B(II) [2]: An astronomical telescope uses an objective lens of focal length 100 cm and an eyepiece of focal length 5 cm. (II) If the least distance of distinct vision of the observer is 25 cm, calculate the magnifying power when the final image is formed at this distance.**
+    - II. final image at the least distance of distinct vision: M = (f_o/f_e)(1 + f_e/D) = (100/5)(1 + 5/25) = 20(1 + 0.2) = 20 x 1.2 = 24 *[note: box 2+2+1: (II) takes 2]* **[2]**
+- **SQP 2026-27 · Q32B(III) [1]: An astronomical telescope uses an objective lens of focal length 100 cm and an eyepiece of focal length 5 cm. (III) Explain why the objective lens of an astronomical telescope is made with a large focal length and aperture, while the eyepiece has a small focal length.**
+    - III. reason for the design: the objective is made with a large focal length to produce a highly magnified real image of distant celestial objects and with a large aperture to collect more light, increasing brightness and resolution; the eyepiece has a small focal length so that it can further magnify the image formed by the objective; the combination gives high magnifying power and a brighter, clearer image *[note: box 2+2+1: (III) takes 1]* **[1]**
+- **Compartment 2026 · 55/7/1 · Q27(a) [2]: (a) Draw a labelled ray diagram of a refracting telescope in normal adjustment. Briefly explain its working.**
+    - (a) labelled ray diagram, normal adjustment: parallel rays from a distant object at angle alpha through the objective O (focal length f_o); real, inverted image A'B' at the common focus; eyepiece E (focal length f_e); rays leaving the eyepiece parallel at angle beta, final image at infinity **[1.5]**
+    - working: the objective forms a real, inverted, diminished image of the distant object at its focus; this image lies at the focus of the eyepiece, which acts as a magnifier and forms the final magnified image at infinity; m = f_o/f_e **[0.5]**
+- **Compartment 2026 · 55/7/1 · Q27(b) [1]: (b) Why is the eyepiece of a telescope of short focal length, while the objective is of large focal length ? Explain.**
+    - (b) the objective has a large focal length (and large aperture, to gather more light) and the eyepiece a short focal length, because the magnifying power m = f_o/f_e is large only when f_o is large and f_e is small; the short-focus eyepiece further magnifies the image formed by the objective **[1]**
+- **Compartment 2026 · 55/7/3 · Q27(i) [1]: Two converging lenses L_1 and L_2, of focal lengths 144 cm and 6 cm respectively, are arranged coaxially in a tube 147 cm apart. The arrangement is used to view a far off tree, keeping the eye close to L_2. (i) Draw the ray diagram depicting image formation by the combination.**
+    - (i) ray diagram: parallel rays from the far tree refracted by L_1 (f_1 = 144 cm) form a real inverted image at the focus of L_1, 3 cm from L_2 (inside its focal length 6 cm); rays through L_2 diverge and appear to come from the final virtual magnified image 6 cm from L_2 on the side of L_1; eye close to L_2; arrows on the rays **[1]**
+- **Compartment 2026 · 55/7/3 · Q27(iii) [1]: Two converging lenses L_1 and L_2, of focal lengths 144 cm and 6 cm respectively, are arranged coaxially in a tube 147 cm apart. The arrangement is used to view a far off tree, keeping the eye close to L_2. ... (iii) Calculate the magnification produced by the combination.**
+    - (iii) m = -(f_o/f_e)*(1 + f_e/|v|), with the final image at |v| = 6 cm from L_2 **[0.5]**
+    - m = -(144/6)*(1 + 6/6) = -48 (magnitude 48; = f_o/|u_e| = 144/3) **[0.5]**
+- **Board 2026 · 55/B · Q33B(b-i) (VI paper) [1]: (b) A telescope consists of two lenses of focal length 125 cm and 5 cm. Find its magnifying power when final image is at (i) infinity**
+    - magnifying power (I) m = -f_0/f_e; printed 1/2 + 1/2 **[0.5]**
+    - = -125/5 = -25; printed 1/2 + 1/2 **[0.5]**
+- **Board 2026 · 55/B · Q33B(b-ii) (VI paper) [1]: (b) A telescope consists of two lenses of focal length 125 cm and 5 cm. Find its magnifying power when final image is at ... (ii) at a distance of 25 cm from eye.**
+    - (II) m = -(f_0/f_e)*(1 + f_e/D) **[0.5]**
+    - m = (-125/5)*(1 + 5/25) = -30 **[0.5]**
+- **SQP 2024-25 · Q33A(a) [1]: (I) a) A giant refracting telescope at an observatory has an objective lens of focal length 15 m. If an eyepiece of focal length 1.0 cm is used, what is angular magnification of the telescope in normal adjustment?**
+    - (I) Given f_0 = 15 m, f_e = 1 cm = 0.01 m; (i) Angular magnification of the telescope M = f_0/f_e = 15/0.01 = 1500 (the answer heading prints 5 Marks) **[1]**
+- **SQP 2024-25 · Q33A(b) [4]: b) If this telescope is used to view the moon, what is the diameter of the image of the moon formed by the objective lens? The diameter of the moon is 3.48e6 m, and the radius of lunar orbit is 3.8e8 m.**
+    - (ii) Let d be the diameter of moon's image formed by the objective lens; angle subtended by the moon at the objective lens alpha = diameter of the moon/Radius of lunar orbit = 3.48e6/3.8e8 (1) **[1.5]**
+    - Similarly, the angle subtended by moon's image (formed by the objective) at the objective alpha = diameter of moon's image/f_0 = d/15 (2) **[1.5]**
+    - Comparing equations (1) and (2): d/15 = 3.48e6/3.8e8; d = (3.48e6/3.8e8) x 15 = 0.137 m = 13.7 cm **[1]**
+- **Board 2025 · 55/7/1 · Q33A(i) [3]: (a) (i) Explain with the help of a labelled ray diagram the formation of final image by an astronomical telescope at infinity. Write the expression for its magnifying power.** (also in 2 other sets)
+    - ray diagram: parallel rays from a distant object at angle alpha to the axis through the objective O (focal length f_o), real image A'B' of height h at the common focus, eyepiece E (focal length f_e), emergent parallel rays at angle beta to the eye; arrows on the rays **[1.5]**
+    - light from distant object enters the objective lens & forms a real image A'B' at f_o; this image A'B' acts as an object for eye piece and eye piece forms a magnified image at infinity **[0.5]**
+    - magnifying power = f_o/f_e **[1]**
+- **SQP 2023-24 · Q21B [2]: In an astronomical telescope in normal adjustment a straight black line of length L is drawn on the objective lens. The eyepiece forms a real image of this line whose length is l. What is the angular magnification of the telescope?**
+    - Let f_o and f_e be the focal length of the objective and eyepiece respectively. For normal adjustment the distance from objective to eyepiece is f_o + f_e. Taking the line on the objective as object and eyepiece as lens u = -(f_o + f_e) and f = f_e; 1/v - 1/[-{f_o + f_e}] = 1/f_e => v = ((f_o + f_e)/f_o) f_e **[1]**
+    - Linear magnification (eyepiece) = v/u = Image size/Object size = f_e/f_o = l/L **[0.5]**
+    - Angular magnification of telescope M = f_0/f_e = L/l **[0.5]**
+- **Board 2024 · 55/2/1 · Q33B(ii) [2]: (b) (ii) A telescope consists of two lenses of focal length 100 cm and 5 cm. Find the magnifying power when the final image is formed at infinity.** (also in 2 other sets)
+    - (ii) m = |f_0/f_e| **[1]**
+    - identification of focal length of objective and eyepiece: f_0 = 100 cm; f_e = 5 cm **[0.5]**
+    - m = |100/5| = 20 **[0.5]**
+- **Board 2024 · 55/3/1 · Q18 [2]: The magnifying power of an astronomical telescope is 24. In normal adjustment, distance between its two lenses is 150 cm. Find the focal length of the objective lens.** (also in 2 other sets)
+    - magnifying power = 24, distance between lenses = 150 cm: f_o/f_e = 24 **[0.5]**
+    - f_o + f_e = 150 cm **[0.5]**
+    - f_e = 6 cm **[0.5]**
+    - f_o = 144 cm **[0.5]**
+- **Board 2024 · 55/5/1 · Q19 [2]: A telescope has an objective lens of focal length 150 cm and an eyepiece of focal length 5 cm. Calculate its magnifying power in normal adjustment and the distance of the image formed by the objective.**
+    - |m| = f_0/f_e **[0.5]**
+    - = 150/5 = 30 **[0.5]**
+    - 1/f = 1/v - 1/u **[0.5]**
+    - 1/150 = 1/v - 1/infinity; v = 150 cm **[0.5]**
+- **Compartment 2024 · 55/B/S · Q33B(i-1) (VI paper) [1]: (b) (i) Give reasons for the following : (1) Why is an objective lens of large focal length and large aperture used in a telescope ?**
+    - (1) The objective lens of a telescope should have large focal length and large aperture so that it is able to gather more light and hence has better resolving power. **[1]**
+- **Compartment 2024 · 55/S/1 · Q33A(i-d1) [1]: (a) (i) What are the two main considerations for designing the objective and eyepiece lenses of an astronomical telescope ?** (also in 2 other sets)
+    - Two main considerations: Objective should have 1. Larger diameter 2. Larger focal length **[0.5]**
+    - Eye piece should have 1. Smaller diameter 2. Smaller focal length **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q33A(i-d2) [2]: (a) (i) ... Obtain the expression for magnifying power of the telescope when the final image is formed at infinity.** (also in 2 other sets)
+    - figure: telescope in normal adjustment: Objective O and Eyepiece E on a common axis, f_o from O to B', f_e from B' to E; parallel rays from a distant object at angle alpha to the axis; intermediate image A'B' of height h at the common focus; rays leave the eyepiece parallel at angle beta to the axis (dotted back-extensions), eye on the right **[1]**
+    - Magnifying power of telescope: Magnifying power is the ratio of the angle beta subtended at the eye by the final images to the angle alpha which the object subtends at the lens or eye; m ~ beta/alpha ~ (h/f_e).(f_0/h) = f_0/f_e **[1]**
+- **Board 2023 · 55/4/1 · Q32A(i-d1) [1.5]: (a) (i) Draw a ray diagram to show how the final image is formed at infinity in an astronomical refracting telescope. Obtain an expression for its magnifying power.** (also in 2 other sets)
+    - (a) (i) Labelled ray diagram, final image at infinity: objective (O) and eyepiece (E) with f_o and f_e marked; parallel rays from a distant object at angle alpha to the axis; image A'B' of height h at the common focus; rays leave the eyepiece parallel at angle beta, towards the eye. Note: Deduct 0.5 mark, if the direction of propagation of light is not marked. **[1.5]**
+- **Board 2023 · 55/4/1 · Q32A(i-d2) [1.5]: (a) (i) Draw a ray diagram to show how the final image is formed at infinity in an astronomical refracting telescope. Obtain an expression for its magnifying power.** (also in 2 other sets)
+    - From the diagram beta = h/f_e **[0.5]**
+    - and alpha = h/f_o **[0.5]**
+    - Magnifying Power = f_o/f_e **[0.5]**
+- **Board 2023 · 55/5/1 · Q33B(i-d1) [1.5]: (b) (i) Draw a ray diagram for the formation of image of an object by an astronomical telescope, in normal adjustment.** (also in 2 other sets)
+    - ray diagram, normal adjustment: parallel rays from a distant object at angle alpha to the axis through the objective O; image A'B' (height h) at the focus of the objective, f_o from O, which is also the focus of the eyepiece E (f_e); rays leave the eyepiece parallel at angle beta, towards the eye **[1.5]**
+- **Board 2023 · 55/5/1 · Q33B(i-d2) [1.5]: Obtain the expression for its magnifying power.** (also in 2 other sets)
+    - Magnifying power (m): m approx beta/alpha; beta = h/f_e *[note: half printed between these two lines]* **[0.5]**
+    - alpha = h/f_0 **[0.5]**
+    - m = f_0/f_e **[0.5]**
+- **Board 2023 · 55/5/1 · Q33B(ii) [2]: (ii) The magnifying power of an astronomical telescope in normal adjustment is 2.9 and the objective and the eyepiece are separated by a distance of 150 cm. Find the focal lengths of the two lenses.** (also in 2 other sets)
+    - (ii) m = 2.9, d = 150 cm (Given); m = f_o/f_e = 29/10 *[note: each of the four halves is printed half a line above its line; the box splits formula 0.5 + 0.5 and focal lengths 0.5 + 0.5]* **[0.5]**
+    - f_0 + f_e = 150 **[0.5]**
+    - f_e = 38.5 cm *[note: rounded in the scheme, not a slip; exact: 150/3.9 = 38.46 cm]* **[0.5]**
+    - f_o = 150 - 38.5 = 111.5 cm (exact: 111.54 cm) **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q31A(i-d1) [1]: (a) (i) Draw a labelled ray diagram of an astronomical telescope to show the image formation of a distant object by it in normal adjustment. What are the main considerations required in selecting the objective and eyepiece lenses so that the telescope has large magnifying power and high resolution ?**
+    - (a) (i) ray diagram of an astronomical telescope: rays from a distant object through the objective and the eyepiece to the eye, with f_o and f_e marked *[note: box: (a) (i) Labelled Ray Diagram of astronomical telescope 1, Considerations for large magnifying power 0.5, Considerations for high resolution 0.5; (ii) Calculation for new focal length 2, Charge (sic) in focal length 0.5, Nature of new lens 0.5]* **[1]**
+- **Compartment 2023 · 55/C/1 · Q31A(i-d2) [1]: (a) (i) Draw a labelled ray diagram of an astronomical telescope to show the image formation of a distant object by it in normal adjustment. What are the main considerations required in selecting the objective and eyepiece lenses so that the telescope has large magnifying power and high resolution ?**
+    - For large magnifying power *[note: its half sits just above this line, beside no text]* **[0.5]**
+    - f_o > f_e *[note: half printed level with this line]*; For high resolution: Aperture of objective should be large *[note: printed below with no mark of its own; the box gives each consideration 0.5]* **[0.5]**
+- **SQP 2021-22 · Q8B(a) [1.5]: (a) Draw a ray diagram of Astronomical Telescope for the final image formed at infinity.**
+    - Ray diagram of astronomical telescope when image is formed at infinity: parallel rays from a distant object AB at angle alpha to the axis through the objective C_1 (f_o); image A'B' at F_o and F_e'; eyepiece C_2 (f_e) with F_e beyond it; emergent parallel rays at angle beta to the eye, marked 'At infinity' **[1.5]**
+- **SQP 2021-22 · Q8B(b-i) [0.5]: (b) A small telescope has an objective lens of focal length 140 cm and an eyepiece of focal length 5.0 cm. Find the magnifying power of the telescope for viewing distant objects when (i) the telescope is in normal adjustment,**
+    - (i) In normal adjustment: Magnifying power. m = f_o/f_e = (140/5) = 28 **[0.5]**
+- **SQP 2021-22 · Q8B(b-ii) [1]: (b) A small telescope has an objective lens of focal length 140 cm and an eyepiece of focal length 5.0 cm. Find the magnifying power of the telescope for viewing distant objects when (ii) the final image is formed at the least distance of distinct vision.**
+    - (ii) When the final image is formed at the least distance of distinct vision (25 cm): m = (f_o/f_e)(1 + f_e/D) = (28 x 1.2) = 33.6 **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q6A [3]: (a) Draw a labelled ray diagram showing the formation of an image by an astronomical refracting telescope in normal adjustment. Hence, obtain the expression for its magnifying power.** (also in 2 other sets)
+    - a) labelled ray diagram of a refracting telescope in normal adjustment: parallel rays at angle alpha to the axis through the Objective (O); inverted image A'B' of height h at the common focus, f_o from O and f_e from the Eyepiece (E); rays leave E parallel at angle beta to the axis towards the eye, dotted back-extensions **[1.5]**
+    - m = tan(beta)/tan(alpha) ~ beta/alpha (as alpha, beta are small angles) **[0.5]**
+    - ~ (h/f_e) x (f_0/h) **[0.5]**
+    - = f_0/f_e *[note: the scheme writes f_0 here and f_o in the diagram]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q8A(i) [1]: (a) (i) Draw a labelled ray diagram showing the formation of the image at infinity by an astronomical telescope.** (also in 2 other sets)
+    - a) (i) labelled ray diagram of the astronomical telescope, image at infinity: Objective at O and Eyepiece at E on the axis; f_o from the objective to the image B'A' (height h, below the axis) and f_e from the image to the eyepiece; parallel rays at angle alpha enter the objective; parallel rays leave the eyepiece at angle beta to the eye; dotted backward extensions **[1]**
+- **Board 2022 (Term 2) · 55/4/1 · Q8A(ii-I) [1]: (ii) A telescope consists of an objective of focal length 150 cm and an eyepiece of focal length 6.0 cm. If the final image is formed at infinity, then calculate : (I) the length of the tube in this adjustment, and** (also in 2 other sets)
+    - (ii) Given f_o = 150 cm, f_e = 6 cm *[note: printed with no mark of its own]*; (I) Length of the tube L = f_o + f_e **[0.5]**
+    - = 150 + 6; L = 156 cm **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q8A(ii-II) [1]: (ii) A telescope consists of an objective of focal length 150 cm and an eyepiece of focal length 6.0 cm. If the final image is formed at infinity, then calculate : ... (II) the magnification produced.** (also in 2 other sets)
+    - (II) m = f_o/f_e **[0.5]**
+    - 150/6 = 25 **[0.5]**
+
+## 21. Reflecting telescopes (§9.7.2)
+
+- **Board 2026 · 55/B · Q33B(a) (VI paper) [3]: (a) Briefly explain the working of a reflecting type telescope. Write its two advantages over a refracting telescope.**
+    - parallel rays from a distant object (star) enter the telescope parallel to the principal axis of the mirror and tend to collect at the focus of the concave mirror; these reflected rays encounter a secondary convex mirror before meeting at focus; the convex mirror reflects them to the eye piece; the final image is seen through the eye piece; the final image formed is inverted w.r.t the object **[2]**
+    - first advantage (any two of: (1) free from chromatic aberration; (2) free from spherical aberration; (3) require less mechanical support; (4) low cost); printed 1/2 + 1/2 **[0.5]**
+    - second advantage (any two of the four listed); printed 1/2 + 1/2 **[0.5]**
+- **SQP 2024-25 · Q24(I) [2]: (I) Draw a ray diagram for the formation of image by a Cassegrain telescope.**
+    - (i) figure: Cassegrain telescope: parallel rays from the left reflect at the concave objective mirror to the convex secondary mirror and pass through the hole in the objective to the eyepiece; labels Objective mirror, Secondary mirror, Eyepiece **[2]**
+- **SQP 2024-25 · Q24(II) [1]: (II) Why these types of telescopes are preferred over refracting type telescopes. (Write 2 points)**
+    - (ii) It has mirror objective, which is free from chromatic and spherical aberrations; it can gather more light as objectives can be made larger, hence images can be brighter **[1]**
+- **Board 2023 · 55/1/1 · Q21B [2]: (b) Why is a reflecting telescope preferred over a refracting telescope ? Justify your answer giving two reasons.** (also in 2 other sets)
+    - reason with justification, any two *[note: printed 1 + 1 in one cell]*: 1 no chromatic aberration - no refraction in mirrors; 2 no spherical aberration - due to use of parabolic reflector; 3 easy mechanical support required - mirrors weigh less and can be supported over entire back surface; 4 high resolving power - due to mirror with large diameter; 5 brighter image - large mirrors gather more light waves *[note: box: reason 1/2 + 1/2, justification 1/2 + 1/2]* **[1]**
+    - second reason with justification from the same list *[note: printed 1 + 1 in one cell]* **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q11B (part 1) [2]: (b) With the help of a ray diagram explain the working of a reflecting telescope. Mention two advantages of a reflecting telescope over a refracting telescope.** (also in 2 other sets)
+    - (b) Ray diagram of reflecting telescope: parallel rays from the left *[note: arrows]* reach the curved Objective mirror at the right end of the tube, are reflected to the curved Secondary mirror near the left and from it back through the opening in the objective to the Eyepiece **[1.5]**
+    - Working: Parallel beam of light gathered by objective mirror is reflected to the secondary mirror, which further forms the image in front of the eyepiece. **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q11B (part 2) [1]: (b) With the help of a ray diagram explain the working of a reflecting telescope. Mention two advantages of a reflecting telescope over a refracting telescope.** (also in 2 other sets)
+    - Two Advantages (Any Two): High resolving power; No chromatic aberration; Reduced spherical aberration; Brighter image is formed; Easy mechanical support; Large magnifying power *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second advantage from the same list *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q10(c) [1]: Answer the following : ... (c) Modern telescopes use a concave mirror rather than a lens for the objective. Why ?**
+    - (c) Use of mirror makes the image free form *[note: sic]* chromatic aberration / improves the quality of image / image is comparatively brighter (any other) **[1]**
+
+## Reserved for mocks: don't use
+
+- 2025-5511-Q08, 2025-5511-Q19, 2025-5511-Q30-i, 2025-5511-Q30-ii, 2025-5511-Q30-iv, 2025-5511-Q30A-iii, 2025-5511-Q30B-iii, 2025-5511-Q33B-ii
+- 2025-5512-Q08, 2025-5512-Q19, 2025-5512-Q29-i, 2025-5512-Q29-ii, 2025-5512-Q29-iv, 2025-5512-Q29A-iii, 2025-5512-Q29B-iii, 2025-5512-Q31B-ii
+- 2025-5513-Q08, 2025-5513-Q19, 2025-5513-Q29-i, 2025-5513-Q29-ii, 2025-5513-Q29-iv, 2025-5513-Q29A-iii, 2025-5513-Q29B-iii, 2025-5513-Q31B-ii
+- 2025-5521-Q09, 2025-5521-Q19, 2025-5521-Q26-a, 2025-5521-Q26-b, 2025-5521-Q26-c, 2025-5521-Q33A-i, 2025-5521-Q33A-ii
+- 2025-5522-Q09, 2025-5522-Q19, 2025-5522-Q23-a, 2025-5522-Q23-b, 2025-5522-Q23-c, 2025-5522-Q31A-i, 2025-5522-Q31A-ii
+- 2025-5523-Q09, 2025-5523-Q19, 2025-5523-Q28-a, 2025-5523-Q28-b, 2025-5523-Q28-c, 2025-5523-Q32A-i, 2025-5523-Q32A-ii
+- 2025-5541-Q08, 2025-5541-Q19, 2025-5541-Q33A-i, 2025-5541-Q33A-ii
+- 2025-5542-Q10, 2025-5542-Q19, 2025-5542-Q32A-i, 2025-5542-Q32A-ii
+- 2025-5543-Q09, 2025-5543-Q19, 2025-5543-Q31A-i, 2025-5543-Q31A-ii
+- 2025-5551-Q10, 2025-5551-Q18A, 2025-5551-Q27, 2025-5551-Q33A-i-d1, 2025-5551-Q33A-i-d2, 2025-5551-Q33A-ii, 2025-5551-Q33B-i-d1, 2025-5551-Q33B-i-d2, 2025-5551-Q33B-ii
+- 2025-5552-Q10, 2025-5552-Q17A, 2025-5552-Q26, 2025-5552-Q32A-i-d1, 2025-5552-Q32A-i-d2, 2025-5552-Q32A-ii, 2025-5552-Q32B-i-d1, 2025-5552-Q32B-i-d2, 2025-5552-Q32B-ii
+- 2025-5553-Q01, 2025-5553-Q20A, 2025-5553-Q25-a, 2025-5553-Q25-b, 2025-5553-Q31A-i-d1, 2025-5553-Q31A-i-d2, 2025-5553-Q31A-ii, 2025-5553-Q31B-i-d1, 2025-5553-Q31B-i-d2, 2025-5553-Q31B-ii
+- 2025-5561-Q13, 2025-5561-Q18B, 2025-5561-Q20, 2025-5561-Q26, 2025-5561-Q32A-i, 2025-5561-Q32A-ii, 2025-5561-Q32B-ii
+- 2025-5562-Q14, 2025-5562-Q20-i, 2025-5562-Q20-ii, 2025-5562-Q21B, 2025-5562-Q24, 2025-5562-Q31A-i, 2025-5562-Q31A-ii, 2025-5562-Q31B-ii
+- 2025-5563-Q15, 2025-5563-Q19B, 2025-5563-Q21, 2025-5563-Q25-a, 2025-5563-Q25-b, 2025-5563-Q33A-i, 2025-5563-Q33A-ii, 2025-5563-Q33B-ii
+- 2026-5511-Q09, 2026-5511-Q27-a, 2026-5511-Q27-b, 2026-5511-Q28-a, 2026-5511-Q28-b, 2026-5511-Q32A-a, 2026-5511-Q32A-b, 2026-5511-Q32B-a, 2026-5511-Q32B-b
+- 2026-5512-Q05, 2026-5512-Q23-a, 2026-5512-Q23-b, 2026-5512-Q28, 2026-5512-Q33A-a, 2026-5512-Q33A-b, 2026-5512-Q33B-a, 2026-5512-Q33B-b
+- 2026-5513-Q07, 2026-5513-Q24-a, 2026-5513-Q24-b, 2026-5513-Q28-a, 2026-5513-Q28-b-i, 2026-5513-Q28-b-ii, 2026-5513-Q31A-a, 2026-5513-Q31A-b, 2026-5513-Q31B-a, 2026-5513-Q31B-b
+- 2026-5521-Q19, 2026-5521-Q21A, 2026-5521-Q30-i, 2026-5521-Q30-ii, 2026-5521-Q30-iii, 2026-5521-Q30A-iv, 2026-5521-Q30B-iv, 2026-5521-Q31B-a, 2026-5521-Q31B-b-i, 2026-5521-Q31B-b-ii
+- 2026-5522-Q17A, 2026-5522-Q19, 2026-5522-Q29-i, 2026-5522-Q29-ii, 2026-5522-Q29-iii, 2026-5522-Q29A-iv, 2026-5522-Q29B-iv, 2026-5522-Q32B-a, 2026-5522-Q32B-b-i, 2026-5522-Q32B-b-ii
+- 2026-5523-Q19A, 2026-5523-Q21, 2026-5523-Q30-i, 2026-5523-Q30-ii, 2026-5523-Q30-iii, 2026-5523-Q30A-iv, 2026-5523-Q30B-iv, 2026-5523-Q33B-a, 2026-5523-Q33B-b-i, 2026-5523-Q33B-b-ii
+- 2026-5531-Q04, 2026-5531-Q06, 2026-5531-Q07, 2026-5531-Q26, 2026-5531-Q33A-i, 2026-5531-Q33A-ii, 2026-5531-Q33B-i
+- 2026-5532-Q03, 2026-5532-Q05, 2026-5532-Q12, 2026-5532-Q20, 2026-5532-Q23-d1, 2026-5532-Q23-d2, 2026-5532-Q32A-i, 2026-5532-Q32A-ii, 2026-5532-Q32B-i
+- 2026-5533-Q06, 2026-5533-Q09, 2026-5533-Q23-a, 2026-5533-Q23-b, 2026-5533-Q31A-i, 2026-5533-Q31A-ii, 2026-5533-Q31B-i
+- 2026-5541-Q15, 2026-5541-Q19, 2026-5541-Q30-i, 2026-5541-Q30-ii, 2026-5541-Q30-iii, 2026-5541-Q30A-iv, 2026-5541-Q30B-iv, 2026-5541-Q31A-i, 2026-5541-Q31A-ii, 2026-5541-Q31A-iii
+- 2026-5542-Q16, 2026-5542-Q19, 2026-5542-Q29-i, 2026-5542-Q29-ii, 2026-5542-Q29-iii, 2026-5542-Q29A-iv, 2026-5542-Q29B-iv, 2026-5542-Q32A-i, 2026-5542-Q32A-ii, 2026-5542-Q32A-iii
+- 2026-5543-Q13, 2026-5543-Q20, 2026-5543-Q29-i, 2026-5543-Q29-ii, 2026-5543-Q29-iii, 2026-5543-Q29A-iv, 2026-5543-Q29B-iv, 2026-5543-Q33A-i, 2026-5543-Q33A-ii, 2026-5543-Q33A-iii
+- 2026-5551-Q19, 2026-5551-Q20, 2026-5551-Q33B-i, 2026-5551-Q33B-ii-I, 2026-5551-Q33B-ii-II
+- 2026-5552-Q21, 2026-5552-Q32B-i, 2026-5552-Q32B-ii-I, 2026-5552-Q32B-ii-II
+- 2026-5553-Q18-i, 2026-5553-Q18-ii, 2026-5553-Q19, 2026-5553-Q31B-i, 2026-5553-Q31B-ii-I, 2026-5553-Q31B-ii-II

@@ -1,0 +1,598 @@
+# Physics · Chapter 12 Atoms · Chapter Bank
+
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+
+
+## 1. Alpha-scattering observations and conclusions (§12.2)
+
+- **SQP 2026-27 · Q13 [1]: Assertion (A): In Rutherford's scattering experiment, most of the alpha particles passed through the gold foil undeflected. Reason (R): The electrons in the atom are very light and do not affect the path of the alpha particles significantly.**
+    - (B) **[1]**
+- **SQP 2023-24 · Q4 [1]: When alpha particles are sent through a thin gold foil, most of them go straight through the foil, because — A) alpha particles are positively charged | B) the mass of an alpha particle is more than the mass of an electron | C) most of the part of an atom is empty space | D) alpha particles move with high velocity**
+    - (C) **[1]**
+- **Board 2024 · 55/2/3 · Q27 (part 1) [2]: Draw a schematic arrangement of Geiger-Marsden experiment. Briefly explain the conclusions drawn from the observations about the structure of an atom.**
+    - (a) figure (schematic arrangement of the Geiger-Marsden experiment, in vacuum): source of alpha-particles, lead bricks, beam of alpha-particles, gold foil target about 1e-8 m thick *[note: small raster superscript, read on a 400 dpi crop]*, ZnS screen with detector (microscope) on a dotted arc about the foil; most pass through, some are deviated through a large angle theta, about 1 in 8000 is reflected back *[note: description box on p40: (a) 1, (b) 1, (c) 1]* **[1]**
+    - (b) conclusions: entire positive charge and most of the mass of atom are concentrated in the nucleus / electrons move in orbits about the nucleus just as planets around the sun / size of nucleus is about 1e-15 m to 1e-14 m / most of the space in an atom is empty **[1]**
+- **Board 2024 · 55/4/1 · Q24 (part 1) [1]: Draw the graph showing variation of scattered particles detected (N) with the scattering angle (theta) in Geiger-Marsden experiment.** (also in 2 other sets)
+    - graph: number of scattered particles detected (vertical axis) against scattering angle theta (in degree) (horizontal axis) from 0, on a grid: plotted points on a curve falling steeply at small angles and levelling off at large angles **[1]**
+- **Board 2024 · 55/4/1 · Q24 (part 2) [1]: ... Write two conclusions that you can draw from this graph.** (also in 2 other sets)
+    - Two conclusions (i) Most of an atom is empty space. **[0.5]**
+    - (ii) Almost entire mass and entire positive charge is concentrated in a very small region called nucleus. **[0.5]**
+- **Board 2023 · 55/3/1 · Q30B(i) [1]: (b) (i) Draw a graph to show the variation of the number of scattered particles detected (N) in Geiger-Marsden experiment as a function of scattering angle (theta).** (also in 2 other sets)
+    - graph (i): number of scattered particles detected (log scale, axis marked 10 to 1e7) against scattering angle theta (in degree, 0 to 180): falling steeply at small angles and levelling off at large angles **[1]**
+- **Board 2023 · 55/3/1 · Q30B(ii) [2]: (ii) Discuss briefly two conclusions that can be drawn from this graph and how they lead to the discovery of nucleus in an atom.** (also in 2 other sets)
+    - (ii) The entire positive charge and most of the mass of the atom are concentrated in a small space. **[0.5]**
+    - Many of the alpha-particles pass through the foil. It means that they do not suffer any collisions. **[0.5]**
+    - To deflect the alpha-particle backwards, a large repulsive force is required, which is provided only if the greater part of the mass of the atom & its positive charge were concentrated tightly at its centre. This lead to the discovery of the nucleus in the atom. **[1]**
+- **Board 2023 · 55/4/1 · Q30 (part 1) [1]: Briefly explain Geiger-Marsden experiment. Show the variation of the number of particles scattered (N) with scattering angle (theta) in this experiment. What is the main conclusion that can be inferred from this plot ?**
+    - Alpha-particles emitted by a radioactive source were allowed to fall on a thin foil of gold. The scattered alpha-particles were observed through a rotatable detector consisting of zinc sulphide screen and a microscope. The scattered alpha-particles on striking the screen produced brief light flashes or scintillations. **[1]**
+- **Board 2023 · 55/4/1 · Q30 (part 2) [1]: Briefly explain Geiger-Marsden experiment. Show the variation of the number of particles scattered (N) with scattering angle (theta) in this experiment. What is the main conclusion that can be inferred from this plot ?**
+    - graph: number of scattered particles detected (log scale, 10 to 1e7) against scattering angle theta (in degree) (0 to 180): falls steeply from small angles and levels off at large angles. Note: Full marks to be given even if values are not marked. **[1]**
+- **Board 2023 · 55/4/1 · Q30 (part 3) [1]: Briefly explain Geiger-Marsden experiment. Show the variation of the number of particles scattered (N) with scattering angle (theta) in this experiment. What is the main conclusion that can be inferred from this plot ?**
+    - Conclusion: The existence of positively charged nucleus inside an atom and provide an upper limit to the size of the nucleus. **[1]**
+- **Board 2023 · 55/B · Q30B (VI paper) [3]: (b) Briefly explain the observations made in Geiger-Marsden experiment. Write the important conclusions drawn about the structure of atom from these observations.**
+    - (b) Observations: (i) Most of the alpha-particle passed straight. **[0.5]**
+    - (ii) A few alpha-particles scattered at small angle and very few scattered at an angle theta > 90 deg **[0.5]**
+    - Conclusions: (i) The positive charge and the mass of the atom are concentrated at the nucleus of the atom. **[1]**
+    - (ii) Scattering of alpha- particle was due to the Coulomb repulsive force between the positively charged alpha- particle and the nucleus. **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q2A [2]: (a) Draw the graph showing the variation of the number (N) of scattered alpha particles with scattering angle (theta) in Geiger - Marsden experiment. Infer two conclusions from the graph.** (also in 2 other sets)
+    - graph: Number of scattered particles detected (axis 10 to 1e7, log scale) against Scattering angle theta (in degree) (axis 0 to 180), data points on a curve falling steeply at small angles and levelling off at large angles **[1]**
+    - Conclusions (any two) *[note: printed 1/2 + 1/2 in one cell]*: Most of the alpha particles pass undeviated through the gold foil; A few alpha particles, get deflected through 90 deg or more; Only about 0.14% of the incident alpha particles are reflected by large angle *[note: sic; NCERT: about 0.14% scatter by more than 1 deg, about 1 in 8000 by more than 90 deg]*; A very few alpha particles retrace their path; Any other two conclusions **[0.5]**
+    - second conclusion from the same list *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q2A [2]: (a) What results do you expect if alpha-particle scattering experiment is repeated using a thin sheet of hydrogen in place of a gold foil ? Explain. (Hydrogen is a solid at temperature below 14 K)** (also in 2 other sets)
+    - a) There would be no large angle scattering / Size of nucleus can't be determined. **[1]**
+    - As hydrogen atom which is a target nucleus has only one proton whereas approaching alpha particle is more massive than the target nucleus. **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q4 (part 1) [1]: Draw a graph showing the variation of number of particles scattered (N) with the scattering angle theta in Geiger-Marsden experiment. Why only a small fraction of the particles are scattered at theta > 90 deg ? Mention two limitations of Rutherford nuclear model of an atom.**
+    - graph: Number of scattered particles detected (10 to 1e7, powers of ten) against Scattering angle theta (in degree), 0 to 180; plotted points on a curve that falls steeply at small angles and flattens at large angles **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q4 (part 2) [1]: Draw a graph showing the variation of number of particles scattered (N) with the scattering angle theta in Geiger-Marsden experiment. Why only a small fraction of the particles are scattered at theta > 90 deg ? Mention two limitations of Rutherford nuclear model of an atom.**
+    - Due to the large empty space available in an atom, alpha particles heading towards the nucleus are less, therefore, small fraction of particles are scattered at theta > 90 deg **[1]**
+
+## 2. Sizes of the nucleus and the atom (§12.2)
+
+- **SQP 2026-27 · Q11 [1]: If nucleus scaled to football size is approximately 22cm, then the radius of the orbit of electron will be approximately: — A) 22 cm | B) 22 m | C) 22 km | D) 22000 km**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/3/3 · Q11(b) [1]: (b) The electron in a hydrogen atom is typically found at a distance of about 5.3e-11 m from the nucleus which has a diameter of about 1.0e-15 m. Assuming the hydrogen atom to be a sphere of radius 5.3e-11 m, what fraction of its volume is occupied by the nucleus ?**
+    - Fraction of volume occupied by the nucleus = (4/3 pi r^3 nucleus)/(4/3 pi r^3 atom) **[0.5]**
+    - = (r_nucleus/r_atom)^3 = (0.5e-15/5.3e-11)^3 *[note: printed with no mark of their own]* = 8.3e-16 *[note: truncated in the scheme, not a slip; exact: (0.5e-15/5.3e-11)^3 = 8.396e-16, which rounds to 8.4e-16]* **[0.5]**
+
+## 3. Impact parameter and scattering angle (§12.2)
+
+- **SQP 2025-26 · Q21A [2]: How does the impact parameter affect the trajectory of a (sic) alpha-particles scattered by a heavy nucleus? What is the value of impact parameter for head on collision of alpha-particles with the nucleus?**
+    - smaller the impact parameter, larger the angle at which the alpha-particles scatter **[1]**
+    - larger the impact parameter, the alpha-particles scatter less, keeping their original trajectory; for head-on collision the impact parameter is zero *[note: this line has no mark of its own]* **[1]**
+- **Compartment 2026 · 55/B/7 · Q9 (VI paper) [1]: In alpha-particle scattering experiment, the impact parameter is minimum when the scattering angle is close to : — A) 45 deg | B) 90 deg | C) 135 deg | D) 180 deg**
+    - (D) (inferred: the smaller the impact parameter the larger the deflection; minimum (near zero) impact parameter is a head-on approach, scattering close to 180 deg) **[1]**
+- **Board 2024 · 55/5/1 · Q16 [1]: Assertion (A) : An alpha particle is moving towards a gold nucleus. The impact parameter is maximum for the scattering angle of 180 deg. Reason (R) : The impact parameter in an alpha particle scattering experiment does not depend upon the atomic number of the target nucleus.** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/1 · Q6 [1]: Which of the following statements is correct for alpha particle scattering experiment ? — A) For angle of scattering theta ~ 0, the impact parameter is small. | B) For angle of scattering theta ~= pi, the impact parameter is large. | C) The number of alpha particles undergoing head-on collision is small. | D) The experiment provides an estimate of the upper limit to the size of target atom.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/4/2 · Q28(a-i) [0.5]: (a) Differentiate between 'impact parameter' and 'distance of closest approach' in alpha particle scattering experiment. Identify, situations when impact parameter is (i) minimum, ...**
+    - Minimum: When alpha - particle rebounds back (theta = pi) **[0.5]**
+- **Board 2023 · 55/4/2 · Q28(a-ii) [0.5]: (a) Differentiate between 'impact parameter' and 'distance of closest approach' in alpha particle scattering experiment. Identify, situations when impact parameter is ... and (ii) very large.**
+    - Very large: when alpha - particle goes nearly undeviated and has a small deflection (theta = 0 deg) **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q11 [1]: The impact parameter for an alpha particle approaching a target nucleus is maximum when the scattering angle (theta) is : — A) 0 deg | B) 90 deg | C) 180 deg | D) 45 deg** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q2A(ii-I) [0.5]: (ii) What will be the value of the impact parameter for scattering angle (I) theta = 0 deg and ...** (also in 2 other sets)
+    - ii. theta = 0 deg; b = maximum / almost of atomic size **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q2A(ii-II) [0.5]: (ii) What will be the value of the impact parameter for scattering angle ... (II) theta = 180 deg ?** (also in 2 other sets)
+    - theta = 180 deg; b = minimum = zero **[0.5]**
+
+## 4. Distance of closest approach (§12.2)
+
+- **Compartment 2026 · 55/7/2 · Q20 [2]: Calculate the distance of closest approach when an alpha particle of 4.50 MeV approaches in head-on position, a nucleus (Z = 79), stops and reverses its direction.**
+    - r_0 = k*(2e)*(Ze)/K = k*2*Z*e^2/K (charge of the alpha particle 2e) **[0.5]**
+    - K = 4.50 MeV = 4.50 x 1e6 x 1.6e-19 J = 7.2e-13 J *[note: printed 1/2 + 1/2 in one cell in the source]* **[0.5]**
+    - r_0 = 9e9 x 2 x 79 x (1.6e-19)^2/(4.50 x 1.6e-19 x 1e6) *[note: printed 1/2 + 1/2 in one cell in the source]* **[0.5]**
+    - = 5.06e-14 m (about 50.6 fm) **[0.5]**
+- **SQP 2024-25 · Q8 [1]: The distance of closest approach of an alpha particle is d when it moves with a speed V towards a nucleus. Another alpha particle is projected with higher energy such that the new distance of the closest approach is d/2. What is the speed of projection of the alpha particle in this case? — A) V/2 | B) sqrt(2) V | C) 2 V | D) 4 V**
+    - (B) **[1]**
+- **Board 2025 · 55/7/3 · Q19 (part 1) [0.5]: Define the 'distance of closest approach'.**
+    - the distance between the alpha particle and the target nucleus when whole kinetic energy of an alpha particle gets converted into potential energy **[0.5]**
+- **Board 2025 · 55/7/3 · Q19 (part 2) [1.5]: ... An alpha-particle of kinetic energy K is bombarded on a thin gold foil. Derive an expression for the 'distance of closest approach'.**
+    - at distance of closest approach K = U; K = (2e)(Ze)/(4*pi*eps0*d) **[1]**
+    - therefore d = 2Ze^2/(4*pi*eps0*K) **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q2 [1]: In a Rutherford scattering experiment, when an alpha particle of mass m_1 approaches a target nucleus of charge Ze and mass m_2, the distance of the closest approach is d_0. The energy of the particle is : — A) directly proportional to Z | B) inversely proportional to Z | C) directly proportional to mass m_2 | D) directly proportional to m_1*m_2**
+    - (A) **[1]**
+- **Board 2024 · 55/2/1 · Q10 [1]: An alpha particle approaches a gold nucleus in Geiger-Marsden experiment with kinetic energy K. It momentarily stops at a distance d from the nucleus and reverses its direction. Then d is proportional to : — A) 1/sqrt(K) | B) sqrt(K) | C) 1/K | D) K** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/2/3 · Q27 (part 2) [1]: ... Define 'distance of closest approach' in this case.**
+    - (c) the distance of the alpha particle from the centre of nucleus at which the whole of the initial kinetic energy of the particle gets converted into the electric potential energy **[1]**
+- **Board 2024 · 55/3/1 · Q9 [1]: A proton and an alpha particle having equal velocities approach a target nucleus. They come momentarily to rest and then reverse their directions. The ratio of the distance of closest approach of the proton to that of the alpha particle will be : — A) 1/2 | B) 2 | C) 1/4 | D) 4** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/4/1 · Q24 (part 3) [1]: ... Obtain the expression for the distance of closest approach in this experiment.** (also in 2 other sets)
+    - At distance of closest approach E_k = E_P **[0.5]**
+    - K = (1/(4*pi*eps0))*(Ze).(2e)/d; d = (1/(4*pi*eps0))*(2Ze^2)/K **[0.5]**
+- **Board 2024 · 55/5/2 · Q21 [2]: A proton of energy 1.6 MeV approaches a gold nucleus (Z = 79). Find the distance of its closest approach.**
+    - d_0 = kZe^2/K_p **[0.5]**
+    - = 9e9 x 79 x (1.6e-19)^2/(1.6 x 1.6e-19 x 1e6) *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
+    - = 711e-16 m = 7.11e-14 m **[0.5]**
+- **Board 2024 · 55/B · Q10 (VI paper) [1]: A positively charged particle of mass m, moving with velocity v is bombarded on a heavy nucleus of charge Ze. Its distance of closest approach from the nucleus is proportional to : — A) Z/(m*v^2) | B) v^2/(Z*m) | C) v^2 | D) Z*v^2/m**
+    - (A) **[1]**
+- **Board 2023 · 55/4/2 · Q28(a-d1) [1]: (a) Differentiate between 'impact parameter' and 'distance of closest approach' in alpha particle scattering experiment. Identify, situations when impact parameter is (i) minimum, and (ii) very large.**
+    - (a) Impact parameter is the perpendicular distance of the initial velocity vector of the alpha - particle from the centre of the nucleus. **[0.5]**
+    - Distance of closest approach: It is the minimum distance between the projected alpha - particle and the nucleus of target atom at which the kinetic energy of the alpha - particle becomes equal to potential energy of alpha - particle in the field of nucleus. **[0.5]**
+- **Board 2023 · 55/5/1 · Q30A(i) [2]: (a) (i) Differentiate between 'distance of closest approach' and 'impact parameter'.**
+    - (i) Distance of closest approach: It is the minimum distance of alpha-particle from the centre of nucleus at which its total kinetic energy gets converted into electrostatic potential energy. **[1]**
+    - Impact parameter: Perpendicular distance of the initial velocity vector of the alpha- particle from the centre of the nucleus. **[1]**
+- **Board 2023 · 55/5/1 · Q30A(ii) [1]: (ii) Determine the distance of closest approach when an alpha particle of kinetic energy 3.95 MeV approaches a nucleus of Z = 79, stops and reverses its directions.**
+    - (ii) r_o = (1/(4 pi eps0)) (2Ze^2/E_K) **[0.5]**
+    - r_o = 9e9 x 2 x 79 x (1.6e-19)^2/(3.95 x 1.6e-13) = 57.6e-15 m **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q30B(i) [1.5]: (b) (i) An alpha-particle having kinetic energy K approaches a nucleus of atomic number Z. It gets close to the nucleus and then approaches a distance (d) and reverses its direction. Obtain an expression for the distance of closest approach (d) in terms of kinetic energy of the alpha-particle.** (also in 2 other sets)
+    - (i) At the distance of closest approach. K = (Ze)2e/(4 pi eps_o d) *[note: box: (b) (i) Obtaining expression for distance of closest approach 1.5, (ii) Finding the ratio of closest approaches 1.5]* **[0.5]**
+    - d = 2Ze^2/(4 pi eps_o K) (the 1 sits between this line and the first line of (ii); the box gives (i) 1.5) **[1]**
+- **Compartment 2023 · 55/C/1 · Q30B(ii) [1.5]: (ii) A proton and an alpha particle approach a target nucleus in head-on position, with equal velocities. Find the ratio of their distances of closest approach to the target nucleus.** (also in 2 other sets)
+    - d = 2(Ze)q/((1/2) mv^2 x 4 pi eps_o); d = (Ze)q/(mv^2 pi eps_o) **[0.5]**
+    - d alpha q/m *[note: alpha printed for the proportional sign]* **[0.5]**
+    - d_p/d_alpha = (e/2e) x (4m/m) = 2/1 *[note: its half sits just below this line, beside no text]* **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q4 (part 1) [1.5]: Define the term - Distance of closest approach. How will it be affected, for an alpha - particle, if kinetic energy of the particle is doubled ?** (also in 1 other set)
+    - The minimum distance up to which an alpha particle travel along the central line of the nucleus before it rebounds is called distance of closest approach. **[1.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q4 (part 2) [1.5]: Define the term - Distance of closest approach. How will it be affected, for an alpha - particle, if kinetic energy of the particle is doubled ?** (also in 1 other set)
+    - r_0 = 2Ze^2/(4 pi eps0 K.E.) **[0.5]**
+    - i.e., r_0 proportional to 1/K.E. **[0.5]**
+    - as K is doubled, r_0 is halved. **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q2A(i) [1]: (a) (i) Define the terms : 'impact parameter' and 'distance of closest approach' for an alpha-particle in Geiger-Marsden scattering experiment.** (also in 2 other sets)
+    - i. Impact Parameter: It is the perpendicular distance of the initial velocity vector of the approaching alpha-particle from the centre of the nucleus. **[0.5]**
+    - Distance of closest approach: It is the minimum distance of the approaching alpha-particle and the target gold nucleus; d = 2Ze^2/(4 pi eps0 K); Where K is the kinetic energy *[note: the formula is printed below with no mark of its own]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q6(i) [1.5]: A narrow beam of protons, each having 4.1 MeV energy is approaching a sheet of lead (Z = 82). Calculate : (i) the speed of a proton in the beam, and** (also in 1 other set)
+    - (i) (1/2) mv^2 = 4.1 x 1.6e-13 J **[0.5]**
+    - v = sqrt(2 x 4.1 x 1.6e-13 / 1.673e-27) **[0.5]**
+    - = 2.8e7 m/s **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q6(ii) [1.5]: A narrow beam of protons, each having 4.1 MeV energy is approaching a sheet of lead (Z = 82). Calculate : ... (ii) the distance of its closest approach** (also in 1 other set)
+    - (ii) d = Z e^2 / (4 pi eps0 x E_k) **[0.5]**
+    - = 9e9 x 82 x 1.6e-19 x 1.6e-19 / (4.1 x 1.6e-13) **[0.5]**
+    - = 2.88e-14 m **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q6(a) [1.5]: (a) In Geiger-Marsden experiment, calculate the distance of closest approach for an alpha particle with energy 2.56e-12 J. Consider that the particle approaches gold nucleus (Z = 79) in head-on position.** (also in 2 other sets)
+    - a) For alpha particles, distance of closest approach r_alpha = (1/(4 pi eps0)) (2Ze^2/E_k) **[0.5]**
+    - r_alpha = 9e9 x 2 x 79 x (1.6e-19)^2/2.56e-12 **[0.5]**
+    - = 14.22e-15 m = 14.22 fm *[note: the 1/2 is printed between these two lines]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q6(b) [1.5]: (b) If the above experiment is repeated with a proton of the same energy, then what will be the value of the distance of closest approach ?** (also in 2 other sets)
+    - b) For proton, distance of closest approach r_p = (1/(4 pi eps0)) (Ze^2/E_k) **[0.5]**
+    - r_p = r_alpha/2 **[0.5]**
+    - = 7.11e-15 m **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q2(a) [1]: (a) In Geiger-Marsden experiment, the distance of closest approach is considerably larger than the sum of the radii of the gold nucleus and the alpha-particle. Explain.** (also in 2 other sets)
+    - a) Alpha particle reverses its direction of motion, due to strong repulsive force, exerted by positively charged nucleus without even actually touching the gold nucleus. **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q2A [2]: (a) Define the terms 'distance of closest approach' and 'impact parameter'.**
+    - (a) Definition of: Distance of closest approach: The minimum distance of the approaching particle from the nucleus. **[1]**
+    - Impact parameter: The perpendicular distance of the approaching particle from the centre of a nucleus when the particle is far away from the nucleus. **[1]**
+- **Compartment 2022 · 55/B/6 · Q4(b) (VI paper) [2]: (b) An alpha particle approaches a nucleus with Z = 79. If its distance of closest approach is 28.8 fm, calculate the kinetic energy of the particle.**
+    - (b) r_0 = 2 Z e^2/(4 pi eps0 E_k) **[0.5]**
+    - therefore E_k = 2 Z e^2/(4 pi eps0 r_0) **[0.5]**
+    - = 9e9 x 2 x 79 x (1.6e-19)^2/(28.8e-15) **[0.5]**
+    - = 126.4e-14 J = 7.9 MeV *[note: the 1/2 is printed between these two lines]* **[0.5]**
+
+## 5. Limitations of Rutherford's model (§12.2)
+
+- **Board 2024 · 55/1/1 · Q27 (part 1) [1]: Write the drawbacks of Rutherford's atomic model.** (also in 1 other set)
+    - drawbacks: i) according to classical electromagnetic theory, an accelerating charged particle emits radiation in the form of electromagnetic waves; the energy of an accelerating electron should therefore continuously decrease; the electron would spiral inward and eventually fall into the nucleus; thus such an atom cannot be stable; ii) as the electrons spiral inwards, their angular velocities and hence their frequencies would change continuously; thus they would emit a continuous spectrum, in contradiction to the line spectrum actually observed **[1]**
+- **Board 2024 · 55/1/1 · Q27 (part 2) [1]: Write the drawbacks of Rutherford's atomic model. How did Bohr remove them ?** (also in 1 other set)
+    - Bohr postulated stable orbits in which electrons do not radiate energy **[1]**
+- **Board 2022 (Term 2) · 55/5/1 · Q4 (part 3) [1]: Draw a graph showing the variation of number of particles scattered (N) with the scattering angle theta in Geiger-Marsden experiment. Why only a small fraction of the particles are scattered at theta > 90 deg ? Mention two limitations of Rutherford nuclear model of an atom.**
+    - Limitations: Could not explain the stability of the atom **[0.5]**
+    - Could not explain the existence of line spectra **[0.5]**
+
+## 6. Bohr's postulates (§12.4)
+
+- **SQP 2026-27 · Q21B (part 1) [1]: State Bohr's quantization condition for defining stationary orbit.**
+    - postulate: Bohr postulated that electrons revolve around the nucleus in certain discrete circular orbits without radiating energy; quantization condition mvr = nh/(2*pi) (m mass of the electron, v velocity of the electron, r radius of the orbit, n principal quantum number) **[1]**
+- **Board 2025 · 55/7/1 · Q27 (part 1) [1.5]: Write the mathematical forms of three postulates of Bohr's theory of the hydrogen atom.** (also in 2 other sets)
+    - mathematical form of postulates of Bohr's theory: (i) E_n = -13.6/n^2 eV **[0.5]**
+    - (ii) L = mvr = nh/(2*pi) **[0.5]**
+    - (iii) h*nu = E_f - E_i **[0.5]**
+- **Board 2025 · 55/B · Q27 (part 1) (VI paper) [1.5]: State postulates of Bohr model of hydrogen atom.**
+    - Bohr's postulates: (i) an electron in an atom could revolve in certain stable orbits without the emission of radiant energy **[0.5]**
+    - (ii) the electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2*pi) **[0.5]**
+    - (iii) an electron might make a transition from one of its specified non radiating orbits to another of lower energy; if it does so a photon is emitted having energy equal to the energy difference between the initial and final states; the frequency of emitted photon is then given by E_i - E_f = h*nu **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q24 (part 1) [1.5]: Write the three postulates of Bohr model of hydrogen atom.**
+    - Bohr's postulates: (i) An electron in an atom could revolve in certain stable orbits without the emission of radiant energy. **[0.5]**
+    - (ii) Electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2*pi). **[0.5]**
+    - (iii) An electron might make a transition from one of its specified non-radiating orbits to another of lower energy. When it does so, a photon is emitted having energy equal to the energy difference between the initial and final states. The frequency of the emitted photon is then given by h*nu = E_i - E_f **[0.5]**
+- **Board 2024 · 55/1/3 · Q27 (part 1) [1.5]: State the three postulates of Bohr's theory of hydrogen atom.**
+    - Bohr's postulates: (i) an electron in an atom could revolve in certain stable orbits without the emission of radiant energy *[note: printed 1/2 + 1/2 + 1/2 in one cell]* **[0.5]**
+    - (ii) the electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2*pi) *[note: printed 1/2 + 1/2 + 1/2 in one cell]* **[0.5]**
+    - (iii) an electron might make a transition from one of its specified non-radiating orbits to another of lower energy; when it does so, a photon is emitted having energy equal to the energy difference between the initial and final states *[note: printed 1/2 + 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2024 · 55/3/1 · Q26 (part 1) [1]: State Bohr's first and second postulates.**
+    - Bohr's first postulate: an electron in an atom revolves in certain stable orbits without the emission of radiant energy **[0.5]**
+    - Bohr's second postulate: electron revolves around the nucleus only in those orbits for which the angular momentum is integral multiple of h/(2*pi) **[0.5]**
+- **Board 2024 · 55/3/3 · Q26 (part 1) [0.5]: State Bohr's second postulate for his theory of hydrogen atom.**
+    - Bohr's second postulate: electron revolves around the nucleus only in those orbits for which the angular momentum in some *[note: sic; is some]* integral multiple of h/(2*pi) **[0.5]**
+- **Compartment 2024 · 55/B/S · Q20 (part 1) (VI paper) [1.5]: What are the postulates of Bohr's theory of hydrogen atom ?**
+    - (i) Bohr's first postulate states that an electron in an atom revolve in certain stable orbits without the emission of radiant energy. **[0.5]**
+    - (ii) Bohr's second postulate states that the electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2*pi) where h is the Planck's constant (= 6.6e-34 J s). Thus the angular momentum (L) of the orbiting electron is quantized. That is L = nh/(2*pi) **[0.5]**
+    - (iii) Bohr's third postulate states that an electron might make a transition from one of its specified non-radiating orbits to another of lower energy. When it does so, a photon is emitted having energy equal to the energy difference between the initial and final states. **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q31B(i-d1) [1.5]: (b) (i) State Bohr's postulates ...** (also in 2 other sets)
+    - Bohr's Postulates: (a) Bohr's first postulate was that an electron in an atom could revolve in certain stable orbits without the emission of radiant energy, **[0.5]**
+    - (b) Bohr's second postulate states that the electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2*pi) where h is the Planck's constant. **[0.5]**
+    - (c) Bohr's third postulate states that an electron might make a transition from one of its specified non-radiating orbits to another of lower energy. When it does so, a photon is emitted having energy equal to the energy difference between the initial and final states. **[0.5]**
+- **Board 2023 · 55/4/2 · Q28(b) [1]: (b) An electron cannot revolve around the nucleus in a hydrogen atom at an arbitrary distance. Explain.**
+    - (b) According to Bohr's second postulate electron revolves only in those orbit for which angular momentum is nh/(2 pi). The observed spectral lines of hydrogen atom confirms this. **[1]**
+- **Board 2023 · 55/5/1 · Q30B(i) [1.5]: (b) (i) State three postulates of Bohr's theory of hydrogen atom.**
+    - (i) (1) An electron in an atom revolves in certain stable orbit without the emission of radiant energy. **[0.5]**
+    - (2) The electron revolves around the nucleus only in those orbits for which the angular momentum is integral multiple of h/(2 pi) where h is the Planck's constant. **[0.5]**
+    - (3) When an electron makes a transition from one of its specified non-radiating orbits to another of lower energy orbit a photon is emitted having energy equal to the energy difference between the initial and final states. **[0.5]**
+- **Board 2023 · 55/B · Q23 (part 1) (VI paper) [1.5]: State Bohr's postulates of hydrogen atom. How is a photon emitted by an excited hydrogen atom ?**
+    - (i) An electron in an atom revolve in certain stable orbit without emission of radiant energy. (ii) The electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2 pi), i.e. L = nh/2pi. (iii) When an electron jumps from excited state of energy E_2 to the lower state of energy E_1 photon having energy h nu = E_2 - E_1 is emitted. **[1.5]**
+- **Compartment 2023 · 55/B · Q30B(i) (VI paper) [0.5]: (b) An electron (charge -e, mass m) is revolving around a positively charged (charge +e) nucleus in a circular orbit of radius r. (i) For a stable orbit, equating the electrostatic Coulomb force between the electron and the nucleus with the requisite centripetal force, obtain an expression for radius r.**
+    - (b) (i) Electrostatic force between the electron and the nucleus: F = ke^2/r^2 *[note: box: (i) Obtaining expression for radius 1, (ii) Bohr's postulate 0.5, Showing n^2 proportionality relation 1.5; the lines print (i) 0.5, the postulate 0.5 + 0.5, the n^2 steps 0.5 + 0.5 + 0.5]* **[0.5]**
+    - At *[note: sic]* it provides centripetal force: ke^2/r^2 = mv^2/r; r = ke^2/(mv^2) *[note: printed with no mark of its own; the next half sits beside the first line of (ii)]* **[0]**
+- **Compartment 2023 · 55/B · Q30B(ii-d1) (VI paper) [1]: (b) An electron (charge -e, mass m) is revolving around a positively charged (charge +e) nucleus in a circular orbit of radius r. (ii) What is Bohr's second postulate about angular momentum of electron in its orbit ? Using it and expression obtained in (i) above, show that the radius r of the nth possible orbit is directly proportional to n^2.**
+    - (ii) "Electrons revolves around the nucleus only in those orbits for which the angular momentum is some integral *[note: half printed beside the first line of the statement]* *[note: box: (i) Obtaining expression for radius 1, (ii) Bohr's postulate 0.5, Showing n^2 proportionality relation 1.5; the lines print (i) 0.5, the postulate 0.5 + 0.5, the n^2 steps 0.5 + 0.5 + 0.5]* **[0.5]**
+    - multiple of h/(2 pi)" *[note: half printed beside the last line of the statement]* **[0.5]**
+- **Board 2022 (Term 2) · 55/2/2 · Q9(a) [1]: (a) State Bohr's quantization condition for defining stationary orbits.**
+    - a) Condition for stationary orbits:- The electron revolves around the nucleus only in those orbits for which angular momentum is some integral multiple of h/(2 pi). mvr = L = nh/(2 pi r) *[note: sic; L = mvr = nh/(2 pi): nh/(2 pi r) has units J s/m, not J s]* *[note: the formula is printed below with no mark of its own]* **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q4 (part 1) [1]: State Bohr's postulate to explain stable orbits in a hydrogen atom. Prove that the speed with which the electron revolves in nth orbit is proportional to (1/n).** (also in 1 other set)
+    - (i) An electron can revolve around the nucleus in an orbit in which its angular momentum is an integral multiple of h/(2 pi). **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q6(a) [1]: (a) State Bohr's second postulate for hydrogen atom.**
+    - Statement: The electron can revolve around the nucleus in an orbit in which its angular momentum is integral multiple of h/(2 pi) **[1]**
+
+## 7. Quantisation of angular momentum (§12.4)
+
+- **Compartment 2026 · 55/7/1 · Q8 [1]: The energy of an electron in an orbit in a hydrogen atom (Bohr model) is - 3.4 eV. Its angular momentum in this orbit is : — A) h/pi | B) h/(2*pi) | C) h/(4*pi) | D) 2h/pi**
+    - (A) (inferred: -13.6/n^2 = -3.4 eV gives n = 2; L = n*h/(2*pi) = 2h/(2*pi) = h/pi) **[1]**
+- **Board 2026 · 55/B · Q27(i) (VI paper) [1.5]: The total energy of an electron is an (sic) orbit in Bohr model of hydrogen atom is -3.4 eV. Calculate : (i) the angular momentum of the electron, in this orbit and**
+    - total energy E_n = -13.6/n^2 eV; n^2 = -13.6/(-3.4) = 4; n = 2 **[0.5]**
+    - angular momentum L = n*h/(2*pi) **[0.5]**
+    - = (2)(6.63e-34)/((2)(3.14)) = 2.11e-34 J s **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q10 (VI paper) [1]: In Bohr's model of hydrogen atom, the angular momentum of electron in second orbit is equal to : — A) h/(2*pi) | B) h/pi | C) 2h/pi | D) h/(4*pi)**
+    - (B) (inferred: L = n*h/(2*pi) with n = 2: L = 2h/(2*pi) = h/pi) **[1]**
+- **Board 2024 · 55/5/1 · Q21 [2]: The earth revolves around the sun in an orbit of radius 1.5e11 m with orbital speed 30 km/s. Find the quantum number that characterises its revolution using Bohr's model in this case (mass of earth = 6.0e24 kg).**
+    - using Bohr's model mvr = nh/(2*pi) **[1]**
+    - n = 2*pi x 6.0e24 x 30e3 x 1.5e11/6.63e-34 **[0.5]**
+    - n = 2.558e74 *[note: rounded in the scheme, not a slip; exact: n = 2.5588e74]* **[0.5]**
+- **Board 2024 · 55/B · Q9 (VI paper) [1]: In Bohr model of a hydrogen atom, the increase in the angular momentum of the electron, when it is excited from n = 1 to n = 3 orbit, is : — A) h/(2*pi) | B) 2h/pi | C) 3h/(2*pi) | D) h/pi**
+    - (D) **[1]**
+- **Board 2023 · 55/5/1 · Q30B(ii) [1.5]: (ii) Find the angular momentum of an electron revolving in the second orbit in Bohr's hydrogen atom.**
+    - (ii) Angular momentum = nh/(2 pi) **[0.5]**
+    - For n=2: Angular momentum = 2h/(2 pi) **[0.5]**
+    - = 6.63e-34/pi = 2.1e-34 kg m^2 s^-1 **[0.5]**
+- **SQP 2021-22 · Q2A [2]: Consider two different hydrogen atoms. The electron in each atom is in an excited state. Is it possible for the electrons to have different energies but same orbital angular momentum according to the Bohr model? Justify your answer.**
+    - No **[0.5]**
+    - Because according to Bohr's model, En = -13.6/n^2 and electrons having different energies belong to different levels having different values of n. **[0.5]**
+    - So, their angular momenta will be different, as L = mvr = nh/(2*pi) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q8(b) [1]: The energy of a hydrogen atom in the first excited state is -3.4 eV. Find : ... (b) the angular momentum of the electron in the orbit.**
+    - b) L = nh/(2 pi) = (2 x 6.63e-34)/(2 x 3.14) = 2e-34 kg m/s *[note: sic; angular momentum is in kg m^2/s (J s); exact: 2 x 6.63e-34/(2 x 3.14) = 2.11e-34, rounded in the scheme to 2e-34]* **[1]**
+
+## 8. Radius of Bohr orbits (§12.4)
+
+- **Compartment 2026 · 55/7/3 · Q1 [1]: The radius of the innermost electron orbit of a hydrogen atom is 0.53 Angstrom. The radius of orbit in the second excited state is : — A) 3.5 Angstrom | B) 4.77 Angstrom | C) 0.747 Angstrom | D) 0.43 Angstrom**
+    - (B) (inferred: r_n = n^2*r_1; second excited state n = 3: r_3 = 9 x 0.53 = 4.77 Angstrom) **[1]**
+- **Board 2025 · 55/7/1 · Q27(d2-a) [1]: ... Using them prove that, for an electron revolving in the nth orbit, (a) the radius of the orbit is proportional to n^2, and** (also in 2 other sets)
+    - (a) m*v^2/r = Z*e^2/r^2 (1) *[note: sic; in SI form m*v^2/r = Z*e^2/(4*pi*eps0*r^2), which with (2) and Z = 1 gives the printed (3)]*; mvr = nh/(2*pi) (2) **[0.5]**
+    - solving (1) & (2): r = n^2*(h/(2*pi))^2*4*pi*eps0/(m*e^2) (3) **[0.5]**
+- **Board 2024 · 55/1/1 · Q27 (part 3) [1]: Show that different orbits in Bohr's atom are not equally spaced.** (also in 1 other set)
+    - the radius of the nth orbit is found as r_n = (n^2/m)*(h/(2*pi))^2*(4*pi*eps0/e^2); r_n proportional to n^2 **[1]**
+- **Board 2024 · 55/2/1 · Q26 (part 1) [2]: Using Bohr's postulates, derive the expression for the radius of the nth orbit of an electron in a hydrogen atom.**
+    - from Bohr's second postulate: m*v*r = nh/(2*pi) ...(1) **[0.5]**
+    - also m*v^2/r = e^2/(4*pi*eps0*r^2) (z=1) **[0.5]**
+    - v = e/sqrt(4*pi*eps0*m*r) **[0.5]**
+    - substituting in (1) and simplifying: r = n^2*h^2*eps0/(pi*m*e^2) **[0.5]**
+- **Board 2024 · 55/2/1 · Q26 (part 2) [1]: ... Also find the numerical value of Bohr's radius a_0.**
+    - for n = 1, r = a_o (Bohr's radius); a_o = ((6.63e-34)^2 x 8.854e-12)/(3.14 x 9.1e-31 x (1.6e-19)^2) **[0.5]**
+    - = 5.29e-11 m = 0.53 Angstrom *[note: sic; the printed numbers give 5.32e-11 m = 0.53 Angstrom; 5.29e-11 m is the value from unrounded constants]* **[0.5]**
+- **Board 2024 · 55/3/1 · Q26 (part 2) [2]: ... Use them to derive an expression for the radius of the n^th orbit in a hydrogen atom.**
+    - electrostatic force between revolving electron and nucleus provides requisite centripetal force: m*v_n^2/r_n = (1/(4*pi*eps0))*e^2/r_n^2 **[0.5]**
+    - v_n = e/sqrt(4*pi*eps0*m*r_n) ...(i) **[0.5]**
+    - m*v_n*r_n = n*h/(2*pi) ...(ii) **[0.5]**
+    - using equations (i) and (ii): r_n = (n^2/m)*(h/(2*pi))^2*(4*pi*eps0/e^2) **[0.5]**
+- **Board 2024 · 55/3/3 · Q26 (part 2) [2.5]: ... Prove that the radius of Bohr's orbit of a hydrogen atom is directly proportional to n^2, where n is the principal quantum number.**
+    - electrostatic force between revolving electron & nucleus provide requisite centripetal force: m*v_n^2/r_n = (1/(4*pi*eps0))*e^2/r_n^2 **[0.5]**
+    - v_n = e/sqrt(4*pi*eps0*m*r_n) ...(i) **[0.5]**
+    - m*v_n*r_n = n*h/(2*pi) ...(ii) **[0.5]**
+    - from eqn. (i) and (ii): r_n = (n^2/m)*(h/(2*pi))^2*(4*pi*eps0/e^2) **[0.5]**
+    - r_n proportional to n^2 **[0.5]**
+- **Board 2024 · 55/4/1 · Q4 [1]: The radius (r_n) of n^th orbit in Bohr model of hydrogen atom varies with n as — A) r_n proportional to n | B) r_n proportional to 1/n | C) r_n proportional to n^2 | D) r_n proportional to 1/n^2** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q20 (part 2) (VI paper) [0.5]: ... Write the expression of radius of n^th orbit of electron.**
+    - Radius of n^th orbit of electron, r_n = n^2*h^2*eps0/(pi*m*e^2) **[0.5]**
+- **Board 2023 · 55/1/1 · Q10 [1]: The radius of the nth orbit in Bohr model of hydrogen atom is proportional to : — A) 1/n^2 | B) 1/n | C) n^2 | D) n**
+    - (C) **[1]**
+- **Board 2023 · 55/3/1 · Q23B [2]: (b) Using Bohr's postulates, obtain the expression for radius of nth stable orbit in a hydrogen atom.** (also in 2 other sets)
+    - m v^2/r_n = k q^2/r_n^2 = e^2/(4*pi*eps0 r_n^2) ---(1) **[0.5]**
+    - m v r_n = n h/(2*pi) ---(2) **[0.5]**
+    - Using equation (1) & (2): r_n = n^2 h^2 4*pi*eps0/(m (2*pi)^2 e^2) = 0.53e-10 n^2 m **[1]**
+- **Board 2023 · 55/5/1 · Q15 [1]: The radius of the nth orbit in Bohr model of hydrogen atom is proportional to — A) n^2 | B) 1/n^2 | C) n | D) 1/n** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2023 · 55/B · Q30B(ii-d2) (VI paper) [1.5]: (b) An electron (charge -e, mass m) is revolving around a positively charged (charge +e) nucleus in a circular orbit of radius r. (ii) What is Bohr's second postulate about angular momentum of electron in its orbit ? Using it and expression obtained in (i) above, show that the radius r of the nth possible orbit is directly proportional to n^2.**
+    - mvr = nh/(2 pi); v = nh/(2 pi m r) ___(2) *[note: box: (i) Obtaining expression for radius 1, (ii) Bohr's postulate 0.5, Showing n^2 proportionality relation 1.5; the lines print (i) 0.5, the postulate 0.5 + 0.5, the n^2 steps 0.5 + 0.5 + 0.5]* **[0.5]**
+    - Substituting value of v from equation (2) in equation (1): r = ke^2 h/(m n^2 h^2) x 4 pi^2 m^2 r^2 *[note: sic; ke^2 x 4 pi^2 m^2 r^2/(m n^2 h^2), no h in the numerator]* **[0.5]**
+    - r = n^2 h^2/(4 pi^2 m k e^2); r proportional to n^2 *[note: half printed just below this last line]* **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q8(a) [1]: The energy of a hydrogen atom in the first excited state is -3.4 eV. Find : (a) the radius of this orbit. (Take Bohr radius = 0.53 angstrom)**
+    - a) r = n^2 r_0 = (2)^2 x 0.53 = 2.12 angstrom *[note: the three 1s of Q8 are printed a little above their lines; taken in order a]*, b), c), as the box gives 1 each) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q4 (part 2) [2]: State Bohr's postulate to explain stable orbits in a hydrogen atom. Prove that the speed with which the electron revolves in nth orbit is proportional to (1/n).** (also in 1 other set)
+    - (ii) Proof: mv^2/r = (1/(4 pi eps0)) e^2/r^2 **[0.5]**
+    - mvr = nh/(2 pi) **[0.5]**
+    - Eliminating r we get v = (e^2/(2 eps0 h)) . (1/n) **[0.5]**
+    - therefore v proportional to 1/n **[0.5]**
+- **Board 2022 (Term 2) · 55/5/2 · Q9(a) [2]: (a) Use Bohr's postulate to prove that the radius of nth orbit in a hydrogen atom is proportional to n^2.**
+    - (a) centripetal force = electrostatic force of attraction; m v^2/r = k e^2/r^2 **[0.5]**
+    - r = k e^2/(m v^2) --------- (i); From Bohr's II postulate of quantization: L = mvr = nh/(2 pi) ---------- (ii) **[0.5]**
+    - Substitute v from eq (ii) into eq (i): r = k e^2/(m . n^2 h^2) x 4 pi^2 m^2 r^2 **[0.5]**
+    - r = n^2 h^2/(4 pi^2 m K e^2) *[note: K as printed]*; r alpha n^2 *[note: alpha printed for 'proportional to']* **[0.5]**
+
+## 9. Speed and period of revolution (§12.4)
+
+- **Compartment 2026 · 55/B/7 · Q8 (VI paper) [1]: The velocity of an electron moving around a proton in an orbit of radius 5.3e-11 m is 2.2e6 m/s. Its frequency of revolution is : — A) 6.6e15 Hz | B) 5.2e13 Hz | C) 4.3e12 Hz | D) 3.9e10 Hz**
+    - (A) (inferred: f = v/(2*pi*r) = 2.2e6/(2*pi*5.3e-11) = 6.6e15 Hz) **[1]**
+- **Compartment 2025 · 55/S/1 · Q24 (part 2) [1.5]: Show that, in this model, the frequency of revolution of an electron in its nth orbit is proportional to (1/n^3).**
+    - as frequency of revolution of electron is given by nu = v/(2*pi*r) ... (1); in Bohr's model the velocity of the electron in the nth orbit is v_n = e^2/(2*eps0*n*h); v_n proportional to 1/n ... (2) (the description box prints the demand as 'alpha 1/n_3' for 1/n^3) **[0.5]**
+    - and radius of the electron in the nth orbit is r_n = eps0*n^2*h^2/(pi*m*e^2); r_n proportional to n^2 ... (3) **[0.5]**
+    - using (3) and (2) in (1): nu proportional to 1/n^3 **[0.5]**
+- **Board 2024 · 55/2/3 · Q20 [2]: In Bohr model of hydrogen atom, find the ratio of period of revolution of the electron in the orbit n = 2 to that in the orbit n = 1.**
+    - T = 2*pi*r_n/v_n **[0.5]**
+    - r_n alpha n^2; v_n alpha 1/n *[note: sic; alpha printed for the proportionality sign: r_n proportional to n^2, v_n proportional to 1/n; the 1/2 is printed between these two lines]* **[0.5]**
+    - T alpha n^3 *[note: sic; alpha printed for the proportionality sign: T proportional to n^3]* **[0.5]**
+    - T_2/T_1 = (n_2)^3/(n_1)^3 = (2)^3/(1)^3 = 8/1 **[0.5]**
+- **Board 2024 · 55/3/1 · Q11 [1]: An electron makes a transition from n = 2 level to n = 1 level in the Bohr model of a hydrogen atom. Its period of revolution : — A) increases by 87.5% | B) decreases by 87.5% | C) increases by 43.75% | D) decreases by 43.75%** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/5/3 · Q21 [2]: The electron in hydrogen atom is revolving with the speed of 2.2e6 m/s in an orbit of radius 0.53 Angstrom. Calculate the initial frequency of light emitted by the electron using classical physics.**
+    - nu = v/(2*pi*r) **[1]**
+    - nu = 2.2e6/(2 x pi x 0.53e-10) **[0.5]**
+    - nu = 6.6e15 Hz *[note: rounded in the scheme, not a slip; exact: 6.606e15 Hz]* **[0.5]**
+
+## 10. Energy of the orbiting electron (§12.4)
+
+- **SQP 2025-26 · Q13 [1]: Assertion (A): Total energy of an electron in hydrogen atom is negative. Reason (R): The centripetal force is provided by electrostatic force. — see ARSET (Q13 extra)**
+    - (B) **[1]**
+- **Board 2026 · 55/B · Q10 (VI paper) [1]: In Bohr's model of hydrogen atom, the potential energy of the electron in the ground state is - — A) -27.2 eV | B) 27.2 eV | C) -13.6 eV | D) 13.6 eV**
+    - (A) **[1]**
+- **Board 2026 · 55/B · Q27(ii) (VI paper) [1.5]: The total energy of an electron is an (sic) orbit in Bohr model of hydrogen atom is -3.4 eV. Calculate : ... (ii) the potential energy of the electron, in this orbit.**
+    - potential energy = 2 x total energy **[0.5]**
+    - = 2 x (-3.14) *[note: sic; the total energy is -3.4 eV, so 2 x (-3.4)]* **[0.5]**
+    - = -6.8 eV **[0.5]**
+- **Board 2025 · 55/7/1 · Q27(d2-b) [0.5]: ... Using them prove that, for an electron revolving in the nth orbit, ... (b) the total energy of the atom is proportional to (1/n^2).** (also in 2 other sets)
+    - since energy in the orbit E_n = -e^2/(8*pi*eps0*r); using eq (3) E_n = -m*e^4/(8*n^2*eps0^2*h^2) or E_n proportional to 1/n^2 **[0.5]**
+- **Board 2025 · 55/7/3 · Q10 [1]: The minimum energy required to free the electron from the ground state of the hydrogen atom is : — A) 3.4 eV | B) less than 3.4 eV | C) 13.6 eV | D) between 13.6 eV and 3.4 eV**
+    - (C) **[1]**
+- **Board 2025 · 55/B · Q20(a) (VI paper) [0.5]: The total energy of an electron in the hydrogen atom in the ground state is -13.6 eV. Find : (a) the potential energy of the electron.**
+    - (a) U = 2E = 2 x (-13.6) = -27.2 eV **[0.5]**
+- **Board 2025 · 55/B · Q20(b) (VI paper) [0.5]: The total energy of an electron in the hydrogen atom in the ground state is -13.6 eV. Find : ... (b) the kinetic energy of the electron.**
+    - (b) K = -E = -(-13.6) eV = +13.6 eV **[0.5]**
+- **Board 2025 · 55/B · Q20(c) (VI paper) [1]: The total energy of an electron in the hydrogen atom in the ground state is -13.6 eV. Find : ... (c) the ratio of the magnitude of the total energy to the kinetic energy of the electron.**
+    - (c) E/K = 13.6 eV/13.6 eV = 1 *[note: the printed E stands for |E|, the magnitude the paper asks for; E/K itself is -1]* **[1]**
+- **Compartment 2025 · 55/S/2 · Q2 [1]: In Bohr model of the hydrogen atom, the potential energy of electron in the ground state is : — A) 13.6 eV | B) -13.6 eV | C) 27.2 eV | D) -27.2 eV**
+    - (D) (inferred: U = -(1/(4*pi*eps0))*e^2/r = 2*E_1 = 2*(-13.6 eV) = -27.2 eV) **[1]**
+- **Compartment 2025 · 55/S/3 · Q2 [1]: In Bohr model of the hydrogen atom, the kinetic energy of an electron in n = 2 orbit is : — A) 1.7 eV | B) 3.4 eV | C) 6.8 eV | D) 10.2 eV**
+    - (B) (inferred: K_n = -E_n = 13.6 eV/n^2 = 13.6/2^2 = 3.4 eV) **[1]**
+- **SQP 2023-24 · Q12 [1]: The energy of an electron in nth orbit of hydrogen atom is E_n = -13.6/n^2 eV. The negative sign of energy indicates that — A) electron is free to move. | B) electron is bound to the nucleus. | C) kinetic energy of electron is equal to potential energy of electron. | D) atom is radiating energy.**
+    - (B) **[1]**
+- **SQP 2023-24 · Q24(a) [1]: The total energy of an electron in the first excited state of the hydrogen atom is about -3.4 eV. a. What is the kinetic energy of the electron in this state?**
+    - *[note: the scheme prints the formula line and the result line as one working for (a) and (b), with no split printed; the formula line is filed under (a), the result line under (b)]* formula K = -E, U = -2K **[1]**
+- **SQP 2023-24 · Q24(b) [1]: The total energy of an electron in the first excited state of the hydrogen atom is about ... b. What is the potential energy of the electron in this state?**
+    - *[note: the scheme prints the formula line and the result line as one working for (a) and (b), with no split printed; the formula line is filed under (a), the result line under (b)]* (a) K = 3.4 eV & (b) U = -6.8 eV **[1]**
+- **SQP 2023-24 · Q24(c) [1]: ... c. Which of the answers above would change if the choice of the zero of potential energy is changed?**
+    - (c) The kinetic energy of the electron will not change. The value of potential energy and consequently, the value of total energy of the electron will change. **[1]**
+- **Board 2024 · 55/5/1 · Q9 [1]: The energy of an electron in the ground state of hydrogen atom is -13.6 eV. The kinetic and potential energy of the electron in the first excited state will be — A) -13.6 eV, 27.2 eV | B) -6.8 eV, 13.6 eV | C) 3.4 eV, -6.8 eV | D) 6.8 eV, -3.4 eV** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q30A(iv) (VI paper) [1]: (iv) (a) The ratio of energies in Bohr hydrogen atom and in hydrogen-like He atom for the first electron orbit is : — A) 1 : 4 | B) 4 : 1 | C) 2 : 1 | D) 1 : 2**
+    - (A) **[1]**
+- **Compartment 2024 · 55/S/1 · Q10 [1]: An electron makes a transition from orbit n = 2 to orbit n = 1, in Bohr's model of hydrogen atom. Consider change in magnitudes of its kinetic energy (K) and potential energy (U). — A) K increases and U decreases | B) K decreases and U increases | C) Both K and U decrease | D) Both K and U increase**
+    - (A) **[1]**
+- **Compartment 2024 · 55/S/1 · Q31B(i-d2) [2]: (b) (i) ... derive an expression for the energy of electron in nth orbit in Bohr's model of hydrogen atom.** (also in 2 other sets)
+    - Derivation: Total energy of electron in the stationary state of hydrogen atoms is E = -e^2/(8*pi*eps0*r_n) ---(1) **[0.5]**
+    - Where r_n is radius of nth orbit r_n = n^2*h^2*eps0/(pi*m*e^2) ---(2) **[0.5]**
+    - Substituting eq (2) in eq (1): E_n = -m*e^4/(8*n^2*eps0^2*h^2) **[1]**
+- **Compartment 2024 · 55/S/2 · Q9 [1]: The ionisation energy of the hydrogen atom, in Bohr model, is : — A) -3.4 eV | B) 3.4 eV | C) -13.6 eV | D) 13.6 eV**
+    - (D) **[1]**
+- **Board 2023 · 55/1/1 · Q23 [2]: The ground state energy of hydrogen atom is -13.6 eV. What is the potential energy and kinetic energy of an electron in the third excited state ?**
+    - E_n = -13.6/n^2 eV = total energy; for third excited state n = 4; E_4 = -13.6/4^2 = -13.6/16 = -0.85 eV **[0.5]**
+    - potential energy = 2 x total energy = 2 x E_4 = 2 x (-0.85) eV = -1.70 eV **[0.5]**
+    - kinetic energy = -(total energy) = -E_4 **[0.5]**
+    - = 0.85 eV **[0.5]**
+- **Board 2023 · 55/4/1 · Q13 [1]: The potential energy of an electron in the second excited state in hydrogen atom is : — A) -3.4 eV | B) -3.02 eV | C) -1.51 eV | D) -6.8 eV** (also in 2 other sets)
+    - (B) **[1]**
+- **Compartment 2023 · 55/B · Q11 (VI paper) [1]: The minimum energy required to free the electron from the ground state of the hydrogen atom in Bohr model is 13.6 eV. The energy of the electron in its second orbit will be : — A) -6.8 eV | B) 6.8 eV | C) -3.4 eV | D) 3.4 eV**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q8(c) [1]: The energy of a hydrogen atom in the first excited state is -3.4 eV. Find : ... (c) the kinetic and potential energy of the electron in the orbit.**
+    - c) K.E = +3.4 eV & P.E = -6.8 eV **[1]**
+- **Board 2022 (Term 2) · 55/3/3 · Q11(a) [2]: (a) The energy of hydrogen atom in an orbit is -1.51 eV. What are kinetic and potential energies of the electron in this orbit ?**
+    - E= -1.51eV *[note: printed with no mark of its own]*; K = - E *[note: box: (a) Finding the Kinetic and potential energy of electron 1+1, Calculation of fraction of volume occupied by nucleus 1]* **[0.5]**
+    - =1.51 eV **[0.5]**
+    - U = 2E *[note: the 1/2 is printed between this line and '= -3.02eV']* **[0.5]**
+    - = -3.02eV *[note: the 1/2 is printed between this line and 'Fraction of volume occupied by the nucleus'; the box gives the kinetic and potential energies 1+1]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/2 · Q9(b) [1]: (b) How will the energy of a hydrogen atom change if n increases from 1 to infinity ?**
+    - (b) E_n = -13.6/n^2 eV **[0.5]**
+    - For n =1, E_1 = -13.6eV, for n = inf, E_inf = 0; As n increases from n = 1 to inf, energy increases **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q2(b) [1]: (b) The total energy of hydrogen atom in a state is -3.4 eV. What are the kinetic and potential energies of the electron in this state ?** (also in 2 other sets)
+    - b) E_n = -3.4eV (given) *[note: box: Finding value of Kinetic energy 1/2, Finding value of potential energy 1/2; the halves are printed beside E_n = -3.4eV (given) and E_k = -E_n = 3.4eV, none beside U = 2E_n = -6.8 eV]* **[0.5]**
+    - E_k = -E_n = 3.4eV; U = 2E_n = - 6.8 eV *[note: printed with no mark of its own, joined to the line above]* **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q6(b) [2]: (b) The ground state energy of a hydrogen atom is -13.6 eV. Find its kinetic energy and potential energy in the ground and the second excited states.**
+    - In the ground state KE = -E = +13.6 eV **[0.5]**
+    - PE = -2 KE = -27.2 eV **[0.5]**
+    - In the second excited state, n = 3: E_2 = -13.6/n^2 = -13.6/3^2 = -1.51 eV; KE = -E_2 = +1.51 eV *[note: printed with no mark of its own]* **[0.5]**
+    - PE = -2 KE = -2 x 1.51 = -3.02 eV **[0.5]**
+
+## 11. Level spacing for high orbits (§12.4)
+
+- **Board 2024 · 55/1/3 · Q27 (part 2) [1.5]: A hydrogen atom de-excites from level n to level (n - 1). Show that, according to Bohr's theory, the frequency of radiation emitted nu ~= alpha/n^3, for large values of n, where alpha is a constant. This result exactly agrees with that obtained from classical physics - one of the successes of Bohr's theory.**
+    - h*nu = E_i - E_f ---(i); E_n proportional to 1/n^2 **[0.5]**
+    - E_n - E_(n-1) = k*[1/(n-1)^2 - 1/n^2] = k*(n^2 - [n^2 + 1 - 2n])/(n^4 - 2n^3 + n^2) = k*(2n - 1)/(n^4 - 2n^3 + n^2); for large n, 2n - 1 ~= 2n and n^2*[n^2 - 2n + 1] ~= n^4; E_n - E_(n-1) ~= k*2n/n^4 ~= 2k/n^3 ---(ii); from equation (i) and (ii), nu ~= alpha/n^3 **[1]**
+- **Board 2024 · 55/4/1 · Q12 [1]: In Balmer series of hydrogen atom, as the wavelength of spectral lines decreases, they appear — A) equally spaced and equally intense. | B) further apart and stronger in intensity. | C) closer together and stronger in intensity. | D) closer together and weaker in intensity.** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2024 · 55/B/S · Q30B(iv) (VI paper) [1]: (iv) (b) The spacing between successive energy levels of hydrogen atom : — A) is same for all levels | B) becomes larger for higher levels | C) becomes smaller for higher levels | D) may be larger or smaller for higher levels depending upon temperature**
+    - (C) **[1]**
+- **SQP 2021-22 · Q4 (part 1) [2]: Derive an expression for the frequency of radiation emitted when a hydrogen atom de-excites from level n to level (n - 1). Also show that for large values of n, this frequency equals to classical frequency of revolution of an electron.**
+    - From Bohr's theory, the frequency f of the radiation emitted when an electron de - excites from level n_2 to level n_1 is given as f = (2*pi^2*m*k^2*z^2*e^4/h^3)[1/n_1^2 - 1/n_2^2]; Given n_1 = n - 1, n_2 = n, derivation of it f = (2*pi^2*m*k^2*z^2*e^4/h^3) (2n - 1)/((n - 1)^2*n^2) **[2]**
+- **SQP 2021-22 · Q4 (part 2) [1]: Derive an expression for the frequency of radiation emitted when a hydrogen atom de-excites from level n to level (n - 1). Also show that for large values of n, this frequency equals to classical frequency of revolution of an electron.**
+    - For large n, 2n - 1 = 2n, n - 1 = n and z = 1. Thus, f = 4*pi^2*m*k^2*e^4/(n^3*h^3) which is same as orbital frequency of electron in n^th orbit. f = v/(2*pi*r) = 4*pi^2*m*k^2*e^4/(n^3*h^3) **[1]**
+
+## 12. Hydrogen spectral series (§12.5)
+
+- **SQP 2026-27 · Q21A(I) [1]: (I) Why hydrogen spectral lines are considered to be a fingerprint of the element?**
+    - hydrogen spectral lines are a fingerprint of the element because they are the unique set of colored lines emitted when hydrogen atoms transit between energy levels (line spectrum, from the quantised energy levels); each line corresponds to a specific energy transition and the distinct pattern identifies hydrogen in various environments *[note: the only mark printed for 21(A): none beside (II), so 21(A) totals 1 against the paper's 2]* **[1]**
+- **SQP 2024-25 · Q14 [1]: Assertion (A): In a hydrogen atom there is only one electron but its emission spectrum shows many lines. Reason (R): In a given sample of hydrogen there are many atoms each containing one electron; hence many electrons in different atoms may be in different orbits so many transitions from higher to lower orbits are possible.**
+    - (A) **[1]**
+- **Board 2024 · 55/1/1 · Q9 [1]: The transition of electron that gives rise to the formation of the second spectral line of the Balmer series in the spectrum of hydrogen atom corresponds to : — A) n_f = 2 and n_i = 3 | B) n_f = 3 and n_i = 4 | C) n_f = 2 and n_i = 4 | D) n_f = 2 and n_i = infinity** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/3/2 · Q26 (part 1) [1]: Explain the origin of the spectral lines of hydrogen atom using Bohr's theory.**
+    - when an electron makes a transition from higher energy level to a lower energy orbit, a photon is emitted having energy equal to energy difference between these two orbits **[1]**
+- **Board 2024 · 55/3/2 · Q26 (part 2) [2]: ... Draw the energy level diagram of hydrogen atom showing its various spectral series.**
+    - figure: energy level diagram of hydrogen: vertical axis Total energy, E (eV); levels 0, -0.85 (n = 4), -1.51 (n = 3), -3.40 (n = 2) and -13.6 (n = 1, ground state), n = 5 above n = 4 and further lines crowding towards 0; shaded band above 0 labelled Unbound (ionised) atom; n = 2 to n = 5 bracketed as Excited states; no transitions or series drawn **[2]**
+- **Board 2024 · 55/5/1 · Q20(b) [0.5]: (b) In which series of hydrogen spectrum this line shall fall ?**
+    - (b) Balmer series **[0.5]**
+- **Board 2024 · 55/B · Q27 (part 1) (VI paper) [1]: Explain the origin of Lyman and Balmer series in the emission spectrum of hydrogen atom.**
+    - In Hydrogen Spectrum, Lyman series is originated when an electron jumps from n >= 2 to n = 1. **[0.5]**
+    - In Hydrogen Spectrum, Balmer series is originated when an electron jumps from n >= 3 to n = 2. **[0.5]**
+- **Board 2024 · 55/B · Q27 (part 2) (VI paper) [2]: ... How are the maximum and the minimum wavelength of lines in a series determined ?**
+    - Wavelength lambda, 1/lambda = R[1/n_f^2 - 1/n_i^2]; Lyman series: The maximum wavelength for Lyman series is determined when an electron jumps from n_i = 2 to n_f = 1; printed 1/2 + 1/2 in one cell **[0.5]**
+    - Lyman series: minimum wavelength is determined when an electron jumps from n_i = infinity to n_f = 1; printed 1/2 + 1/2 in one cell **[0.5]**
+    - Balmer series: The maximum wavelength for Balmer series is determined when an electron jumps from n_i = 3 to n_f = 2; printed 1/2 + 1/2 in one cell **[0.5]**
+    - Balmer series: minimum wavelength is determined when an electron jumps from n_i = infinity to n_f = 2; printed 1/2 + 1/2 in one cell **[0.5]**
+- **Compartment 2024 · 55/B/S · Q30(i) (VI paper) [1]: (i) Which one of the following hydrogen spectral series lie in visible region ? — A) Lyman | B) Balmer | C) Pfund | D) Paschen**
+    - (B) **[1]**
+- **Compartment 2024 · 55/B/S · Q30(ii) (VI paper) [1]: (ii) In a hydrogen atom, when an electron jumps from n = 6 to n = 3 level, the spectral line obtained belongs to : — A) Lyman | B) Pfund | C) Brackett | D) Paschen**
+    - (D) **[1]**
+- **Compartment 2024 · 55/B/S · Q30(iii) (VI paper) [1]: (iii) The second member of Lyman spectral series in absorption hydrogen spectrum results due to electron transition : — A) n = 3 to n = 1 | B) n = 1 to n = 3 | C) n = 1 to n = 2 | D) n = 2 to n = 1**
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q12 [1]: The ratio of maximum frequency and minimum frequency of light emitted in Balmer series of hydrogen spectrum, in Bohr's model is : — A) 11/9 | B) 9/5 | C) 11/7 | D) 16/7** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/B · Q23 (part 2) (VI paper) [0.5]: State Bohr's postulates of hydrogen atom. How is a photon emitted by an excited hydrogen atom ?**
+    - When electron jumps from higher energy level to lower energy level the energy is released in the form of photon is emitted. **[0.5]**
+- **Compartment 2023 · 55/B · Q12 (VI paper) [1]: Which of the following series in hydrogen spectrum lies in its visible region ? — A) Lyman series | B) Balmer series | C) Paschen series | D) Pfund series**
+    - (B) **[1]**
+- **Compartment 2023 · 55/C/1 · Q30A(i) [0.5]: (a) (i) An electron in a hydrogen atom jumps from second excited state to the first excited state. Name the spectral series in the spectrum of hydrogen atom to which the emitted radiation belongs.** (also in 2 other sets)
+    - (a) (i) Balmer series (its half sits just below this line, at the top edge of the (ii) formula, between the parts; box: (a) (i) Name of spectral series 0.5, (ii) Calculation of lambda_B 0.5 + 0.5, Calculation of lambda_p 0.5 + 0.5, Calculation of ratio 0.5) **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q30A(ii) [2.5]: (ii) Find the ratio of the wavelengths of the "most energetic spectral" lines in the Balmer series to that in Paschen series of Hydrogen spectrum.** (also in 2 other sets)
+    - (ii) 1/lambda_B = R[1/2^2 - 1/inf] (its half sits between this line and the next) **[0.5]**
+    - 1/lambda_B = R/4 **[0.5]**
+    - 1/lambda_p = R[1/3^2 - 1/inf] (its half sits between this line and the next) **[0.5]**
+    - 1/lambda p = R/9 **[0.5]**
+    - lambda_B/lambda p = 4/9 **[0.5]**
+- **Board 2022 (Term 2) · 55/1/2 · Q9(a) [1]: (a) Sketch the energy level diagram for hydrogen atom.**
+    - i) Hydrogen atom energy level diagram: vertical axis Total energy, E (eV); levels 0, -0.85 (n = 4; n = 5 just above), -1.51 (n = 3), -3.40 (n = 2) marked Excited states, -13.6 (n = 1, Ground state); shaded band above 0 labelled Unbound (ionised) atom **[1]**
+- **Board 2022 (Term 2) · 55/1/2 · Q9(b) [2]: (b) Find the ratio of the longest and the shortest wavelength in Lyman series in hydrogen atom.**
+    - ii) 1/lambda = R[1/n_1^2 - 1/n_2^2] **[0.5]**
+    - For longest wavelength in Lyman series n_1 = 1, n_2 = 2; 1/lambda_1 = R[1/1^2 - 1/2^2] = R[1 - 1/4] = (3/4)R; therefore lambda_1 = 4/(3R) *[note: the lambda_1 line is printed with no mark of its own]* **[0.5]**
+    - For shortest wavelength in Lyman Series n_1 = 1, n_2 = infinity; 1/lambda_2 = R[1/1^2 - 1/infinity^2] = R[1 - 0] = R; therefore lambda_2 = 1/R *[note: the 1/2 is printed between the n_1, n_2 line and the 1/lambda_2 line]* **[0.5]**
+    - lambda_1/lambda_2 = (4/(3R))/(1/R) = 4/3 **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q2A (part 1) [0.5]: (a) Name the spectral series for a hydrogen atom which lies in the visible region. Find the ratio of the maximum to the minimum wavelengths of this series.** (also in 2 other sets)
+    - a) Balmer Series **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q2A (part 2) [1.5]: (a) Name the spectral series for a hydrogen atom which lies in the visible region. Find the ratio of the maximum to the minimum wavelengths of this series.** (also in 2 other sets)
+    - 1/lambda = R(1/n_f^2 - 1/n_i^2) **[0.5]**
+    - 1/lambda_max = R(1/2^2 - 1/3^2) (n_f = 2, n_i = 3); lambda_max = 36/(5R) **[0.5]**
+    - 1/lambda_min = R(1/2^2 - 1/inf) (n_f = 2, n_i = inf); lambda_min = 4/R *[note: these lines are printed with no mark of their own]*; lambda_max/lambda_min = 9/5 **[0.5]**
+- **Board 2022 (Term 2) · 55/5/3 · Q5(i) [1]: An electron in a hydrogen atom makes transitions from orbits of higher energies to orbits of lower energies. (i) When will such transitions result in (a) Lyman (b) Balmer series ?**
+    - i) In Lyman series transition takes place from n_i = 2, 3 ----- inf to n_f = 1 **[0.5]**
+    - In Balmer series transition takes place from n_i = 3, 4 ----- inf to n_f = 2 *[note: the 1/2 is printed between these two lines]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/3 · Q5(ii) [2]: An electron in a hydrogen atom makes transitions from orbits of higher energies to orbits of lower energies. ... (ii) Find the ratio of the longest wavelength in Lyman series to the shortest wavelength in Balmer series.**
+    - ii) Longest wavelength in Lyman series (lambda_1): 1/lambda_1 = R(1/n_f^2 - 1/n_i^2) **[0.5]**
+    - n_f = 1, n_i = 2; 1/lambda_1 = R(1/1^2 - 1/2^2); 1/lambda_1 = 3R/4 ----(i) **[0.5]**
+    - Shortest wavelength in Balmer series (lambda_2): 1/lambda_2 = R(1/n_f^2 - 1/n_i^2); n_f = 2, n_i = inf; 1/lambda_2 = R(1/2^2 - 1/inf) = R/4 **[0.5]**
+    - lambda_1/lambda_2 = 1/3 **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q8(b-i) [0.5]: (b) Identify the transition of electron in Bohr model which gives rise to (i) the maximum, and (ii) the minimum wavelength in Balmer series of hydrogen spectrum.** (also in 2 other sets)
+    - b) For Balmer series of hydrogen spectrum 1/lambda = R (1/2^2 - 1/n^2); (i) For maximum wavelength : transition of electron is from n = 3 to n=2 **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q8(b-ii) [0.5]: (b) Identify the transition of electron in Bohr model which gives rise to (i) the maximum, and (ii) the minimum wavelength in Balmer series of hydrogen spectrum.** (also in 2 other sets)
+    - (ii) For minimum wavelength: transition of electron is from n = infinity to n= 2 **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q4 (part 1) [1]: A hydrogen atom has only one electron yet its spectrum has many lines. Explain. Name the spectral series which lies in the visible region of electromagnetic spectrum. Mention the conditions under which the spectral line in this series will have (a) maximum, and (b) minimum wavelengths.**
+    - The electron may remain present in different excited states of hydrogen atom and then it jumps back to the lower energy states or the ground state. **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q4 (part 2) [1]: A hydrogen atom has only one electron yet its spectrum has many lines. Explain. Name the spectral series which lies in the visible region of electromagnetic spectrum. Mention the conditions under which the spectral line in this series will have (a) maximum, and (b) minimum wavelengths.**
+    - Balmer series **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q4(d3-a) [0.5]: A hydrogen atom has only one electron yet its spectrum has many lines. Explain. Name the spectral series which lies in the visible region of electromagnetic spectrum. Mention the conditions under which the spectral line in this series will have (a) maximum, ...**
+    - Maximum wavelength of the line in Balmer series corresponds to the transition from n=3 to n=2 **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q4(d3-b) [0.5]: A hydrogen atom has only one electron yet its spectrum has many lines. Explain. Name the spectral series which lies in the visible region of electromagnetic spectrum. Mention the conditions under which the spectral line in this series will have ... and (b) minimum wavelengths.**
+    - Minimum wavelength of the line corresponds to the transition from n=inf to n=2 **[0.5]**
+
+## 13. Photon energy and wavelength of hydrogen transitions (§12.5)
+
+- **SQP 2026-27 · Q21A(II) [part marks not printed]: (II) If energy of an electron of the hydrogen atom in ground state is -13.6 eV, what should be the minimum energy of photon which can ionize the atom?**
+    - the minimum energy of a photon that can ionize an electron in a hydrogen atom is 13.6 eV, the ionization energy required to remove the electron from its ground (state) considering all the energy is transferred to the electron *[note: no mark printed beside (II); 21(A) totals 1 against the paper's 2]* **[0]**
+- **SQP 2025-26 · Q7 [1]: Which of the following transitions corresponds to the emission of the radiation of the maximum wavelength? — A) I | B) III | C) IV | D) VI *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **Compartment 2026 · 55/7/3 · Q19(i) [1]: Find the ratio of energies of photons emitted during the transition of an electron in hydrogen atom from its : (i) second permitted energy level to the first permitted energy level, and**
+    - photon energy for a transition n_i to n_f: E = h*c*R*[1/n_f^2 - 1/n_i^2] = 13.6 eV x [1/n_f^2 - 1/n_i^2] (E_n = -13.6/n^2 eV) **[0.5]**
+    - (i) n_i = 2 to n_f = 1: E_1 = 13.6 x [1/(1)^2 - 1/(2)^2] = (3/4) x 13.6 eV = 10.2 eV **[0.5]**
+- **Compartment 2026 · 55/7/3 · Q19(ii) [1]: Find the ratio of energies of photons emitted during the transition of an electron in hydrogen atom from its : ... (ii) the highest permitted energy level to the first permitted energy level.**
+    - (ii) highest permitted level n_i = infinity to n_f = 1: E_2 = 13.6 x [1/(1)^2 - 0] = 13.6 eV **[0.5]**
+    - E_1/E_2 = 10.2/13.6 = 3/4 (3 : 4) **[0.5]**
+- **Board 2025 · 55/B · Q10 (VI paper) [1]: Which one out of the following transitions of an electron in Bohr's model of hydrogen atom will emit a photon with the greatest frequency ? — A) n = 3 to n = 1 | B) n = 3 to n = 2 | C) n = 4 to n = 3 | D) n = 4 to n = 2**
+    - (A) **[1]**
+- **Compartment 2025 · 55/B/S · Q20A (VI paper) [2]: (a) An electron makes a transition from (i) state n = 3 to state n = 2, and (ii) state n = 2 to state n = 1, in hydrogen atom (Bohr model). Find the ratio of the wavelengths of radiations emitted in the two cases.**
+    - 1/lambda = R[1/n_1^2 - 1/n_2^2] **[0.5]**
+    - 1/lambda_1 = R[1/(2)^2 - 1/(3)^2] = (5/36)R **[0.5]**
+    - 1/lambda_2 = R[1/(1)^2 - 1/(2)^2] = (3/4)R **[0.5]**
+    - lambda_2/lambda_1 = 5/27 **[0.5]**
+- **Board 2024 · 55/2/1 · Q9 [1]: Energy levels A, B and C of an atom correspond to increasing values of energy i.e. E_A < E_B < E_C. Let lambda_1, lambda_2 and lambda_3 be the wavelengths of radiation corresponding to the transitions C to B, B to A and C to A, respectively. The correct relation between lambda_1, lambda_2 and lambda_3 is : — A) lambda_1^2 + lambda_2^2 = lambda_3^2 | B) 1/lambda_1 + 1/lambda_2 = 1/lambda_3 | C) lambda_1 + lambda_2 + lambda_3 = 0 | D) lambda_1 + lambda_2 = lambda_3** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/5/1 · Q20(a) [1.5]: (a) Two energy levels of an electron in hydrogen atom are separated by 2.55 eV. Find the wavelength of radiation emitted when the electron makes transition from the higher energy level to the lower energy level.**
+    - (a) E_2 - E_1 = hc/lambda **[0.5]**
+    - given E_2 - E_1 = 2.55 x 1.6e-19 J **[0.5]**
+    - => lambda = 6.63e-34 x 3e8/(2.55 x 1.6e-19) = 487.5 nm **[0.5]**
+- **Board 2023 · 55/1/1 · Q11 [1]: Hydrogen atom initially in the ground state, absorbs a photon which excites it to n = 5 level. The wavelength of the photon is : — A) 975 nm | B) 740 nm | C) 523 nm | D) 95 nm** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2023 · 55/1/2 · Q25 [2]: Calculate the wavelength of the second line of Lyman series in a spectrum of hydrogen atom. (Take Rydberg constant, R = 1.1e7 m^-1)**
+    - 1/lambda = R [1/n_1^2 - 1/n_2^2] **[0.5]**
+    - for second line of Lyman series n_1 = 1, n_2 = 3; 1/lambda = 1.1e7 [1/1^2 - 1/3^2] **[0.5]**
+    - = 1.1e7 [1 - 1/9] = 1.1e7 x 8/9 = (8.8/9) x 1e7 m^-1 **[0.5]**
+    - lambda = (9/8.8) x 1e-7 m = 1.023e-7 m = 1023 Angstrom *[note: rounded in the scheme, not a slip; exact: 1.0227e-7 m = 1022.7 Angstrom]* **[0.5]**
+- **Board 2023 · 55/1/3 · Q22 [2]: The ground state energy of hydrogen atom is -13.6 eV in Bohr model. An electron makes a transition from an energy level of -1.51 eV to that of -3.4 eV. Calculate the wavelength of the spectral line emitted.**
+    - Delta E = E_2 - E_1 = (-1.51 - (-3.4)) eV = 1.89 eV **[0.5]**
+    - = 1.89 x 1.6e-19 J **[0.5]**
+    - Delta E = hc/lambda; lambda = hc/Delta E = (6.63e-34 x 3e8)/(1.89 x 1.6e-19) m **[0.5]**
+    - = 6.58e-7 m = 658 nm **[0.5]**
+- **Board 2023 · 55/2/1 · Q11 [1]: A hydrogen atom makes a transition from n = 5 to n = 1 orbit. The wavelength of photon emitted is lambda. The wavelength of photon emitted when it makes a transition from n = 5 to n = 2 orbit is — A) (8/7) lambda | B) (16/7) lambda | C) (24/7) lambda | D) (32/7) lambda**
+    - (D) **[1]**
+- **Board 2023 · 55/2/2 · Q2 [1]: Specify the transition of electron in the wavelength of the line in the Bohr model of hydrogen atom which gives rise to the spectral line of highest wavelength. — A) n = 3 to n = 1 | B) n = 3 to n = 2 | C) n = 4 to n = 1 | D) n = 4 to n = 2**
+    - (B) **[1]**
+- **Board 2023 · 55/B · Q12 (VI paper) [1]: A photon absorbed by a hydrogen atom excites it from n = 3 level to n = 5 level. The energy of the photon is : — A) +0.97 eV | B) -0.97 eV | C) +1.51 eV | D) -0.54 eV**
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/2/2 · Q9(b) [2]: (b) Use the energy level diagram shown below to obtain the relation between three wavelengths lambda_1, lambda_2 and lambda_3 emitted due to the transition of electron from the energy states C and B. *(figure in the paper: ask the instructor)***
+    - (b) For transition C -> A: hc/lambda_3 = E_C - E_A **[0.5]**
+    - For transition C -> B: hc/lambda_1 = E_C - E_B **[0.5]**
+    - For transition B -> A: hc/lambda_2 = E_B - E_A **[0.5]**
+    - => E_C - E_A = E_C - E_B + E_B - E_A *[note: printed with no mark of its own]*; 1/lambda_3 = 1/lambda_1 + 1/lambda_2 **[0.5]**
+- **Board 2022 (Term 2) · 55/2/3 · Q11(b) [2]: An electron is in the third excited state in a hydrogen atom. It undergoes transitions to the lower energy states. ... (b) Calculate the minimum wavelength of the spectral lines emitted.**
+    - (b) hv = hc/lambda = E_4 - E_1 **[0.5]**
+    - = -0.85 + 13.6 = +12.75 ev *[note: sic; eV]* *[note: the 0.5 is printed between these two lines, nearer the first]* **[0.5]**
+    - hc/lambda = 12.75 x 1.6e-19 *[note: printed with no mark of its own]*; lambda = (6.63e-34 x 3e8)/(12.75 x 1.6e-19) **[0.5]**
+    - lambda = 975 nm = 9.75e-11 m *[note: sic; (6.63e-34 x 3e8)/(12.75 x 1.6e-19) = 9.75e-8 m = 97.5 nm; the printed 975 nm and 9.75e-11 m are both wrong and disagree with each other]* **[0.5]**
+
+## 14. Counting spectral lines (§12.5)
+
+- **Board 2026 · 55/B · Q7 (VI paper) [1]: Suppose there is an atom that contains five energy levels. How many transitions are possible in which photons are emitted ? — A) 4 | B) 5 | C) 10 | D) 15**
+    - (C) **[1]**
+- **Compartment 2024 · 55/B/S · Q10 (VI paper) [1]: The electron of a hydrogen atom is in the second excited level. During its de-excitation to the ground state, the number of possible spectral lines that can be emitted is : — A) 1 | B) 2 | C) 3 | D) 6**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/2/3 · Q11(a) [1]: An electron is in the third excited state in a hydrogen atom. It undergoes transitions to the lower energy states. (a) What is the maximum number of spectral lines that can be emitted ?**
+    - (a) 6 **[1]**
+
+## 15. De Broglie's explanation of Bohr's second postulate (§12.6)
+
+- **SQP 2026-27 · Q21B (part 2) [1]: How does de Broglie hypothesis explain the stationary orbit?**
+    - de Broglie: a moving electron behaves like a matter wave of wavelength lambda = h/(mv); for a stable (stationary) orbit the electron wave must form a standing wave around the nucleus, possible only when the circumference is an integral multiple of the wavelength: 2*pi*r = n*lambda; substituting lambda = h/(mv): 2*pi*r = nh/(mv), or mvr = nh/(2*pi), exactly Bohr's quantization condition; stationary orbits are those in which the electron's matter wave forms a standing wave (stable, non-radiating) **[1]**
+- **Board 2025 · 55/B · Q27 (part 2) (VI paper) [1.5]: ... Using Bohr's second postulate, show that the circumference of n^th orbit in hydrogen atom is n times the de Broglie wavelength associated with the electron revolving in it.**
+    - from second postulate: m*v_n*r_n = n*h/(2*pi) **[0.5]**
+    - 2*pi*r_n = n*h/(m*v_n) **[0.5]**
+    - 2*pi*r_n = n*lambda **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q8(a) [2]: (a) How did de Broglie hypothesis provide an explanation for Bohr's second postulate for quantisation of orbital angular momentum of the orbiting electron in hydrogen atom ? Discuss.** (also in 2 other sets)
+    - a) figure *[note: no mark of its own]*: standing wave of loops around the circular orbit of radius r about the Nucleus, lambda marked by a curved double arrow over the top loops; For an electron moving in nth circular orbit of radius r_n, the total distance is circumference of the orbit. Thus 2 pi r_n = n lambda ........(1) where n = 1, 2, 3 -------- **[0.5]**
+    - lambda is de-Broglie wavelength associated with the electron in the nth orbit. Now lambda = h/p = h/(mv_n) ...........(2) **[0.5]**
+    - From equation (1) and (2) 2 pi r_n = nh/(mv_n) **[0.5]**
+    - mv_n r_n = nh/(2 pi) Which is quantum condition proposed by Bohr for the angular momentum of the electron. **[0.5]**
+
+## Reserved for mocks: don't use
+
+- 2025-5511-Q16, 2025-5511-Q20
+- 2025-5512-Q13, 2025-5512-Q20
+- 2025-5513-Q14, 2025-5513-Q20
+- 2025-5521-Q10, 2025-5521-Q11, 2025-5521-Q14
+- 2025-5522-Q08, 2025-5522-Q12, 2025-5522-Q15
+- 2025-5523-Q11, 2025-5523-Q12, 2025-5523-Q16
+- 2025-5541-Q30-i, 2025-5541-Q30-ii, 2025-5541-Q30-iii, 2025-5541-Q30A-iv, 2025-5541-Q30B-iv
+- 2025-5542-Q20, 2025-5542-Q29-i, 2025-5542-Q29-ii, 2025-5542-Q29-iii, 2025-5542-Q29A-iv, 2025-5542-Q29B-iv
+- 2025-5543-Q20, 2025-5543-Q29-i, 2025-5543-Q29-ii, 2025-5543-Q29-iii, 2025-5543-Q29A-iv, 2025-5543-Q29B-iv
+- 2025-5551-Q15, 2025-5551-Q16
+- 2025-5552-Q13, 2025-5552-Q14
+- 2025-5553-Q14, 2025-5553-Q16, 2025-5553-Q19-d1, 2025-5553-Q19-d2
+- 2025-5561-Q27-d1, 2025-5561-Q27-d2
+- 2025-5562-Q25
+- 2025-5563-Q20, 2025-5563-Q27-i, 2025-5563-Q27-ii, 2025-5563-Q27-iii
+- 2026-5511-Q08, 2026-5511-Q16
+- 2026-5512-Q06, 2026-5512-Q13
+- 2026-5513-Q08, 2026-5513-Q15
+- 2026-5521-Q04, 2026-5521-Q12, 2026-5521-Q26-a, 2026-5521-Q26-b
+- 2026-5522-Q03, 2026-5522-Q05
+- 2026-5523-Q09, 2026-5523-Q10
+- 2026-5533-Q28-a, 2026-5533-Q28-b
+- 2026-5541-Q11, 2026-5541-Q20
+- 2026-5542-Q05, 2026-5542-Q24-a, 2026-5542-Q24-b
+- 2026-5543-Q06
+- 2026-5551-Q10, 2026-5551-Q26B-i, 2026-5551-Q26B-ii
+- 2026-5552-Q01, 2026-5552-Q12, 2026-5552-Q24B-i, 2026-5552-Q24B-ii
+- 2026-5553-Q07, 2026-5553-Q27B-i, 2026-5553-Q27B-ii

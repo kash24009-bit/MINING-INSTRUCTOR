@@ -1,0 +1,724 @@
+# Physics · Chapter 10 Wave Optics · Chapter Bank
+
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+
+
+## 1. Wavefronts and Huygens' principle (§10.2)
+
+- **SQP 2026-27 · Q5 [1]: Which one of the following phenomenon is not explained by Huygens' construction of wave front? — A) Diffraction | B) Refraction | C) Reflection | D) Origin of spectra**
+    - (D) **[1]**
+- **SQP 2026-27 · Q6 [1]: If wave front from star in nearby galaxy is detected by a telescope at the top of some mountain in India then the shape of the wavefront detected will be — A) diverging spherical | B) converging spherical | C) plane | D) cylindrical**
+    - (C) **[1]**
+- **SQP 2026-27 · Q26 (part 1) [2]: Derive Snell's law of refraction using Huygens' wave theory.**
+    - Huygens' principle: every point on a wavefront acts as a source of secondary wavelets and the new wavefront at a later time is their common tangent (envelope); figure: plane incident wavefront AB meeting the boundary between medium 1 (u_1) and medium 2 (u_2), 'u_2 > u_1', at angle i; BC = u_1*tau in medium 1, wavelet radius AE = u_2*tau in medium 2, refracted wavefront CE tangent at E, angle r at A and at C; AE drawn longer than BC and r larger than i (the figure labels the speeds u_1, u_2 and the time tau; the text writes v_1, v_2, t) **[1]**
+    - point B advances to C: BC = v_1*t; from A a secondary wavelet of radius AE = v_2*t; refracted wavefront CE is the tangent to the wavelet from A; sin i = BC/AC; sin r = AE/AC; sin i/sin r = BC/AE = v_1*t/(v_2*t) = v_1/v_2; n = c/v, hence v_1/v_2 = n_1/n_2 *[note: sic; n = c/v gives v_1/v_2 = n_2/n_1]*; therefore n_1 sin i = n_2 sin r, Snell's law of refraction **[1]**
+- **SQP 2025-26 · Q26 [3]: Draw the reflected wave front for a plane wave front incident on a plane reflecting surface. Hence verify the laws of reflection using Huygen's principle.**
+    - diagram: incident plane wavefront AB, reflected wavefront CD, reflecting surface XY, normals N, angles i and r, points E, F, G **[1]**
+    - t = EF/c + FG/c = AF*sin(i)/c + FC*sin(r)/c = [AC*sin(r) + AF*(sin(i) - sin(r))]/c; AF differs for different rays, but light from all points of the incident wavefront must take the same time **[1]**
+    - t independent of AF only if sin(i) - sin(r) = 0: sin(i) = sin(r), i = r; hence proved **[1]**
+- **Compartment 2026 · 55/B/7 · Q14 (VI paper) [1]: Assertion (A) : The phase difference between any two points on a wavefront is zero. Reason (R) : A wavefront is the locus of all those points which are in the same phase.**
+    - (A) (inferred: A true and R true; a wavefront is by definition the locus of points in the same phase, so the phase difference between any two of its points is zero: R explains A) **[1]**
+- **Compartment 2025 · 55/S/1 · Q33B (part 1) [1]: (b) State Huygens principle.** (also in 2 other sets)
+    - Huygen's principle: Each point of the wavefront is the source of a secondary disturbance and the wavelets emanating from these points spread out in all directions with the speed of the wave. These wavelets emanating from the wavefront are usually referred to as secondary wavelets and if we draw a common tangent to all these spheres, we obtain the new position of the wavefront at a later time. **[1]**
+- **Compartment 2025 · 55/S/1 · Q33B (part 2) [4]: (b) ... Using it, draw a diagram and discuss the case of refraction of plane wave of light from a rarer medium to a denser medium at their plane interface. Hence derive Snell's law.** (also in 2 other sets)
+    - figure: incident plane wavefront AB meeting the surface PP' at angle i, medium 1 (speed v_1) above, medium 2 below with v_2 < v_1; BC = v_1*tau, wavelet of radius AE = v_2*tau from A; refracted wavefront CE at angle r **[1.5]**
+    - discussion: in time tau distance BC travelled by the incident plane wavefront with the velocity v_1 is v_1*tau. To determine the shape of the refracted wave wavefront, draw a sphere of radius v_2*tau (= AE) from point A and draw a tangent from C to E as shown in the diagram. **[0.5]**
+    - from the above diagram, triangle ABC and triangle AEC: sin(i) = BC/AC = v_1*tau/AC **[0.5]**
+    - and sin(r) = AE/AC = v_2*tau/AC **[0.5]**
+    - sin(i)/sin(r) = v_1/v_2 ... (1) **[0.5]**
+    - as n_1 = c/v_1 and n_2 = c/v_2, therefore v_1/v_2 = n_1/n_2 ... (2); from equations (1) and (2): n_1*sin(i) = n_2*sin(r) **[0.5]**
+- **SQP 2023-24 · Q31B(i-d1) [part marks not printed]: i. Define a wavefront.**
+    - (i) A wavefront is defined as a surface of constant phase. *[note: printed with no mark of its own: the scheme prints one 1M for all of (i), below the two differences]* **[0]**
+- **SQP 2023-24 · Q31B(i-d2) [1]: i. ... How is it different from a ray?**
+    - (a) The ray indicates the direction of propagation of wave while the wavefront is the surface of constant phase. (b) The ray at each point of a wavefront is normal to the wavefront at that point. *[note: the 1M printed below (b) covers all of (i)]* **[1]**
+- **SQP 2023-24 · Q31B(ii) [2]: ii. Using Huygens's construction of secondary wavelets draw a diagram showing the passage of a plane wavefront from a denser to a rarer medium. Using it verify Snell's law.**
+    - (ii) AB: Incident Plane Wave Front & CE is Refracted Wave front. Sin i = BC/AC & Sin r = AE/AC; Sin i/Sin r = BC/AE = v_1/v_2 = constant; figure: Medium I (Denser) above and Medium II (Rarer) below the interface PP'; incident wavefront AB, refracted wavefront CE, angles i and r marked **[2]**
+- **Board 2024 · 55/1/1 · Q33B(i-d1) [0.5]: (b) (i) State Huygens' principle.** (also in 2 other sets)
+    - (i) each point of the wavefront is the source of a secondary disturbance and the wavelets emanating from these points spread out in all directions with the speed of the wave; these wavelets emanating from the wavefront are usually referred to as secondary wavelets and if we draw a common tangent to all these spheres, we obtain the new position of the wavefront at a later time *[note: the first sentence is printed twice, first ending "with the spread of the wave", then "with the speed of the wave"]* **[0.5]**
+- **Board 2024 · 55/1/1 · Q33B(i-d2) [1.5]: (b) (i) A plane wave is incident at an angle i on a reflecting surface. Construct the corresponding reflected wavefront. Using this diagram, prove that the angle of reflection is equal to the angle of incidence.** (also in 2 other sets)
+    - figure: plane mirror MN; incident wavefront AB meeting the surface at A at angle i; secondary wavelet from A; reflected wavefront CE from C tangent to it; angles i at A and r at C; labels Incident wavefront, Reflected wavefront **[0.5]**
+    - triangle EAC is congruent to triangle BAC; so angle i = angle r **[1]**
+- **Board 2024 · 55/5/1 · Q33A(i) [3]: (a) (i) A plane light wave propagating from a rarer into a denser medium, is incident at an angle i on the surface separating two media. Using Huygen's principle, draw the refracted wave and hence verify Snell's law of refraction.** (also in 2 other sets)
+    - (a) (i) figure: Huygens' construction for refraction: incident wavefront AB in medium 1 (speed v_1) reaching the surface PP' at A, BC = v_1*tau, secondary wavelet from A of radius AE = v_2*tau in medium 2 (v_2 < v_1), refracted wavefront CE tangent to it, angles i and r marked **[1]**
+    - considering triangles ABC and AEC: sin i = BC/AC = v_1*tau/AC ---(1) and sin r = AE/AC = v_2*tau/AC ---(2) **[0.5]**
+    - from equation (1) and equation (2) sin i/sin r = v_1/v_2 ---(3) **[0.5]**
+    - if c represents the speed of light in vacuum, then n_1 = c/v_1 and n_2 = c/v_2 **[0.5]**
+    - in terms of refractive indices n_1 sin i = n_2 sin r, which is Snell's law of refraction **[0.5]**
+- **Compartment 2024 · 55/B/S · Q8 (VI paper) [1]: The phase difference between any two points on a wavefront of a wave is : — A) pi | B) pi/2 | C) Zero | D) pi/6**
+    - (C) **[1]**
+- **Compartment 2024 · 55/S/1 · Q20 (part 1) [1]: State Huygens principle.** (also in 2 other sets)
+    - Huygens Principle: Each point of the wavefront is the source of a secondary disturbance and the wavelets emanating from these points spread out in all directions with the speed of the wave. These wavelets emanating from the wavefront are usually referred to as secondary wavelets and if we draw a common tangent to all these spheres, we obtain the new position of the wavefront at a later time. **[1]**
+- **Compartment 2024 · 55/S/1 · Q20 (part 2) [1]: ... Using it draw a diagram showing the details of passage of a plane wave from a denser into a rarer medium.** (also in 2 other sets)
+    - figure: Huygens' construction, denser to rarer: Medium 1 (shaded, speed v_1) above, Medium 2 (speed v_2) below, v_2 > v_1; incident wavefront AB meets the surface at A at angle i; B reaches C in time tau (BC = v_1*tau); wavelet from A of radius AE = v_2*tau; refracted wavefront CE at angle r; dotted normal at A; labels Incident wavefront, Refracted wavefront **[1]**
+- **Board 2023 · 55/1/1 · Q21A [2]: (a) Using Huygens' principle, draw a ray diagram showing the propagation of a plane wave refracting at a plane surface separating two media. Also verify Snell's law of refraction.** (also in 2 other sets)
+    - ray diagram: Huygens construction for refraction at the plane surface PP' between medium 1 and medium 2 (v_2 < v_1): incident wavefront AB at angle i, BC = v_1*tau, AE = v_2*tau, refracted wavefront CE at angle r **[1]**
+    - AB is incident wave front, incident at an angle i; tau is time taken by the wave front to travel distance BC; BC = v_1*tau where v_1 is speed of wave in medium 1; sphere of radius v_2*tau, where v_2 is speed of wave in medium 2; CE, the tangent from C on the sphere, is the refracted wave front; sin i = BC/AC = v_1*tau/AC; sin r = AE/AC = v_2*tau/AC **[0.5]**
+    - sin i/sin r = v_1/v_2 = n_21 **[0.5]**
+- **Board 2023 · 55/3/1 · Q21A (part 1) [1]: (a) State Huygens' principle. How did Huygens explain the absence of the backwave ?** (also in 2 other sets)
+    - Statement: Each point of the wavefront is the source of secondary disturbance in all directions. **[0.5]**
+    - Common tangent to all the secondary wavelets gives new position of the wavefront. **[0.5]**
+- **Board 2023 · 55/3/1 · Q21A (part 2) [1]: (a) State Huygens' principle. How did Huygens explain the absence of the backwave ?** (also in 2 other sets)
+    - Explanation: Light energy cannot travel in backward direction. **[1]**
+- **Board 2023 · 55/5/1 · Q14 [1]: According to Huygens principle, the amplitude of secondary wavelets is — A) equal in both the forward and the backward directions. | B) maximum in the forward direction and zero in the backward direction. | C) large in the forward direction and small in the backward direction. | D) small in the forward direction and large in the backward direction.** (also in 1 other set)
+    - (B) **[1]**
+- **Board 2023 · 55/5/1 · Q26A (part 1) [1]: (a) A plane wave-front propagating in a medium of refractive index mu_1 is incident on a plane surface making an angle of incidence (i). It enters into a medium of refractive index mu_2 (mu_2 > mu_1). Use Huygen's construction of secondary wavelets to trace the retracted (sic) wave-front.** (also in 2 other sets)
+    - ray diagram: Huygens construction for refraction at the plane surface PP' between Medium 1 (above, v_1) and Medium 2 (below, shaded, v_2 < v_1): incident ray A'A at angle i to the normal at A; incident wavefront AB at angle i to the surface; BC = v_1 tau; arc of radius AE = v_2 tau about A; refracted wavefront CE at angle r **[1]**
+- **Board 2023 · 55/5/1 · Q26A (part 2) [2]: (a) A plane wave-front propagating in a medium of refractive index mu_1 is incident on a plane surface making an angle of incidence (i). It enters into a medium of refractive index mu_2 (mu_2 > mu_1). ... Hence verify Snell's law of refraction.** (also in 2 other sets)
+    - AB is incident wavefront, incident at an angle i. let tau be the time taken by wavefront to travel distance BC. BC = v_1 tau where v_1 is speed of wave in medium 1. To determine shape of refracted wavefront, we draw a sphere of radius v_2 tau, where v_2 is speed of wave in medium 2. **[0.5]**
+    - CE represents a tangent drawn from point C on sphere, CE is the refracted wavefront. sin i = BC/AC = v_1 tau/AC and *[note: half printed between these two lines]* **[0.5]**
+    - sin r = AE/AC = v_2 tau/AC. Where i and r are the angles of incidence and refraction, respectively. **[0.5]**
+    - sin i/sin r = v_1/v_2 = mu_2/mu_1; mu_1 sin i = mu_2 sin r. This is the Snell's law of refraction. **[0.5]**
+- **Board 2023 · 55/5/1 · Q26B (part 1) [1]: (b) Using Huygen's construction, show how a plane wave is reflected from a surface.** (also in 2 other sets)
+    - ray diagram: reflecting surface MN; incident wavefront AB at angle i to MN (incident rays downward to A and C); B to C = v tau; normal at A dotted; reflected wavefront CE at angle r to MN, E above A; reflected rays upward **[1]**
+- **Board 2023 · 55/5/1 · Q26B (part 2) [2]: (b) Using Huygen's construction, show how a plane wave is reflected from a surface. Hence verify the law of reflection.** (also in 2 other sets)
+    - Consider a plane wave AB incident at an angle i on a reflecting surface MN. If v is the speed of the wave in the medium and if tau represents the time taken by the wavefront to advance from the point B to C then the distance BC = v tau **[0.5]**
+    - In order to construct the reflected wavefront, draw a sphere of radius v tau from the point A. Let CE represent the tangent plane, drawn from the point C to this sphere. In triangle AEC and triangle ABC: AE = BC = v tau **[0.5]**
+    - angle CEA = angle ABC (90 deg each); AC is common side; triangle AEC congruent to triangle AEC *[note: sic; triangle AEC congruent to triangle CBA]* **[0.5]**
+    - (because) angle i = angle r. This is the law of reflection. **[0.5]**
+- **Compartment 2023 · 55/B · Q33A(i-d1) (VI paper) [0.5]: (a) (i) What is a wavefront ? What is the direction of a beam of light with respect to the wavefront associated with it ?**
+    - (a) (i) A wavefront is defined as a surface of constant phase. **[0.5]**
+- **Compartment 2023 · 55/B · Q33A(i-d2) (VI paper) [0.5]: (a) (i) What is a wavefront ? What is the direction of a beam of light with respect to the wavefront associated with it ?**
+    - Perpendicular **[0.5]**
+- **Compartment 2023 · 55/B · Q33A(ii-d1) (VI paper) [1]: (ii) State Huygens' principle. Using it, explain the propagation of light.**
+    - (ii) Each point of the wavefront is the source of a secondary disturbance and the wavelets emanating from these points spread out in all directions with the speed of the wave. These wavelets emanating from the wavefront are usually referred to as secondary wavelets and if we draw a common tangent to all these spheres, we obtain the new position of the wavefront at a later time. **[1]**
+- **Compartment 2023 · 55/B · Q33A(ii-d2) (VI paper) [1]: (ii) State Huygens' principle. Using it, explain the propagation of light.**
+    - All the secondary sources emit wavelets and tangent drawn to all the wavelets gives the position of new wavefront at any later time. **[1]**
+- **SQP 2021-22 · Q7 (part 1) [1]: Define wavefront. Draw the shape of refracted wavefront when the plane incident wave undergoes refraction from optically denser medium to rarer medium. Hence prove Snell's law of refraction.**
+    - A locus of points, which oscillate in phase is called a wavefront. **[1]**
+- **SQP 2021-22 · Q7 (part 2) [2]: Define wavefront. Draw the shape of refracted wavefront when the plane incident wave undergoes refraction from optically denser medium to rarer medium. Hence prove Snell's law of refraction.**
+    - Diagram: refraction of a plane wavefront at PP' from Medium 1 into Medium 2 (shaded): incident wavefront AB with BC = v_1*tau, refracted wavefront CE with AE = v_2*tau, angles i and r, label v_2 < v_1 *[note: sic; the question asks for refraction from an optically denser to a rarer medium, v_2 > v_1, refracted wavefront bending away from the normal; this diagram shows rarer to denser]* **[1]**
+    - Diagram; Proof n_1 sin i = n_2 sin r (Derivation); This is the Snell's law of refraction. **[1]**
+- **Board 2022 (Term 2) · 55/1/3 · Q6 [3]: Using Huygen's principle, for a plane wavefront incident on a plane reflecting surface, draw the reflected wavefront. Hence prove laws of reflection.**
+    - diagram of the reflected wavefront: plane reflecting surface MN; incident wavefront AB, right angle at B with the incident ray through B to C; incident ray to A at angle i to the normal (dotted) and angle i between AB and MN at A; reflected ray from A through E, arc of the secondary wavelet at E; reflected wavefront EC at angle r to MN at C; labels Incident wavefront, Reflected wavefront **[1]**
+    - Delta EAC and Delta BAC are congruent (RHS congruency) **[1]**
+    - therefore angle i = angle r **[0.5]**
+    - The plane of mirror is perpendicular to plane of paper hence the incident ray, reflected ray and normal ray lie in same plane. **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q11B [3]: (b) A plane wavefront is propagating from a rarer into a denser medium. Use Huygens principle to show the refracted wavefront and verify Snell's law.** (also in 2 other sets)
+    - (b) Huygens construction: incident wavefront AB with ray A'A in Medium 1 (speed v_1) at angle i to the normal at A, BC = v_1 tau; refracted wavefront CE in Medium 2 (v_2 < v_1), AE = v_2 tau, angle r; surface PP' **[1]**
+    - We consider, refracted wavefront CE and triangles ABC & AEC. From the triangles we obtained *[note: printed with no mark of its own]*; sin i = BC/AC = v_1 tau/AC **[0.5]**
+    - sin r = AE/AC = v_2 tau/AC **[0.5]**
+    - Thus sin i/sin r = v_2/v_1 *[note: sic; sin i/sin r = v_1 tau/v_2 tau = v_1/v_2]* **[0.5]**
+    - We know n = c/v, So sin i/sin r = n_2/n_1, which is the Snell's law. *[note: the last words are printed below the mark, with none of their own]* **[0.5]**
+- **Compartment 2022 · 55/6/1 · Q6B [3]: (b) A plane wavefront is incident on a surface separating two media of refractive indices n_1 and n_2 (> n_1). With the help of a suitable diagram, explain its propagation from the rarer to denser medium. Hence, verify Snell's law.** (also in 2 other sets)
+    - (b) diagram: plane incident wavefront AB at angle i to the surface PP' (Medium 1 above, speed v_1; Medium 2 below, shaded, v_2 < v_1); ray A'A at angle i to the normal at A (dotted); B travels BC = v_1 tau to C while the wavelet from A travels AE = v_2 tau; refracted wavefront EC at angle r to the surface, AE at angle r to the normal; labels Incident wavefront, Refracted wavefront **[1]**
+    - Consider the triangles ABC and AEC, we readily obtain Sin i = BC/AC = v_1 tau/AC And Sin r = AE/AC = v_2 tau/AC **[0.5]**
+    - where i and r are the angles of incidence and refraction, respectively. Thus we obtain Sin i/Sin r = v_1/v_2 ------(1) **[0.5]**
+    - If c represents the speed of light in vacuum, then, n_1 = c/v_1 **[0.5]**
+    - and n_2 = c/v_2 are known as the refractive indices of medium 1 and medium 2, respectively. In terms of the refractive indices, eq. (1) can be written as n_1 sin i = n_2 sin r. This is the Snell's law of refraction. **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q11B(i-d1) [1]: (b) (i) State Huygens' principle. How did Huygens explain the absence of secondary wavelets in the backward direction ?**
+    - (b) Each point on a wavefront acts as the new source of secondary wavelets which also travel with the speed of the original wavefront of the secondary wavelets **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q11B(i-d2) [1]: (b) (i) State Huygens' principle. How did Huygens explain the absence of secondary wavelets in the backward direction ?**
+    - The amplitude of the secondary wavelet, according to Huygen's argument, is maximum in the forward direction and zero in the backward direction. **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q11B(ii-I) [0.5]: (ii) What is the shape of a wavefront emanating from (I) a point source, ...**
+    - (i) spherical **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q11B(ii-II) [0.5]: (ii) What is the shape of a wavefront emanating from ... and (II) a linear source ?**
+    - (ii) cylindrical **[0.5]**
+
+## 2. Light entering another medium (§10.3)
+
+- **SQP 2026-27 · Q26 (part 2) [1]: What prediction of the wave theory was later experimentally verified?**
+    - prediction of wave theory later experimentally verified: light travels more slowly in an optically denser medium than in a rarer medium, v proportional to 1/n; verified by Foucault (and later Fizeau), who showed that the speed of light in water is less than in air, contradicting the corpuscular (Newtonian) theory **[1]**
+- **Compartment 2025 · 55/B/S · Q30(i) (VI paper) [1]: (i) How will the speed and the wavelength of light change in the liquid ? — A) decreases, decreases | B) decreases, increases | C) increases, increases | D) increases, decreases**
+    - (A) **[1]**
+- **Compartment 2022 · 55/6/3 · Q8(b-i) [0.5]: (b) Light travels from a rarer to a denser medium. How will (i) the energy carried, and (ii) the wavelength of the light wave, be affected ?**
+    - (b) (i) No effect *[note: box: (b) Effect of change in medium, (i) On energy carried 1/2; the box lists no (ii), so it adds up to 2.5 against the 3 printed beside the lines]* **[0.5]**
+- **Compartment 2022 · 55/6/3 · Q8(b-ii) [0.5]: (b) Light travels from a rarer to a denser medium. How will (i) the energy carried, and (ii) the wavelength of the light wave, be affected ?**
+    - (c) (ii) Wavelength decreases *[note: printed (c) (ii) for the paper's (b)(ii); the description box does not list this part]* **[0.5]**
+
+## 3. Wavefronts at lenses and mirrors (§10.3)
+
+- **Board 2023 · 55/3/1 · Q21B(i) [1]: (b) Use Huygens' principle to show reflection/refraction of a plane wave by (i) concave mirror, and (ii) a convex lens.** (also in 2 other sets)
+    - diagram (i): incident plane wave *[note: arrows to the right]* meeting a concave mirror of radius R; reflected spherical wavefront of radius R/2 converging to F **[1]**
+- **Board 2023 · 55/3/1 · Q21B(ii) [1]: (b) Use Huygens' principle to show reflection/refraction of a plane wave by (i) concave mirror, and (ii) a convex lens.** (also in 2 other sets)
+    - diagram (ii): incident plane wave *[note: arrows to the right]* passing through a convex lens; emerging spherical wavefront of radius f **[1]**
+- **Board 2023 · 55/4/1 · Q11 [1]: A plane wavefront is incident on a concave mirror of radius of curvature R. The radius of the refracted (sic) wavefront will be : — A) 2R | B) R | C) R/2 | D) R/4** (also in 2 other sets)
+    - (C) R/2 for students who have opted to answer the question in Hindi medium only. English medium students - There is misprint in the English version of the question as the word 'reflected' appear as 'refracted'. Therefore full mark to be awarded to each student who have opted to answer the question in English medium. **[1]**
+- **Compartment 2023 · 55/C/1 · Q13 [1]: A plane wave is incident on a concave mirror of radius of curvature R. The reflected wave is a spherical wave of radius : — A) R/4 | B) R/2 | C) R | D) 2R** (also in 2 other sets)
+    - (B) **[1]**
+
+## 4. Interference (§10.4)
+
+- **SQP 2025-26 · Q15 [1]: Assertion (A): Two light sources emitting waves of similar wavelengths are coherent. Reason (R): Two light sources emitting waves having zero or constant phase difference are known as coherent sources. — see ARSET (Q13 extra)**
+    - (D) **[1]**
+- **Board 2026 · 55/B · Q26 (VI paper) [3]: What are coherent sources of light ? Why are coherent sources of light required to produce interference of light ? Give an example of interference of light in daily life.**
+    - coherent sources of light: the sources which emit light waves with the same frequency, wavelength and no phase difference or a constant phase difference between them **[1]**
+    - if two sources are coherent, the phase difference at any point will not change with time and we have a stable interference pattern, i.e. the positions of maxima and minima do not change with time; hence coherent sources are essential for observing a sustained interference pattern **[1]**
+    - example: light waves interacting in soap bubbles or oil films on water surface **[1]**
+- **Board 2025 · 55/7/1 · Q19 (part 2) [1]: ... Light waves from two pinholes illuminated by two sodium lamps do not produce interference patterns. Explain why.**
+    - the light wave coming out of two independent source of light will not have constant phase with time **[1]**
+- **Compartment 2025 · 55/B/S · Q30(iv) (VI paper) [1]: (iv) The intensity at the dark fringes in the interference pattern can be zero when the two interfering waves have : — A) same frequency, same intensity and stable phase difference pi. | B) same frequency, same intensity and stable phase difference zero. | C) different frequency, different intensity and stable phase difference pi. | D) different frequency, different intensity and stable phase difference zero.**
+    - (A) **[1]**
+- **Board 2024 · 55/1/1 · Q33B(ii-d1) [0.5]: (b) (ii) What are the coherent sources of light ?** (also in 2 other sets)
+    - (ii) two sources are said to be coherent if the phase difference between them does not change with time **[0.5]**
+- **Board 2024 · 55/1/1 · Q33B(ii-d2) [1]: (b) (ii) Can two independent sodium lamps act like coherent sources ? Explain.** (also in 2 other sets)
+    - No, two independent sodium lamps cannot be coherent **[0.5]**
+    - two independent sodium lamps cannot be coherent as the phase between them does not remain constant with time **[0.5]**
+- **Board 2024 · 55/3/3 · Q19 (part 1) [1]: What is a sustained or stable interference pattern ?**
+    - when position of maxima and minima is not changing with time, interference pattern is called sustained or stable interference **[1]**
+- **Board 2024 · 55/3/3 · Q19 (part 2) [1]: ... What are the conditions for obtaining such an interference pattern ?**
+    - light sources must be coherent **[1]**
+- **Board 2024 · 55/4/1 · Q16 [1]: Assertion (A) : In interference and diffraction of light, light energy reduces in one region producing a dark fringe. It increases in another region and produces a bright fringe. Reason (R) : This happens because energy is not conserved in the phenomena of interference and diffraction.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/B · Q33A(i-d1) (VI paper) [1]: (a) (i) What are coherent sources of light ?**
+    - Coherent light sources are those sources which emit light waves with the same frequency/wavelength and have a constant phase difference. **[1]**
+- **Board 2024 · 55/B · Q33A(i-d2) (VI paper) [1]: (a) (i) ... Briefly explain how a pair of coherent sources are obtained in a Young's double-slit experiment.**
+    - A pair of coherent sources is obtained in Young's Double Slit Experiment by illuminating two identical narrow slits by a monochromatic source of light equidistant from the slits. **[1]**
+- **Board 2024 · 55/B · Q33A(i-d3) (VI paper) [1]: (a) (i) ... Mention the conditions for constructive and destructive interferences in this experiment.**
+    - For Constructive Interference: Phase difference = 2n*pi, n = 0,1,2,... **[0.5]**
+    - For Destructive Interference: Phase difference = (2n+1)*pi, n = 0,1,2,... **[0.5]**
+- **Compartment 2024 · 55/B/S · Q33B(i-2) (VI paper) [1]: (b) (i) Give reasons for the following : ... (2) Two sodium lamps (independent) cannot emit coherent lights.**
+    - (2) Two sodium lamps which are independent cannot emit coherent lights as two independent sources cannot produce waves which have no phase difference or have constant phase difference between them. **[1]**
+- **Board 2023 · 55/4/1 · Q29B(i) [2]: (b) (i) In a Young's double-slit experiment SS_2 - SS_1 = lambda/4, where S_1 and S_2 are the two slits as shown in the figure. Find the path difference (S_2P - S_1P) for constructive and destructive interference at P. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) (i) Net path difference between two waves reaching on the screen through two slits is given as SS_2P - SS_1P = (SS_2 - SS_1) + (S_2P - S_1P); Delta x = lambda/4 + (S_2P - S_1P). For constructive interference Delta x = n lambda; therefore (S_2P - S_1P) = n lambda - lambda/4 = lambda(n - 1/4) **[1]**
+    - For destructive interference Delta x = (2n - 1) lambda/2; Delta x = lambda/4 + (S_2P - S_1P); S_2P - S_1P = (2n - 1) lambda/2 - lambda/4 = (lambda/4)[4n - 3] **[1]**
+- **Compartment 2023 · 55/B · Q33A(iii) (VI paper) [2]: (iii) State two conditions necessary for light from two sources to be coherent.**
+    - (iii) (i) Two sources must emit light of same frequency. **[1]**
+    - (ii) Phase difference between two light sources either should be zero or having a constant phase difference i.e. should not change with time. **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q12(I) [1]: I. Consider the following waves : (i) y_1 = a sin(omega t) (ii) y_2 = a sin(2 omega t) (iii) y_3 = a sin(2 omega t + phi) (iv) y_4 = a sin(4 omega t + pi/2) Which pair of the waves coming from two sources S_1 and S_2 will produce interference ? — A) (i) and (ii) | B) (ii) and (iii) | C) (iii) and (iv) | D) (iv) and (i)** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q12(b) [1]: (b) What will happen to the pattern on the screen, when the two slits S_1 and S_2 are replaced by two independent but identical sources ? (i) The intensity of pattern will increase (ii) The intensity of pattern will decrease (iii) The number of fringes will become double (iv) No pattern will be observed on the screen — A) The intensity of pattern will increase | B) The intensity of pattern will decrease | C) The number of fringes will become double | D) No pattern will be observed on the screen** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q12(c) [1]: (c) Two sources of light are said to be coherent, when both emit light waves of : (i) same amplitude and have a varying phase difference. (ii) same wavelength and a constant phase difference. (iii) different wavelengths and same intensity. (iv) different wavelengths and a constant phase difference. — A) same amplitude and have a varying phase difference. | B) same wavelength and a constant phase difference. | C) different wavelengths and same intensity. | D) different wavelengths and a constant phase difference.** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q12(e) [1]: (e) The total path difference between two waves meeting at points P_1 and P_2 on the screen are (3*lambda/2) and 2*lambda respectively. Then : (i) bright fringes are formed at both points. (ii) dark fringes are formed at both points. (iii) a bright fringe is formed at P_1 and a dark fringe is formed at P_2. (iv) a bright fringe is formed at P_2 and a dark fringe is formed at P_1. — A) bright fringes are formed at both points. | B) dark fringes are formed at both points. | C) a bright fringe is formed at P_1 and a dark fringe is formed at P_2. | D) a bright fringe is formed at P_2 and a dark fringe is formed at P_1.** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q11B(i) [1]: (b) (i) State two conditions for two light sources to be coherent.** (also in 2 other sets)
+    - (i) The two sources should emit the waves in the same phase or with a constant phase difference. **[0.5]**
+    - The two sources must continuously emit light wave of the same wavelength. **[0.5]**
+- **Board 2022 (Term 2) · 55/4/2 · Q7(b) [1]: (b) Mention the conditions for the two sources to be coherent.**
+    - b) Two sources must have same frequency and constant or zero phase difference / constant or zero path difference. **[1]**
+- **Compartment 2022 · 55/6/2 · Q1(b) [1]: (b) Write the conditions under which two light sources are said to be coherent.**
+    - b) (i) The waves from two light sources should have zero or constant phase difference. **[0.5]**
+    - (ii) The waves should be of same frequency/wavelength. **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q8A(i) [1]: (a) (i) Two independent monochromatic sources of light cannot constitute coherent sources. Explain.**
+    - (a) (i) Explanation: Two different monochromatic sources can not act as coherent sources because they can not emit light waves having the same phase or having a constant phase difference. **[1]**
+- **Compartment 2022 · 55/B/6 · Q12(a) (VI paper) [1]: (a) Two waves superimpose to produce stable interference. The waves must have : (i) same amplitudes and varying phase difference. (ii) different amplitudes and varying phase difference. (iii) different wavelengths and constant phase difference. (iv) same wavelengths and constant phase difference. — A) same amplitudes and varying phase difference. | B) different amplitudes and varying phase difference. | C) different wavelengths and constant phase difference. | D) same wavelengths and constant phase difference.**
+    - (D) **[1]**
+- **Compartment 2022 · 55/B/6 · Q12(b) (VI paper) [1]: (b) Light added to light can produce darkness. This phenomenon is known as : (i) Dispersion (ii) Scattering (iii) Interference (iv) Polarization — A) Dispersion | B) Scattering | C) Interference | D) Polarization**
+    - (C) **[1]**
+
+## 5. Intensity of interfering waves (§10.4)
+
+- **Compartment 2026 · 55/7/1 · Q33B(a-i) [1]: (a) Differentiate between interference and diffraction of light. Two coherent light waves, each of intensity I_0 produce interference pattern on a screen. Find the intensity at a point at which the path difference between them is (i) lambda/3** (also in 2 other sets)
+    - (i) Delta p = lambda/3; phi = (2*pi/lambda)*(lambda/3) = 2*pi/3 **[0.5]**
+    - I = 4*I_0*cos^2(pi/3) = I_0 **[0.5]**
+- **Compartment 2026 · 55/7/1 · Q33B(a-ii) [1]: (a) Differentiate between interference and diffraction of light. Two coherent light waves, each of intensity I_0 produce interference pattern on a screen. Find the intensity at a point at which the path difference between them is (ii) lambda/4.** (also in 2 other sets)
+    - (ii) I = 4*I_0*cos^2(phi/2); Delta p = lambda/4; phi = (2*pi/lambda)*(lambda/4) = pi/2 **[0.5]**
+    - I = 4*I_0*cos^2(pi/4) = 2*I_0 **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q19 (VI paper) [2]: Light waves from two coherent sources of intensity ratio 1 : 81 interfere to form a fringe pattern. Calculate the ratio of the intensity at the maxima and at the minima in the interference pattern.**
+    - I_max/I_min = (sqrt(I_1) + sqrt(I_2))^2/(sqrt(I_1) - sqrt(I_2))^2 **[0.5]**
+    - = (I_1 + I_2 + 2*sqrt(I_1*I_2))/(I_1 + I_2 - 2*sqrt(I_1*I_2)) **[0.5]**
+    - with I_1 = I, I_2 = 81I: = (82I + 18I)/(82I - 18I) **[0.5]**
+    - = 100/64 = 25/16 (I_max : I_min = 25 : 16) **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q33B(ii) (VI paper) [2]: (b) (ii) Find the ratio of intensities at two points P and Q on a screen in Young's double slit experiment where waves from two slits S_1 and S_2 have path difference of (I) 0, and (II) lambda/4, respectively.**
+    - (ii) phase difference phi = (2*pi/lambda) x path difference; resultant intensity I = 4*I_0*cos^2(phi/2) (two waves of equal intensity I_0) **[0.5]**
+    - (I) at P: path difference 0, phi = 0: I_P = 4*I_0 **[0.5]**
+    - (II) at Q: path difference lambda/4, phi = pi/2: I_Q = 4*I_0*cos^2(pi/4) = 2*I_0 **[0.5]**
+    - I_P : I_Q = 4*I_0 : 2*I_0 = 2 : 1 **[0.5]**
+- **SQP 2024-25 · Q18B [2]: In Young's double-slit experiment using monochromatic light of wavelength lambda, the intensities of two sources are I. What is the intensity of light at a point where path difference between wavefronts is lambda/4?**
+    - (II) Net I = I_1 + I_2 + 2*sqrt(I_1)*sqrt(I_2)*cos(Phi) **[0.5]**
+    - since I_1 = I_2 = I: Net I = I + I + 2I cos(Phi) = 2I(1 + cos(Phi)) = 2I(2 cos^2(Phi/2)) **[0.5]**
+    - for path difference lambda/4, phase difference is pi/2 **[0.5]**
+    - Net I = 4I cos^2(pi/4); Net I = 2I **[0.5]**
+- **Board 2025 · 55/7/1 · Q33B(i) [3]: (b) (i) Two coherent light waves, each of intensity I_0 superpose each other and produce interference pattern on a screen. Obtain the expression for the resultant intensity at a point where the phase difference between the waves is phi. Write its maximum and minimum possible values.** (also in 2 other sets)
+    - (i) y_1 = a*cos(omega*t); y_2 = a*cos(omega*t + phi) **[0.5]**
+    - according to principle of superposition y = y_1 + y_2 = a[cos(omega*t) + cos(omega*t + phi)] **[0.5]**
+    - = 2a*cos(phi/2)*cos(omega*t + phi/2); y = A*cos(omega*t + phi/2), where A = 2a*cos(phi/2) **[0.5]**
+    - I = kA^2; I = k(4a^2*cos^2(phi/2)); I = 4I_0*cos^2(phi/2) **[0.5]**
+    - maximum value I = 4I_0 **[0.5]**
+    - minimum value I = 0 **[0.5]**
+- **Board 2025 · 55/7/2 · Q19 [2]: The ratio of the intensities at maxima to minima in Young's double-slit experiment is 25 : 9. Calculate the ratio of intensities of the interfering waves.**
+    - given, I_max/I_min = 25/9 **[0.5]**
+    - I_max/I_min = (a_1 + a_2)^2/(a_1 - a_2)^2 = 25/9 **[0.5]**
+    - 3(a_1 + a_2) = 5(a_1 - a_2); a_1/a_2 = 4/1 **[0.5]**
+    - I_1/I_1 = 16/1 *[note: sic; I_1/I_2 = (a_1/a_2)^2 = 16/1]* **[0.5]**
+- **Board 2025 · 55/7/3 · Q18 [2]: In a Young's double-slit experiment, the intensity at the central maximum in the interference pattern on the screen is I_0. Find the intensity at a point on the screen where the path difference between the interfering waves is lambda/6.**
+    - I_0 = I_1 + I_2 + 2*sqrt(I_1)*sqrt(I_2)*cos(phi) **[0.5]**
+    - = I + I + 2I*cos(0 deg) **[0.5]**
+    - = 2I + 2I = 4I; I = I_0/4 **[0.5]**
+    - intensity at point P: I' = I + I + 2I*cos(pi/3) = 3I = 3I_0/4 **[0.5]**
+- **Board 2025 · 55/B · Q33A(B) (VI paper) [2.5]: (a) (B) Two coherent waves of amplitude A_1 and A_2 are used in an interference experiment. Derive expression for the ratio of minimum and maximum intensities of light obtained in the interference pattern.**
+    - intensity of resultant wave: I proportional to A^2 (where A is amplitude of resultant wave) **[0.5]**
+    - A = sqrt(A_1^2 + A_1^2 + 2*A_1*A_2*cos(phi)) *[note: sic; A_1^2 + A_2^2]* **[0.5]**
+    - A_max = (A_1 + A_2)^2 *[note: sic; A_max = A_1 + A_2, so I_max proportional to (A_1 + A_2)^2]* **[0.5]**
+    - A_min = (A_1 - A_2)^2 *[note: sic; A_min = |A_1 - A_2|, so I_min proportional to (A_1 - A_2)^2]* **[0.5]**
+    - I_min/I_max = (A_1 - A_2)^2/(A_1 + A_2)^2 **[0.5]**
+- **Board 2024 · 55/2/1 · Q18A [2]: (a) Two waves, each of amplitude 'a' and frequency 'omega' emanating from two coherent sources of light superpose at a point. If the phase difference between the two waves is phi, obtain an expression for the resultant intensity at that point.** (also in 2 other sets)
+    - (a) x_1 = a cos(omega*t); x_2 = a cos(omega*t + phi) **[0.5]**
+    - x = x_1 + x_2 = a(cos(omega*t) + cos(omega*t + phi)) = a(2 cos(omega*t + phi/2) cos(phi/2)) = 2a cos(phi/2) cos(omega*t + phi/2) **[0.5]**
+    - intensity I = K (amplitude)^2 where K is a constant; = K(2a cos(phi/2))^2 **[0.5]**
+    - = 4I_0 cos^2(phi/2); I_o = Ka^2 = intensity of each incident wave **[0.5]**
+- **Board 2024 · 55/2/1 · Q33A(iii) [2]: (a) (iii) In Young's double-slit experiment using monochromatic light of wavelength lambda, the intensity of light at a point on the screen, where path difference is lambda, is K units. Find the intensity of light at a point on the screen where the path difference is lambda/6.** (also in 2 other sets)
+    - (iii) path difference (Delta) = lambda; phi = 2*pi*Delta/lambda; phi = 2*pi **[0.5]**
+    - I = 4I_0 cos^2(phi/2); K = 4I_0 cos^2(pi) = 4I_0 **[0.5]**
+    - path difference = lambda/6; phi = pi/3 **[0.5]**
+    - I = 4I_0 cos^2(pi/6) = 4I_0 x 3/4 = (3/4) K **[0.5]**
+- **Board 2024 · 55/3/1 · Q33B(i) [3]: (b) (i) The displacement of two light waves, each of amplitude 'a' and frequency omega, emanating from two coherent sources of light, are given by y_1 = a*cos(omega*t) and y_2 = a*cos(omega*t + phi). phi is the phase difference between the two waves. These light waves superpose at a point. Obtain the expression for the resultant intensity at that point.** (also in 2 other sets)
+    - (b) (i) y_1 = a cos(omega t); y_2 = a cos(omega t + phi); according to the principle of superposition y = y_1 + y_2 **[0.5]**
+    - y = a cos(omega t) + a cos(omega t + phi); y = a cos(omega t) + a cos(omega t) cos(phi) - a sin(omega t) sin(phi); y = a cos(omega t)(1 + cos phi) - a sin phi sin(omega t) **[0.5]**
+    - let a(1 + cos phi) = A cos theta ...(i); a sin phi = A sin theta ...(ii) **[0.5]**
+    - squaring and adding equation (i) and (ii): A^2 = a^2(1 + cos phi)^2 + a^2 sin^2 phi = a^2(1 + cos^2 phi + 2 cos phi) + a^2 sin^2 phi = 2a^2(1 + cos phi) **[0.5]**
+    - = 4a^2 cos^2(phi/2) **[0.5]**
+    - I alpha A^2 *[note: sic; alpha printed for the proportionality sign: I proportional to A^2]*; I = kA^2, where k is constant; I = 4ka^2 cos^2(phi/2) **[0.5]**
+- **Board 2024 · 55/3/1 · Q33B(ii) [2]: (b) (ii) In Young's double slit experiment, find the ratio of intensities at two points on a screen when waves emanating from two slits reaching these points have path differences (i) lambda/6 and (ii) lambda/12.** (also in 2 other sets)
+    - (ii) phi_1 = (2*pi/lambda) x lambda/6 = pi/3 **[0.5]**
+    - I_1 = 4I_0 cos^2(phi/2) = 4I_0 cos^2(pi/6); I_1 = 3I_0 **[0.5]**
+    - phi_2 = (2*pi/lambda) x lambda/12 = pi/6; I_2 = 4I_0 cos^2(pi/12) **[0.5]**
+    - I_2 = 4I_0 cos^2 15 deg; I_1/I_2 = 3/(4 cos^2 15 deg) **[0.5]**
+- **Compartment 2024 · 55/B/S · Q33B(i-3) (VI paper) [1]: (b) (i) Give reasons for the following : ... (3) The resultant intensity at any point on the screen varies between zero and four times the intensity, due to one slit, in Young's double slit experiment.**
+    - (3) The resultant intensity I = 4I_o cos^2(phi/2); I is maximum for phi = 0, 2*pi, 4*pi ---- => I_max = 4I_o; I is minimum for phi = pi, 3*pi, ---- => I_min = 0 **[1]**
+- **Compartment 2024 · 55/S/1 · Q28(b-i) [1]: (b) The intensity of the two interfering waves in Young's double slit experiment is I_0 each. Find the intensity at a point on the screen where path difference between the interfering waves is (i) lambda/2,** (also in 1 other set)
+    - (b) I = 4I_0 cos^2(phi/2); (i) phi = (2*pi/lambda) x (lambda/2) = pi **[0.5]**
+    - I = 4I_0 (cos(pi/2))^2 = 0 **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q28(b-ii) [1]: (b) The intensity of the two interfering waves in Young's double slit experiment is I_0 each. Find the intensity at a point on the screen where path difference between the interfering waves is ... and (ii) lambda/3.** (also in 1 other set)
+    - (ii) phi = (2*pi/lambda) x (lambda/3) = 2*pi/3 **[0.5]**
+    - I = 4I_0 (cos(pi/3))^2; I = I_0 **[0.5]**
+- **Board 2023 · 55/1/1 · Q22 [2]: Two coherent monochromatic light beams of intensities I and 4I superpose each other. Find the ratio of maximum and minimum intensities in the resulting beam.**
+    - I_max/I_min = (sqrt(I_1) + sqrt(I_2))^2/(sqrt(I_1) - sqrt(I_2))^2 **[0.5]**
+    - = (I_1 + I_2 + 2*sqrt(I_1*I_2))/(I_1 + I_2 - 2*sqrt(I_1*I_2)) **[0.5]**
+    - = (5I + 4I)/(5I - 4I) **[0.5]**
+    - = 9/1 **[0.5]**
+- **Board 2023 · 55/3/1 · Q8 [1]: In the wave picture of light, the intensity I of light is related to the amplitude A of the wave as : — A) I proportional to sqrt(A) | B) I proportional to A | C) I proportional to A^2 | D) I proportional to 1/A^2** (also in 2 other sets)
+    - (C) **[1]**
+- **SQP 2021-22 · Q11B(a) [2]: (a) "If the slits in Young's double slit experiment are identical, then intensity at any point on the screen may vary between zero and four times to the intensity due to single slit". Justify the above statement through a relevant mathematical expression.**
+    - The total intensity at a point where the phase difference is phi *[note: printed as the symbol "∅"]*, is given by I = I_1 + I_2 + 2*sqrt(I_1*I_2) cos phi. Here I_1 and I_2 are the intensities of two individual sources which are equal. When phi is 0, I = 4I_1. When phi is 90 deg, I = 0 *[note: sic; I = 2I_1(1 + cos phi) is 0 at phi = 180 deg (pi); at 90 deg I = 2I_1]*. Thus intensity on the screen varies between 4I_1 and 0. **[2]**
+- **Board 2022 (Term 2) · 55/1/1 · Q12(II) [1]: II. Two light waves of the same intensity I_0 each, having a path difference of lambda/4, emanating from two coherent sources, meet at a point. The resultant intensity at the point will be — A) Zero | B) I_0 | C) 2 I_0 | D) 4 I_0** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2022 · 55/6/1 · Q5(a) [2]: (a) In a Young's double slit experimental set-up, the intensity of the light waves from two coherent sources are in the ratio of 9 : 1. Find the ratio of intensity of bright and dark fringes in the interference pattern.**
+    - a) r = A_1/A_2 = sqrt(I_1/I_2) = sqrt(9/1) = 3/1 **[1]**
+    - I_max/I_min = (r + 1)^2/(r - 1)^2 = (4/2)^2 = 4/1 **[1]**
+- **Compartment 2022 · 55/6/3 · Q8(a) [2]: (a) In a Young's double slit experimental set-up, the intensity of the light waves from two coherent sources are in the ratio of 4 : 9. Find the ratio of intensity of bright and dark fringes in the interference pattern.**
+    - (a) r = A_1/A_2 = sqrt(I_1/I_2) = 2/3 **[1]**
+    - I_max/I_min = ((r + 1)/(r - 1))^2 = 25/1 **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q8A(ii) [2]: (ii) Two waves represented by y_1 = a_1 cos(omega*t), and y_2 = a_2 cos(omega*t) produce an interference pattern in Young's double slit experiment. If the ratio of intensities at maximum and at minimum is 25 : 9, then calculate the ratio of intensities of light waves from the sources.**
+    - (ii) I_max/I_min = (a_1 + a_2)^2/(a_1 - a_2)^2 = 25/9 **[0.5]**
+    - therefore (a_1 + a_2)/(a_1 - a_2) = 5/3 *[note: printed with no mark of its own]*; therefore a_1/a_2 = 4/1 **[0.5]**
+    - therefore I_1/I_2 = (a_1/a_2)^2 = 16/1 *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: = 16/1 *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q12(c) (VI paper) [1]: (c) Two waves of intensity I_o each, superimpose and produce interference pattern. If the phase difference between them at a point is (3*pi/2), then the resultant intensity at the point will be : (i) I_o/4 (ii) I_o/2 (iii) 2 I_o (iv) 4 I_o — A) I_o/4 | B) I_o/2 | C) 2 I_o | D) 4 I_o**
+    - (C) **[1]**
+
+## 6. Fringe width and positions in Young's experiment (§10.5)
+
+- **SQP 2026-27 · Q15 [1]: In Young's double slit experiment, the distance between the slits is 0.25mm and the screen is placed 1.0m away. A student uses monochromatic light of wavelength 500nm. Assertion (A): The fringe width observed on the screen will be 2.0mm. Reason (R): The fringe width in YDSE is directly proportional to the slit separation and inversely proportional to the wavelength of light.**
+    - (C) **[1]**
+- **Compartment 2026 · 55/7/1 · Q33B(b) [2]: (b) In a Young's double-slit experiment, fringes are obtained on a screen placed at a distance D from the slits. It is observed that if the screen is moved 5 cm towards the slits, the fringe width changes by 0.03 mm. If the distance between the slits is 1 mm, calculate the wavelength of the light used.** (also in 2 other sets)
+    - (b) beta_1 = D*lambda/d; beta_2 = D_2*lambda/d **[0.5]**
+    - beta_1 - beta_2 = (lambda/d)(D_1 - D_2) = (lambda/d)[D - (D - 5e-2)] **[0.5]**
+    - lambda = (beta_1 - beta_2)*d/(5e-2) = 3e-5 x 1e-3/(5e-2) **[0.5]**
+    - lambda = 6e-7 m = 600 nm **[0.5]**
+- **Compartment 2026 · 55/7/2 · Q10 [1]: In an interference pattern, 10 fringes are obtained over a certain distance from its central maximum with light of wavelength 480 nm. The number of fringes obtained over the same distance with light of wavelength 600 nm with be (sic) : — A) 6 | B) 7 | C) 8 | D) 10**
+    - (C) (inferred: same distance, so n_1*lambda_1 = n_2*lambda_2: n_2 = 10*480/600 = 8) **[1]**
+- **Compartment 2026 · 55/B/7 · Q33B(i-I) (VI paper) [0.5]: (b) (i) What would happen to the interference pattern obtained in Young's double slit experiment when : (I) one slit is closed,**
+    - (b)(i)(I) one slit closed: the interference pattern disappears; only the diffraction pattern of the single open slit (a broad central bright band with weaker bands) is seen, as two coherent sources are needed for interference **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q33B(i-II) (VI paper) [0.5]: (b) (i) What would happen to the interference pattern obtained in Young's double slit experiment when : ... (II) the source of yellow light is replaced by blue-light source,**
+    - (II) yellow replaced by blue light: the fringes become blue and their width decreases, since beta = lambda*D/d and lambda_blue < lambda_yellow **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q33B(i-III) (VI paper) [0.5]: (b) (i) What would happen to the interference pattern obtained in Young's double slit experiment when : ... (III) width of each slit is decreased,**
+    - (III) width of each slit decreased: the fringe width is unchanged (beta = lambda*D/d does not involve the slit width); the fringes become less bright and the single-slit diffraction envelope widens, so more fringes are seen **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q33B(i-IV) (VI paper) [0.5]: (b) (i) What would happen to the interference pattern obtained in Young's double slit experiment when : ... (IV) the separation between two slits is gradually decreased,**
+    - (IV) separation of the slits gradually decreased: the fringe width beta = lambda*D/d gradually increases, so the fringes spread out and fewer are seen **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q33B(i-V) (VI paper) [0.5]: (b) (i) What would happen to the interference pattern obtained in Young's double slit experiment when : ... (V) the separation between the slits and screen is increased, and**
+    - (V) slit-screen distance increased: the fringe width beta = lambda*D/d increases (the angular separation lambda/d is unchanged) **[0.5]**
+- **Compartment 2026 · 55/B/7 · Q33B(i-VI) (VI paper) [0.5]: (b) (i) What would happen to the interference pattern obtained in Young's double slit experiment when : ... (VI) the monochromatic source is replaced by a white light source ?**
+    - (VI) white light: the central fringe is white; on either side a few coloured fringes, blue nearer the centre and red farther out; beyond a few fringes the screen is uniformly illuminated **[0.5]**
+- **SQP 2024-25 · Q18A [2]: A beam of light consisting of two wavelengths, 4000 angstrom and 6000 angstrom, is used to obtain interference fringes in a Young's double-slit experiment. What is the least distance from the central maximum where the dark fringe is obtained?**
+    - lambda_1 = 4e-7 m, lambda_2 = 6e-7 m; distance at which dark fringe is observed x = (n + 1/2)*lambda*D/d **[0.5]**
+    - first dark fringe for lambda_1: d_1 = (1/2)*(4e-7/1e-2) m = 2e-5 m *[note: the scheme takes D/d = 1/1e-2; the paper prints no D or d]* **[0.5]**
+    - first dark fringe for lambda_2: d_2 = (1/2)*(6e-7/1e-2) m = 3e-5 m; first dark fringe will be the distance where both dark fringes will coincide i.e. LCM of d_1 & d_1 *[note: sic; d_1 & d_2]* **[0.5]**
+    - i.e. 2e-5 m x 3e-5 m = 6e-5 m *[note: sic; no point is dark for both wavelengths: the 4000 angstrom dark fringes lie at odd multiples of 2e-5 m and the 6000 angstrom ones at odd multiples of 3e-5 m, which never coincide; at 6e-5 m the 6000 angstrom light gives its first bright fringe]* **[0.5]**
+- **Board 2025 · 55/B · Q15 (VI paper) [1]: Assertion (A) : When two coherent sources in Young's double-slit experiment (YDSE) are infinitely close to each other, interference pattern is observed on a screen. Reason (R) : The fringe width in YDSE does not depend on separation between the two slits.**
+    - (D) **[1]**
+- **Board 2025 · 55/B · Q33A(A) (VI paper) [2.5]: (a) (A) In Young's double slit experiment, the two slits are 0.15 mm apart. The slits are illuminated by a monochromatic light and an interference pattern is obtained a (sic) screen kept 3.0 m away from the slits. The distance between first and eighth minima is 8.0 cm. Find the wavelength of the light used.**
+    - the distance of nth minima Y_n = (2n+1)*lambda*D/(2d), n = 0, 1, 2 ... **[0.5]**
+    - Y_8 - Y_1 = 15*lambda*D/(2d) - lambda*D/(2d) = 7*lambda*D/d *[note: Y_1 and Y_8 are the first and eighth minima, n = 0 and n = 7 of the printed formula]* **[0.5]**
+    - lambda = (Y_8 - Y_1) x d/(7D) **[0.5]**
+    - lambda = 8e-2 x 1.5 x 2e-4/(7 x 3) m *[note: sic; d = 0.15 mm = 1.5e-4 m, so the substitution is 8e-2 x 1.5e-4/(7 x 3); the printed factors give 1.143e-6 m, while the printed result 5.71e-7 m follows from d = 1.5e-4 m]* **[0.5]**
+    - lambda = 5.71e-7 m = 571 nm *[note: rounded in the scheme, not a slip; exact: 8e-2*1.5e-4/(7*3) = 5.714e-7 m = 571.4 nm]* **[0.5]**
+- **Compartment 2025 · 55/B/S · Q15 (VI paper) [1]: Assertion (A) : In a Young's double-slit experiment, interference pattern is obtained by using yellow light. If yellow light is replaced by red light, the fringe width increases. Reason (R) : Fringe width is inversely proportional to the distance of the screen from the slits.**
+    - (C) **[1]**
+- **Compartment 2025 · 55/B/S · Q30(ii) (VI paper) [1]: (ii) The angular separation of the bright fringes in liquid will : — A) increase | B) decrease | C) remain the same | D) may increase or decrease depending upon the refractive index of liquid**
+    - (B) **[1]**
+- **Compartment 2025 · 55/B/S · Q30A(iii) (VI paper) [1]: (iii) (a) In the above experiment (with water), if the separation between the slits is halved and distance between the slits and the screen in (sic) doubled, the fringe width is : — A) doubled | B) quadrupled | C) halved | D) unchanged**
+    - (B) **[1]**
+- **Compartment 2025 · 55/B/S · Q30B(iii) (VI paper) [1]: (iii) (b) The two slits are 1 mm apart and the screen is placed 1 m away from the slits. If light of wavelength 500 nm is used, then fringe separation in water (mu = 4/3) is : — A) 0.375 mm | B) 0.5 mm | C) 0.75 mm | D) 1.0 mm**
+    - (A) **[1]**
+- **Compartment 2025 · 55/B/S · Q33B(i-I) (VI paper) [1.5]: (b) A beam of light consisting of two wavelengths 400 nm and 500 nm is used to obtain interference fringes in a double slit experiment. The distance between the slits is 1.5 mm and the distance of the screen from the plane of the slits is 1.5 m. (i) (I) Find the distance of the fifth bright fringe from the centre of the screen for the wavelength 500 nm.**
+    - (i) lambda_1 = 400 nm, lambda_2 = 500 nm; distance of 5th bright fringe y_n^max = n*lambda*D/d **[0.5]**
+    - y_5^max = 5*lambda_2*D/d; y_5^max = 5 x 500e-9 x 1.5/(1.5e-3) **[0.5]**
+    - y_5^max = 2.5e-3 m = 2.5 mm **[0.5]**
+- **Compartment 2025 · 55/B/S · Q33B(i-II) (VI paper) [1.5]: (b) A beam of light consisting of two wavelengths 400 nm and 500 nm is used to obtain interference fringes in a double slit experiment. The distance between the slits is 1.5 mm and the distance of the screen from the plane of the slits is 1.5 m. (i) ... (II) Find the distance of 3rd dark fringe from the centre of the screen for the wavelength 400 nm.**
+    - y_n^min = (2n - 1)*lambda*D/(2d) **[0.5]**
+    - distance of 3rd dark fringe: y_3^min = 5 x 400e-9 x 1.5/(2 x 1.5e-3) **[0.5]**
+    - y_3^min = 1 mm **[0.5]**
+- **Compartment 2025 · 55/B/S · Q33B(ii) (VI paper) [2]: (b) A beam of light consisting of two wavelengths 400 nm and 500 nm is used to obtain interference fringes in a double slit experiment. The distance between the slits is 1.5 mm and the distance of the screen from the plane of the slits is 1.5 m. (ii) What is the least distance from the centre of the screen where the bright fringes due to both wavelengths coincide ?**
+    - (ii) n*lambda_2 = (n + 1)*lambda_1; (n + 1)/n = lambda_2/lambda_1 = 500/400 **[0.5]**
+    - n = 4 **[0.5]**
+    - minimum distance y_4 = n*lambda_2*D/d **[0.5]**
+    - = 4 x 500e-9 x 1.5/(1.5e-3) = 2 mm **[0.5]**
+- **Compartment 2025 · 55/S/1 · Q21 [2]: Light of wavelength 640 nm incident on the slits in a Young's double-slit experiment produces an interference pattern of fringe width 7.2 mm. Calculate the wavelength of light which will produce a pattern of fringe width 8.1 mm.**
+    - beta = D*lambda/d **[0.5]**
+    - beta_1/beta_2 = lambda_1/lambda_2 **[0.5]**
+    - lambda_2 = (beta_1/beta_2) x lambda_1 *[note: sic; from beta_1/beta_2 = lambda_1/lambda_2, lambda_2 = (beta_2/beta_1) x lambda_1, which the next step uses]*; lambda_2 = (8.1/7.2) x 640 **[0.5]**
+    - lambda_2 = 720 nm **[0.5]**
+- **Compartment 2025 · 55/S/2 · Q21 [2]: In a Young's double-slit experiment with monochromatic light of wavelength 600 nm, and slit separation of 2 mm, fringes are observed on a screen at some distance. Calculate the change in fringe width if the screen is moved towards the slits by 10 cm.**
+    - beta_1 = D*lambda/d; beta_2 = D_2*lambda/d **[0.5]**
+    - beta_1 - beta_2 = (lambda/d)(D - D_2) = (lambda/d)[D - (D - 10e-2)] = lambda x 10e-2/d **[0.5]**
+    - beta_1 - beta_2 = 600e-9 x 10e-2/2e-3 **[0.5]**
+    - beta_1 - beta_2 = 3e-5 m = 0.03 mm (the fringe width decreases by 0.03 mm) **[0.5]**
+- **Compartment 2025 · 55/S/3 · Q21 [2]: In a Young's double-slit experiment with light of wavelength 520 nm, the fringe width is 0.52 mm. What will be the fringe width if the entire apparatus is immersed in water (refractive index 4/3) ?**
+    - beta = D*lambda/d **[0.5]**
+    - in water lambda_w = lambda/n (same D and d), so beta_w/beta = lambda_w/lambda = 1/n **[0.5]**
+    - beta_w = beta/n = 0.52 mm/(4/3) = (3/4) x 0.52 mm **[0.5]**
+    - beta_w = 0.39 mm = 3.9e-4 m **[0.5]**
+- **SQP 2023-24 · Q31B(iii) [1]: iii. In a double slit experiment using light of wavelength 600nm and the angular width of the fringe formed on a distant screen is 0.1 deg. Find the spacing between the two slits.**
+    - (iii) theta = lambda/a i.e. a = lambda/theta = 6e-7/(0.1 x pi/180) = 3.4e-4 m *[note: rounded in the scheme, not a slip; exact: 3.438e-4 m]* **[1]**
+- **Board 2024 · 55/1/1 · Q33B(iii) [1.5]: (b) (iii) A beam of light consisting of a known wavelength 520 nm and an unknown wavelength lambda, used in Young's double slit experiment produces two interference patterns such that the fourth bright fringe of unknown wavelength coincides with the fifth bright fringe of known wavelength. Find the value of lambda.** (also in 2 other sets)
+    - (iii) 4*beta_2 = 5*beta_1; 4 x lambda*D/d = 5 x lambda_known*D/d **[0.5]**
+    - => lambda = (5/4) x lambda_known = (5/4) x 520 = 650 nm **[1]**
+- **Board 2024 · 55/2/1 · Q18B(i) [1]: (b) What is the effect on the interference pattern in Young's double-slit experiment when (i) the source slit is moved closer to the plane of the slits, and ... Justify your answers.** (also in 2 other sets)
+    - (b) (i) sharpness of interference pattern decreases; s/S < lambda/d; as S decreases, interference patterns produced by different parts of the source overlap and finally fringes disappear **[1]**
+- **Board 2024 · 55/2/1 · Q18B(ii) [1]: (b) What is the effect on the interference pattern in Young's double-slit experiment when ... (ii) the separation between the two slits is increased ? Justify your answers.** (also in 2 other sets)
+    - (ii) beta = lambda*D/d **[0.5]**
+    - as d increases, beta decreases and fringes disappear **[0.5]**
+- **Board 2024 · 55/2/1 · Q33A(ii) [1]: (a) (ii) Draw an intensity distribution graph in case of a double-slit interference pattern.** (also in 2 other sets)
+    - (ii) graph: intensity I against path difference, equal peaks of height I_max at O, 1 lambda, 2 lambda, 3 lambda on either side; axis label "Path differnce" *[note: sic]* **[1]**
+- **Board 2024 · 55/5/1 · Q10 [1]: A Young's double-slit experimental set up is kept in a medium of refractive index (4/3). Which maximum in this case will coincide with the 6^th maximum obtained if the medium is replaced by air ? — A) 4^th | B) 6^th | C) 8^th | D) 10^th**
+    - (C) **[1]**
+- **Board 2024 · 55/5/1 · Q15 [1]: Assertion (A) : In a Young's double-slit experiment, interference pattern is not observed when two coherent sources are infinitely close to each other. Reason (R) : The fringe width is proportional to the separation between the two sources.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2024 · 55/5/1 · Q33A(ii) [2]: (a) (ii) In a Young's double slit experiment, the slits are separated by 0.30 mm and the screen is kept 1.5 m away. The wavelength of light used is 600 nm. Calculate the distance between the central bright fringe and the 4^th dark fringe.** (also in 2 other sets)
+    - (ii) X_4 = (2n - 1)*lambda*D/(2d) **[0.5]**
+    - X_4 = (2 x 4 - 1) x 600e-9 x 1.5/(2 x 0.3e-3) **[1]**
+    - = 1.05e-2 m **[0.5]**
+- **Board 2024 · 55/5/2 · Q8 [1]: In a Young's double-slit experiment in air, the fringe width is found to be 0.44 mm. If the entire setup is immersed in water (n = 4/3), the fringe width will be — A) 0.88 mm | B) 0.59 mm | C) 0.33 mm | D) 0.44 mm**
+    - (C) **[1]**
+- **Board 2024 · 55/B · Q18B(i) (VI paper) [1]: (b) How will the fringe width be affected in a Young's double slit experiment with light of wavelength lambda if : (i) the separation between the slits is reduced to half, keeping the distance of the screen from the slits constant ?**
+    - i. Fringe width doubles / increases **[1]**
+- **Board 2024 · 55/B · Q18B(ii) (VI paper) [1]: (b) How will the fringe width be affected in a Young's double slit experiment with light of wavelength lambda if : ... (ii) the distance of the screen from the slits is reduced to half, keeping the separation between the slits constant ?**
+    - ii. Fringe width becomes half / decreases **[1]**
+- **Compartment 2024 · 55/B/S · Q33B(ii) (VI paper) [2]: (b) (ii) In Young's double slit experiment, fringes are obtained on a screen using two slits separated by 2 mm. When the screen is moved 20 cm towards the slit, the change in fringe width is found to be 6e-5 m. Calculate the wavelength of the light used.**
+    - (ii) Fringe width (beta) = lambda*D/d ...(1) **[0.5]**
+    - When screen is moved 20 cm towards the slit; fringe width (beta') = lambda(D - 20)/d ...(2) **[0.5]**
+    - Subtracting equation (1) and (2): (beta - beta') = lambda x 20e-2/d; On solving lambda = 6e-7 m = 600nm **[1]**
+- **Board 2023 · 55/1/1 · Q33A(i-2) [1]: (2) Name any two factors on which the fringe width in a Young's double-slit experiment depends.** (also in 2 other sets)
+    - (2) factors affecting fringe width, any two *[note: printed 1/2 + 1/2 in one cell]*: wave length (lambda) / distance of screen from slits (D) / separation between slits (d) **[0.5]**
+    - second factor from the same list *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2023 · 55/1/1 · Q33A(ii-1) [1]: (ii) In Young's double-slit experiment, the two slits are separated by a distance equal to 100 times the wavelength of light that passes through the slits. Calculate : (1) the angular separation in radians between the central maximum and the adjacent maximum.** (also in 2 other sets)
+    - (ii) (1) d sin(theta) = n*lambda; n = 1; sin(theta) = lambda/d **[0.5]**
+    - for small angle sin(theta) ~ theta = lambda/(100*lambda) = 1/100 radian **[0.5]**
+- **Board 2023 · 55/1/1 · Q33A(ii-2) [1]: (ii) In Young's double-slit experiment, the two slits are separated by a distance equal to 100 times the wavelength of light that passes through the slits. Calculate : ... (2) the distance between these two maxima on a screen 50 cm from the slits.** (also in 2 other sets)
+    - (2) beta = lambda*D/d = theta*D **[0.5]**
+    - = (1/100) x 50e-2 = 50e-4 m = 5 mm **[0.5]**
+- **Board 2023 · 55/2/1 · Q18 [1]: Assertion (A) : In Young's double slit experiment all fringes are of equal width. Reason (R) : The fringe width depends upon wavelength of light (lambda) used, distance of screen from plane of slits (D) and slits separation (d).** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2023 · 55/2/1 · Q22(a) [1]: What happens to the interference pattern when two coherent sources are (a) infinitely close, and** (also in 1 other set)
+    - (a) When 'd' is very small, beta proportional to 1/d, beta will be very large and a single patch will occupy the whole field of view hence pattern cannot be observed. *[note: the 1 is printed beside the heading Alternatively, just below]* **[1]**
+- **Board 2023 · 55/2/1 · Q22(b) [1]: What happens to the interference pattern when two coherent sources are ... (b) far apart from each other** (also in 1 other set)
+    - (b) When sources are far apart, i.e d is very large, then fringe width will be so small that the fringes are not resolved and cannot be seen separately. **[1]**
+- **Board 2023 · 55/2/2 · Q19 [2]: In a Young's double slit experiment, the separation between the two slits is d and distance of the screen from the slits is 1000 d. If the first minima falls at a distance d from the central maximum, obtain the relation between d and lambda.**
+    - D = 1000 d; x_1d = d; Position of 1st minima: x_1d = (3/2).(lambda D/d) *[note: sic; the first minimum lies at x = lambda D/(2d); 3/2 gives the second minimum]* **[0.5]**
+    - d = (3/2).(lambda x 1000d)/d **[1]**
+    - therefore d = 1500 lambda *[note: sic; with x_1 = lambda D/(2d): d = lambda x 1000d/(2d), so d = 500 lambda]* **[0.5]**
+- **Board 2023 · 55/4/1 · Q6 [1]: In a Young's double-slit experiment, the fringe width is found to be beta. If the entire apparatus is immersed in a liquid of refractive index mu, the new fringe width will be : — A) beta | B) mu*beta | C) beta/mu | D) beta/mu^2** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/4/1 · Q29B(ii) [1]: (ii) What is the effect on the interference fringes in a Young's double-slit experiment, if the monochromatic source S is replaced by a source of white light ?** (also in 2 other sets)
+    - (ii) If monochromatic source is replaced by a source of white light the centre bright fringe is white. **[1]**
+- **Board 2023 · 55/5/1 · Q6 [1]: In a Young's double-slit experiment, the screen is moved away from the plane of the slits. What will be its effect on the following ? (i) Angular separation of the fringes. (ii) Fringe-width. — A) Both (i) and (ii) remain constant. | B) (i) remains constant, but (ii) decreases. | C) (i) remains constant, but (ii) increases. | D) Both (i) and (ii) increase.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2023 · 55/5/3 · Q14 [1]: In an interference experiment, third bright fringe is obtained at a point on the screen with a light of 700 nm. What should be the wavelength of the light source in order to obtain the fifth bright fringe at the same point ? — A) 420 nm | B) 750 nm | C) 630 nm | D) 500 nm**
+    - (A) **[1]**
+- **Board 2023 · 55/B · Q33B(ii) (VI paper) [2]: (ii) In Young's double-slit experiment, the two slits are 1.0 mm apart. They are illuminated with light of wavelength 600 nm. Find the fringe width on a screen 2.0 m away from the slits.**
+    - (ii) Fringe width beta = lambda D/d **[1]**
+    - d = 1.0e-3 mm *[note: sic; 1.0 mm = 1.0e-3 m]* lambda = 600e-9 m D = 2m **[0.5]**
+    - beta = 600e-9 x 2/(1e-3) = 1200e-6 = 1.2 mm **[0.5]**
+- **Compartment 2023 · 55/B · Q9 (VI paper) [1]: In Young's double-slit experiment, the slit separation is made three times and the distance of the screen from the slits is doubled. The fringe width becomes : — A) 6 times | B) 3/2 times | C) 1/6 times | D) 2/3 times**
+    - (D) **[1]**
+- **Compartment 2023 · 55/B · Q21B (VI paper) [2]: (b) In a Young's double-slit experiment, set-up in air, the fringe width is found to be beta. If the entire set-up is immersed in water, how would beta be affected ? Give reason for your answer.**
+    - (b) beta' = beta/mu: Fringe width will decrease **[1]**
+    - beta = lambda D/d **[0.5]**
+    - lambda' = lambda/mu; => beta' = lambda' D/d = lambda D/(d mu) = beta/mu **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q12(III) [1]: III. Vandana performs Young's double slit experiment by using orange, green and red lights successively. If the fringe widths measured in the three cases are omega_1, omega_2 and omega_3 respectively, then which of the following is correct ? — A) omega_2 > omega_1 > omega_3 | B) omega_1 > omega_2 > omega_3 | C) omega_2 > omega_3 > omega_1 | D) omega_3 > omega_1 > omega_2** (also in 2 other sets)
+    - (D) **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q12(IV) [1]: IV. In a Young's double slit experiment, the slit separation is 0.8 mm and the interference pattern is obtained on a screen kept 50 cm from the plane of the slits S_1 and S_2. If the first bright fringe is formed 0.4 mm from the central maximum, the wavelength of light used is — A) 480 nm | B) 560 nm | C) 640 nm | D) 680 nm** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/1/1 · Q12(V) [1]: V. Consider the effect on the angular separation of the fringes in a Young's double slit experiment due to the following operations : (i) the screen is moved away from the plane of the slits, (ii) the separation between the two slits is increased till fringes are observed. Which of the following options is correct ? — A) It remains constant in both cases. | B) It decreases in both cases. | C) It remains constant in (i) but decreases in (ii). | D) It decreases in (i) but remains constant in (ii).** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q12(a) [1]: (a) If the screen is moved closer to the plane of slits S_1 and S_2, then the fringe width : (i) will decrease, but the intensity of bright fringe remains the same. (ii) will increase, but the intensity of bright fringe decreases. (iii) will decrease, but the intensity of bright fringe increases. (iv) and the intensity both remain the same. — A) will decrease, but the intensity of bright fringe remains the same. | B) will increase, but the intensity of bright fringe decreases. | C) will decrease, but the intensity of bright fringe increases. | D) and the intensity both remain the same.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q12(d) [1]: (d) The fringe width in a Young's double slit experiment is beta. If the whole set-up is immersed in a liquid of refractive index 'mu', then the new fringe width will be : (i) beta (ii) beta*mu (iii) beta/mu (iv) beta/mu^2 — A) beta | B) beta*mu | C) beta/mu | D) beta/mu^2** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q10(i) [1]: In a Young's double slit experiment using light of wavelength 600 nm, the slit separation is 0.8 mm and the screen is kept 1.6 m from the plane of the slits. Calculate : (i) the fringe width**
+    - (i) beta = lambda D/d = 600e-9 x 1.2 / 8e-4 = 1.2 mm *[note: printed 1/2 + 1/2 in one cell]* *[note: sic; the paper gives D = 1.6 m: 600e-9 x 1.6 / 8e-4 = 1.2e-3 m = 1.2 mm, the printed result; with 1.2 as printed the quotient is 9e-4 m = 0.9 mm]* **[0.5]**
+    - second half of the same cell: = 1.2 mm *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q10(ii-a) [1]: In a Young's double slit experiment using light of wavelength 600 nm, the slit separation is 0.8 mm and the screen is kept 1.6 m from the plane of the slits. Calculate : ... (ii) the distance of (a) third minimum and ... from the central maximum.**
+    - (ii) (a) x_3 = (5/2)(lambda D/d) = (5/2) x 1.2 mm = 3 mm *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: = 3 mm *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q10(ii-b) [1]: In a Young's double slit experiment using light of wavelength 600 nm, the slit separation is 0.8 mm and the screen is kept 1.6 m from the plane of the slits. Calculate : ... (ii) the distance of ... (b) fifth maximum, from the central maximum.**
+    - (iii) (b) *[note: sic; the paper's (ii) (b)]* x_5 = 5 lambda D/d = 2 x 3 mm = 6 mm *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: = 6 mm *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q10(i) [1]: How is the spacing between fringes in a double slit experiment affected if : (i) the slits separation is increased, ... Justify your anwer (sic) in each case.**
+    - Spacing between fringes in Young's doubles *[note: sic]* slit experiment beta = lambda D/d *[note: lead-in printed with no mark of its own]*. 1) beta decreases as d increases *[note: printed 1/2 + 1/2 in one cell]*; box: effect on spacing 1 1/2, justification 1 1/2 **[0.5]**
+    - second half of the same cell: as beta proportional to 1/d *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q10(ii) [1]: How is the spacing between fringes in a double slit experiment affected if : ... (ii) the colour of light used is changed from red to blue, ... Justify your anwer (sic) in each case.**
+    - 2) fringe width decreases *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: lambda_blue < lambda_red as beta proportional to lambda therefore fringe width decreases *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/2 · Q10(iii) [1]: How is the spacing between fringes in a double slit experiment affected if : ... (iii) the whole apparatus is submerged in a oil of refractive index 1.2 ? Justify your anwer (sic) in each case.**
+    - 3) therefore beta decreases as mu > 1 *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+    - second half of the same cell: beta' = beta/mu, mu > 1 [therefore mu = 1.2] *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q6(i) [1.5]: A beam of light consisting of two wavelengths 600 nm and 500 nm is used in a Young's double slit experiment. The slit separation is 1.0 mm and the screen is kept 0.60 m away from the plane of the slits. Calculate : (i) the distance of the second bright fringe from the central maximum for wavelength 500 nm, and**
+    - i) x_n = n lambda D/d *[note: box: (i) Distance of bright fringe for central maxim 1 1/2, (ii) Least distance from central maxima where bright fringes due to both wavelength coincide 1 1/2]* **[0.5]**
+    - x_2 = 2 x 500e-19 x 0.60 / 1e-3 *[note: sic; 500e-9 m: 2 x 500e-9 x 0.60 / 1e-3 = 6e-4 m = 0.6 mm, the printed result; with 500e-19 as printed the quotient is 6e-14 m]* **[0.5]**
+    - = 0.6 mm *[note: the 1/2 is printed between this line and 'ii]* n_1 lambda_1 = n_2 lambda_2'; the box gives (i) 1 1/2) **[0.5]**
+- **Board 2022 (Term 2) · 55/3/3 · Q6(ii) [1.5]: A beam of light consisting of two wavelengths 600 nm and 500 nm is used in a Young's double slit experiment. The slit separation is 1.0 mm and the screen is kept 0.60 m away from the plane of the slits. Calculate : ... (ii) the least distance from the central maximum where the bright fringes due to both the wavelengths coincide.**
+    - ii) n_1 lambda_1 = n_2 lambda_2 *[note: the 1/2 is printed just below this line, at the foot of p21]* **[0.5]**
+    - n x 600 = (n + 1) 500 *[note: printed with no mark of its own]*; n = 5 **[0.5]**
+    - x_5 = 5 lambda D/d; x_5 = 2 x 600e-9 x 0.60 / 1e-3 *[note: printed with no mark of their own]* = 1.8 mm *[note: sic; 5 x 600e-9 x 0.60 / 1e-3 = 1.8e-3 m = 1.8 mm, the printed result; with the factor 2 as printed the quotient is 7.2e-4 m = 0.72 mm]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/1 · Q7 [3]: Briefly explain how bright and dark fringes are formed on the screen in Young's double slit experiment. Hence, derive the expression for the fringe width.**
+    - We get bright fringes, when waves from two coherent sources meet at a point on the screen with a phase difference Delta phi = 2n pi (n = 1,2,3 ...) *[note: sic; n = 0, 1, 2, ..., n = 0 being the central bright fringe]* **[0.5]**
+    - We get dark fringes, when waves from two coherent sources meet at a point on the screen with a phase difference Delta phi = (2n + 1) pi (n = 1,2,3 ...) *[note: sic; n = 0, 1, 2, ..., n = 0 giving the first dark fringe at Delta phi = pi]* **[0.5]**
+    - diagram: slits S_1 and S_2 a distance d apart about the axis through O to Z; screen GG' at distance D; point P on the screen at height x above O; rays S_1P and S_2P; axes x, y, z **[0.5]**
+    - For maxima, S_2P - S_1P = n lambda, n = 0,1,2,3 ... (1) *[note: printed on p7 with no mark of its own]*; From figure, (S_2P)^2 - (S_1P)^2 = [D^2 + (x + d/2)^2] - [D^2 + (x - d/2)^2] = 2xd; S_2P - S_1P = 2xd/(S_2P - S_1P) *[note: sic; the denominator is S_2P + S_1P]*; S_2P approx S_1P approx D; S_2P - S_1P = 2xd/2D = xd/D (2) **[0.5]**
+    - From equation (1) & (2) n lambda = xd/D; x_n = n lambda D/d for n^th maxima **[0.5]**
+    - Similarly for (n+ 1)^th maxima x_(n+1) = (n+1) lambda D/d; therefore fringe width = x_(n+1) - x_n = lambda D/d **[0.5]**
+- **Board 2022 (Term 2) · 55/4/2 · Q7(a) [1]: (a) The interference pattern is not observed in Young's double slit experiment when the two sources S_1 and S_2 are far apart. Explain.**
+    - a) beta = lambda D/d, When space between point source increases, fringe width decrease. Interference pattern gets less and less sharp/ Interference pattern will not be observable. **[1]**
+- **Board 2022 (Term 2) · 55/4/2 · Q7(c) [1]: (c) What is the effect on the interference pattern in a Young's double slit experiment, if the source of wavelength lambda is replaced by another source of wavelength 1.5 lambda, with the interference pattern still observable ?**
+    - c) beta proportional to lambda fringe width will increase & intensity ( Brightness) of fringe will decrease. *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
+- **Board 2022 (Term 2) · 55/5/2 · Q4(i) [1]: How will the interference pattern in Young's double-slit experiment be affected if : (i) The screen is moved away from the plane of the slits.**
+    - i) beta = lambda D/d **[0.5]**
+    - As D increases fringe width increases **[0.5]**
+- **Board 2022 (Term 2) · 55/5/2 · Q4(ii) [1]: How will the interference pattern in Young's double-slit experiment be affected if : ... (ii) The source slit is moved away from the plane of the slits.**
+    - ii) Fringe width remains same but intensity of fringes decreases. **[1]**
+- **Board 2022 (Term 2) · 55/5/2 · Q4(iii) [1]: How will the interference pattern in Young's double-slit experiment be affected if : ... (iii) The phase difference between the light waves emanating from the two slits S_1 and S_2 changes from 0 to pi and remains constant.**
+    - iii) There will be a dark fringe at the centre instead of a bright fringe. *[note: the 1 is printed between this line and the 'Alternatively' heading below it]* **[1]**
+- **Compartment 2022 · 55/6/2 · Q5(a) [1.5]: In Young's double slit experiment, the slit separation is 1 mm and the screen is 1 m away from the slits. For a monochromatic light of wavelength 500 nm, find (a) the distance of third minima, and ... from the central maxima.**
+    - a) x = (2n + 1) lambda D/(2d) **[0.5]**
+    - = (2 x 2 + 1) x 500 x 1e-9/(2e-3) **[0.5]**
+    - = 5 x 5e-4/2 = 12.5e-4 m = 1.25 mm **[0.5]**
+- **Compartment 2022 · 55/6/2 · Q5(b) [1.5]: In Young's double slit experiment, the slit separation is 1 mm and the screen is 1 m away from the slits. For a monochromatic light of wavelength 500 nm, find ... (b) the distance of second maxima, from the central maxima.**
+    - b) x = n lambda D/d **[0.5]**
+    - x = 2 x 500 x 1e-9/1e-3 **[0.5]**
+    - x = 1e-3 m = 1 mm **[0.5]**
+- **Compartment 2022 · 55/6/3 · Q2(b) [1]: (b) What happens to the fringe pattern if one of the slits in Young's double slit experimental set-up is closed ?**
+    - (b) When one of the slit is closed in young's double slit experiment than on the screen diffraction pattern is obtained. **[1]**
+- **Compartment 2022 · 55/B/6 · Q8B(i) (VI paper) [1]: (b) (i) How will the interference pattern in Young's double slit experiment be affected if the monochromatic source is replaced by a source of white light ?**
+    - (b) (i) The central maxima will be white followed by coloured fringes. *[note: printed 1/2 + 1/2 in one cell; central maximum white]* **[0.5]**
+    - (b) (i) The central maxima will be white followed by coloured fringes. *[note: printed 1/2 + 1/2 in one cell; coloured fringes]* **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q8B(ii) (VI paper) [2]: (ii) In Young's double slit experiment, the two slits are 0.18 mm apart and the screen is placed 1.4 m away from the plane of slits. If the distance between the central bright fringe and the third bright fringe is 1.4 cm, then calculate the wavelength of light used.**
+    - (ii) x = n lambda D/d **[1]**
+    - 1.4e-2 = 3 x lambda x 1.4/(0.18e-3) **[0.5]**
+    - lambda = 6e-7 m = 600nm **[0.5]**
+- **Compartment 2022 · 55/B/6 · Q12(d) (VI paper) [1]: (d) In Young's double slit experiment, with light of wavelength lambda, the slit separation d = n*lambda. If the distance of the screen from the plane of the slits D = n^3*lambda, then the fringe width will be : (i) lambda/n^2 (ii) lambda/n (iii) n*lambda (iv) n^2*lambda — A) lambda/n^2 | B) lambda/n | C) n*lambda | D) n^2*lambda**
+    - (D) **[1]**
+- **Compartment 2022 · 55/B/6 · Q12(e) (VI paper) [1]: (e) In Young's double slit experiment, the source used produces lights of wavelengths 450 nm and 600 nm. On the screen, the third maximum corresponding to 600 nm coincides with n^th maxima corresponding to 450 nm, where n equals : (i) 1 (ii) 2 (iii) 3 (iv) 4 — A) 1 | B) 2 | C) 3 | D) 4**
+    - (D) **[1]**
+
+## 7. Diffraction (§10.6)
+
+- **SQP 2025-26 · Q6 [1]: The light from a monochromatic source is incident on a single slit and the resulting diffraction pattern is viewed on a screen. The graph shows the variation of the intensity with the distance on the screen. The width of slit is increased keeping the intensity of the source the same. Which of the following graphs is correct? (The original curve is shown with a dashed line.) — A) graph (see F-07) | B) graph (see F-08) | C) graph (see F-09) | D) graph (see F-10) *(figure in the paper: ask the instructor)***
+    - (D) **[1]**
+- **Compartment 2026 · 55/7/1 · Q33B(a-d1) [1]: (a) Differentiate between interference and diffraction of light.** (also in 2 other sets)
+    - (a) (any two differences) interference: equally spaced bright and dark fringes of equal width; produced by superposing waves from two coherent sources; all bright fringes of the same intensity. diffraction: a central bright maximum twice as wide as the other maxima; produced by superposing wavelets from different points of the same wavefront at a single slit; intensity of the maxima falls away from the centre **[1]**
+- **Compartment 2026 · 55/7/3 · Q5 [1]: When the distance between the slit and screen is doubled, the angular separation between two fringes in single-slit diffraction experiment will : — A) be doubled | B) be halved | C) remain constant | D) become one-fourth**
+    - (C) (inferred: angular positions of the minima theta = n*lambda/a do not involve D, so the angular separation stays the same when D is doubled) **[1]**
+- **Board 2026 · 55/B · Q33A(a-i) (VI paper) [1]: (a) In a single slit diffraction pattern, how is the angular width of central maximum affected when (i) slit width is increased Justify your answer.**
+    - (I) angular width (theta) of central maximum decrease(s) **[0.5]**
+    - as theta = lambda/d, where lambda is the wavelength of light and d is the slit width **[0.5]**
+- **Board 2026 · 55/B · Q33A(a-ii) (VI paper) [1]: (a) In a single slit diffraction pattern, how is the angular width of central maximum affected when ... (ii) the distance between the slit and the screen is increased. Justify your answer.**
+    - (II) the angular width is independent of the distance between slit and the screen **[0.5]**
+    - the angular width (theta = lambda/d) remains same **[0.5]**
+- **Board 2026 · 55/B · Q33A(a-iii) (VI paper) [1]: (a) In a single slit diffraction pattern, how is the angular width of central maximum affected when ... (iii) light of smaller wavelength is used. Justify your answer.**
+    - (III) angular width decreases **[0.5]**
+    - theta = lambda/d; thus using light of smaller wavelength will result in a smaller angular width **[0.5]**
+- **Board 2025 · 55/7/1 · Q19 (part 1) [1]: Write two differences in the patterns of double-slit interference experiment and single-slit diffraction experiment.**
+    - (any two differences) interference pattern: 1. a number of equally spaced bright and dark bands; 2. obtained by superposing two waves originating from the two narrow slits; 3. the maximas are of same intensity. diffraction pattern: 1. a central bright maximum which is twice as wide as the other maxima; 2. obtained by superposition of a continuous family of waves originating from each point on a single slit; 3. the intensity falls as we go to successive maxima away from the centre, on either side **[1]**
+- **Compartment 2025 · 55/B/S · Q25(a) (VI paper) [1]: (a) Explain the diffraction of light due to a single slit.**
+    - (a) When a single narrow slit is illuminated by a monochromatic source. Waves coming from different part of slit superimpose then a broad pattern with a central bright region is seen. On both sides with alternate dark and bright regions, the intensity becoming weakening away from the center. This is called diffraction of light. **[1]**
+- **SQP 2023-24 · Q31B(iv) [1]: iv. Write two differences between interference pattern and diffraction pattern.**
+    - (iv) Two differences between interference pattern and diffraction pattern **[1]**
+- **Board 2024 · 55/2/1 · Q33A(i) [2]: (a) (i) Give any two differences between the interference pattern obtained in Young's double-slit experiment and a diffraction pattern due to a single slit.** (also in 2 other sets)
+    - (i) first difference *[note: printed 1 + 1 in one cell; the table lists three]*: interference: bands are equally spaced / intensity of bright bands is same / first maxima is at an angle lambda/a; diffraction: bands are not equally spaced / intensity of maxima decreases on either side of central maxima / first minima is at an angle lambda/a **[1]**
+    - second difference from the same table *[note: printed 1 + 1 in one cell]* **[1]**
+- **Board 2024 · 55/3/2 · Q19 [2]: Write two points of difference between interference and diffraction of light.**
+    - first difference *[note: printed 1 + 1 in one cell]*: interference: in interference pattern width of each maxima is same; diffraction: in diffraction pattern width of central maxima is twice the width of secondary maxima **[1]**
+    - second difference *[note: printed 1 + 1 in one cell]*: interference: in interference pattern intensity of all maxima is same; diffraction: in diffraction pattern intensity of maxima goes on decreasing as we move away from central maxima **[1]**
+- **Board 2024 · 55/5/1 · Q33B(i-d1) [2]: (b) (i) Discuss briefly diffraction of light from a single slit and ...** (also in 2 other sets)
+    - (b) (i) a beam of light falls normally on a single slit and bends around its corners; this phenomenon is called diffraction **[1]**
+    - when a beam of light falls normally on a narrow single slit, then diffracted light goes on to meet on a screen; it is observed that at the center of the screen intensity is maximum and goes on decreasing as one move away from the center on either side of screen **[1]**
+- **Board 2024 · 55/5/1 · Q33B(i-d2) [1]: (b) (i) Discuss briefly diffraction of light from a single slit and draw the shape of the diffraction pattern.** (also in 2 other sets)
+    - figure: incoming plane wave *[note: arrows]* falling normally on a single slit; viewing screen with the pattern and its intensity curve: bright central maximum, weaker secondary maxima on either side *[note: box: 2 + 1 for discussion and drawing]* **[1]**
+- **Compartment 2024 · 55/S/1 · Q33B(i) [2]: (b) (i) Describe a simple activity to observe diffraction pattern due to a single slit.** (also in 2 other sets)
+    - (b) (i) We hold two razor blades in such a way that their edges are parallel and with a narrow slit in between. Keep the slit parallel to the filament of electric bulb, right in front of the eye. A diffraction is seen with its bright and dark bands. **[2]**
+- **Compartment 2024 · 55/S/3 · Q28(a) [1]: (a) Draw the shape of intensity distribution curve of the fringes due to diffraction at a single slit.**
+    - (a) figure: single-slit diffraction: parallel arrows of the Incoming wave from the left on a Slit (gap in a barrier), rays spreading from the slit to the Viewing screen, the intensity distribution curve drawn along the screen (broad central maximum, weaker secondary maxima on either side) and the bright and dark band pattern beside it; label (a) below **[1]**
+- **Board 2023 · 55/1/1 · Q33A(i-1) [2]: (a) (i) (1) Write two points of difference between an interference pattern and a diffraction pattern.** (also in 2 other sets)
+    - (i) (1) first difference *[note: printed 1 + 1 in one cell]*: (a) the interference pattern has a number of equally spaced bright and dark bands while diffraction pattern has a central bright maximum which is twice as wide as the other maxima; (b) interference pattern is obtained by superposing two waves originating from two narrow slits, while diffraction pattern is a superposition of a continuous family of waves originating from each point on a single slit; (c) the maxima in interference pattern is obtained at angle lambda/a, while the first minima is obtained at same angle lambda/a for diffraction pattern; (d) in interference pattern the intensity of bright fringes remain same while in diffraction the intensity falls as we go to successive maxima away from the center on either side (any two) **[1]**
+    - second difference from the same list *[note: printed 1 + 1 in one cell]* **[1]**
+- **Board 2023 · 55/3/1 · Q9 [1]: In a single-slit diffraction experiment, the width of the slit is halved. The width of the central maximum, in the diffraction pattern, will become : — A) half | B) twice | C) four times | D) one-fourth** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q35(a) [1]: (a) How will the width of central maximum be affected if the wavelength of light is increased ?** (also in 2 other sets)
+    - (a) beta_o alpha lambda; beta_o will increase with increase in wavelength. **[1]**
+- **Board 2023 · 55/3/1 · Q35(b) [1]: (b) Under what condition is the first minimum obtained ?** (also in 2 other sets)
+    - (b) When path difference a theta = lambda or at an angle; theta ~ lambda/a **[1]**
+- **Board 2023 · 55/3/1 · Q35A(c) [2]: (c) Write two points of difference between interference and diffraction patterns.** (also in 2 other sets)
+    - differences *[note: printed 1 + 1 in one cell]*: Interference Pattern: (i) All the maxima are equally spaced. (ii) The dark fringe is having zero intensity. (iii) All the maxima are of the same intensity. (iv) graph: intensity I against path difference *[note: printed "Path differnce" (sic)]*, equal peaks I_max at 3lambda 2lambda 1lambda 0 1lambda 2lambda 3lambda. Diffraction Pattern: (i) Width of Central bright maxima is twice the width of the other maxima. (ii) The dark fringe is not completely dark. (iii) There is a sharp decrease in the intensity of maxima after the central bright maxima. (iv) graph: intensity against diffraction angle theta, a tall central maximum at O and much smaller side maxima, minima marked -3lambda/d, -2lambda/d, -lambda/d, lambda/d, 2lambda/d, 3lambda/d. Alternatively: It is obtained by the superposition of two waves originating from two sources/slits. | It is obtained by the superposition of waves from points on a single slit. Any two of the above differences. **[1 + 1]**
+- **Board 2023 · 55/4/1 · Q29A(i) [1]: (a) (i) In diffraction due to a single slit, the phase difference between light waves reaching a point on the screen is 5*pi. Explain whether a bright or a dark fringe will be formed at the point.** (also in 2 other sets)
+    - (a) (i) For Bright fringe, phi = (2n + 1) pi = 5 pi for n = 2 **[1]**
+- **Board 2023 · 55/4/1 · Q29A(iii) [1]: (iii) Draw the plot of intensity distribution in a diffraction pattern due to a single slit.** (also in 2 other sets)
+    - (iii) plot *[note: hand-drawn]*: intensity I (vertical axis) against phi *[note: horizontal axis, arrow to the right]*, O at the centre: tall central maximum at O with secondary maxima of decreasing height on both sides **[1]**
+- **Board 2023 · 55/B · Q35A(iii) (VI paper) [2]: (iii) How does the wave theory of light provide an explanation for diffraction ? Explain.**
+    - (iii) Light bends near the edges of an aperture. All points of the aperture act as new sources of light. These are known as secondary wavelets. The overlapping of the secondary wavelets results in diffraction pattern. **[2]**
+- **Board 2023 · 55/B · Q35B(iii) (VI paper) [2]: (iii) In a single slit diffraction, if red light is replaced by blue light, then how does the diffraction pattern change ?**
+    - (iii) Since wavelength of blue light is lesser than that of red light, so angular width of diffraction pattern is less when blue light is used. So the diffraction pattern becomes narrower. **[2]**
+- **Compartment 2023 · 55/B · Q21A (VI paper) [part marks not printed]: (a) The intensities of the principal maximum and secondary maxima in a single slit diffraction pattern are not equal. Explain.**
+    - (a) The intensity of light of a secondary maxima goes on decreasing with the order of maxima because the intensity of central maxima is due to wavelets from all part of slit. First secondary maxima is due to wavelets from one third part of the slit and second secondary maxima is due to wavelets from one fifth part of slit and so on. Thus intensity of secondary maxima goes on decreasing and is lesser than central maxima. *[note: printed with no mark of its own: the marks column is empty beside (a); the description box prints Explanation 2]* **[0]**
+- **SQP 2021-22 · Q11B(b) [1]: (b) Draw the intensity distribution as function of phase angle when diffraction of light takes place through coherently illuminated single slit.**
+    - Intensity distribution as function of phase angle, when diffraction of light takes place through coherently illuminated single slit: The intensity pattern on the screen is shown in the given figure: central maximum I_0 at O, minima at +-lambda/a, +-2lambda/a, +-3lambda/a, +-4lambda/a, secondary maxima falling off on both sides; Width of central maximum = 2D*lambda/a (the axis is marked in multiples of lambda/a, not in phase angle) **[1]**
+- **Board 2022 (Term 2) · 55/2/1 · Q6B(i) [1.5]: (b) A plane wavefront of light of wavelength 'lambda' is incident normally on a narrow slit of width 'a' and a diffraction pattern is observed on a screen at a distance 'D' from the slit. (i) Depict the intensity distribution in the pattern observed.** (also in 2 other sets)
+    - (i) Intensity distribution curve: Intensity against Diffraction angle (theta); central maximum at O, minima marked -3lambda/d, -2lambda/d, -lambda/d, lambda/d, 2lambda/d, 3lambda/d, secondary maxima of decreasing height *[note: the scheme's figure writes d for the paper's slit width a]* **[1.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q7(i) [1]: In a diffraction pattern due to a single slit, how will the angular width of central maximum change, if (i) Orange light is used in place of green light, ... Justify your answer in each case.** (also in 1 other set)
+    - In diffraction pattern the angular width of central maximum = 2 lambda/a where a is the slit width and lambda is the wavelength *[note: lead-in printed with no mark of its own]*. (i) Increases *[note: the 1/2 is printed between the lead-in and '(i) Increases'; the box gives 1/2 for the effect in each case]* **[0.5]**
+    - As theta = 2 lambda/a and lambda_orange > lambda_green **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q7(ii) [1]: In a diffraction pattern due to a single slit, how will the angular width of central maximum change, if ... (ii) the screen is moved closer to the slit, ... Justify your answer in each case.** (also in 1 other set)
+    - (ii) No change / no effect **[0.5]**
+    - As theta does not depend upon the distance of the screen from the slit(D) **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q7(iii) [1]: In a diffraction pattern due to a single slit, how will the angular width of central maximum change, if ... (iii) the slit width is decreased ? Justify your answer in each case.** (also in 1 other set)
+    - (iii) Increases **[0.5]**
+    - As theta is inversely proportional to the slit width(a). **[0.5]**
+- **Board 2022 (Term 2) · 55/3/1 · Q11B(ii) [2]: (b) ... (ii) Give two points of difference between an interference pattern due to a double - slit and a diffraction pattern due to a single slit.** (also in 2 other sets)
+    - (ii) table Interference | Diffraction: 1) Intensity of all bright bands are nearly same | 1) Intensity of bright bands decreases rapidly on both sides of central maxima. *[note: printed 1+1 in one cell]* **[1]**
+    - 2) All fringes are of same width. | 2) All the fringes are not of same width / the width of central maximum is double that of the width of secondary maxima. *[note: printed 1+1 in one cell]* **[1]**
+- **Board 2022 (Term 2) · 55/4/3 · Q6 [3]: Briefly explain how bright and dark fringes are formed on a screen due to the diffraction at a single slit. Hence, explain why the intensity at the bright fringes decreases sharply as their order (n) increases.**
+    - figure *[note: printed with no mark of its own]*: light from S on a single slit with edges L and N, points M_1, M, M_2 and Q marked; parallel rays at angle theta to P, ray from M straight to C, a dot labelled M_2 to the right; Dividing the slit into smaller parts, and adding their contributions at P with the proper phase differences. The path difference NP - LP between the two edges of the slit, NP - LP = NQ = a sin theta ~ a theta **[0.5]**
+    - At the central point C on the screen, the angle theta is zero. All path differences are zero and hence all the parts of the slit contribute in phase. This gives maximum intensity at C, Similarly other secondary maxima will be formed at theta = (n+1/2) lambda/a, *[note: the last sentence is printed below the mark, with none of its own]* **[0.5]**
+    - For minima (zero intensity) the contributions from M_1 and M_2 are 180 deg out of phase and cancel in the direction theta = lambda/a. where lambda is the path difference. *[note: sic; lambda is the wavelength: at theta = lambda/a the path difference a theta between the edges of the slit equals lambda]* **[0.5]**
+    - Similarly other minima are formed due to cancellation of contributions. At an angle theta = n lambda/a, where n = +-1, +-2, +-3, .... **[0.5]**
+    - Consider an angle theta = 3 lambda/2a which is midway between two of the dark fringes. Divide the slit into three equal parts. If we take the first two thirds of the slit, the path difference between the two ends would be lambda. **[0.5]**
+    - The first two-thirds of the slit can be divided into two halves which have a lambda/2 path difference. The contributions of these two halves cancel, only the remaining one-third of the slit contributes to the intensity at a point between the two minima. Which will be much weaker than the central maximum (where the entire slit contributes in phase). Similarly there are maxima at (n + 1/2) lambda/a with n = 2, 3, etc. These become weaker with increasing n, since only one-fifth, one-seventh, etc., of the slit contributes in these cases. *[note: the last two sentences are printed below the mark, with none of their own]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q7 (part 1) [1]: How can you differentiate whether a pattern is produced by a single slit or double slits ? Derive the expression for the angular position of (i) bright and (ii) dark fringes produced in a single slit diffraction.**
+    - In the pattern of fringes produced by a single slit, the central fringe (band) is brighter as compared to other fringes i.e intensity goes on decreasing as the order (n) of the maxima increases, while in the fringe pattern produced by double slits all bright fringes including central fringe are of same intensity. **[1]**
+- **Compartment 2022 · 55/6/1 · Q6A (part 1) [1]: (a) In single slit diffraction, explain why the maxima at theta = (n + 1/2)*(lambda/a) becomes weaker and weaker as n increases. State two important differences between interference and diffraction pattern.** (also in 2 other sets)
+    - Maximum intensity is obtained at a point on the screen when the path difference is (2n+1) lambda/2. With increasing 'n' only one- third, one-fifth, one-seventh etc. of the slit contribute, hence intensity of maxima decreases sharply. **[1]**
+- **Compartment 2022 · 55/6/1 · Q6A (part 2) [2]: (a) In single slit diffraction, explain why the maxima at theta = (n + 1/2)*(lambda/a) becomes weaker and weaker as n increases. State two important differences between interference and diffraction pattern.** (also in 2 other sets)
+    - Differences (any two): 1. Diffraction is a pattern formed as a result of superposition of waves from different portions of the same wave front. Interference is a pattern on a screen a result of superposition of single slit diffraction from two slits. 2. In diffraction pattern width of central maximum is twice the width of secondary maxima. In interference pattern width of each maxima is same. 3. In diffraction pattern intensity of maxima goes on decreasing as we move away from central maximum. In interference pattern intensity of all maxima is same. 4. In diffraction pattern there is no absolute minima. In interference pattern absolute minima depends on amplitude of waves superposing. *[note: printed 1+1 in one cell]* **[1]**
+    - second difference from the same list (any two) *[note: printed 1+1 in one cell]* **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q12(b) [1]: (b) When monochromatic light is replaced by white light, then : (i) the diffraction pattern disappears. (ii) the diffraction band becomes circular. (iii) a white band is formed at the centre and coloured bands are formed at both its sides. (iv) only a white band is formed at the centre. — A) the diffraction pattern disappears. | B) the diffraction band becomes circular. | C) a white band is formed at the centre and coloured bands are formed at both its sides. | D) only a white band is formed at the centre.**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q12(c) [1]: (c) If in a diffraction experiment, the width of the slit is slightly increased, then the central maximum of the diffraction pattern becomes : (i) broader and brighter. (ii) broader and fainter. (iii) narrow and brighter. (iv) narrow and fainter. — A) broader and brighter. | B) broader and fainter. | C) narrow and brighter. | D) narrow and fainter.**
+    - (C) **[1]**
+- **Compartment 2022 · 55/B/6 · Q11B(i) (VI paper) [2]: (b) For diffraction due to a single slit : (i) Briefly explain the conditions for observing maximum and minimum intensity at a point on the screen.**
+    - (b) (i) When the path difference (p) = d sin theta = (2n+1) lambda/2, then the secondary wavelets starting from consecutive parts of slit having a path difference of lambda/2 except the last part, cancel each other contribution, leading to formation of maxima at a point on the screen. **[1]**
+    - When the path difference (p) = d sin theta = n lambda, then secondary wavelets starting from consecutive parts of the slit having path difference of lambda/2 cancel each other contribution leading to formation of minima at a point on the screen. **[1]**
+- **Compartment 2022 · 55/B/6 · Q11B(ii) (VI paper) [1]: (b) For diffraction due to a single slit : ... (ii) Why does the intensity of maxima in the diffraction pattern decrease sharply as their order (n) increases ?**
+    - (ii) Maximum intensity is obtained at a point on the screen when the path difference is (2n+1) lambda/2. With increasing 'n' only one- third, one-fifth, one-seventh etc of the slit contribute, hence intensity of maxima decreases sharply. **[1]**
+
+## 8. Positions and widths in single-slit diffraction (§10.6)
+
+- **Board 2026 · 55/B · Q33A(b) (VI paper) [2]: (b) A slit of width d is illuminated by light of wavelength 700 nm. Find the value of d for which the first minimum falls at an angle of 30 deg.**
+    - d*sin(theta) = lambda; for first minima n = 1 **[0.5]**
+    - d*sin(theta) = lambda; d = lambda/sin(30 deg) = 700e-9/sin(30 deg) **[1]**
+    - d = 1.4e-6 m = 1.4 micrometre **[0.5]**
+- **Board 2025 · 55/7/1 · Q33B(ii-I) [1]: (b) (ii) In a single slit diffraction experiment, the aperture of the slit is 3 mm and the separation between the slit and the screen is 1.5 m. A monochromatic light of wavelength 600 nm is normally incident on the slit. Calculate the distance of (I) first order minimum, and ... from the centre of the screen.** (also in 2 other sets)
+    - (ii) (I) position of first order minimum y = n*lambda*D/a **[0.5]**
+    - y_1 = lambda*D/a = 600e-9 x 1.5/3e-3 = 3e-4 m **[0.5]**
+- **Board 2025 · 55/7/1 · Q33B(ii-II) [1]: (b) (ii) In a single slit diffraction experiment, the aperture of the slit is 3 mm and the separation between the slit and the screen is 1.5 m. A monochromatic light of wavelength 600 nm is normally incident on the slit. Calculate the distance of ... and (II) second order maximum, from the centre of the screen.** (also in 2 other sets)
+    - (II) position of second order maximum y_n = (2n + 1)*lambda*D/(2a) **[0.5]**
+    - n = 2, y_2 = 5*lambda*D/(2a) = 5 x 600e-9 x 1.5/(2 x 3e-3) = 7.5e-4 m **[0.5]**
+- **Board 2025 · 55/B · Q19 (VI paper) [2]: Light of wavelength 700 nm is incident normally on a slit of width 0.2 mm. Find the angular width of the central maximum on a screen placed at a distance of 1 m from the slit.**
+    - angular width of central maxima = 2*lambda/a **[1]**
+    - = 2 x 700e-9/(2e-4) radian **[0.5]**
+    - = 0.007 radian **[0.5]**
+- **Compartment 2025 · 55/B/S · Q25(b) (VI paper) [2]: (b) Light of wavelength 540 nm is incident on a 0.09 cm wide single slit and forms a diffraction pattern on the screen 1.5 cm away from the slit. Find the width of the central maximum.**
+    - (b) beta_o = 2D*lambda/a **[0.5]**
+    - = 2 x 1.5e-2 x 540e-9/(0.09e-2) **[1]**
+    - = 1.8e-7 m *[note: sic; 2 x 1.5e-2 x 540e-9/(0.09e-2) = 1.8e-5 m]* **[0.5]**
+- **Compartment 2024 · 55/B/S · Q19 (VI paper) [2]: A monochromatic light beam is incident on a slit of width 0.2 mm. The diffraction pattern is formed on a screen placed 1.5 m away from the slits (sic). The first maximum is formed at a distance of 3.0 mm from the centre of the screen. Calculate the wavelength of light used.**
+    - Distance of nth maxima from centre of screen x_nth = (2n + 1)*lambda*D/(2a) **[0.5]**
+    - For n = 1: x = 3*lambda*D/(2a) **[0.5]**
+    - lambda = 2ax/(3D) **[0.5]**
+    - lambda = 2 x 0.2e-3 x 3e-3/(3 x 1.5); lambda = 2.67e-7 m *[note: rounded in the scheme, not a slip; exact: 2.667e-7 m]* **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q8A(i) [1.5]: (a) A parallel beam of light of wavelength 600 nm is incident normally on a slit of width 0.2 mm. If the resulting diffraction pattern is observed on a screen 1 m away, find the distance of (i) first minimum, ... from the central maximum.** (also in 2 other sets)
+    - (i) y = lambda D/a **[0.5]**
+    - = 600e-9 x 1 / 0.2e-3 **[0.5]**
+    - = 3e-3 m = 3 mm **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q8A(ii) [1.5]: (a) A parallel beam of light of wavelength 600 nm is incident normally on a slit of width 0.2 mm. If the resulting diffraction pattern is observed on a screen 1 m away, find the distance of ... (ii) second maximum, from the central maximum.** (also in 2 other sets)
+    - (ii) y = (n + 1/2) lambda D/a **[0.5]**
+    - y = (2 + 1/2) lambda D/a; y = (5/2) lambda D/a **[0.5]**
+    - y = (5/2) x 600e-9 x 1 / 0.2e-3 = 7.5e-3 = 7.5 mm **[0.5]**
+- **Board 2022 (Term 2) · 55/2/1 · Q6B(ii) [1.5]: (b) A plane wavefront of light of wavelength 'lambda' is incident normally on a narrow slit of width 'a' and a diffraction pattern is observed on a screen at a distance 'D' from the slit. ... (ii) Obtain the expression for the first maximum from the central maximum.** (also in 2 other sets)
+    - For maximum a sin(theta) = (n + 1/2) lambda *[note: the mark is printed between 'For maximum' and the formula]* **[0.5]**
+    - For first Maximum; n = 1 **[0.5]**
+    - For small theta; a theta = 3 lambda/2 => theta = 3 lambda/(2a) *[note: printed with no mark of its own]*; therefore x/D = (3/2)(lambda/a); therefore x = (3/2)(lambda D/a) *[note: the 1/2 is printed level with the foot of the x/D line, above the x line]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q7 (part 2) [2]: How can you differentiate whether a pattern is produced by a single slit or double slits ? Derive the expression for the angular position of (i) bright and (ii) dark fringes produced in a single slit diffraction.**
+    - Calculation of angular position: For the slit of width 'a' and angle of diffraction 'theta'; Path difference (Delta p) = a sin theta; (i) Condition for Bright Fringe, Delta p = (2n+1) lambda/2; therefore a sin theta = (2n+1) lambda/2 *[note: the 1/2 is printed between the last two lines]* **[0.5]**
+    - sin theta = (2n+1) lambda/(2a) (n = 1,2 ....); for small angle, sin theta approx theta; theta = 2n+1) lambda/(2a) *[note: sic; opening bracket missing: theta = (2n+1) lambda/(2a)]* *[note: the 1/2 is printed between the last two lines]* **[0.5]**
+    - (ii) Condition for dark fringe, Delta p = n lambda; a sin theta = n lambda (n = 1, 2...) *[note: the 1/2 is printed between these two lines]* **[0.5]**
+    - therefore sin theta = n lambda/(2a) *[note: sic; a sin theta = n lambda gives sin theta = n lambda/a, as the last line has it]*; for small angle, sin theta approx theta; theta = n lambda/a *[note: the 1/2 is printed between the last two lines]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q8B(i) [1.5]: (b) A slit of width 0.6 mm is illuminated by a beam of light consisting of two wavelengths 600 nm and 480 nm. The diffraction pattern is observed on a screen 1.0 m from the slit. Find : (i) The distance of the second bright fringe from the central maximum pertaining to light of 600 nm.** (also in 2 other sets)
+    - (i) sin theta approx theta = x/D = 5 lambda/(2a) **[0.5]**
+    - therefore x = 5 lambda D/(2a) = 5 x 600e-9 x 1/(2 x 0.6e-3) *[note: the 1/2 is printed level with the numerator]* **[0.5]**
+    - = 2.5mm *[note: the 1/2 is printed between the denominator of the line above and this line]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q8B(ii) [1.5]: (b) A slit of width 0.6 mm is illuminated by a beam of light consisting of two wavelengths 600 nm and 480 nm. The diffraction pattern is observed on a screen 1.0 m from the slit. Find : ... (ii) The least distance from the central maximum at which bright fringes due to both the wavelengths coincide.** (also in 2 other sets)
+    - (ii) (2n+1) lambda/2 = (2(n+1)+1) lambda'/2 **[0.5]**
+    - (2n+1) x 600 = (2n+3) x 480; therefore n = 3.5 *[note: the 1/2 is printed between these two lines]* **[0.5]**
+    - x_n = (2n+1) lambda D/(2d) = (2 x 3.5 + 1) x 600e-9 x 1/(2 x 0.6e-3) = 4 mm *[note: the 1/2 is printed between the substitution and the result]* *[note: sic; n = 3.5 is not an integer, so the single-slit secondary maxima (2n+1) lambda D/(2a) of 600 nm and 480 nm never coincide; 4 mm is where the minima coincide, a sin theta = 4 x 600 nm = 5 x 480 nm = 2.4e-6 m]* **[0.5]**
+- **Board 2022 (Term 2) · 55/B/5 · Q12(d) [1]: (d) If a convex lens of focal length 'f' is placed very close to the slit of width 'a' and the screen is kept at the focus of the lens, the size of the central maximum in the diffraction pattern will be : (i) f*lambda/a (ii) 2*f*lambda/a (iii) f*lambda/(2*a) (iv) f*lambda/(4*a) — A) f*lambda/a | B) 2*f*lambda/a | C) f*lambda/(2*a) | D) f*lambda/(4*a)**
+    - (A) **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q12(e) [1]: (e) A parallel beam of light of wavelength 500 nm falls on a narrow slit. The diffraction pattern is observed on a screen 1 m away. The first minimum is at a distance of 2.5 mm from the centre of the screen. The width of the slit is : (i) 0.16 mm (ii) 0.20 mm (iii) 0.40 mm (iv) 0.60 mm — A) 0.16 mm | B) 0.20 mm | C) 0.40 mm | D) 0.60 mm**
+    - (B) **[1]**
+
+## 9. Conditions for noticeable diffraction (§10.6)
+
+- **SQP 2024-25 · Q4 [1]: The diffraction effect can be observed in — A) sound waves only | B) light waves only | C) ultrasonic waves only | D) sound waves as well as light waves**
+    - (D) **[1]**
+- **SQP 2024-25 · Q10 [1]: Colours observed on a CD (Compact Disk) is due to — A) Reflection | B) Diffraction | C) Dispersion | D) Absorption**
+    - (B) **[1]**
+- **Board 2024 · 55/B · Q33B(ii) (VI paper) [2]: (b) (ii) Two students are separated by a 6 m partition wall in a room 9 m high. If both light and sound waves can bend around obstacles, how is it that the students are unable to see each other, though they can talk easily ?**
+    - (ii) For diffraction or bending of a wave, size of the aperture should be comparable to the wavelength. **[1]**
+    - The wavelength of sound is comparable to the size of the aperture whereas wavelength of light is much smaller than size of the aperture so bending of sound will take place but bending of light will not occur. Therefore students are unable to see each other though they can talk easily. **[1]**
+- **Board 2023 · 55/3/1 · Q35B(c) [2]: (c) Two students are separated by a 7 m partition wall in a room 10 m high. If both light and sound waves can bend around obstacles, how is it that the students are unable to see each other even though they can converse easily ?** (also in 2 other sets)
+    - (c) The opening (slit) is 3m; which is of the order of the wavelength of sound waves whereas it is very large compare to the wavelength of light. Hence, sound can bend around the obstacle while light cannot. **[2]**
+- **Board 2023 · 55/B · Q35(i) (VI paper) [1]: (i) What is the most essential condition for observing diffraction ?**
+    - (i) The most essential condition for observing diffraction pattern is that the slit width has to be comparable to the wavelength of light. **[1]**
+- **Board 2023 · 55/B · Q35(ii) (VI paper) [1]: (ii) Which characteristic of light is used in X-ray crystallography ?**
+    - (ii) Wave nature characteristic of light is used in X-ray crystallography **[1]**
+- **Board 2022 (Term 2) · 55/B/5 · Q12(a) [1]: (a) Light of wavelength 'lambda' falls normally on a slit of width 'a'. The diffraction due to the slit will be most prominently observed when : (i) a = 5*lambda (ii) a = 100*lambda (iii) a = 1e3*lambda (iv) a = 1e5*lambda — A) a = 5*lambda | B) a = 100*lambda | C) a = 1e3*lambda | D) a = 1e5*lambda**
+    - (A) **[1]**
+
+## 10. Double-slit fringes within the diffraction envelope (§10.6)
+
+- **Board 2023 · 55/4/1 · Q29A(ii) [1]: (ii) What should the width (a) of each slit be to obtain eight maxima of two double-slit patterns (slit separation d) within the central maximum of the single slit pattern ?** (also in 2 other sets)
+    - (ii) We want, a theta = lambda, theta = lambda/a; 8 lambda/d = 2 lambda/a => a = d/4 **[1]**
+
+## Reserved for mocks: don't use
+
+- 2025-5511-Q18A, 2025-5511-Q18B, 2025-5511-Q33A-i-1, 2025-5511-Q33A-i-2, 2025-5511-Q33A-ii-1, 2025-5511-Q33A-ii-2, 2025-5511-Q33B-i-d1, 2025-5511-Q33B-i-d2
+- 2025-5512-Q18A, 2025-5512-Q18B, 2025-5512-Q31A-i-1, 2025-5512-Q31A-i-2, 2025-5512-Q31A-ii-1, 2025-5512-Q31A-ii-2, 2025-5512-Q31B-i-d1, 2025-5512-Q31B-i-d2
+- 2025-5513-Q18A, 2025-5513-Q18B, 2025-5513-Q31A-i-1, 2025-5513-Q31A-i-2, 2025-5513-Q31A-ii-1, 2025-5513-Q31A-ii-2, 2025-5513-Q31B-i-d1, 2025-5513-Q31B-i-d2
+- 2025-5521-Q18, 2025-5521-Q33B-i-1, 2025-5521-Q33B-i-2, 2025-5521-Q33B-ii-1, 2025-5521-Q33B-ii-2
+- 2025-5522-Q18, 2025-5522-Q31B-i-1, 2025-5522-Q31B-i-2, 2025-5522-Q31B-ii-1, 2025-5522-Q31B-ii-2
+- 2025-5523-Q18, 2025-5523-Q25-a, 2025-5523-Q32B-i-1, 2025-5523-Q32B-i-2, 2025-5523-Q32B-ii-1, 2025-5523-Q32B-ii-2
+- 2025-5541-Q15, 2025-5541-Q18, 2025-5541-Q26-a, 2025-5541-Q26-b, 2025-5541-Q33B-i-I, 2025-5541-Q33B-i-II, 2025-5541-Q33B-ii
+- 2025-5542-Q14, 2025-5542-Q18, 2025-5542-Q26-a-d1, 2025-5542-Q26-a-d2, 2025-5542-Q26-b, 2025-5542-Q32B-i-I, 2025-5542-Q32B-i-II, 2025-5542-Q32B-ii
+- 2025-5543-Q13, 2025-5543-Q18, 2025-5543-Q26-a-d1-i, 2025-5543-Q26-a-d1-ii, 2025-5543-Q26-a-d2, 2025-5543-Q26-b, 2025-5543-Q31B-i-I, 2025-5543-Q31B-i-II, 2025-5543-Q31B-ii
+- 2025-5551-Q11, 2025-5551-Q18B, 2025-5551-Q24-a, 2025-5551-Q24-b
+- 2025-5552-Q04, 2025-5552-Q17B, 2025-5552-Q25
+- 2025-5553-Q12, 2025-5553-Q20B, 2025-5553-Q23-a, 2025-5553-Q23-b
+- 2025-5561-Q09, 2025-5561-Q18A-i, 2025-5561-Q18A-ii, 2025-5561-Q32B-i
+- 2025-5562-Q06, 2025-5562-Q21A-i, 2025-5562-Q21A-ii, 2025-5562-Q31B-i
+- 2025-5563-Q02, 2025-5563-Q19A-i, 2025-5563-Q19A-ii, 2025-5563-Q33B-i
+- 2026-5511-Q04, 2026-5511-Q10, 2026-5511-Q18A, 2026-5511-Q18B
+- 2026-5512-Q04, 2026-5512-Q10, 2026-5512-Q17A, 2026-5512-Q17B
+- 2026-5513-Q01, 2026-5513-Q11, 2026-5513-Q19A, 2026-5513-Q19B
+- 2026-5521-Q15, 2026-5521-Q21B, 2026-5521-Q31A-a-d1, 2026-5521-Q31A-a-d2, 2026-5521-Q31A-b-i, 2026-5521-Q31A-b-ii
+- 2026-5522-Q13, 2026-5522-Q17B, 2026-5522-Q32A-a-d1, 2026-5522-Q32A-a-d2, 2026-5522-Q32A-b-i, 2026-5522-Q32A-b-ii
+- 2026-5523-Q14, 2026-5523-Q19B, 2026-5523-Q33A-a-d1, 2026-5523-Q33A-a-d2, 2026-5523-Q33A-b-i, 2026-5523-Q33A-b-ii
+- 2026-5531-Q05, 2026-5531-Q18, 2026-5531-Q33B-ii-I, 2026-5531-Q33B-ii-II, 2026-5531-Q33B-ii-III
+- 2026-5532-Q01, 2026-5532-Q32B-ii-I, 2026-5532-Q32B-ii-II, 2026-5532-Q32B-ii-III
+- 2026-5533-Q02, 2026-5533-Q12, 2026-5533-Q21-a, 2026-5533-Q21-b, 2026-5533-Q31B-ii-I, 2026-5533-Q31B-ii-II, 2026-5533-Q31B-ii-III
+- 2026-5541-Q18A, 2026-5541-Q18B-i, 2026-5541-Q18B-ii, 2026-5541-Q31B-i, 2026-5541-Q31B-ii, 2026-5541-Q31B-iii
+- 2026-5542-Q17A, 2026-5542-Q17B-i, 2026-5542-Q17B-ii, 2026-5542-Q32B-i, 2026-5542-Q32B-ii, 2026-5542-Q32B-iii
+- 2026-5543-Q19A, 2026-5543-Q19B-i, 2026-5543-Q19B-ii, 2026-5543-Q33B-i, 2026-5543-Q33B-ii, 2026-5543-Q33B-iii
+- 2026-5551-Q14, 2026-5551-Q30-i, 2026-5551-Q30-iii, 2026-5551-Q30-iv, 2026-5551-Q30A-ii, 2026-5551-Q30B-ii, 2026-5551-Q33A-i-I, 2026-5551-Q33A-i-II, 2026-5551-Q33A-ii
+- 2026-5552-Q16, 2026-5552-Q18, 2026-5552-Q29-i, 2026-5552-Q29-iii, 2026-5552-Q29-iv, 2026-5552-Q29A-ii, 2026-5552-Q29B-ii, 2026-5552-Q32A-i-I, 2026-5552-Q32A-i-II, 2026-5552-Q32A-ii
+- 2026-5553-Q13, 2026-5553-Q30-i, 2026-5553-Q30-iii, 2026-5553-Q30-iv, 2026-5553-Q30A-ii, 2026-5553-Q30B-ii, 2026-5553-Q31A-i-I, 2026-5553-Q31A-i-II, 2026-5553-Q31A-ii
