@@ -38,7 +38,7 @@
 
 - **New sample paper 2026-27:** Q12(B), Q9(B).
 - **Kept for her papers and mocks:** 5 of the 30 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** studio (7), accent (6), actor (6), visit (6), department (5), background (4), understand (4), book (3), close (3), creativity (3), films (3), large (3), lights (3), many (3).
+- **Words that came back in the scheme answers of its free questions:** studio (7), accent (6), visit (6), actor (5), department (5), background (4), understand (4), book (3), close (3), creativity (3), films (3), large (3), lights (3), local (3).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -76,14 +76,12 @@
 ## 2 · Subbu's talents and rise in the studio · short answer (2)
 
 1. **Weight:** asked 4 times in 3 of 3 years (2024, 2025, 2026), 8 marks, 7 of 57 papers.
-2. **The board's words:** "... Comment", "... Justify the statement with reference to", "What advantage did ... think ... had", "Why was ... considered".
+2. **The board's words:** "... Comment", "What advantage did ... think ... had", "Why was ... considered".
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/4/2 · Q10(iii): Content: he would come up with various solutions for any problem (Tigress-rat example) (any one)
     - Board 2026 · 1/4/3 · Q10(iii): Content: being a Brahmin gave him exposure to more opportunities/affluent situations bringing him close to the boss
     - Board 2025 · 1/5/1 · Q10(iii): Content: close /loyal to the Boss (any one)
 4. **Every free asking** (newest first):
     - Board 2026 · 1/2/3 · Q10(vi): Subbu was a multi - faceted genius. Comment. (Poets and Pancakes)
-    - Board 2026 · 1/4/2 · Q10(iii): Subbu was tailormade for films. Justify the statement with reference to the story ‘Poets and Pancakes’.
     - Board 2026 · 1/4/3 · Q10(iii): What advantage did the office boy think Subbu had ? (Poets and Pancakes)
     - Board 2025 · 1/5/1 · Q10(iii): Why was Kothamangalam Subbu considered No. 2 in Gemini Studios ? (Poets and Pancakes)
 5. **Model question** · Board 2026 · 1/2/3 · Q10(vi) [2]: Subbu was a multi - faceted genius. Comment. (Poets and Pancakes)
@@ -131,11 +129,13 @@
 ## 5 · National integration in the make-up department · short answer (2)
 
 1. **Weight:** asked 3 times in 3 of 3 years (2024, 2025, 2026), 6 marks, 7 of 57 papers.
-2. **The board's words:** "In what manner was ... ahead of", "How was there".
+2. **The board's words:** "In what manner was ... ahead of", "What was the link between", "How was there".
 3. **Value points** (content lines of the schemes):
+    - Board 2025 · 1/4/1 · Q10(vi): Content: first headed by a Bengali, then by a Maharashtrian, assisted by a Kanadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and the local Tamils (any one)
     - Board 2024 · 1/2/1 · Q10(v): Content: people of different caste and creed
 4. **Every free asking** (newest first):
     - Board 2026 · 1/3/1 · Q10(v): In what manner was the make-up department ahead of AIR and Doordarshan, according to Asokamitran ? (Poets and Pancakes)
+    - Board 2025 · 1/4/1 · Q10(vi): What was the link between the makeup department and national integration as described in 'Poets and Pancakes' ?
     - Board 2024 · 1/2/1 · Q10(v): How was there a great deal of national integration in the make-up department ? (Poets and Pancakes)
 5. **Model question** · Board 2026 · 1/3/1 · Q10(v) [2]: In what manner was the make-up department ahead of AIR and Doordarshan, according to Asokamitran ? (Poets and Pancakes)
     - Content: had people from various regional and religious backgrounds/ the department brought together individuals from varied backgrounds/ symbolic of national integration **[1]**

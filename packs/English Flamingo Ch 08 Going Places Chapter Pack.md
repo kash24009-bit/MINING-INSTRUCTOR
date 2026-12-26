@@ -35,32 +35,30 @@
 
 - **New sample paper 2026-27:** Q12(A), Q9(A).
 - **Kept for her papers and mocks:** 5 of the 26 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** dreams (6), family (6), disappointment (4), dreamer (4), practical (4), meeting (3), money (3), mother (3), reality (3), world (3), actress (2), aggressive (2), avoid (2), between (2).
+- **Words that came back in the scheme answers of its free questions:** dreams (6), family (6), practical (5), actress (3), disappointment (3), dreamer (3), manager (3), money (3), mother (3), realistic (3), world (3), aggressive (2), avoid (2), boutique (2).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 4 extracts in 2 of 3 years, each 6 marks; 1 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/5/1 · Q9a: Extract from Going Places: Sophie watches her mother's stooped back at the sink in the steamy, cluttered room with the man in his vest, then goes to find her brother Geoff, an apprentice mechanic tinkering with his motorcycle, …
+    - Board 2025 · 1/4/1 · Q9b: Extract from Going Places: Sophie says she will be like Mary Quant with the most amazing shop, while Jansie, knowing both are earmarked for the biscuit factory, grows melancholy and tells her to be sensible as shop work pays …
 3. **What the parts ask, with one real part each and the line that was paid:**
-    - **The quality, feeling or attitude of people in an extract** (10): Select the correct option from those given in brackets to fill in the blank. The description of Sophie’s ‘mother’s back’ in the extract expresses Sophie’s ______ (conflicted/confident) state of mind. A) conflicted · B) confident → conflicted **[1]** *(Board 2026 · 1/5/1 · Q9(A) ii)*
-    - **Reasons for what people do in an extract** (6): Why does Sophie decide to go look for Geoff ? → to escape the oppressive atmosphere **[1]** *(Any 1 of the 4 points. Also paid: to search for relief; felt comfortable with her brother; he was the only one who listened to her)* *(Board 2026 · 1/5/1 · Q9(A) v)*
-    - **The tone or mood of an extract** (3): What role does the man in the vest play in enhancing the tone of the passage ? A) he brings a sense of peace to the setting. · B) he deepens the oppressive atmosphere. · C) he reinforces the narrator’s emotional connection. · D) he introduces a moment of comic relief. → (B) he deepens the oppressive atmosphere. **[1]** *(Board 2026 · 1/5/1 · Q9(A) iii)*
-    - **What quoted words mean in an extract** (3): Complete the following suitably : The phrase ‘the incongruity of the delicate bow … and the crooked back’ of Sophie’s mother conveys ______. → contrast or difference between the beautiful bow and crooked back **[1]** *(Any 1 of the 4 points. Also paid: delicacy of the bow and the harshness of life; refined elegance or sophistication and harsh reality or heavy burden of manual life; gap between … *(Board 2026 · 1/5/1 · Q9(A) i)*
-4. **Model:** every part of Board 2026 · 1/5/1 · Q9(A) with its scheme line (*Extract from Going Places: Sophie watches her mother's stooped back at the sink in the steamy, cluttered room with the man in his vest, then goes to find her brother Geoff, an apprentice mechanic tinkering with his motorcycle, whose life she knows little …*)
-    - (i) Complete the following suitably : The phrase ‘the incongruity of the delicate bow … and the crooked back’ of Sophie’s mother conveys ______.
-        - contrast or difference between the beautiful bow and crooked back **[1]** *(Any 1 of the 4 points. Also paid: delicacy of the bow and the harshness of life; refined elegance or sophistication and harsh reality or heavy burden of manual life; gap between appearance and reality; (any other relevant point))*
-    - (ii) Select the correct option from those given in brackets to fill in the blank. The description of Sophie’s ‘mother’s back’ in the extract expresses Sophie’s ______ (conflicted/confident) state of mind. A) conflicted · B) confident
-        - conflicted **[1]**
-    - (iii) What role does the man in the vest play in enhancing the tone of the passage ? A) he brings a sense of peace to the setting. · B) he deepens the oppressive atmosphere. · C) he reinforces the narrator’s emotional connection. · D) he introduces a moment of comic relief.
-        - (B) he deepens the oppressive atmosphere. **[1]**
-    - (iv) What is the most plausible interpretation of Sophie’s physical reaction of ‘a tightening in her throat’ ? A) a desire to express something, restrained by uncertainty · B) apprehension about her upcoming encounter with Geoff · C) a surge of inner turmoil triggered by her surroundings · D) a symptom …
-        - (C) a surge of inner turmoil triggered by her surroundings **[1]**
-    - (v) Why does Sophie decide to go look for Geoff ?
-        - to escape the oppressive atmosphere **[1]** *(Any 1 of the 4 points. Also paid: to search for relief; felt comfortable with her brother; he was the only one who listened to her)*
-    - (vi) What is Sophie’s perception of Geoff’s nature ?
-        - introvert / quiet person / he spoke less / reserved / secretive / a good listener / mysterious **[1]**
+    - **The quality, feeling or attitude of people in an extract** (10): Choose the correct option : What trait of the speaker is reflected in the first line of the extract ? A) optimistic · B) pessimistic · C) realistic · D) fatalistic → (C) realistic **[1]** *(Board 2025 · 1/4/1 · Q9(B) i)*
+    - **What quoted words mean in an extract** (3): "They were both 'earmarked' for the biscuit factory." What does the word 'earmarked' convey ? → chosen to do/ destined for/ labelled for/ bound to do/ fixed for (any one) **[1]** *((any other relevant point))* *(Board 2025 · 1/4/1 · Q9(B) vi)*
+4. **Model:** every part of Board 2025 · 1/4/1 · Q9(B) with its scheme line (*Extract from Going Places: Sophie says she will be like Mary Quant with the most amazing shop, while Jansie, knowing both are earmarked for the biscuit factory, grows melancholy and tells her to be sensible as shop work pays badly and her dad would never …*)
+    - (i) Choose the correct option : What trait of the speaker is reflected in the first line of the extract ? A) optimistic · B) pessimistic · C) realistic · D) fatalistic
+        - (C) realistic **[1]**
+    - (ii) Choose the correct option from those given in the brackets to fill in the blank. "They'll see it from the start." The above statement reflects Sophie's ______ . (modesty/overconfidence) A) modesty · B) overconfidence
+        - overconfidence **[1]**
+    - (iii) "They don't pay well for the shop work." Jansie's statement depicts Jansie as a : A) happy-go-lucky girl. · B) practical friend of Sophie. · C) casual friend of Sophie. · D) jealous friend.
+        - (B) practical friend of Sophie. happy-go-lucky girl.' without its opening bracket; letter and words agree with the paper's option B) **[1]**
+    - (iv) Complete the following suitably : "Your dad would never allow it ....." The image of Sophie's father as we infer from the above statement is that he ______.
+        - is strict /concerned /practical/ realistic/ knows his daughter well (any one) **[1]**
+    - (v) What does the following line from the extract showcase about Jansie's emotions ? "Soaf, you really should be sensible." A) indifference · B) concern · C) regret · D) envy
+        - (ii) concern on the row); numeral and word agree with the paper's option (ii), the row's option B) **[1]**
+    - (vi) "They were both 'earmarked' for the biscuit factory." What does the word 'earmarked' convey ?
+        - chosen to do/ destined for/ labelled for/ bound to do/ fixed for (any one) **[1]** *((any other relevant point))*
 
 ## 2 · Sophie's world of fantasy against reality · long answer (5)
 
@@ -149,14 +147,16 @@
 ## 6 · Sophie's hopes of a boutique and a better life · short answer (2)
 
 1. **Weight:** asked 3 times in 1 of 3 years (2025), 6 marks, 9 of 57 papers.
-2. **The board's words:** "How did ... react", "Why did ... dream of".
+2. **The board's words:** "How does ... plan to get", "How did ... react", "Why did ... dream of".
 3. **Value points** (content lines of the schemes):
+    - Board 2025 · 1/6/1 · Q10(ii): Content: family - wrote her off / dismissed her / ignored her without paying much attention to her thoughts / feelings / thought Sophie's ideas were unrealistic, impractical / unacceptable \unfeasible. (either consolidated reaction as a family or any two members' reaction)
     - Board 2025 · 1/7/1 · Q10(ii): Content: attracted to glamour (any one)
 4. **Every free asking** (newest first):
+    - Board 2025 · 1/5/1 · Q10(ii): How does Sophie plan to get the kind of money she wanted for her boutique ? (Going Places)
     - Board 2025 · 1/6/1 · Q10(ii): How did Sophie's family react when she announced that if she ever had money she would buy a boutique ? (Going Places)
     - Board 2025 · 1/7/1 · Q10(ii): Why did Sophie dream of having a boutique after leaving school ? (Going Places)
-5. **Model question** · Board 2025 · 1/6/1 · Q10(ii) [2]: How did Sophie's family react when she announced that if she ever had money she would buy a boutique ? (Going Places)
-    - Content: family - wrote her off / dismissed her / ignored her without paying much attention to her thoughts / feelings / thought Sophie's ideas were unrealistic, impractical / unacceptable \unfeasible. (either consolidated reaction as a family or any two members' reaction) **[1]** *(Either consolidated reaction as a family or any two members' reaction. Also paid: father contradicted - buy a decent house for them- would be more practical; brother, Derek mocked - money did not grow on trees.; mother sighed – showing her sadness/helplessness – knew she could never achieve it.)*
+5. **Model question** · Board 2025 · 1/5/1 · Q10(ii) [2]: How does Sophie plan to get the kind of money she wanted for her boutique ? (Going Places)
+    - Content: By becoming: a manager (any one) **[1]** *(Any 1 of the 3 points. Also paid: an actress; a fashion designer)*
     - Expression **[1]**
 6. **Traps:** Either the reaction of the family as a whole or the reactions of any two members are needed (2025, paper 161).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
@@ -164,13 +164,11 @@
 ## 7 · Sophie's world of fantasy against reality · short answer (2)
 
 1. **Weight:** asked 3 times in 3 of 3 years (2024, 2025, 2026), 6 marks, 7 of 57 papers.
-2. **The board's words:** "What is the significance of this", "Identify instances ... to show that".
+2. **The board's words:** "What is the significance of this".
 3. **Value points** (content lines of the schemes):
-    - Compartment 2025 · 1/S/1 · Q10(iii): Content: A dreamer imagines- meeting with Danny Casey / herself with Geoff on a bike. · Content: Disappointment- sad when Danny doesn't turn up
     - Board 2024 · 1/3/1 · Q10(vi): Content: Sophie lives in a world of fantasy (any one)
 4. **Every free asking** (newest first):
     - Compartment 2026 · 1/7/2 · Q10(iii): Sophie notices the incongruity of the delicate bow that fastened her mother’s apron strings and her crooked back. What is the significance of this ? (Going Places)
-    - Compartment 2025 · 1/S/1 · Q10(iii): Identify instances from the lesson 'Going Places' to show that Sophie's dreams and disappointments are all in her mind. (Going Places)
     - Board 2024 · 1/3/1 · Q10(vi): 'Resignation was no sudden thing.' What is the implication of this remark in the context of Sophie's character ? (Going Places)
 5. **Model question** · Compartment 2026 · 1/7/2 · Q10(iii) [2]: Sophie notices the incongruity of the delicate bow that fastened her mother’s apron strings and her crooked back. What is the significance of this ? (Going Places)
     - Content: shows the contrast / gap between Sophie's dreams and her reality **[1]**
@@ -236,13 +234,16 @@
 
 ## Lines of the text the board has quoted in its questions
 
-- “the incongruity of the delicate bow … and the crooked back” *(Board 2026 · 1/5/1 · Q9(A))*
-- “a tightening in her throat” *(Board 2026 · 1/5/1 · Q9(A))*
 - “Sophie felt a tightening in her throat. She went to look for her brother Geoff.” *(Compartment 2026 · 1/7/3 · Q10(iii))*
 - “One of these days you're going to talk yourself into a load of trouble;” *(Board 2025 · 1/2/1 · Q10(i))*
+- “They'll see it from the start.” *(Board 2025 · 1/4/1 · Q9(B))*
+- “They don't pay well for the shop work.” *(Board 2025 · 1/4/1 · Q9(B))*
+- “Your dad would never allow it .....” *(Board 2025 · 1/4/1 · Q9(B))*
+- “Soaf, you really should be sensible.” *(Board 2025 · 1/4/1 · Q9(B))*
+- “They were both 'earmarked” *(Board 2025 · 1/4/1 · Q9(B))*
+- “What does the word 'earmarked” *(Board 2025 · 1/4/1 · Q9(B))*
 - “s relationship with her father from the story” *(Board 2024 · 1/1/1 · Q10(i))*
 - “Resignation was no sudden thing.” *(Board 2024 · 1/3/1 · Q10(vi))*
-- “Soaf, you really should be sensible !” *(Board 2024 · 1/4/1 · Q10(vi))*
 - “Jansie, knowing they were both earmarked for the biscuit factory, became melancholy” *(Board 2024 · 1/5/1 · Q10(vi))*
 - “Responsibility of being a Woman” *(Compartment 2024 · 1/S/1 · Q12(B))*
 - “Well I'll be a manager then – yes, of course – to begin with.” *(Board 2024 · 1/5/3 · Q12(A))*

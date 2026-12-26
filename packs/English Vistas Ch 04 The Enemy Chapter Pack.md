@@ -36,7 +36,7 @@
 
 - **New sample paper 2026-27:** Q13(B).
 - **Kept for her papers and mocks:** 5 of the 35 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** enemy (12), soldier (11), treat (10), escape (7), family (7), fear (7), risk (7), country (6), prisoner (6), save (6), concern (5), doctor (5), loyalty (5), rose (5).
+- **Words that came back in the scheme answers of its free questions:** enemy (12), soldier (12), treat (11), escape (7), family (7), fear (7), prisoner (7), risk (7), country (6), doctor (6), save (6), concern (5), duty (5), loyalty (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -165,11 +165,13 @@
 ## 7 · Sadao torn between a doctor's duty and patriotism · short answer (2)
 
 1. **Weight:** asked 3 times in 3 of 3 years (2024, 2025, 2026), 6 marks, 5 of 57 papers.
-2. **The board's words:** "What prompted ... to", "What inference is drawn about ... from".
+2. **The board's words:** "What prompted ... to", "What was the dilemma faced by", "What inference is drawn about ... from".
 3. **Value points** (content lines of the schemes):
+    - Board 2025 · 1/7/3 · Q11(ii): Content: whether to treat the American soldier an enemy or put him back into the sea (any one)
     - Board 2024 · 1/4/3 · Q11(ii): Content: Sadao is still undecided / in a dilemma about the future of the American soldier (any one)
 4. **Every free asking** (newest first):
     - Board 2026 · 1/5/1 · Q11(ii): What prompted Sadao to put the unfinished report into the secret drawer of his desk ? (The Enemy)
+    - Board 2025 · 1/7/3 · Q11(ii): What was the dilemma faced by Sadao on seeing the prisoner of war ? (The Enemy)
     - Board 2024 · 1/4/3 · Q11(ii): 'Don't thank me too early'. Sadao said coldly. What inference is drawn about Sadao's state of mind from the above line ? (The Enemy)
 5. **Model question** · Board 2026 · 1/5/1 · Q11(ii) [2]: What prompted Sadao to put the unfinished report into the secret drawer of his desk ? (The Enemy)
     - Content: was not sure whether to hand over the prisoner of war or enemy to the police (any one) **[1]** *(Any 1 of the 3 points. Also paid: was not sure about the reaction of the old General; was afraid that he may be seen as a traitor for saving the enemy / afraid of being arrested)*
@@ -226,15 +228,7 @@
 ## 11 · Hana's humane and rational nature · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2024), 2 marks, 1 of 57 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Compartment 2024 · 1/S/1 · Q11(iii) [2]: ‘You also cannot throw him back to the sea,’ Hana said. From the above statement infer some qualities of Hana. (The Enemy)
-    - Content: supported and believed in Dr. Sadao; she was rational and logical (any two) **[1]** *(Any 2 of the 4 points. Also paid: though a patriot was not blinded by hatred of the enemy country; had a humane side to her; (any other relevant point))*
-    - SPELLING AND GRAMMAR- ½ **[½]**
-    - COHERENCE OF IDEAS- ½ **[½]**
-6. **Traps:** Two qualities are needed for the one content mark (2024 compartment, paper 1S1).
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
 
 ## 12 · The old General's need of Sadao · short answer (2)
 
@@ -258,7 +252,6 @@
 - “if the man were whole” *(Board 2024 · 1/2/1 · Q8(A))*
 - “All Americans are my enemy.” *(Board 2024 · 1/2/1 · Q8(A))*
 - “I must get rid of this man for your sake” *(Board 2024 · 1/5/1 · Q11(ii))*
-- “You also cannot throw him back to the sea” *(Compartment 2024 · 1/S/1 · Q11(iii))*
 - “Don't thank me too early” *(Board 2024 · 1/4/3 · Q11(ii))*
 - “that if the man were whole I could turn him over to the Police ..... . But since he is wounded” *(Board 2024 · 1/5/2 · Q13(B))*
 - “I will have nothing to do with it” *(Board 2024 · 1/5/3 · Q11(ii))*

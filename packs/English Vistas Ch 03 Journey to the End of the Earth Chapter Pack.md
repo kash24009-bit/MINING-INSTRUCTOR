@@ -39,41 +39,41 @@
 
 - **New sample paper 2026-27:** Q11(iii).
 - **Kept for her papers and mocks:** 5 of the 35 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** earth (15), global (12), students (9), understanding (9), changing (8), change (8), experience (8), future (8), human (8), planet (8), burning (7), climate (7), fossil (7), fuels (7).
+- **Words that came back in the scheme answers of its free questions:** earth (14), global (12), changing (9), students (9), understanding (9), change (8), experience (8), future (8), human (8), planet (8), warming (8), burning (7), climate (7), fossil (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 9 extracts in 3 of 3 years, each 4 marks; 8 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/5/1 · Q8b: Extract from Journey to the End of the Earth: the author's best epiphany just short of the Antarctic Circle at 65.55 degrees south, when the Shokalskiy, stopped by ice, let all 52 aboard walk on the frozen ocean above 180 metres …
     - Compartment 2026 · 1/7/1 · Q8b: Extract from Journey to the End of the Earth: human civilisations' paltry 12,000 years on the geological clock and our dominance over Nature through villages, towns, cities and megacities. It ends on the battle with other species …
     - Board 2025 · 1/1/1 · Q8b: Extract from Journey to the End of the Earth: one paragraph on human populations battling other species for resources and the burning of fossil fuels raising the global temperature, ending with questions on the west Antarctic ice …
     - Board 2025 · 1/5/1 · Q8a: Extract from Journey to the end of the Earth: the writer's best epiphany just short of the Antarctic Circle at 65.55 degrees south, when the Shokalskiy, wedged in ice between the peninsula and Tadpole Island, was to turn back and …
     - Board 2025 · 1/6/1 · Q8a: Extract from Journey to the end of the Earth: six hundred and fifty million years ago the giant amalgamated southern supercontinent Gondwana, centred roughly around present-day Antarctica, thrived for 500 million years in a much …
     - Board 2025 · 1/7/1 · Q8a: Extract from Journey to the end of the Earth: two paragraphs in which the writer's journey began 13·09 degrees north of the Equator in Madras, crossing nine time zones, six checkpoints, three bodies of water and at least as many …
     - Board 2024 · 1/4/1 · Q8b: Extract from Journey to the End of the Earth: human civilisations have been around for a paltry 12,000 years, barely a few seconds on the geological clock, yet have created quite a rukus, etching our dominance over nature with …
+    - Board 2024 · 1/5/1 · Q8a: Extract from Journey to the End of the Earth: the programme has been so successful because it is impossible to go anywhere near the South Pole and not be affected by it; it is easy to be blase about polar ice caps melting while …
     - Compartment 2024 · 1/S/1 · Q8a: Extract from Journey to the End of the Earth, one paragraph in double quotes: Antarctica, because of her simple ecosystem and lack of biodiversity, is the perfect place to study how little changes in the environment can have big …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **Facts an extract states** (10): What does the author suggest about human impact on the Earth ? → created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. (extract (b) closes '(Journey to the end of the Earth)') **[1]** *((any other … *(Compartment 2026 · 1/7/1 · Q8(B) i)*
-    - **Reasons for what people do or for how things are in an extract** (7): The author describes the moment near the Antarctic Circle as the best of epiphanies because ______. → of sudden realisation / revelation that everything does indeed connect **[1]** *(Any 1 of the 2 points. Also paid: she felt a strong communion in all that is present on Earth)* *(Board 2026 · 1/5/1 · Q8(B) i)*
+    - **Reasons for what people do or for how things are in an extract** (7): Select the correct option from those given in brackets to fill in the blanks. In the given excerpt, the main reason for the increase in the temperature world wide is the ______ (stoppable/unstoppable) burning of fossil fuel. A) stoppable · B) unstoppable → Unstoppable **[1]** *(Compartment 2026 · 1/7/1 · Q8(B) iv)*
     - **The quality, feeling or attitude of people in an extract** (4): Choose the correct option : 'unmitigated burning of fossil fuels' reflects the ______ (avaricious / furious) streak in man's nature. A) avaricious · B) furious → Avaricious **[1]** *(Board 2025 · 1/1/1 · Q8(B) iii)*
-    - **What a line or scene shows in an extract** (4): The author’s experience of walking on the frozen ocean revealed ______. → that it seemed to spread out forever **[1]** *(Any 1 of the 4 points. Also paid: the contrast between static ice and the dynamic ocean life; the idea that nature remains active even in extreme conditions; the expanse of Antarctica)* *(Board 2026 · 1/5/1 · Q8(B) ii)*
+    - **What a line or scene shows in an extract** (4): Complete the following suitably. The passage suggests that the author's Antarctic experience was ______. → full of profound realisations/epiphanies (any one) **[1]** *(Any 1 of the 3 answers. Also paid: nothing short of revelations; unforgettable/life-changing experience; (any other relevant answer))* *(Board 2025 · 1/5/1 · Q8(A) i)*
     - **What quoted words mean in an extract** (3): 'In that short amount of time, we've managed to create a ruckus'. By 'ruckus' the author refers to ______. A) movement · B) misunderstanding · C) breach · D) commotion → (D) commotion **[1]** *(Board 2024 · 1/4/1 · Q8(B) iv)*
-    - **The line or fact of an extract that supports an idea** (2): Support with evidence from the given extract, the Captain’s decision to walk on the ocean. → instructed to climb down the gangplank and walk on the ocean as their ship was stuck **[1]** *(Board 2026 · 1/5/1 · Q8(B) iii)*
+    - **The line or fact of an extract that supports an idea** (2): Cite evidence from the passage that indicates that humans and other species compete with each other. → rapid increase of human population has left us battling with other species for limited resources. **[1]** *(Compartment 2026 · 1/7/1 · Q8(B) iii)*
     - **The purpose of a detail in an extract** (2): Select the suitable option to complete the following : Gondwana, separating into countries, contributes to the reader's understanding of the ______ . A) complexity of geological processes · B) simplicity of continental formation · C) speed of geological changes · D) stability of ancient landmasses → (A) complexity of geological processes **[1]** *(Board 2025 · 1/6/1 · Q8(A) iii)*
     - **The theme or message of a whole extract** (2): In the above extract, what message is the author giving to mankind ? → need to check increase in global temperatures/ check burning of fossil fuels (any one) **[1]** *(Any 1 of the 4 points. Also paid: take measures to control climate change; to forewarn mankind about possible changes in Earth's ecosphere including Antarctica … *(Board 2025 · 1/1/1 · Q8(B) iv)*
     - **The tone of an extract** (1): Choose the correct option that best reflects the tone of the writer in the last line of the extract. A) happy and excited · B) encouraging and optimistic · C) anxious and concerned · D) spiteful and bitter → (C) anxious and concerned **[1]** *(Board 2025 · 1/1/1 · Q8(B) ii)*
     - **What two things share or how they differ in an extract** (1): What difference does the author draw between then and now ? → Then – humans hadn't arrived; Now – age of mammals (any one from each) (one '1' beside both bulleted lists) **[1]** *(Any one from each. Also paid: Then – giant amalgamated southern super continent / climate was warmer / dinosaur present; Now – landmass … *(Board 2025 · 1/6/1 · Q8(A) iv)*
-4. **Model:** every part of Board 2026 · 1/5/1 · Q8(B) with its scheme line (*Extract from Journey to the End of the Earth: the author's best epiphany just short of the Antarctic Circle at 65.55 degrees south, when the Shokalskiy, stopped by ice, let all 52 aboard walk on the frozen ocean above 180 metres of salt water, with Crabeater …*)
-    - (i) The author describes the moment near the Antarctic Circle as the best of epiphanies because ______.
-        - of sudden realisation / revelation that everything does indeed connect **[1]** *(Any 1 of the 2 points. Also paid: she felt a strong communion in all that is present on Earth)*
-    - (ii) The author’s experience of walking on the frozen ocean revealed ______.
-        - that it seemed to spread out forever **[1]** *(Any 1 of the 4 points. Also paid: the contrast between static ice and the dynamic ocean life; the idea that nature remains active even in extreme conditions; the expanse of Antarctica)*
-    - (iii) Support with evidence from the given extract, the Captain’s decision to walk on the ocean.
-        - instructed to climb down the gangplank and walk on the ocean as their ship was stuck **[1]**
-    - (iv) Which of the following is not a plausible interpretation of the phrase ‘living, breathing’ used to describe the water beneath the ice ? A) It evokes a sense of continuous motion and vitality under the frozen surface. · B) The phrase highlights the contrast between static ice and the dynamic ocean …
-        - (C) It implies that the ocean lies dormant and lifeless during the winter months. **[1]**
+4. **Model:** every part of Compartment 2026 · 1/7/1 · Q8(B) with its scheme line (*Extract from Journey to the End of the Earth: human civilisations' paltry 12,000 years on the geological clock and our dominance over Nature through villages, towns, cities and megacities. It ends on the battle with other species for limited resources and the …*)
+    - (i) What does the author suggest about human impact on the Earth ?
+        - created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. (extract (b) closes '(Journey to the end of the Earth)') **[1]** *((any other relevant answer from the given extract))*
+    - (ii) Complete the following suitably : On the geological clock, human civilizations have existed for ______.
+        - barely a few seconds/a paltry 12,000 years. **[1]**
+    - (iii) Cite evidence from the passage that indicates that humans and other species compete with each other.
+        - rapid increase of human population has left us battling with other species for limited resources. **[1]**
+    - (iv) Select the correct option from those given in brackets to fill in the blanks. In the given excerpt, the main reason for the increase in the temperature world wide is the ______ (stoppable/unstoppable) burning of fossil fuel. A) stoppable · B) unstoppable
+        - Unstoppable **[1]**
 
 ## 2 · Students on Ice as a programme for future policy makers · short answer (2)
 
@@ -204,19 +204,19 @@
 ## 10 · Phytoplankton at the base of the food chain · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2025), 2 marks, 1 of 57 papers.
-2. **The board's words:** "Why is ... of great importance".
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Board 2025 · 1/5/3 · Q11(iii) [2]: Why is the microscopic phytoplankton of great importance in the Antarctica ? (Journey to the end of the Earth)
-    - Content: nourish and sustain/ support the entire Southern Ocean's food chain (any one) **[1]** *(Any 1 of the 2 points. Also paid: any adverse effect on phytoplankton will have a chain reaction impacting the global carbon cycle)*
-    - Expression **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
 
 ## 11 · The Earth's geological past kept in Antarctica · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2025), 2 marks, 1 of 57 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
+2. **The board's words:** "What could be the reason for".
+3. **Value points:** see the model question.
+4. **Every free asking:** the model question is the only one.
+5. **Model question** · Board 2025 · 1/5/1 · Q11(ii) [2]: What could be the reason for the disintegration of Gondwana ? (Journey to the end of the Earth)
+    - Content: process of evolution and extinction (any one) **[1]** *(Any 1 of the 4 points. Also paid: a natural process; the landmass was forced to separate into different countries shaping the globe as we know it today; Gondwana disintegrated and drifted in different directions forming different continents)*
+    - Expression **[1]**
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
 
 ## Lines of the text the board has quoted in its questions
 
@@ -230,6 +230,7 @@
 - “My Antarctic experience was full of such epiphanies” *(Board 2024 · 1/1/1 · Q11(ii))*
 - “s reasons for including high school students in the” *(Board 2024 · 1/3/1 · Q11(ii))*
 - “In that short amount of time, we've managed to create a ruckus” *(Board 2024 · 1/4/1 · Q8(B))*
+- “It's easy to be blase about polar ice caps melting while sitting in the comfort zone” *(Board 2024 · 1/5/1 · Q8(A))*
 - “And for humans, the prognosis is not good;” *(Board 2024 · 1/4/2 · Q11(i))*
 - “With students of ice (sic), he offers future generation of policy makers a life-changing experience...” *(Board 2024 · 1/4/3 · Q11(i))*
 

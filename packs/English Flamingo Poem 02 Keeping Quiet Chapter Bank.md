@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Poem 2 · Keeping Quiet · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 7 · Poem extract (8)
 
@@ -89,6 +89,23 @@
 - (vi) What is the message that you would give to the warmongers, based on the given extract ?
     - to introspect /seek peace and understanding (any one) **[1]** *(Any 1 of the 2 answers. Also paid: avoid wars/ wars are futile/ shun violence and conflict; (any other relevant answer))*
 
+**Board 2025 · 1/6/1 · Q7(A) · 6 marks**
+
+*In short: Extract from Keeping Quiet: seven short printed lines in which the poet says that what he wants should not be confused with total inactivity, that life is what it is about and he wants no truck with death, ending at 'If we were not so single-minded / about keeping our lives moving'.*
+
+- (i) Explain with reference to the given extract, "What I want should not be confused with total inactivity."
+    - not confused with death / mere stillness / inactivity / mindless living **[1]**
+- (ii) What does the term single-mindedness not imply in the given extract ? A) persistence · B) determination · C) narrow-mindedness · D) tenacity
+    - (C) narrow-mindedness. '-'D)'; letter and word agree with the paper's option C) **[1]**
+- (iii) In the line 'Life is what it is about', the phrase 'it' refers to ______.
+    - life **[1]**
+- (iv) The poet has used the phrase 'total inactivity' to illustrate ______ (irony/satire) in the perception that peace means doing nothing. A) irony · B) satire
+    - irony **[1]**
+- (v) Read the assertion and the reason below, with reference to the given extract : Assertion : The poet values an active and meaningful life. Reason : Inactivity is equated with leisure, which the poet rejects. Choose the correct option.
+    - (A) Both the assertion and the reason are true **[1]**
+- (vi) State in one sentence, what advice you would give to those engaged in ceaseless mechanized activity.
+    - pause (any one) **[1]** *(Any 1 of the 7 answers. Also paid: reflect; introspect; take a break; keeping quiet; reconnect with nature; seek meaningful actions that enrich life)*
+
 **Board 2025 · 1/7/1 · Q7(A) · 6 marks**
 
 *In short: Extract from Keeping Quiet: eight short printed lines in which the poet says that if we were not so single-minded about keeping our lives moving and for once could do nothing, perhaps a huge silence might interrupt this sadness of never understanding ourselves and of threatening ourselves with death.*
@@ -105,23 +122,6 @@
     - (B) Both the assertion and the reason are true, and the reason is the correct explanation of the assertion. **[1]**
 - (vi) State in one sentence, what advice you would give to people who are always busy.
     - to keep quiet / meditate / introspect / understand ourselves **[1]**
-
-**Compartment 2025 · 1/S/1 · Q7(A) · 6 marks**
-
-*In short: Extract from Keeping Quiet: eleven printed lines in two stanzas imagining that, in a moment of stillness, fishermen would spare whales, the salt gatherer would look at his hurt hands, and those who prepare green wars and wars with gas and fire would put on clean clothes and walk with their brothers in the shade, doing nothing.*
-
-- (i) Choose the correct option from those given below to complete the following sentence : The image of the fishermen here represents : A) the entire human population. · B) people of the fishing community. · C) the big corporations that pollute the seas. · D) the indiscriminate exploitation of resources by human beings.
-    - (D) the indiscriminate exploitation of resources by human beings. **[1]**
-- (ii) What will be the outcome when fishermen stop harming whales ?
-    - peaceful co-existence between nature and humans / nature will heal and flourish / prevent environmental degradation **[1]**
-- (iii) What do the 'hurt hands' of the man gathering salt symbolize ? A) Salt gathering is a very hazardous activity. · B) Workers of the salt-mining industry are exploited by their masters. · C) Exploitation of nature will eventually harm humans too. · D) Humans are unconscious of their actions.
-    - (D) Humans are unconscious of their actions. **[1]**
-- (iv) Complete the following sentence suitably : According to the poet, fishermen will not harm whales only when _____.
-    - there is quiet introspection / silence / suspension of activity **[1]**
-- (v) Select the correct option from those given in the brackets, to fill in the blank. The excerpt tells us that humans need _____ (introspection/discussion) to understand the consequences of their actions. A) introspection · B) discussion
-    - introspection **[1]**
-- (vi) The poetic device used in 'hurt hands' is the same as the one used in which of the following options ? A) The tree groaned under the weight of its fruit. · B) The red apples looked beautiful in the blue bowl. · C) He pledged to climb mountains to reach his goal. · D) The building collapsed like a house of cards.
-    - (B) The red apples looked beautiful in the blue bowl. **[1]**
 
 **Board 2024 · 1/3/1 · Q7(B) · 6 marks**
 
@@ -140,7 +140,7 @@
 - (vi) Complete the sentence appropriately. In 'Life is what it is about', the poet is talking about ______ .
     - life as an ongoing process, cycle of life **[1]**
 
-## Question 10 · Short answers, Flamingo (5)
+## Question 10 · Short answers, Flamingo (4)
 
 **Board 2026 · 1/4/2 · Q10(i) · 2 marks**
 
@@ -169,14 +169,6 @@ How would humanity benefit if people maintained silence ? (Keeping Quiet)
 
 - Content: will help in introspection / understanding ourselves / creating a feeling of mutual understanding / universal brotherhood / overcome linguistic barriers (any one) **[1]**
 - Expression **[1]**
-
-**Board 2024 · 1/5/1 · Q10(iv) · 2 marks**
-
-What is Pablo Neruda's complaint against fishermen ? (Keeping Quiet)
-
-- Content: fishermen kill whales in the sea (any one) **[1]** *(Any 1 of the 4 points. Also paid: responsible for ecological imbalance; environmental degradation; not thinking of the consequences of his action; (any other relevant point))*
-- SPELLING AND GRAMMAR- ½ **[½]**
-- COHERENCE OF IDEAS- ½ **[½]**
 
 ## Question 12 · Long answer, Flamingo (12)
 
@@ -281,18 +273,6 @@ If Aunt Jennifer speaks to Pablo Neruda, the poet of "Keeping Quiet", about her 
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
 
-**Board 2024 · 1/3/1 · Q12(A) · 5 marks** · with A Thing of Beauty
-
-If you were the poet of "A Thing of Beauty", how would you interpret the need for quiet introspection as mentioned in "Keeping Quiet" ?
-
-- nature and its beauty through its objects and images provides an opportunity to introspect and contemplate
-- it provides new avenues / areas to explore and give a fresh meaning to life and its experiences
-- earth as a metaphor is an endless fountain of immortal drink (any three) *(Any 3 of the 4 points. Also paid: nature helps lift the pall of despair and motivates to take a journey within)*
-- CONTENT: [(any three)] **[3]** *((any other relevant point))*
-- FLUENCY – 1 **[1]**
-- SPELLING – ½ **[½]**
-- GRAMMAR- ½ **[½]**
-
 **Board 2024 · 1/4/2 · Q12(A) · 5 marks** · with Indigo
 
 Wars with gas, wars with fire, Victory with no survivors. (Keeping Quiet) Pablo Neruda in the above lines, highlights the futility of war. Gandhi also brought about the change in the plight of the Champaran sharecroppers through civil disobedience and not violence. Write an article on the importance of peace and the right way to resolve issues.
@@ -300,6 +280,25 @@ Wars with gas, wars with fire, Victory with no survivors. (Keeping Quiet) Pablo 
 - wars do not resolve issues, conflicts
 - dialogue ensures peace
 - peace paves way for: growth and development (any three) *(Any 3 of the 7 points. Also paid: peace paves way for: social cohesion; peace paves way for: creativity and innovation; Textual reference: Keeping Quiet- war on nature threatens life on Earth; Textual reference: Indigo- to resolve Champaran issue, Gandhi preferred peace and dialogue over conflict)*
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- FLUENCY – 1 **[1]**
+- SPELLING – ½ **[½]**
+- GRAMMAR- ½ **[½]**
+
+**Board 2024 · 1/5/1 · Q12(A) · 5 marks** · with A Thing of Beauty
+
+...... but will keep A bower quiet for us. (A Thing of Beauty) Perhaps the Earth can teach us as when everything seems dead and later proves to be alive. (Keeping Quiet) Based on ideas from 'Keeping Quiet' and 'A Thing of Beauty', as President of Eco Club of your school. Draft a speech on the importance of preserving nature for the benefit of mankind. You may begin like this. Good morning to one and all ! After reading both the poems, I strongly believe ................
+
+- A Thing of Beauty: nature gives comfort to man
+- A Thing of Beauty: heals man
+- A Thing of Beauty: soothes emotional, physical and mental well being of man
+- A Thing of Beauty: gives strength to man to face day to day struggles
+- Keeping Quiet: man should pause and think
+- Keeping Quiet: stop degradation of environment
+- Keeping Quiet: should learn from mother earth to imbibe the strength of revival and rejuvenation
+- Keeping Quiet: so important to preserve nature
+- Suggestions: plant more trees
+- Suggestions: stop deforestation (any three)
 - CONTENT: [(any three)] **[3]** *((any other relevant point))*
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**

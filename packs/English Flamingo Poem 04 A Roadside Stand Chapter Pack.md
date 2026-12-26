@@ -41,8 +41,8 @@
 | 2026 | 18 | 18 | 3 | 6 | 1 |
 
 - **New sample paper 2026-27:** Q7(B).
-- **Kept for her papers and mocks:** 5 of the 26 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** city (10), poor (7), exploit (6), greedy (6), rural (6), contrast (5), folk (5), indifferent (5), money (5), plight (5), rich (5), support (5), affluent (4), neglect (4).
+- **Kept for her papers and mocks:** 4 of the 26 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** city (9), stand (9), poor (7), rural (7), contrast (6), exploit (6), greedy (6), indifferent (6), folk (5), money (5), plight (5), rich (5), affluent (4), false (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -120,14 +120,16 @@
 ## 4 · The rich city world against the poor country world · short answer (2)
 
 1. **Weight:** asked 5 times in 2 of 3 years (2025, 2026), 10 marks, 9 of 57 papers.
-2. **The board's words:** "Comment on the contrast between", "How do the expressions ... depict", "Comment on the contrast brought out".
+2. **The board's words:** "Comment on the contrast between", "Explain", "How do the expressions ... depict", "Comment on the contrast brought out".
 3. **Value points** (content lines of the schemes):
     - Compartment 2026 · 1/7/1 · Q10(iv): Content: city people are rich / prosperous whereas country folk are poor/ simple (any one)
+    - Compartment 2026 · 1/7/2 · Q10(iv): Content: roadside stand represents desire to have a better life versus moving cars that are indifferent to it (any one contrast)
     - Board 2025 · 1/2/1 · Q10(iv): Content: 'Polished traffic' - sophisticated people of the city in their cars/rich urban people (any one)
     - Board 2025 · 1/5/1 · Q10(i): Content: Contrast shown in: lifestyle – luxurious/ secure vs. deprived /insecure/ challenging life (any one)
 4. **Every free asking** (newest first):
     - Board 2026 · 1/5/1 · Q10(vi): How does the poet use the phrase ‘polished traffic’ to highlight the contrast between urban and rural life in the poem ‘A Roadside Stand’ ?
     - Compartment 2026 · 1/7/1 · Q10(iv): Comment on the contrast between the city people and the country folk as brought out in the poem ‘A Roadside Stand’.
+    - Compartment 2026 · 1/7/2 · Q10(iv): The roadside stand and the moving cars are a contrast around which the entire poem revolves. Explain. (A Roadside Stand)
     - Board 2025 · 1/2/1 · Q10(iv): How do the expressions 'polished traffic' and a stand that 'pathetically pled' depict the contrasting worlds that co-exist in the poem 'A Roadside Stand' ?
     - Board 2025 · 1/5/1 · Q10(i): Comment on the contrast brought out in the poem 'A Roadside Stand'.
 5. **Model question** · Board 2026 · 1/5/1 · Q10(vi) [2]: How does the poet use the phrase ‘polished traffic’ to highlight the contrast between urban and rural life in the poem ‘A Roadside Stand’ ?
@@ -139,12 +141,14 @@
 ## 5 · Neglect and false promises that the villagers suffer · short answer (2)
 
 1. **Weight:** asked 3 times in 2 of 3 years (2025, 2026), 6 marks, 7 of 57 papers.
-2. **The board's words:** "Explain the statement with reference to", "What is ... complaint".
+2. **The board's words:** "Explain the statement with reference to", "What is ... complaint", "What is the complaint of".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/4/1 · Q10(v): Content: Robert Frost complains about the indifferent attitude of people in power (any one)
+    - Board 2025 · 1/7/1 · Q10(i): Content: exploitation / false hopes and promises (any one)
 4. **Every free asking** (newest first):
     - Board 2026 · 1/5/3 · Q10(vi): Explain the statement with reference to the attitude and behaviour of the government officials : “Benefits that are calculated to soothe them out of their wits.” (A Roadside Stand)
     - Board 2025 · 1/4/1 · Q10(v): What is Robert Frost's complaint in 'A Roadside Stand' ?
+    - Board 2025 · 1/7/1 · Q10(i): What is the complaint of the country folk against the 'party in power' ? (A Roadside Stand)
 5. **Model question** · Board 2026 · 1/5/3 · Q10(vi) [2]: Explain the statement with reference to the attitude and behaviour of the government officials : “Benefits that are calculated to soothe them out of their wits.” (A Roadside Stand)
     - Content: They are greedy good-doers / beneficent beasts of prey who manipulate / exploit / pretend to help the villagers **[1]**
     - Expression **[1]**
@@ -223,14 +227,7 @@
 ## 10 · Money as the life of the city · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2026), 2 marks, 1 of 57 papers.
-2. **The board's words:** "Describe the value of ... for".
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Board 2026 · 1/5/2 · Q10(vi) [2]: Describe the value of ‘money’ and ‘cash’ for the city. (A Roadside Stand)
-    - Content: support the development of the big city / nurture the flower of the city and prevent it from withering away / keep the city polished/ prosperous/ flourishing **[1]**
-    - Expression **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
 
 ## Lines of the text the board has quoted in its questions
 

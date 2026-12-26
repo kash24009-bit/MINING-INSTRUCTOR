@@ -43,8 +43,8 @@
 | 2026 | 18 | 18 | 3 | 3 | 2 |
 
 - **New sample paper 2026-27:** Q7(A).
-- **Kept for her papers and mocks:** 6 of the 32 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** nature (11), source (9), good (7), inspiration (7), peace (7), provides (7), happiness (6), eternal (5), everlasting (5), forever (5), hope (5), negativity (5), pall (5), solace (5).
+- **Kept for her papers and mocks:** 7 of the 32 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** nature (10), inspiration (8), peace (7), source (7), good (6), provides (6), struggles (6), connects (5), face (5), happiness (5), solace (5), strength (5), band (4), despondence (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -54,7 +54,7 @@
     - Board 2026 · 1/5/1 · Q7b: Extract from A Thing of Beauty: eight lines from the poem's first part, the flowery band that binds us to the earth in spite of despondence, gloomy days and dark ways, with some shape of beauty moving away the pall from our dark …
     - Compartment 2026 · 1/7/1 · Q7a: Extract from A Thing of Beauty: twelve lines naming the sun, the moon, trees old and young, daffodils, clear rills, the mid forest brake with musk-rose blooms, the grandeur of the dooms imagined for the mighty dead and all lovely …
     - Board 2025 · 1/1/1 · Q7b: Extract from A Thing of Beauty: the poem's first seven lines, a thing of beauty as a joy forever whose loveliness increases and keeps a bower quiet for us, and the flowery band that binds us to the earth.
-    - Board 2025 · 1/5/1 · Q7b: Extract from A Thing of Beauty: the poem's opening five lines, a thing of beauty a joy forever whose loveliness increases and will never pass into nothingness, keeping a quiet bower for us and a sleep full of sweet dreams, health …
+    - Board 2025 · 1/7/1 · Q7b: Extract from A Thing of Beauty: ten lines naming things of beauty, simple sheep, daffodils with the green world they live in, clear rills that make a cooling covert 'gainst the hot season, the mid forest brake rich with musk-rose …
     - Board 2024 · 1/1/1 · Q7a: Extract from A Thing of Beauty: the poem's opening five lines, a thing of beauty a joy 'forever' whose loveliness increases and will never pass into nothingness, keeping a bower quiet for us and a sleep full of sweet dreams, …
     - Board 2024 · 1/2/1 · Q7b: Extract from A Thing of Beauty: six lines in which, every morrow, we wreathe a flowery band to bind us to the earth in spite of despondence, the inhuman dearth of noble natures, the gloomy days and all the unhealthy and …
     - Compartment 2024 · 1/S/1 · Q7a: Extract from A Thing of Beauty: five lines opening with a double quote that is not closed, in which on every morrow we are wreathing a flowery band to bind us to the earth, spite of despondence, of the inhuman dearth of noble …
@@ -68,7 +68,7 @@
     - **Reasons and causes an extract gives** (3): Complete the following sentence appropriately. A thing of beauty never passes into nothingness because it is ______. → eternal/ joy forever/ everlasting **[1]** *(Board 2024 · 1/1/1 · Q7(A) ii)*
     - **The rhyme and form of the lines in an extract** (3): Based on the rhyme scheme in lines 3 and 4 of the given extract, which word will rhyme with them ? A) please · B) sweep · C) help · D) self → (B) sweep **[1]** *(Board 2024 · 1/1/1 · Q7(A) v)*
     - **The theme or message of a whole extract** (3): Which of the following themes is best represented in the given extract ? A) Beauty provides security and peace. · B) Beauty lies in possession of expensive things. · C) Beauty is synonymous with power and riches. · D) Beauty lies in our rich heritage and palaces and temples. → (A) Beauty provides security and peace. **[1]** *(Board 2024 · 1/1/1 · Q7(A) i)*
-    - **The name of a poetic device in an extract** (2): ‘Gloomy days’ – Which figure of speech is used here ? → transferred epithet **[1]** *(Compartment 2024 · 1/S/1 · Q7(A) v)*
+    - **The name of a poetic device in an extract** (2): The poet has used phrases like 'mighty dead' to illustrate the ______ (irony/satire) in the lasting impact of beauty and heroism. A) irony · B) satire → irony **[1]** *(Board 2025 · 1/7/1 · Q7(B) iv)*
     - **The purpose of quoted words in an extract** (1): Why has Keats used the phrase, ‘Spite of despondence’ ? → Spite of despondence of unhappy times/ violence/ aggression / negativity (any one) **[1]** *(Any 1 of the 3 points. Also paid: nature provides solace/ respite; we do not lose hope; (any other relevant point))* *(Compartment 2024 · 1/S/1 · Q7(A) iv)*
     - **The tone of the poet in an extract** (1): Choose the correct option and fill in the blank. The tone of the poet in the above extract is ______. (ironic and cynical/reflective and reassuring) A) ironic and cynical · B) reflective and reassuring → reflective and reassuring **[1]** *(Board 2026 · 1/5/1 · Q7(B) iv)*
 4. **Model:** every part of Board 2026 · 1/5/1 · Q7(B) with its scheme line (*Extract from A Thing of Beauty: eight lines from the poem's first part, the flowery band that binds us to the earth in spite of despondence, gloomy days and dark ways, with some shape of beauty moving away the pall from our dark spirits, such as the sun, the …*)
@@ -110,12 +110,14 @@
 ## 3 · What nature gives and teaches man across two poems · long answer (5)
 
 1. **Weight:** asked 3 times in 2 of 3 years (2024, 2025), 15 marks, 3 of 57 papers.
-2. **The board's words:** "analyse the themes of", "What do ... signify".
+2. **The board's words:** "analyse the themes of", "What do ... signify", "Draft a speech on".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/1/3 · Q12(B): A Thing of Beauty: The images used by Keats such as bower/flowery band/trees old and young/ simple sheep/cooling covert/clear rills/musk rose blooms/‘fountain of immortality · A Thing of Beauty: signify the enduring quality and beautiful bounty of the earth · A Thing of Beauty: serve to convey the uplifting impact on …
+    - Board 2024 · 1/5/1 · Q12(A): A Thing of Beauty: nature gives comfort to man · A Thing of Beauty: heals man · A Thing of Beauty: soothes emotional, physical and mental well being of man · A Thing of Beauty: gives strength to man to face day to day struggles · Keeping Quiet: man should pause and think · Keeping Quiet: stop degradation of environment · …
 4. **Every free asking** (newest first):
     - Board 2025 · 1/1/2 · Q12(B): 'Nature is the best companion to man.' In the light of above quote, analyse the themes of 'A Thing of Beauty' and 'Keeping Quiet'. *(with Keeping Quiet)*
     - Board 2025 · 1/1/3 · Q12(B): What do the images of nature signify in Keats' 'A Thing of Beauty' and Pablo Neruda's 'Keeping Quiet' ? *(with Keeping Quiet)*
+    - Board 2024 · 1/5/1 · Q12(A): ...... but will keep A bower quiet for us. (A Thing of Beauty) Perhaps the Earth can teach us as when everything seems dead and later proves to be alive. (Keeping Quiet) Based on ideas from 'Keeping Quiet' and 'A Thing of Beauty', as President of Eco Club of your school. Draft a speech on the importance of preserving nature for … *(with Keeping Quiet)*
 5. **Model question** · Board 2025 · 1/1/2 · Q12(B) [5]: 'Nature is the best companion to man.' In the light of above quote, analyse the themes of 'A Thing of Beauty' and 'Keeping Quiet'.
     - A Thing of Beauty: nature offers comfort to man in all aspects
     - A Thing of Beauty: teaches man life- lessons
@@ -130,7 +132,7 @@
     - Keeping Quiet: Earth teaches us to inculcate self- restraint and patience
     - Content: [(any three and at least one from each poem)] **[3]** *((any other relevant point))*
     - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-6. **Traps:** The three content points must include at least one from each poem (2025, paper 112); The three content points must include at least one from each poem (2025, paper 113).
+6. **Traps:** The three content points must include at least one from each poem (2025, paper 112); The three content points must include at least one from each poem (2025, paper 113); An answer on two texts must refer to both texts (2024, paper 151); the answer is asked as a speech, with its opening given (2024, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 4 · Stillness as life and renewal, learnt from nature · long answer (5)
@@ -199,38 +201,12 @@
 ## 8 · Art that outlives and comforts the one who suffers · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2025), 5 marks, 3 of 57 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Compartment 2025 · 1/S/1 · Q12(A) [5]: In the poems 'Aunt Jennifer's Tigers' by Adrienne Rich and 'A Thing of Beauty' by John Keats, how do the themes of beauty and art function as mechanisms for coping with pain and suffering ? Discuss how each poet uses imagery and symbolism to convey the power of art and beauty in transcending life's hardships.
-    - In both poems, the transformative power of art enables individuals to transcend their hardships.
-    - Aunt Jennifer's Tigers: art in the form of embroidered panel
-    - Aunt Jennifer's Tigers: tigers symbolize her desire for freedom and strength, qualities she lacks in her own life
-    - Aunt Jennifer's Tigers: tigers prance fearlessly contrasted to Aunt Jennifer's fluttering fingers and terrified hands
-    - Aunt Jennifer's Tigers: stark difference – freedom she imagines and fear she lives with
-    - Aunt Jennifer's Tigers: tigers do not fear the men under the tree unlike her living in fear of the man in her life
-    - Aunt Jennifer's Tigers: her unfulfilled desires expressed through her art
-    - Aunt Jennifer's Tigers: her art will outlive her (any 1)
-    - A Thing of Beauty: beauty – an eternal source of joy and comfort
-    - A Thing of Beauty: all forms – nature, art, exemplary lives / legends inspire
-    - A Thing of Beauty: beauty not a superficial quality – has power to uplift the human spirit
-    - A Thing of Beauty: beauty – a balm / buffer against the darkness / negativity of life
-    - Comparative Statement: Beauty provides renewal and healing in both poems, art and beauty offer hope, comfort and strength to those who suffer.
-    - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-6. **Traps:** The content must hold one point from each poem and then a comparative statement (2025 compartment, paper 1S1).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
 
 ## 9 · Quiet introspection across two poems · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2024), 5 marks, 1 of 57 papers.
-2. **The board's words:** "how would you interpret".
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Board 2024 · 1/3/1 · Q12(A) [5]: If you were the poet of "A Thing of Beauty", how would you interpret the need for quiet introspection as mentioned in "Keeping Quiet" ?
-    - its scheme lines stand in the Bank.
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
 
 ## 10 · Silence and pause that lead to introspection and understanding · long answer (5)
 
@@ -239,7 +215,15 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2025 · 1/4/3 · Q12(B) [5]: Discuss how the poems 'Keeping Quiet' and 'A Thing of Beauty' draw attention to the importance of beauty and introspection.
-    - its scheme lines stand in the Bank.
+    - Keeping Quiet: focusses on the need for introspection and reflection- silence will nurture harmony/ peace/ brotherhood/ walk with brothers in shade
+    - Keeping Quiet: urges mankind to pause from restless activities and embrace silence to understand themselves and others
+    - Keeping Quiet: earth teaches to pause and introspect for a better life
+    - A Thing of Beauty: a joy forever/loveliness increases/ never passes into nothingness
+    - A Thing of Beauty: keeps a shady place for man to relax and destress/ offers good sleep and sweet dream
+    - A Thing of Beauty: moves away the pall from dark spirits/gives man strength and inspiration to face day-to-day struggles
+    - A Thing of Beauty: grandeur of dooms, tales - offers an escape from negativity and inspire humans
+    - Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
+    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, paper 143).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -250,7 +234,8 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2026 · 1/3/3 · Q10(iii) [2]: Keats feels that nature binds us to the Earth. How does he justify this ? (A Thing of Beauty)
-    - its scheme lines stand in the Bank.
+    - Content: on every morrow we are wreathing a flowery band that connects us to the Earth/ activities that bring us closer to the Earth **[1]**
+    - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -261,7 +246,8 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2026 · 1/3/1 · Q10(iv) [2]: What does Keats refer to in the expression ‘dark spirits’ ? (A Thing of Beauty)
-    - its scheme lines stand in the Bank.
+    - Content: negative emotions like greed/ selfishness/ hatred/ malice in the world **[1]**
+    - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -273,14 +259,14 @@
 - “a sleep full of sweet dreams” *(Board 2025 · 1/1/1 · Q7(B))*
 - “And such too is the grandeur of dooms” *(Board 2025 · 1/1/1 · Q10(v))*
 - “A thing of beauty is a joy forever.” *(Board 2025 · 1/2/1 · Q10(ii))*
-- “the enduring nature of beauty brings everlasting joy ?” *(Board 2025 · 1/5/1 · Q7(B))*
-- “A bower quiet for us” *(Board 2025 · 1/5/1 · Q7(B))*
+- “An endless fountain of immortal drink, Pouring unto us from the heaven's brink” *(Board 2025 · 1/7/1 · Q7(B))*
+- “the grandeur of the dooms” *(Board 2025 · 1/7/1 · Q7(B))*
 - “Nature is the best companion to man.” *(Board 2025 · 1/1/2 · Q12(B))*
 - “. What advice might you offer to Robert Frost, the poet of” *(Board 2024 · 1/1/1 · Q12(A))*
 - “in the context of his” *(Board 2024 · 1/1/1 · Q12(A))*
 - “? Pen down your advice in a letter to Frost on how to deal with sadness. You may begin this way : Dear Robert, I have recently read your poem” *(Board 2024 · 1/1/1 · Q12(A))*
-- “how would you interpret the need for quiet introspection as mentioned in” *(Board 2024 · 1/3/1 · Q12(A))*
 - “And such too is the grandeur of the dooms ; we have imagined for the mighty dead.” *(Board 2024 · 1/4/1 · Q10(iv))*
+- “Sweet memories bind us to this earth” *(Compartment 2024 · 1/S/1 · Q7(A))*
 
 **Its partners in the long answer** (question 12 almost always joins two texts): Keeping Quiet 7, A Roadside Stand 3, My Mother at Sixty-Six 1, Aunt Jennifer's Tigers 1. Learn it beside them.
 

@@ -44,7 +44,7 @@
 
 - **New sample paper 2026-27:** Q10(ii).
 - **Kept for her papers and mocks:** 5 of the 39 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** poverty (11), dream (9), poor (9), bangle (7), children (7), circle (6), survival (6), vicious (6), caught (5), family (5), makers (5), middlemen (5), school (5), child (4).
+- **Words that came back in the scheme answers of its free questions:** poverty (11), dream (10), poor (9), bangle (7), children (7), circle (6), vicious (6), caught (5), family (5), makers (5), mechanic (5), middlemen (5), school (5), survival (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -113,14 +113,15 @@
 ## 4 · Daring to dream against poverty · short answer (2)
 
 1. **Weight:** asked 5 times in 2 of 3 years (2024, 2025), 10 marks, 9 of 57 papers.
-2. **The board's words:** "Explain how", "Why is ... compared to", "How far do you agree", "How is ... attitude of life different from".
+2. **The board's words:** "Explain how", "Why is ... compared to", "How is ... different from", "How far do you agree", "How is ... attitude of life different from".
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/3/1 · Q10(i): Content: dream- a farfetched possibility (any one)
+    - Board 2024 · 1/3/2 · Q10(i): Content: Mukesh dares to dream / realistic dreams (any one)
     - Board 2024 · 1/3/3 · Q10(i): Content: Saheb and Mukesh dare to dream / aspire (any one)
     - Board 2024 · 1/4/1 · Q10(i): Content: family and friends- fatalists, hopeless, took bangle making for a god given lineage. (any one)
 4. **Every free asking** (newest first):
     - Board 2025 · 1/4/1 · Q10(ii): Explain how Mukesh in 'Lost Spring' stands as a ray of hope for the bangle making community.
-    - … and 3 more in the Bank.
+    - … and 4 more in the Bank.
 5. **Model question** · Board 2025 · 1/4/1 · Q10(ii) [2]: Explain how Mukesh in 'Lost Spring' stands as a ray of hope for the bangle making community.
     - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
@@ -255,13 +256,10 @@
 ## 16 · Migration from Dhaka to Seemapuri · short answer (2)
 
 1. **Weight:** asked 2 times in 1 of 3 years (2026), 4 marks, 2 of 57 papers.
-2. **The board's words:** "Why did ... shift", "Where have ... come from ? Why".
-3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/5/3 · Q10(ii): Content: They came from Dhaka / Bangladesh ['where'] · Content: as their homes and fields were destroyed by storm / natural calamity to earn a living / in search of food and shelter ['why']
-4. **Every free asking** (newest first):
-    - Board 2026 · 1/2/2 · Q10(iv): Why did Saheb’s family shift from their home in Dhaka to Seemapuri ? (Lost Spring)
-    - … and 1 more in the Bank.
-5. **Model question** · Board 2026 · 1/2/2 · Q10(iv) [2]: Why did Saheb’s family shift from their home in Dhaka to Seemapuri ? (Lost Spring)
+2. **The board's words:** "Where have ... come from ? Why".
+3. **Value points:** see the model question.
+4. **Every free asking:** the model question is the only one.
+5. **Model question** · Board 2026 · 1/5/3 · Q10(ii) [2]: Where have the inhabitants of Seemapuri come from ? Why ? (Lost Spring)
     - its scheme lines stand in the Bank.
 6. **Traps:** Both where and why are needed for the full content mark when the question asks both (2026, paper 153).
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.

@@ -4,19 +4,6 @@
 
 ## Question 8 · Vistas extract (8)
 
-**Board 2026 · 1/5/1 · Q8(B) · 4 marks**
-
-*In short: Extract from Journey to the End of the Earth: the author's best epiphany just short of the Antarctic Circle at 65.55 degrees south, when the Shokalskiy, stopped by ice, let all 52 aboard walk on the frozen ocean above 180 metres of salt water, with Crabeater seals on the floes.*
-
-- (i) The author describes the moment near the Antarctic Circle as the best of epiphanies because ______.
-    - of sudden realisation / revelation that everything does indeed connect **[1]** *(Any 1 of the 2 points. Also paid: she felt a strong communion in all that is present on Earth)*
-- (ii) The author’s experience of walking on the frozen ocean revealed ______.
-    - that it seemed to spread out forever **[1]** *(Any 1 of the 4 points. Also paid: the contrast between static ice and the dynamic ocean life; the idea that nature remains active even in extreme conditions; the expanse of Antarctica)*
-- (iii) Support with evidence from the given extract, the Captain’s decision to walk on the ocean.
-    - instructed to climb down the gangplank and walk on the ocean as their ship was stuck **[1]**
-- (iv) Which of the following is not a plausible interpretation of the phrase ‘living, breathing’ used to describe the water beneath the ice ? A) It evokes a sense of continuous motion and vitality under the frozen surface. · B) The phrase highlights the contrast between static ice and the dynamic ocean life. · C) It implies that the ocean lies dormant and lifeless during the winter months. · D) The words convey the idea that nature remains active even in extreme conditions.
-    - (C) It implies that the ocean lies dormant and lifeless during the winter months. **[1]**
-
 **Compartment 2026 · 1/7/1 · Q8(B) · 4 marks**
 
 *In short: Extract from Journey to the End of the Earth: human civilisations' paltry 12,000 years on the geological clock and our dominance over Nature through villages, towns, cities and megacities. It ends on the battle with other species for limited resources and the blanket of carbon dioxide from burning fossil fuels that is raising the average global temperature.*
@@ -95,6 +82,19 @@
 - (iv) 'In that short amount of time, we've managed to create a ruckus'. By 'ruckus' the author refers to ______. A) movement · B) misunderstanding · C) breach · D) commotion
     - (D) commotion **[1]**
 
+**Board 2024 · 1/5/1 · Q8(A) · 4 marks**
+
+*In short: Extract from Journey to the End of the Earth: the programme has been so successful because it is impossible to go anywhere near the South Pole and not be affected by it; it is easy to be blase about polar ice caps melting while sitting in the comfort zone of our respective latitude and longitude, but seeing glaciers retreating and ice shelves collapsing shows that the threat of global warming is real. Antarctica, because of her simple eco-system and lack of biodiversity, is the perfect place to study how little changes in the environment can have big repercussions.*
+
+- (i) As per the given extract, the reason for the success of the programme is A) the participation of young students. · B) the journey to Antarctica. · C) the exposure to reality. · D) it was impossible to go near south pole.
+    - (C) the exposure to reality. / (D) it was impossible to go near south pole. **[1]**
+- (ii) Complete the following sentence. The warning that can be inferred from the above extract is ______.
+    - that global warming is real / that little changes in environment can have big repercussions **[1]**
+- (iii) State whether the statement given is TRUE or FALSE with reference to the extract. Global warming is a threat to human survival.
+    - True **[1]**
+- (iv) Explain one inference that can be drawn from the line "It's easy to be blase about polar ice caps melting while sitting in the comfort zone".
+    - in comfort zone we are indifferent to the seriousness of the situation **[1]**
+
 **Compartment 2024 · 1/S/1 · Q8(A) · 4 marks**
 
 *In short: Extract from Journey to the End of the Earth, one paragraph in double quotes: Antarctica, because of her simple ecosystem and lack of biodiversity, is the perfect place to study how little changes in the environment can have big repercussions; the microscopic phytoplankton, grasses of the sea that sustain the Southern Ocean's food chain, use the sun's energy in photosynthesis, and scientists warn that a further depletion in the ozone layer will affect their activities and so the lives of all marine animals.*
@@ -152,11 +152,11 @@ What was the aim of the 'Students on Ice' programme ? (Journey to end of the Ear
 - Content: to provide students with inspiring educational opportunity (any one) **[1]** *(Any 1 of the 5 points. Also paid: foster a new understanding and respect for our planet; make them face reality and understand that global warming is real; urged them to act with responsibility and make policies to save earth; offered a life changing experience at an age when they were ready to absorb, learn and act)*
 - Expression **[1]**
 
-**Board 2025 · 1/5/3 · Q11(iii) · 2 marks**
+**Board 2025 · 1/5/1 · Q11(ii) · 2 marks**
 
-Why is the microscopic phytoplankton of great importance in the Antarctica ? (Journey to the end of the Earth)
+What could be the reason for the disintegration of Gondwana ? (Journey to the end of the Earth)
 
-- Content: nourish and sustain/ support the entire Southern Ocean's food chain (any one) **[1]** *(Any 1 of the 2 points. Also paid: any adverse effect on phytoplankton will have a chain reaction impacting the global carbon cycle)*
+- Content: process of evolution and extinction (any one) **[1]** *(Any 1 of the 4 points. Also paid: a natural process; the landmass was forced to separate into different countries shaping the globe as we know it today; Gondwana disintegrated and drifted in different directions forming different continents)*
 - Expression **[1]**
 
 **Board 2025 · 1/6/1 · Q11(i) · 2 marks**

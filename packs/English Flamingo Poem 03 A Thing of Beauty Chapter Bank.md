@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Poem 3 · A Thing of Beauty · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 7 · Poem extract (8)
 
@@ -55,22 +55,22 @@
 - (vi) Complete the following sentence : 'a sleep full of sweet dreams' implies ______.
     - peaceful/ calm life/ sound/ deep sleep/ no stress/ good health **[1]**
 
-**Board 2025 · 1/5/1 · Q7(B) · 6 marks**
+**Board 2025 · 1/7/1 · Q7(B) · 6 marks**
 
-*In short: Extract from A Thing of Beauty: the poem's opening five lines, a thing of beauty a joy forever whose loveliness increases and will never pass into nothingness, keeping a quiet bower for us and a sleep full of sweet dreams, health and quiet breathing.*
+*In short: Extract from A Thing of Beauty: ten lines naming things of beauty, simple sheep, daffodils with the green world they live in, clear rills that make a cooling covert 'gainst the hot season, the mid forest brake rich with musk-rose blooms, the grandeur of the dooms we have imagined for the mighty dead and all lovely tales heard or read, ending with an endless fountain of immortal drink pouring unto us from the heaven's brink.*
 
-- (i) Which of the above lines suggests that 'the enduring nature of beauty brings everlasting joy ?'
-    - A thing of beauty is a joy forever **[1]**
-- (ii) The phrase 'A bower quiet for us' does not imply : A) A restful place · B) A noisy surrounding · C) Peace and calm · D) Shelter and protection
-    - (B) A noisy surrounding **[1]**
-- (iii) In the line 'Its loveliness increases', the word 'its' refers to ______.
-    - a thing of beauty/ beauty of nature/ beauty **[1]**
-- (iv) Choose a word from the brackets to complete the following suitably : The phrase 'joy forever' implies that the essence of beauty is a source of ______ (eternal/transient) peace and happiness. A) eternal · B) transient
-    - eternal **[1]**
-- (v) Read the following statements : Assertion : The poet believes that beauty provides everlasting joy and comfort. Reason : Beauty creates an environment conducive to health and well-being. Choose the correct option from among the following :
-    - (B) Both the assertion and the reason are true, but the reason is not the correct explanation of the assertion. **[1]**
-- (vi) State in one sentence, what you would include in your address to those who seek beauty.
-    - Beauty: is a source of everlasting joy (any one) **[1]** *(Any 1 of the 4 answers. Also paid: leads to good health.; helps to alleviate stress.; leads to overall wellbeing and happiness.; (any other relevant answer))*
+- (i) Select the phrase that suggests the following : The small streams make a shelter for themselves.
+    - clear rills that for themselves a cooling covert make **[1]**
+- (ii) What does the phrase 'An endless fountain of immortal drink, Pouring unto us from the heaven's brink" not imply in the extract ? A) unlimited beauty · B) eternal inspiration · C) finite resources · D) everlasting joy
+    - (C) finite resources **[1]**
+- (iii) Complete the following suitably : In the line, 'the grandeur of the dooms', the word 'dooms' refers to ______.
+    - legacy / ruins / remains of mighty dead / heroic death / death **[1]**
+- (iv) The poet has used phrases like 'mighty dead' to illustrate the ______ (irony/satire) in the lasting impact of beauty and heroism. A) irony · B) satire
+    - irony **[1]**
+- (v) Read the assertion and the reason below, with reference to the given extract. Assertion : The poet views beauty as a finite source of inspiration. Reason : Natural elements and tales of heroism provide a continuous flow of joy and inspiration. Choose the correct option regarding their relationship :
+    - (D) The assertion is false, but the reason is true. **[1]**
+- (vi) State in one sentence, what message you would give to those seeking inspiration from nature.
+    - learn from nature / stay connected to nature / embrace the endless inspiration and joy that nature provides **[1]**
 
 **Board 2024 · 1/1/1 · Q7(A) · 6 marks**
 
@@ -214,7 +214,7 @@ How and why does Keats relate 'mighty dead' to the 'Thing of Beauty' ? (A Thing 
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 12 · Long answer, Flamingo (9)
+## Question 12 · Long answer, Flamingo (8)
 
 **Board 2025 · 1/1/2 · Q12(B) · 5 marks** · with Keeping Quiet
 
@@ -276,26 +276,6 @@ Discuss how the poems 'Keeping Quiet' and 'A Thing of Beauty' draw attention to 
 - Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
 - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
 
-**Compartment 2025 · 1/S/1 · Q12(A) · 5 marks** · with Aunt Jennifer's Tigers
-
-In the poems 'Aunt Jennifer's Tigers' by Adrienne Rich and 'A Thing of Beauty' by John Keats, how do the themes of beauty and art function as mechanisms for coping with pain and suffering ? Discuss how each poet uses imagery and symbolism to convey the power of art and beauty in transcending life's hardships.
-
-- In both poems, the transformative power of art enables individuals to transcend their hardships.
-- Aunt Jennifer's Tigers: art in the form of embroidered panel
-- Aunt Jennifer's Tigers: tigers symbolize her desire for freedom and strength, qualities she lacks in her own life
-- Aunt Jennifer's Tigers: tigers prance fearlessly contrasted to Aunt Jennifer's fluttering fingers and terrified hands
-- Aunt Jennifer's Tigers: stark difference – freedom she imagines and fear she lives with
-- Aunt Jennifer's Tigers: tigers do not fear the men under the tree unlike her living in fear of the man in her life
-- Aunt Jennifer's Tigers: her unfulfilled desires expressed through her art
-- Aunt Jennifer's Tigers: her art will outlive her (any 1)
-- A Thing of Beauty: beauty – an eternal source of joy and comfort
-- A Thing of Beauty: all forms – nature, art, exemplary lives / legends inspire
-- A Thing of Beauty: beauty not a superficial quality – has power to uplift the human spirit
-- A Thing of Beauty: beauty – a balm / buffer against the darkness / negativity of life
-- Comparative Statement: Beauty provides renewal and healing in both poems, art and beauty offer hope, comfort and strength to those who suffer.
-- Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-
 **Board 2024 · 1/1/1 · Q12(A) · 5 marks** · with A Roadside Stand
 
 Imagine you are John Keats, the poet of 'A Thing of Beauty'. What advice might you offer to Robert Frost, the poet of 'A Roadside Stand' in the context of his 'The sadness that lurks near the open window' ? Pen down your advice in a letter to Frost on how to deal with sadness. You may begin this way : Dear Robert, I have recently read your poem 'A Roadside Stand' and … … You may end this way : Despite the fact that our lives are full of sorrow and suffering, the beautiful things around us give us the strength to endure the sadness of life. Warmly John Keats
@@ -328,18 +308,6 @@ Imagine you are John Keats, the poet of 'A Thing of Beauty'. What advice might y
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
 
-**Board 2024 · 1/3/1 · Q12(A) · 5 marks** · with Keeping Quiet
-
-If you were the poet of "A Thing of Beauty", how would you interpret the need for quiet introspection as mentioned in "Keeping Quiet" ?
-
-- nature and its beauty through its objects and images provides an opportunity to introspect and contemplate
-- it provides new avenues / areas to explore and give a fresh meaning to life and its experiences
-- earth as a metaphor is an endless fountain of immortal drink (any three) *(Any 3 of the 4 points. Also paid: nature helps lift the pall of despair and motivates to take a journey within)*
-- CONTENT: [(any three)] **[3]** *((any other relevant point))*
-- FLUENCY – 1 **[1]**
-- SPELLING – ½ **[½]**
-- GRAMMAR- ½ **[½]**
-
 **Board 2024 · 1/3/3 · Q12(B) · 5 marks** · with A Roadside Stand
 
 Contrast the theme of nature in the poems "A Thing of Beauty" and "A Roadside Stand". Write down your views by analysing the poems. You may begin this way : As I have analysed the two texts ... You may conclude : I'd like to say that ...
@@ -353,6 +321,25 @@ Contrast the theme of nature in the poems "A Thing of Beauty" and "A Roadside St
 - A Roadside Stand: emphasizes the struggle of rural life (pathetically pled, sinking and withering, marred landscapes, artless paint) in contrast to the urban life (polished, arrogant, insensitive, greedy)
 - A Roadside Stand: rural life pleading for city money and attention
 - A Roadside Stand: plea to alleviate their plight
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- FLUENCY – 1 **[1]**
+- SPELLING – ½ **[½]**
+- GRAMMAR- ½ **[½]**
+
+**Board 2024 · 1/5/1 · Q12(A) · 5 marks** · with Keeping Quiet
+
+...... but will keep A bower quiet for us. (A Thing of Beauty) Perhaps the Earth can teach us as when everything seems dead and later proves to be alive. (Keeping Quiet) Based on ideas from 'Keeping Quiet' and 'A Thing of Beauty', as President of Eco Club of your school. Draft a speech on the importance of preserving nature for the benefit of mankind. You may begin like this. Good morning to one and all ! After reading both the poems, I strongly believe ................
+
+- A Thing of Beauty: nature gives comfort to man
+- A Thing of Beauty: heals man
+- A Thing of Beauty: soothes emotional, physical and mental well being of man
+- A Thing of Beauty: gives strength to man to face day to day struggles
+- Keeping Quiet: man should pause and think
+- Keeping Quiet: stop degradation of environment
+- Keeping Quiet: should learn from mother earth to imbibe the strength of revival and rejuvenation
+- Keeping Quiet: so important to preserve nature
+- Suggestions: plant more trees
+- Suggestions: stop deforestation (any three)
 - CONTENT: [(any three)] **[3]** *((any other relevant point))*
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**

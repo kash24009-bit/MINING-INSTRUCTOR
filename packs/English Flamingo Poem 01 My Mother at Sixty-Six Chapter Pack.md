@@ -36,8 +36,8 @@
 | 2026 | 18 | 18 | 1 | 11 | 2 |
 
 - **New sample paper 2026-27:** Q10(v).
-- **Kept for her papers and mocks:** 6 of the 29 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** mother (19), fear (11), death (8), energy (7), separation (6), thought (6), helplessness (5), marriage (5), youth (5), approaching (4), childhood (4), children (4), contrast (4), emotions (4).
+- **Kept for her papers and mocks:** 5 of the 29 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** mother (20), fear (12), death (8), energy (7), thought (7), helplessness (6), marriage (6), separation (6), emotions (5), freedom (5), imagery (5), lack (5), youth (5), approaching (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -79,15 +79,16 @@
 ## 2 · The inner lives of two women across two poems · long answer (5)
 
 1. **Weight:** asked 7 times in 3 of 3 years (2024, 2025, 2026), 35 marks, 15 of 57 papers.
-2. **The board's words:** "... Elucidate", "How do these poems bring out", "Illustrate how", "How does ... contribute to".
+2. **The board's words:** "... Elucidate", "How do these poems bring out", "Explain", "Illustrate how", "How does ... contribute to".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/5/1 · Q12(A): My Mother at Sixty-Six: themes of ageing and fear of loss of loved ones portrayed through the poet's feelings for her ageing mother · My Mother at Sixty-Six: conflict between the inevitability of death and difficulty in accepting the same, highlighted. · Aunt Jennifer's Tigers: themes of freedom and confinement explored · Aunt …
+    - Board 2025 · 1/6/1 · Q12(B): both poems – vivid imagery / poetic devices and symbols reflect pain / conflict · tone of both poems – melancholic / reflective · My Mother at Sixty-six: poem reflects - pain of poet /poet's realization – ageing and declining health of the mother · My Mother at Sixty-six: feels pain and helplessness at the thought of losing her …
     - Board 2025 · 1/7/1 · Q12(B): The use of vivid imagery and symbols in 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' allow readers to gain deeper insight into the characters' feelings and struggles. · My Mother at Sixty-six: old age/aging mother/ inevitable aging process · My Mother at Sixty-six: mother compared to a corpse/ face compared with late …
     - Board 2024 · 1/1/1 · Q12(B): Aunt Jennifer's tigers: suppressed by patriarchal society · Aunt Jennifer's tigers: endures the ordeals of her marriage · Aunt Jennifer's tigers: desirous of strength and freedom · Aunt Jennifer's tigers: resilience able to express herself beautifully through her art - creation of tigers · Aunt Jennifer's tigers: tigers …
-    - Board 2024 · 1/2/3 · Q12(A): Aunt Jennifer's Tigers: the strong imagery of Tigers · Aunt Jennifer's Tigers: embroiders tigers to express her desire to be like them · Aunt Jennifer's Tigers: wedding band- marital constraints- ringed with ordeals · Aunt Jennifer's Tigers: fluttering fingers- nervousness and timid behaviour · Aunt Jennifer's Tigers: highlight …
 4. **Every free asking** (newest first):
     - Compartment 2026 · 1/7/1 · Q12(A): Both poems, ‘My Mother at Sixty-six’ and ‘Aunt Jennifer’s Tigers’, explore women’s experiences of vulnerability and strength but in distinctly different circumstances and landscapes. Elucidate. *(with Aunt Jennifer's Tigers)*
     - Board 2025 · 1/5/1 · Q12(A): Both the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers,' delve into experiences of life. How do these poems bring out the internal conflict in each of the women ? *(with Aunt Jennifer's Tigers)*
+    - Board 2025 · 1/6/1 · Q12(B): The poems 'My Mother at Sixty-six' by Kamala Das and 'Aunt Jennifer's Tigers' by Adrienne Rich explore the themes of pain and conflict. Explain. *(with Aunt Jennifer's Tigers)*
     - Board 2025 · 1/7/1 · Q12(B): Illustrate how symbols and images in the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' enhance the reader's understanding of the characters' experiences and emotional landscapes. *(with Aunt Jennifer's Tigers)*
     - Board 2024 · 1/1/1 · Q12(B): Create a comprehensive comparison of the themes present in 'Aunt Jennifer's Tigers' and 'My Mother at Sixty-six'. Specifically discuss the different ways each poem addresses the concept of struggle and resilience. *(with Aunt Jennifer's Tigers)*
     - Board 2024 · 1/2/3 · Q12(A): How does the use of vivid imagery by Adrienne Rich in "Aunt Jennifer's Tigers" and by Kamala Das in "My Mother at Sixty-six" contribute to the overall themes of their respective poems ? *(with Aunt Jennifer's Tigers)*
@@ -101,7 +102,7 @@
     - Aunt Jennifer's Tigers: Strength – expresses freedom through art/ embroidery, finds an outlet in her embroidery, creating tigers that embody the freedom and power she lacks.
     - Content: [(any three points, at least one point from each text)] **[3]** *((any other relevant point))*
     - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-6. **Traps:** An answer on two texts must refer to both texts (2024, papers 123 and 133); the answer is asked as a diary entry, with its opening given (2024, paper 133); The three content points must include at least one from each text (2026 compartment, paper 171); The three content points must include at least one from each text (2025, papers 151 and 161).
+6. **Traps:** The three content points must include at least one from each text (2025, papers 151 and 161); An answer on two texts must refer to both texts (2024, papers 123 and 133); the answer is asked as a diary entry, with its opening given (2024, paper 133); The three content points must include at least one from each text (2026 compartment, paper 171).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 3 · The daughter's fear of loss and how she keeps it hidden · short answer (2)

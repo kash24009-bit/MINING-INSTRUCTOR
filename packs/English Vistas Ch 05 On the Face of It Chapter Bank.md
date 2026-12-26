@@ -106,13 +106,6 @@ Mr. Lamb : ..... you thought it has an empty house, but inside it's full. What d
 - Content: reflects his optimism/ reveals his positive perspective (any one) **[1]** *(Any 1 of the 3 points. Also paid: portrays himself as contended and living a fulfilling life; books are his companions)*
 - Expression **[1]**
 
-**Board 2025 · 1/6/1 · Q11(iii) · 2 marks**
-
-Why did Derry enter Mr Lamb's garden ? (On The Face of It)
-
-- Content: thought it was an empty place / house (any one) **[1]** *(Any 1 of the 2 points. Also paid: he did not think any one was there)*
-- Expression **[1]**
-
 **Board 2025 · 1/6/2 · Q11(iii) · 2 marks**
 
 Why did Mr Lamb grow weeds ? (On The Face Of It)
@@ -133,6 +126,14 @@ Why does Derry not like being with people ? (On The Face Of It)
 Mr. Lamb believes in the oneness of all the creations of God. Give an example to support this statement. (On The Face Of It)
 
 - Content: weeds in the garden- one green growing plant is called a weed…… (any one) **[1]** *(Any 1 of the 4 points. Also paid: inclusivity- any disability is accepted as normal; everything is different, everything is the same; world has a whole face; (any other relevant point))*
+- SPELLING AND GRAMMAR- ½ **[½]**
+- COHERENCE OF IDEAS- ½ **[½]**
+
+**Compartment 2024 · 1/S/2 · Q11(ii) · 2 marks**
+
+Why does Mr. Lamb feel Derek (sic) should not detach himself from people ? (On The Face Of It)
+
+- Content: Mr. Lamb wants Derek to look at the world positively (any one) **[1]** *(Any 1 of the 3 points. Also paid: not shut out people from life; wants Derek to open up and accept the world; (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 

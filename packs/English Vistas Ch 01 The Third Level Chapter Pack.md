@@ -41,7 +41,7 @@
 
 - **New sample paper 2026-27:** Q11(i).
 - **Kept for her papers and mocks:** 6 of the 34 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** level (10), world (8), peaceful (7), psychiatrist (7), currency (6), looking (6), escape (5), fear (5), long (5), modern (5), time (5), worry (5), found (4), insecurity (4).
+- **Words that came back in the scheme answers of its free questions:** level (10), world (8), peaceful (7), psychiatrist (7), fear (6), currency (5), escape (5), found (5), long (5), looking (5), modern (5), time (5), unhappy (5), worry (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -152,24 +152,22 @@
 ## 7 · Reality and fantasy woven together · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2024), 5 marks, 3 of 57 papers.
-2. **The board's words:** "Justify".
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Board 2024 · 1/1/1 · Q13(B) [5]: In the story 'The Third Level', reality and fantasy are interwoven. Justify.
-    - Reality: post world war II scenario of 20th century
-    - Reality: wants to escape from reality
-    - Reality: took subway, reached 3rd level (any three) *(Any 3 of the 14 points. Also paid: Reality: only two levels exist at the Grand Central Station; Reality: Sam, his psychiatrist calls it a waking dream wish fulfillment; Reality: buys old style currency from all his money; Reality: keeps looking for 3rd level but never finds it again; Reality: Sam goes missing – finds Sam's letter in grandfather's collection of first day covers; Fantasy: Charley's imaginative description of the 3rd level; Fantasy: old locomotive, smaller rooms, fewer ticket windows and train gates, Old looking information booth; Fantasy: open gas flame lights, brass spittoons on the floor, pocket gold watch with cover; Fantasy: "The World" news paper edition dated 11th June 1894; Fantasy: use of old style currency notes; Fantasy: old dressing style of men and women)*
-    - CONTENT: [(any three)] **[3]** *((any other relevant point))*
-    - FLUENCY – 1 **[1]**
-    - SPELLING – ½ **[½]**
-    - GRAMMAR- ½ **[½]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: HIGH.**
 
 ## 8 · The third level as Charley's escape from the modern world · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2025), 5 marks, 1 of 57 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. **The board's words:** "Do your think ... ? Justify".
+3. **Value points:** see the model question.
+4. **Every free asking:** the model question is the only one.
+5. **Model question** · Board 2025 · 1/4/2 · Q13(A) [5]: Do your think (sic) that the third level was a medium of escape for Charley ? Justify. (The Third Level)
+    - Yes: Presidents of NY railroads swore on the existence of two levels
+    - Yes: according to psychiatrist- a waking dream wish fulfillment/ unhappy/ wanted to escape the worries, insecurities, fear, war of present world
+    - Yes: according to friends- hobby of stamp collection proved his desire to escape/ a temporary refuge from reality (any three) *(Any 3 of the 10 points. Also paid: Yes: himself accepted that third level had been an exit/a medium of escape for people; Yes: thought of Galesburg nostalgically which reminded of his carefree childhood; Yes: could not find third level again; No: is a Science fiction; No: everyone had worries but only Charley wandered into Third Level; No: the vivid description of Third Level proved he visited it; No: Sam exchanged money/ his disappearance/ his letter found as first day cover)*
+    - Content **[3]** *((any other relevant point))*
+    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+6. **Traps:** The question is printed with a slip, Do your think (sic) (2025, paper 142).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 
 ## 9 · Grand Central as a maze that keeps growing · short answer (2)
 

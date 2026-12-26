@@ -4,18 +4,18 @@
 
 ## Question 8 · Vistas extract (4)
 
-**Board 2026 · 1/3/1 · Q8(B) · 4 marks**
+**Compartment 2026 · 1/7/1 · Q8(A) · 4 marks**
 
-*In short: Extract from Memories of Childhood: her elder brother (Annan) says that because they are born into their community they are denied honour, dignity and respect, but by study and progress they can throw away these indignities, so she must study with care.*
+*In short: Extract from Memories of Childhood, from its second part, We Too are Human Beings: home after watching the elder carry the parcel, the narrator tells her elder brother Annan the story with laughter. Annan explains that the man believed he was upper caste and must not touch them, or he would be polluted.*
 
-- (i) The expression ‘these indignities’ in the above extract refers to ______.
-    - discrimination / humiliation/ untouchability/ subjugation/ oppression faced **[1]**
-- (ii) List one personality trait that is exhibited by the speaker in the above extract.
-    - mature / progressive / understanding **[1]** *((any other relevant point))*
-- (iii) What, according to the speaker, is the way out of the situation ? A) education · B) aggression · C) compliance · D) legislation
-    - (A) education **[1]**
-- (iv) The message conveyed in the given extract is ______.
-    - importance of education for overcoming discrimination. **[1]**
+- (i) What emotion did the narrator initially feel on seeing the elder carrying the packet by the string ? A) anger · B) amusement · C) disgust · D) sympathy
+    - (B) amusement **[1]**
+- (ii) What realization struck the narrator while speaking with her brother about the elder ? A) people from their community were forbidden from eating vadai · B) they must never question the actions of elders · C) caste-based discrimination was responsible for their humiliation · D) elders were not respectful towards food
+    - (C) caste-based discrimination was responsible for their humiliation **[1]**
+- (iii) Who does ‘us’ in the passage refer to ?
+    - people of lower caste / dalits. **[1]**
+- (iv) How might the discrimination mentioned in the passage help us to build a more inclusive society ?
+    - understand that it is wrong and find ways to bring a change **[1]**
 
 **Board 2025 · 1/2/1 · Q8(A) · 4 marks**
 

@@ -169,13 +169,6 @@ What caused the lack of communication between the Englishman and the people at G
 - Content: lack of clarity about purpose of visit/ the theme of his talk/ the background of the Englishman/ difficulty in understanding the language and the accent **[1]**
 - Expression **[1]**
 
-**Board 2026 · 1/4/2 · Q10(iii) · 2 marks**
-
-Subbu was tailormade for films. Justify the statement with reference to the story ‘Poets and Pancakes’.
-
-- Content: he would come up with various solutions for any problem (Tigress-rat example) (any one) **[1]** *(Any 1 of the 2 points. Also paid: even in subsidiary roles, he was better than the lead actors)*
-- Expression **[1]**
-
 **Board 2026 · 1/4/3 · Q10(iii) · 2 marks**
 
 What advantage did the office boy think Subbu had ? (Poets and Pancakes)
@@ -202,6 +195,13 @@ Why did everybody in Gemini Studios think of giving some work to the author ? (P
 What does the author find amusing about the lawyer losing his job ? (Poets and Pancakes)
 
 - Content: as he belonged to the story department, he lost his job when the poets were asked to go home as the story department was shut down **[1]**
+- Expression **[1]**
+
+**Board 2025 · 1/4/1 · Q10(vi) · 2 marks**
+
+What was the link between the makeup department and national integration as described in 'Poets and Pancakes' ?
+
+- Content: first headed by a Bengali, then by a Maharashtrian, assisted by a Kanadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and the local Tamils (any one) **[1]** *(Any 1 of the 2 points. Also paid: constituted of people from various regions of India)*
 - Expression **[1]**
 
 **Board 2025 · 1/5/1 · Q10(iii) · 2 marks**

@@ -44,8 +44,8 @@
 | 2026 | 18 | 18 | 3 | 2 | 2 |
 
 - **New sample paper 2026-27:** Q12(A).
-- **Kept for her papers and mocks:** 5 of the 29 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** introspection (9), peace (8), silence (8), understanding (8), introspect (7), nature (7), reason (7), true (7), assertion (6), brotherhood (6), correct (6), death (6), explanation (6), ourselves (5).
+- **Kept for her papers and mocks:** 6 of the 29 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** introspection (8), peace (8), reason (8), true (8), understanding (8), assertion (7), death (7), introspect (7), nature (7), silence (7), brotherhood (6), correct (6), explanation (6), break (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -57,8 +57,8 @@
     - Board 2025 · 1/1/1 · Q7a: Extract from Keeping Quiet: eight lines from the middle of the poem imagining 'an exotic moment' without rush or engines, when fishermen would not harm whales and the man gathering salt would look back at his hurt hands.
     - Board 2025 · 1/2/1 · Q7b: Extract from Keeping Quiet: the poem's last eleven lines, from 'If we were not so single-minded' to the close, on a huge silence interrupting the sadness of never understanding ourselves, the Earth as a teacher, and the poet's …
     - Board 2025 · 1/5/1 · Q7a: Extract from Keeping Quiet: seven short printed lines on those who prepare green wars, wars with gas and fire, and victory with no survivors, who would put on clean clothes and walk about with their brothers in the shade, doing …
+    - Board 2025 · 1/6/1 · Q7a: Extract from Keeping Quiet: seven short printed lines in which the poet says that what he wants should not be confused with total inactivity, that life is what it is about and he wants no truck with death, ending at 'If we were …
     - Board 2025 · 1/7/1 · Q7a: Extract from Keeping Quiet: eight short printed lines in which the poet says that if we were not so single-minded about keeping our lives moving and for once could do nothing, perhaps a huge silence might interrupt this sadness …
-    - Compartment 2025 · 1/S/1 · Q7a: Extract from Keeping Quiet: eleven printed lines in two stanzas imagining that, in a moment of stillness, fishermen would spare whales, the salt gatherer would look at his hurt hands, and those who prepare green wars and wars …
     - Board 2024 · 1/3/1 · Q7b: Extract from Keeping Quiet: eleven lines in which the poet says that what he wants should not be confused with total inactivity, life is what it is about and he wants no truck with death, and if we were not so single-minded about …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **What quoted words mean in an extract** (14): The expression ‘we will all keep still’ reflects : A) the poet’s willingness to keep quiet. · B) the significance of stillness. · C) the poet’s appeal for collective engagement. · D) the purpose of counting up to twelve. → (C)The poet's appeal for collective engagement. **[1]** *(Board 2026 · 1/3/1 · Q7(A) i)*
@@ -114,12 +114,14 @@
 ## 3 · What nature gives and teaches man across two poems · long answer (5)
 
 1. **Weight:** asked 3 times in 2 of 3 years (2024, 2025), 15 marks, 3 of 57 papers.
-2. **The board's words:** "analyse the themes of", "What do ... signify".
+2. **The board's words:** "analyse the themes of", "What do ... signify", "Draft a speech on".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/1/3 · Q12(B): A Thing of Beauty: The images used by Keats such as bower/flowery band/trees old and young/ simple sheep/cooling covert/clear rills/musk rose blooms/‘fountain of immortality · A Thing of Beauty: signify the enduring quality and beautiful bounty of the earth · A Thing of Beauty: serve to convey the uplifting impact on …
+    - Board 2024 · 1/5/1 · Q12(A): A Thing of Beauty: nature gives comfort to man · A Thing of Beauty: heals man · A Thing of Beauty: soothes emotional, physical and mental well being of man · A Thing of Beauty: gives strength to man to face day to day struggles · Keeping Quiet: man should pause and think · Keeping Quiet: stop degradation of environment · …
 4. **Every free asking** (newest first):
     - Board 2025 · 1/1/2 · Q12(B): 'Nature is the best companion to man.' In the light of above quote, analyse the themes of 'A Thing of Beauty' and 'Keeping Quiet'. *(with A Thing of Beauty)*
     - Board 2025 · 1/1/3 · Q12(B): What do the images of nature signify in Keats' 'A Thing of Beauty' and Pablo Neruda's 'Keeping Quiet' ? *(with A Thing of Beauty)*
+    - Board 2024 · 1/5/1 · Q12(A): ...... but will keep A bower quiet for us. (A Thing of Beauty) Perhaps the Earth can teach us as when everything seems dead and later proves to be alive. (Keeping Quiet) Based on ideas from 'Keeping Quiet' and 'A Thing of Beauty', as President of Eco Club of your school. Draft a speech on the importance of preserving nature for … *(with A Thing of Beauty)*
 5. **Model question** · Board 2025 · 1/1/2 · Q12(B) [5]: 'Nature is the best companion to man.' In the light of above quote, analyse the themes of 'A Thing of Beauty' and 'Keeping Quiet'.
     - A Thing of Beauty: nature offers comfort to man in all aspects
     - A Thing of Beauty: teaches man life- lessons
@@ -134,7 +136,7 @@
     - Keeping Quiet: Earth teaches us to inculcate self- restraint and patience
     - Content: [(any three and at least one from each poem)] **[3]** *((any other relevant point))*
     - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-6. **Traps:** The three content points must include at least one from each poem (2025, paper 112); The three content points must include at least one from each poem (2025, paper 113).
+6. **Traps:** The three content points must include at least one from each poem (2025, paper 112); The three content points must include at least one from each poem (2025, paper 113); An answer on two texts must refer to both texts (2024, paper 151); the answer is asked as a speech, with its opening given (2024, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 4 · Stillness as life and renewal, learnt from nature · long answer (5)
@@ -223,13 +225,7 @@
 ## 10 · Quiet introspection across two poems · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2024), 5 marks, 1 of 57 papers.
-2. **The board's words:** "how would you interpret".
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Board 2024 · 1/3/1 · Q12(A) [5]: If you were the poet of "A Thing of Beauty", how would you interpret the need for quiet introspection as mentioned in "Keeping Quiet" ?
-    - its scheme lines stand in the Bank.
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
 
 ## 11 · Silence and pause that lead to introspection and understanding · short answer (2)
 
@@ -245,13 +241,7 @@
 ## 12 · The harm human beings do to nature · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2024), 2 marks, 3 of 57 papers.
-2. **The board's words:** "What is ... complaint against".
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Board 2024 · 1/5/1 · Q10(iv) [2]: What is Pablo Neruda's complaint against fishermen ? (Keeping Quiet)
-    - its scheme lines stand in the Bank.
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
 
 ## 13 · The strange and exotic moment without rush · short answer (2)
 
@@ -273,10 +263,10 @@
 - “What I want should not be confused” *(Board 2025 · 1/2/1 · Q10(v))*
 - “Would put on clean clothes ?” *(Board 2025 · 1/5/1 · Q7(A))*
 - “victory with no survivors” *(Board 2025 · 1/5/1 · Q7(A))*
+- “What I want should not be confused with total inactivity.” *(Board 2025 · 1/6/1 · Q7(A))*
+- “Life is what it is about” *(Board 2025 · 1/6/1 · Q7(A))*
 - “might interrupt this sadness” *(Board 2025 · 1/7/1 · Q7(A))*
 - “Nature is the best companion to man.” *(Board 2025 · 1/1/2 · Q12(B))*
-- “Life is what it is about” *(Board 2024 · 1/3/1 · Q7(B))*
-- “how would you interpret the need for quiet introspection as mentioned in” *(Board 2024 · 1/3/1 · Q12(A))*
 - “Sometimes I feel myself I can hardly bear The thought of so much childish longing in vain, The sadness that lurks near the open window there, That waits all day in almost open prayer” *(Compartment 2024 · 1/S/1 · Q12(A))*
 
 **Its partners in the long answer** (question 12 almost always joins two texts): A Thing of Beauty 7, A Roadside Stand 2, Deep Water 1, My Mother at Sixty-Six 1, Aunt Jennifer's Tigers 1, Indigo 1. Learn it beside them.

@@ -1,6 +1,6 @@
 # English Core (301) · Writing · notice, invitation and reply, letter, article and report (questions 3 to 6) · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 40 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 41 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 3 · Notice (86)
 
@@ -1435,7 +1435,7 @@ You are Dr. Sameer, an environmental scientist living in Bengaluru. You have rec
 - Content **[2]**
 - Accuracy: of spelling and grammar - 1 **[1]**
 
-## Question 5 · Letter (102)
+## Question 5 · Letter (101)
 
 **Board 2026 · 1/1/2 · Q5(A) · 5 marks**
 
@@ -1571,14 +1571,6 @@ You are Rakesh/Reema Sharma of Lake View Road, Greentown. You strongly believe t
 
 - Format: [FORMAT -Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign / Name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
 - Content: [Suggested value points: Importance of supportive learning environment: builds confidence and active participation among learners; enhances understanding leading to better results; children feel a sense of safety and belonging / strengthens healthy relationships; encourages team work and collaboration / inclusion; (inputs given in the question may be included); (any four points)] **[2]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-
-**Board 2026 · 1/4/3 · Q5(B) · 5 marks**
-
-You are Rohit/Ritu Chopra of H.S.R. Layout, Bloomtown. You have recently come across the following advertisement and wish to apply for the post. Write a job application along with your bio-data.
-
-- Format: [FORMAT -Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign / Name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
-- Content: [Suggested value points: Cover Letter: reference to the advertisement; suitability for post; offer candidature; Bio-data/ Resume/ CV: personal details; qualifications; experience; skills/ hobbies/ achievements; references; Note- no marks to be deduced if the Bio-data/ Resume/ CV is included in the cover letter; (inputs given in the question to be included)] **[2]**
 - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
 **Board 2026 · 1/5/1 · Q5(A) · 5 marks**

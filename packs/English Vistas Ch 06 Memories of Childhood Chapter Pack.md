@@ -43,32 +43,32 @@
 
 - **New sample paper 2026-27:** Q8(B).
 - **Kept for her papers and mocks:** 8 of the 34 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** education (10), discrimination (9), hair (9), humiliation (8), against (7), cutting (6), fight (6), identity (6), shingled (6), dignity (5), forced (5), hard (5), injustice (5), school (5).
+- **Words that came back in the scheme answers of its free questions:** discrimination (9), education (9), hair (9), humiliation (8), against (7), cutting (6), fight (6), identity (6), shingled (6), dignity (5), forced (5), hard (5), injustice (5), school (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 6 extracts in 3 of 3 years, each 4 marks; 3 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/3/1 · Q8b: Extract from Memories of Childhood: her elder brother (Annan) says that because they are born into their community they are denied honour, dignity and respect, but by study and progress they can throw away these indignities, so …
+    - Compartment 2026 · 1/7/1 · Q8a: Extract from Memories of Childhood, from its second part, We Too are Human Beings: home after watching the elder carry the parcel, the narrator tells her elder brother Annan the story with laughter. Annan explains that the man …
     - Board 2025 · 1/2/1 · Q8a: Extract from Memories of Childhood: from Bama's account, the narrator's sadness and anger on seeing an elder of her community carry a packet of Vadais as though it must not be touched and hand it over, bowing, to the man who sits …
     - Board 2024 · 1/4/1 · Q8a: Extract from Memories of Childhood: the narrator, hiding under a bed, does not answer as steps quicken, voices grow excited and the sounds come nearer and nearer; women and girls enter, open closet doors, peep behind trunks, …
 3. **What the parts ask, with one real part each and the line that was paid:**
-    - **The quality, feeling or attitude of people in an extract** (9): List one personality trait that is exhibited by the speaker in the above extract. → mature / progressive / understanding **[1]** *((any other relevant point))* *(Board 2026 · 1/3/1 · Q8(B) ii)*
-    - **Facts an extract states** (6): What, according to the speaker, is the way out of the situation ? A) education · B) aggression · C) compliance · D) legislation → (A) education **[1]** *(Board 2026 · 1/3/1 · Q8(B) iii)*
+    - **The quality, feeling or attitude of people in an extract** (9): What emotion did the narrator initially feel on seeing the elder carrying the packet by the string ? A) anger · B) amusement · C) disgust · D) sympathy → (B) amusement **[1]** *(Compartment 2026 · 1/7/1 · Q8(A) i)*
+    - **Facts an extract states** (6): What realization struck the narrator while speaking with her brother about the elder ? A) people from their community were forbidden from eating vadai · B) they must never question the actions of elders · C) caste-based discrimination was responsible for their humiliation · D) elders were not respectful towards food → (C) caste-based discrimination was responsible for their humiliation **[1]** *(Compartment 2026 · 1/7/1 · Q8(A) ii)*
     - **Reasons for what people do or for how things are in an extract** (3): 'I felt terribly sad'. The reason for the speaker's sadness is because it was an act of ______. → discrimination /humiliation/disrespect (any one) **[1]** *(( any other relevant word))* *(Board 2025 · 1/2/1 · Q8(A) i)*
-    - **What quoted words mean in an extract** (2): The expression ‘these indignities’ in the above extract refers to ______. → discrimination / humiliation/ untouchability/ subjugation/ oppression faced **[1]** *(Board 2026 · 1/3/1 · Q8(B) i)*
-    - **The message of a whole extract** (1): The message conveyed in the given extract is ______. → importance of education for overcoming discrimination. **[1]** *(Board 2026 · 1/3/1 · Q8(B) iv)*
+    - **What quoted words mean in an extract** (2): Who does ‘us’ in the passage refer to ? → people of lower caste / dalits. **[1]** *(Compartment 2026 · 1/7/1 · Q8(A) iii)*
+    - **A lesson for today drawn from an extract** (1): How might the discrimination mentioned in the passage help us to build a more inclusive society ? → understand that it is wrong and find ways to bring a change **[1]** *(Compartment 2026 · 1/7/1 · Q8(A) iv)*
     - **The purpose or effect of a line in an extract** (1): Select the appropriate option : ........ sounds came nearer and nearer ........ A) describes the increase in volume. · B) adds suspense and anxiety to readers. · C) reflects the thought of the speaker. · D) is a factual narrative. → (B) adds suspense and anxiety to readers **[1]** *(Board 2024 · 1/4/1 · Q8(A) i)*
-4. **Model:** every part of Board 2026 · 1/3/1 · Q8(B) with its scheme line (*Extract from Memories of Childhood: her elder brother (Annan) says that because they are born into their community they are denied honour, dignity and respect, but by study and progress they can throw away these indignities, so she must study with care.*)
-    - (i) The expression ‘these indignities’ in the above extract refers to ______.
-        - discrimination / humiliation/ untouchability/ subjugation/ oppression faced **[1]**
-    - (ii) List one personality trait that is exhibited by the speaker in the above extract.
-        - mature / progressive / understanding **[1]** *((any other relevant point))*
-    - (iii) What, according to the speaker, is the way out of the situation ? A) education · B) aggression · C) compliance · D) legislation
-        - (A) education **[1]**
-    - (iv) The message conveyed in the given extract is ______.
-        - importance of education for overcoming discrimination. **[1]**
+4. **Model:** every part of Compartment 2026 · 1/7/1 · Q8(A) with its scheme line (*Extract from Memories of Childhood, from its second part, We Too are Human Beings: home after watching the elder carry the parcel, the narrator tells her elder brother Annan the story with laughter. Annan explains that the man believed he was upper caste and …*)
+    - (i) What emotion did the narrator initially feel on seeing the elder carrying the packet by the string ? A) anger · B) amusement · C) disgust · D) sympathy
+        - (B) amusement **[1]**
+    - (ii) What realization struck the narrator while speaking with her brother about the elder ? A) people from their community were forbidden from eating vadai · B) they must never question the actions of elders · C) caste-based discrimination was responsible for their humiliation · D) elders were not …
+        - (C) caste-based discrimination was responsible for their humiliation **[1]**
+    - (iii) Who does ‘us’ in the passage refer to ?
+        - people of lower caste / dalits. **[1]**
+    - (iv) How might the discrimination mentioned in the passage help us to build a more inclusive society ?
+        - understand that it is wrong and find ways to bring a change **[1]**
 
 ## 2 · Both girls resist oppression and rise through education · long answer (5)
 
@@ -245,8 +245,7 @@
     - Compartment 2025 · 1/S/1 · Q11(iii): How does Zitkala-Sa's reaction to having her hair cut reflect her feelings about cultural identity and personal autonomy ? (Memories of Childhood)
     - Compartment 2024 · 1/S/2 · Q11(i): Why did Zitkala-Sa not want her hair to be cut ? (Memories of Childhood)
 5. **Model question** · Compartment 2025 · 1/S/1 · Q11(iii) [2]: How does Zitkala-Sa's reaction to having her hair cut reflect her feelings about cultural identity and personal autonomy ? (Memories of Childhood)
-    - Content: forced cutting – strips her of her heritage / individual choice / felt oppressed **[1]** *(Any other relevant point)*
-    - Expression **[1]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -257,9 +256,7 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Compartment 2024 · 1/S/3 · Q11(i) [2]: What idea do you form about the author’s friend Judewin from her comment about hair cutting, “we have to submit, because they are strong” ? (Memories of Childhood)
-    - Content: submissive (any one) **[1]** *(Any 1 of the 3 points. Also paid: did not have the courage to fight; gave up easily; (any other relevant point))*
-    - SPELLING AND GRAMMAR- ½ **[½]**
-    - COHERENCE OF IDEAS- ½ **[½]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -270,9 +267,7 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2024 · 1/5/1 · Q11(iii) [2]: 'The words that Annan spoke to me that day made a deep impression on me'. What inference do you draw about the bond between Annan and Bama ? (Memories of Childhood)
-    - Content: they were very close, friendly (any one) **[1]** *(Any 1 of the 4 points. Also paid: shared everything with her brother; her brother guided her; she respected and followed her brother's advice; (any other relevant point))*
-    - SPELLING AND GRAMMAR- ½ **[½]**
-    - COHERENCE OF IDEAS- ½ **[½]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -283,8 +278,7 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2025 · 1/4/1 · Q11(iii) [2]: 'Success is the best revenge.' How did Zitkala-Sa stand as a testimony to the above statement in 'Memories of Childhood' ?
-    - Content: completed her education by working hard / became a successful writer and gained dignity and status in the society continued her fight against injustice through her writings **[1]**
-    - Expression **[1]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 3 years. A probability, never a promise.
 

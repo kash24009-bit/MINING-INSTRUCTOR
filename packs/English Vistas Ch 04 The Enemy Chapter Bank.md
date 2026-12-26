@@ -114,6 +114,13 @@ Why didn't the General send Sadao to the front ? (The Enemy)
 - Content: old General had a medical condition (any one) **[1]** *(Any 1 of the 4 points. Also paid: might need an operation; was being treated by Sadao; had full faith in Sadao / trusted him; (any other relevant point))*
 - Expression **[1]**
 
+**Board 2025 · 1/7/3 · Q11(ii) · 2 marks**
+
+What was the dilemma faced by Sadao on seeing the prisoner of war ? (The Enemy)
+
+- Content: whether to treat the American soldier an enemy or put him back into the sea (any one) **[1]** *(Any 1 of the 2 points. Also paid: to be loyal towards his country/patriotic by handing over the soldier to the authorities or carry his duty as a doctor and treat the prisoner of war; (any other relevant point))*
+- Expression **[1]**
+
 **Board 2024 · 1/4/1 · Q11(iii) · 2 marks**
 
 What was the servants' reaction to Sadao's decision of treating the American soldier ? (The Enemy)
@@ -151,14 +158,6 @@ What was the servants' reaction to Sadao's decision of treating the American sol
 "I will have nothing to do with it," Yumi said, "I am a poor person and it is not my business." (The Enemy) What inference can be drawn about the character of the speaker from the above expression ?
 
 - Content: shows patriotism / loyal citizen (any one) **[1]** *(Any 1 of the 4 points. Also paid: fear of doing anything against nation; fear of being caught; being poor – feels more vulnerable; (any other relevant point))*
-- SPELLING AND GRAMMAR- ½ **[½]**
-- COHERENCE OF IDEAS- ½ **[½]**
-
-**Compartment 2024 · 1/S/1 · Q11(iii) · 2 marks**
-
-‘You also cannot throw him back to the sea,’ Hana said. From the above statement infer some qualities of Hana. (The Enemy)
-
-- Content: supported and believed in Dr. Sadao; she was rational and logical (any two) **[1]** *(Any 2 of the 4 points. Also paid: though a patriot was not blinded by hatred of the enemy country; had a humane side to her; (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 

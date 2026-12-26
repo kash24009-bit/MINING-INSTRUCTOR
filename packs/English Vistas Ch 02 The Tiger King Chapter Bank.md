@@ -104,14 +104,6 @@ The Maharaja, on the third birthday of the crown prince, gave him a special gift
 - Content: presented a gift to the prince for the first time/symbolised his achievement of killing 100 tigers/ symbolic of the king's victory/ believed that it was a good piece of craftsmanship that the he got for a bargain **[1]**
 - Expression **[1]**
 
-**Board 2026 · 1/5/1 · Q11(i) · 2 marks**
-
-The Tiger King’s royal power is both his strength and his greatest weakness. Discuss. (The Tiger King)
-
-- Content: Power as Tiger King's strength: his power allowed him to do as he pleased **[½]** *(Any 1 of the 5 strength points. Also paid: launched a massive tiger-hunting campaign; passed orders imposing a ban according to his will; imposed and exempted land taxes; nobody in the kingdom could defy him)*
-- Content: Power as Tiger King's weakness: power blinds him to reason, making him arrogant **[½]** *(Any 1 of the 3 weakness points. Also paid: causes his downfall; he thinks he can defy fate or destiny)*
-- Expression **[1]**
-
 **Compartment 2026 · 1/7/1 · Q11(ii) · 2 marks**
 
 State one reason why the Maharaja ordered fifty diamond rings for the British officer’s wife. (The Tiger King)
@@ -131,6 +123,13 @@ What image of the Tiger King is revealed in the diamond ring episode ?
 "The Maharaja vowed he would attend to all other matters only after killing the hundred tigers." What image of the Maharaja is reflected in the above statement ? (Tiger King)
 
 - Content: stubborn (any one) **[1]** *(Any 1 of the 5 points. Also paid: selfish; egoistic; whimsical; irresponsible)*
+- Expression **[1]**
+
+**Board 2025 · 1/5/1 · Q11(iii) · 2 marks**
+
+What did the hunters decide to do when they realized that the tiger was not dead ? (The Tiger King)
+
+- Content: chose not to inform the king and kill the tiger themselves **[1]**
 - Expression **[1]**
 
 **Board 2025 · 1/5/2 · Q11(ii) · 2 marks**

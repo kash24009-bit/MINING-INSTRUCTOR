@@ -108,13 +108,6 @@
 
 ## Question 10 · Short answers, Flamingo (16)
 
-**Board 2026 · 1/2/2 · Q10(iv) · 2 marks**
-
-Why did Saheb’s family shift from their home in Dhaka to Seemapuri ? (Lost Spring)
-
-- Content: came to Seemapuri in search of livelihood/better life/ for survival/ looking for gold as storms had swept away their fields and homes **[1]**
-- Expression **[1]**
-
 **Board 2026 · 1/2/3 · Q10(iv) · 2 marks**
 
 “Saheb is no longer his own master.” What does the author mean when she says so ? (Lost Spring)
@@ -200,6 +193,14 @@ Explain the sentence "an army of barefoot boys who appear like the morning birds
 Why is Mukesh's dream compared to a mirage ? (Lost Spring)
 
 - Content: dream- a farfetched possibility (any one) **[1]** *(Any 1 of the 4 points. Also paid: his current and immediate circumstances made it unachievable; poverty stricken/ impoverished circumstances; vicious circle of middlemen; (any other relevant point))*
+- SPELLING AND GRAMMAR- ½ **[½]**
+- COHERENCE OF IDEAS- ½ **[½]**
+
+**Board 2024 · 1/3/2 · Q10(i) · 2 marks**
+
+How is Mukesh different from other boys of his age ? (Lost Spring)
+
+- Content: Mukesh dares to dream / realistic dreams (any one) **[1]** *(Any 1 of the 3 points. Also paid: wants to break free from the system; he has the conviction to pursue his goal ( to be a mechanic); (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 

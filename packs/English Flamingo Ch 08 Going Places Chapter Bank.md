@@ -4,22 +4,22 @@
 
 ## Question 9 · Flamingo prose extract (2)
 
-**Board 2026 · 1/5/1 · Q9(A) · 6 marks**
+**Board 2025 · 1/4/1 · Q9(B) · 6 marks**
 
-*In short: Extract from Going Places: Sophie watches her mother's stooped back at the sink in the steamy, cluttered room with the man in his vest, then goes to find her brother Geoff, an apprentice mechanic tinkering with his motorcycle, whose life she knows little about.*
+*In short: Extract from Going Places: Sophie says she will be like Mary Quant with the most amazing shop, while Jansie, knowing both are earmarked for the biscuit factory, grows melancholy and tells her to be sensible as shop work pays badly and her dad would never allow it.*
 
-- (i) Complete the following suitably : The phrase ‘the incongruity of the delicate bow … and the crooked back’ of Sophie’s mother conveys ______.
-    - contrast or difference between the beautiful bow and crooked back **[1]** *(Any 1 of the 4 points. Also paid: delicacy of the bow and the harshness of life; refined elegance or sophistication and harsh reality or heavy burden of manual life; gap between appearance and reality; (any other relevant point))*
-- (ii) Select the correct option from those given in brackets to fill in the blank. The description of Sophie’s ‘mother’s back’ in the extract expresses Sophie’s ______ (conflicted/confident) state of mind. A) conflicted · B) confident
-    - conflicted **[1]**
-- (iii) What role does the man in the vest play in enhancing the tone of the passage ? A) he brings a sense of peace to the setting. · B) he deepens the oppressive atmosphere. · C) he reinforces the narrator’s emotional connection. · D) he introduces a moment of comic relief.
-    - (B) he deepens the oppressive atmosphere. **[1]**
-- (iv) What is the most plausible interpretation of Sophie’s physical reaction of ‘a tightening in her throat’ ? A) a desire to express something, restrained by uncertainty · B) apprehension about her upcoming encounter with Geoff · C) a surge of inner turmoil triggered by her surroundings · D) a symptom indicating that she may be unwell
-    - (C) a surge of inner turmoil triggered by her surroundings **[1]**
-- (v) Why does Sophie decide to go look for Geoff ?
-    - to escape the oppressive atmosphere **[1]** *(Any 1 of the 4 points. Also paid: to search for relief; felt comfortable with her brother; he was the only one who listened to her)*
-- (vi) What is Sophie’s perception of Geoff’s nature ?
-    - introvert / quiet person / he spoke less / reserved / secretive / a good listener / mysterious **[1]**
+- (i) Choose the correct option : What trait of the speaker is reflected in the first line of the extract ? A) optimistic · B) pessimistic · C) realistic · D) fatalistic
+    - (C) realistic **[1]**
+- (ii) Choose the correct option from those given in the brackets to fill in the blank. "They'll see it from the start." The above statement reflects Sophie's ______ . (modesty/overconfidence) A) modesty · B) overconfidence
+    - overconfidence **[1]**
+- (iii) "They don't pay well for the shop work." Jansie's statement depicts Jansie as a : A) happy-go-lucky girl. · B) practical friend of Sophie. · C) casual friend of Sophie. · D) jealous friend.
+    - (B) practical friend of Sophie. happy-go-lucky girl.' without its opening bracket; letter and words agree with the paper's option B) **[1]**
+- (iv) Complete the following suitably : "Your dad would never allow it ....." The image of Sophie's father as we infer from the above statement is that he ______.
+    - is strict /concerned /practical/ realistic/ knows his daughter well (any one) **[1]**
+- (v) What does the following line from the extract showcase about Jansie's emotions ? "Soaf, you really should be sensible." A) indifference · B) concern · C) regret · D) envy
+    - (ii) concern on the row); numeral and word agree with the paper's option (ii), the row's option B) **[1]**
+- (vi) "They were both 'earmarked' for the biscuit factory." What does the word 'earmarked' convey ?
+    - chosen to do/ destined for/ labelled for/ bound to do/ fixed for (any one) **[1]** *((any other relevant point))*
 
 **Sample paper 2026-27 · Q9(A) · 6 marks**
 
@@ -74,6 +74,13 @@ Sophie notices the incongruity of the delicate bow that fastened her mother’s 
 - Content: his concern for his daughter (any one) **[1]** *(Any 1 of the 4 points. Also paid: strict; practical; aggressive)*
 - Expression **[1]**
 
+**Board 2025 · 1/5/1 · Q10(ii) · 2 marks**
+
+How does Sophie plan to get the kind of money she wanted for her boutique ? (Going Places)
+
+- Content: By becoming: a manager (any one) **[1]** *(Any 1 of the 3 points. Also paid: an actress; a fashion designer)*
+- Expression **[1]**
+
 **Board 2025 · 1/6/1 · Q10(ii) · 2 marks**
 
 How did Sophie's family react when she announced that if she ever had money she would buy a boutique ? (Going Places)
@@ -86,14 +93,6 @@ How did Sophie's family react when she announced that if she ever had money she 
 Why did Sophie dream of having a boutique after leaving school ? (Going Places)
 
 - Content: attracted to glamour (any one) **[1]** *(Any 1 of the 3 points. Also paid: unhappy with her present situation; desires a sophisticated life; (any other relevant point))*
-- Expression **[1]**
-
-**Compartment 2025 · 1/S/1 · Q10(iii) · 2 marks**
-
-Identify instances from the lesson 'Going Places' to show that Sophie's dreams and disappointments are all in her mind. (Going Places)
-
-- Content: A dreamer imagines- meeting with Danny Casey / herself with Geoff on a bike. **[½]** *((any other relevant point))*
-- Content: Disappointment- sad when Danny doesn't turn up **[½]**
 - Expression **[1]**
 
 **Board 2024 · 1/1/1 · Q10(i) · 2 marks**

@@ -42,50 +42,52 @@
 
 - **New sample paper 2026-27:** Q10(vi).
 - **Kept for her papers and mocks:** 6 of the 28 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** fear (8), freedom (8), marriage (7), constraints (6), death (6), married (6), band (5), fearlessness (5), husband (5), male (5), oppression (5), ordeals (5), society (5), wedding (5).
+- **Words that came back in the scheme answers of its free questions:** freedom (10), fear (8), marriage (8), constraints (7), married (7), oppression (7), band (6), fearlessness (6), male (6), wedding (6), death (5), husband (5), ordeals (5), society (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 6 extracts in 3 of 3 years, each 6 marks; 3 are free.
 2. **What they were** (in short, newest first):
-    - Board 2024 · 1/1/1 · Q7b: Extract from Aunt Jennifer's Tigers: the poem's first stanza, Aunt Jennifer's tigers prancing across a screen as bright topaz denizens of a world of green, unafraid of the men beneath the tree and pacing in sleek chivalric …
+    - Board 2025 · 1/4/1 · Q7a: Extract from Aunt Jennifer's Tigers: the poem's last eight lines, Aunt Jennifer's fingers fluttering through her wool under the massive weight of Uncle's wedding band, her terrified hands still ringed with ordeals after death, …
     - Board 2024 · 1/2/1 · Q7a: Extract from Aunt Jennifer's Tigers: the poem's second stanza, Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, and the massive weight of Uncle's wedding band sits heavily upon her hand.
     - Board 2024 · 1/4/1 · Q7b: Extract from Aunt Jennifer's Tigers: eight lines in which Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, the massive weight of Uncle's wedding band sits heavily upon her hand, when …
 3. **What the parts ask, with one real part each and the line that was paid:**
-    - **What an image or other named device shows in an extract** (12): Which of the following are symbolised by the 'tigers' in the extract above ? I. masculine world; II. feminine world; III. world of bold, fearless creatures; IV. world of beautiful handicrafts A) I, II and III · B) II, III and IV · C) III and IV · D) I, III and IV → (D) I, III and IV **[1]** *(Board 2024 · 1/1/1 · Q7(B) i)*
-    - **What a line or scene shows about life in an extract** (4): The heavy wedding ring is a source of : A) joy. · B) freedom. · C) dignity. · D) burden. → (D) burden. **[1]** *(Board 2024 · 1/2/1 · Q7(A) vi)*
-    - **Facts an extract states** (3): State whether the given statement is True or False. The creator of the tigers was fearless and assertive like the tigers. → False **[1]** *(Board 2024 · 1/1/1 · Q7(B) ii)*
-    - **The rhyme and form of the lines in an extract** (3): Based on the poem's rhyme scheme evident in lines 1 and 2, which of the following will rhyme ? mean, akin, cream A) mean · B) akin · C) cream → mean to C) **[1]** *(Board 2024 · 1/1/1 · Q7(B) v)*
-    - **The name of a poetic device in an extract** (2): Chivalric certainty refers to which poetic device ? A) Alliteration · B) Metaphor · C) Simile · D) Repetition → (A) Alliteration / (B) Metaphor **[1]** *(Board 2024 · 1/1/1 · Q7(B) vi)*
+    - **What an image or other named device shows in an extract** (12): Complete the following suitably : The massive weight of 'wedding band' symbolises ______. → -constraints of married life/ domestic burden/ family responsibilities/ male dominance (any one) **[1]** *(Board 2025 · 1/4/1 · Q7(A) i)*
+    - **What a line or scene shows about life in an extract** (4): Complete the following suitably : 'The tigers in the panel will go on prancing ............' The above line refers to the ______ of art. → immortality/ permanence/ everlasting nature (any one) **[1]** *(Board 2025 · 1/4/1 · Q7(A) iv)*
+    - **Facts an extract states** (3): State whether the following statement is True or False, with reference to the extract. Aunt Jennifer is nervous and traumatized because of the constraints of her marriage. → True **[1]** *(Board 2024 · 1/2/1 · Q7(A) ii)*
+    - **The rhyme and form of the lines in an extract** (3): Based on the rhyme scheme in lines 3 and 4, which word would rhyme with 'band' and 'hand' ? A) stand · B) wind · C) bent · D) tent → (A) stand **[1]** *(Board 2024 · 1/2/1 · Q7(A) v)*
+    - **Assertion and reason on an extract** (2): Read the assertion and the reason below, with reference to the given extract. Assertion : Aunt Jennifer lives a life full of agony and pain. Reason : She is a victim of the male dominant society. → (A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. **[1]** *(Board 2025 · 1/4/1 · Q7(A) iii)*
+    - **The name of a poetic device in an extract** (2): Select the option that has the same literary device as used in 'Still ringed with ordeals'. A) Leopards cannot hide in the jungle as they are spotted. · B) Sun smiled happily on us. · C) Her lovely voice was music to his ears. · D) Life is like a box of chocolates. → (A) Leopards cannot hide in the jungle as they are spotted. **[1]** *(Board 2024 · 1/4/1 · Q7(B) ii)*
     - **What quoted words mean in an extract** (2): 'Sits heavily upon Aunt Jennifer's hand.' Through the above expression the poet indicates : A) Aunt Jennifer is happily married. · B) Aunt Jennifer loves the tigers in the panel. · C) Aunt Jennifer's unhappy married life. · D) Aunt Jennifer's rich and luxurious life. → (C) Aunt Jennifer's unhappy married life **[1]** *(Board 2024 · 1/4/1 · Q7(B) i)*
-    - **Reasons for what people do or for how things are in an extract** (1): 'Tigers do not fear the men beneath the tree' because they are A) tamed · B) in a cage · C) fearless · D) kings of the jungle → (C) fearless **[1]** *(Board 2024 · 1/1/1 · Q7(B) iv)*
-4. **Model:** every part of Board 2024 · 1/1/1 · Q7(B) with its scheme line (*Extract from Aunt Jennifer's Tigers: the poem's first stanza, Aunt Jennifer's tigers prancing across a screen as bright topaz denizens of a world of green, unafraid of the men beneath the tree and pacing in sleek chivalric certainty.*)
-    - (i) Which of the following are symbolised by the 'tigers' in the extract above ? I. masculine world; II. feminine world; III. world of bold, fearless creatures; IV. world of beautiful handicrafts A) I, II and III · B) II, III and IV · C) III and IV · D) I, III and IV
-        - (D) I, III and IV **[1]**
-    - (ii) State whether the given statement is True or False. The creator of the tigers was fearless and assertive like the tigers.
-        - False **[1]**
-    - (iii) Complete the following sentence. The use of the word 'topaz' suggests that the image of the tiger on the screen is ______.
-        - bright yellow colour / real / perfect creation **[1]**
-    - (iv) 'Tigers do not fear the men beneath the tree' because they are A) tamed · B) in a cage · C) fearless · D) kings of the jungle
-        - (C) fearless **[1]**
-    - (v) Based on the poem's rhyme scheme evident in lines 1 and 2, which of the following will rhyme ? mean, akin, cream A) mean · B) akin · C) cream
-        - mean to C) **[1]**
-    - (vi) Chivalric certainty refers to which poetic device ? A) Alliteration · B) Metaphor · C) Simile · D) Repetition
-        - (A) Alliteration / (B) Metaphor **[1]**
+    - **The quality, feeling or attitude of people in an extract** (1): By the phrase 'fingers fluttering', the poet portrays Aunt Jennifer in a constant state of ______. (nervousness/happiness) A) nervousness · B) happiness → nervousness **[1]** *(Board 2025 · 1/4/1 · Q7(A) ii)*
+4. **Model:** every part of Board 2025 · 1/4/1 · Q7(A) with its scheme line (*Extract from Aunt Jennifer's Tigers: the poem's last eight lines, Aunt Jennifer's fingers fluttering through her wool under the massive weight of Uncle's wedding band, her terrified hands still ringed with ordeals after death, and the tigers in her panel …*)
+    - (i) Complete the following suitably : The massive weight of 'wedding band' symbolises ______.
+        - -constraints of married life/ domestic burden/ family responsibilities/ male dominance (any one) **[1]**
+    - (ii) By the phrase 'fingers fluttering', the poet portrays Aunt Jennifer in a constant state of ______. (nervousness/happiness) A) nervousness · B) happiness
+        - nervousness **[1]**
+    - (iii) Read the assertion and the reason below, with reference to the given extract. Assertion : Aunt Jennifer lives a life full of agony and pain. Reason : She is a victim of the male dominant society.
+        - (A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. **[1]**
+    - (iv) Complete the following suitably : 'The tigers in the panel will go on prancing ............' The above line refers to the ______ of art.
+        - immortality/ permanence/ everlasting nature (any one) **[1]**
+    - (v) The expressions 'terrified hands' and 'ordeals' used in the above extract highlight the ______ of women in marriage.
+        - pain/ agony/misery/oppression/suppression/ difficulties (any one) **[1]**
+    - (vi) Choose the correct option : 'Tigers in the panel' symbolise A) Aunt Jennifer's interest in wildlife. · B) Tigers in the green forest. · C) Aunt Jennifer's deep desire for freedom. · D) Tigers that are yellow in colour.
+        - (C) Aunt Jennifer's deep desire for freedom. **[1]**
 
 ## 2 · The inner lives of two women across two poems · long answer (5)
 
 1. **Weight:** asked 7 times in 3 of 3 years (2024, 2025, 2026), 35 marks, 15 of 57 papers.
-2. **The board's words:** "... Elucidate", "How do these poems bring out", "Illustrate how", "How does ... contribute to".
+2. **The board's words:** "... Elucidate", "How do these poems bring out", "Explain", "Illustrate how", "How does ... contribute to".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/5/1 · Q12(A): My Mother at Sixty-Six: themes of ageing and fear of loss of loved ones portrayed through the poet's feelings for her ageing mother · My Mother at Sixty-Six: conflict between the inevitability of death and difficulty in accepting the same, highlighted. · Aunt Jennifer's Tigers: themes of freedom and confinement explored · Aunt …
+    - Board 2025 · 1/6/1 · Q12(B): both poems – vivid imagery / poetic devices and symbols reflect pain / conflict · tone of both poems – melancholic / reflective · My Mother at Sixty-six: poem reflects - pain of poet /poet's realization – ageing and declining health of the mother · My Mother at Sixty-six: feels pain and helplessness at the thought of losing her …
     - Board 2025 · 1/7/1 · Q12(B): The use of vivid imagery and symbols in 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' allow readers to gain deeper insight into the characters' feelings and struggles. · My Mother at Sixty-six: old age/aging mother/ inevitable aging process · My Mother at Sixty-six: mother compared to a corpse/ face compared with late …
     - Board 2024 · 1/1/1 · Q12(B): Aunt Jennifer's tigers: suppressed by patriarchal society · Aunt Jennifer's tigers: endures the ordeals of her marriage · Aunt Jennifer's tigers: desirous of strength and freedom · Aunt Jennifer's tigers: resilience able to express herself beautifully through her art - creation of tigers · Aunt Jennifer's tigers: tigers …
-    - Board 2024 · 1/2/3 · Q12(A): Aunt Jennifer's Tigers: the strong imagery of Tigers · Aunt Jennifer's Tigers: embroiders tigers to express her desire to be like them · Aunt Jennifer's Tigers: wedding band- marital constraints- ringed with ordeals · Aunt Jennifer's Tigers: fluttering fingers- nervousness and timid behaviour · Aunt Jennifer's Tigers: highlight …
 4. **Every free asking** (newest first):
     - Compartment 2026 · 1/7/1 · Q12(A): Both poems, ‘My Mother at Sixty-six’ and ‘Aunt Jennifer’s Tigers’, explore women’s experiences of vulnerability and strength but in distinctly different circumstances and landscapes. Elucidate. *(with My Mother at Sixty-Six)*
     - Board 2025 · 1/5/1 · Q12(A): Both the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers,' delve into experiences of life. How do these poems bring out the internal conflict in each of the women ? *(with My Mother at Sixty-Six)*
+    - Board 2025 · 1/6/1 · Q12(B): The poems 'My Mother at Sixty-six' by Kamala Das and 'Aunt Jennifer's Tigers' by Adrienne Rich explore the themes of pain and conflict. Explain. *(with My Mother at Sixty-Six)*
     - Board 2025 · 1/7/1 · Q12(B): Illustrate how symbols and images in the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' enhance the reader's understanding of the characters' experiences and emotional landscapes. *(with My Mother at Sixty-Six)*
     - Board 2024 · 1/1/1 · Q12(B): Create a comprehensive comparison of the themes present in 'Aunt Jennifer's Tigers' and 'My Mother at Sixty-six'. Specifically discuss the different ways each poem addresses the concept of struggle and resilience. *(with My Mother at Sixty-Six)*
     - Board 2024 · 1/2/3 · Q12(A): How does the use of vivid imagery by Adrienne Rich in "Aunt Jennifer's Tigers" and by Kamala Das in "My Mother at Sixty-six" contribute to the overall themes of their respective poems ? *(with My Mother at Sixty-Six)*
@@ -99,7 +101,7 @@
     - Aunt Jennifer's Tigers: Strength – expresses freedom through art/ embroidery, finds an outlet in her embroidery, creating tigers that embody the freedom and power she lacks.
     - Content: [(any three points, at least one point from each text)] **[3]** *((any other relevant point))*
     - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-6. **Traps:** An answer on two texts must refer to both texts (2024, papers 123 and 133); the answer is asked as a diary entry, with its opening given (2024, paper 133); The three content points must include at least one from each text (2026 compartment, paper 171); The three content points must include at least one from each text (2025, papers 151 and 161).
+6. **Traps:** The three content points must include at least one from each text (2025, papers 151 and 161); An answer on two texts must refer to both texts (2024, papers 123 and 133); the answer is asked as a diary entry, with its opening given (2024, paper 133); The three content points must include at least one from each text (2026 compartment, paper 171).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 3 · Oppression in marriage and how a woman answers it · long answer (5)
@@ -143,12 +145,14 @@
 ## 5 · The tigers and the other symbols of the poem · short answer (2)
 
 1. **Weight:** asked 4 times in 3 of 3 years (2024, 2025, 2026), 8 marks, 6 of 57 papers.
-2. **The board's words:** "Describe", "Discuss any two symbols from", "How do ... add to our understanding of".
+2. **The board's words:** "Describe", "What do ... symbolise", "Discuss any two symbols from", "How do ... add to our understanding of".
 3. **Value points** (content lines of the schemes):
+    - Board 2026 · 1/1/3 · Q10(v): Content: tigers symbolize fearlessness/ confidence/freedom/aunt's aspirations
     - Compartment 2025 · 1/S/1 · Q10(iv): Content: Symbols in Aunt Jennifer's Tigers: Aunt Jennifer – represents women who are victims of male oppression; Tigers – freedom, fearlessness (any 2)
     - Compartment 2024 · 1/S/2 · Q10(iv): Content: tigers are territorial and rule their territory (any one)
 4. **Every free asking** (newest first):
     - Board 2026 · 1/1/2 · Q10(v): Describe the tigers embroidered by aunt Jennifer on the panel. (Aunt Jennifer's Tigers)
+    - Board 2026 · 1/1/3 · Q10(v): What do the tigers on the embroidered panel symbolise ? (Aunt Jennifer's Tigers)
     - Compartment 2025 · 1/S/1 · Q10(iv): Discuss any two symbols from the poem 'Aunt Jennifer's Tigers'.
     - Compartment 2024 · 1/S/2 · Q10(iv): How do ‘denizens’ and ‘chivalric’ add to our understanding of the tigers’ attitudes ? (Aunt Jennifer’s Tigers)
 5. **Model question** · Board 2026 · 1/1/2 · Q10(v) [2]: Describe the tigers embroidered by aunt Jennifer on the panel. (Aunt Jennifer's Tigers)
@@ -176,27 +180,7 @@
 ## 7 · Art that outlives and comforts the one who suffers · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 3 years (2025), 5 marks, 3 of 57 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every free asking:** the model question is the only one.
-5. **Model question** · Compartment 2025 · 1/S/1 · Q12(A) [5]: In the poems 'Aunt Jennifer's Tigers' by Adrienne Rich and 'A Thing of Beauty' by John Keats, how do the themes of beauty and art function as mechanisms for coping with pain and suffering ? Discuss how each poet uses imagery and symbolism to convey the power of art and beauty in transcending life's hardships.
-    - In both poems, the transformative power of art enables individuals to transcend their hardships.
-    - Aunt Jennifer's Tigers: art in the form of embroidered panel
-    - Aunt Jennifer's Tigers: tigers symbolize her desire for freedom and strength, qualities she lacks in her own life
-    - Aunt Jennifer's Tigers: tigers prance fearlessly contrasted to Aunt Jennifer's fluttering fingers and terrified hands
-    - Aunt Jennifer's Tigers: stark difference – freedom she imagines and fear she lives with
-    - Aunt Jennifer's Tigers: tigers do not fear the men under the tree unlike her living in fear of the man in her life
-    - Aunt Jennifer's Tigers: her unfulfilled desires expressed through her art
-    - Aunt Jennifer's Tigers: her art will outlive her (any 1)
-    - A Thing of Beauty: beauty – an eternal source of joy and comfort
-    - A Thing of Beauty: all forms – nature, art, exemplary lives / legends inspire
-    - A Thing of Beauty: beauty not a superficial quality – has power to uplift the human spirit
-    - A Thing of Beauty: beauty – a balm / buffer against the darkness / negativity of life
-    - Comparative Statement: Beauty provides renewal and healing in both poems, art and beauty offer hope, comfort and strength to those who suffer.
-    - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
-6. **Traps:** The content must hold one point from each poem and then a comparative statement (2025 compartment, paper 1S1).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
 
 ## 8 · Fear overcome and the freedom it brings · long answer (5)
 
@@ -216,12 +200,9 @@
 ## 9 · Art that outlives and comforts the one who suffers · short answer (2)
 
 1. **Weight:** asked 2 times in 1 of 3 years (2024), 4 marks, 6 of 57 papers.
-2. **The board's words:** "Explain how", "What is the tone of the poet reflected in".
-3. **Value points** (content lines of the schemes):
-    - Board 2024 · 1/5/1 · Q10(iii): Content: critical of the society (any one)
-4. **Every free asking** (newest first):
-    - Board 2024 · 1/3/1 · Q10(v): Explain how 'The tigers in the panel .... Will go on prancing, proud and unafraid." (Aunt Jennifer's Tigers)
-    - Board 2024 · 1/5/1 · Q10(iii): The tigers in the panel that she made Will go on prancing, proud and unafraid. What is the tone of the poet reflected in the above lines ? (Aunt Jennifer's Tigers)
+2. **The board's words:** "Explain how".
+3. **Value points:** see the model question.
+4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2024 · 1/3/1 · Q10(v) [2]: Explain how 'The tigers in the panel .... Will go on prancing, proud and unafraid." (Aunt Jennifer's Tigers)
     - Content: this is a reflection of the male dominated society (any one) **[1]** *(Any 1 of the 4 points. Also paid: Tigers as a symbol of fearlessness; Aunt Jennifer will survive after her death through her artwork; social environment will remain unchanged / unaffected / arrogant / ferocious; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
@@ -231,8 +212,9 @@
 
 ## Lines of the text the board has quoted in its questions
 
+- “The tigers in the panel will go on prancing ............” *(Board 2025 · 1/4/1 · Q7(A))*
+- “Tigers in the panel” *(Board 2025 · 1/4/1 · Q7(A))*
 - “s understanding of the characters” *(Board 2025 · 1/7/1 · Q12(B))*
-- “Tigers do not fear the men beneath the tree” *(Board 2024 · 1/1/1 · Q7(B))*
 - “The tigers in the panel .... Will go on prancing, proud and unafraid.” *(Board 2024 · 1/3/1 · Q10(v))*
 - “Sits heavily upon Aunt Jennifer's hand.” *(Board 2024 · 1/4/1 · Q7(B))*
 - “Still ringed with ordeals” *(Board 2024 · 1/4/1 · Q7(B))*

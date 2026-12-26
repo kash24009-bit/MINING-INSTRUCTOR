@@ -4,22 +4,22 @@
 
 ## Question 7 · Poem extract (3)
 
-**Board 2024 · 1/1/1 · Q7(B) · 6 marks**
+**Board 2025 · 1/4/1 · Q7(A) · 6 marks**
 
-*In short: Extract from Aunt Jennifer's Tigers: the poem's first stanza, Aunt Jennifer's tigers prancing across a screen as bright topaz denizens of a world of green, unafraid of the men beneath the tree and pacing in sleek chivalric certainty.*
+*In short: Extract from Aunt Jennifer's Tigers: the poem's last eight lines, Aunt Jennifer's fingers fluttering through her wool under the massive weight of Uncle's wedding band, her terrified hands still ringed with ordeals after death, and the tigers in her panel prancing proud and unafraid.*
 
-- (i) Which of the following are symbolised by the 'tigers' in the extract above ? I. masculine world; II. feminine world; III. world of bold, fearless creatures; IV. world of beautiful handicrafts A) I, II and III · B) II, III and IV · C) III and IV · D) I, III and IV
-    - (D) I, III and IV **[1]**
-- (ii) State whether the given statement is True or False. The creator of the tigers was fearless and assertive like the tigers.
-    - False **[1]**
-- (iii) Complete the following sentence. The use of the word 'topaz' suggests that the image of the tiger on the screen is ______.
-    - bright yellow colour / real / perfect creation **[1]**
-- (iv) 'Tigers do not fear the men beneath the tree' because they are A) tamed · B) in a cage · C) fearless · D) kings of the jungle
-    - (C) fearless **[1]**
-- (v) Based on the poem's rhyme scheme evident in lines 1 and 2, which of the following will rhyme ? mean, akin, cream A) mean · B) akin · C) cream
-    - mean to C) **[1]**
-- (vi) Chivalric certainty refers to which poetic device ? A) Alliteration · B) Metaphor · C) Simile · D) Repetition
-    - (A) Alliteration / (B) Metaphor **[1]**
+- (i) Complete the following suitably : The massive weight of 'wedding band' symbolises ______.
+    - -constraints of married life/ domestic burden/ family responsibilities/ male dominance (any one) **[1]**
+- (ii) By the phrase 'fingers fluttering', the poet portrays Aunt Jennifer in a constant state of ______. (nervousness/happiness) A) nervousness · B) happiness
+    - nervousness **[1]**
+- (iii) Read the assertion and the reason below, with reference to the given extract. Assertion : Aunt Jennifer lives a life full of agony and pain. Reason : She is a victim of the male dominant society.
+    - (A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. **[1]**
+- (iv) Complete the following suitably : 'The tigers in the panel will go on prancing ............' The above line refers to the ______ of art.
+    - immortality/ permanence/ everlasting nature (any one) **[1]**
+- (v) The expressions 'terrified hands' and 'ordeals' used in the above extract highlight the ______ of women in marriage.
+    - pain/ agony/misery/oppression/suppression/ difficulties (any one) **[1]**
+- (vi) Choose the correct option : 'Tigers in the panel' symbolise A) Aunt Jennifer's interest in wildlife. · B) Tigers in the green forest. · C) Aunt Jennifer's deep desire for freedom. · D) Tigers that are yellow in colour.
+    - (C) Aunt Jennifer's deep desire for freedom. **[1]**
 
 **Board 2024 · 1/2/1 · Q7(A) · 6 marks**
 
@@ -64,6 +64,13 @@ Describe the tigers embroidered by aunt Jennifer on the panel. (Aunt Jennifer's 
 - Content: bright, topaz coloured and denizens of the world of green /fearless, proud and unafraid/ chivalric, prancing, bold and magnificent **[1]** *((any other relevant point))*
 - Expression **[1]**
 
+**Board 2026 · 1/1/3 · Q10(v) · 2 marks**
+
+What do the tigers on the embroidered panel symbolise ? (Aunt Jennifer's Tigers)
+
+- Content: tigers symbolize fearlessness/ confidence/freedom/aunt's aspirations **[1]** *((any other relevant point))*
+- Expression **[1]**
+
 **Compartment 2025 · 1/S/1 · Q10(iv) · 2 marks**
 
 Discuss any two symbols from the poem 'Aunt Jennifer's Tigers'.
@@ -76,14 +83,6 @@ Discuss any two symbols from the poem 'Aunt Jennifer's Tigers'.
 Explain how 'The tigers in the panel .... Will go on prancing, proud and unafraid." (Aunt Jennifer's Tigers)
 
 - Content: this is a reflection of the male dominated society (any one) **[1]** *(Any 1 of the 4 points. Also paid: Tigers as a symbol of fearlessness; Aunt Jennifer will survive after her death through her artwork; social environment will remain unchanged / unaffected / arrogant / ferocious; (any other relevant point))*
-- SPELLING AND GRAMMAR- ½ **[½]**
-- COHERENCE OF IDEAS- ½ **[½]**
-
-**Board 2024 · 1/5/1 · Q10(iii) · 2 marks**
-
-The tigers in the panel that she made Will go on prancing, proud and unafraid. What is the tone of the poet reflected in the above lines ? (Aunt Jennifer's Tigers)
-
-- Content: critical of the society (any one) **[1]** *(Any 1 of the 3 points. Also paid: angry that the death of Aunt Jennifer will not change the attitude of men in the society; appreciation of permanence of Art in the world; (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
@@ -164,6 +163,21 @@ Both the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers,' delve int
 - Content: [(at least one point from each text); (any three points)] **[3]** *((any other relevant point))*
 - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
+**Board 2025 · 1/6/1 · Q12(B) · 5 marks** · with My Mother at Sixty-Six
+
+The poems 'My Mother at Sixty-six' by Kamala Das and 'Aunt Jennifer's Tigers' by Adrienne Rich explore the themes of pain and conflict. Explain.
+
+- both poems – vivid imagery / poetic devices and symbols reflect pain / conflict
+- tone of both poems – melancholic / reflective
+- My Mother at Sixty-six: poem reflects - pain of poet /poet's realization – ageing and declining health of the mother
+- My Mother at Sixty-six: feels pain and helplessness at the thought of losing her mother
+- My Mother at Sixty-six: forcefully smiles to hide her pain - reflects her inner conflict
+- Aunt Jennifer's Tiger: poem showcases pain and oppression in marriage in patriarchal society
+- Aunt Jennifer's Tiger: massive weight of uncle's wedding band signifies emotional confinement causing lack of confidence / fear
+- Aunt Jennifer's Tiger: aunt's art reflects her inner turmoil / repressed emotions / desire of longing for freedom and autonomy
+- Content: [(any three with at least one point from each text)] **[3]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
 **Board 2025 · 1/7/1 · Q12(B) · 5 marks** · with My Mother at Sixty-Six
 
 Illustrate how symbols and images in the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' enhance the reader's understanding of the characters' experiences and emotional landscapes.
@@ -179,26 +193,6 @@ Illustrate how symbols and images in the poems, 'My Mother at Sixty-six' and 'Au
 - Aunt Jennifer's Tigers: her fingers fluttering/ ivory needle hard to pull/ wedding band- constraints of married life/ oppressive marriage
 - Content: [(any three with at least one from each )] **[3]**
 - Expression **[2]**
-
-**Compartment 2025 · 1/S/1 · Q12(A) · 5 marks** · with A Thing of Beauty
-
-In the poems 'Aunt Jennifer's Tigers' by Adrienne Rich and 'A Thing of Beauty' by John Keats, how do the themes of beauty and art function as mechanisms for coping with pain and suffering ? Discuss how each poet uses imagery and symbolism to convey the power of art and beauty in transcending life's hardships.
-
-- In both poems, the transformative power of art enables individuals to transcend their hardships.
-- Aunt Jennifer's Tigers: art in the form of embroidered panel
-- Aunt Jennifer's Tigers: tigers symbolize her desire for freedom and strength, qualities she lacks in her own life
-- Aunt Jennifer's Tigers: tigers prance fearlessly contrasted to Aunt Jennifer's fluttering fingers and terrified hands
-- Aunt Jennifer's Tigers: stark difference – freedom she imagines and fear she lives with
-- Aunt Jennifer's Tigers: tigers do not fear the men under the tree unlike her living in fear of the man in her life
-- Aunt Jennifer's Tigers: her unfulfilled desires expressed through her art
-- Aunt Jennifer's Tigers: her art will outlive her (any 1)
-- A Thing of Beauty: beauty – an eternal source of joy and comfort
-- A Thing of Beauty: all forms – nature, art, exemplary lives / legends inspire
-- A Thing of Beauty: beauty not a superficial quality – has power to uplift the human spirit
-- A Thing of Beauty: beauty – a balm / buffer against the darkness / negativity of life
-- Comparative Statement: Beauty provides renewal and healing in both poems, art and beauty offer hope, comfort and strength to those who suffer.
-- Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
 **Board 2024 · 1/1/1 · Q12(B) · 5 marks** · with My Mother at Sixty-Six
 

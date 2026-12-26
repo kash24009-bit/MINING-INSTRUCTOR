@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Poem 1 · My Mother at Sixty-Six · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 7 · Poem extract (5)
 
@@ -170,7 +170,7 @@ Kamala Das uses imagery and restraint to convey unspoken anxiety rather than ove
 
 - Kamala Das' quiet observations of her mother's ageing face, looking out of the window, and the repeated reassurance reflect suppressed fear of loss, showing how unspoken emotions can be more powerful than explicit expressions of grief. **[2]**
 
-## Question 12 · Long answer, Flamingo (8)
+## Question 12 · Long answer, Flamingo (9)
 
 **Compartment 2026 · 1/7/1 · Q12(A) · 5 marks** · with Aunt Jennifer's Tigers
 
@@ -195,6 +195,21 @@ Both the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers,' delve int
 - Aunt Jennifer's Tigers: tigers symbolise freedom and strength the Aunt desires, but cannot achieve in her oppressive marriage.
 - vivid imagery, tone, symbols used in the two poems to highlight characters' inner conflicts/ lives / desires / emotional burden they carry.
 - Content: [(at least one point from each text); (any three points)] **[3]** *((any other relevant point))*
+- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+
+**Board 2025 · 1/6/1 · Q12(B) · 5 marks** · with Aunt Jennifer's Tigers
+
+The poems 'My Mother at Sixty-six' by Kamala Das and 'Aunt Jennifer's Tigers' by Adrienne Rich explore the themes of pain and conflict. Explain.
+
+- both poems – vivid imagery / poetic devices and symbols reflect pain / conflict
+- tone of both poems – melancholic / reflective
+- My Mother at Sixty-six: poem reflects - pain of poet /poet's realization – ageing and declining health of the mother
+- My Mother at Sixty-six: feels pain and helplessness at the thought of losing her mother
+- My Mother at Sixty-six: forcefully smiles to hide her pain - reflects her inner conflict
+- Aunt Jennifer's Tiger: poem showcases pain and oppression in marriage in patriarchal society
+- Aunt Jennifer's Tiger: massive weight of uncle's wedding band signifies emotional confinement causing lack of confidence / fear
+- Aunt Jennifer's Tiger: aunt's art reflects her inner turmoil / repressed emotions / desire of longing for freedom and autonomy
+- Content: [(any three with at least one point from each text)] **[3]** *((any other relevant point))*
 - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
 
 **Board 2025 · 1/7/1 · Q12(B) · 5 marks** · with Aunt Jennifer's Tigers

@@ -40,7 +40,7 @@
 
 - **New sample paper 2026-27:** Q11(ii).
 - **Kept for her papers and mocks:** 5 of the 33 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** tiger (18), king's (8), hundredth (6), hunt (6), killed (6), kingdom (6), gift (4), power (4), state (4), astrologer (3), death (3), disprove (3), irresponsible (3), prophecy (3).
+- **Words that came back in the scheme answers of its free questions:** tiger (18), killed (7), king's (7), hundredth (6), hunt (6), kingdom (5), gift (4), state (4), astrologer (3), death (3), disprove (3), irresponsible (3), power (3), prophecy (3).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -91,34 +91,33 @@
 ## 3 · Power misused by a selfish ruler · short answer (2)
 
 1. **Weight:** asked 4 times in 2 of 3 years (2025, 2026), 8 marks, 6 of 57 papers.
-2. **The board's words:** "... Discuss", "What image of ... is revealed", "What image of ... is reflected".
+2. **The board's words:** "What image of ... is revealed", "What image of ... is reflected".
 3. **Value points** (content lines of the schemes):
-    - Board 2025 · 1/2/1 · Q11(ii): Content: Corrupt/selfish/irresponsible/foolish King/ruler (any one)
     - Board 2025 · 1/4/2 · Q11(iii): Content: stubborn (any one)
 4. **Every free asking** (newest first):
-    - Board 2026 · 1/5/1 · Q11(i): The Tiger King’s royal power is both his strength and his greatest weakness. Discuss. (The Tiger King)
     - Board 2025 · 1/2/1 · Q11(ii): What image of the Tiger King is revealed in the diamond ring episode ?
     - Board 2025 · 1/4/2 · Q11(iii): "The Maharaja vowed he would attend to all other matters only after killing the hundred tigers." What image of the Maharaja is reflected in the above statement ? (Tiger King)
-5. **Model question** · Board 2026 · 1/5/1 · Q11(i) [2]: The Tiger King’s royal power is both his strength and his greatest weakness. Discuss. (The Tiger King)
-    - Content: Power as Tiger King's strength: his power allowed him to do as he pleased **[½]** *(Any 1 of the 5 strength points. Also paid: launched a massive tiger-hunting campaign; passed orders imposing a ban according to his will; imposed and exempted land taxes; nobody in the kingdom could defy him)*
-    - Content: Power as Tiger King's weakness: power blinds him to reason, making him arrogant **[½]** *(Any 1 of the 3 weakness points. Also paid: causes his downfall; he thinks he can defy fate or destiny)*
+5. **Model question** · Board 2025 · 1/2/1 · Q11(ii) [2]: What image of the Tiger King is revealed in the diamond ring episode ?
+    - Content: Corrupt/selfish/irresponsible/foolish King/ruler (any one) **[1]**
     - Expression **[1]**
-6. **Traps:** Two qualities are needed for the full content mark when the question asks for qualities (2025 compartment, paper 1S1); the title is not printed, only the king and the episode (2025, paper 121); At least one point from each side is needed, half a mark each (2026, paper 151).
+6. **Traps:** Two qualities are needed for the full content mark when the question asks for qualities (2025 compartment, paper 1S1); the title is not printed, only the king and the episode (2025, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 4 · The hundredth tiger that the king did not kill · short answer (2)
 
 1. **Weight:** asked 4 times in 2 of 3 years (2024, 2025), 8 marks, 4 of 57 papers.
-2. **The board's words:** "What did ... realise", "What did ... do to procure", "Why did ... try to hide the truth from".
+2. **The board's words:** "What did ... decide to do", "What did ... realise", "What did ... do to procure", "Why did ... try to hide the truth from".
 3. **Value points** (content lines of the schemes):
+    - Board 2025 · 1/5/2 · Q11(ii): Content: the hundredth tiger was not dead/ the king's bullet had missed the target/ the tiger had only fainted from the shock of the bullet whizzing past (any one) (question labelled 'ii)' without its opening bracket)
     - Board 2025 · 1/7/3 · Q11(i): Content: tiger from the People's Park in Madras and kept hidden in his house (any one)
     - Board 2024 · 1/5/2 · Q11(i): Content: feared that it might hurt the ego of the King (any one)
 4. **Every free asking** (newest first):
+    - Board 2025 · 1/5/1 · Q11(iii): What did the hunters decide to do when they realized that the tiger was not dead ? (The Tiger King)
     - Board 2025 · 1/5/2 · Q11(ii): What did the hunters realise when they looked at the hundredth tiger ? (The Tiger King)
     - Board 2025 · 1/7/3 · Q11(i): What did the dewan do to procure the hundredth tiger for the king ? (The Tiger King)
     - Board 2024 · 1/5/2 · Q11(i): 'They decided that the Maharaja must not come to know that he had missed the target'. (The Tiger King) Why did the hunters try to hide the truth from the king ?
-5. **Model question** · Board 2025 · 1/5/2 · Q11(ii) [2]: What did the hunters realise when they looked at the hundredth tiger ? (The Tiger King)
-    - Content: the hundredth tiger was not dead/ the king's bullet had missed the target/ the tiger had only fainted from the shock of the bullet whizzing past (any one) (question labelled 'ii)' without its opening bracket) **[1]** *(Any 1 of the 2 points. Also paid: they would lose their job if they informed the king that the bullet had missed the tiger/the tiger was not killed)*
+5. **Model question** · Board 2025 · 1/5/1 · Q11(iii) [2]: What did the hunters decide to do when they realized that the tiger was not dead ? (The Tiger King)
+    - Content: chose not to inform the king and kill the tiger themselves **[1]**
     - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
@@ -200,7 +199,13 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2024 · 1/4/2 · Q13(B) [5]: Until then the Maharaja had given his entire time and energy to tiger hunting. He had no time to spare for the crown prince. (The Tiger King) In the present times, we see people following their profession and running after money and neglect their children. As a professional counsellor, you address working parents, stressing the need to spend quality time with children. Take material from the story 'The Tiger King' to re-inforce your points of view. You may begin like this. Spending time with children will boost their confidence....
-    - its scheme lines stand in the Bank.
+    - parents' presence, not presents important
+    - working parents, busy schedules- lack of quality time with children
+    - widening chasm- lack of emotional bonding (any three) *(Any 3 of the 8 points. Also paid: parents' presence creates strong family bonds, social cohesion, strong cultural and social values; parent- best guide and motivator; Textual reference: to disprove the royal astrologer, the Tiger King neglects son; Textual reference: no attention till third birthday; Textual reference: gift- crude wooden tiger, king's choice and interest)*
+    - CONTENT: [(any three)] **[3]** *((any other relevant point))*
+    - FLUENCY – 1 **[1]**
+    - SPELLING – ½ **[½]**
+    - GRAMMAR- ½ **[½]**
 6. **Traps:** The answer is asked as a counsellor's address, with its opening given, and must take material from the story (2024, paper 142).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -214,7 +219,8 @@
     - Board 2025 · 1/5/3 · Q11(ii): Why did the Tiger King decide to get married ? (The Tiger King)
     - Board 2024 · 1/1/1 · Q11(i): What confusion does the Dewan have when the Tiger King broaches the topic of his marriage ? (The Tiger King)
 5. **Model question** · Board 2025 · 1/5/3 · Q11(ii) [2]: Why did the Tiger King decide to get married ? (The Tiger King)
-    - its scheme lines stand in the Bank.
+    - Content: no tigers left in his kingdom/ to fulfill his target / to prove the prophecy wrong, the tiger king decided to marry a princess from a state with a large tiger population (any one) **[1]**
+    - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 

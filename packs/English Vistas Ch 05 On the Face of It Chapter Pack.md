@@ -38,7 +38,7 @@
 
 - **New sample paper 2026-27:** Q13(A), Q8(A).
 - **Kept for her papers and mocks:** 6 of the 35 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** face (11), open (10), burnt (8), garden (8), disability (7), handicap (7), courage (6), nature (6), positive (6), thoughts (6), perspective (5), positivity (5), weeds (5), curtains (4).
+- **Words that came back in the scheme answers of its free questions:** face (11), open (11), burnt (8), garden (8), disability (7), handicap (7), courage (6), nature (6), positive (6), perspective (5), positivity (5), thoughts (5), weeds (5), curtains (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -169,15 +169,13 @@
 ## 7 · Derry's shame at his face and withdrawal from people · short answer (2)
 
 1. **Weight:** asked 3 times in 2 of 3 years (2024, 2025), 6 marks, 5 of 57 papers.
-2. **The board's words:** "Why did ... enter", "Why does ... not like being with people".
-3. **Value points** (content lines of the schemes):
-    - Board 2024 · 1/3/1 · Q11(iii): Content: Derry felt that people found his acid burned face repulsive (any one)
-4. **Every free asking** (newest first):
-    - Board 2025 · 1/6/1 · Q11(iii): Why did Derry enter Mr Lamb's garden ? (On The Face of It)
-    - Board 2024 · 1/3/1 · Q11(iii): Why does Derry not like being with people ? (On The Face Of It)
-5. **Model question** · Board 2025 · 1/6/1 · Q11(iii) [2]: Why did Derry enter Mr Lamb's garden ? (On The Face of It)
-    - Content: thought it was an empty place / house (any one) **[1]** *(Any 1 of the 2 points. Also paid: he did not think any one was there)*
-    - Expression **[1]**
+2. **The board's words:** "Why does ... not like being with people".
+3. **Value points:** see the model question.
+4. **Every free asking:** the model question is the only one.
+5. **Model question** · Board 2024 · 1/3/1 · Q11(iii) [2]: Why does Derry not like being with people ? (On The Face Of It)
+    - Content: Derry felt that people found his acid burned face repulsive (any one) **[1]** *(Any 1 of the 3 points. Also paid: he refused people as he himself felt rejected and unloved; was over sensitive about his appearance; (any other relevant point))*
+    - SPELLING AND GRAMMAR- ½ **[½]**
+    - COHERENCE OF IDEAS- ½ **[½]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -203,13 +201,7 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2025 · 1/7/1 · Q13(A) [5]: Compare and contrast the characters of Mr Lamb and Derry in the play 'On The Face Of It'.
-    - Comparison: both Mr. Lamb and Derry physically impaired
-    - Comparison: lonely / had no friends
-    - Contrast: Mr. Lamb mature and practical but Derry - teenager boy- withdrawn and defiant
-    - Contrast: Mr. Lamb -positive attitude/ good listener/is observant/ appreciates nature / open minded/ gate is always open/ no curtains
-    - Contrast: Derry - self- pity/ scared to be with others/ hates going out/negative outlook towards life / upset about his over protective parents
-    - Content: [(any three with at least one from each )] **[3]** *((any other relevant point))*
-    - Expression **[2]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** The three points must include at least one of comparison and one of contrast (2025, paper 171).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -220,11 +212,7 @@
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2025 · 1/4/2 · Q13(B) [5]: 'Mr. Lamb is portrayed as a wise and experienced man with a positive attitude.' Analyse the character of Mr. Lamb with reference to the above statement. (On The Face Of It)
-    - A man of wisdom, experience, liveliness, optimism/ warm and welcoming
-    - accepts reality/ takes comments of children in his stride
-    - sees the brighter side of all things around him- for him bees hum not buzz /enjoys his garden and gardening / appreciates nature -values weeds as much as flowers/ never wallows in self-pity/ does not brood (any three) *(Any 3 of the 5 points. Also paid: influences Derry with his positivity and wise thoughts/ developed courage in him to stand against his mother/ Derry now wants to sit in the garden, listen to things and look / does not care about his burnt face; through his life experiences, is able to change Derry's negative perspective and motivates him to come out of his shell.)*
-    - Content **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -242,7 +230,13 @@
 ## 12 · Mr Lamb draws Derry out of self-pity · short answer (2)
 
 1. **Weight:** asked 2 times in 2 of 3 years (2024, 2026), 4 marks, 4 of 57 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
+2. **The board's words:** no command word.
+3. **Value points:** see the model question.
+4. **Every free asking:** the model question is the only one.
+5. **Model question** · Compartment 2024 · 1/S/2 · Q11(ii) [2]: Why does Mr. Lamb feel Derek (sic) should not detach himself from people ? (On The Face Of It)
+    - its scheme lines stand in the Bank.
+6. **Traps:** The boy's name is printed Derek, not Derry (sic) (2024 compartment, paper 1S2).
+7. **2027 watch inside this chapter: LOW** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 13 · Mr Lamb's openness to people · short answer (2)
 

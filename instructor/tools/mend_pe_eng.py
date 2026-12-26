@@ -87,10 +87,14 @@ def relations(sub):
         if eng and k == 'S' and (a[-1:].isalpha() or b[-1:].isalpha()):      # one part of an extract against one part or a short answer: two such parts and more make it the same question
             cnt[frozenset((u, v))] += 1; k = 'S' if cnt[frozenset((u, v))] >= 2 and a[-1:].isalpha() and b[-1:].isalpha() else 'P'
         if R[u].get(v) != 'S': R[u][v] = R[v][u] = k
-    for l in open(os.path.join(D, f'SECRET-relations-{w}.txt')):
-        t = l.split('|')[0].replace(',', ' ')
-        if l.startswith('S '): x = t[2:].split(); [put(i, j, 'S') for n, i in enumerate(x) for j in x[:n]]
-        if l.startswith('P ') and '<' in t: x, y = t[2:].split('<')[:2]; [put(i, j, 'P') for i in x.split() for j in y.split()]
+    L = [l.split('|')[0].replace(',', ' ') for l in open(os.path.join(D, f'SECRET-relations-{w}.txt')) if l[:2] in ('S ', 'P ')]; of = {}
+    for t in L:                                              # sets that share a member are one set
+        if t[0] == 'S':
+            x = set(t[2:].split()); x |= {z for y in list(x) if y in of for z in of[y]}
+            for y in x: of[y] = x
+    for x in {id(v): v for v in of.values()}.values(): x = sorted(x); [put(i, j, 'S') for n, i in enumerate(x) for j in x[:n]]
+    for t in L:
+        if t[0] == 'P' and '<' in t: x, y = t[2:].split('<')[:2]; [put(i, j, 'P') for a in x.split() for i in (of.get(a, {a}) if eng else {a}) for b in y.split() for j in (of.get(b, {b}) if eng else {b})]
     return R, lost
 
 def part_marks():
@@ -217,7 +221,19 @@ def eng_mend(write=True):
         g = E.groups(c); N[p, q, i] = min(rng.choice(sorted(g, key=lambda x: x[0].uid)), key=B.rank).uid
     s = total(N); print(f'after: the same demand {s[0]} times, one inside the other {s[1]}; changed', sum(N[k] != now[k] for k in now), 'of', len(now), '; without another question', left, '; on another chapter', other)
     for (p, q, i), u in N.items(): P['papers'][p][q][i] = u
-    b, note = B.bank([BY[u] for u in N.values()]); was = set(P['bank']); P['bank'] = [u.uid for u in b if u.uid not in BADQ]; allu = list(N.values()) + P['bank']; assert len(allu) == len(set(allu)); inside = sum(bool(rel(u, v)) for i, u in enumerate(P['bank']) for v in P['bank'][:i])
+    def bank(taken):
+        """plan_eng.bank's rule (ten different questions for every kind, spread over the chapters, newest first), and nothing in it twice across the kinds either"""
+        out, note = [], []; pool = [u for u in B.good if u.uid not in BADQ and not E.near(u, taken)]; ks = collections.OrderedDict()
+        for u in sorted(B.good, key=lambda u: u.q): ks.setdefault((u.q, u.kind if (u.q, u.kind) not in ((10, 'evaluation'), (11, 'evaluation'), (11, 'application')) else 'other'), 0)
+        for q, k in ks:
+            L = [min(g, key=B.rank) for g in E.groups([u for u in pool if u.q == q and (u.kind == k or k == 'other' and u.kind in ('evaluation', 'application'))])]; c = collections.Counter(); pick = []
+            while L and len(pick) < 10:
+                u = min(L, key=lambda u: (sum(c[x] for x in u.ch) / len(u.ch) if q > 2 else 0, B.rank(u), u.uid)); L.remove(u)
+                if old_near(u, out + pick) or any(rel(u.uid, x.uid) == 'S' for x in out + pick): continue      # inside the bank a short answer may be one point of a long one
+                pick.append(u); c.update(u.ch if q > 6 else [])
+            out += pick; note.append((q, k, len(pick)))
+        return out, note
+    b, note = bank([BY[u] for u in N.values()]); was = set(P['bank']); P['bank'] = [u.uid for u in b if u.uid not in BADQ]; allu = list(N.values()) + P['bank']; assert len(allu) == len(set(allu)); inside = sum(rel(u, v) == 'S' for i, u in enumerate(P['bank']) for v in P['bank'][:i])
     print('bank', len(P['bank']), 'questions, before', len(was), '; the same as before', len(was & set(P['bank'])), '; asked twice inside it', inside, '; kinds under ten', sum(x[2] < 10 for x in note), 'of', len(note))
     if write: P['mended'] = '2026-12-26 mend_pe_eng.py, seed 2031'; keep('ENG', P)
 

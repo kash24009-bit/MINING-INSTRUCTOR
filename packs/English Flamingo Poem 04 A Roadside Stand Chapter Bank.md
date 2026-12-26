@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Poem 4 · A Roadside Stand · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 4 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 7 · Poem extract (6)
 
@@ -106,20 +106,13 @@
 - (vi) Which idea is most strongly conveyed through the extract? A) Rural dependence on city charity · B) Rural-urban economic imbalance · C) Traffic as modern progress · D) Urban indifference to nature
     - B. Rural-urban economic imbalance [The extract exposes the unequal relationship between prosperous cities and impoverished rural communities, where rural labour sustains urban wealth without fair returns.] **[1]**
 
-## Question 10 · Short answers, Flamingo (9)
+## Question 10 · Short answers, Flamingo (10)
 
 **Board 2026 · 1/5/1 · Q10(vi) · 2 marks**
 
 How does the poet use the phrase ‘polished traffic’ to highlight the contrast between urban and rural life in the poem ‘A Roadside Stand’ ?
 
 - Content: urban prosperity - rural poverty (any one point of contrast) **[1]** *(Any 1 of the 4 points. Also paid: wealthy / materialistic urban dwellers - needy and poor rural folk; money being used to maintain the flower of cities - injustice and neglect faced by the rural people; apathy for the village folk - aspiration of village folk to have a better life)*
-- Expression **[1]**
-
-**Board 2026 · 1/5/2 · Q10(vi) · 2 marks**
-
-Describe the value of ‘money’ and ‘cash’ for the city. (A Roadside Stand)
-
-- Content: support the development of the big city / nurture the flower of the city and prevent it from withering away / keep the city polished/ prosperous/ flourishing **[1]**
 - Expression **[1]**
 
 **Board 2026 · 1/5/3 · Q10(vi) · 2 marks**
@@ -134,6 +127,13 @@ Explain the statement with reference to the attitude and behaviour of the govern
 Comment on the contrast between the city people and the country folk as brought out in the poem ‘A Roadside Stand’.
 
 - Content: city people are rich / prosperous whereas country folk are poor/ simple (any one) **[1]** *(Any 1 of the 3 points. Also paid: city people remain indifferent to the plight of the country folk seeking financial support; the affluent lives of the rich / obsession of the rich with aesthetics contrasts with simple existence of country folk)*
+- Expression **[1]**
+
+**Compartment 2026 · 1/7/2 · Q10(iv) · 2 marks**
+
+The roadside stand and the moving cars are a contrast around which the entire poem revolves. Explain. (A Roadside Stand)
+
+- Content: roadside stand represents desire to have a better life versus moving cars that are indifferent to it (any one contrast) **[1]** *(Any 1 of the 4 points. Also paid: roadside stand: scarcity / have-nots versus moving cars: abundance; roadside stand: stagnant versus moving cars: speeding ahead; roadside stand: harsh reality of rural poverty versus moving cars: obsession with aesthetics)*
 - Expression **[1]**
 
 **Compartment 2026 · 1/7/3 · Q10(iv) · 2 marks**
@@ -169,6 +169,13 @@ Comment on the contrast brought out in the poem 'A Roadside Stand'.
 How does the poet highlight the mean and selfish nature of the city dwellers ? (A Roadside Stand)
 
 - Content: do not let money flow into the hands of country folk / do not stop by to buy anything (any one) **[1]** *(Any 1 of the 4 points. Also paid: rich and affluent - not ready to share their money; stop only to turn around or ask if they sold gas; complained about wrong sign boards / signboards ruin scenery)*
+- Expression **[1]**
+
+**Board 2025 · 1/7/1 · Q10(i) · 2 marks**
+
+What is the complaint of the country folk against the 'party in power' ? (A Roadside Stand)
+
+- Content: exploitation / false hopes and promises (any one) **[1]** *(Any 1 of the 2 points. Also paid: negligent attitude of people in power)*
 - Expression **[1]**
 
 ## Question 12 · Long answer, Flamingo (7)

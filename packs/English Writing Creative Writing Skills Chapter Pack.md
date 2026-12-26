@@ -22,7 +22,7 @@
 ## At a glance
 
 - **New sample paper 2026-27:** Q3(A), Q3(B), Q4(A), Q4(B), Q5(A), Q5(B), Q6(A), Q6(B).
-- **Kept for her papers and mocks:** 40 of the 388 tasks. They are counted in every number and never quoted, so she meets them unseen.
+- **Kept for her papers and mocks:** 41 of the 388 tasks. They are counted in every number and never quoted, so she meets them unseen.
 
 ## 1 · Notice: an event or meeting · notice (4)
 
@@ -54,7 +54,7 @@
 4. **Every free asking** (newest first):
     - Board 2026 · 1/1/2 · Q5(B): You are Sabhya / Sarit of 14, Lotus Enclave, Bhopal 40025. You read the following advertisement in the Bhopal Times and wish to apply for the post mentioned. Write a job application along with your bio-data.
     - Board 2026 · 1/1/3 · Q5(B): You are Rashika / Paul from Kerala. You came across the following advertisement and wish to apply for the given post. Write this job application along with your bio-data.
-    - … and 48 more in the Bank.
+    - … and 47 more in the Bank.
 5. **Model question** · Board 2026 · 1/1/2 · Q5(B) [5]: You are Sabhya / Sarit of 14, Lotus Enclave, Bhopal 40025. You read the following advertisement in the Bhopal Times and wish to apply for the post mentioned. Write a job application along with your bio-data.
     - Format: [FORMAT -Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/Name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing.] **[1]**
     - Content: [Suggested Value Points: Covering letter: Reference to the advertisement; Mention qualifications; Offer candidature; Suitability for the post; Bio-Data / Resume / CV: Personal details; Educational qualification; Work experience; Skills and achievements; References; Enclosures if any; Note: no marks to be deducted if the Bio-data /Resume/CV is included in the covering letter; (inputs given in the question to be included)] **[2]** *((any other relevant point))*
