@@ -1,4 +1,4 @@
-# Maths · Chapter 6 Applications of Derivatives · Chapter Pack
+# Maths · Chapter 6 Application of Derivatives · Chapter Pack
 
 ## Priorities
 
@@ -12,12 +12,12 @@
 | 2 | Related rates: a length, area, volume or slope changing with time (§6.2) | 36 | 19× in 26 papers | 2023–2026 | 12 apply (2 m), 7 MCQ (1 m) | **HIGH** | topic 10 of 54: 2.3 marks expected, on 77% of papers; this idea 0.8, in 4 of 4 years |
 | 3 | Word problems of maxima and minima, worked from start to end (§6.4) | 36 | 9× in 13 papers | 2023–2026 | 8 apply (5 m), 1 prove (3 m) | **HIGH** | topic 6 of 54: 3.0 marks expected, on 66% of papers; this idea 0.4, in 4 of 4 years |
 | 4 | Intervals of increase and decrease: log, eˣ, quotients, roots (§6.3) | 32 | 16× in 17 papers | 2023–2026 | 16 numerical (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.5, in 4 of 4 years |
-| 5 | Set up a max-min case: the relation, one variable, the derivative (§6.4) | 27 | 22× in 39 papers | 2023–2026 | 22 apply (1 m) | **MEDIUM** | topic 20 of 54: 1.5 marks expected, on 40% of papers; this idea 1.1, in 4 of 4 years |
+| 5 | Set up the function of a max-min case, differentiate it, put values in (§6.4) | 27 | 22× in 39 papers | 2023–2026 | 22 apply (1 m) | **MEDIUM** | topic 20 of 54: 1.5 marks expected, on 40% of papers; this idea 1.1, in 4 of 4 years |
 | 6 | Maxima and minima of a given function: derivative tests and inflexion (§6.4) | 25 | 16× in 28 papers | 2023–2026 | 7 MCQ (1 m), 6 numerical (2 m), 2 apply (2 m), 1 in other forms | **HIGH** | topic 6 of 54: 3.0 marks expected, on 66% of papers; this idea 0.6, in 4 of 4 years |
 | 7 | Sign of f′(x): show that f is increasing or decreasing (§6.3) | 25 | 14× in 22 papers | 2023–2025 | 7 prove (2 m), 4 MCQ (1 m), 3 explain (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.4, in 3 of 4 years |
-| 8 | Intervals of increase and decrease: polynomials (§6.3) | 24 | 14× in 17 papers | 2023–2026 | 8 numerical (2 m), 4 MCQ (1 m), 2 apply (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.5, in 4 of 4 years |
-| 9 | Absolute maximum and minimum on a closed interval (§6.4.1) | 23 | 11× in 18 papers | 2024–2026 | 6 numerical (3 m), 5 MCQ (1 m) | **MEDIUM** | topic 6 of 54 is HIGH (3.0 marks expected, on 66% of papers), this idea only 0.4, in 3 of 4 years |
-| 10 | Intervals of increase and decrease: functions with sin, cos, tan (§6.3) | 20 | 5× in 5 papers | 2025, 2026 | 5 numerical (5 m) | **MEDIUM** | topic 14 of 54 is HIGH (2.0 marks expected, on 83% of papers), this idea only 0.3, in 2 of 4 years |
+| 8 | Absolute maximum and minimum on a closed interval (§6.4.1) | 23 | 11× in 18 papers | 2024–2026 | 6 numerical (3 m), 5 MCQ (1 m) | **MEDIUM** | topic 6 of 54 is HIGH (3.0 marks expected, on 66% of papers), this idea only 0.4, in 3 of 4 years |
+| 9 | Intervals of increase and decrease: polynomials (§6.3) | 22 | 13× in 17 papers | 2023–2026 | 8 numerical (2 m), 4 MCQ (1 m), 1 apply (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.5, in 4 of 4 years |
+| 10 | Intervals of increase and decrease: functions with sin, cos, tan (§6.3) | 22 | 6× in 8 papers | 2025, 2026 | 5 numerical (5 m), 1 apply (2 m) | **MEDIUM** | topic 14 of 54 is HIGH (2.0 marks expected, on 83% of papers), this idea only 0.3, in 2 of 4 years |
 | 11 | Find a constant that makes f increasing or decreasing (§6.3) | 16 | 9× in 16 papers | 2023–2025 | 5 numerical (2 m), 3 MCQ (1 m), 1 explain (2 m) | **MEDIUM** | topic 14 of 54 is HIGH (2.0 marks expected, on 83% of papers), this idea only 0.2, in 3 of 4 years |
 | 12 | Show how one rate varies when another rate is constant (§6.2) | 16 | 6× in 8 papers | 2023, 2025, 2026 | 5 apply (3 m), 1 prove (2 m) | **MEDIUM** | topic 10 of 54 is HIGH (2.3 marks expected, on 77% of papers), this idea only 0.1, in 3 of 4 years |
 | 13 | Cones filling or emptying: write V in one variable, then differentiate (§6.2) | 14 | 8× in 8 papers | 2023, 2024, 2026 | 8 apply (2 m) | **HIGH** | topic 10 of 54: 2.3 marks expected, on 77% of papers; this idea 0.3, in 3 of 4 years |
@@ -32,9 +32,9 @@
 
 *Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -51,7 +51,7 @@
 
 **Most-asked question types:** application 99, numerical 51, MCQ 39, proof 12, explain or give reason 5.
 
-**Most-asked ideas:** Set up a max-min case: the relation, one variable, the derivative (22); Find where a case's quantity is greatest or least, and its value (22); Related rates: a length, area, volume or slope changing with time (19); Intervals of increase and decrease: log, eˣ, quotients, roots (16); Maxima and minima of a given function: derivative tests and inflexion (16); Sign of f′(x): show that f is increasing or decreasing (14).
+**Most-asked ideas:** Set up the function of a max-min case, differentiate it, put values in (22); Find where a case's quantity is greatest or least, and its value (22); Related rates: a length, area, volume or slope changing with time (19); Intervals of increase and decrease: log, eˣ, quotients, roots (16); Maxima and minima of a given function: derivative tests and inflexion (16); Sign of f′(x): show that f is increasing or decreasing (14).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -67,14 +67,13 @@
 3. **Value points:** Find the rate of change of a quantity given as a function: quantity written in terms of the variable from the given formula (1/2 to 1); derivative with respect to that variable, with unit where given (1 to 2).
 4. **Twists:**
     - MCQ (4): Board 2026 · 65/3/1 · Q9
-    - application (4): Compartment 2025 · 65/S/3 · Q23
+    - application (4): the model question
 6. **Not asked in:** 2023.
 7. **Model question:** Compartment 2025 · 65/S/3 · Q23 [2]: A spherical balloon has a variable diameter (2/3)(2t + 1). Find the rate of change of its volume with respect to t.
     - Clearly radius = (2t + 1)/3 **[0.5]**
     - V = (4pi/3) ((2t + 1)^3/27) **[0.5]**
     - dv/dt = (8pi/27)(2t + 1)^2 **[1]**
 8. **2027 watch:** MEDIUM (topic 10 is HIGH, this idea 0.3 marks, in 3 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** Board 2026 · 65/3/1 · Q9: sphere; radius 5 cm | Board 2026 · 65/4/2 · Q6: distance travelled in t seconds S = 72t + 3t^2 - t^3
 
 ### 2. Related rates: a length, area, volume or slope changing with time
@@ -86,12 +85,11 @@
     - Find how fast the slope of a curve changes: slope written as the derivative of the curve (1/2 to 1); slope differentiated with respect to time using the given rate of x (1/2); rate evaluated at the given x, with its sense (1/2 to 1).
 4. **Twists:**
     - MCQ (7): Board 2026 · 65/4/3 · Q6 [1]: A cylindrical tank is being filled with sand at a rate of 314 m^3/h. ...
-    - application (13): Board 2024 · 65/5/1 · Q23 [2]: The area of the circle is increasing at a uniform rate of 2 cm^2/sec. ...
+    - application (13): the model question
 7. **Model question:** Board 2024 · 65/5/1 · Q23 [2]: The area of the circle is increasing at a uniform rate of 2 cm^2/sec. How fast is the circumference of the circle increasing when the radius r = 5 cm ?
     - Let C = 2 pi r, be the circumference of the circle, d(pi r^2)/dt = 2 => dr/dt = 1/(pi r) cm/sec **[1]**
     - dC/dt = 2 pi dr/dt = 2/r = 2/5 cm/sec at r = 5cm **[1]**
 8. **2027 watch:** HIGH (topic 10, this idea 0.8 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2024 · 65/5/3 · Q23: dS/dt = 72 cm^2/sec (surface area of a cube); edge a = 3 cm | Board 2023 · 65/2/3 · Q23: isosceles triangle with fixed base 10 cm; equal sides increasing at 4 ...
 
 ### 3. Two quantities changing together: ladder on a wall, cylinder
@@ -100,11 +98,10 @@
 2. **The board's words:** "how fast is ... decreasing when" (1).
 3. **Value points:** Find a rate from a relation between two changing quantities: given rates and the rate to be found written (1/2); relation between the quantities written and differentiated with respect to time, through both changing variables (1 to 1 1/2); values at the instant substituted and the rate found, with unit and sense (1/2 to 1).
 4. **Twists:**
-    - application (4): Compartment 2025 · 65/S/1 · Q23
+    - application (4): the model question
 6. **Not asked in:** 2023, 2024, 2026.
 7. **Model question:** Compartment 2025 · 65/S/1 · Q23 [2]: A ladder 13 m long is leaning against the wall. The bottom of the ladder is pulled along the ground away from the wall ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 10 is HIGH, this idea 0.2 marks, in 1 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 
 ### 4. Find the point or value where rates are in a given ratio
 
@@ -113,12 +110,11 @@
 3. **Value points:** Find a point or constant where two rates have a given ratio: curve's equation differentiated with respect to time, or dy/dx written for the ratio of the rates (1/2 to 1); the given ratio of the rates written or substituted (1/2 to 1); point or constant found, with the other coordinate from the curve (1/2 to 1).
 4. **Twists:**
     - MCQ (4): Board 2026 · 65/4/1 · Q6
-    - application (4): Board 2023 · 65/2/1 · Q22
+    - application (4): the model question
 7. **Model question:** Board 2023 · 65/2/1 · Q22 [2]: A particle moves along the curve 3y = ax^3 + 1 such that at a point with x-coordinate 1, y-coordinate is changing twice as fast at (sic) x-coordinate. Find the value of a.
     - Differentiating equation 3y = ax^3 + 1 with respect to 'x', 3 dy/dx = 3ax^2 **[1]**
     - Taking x = 1, dy/dx = 2, 3(2) = 3a(1)^2 => a = 2 **[1]**
 8. **2027 watch:** MEDIUM (topic 10 is HIGH, this idea 0.2 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2023 · 65/3/3 · Q24: curve 6y = x^3 + 2; ordinate changing 8 times as fast ...
 
 ### 5. Cones filling or emptying: write V in one variable, then differentiate
@@ -134,7 +130,7 @@
     - V = (1/3) pi r^2 h = 3 pi h^3 **[0.5]**
     - => d/dt((pi/3) r^2 h) = 15 => 3 pi d(h^3)/dt = 15 => dh/dt]_(h=4) = 5/(3 pi h^2)]_(h=4) = 5/(48 pi) cm/min **[1]**
 8. **2027 watch:** HIGH (topic 10, this idea 0.3 marks, in 3 of 4 years).
-10. **Case passages on it:** Board 2023 · 65/1/1 · Q37(ii); Board 2023 · 65/1/1 · Q37A(iii); Board 2023 · 65/1/1 · Q37B(iii); Board 2026 · 65/4/1 · Q36(ii).
+10. **Case passages on it:** Board 2023 · 65/1/1 · Q37(ii); Board 2023 · 65/1/1 · Q37A(iii); Board 2023 · 65/1/1 · Q37B(iii); Board 2026 · 65/4/1 · Q36(ii); 2 more in the Bank.
 11. **Twin lineup:** Board 2026 · 65/1/1 · Q22: inverted cone; volume decreases at 1 mm^3/min; level ... | Board 2026 · 65/4/1 · Q36(ii): conical cup 15 cm deep with radius 5 cm; juice poured ...
 
 ### 6. First steps of a case on rates: the relation, the formula, its values
@@ -143,7 +139,7 @@
 2. **The board's words:** "find ... in terms of" (1), "can the above function be used to estimate ... ? Justify" (1).
 3. **Value points:** Express a quantity as a function of one variable: formula for the quantity written (1/2 to 1); the condition used to remove the other variable and the function of one variable stated (1/2 to 1).
 4. **Twists:**
-    - application (6): Board 2026 · 65/4/1 · Q36(i)
+    - application (6): the model question
     - numerical (1): all reserved for mocks
     - explain or give reason (1): Board 2023 · 65/2/1 · Q38(i)
 6. **Not asked in:** 2025.
@@ -160,6 +156,7 @@
 4. **Twists:**
     - application (5): Board 2023 · 65/2/2 · Q25
     - proof (1): Board 2026 · 65/2/1 · Q23B
+5. **Traps:** Board 2026 · 65/2/1 · Q23B: as printed it is false, because S = 3πr²; what the scheme proves is that the rate of change of the surface area varies inversely as the radius *(instructor's note)*.
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/5/1 · Q26 [3]: A spherical balloon loses its volume due to escape of air from it in such a way that decrease of volume at any instant is proportional to its surface area. Show that the radius is decreasing at a constant rate.
     - Let r be the radius, V = (4/3) pi r^3 be the volume; dV/dt = -k(4 pi r^2) where k > 0 **[1]**
@@ -178,7 +175,7 @@
 3. **Value points:** Show a function is increasing or decreasing on an interval: derivative of the function (1 of 2; 1 1/2 of 3); sign of the derivative on the given interval shown with its reason (1/2 of 2; 1 of 3); conclusion that the function is increasing there (1/2).
 4. **Twists:**
     - MCQ (4): all reserved for mocks
-    - proof (7): Board 2023 · 65/1/1 · Q25 [2]: Show that the function f(x) = (16 sin x)/(4 + cos x) - x, is strictly ...
+    - proof (7): the model question
     - explain or give reason (3): Board 2023 · 65/3/1 · Q23 [2]: If f(x) = a(tan x - cot x), where a > 0, then find whether f(x) is ...
 6. **Not asked in:** 2026.
 7. **Model question:** Board 2023 · 65/1/1 · Q25 [2]: Show that the function f(x) = (16 sin x)/(4 + cos x) - x, is strictly decreasing in (pi/2, pi).
@@ -191,13 +188,13 @@
 
 ### 9. Intervals of increase and decrease: polynomials
 
-1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 17 of 75 papers, 24 marks in all; VI papers only: 8.
+1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 17 of 75 papers, 22 marks in all; VI papers only: 8.
 2. **The board's words:** "find the intervals in which the function given by ... is : ..." (2), "find the intervals in which the function f given by ... is ..." (2).
 3. **Value points:** Find intervals where a function is increasing or decreasing: derivative of the function (1 of 2; 2 of 5); critical points from the derivative equated to zero (1/2 of 2; 1 of 5); sign of the derivative in each sub-interval and the intervals of increase and of decrease stated (1/2 of 2; 1 each of 5).
 4. **Twists:**
     - numerical (8): Compartment 2025 · 65/S/3 · Q26(ii)
     - MCQ (4): Compartment 2024 · 65/S/3 · Q8
-    - application (2): Board 2026 · 65/1/1 · Q36B(iii)
+    - application (1): Board 2026 · 65/1/1 · Q36B(iii)
 7. **Model question:** Board 2023 · 65/4/2 · Q21 [2]: Find the interval in which the function f(x) = 2x^3 - 3x is strictly increasing.
     - Here, f(x) = 2x^3 - 3x; f'(x) = 6x^2 - 3 = 3(2x^2 - 1) *[note: the first line is printed with no mark of its own]* **[0.5]**
     - Now, f'(x) = 0 => x = +/- 1/sqrt(2) **[1]**
@@ -208,11 +205,12 @@
 
 ### 10. Intervals of increase and decrease: functions with sin, cos, tan
 
-1. **Weight:** asked 5 times in 2 of 4 mined years (2025, 2026), in 5 of 75 papers, 20 marks in all; VI papers only: 2; sample papers: 1.
+1. **Weight:** asked 6 times in 2 of 4 mined years (2025, 2026), in 8 of 75 papers, 22 marks in all; VI papers only: 2; sample papers: 1.
 2. **The board's words:** "find the sub intervals in which ... is increasing and ..." (1), "find the sub-interval of ... in which ... is increasing and ..." (1).
 3. **Value points:** Find intervals where a function is increasing or decreasing: as under idea 9.
 4. **Twists:**
     - MCQ (1): SQP 2026-27 · Q9
+    - application (1): all reserved for mocks
     - numerical (5): Board 2026 · 65/3/1 · Q22
 6. **Not asked in:** 2023, 2024.
 7. **Model question:** Board 2026 · 65/2/1 · Q33A [5]: Find the sub intervals in which f(x) = cot^-1 (sin x + cos x), x in (0, pi) is increasing and decreasing.
@@ -229,7 +227,7 @@
 2. **The board's words:** "find the sub-interval of ... in which ... is increasing" (2), "determine the interval(s) in which ... is increasing" (2), "find the sub-intervals in which ... is increasing or ..." (1), "find the interval in which the function ... is decreasing" (1).
 3. **Value points:** Find intervals where a function is increasing or decreasing: as under idea 9.
 4. **Twists:**
-    - numerical (16): Board 2026 · 65/3/2 · Q25 [2]: Find the sub-interval of (0, inf) in which f(x) = x^2 e^-x is ...
+    - numerical (16): the model question
 7. **Model question:** Board 2026 · 65/3/2 · Q25 [2]: Find the sub-interval of (0, inf) in which f(x) = x^2 e^-x is increasing.
     - f(x) = x^2 e^-x => f'(x) = x (2 - x) e^-x **[1]**
     - Put f'(x) = 0 => x = 0, 2 **[0.5]**
@@ -244,8 +242,9 @@
 3. **Value points:** Find parameter values that make a function increasing or decreasing: derivative of the function (1/2 to 1); bounds of the derivative on the given domain, or the condition that it is never negative or never positive, rewritten (1/2 to 1); values of the constant from the condition (1/2 to 1).
 4. **Twists:**
     - MCQ (3): Board 2023 · 65/1/1 · Q16
-    - explain or give reason (1): Board 2023 · 65/3/2 · Q21
+    - explain or give reason (1): the model question
     - numerical (5): all reserved for mocks
+5. **Traps:** Board 2023 · 65/3/2 · Q21: strictly increasing on (−∞, 0) and on (0, ∞) taken one by one, not on R − {0} as a whole (for b = −1, f(−1) = 1 but f(1) = −1); the scheme gives the marks to "True" *(instructor's note)*.
 6. **Not asked in:** 2026.
 7. **Model question:** Board 2023 · 65/3/2 · Q21 [2]: Consider the statement "There exists at least one value of b in R for which f(x) = b/x, b != 0 is strictly increasing in R - {0}." State True or False. Justify.
     - The given statement is "True". **[1]**
@@ -279,7 +278,7 @@
 4. **Twists:**
     - application (3): SQP 2026-27 · Q37(ii) [1]: (ii) Find the maximum value of the WQI using the second derivative ... *(figure in the paper: ask the instructor)*
     - MCQ (7): Board 2026 · 65/2/1 · Q8 [1]: For f(x) = x + 1/x (x != 0)
-    - numerical (6): Compartment 2024 · 65/S/1 · Q23 [2]: Given that f(x) = (log x)/x, find the point of local maximum of f(x).
+    - numerical (6): the model question
     - proof (1): all reserved for mocks
 7. **Model question:** Compartment 2024 · 65/S/1 · Q23 [2]: Given that f(x) = (log x)/x, find the point of local maximum of f(x).
     - f'(x) = (1 - log x)/x^2, therefore f'(x) = 0 => log x = 1 => x = e **[1]**
@@ -295,12 +294,12 @@
 3. **Value points:** Find the maximum slope of a curve: slope written as the derivative of the curve (1); derivative of the slope (1/2); equated to zero for its critical point (1/2); second derivative of the slope negative there (1/2); maximum slope evaluated (1/2).
 4. **Twists:**
     - MCQ (1): all reserved for mocks
-    - numerical (1): Compartment 2025 · 65/S/1 · Q26
+    - numerical (1): the model question
 6. **Not asked in:** 2023, 2024, 2026.
 7. **Model question:** Compartment 2025 · 65/S/1 · Q26 [3]: Find the maximum slope of the curve y = -x^3 + 3x^2 + 9x - 30. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 6 is HIGH, this idea 0.1 marks, in 1 of 4 years).
 
-### 16. Set up a max-min case: the relation, one variable, the derivative
+### 16. Set up the function of a max-min case, differentiate it, put values in
 
 1. **Weight:** asked 22 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 39 of 75 papers, 27 marks in all; VI papers only: 12.
 2. **The board's words:** "find" (2), "write the volume V of ... in terms of" (1).
@@ -310,7 +309,7 @@
 7. **Model question:** Board 2026 · 65/1/1 · Q36(ii) [1]: (ii) If R(x) denotes the total revenue collected after the increase of Rs x in subscription fee, express R(x) as a function of x. *[note: given above this part in the paper: 5000 subscribers; annual fee Rs 300 per subscriber; for every Rs 1 increase 10 subscribers discontinue; fee increased by Rs x; R(x) = total revenue after the increase]* *(figure in the paper: ask the instructor)*
     - R(x) = (5000 - 10x)(300 + x) **[1]**
 8. **2027 watch:** MEDIUM (topic 20, this idea 1.1 marks, in 4 of 4 years).
-10. **Case passages on it:** Board 2023 · 65/2/1 · Q36(i); Board 2023 · 65/2/1 · Q36(ii); Board 2023 · 65/3/1 · Q37(i); Board 2023 · 65/3/1 · Q37(ii).
+10. **Case passages on it:** Board 2023 · 65/2/1 · Q36(i); Board 2023 · 65/2/1 · Q36(ii); Board 2023 · 65/3/1 · Q37(i); Board 2023 · 65/3/1 · Q37(ii); 11 more in the Bank.
 11. **Twin lineup:** the model question | Board 2026 · 65/3/1 · Q36(i): light poles of height 22 m and 16 m on opposite sides ...
 
 ### 17. Find where a case's quantity is greatest or least, and its value
@@ -329,7 +328,7 @@
     - Also, d^2A/dx^2 = -3 + sqrt(3)/2 < 0 therefore A is maximum when x = 12/(6 - sqrt(3)) m **[0.5]**
     - Now, y = (12 - 3x)/2 = 6 - (3/2)(12/(6 - sqrt(3))) = (18 - 6sqrt(3))/(6 - sqrt(3)) m **[0.5]**
 8. **2027 watch:** HIGH (topic 6, this idea 1.1 marks, in 4 of 4 years).
-10. **Case passages on it:** Board 2023 · 65/2/1 · Q36A(iii); Board 2023 · 65/2/1 · Q36B(iii); Board 2023 · 65/3/1 · Q37A(iii); Board 2023 · 65/4/1 · Q38(ii).
+10. **Case passages on it:** Board 2023 · 65/2/1 · Q36A(iii); Board 2023 · 65/2/1 · Q36B(iii); Board 2023 · 65/3/1 · Q37A(iii); Board 2023 · 65/4/1 · Q38(ii); 6 more in the Bank.
 11. **Twin lineup:** Board 2026 · 65/1/1 · Q36A(iii): 5000 subscribers; annual fee Rs 300 per subscriber; for every Rs 1 ... | Board 2026 · 65/3/1 · Q36A(iii): light poles of height 22 m and 16 m on opposite sides of a 20 m wide ... | Board 2026 · 65/5/1 · Q38(ii): cylindrical tumbler open at the top with fixed surface area; V ...
 
 ### 18. Word problems of maxima and minima, worked from start to end

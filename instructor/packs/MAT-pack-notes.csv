@@ -129,6 +129,16 @@ lead,SQP2627-041-Q37B-iii,
 lead,SQP2627-041-Q38-i,
 lead,SQP2627-041-Q38-ii,
 model,2023-6511-Q03,
+model,2023-65B-Q02,
 model,2026-6511-Q36-ii,
 model,2026-6521-Q31A-i,
 model,2026-6541-Q36-i,
+model,2026-65B-Q02,
+model,2026C-6572-Q18,
+trap,MA-03-004,"(sic) 2026 65/4/2 Q27: the printed multiple 4A has a wrong third row, the final zero matrix is right; accepted alternative (2026 65/4/1 Q37(iii)(b)): the third equation written with its signs changed gives another A (third row 3, -1, -7), and A^2 + 7I worked from that A earns the marks"
+trap,MA-04-029,"No trap printed in the 2022-2026 schemes; accepted alternative (2026 main 65/4/1 Q37(i)): a different A from the terms of an equation rearranged, if it is worked rightly"
+warn,2023-6532-Q21,"strictly increasing on (−∞, 0) and on (0, ∞) taken one by one, not on R − {0} as a whole (for b = −1, f(−1) = 1 but f(1) = −1); the scheme gives the marks to ""True"""
+warn,2023C-65BC-Q31A-ii,the data are impossible: P(A ∩ B) = 3/4 is more than P(A) = 1/2; the scheme marks the question as printed
+warn,2026-6521-Q23B,"as printed it is false, because S = 3πr²; what the scheme proves is that the rate of change of the surface area varies inversely as the radius"
+warn,2026-6532-Q15,no matrix B gives this product (its rows would all be multiples of [1 2 3]); only the orders decide the answer
+warn,2026-6551-Q18,"the printed data contradict each other: P(A) = 1/5, but P(A ∩ B) = P(A|B)·P(B) = 2/5, more than P(A); the key is what the addition rule gives all the same"

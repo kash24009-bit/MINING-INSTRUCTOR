@@ -3,7 +3,8 @@ topic_id,keywords,idea
 *,code:MA-04-022,Singular and non-singular matrices: when the inverse exists
 *,code:MA-04-014|MA-04-017|MA-04-034|MA-04-042|MA-04-043,Expand a determinant of order 2 or 3 and simplify it
 *,code:MA-04-001|MA-04-013,Find an unknown from the value of a determinant
-*,code:MA-04-015|MA-04-016,"Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B"
+*,code:MA-04-015|MA-04-016 (?-i:AB|BA|PQ|QP|[A-Z]\^[2-9]),Determinant of a product or a power: det(AB) = det A · det B
+*,code:MA-04-015|MA-04-016,Determinant of a multiple: det(kA) = kⁿ det A
 *,code:MA-04-011|MA-04-012,Skew symmetric matrix of odd order: its determinant is zero
 *,code:MA-04-002|MA-04-018|MA-04-045,"Area of a triangle by a determinant, and an unknown vertex from it"
 *,code:MA-04-019|MA-04-020,Collinear points and the equation of a line by a determinant

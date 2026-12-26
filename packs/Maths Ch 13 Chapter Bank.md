@@ -60,7 +60,7 @@
 
 ## 5. P(A ∪ B) together with a conditional probability: first find P(A ∩ B) (§13.2)
 
-- **Board 2026 · 65/5/1 · Q18 [1]: If 3P(A) = P(B) = 3/5 and P(A|B) = 2/3, then P(A U B) is : — A) 3/5 | B) 1/5 | C) 2/15 | D) 2/5** (also in 2 other sets)
+- **Board 2026 · 65/5/1 · Q18 [1]: If 3P(A) = P(B) = 3/5 and P(A|B) = 2/3, then P(A U B) is : — A) 3/5 | B) 1/5 | C) 2/15 | D) 2/5** *[instructor's note: the printed data contradict each other: P(A) = 1/5, but P(A ∩ B) = P(A|B)·P(B) = 2/5, more than P(A); the key is what the addition rule gives all the same]* (also in 2 other sets)
     - (D) **[1]**
 - **Compartment 2026 · 65/7/2 · Q18 [1]: For events A and B, if P(B) = 3/5, P(A/B) = 1/2 and P(A U B) = 4/5, then P(A) is : — A) 1/2 | B) 3/5 | C) 1/5 | D) 3/10**
     - (A) **[1]**
@@ -139,7 +139,7 @@
 - **Compartment 2023 · 65/B/C · Q31A(i) (VI paper) [2]: (a) Let A and B be the events such that P(A) = 1/2, P(B) = 7/12 and P(not A or not B) = 1/4. Find whether A and B are (i) mutually exclusive**
     - (a) P(A' union B') = 1/4 => P(A intersection B)' = 1/4 **[1]**
     - => 1 - P(A intersection B) = 1/4 => P(A intersection B) = 3/4 != 0, therefore A and B are not mutually exclusive. *[note: sic; the data are impossible: P(A intersection B) = 3/4 > P(A) = 1/2; the scheme marks it as printed, with no note; Q-151]* **[1]**
-- **Compartment 2023 · 65/B/C · Q31A(ii) (VI paper) [1]: (a) Let A and B be the events such that P(A) = 1/2, P(B) = 7/12 and P(not A or not B) = 1/4. Find whether A and B are (ii) independent.**
+- **Compartment 2023 · 65/B/C · Q31A(ii) (VI paper) [1]: (a) Let A and B be the events such that P(A) = 1/2, P(B) = 7/12 and P(not A or not B) = 1/4. Find whether A and B are (ii) independent.** *[instructor's note: the data are impossible: P(A ∩ B) = 3/4 is more than P(A) = 1/2; the scheme marks the question as printed]*
     - P(A) . P(B) = (1/2) . (7/12) = 7/24 != P(A intersection B), therefore A and B are not independent. **[1]**
 
 ## 11. Properties of independent events: their complements are independent too (§13.4)

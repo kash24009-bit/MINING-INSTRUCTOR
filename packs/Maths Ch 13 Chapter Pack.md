@@ -33,9 +33,9 @@
 
 *Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -43,10 +43,10 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
-| 2023 | 15 | 3.6 | 4.4 | 4.4 |
-| 2024 | 15 | 5.8 | 2.2 | 2.2 |
-| 2025 | 18 | 5.1 | 3.2 | 3.2 |
-| 2026 | 15 | 4.6 | 3.4 | 3.4 |
+| 2023 | 15 | 2.6 | 2.2 | 3.0 |
+| 2024 | 15 | 4.2 | 1.8 | 1.2 |
+| 2025 | 18 | 4.8 | 1.3 | 2.2 |
+| 2026 | 15 | 4.4 | 3.0 | 3.0 |
 
 **In all:** asked 146 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 237 marks in all (each question counted once). Visually-impaired papers only: 37 more.
 
@@ -71,9 +71,7 @@
 4. **Twists:**
     - application (2): Compartment 2023 · 65/C/1 · Q36(i)
 6. **Not asked in:** 2024, 2025.
-7. **Model question:** Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ? *[note: given above this part in the paper: ten cards numbered 1 to 10 mixed in a box; one card drawn at random, as in the passage]*
-    - S = {1, 2, 3, ..., 9, 10}; (i) P(getting number > 4) = P(5 or 6 or 7 or 8 or 9 or 10) *[note: the first two equations of this line are printed with no mark of their own]* **[1]**
-    - = 6/10 or 3/5 **[1]**
+7. **Model question:** Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ? (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 21 is MEDIUM, this idea under 0.1 marks, in 2 of 4 years).
 10. **Case passages on it:** Compartment 2023 · 65/C/1 · Q36(i).
 
@@ -85,7 +83,7 @@
 4. **Twists:**
     - application (6): all reserved for mocks
     - MCQ (1): all reserved for mocks
-    - proof (1): Board 2026 · 65/1/1 · Q31B [3]: The probability of simultaneous occurrence of atleast (sic) one of ...
+    - proof (1): the model question
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/1/1 · Q31B [3]: The probability of simultaneous occurrence of atleast (sic) one of the two events X and Y is a. If the probability that exactly one of the events X, Y occurs is b, prove that P(X') + P(Y') = 2 - 2a + b.
     - P(X U Y) = a **[0.5]**
@@ -93,7 +91,6 @@
     - P(X') + P(Y') = [1 - P(X)] + [1 - P(Y)] **[1]**
     - = 2 - [P(X) + P(Y)] = 2 - [P(X U Y) + P(X n Y)] = 2 - [a + (a - b)] = 2 - 2a + b **[0.5]**
 8. **2027 watch:** MEDIUM (topic 21, this idea 0.2 marks, in 3 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 
 
 ## §13.2 Conditional Probability
@@ -125,12 +122,11 @@
 4. **Twists:**
     - MCQ (4): Board 2023 · 65/3/1 · Q14
     - application (3): all reserved for mocks
-    - assertion-reason (2): Board 2026 · 65/1/1 · Q19
+    - assertion-reason (2): the model question
     - numerical (1): all reserved for mocks
 7. **Model question:** Board 2026 · 65/1/1 · Q19 [1]: Assertion (A): In an experiment of throwing an unbiased die, the probability of getting a prime number given that number appearing on the die being odd is 2/3. Reason (R): For any two events A and B, P(A|B) = P(A U B)/P(B)
     - (C) **[1]**
 8. **2027 watch:** MEDIUM (topic 21, this idea 0.2 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q19: Assertion: two coins tossed simultaneously, P(two ...
 
 ### 5. P(A ∪ B) together with a conditional probability: first find P(A ∩ B)
@@ -140,10 +136,11 @@
 3. **Value points:** Combine the conditional probability formula with the addition rule (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
     - MCQ (7): Board 2026 · 65/5/1 · Q18
-7. **Model question:** Board 2026 · 65/5/1 · Q18 [1]: If 3P(A) = P(B) = 3/5 and P(A|B) = 2/3, then P(A U B) is : — A) 3/5 | B) 1/5 | C) 2/15 | D) 2/5
-    - (D) **[1]**
+5. **Traps:** Board 2026 · 65/5/1 · Q18: the printed data contradict each other: P(A) = 1/5, but P(A ∩ B) = P(A|B)·P(B) = 2/5, more than P(A); the key is what the addition rule gives all the same *(instructor's note)*.
+7. **Model question:** Compartment 2026 · 65/7/2 · Q18 [1]: For events A and B, if P(B) = 3/5, P(A/B) = 1/2 and P(A U B) = 4/5, then P(A) is : — A) 1/2 | B) 3/5 | C) 1/5 | D) 3/10
+    - (A) **[1]**
 8. **2027 watch:** LOW (topic 21 is MEDIUM, this idea 0.2 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Compartment 2026 · 65/7/2 · Q18: P(B) = 3/5; P(A/B) = 1/2; P(A U B) = 4/5
+11. **Twin lineup:** Board 2026 · 65/5/1 · Q18: 3P(A) = P(B) = 3/5; P(A|B) = 2/3 | the model question
 
 ### 6. What a relation between P(A|B) and P(B|A) tells about A and B
 
@@ -151,7 +148,7 @@
 2. **The board's words:** "if ..., then P(B) is equal to" (1).
 3. **Value points:** Deduce a relation between events from equal conditional probabilities (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (3): Board 2023 · 65/2/2 · Q8
+    - MCQ (3): the model question
     - assertion-reason (1): all reserved for mocks
 6. **Not asked in:** 2025, 2026.
 7. **Model question:** Board 2023 · 65/2/2 · Q8 [1]: If A and B are two events such that P(A/B) = 2 * P(B/A) and P(A) + P(B) = 2/3, then P(B) is equal to — A) 2/9 | B) 7/9 | C) 4/9 | D) 5/9
@@ -182,7 +179,7 @@
 3. **Value points:** Find the conditional probability of the complements of two events: probability of the union by the addition rule (1); conditional probability of the complements as the probability of neither over one minus the probability of the given event (1/2); value (1/2).
 4. **Twists:**
     - MCQ (6): Board 2023 · 65/3/2 · Q10
-    - numerical (1): Compartment 2026 · 65/7/1 · Q25B
+    - numerical (1): the model question
 7. **Model question:** Compartment 2026 · 65/7/1 · Q25B [2]: (b) If P(A) = 3/8, P(B) = 1/2 and P(A n B) = 1/4, find P(bar(A)/bar(B)).
     - (b) As, P(A U B) = (3 + 4 - 2)/8 = 5/8 **[1]**
     - So, P(bar(A)|bar(B)) = P(bar(A) n bar(B))/P(bar(B)) = (1 - P(A U B))/(1 - P(B)) **[0.5]**
@@ -199,14 +196,13 @@
 2. **The board's words:** "what is the probability that" (1).
 3. **Value points:** Find the probability of successive draws without replacement: favourable and total items counted (1/2, where printed); product of the successive probabilities without replacement, or the ratio of combinations (1); value (1/2).
 4. **Twists:**
-    - application (3): Compartment 2026 · 65/7/1 · Q25A
+    - application (3): the model question
 6. **Not asked in:** 2023, 2024.
 7. **Model question:** Compartment 2026 · 65/7/1 · Q25A [2]: (a) A box contains cards numbered 1 to 22. Two cards are drawn simultaneously without replacement and their numbers are noted. What is the probability that both numbers are even ?
     - (a) As, box contain 11 even numbers and 11 odd numbers. **[0.5]**
     - P (Both even numbers) = (11/22) x (10/21) or 11C2/22C2 **[1]**
     - Thus, P (Both even numbers) = 5/21 **[0.5]**
 8. **2027 watch:** LOW (topic 51, this idea 0.1 marks, in 2 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 
 
 ## §13.4 Independent Events
@@ -218,7 +214,8 @@
 3. **Value points:** Check whether two events are independent from the sample space: sample space and the outcomes of each event listed or counted (1/2 to 1 1/2); probabilities of each event and of their intersection (1/2 to 1); product of the two probabilities compared with that of the intersection, with the conclusion independent or not, for each pair (1/2 to 1).
 4. **Twists:**
     - explain or give reason (2): Board 2023 · 65/2/3 · Q31B
-    - application (1): Board 2026 · 65/5/1 · Q31B
+    - application (1): the model question
+5. **Traps:** Compartment 2023 · 65/B/C · Q31A(ii) (VI paper): the data are impossible: P(A ∩ B) = 3/4 is more than P(A) = 1/2; the scheme marks the question as printed *(instructor's note)*.
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/5/1 · Q31B [3]: (b) A box contains 6 cards numbered 1 to 6. A student is asked to pick up two cards, one by one after replacement and note down the numbers on the cards. Let A be the event of getting sum of the numbers on two cards as 10, and B, the event of a number other than 4 on the first card selected. Find P(A and B) and find whether the events A and B are independent events or not.
     - (b) A = {(4, 6), (6, 4), (5, 5)} or n(A) = 3 **[0.5]**
@@ -236,7 +233,7 @@
 2. **The board's words:** "if ... then ... is" (1), "if ..., then which of the following statements is not ..." (1).
 3. **Value points:** Apply the properties of independent events (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (3): Compartment 2026 · 65/7/1 · Q17
+    - MCQ (3): the model question
     - assertion-reason (1): all reserved for mocks
 6. **Not asked in:** 2024.
 7. **Model question:** Compartment 2026 · 65/7/1 · Q17 [1]: If two events A and B are independent, then which of the following statements is not correct ? — A) bar(A) and B are independent. | B) Being independent does not indicate that they are mutually exclusive. | C) P(bar(A) n bar(B)) = [1 - P(bar(A))] [1 - P(bar(B))]. | D) P(bar(A) n bar(B)) = [1 - P(A)] [1 - P(B)].
@@ -256,7 +253,6 @@
     - (i) Let probability of not hitting = p; Therefore Probability of hitting = 3p; p + 3p = 1 => p = 1/4; So, Probability of hitting, P(H) = 3/4, Probability of not hitting, P(bar(H)) = 1/4 **[1]**
     - Now, P(Target is hit) = 1 - P(bar(H) bar(H)) = 1 - (1/4) * (1/4) = 15/16 **[1]**
 8. **2027 watch:** HIGH (topic 16, this idea 0.5 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 
 ### 13. Exactly one, exactly two, at most one: add the separate cases
 
@@ -280,7 +276,7 @@
 3. **Value points:** Find an unknown probability when exactly one independent event occurs: probability of the union by the addition rule with the product rule for independent events (1); union as the probability of exactly one plus that of both (1); equation in the unknown solved, both roots (1).
 4. **Twists:**
     - MCQ (5): SQP 2026-27 · Q18
-    - numerical (2): Board 2023 · 65/1/1 · Q30B
+    - numerical (2): the model question
 6. **Not asked in:** 2025.
 7. **Model question:** Board 2023 · 65/1/1 · Q30B [3]: (b) A and B are independent events such that P(A n bar(B)) = 1/4 and P(bar(A) n B) = 1/6. Find P(A) and P(B).
     - (b) P(A) P(bar(B)) = 1/4, P(bar(A)) P(B) = 1/6 **[0.5]**
@@ -296,7 +292,7 @@
 2. **The board's words:** "find their respective probabilities of" (1).
 3. **Value points:** Find each player's chance of winning when they take turns: probability of success and of failure in one throw (1/2 + 1/2); first player's probability of winning as the sum of the infinite geometric series of failures followed by a success, evaluated (1 1/2); second player's as one minus the first (1/2).
 4. **Twists:**
-    - application (1): Board 2023 · 65/2/1 · Q30B
+    - application (1): the model question
 6. **Not asked in:** 2024, 2025, 2026.
 7. **Model question:** Board 2023 · 65/2/1 · Q30B [3]: (b) A and B throw a die alternately till one of them gets a '6' and wins the game. Find their respective probabilities of wining (sic), if A starts the game first.
     - Or: (b) P(getting a six) = 1/6; P(not getting a six) = 5/6 *[note: printed ½ + ½ in one cell; this row P(getting a six) = 1/6]* **[0.5]**
@@ -347,7 +343,7 @@
 2. **The board's words:** "find the probability that" (1).
 3. **Value points:** Use the theorem of total probability: as under idea 17.
 4. **Twists:**
-    - application (2): Board 2024 · 65/5/2 · Q31
+    - application (2): the model question
 6. **Not asked in:** 2023, 2026.
 7. **Model question:** Board 2024 · 65/5/2 · Q31 [3]: Bag I contains 3 red and 4 black balls, Bag II contains 5 red and 2 black balls. Two balls are transferred at random from Bag I to Bag II and then a ball is drawn at random from Bag II. Find the probability that the drawn ball is red in colour.
     - E_1: Two Balls transferred from Bag I are Red. E_2: Two Balls transferred from Bag I are Black. E_3: Two Balls transferred from Bag I are Red and Black. A: Ball drawn from Bag II is Red *[note: one ½ printed level with the E_2 and E_3 lines]* **[0.5]**
@@ -367,7 +363,7 @@
     - P(E_1) = 20/100; P(E_2) = 80/100; P(B|E_1) = 80/100; P(B|E_2) = 20/100 **[1.5]**
     - P(E_2|B) = P(E_2) P(B|E_2)/(P(E_1) P(B|E_1) + P(E_2) P(B|E_2)) = (0.8 x 0.2)/(0.2 x 0.8 + 0.8 x 0.2) = 1/2 *[note: printed ½ + ½ in one cell beside the last line]* **[0.5 + 0.5]**
 8. **2027 watch:** HIGH (topic 17, this idea 1.5 marks, in 4 of 4 years).
-10. **Case passages on it:** Board 2024 · 65/5/1 · Q38B(iii); Board 2026 · 65/3/1 · Q37A(iii); Board 2026 · 65/3/1 · Q37B(iii); Board 2026 · 65/4/1 · Q38(ii).
+10. **Case passages on it:** Board 2024 · 65/5/1 · Q38B(iii); Board 2026 · 65/3/1 · Q37A(iii); Board 2026 · 65/3/1 · Q37B(iii); Board 2026 · 65/4/1 · Q38(ii); 4 more in the Bank.
 11. **Twin lineup:** Board 2026 · 65/3/1 · Q37A(iii): 40% of students appearing were dropouts, the rest regular students of ... | Board 2026 · 65/4/1 · Q38(ii): Box I: 30 red caps; Box II: 20 red and 10 green caps; Box III: 30 ... | Board 2026 · 65/5/1 · Q37A(iii): vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; ...
 
 ### 20. Bayes' theorem with a guess, a lie or a lost card
@@ -376,7 +372,7 @@
 2. **The board's words:** "what is the probability that ... given that" (1).
 3. **Value points:** Use Bayes' theorem to find the probability of a cause: as under idea 19.
 4. **Twists:**
-    - application (2): Board 2023 · 65/5/1 · Q35A
+    - application (2): the model question
 6. **Not asked in:** 2025, 2026.
 7. **Model question:** Board 2023 · 65/5/1 · Q35A [5]: (a) In answering a question on a multiple choice test, a student either knows the answer or guesses. Let 3/5 be the probability that he knows the answer and 2/5 be the probability that he guesses. Assuming that a student who guesses at the answer will be correct with probability 1/3. What is the probability that the student knows the answer, given that he answered it correctly ?
     - Let events A, B and E be defined as: A : Student knows the answer; B : Student guesses the answer; E : student answered correctly *[note: one brace over the four lines]* **[1]**

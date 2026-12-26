@@ -15,27 +15,28 @@
 | 5 | Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′ (§4.5) | 22 | 6× in 15 papers | 2023–2026 | 2 MCQ (1 m), 2 numerical (5 m), 2 prove (5 m) | **MEDIUM** | topic 23 of 54: 1.4 marks expected, on 62% of papers; this idea 0.3, in 4 of 4 years |
 | 6 | Expand a determinant of order 2 or 3 and simplify it (§4.2) | 19 | 13× in 23 papers | 2023–2026 | 9 MCQ (1 m), 2 numerical (5 m), 1 A-R (1 m), 1 in other forms | **MEDIUM** | topic 33 of 54: 1.1 marks expected, on 53% of papers; this idea 0.4, in 4 of 4 years |
 | 7 | Singular and non-singular matrices: when the inverse exists (§4.5) | 12 | 8× in 18 papers | 2023–2026 | 4 MCQ (1 m), 2 explain (1 m), 2 numerical (5 m) | **MEDIUM** | topic 33 of 54: 1.1 marks expected, on 53% of papers; this idea 0.3, in 4 of 4 years |
-| 8 | Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B (§4.2) | 10 | 9× in 14 papers | 2023–2026 | 8 MCQ (1 m), 1 numerical (2 m) | **LOW** | topic 33 of 54 is MEDIUM (1.1 marks expected, on 53% of papers), this idea only 0.2, in 4 of 4 years |
-| 9 | Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A (§4.5) | 10 | 7× in 18 papers | 2023–2026 | 4 MCQ (1 m), 3 numerical (2 m) | **MEDIUM** | topic 23 of 54: 1.4 marks expected, on 62% of papers; this idea 0.2, in 4 of 4 years |
-| 10 | Find an unknown from the value of a determinant (§4.2) | 8 | 8× in 19 papers | 2023–2026 | 8 MCQ (1 m) | **MEDIUM** | topic 33 of 54: 1.1 marks expected, on 53% of papers; this idea 0.3, in 4 of 4 years |
-| 11 | Find an unknown matrix with the help of inverses (§4.5) | 8 | 2× in 6 papers | 2024, 2026 | 2 numerical (5 m) | **LOW** | topic 23 of 54 is MEDIUM (1.4 marks expected, on 62% of papers), this idea only 0.1, in 2 of 4 years |
-| 12 | Area of a triangle by a determinant, and an unknown vertex from it (§4.3) | 7.5 | 7× in 12 papers | 2023, 2025, 2026 | 6 MCQ (1 m), 1 numerical (1.5 m) | **LOW** | topic 48 of 54: 0.3 marks expected, on 25% of papers; this idea 0.1, in 3 of 4 years |
-| 13 | A(adj A) = (det A) I, and what follows from it (§4.5) | 7 | 7× in 10 papers | 2023–2026 | 7 MCQ (1 m) | **LOW** | topic 23 of 54 is MEDIUM (1.4 marks expected, on 62% of papers), this idea only 0.1, in 4 of 4 years |
-| 14 | Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹ (§4.5) | 6 | 6× in 14 papers | 2023–2025 | 6 MCQ (1 m) | **MEDIUM** | topic 23 of 54: 1.4 marks expected, on 62% of papers; this idea 0.2, in 3 of 4 years |
-| 15 | Write a situation as linear equations and as AX = B (§4.6) | 6 | 5× in 15 papers | 2023–2026 | 5 apply (1 m) | **MEDIUM** | topic 4 of 54 is HIGH (3.2 marks expected, on 88% of papers), this idea only 0.2, in 4 of 4 years |
+| 8 | Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A (§4.5) | 10 | 7× in 18 papers | 2023–2026 | 4 MCQ (1 m), 3 numerical (2 m) | **MEDIUM** | topic 23 of 54: 1.4 marks expected, on 62% of papers; this idea 0.2, in 4 of 4 years |
+| 9 | Find an unknown from the value of a determinant (§4.2) | 8 | 8× in 19 papers | 2023–2026 | 8 MCQ (1 m) | **MEDIUM** | topic 33 of 54: 1.1 marks expected, on 53% of papers; this idea 0.3, in 4 of 4 years |
+| 10 | Find an unknown matrix with the help of inverses (§4.5) | 8 | 2× in 6 papers | 2024, 2026 | 2 numerical (5 m) | **LOW** | topic 23 of 54 is MEDIUM (1.4 marks expected, on 62% of papers), this idea only 0.1, in 2 of 4 years |
+| 11 | Area of a triangle by a determinant, and an unknown vertex from it (§4.3) | 7.5 | 7× in 12 papers | 2023, 2025, 2026 | 6 MCQ (1 m), 1 numerical (1.5 m) | **LOW** | topic 48 of 54: 0.3 marks expected, on 25% of papers; this idea 0.1, in 3 of 4 years |
+| 12 | A(adj A) = (det A) I, and what follows from it (§4.5) | 7 | 7× in 10 papers | 2023–2026 | 7 MCQ (1 m) | **LOW** | topic 23 of 54 is MEDIUM (1.4 marks expected, on 62% of papers), this idea only 0.1, in 4 of 4 years |
+| 13 | Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹ (§4.5) | 6 | 6× in 14 papers | 2023–2025 | 6 MCQ (1 m) | **MEDIUM** | topic 23 of 54: 1.4 marks expected, on 62% of papers; this idea 0.2, in 3 of 4 years |
+| 14 | Write a situation as linear equations and as AX = B (§4.6) | 6 | 5× in 15 papers | 2023–2026 | 5 apply (1 m) | **MEDIUM** | topic 4 of 54 is HIGH (3.2 marks expected, on 88% of papers), this idea only 0.2, in 4 of 4 years |
+| 15 | Determinant of a multiple: det(kA) = kⁿ det A (§4.2) | 5 | 5× in 7 papers | 2023–2025 | 5 MCQ (1 m) | **LOW** | topic 33 of 54 is MEDIUM (1.1 marks expected, on 53% of papers), this idea only 0.1, in 3 of 4 years |
 | 16 | Determinant of the inverse: det(A⁻¹) = 1/det A (§4.5) | 5 | 5× in 5 papers | 2023–2025 | 5 MCQ (1 m) | **LOW** | topic 23 of 54 is MEDIUM (1.4 marks expected, on 62% of papers), this idea under 0.1, in 3 of 4 years |
-| 17 | Minors and cofactors; a row with another row's cofactors adds up to zero (§4.4) | 4 | 4× in 5 papers | 2023–2025 | 4 MCQ (1 m) | **LOW** | topic 54 of 54: 0.1 marks expected, on 10% of papers; this idea under 0.1, in 3 of 4 years |
-| 18 | Consistent or inconsistent: when a system has a unique solution (§4.6) | 3 | 2× in 2 papers | 2025 | 1 MCQ (1 m), 1 numerical (2 m) | **LOW** | topic 4 of 54 is HIGH (3.2 marks expected, on 88% of papers), this idea under 0.1, in 1 of 4 years |
-| 19 | Collinear points and the equation of a line by a determinant (§4.3) | 2.5 | 2× in 4 papers | 2023, 2026 | 1 MCQ (1 m), 1 numerical (1.5 m) | **LOW** | topic 48 of 54: 0.3 marks expected, on 25% of papers; this idea 0.1, in 2 of 4 years |
-| 20 | Skew symmetric matrix of odd order: its determinant is zero (§4.2) | 2 | 2× in 2 papers | 2023, 2025 | 2 MCQ (1 m) | **LOW** | topic 33 of 54 is MEDIUM (1.1 marks expected, on 53% of papers), this idea under 0.1, in 2 of 4 years |
+| 17 | Determinant of a product or a power: det(AB) = det A · det B (§4.5) | 5 | 4× in 8 papers | 2024–2026 | 3 MCQ (1 m), 1 numerical (2 m) | **LOW** | topic 33 of 54 is MEDIUM (1.1 marks expected, on 53% of papers), this idea under 0.1, in 3 of 4 years |
+| 18 | Minors and cofactors; a row with another row's cofactors adds up to zero (§4.4) | 4 | 4× in 5 papers | 2023–2025 | 4 MCQ (1 m) | **LOW** | topic 54 of 54: 0.1 marks expected, on 10% of papers; this idea under 0.1, in 3 of 4 years |
+| 19 | Consistent or inconsistent: when a system has a unique solution (§4.6) | 3 | 2× in 2 papers | 2025 | 1 MCQ (1 m), 1 numerical (2 m) | **LOW** | topic 4 of 54 is HIGH (3.2 marks expected, on 88% of papers), this idea under 0.1, in 1 of 4 years |
+| 20 | Collinear points and the equation of a line by a determinant (§4.3) | 2.5 | 2× in 4 papers | 2023, 2026 | 1 MCQ (1 m), 1 numerical (1.5 m) | **LOW** | topic 48 of 54: 0.3 marks expected, on 25% of papers; this idea 0.1, in 2 of 4 years |
+| 21 | Skew symmetric matrix of odd order: its determinant is zero (§4.2) | 2 | 2× in 2 papers | 2023, 2025 | 2 MCQ (1 m) | **LOW** | topic 33 of 54 is MEDIUM (1.1 marks expected, on 53% of papers), this idea under 0.1, in 2 of 4 years |
 
 ## How this Pack was built
 
 *Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -52,7 +53,7 @@
 
 **Most-asked question types:** MCQ 67, numerical 39, application 16, proof 3, explain or give reason 2, assertion-reason 1.
 
-**Most-asked ideas:** Expand a determinant of order 2 or 3 and simplify it (13); Solve a given system by the matrix method: X = A⁻¹B (13); Word problems solved by the matrix method (10); Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B (9); Find an unknown from the value of a determinant (8); Singular and non-singular matrices: when the inverse exists (8).
+**Most-asked ideas:** Expand a determinant of order 2 or 3 and simplify it (13); Solve a given system by the matrix method: X = A⁻¹B (13); Word problems solved by the matrix method (10); Find an unknown from the value of a determinant (8); Singular and non-singular matrices: when the inverse exists (8); Area of a triangle by a determinant, and an unknown vertex from it (7).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -88,24 +89,24 @@
 2. **The board's words:** "if ... then the value of ... is" (1), "for which value of ..., are the determinants ... equal" (1).
 3. **Value points:** Find an unknown that gives a determinant a stated value (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (8): Board 2026 · 65/1/1 · Q5
+    - MCQ (8): the model question
 7. **Model question:** Board 2026 · 65/1/1 · Q5 [1]: One of the values of x for which det[[cos x, sin x], [-cos x, sin x]] = 1 is — A) 0 | B) pi/4 | C) pi/3 | D) pi/2
     - (B) **[1]**
 8. **2027 watch:** MEDIUM (topic 33, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2026 · 65/2/1 · Q6: det[[-1, -2, 5], [-2, a, -1], [0, 4, 2a]] = -86
 
-### 3. Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B
+### 3. Determinant of a multiple: det(kA) = kⁿ det A
 
-1. **Weight:** asked 9 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 14 of 75 papers, 10 marks in all; VI papers only: 2.
+1. **Weight:** asked 5 times in 3 of 4 mined years (2023, 2024, 2025), in 7 of 75 papers, 5 marks in all.
 2. **The board's words:** "if ... then sum of all possible values of ... is" (1), "if ... then value of ... is" (1).
 3. **Value points:** Find the determinant of a scalar multiple or product of matrices (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (8): Compartment 2026 · 65/7/1 · Q8
-    - numerical (1): all reserved for mocks
-7. **Model question:** Compartment 2026 · 65/7/1 · Q8 [1]: If A and B are square matrices of order 3 such that |A| = 4 and |B| = 7, then |2AB| is : — A) 112 | B) 56 | C) 28 | D) 224
-    - (D) **[1]**
-8. **2027 watch:** LOW (topic 33 is MEDIUM, this idea 0.2 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Compartment 2025 · 65/S/3 · Q4: A = [[1, 2], [4, 2]]; |3A| = k|A|
+    - MCQ (5): the model question
+6. **Not asked in:** 2026.
+7. **Model question:** Compartment 2025 · 65/S/3 · Q4 [1]: If A = [[1, 2], [4, 2]] and |3A| = k|A|, then the value of k is : — A) 3 | B) 9 | C) 6 | D) 27
+    - (B) **[1]**
+8. **2027 watch:** LOW (topic 33 is MEDIUM, this idea 0.1 marks, in 3 of 4 years).
+11. **Twin lineup:** the model question | Board 2024 · 65/5/2 · Q2: A square matrix of order 2; |A| = -2
 
 ### 4. Skew symmetric matrix of odd order: its determinant is zero
 
@@ -113,7 +114,7 @@
 2. **The board's words:** "let ... If ... then ... is equal to" (1).
 3. **Value points:** Judge a claim that a skew symmetric determinant is zero (A-R): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (2): Board 2023 · 65/3/2 · Q2
+    - MCQ (2): the model question
 6. **Not asked in:** 2024, 2026.
 7. **Model question:** Board 2023 · 65/3/2 · Q2 [1]: Let A be a skew-symmetric matrix of order 3. If |A| = x, then (2023)^x is equal to : — A) 2023 | B) 1/2023 | C) (2023)^2 | D) 1
     - (d) **[1]**
@@ -129,9 +130,9 @@
 3. **Value points:** Find the area of a triangle using determinants: area written as half the determinant of the vertices (1); value of the area (1/2).
 4. **Twists:**
     - MCQ (6): Board 2026 · 65/5/1 · Q7
-    - numerical (1): Board 2023 · 65/5/2 · Q26(d1)
+    - numerical (1): the model question
 6. **Not asked in:** 2024.
-7. **Model question:** Board 2023 · 65/5/2 · Q26(d1) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.
+7. **Model question:** Board 2023 · 65/5/2 · Q26 (part 1) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.
     - Area = (1/2) det[[3, 1, 1], [9, 3, 1], [5, 7, 1]] **[1]**
     - = (1/2) {3(-4) - 1(4) + 1(48)} = 16 sq. unit **[0.5]**
 8. **2027 watch:** LOW (topic 48, this idea 0.1 marks, in 3 of 4 years).
@@ -144,9 +145,9 @@
 3. **Value points:** Find the equation of a line through two points using determinants: general point taken on the line and the determinant of the three points set equal to zero (1); equation of the line (1).
 4. **Twists:**
     - MCQ (1): Board 2026 · 65/4/1 · Q4
-    - numerical (1): Board 2023 · 65/5/2 · Q26(d2)
+    - numerical (1): the model question
 6. **Not asked in:** 2024, 2025.
-7. **Model question:** Board 2023 · 65/5/2 · Q26(d2) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.
+7. **Model question:** Board 2023 · 65/5/2 · Q26 (part 2) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.
     - Equation of PQ is det[[x, y, 1], [3, 1, 1], [9, 3, 1]] = 0 **[1]**
     - -2x + 6y = 0 or x - 3y = 0 **[0.5]**
 8. **2027 watch:** LOW (topic 48, this idea 0.1 marks, in 2 of 4 years).
@@ -161,7 +162,7 @@
 2. **The board's words:** "the value of the cofactor of the element of ... in the ..." (1), "the cofactor of the element ... in the determinant ... is" (1).
 3. **Value points:** Find the cofactor of a given element of a determinant (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (4): Compartment 2025 · 65/S/1 · Q5
+    - MCQ (4): the model question
 6. **Not asked in:** 2026.
 7. **Model question:** Compartment 2025 · 65/S/1 · Q5 [1]: The cofactor of the element a_32 in the determinant Delta = det[[1, 2, 3], [2, 3, 1], [3, 1, 2]] is : — A) +/- 5 | B) -5 | C) 5 | D) 0
     - (C) **[1]**
@@ -177,7 +178,7 @@
 2. **The board's words:** "if ..., then the value of ... is" (2), "if ... then the value of ... is equal to" (1).
 3. **Value points:** Use A times adj A equals the determinant times I (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (7): Board 2026 · 65/3/1 · Q6
+    - MCQ (7): the model question
 7. **Model question:** Board 2026 · 65/3/1 · Q6 [1]: If B(adj B) = [[1/3, 0, 0], [0, 1/3, 0], [0, 0, 1/3]], then the value of det (B^-1) = — A) 1/3 | B) 1/9 | C) 3 | D) 9
     - (C) **[1]**
 8. **2027 watch:** LOW (topic 23 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
@@ -191,7 +192,7 @@
 4. **Twists:**
     - MCQ (4): Board 2024 · 65/5/3 · Q2
     - explain or give reason (2): Board 2026 · 65/4/1 · Q37(ii)
-    - numerical (2): Board 2026 · 65/1/1 · Q33B
+    - numerical (2): the model question
 7. **Model question:** Board 2026 · 65/1/1 · Q33B [5]: If [[3, -1, sin 3x], [-7, 4, cos 2x], [-11, 7, 2]] is a singular matrix, then find all values of x where x in [0, pi/2].
     - Given matrix is singular, hence, its determinant = 0, i.e., det[[3, -1, sin 3x], [-7, 4, cos 2x], [-11, 7, 2]] = 0 **[1]**
     - => 2cos 2x + sin 3x = 2 **[1]**
@@ -202,7 +203,21 @@
 10. **Case passages on it:** Board 2026 · 65/4/1 · Q37(ii).
 11. **Twin lineup:** the model question | Board 2026 · 65/4/1 · Q37(ii): A of AX = B from (i); cuboid box: length + breadth is ...
 
-### 10. Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹
+### 10. Determinant of a product or a power: det(AB) = det A · det B
+
+1. **Weight:** asked 4 times in 3 of 4 mined years (2024, 2025, 2026), in 8 of 75 papers, 5 marks in all; VI papers only: 2.
+2. **The board's words:** "if ..., then ... is" (1), "if ... such that ..., then ... is" (1).
+3. **Value points:** Find the determinant of a scalar multiple or product of matrices (MCQ): correct option from the key (1); no working is marked.
+4. **Twists:**
+    - MCQ (3): the model question
+    - numerical (1): all reserved for mocks
+6. **Not asked in:** 2023.
+7. **Model question:** Compartment 2026 · 65/7/1 · Q8 [1]: If A and B are square matrices of order 3 such that |A| = 4 and |B| = 7, then |2AB| is : — A) 112 | B) 56 | C) 28 | D) 224
+    - (D) **[1]**
+8. **2027 watch:** LOW (topic 33 is MEDIUM, this idea under 0.1 marks, in 3 of 4 years).
+11. **Twin lineup:** the model question | Compartment 2024 · 65/S/2 · Q1: A, B square matrices of order 2; |A| = 2; |B| = 5
+
+### 11. Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹
 
 1. **Weight:** asked 6 times in 3 of 4 mined years (2023, 2024, 2025), in 14 of 75 papers, 6 marks in all; sample papers: 1.
 2. **The board's words:** "let ... such that ... Then ... is equal to" (1), "if ... then the value of ... is" (1).
@@ -215,21 +230,21 @@
 8. **2027 watch:** MEDIUM (topic 23, this idea 0.2 marks, in 3 of 4 years).
 11. **Twin lineup:** Compartment 2025 · 65/S/3 · Q6: A = [[2, 3], [1, 4]] | Board 2024 · 65/5/1 · Q3: A square matrix of order 3; |adj.A| = 8
 
-### 11. Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A
+### 12. Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A
 
 1. **Weight:** asked 7 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 18 of 75 papers, 10 marks in all; VI papers only: 3.
 2. **The board's words:** "find" (2), "if inverse of matrix ... is the matrix ..., then value of ..." (1).
 3. **Value points:** Find the adjoint and inverse of a square matrix: inverse written as the adjoint divided by the determinant (1 1/2 to 2; 1 for any four correct entries where printed); where asked, the formula X = A^-1 B (1/2).
 4. **Twists:**
     - MCQ (4): Board 2024 · 65/5/1 · Q4
-    - numerical (3): Board 2026 · 65/4/1 · Q37A(iii)
+    - numerical (3): the model question
 7. **Model question:** Board 2026 · 65/4/1 · Q37A(iii) [2]: (iii) (a) Find A^-1. *[note: given above this part in the paper: A of AX = B from (i); cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*
     - (iii) (a) A^-1 = (1/|A|)(adj A) = (1/(-8)) [[20, -8, 4], [-17, 4, -3], [11, -4, 1]] *[note: 1 Mark for any 4 correct entries: printed in the marks cell with the 2]* **[2]**
 8. **2027 watch:** MEDIUM (topic 23, this idea 0.2 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/5/1 · Q37A(III); Board 2026 · 65/4/1 · Q37A(iii).
 11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q37A(III): Gautam: 5 pens, 3 bags, 1 instrument box, Rs 160; ...
 
-### 12. Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′
+### 13. Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′
 
 1. **Weight:** asked 6 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 22 marks in all; VI papers only: 1.
 2. **The board's words:** "if ... and ... find" (1), "if ..., then which of the following is not true" (1).
@@ -238,7 +253,7 @@
     - Find the inverse of a product from one given inverse: reversal law for the inverse of a product and the determinant shown non-zero (1); cofactors and adjoint (2); inverse (1/2); inverse of the product as the product of the inverses in reverse order (1); its determinant (1/2).
 4. **Twists:**
     - MCQ (2): Board 2026 · 65/5/1 · Q5 [1]: If A is a non-singular matrix, then which of the following is not ...
-    - numerical (2): Board 2023 · 65/1/1 · Q33A [5]: (a) If A = [[1, 2, -2], [-1, 3, 0], [0, -2, 1]] and B^-1 = [[3, -1, ...
+    - numerical (2): the model question
     - proof (2): all reserved for mocks
 7. **Model question:** Board 2023 · 65/1/1 · Q33A [5]: (a) If A = [[1, 2, -2], [-1, 3, 0], [0, -2, 1]] and B^-1 = [[3, -1, 1], [-15, 6, -5], [5, -2, 2]], find (AB)^-1.
     - (a) A = [[1, 2, -2], [-1, 3, 0], [0, -2, 1]], B^-1 = [[3, -1, 1], [-15, 6, -5], [5, -2, 2]]; (AB)^-1 = B^-1 A^-1 **[0.5]**
@@ -249,26 +264,26 @@
 8. **2027 watch:** MEDIUM (topic 23, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** Board 2026 · 65/5/1 · Q5: A is a non-singular matrix | the model question
 
-### 13. Determinant of the inverse: det(A⁻¹) = 1/det A
+### 14. Determinant of the inverse: det(A⁻¹) = 1/det A
 
 1. **Weight:** asked 5 times in 3 of 4 mined years (2023, 2024, 2025), in 5 of 75 papers, 5 marks in all.
 2. **The board's words:** "if ... then ... equals" (1), "if ... where ... then the value of ... is" (1).
 3. **Value points:** Find a determinant involving the inverse of a matrix (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (5): Compartment 2024 · 65/S/3 · Q1
+    - MCQ (5): the model question
 6. **Not asked in:** 2026.
 7. **Model question:** Compartment 2024 · 65/S/3 · Q1 [1]: If A = [[1, 3, 3], [1, 3, 4], [1, 4, 3]], then the value of det (A^-1) is : — A) -1 | B) 1 | C) 0 | D) 2
     - (A) **[1]**
 8. **2027 watch:** LOW (topic 23 is MEDIUM, this idea under 0.1 marks, in 3 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 65/1/1 · Q2: |A| = 2; A a 2 x 2 matrix
 
-### 14. Find an unknown matrix with the help of inverses
+### 15. Find an unknown matrix with the help of inverses
 
 1. **Weight:** asked 2 times in 2 of 4 mined years (2024, 2026), in 6 of 75 papers, 8 marks in all.
 2. **The board's words:** "find a matrix ... such that .... Also, find" (1).
 3. **Value points:** Find an unknown matrix from a product equation and its inverse: unknown matrix written as the given product times the inverse of the given matrix (1/2); that inverse substituted (1); unknown matrix (1/2); its inverse (1).
 4. **Twists:**
-    - numerical (2): Compartment 2024 · 65/S/1 · Q26A
+    - numerical (2): the model question
 6. **Not asked in:** 2023, 2025.
 7. **Model question:** Compartment 2024 · 65/S/1 · Q26A [3]: (a) Find a matrix A such that A [[4, 0], [-1, -2]] = [[17, 10], [0, -16]]. Also, find A^-1.
     - (a) A = [[17, 10], [0, -16]] [[4, 0], [-1, -2]]^-1 **[0.5]**
@@ -280,7 +295,7 @@
 
 ## §4.6 Applications of Determinants and Matrices
 
-### 15. Consistent or inconsistent: when a system has a unique solution
+### 16. Consistent or inconsistent: when a system has a unique solution
 
 1. **Weight:** asked 2 times in 1 of 4 mined years (2025), in 2 of 75 papers, 3 marks in all.
 2. **The board's words:** all reserved for mocks.
@@ -292,7 +307,7 @@
 7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
 8. **2027 watch:** LOW (topic 4 is HIGH, this idea under 0.1 marks, in 1 of 4 years).
 
-### 16. Solve a given system by the matrix method: X = A⁻¹B
+### 17. Solve a given system by the matrix method: X = A⁻¹B
 
 1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 26 of 75 papers, 61 marks in all; VI papers only: 4.
 2. **The board's words:** "if ... find ... and hence solve the following system of ..." (2), "solve the following system of equations by matrix method" (1), "find the inverse of the matrix ... Using the inverse, ..., ..." (1), "let ... find ... and hence solve the following system of ..." (1).
@@ -309,20 +324,20 @@
 8. **2027 watch:** HIGH (topic 4, this idea 1.4 marks, in 4 of 4 years).
 11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q30B: 5x - 7y - 2 = 0; 7x - 5y - 3 = 0 (lines in the xy-plane) | the model question | Board 2024 · 65/5/1 · Q32A: A = [[1, 2, -3], [2, 0, -3], [1, 2, 0]]; x + 2y - 3z = 1; 2x - 3z = ...
 
-### 17. Write a situation as linear equations and as AX = B
+### 18. Write a situation as linear equations and as AX = B
 
 1. **Weight:** asked 5 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 6 marks in all; VI papers only: 2; sample papers: 1.
 2. **The board's words:** "convert ... into a matrix equation of the form" (1), "formulate the linear equations in ... to represent the ..." (1).
 3. **Value points:** Write the equations of a situation as a matrix equation: unknowns defined and the equations written as the matrix equation AX = B (1).
 4. **Twists:**
-    - application (6): Board 2026 · 65/4/1 · Q37(i)
+    - application (6): the model question
 7. **Model question:** Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B. *[note: given above this part in the paper: box as in the passage: cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*
     - (i) [[1, 1, -1], [2, 3, 1], [-3, 1, 7]] [[l], [b], [h]] = [[3], [10], [-1]], i.e. A X = B **[1]**
 8. **2027 watch:** MEDIUM (topic 4 is HIGH, this idea 0.2 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/5/1 · Q37(I); Board 2026 · 65/4/1 · Q37(i); Compartment 2024 · 65/S/1 · Q38(i).
 11. **Twin lineup:** the model question | Compartment 2024 · 65/S/1 · Q38(i): rectangular plot with sides x and y (figure); length ...
 
-### 18. Word problems solved by the matrix method
+### 19. Word problems solved by the matrix method
 
 1. **Weight:** asked 10 times in 3 of 4 mined years (2024, 2025, 2026), in 18 of 75 papers, 44 marks in all; sample papers: 1.
 2. **The board's words:** "find the dimensions of ... by matrix method" (1), "using matrix method, find" (1), "find cost (per kg) of each fertilizer ... Use matrix method ..." (1), "use matrix method to find" (1).
@@ -342,7 +357,7 @@
 10. **Case passages on it:** Compartment 2024 · 65/S/1 · Q38(ii).
 11. **Twin lineup:** the model question | Board 2026 · 65/5/2 · Q32: 1 kg each of fertilizers A and C with 2 kg of B cost Rs 400; the cost ... | Board 2026 · 65/5/3 · Q32: A buys one art, one story and one puzzle solving book for Rs 21; B ...
 
-### 19. Use a product such as AB = kI to solve a system
+### 20. Use a product such as AB = kI to solve a system
 
 1. **Weight:** asked 7 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 14 of 75 papers, 35 marks in all.
 2. **The board's words:** "then find ... and use it to solve" (2), "find the product of the matrices ... and hence solve the ..." (1), "find ... and use this to solve the system of equations" (1), "find ... and hence solve ... using matrices" (1).
@@ -350,7 +365,7 @@
     - Solve a system using a product equal to a multiple of I: product of the two matrices worked out as a multiple of the identity (2); inverse read from the product (1/2 to 1); system written as a matrix equation with X equal to the inverse times the constants (1/2 to 1); values of the unknowns (1 1/2 to 2).
     - Solve a transposed system from a product equal to the identity: product of the two matrices worked out (1); inverse read from the product (1); system written as a matrix equation with the transpose as coefficient matrix (1/2); X equal to the transposed inverse times the constants (1); substitution (1/2); values of the unknowns (1).
 4. **Twists:**
-    - numerical (7): Board 2026 · 65/2/1 · Q32A [5]: If P = [[1, -1, 0], [2, 3, 4], [0, 1, 2]] and Q = [[2, 2, -4], [-4, ...
+    - numerical (7): the model question
 7. **Model question:** Board 2026 · 65/2/1 · Q32A [5]: If P = [[1, -1, 0], [2, 3, 4], [0, 1, 2]] and Q = [[2, 2, -4], [-4, 2, -4], [2, -1, 5]], find (QP) and hence solve the following system of equations using matrices : x - y = 3, 2x + 3y + 4z = 17, y + 2z = 7
     - QP = [[6, 0, 0], [0, 6, 0], [0, 0, 6]] i.e. QP = 6I **[2]**
     - => P^-1 = (1/6) Q **[0.5]**
@@ -360,13 +375,13 @@
 8. **2027 watch:** MEDIUM (topic 4 is HIGH, this idea 0.4 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2025 · 65/S/3 · Q33: A = [[2, 2, -4], [-4, 2, -4], [2, -1, 5]]; B = [[1, -1, 0], [2, 3, ... | Board 2024 · 65/5/1 · Q32B: [[1, 2, -3], [2, 3, 2], [3, -3, -4]] [[-6, 17, 13], [14, 5, -8], ...
 
-### 20. Solve a system whose coefficients form the transpose A′
+### 21. Solve a system whose coefficients form the transpose A′
 
 1. **Weight:** asked 5 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 11 of 75 papers, 25 marks in all.
 2. **The board's words:** "if ... then find ... and use it to solve the following ..." (1), "find .... Using ..., solve the given system of equations" (1).
 3. **Value points:** Solve a system whose coefficients form the transpose of a matrix: determinant shown non-zero (1/2 to 1); adjoint and inverse (2 to 2 1/2); system written with the transpose of the matrix as coefficient matrix (1/2); X = (A^-1)^T B (1/2); values of the unknowns (1 to 1 1/2).
 4. **Twists:**
-    - numerical (5): Compartment 2025 · 65/S/1 · Q32 [5]: If A = [[3, 2, 1], [4, -1, 2], [7, 3, -3]], find A^-1. Using A^-1, ...
+    - numerical (5): the model question
 7. **Model question:** Compartment 2025 · 65/S/1 · Q32 [5]: If A = [[3, 2, 1], [4, -1, 2], [7, 3, -3]], find A^-1. Using A^-1, solve the given system of equations 3x + 4y + 7z = 14; 2x - y + 3z = 4; x + 2y - 3z = 0.
     - |A| = 3(-3) - 2(-26) + 1(19) = 62 != 0 => A^-1 exists. **[0.5]**
     - cofactor Matrix = [[-3, 26, 19], [9, -16, 5], [5, -2, -11]]; adj A = [[-3, 9, 5], [26, -16, -2], [19, 5, -11]] **[2]**
@@ -382,7 +397,7 @@
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
 - **§4.2** MCQ: Board 2026 · 65/1/1 · Q4; numerical: Board 2023 · 65/5/1 · Q37(II); proof: Board 2023 · 65/5/3 · Q26.
-- **§4.3** MCQ: Board 2026 · 65/5/1 · Q7; numerical: Board 2023 · 65/5/2 · Q26(d1).
+- **§4.3** MCQ: Board 2026 · 65/5/1 · Q7; numerical: Board 2023 · 65/5/2 · Q26 (part 1).
 - **§4.4** MCQ: Compartment 2025 · 65/S/1 · Q5.
 - **§4.5** explain or give reason: Board 2026 · 65/4/1 · Q37(ii); MCQ: Board 2026 · 65/3/1 · Q6; numerical: Board 2026 · 65/4/1 · Q37A(iii).
 - **§4.6** application: Board 2026 · 65/4/1 · Q37(i); numerical: Compartment 2026 · 65/7/1 · Q30B.

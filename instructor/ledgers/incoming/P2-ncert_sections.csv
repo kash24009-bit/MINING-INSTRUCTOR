@@ -11,9 +11,9 @@ add,MAT,03,idea:Count the matrices or the orders possible with given elements,3.
 add,MAT,03,"idea:Add matrices and multiply by a scalar, then solve for the unknown",3.4.2,Addition of Matrices (3.4.1); Multiplication of a Matrix by a Scalar
 add,MAT,03,"idea:When a product AB is defined, and its order",3.4.5,Multiplication of Matrices
 add,MAT,03,idea:Find a product of matrices or one of its elements,3.4.5,Multiplication of Matrices
+add,MAT,03,idea:AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero,3.4.5,Multiplication of Matrices
 add,MAT,03,idea:Find an unknown element from a product or a square of matrices,3.4.5,Multiplication of Matrices
 add,MAT,03,idea:Find an unknown matrix X from AX = B or XA = B,3.4.5,Multiplication of Matrices
-add,MAT,03,idea:AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero,3.4.6,Properties of Multiplication of Matrices
 add,MAT,03,"idea:Powers and polynomials of a square matrix: A², A³ − 6A² + 7A + 2I = O",3.4.6,Properties of Multiplication of Matrices
 add,MAT,03,"idea:Find k, or a and b, so that A² = kA or A² + aA + bI = O",3.4.6,Properties of Multiplication of Matrices
 add,MAT,03,idea:Simplify with a given relation such as A² = A,3.4.6,Properties of Multiplication of Matrices
@@ -32,13 +32,14 @@ add,MAT,04,T-04-04,4.5,Adjoint and Inverse of a Matrix
 add,MAT,04,T-04-05,4.6,Applications of Determinants and Matrices
 add,MAT,04,idea:Expand a determinant of order 2 or 3 and simplify it,4.2,Determinant
 add,MAT,04,idea:Find an unknown from the value of a determinant,4.2,Determinant
-add,MAT,04,"idea:Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B",4.2,Determinant
+add,MAT,04,idea:Determinant of a multiple: det(kA) = kⁿ det A,4.2,Determinant
 add,MAT,04,idea:Skew symmetric matrix of odd order: its determinant is zero,4.2,Determinant
 add,MAT,04,"idea:Area of a triangle by a determinant, and an unknown vertex from it",4.3,Area of a Triangle
 add,MAT,04,idea:Collinear points and the equation of a line by a determinant,4.3,Area of a Triangle
 add,MAT,04,idea:Minors and cofactors; a row with another row's cofactors adds up to zero,4.4,Minors and Cofactors
 add,MAT,04,"idea:A(adj A) = (det A) I, and what follows from it",4.5,Adjoint and Inverse of a Matrix
 add,MAT,04,idea:Singular and non-singular matrices: when the inverse exists,4.5,Adjoint and Inverse of a Matrix
+add,MAT,04,idea:Determinant of a product or a power: det(AB) = det A · det B,4.5,Adjoint and Inverse of a Matrix
 add,MAT,04,idea:Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹,4.5,Adjoint and Inverse of a Matrix
 add,MAT,04,idea:Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A,4.5,Adjoint and Inverse of a Matrix
 add,MAT,04,"idea:Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′",4.5,Adjoint and Inverse of a Matrix
@@ -96,7 +97,7 @@ add,MAT,06,idea:Find a constant that makes f increasing or decreasing,6.3,Increa
 add,MAT,06,"idea:Critical (stationary) points, and constants found from one",6.4,Maxima and Minima
 add,MAT,06,idea:Maxima and minima of a given function: derivative tests and inflexion,6.4,Maxima and Minima
 add,MAT,06,idea:Greatest slope of a curve: maximise f′(x),6.4,Maxima and Minima
-add,MAT,06,"idea:Set up a max-min case: the relation, one variable, the derivative",6.4,Maxima and Minima
+add,MAT,06,"idea:Set up the function of a max-min case, differentiate it, put values in",6.4,Maxima and Minima
 add,MAT,06,"idea:Find where a case's quantity is greatest or least, and its value",6.4,Maxima and Minima
 add,MAT,06,"idea:Word problems of maxima and minima, worked from start to end",6.4,Maxima and Minima
 add,MAT,06,idea:Absolute maximum and minimum on a closed interval,6.4.1,Maximum and Minimum Values of a Function in a Closed Interval

@@ -1,4 +1,4 @@
-# Maths · Chapter 6 Applications of Derivatives · Chapter Bank
+# Maths · Chapter 6 Application of Derivatives · Chapter Bank
 
 *Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
@@ -81,7 +81,7 @@
     - V = pi r^2 h => dv/dt = pi (2r dr/dt) h + pi r^2 dh/dt **[1]**
     - => dV/dt]_(r=4,h=7) = 4pi(2 x 3 x 7 + 4 x (-5)) = 4pi x 22 = 88pi cm^3/s **[0.5]**
 - **Compartment 2025 · 65/S/1 · Q23 [2]: A ladder 13 m long is leaning against the wall. The bottom of the ladder is pulled along the ground away from the wall at the rate of 2 m/s. How fast is the height on the wall decreasing when the foot of the ladder is 12 m away from the wall ?** (also in 1 other set)
-    - x^2 + y^2 = 169 [figure printed beside: a right triangle with vertical side y, horizontal side x and hypotenuse 13] **[0.5]**
+    - x^2 + y^2 = 169 *[note: figure printed beside: a right triangle with vertical side y, horizontal side x and hypotenuse 13]* **[0.5]**
     - Differentiate both sides w.r.t. t: 2x dx/dt + 2y dy/dt = 0 **[1]**
     - => 12(2) + 5(dy/dt) = 0 [since when x = 12 m, y = 5 m] => dy/dt = -24/5. Hence, the height decreases at the rate of 24/5 m/s **[0.5]**
 
@@ -152,7 +152,7 @@
 
 ## 7. Show how one rate varies when another rate is constant (§6.2)
 
-- **Board 2026 · 65/2/1 · Q23B [2]: If the volume of a solid hemisphere increases at a uniform rate, prove that its surface area varies inversely as its radius.** (also in 2 other sets)
+- **Board 2026 · 65/2/1 · Q23B [2]: If the volume of a solid hemisphere increases at a uniform rate, prove that its surface area varies inversely as its radius.** *[instructor's note: as printed it is false, because S = 3πr²; what the scheme proves is that the rate of change of the surface area varies inversely as the radius]* (also in 2 other sets)
     - V = (2/3) pi r^3 => dV/dt = 2 pi r^2 dr/dt = C (say) **[1]**
     - => dr/dt = C/(2 pi r^2); Now, S = 3 pi r^2 => dS/dt = 6 pi r dr/dt = 6 pi r * C/(2 pi r^2) = 3C/r; Therefore S varies inversely as its radius. **[1]**
 - **Board 2026 · 65/5/1 · Q26 [3]: A spherical balloon loses its volume due to escape of air from it in such a way that decrease of volume at any instant is proportional to its surface area. Show that the radius is decreasing at a constant rate.**
@@ -212,26 +212,26 @@
 - **Board 2025 · 65/B · Q26(a) (VI paper) [2.5]: Find the intervals in which the function f(x) = 3x^4 - 4x^3 - 12x^2 + 5 is (a) strictly increasing**
     - f(x) = 3x^4 - 4x^3 - 12x^2 + 5; f'(x) = 12x^3 - 12x^2 - 24x; f'(x) = 12x(x - 2)(x + 1) **[1]**
     - f'(x) = 0 => x = -1, 0, 2 **[0.5]**
-    - [number line printed: Sign of f'(x): -ve, +ve, -ve, +ve on the intervals cut at -1, 0 and 2] **[0.5]**
+    - *[note: number line printed: Sign of f'(x): -ve, +ve, -ve, +ve on the intervals cut at -1, 0 and 2]* **[0.5]**
     - f is strictly increasing in (-1, 0) as well as (2, inf) **[0.5]**
 - **Board 2025 · 65/B · Q26(b) (VI paper) [0.5]: Find the intervals in which the function f(x) = 3x^4 - 4x^3 - 12x^2 + 5 is (b) strictly decreasing**
     - and strictly decreasing in (-inf, -1) as well as (0, 2) **[0.5]**
 - **Compartment 2025 · 65/B/S · Q26(a) (VI paper) [3]: Find the intervals in which the function f(x) = (3/2)x^4 - 4x^3 - 45x^2 + 51 is : (a) strictly increasing.**
     - f(x) = (3/2)x^4 - 4x^3 - 45x^2 + 51 => f'(x) = 6x^3 - 12x^2 - 90x **[1]**
-    - For critical points f'(x) = 0 => 6x^3 - 12x^2 - 90x = 0 => 6x(x^2 - 2x - 15) = 0 => 6x(x - 5)(x + 3) = 0 => x = -3, 0, 5 [number line printed below, with no mark of its own: -inf, -3, 0, 5, inf marked, signs -, +, -, + on the intervals] **[1]**
+    - For critical points f'(x) = 0 => 6x^3 - 12x^2 - 90x = 0 => 6x(x^2 - 2x - 15) = 0 => 6x(x - 5)(x + 3) = 0 => x = -3, 0, 5 *[note: number line printed below, with no mark of its own: -inf, -3, 0, 5, inf marked, signs -, +, -, + on the intervals]* **[1]**
     - f(x) is strictly increasing in (-3, 0) and (5, inf) **[1]**
 - **Compartment 2025 · 65/B/S · Q26(b) (VI paper) [part marks not printed]: Find the intervals in which the function f(x) = (3/2)x^4 - 4x^3 - 45x^2 + 51 is : (b) strictly decreasing.**
     - (f(x) is strictly decreasing in (-inf, -3) and (0, 5) *[note: opening bracket as printed; printed with no mark of its own: the one 1 stands beside the increasing line, SA-2025C-65BS-Q26-a-03]* **[0]**
 - **Compartment 2025 · 65/S/1 · Q33B(i) [4]: (b) Find the intervals in which the function given by f(x) = (3/10)x^4 - (4/5)x^3 - 3x^2 + (36/5)x + 11 is : (i) strictly increasing.** (also in 2 other sets)
     - f(x) = (3/10)x^4 - (4/5)x^3 - 3x^2 + (36/5)x + 11 => f'(x) = (6/5)x^3 - (12/5)x^2 - 6x + 36/5 = (6/5)(x^3 - 2x^2 - 5x + 6) **[2]**
-    - = (6/5)(x - 1)(x + 2)(x - 3) [sign chart printed beside: number line with -2, 1, 3 marked and signs -, +, -, + on the intervals] **[1]**
+    - = (6/5)(x - 1)(x + 2)(x - 3) *[note: sign chart printed beside: number line with -2, 1, 3 marked and signs -, +, -, + on the intervals]* **[1]**
     - For strictly inc/dec, put f'(x) = 0 => x = 1, -2, 3 **[1]**
     - (i) f is strictly increasing when x in (-2, 1) U (3, inf) *[note: printed with no mark of its own: the one 1 below stands beside the (ii) line, SA-2025C-65S1-Q33B-ii-01]* **[0]**
 - **Compartment 2025 · 65/S/1 · Q33B(ii) [1]: (b) Find the intervals in which the function given by f(x) = (3/10)x^4 - (4/5)x^3 - 3x^2 + (36/5)x + 11 is : (ii) strictly decreasing.** (also in 2 other sets)
     - (ii) f is strictly decreasing when x in (-inf, -2) U (1, 3) **[1]**
 - **Compartment 2025 · 65/S/3 · Q26(i) [2.5]: Find the intervals in which the function f given by f(x) = -2x^3 - 9x^2 - 12x + 1 is : (i) strictly increasing.**
     - f'(x) = -6x^2 - 18x - 12 **[1]**
-    - f'(x) = 0 gives x = -2, -1 [sign of f'(x) printed below with no mark of its own: number line with -2 and -1 marked and signs -, +, - on the intervals] **[1]**
+    - f'(x) = 0 gives x = -2, -1 *[note: sign of f'(x) printed below with no mark of its own: number line with -2 and -1 marked and signs -, +, - on the intervals]* **[1]**
     - f(x) is increasing in (-2, -1) **[0.5]**
 - **Compartment 2025 · 65/S/3 · Q26(ii) [0.5]: Find the intervals in which the function f given by f(x) = -2x^3 - 9x^2 - 12x + 1 is : (ii) strictly decreasing.**
     - f(x) is decreasing in (-inf, -2) and (-1, inf) **[0.5]**
@@ -329,7 +329,7 @@
     - (A) **[1]**
 - **Board 2023 · 65/1/1 · Q16 [1]: If f(x) = a(x - cos x) is strictly decreasing in R, then 'a' belongs to — A) {0} | B) (0, inf) | C) (-inf, 0) | D) (-inf, inf)** (also in 2 other sets)
     - (c) **[1]**
-- **Board 2023 · 65/3/2 · Q21 [2]: Consider the statement "There exists at least one value of b in R for which f(x) = b/x, b != 0 is strictly increasing in R - {0}." State True or False. Justify.**
+- **Board 2023 · 65/3/2 · Q21 [2]: Consider the statement "There exists at least one value of b in R for which f(x) = b/x, b != 0 is strictly increasing in R - {0}." State True or False. Justify.** *[instructor's note: strictly increasing on (−∞, 0) and on (0, ∞) taken one by one, not on R − {0} as a whole (for b = −1, f(−1) = 1 but f(1) = −1); the scheme gives the marks to "True"]*
     - The given statement is "True". **[1]**
     - f'(x) = -b/x^2 **[0.5]**
     - for b < 0, f'(x) > 0 in (-inf, 0) and (0, inf); therefore f(x) is strictly increasing in both these intervals. *[note: the last line is printed with no mark of its own]* **[0.5]**
@@ -382,7 +382,7 @@
     - As d^2m/dx^2 = -6 < 0 therefore m is maximum at x = 1 **[0.5]**
     - Maximum slope = -3(1)^2 + 6(1) + 9 = 12 **[0.5]**
 
-## 16. Set up a max-min case: the relation, one variable, the derivative (§6.4)
+## 16. Set up the function of a max-min case, differentiate it, put values in (§6.4)
 
 - **Board 2026 · 65/1/1 · Q36(i) [1]: (i) How many subscribers will discontinue after an increase of Rs x in annual fee ? *[note: given above this part in the paper: 5000 subscribers; annual fee Rs 300 per subscriber; for every Rs 1 increase 10 subscribers discontinue; fee increased by Rs x]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - 10x **[1]**
@@ -406,7 +406,7 @@
 - **Compartment 2026 · 65/B/7 · Q37(ii) (VI paper) [1]: (ii) Write the area of garden A(x) as a function of x. *[note: given above this part in the paper: rectangular garden behind the house, back wall as one side, wire fencing on the other three sides; 300 m of wire; x = side perpendicular to the wall, y = side parallel to the wall; 2x + y = 300 from (i)]***
     - (ii) Area of the garden = A = xy = x(300 - 2x) = 300x - 2x^2 **[1]**
 - **Board 2025 · 65/B · Q36(i) (VI paper) [1]: (i) If 2x and 2y represent the length and breadth of the rectangular portion of the window, then establish a relation between x and y. *[note: given above this part in the paper: window: a rectangle whose top length is surmounted by a semicircle; perimeter 10 m; rectangle length 2x, breadth 2y]***
-    - (i) 2x + 4y + pi x = 10 [figure printed beside: a rectangle with bottom side 2x and both vertical sides 2y, surmounted by a semicircle on its top side, the radius x marked from the centre of the top side] **[1]**
+    - (i) 2x + 4y + pi x = 10 *[note: figure printed beside: a rectangle with bottom side 2x and both vertical sides 2y, surmounted by a semicircle on its top side, the radius x marked from the centre of the top side]* **[1]**
 - **Board 2025 · 65/B · Q36(ii) (VI paper) [1]: (ii) Find the total area of the window in terms of x. *[note: given above this part in the paper: window: a rectangle whose top length is surmounted by a semicircle; perimeter 10 m; rectangle length 2x, breadth 2y, as in (i)]***
     - (ii) A = (2x)(2y) + (1/2) pi x^2 **[0.5]**
     - y = (10 - 2x - pi x)/4; A = 4x (10 - 2x - pi x)/4 + (1/2) pi x^2; A = 10x - 2x^2 - (1/2) pi x^2 **[0.5]**
@@ -419,7 +419,7 @@
 - **Compartment 2025 · 65/B/S · Q37(ii) (VI paper) [1]: (ii) Find d/dx (R(x)). *[note: given above this part in the paper: R(x) earnings as in (i); 10,000 readers, Rs 4,000 each, ten readers lost per Rs 5 increase]***
     - (ii) d/dx (R(x)) = (4000 + x)(-2) + (10000 - 2x).1 = -8000 - 2x + 10000 - 2x = 2000 - 4x **[1]**
 - **Compartment 2025 · 65/S/1 · Q36(i) [1]: (i) If the perimeter of the window is 12 m, find the relation between x and y. *[note: given above this part in the paper: window: rectangle of length x and breadth y metres surmounted by an equilateral triangle on its length; perimeter 12 m]*** (also in 2 other sets)
-    - (i) Perimeter (P) = 3x + 2y = 12 [figure printed beside: a rectangle with base x and sides y, surmounted by an equilateral triangle on its top side x, the two slant sides marked x] **[1]**
+    - (i) Perimeter (P) = 3x + 2y = 12 *[note: figure printed beside: a rectangle with base x and sides y, surmounted by an equilateral triangle on its top side x, the two slant sides marked x]* **[1]**
 - **Compartment 2025 · 65/S/1 · Q36(ii) [1]: (ii) Using the expression obtained in (i), write an expression for the area of the window as a function of x only. *[note: given above this part in the paper: window: rectangle of length x and breadth y metres surmounted by an equilateral triangle on its length, perimeter 12 m, as in the passage; relation from (i)]*** (also in 2 other sets)
     - (ii) Area (A) = xy + (sqrt(3)/4) x^2 = x((12 - 3x)/2) + (sqrt(3)/4) x^2 = 6x - (3/2) x^2 + (sqrt(3)/4) x^2 **[1]**
 - **Compartment 2025 · 65/S/1 · Q36B(iii) [2]: (iii) (b) If it is given that the area of the window is 50 m^2, find an expression for its perimeter in terms of x. *[note: given above this part in the paper: window: rectangle of length x and breadth y metres surmounted by an equilateral triangle on its length, as in the passage; area of the window 50 m^2]*** (also in 2 other sets)
@@ -564,7 +564,7 @@
     - Now, d^2V/dx^2 = (1/3) pi [-2r - 6x]; (d^2V/dx^2)_(x = r/3) = -2 pi r < 0 *[note: sic; (1/3) pi [-2r - 6(r/3)] = -4 pi r/3 < 0, so the maximum stands]* **[1]**
     - therefore Volume is maximum at x = r/3. Now h = r + r/3 = 4r/3, hence shown. **[1]**
 - **Board 2024 · 65/B · Q24 (VI paper) [2]: Show that of all rectangles inscribed in a given circle, the square has the maximum area.**
-    - Let the rectangle with sides x and y has maximum area; therefore A = x.y where x^2 + y^2 = 4r^2, r being the radius [figure printed: rectangle PQRS inscribed in a circle with centre C, sides x and y, diagonal 2r]; therefore A = x sqrt(4r^2 - x^2) *[note: the first lines and the figure are printed with no mark of their own]* **[0.5]**
+    - Let the rectangle with sides x and y has maximum area; therefore A = x.y where x^2 + y^2 = 4r^2, r being the radius *[note: figure printed: rectangle PQRS inscribed in a circle with centre C, sides x and y, diagonal 2r]*; therefore A = x sqrt(4r^2 - x^2) *[note: the first lines and the figure are printed with no mark of their own]* **[0.5]**
     - or Z = x^2(4r^2 - x^2) = 4r^2x^2 - x^4, where Z = A^2; dZ/dx = 8r^2x - 4x^3, dZ/dx = 0 => x = sqrt(2) r *[note: the Z line is printed with no mark of its own]* **[0.5]**
     - therefore y = sqrt(4r^2 - 2r^2) = sqrt(2) r; d^2Z/dx^2 = 8r^2 - 12x^2 < 0 for x^2 = 2r *[note: sic; x = sqrt(2) r gives x^2 = 2r^2, where d^2Z/dx^2 = 8r^2 - 24r^2 = -16r^2 < 0]* *[note: the y line is printed with no mark of its own]* **[0.5]**
     - therefore x = y = sqrt(2) r; Therefore, of all the rectangles inscribed in a given circle, the square has the maximum area. **[0.5]**

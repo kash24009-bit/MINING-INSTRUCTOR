@@ -76,7 +76,7 @@
     - Here |B| = 0, so B is a singular matrix, hence its inverse does not exist **[0.5]**
 - **Board 2026 · 65/3/1 · Q4 [1]: If [[4], [1], [3]] A = [[-4, 8, 4], [-1, 2, 1], [-3, 6, 3]], then order of A must be — A) 3 x 1 | B) 1 x 3 | C) 1 x 1 | D) 3 x 3**
     - (B) **[1]**
-- **Board 2026 · 65/3/2 · Q15 [1]: If a matrix B is such that B[[1, 2, 3]] = [[1, 2, 3], [0, 1, 1], [2, 0, 1]], then the order of matrix B is — A) 1 x 3 | B) 3 x 1 | C) 3 x 3 | D) 1 x 1**
+- **Board 2026 · 65/3/2 · Q15 [1]: If a matrix B is such that B[[1, 2, 3]] = [[1, 2, 3], [0, 1, 1], [2, 0, 1]], then the order of matrix B is — A) 1 x 3 | B) 3 x 1 | C) 3 x 3 | D) 1 x 1** *[instructor's note: no matrix B gives this product (its rows would all be multiples of [1 2 3]); only the orders decide the answer]*
     - (B) **[1]**
 - **Board 2026 · 65/3/3 · Q8 [1]: If a matrix X is such that [[2, 1]] X = [[3, 4, 5]], then the order of matrix X is — A) 3 x 1 | B) 2 x 3 | C) 1 x 2 | D) 1 x 3**
     - (B) **[1]**
@@ -114,7 +114,18 @@
 - **Board 2023 · 65/4/1 · Q2 [1]: The product [[a, b], [-b, a]] [[a, -b], [b, a]] is equal to : — A) [[a^2 + b^2, 0], [0, a^2 + b^2]] | B) [[(a + b)^2, 0], [(a + b)^2, 0]] | C) [[a^2 + b^2, 0], [a^2 + b^2, 0]] | D) [[a, 0], [0, b]]** (also in 1 other set)
     - (a) **[1]**
 
-## 8. Find an unknown element from a product or a square of matrices (§3.4.5)
+## 8. AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero (§3.4.5)
+
+- **Board 2026 · 65/2/1 · Q2 [1]: If A and B are square matrices of same order, then which of the following statements is/are always true ? (i) (A + B) (A - B) = A^2 - B^2 (ii) AB = BA (iii) (A + B)^2 = A^2 + AB + BA + B^2 (iv) AB = 0 => A = 0 or B = 0 — A) Only (i) and (iii) | B) Only (ii) and (iii) | C) Only (iii) | D) Only (iii) and (iv)** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2026 · 65/4/1 · Q19 [1]: Assertion (A): If A and B are two square matrices such that AB and BA are defined, then it is not necessary that AB = BA. Reason (R): Product of two diagonal matrices of same order is commutative.** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2025 · 65/B · Q5 (VI paper) [1]: If A and B are square matrices of the same order, then (A - B)^2 = ? — A) A^2 - 2AB + B^2 | B) A^2 - AB - BA + B^2 | C) A^2 - 2BA + B^2 | D) A^2 - AB + BA + B^2**
+    - (B) **[1]**
+- **Board 2023 · 65/3/3 · Q10 [1]: A and B are square matrices of same order. If (A + B)^2 = A^2 + B^2, then : — A) AB = BA | B) AB = -BA | C) AB = O | D) BA = O**
+    - (b) **[1]**
+
+## 9. Find an unknown element from a product or a square of matrices (§3.4.5)
 
 - **SQP 2026-27 · Q6 [1]: If [1 x] [[1, 0], [0, 2]] [[4], [-1]] = O, then value of x is — A) -2 | B) -1 | C) 1 | D) 2**
     - (D) **[1]**
@@ -135,23 +146,12 @@
 - **Compartment 2023 · 65/C/2 · Q11 [1]: If [[3, 2], [1, x]] [[x], [1]] = [[14], [8]], then x is : — A) 16/3 | B) -3 | C) -4 | D) 4**
     - (d) **[1]**
 
-## 9. Find an unknown matrix X from AX = B or XA = B (§3.4.5)
+## 10. Find an unknown matrix X from AX = B or XA = B (§3.4.5)
 
 - **Board 2024 · 65/B · Q4 (VI paper) [1]: If [[8, 14], [9, 7]] = [[1, 2], [3, 1]] X, then matrix X is : — A) [[3, 7], [2, 0]] | B) [[2, 0], [7, 3]] | C) [[2, 0], [3, 7]] | D) [[2, 0], [-3, 7]]**
     - (C) **[1]**
 - **Compartment 2023 · 65/C/1 · Q15 [1]: It is given that X [[3, 2], [1, -1]] = [[4, 1], [2, 3]]. Then matrix X is : — A) [[1, 0], [0, 1]] | B) [[0, -1], [1, 1]] | C) [[1, 1], [1, -1]] | D) [[1, -1], [1, -1]]** (also in 2 other sets)
     - (c) **[1]**
-
-## 10. AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero (§3.4.6)
-
-- **Board 2026 · 65/2/1 · Q2 [1]: If A and B are square matrices of same order, then which of the following statements is/are always true ? (i) (A + B) (A - B) = A^2 - B^2 (ii) AB = BA (iii) (A + B)^2 = A^2 + AB + BA + B^2 (iv) AB = 0 => A = 0 or B = 0 — A) Only (i) and (iii) | B) Only (ii) and (iii) | C) Only (iii) | D) Only (iii) and (iv)** (also in 2 other sets)
-    - (C) **[1]**
-- **Board 2026 · 65/4/1 · Q19 [1]: Assertion (A): If A and B are two square matrices such that AB and BA are defined, then it is not necessary that AB = BA. Reason (R): Product of two diagonal matrices of same order is commutative.** (also in 2 other sets)
-    - (B) **[1]**
-- **Board 2025 · 65/B · Q5 (VI paper) [1]: If A and B are square matrices of the same order, then (A - B)^2 = ? — A) A^2 - 2AB + B^2 | B) A^2 - AB - BA + B^2 | C) A^2 - 2BA + B^2 | D) A^2 - AB + BA + B^2**
-    - (B) **[1]**
-- **Board 2023 · 65/3/3 · Q10 [1]: A and B are square matrices of same order. If (A + B)^2 = A^2 + B^2, then : — A) AB = BA | B) AB = -BA | C) AB = O | D) BA = O**
-    - (b) **[1]**
 
 ## 11. Powers and polynomials of a square matrix: A², A³ − 6A² + 7A + 2I = O (§3.4.6)
 

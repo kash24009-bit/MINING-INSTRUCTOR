@@ -7,14 +7,14 @@ idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
 6,6.2,Rate of Change of Quantities,"First steps of a case on rates: the relation, the formula, its values","First steps of a case on rates: the relation, the formula, its values",T-06-01 T-06-02,MA-06-023 MA-06-024 MA-06-025 MA-06-033 MA-06-042,9
 7,6.2,Rate of Change of Quantities,Show how one rate varies when another rate is constant,Show how one rate varies when another rate is constant,T-06-01,MA-06-013,6
 8,6.3,Increasing and Decreasing Functions,Sign of f′(x): show that f is increasing or decreasing,Sign of f′(x): show that f is increasing or decreasing,T-06-02,MA-06-003 MA-06-021 MA-06-022 MA-06-037,15
-9,6.3,Increasing and Decreasing Functions,Intervals of increase and decrease: polynomials,Intervals of increase and decrease: polynomials,T-06-02,MA-06-002 MA-06-009,22
-10,6.3,Increasing and Decreasing Functions,"Intervals of increase and decrease: functions with sin, cos, tan","Intervals of increase and decrease: functions with sin, cos, tan",T-06-02,MA-06-002 MA-06-009,8
+9,6.3,Increasing and Decreasing Functions,Intervals of increase and decrease: polynomials,Intervals of increase and decrease: polynomials,T-06-02,MA-06-002 MA-06-009,21
+10,6.3,Increasing and Decreasing Functions,"Intervals of increase and decrease: functions with sin, cos, tan","Intervals of increase and decrease: functions with sin, cos, tan",T-06-02,MA-06-002 MA-06-009,9
 11,6.3,Increasing and Decreasing Functions,"Intervals of increase and decrease: log, eˣ, quotients, roots","Intervals of increase and decrease: log, eˣ, quotients, roots",T-06-02,MA-06-002 MA-06-009,17
 12,6.3,Increasing and Decreasing Functions,Find a constant that makes f increasing or decreasing,Find a constant that makes f increasing or decreasing,T-06-02,MA-06-019 MA-06-020,10
 13,6.4,Maxima and Minima,"Critical (stationary) points, and constants found from one","Critical (stationary) points, and constants found from one",T-06-03 T-06-04,MA-06-010 MA-06-027 MA-06-040,6
 14,6.4,Maxima and Minima,Maxima and minima of a given function: derivative tests and inflexion,Maxima and minima of a given function: derivative tests and inflexion,T-06-03 T-06-04,MA-06-004 MA-06-005 MA-06-031 MA-06-032 MA-06-038 MA-06-039 MA-06-043,18
 15,6.4,Maxima and Minima,Greatest slope of a curve: maximise f′(x),Greatest slope of a curve: maximise f′(x),T-06-03,MA-06-028 MA-06-029,2
-16,6.4,Maxima and Minima,"Set up a max-min case: the relation, one variable, the derivative","Set up a max-min case: the relation, one variable, the derivative",T-06-03 T-06-04,MA-06-023 MA-06-024 MA-06-025 MA-06-033,34
+16,6.4,Maxima and Minima,"Set up the function of a max-min case, differentiate it, put values in","Set up the function of a max-min case, differentiate it, put values in",T-06-03 T-06-04,MA-06-023 MA-06-024 MA-06-025 MA-06-033,34
 17,6.4,Maxima and Minima,"Find where a case's quantity is greatest or least, and its value","Find where a case's quantity is greatest or least, and its value",T-06-03 T-06-04,MA-06-011 MA-06-026 MA-06-033,34
 18,6.4,Maxima and Minima,"Word problems of maxima and minima, worked from start to end","Word problems of maxima and minima, worked from start to end",T-06-03 T-06-04,MA-06-007 MA-06-008,12
 19,6.4.1,Maximum and Minimum Values of a Function in a Closed Interval,Absolute maximum and minimum on a closed interval,Absolute maximum and minimum on a closed interval,T-06-03,MA-06-006 MA-06-030,12

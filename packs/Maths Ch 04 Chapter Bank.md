@@ -51,20 +51,12 @@
 - **Compartment 2023 · 65/C/1 · Q7 [1]: For which value of x, are the determinants det[[2x, -3], [5, x]] and det[[10, 1], [-3, 2]] equal ? — A) +/- 3 | B) -3 | C) +/- 2 | D) 2** (also in 1 other set)
     - (c) **[1]**
 
-## 3. Determinant of a multiple or a product: det(kA) = kⁿ det A, det(AB) = det A det B (§4.2)
+## 3. Determinant of a multiple: det(kA) = kⁿ det A (§4.2)
 
-- **Compartment 2026 · 65/7/1 · Q8 [1]: If A and B are square matrices of order 3 such that |A| = 4 and |B| = 7, then |2AB| is : — A) 112 | B) 56 | C) 28 | D) 224** (also in 2 other sets)
-    - (D) **[1]**
-- **Compartment 2025 · 65/B/S · Q2 (VI paper) [1]: If A = [[x, 3], [3, x]] and |A^3| = 343, then x is : — A) +/- 7 | B) +/- 4 | C) +/- 3 | D) +/- 5**
-    - (B) **[1]**
-- **Compartment 2025 · 65/B/S · Q3 (VI paper) [1]: If A and B are square matrices both of order 3, such that |A| = -3 and |B| = 2, then |2AB| is equal to : — A) 48 | B) -48 | C) -24 | D) -12**
-    - (B) **[1]**
 - **Compartment 2025 · 65/S/3 · Q4 [1]: If A = [[1, 2], [4, 2]] and |3A| = k|A|, then the value of k is : — A) 3 | B) 9 | C) 6 | D) 27**
     - (B) **[1]**
 - **Board 2024 · 65/5/2 · Q2 [1]: If A is a square matrix of order 2 and |A| = -2, then value of |5A'| is : — A) -50 | B) -10 | C) 10 | D) 50**
     - (A) **[1]**
-- **Compartment 2024 · 65/S/2 · Q1 [1]: If A and B are two square matrices of order 2 and |A| = 2 and |B| = 5, then |-3AB| is : — A) -90 | B) -30 | C) 30 | D) 90**
-    - (D) **[1]**
 - **Board 2023 · 65/2/1 · Q4 [1]: If |A| = |kA|, where A is a square matrix of order 2, then sum of all possible values of k is — A) 1 | B) -1 | C) 2 | D) 0** (also in 2 other sets)
     - (D) **[1]**
 
@@ -93,7 +85,7 @@
     - (b) **[1]**
 - **Board 2023 · 65/4/3 · Q2 [1]: If the area of a triangle with vertices (2, -6), (5, 4) and (k, 4) is 35 sq units, then k is — A) 12 | B) -2 | C) -12, -2 | D) 12, -2**
     - (d) **[1]**
-- **Board 2023 · 65/5/2 · Q26(d1) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.**
+- **Board 2023 · 65/5/2 · Q26 (part 1) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.**
     - Area = (1/2) det[[3, 1, 1], [9, 3, 1], [5, 7, 1]] **[1]**
     - = (1/2) {3(-4) - 1(4) + 1(48)} = 16 sq. unit **[0.5]**
 
@@ -106,7 +98,7 @@
     - Thus, -2x + y - 1 = 0 required equation of line. **[1]**
 - **Board 2024 · 65/B · Q12 (VI paper) [1]: If the points A(3, -2), B(k, 2) and C(8, 8) are collinear, then the value of k is : — A) 2 | B) -3 | C) 5 | D) -4**
     - (C) **[1]**
-- **Board 2023 · 65/5/2 · Q26(d2) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.**
+- **Board 2023 · 65/5/2 · Q26 (part 2) [1.5]: Using determinants, find the area of triangle PQR with vertices P(3, 1), Q(9, 3) and R(5, 7). Also, find the equation of line PQ using determinants.**
     - Equation of PQ is det[[x, y, 1], [3, 1, 1], [9, 3, 1]] = 0 **[1]**
     - -2x + 6y = 0 or x - 3y = 0 **[0.5]**
 
@@ -153,7 +145,18 @@
 - **Board 2023 · 65/2/1 · Q3 [1]: If [[1, 2, 1], [2, 3, 1], [3, a, 1]] is non-singular matrix and a in A, then the set A is — A) R | B) {0} | C) {4} | D) R - {4}** (also in 2 other sets)
     - (D) **[1]**
 
-## 10. Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹ (§4.5)
+## 10. Determinant of a product or a power: det(AB) = det A · det B (§4.5)
+
+- **Compartment 2026 · 65/7/1 · Q8 [1]: If A and B are square matrices of order 3 such that |A| = 4 and |B| = 7, then |2AB| is : — A) 112 | B) 56 | C) 28 | D) 224** (also in 2 other sets)
+    - (D) **[1]**
+- **Compartment 2025 · 65/B/S · Q2 (VI paper) [1]: If A = [[x, 3], [3, x]] and |A^3| = 343, then x is : — A) +/- 7 | B) +/- 4 | C) +/- 3 | D) +/- 5**
+    - (B) **[1]**
+- **Compartment 2025 · 65/B/S · Q3 (VI paper) [1]: If A and B are square matrices both of order 3, such that |A| = -3 and |B| = 2, then |2AB| is equal to : — A) 48 | B) -48 | C) -24 | D) -12**
+    - (B) **[1]**
+- **Compartment 2024 · 65/S/2 · Q1 [1]: If A and B are two square matrices of order 2 and |A| = 2 and |B| = 5, then |-3AB| is : — A) -90 | B) -30 | C) 30 | D) 90**
+    - (D) **[1]**
+
+## 11. Determinant of the adjoint: det(adj A) = (det A)ⁿ⁻¹ (§4.5)
 
 - **SQP 2026-27 · Q5 [1]: If P and Q are matrices of same order such that P = [[2, 1], [0, 1]], |Q| = 3, then find |adj(PQ)| — A) -3 | B) 1 | C) 6 | D) 36**
     - (C) **[1]**
@@ -166,7 +169,7 @@
 - **Compartment 2023 · 65/C/1 · Q1 [1]: If A is a square matrix of order 3 and |A| = 6, then the value of |adj A| is : — A) 6 | B) 36 | C) 27 | D) 216** (also in 2 other sets)
     - (b) **[1]**
 
-## 11. Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A (§4.5)
+## 12. Find the adjoint and the inverse: A⁻¹ = (1/det A) adj A (§4.5)
 
 - **Board 2026 · 65/4/1 · Q37A(iii) [2]: (iii) (a) Find A^-1. *[note: given above this part in the paper: A of AX = B from (i); cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*** (also in 2 other sets)
     - (iii) (a) A^-1 = (1/|A|)(adj A) = (1/(-8)) [[20, -8, 4], [-17, 4, -3], [11, -4, 1]] *[note: 1 Mark for any 4 correct entries: printed in the marks cell with the 2]* **[2]**
@@ -182,7 +185,7 @@
 - **Compartment 2023 · 65/B/C · Q36B(iii) (VI paper) [2]: (iii) (b) Find (adj A). *[note: given above this part in the paper: A as in (ii); Rs 200 for 8 English and 4 Hindi pages; Rs 275 for 5 English and 10 Hindi pages, as in the passage]***
     - (iii)(b) adj A = [[10, -4], [-5, 8]] **[2]**
 
-## 12. Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′ (§4.5)
+## 13. Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′ (§4.5)
 
 - **Board 2026 · 65/5/1 · Q5 [1]: If A is a non-singular matrix, then which of the following is not true ? — A) adj A is singular | B) (adj A)^-1 = (adj A^-1) | C) |A| != 0 | D) A^-1 exists** (also in 2 other sets)
     - (A) **[1]**
@@ -197,7 +200,7 @@
     - A^-1 = (1/1)[[3, 2, 6], [1, 1, 2], [2, 2, 5]] **[0.5]**
     - therefore B^-1 A^-1 = [[3, -1, 1], [-15, 6, -5], [5, -2, 2]][[3, 2, 6], [1, 1, 2], [2, 2, 5]] = [[10, 7, 21], [-49, -34, -103], [17, 12, 36]] **[1]**
 
-## 13. Determinant of the inverse: det(A⁻¹) = 1/det A (§4.5)
+## 14. Determinant of the inverse: det(A⁻¹) = 1/det A (§4.5)
 
 - **Compartment 2024 · 65/S/3 · Q1 [1]: If A = [[1, 3, 3], [1, 3, 4], [1, 4, 3]], then the value of det (A^-1) is : — A) -1 | B) 1 | C) 0 | D) 2**
     - (A) **[1]**
@@ -206,7 +209,7 @@
 - **Board 2023 · 65/1/2 · Q16 [1]: If |A^-1/2| = 1/(k |A|), where A is a 3 x 3 matrix, then the value of k is : — A) 1/8 | B) 8 | C) 2 | D) 1/2**
     - (b) **[1]**
 
-## 14. Find an unknown matrix with the help of inverses (§4.5)
+## 15. Find an unknown matrix with the help of inverses (§4.5)
 
 - **Compartment 2024 · 65/S/1 · Q26A [3]: (a) Find a matrix A such that A [[4, 0], [-1, -2]] = [[17, 10], [0, -16]]. Also, find A^-1.** (also in 2 other sets)
     - (a) A = [[17, 10], [0, -16]] [[4, 0], [-1, -2]]^-1 **[0.5]**
@@ -214,11 +217,11 @@
     - = [[3, -5], [2, 8]] **[0.5]**
     - Also, A^-1 = (1/34) [[8, 5], [-2, 3]] **[1]**
 
-## 15. Consistent or inconsistent: when a system has a unique solution (§4.6)
+## 16. Consistent or inconsistent: when a system has a unique solution (§4.6)
 
 *All reserved for mocks.*
 
-## 16. Solve a given system by the matrix method: X = A⁻¹B (§4.6)
+## 17. Solve a given system by the matrix method: X = A⁻¹B (§4.6)
 
 - **Compartment 2026 · 65/7/1 · Q30B [3]: (b) Two lines are represented by equations 5x - 7y - 2 = 0 and 7x - 5y - 3 = 0 in the xy-plane. Using matrix method, find their point of intersection.** (also in 2 other sets)
     - (b) Given equations can be written in matrix form as [[5, -7], [7, -5]] [[x], [y]] = [[2], [3]] *[note: matrices labelled A, X, B below]* => AX = B => X = A^-1 B (|A| = 24 != 0, therefore A^-1 exists) *[note: printed ½ + ½ in one cell; this row AX = B]* **[0.5]**
@@ -293,7 +296,7 @@
     - = (1/4) [[-2, 0, 2], [5, -2, -1], [1, 2, -1]] [[6], [7], [12]] = (1/4) [[12], [4], [8]] = [[3], [1], [2]] **[0.5]**
     - therefore x = 3, y = 1 and z = 2 **[0.5]**
 
-## 17. Write a situation as linear equations and as AX = B (§4.6)
+## 18. Write a situation as linear equations and as AX = B (§4.6)
 
 - **SQP 2026-27 · Q38(i) [2]: (i) Write the matrix form of the equations involved in this situation and find the adjoint of the coefficient matrix involved. *[note: given above this part in the paper: Basket A: 5 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket B: 10 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket C: 8 kg Apples, 15 kg Oranges, 7 kg Pomegranate; cost of A, B, C = Rs 2750, Rs 3500, Rs 4100]* *(figure in the paper: ask the instructor)***
     - Taking price of each kg of apples, oranges and pomegranate as Rs x, Rs y, Rs z respectively, matrix form is AX = B, where A = [[5, 10, 5], [10, 10, 5], [8, 15, 7]], X = [[x], [y], [z]], B = [[2750], [3500], [4100]] **[1]**
@@ -310,7 +313,7 @@
 - **Compartment 2023 · 65/B/C · Q36(ii) (VI paper) [1]: (ii) Express the information in terms of matrix equation AX = B. *[note: given above this part in the paper: x, y as in (i); Rs 200 for 8 English and 4 Hindi pages; Rs 275 for 5 English and 10 Hindi pages, as in the passage]***
     - (ii) [[8, 4], [5, 10]] [[x], [y]] = [[200], [275]] **[1]**
 
-## 18. Word problems solved by the matrix method (§4.6)
+## 19. Word problems solved by the matrix method (§4.6)
 
 - **SQP 2026-27 · Q38(ii) [2]: (ii) Using inverse of the matrix, calculate the price of each fruit per kg. *[note: given above this part in the paper: Basket A: 5 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket B: 10 kg Apples, 10 kg Oranges, 5 kg Pomegranate; Basket C: 8 kg Apples, 15 kg Oranges, 7 kg Pomegranate; cost of A, B, C = Rs 2750, Rs 3500, Rs 4100]* *(figure in the paper: ask the instructor)***
     - Unique solution of the system is given by X = A^-1 B = (1/25) [[-5, 5, 0], [-30, -5, 25], [70, 5, -50]] [[2750], [3500], [4100]] => [[x], [y], [z]] = [[150], [100], [200]] => x = 150, y = 100, z = 200 **[1]**
@@ -338,7 +341,7 @@
     - => [[x], [y]] = [[1, -1], [1, -2]]^-1 [[50], [0]] = -[[-2, 1], [-1, 1]] [[50], [0]] = [[100], [50]] **[1]**
     - x = 100m, y = 50m **[0.5]**
 
-## 19. Use a product such as AB = kI to solve a system (§4.6)
+## 20. Use a product such as AB = kI to solve a system (§4.6)
 
 - **Board 2026 · 65/2/1 · Q32A [5]: If P = [[1, -1, 0], [2, 3, 4], [0, 1, 2]] and Q = [[2, 2, -4], [-4, 2, -4], [2, -1, 5]], find (QP) and hence solve the following system of equations using matrices : x - y = 3, 2x + 3y + 4z = 17, y + 2z = 7** (also in 2 other sets)
     - QP = [[6, 0, 0], [0, 6, 0], [0, 0, 6]] i.e. QP = 6I **[2]**
@@ -370,7 +373,7 @@
     - => X = [[-3, 2, 2], [-2, 1, 1], [-4, 2, 3]] [[3], [2], [3]] **[0.5]**
     - => [[x], [y], [z]] = [[1], [-1], [1]] therefore x = 1, y = -1, z = 1 **[1]**
 
-## 20. Solve a system whose coefficients form the transpose A′ (§4.6)
+## 21. Solve a system whose coefficients form the transpose A′ (§4.6)
 
 - **Compartment 2025 · 65/S/1 · Q32 [5]: If A = [[3, 2, 1], [4, -1, 2], [7, 3, -3]], find A^-1. Using A^-1, solve the given system of equations 3x + 4y + 7z = 14; 2x - y + 3z = 4; x + 2y - 3z = 0.**
     - |A| = 3(-3) - 2(-26) + 1(19) = 62 != 0 => A^-1 exists. **[0.5]**
