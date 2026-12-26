@@ -135,8 +135,6 @@
     - (D) **[1]**
 - **Compartment 2025 · 65/S/3 · Q3 [1]: If [[3x, 5]] . [[x], [-15]] = 0, then the value of x is : — A) zero | B) 5 | C) 2 sqrt(5) | D) +/- 5**
     - (D) **[1]**
-- **Board 2024 · 65/5/1 · Q5 [1]: If [x 2 0] [[5], [-1], [x]] = [3 1] [[-2], [x]], then value of x is : — A) -1 | B) 0 | C) 1 | D) 2**
-    - (A) **[1]**
 - **Board 2024 · 65/5/3 · Q5 [1]: If A = [[x, 0], [1, 1]] and B = [[4, 0], [-1, 1]], then value of x for which A^2 = B is : — A) -2 | B) 2 | C) 2 or -2 | D) 4**
     - (A) **[1]**
 - **Board 2023 · 65/4/2 · Q1 [1]: If [[1, 1, 1], [0, 1, 1], [0, 0, 1]] [[x], [y], [z]] = [[6], [3], [2]], then the value of (2x + y - z) is : — A) 1 | B) 2 | C) 3 | D) 5**

@@ -32,11 +32,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -80,18 +80,21 @@
 ### 2. From acyl chlorides and nitriles: Rosenmund, (CH3)2Cd, Stephen, DIBAL-H, Grignard on a nitrile
 
 1. **Weight:** asked 25 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 46 of 75 papers, 34 marks in all; VI papers only: 8.
-2. **The board's words:** "identify A to D." (1), "give chemical equation for the following reactions :" (1).
-3. **Value points:** Write the Rosenmund reduction of an acyl chloride to an aldehyde: equation acyl chloride to aldehyde with H2 and Pd-BaSO4 on the arrow (1); or the statement that an acid halide hydrogenated over Pd-BaSO4 gives the aldehyde (1).
+2. **The board's words:** "identify A to D." (1), "give chemical equation for the following reactions :" (1), "write the chemical equation involved in Rosenmund's ..." (1), "write chemical equation for Stephen's reaction." (1).
+3. **Value points:**
+    - Write the Rosenmund reduction of an acyl chloride to an aldehyde: equation acyl chloride to aldehyde with H2 and Pd-BaSO4 on the arrow (1); or the statement that an acid halide hydrogenated over Pd-BaSO4 gives the aldehyde (1).
+    - Make a ketone from an acyl chloride and a dialkylcadmium: equation acyl chloride with R2Cd to the ketone (1).
 4. **Twists:**
-    - reaction / product (9): Board 2026 · 56/4/1 · Q23(a)
-    - MCQ (3): Board 2023 · 56/3/3 · Q5
-    - named reaction (3): Board 2026 · 56/2/1 · Q27(a)
-    - 2 more forms in the Bank: conversion (6), structure (4)
+    - reaction / product (9): Board 2026 · 56/4/1 · Q23(a) [1]: What happens when : (a) Propanenitrile is treated with phenyl ...
+    - MCQ (3): Board 2023 · 56/3/3 · Q5 [1]: Which of the following reagents would one choose to transform CH3COCl ...
+    - named reaction (3): the model question
+    - conversion (6): Board 2026 · 56/1/1 · Q31B(iv) [1]: Answer the following questions : (iv) Write the name of the reagent ...
+    - structure (4): Board 2023 · 56/1/1 · Q35B(iii) [2]: (b) (iii) Identify A to D. CH3COOH -[PCl5]-> A -[H2 / Pd-BaSO4]-> B ... *(figure in the paper: ask the instructor)*
 5. **Traps:** statement or equation accepted (2026 compartment 56/B/7 Q27(b)) · any other suitable method accepted (2026 56/2/1 Q31A(a-ii)).
 7. **Model question:** Board 2026 · 56/2/1 · Q27(a) [1]: Write the reaction involved in (a) Rosenmund's reduction
     - (a) C6H5COCl *[note: drawn]* -[H2, Pd-BaSO4]-> C6H5CHO *[note: drawn]* **[1]**
 8. **2027 watch:** MEDIUM (topic 27, this idea 0.7 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Board 2023 · 56/1/3 · Q29B(iii): benzoyl chloride + H2, Pd-BaSO4
+11. **Twin lineup:** the model question | Board 2023 · 56/1/3 · Q29B(iii): benzoyl chloride + H2, Pd-BaSO4 | Board 2023 · 56/4/1 · Q35(c): Rosenmund's reduction
 
 ### 3. From toluene and side chains: Etard and chromium(VI) oxidation
 
@@ -115,7 +118,7 @@
 2. **The board's words:** "do the following conversions in not more than two steps :" (1), "write the name of the reagent to transform Allyl alcohol to ..." (1).
 3. **Value points:** Make a ketone from a nitrile and a Grignard reagent: equation nitrile with RMgBr, then hydrolysis, to the ketone (1).
 4. **Twists:**
-    - conversion (3): Board 2026 · 56/3/1 · Q32A(iii)
+    - conversion (3): the model question
     - reaction / product (3): all reserved for mocks
     - MCQ (1): all reserved for mocks
 7. **Model question:** Board 2026 · 56/3/1 · Q32A(iii) [1]: (a) (iii) Write the name of the reagent to transform Allyl alcohol to Propenal.
@@ -133,7 +136,7 @@
 3. **Value points:** Arrange compounds in order of boiling points: the correct order of the given compounds (1).
 4. **Twists:**
     - explain or give reason (1): all reserved for mocks
-    - arrange in order (2): Board 2026 · 56/2/1 · Q31B(b-ii)
+    - arrange in order (2): the model question
     - assertion-reason (1): all reserved for mocks
 7. **Model question:** Board 2026 · 56/2/1 · Q31B(b-ii) [1]: (B) (b) (ii) Arrange the following compounds in the increasing order of their boiling points : CH3OCH3, CH3CH2CH3, ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 64, this idea under 0.1 marks, in 4 of 4 years).
@@ -151,7 +154,7 @@
     - Write the product of a carbonyl compound with an ammonia derivative: structure of the product (1).
 4. **Twists:**
     - explain or give reason (19): SQP 2026-27 · Q31A(I-a) [1]: Account for the following a. The pH should be around 3.5 during the ...
-    - structure (9): Board 2026 · 56/1/1 · Q31B(i) [1]: Answer the following questions : (i) Draw structure of the 2, ...
+    - structure (9): the model question
     - MCQ (6): Board 2023 · 56/2/1 · Q10 [1]: Which of the following is most reactive in nucleophilic addition ...
     - reaction / product (13): Board 2026 · 56/3/1 · Q32A(i-I) [1]: (a) (i) Write the product(s) when : (I) One mol of ethanal is treated ...
     - arrange in order (9): SQP 2026-27 · Q31B(I-c) [1]: Arrange the following according to the property indicated c) CH3CHO, ...
@@ -161,7 +164,7 @@
 7. **Model question:** Board 2026 · 56/1/1 · Q31B(i) [1]: Answer the following questions : (i) Draw structure of the 2, 4-dinitrophenyl hyzdrazone (sic) derivative of benzaldehyde.
     - (i) C6H5-CH=N-NH-C6H3(NO2)2 *[note: drawn: NO2 at the 2- and 4-positions of the second ring; benzaldehyde 2,4-dinitrophenylhydrazone, name not printed]* **[1]**
 8. **2027 watch:** HIGH (topic 1, this idea 1.3 marks, in 4 of 4 years).
-10. **Case passages on it:** Board 2023 · 56/2/1 · Q31(a); Board 2023 · 56/2/1 · Q31A(c-i); Board 2023 · 56/2/1 · Q31B(c-i); Board 2023 · 56/2/1 · Q31B(c-ii).
+10. **Case passages on it:** Board 2023 · 56/2/1 · Q31(a); Board 2023 · 56/2/1 · Q31A(c-i); Board 2023 · 56/2/1 · Q31B(c-i); Board 2023 · 56/2/1 · Q31B(c-ii); 2 more in the Bank.
 11. **Twin lineup:** the model question | Board 2026 · 56/3/1 · Q32B(i): (b) (i) Draw the structure of the semicarbazone of acetone. | Board 2026 · 56/4/1 · Q32B(i-I): benzaldehyde; 2,4-Dinitrophenylhydrazine
 
 ### 7. α-hydrogen chemistry: aldol and Cannizzaro
@@ -195,7 +198,7 @@
     - Distinguish an aldehyde from a ketone or phenol by Tollens test: test named with the result for each compound (1).
 4. **Twists:**
     - structure (11): Board 2026 · 56/1/1 · Q31A(i-I) [1]: (a) (i) An organic compound (X) has the molecular formula C5H10O. ...
-    - distinguishing test (25): Board 2026 · 56/2/1 · Q31B(a-i) [1]: (B) (a) Give chemical tests to distinguish between the following ...
+    - distinguishing test (25): the model question
     - MCQ (3): Board 2023 · 56/2/3 · Q9 [1]: The reagent that can be used to distinguish acetophenone and ...
     - assertion-reason (1): Board 2026 · 56/5/1 · Q16 [1]: Assertion (A): All aliphatic aldehydes give a positive Fehling's ...
 5. **Traps:** any other suitable chemical test accepted (2026 56/2/1 Q31B(a-ii), 2025 compartment 56/S/1 Q33B(ii-II)) · neutral FeCl3 test also accepted for phenol (2026 56/B Q31B(ii-II)).
@@ -213,10 +216,9 @@
 4. **Twists:**
     - reaction / product (7): Board 2026 · 56/3/1 · Q32B(v)
     - named reaction (8): SQP 2026-27 · Q24(III)
-    - conversion (3): Board 2026 · 56/2/1 · Q31A(a-i)
+    - conversion (3): the model question
 5. **Traps:** as under idea 2.
-7. **Model question:** Board 2026 · 56/2/1 · Q31A(a-i) [1]: (A) (a) How will you convert the following : (i) Propanone to Propene
-    - (a) (i) CH3COCH3 + 4[H] -[LiAlH4, - H2O]-> CH3-CH(OH)-CH3 -[H2SO4 Conc., heat]-> CH3-CH=CH2 *[note: sic; by atom count CH3COCH3 + 2[H] -> CH3CH(OH)CH3, C3H6O + 2 H = C3H8O; with 4[H] and - H2O the first step gives C3H8, not the C3H8O drawn]* **[1]**
+7. **Model question:** Board 2026 · 56/2/1 · Q31A(a-i) [1]: (A) (a) How will you convert the following : (i) Propanone to Propene (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 1 is HIGH, this idea 0.4 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2024 · 56/S/1 · Q33B(ii-I): propanone -> propene
 
@@ -240,7 +242,7 @@
 2. **The board's words:** "the product formed in the reaction : ... is" (1), "identify 'X' in the following reaction :" (1).
 3. **Value points:** Reduce a ketone to a secondary alcohol: ketone with LiAlH4 to the secondary alcohol (1).
 4. **Twists:**
-    - MCQ (2): Board 2026 · 56/1/3 · Q12
+    - MCQ (2): the model question
     - reaction / product (1): all reserved for mocks
     - structure (2): all reserved for mocks
 7. **Model question:** Board 2026 · 56/1/3 · Q12 [1]: Identify 'X' in the following reaction : CH3-C(=O)-CH2-C(=O)-O-CH3 -[NaBH4]-> 'X' 'X' is (scheme lines in the Bank)
@@ -253,7 +255,7 @@
 2. **The board's words:** "account for the following :" (1), "arrange the following according to the property indicated" (1).
 3. **Value points:** Explain why aldehydes are oxidised more easily than ketones: reason: the C-H bond of the aldehyde breaks more easily than the C-C bond of the ketone (1).
 4. **Twists:**
-    - explain or give reason (2): Board 2024 · 56/5/1 · Q33B(i-2)
+    - explain or give reason (2): the model question
     - arrange in order (1): SQP 2026-27 · Q31B(I-a)
 6. **Not asked in:** 2023, 2025, 2026.
 7. **Model question:** Board 2024 · 56/5/1 · Q33B(i-2) [1]: (b) (i) Account for the following : (2) Oxidation of aldehydes is easier than ketones. (scheme lines in the Bank)
@@ -265,7 +267,7 @@
 2. **The board's words:** "how will you bring about the following conversions :" (1), "how will you convert the following :" (1).
 3. **Value points:** Convert benzene to m-nitroacetophenone by acylation then nitration: benzene with CH3COCl and anhydrous AlCl3 to acetophenone, then conc. HNO3 and conc. H2SO4 to the meta nitro product (1).
 4. **Twists:**
-    - conversion (4): Board 2026 · 56/4/1 · Q32A(i-II)
+    - conversion (4): the model question
 5. **Traps:** as under idea 2.
 6. **Not asked in:** 2023, 2024.
 7. **Model question:** Board 2026 · 56/4/1 · Q32A(i-II) [1]: (a) (i) How will you bring about the following conversions : (II) Benzene to m-nitroacetophenone (scheme lines in the Bank)
@@ -280,7 +282,7 @@
 4. **Twists:**
     - reaction / product (1): all reserved for mocks
     - structure (1): Board 2024 · 56/5/1 · Q24(b)
-    - conversion (1): Board 2026 · 56/5/3 · Q27(c)
+    - conversion (1): the model question
 6. **Not asked in:** 2023, 2025.
 7. **Model question:** Board 2026 · 56/5/3 · Q27(c) [1]: How do you convert the following ? (c) But-3-en-2-one to Prop-2-en-1-oic acid (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 1 is HIGH, this idea under 0.1 marks, in 2 of 4 years).
@@ -328,7 +330,7 @@
     - Write the decarboxylation of a carboxylic acid salt with soda lime: equation: sodium salt with NaOH and CaO, heat, to the hydrocarbon and Na2CO3 (1).
 4. **Twists:**
     - conversion (4): Board 2023 · 56/1/1 · Q35A(i-2) [1]: (a) (i) Carry out the following conversions : (2) Propanoic acid to ...
-    - named reaction (6): Board 2026 · 56/2/1 · Q27(c) [1]: Write the reaction involved in (c) Hell - Volhard - Zelinsky reaction
+    - named reaction (6): the model question
     - assertion-reason (4): Compartment 2026 · 56/7/1 · Q16 [1]: Assertion (A): Aromatic carboxylic acids do not undergo ...
     - MCQ (2): all reserved for mocks
     - reaction / product (8): Board 2026 · 56/3/1 · Q32A(i-III) [1]: (a) (i) Write the product(s) when : (III) Ethanoic acid is heated in ...
@@ -349,7 +351,7 @@
     - Explain how a substituent changes the strength of a carboxylic acid: the stronger acid (1/2); reason: -I effect of the group (1/2).
     - Arrange carboxylic acids in order of acid strength: the correct order of the given acids (1).
 4. **Twists:**
-    - explain or give reason (14): Board 2026 · 56/2/1 · Q31B(b-i) [1]: (B) (b) (i) Which of the following acids is stronger and why ? ...
+    - explain or give reason (14): the model question
     - arrange in order (6): Board 2026 · 56/4/1 · Q32A(iii) [1]: (a) (iii) Arrange the following compounds in increasing order of ...
     - MCQ (2): Board 2023 · 56/5/1 · Q11 [1]: Which one of the following has lowest pK_a value ?
     - assertion-reason (3): all reserved for mocks
@@ -366,11 +368,10 @@
 2. **The board's words:** "give a chemical test to distinguish between ethanal and ..." (1), "give simple chemical test to distinguish between Benzoic ..." (1).
 3. **Value points:** Distinguish a carboxylic acid from another compound with sodium bicarbonate: test named with the result for each compound (1).
 4. **Twists:**
-    - distinguishing test (8): Board 2026 · 56/1/1 · Q31B(iii)
+    - distinguishing test (8): the model question
     - MCQ (1): all reserved for mocks
 5. **Traps:** as under idea 8.
-7. **Model question:** Board 2026 · 56/1/1 · Q31B(iii) [1]: Answer the following questions : (iii) Give a simple chemical test to distinguish between benzoic acid and ethyl benzoate.
-    - (iii) Add NaHCO3 to both, benzoic acid will give a brisk effervescence while ethyl benzoate will not. **[1]**
+7. **Model question:** Board 2026 · 56/1/1 · Q31B(iii) [1]: Answer the following questions : (iii) Give a simple chemical test to distinguish between benzoic acid and ethyl ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 15 is HIGH, this idea 0.2 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2024 · 56/5/1 · Q33B(iii): benzoic acid and benzaldehyde
 
@@ -380,7 +381,7 @@
 2. **The board's words:** "give reasons for the following :" (2), "account for the following :" (1).
 3. **Value points:** Explain why carboxylic acids boil higher than comparable alcohols: reason: extensive intermolecular hydrogen bonding, dimer formation (1).
 4. **Twists:**
-    - explain or give reason (4): Board 2026 · 56/1/1 · Q26(a)
+    - explain or give reason (4): the model question
     - MCQ (1): all reserved for mocks
 6. **Not asked in:** 2025.
 7. **Model question:** Board 2026 · 56/1/1 · Q26(a) [1]: Give reasons for the following : (a) Carboxylic acids have higher boiling point than alcohols of comparable molecular ... (scheme lines in the Bank)

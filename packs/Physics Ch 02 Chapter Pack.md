@@ -29,11 +29,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). An idea with points 1, 3, 4 and 8 only is a short entry, one of those that carry the least: all its questions, with their scheme lines, are in the Bank.
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). An idea with points 1, 3, 4 and 8 only is a short entry, one of those that carry the least: all its questions, with their scheme lines, are in the Bank.
 
 ## The chapter at a glance
 
@@ -75,7 +75,6 @@
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2024 · 55/4/1 · Q23(i) [2]: The electric field in a region is given by vec(E) = (10x + 4) i^ where x is in m and E is in N/C. Calculate the amount ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 58, this idea 0.3 marks, in 4 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Compartment 2023 · 55/C/1 · Q25A(i): uniform field E = 500 N/C along +x; O (0, 0), B (4, 0) ...
 
 ### 2. Work and energy of a charge in a potential difference
@@ -118,7 +117,7 @@
 2. **The board's words:** "find the electric potential and electric field at the ..." (1), "find electric potential at the centre C" (1).
 3. **Value points:** Find the potential at a point due to several charges: V at the point = sum of k*q_i/r_i over the charges, each with its sign; work to bring q_0 there = q_0 times that potential; result, zero where the potentials cancel.
 4. **Twists:**
-    - numerical (10): Compartment 2026 · 55/7/3 · Q23(ii)
+    - numerical (10): the model question
     - explain or give reason (2): Board 2023 · 55/2/1 · Q31B(i-2)
     - MCQ (3): Board 2024 · 55/4/2 · Q1
     - define or state (1): all reserved for mocks
@@ -139,7 +138,7 @@
 3. **Value points:** Draw field lines and equipotential surfaces for two point charges: figure: field lines leaving positive charges and ending on negative charges or going far away (1); figure: equipotential surfaces as closed curves round the charges, perpendicular to the lines (1); both in one diagram earn full credit.
 4. **Twists:**
     - MCQ (5): Compartment 2025 · 55/S/2 · Q1
-    - draw a diagram (4): Board 2024 · 55/5/1 · Q31A(i)
+    - draw a diagram (4): the model question
     - define or state (1): all reserved for mocks
     - explain or give reason (3): all reserved for mocks
 5. **Traps:** Letting field lines cross, or drawing equipotentials that do not meet the lines at right angles · Working out potentials with the distance d that the stem never defines.
@@ -180,7 +179,7 @@
     - Derive the potential energy of two charges in an external field: work to bring q_1 to r_1, W_1 = q_1 V(r_1) (1/2); work to bring q_2 is against the external field and the field of q_1 (1/2); W_2 = q_2 V(r_2) + q_1 q_2/(4 pi eps0 r_12) (1); r_12 is their separation and the potential energy equals the total work (1/2); U = q_1 V(r_1) + q_2 V(r_2) + q_1 q_2/(4 pi eps0 r_12) (1/2).
 4. **Twists:**
     - derivation / show that (1): Board 2024 · 55/5/1 · Q31A(ii) [2]: (a) (ii) Two point charges q_1 and q_2 are located at vec(r_1) and ...
-    - numerical (6): Compartment 2026 · 55/7/1 · Q28B(ii) [2]: (b) Two charges of 8 microC and - 4 microC are located at points (-18 ...
+    - numerical (6): the model question
 5. **Traps:** Leaving out the mutual term or the external-field terms; sign of V along the field (SQP 2025-26 Q31(II)(A)) · The 2025 55/B Q31(a)(A) scheme writes vec(r_12) (sic) where the scalar distance r_12 is meant.
 6. **Not asked in:** 2022, 2023.
 7. **Model question:** Compartment 2026 · 55/7/1 · Q28B(ii) [2]: (b) Two charges of 8 microC and - 4 microC are located at points (-18 cm, 0, 0) and (18 cm, 0, 0) respectively. (ii) The same system of charges is placed in a region where electrostatic potential V(r) = A/r, where A = 9e4 V.m. Calculate the potential energy of the system.

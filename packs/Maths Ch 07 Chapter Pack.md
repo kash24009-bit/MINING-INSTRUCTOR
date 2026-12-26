@@ -30,11 +30,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -66,7 +66,7 @@
 2. **The board's words:** "... is equal to" (3), "the primitive of ... is" (1).
 3. **Value points:** Simplify with identities or log laws, then integrate (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (15): Board 2023 · 65/1/3 · Q14
+    - MCQ (15): the model question
 6. **Not asked in:** 2026.
 7. **Model question:** Board 2023 · 65/1/3 · Q14 [1]: The primitive of 2/(1 + cos 2x) is — A) sec^2 x | B) 2 sec^2 x tan x | C) tan x | D) -cot x
     - (c) **[1]**
@@ -80,7 +80,7 @@
 3. **Value points:** Find a function from its derivative and a given value: function written as the integral of the given derivative (1); integrand rearranged and integrated (1); constant found from the given value (1/2); function stated (1/2).
 4. **Twists:**
     - MCQ (4): Compartment 2025 · 65/S/1 · Q11
-    - numerical (2): Board 2026 · 65/2/1 · Q28
+    - numerical (2): the model question
 5. **Traps:** accepted alternative (2026 65/2/1 Q28, printed note): an equivalent form of the function, such as x - log(e^x + 1).
 7. **Model question:** Board 2026 · 65/2/1 · Q28 [3]: If d/dx (F(x)) = 1/(e^x + 1), then find F(x) given that F(0) = log (1/2).
     - d/dx(F(x)) = 1/(e^x + 1) => F(x) = int 1/(e^x + 1) dx **[1]**
@@ -115,7 +115,7 @@
 3. **Value points:** Integrate trigonometric functions using identities: integrand rewritten with a double-angle or half-angle identity (1); simplified to a form with a standard antiderivative, such as a derivative over its function (1/2 to 1); result with the constant of integration, or the value between the limits (1).
 4. **Twists:**
     - MCQ (5): Board 2026 · 65/2/2 · Q1
-    - numerical (6): Board 2023 · 65/1/1 · Q31B
+    - numerical (6): the model question
 7. **Model question:** Board 2023 · 65/1/1 · Q31B [3]: (b) Find : int 1/(cos(x - a) cos(x - b)) dx
     - (b) Let I = int 1/(cos(x - a) cos(x - b)) dx = (1/sin(a - b)) int sin[(x - b) - (x - a)]/(cos(x - a) cos(x - b)) dx **[1]**
     - = (1/sin (a - b)) [int ((sin (x - b) cos(x - a))/(cos(x - a) cos(x - b)) - (cos(x - b) sin(x - a))/(cos(x - a) cos(x - b))) dx] **[0.5]**
@@ -131,7 +131,7 @@
 3. **Value points:** Integrate by substitution: as under idea 3.
 4. **Twists:**
     - MCQ (3): SQP 2026-27 · Q12
-    - numerical (3): Board 2024 · 65/5/1 · Q24A
+    - numerical (3): the model question
 6. **Not asked in:** 2026.
 7. **Model question:** Board 2024 · 65/5/1 · Q24A [2]: (a) Find : int cos^3 x e^(log sin x) dx
     - (a) int cos^3 x e^(log sin x) dx = int cos^3 x . sin x dx, Assuming cos x = t and sin x dx = - dt **[1]**
@@ -201,7 +201,7 @@
 2. **The board's words:** "find" (2).
 3. **Value points:** Substitute, then integrate the resulting rational function by partial fractions: integrand rearranged, with an identity where needed, and the substitution with its differential (1/2 to 2); partial fractions with the constants (1 to 2); parts integrated (1 to 1 1/2); result in the original variable with the constant of integration (1/2).
 4. **Twists:**
-    - numerical (9): Board 2026 · 65/3/1 · Q28A
+    - numerical (9): the model question
 7. **Model question:** Board 2026 · 65/3/1 · Q28A [3]: (a) Find : int cos x/((2 + sin x)(4 + sin x)) dx
     - Put sin x = t => cos x dx = dt **[1]**
     - int cos x/((2 + sin x)(4 + sin x)) dx = int 1/((2 + t)(4 + t)) dt = (1/2) int (1/(2 + t) - 1/(4 + t)) dt = (1/2) log |(2 + t)/(4 + t)| + c **[1.5]**
@@ -215,7 +215,7 @@
 2. **The board's words:** "find" (2).
 3. **Value points:** Integrate a rational function in x squared using partial fractions: x squared put equal to t and the partial fractions set up (1/2 to 1); constants found (1); parts written back in x and integrated as inverse tangents, with the constant of integration (1 to 2 1/2).
 4. **Twists:**
-    - numerical (6): Board 2026 · 65/1/1 · Q27B
+    - numerical (6): the model question
 7. **Model question:** Board 2026 · 65/1/1 · Q27B [3]: Find : int x^2/((x^2 + 9)(x^2 + 16)) dx
     - Put x^2 = t to get x^2/((x^2 + 9)(x^2 + 16)) = t/((t + 9)(t + 16)) = A/(t + 9) + B/(t + 16) **[0.5]**
     - Getting A = -9/7, B = 16/7 **[1]**
@@ -234,7 +234,7 @@
 3. **Value points:** Integrate exponential times a function plus its derivative: integrand rewritten as the exponential times a function plus its derivative, with an identity where needed (1); the function and its derivative identified (1/2 to 1); result as the exponential times the function, with the constant of integration or between the limits (1/2 to 1).
 4. **Twists:**
     - MCQ (6): Compartment 2026 · 65/7/3 · Q13
-    - numerical (8): Board 2023 · 65/2/1 · Q27
+    - numerical (8): the model question
 7. **Model question:** Board 2023 · 65/2/1 · Q27 [3]: Find int e^(cot^-1 x) ((1 - x + x^2)/(1 + x^2)) dx.
     - Put cot^-1 x = t therefore x = cot t and (1/(1 + x^2)) dx = -dt **[1]**
     - therefore int e^(cot^-1 x) ((1 - x + x^2)/(1 + x^2)) dx = -int e^t (1 - cot t + cot^2 t) dt = int e^t (cot t - cosec^2 t) dt **[1]**
@@ -252,7 +252,7 @@
     - Simplify an inverse trigonometric integrand by substitution, then integrate by parts: substitution or identity, with its differential, that simplifies the inverse trigonometric function (1 to 2); integral rewritten in the new variable (1 to 2); integration by parts (1 to 1 1/2); result in the original variable with the constant, or the value between the limits (1/2 to 1).
 4. **Twists:**
     - MCQ (3): Compartment 2026 · 65/7/1 · Q13 [1]: int [1/(log x) - 1/(log x)^2] dx is equal to :
-    - numerical (15): Board 2026 · 65/1/1 · Q26 [3]: Evaluate : int_0^1 x tan^-1 x dx.
+    - numerical (15): the model question
 7. **Model question:** Board 2026 · 65/1/1 · Q26 [3]: Evaluate : int_0^1 x tan^-1 x dx.
     - int_0^1 x tan^-1 x dx = [tan^-1 x * x^2/2]_0^1 - int_0^1 1/(1 + x^2) * x^2/2 dx **[1]**
     - = pi/8 - int_0^1 (1 + x^2 - 1)/(1 + x^2) * (1/2) dx = pi/8 - (1/2)[int_0^1 dx - int_0^1 1/(1 + x^2) dx] = pi/8 - (1/2)[x - tan^-1 x]_0^1 **[1]**
@@ -266,7 +266,7 @@
 2. **The board's words:** "find" (1).
 3. **Value points:** Split using half-angle identities and integrate by parts so terms cancel: integrand rewritten with half-angle identities and split into two integrals (1/2 to 1); one part integrated by parts (1 to 1 1/2); the remaining integrals cancel (1); result with the constant of integration (1/2).
 4. **Twists:**
-    - numerical (2): Board 2026 · 65/5/1 · Q27A
+    - numerical (2): the model question
 6. **Not asked in:** 2023, 2024.
 7. **Model question:** Board 2026 · 65/5/1 · Q27A [3]: (a) Find : int (x - sin x)/(1 - cos x) dx
     - (a) Let I = int (x - sin x)/(1 - cos x) dx = int x/(1 - cos x) dx - int sin x/(1 - cos x) dx **[0.5]**
@@ -285,7 +285,7 @@
 3. **Value points:** Evaluate a definite integral using the sum of limits minus variable property: property that the integral of f(x) from a to b equals that of f(a + b - x) applied (1 to 2); the two forms added (1/2 to 1); the simpler integral evaluated, by a substitution or identity where needed (1 to 3); value (1/2 to 1 1/2).
 4. **Twists:**
     - MCQ (4): Board 2024 · 65/5/3 · Q11 [1]: If int_-2^3 x^2 dx = k int_0^2 x^2 dx + int_2^3 x^2 dx, then the ...
-    - numerical (24): Board 2026 · 65/2/1 · Q27A [3]: Evaluate : int_(pi/12)^(5*pi/12) dx/(1 + sqrt(cot x))
+    - numerical (24): the model question
     - proof (1): all reserved for mocks
 7. **Model question:** Board 2026 · 65/2/1 · Q27A [3]: Evaluate : int_(pi/12)^(5*pi/12) dx/(1 + sqrt(cot x))
     - I = int_(pi/12)^(5*pi/12) dx/(1 + sqrt(cot x)) = int_(pi/12)^(5*pi/12) sqrt(sin x)/(sqrt(sin x) + sqrt(cos x)) dx ...(i) **[0.5]**
@@ -337,7 +337,7 @@
 3. **Value points:** Use a property of definite integrals to evaluate or rewrite one (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
     - assertion-reason (1): all reserved for mocks
-    - MCQ (3): Compartment 2024 · 65/S/3 · Q11
+    - MCQ (3): the model question
 6. **Not asked in:** 2025, 2026.
 7. **Model question:** Compartment 2024 · 65/S/3 · Q11 [1]: int_(pi/6)^(pi/3) log (tan x) dx is equal to : — A) pi/2 | B) pi/4 | C) 0 | D) pi/12
     - (C) **[1]**
@@ -364,7 +364,7 @@
 3. **Value points:** Evaluate a definite integral using the fundamental theorem: integrand simplified into standard powers by rationalising (1); antiderivative found and the limits shown (1 1/2); limits substituted and the value simplified (1/2).
 4. **Twists:**
     - MCQ (24): Board 2026 · 65/2/1 · Q9
-    - numerical (2): Board 2023 · 65/3/3 · Q30
+    - numerical (2): the model question
 7. **Model question:** Board 2023 · 65/3/3 · Q30 [3]: Find : int_1^4 1/(sqrt(2x + 1) - sqrt(2x - 1)) dx
     - Let I = int_1^4 1/(sqrt(2x + 1) - sqrt(2x - 1)) dx = int_1^4 (sqrt(2x + 1) + sqrt(2x - 1))/2 dx *[note: the first line is printed with no mark of its own]* **[1]**
     - = [(2x + 1)^(3/2)/(3 * 2) + (2x - 1)^(3/2)/(3 * 2)]_1^4 **[1.5]**

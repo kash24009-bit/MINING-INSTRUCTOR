@@ -1,6 +1,6 @@
 # Physics · Chapter 1 Electric Charges and Fields · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Charge properties (§1.4)
@@ -46,7 +46,7 @@
     - towards nucleus **[0.5]**
 - **Compartment 2025 · 55/S/1 · Q32B(i-d1) [1]: (b) (i) Write Coulomb's law of electrostatics in vector form.** (also in 2 other sets)
     - (i) vec(F)_21 = (1/(4*pi*eps0))*(q_1*q_2/r_21^2)*r^_21 **[1]**
-- **Compartment 2025 · 55/S/2 · Q22(d1) [1]: Write Coulomb's law in vector form.**
+- **Compartment 2025 · 55/S/2 · Q22 (part 1) [1]: Write Coulomb's law in vector form.**
     - vec(F)_21 = (1/(4*pi*eps0))*(q_1*q_2/r_21^2)*r^_21 **[1]**
 - **Compartment 2025 · 55/S/2 · Q22(d2-i) [1]: Two point charges q_1 = 10 microC and q_2 = 20 microC are located at points (0, 0) and (3 cm, 4 cm) in x-y plane respectively. Find (i) the magnitude of the force exerted on q_2 by q_1, and**
     - (i) r = sqrt(3^2 + 4^2) cm = 5 cm = 0.05 m; F = (1/(4*pi*eps0))*q_1*q_2/r^2 **[0.5]**
@@ -127,7 +127,7 @@
     - vec(E)_1 = (1/(4*pi*eps0))*(q_1/r_1p^2)*r^_1p; vec(E)_2 = (1/(4*pi*eps0))*(q_2/r_2p^2)*r^_2p and so on **[0.5]**
     - by superposition principle vec(E) = vec(E)_1 + vec(E)_2 + ... + vec(E)_n **[0.5]**
     - vec(E) = (1/(4*pi*eps0))*sum_{i=1}^{n} (q_i/r_ip^2)*r^_ip **[0.5]**
-- **Compartment 2025 · 55/S/3 · Q22(d1) [1]: Define electric field. Write its SI unit.**
+- **Compartment 2025 · 55/S/3 · Q22 (part 1) [1]: Define electric field. Write its SI unit.**
     - electric field at a point: the force experienced by a unit positive test charge placed at that point, vec(E) = vec(F)/q_0 **[0.5]**
     - SI unit N/C **[0.5]**
 - **Compartment 2025 · 55/S/3 · Q22(d2-i) [1]: A point charge q = 25 microC is located at the point (0, 0) in x-y plane. Find (i) the magnitude of electric field at point (3 cm, 4 cm), and**
@@ -227,7 +227,7 @@
     - = 25.12 x 10^-2 Nm^2/C *[note: rounded in the scheme with pi = 3.14, not a slip; exact: 8*pi x 10^-2 = 25.13 x 10^-2 Nm^2/C]* **[0.5]**
 - **Board 2025 · 55/7/3 · Q23(b) [0.5]: An electric field vec(E) given by : vec(E) = 100 i^ N/C for x > 0 = -100 i^ N/C for x < 0 exists in a region. A right circular cylinder of length 10 cm and radius 2 cm, is placed in the region such that its axis coincides with x-axis and its two faces are at x = -5 cm and x = 5 cm. Calculate : ... (b) the net charge inside the cylinder.**
     - box: (b) 1; the line marks give (b) 0.5 *[note: see the first line of (a)]*; line marks kept. charge q = eps0*phi_total = 25.12 x 10^-2 x 8.85 x 10^-12 = 0.22 x 10^-11 C **[0.5]**
-- **Compartment 2025 · 55/S/1 · Q22(d1) [1]: Define electric flux. Is it a scalar or a vector quantity ?** (also in 1 other set)
+- **Compartment 2025 · 55/S/1 · Q22 (part 1) [1]: Define electric flux. Is it a scalar or a vector quantity ?** (also in 1 other set)
     - electric flux: the electric flux may be defined as the number of electric lines of force crossing through a surface normal to the surface; phi = closed-integral vec(E).vec(ds) **[0.5]**
     - electric flux is a scalar quantity **[0.5]**
 - **Board 2024 · 55/1/1 · Q22(a) [2]: A cube of side 0.1 m is placed, as shown in the figure, in a region where electric field vec(E) = 500 x i^ exists. Here x is in meters and E in N C^-1. Calculate : (a) the flux passing through the cube, and *(figure in the paper: ask the instructor)***
@@ -268,10 +268,10 @@
 
 ## 9. Flux through one face of a cube (§1.9)
 
-- **Compartment 2025 · 55/S/1 · Q22(d2) [1]: A point charge q is kept at a distance of d/2 directly above the centre of a square of side d. Use Gauss' law to obtain the expression for the electric flux through the square.** (also in 1 other set)
+- **Compartment 2025 · 55/S/1 · Q22 (part 2) [1]: A point charge q is kept at a distance of d/2 directly above the centre of a square of side d. Use Gauss' law to obtain the expression for the electric flux through the square.** (also in 1 other set)
     - draw a cube of side d such that it completely encloses the charge q *[note: figure: cube of side d with the charge inside, d/2 marked from the charge to the top face, the square]*; total flux through the cube phi_E = q_en/eps0 **[0.5]**
     - flux through one face (square) = q_en/(6*eps0) **[0.5]**
-- **Compartment 2025 · 55/S/1 · Q22(d3) [1]: A point charge q is kept at a distance of d/2 directly above the centre of a square of side d. ... If the point charge is now moved to a point at a distance 'd' from the centre of the square and the side of the square is doubled, explain how the electric flux through the square will be affected.** (also in 1 other set)
+- **Compartment 2025 · 55/S/1 · Q22 (part 3) [1]: A point charge q is kept at a distance of d/2 directly above the centre of a square of side d. ... If the point charge is now moved to a point at a distance 'd' from the centre of the square and the side of the square is doubled, explain how the electric flux through the square will be affected.** (also in 1 other set)
     - if a charge is now moved to the point of a distance d from the center of square and side of the square is doubled, then electric flux through square remains unchanged because electric flux through a closed surface depends only on the amount of charge contained inside the closed surface and is independent of the size of the Gaussian surface **[1]**
 - **Board 2023 · 55/B · Q31B(ii) (VI paper) [2]: (ii) A point charge of 4 microC is at the centre of a cubic Gaussian surface, 1.0 m on edge. Find the electric flux through one of the faces of the Gaussian surface.**
     - (ii) Net electric flux linked with the cube phi'_Enet = q/eps0 **[0.5]**
@@ -333,7 +333,7 @@
     - = -8 vec(p)/(4*pi*eps0*r^3); vec(E) becomes 8 times **[0.5]**
 - **Board 2023 · 55/2/3 · Q7 [1]: An electric dipole of dipole moment 2e-8 C-m in a uniform electric field experiences a maximum torque of 6e-4 N-m. The magnitude of electric field is — A) 2.2e3 Vm^-1 | B) 1.2e4 Vm^-1 | C) 3.0e4 Vm^-1 | D) 4.2e3 Vm^-1**
     - (C) **[1]**
-- **Board 2023 · 55/5/2 · Q22(d1) [1]: An electric dipole of dipole moment (vec(p)) is kept in a uniform electric field vec(E). Show graphically the variation of torque acting on the dipole (tau) with its orientation (theta) in the field.**
+- **Board 2023 · 55/5/2 · Q22 (part 1) [1]: An electric dipole of dipole moment (vec(p)) is kept in a uniform electric field vec(E). Show graphically the variation of torque acting on the dipole (tau) with its orientation (theta) in the field.**
     - graph: tau *[note: arrow up]* against theta *[note: arrow right]*, origin marked 0; the curve rises from 0 to a maximum, falls through the theta axis at pi to a minimum and comes back to the axis at 2 pi *[note: labels 0, pi, 2 pi printed on the graph]* **[1]**
 - **Board 2023 · 55/5/2 · Q22(i) [0.5]: ... Find the orientation in which torque is (i) zero and**
     - (i) Torque is zero for orientation corresponding to theta = 0 deg and theta = 180 deg **[0.5]**

@@ -1,6 +1,6 @@
-# Maths · Chapter 8 Application of the Integrals · Chapter Bank
+# Maths · Chapter 8 Application of Integrals · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Area of an ellipse or circle (or part of one) (§8.2)
@@ -34,7 +34,7 @@
 - **Compartment 2025 · 65/B/S · Q12 (VI paper) [1]: The area enclosed by the curve y = sqrt(4 - x^2) and the coordinate axes in the first quadrant is : — A) 2pi sq. units | B) pi sq. units | C) pi/2 sq. units | D) 4pi sq. units**
     - (B) **[1]**
 - **Compartment 2025 · 65/B/S · Q34 (VI paper) [5]: Using integration, find the area of the region bounded between the lines x = -2, x = 2 and the circle x^2 + y^2 = 16.**
-    - Required Area = 4 int_0^2 sqrt(16 - x^2) dx [figure printed beside, with no mark of its own: circle x^2 + y^2 = 16 crossing the x-axis at -4 and 4, vertical lines x = -2 and x = 2, the part of the disc between them hatched, ticks -4, -2, 0, 2, 4] **[2]**
+    - Required Area = 4 int_0^2 sqrt(16 - x^2) dx *[note: figure printed beside, with no mark of its own: circle x^2 + y^2 = 16 crossing the x-axis at -4 and 4, vertical lines x = -2 and x = 2, the part of the disc between them hatched, ticks -4, -2, 0, 2, 4]* **[2]**
     - = 4[(x/2) sqrt(4^2 - x^2) + (4^2/2) sin^-1 (x/4)]_0^2 **[2]**
     - = 4[(sqrt(12) - 0) + 8(sin^-1 (1/2) - sin^-1 0)] = 4(2sqrt(3) + 8 x pi/6) = (8sqrt(3) + 16pi/3) **[1]**
 - **Board 2024 · 65/5/1 · Q33 [5]: Find the area of the region bounded by the curve 4x^2 + y^2 = 36 using integration.** (also in 2 other sets)
@@ -76,7 +76,7 @@
 - **Board 2024 · 65/5/3 · Q13 [1]: The area bounded by the curve y = sqrt(x), Y-axis and between the lines y = 0 and y = 3 is : — A) 2 sqrt(3) | B) 27 | C) 9 | D) 3**
     - (C) **[1]**
 - **Board 2024 · 65/B · Q34 (VI paper) [5]: Using integration, find the area of the region bounded by the curve y = x^2, x = -1, x = 1 and the x-axis.**
-    - y = x^2, x = 1, x = 0 and x = -1 [figure printed: the parabola y = x^2 with the lines x = -1 and x = 1, the regions between the curve and the x-axis from x = -1 to 0 and from 0 to 1 shaded] *[note: the first line and the figure are printed with no mark of their own]*; Required area = 2 int_0^1 x^2 dx **[2]**
+    - y = x^2, x = 1, x = 0 and x = -1 *[note: figure printed: the parabola y = x^2 with the lines x = -1 and x = 1, the regions between the curve and the x-axis from x = -1 to 0 and from 0 to 1 shaded]* *[note: the first line and the figure are printed with no mark of their own]*; Required area = 2 int_0^1 x^2 dx **[2]**
     - = 2[x^3/3]_0^1 **[2]**
     - = 2(1/3) = 2/3 **[1]**
 - **Compartment 2024 · 65/S/1 · Q33B [5]: (b) Using integration, evaluate the area of the region bounded by the curve y = x^2, the lines y = 1 and y = 3 and the y-axis.** (also in 2 other sets)
@@ -274,7 +274,7 @@
 ## 10. Find an unknown from a given area (or a line that halves it) (§8.2)
 
 - **Board 2025 · 65/B · Q34 (VI paper) [5]: The region enclosed between x = y^2 and x = 4 is divided into two equal parts by the line x = a. Find the value of a.**
-    - [graph printed above the lines, with no mark of its own: the parabola labelled y^2 = x and the vertical lines labelled x = a and x = 4 on a grid, x-axis numbered -1 to 7, y-axis -3 to 5] 2 int_0^a sqrt(x) dx = int_0^4 sqrt(x) dx **[2]**
+    - *[note: graph printed above the lines, with no mark of its own: the parabola labelled y^2 = x and the vertical lines labelled x = a and x = 4 on a grid, x-axis numbered -1 to 7, y-axis -3 to 5]* 2 int_0^a sqrt(x) dx = int_0^4 sqrt(x) dx **[2]**
     - => 2 x (2/3)[x^(3/2)]_0^a = (2/3)[x^(3/2)]_0^4 **[2]**
     - => (4/3)[a^(3/2)] = (2/3)[8] => a^(3/2) = 4 => a = 4^(2/3) **[1]**
 - **Board 2023 · 65/3/1 · Q33 [5]: The area of the region bounded by the line y = mx (m > 0), the curve x^2 + y^2 = 4 and the x-axis in the first quadrant is pi/2 units. Using integration, find the value of m.** (also in 2 other sets)

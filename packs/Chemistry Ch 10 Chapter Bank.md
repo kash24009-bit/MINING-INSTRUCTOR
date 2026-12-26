@@ -1,6 +1,6 @@
 # Chemistry · Chapter 10 Biomolecules · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Classify carbohydrates: mono-, di-, oligo- and polysaccharides (§10.1.1)
@@ -45,7 +45,7 @@
     - (a) The Carbohydrates which reduce Fehling's solution or Tollens' reagent are referred to as reducing sugars. *[note: the paper prints '2 + 1' beside (A), which gives (a) 2 and (b) 1 in order; this scheme prints 1 beside (a), 1 beside (b)(i) and 1 beside (b)(ii): Q-005]* **[1]**
 - **Board 2026 · 56/4/1 · Q30(b) [1]: Answer the following questions : (b) What type of carbohydrates are called reducing sugars ?** (also in 2 other sets)
     - (b) Those which reduce Tollen's reagent/Fehling solution. *[note: the 1 is printed between this line and the (c)(i) line, nearer this one; (c)(i) has its own 0.5 + 0.5]* **[1]**
-- **Board 2026 · 56/4/2 · Q19(d3) [0.5]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
+- **Board 2026 · 56/4/2 · Q19 (part 3) [0.5]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
     - No **[0.5]**
 - **Compartment 2026 · 56/B/7 · Q14 (VI paper) [1]: Assertion (A): Sucrose is a non-reducing sugar. Reason (R): A free aldehydic functional group is present in sucrose.**
     - (C) **[1]**
@@ -165,8 +165,6 @@
     - (C) **[1]**
 - **Board 2026 · 56/1/2 · Q25(a) [1]: Define the following terms : (a) Anomers**
     - (a) Isomers which differ in the configuration of -OH at C-1 or C-2 of monosaccharides. *[note: printed 1x3 beside (a) for (a), (b) and (c)]* **[1]**
-- **Board 2026 · 56/1/3 · Q1 [1]: In the ring structure of fructose, the anomeric carbon is — A) C-1 | B) C-2 | C) C-3 | D) C-5**
-    - (B) **[1]**
 - **Board 2026 · 56/1/3 · Q15 [1]: Assertion (A): The pentaacetate of glucose does not react with H2N-OH. Reason (R): It indicates the absence of free -CHO group in glucose.**
     - (A) **[1]**
 - **Board 2026 · 56/2/1 · Q12 [1]: Which of the following reactions is not explained by the open chain structure of glucose ? — A) Glucose on prolonged heating with HI forms n-hexane. | B) Glucose reacts with hydroxylamine to form an oxime. | C) Glucose gets oxidized to gluconic acid on reaction with bromine water. | D) Glucose exists in two different crystalline forms, alpha (alpha) and beta (beta).** (also in 2 other sets)
@@ -206,7 +204,7 @@
     - (D) **[1]**
 - **Board 2026 · 56/4/1 · Q20(a) [1]: What are the hydrolysis products of the following ? (a) Lactose**
     - (a) Glucose and Galactose **[1]**
-- **Board 2026 · 56/4/2 · Q19(d2) [0.5]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
+- **Board 2026 · 56/4/2 · Q19 (part 2) [0.5]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
     - Glucose and fructose **[0.5]**
 - **Board 2026 · 56/5/1 · Q20(a) [1]: (a) What are the products obtained on hydrolysis of sucrose ?** (also in 1 other set)
     - (a) Glucose and fructose *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
@@ -293,7 +291,7 @@
 
 - **SQP 2026-27 · Q30(II) [1]: Which of the following is plant based carbohydrate? (i) sucrose (ii)lactose (iii) starch (iv) glycogen — A) (i) and (ii) | B) (i) and (iii) | C) (iii) and (iv) | D) (i) and (iv)**
     - (B) **[1]**
-- **Board 2026 · 56/4/2 · Q19(d1) [1]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
+- **Board 2026 · 56/4/2 · Q19 (part 1) [1]: Name the sugar present in sugarcane. What are the hydrolysis products of this sugar ? Is this sugar a reducing sugar ?**
     - Sucrose **[1]**
 - **Compartment 2026 · 56/B/7 · Q30B(b-ii) (VI paper) [1]: (b) (ii) How are carbohydrates used as food storage molecules in plants and animals ?**
     - (b) (ii) In plants as starch, **[0.5]**
@@ -329,8 +327,6 @@
     - (c) (i) -CONH- linkage between two amino acids. *[note: printed 1 x 2 in one cell beside (ii)]* **[1]**
 - **Board 2023 · 56/3/1 · Q22B(i) [1]: (b) Differentiate between : (i) Peptide linkage and Glycosidic linkage** (also in 2 other sets)
     - (b) (i) Peptide linkage: A linkage formed when two amino acids are joined through -CONH- bond. Glycosidic linkage: When two monosaccharides are joined through oxygen atom. **[1]**
-- **Board 2023 · 56/4/1 · Q31(i) [1]: Answer the following questions : (i) What is the difference between a glycosidic linkage and peptide linkage ?** (also in 2 other sets)
-    - (i) Peptide linkage: A linkage formed when two amino acids are joined through -CONH- bond. Glycosidic linkage: When two monosaccharides are joined through oxygen atom. **[1]**
 - **Board 2023 · 56/5/1 · Q15 [1]: Assertion (A): Proteins are polymers of alpha-amino acids connected by a peptide bond. Reason (R): A tetrapeptide contains 4 amino acids linked by 4 peptide bonds.**
     - (C) **[1]**
 - **Board 2023 · 56/B · Q32(i) (VI paper) [1]: (i) What is the difference between glycosidic linkage and peptide linkage ?**
@@ -342,9 +338,9 @@
     - (A) **[1]**
 - **Compartment 2026 · 56/7/1 · Q9 [1]: Functional groups present in amino acids are : — A) -NH2 and -OH | B) -OH and -COOH | C) -COOH and -NH2 | D) -NH2 and -SO3H** (also in 2 other sets)
     - (C) **[1]**
-- **Board 2026 · 56/B · Q21A(d2) (VI paper) [1]: (a) How do you explain the amphoteric behaviour of amino acids ?**
+- **Board 2026 · 56/B · Q21A (part 2) (VI paper) [1]: (a) How do you explain the amphoteric behaviour of amino acids ?**
     - Because of its zwitter ionic nature. **[1]**
-- **Compartment 2026 · 56/B/7 · Q21(d2) (VI paper) [1]: Why are amino acids amphoteric in nature ?**
+- **Compartment 2026 · 56/B/7 · Q21 (part 2) (VI paper) [1]: Why are amino acids amphoteric in nature ?**
     - Because of Zwitter ionic nature. **[1]**
 - **Board 2025 · 56/B · Q29B(b) (VI paper) [1]: (b) Why amino acids are amphoteric in nature ?**
     - b) Because it exists in zwitter ionic form which reacts with both acids and bases. **[1]**
@@ -369,9 +365,9 @@
     - (b) The amino acids which cannot be synthesised in the body and must be obtained through diet. **[1]**
 - **Board 2026 · 56/5/2 · Q20(b) [1]: (b) What are non-essential amino acids ?**
     - (b) The amino acids which are synthesised in the body. **[1]**
-- **Board 2026 · 56/B · Q21A(d1) (VI paper) [1]: (a) What are essential amino acids ?**
+- **Board 2026 · 56/B · Q21A (part 1) (VI paper) [1]: (a) What are essential amino acids ?**
     - (a) Amino acids which are not synthetized in our body and are required in our diet. **[1]**
-- **Compartment 2026 · 56/B/7 · Q21(d1) (VI paper) [1]: What are essential amino acids ?**
+- **Compartment 2026 · 56/B/7 · Q21 (part 1) (VI paper) [1]: What are essential amino acids ?**
     - 21. Amino acids which are not synthesized in body and are required in our diet. **[1]**
 - **Board 2025 · 56/B · Q29(c) (VI paper) [1]: (c) Define Acidic amino acids.**
     - c)Amino acids which contain more carboxyl groups as compared to amino groups. **[1]**
@@ -382,8 +378,6 @@
 - **Compartment 2024 · 56/B/S · Q29A(c-i) (VI paper) [2]: (c) (i) What are essential amino acids and non-essential amino acids ?**
     - (c) (i) The amino acids, which can be synthesised in the body, are known as non-essential amino acids. *[note: printed 1+1 in one cell beside the next sentence]* **[1]**
     - On the other hand, those which cannot be synthesised in the body and must be obtained through diet, are known as essential amino acids. *[note: printed 1+1 in one cell]* **[1]**
-- **Board 2023 · 56/4/1 · Q31(ii) [1]: (ii) Which amino acids are called essential amino acids ?** (also in 2 other sets)
-    - (ii) Those which are not synthesised in the body and must be obtained through diet. **[1]**
 - **Board 2023 · 56/B · Q32A(iii-1) (VI paper) [1]: (iii) Define the following terms : (1) Essential amino acids**
     - (iii) (1) Amino acids which are not synthesized in the body and are obtained through diet. *[note: printed 1+1 in one cell beside the end of (2)]* **[1]**
 
@@ -391,7 +385,7 @@
 
 - **Board 2026 · 56/4/3 · Q10 [1]: Each polypeptide in a protein has amino acids linked with each other in a specific sequence and it is this sequence of amino acids that is said to be : — A) primary structure of proteins | B) secondary structure of proteins | C) tertiary structure of proteins | D) quaternary structure of proteins**
     - (A) **[1]**
-- **Board 2026 · 56/4/3 · Q18(d2) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of proteins ?**
+- **Board 2026 · 56/4/3 · Q18 (part 2) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of proteins ?**
     - alpha-helix and beta-pleated sheet structure *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
 - **Board 2026 · 56/5/1 · Q12 [1]: The polypeptide chain in a protein has amino acids linked with each other in a specific sequence. This specific sequence of amino acids is called : — A) Primary structure of protein | B) Secondary structure of protein | C) Tertiary structure of protein | D) Quaternary structure of protein** (also in 2 other sets)
     - (A) **[1]**
@@ -405,18 +399,10 @@
     - (b) Amino acids linked with each other in a specific sequence is a primary structure while secondary structure refers to the shape in which a long polypeptide chain can exist. *[note: the 1 is printed beside the line (Or any other one suitable difference) below it]* **[1]**
 - **Compartment 2025 · 56/S/2 · Q21(a) [1]: Give one point of difference between the following : (a) alpha-helix and beta-pleated sheet structure of proteins**
     - (a) alpha-helix has an intramolecular H-bond, while beta-pleated intermolecular H-bond **[1]**
-- **Board 2023 · 56/1/1 · Q14 [1]: An alpha-helix is a structural feature of : — A) Sucrose | B) Starch | C) Polypeptides | D) Nucleotides** (also in 1 other set)
-    - (C) **[1]**
 - **Board 2023 · 56/1/3 · Q30(c) [1]: (c) Write one difference between alpha-helix and beta-pleated structure of protein.**
     - (c) alpha-helix has intramolecular H-bonding and beta-helix *[note: sic; the question asks the beta-pleated structure]* has intermolecular H-bonding. **[1]**
-- **Board 2023 · 56/2/1 · Q5 [1]: An alpha-helix is a structural feature of — A) Sucrose | B) Polypeptides | C) Nucleotides | D) Starch**
-    - (B) **[1]**
 - **Board 2023 · 56/3/2 · Q5 [1]: Helical structure of proteins is stabilized by : — A) ionic bond | B) covalent bond | C) hydrogen bond | D) Van der Waals forces**
     - (C) **[1]**
-- **Board 2023 · 56/4/1 · Q31A(iii-d1) [1]: (iii) What are the common types of secondary structures of proteins ? Write any two forces which stabilise the secondary and tertiary structures of protein.** (also in 2 other sets)
-    - (iii) alpha-helix and beta-pleated sheet. **[1]**
-- **Board 2023 · 56/4/1 · Q31A(iii-d2) [1]: (iii) What are the common types of secondary structures of proteins ? Write any two forces which stabilise the secondary and tertiary structures of protein.** (also in 2 other sets)
-    - Hydrogen bond, van der Waals forces, disulphide linkages, electrostatic force of attraction. (any two) *[note: printed 0.5 , 0.5 in one cell]* **[0.5 + 0.5]**
 - **Board 2023 · 56/5/3 · Q10 [1]: beta-pleated sheet structure in proteins refers to — A) primary structure | B) secondary structure | C) tertiary structure | D) quaternary structure**
     - (B) **[1]**
 - **Board 2023 · 56/B · Q12 (VI paper) [1]: The helix structure of proteins is stabilized by : — A) peptide bonds | B) disulphide bonds | C) hydrogen bonds | D) Van der Waals forces**
@@ -443,25 +429,21 @@
     - (a)(i) Loss of biological activity of a native protein due to change in temperature or chemical change such as pH. / When a protein in its native form, is subjected to physical change like change in temperature or chemical change like change in pH, the hydrogen bonds are disturbed. Due to this globules unfold and helix gets uncoiled and protein loses its biological activity. **[1]**
 - **Board 2026 · 56/2/3 · Q28B(c) [1]: (B) (c) What is the effect of denaturation on the structure of proteins ?**
     - (c) During denaturation secondary and tertiary structures are destroyed but primary structure remains intact. **[1]**
-- **Board 2026 · 56/4/3 · Q18(d1) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of proteins ?**
+- **Board 2026 · 56/4/3 · Q18 (part 1) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of proteins ?**
     - During denaturation secondary and tertiary structures are destroyed. **[1]**
 - **Compartment 2026 · 56/7/3 · Q28(a) [1]: (a) Define 'Denatured Protein' with an example.**
     - (a) The native protein that lost its biological activity when subjected to physical or chemical change / the secondary and tertiary structures are destroyed while primary structure remains intact. **[0.5]**
     - Curdling of milk (any other correct example). *[note: the 0.5 is printed between 'primary structure remains intact.' and this line, nearer this line]* **[0.5]**
-- **Board 2025 · 56/B · Q21(d1) (VI paper) [1]: What is the effect of denaturation on the structures of protein ?**
+- **Board 2025 · 56/B · Q21 (part 1) (VI paper) [1]: What is the effect of denaturation on the structures of protein ?**
     - The hydrogen bonds are disturbed. Due to this, globules unfold and helix get uncoiled and protein loses its biological activity./ Secondary and tertiary structures get destroyed and primary remains intact. **[1]**
 - **Compartment 2025 · 56/B/S · Q21(b) (VI paper) [1]: Define the following terms as related to proteins : (b) Denaturation**
     - (ii) Loss of biological activity when protein is subjected to either physical or chemical change or a change in pH, temperature, etc. *[note: the scheme labels the paper's (b) as (ii)]* **[1]**
-- **Board 2023 · 56/1/2 · Q25(d1) [1]: Define denaturation of protein. What is the effect of denaturation on the structure of protein ?**
+- **Board 2023 · 56/1/2 · Q25 (part 1) [1]: Define denaturation of protein. What is the effect of denaturation on the structure of protein ?**
     - When a protein is subjected to a change in temperature or chemical change then it loses its biological activity. **[1]**
-- **Board 2023 · 56/1/2 · Q25(d2) [1]: Define denaturation of protein. What is the effect of denaturation on the structure of protein ?**
+- **Board 2023 · 56/1/2 · Q25 (part 2) [1]: Define denaturation of protein. What is the effect of denaturation on the structure of protein ?**
     - 2° and 3° structures are destroyed but 1° structure remains intact. **[1]**
 - **Board 2023 · 56/2/1 · Q32A(c-ii) [1]: (c) Define the following as related to proteins : (ii) Denaturation** (also in 2 other sets)
     - (ii) Loss of biological activity when protein is subjected to change in temperature, pH, etc. *[note: printed 1 x 2 in one cell beside (ii)]* **[1]**
-- **Board 2023 · 56/4/1 · Q31B(iii-d1) [1]: (iii) Define denaturation of protein with an example. During denaturation which structures of protein lose their biological activity ?** (also in 2 other sets)
-    - (iii) Loss of biological activity when native form of protein is subjected to change in temperature, pH, etc. Example, curdling of milk **[1]**
-- **Board 2023 · 56/4/1 · Q31B(iii-d2) [1]: (iii) Define denaturation of protein with an example. During denaturation which structures of protein lose their biological activity ?** (also in 2 other sets)
-    - Secondary and tertiary structure lose their biological activity. **[1]**
 - **Board 2023 · 56/B · Q32(ii) (VI paper) [1]: (ii) What is the effect of denaturation on the structures of protein ?**
     - (ii) Secondary and tertiary structures get destroyed. *[note: its 1 printed one line lower, beside the first line of (iii) (1)]* **[1]**
 
@@ -638,6 +620,8 @@
 
 - **Compartment 2024 · 56/S/3 · Q29B(c-ii-II) [1]: Based on the above passage, answer the following questions : (c) (ii) (II) What type of linkage joins two nucleotides ?**
     - (II) Phosphodiester linkage. *[note: its 1 printed below this line, at the foot of the cell]* **[1]**
+- **Board 2023 · 56/5/3 · Q15 [1]: Assertion (A): The backbone of DNA and RNA molecules is a chain consisting of heterocyclic base, pentose sugar and phosphate group. Reason (R): Nucleotides and nucleosides mainly differ from each other in presence of phosphate group.**
+    - (B) **[1]**
 
 ## 25. Hormones and their functions (§10.6)
 

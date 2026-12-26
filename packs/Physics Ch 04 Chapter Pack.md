@@ -30,11 +30,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). An idea with points 1, 3, 4 and 8 only is a short entry, one of those that carry the least: all its questions, with their scheme lines, are in the Bank.
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). An idea with points 1, 3, 4 and 8 only is a short entry, one of those that carry the least: all its questions, with their scheme lines, are in the Bank.
 
 ## The chapter at a glance
 
@@ -72,7 +72,7 @@
     - State when the magnetic force on a charge is zero or greatest: F = q*v*B*sin(theta) (1/2); zero when the charge is at rest or v is parallel or antiparallel to B (1/2 each); greatest at theta = 90 deg (1/2).
 4. **Twists:**
     - explain or give reason (5): Board 2023 · 55/1/1 · Q32B(i-d3-1) [0.5]: (b) (i) ... Give the condition under which this force is (1) maximum, ...
-    - define or state (1): Board 2023 · 55/5/1 · Q23A(d1) [0.5]: (a) Write the expression for the Lorentz force on a particle of ...
+    - define or state (1): Board 2023 · 55/5/1 · Q23A (part 1) [0.5]: (a) Write the expression for the Lorentz force on a particle of ...
     - numerical (8): Board 2024 · 55/1/1 · Q24(b) [1]: A proton with kinetic energy 1.3384e-14 J moving horizontally from ...
     - MCQ (7): SQP 2025-26 · Q8 [1]: A charged particle is projected along the axis of a current carrying ...
     - derivation / show that (1): Board 2023 · 55/5/1 · Q23B [2]: (b) A long straight wire AB carries a current I. A particle (mass m ... *(figure in the paper: ask the instructor)*
@@ -93,14 +93,13 @@
 3. **Value points:** Derive the force on a current-carrying conductor in a magnetic field: number density n, total charge q = n*A*L*e (1/2); force on q moving with v_d: vec(F) = q(vec(v_d) x vec(B)) (1/2); vec(F) = n*(A*L)*e*(vec(v_d) x vec(B)) (1); n*e*v_d*A is the current, so vec(F) = I(vec(L) x vec(B)) (1/2).
 4. **Twists:**
     - define or state (1): Board 2023 · 55/1/1 · Q32B(i-d2)
-    - explain or give reason (2): Board 2024 · 55/5/1 · Q18(d2)
+    - explain or give reason (2): Board 2024 · 55/5/1 · Q18 (part 2)
     - MCQ (6): Board 2024 · 55/1/1 · Q5
     - 2 more forms in the Bank: numerical (2), derivation / show that (3)
 5. **Traps:** the right hand thumb rule is printed as an accepted alternative (2023 55/1/1 Q32(b)(i)) · full marks for any choice of answer (2025 compartment 55/B/S Q29(iii)).
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2024 · 55/5/1 · Q18(d1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an ... (scheme lines in the Bank)
+7. **Model question:** Board 2024 · 55/5/1 · Q18 (part 1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 67, this idea 0.4 marks, in 4 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2023 · 55/1/1 · Q32B(i-d1): current carrying straight conductor in a magnetic field
 
 ### 3. Forces on a current loop in a uniform field
@@ -141,14 +140,13 @@
     - (i) r = m*v/(q*B) **[0.5]**
     - = 9e-31 x 3.2e7/(1.6e-19 x 4.5e-4) = 0.4 m **[0.5]**
 8. **2027 watch:** HIGH (topic 3, this idea 0.9 marks, in 4 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
-11. **Twin lineup:** the model question | Board 2024 · 55/1/1 · Q24(c): proton; K = 1.3384e-14 J; moving horizontally from north to south; ... | Board 2024 · 55/5/1 · Q25(d1): electron with vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^; uniform ...
+11. **Twin lineup:** the model question | Board 2024 · 55/1/1 · Q24(c): proton; K = 1.3384e-14 J; moving horizontally from north to south; ... | Board 2024 · 55/5/1 · Q25 (part 1): electron with vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^; uniform ...
 
 ### 6. Energy of a charge in a magnetic field
 
 1. **Weight:** asked 9 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 17 of 93 papers, 9 marks in all; VI papers only: 3; sample papers: 1.
 3. **Value points:** Find the kinetic energy, speed or accelerating voltage of a charge: K = (1/2)*m*v^2, v = sqrt(2K/m) or V = m*v^2/(2e) (1/2); result with unit, in eV where asked (1/2 to 1).
-4. **Forms asked:** MCQ (3), e.g. Board 2023 · 55/4/1 · Q2; numerical (3), e.g. SQP 2025-26 · Q27A(C); derivation / show that (2), e.g. Board 2023 · 55/5/1 · Q23A(d3); assertion-reason (1), all reserved for mocks; explain or give reason (1), e.g. Compartment 2026 · 55/7/1 · Q26(b).
+4. **Forms asked:** MCQ (3), e.g. Board 2023 · 55/4/1 · Q2; numerical (3), e.g. SQP 2025-26 · Q27A(C); derivation / show that (2), e.g. Board 2023 · 55/5/1 · Q23A (part 3); assertion-reason (1), all reserved for mocks; explain or give reason (1), e.g. Compartment 2026 · 55/7/1 · Q26(b).
 8. **2027 watch:** MEDIUM (topic 3 is HIGH, this idea 0.2 marks, in 4 of 5 years).
 
 ### 7. Crossed fields and balanced forces
@@ -174,7 +172,7 @@
 2. **The board's words:** "state" (1), "write Biot-Savart's law in vector form" (1).
 3. **Value points:** State the Biot-Savart law in vector form: dB = (mu0/(4*pi))*I*(dl x r)/r^3 (1); or in words: field proportional to the current and the element length and inversely to the square of the distance (1).
 4. **Twists:**
-    - define or state (4): Board 2025 · 55/7/1 · Q23A(i)
+    - define or state (4): the model question
     - MCQ (4): Board 2024 · 55/3/1 · Q3
     - numerical (2): all reserved for mocks
 5. **Traps:** the direction carries its own 1/2.
@@ -196,7 +194,7 @@
 4. **Twists:**
     - MCQ (7): SQP 2026-27 · Q12 [1]: A current of 5A is passing through a long wire which has semicircular ... *(figure in the paper: ask the instructor)*
     - derivation / show that (1): Board 2023 · 55/1/1 · Q32A(i-d2) [2]: (a) (i) State Biot-Savart's law for the magnetic field due to a ...
-    - numerical (7): Compartment 2026 · 55/7/1 · Q19 [2]: Two identical circular coils A and B of radius 10 cm each are placed ...
+    - numerical (7): the model question
 5. **Traps:** 2023 55/5/3 Q23(a): no mark for direction, the vertical loop's current being drawn both ways; elsewhere the direction carries 1/2 (2025 55/7/1 Q23(a)(ii)) · full credit for deriving the axial field and putting x = 0 (2023 55/1/1 Q32(a)(i)).
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2026 · 55/7/1 · Q19 [2]: Two identical circular coils A and B of radius 10 cm each are placed concentrically and mutually perpendicular in XY and YZ planes respectively. Currents of 1 A and sqrt(3) A flow anticlockwise in the coils as seen from YZ plane. Find the magnitude of the net magnetic field at the common centre of the coils.
@@ -214,7 +212,7 @@
 3. **Value points:** Find the net field of two coaxial loops on their axis: each loop's axial field mu0*N*I*R^2/(2*(R^2 + x^2)^(3/2)), or mu0*I/(2r) at its own centre (1/2 to 1 each); net field as the sum or difference (1/2 to 1); direction along the axis (1).
 4. **Twists:**
     - derivation / show that (3): Board 2023 · 55/3/1 · Q32B(i)
-    - numerical (2): Compartment 2024 · 55/S/2 · Q27
+    - numerical (2): the model question
 5. **Traps:** the direction of the net field carries 1 mark (2024 compartment 55/S/2 Q27).
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2024 · 55/S/2 · Q27 [3]: Two circular coils of radius R each and having equal number of turns N, carry equal currents I in the same direction. ... (scheme lines in the Bank)
@@ -230,7 +228,7 @@
 2. **The board's words:** "find : ... the net magnetic field at a point midway between ..." (1), "find the magnitude and direction of the net magnetic fields ..." (1).
 3. **Value points:** Find the net field of two or more long straight wires: B = mu0*I/(2*pi*r) for each wire (1/2); each field with its direction, + or - k^ (1/2 each); net field as the sum or difference (1/2); its direction, along the larger field (1/2).
 4. **Twists:**
-    - numerical (7): Board 2024 · 55/5/1 · Q24B(ii)
+    - numerical (7): the model question
     - MCQ (7): Compartment 2026 · 55/7/1 · Q3
 5. **Traps:** the direction of the net field carries 1/2 (2024 55/5/1 Q24(b)(ii)) · 2023 55/5/3 Q2: no option is correct; one mark to every student.
 6. **Not asked in:** 2022.
@@ -264,13 +262,13 @@
 2. **The board's words:** "calculate the magnitude of the force exerted by wire A on a ..." (1), "find : ... the force acting per unit length on B" (1).
 3. **Value points:** Explain the nature of the force between parallel currents: one conductor feels a force due to the magnetic field of the other (1/2); the force is attractive for currents in the same direction and repulsive for opposite currents (1/2).
 4. **Twists:**
-    - explain or give reason (3): Board 2024 · 55/2/1 · Q25A(d1)
+    - explain or give reason (3): Board 2024 · 55/2/1 · Q25A (part 1)
     - numerical (6): Board 2023 · 55/4/2 · Q29(b)
     - MCQ (9): Compartment 2025 · 55/S/1 · Q11
     - 3 more forms in the Bank: assertion-reason (1), derivation / show that (6), define or state (1)
 5. **Traps:** Missing the force value or the 1 m spacing in the definition (SQP 2025-26 Q20(I)) · 1/2 deducted if the direction of the force on conductor B is not shown.
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2024 · 55/2/1 · Q25A(d2) [2.5]: (a) ... Obtain an expression for the magnitude of the force between the two conductors. Hence define one ampere. (scheme lines in the Bank)
+7. **Model question:** Board 2024 · 55/2/1 · Q25A (part 2) [2.5]: (a) ... Obtain an expression for the magnitude of the force between the two conductors. Hence define one ampere. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 40, this idea 0.7 marks, in 4 of 5 years).
 
 
@@ -283,8 +281,8 @@
 3. **Value points:** Find the magnetic moment of a loop or orbiting electron: vec(m) = N*I*vec(A) = N*I*|A|*n^ (1/2); substitution (1/2); value with unit A m^2, as a vector when n^ is given (1/2); for an orbiting electron, first I = e*f (1/2, 1/2).
 4. **Twists:**
     - draw a diagram (1): Board 2023 · 55/1/1 · Q32A(i-d3)
-    - define or state (4): Board 2024 · 55/3/3 · Q23(d2)
-    - numerical (6): Compartment 2025 · 55/S/1 · Q28(a)
+    - define or state (4): Board 2024 · 55/3/3 · Q23 (part 2)
+    - numerical (6): the model question
     - 4 more forms in the Bank: assertion-reason (1), MCQ (9), explain or give reason (1), derivation / show that (7)
 5. **Traps:** the half mark is given to each student if it is not attempted (scheme note, 2024 55/3/3 Q23).
 6. **Not asked in:** 2022.
@@ -307,7 +305,6 @@
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2024 · 55/2/1 · Q25B [3]: (b) Obtain an expression for the torque vec(tau) acting on a current carrying loop in a uniform magnetic field vec(B). ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 53, this idea 0.7 marks, in 4 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** Board 2025 · 55/7/1 · Q23B(ii): the loop of (i) in a uniform magnetic field vec(B); ... | the model question
 
 
@@ -333,7 +330,6 @@
     - solving (1) & (2): G = R_1 - 2R_2 **[0.5]**
     - R_3 = 2V/I_g - G (3); solving using eq (1) & (3): R_3 = 3R_1 - 2R_2 **[0.5]**
 8. **2027 watch:** HIGH (topic 29, this idea 0.8 marks, in 4 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** Compartment 2026 · 55/7/2 · Q26(b): galvanometer G = 100 ohm; full-scale current 5 mA; voltmeter range 0 ... | the model question | Board 2024 · 55/2/1 · Q32B(ii): G = 15 ohm; full-scale current I_g = 20 mA; voltmeter range 0 to 100 V
 
 ### 19. Moving coil galvanometer and its sensitivity
@@ -344,27 +340,26 @@
 4. **Twists:**
     - explain or give reason (9): Board 2025 · 55/7/1 · Q32A(i-d2-i)
     - device (principle, working) (4): Board 2023 · 55/3/1 · Q32A(ii-d2)
-    - define or state (3): Board 2025 · 55/7/1 · Q32A(ii-d1)
+    - define or state (3): the model question
     - 2 more forms in the Bank: assertion-reason (5), MCQ (6)
 5. **Traps:** Not saying why the field is radial (it makes the scale linear) (SQP 2025-26 Q33(I)(A)) · accepted alternative: the radial field gives the maximum torque (2025 55/7/1 Q32(a)(i)).
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2025 · 55/7/1 · Q32A(ii-d1) [1]: (a) (ii) Define current sensitivity of a galvanometer. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 62, this idea 0.5 marks, in 4 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2024 · 55/2/1 · Q32B(i-d1): (b) (i) What is current sensitivity of a galvanometer ?
 
 
 ## Practice sets by section
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
-- **§4.2** assertion-reason: Compartment 2023 · 55/C/1 · Q17; explain or give reason: Board 2024 · 55/5/1 · Q18(d2); define or state: Board 2023 · 55/5/1 · Q23A(d1); derivation / show that: Board 2024 · 55/5/1 · Q18(d1); MCQ: Board 2024 · 55/1/1 · Q5; numerical: Board 2024 · 55/1/1 · Q24(b).
-- **§4.3** assertion-reason: Board 2025 · 55/7/1 · Q13; explain or give reason: Compartment 2026 · 55/7/1 · Q26(b); draw a diagram: Board 2024 · 55/5/3 · Q27(b); derivation / show that: Board 2023 · 55/5/1 · Q23A(d3); MCQ: Board 2024 · 55/1/3 · Q4; numerical: Compartment 2025 · 55/S/1 · Q25B(i).
+- **§4.2** assertion-reason: Compartment 2023 · 55/C/1 · Q17; explain or give reason: Board 2024 · 55/5/1 · Q18 (part 2); define or state: Board 2023 · 55/5/1 · Q23A (part 1); derivation / show that: Board 2024 · 55/5/1 · Q18 (part 1); MCQ: Board 2024 · 55/1/1 · Q5; numerical: Board 2024 · 55/1/1 · Q24(b).
+- **§4.3** assertion-reason: Board 2025 · 55/7/1 · Q13; explain or give reason: Compartment 2026 · 55/7/1 · Q26(b); draw a diagram: Board 2024 · 55/5/3 · Q27(b); derivation / show that: Board 2023 · 55/5/1 · Q23A (part 3); MCQ: Board 2024 · 55/1/3 · Q4; numerical: Compartment 2025 · 55/S/1 · Q25B(i).
 - **§4.4** define or state: Board 2025 · 55/7/1 · Q23A(i).
 - **§4.5** derivation / show that: Board 2023 · 55/1/1 · Q32A(i-d2); MCQ: Board 2024 · 55/1/2 · Q4; numerical: Compartment 2026 · 55/7/1 · Q19.
 - **§4.6** define or state: Board 2025 · 55/7/1 · Q32B(i-I); MCQ: Compartment 2026 · 55/7/1 · Q3; numerical: Board 2024 · 55/5/1 · Q24B(ii).
 - **§4.7** assertion-reason: Compartment 2023 · 55/C/2 · Q17; explain or give reason: Board 2025 · 55/7/1 · Q32B(i-II); derivation / show that: Compartment 2026 · 55/7/1 · Q26(a).
-- **§4.8** assertion-reason: Board 2024 · 55/1/1 · Q15; explain or give reason: Board 2024 · 55/2/1 · Q25A(d1); derivation / show that: Board 2024 · 55/3/1 · Q23(d2); MCQ: Compartment 2025 · 55/S/1 · Q11; numerical: Board 2023 · 55/4/2 · Q29(b).
-- **§4.9** define or state: Board 2024 · 55/3/3 · Q23(d2); draw a diagram: Board 2023 · 55/1/1 · Q32A(i-d3); derivation / show that: Compartment 2026 · 55/7/3 · Q17; MCQ: Board 2024 · 55/2/1 · Q3; numerical: Board 2024 · 55/1/3 · Q24(b).
+- **§4.8** assertion-reason: Board 2024 · 55/1/1 · Q15; explain or give reason: Board 2024 · 55/2/1 · Q25A (part 1); derivation / show that: Board 2024 · 55/3/1 · Q23 (part 2); MCQ: Compartment 2025 · 55/S/1 · Q11; numerical: Board 2023 · 55/4/2 · Q29(b).
+- **§4.9** define or state: Board 2024 · 55/3/3 · Q23 (part 2); draw a diagram: Board 2023 · 55/1/1 · Q32A(i-d3); derivation / show that: Compartment 2026 · 55/7/3 · Q17; MCQ: Board 2024 · 55/2/1 · Q3; numerical: Board 2024 · 55/1/3 · Q24(b).
 - **§4.10** assertion-reason: Compartment 2024 · 55/S/1 · Q14; explain or give reason: Board 2025 · 55/7/1 · Q32A(i-d2-i); define or state: Board 2025 · 55/7/1 · Q32A(ii-d1); device (principle, working): Board 2023 · 55/3/1 · Q32A(ii-d2); MCQ: Compartment 2025 · 55/S/1 · Q7; numerical: Compartment 2024 · 55/S/1 · Q27(b).
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)

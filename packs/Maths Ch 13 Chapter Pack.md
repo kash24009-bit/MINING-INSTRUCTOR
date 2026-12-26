@@ -98,7 +98,7 @@
 ### 3. Conditional probability by counting: P(E|F) = n(E ∩ F)/n(F)
 
 1. **Weight:** asked 8 times in 3 of 4 mined years (2023, 2025, 2026), in 11 of 75 papers, 14 marks in all; VI papers only: 2; sample papers: 1.
-2. **The board's words:** "find" (3), "find the probability that" (1), "if ... then the probability that ... is" (1), "the probability that ... is" (1).
+2. **The board's words:** "find" (3), "find the probability that" (1), "if ... then the probability that ... is" (1), "what is the probability that" (1).
 3. **Value points:** Find a conditional probability by counting the outcomes of an experiment: sample space or the outcomes of the experiment listed (1); probabilities of both events together and of the given event, from the counted outcomes (1); conditional probability as the probability of both over that of the given event, evaluated (1).
 4. **Twists:**
     - MCQ (4): SQP 2026-27 · Q17 [1]: A die is thrown twice. What is the probability that at least one ...

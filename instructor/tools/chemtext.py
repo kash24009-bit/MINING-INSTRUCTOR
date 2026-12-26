@@ -16,7 +16,7 @@ A fraction a/b is stacked only when it can't be misread; its own brackets then g
 import collections, functools, html as _h, re, sys
 
 GREEK = dict(alpha='α', beta='β', gamma='γ', Gamma='Γ', delta='δ', Delta='Δ', epsilon='ε', eta='η', theta='θ', Theta='Θ', kappa='κ', Lambda='Λ', mu='μ', nu='ν', xi='ξ', pi='π',
-             rho='ρ', sigma='σ', Sigma='Σ', tau='τ', phi='φ', Phi='Φ', chi='χ', psi='ψ', Psi='Ψ', omega='ω', Omega='Ω', **{'lambda': 'λ'})
+             Pi='Π', rho='ρ', sigma='σ', Sigma='Σ', tau='τ', phi='φ', Phi='Φ', chi='χ', psi='ψ', Psi='Ψ', omega='ω', Omega='Ω', **{'lambda': 'λ'})
 GTEX = {g: '\\' + g for g in GREEK}; GTEX['epsilon'] = '\\varepsilon'
 GSIGN = {v: GTEX[g] + ' ' for g, v in GREEK.items()}
 GN = '|'.join(sorted(GREEK, key=len, reverse=True))
@@ -40,6 +40,13 @@ KSET = set('Ea Ecell Ka Kb Kc Kf KH KC Kw Ksp Kp Tb Tf T1 T2 wA wB MA MB WA WB k
 PROD = re.compile(r'(?:RT|nF|nRT|i?CRT|nFE|PV|RA|kt)(?![A-Za-z0-9_^°])'); GLUE = re.compile(r'(?:nF|n|i|A)(?=E0|E_|E°|K_[bf]|Kb|Kf|CRT|e\^\()')
 OPS = {'+': '+', '-': '-', '=': '=', '<': '<', '>': '>', '<=': '\\le ', '>=': '\\ge ', '!=': '\\ne ', '=>': '\\Rightarrow ', '+-': '\\pm ', '/': '/', '*': '*', '~': '\\sim '}
 REL = {'=', '<', '>', '<=', '>=', '!=', '=>', '~'}
+# single letters that are words, not symbols: w.r.t, i.e, d-d, o/p directing, "o and p-…", OR, the paper's, "for a d^4 ion"
+LETTERS = re.compile(r"(?<![\w.])(?:[a-z]\.){1,4}[a-z](?![A-Za-z\d^_])|(?<![\w^)-])(?:[spdf]-[spdf]|[omp]/[omp])(?![A-Za-z\d^_(/-])|(?<!\w)[omp](?= (?:and|or) [omp]-)"
+                     r"|(?<![\w=-])OR(?![\w(^])|(?<=[A-Za-z]')[a-z](?![A-Za-z\d^_])|(?<=[a-z] )a(?= [^\s=+*/<>x),;:.-])")
+HYB = re.compile(r'(?:(d)\^?([23]?)(sp)\^?([23])|(sp)\^?([23])(d)\^?([23]?))(?![\w^(])')               # d2sp3, dsp2, sp3d2 without the raising sign
+NAMED = re.compile(r'([CB])_(\d{1,2})(?: ?- ?C_(\d{1,2}))?(?![\w^])(?! ?(?:=|x |V))|C_sp([23])(?![\w^])(?: ?- ?([A-Z][a-z]?)(?![\w^]))?')     # carbon 1 of a ring, C1-C4, vitamin B12, an sp2 carbon: names, not quantities
+LT = r'(?:[A-EMQXYZ]\d?)'; GEN = re.compile(r'((?=[A-Z\d]*[2-9])%s*A[2-9]?%s*|[ADE][2-9]?(?=\s?\((?:s|l|g|aq)\)))(?![\w^\'"*])' % (LT, LT))      # a molecule of letters: A2, A2B3, A(g)
+ATOMIC = re.compile(r'(?i)\bat(?:omic|\.) ?(?:no|num|mass|wt|weight)')
 esc = lambda s: _h.escape(s, quote=False)
 
 
@@ -120,16 +127,26 @@ def body(s, i, shut=''):
         elif c == ' ' and last == 'atom' and re.compile(r' [-=] [A-Z(]').match(s, k):
             left, right, b = s[i:k], s[k + 3:], s[k + 1]
             ok = re.search(r'(?:C|CH|CH2|CH3|C6H5|C6H4|C2H5|CO|NH|R|Ar|\)\d?C)$', left) and re.match(r'(?:C(?![a-z])|\(C|O(?![a-z])|N(?![a-z]))' if b == '=' else r'(?:C(?![a-z])|\(C|Cl|Br|I|F|X|O|N)(?![a-z])', right)
-            if ok and (b == '-' or left != 'C' and len(left) > 1 or re.match(r'C(?![A-Za-z\d])', right)):
+            if ok and (b == '-' or left != 'C' and len(left) > 1 or re.match(r'C(?![A-Za-z\d])', right)) or b == '-' and _dash(left, right):
                 x += '\\bond{%s}' % b; k += 3; strong = True; last = 'bond'; continue
             break
-        elif c in ' .' and strong and n > 1 and last == 'atom' and not shut and re.compile(r'(?: \. ?|\.)\d+(?:H2O|NH3|KCl|NaCl|CO2)(?![A-Za-z\d])').match(s, k):
-            m = re.compile(r' ?\. ?(\d+)').match(s, k); x += '.' + m.group(1); k = m.end(); last = 'bond'; continue
+        elif c in ' .' and strong and n > 1 and last == 'atom' and not shut and WATER.match(s, k):
+            m = re.compile(r' ?[.·] ?(\d*)').match(s, k); x += '.' + m.group(1); k = m.end(); last = 'bond'; continue
         else:
             break
         if not shut and last == 'atom' and _fits(s, k, n, strong):
             best = (k, x, n, strong)
     return None if shut else best
+
+
+WATER = re.compile(r'(?:(?: [.·] ?|[.·])\d+|(?: [.·] |[.·]))(?:H2O|NH3|KCl|NaCl|CO2|HCl)(?![A-Za-z\d])')          # the dot of a hydrate, spaced or not
+
+
+def _dash(left, right):
+    """a dash between two formulae with a space on each side is a bond or a hyphen (O - CH3, Pd - BaSO4, H2 - O2), never a minus"""
+    a = re.split(r' [-=] ', left)[-1]; r = body(right, 0) if ATOM.match(right) or right[0] == '(' else None; b = right[:r[0]] if r else ''
+    real = lambda q: len(re.findall(r'[A-Z]', q)) > 1 or re.search(r'[A-Z][a-z]?\d|[+-]$', q) or q in ELEM - {'B', 'C', 'V', 'W', 'Y', 'U', 'P'} or q in GROUP - {'M', 'L'}
+    return bool(b) and a not in STOP and b not in STOP and bool(real(a)) and bool(real(b))
 
 
 def species(s, i, first=True):
@@ -144,11 +161,11 @@ def species(s, i, first=True):
     elif s[k] in '-=>' and s[k + 1:k + 2] and (ATOM.match(s, k + 1) or s[k + 1] in '([' and s[k] == '-') and not (s[k] == '>' and s[k + 1] not in 'CN'):
         lead = s[k]; pre += '{%s}' % lead; k += 1
     m2 = re.compile(r'[1-9]\d*(?=[A-Z(\[])').match(s, k); co = m2.group() if m2 and not lead == '>' else ''; k += len(co)
-    r = body(s, k)
+    g = GEN.match(s, k) if not lead else None; r = (g.end(), g.group(), 2, True) if g else body(s, k)
     if not r:
         return None
-    end, x, n, strong = r; core = s[k:end]; st = STATE.match(s, end)
-    if n < 2 and not strong and not (st and core not in ('I',)) and not (lead in ('=', '>') and core in ('O', 'N', 'C', 'S')):
+    end, x, n, strong = r; core = s[k:end]; st = STATE.match(s, end); fall = re.compile(r' ?\((down|up) arrow\)').match(s, st.end() if st else end)      # a precipitate, a gas
+    if n < 2 and not strong and not ((st or fall) and core not in ('I',)) and not (lead in ('=', '>') and core in ('O', 'N', 'C', 'S')):
         return None
     if core in STOP or m and not strong and n < 2 or lead == '-' and co and not strong and n < 2:
         return None
@@ -158,6 +175,8 @@ def species(s, i, first=True):
     x = pre + '\\ce{%s}' % (co + x)
     if st:
         x += ('\\,' if s[end] == ' ' else '') + '\\mathrm{(%s)}' % st.group(1); end = st.end()
+    if fall:
+        x += '\\%sarrow ' % fall.group(1); end = fall.end()
     m = re.compile(r'<(?=[\s);,]|$)').match(s, end)
     if m and core[-1:] in 'C+' and ('>' in s[i:end] or '^+' in core[-3:]):
         x += '{<}'; end += 1
@@ -182,9 +201,10 @@ def _index(s, k, base):
     if base in ('E', 'lambda', 'Lambda'):
         r = body(s, k)
         if r and re.search(r'[\d^+]|[A-Z].*[A-Z]', s[k:r[0]]):
-            end, x = r[0], '\\ce{%s}' % r[1]; m = re.compile(r'[/|]').match(s, end); q = m and base == 'E' and re.compile(r'[A-Z][A-Za-z\d]*(?:\^\d*[+-])?').match(s, end + 1)
+            end, x = r[0], '\\ce{%s}' % r[1]; m = re.compile(r'([/|])| / (?=([A-Z][a-z]?)(?![A-Za-z]))').match(s, end); at = m.end() if m else end
+            q = m and base == 'E' and (not m.group(2) or s[k:end].startswith(m.group(2))) and re.compile(r'[A-Z][A-Za-z\d]*(?:\^\d*[+-])?').match(s, at)
             if q:
-                w = body(s, end + 1); x += m.group() + ('\\ce{%s}' % w[1] if w else mixed(q.group())); end = w[0] if w else q.end()
+                w = body(s, at); x += m.group().strip() + ('\\ce{%s}' % w[1] if w else mixed(q.group())); end = w[0] if w else q.end()
             return end, x
         m = re.compile(r'([a-z]{1,2})\^(\d[+-])/([A-Z][a-z]?)').match(s, k)
         if m:
@@ -233,7 +253,10 @@ def symbol(s, i):
     if m:
         return m.end(), up('%s^{%s}' % ((m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4)))), 'sym'
     for rx, f in ((r'S_?N([12])(?!\d)', lambda q: up('S_{N}%s' % q.group(1))), (r'(\d*)e(?:\^-(?!\d)|(?<=\de)-(?!\w))', lambda q: q.group(1) + up('e^{-}')), (r'G\*(?=[\s)/=;,.]|$)', lambda q: 'G^{*}'),
-                  (r'pK_?([ab])(?![a-z])', lambda q: '\\mathrm{p}K_{\\mathrm{%s}}' % q.group(1)), (r'([Rr]ate)_(\d)(?!\d)', lambda q: '\\text{%s}_{%s}' % q.groups())):
+                  (r'pK_?([ab])(?![a-z])', lambda q: '\\mathrm{p}K_{\\mathrm{%s}}' % q.group(1)), (r'([Rr]ate)_(\d)(?!\d)', lambda q: '\\text{%s}_{%s}' % q.groups()),
+                  (HYB, lambda q: up(''.join('^{%s}' % g if g.isdigit() else g for g in q.groups() if g))),
+                  (NAMED, lambda q: '\\mathrm{C}_{\\mathrm{sp^{%s}}}' % q.group(4) + ('\\text{–}\\mathrm{%s}' % q.group(5) if q.group(5) else '') if q.group(4)
+                   else '\\mathrm{%s}_{%s}' % q.groups()[:2] + ('\\text{–}\\mathrm{C}_{%s}' % q.group(3) if q.group(3) else ''))):
         m = re.compile(rx).match(s, i)
         if m:
             return m.end(), f(m), 'sym'
@@ -248,6 +271,9 @@ def symbol(s, i):
         x += '^{\\circ}'; k += 1; kind = 'sym'; nought = True; m = re.compile(r'(cell|anode|cathode)(?![a-z])', re.I).match(s, k)
         if m:
             x += '_{%s}' % up(m.group(1)); k = m.end()
+        m = re.compile(r' ([A-Z][a-z]?\d?\^\d?\+) ?/ ?([A-Z][a-z]?\d?)(?![\w^])').match(s, k) if b == 'E' and not m else None               # E0 Zn^2+ / Zn
+        if m:
+            x += '_{\\ce{%s}/\\ce{%s}}' % (re.sub(r'\^(\d?\+)', r'^{\1}', m.group(1)), m.group(2)); k = m.end()
     elif not kind and s[k:k + 1].isalnum():
         return None
     seen = ''
@@ -300,13 +326,16 @@ def stand(c):
 
 def arrow(s, i):
     """(end, TeX) of the arrow at s[i], its condition above or below it"""
+    m = re.compile(r'-\((?:down|up)ward arrow\)->').match(s, i)                                            # only the way it runs on the page
+    if m:
+        return m.end(), '\\longrightarrow '
     for a, z, t in (('-[', ']->', 'right'), ('-[', ']<=>', 'eq'), ('<=>[', ']', 'eq'), ('<=[', ']=>', 'eq'), ('<-[', ']-', 'left'), ('-(', ')->', 'right')):
         if s.startswith(a, i):
             j = close(s, i + len(a) - 1)
             if j > 0 and s.startswith(z, j):
                 o, u = stand(s[i + len(a):j]); o = '(%s)' % o if a == '-(' else o
                 return j + len(z), '\\x%s%s{\\;%s\\;}' % ({'right': 'rightarrow', 'left': 'leftarrow', 'eq': 'rightleftharpoons'}[t], '[\\;%s\\;]' % mixed(u) if u else '', mixed(o))
-    for a, x in (('<=>', '\\ce{<=>}'), ('<->', '\\longleftrightarrow '), ('->', '\\longrightarrow '), ('<-', '\\longleftarrow ')):
+    for a, x in (('<=>', '\\mathrel{\\ce{<=>}}'), ('<->', '\\longleftrightarrow '), ('->', '\\longrightarrow '), ('<-', '\\longleftarrow ')):
         if s.startswith(a, i) and not (a == '<-' and s[i + 2:i + 3].isdigit()):
             return i + len(a), x
 
@@ -345,12 +374,17 @@ def lex(s):
                 out.append(T('end', '', sp))
             break
         p = s[j - 1] if j else ' '; c = s[j]; t = None; free = glue or not (p.isalnum() or p in '_^'); word = p == '-' and s[j - 2:j - 1].islower() and j > 1 and s[j - 3:j - 2].isalpha(); glue = False
-        r = arrow(s, j) if c in '-<' else None
+        r = arrow(s, j) if c in '-<' else None; w = LETTERS.match(s, j) if c.isalpha() else None
+        if c == '(' and not r:
+            m = re.compile(r'\((down|up)ward arrow\)').match(s, j); r = (m.end(), '\\%sarrow ' % m.group(1)) if m else None
         if r:
             t = T('arr', s[j:r[0]], sp, r[1], True)
+        elif w:
+            t = T('word', w.group(), sp, w.group())
         elif c == '_' and re.compile(r'_{2,}').match(s, j):
             t = T('pun', re.compile(r'_+').match(s, j).group(), sp)
         elif free:
+            after = after or c in 'VJK' and re.search(r'\([-+\d.\sxX*/()]*\d[-+\d.\sxX*/()]*\)$', s[:j]) is not None               # (0.34 + 0.76)V
             u = units(s, j, after and not word) if c.isalpha() and not word else None
             r = None if u else symbol(s, j) if re.compile(r'S_?N[12]|\d?[spdf]\^|\d+e\^?-(?!\d)|3d\d|d_|[EGHSTpP]0|K_|P_|C_|V_|W_|B_|H_|S_|I_|[KTWMkxywQE](?:a|b|c|f|cell)(?![A-Za-z0-9])').match(s, j) and not word else None
             q = None if u or r else species(s, j) if re.compile(r"[A-Z(\[\-=>^\d]|(?:[ompn]|cis|trans|tert|sec|iso)-[A-Z(\[]").match(s, j) else None
@@ -374,11 +408,13 @@ def lex(s):
                     t = T('prod', g.group(), sp, g.group()); glue = True
                 elif re.compile(r'd(?:t|x)(?![a-z])').match(s, j) and p == '/':
                     t = T('let', s[j:j + 2], sp, '\\mathrm{d}' + s[j + 1])
+                elif c == 'd' and s[j + 1:j + 2] == '[':
+                    t = T('let', 'd', sp, '\\mathrm{d}')
                 elif s.startswith('sqrt(', j) and close(s, j + 4) > 0:
                     e = close(s, j + 4); t = T('sym', s[j:e + 1], sp, '\\sqrt{%s}' % mixed(s[j + 5:e]), True)
                 else:
-                    m = re.compile(r'(?:%s)(?![A-Za-z\d])' % ATOM.pattern).match(s, j)
-                    t = T('el', m.group(), sp, '\\ce{%s}' % m.group()) if m and not word and (len(m.group()) > 1 and m.group() not in WORDY) else None
+                    m = re.compile(r'(?:%s)(?![A-Za-z\d])' % ATOM.pattern).match(s, j); named = m and re.compile(r'[HCNOFPSKVIBUWY] ?= ?\d').match(s, j) and ATOMIC.search(s)      # atomic number : V = 23
+                    t = T('el', m.group(), sp, '\\ce{%s}' % m.group()) if m and not word and (len(m.group()) > 1 and m.group() not in WORDY or named) else None
         if t is None and (c.isdigit() or c == '.' and s[j + 1:j + 2].isdigit() and not p.isalnum()):
             m = NUM.match(s, j); t = T('num', m.group(), sp, number(m.group()), 'e' in m.group()); glue = True
             r = re.compile(r' ?deg(?: ?C)?(?![a-z])').match(s, m.end())
@@ -436,7 +472,7 @@ class Conv:
         if t.v == 'x' and not b.sp and b.k == 'num' and (a.k == 'num' or a.v in '½¼'):
             return True
         left = a.k in ('num', 'sym', 'unit', 'let', 'greek', 'prod', 'conc') or a.v in (')', ']', '½') or a.k == 'word' and b.k in ('num', 'word') and a.v[0].isupper()
-        right = b.k in ('num', 'sym', 'greek', 'prod', 'conc') or b.k == 'let' and b.v != 'x' or b.v in ('(', '[') and (b.m > 0 and not any(q.k == 'word' for q in self.t[i + 2:b.m])) or b.k == 'word' and a.k == 'word' and b.v[0].isupper()
+        right = b.k in ('num', 'sym', 'greek', 'prod', 'conc', 'fn') or b.k == 'let' and (b.v != 'x' or a.v != 'x' and self.tok(i + 2).v == '=') or b.v in ('(', '[') and (b.m > 0 and not any(q.k == 'word' for q in self.t[i + 2:b.m])) or b.k == 'word' and a.k == 'word' and b.v[0].isupper()
         return bool(t.sp and b.sp and left and right and not (t.v == 'X' and not (a.k in ('num',) or a.v == ')')))
 
     def factor(self, i, hi):
@@ -509,6 +545,28 @@ class Conv:
             return not self.label(j) and p.k != 'num' or t.v == '(' and p.k == 'num' and (t.m > j + 2 or '.' in self.tok(j + 1).v)
         return True
 
+    def either(self, j):
+        """the slash at token j, a space on each side, means "or": it stands between two whole values, two labels or two equations, not in a fraction"""
+        t, a, b = self.tok(j), self.tok(j - 1), self.tok(j + 1)
+        if t.v != '/' or not (t.sp and b.sp):
+            return False
+        one = lambda q: q.k in ('let', 'el') and len(q.v) == 1 and q.v.isupper()
+        if one(a) and one(b) or a.v == ')' and b.v == '(' and a.m == j - 3 and b.m == j + 3 and one(self.tok(j - 2)) and one(self.tok(j + 2)):      # Vitamin B / C, (A) / (B)
+            return True
+        i, k = j - 1, j + 1 + (b.v in ('+', '-') and self.tok(j + 2).k == 'num'); times = lambda q: self.tok(q).v == '*' or self.is_x(q)
+        while self.tok(i).k in ('num', 'unit'):
+            i -= 1
+        right = self.tok(k).k == 'num'
+        if right and i < j - 1:                                                                         # 373.15 + 0.34 / 373 + 0.34; 0.139 / 1.39e-1
+            while self.tok(k).k in ('num', 'unit'):
+                k += 1
+            return not (times(i) and times(k))
+        c = next((q for q in range(j + 1, len(self.t)) if self.t[q].k == 'op' and self.t[q].v in REL or self.t[q].k == 'word' or self.t[q].v == ';'), None)
+        if c is None or self.t[c].v not in REL:
+            return False
+        r = next((q for q in range(j - 1, -1, -1) if self.t[q].k == 'op' and self.t[q].v in REL), -1); d = next((q for q in range(r - 1, -1, -1) if self.t[q].k in ('word', 'op') and self.t[q].v not in '+-' or self.t[q].v in ';,'), -1)
+        return r > 0 and (b.k == 'fn' or self.t[c].v != '=' or i < j - 1 or b.v == self.tok(d + 1).v or r < j - 2)          # an equation of its own: k = … / ln k = …
+
     def chain(self, j, hi):
         ns = []
         while j < hi and (not ns or self.joins(ns[-1], j, hi)):
@@ -532,7 +590,7 @@ class Conv:
             return None
         items = [cs]; ops = []; j = cs[-1].j
         while j < hi:
-            t = self.tok(j); op = '×' if self.is_x(j) and t.v == 'x' else 'X' if self.is_x(j) else t.v if t.k == 'op' and t.v in '*/' else None
+            t = self.tok(j); op = '×' if self.is_x(j) and t.v == 'x' else 'X' if self.is_x(j) else t.v if t.k == 'op' and t.v in '*/' and not self.either(j) else None
             c = self.chain(j + 1, hi) if op else None
             if not c or op == '/' and self.tok(j + 1).k == 'op':
                 break
@@ -562,7 +620,7 @@ class Conv:
 
     def stack(self, items, ops, k):
         L, R = items[k], items[k + 1]; before = ops[k - 1].strip() if k else ''; behind = ops[k + 1].strip() if k + 1 < len(ops) else ''
-        if before == '/' or behind == '/' or behind and R[-1].g is None and R[-1].x[-1:] != ']':
+        if before == '/' or behind == '/' or behind and R[-1].g is None and R[-1].x[-1:] != ']' and not (behind == '×' and items[k + 2][0].k == 'fn'):
             return False
         if all(n.k in ('spe', 'el') for n in L + R) or any(n.k in ('unit', 'spe', 'el') for n in L):
             return False
@@ -608,6 +666,8 @@ class Conv:
         if r is None and not self.runs and t.x and t.s and t.k not in ('fn', 'arr'):
             r = N(t.x, i + 1, t.k, True)
         prev = self.tok(i - 1).k == 'arr'
+        if r and r.rel and all(q.k == 'let' and q.v.isupper() or q.k == 'op' and q.v in REL for q in self.t[i:r.j]):              # an order of compounds A > B > C, a pair of bases
+            self.chem = True; r = self.expr(i, len(self.t), True); self.chem = False
         if r is None:
             return ('\\,' + t.x.strip() + '\\,', i + 1) if t.k == 'arr' else None
         z = self.tok(r.j); arr = z.k == 'arr' and self.runs
@@ -627,8 +687,13 @@ class Conv:
             t = self.t[i]; r = self.run(i)
             if r:
                 out += [('t', t.sp), ('x', r[0])]; i = r[1]; continue
-            v = GREEK[t.v] if t.k == 'greek' else '×' if t.v == 'x' and self.is_x(i) else t.v
+            v = GREEK[t.v] if t.k == 'greek' else '×' if t.v == 'x' and self.is_x(i) else '∞' if t.v == 'infinity' and self.tok(i - 1).v in ('->', '=') else t.v
             v = re.sub(r' ?deg ?C$', ' °C' if t.k == 'num' else '°C', re.sub(r' ?deg$', '°', v)) if t.k in ('num', 'unit') else {'<=': '≤', '>=': '≥', '!=': '≠', '=>': '⇒', '+-': '±'}.get(v, v) if t.k == 'op' else v
+            if v == '/' and self.either(i) and not re.fullmatch(r'[A-Z]', self.tok(i + 1).v) and self.tok(i + 1).v != '(':
+                v = '\u2002/\u2002'                                                                     # wide apart: 373.15 + 0.34  /  373 + 0.34
+            n = self.tok(i + 1)
+            if v == '-' and self.tok(i - 1).k in ('num', 'unit') and n.k == 'num' and bool(t.sp) != bool(n.sp):              # 273.0- 1.57
+                t.sp = n.sp = ' '
             if v == '-' and (self.tok(i + 1).k == 'num' and not self.tok(i + 1).sp and (t.sp or not i or self.tok(i - 1).v in ('(', '[', '='))):
                 v = '−'
             elif v == '-' and t.sp and self.tok(i + 1).sp and i and {self.tok(i - 1).k, self.tok(i + 1).k} != {'num', 'word'}:      # 1 - chloro keeps its hyphen
@@ -645,9 +710,141 @@ class Conv:
         return res
 
 
+def ready(s):
+    """the vault's shorthand made plain before it is read: Pi and Pt of a gas reaction are pressures with an index (Pi of a solution, with RT, is the
+    Greek letter); the way an arrow runs on the page isn't told"""
+    if re.search(r'(?<![A-Za-z_])Pi(?: ?[-,/)]| atm)', s) and not re.search(r'R ?T(?!\w)', s):
+        s = re.sub(r'(?<![A-Za-z_^\[])P([it])(?![\w^(])', r'P_\1', s)
+    return re.sub(r' ?\(arrow (?:down|up|to the (?:left|right))\)', '', s)
+
+
+# -------------------------------------------------------------------------------------------- lines of their own and tables, as the board prints them
+# Checked against the 72 question papers with a text layer: a reaction or a cell after a colon stands on a line of its own (303 of 309), one after the word
+# "reaction" only when it is made of real formulae and the sentence doesn't go on with a comma (23 of 23, the others 0 of 37); "Given" with its values opens a line.
+CUE = re.compile(r'(?i)\b(?:following|below|given|occurs?|takes? place|represented|shown|as)\b[^:]*$'); GIVEN = re.compile(r'(?<!\w)[(\[]?Given\b(?: that)?(?= ?:| (?:[A-Z]\S* ?[=(]|E0|T0|K_|log|k ))')
+STEP = re.compile(r'(?<![\w(\[])Step ?-? ?(?:I|II|III|IV|V|[1-5]) ?:'); LABEL = re.compile(r'[ivx]+|[IVX]+|[a-hA-H]|\d'); WD = re.compile(r'[A-Za-z]{2,}')
+ENDS = re.compile(r"(?i)(?:(?:other|main|major|minor) )?products?\b|heat\b|light\b|energy\b|'[A-Z]'")
+BLOCK = '<span style="display:block;margin:.6mm 0 .6mm 6mm;text-indent:0">%s</span>'
+
+
+def _said(t, a, b):
+    return ''.join(q.sp + q.v for q in t[a:b]).strip()
+
+
+def _scan(t, j):
+    """(end, kind) of the reaction, cell, order or equation that starts at token j and ends before the token end; kind 'arrow', 'cell', 'order', 'eq'"""
+    a, arr, cell, rel, eq, n = j, 0, 0, 0, 0, len(t)
+    while j < n and t[j].k != 'end':
+        y, p = t[j], t[j - 1] if j > a else END; open_ = p.k == 'arr' or p.v == '+'
+        if y.k == 'word' or y.v == "'":
+            w = j                                                                                                     # Ethanal -[…]-> …, … -> Products
+            while w < n and w < j + 6 and (t[w].k in ('word', 'num', 'let') or t[w].v in ('-', ',') and not t[w].sp):
+                w += 1
+            if (j == a or open_) and w < n and (t[w].k == 'arr' or t[w].v == '+' and t[w].sp):
+                j = w; continue
+            m = ENDS.match(_said(t, j, j + 4)) if open_ else None
+            if not m:
+                break
+            q = j
+            while len(_said(t, j, q)) < m.end():
+                q += 1
+            j = q; continue
+        if y.k == 'let' and y.v.islower() and y.v not in 'xn':
+            break
+        if y.k == 'pun':
+            if y.v in '([' and y.m > 0:
+                inner = _said(t, j + 1, y.m)
+                if y.sp and (LABEL.fullmatch(inner) or re.match(r'Given|[Tt]able|Atomic|At\.', inner) or len(re.findall(r'[a-z]{3,}', inner)) > 3 and 'drawn' not in inner):
+                    break
+                j = y.m + 1; continue
+            if y.v in ('|', '||') or y.v == '?' and open_ or re.fullmatch('_+', y.v):
+                cell += y.v == '||'; j += 1; continue
+            if y.v in ',;':
+                r = _scan(t, j + 1) if j + 1 < n and t[j + 1].k != 'word' else None
+                if r and r[1] in ('arrow', 'eq'):
+                    j = r[0]; arr += r[1] == 'arrow'; continue
+                if cell and j + 1 < n and t[j + 1].k in ('spe', 'el'):
+                    j += 2; continue
+            break
+        arr += y.k == 'arr'; rel += y.v in ('<', '>'); eq += y.v == '='; j += 1
+    kind = 'arrow' if arr else 'cell' if cell else 'order' if rel > 1 else 'eq' if eq else ''
+    return (j, kind) if kind and j > a + 2 else None
+
+
+def _lines(s):
+    """[(displayed, text)]: the lines of a text; a displayed one is a reaction, a cell or an equation"""
+    t = lex(s); pos, q, shut, last, cut, show = [], 0, -1, 0, set(), []; steps = [m.start() for m in STEP.finditer(s)]
+    for x in t:
+        pos.append(q + len(x.sp)); q += len(x.sp) + len(x.v)
+    end = lambda j: pos[j - 1] + len(t[j - 1].v); top = []
+    for i, x in enumerate(t):
+        top.append(i > shut)
+        if x.k == 'pun' and x.v in '([' and x.m > shut:
+            shut = x.m
+
+    def display(i, j):
+        """the tokens i to j, a new line for each reaction in them"""
+        a = i
+        for k in range(i + 1, j):
+            if t[k - 1].v == ';' and any(q.k == 'arr' for q in t[a:k]) or t[k].k in ('spe', 'num') and t[k].sp and (t[k - 1].k == 'unit' or t[k - 1].v == ',' and t[k - 2].k == 'unit') and any(q.k == 'arr' for q in t[a:k]):
+                r = _scan(t, k)
+                if r and r[1] == 'arrow':
+                    show.append((pos[a], end(k))); a = k
+        show.append((pos[a], end(j)))
+    if len(steps) > 1:
+        cut |= set(steps)
+    for i, x in enumerate(t):
+        if not top[i] or show and pos[i] < show[-1][1]:
+            continue
+        lab = s[last:pos[i]].strip()
+        if x.v == ':':
+            r = _scan(t, i + 1) if i + 1 < len(t) else None
+            if r and (x.sp and len(WD.findall(lab)) > 3 or CUE.search(lab)) and not re.search(r'\bGiven(?: that)?$', lab):
+                j = r[0]; z = s[end(j):]
+                if (r[1] != 'eq' or re.match(r' [A-Z][a-z]+ ', z)) and not re.match(r' ?;', z):
+                    display(i + 1, j); a = 1
+                    while r and r[1] == 'arrow' and j + 2 < len(t) and t[j].v == '(' and t[j].m == j + 2 and LABEL.fullmatch(t[j + 1].v):     # … (I) … (II): the numbers of the equations
+                        w = _scan(t, j + 3); num = t[j + 1].v
+                        if not (w and w[1] == 'arrow') and num in ('I', '1', 'i', 'a', 'A'):
+                            break
+                        show[-1] = (show[-1][0], end(j + 3)); r = w; j += 3
+                        if r and r[1] == 'arrow':
+                            display(j, r[0]); j = r[0]
+            elif r and len(steps) > 1 and STEP.search(s[last:pos[i] + 1]) and not re.match(r' ?[;,(]| ?$', s[end(r[0]):]):
+                cut.add(end(r[0]))
+        elif x.v == 'reaction' and i + 1 < len(t):
+            r = _scan(t, i + 1); z = s[end(r[0]):].strip() if r else ''
+            if r and r[1] == 'arrow' and len(WD.findall(lab)) > 2 and len(WD.findall(z)) > 1 and z[0] not in ',;.' and any(q.k == 'spe' and re.search('[a-z]|H|O', q.v) for q in t[i + 1:r[0]]) \
+                    and not any(q.k in ('let', 'word') or q.k == 'spe' and GEN.fullmatch(q.v.lstrip('0123456789')) for q in t[i + 1:r[0]]):
+                display(i + 1, r[0])
+        if x.k == 'pun' and x.v in '.?;:':
+            last = pos[i] + 1
+    for m in GIVEN.finditer(s):
+        i = pos.index(m.start()) if m.start() in pos else -1
+        if i >= 0 and top[i] and WD.search(s[:m.start()]) and '=' in s[m.end():]:
+            cut.add(m.start())
+    out, a = [], 0
+    for b, e in show:                                                                                                  # what stands between the lines keeps its own breaks; a stop stays with its line
+        m = re.compile(r'(?: ?\(sic\b[^()]*\))? ?[.,;?](?= |$)|(?: ?\(sic\b[^()]*\))').match(s, e); e = m.end() if m else e
+        out.append((False, s[a:b])); out.append((True, s[b:e])); a = e
+    out.append((False, s[a:])); res = []; at = 0
+    for d, x in out:
+        c = [0] + sorted(p - at for p in cut if not d and 0 < p - at < len(x)) + [len(x)]
+        res += [(d, x[p:q].strip()) for p, q in zip(c, c[1:]) if x[p:q].strip()]; at += len(x)
+    return res
+
+
 def _build(text, way):
     if way == 2:
         return esc(text)
+    out = ''; was = True
+    for d, x in _lines(ready(text)):
+        out += ('' if d or was else '<br>') + (BLOCK % _set(x, way) if d else _set(x, way)); was = d
+    return out
+
+
+def _set(text, way):
+    """one line of the text as HTML"""
     out = []; P = Conv(text, way == 1, way == 0).pieces()
     for n, (k, v) in enumerate(P):
         if k == 'x':
@@ -701,6 +898,9 @@ def _vault(s):
             i += 1
     for a, b, g in (('-[', ']->', '→'), ('-[', ']<=>', '⇌'), ('<=>[', ']', '⇌'), ('<=[', ']=>', '⇌'), ('<-[', ']-', '←')):
         cond(a, b, g)
+    s = re.sub(r' ?\(arrow (?:down|up|to the left|to the right)\)', '', s); s = re.sub(r'-\((?:down|up)ward arrow\)->', '->', s)
+    s = re.sub(r'\(down(?:ward)? arrow\)', '↓', s); s = re.sub(r'\(up(?:ward)? arrow\)', '↑', s); s = re.sub(r'(-> ?|= ?)infinity(?![a-z])', r'\1∞', s)
+    s = s if 'RT' in s or 'R T' in s or not re.search(r'(?<![A-Za-z_])Pi(?: ?[-,/)]| atm)', s) else re.sub(r'(?<![A-Za-z_])Pi(?!\w)', 'P_i', s)
     s = re.sub(r'-(\([^()]*\))->', r'→\1', s); s = s.replace('<=>', '⇌').replace('<->', '↔').replace('->', '→'); s = re.sub(r'<-(?!\d)', '←', s).replace('=>', '⇒')
     s = re.sub(r'(?<![\d.])1e\+?(-?\d+)', r'10\1', s); s = re.sub(r'(?<![\d.])1e(?=\()', '10', s); s = re.sub(r'(\d)e\+?(-?\d+)', r'\1×10\2', s)
     s = re.sub(r'(?<![A-Za-z])(%s)(?![a-z])' % GN, lambda m: GREEK[m.group(1)], s); s = re.sub(r'\^delta(?=[+-])', '^δ', s); s = re.sub(r'(?<![A-Za-z])sqrt\(', '√(', s)
@@ -723,7 +923,7 @@ def _untex(s):
             if d == 0:
                 return s[i + 1:j], j + 1
         return s[i + 1:], len(s)
-    sign = {'times': '×', 'circ': '°', 'pm': '±', 'le': '≤', 'ge': '≥', 'ne': '≠', 'log': 'log', 'ln': 'ln', 'cdot': '.', 'sim': '~', 'longrightarrow': '→', 'longleftarrow': '←', 'longleftrightarrow': '↔', 'Rightarrow': '⇒', 'left': '', 'right': '', 'mathrm': '', 'text': '', 'ce': '',
+    sign = {'downarrow': '↓', 'uparrow': '↑', 'mathrel': '', 'times': '×', 'circ': '°', 'pm': '±', 'le': '≤', 'ge': '≥', 'ne': '≠', 'log': 'log', 'ln': 'ln', 'cdot': '.', 'sim': '~', 'longrightarrow': '→', 'longleftarrow': '←', 'longleftrightarrow': '↔', 'Rightarrow': '⇒', 'left': '', 'right': '', 'mathrm': '', 'text': '', 'ce': '',
             'bond': '', 'mathbin': '', 'operatorname': '', 'textasciicircum': '^', 'textasciitilde': '~', 'varepsilon': 'ε'}
     while i < len(s):
         c = s[i]
@@ -752,10 +952,10 @@ def _untex(s):
     return out, free
 
 
-def _line(x):
-    """(canonical line, bracket credit) of vault text or of HTML"""
-    if '<tex>' in x or re.search(r'&(?:lt|gt|amp);', x):
-        s, free = '', 0
+def _line(x, htm=None):
+    """(canonical line, bracket credit) of vault text or of HTML; data-s="…" of a tag is what the vault typed in its place"""
+    if htm or htm is None and re.search(r'&(?:lt|gt|amp);|<(?:tex|br|span|table)\b', x):
+        s, free = '', 0; x = re.sub(r'<[a-z]+\b[^<>]*? data-s="([^"]*)"[^<>]*>', r'\1', x)
         for n, p in enumerate(re.split(r'<tex(?: d)?>(.*?)</tex>', x, flags=re.S)):
             if n % 2:
                 a, f = _untex(_h.unescape(p)); s += a; free += f
@@ -778,7 +978,7 @@ def bag(x):
 
 def differs(text, h):
     """what the HTML h lacks (+) or adds (-) against the vault's text; brackets may go only in pairs that a fraction, an index or a root made needless"""
-    a, _ = _line(text); b, free = _line(h) if '<tex>' in h or '&' in h else (_line(_h.escape(h, quote=False) + '&amp;')[0][:-1], 0); D = []
+    a, _ = _line(text, False); b, free = _line(h, True); D = []
     cut = lambda s: re.sub(r'[()]', '', s); p, q = cut(a), cut(b); A, B = collections.Counter(a), collections.Counter(b)
     if p != q:
         D = [(c, n) for c, n in sorted((A - B).items()) if c not in '()'] + [(c, -n) for c, n in sorted((B - A).items()) if c not in '()']

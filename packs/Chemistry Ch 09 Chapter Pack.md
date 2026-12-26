@@ -28,11 +28,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -101,7 +101,7 @@
     - Write the Hoffmann bromamide degradation of an amide: equation amide with Br2 and NaOH (or NaOBr) to the amine with one carbon fewer, or the amine named (1).
     - Identify the amine from Hoffmann degradation and its benzoyl product: structure of A (1/2); structure of B (1/2).
 4. **Twists:**
-    - structure (2): Board 2026 · 56/1/1 · Q29(a-ii) [1]: Answer the following questions : (a) (ii) Write structural formulae ...
+    - structure (2): the model question
     - MCQ (7): Board 2026 · 56/4/1 · Q12 [1]: In the reaction of NaOBr with amide, the carbonyl carbon is lost as :
     - reaction / product (2): Compartment 2026 · 56/7/1 · Q33B(i-III) [1]: (b) (i) Complete the following equations : (III) [benzamide drawn, ... *(figure in the paper: ask the instructor)*
 5. **Traps:** as under idea 2.
@@ -121,7 +121,7 @@
 4. **Twists:**
     - named reaction (4): Board 2023 · 56/1/1 · Q24(b) [1]: Explain briefly : (b) Gabriel phthalimide synthesis
     - assertion-reason (6): Board 2026 · 56/2/1 · Q15 [1]: Assertion (A): Aromatic primary amines can be prepared by Gabriel ...
-    - explain or give reason (3): Compartment 2026 · 56/7/1 · Q33B(ii-II) [1]: (ii) (II) Why can aromatic primary amines not be prepared by the ...
+    - explain or give reason (3): the model question
 7. **Model question:** Compartment 2026 · 56/7/1 · Q33B(ii-II) [1]: (ii) (II) Why can aromatic primary amines not be prepared by the Gabriel phthalimide synthesis ?
     - (II) Because haloarenes used are resistant to nucleophilic substitution reaction to prepare aromatic primary amines. / Because aryl halides do not undergo nucleophilic substitution reaction with the anion formed by phthalamide *[note: sic; phthalimide, as in the question's 'Gabriel phthalimide synthesis']* ion. **[1]**
 8. **2027 watch:** HIGH (topic 12, this idea 0.2 marks, in 4 of 4 years).
@@ -136,12 +136,11 @@
     - assertion-reason (2): Board 2023 · 56/1/3 · Q15
     - explain or give reason (3): Compartment 2025 · 56/S/1 · Q20(b)
     - MCQ (3): Board 2023 · 56/3/3 · Q6
-    - conversion (1): Compartment 2026 · 56/7/1 · Q33A(ii-II)
+    - conversion (1): the model question
 5. **Traps:** either the explanation or the equation accepted (2024 56/B Q27(c)).
 7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(ii-II) [1]: (a) (ii) How will you convert the following : (II) Iodomethane to Ethanamine ?
     - (II) Iodomethane to Ethanamine: CH3I -[KCN]-> CH3CN -[Na(Hg)/alcohol]-> CH3CH2NH2 *[note: pasted picture]* **[1]**
 8. **2027 watch:** MEDIUM (topic 12 is HIGH, this idea 0.2 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Compartment 2025 · 56/S/1 · Q20(b): chlorobenzene; ammonolysis; normal conditions
 
 ### 6. Reduction of nitro compounds
@@ -151,7 +150,7 @@
 3. **Value points:** Prepare amines by reducing nitro compounds, nitriles or amides: equation or product of the reduction with its reagent (1).
 4. **Twists:**
     - MCQ (4): SQP 2026-27 · Q4
-    - explain or give reason (1): Compartment 2023 · 56/C/1 · Q29(a)
+    - explain or give reason (1): the model question
     - conversion (1): all reserved for mocks
     - 2 more forms in the Bank: reaction / product (1), structure (1)
 7. **Model question:** Compartment 2023 · 56/C/1 · Q29(a) [1]: Answer any three of the following questions : Give reasons for the following : (a) Reduction with iron scrap and HCl is preferred for the preparation of amines from nitro compounds.
@@ -248,7 +247,7 @@
 2. **The board's words:** "explain briefly :" (1), "write the chemical equation involved in the following ..." (1).
 3. **Value points:** Write the carbylamine reaction of a primary amine: equation amine with CHCl3 and alcoholic KOH, heat, to the isocyanide (1).
 4. **Twists:**
-    - named reaction (5): Compartment 2026 · 56/7/1 · Q33B(ii-I)
+    - named reaction (5): the model question
     - MCQ (4): Board 2026 · 56/5/1 · Q3
     - conversion (2): Board 2026 · 56/5/1 · Q19(b)
     - structure (1): Board 2026 · 56/4/2 · Q23(b)
@@ -264,7 +263,7 @@
 3. **Value points:** Explain why aniline does not undergo Friedel-Crafts reaction: reason: salt formation with the Lewis acid AlCl3 (1).
 4. **Twists:**
     - assertion-reason (4): Board 2023 · 56/1/1 · Q15
-    - explain or give reason (4): Compartment 2024 · 56/S/1 · Q27(b)
+    - explain or give reason (4): the model question
 5. **Traps:** as under idea 7.
 6. **Not asked in:** 2025, 2026.
 7. **Model question:** Compartment 2024 · 56/S/1 · Q27(b) [1]: Give plausible explanation for the following : (b) Aniline does not undergo Friedel-Crafts reaction.
@@ -278,7 +277,7 @@
 2. **The board's words:** "the action of nitrous acid on ethylamine gives mainly :" (1).
 3. **Value points:** Reaction of primary aliphatic amines with nitrous acid (MCQ): correct option (1).
 4. **Twists:**
-    - MCQ (3): Board 2023 · 56/4/2 · Q8
+    - MCQ (3): the model question
 6. **Not asked in:** 2024, 2026.
 7. **Model question:** Board 2023 · 56/4/2 · Q8 [1]: The action of nitrous acid on ethylamine gives mainly : — A) ethyl nitrite | B) ethyl alcohol | C) nitroethane | D) ethane
     - (B) **[1]**
@@ -290,7 +289,7 @@
 2. **The board's words:** "give reasons for the following :" (1).
 3. **Value points:** Explain why pyridine is used in the acylation of amines: reason: pyridine removes the acid formed and shifts the equilibrium forward (1).
 4. **Twists:**
-    - explain or give reason (1): Compartment 2023 · 56/C/1 · Q29(c)
+    - explain or give reason (1): the model question
 5. **Traps:** 2023 compartment 56/B Q30(b): scheme prints p-benzoquinone and awards full mark if attempted.
 6. **Not asked in:** 2024, 2025, 2026.
 7. **Model question:** Compartment 2023 · 56/C/1 · Q29(c) [1]: Answer any three of the following questions : Give reasons for the following : (c) Pyridine is used in the acylation reaction of amines.
@@ -310,7 +309,7 @@
 4. **Twists:**
     - MCQ (6): Board 2026 · 56/1/2 · Q12 [1]: Benzene diazonium chloride on reaction with phenol in weakly basic ...
     - reaction / product (3): Board 2026 · 56/5/1 · Q19(a) [1]: (a) Complete the following equation : [benzene ring]-N2^+Cl^- + ... *(figure in the paper: ask the instructor)*
-    - conversion (4): Board 2026 · 56/3/2 · Q23(a) [1]: How will you obtain the following from benzene diazonium chloride ? ...
+    - conversion (4): the model question
     - structure (9): Board 2026 · 56/4/1 · Q22(b) [1.5]: Write the structures of A, B and C in the following reactions : (b) ... *(figure in the paper: ask the instructor)*
 5. **Traps:** conversions written as statements accepted (2025 compartment 56/B/S Q27(b)).
 7. **Model question:** Board 2026 · 56/3/2 · Q23(a) [1]: How will you obtain the following from benzene diazonium chloride ? Write chemical equations involved : (a) Phenol
@@ -344,7 +343,7 @@
     - MCQ (1): Board 2023 · 56/2/2 · Q3
     - explain or give reason (3): Compartment 2024 · 56/S/1 · Q27(a)
     - assertion-reason (6): Board 2026 · 56/4/1 · Q14
-    - conversion (1): Compartment 2026 · 56/7/1 · Q33A(ii-I)
+    - conversion (1): the model question
 5. **Traps:** the 2026 scheme prints no NaCl and water, so its equation does not balance (sic) (2026 56/B Q27(c)).
 7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(ii-I) [1]: (a) (ii) How will you convert the following : (I) Nitrobenzene to Benzenediazonium chloride ?
     - (ii) (I) C6H5NO2 *[note: drawn]* -[Sn + HCl]-> C6H5NH2 *[note: drawn]* -[NaNO2 + HCl, 273 - 278 K]-> C6H5N2^+Cl^- *[note: drawn]* *[note: pasted picture; the 1 is printed level with the foot of the picture]* **[1]**

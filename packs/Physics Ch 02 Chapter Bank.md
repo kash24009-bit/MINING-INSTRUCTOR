@@ -1,6 +1,6 @@
 # Physics · Chapter 2 Electrostatic Potential and Capacitance · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Field and potential relation (§2.2)
@@ -380,9 +380,9 @@
     - (D) **[1]**
 - **Board 2024 · 55/5/1 · Q29(ii) [1]: (ii) Which of the following statements about dielectrics is correct ? — A) A polar dielectric has a net dipole moment in absence of an external electric field which gets modified due to the induced dipoles. | B) The net dipole moments of induced dipoles is along the direction of the applied electric field. | C) Dielectrics contain free charges. | D) The electric field produced due to induced surface charges inside a dielectric is along the external electric field.** (also in 2 other sets)
     - (B) **[1]**
-- **Compartment 2024 · 55/B/S · Q25(d1) (VI paper) [1]: Explain the polarization of a dielectric medium filled inside a charged capacitor.**
+- **Compartment 2024 · 55/B/S · Q25 (part 1) (VI paper) [1]: Explain the polarization of a dielectric medium filled inside a charged capacitor.**
     - When a dielectric medium is filled inside a charged capacitor, it will develop a net dipole moment. **[1]**
-- **Compartment 2024 · 55/B/S · Q25(d3) (VI paper) [1]: ... What is dielectric constant of a dielectric ?**
+- **Compartment 2024 · 55/B/S · Q25 (part 3) (VI paper) [1]: ... What is dielectric constant of a dielectric ?**
     - Dielectric constant of a medium :- It is the ratio of the permittivity of a medium to the permittivity of free space. **[1]**
 - **Board 2023 · 55/5/1 · Q35(ii) [1]: (ii) A dielectric slab is inserted between the plates of a parallel plate capacitor. The electric field between the plates decreases. Explain.** (also in 2 other sets)
     - (ii) Within the dielectric slab, induced electric field due to polarization, Decreases the electric field. **[1]**
@@ -428,7 +428,7 @@
     - E = sigma/eps0; When battery is removed sigma is constant, hence E is constant. **[0.5]**
 - **Board 2024 · 55/B · Q31A(i-3) (VI paper) [0.5]: (a) (i) A capacitor of capacitance C is charged to a potential difference V by a battery. The battery is disconnected and the separation between the plates is halved. How will the following quantities be affected ? ... (3) Energy stored in the capacitor. Justify your answer in each case.**
     - (3) Energy becomes half / decreases; Energy U_E = (1/2)*q^2/C; C becomes two times, hence U_E becomes half *[note: the 1/2 is printed level with the U_E line; the result line has no mark of its own]*; marks as printed beside the lines, (2) 1.5 and (3) 0.5; the scheme box prints (2) 1/2 + 1/2 and (3) 1/2 + 1/2 (conflict recorded, Q-QUEUE) **[0.5]**
-- **Compartment 2024 · 55/B/S · Q25(d2) (VI paper) [1]: ... How does the capacity of a capacitor increase due to filling ?**
+- **Compartment 2024 · 55/B/S · Q25 (part 2) (VI paper) [1]: ... How does the capacity of a capacitor increase due to filling ?**
     - The capacitance of a capacitor increases due to filling a dielectric medium because the electric field decreases. **[1]**
 - **Compartment 2024 · 55/S/1 · Q12 [1]: A parallel plate capacitor is charged by a battery. The battery is then disconnected and the plates of the charged capacitor are then moved farther apart. In the process : — A) the charge on the capacitor increases. | B) the potential difference across the plates decreases. | C) the capacitance of the capacitor increases. | D) the electrostatic energy stored in the capacitor increases.**
     - (D) **[1]**

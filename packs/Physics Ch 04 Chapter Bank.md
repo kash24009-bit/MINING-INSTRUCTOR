@@ -1,6 +1,6 @@
 # Physics · Chapter 4 Moving Charges and Magnetism · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Force on moving charges (§4.2)
@@ -67,9 +67,9 @@
     - condition for maximum force theta = 90 deg; |vec(F)| = I l B sin(theta) = I l B **[0.5]**
 - **Board 2023 · 55/1/1 · Q32B(i-d3-2) [0.5]: (b) (i) ... Give the condition under which this force is ... (2) minimum.** (also in 2 other sets)
     - condition for minimum force theta = 0 deg or 180 deg; |vec(F)| = 0 **[0.5]**
-- **Board 2023 · 55/5/1 · Q23A(d1) [0.5]: (a) Write the expression for the Lorentz force on a particle of charge q moving with a velocity vec(v) in a magnetic field vec(B).** (also in 1 other set)
+- **Board 2023 · 55/5/1 · Q23A (part 1) [0.5]: (a) Write the expression for the Lorentz force on a particle of charge q moving with a velocity vec(v) in a magnetic field vec(B).** (also in 1 other set)
     - vec(F_m) = q(vec(v) x vec(B)) **[0.5]**
-- **Board 2023 · 55/5/1 · Q23A(d2) [0.5]: When is the magnitude of this force maximum ?** (also in 1 other set)
+- **Board 2023 · 55/5/1 · Q23A (part 2) [0.5]: When is the magnitude of this force maximum ?** (also in 1 other set)
     - F_m = q v B sin theta (because vec(v) perp vec(B)); Force is maximum for theta = 90 deg *[note: half printed between these two lines]* **[0.5]**
 - **Board 2023 · 55/5/1 · Q23B [2]: (b) A long straight wire AB carries a current I. A particle (mass m and charge q) moves with a velocity vec(v), parallel to the wire, at a distance d from it as shown in the figure. Obtain the expression for the force experienced by the particle and mention its directions. *(figure in the paper: ask the instructor)*** (also in 1 other set)
     - The magnetic field produced by current carrying conductor AB: B = mu0 I/(2 pi d), directed into the plane of paper. **[0.5]**
@@ -97,11 +97,11 @@
 - **Board 2024 · 55/1/3 · Q24(c) [1]: A circular coil with cross-sectional area 0.2 cm^2 carries a current of 4 A. It is kept in a uniform magnetic field of magnitude 0.5 T normal to the plane of the coil. Calculate : ... (c) the average force on each electron in the coil due to the magnetic field. The free electron density in the material of the coil is 1e28 m^-3.**
     - (c) f_avg = e*(vec(v_d) x vec(B)) **[0.5]**
     - = e*v_d*B*sin 90 deg = e*v_d*B; therefore I = n*e*A*v_d; v_d = I/(n*e*A); f_avg = e x (I/(n*e*A))*B = I*B/(n*A) = (4 x 0.5)/(1e28 x 0.2 x 1e-4) = 1e-23 N **[0.5]**
-- **Board 2024 · 55/5/1 · Q18(d1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B).** (also in 2 other sets)
+- **Board 2024 · 55/5/1 · Q18 (part 1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B).** (also in 2 other sets)
     - total number of mobile charge carriers in a conductor of length L, cross-sectional area A and number density of charge carriers n: = nLA; force acting on the charge carriers in external magnetic field vec(B): vec(F) = (nAL) q vec(v_d) x vec(B) ---(1) **[0.5]**
     - where vec(v_d) is the drift velocity of the charge carriers; current flowing I = v_d qnA **[0.5]**
     - I vec(L) = vec(v_d) qnAL ---(2); on solving equation (1) and (2) vec(F) = I (vec(L) x vec(B)) **[0.5]**
-- **Board 2024 · 55/5/1 · Q18(d2) [0.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B). Is it valid when the conductor is in zig-zag form ? Justify.** (also in 2 other sets)
+- **Board 2024 · 55/5/1 · Q18 (part 2) [0.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B). Is it valid when the conductor is in zig-zag form ? Justify.** (also in 2 other sets)
     - Yes, because this force can be calculated by considering zig-zag conductor as a collection of linear strips (vec(dl)) and summing them vectorically **[0.5]**
 - **Compartment 2024 · 55/S/1 · Q7 [1]: A straight wire of length 1.0 m is placed along x-axis, in a region with magnetic field vec(B) = (3 i^ + 2 j^) T. A current of 2.0 A flows in the wire along +x direction. The magnetic force acting on the wire is : — A) 2.0 N, along z-axis | B) 2.0 N, along -z-axis | C) 4.0 N, along z-axis | D) 4.0 N, along -z-axis**
     - (C) **[1]**
@@ -211,10 +211,10 @@
     - (C) **[1]**
 - **Board 2024 · 55/5/1 · Q2 [1]: A particle of mass m and charge q describes a circular path of radius R in a magnetic field. If its mass and charge were 2 m and q/2 respectively, the radius of its path would be — A) R/4 | B) R/2 | C) 2 R | D) 4 R**
     - (D) **[1]**
-- **Board 2024 · 55/5/1 · Q25(d1) [1]: An electron moving with a velocity vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^ enters a region of uniform magnetic field vec(B) = (0.5 mT) j^. Find the radius of the circular path described by it.** (also in 1 other set)
+- **Board 2024 · 55/5/1 · Q25 (part 1) [1]: An electron moving with a velocity vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^ enters a region of uniform magnetic field vec(B) = (0.5 mT) j^. Find the radius of the circular path described by it.** (also in 1 other set)
     - radius of circular path r = m*v_x/(eB) **[0.5]**
     - r = 9.1e-31 x 1e7/(1.6e-19 x 0.5e-3) = 11.38e-2 m *[note: rounded in the scheme, not a slip; exact: 0.11375 m]* **[0.5]**
-- **Board 2024 · 55/5/1 · Q25(d2) [2]: An electron moving with a velocity vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^ enters a region of uniform magnetic field vec(B) = (0.5 mT) j^. ... While rotating; does the electron trace a linear path too ? If so, calculate the linear distance covered by it during the period of one revolution.** (also in 1 other set)
+- **Board 2024 · 55/5/1 · Q25 (part 2) [2]: An electron moving with a velocity vec(v) = (1.0e7 m/s) i^ + (0.5e7 m/s) j^ enters a region of uniform magnetic field vec(B) = (0.5 mT) j^. ... While rotating; does the electron trace a linear path too ? If so, calculate the linear distance covered by it during the period of one revolution.** (also in 1 other set)
     - Yes, it traces a linear path too **[0.5]**
     - linear distance during period of one revolution y = (2*pi*m/(eB)) x v_y **[0.5]**
     - = 2 x pi x 9.1e-31 x 0.5e7/(1.6e-19 x 0.5e-3) **[0.5]**
@@ -276,7 +276,7 @@
     - V = 9.1e-31 x (6.4e7)^2/(2 x 1.6e-19) = 11.65 kV *[note: rounded in the scheme, not a slip; exact: 11.648 kV]* **[0.5]**
 - **Board 2023 · 55/4/1 · Q2 [1]: An electron enters a uniform magnetic field with speed v. It describes a semicircular path and comes out of the field. The final speed of the electron is : — A) Zero | B) v | C) v/2 | D) 2v**
     - (B) **[1]**
-- **Board 2023 · 55/5/1 · Q23A(d3) [1]: Show that no work is done by this force on the particle during its motion from a point vec(r)_1 to point vec(r)_2.** (also in 1 other set)
+- **Board 2023 · 55/5/1 · Q23A (part 3) [1]: Show that no work is done by this force on the particle during its motion from a point vec(r)_1 to point vec(r)_2.** (also in 1 other set)
     - As magnetic force always acts in a direction perpendicular to the velocity vector, hence no work is done by this force on the particle during motion. **[1]**
 - **Compartment 2023 · 55/B · Q32A(i) (VI paper) [2]: (a) (i) A charged particle with speed v_0 enters a region in which a strong and non-uniform magnetic field exists everywhere. It comes out of the region following a complicated trajectory without suffering any collision in the region. Would its final speed v be equal to its initial speed v_0 ? Justify your answer.**
     - (a) (i) Yes, the final speed v would be equal to its initial speed v_o. **[1]**
@@ -533,21 +533,21 @@
     - The standard definition of 1A: if I_1 = I_2 = 1A, l_1 = l_2 = 1m, a = 1m in V/A then F_1/l_1 = F_2/l_2 = mu0 x 1 x 1/(2*pi x 1) = 2e-7 N/m; therefore one ampere is that electric current which when flows in each one of the two infinitely long straight parallel conductors placed 1m apart in vacuum causes each one of them to experience a force of 2e-7 N/m **[1]**
 - **Board 2024 · 55/1/1 · Q15 [1]: Assertion (A) : Two long parallel wires, freely suspended and connected in series to a battery, move apart. Reason (R) : Two wires carrying current in opposite directions repel each other.** (also in 2 other sets)
     - (A) **[1]**
-- **Board 2024 · 55/2/1 · Q25A(d1) [0.5]: (a) Two long, straight, parallel conductors carry steady currents in opposite directions. Explain the nature of the force of interaction between them.** (also in 2 other sets)
+- **Board 2024 · 55/2/1 · Q25A (part 1) [0.5]: (a) Two long, straight, parallel conductors carry steady currents in opposite directions. Explain the nature of the force of interaction between them.** (also in 2 other sets)
     - nature of force is repulsive **[0.5]**
-- **Board 2024 · 55/2/1 · Q25A(d2) [2.5]: (a) ... Obtain an expression for the magnitude of the force between the two conductors. Hence define one ampere.** (also in 2 other sets)
+- **Board 2024 · 55/2/1 · Q25A (part 2) [2.5]: (a) ... Obtain an expression for the magnitude of the force between the two conductors. Hence define one ampere.** (also in 2 other sets)
     - figure: conductors a and b of length L at separation d, currents I_a and I_b in opposite directions; vec(B) at b directed downwards and vec(F_ba) on b directed away from a **[0.5]**
     - magnetic field due to current I_a at all points of conductor b: B_ab = mu_0*I_a/(2*pi*d) directed downwards **[0.5]**
     - force experienced by conductor b on its segment of length l: F_ab = I_b*l*B_ab = (mu_0*I_a*I_b/(2*pi*d))*l directed towards left; similarly force experienced by conductor a on its segment of length l: F_ba = (mu_0*I_a*I_b/(2*pi*d))*l directed towards right **[0.5]**
     - one ampere is that steady current which when maintained in each of two very long straight parallel conductors of negligible cross-section, placed one metre apart in vacuum produces a force of 2e-7 N/m on each conductor **[1]**
-- **Board 2024 · 55/3/1 · Q23(d1) [0.5]: Two long straight parallel conductors carrying currents, exert a force on each other. Why ?**
+- **Board 2024 · 55/3/1 · Q23 (part 1) [0.5]: Two long straight parallel conductors carrying currents, exert a force on each other. Why ?**
     - one conductor experiences a force due to magnetic field of the other conductor **[0.5]**
-- **Board 2024 · 55/3/1 · Q23(d2) [2]: ... Derive an expression for the force per unit length between two long straight parallel conductors carrying currents in opposite directions.**
+- **Board 2024 · 55/3/1 · Q23 (part 2) [2]: ... Derive an expression for the force per unit length between two long straight parallel conductors carrying currents in opposite directions.**
     - figure: conductors a and b, each of length L, at separation d; current I_a in a and I_b in b in opposite directions; at b, vec(B) directed downwards and vec(F_ba) directed away from a **[0.5]**
     - magnetic field produced by conductor 'a' at all points along the length of conductor 'b': B_a = mu0*I_a/(2*pi*d) **[0.5]**
     - force on conductor 'b' due to this magnetic field: F_ba = I_b*L*B_a; F_ba = mu0*I_a*I_b*L/(2*pi*d) **[0.5]**
     - f_ba = F_ba/L = mu0*I_a*I_b/(2*pi*d) directed away from a **[0.5]**
-- **Board 2024 · 55/3/1 · Q23(d3) [0.5]: ... Explain the nature of the force between these conductors.**
+- **Board 2024 · 55/3/1 · Q23 (part 3) [0.5]: ... Explain the nature of the force between these conductors.**
     - f_ab = F_ab/L = mu0*I_a*I_b/(2*pi*d) directed away from b; repulsive, the forces acting on them are away from each other **[0.5]**
 - **Board 2024 · 55/3/2 · Q4 [1]: Two thin long parallel wires separated by a distance 'a' carry current 'I' in opposite directions. The wires will : — A) Repel each other with a force mu0*I^2/(2*pi*a^2), per unit length. | B) Attract each other with a force mu0*I^2/(2*pi*a^2), per unit length. | C) Attract each other with a force mu0*I^2/(2*pi*a), per unit length. | D) Repel each other with a force mu0*I^2/(2*pi*a), per unit length.**
     - (D) **[1]**
@@ -555,11 +555,11 @@
     - No option is correct, award 1 mark. **[1]**
 - **Board 2024 · 55/B · Q15 (VI paper) [1]: Assertion (A) : When current is passed through a spring, two adjacent turns move towards each other. Reason (R) : There is a force between any two adjacent turns of a current carrying spring.**
     - (A) **[1]**
-- **Board 2024 · 55/B · Q23(d1) (VI paper) [2]: Two parallel straight wires of lengths 15 m and 20 m carrying currents 6.0 A and 8.0 A respectively in opposite directions, are 10 cm apart. Calculate the force on a 10 cm long section of the second wire near its centre.**
+- **Board 2024 · 55/B · Q23 (part 1) (VI paper) [2]: Two parallel straight wires of lengths 15 m and 20 m carrying currents 6.0 A and 8.0 A respectively in opposite directions, are 10 cm apart. Calculate the force on a 10 cm long section of the second wire near its centre.**
     - F/l = mu0*I_1*I_2/(2*pi*d) **[1]**
     - = (4*pi x 1e-7 x 6 x 8)/(2*pi x 10 x 1e-2) = 96e-6 N/m **[0.5]**
     - Force on 10 cm long section of II wire: F = 96e-6 x 10 x 1e-2 = 96e-7 N **[0.5]**
-- **Board 2024 · 55/B · Q23(d2) (VI paper) [1]: ... Also mention the nature of the force between these wires.**
+- **Board 2024 · 55/B · Q23 (part 2) (VI paper) [1]: ... Also mention the nature of the force between these wires.**
     - Nature of force is repulsive. **[1]**
 - **Compartment 2024 · 55/B/S · Q5 (VI paper) [1]: Two parallel straight wires carrying currents I_1 and I_2 are separated by a distance x. The current in the first wire is increased from I_1 to 2I_1 and their separation is reduced to x/2. The value of force between the wires will : — A) become four times | B) become two times | C) becomes one-fourth | D) remain the same**
     - (A) **[1]**
@@ -627,13 +627,13 @@
     - = 1.28e-4 A **[0.5]**
     - M = 1.28e-4 x 3.14 x (2e-10)^2 **[0.5]**
     - = 5.12*pi x 1e-24 Am^2 = 1.6e-23 Am^2 **[0.5]**
-- **Board 2024 · 55/3/3 · Q23(d1) [2.5]: An electron (charge -e, mass m) is revolving around a nucleus, in a hydrogen atom, in a circle of radius r. Derive an expression, in vector form, for the magnetic dipole moment, vec(mu_e) in terms of its orbital angular momentum vec(L).**
+- **Board 2024 · 55/3/3 · Q23 (part 1) [2.5]: An electron (charge -e, mass m) is revolving around a nucleus, in a hydrogen atom, in a circle of radius r. Derive an expression, in vector form, for the magnetic dipole moment, vec(mu_e) in terms of its orbital angular momentum vec(L).**
     - electron revolve around the nucleus constitute a current: I = e/T **[0.5]**
     - T = 2*pi*r/v; I = e*v/(2*pi*r) **[0.5]**
     - magnetic moment, M = I.A; mu_l = e*v*pi*r^2/(2*pi*r) **[0.5]**
     - mu_l = e*v*r/2; (L = m*v*r) **[0.5]**
     - since electron has negative charge, mu_l is opposite in direction of an electron of angular momentum L: vec(mu_l) = -(e/(2m)) vec(L) **[0.5]**
-- **Board 2024 · 55/3/3 · Q23(d2) [0.5]: ... What is gyromagnetic ratio ?**
+- **Board 2024 · 55/3/3 · Q23 (part 2) [0.5]: ... What is gyromagnetic ratio ?**
     - gyromagnetic ratio - the ratio of magnetic moment to angular momentum is called gyromagnetic ratio; that is, mu_e/L = e/(2m) **[0.5]**
 - **Board 2024 · 55/4/1 · Q33B(ii) [2]: (b) (ii) An electron is revolving around a proton in an orbit of radius r with a speed v. Obtain expression for magnetic moment associated with the electron.** (also in 2 other sets)
     - (ii) The equivalent current I = q/t = e/(2*pi*r/v) = ev/(2*pi*r) **[0.5]**

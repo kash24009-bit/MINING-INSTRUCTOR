@@ -1,4 +1,4 @@
-# Maths · Chapter 8 Application of the Integrals · Chapter Pack
+# Maths · Chapter 8 Application of Integrals · Chapter Pack
 
 ## Priorities
 
@@ -21,11 +21,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -76,7 +76,7 @@
     - Find the area enclosed by a circle, parabola or ellipse: as under idea 1.
 4. **Twists:**
     - MCQ (7): Compartment 2025 · 65/S/1 · Q8 [1]: The area bounded by the parabola x^2 = y and the line y = 1 is :
-    - numerical (6): Compartment 2026 · 65/7/1 · Q33A [5]: (a) Using integration, find the area bounded by the curve y = x^2 and ...
+    - numerical (6): the model question
 7. **Model question:** Compartment 2026 · 65/7/1 · Q33A [5]: (a) Using integration, find the area bounded by the curve y = x^2 and the line y = 2.
     - (a) Graph *[note: printed with its mark '1 (For correct graph)']*: parabola *[note: no equation printed]* through 0 and the horizontal line at height 2, meeting at A (left) and B (right), both marked with dots; the region between them shaded; ticks -1, 0, 1 on the x-axis and 1, 2, 3 on the y-axis **[1]**
     - Required Area = 2 int_0^2 x dy = 2 int_0^2 sqrt(y) dy **[2]**
@@ -116,7 +116,7 @@
 6. **Not asked in:** 2023, 2024, 2025.
 7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
 8. **2027 watch:** MEDIUM (topic 1 is HIGH, this idea 0.4 marks, in 1 of 4 years).
-10. **Case passages on it:** Board 2026 · 65/1/1 · Q38(i); Board 2026 · 65/1/1 · Q38(ii); Board 2026 · 65/1/1 · Q38A(iii); Board 2026 · 65/1/1 · Q38B(iii).
+10. **Case passages on it:** Board 2026 · 65/1/1 · Q38(i); Board 2026 · 65/1/1 · Q38(ii); Board 2026 · 65/1/1 · Q38A(iii); Board 2026 · 65/1/1 · Q38B(iii); 7 more in the Bank.
 11. **Twin lineup:** Board 2026 · 65/1/1 · Q38A(iii): C_1: x^2 + y^2 = 64 (roundabout boundary); C_2: x^2 + ... | Board 2026 · 65/2/1 · Q37A(iii): elliptical ground 9x^2 + 16y^2 = 144; track width 3 m; ...
 
 ### 5. Area under a modulus curve: y = |x − a| or y = x|x|
@@ -128,7 +128,7 @@
     - Find the area under a modulus function between given lines: correct graph of the modulus function with the region shaded (1 to 2); modulus opened on each side of its corner and the area written as a sum of integrals, or twice one by symmetry (1/2 to 2); each integral evaluated at its limits (1/2 to 1); area (1/2 to 2).
 4. **Twists:**
     - MCQ (2): Board 2026 · 65/1/1 · Q10 [1]: The area bounded by the curve y = x|x|, x-axis and the ordinates x = ...
-    - numerical (6): Board 2026 · 65/4/1 · Q33 [5]: Using integration, find the area of the region enclosed by the curve ...
+    - numerical (6): the model question
 5. **Traps:** (sic) 2026 65/4/2 Q33: the printed working drops a sign in the part below the axis while its answer 16/3 stands.
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/4/1 · Q33 [5]: Using integration, find the area of the region enclosed by the curve y = |x - 6|, the x-axis, and between x = 4 and x = 8.
@@ -162,7 +162,7 @@
 3. **Value points:** Find an area where part of the region lies below the x-axis: as under idea 5.
 4. **Twists:**
     - MCQ (1): Board 2026 · 65/5/1 · Q12 [1]: An ant is observed crawling on a sheet of paper along a straight line ...
-    - numerical (4): Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, ...
+    - numerical (4): the model question
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/4/3 · Q33 [5]: Using integration, find the area of the region bounded by y = 5x + 4, y = 0, x = -1 and x = 1.
     - For correct graph *[note: printed in the marks cell with the 1]*: graph of the line *[note: no equation printed on it]* and two vertical lines *[note: no equation printed on them]*, the right one meeting the x-axis at the dot labelled (1, 0); dots on the x-axis where the left vertical line meets it and where the line meets it *[note: labelled A]*; axes marked -2, 0, 2 (x) and 5, 10 (y); the region between the line and the x-axis shaded, a small part below the x-axis left of A and the rest above it from A to (1, 0) **[1]**
@@ -178,7 +178,7 @@
 2. **The board's words:** "using integration, find the area of the region bounded by ..." (2), "find the area of the region bounded by ... using integration" (1), "using Integration, find the area of" (1), "find the area of the triangle ... bounded by the lines ... ..." (1).
 3. **Value points:** Find the area of a triangle using integration: correct figure of the triangle (1); vertices found by solving the side equations, or side equations written from the given vertices (1 to 3); area written as integrals under the sides split at a vertex, added and subtracted (0 to 2); antiderivatives evaluated at the limits (0 to 1); value of the area (1/2 to 1).
 4. **Twists:**
-    - numerical (5): Board 2023 · 65/1/3 · Q34 [5]: Find the area of the region bounded by the lines y = 4x + 5, x + y = ...
+    - numerical (5): the model question
 6. **Not asked in:** 2024, 2025, 2026.
 7. **Model question:** Board 2023 · 65/1/3 · Q34 [5]: Find the area of the region bounded by the lines y = 4x + 5, x + y = 5 and 4y = x + 5, using integration.
     - Correct Figure: three lines *[note: no equations printed on the figure]* on axes with x ticks -2, -1, 0, 1, 2, ..., 12 and y ticks 1 to 9; vertices A, B, C labelled with no coordinates; the triangle ABC shaded **[1]**
@@ -195,7 +195,7 @@
 2. **The board's words:** "which of the following expressions will give the area of" (1).
 3. **Value points:** Choose the integral that gives the area of a region (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (4): Board 2026 · 65/2/1 · Q10
+    - MCQ (4): the model question
 6. **Not asked in:** 2023, 2024.
 7. **Model question:** Board 2026 · 65/2/1 · Q10 [1]: Which of the following expressions will give the area of region bounded by the curve y = x^2 and line y = 16 ? — A) int_0^4 x^2 dx | B) 2 int_0^4 x^2 dx | C) int_0^16 sqrt(y) dy | D) 2 int_0^16 sqrt(y) dy
     - (D) **[1]**
@@ -207,7 +207,7 @@
 2. **The board's words:** "... Using integration, find the value of" (1).
 3. **Value points:** Find the line that divides a region into two equal areas: figure of the region with the dividing line, with no mark of its own, and the two areas written as integrals and set equal (2); both sides integrated and evaluated at their limits (2); value of the unknown (1).
 4. **Twists:**
-    - numerical (1): Board 2023 · 65/3/1 · Q33
+    - numerical (1): the model question
 6. **Not asked in:** 2024, 2025, 2026.
 7. **Model question:** Board 2023 · 65/3/1 · Q33 [5]: The area of the region bounded by the line y = mx (m > 0), the curve x^2 + y^2 = 4 and the x-axis in the first quadrant is pi/2 units. Using integration, find the value of m.
     - 1 for correct figure *[note: printed: circle x^2 + y^2 = 4 and line y = mx through the origin, the first-quadrant region between the x-axis, the line and the circle shaded, a vertical segment from their meeting point to the x-axis at the point marked 2/sqrt(1 + m^2); axis ticks -2, -1, 0, 1, 2]* **[1]**

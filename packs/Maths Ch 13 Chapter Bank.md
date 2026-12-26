@@ -41,8 +41,6 @@
     - (ii) A: getting even number = {2, 4, 6, 8, 10} **[0.5]**
     - B: getting number greater than 4 = {5, 6, 7, 8, 9, 10} **[0.5]**
     - A intersection B = {6, 8, 10}; Now P(A|B) = P(A intersection B)/P(B) = (3/10)/(6/10) = 1/2 *[note: the first two equations of this line are printed with no mark of their own]* **[1]**
-- **Compartment 2023 · 65/C/1 · Q5 [1]: A family has 2 children and the elder child is a girl. The probability that both children are girls is : — A) 1/4 | B) 1/8 | C) 1/2 | D) 3/4** (also in 1 other set)
-    - (c) **[1]**
 - **Compartment 2023 · 65/C/1 · Q36B(iii) [2]: (iii) (b) A student was selected at random and his age was found to be greater than 15 years. Find the probability that his age is a prime number. *[note: given above this part in the paper: ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph); the selected student's age is greater than 15 years]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) (b) A : getting Prime number = {17, 19}; B : age is greater than 15 years = {16, 17, 19}; A n B = {17, 19} **[1]**
     - P(A|B) = P(A n B)/P(B) = 2/3 *[note: sic; counting the 10 equally likely students, P(B) = 7/10 (ages 16, 16, 16, 17, 17, 19, 19) and P(A n B) = 4/10, so P(A|B) = 4/7; 2/3 takes the three ages 16, 17, 19 as equally likely]* **[1]**

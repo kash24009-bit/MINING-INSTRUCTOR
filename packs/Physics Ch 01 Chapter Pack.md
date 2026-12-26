@@ -24,11 +24,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -63,7 +63,7 @@
 2. **The board's words:** "when a negative charge (-Q) is brought near one face of a ..." (1).
 3. **Value points:** Find the number of electrons or protons in a given charge (MCQ): 1 mark for the option; n = q/e with e = 1.6e-19 C.
 4. **Twists:**
-    - MCQ (2): Compartment 2023 · 55/C/2 · Q4
+    - MCQ (2): the model question
 5. **Traps:** Multiplying by e instead of dividing, or slipping the power of ten (2026 55/B Q1).
 6. **Not asked in:** 2022, 2024, 2026.
 7. **Model question:** Compartment 2023 · 55/C/2 · Q4 [1]: When a negative charge (-Q) is brought near one face of a metal cube, the : — A) cube becomes positively charged | B) cube becomes negatively charged | C) face near the charge becomes positively charged and the opposite face becomes negatively charged | D) face near the charge becomes negatively charged and the opposite face becomes positively charged
@@ -76,7 +76,7 @@
 2. **The board's words:** "if the final charge on each ball is -2 pC, the initial ..." (1).
 3. **Value points:** Find the charges on identical spheres after they touch: charge on each sphere after contact, half the total: -3q and -3q (2).
 4. **Twists:**
-    - MCQ (1): Board 2024 · 55/4/1 · Q2
+    - MCQ (1): the model question
 6. **Not asked in:** 2022, 2023, 2025, 2026.
 7. **Model question:** Board 2024 · 55/4/1 · Q2 [1]: Two identical small conducting balls B_1 and B_2 are given -7 pC and + 4 pC charges respectively. They are brought in contact with a third identical ball B_3 and then separated. If the final charge on each ball is -2 pC, the initial charge on B_3 was — A) -2 pC | B) -3 pC | C) -5 pC | D) -15 pC
     - (B) **[1]**
@@ -115,7 +115,7 @@
 2. **The board's words:** "when X is released, the path followed by it will be" (1), "if the sphere is slightly displaced towards charge A and ..." (1).
 3. **Value points:** Find the net Coulomb force on one charge from several charges: forces on one charge from the others, their nature and the angle between them (1/2); parallelogram law F_net = sqrt(F_1^2 + F_2^2 + 2*F_1*F_2*cos(theta)) (1/2); substitute F_1 = F_2 = F, theta = 60 deg (1/2); F_net = sqrt(3)*(1/(4*pi*eps0))*(q^2/a^2) (1/2).
 4. **Twists:**
-    - MCQ (4): Compartment 2025 · 55/S/1 · Q1
+    - MCQ (4): the model question
     - assertion-reason (1): SQP 2025-26 · Q16
     - numerical (1): all reserved for mocks
 5. **Traps:** Taking the wrong angle between the two repulsive forces (2026 55/B Q31(b)) · Picking a true statement when the question asks for the one that is not correct (2026 compartment 55/B/7 Q2).
@@ -131,7 +131,7 @@
 2. **The board's words:** "is there a point on the line joining them at which the ..." (1), "find the sign and magnitude of the point charge q" (1).
 3. **Value points:** Decide whether two charges give zero field at their midpoint: two equal like charges give equal and opposite fields at the midpoint, so the net field is zero there.
 4. **Twists:**
-    - numerical (1): Compartment 2025 · 55/S/1 · Q32B(ii)
+    - numerical (1): the model question
     - explain or give reason (1): Board 2023 · 55/2/1 · Q31B(i-1)
     - MCQ (1): SQP 2021-22 · Q2
 6. **Not asked in:** 2022, 2024, 2026.
@@ -155,9 +155,9 @@
 4. **Twists:**
     - numerical (8): Compartment 2025 · 55/S/3 · Q22(d2-i) [1]: A point charge q = 25 microC is located at the point (0, 0) in x-y ...
     - MCQ (8): Board 2023 · 55/2/1 · Q1 [1]: The magnitude of the electric field due to a point charge object at a ...
-    - define or state (1): Compartment 2025 · 55/S/3 · Q22(d1) [1]: Define electric field. Write its SI unit.
+    - define or state (1): Compartment 2025 · 55/S/3 · Q22 (part 1) [1]: Define electric field. Write its SI unit.
     - draw a diagram (2): Compartment 2025 · 55/S/1 · Q32A(ii-I) [1]: (a) (ii) Draw the pattern of electric field lines due to : (I) ...
-    - derivation / show that (1): Compartment 2025 · 55/S/1 · Q32B(i-d2) [2]: (b) (i) ... Apply it to determine the electric field at a point due ...
+    - derivation / show that (1): the model question
 5. **Traps:** Leaving out the direction of the net field loses its half mark · Writing magnitudes only, without the unit vector r^ (2026 55/B Q31(a)(i)) · The 2024 compartment 55/B/S Q31A(i-d1) scheme prints change for charge (sic); accepted alternative unit V/m.
 6. **Not asked in:** 2022.
 7. **Model question:** Compartment 2025 · 55/S/1 · Q32B(i-d2) [2]: (b) (i) ... Apply it to determine the electric field at a point due to a system of point charges.
@@ -173,7 +173,7 @@
 2. **The board's words:** "how long does an electron take to strike the edge" (1), "what is the shape of the path followed by the electron and ..." (1).
 3. **Value points:** Relate the sign of a charge to the force and field directions: reason or result from F = qE: a charge held at rest has the electric force balancing gravity, so its sign follows (1); a positive charge moves along the field (1).
 4. **Twists:**
-    - MCQ (3): Board 2024 · 55/2/1 · Q1
+    - MCQ (3): the model question
     - numerical (2): Board 2023 · 55/3/1 · Q34(a)
     - explain or give reason (1): Board 2023 · 55/3/1 · Q34(b)
 5. **Traps:** The 2025 55/B Q31B(B-ii) scheme takes g = 10 m/s^2, which the paper does not print · The 2024 compartment 55/B/S Q31A(ii) scheme prints a_e = -F_e/m_e (sic).
@@ -197,12 +197,12 @@
 4. **Twists:**
     - numerical (17): Board 2025 · 55/7/3 · Q23(b) [0.5]: An electric field vec(E) given by : vec(E) = 100 i^ N/C for x > 0 = ...
     - compare (1): all reserved for mocks
-    - define or state (5): Compartment 2025 · 55/S/1 · Q22(d1) [1]: Define electric flux. Is it a scalar or a vector quantity ?
+    - define or state (5): the model question
     - draw a diagram (1): all reserved for mocks
     - MCQ (1): SQP 2021-22 · Q26 [part marks not printed]: A cylinder of radius r and length l is placed in an uniform electric ...
 5. **Traps:** Adding the inward flux with a plus sign (2023 compartment 55/C/1 Q22(a) prints net flux -2 Phi + Phi = -Phi); the 2025 55/7/3 Q23 box (b) 1 differs from its line mark 0.5 · Using the surface's size or shape, or forgetting eps_r of the medium (SQP 2025-26 Q19).
 6. **Not asked in:** 2022.
-7. **Model question:** Compartment 2025 · 55/S/1 · Q22(d1) [1]: Define electric flux. Is it a scalar or a vector quantity ?
+7. **Model question:** Compartment 2025 · 55/S/1 · Q22 (part 1) [1]: Define electric flux. Is it a scalar or a vector quantity ?
     - electric flux: the electric flux may be defined as the number of electric lines of force crossing through a surface normal to the surface; phi = closed-integral vec(E).vec(ds) **[0.5]**
     - electric flux is a scalar quantity **[0.5]**
 8. **2027 watch:** LOW (topic 88, this idea 0.3 marks, in 4 of 5 years).
@@ -215,11 +215,11 @@
 3. **Value points:** Use a cube's symmetry to find the flux through one face: net flux through the cube q/eps0 (1/2); flux through one face q/(6*eps0) (1/2); value with unit (1).
 4. **Twists:**
     - MCQ (1): all reserved for mocks
-    - derivation / show that (1): Compartment 2025 · 55/S/1 · Q22(d2)
-    - predict a change (1): Compartment 2025 · 55/S/1 · Q22(d3)
+    - derivation / show that (1): the model question
+    - predict a change (1): Compartment 2025 · 55/S/1 · Q22 (part 3)
 5. **Traps:** The 2023 55/B Q31B(ii) scheme prints phi_Enet/eps0 for phi_Enet/6 (sic).
 6. **Not asked in:** 2022, 2024, 2026.
-7. **Model question:** Compartment 2025 · 55/S/1 · Q22(d2) [1]: A point charge q is kept at a distance of d/2 directly above the centre of a square of side d. Use Gauss' law to obtain the expression for the electric flux through the square.
+7. **Model question:** Compartment 2025 · 55/S/1 · Q22 (part 2) [1]: A point charge q is kept at a distance of d/2 directly above the centre of a square of side d. Use Gauss' law to obtain the expression for the electric flux through the square.
     - draw a cube of side d such that it completely encloses the charge q *[note: figure: cube of side d with the charge inside, d/2 marked from the charge to the top face, the square]*; total flux through the cube phi_E = q_en/eps0 **[0.5]**
     - flux through one face (square) = q_en/(6*eps0) **[0.5]**
 8. **2027 watch:** LOW (topic 68, this idea under 0.1 marks, in 2 of 5 years).
@@ -239,8 +239,8 @@
     - explain or give reason (2): Board 2023 · 55/5/2 · Q22(i) [0.5]: ... Find the orientation in which torque is (i) zero and
     - MCQ (11): Compartment 2024 · 55/S/1 · Q29(i) [1]: (i) Two identical electric dipoles, each consisting of charges - q ...
     - predict a change (1): Board 2023 · 55/1/1 · Q31B(ii) [1]: (ii) The distance of a far off point on the equatorial plane of an ...
-    - numerical (4): Board 2025 · 55/7/1 · Q31B(ii) [2]: (b) (ii) An electric dipole of dipole moment vec(p) = (0.8 i^ + 0.6 ...
-    - graph (1): Board 2023 · 55/5/2 · Q22(d1) [1]: An electric dipole of dipole moment (vec(p)) is kept in a uniform ...
+    - numerical (4): the model question
+    - graph (1): Board 2023 · 55/5/2 · Q22 (part 1) [1]: An electric dipole of dipole moment (vec(p)) is kept in a uniform ...
 5. **Traps:** Dropping the minus sign (field opposite to p) or the far-field form for r >> a · Inverting the ratio to 1/2 (2026 55/B Q29(ii)) · Pointing p from +q to -q, or using a position instead of the separation (2026 55/B Q29(i)) · Bringing in mass or squared powers (2026 55/B Q29(iii)(b)).
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2025 · 55/7/1 · Q31B(ii) [2]: (b) (ii) An electric dipole of dipole moment vec(p) = (0.8 i^ + 0.6 j^) 10^-29 Cm is placed in an electric field vec(E) = 1.0e7 k^ V/m. Calculate the magnitude of the torque acting on it and the angle it makes with the x-axis, at this instant.
@@ -261,7 +261,7 @@
 2. **The board's words:** "the magnitude of the electric field at its centre is" (1).
 3. **Value points:** Judge claims on the field at a charged ring's centre (A-R): 1 mark for the correct option (only the key is printed); rests on superposition of the fields of the two charged halves of the ring.
 4. **Twists:**
-    - MCQ (1): Board 2024 · 55/1/1 · Q1
+    - MCQ (1): the model question
     - assertion-reason (1): Board 2024 · 55/5/1 · Q13
 6. **Not asked in:** 2022, 2023, 2025, 2026.
 7. **Model question:** Board 2024 · 55/1/1 · Q1 [1]: A thin plastic rod is bent into a circular ring of radius R. It is uniformly charged with charge density lambda. The magnitude of the electric field at its centre is : — A) lambda/(2*eps0*R) | B) Zero | C) lambda/(4*pi*eps0*R) | D) lambda/(4*eps0*R)
@@ -277,7 +277,7 @@
 2. **The board's words:** "explain" (1), "if the net outward flux ... were zero, can it be concluded ..." (1).
 3. **Value points:** Explain what Gauss's law says about charges inside and outside: an outside charge: each line entering also leaves, net flux zero (1/2); zero net flux means zero net charge, not no charge (1/2 + 1/2).
 4. **Twists:**
-    - explain or give reason (4): Board 2023 · 55/1/1 · Q31A(ii)
+    - explain or give reason (4): the model question
     - MCQ (3): SQP 2026-27 · Q1
 6. **Not asked in:** 2022, 2024, 2026.
 7. **Model question:** Board 2023 · 55/1/1 · Q31A(ii) [1]: (ii) 'Gauss's law is based on the inverse-square dependence on distance contained in the Coulomb's law.' Explain.
@@ -318,9 +318,9 @@
 - **§1.4** MCQ: Board 2024 · 55/4/1 · Q2.
 - **§1.5** define or state: Compartment 2025 · 55/S/1 · Q32B(i-d1); MCQ: Board 2023 · 55/4/3 · Q4; numerical: Compartment 2025 · 55/S/2 · Q22(d2-i).
 - **§1.6** explain or give reason: Board 2023 · 55/2/1 · Q31B(i-1); MCQ: Compartment 2025 · 55/S/1 · Q1; numerical: Compartment 2025 · 55/S/1 · Q32B(ii).
-- **§1.7** define or state: Compartment 2025 · 55/S/3 · Q22(d1); draw a diagram: Compartment 2025 · 55/S/1 · Q32A(ii-I); derivation / show that: Compartment 2025 · 55/S/1 · Q32B(i-d2); MCQ: Board 2024 · 55/2/1 · Q1; numerical: Compartment 2025 · 55/S/3 · Q22(d2-i).
-- **§1.9** define or state: Compartment 2025 · 55/S/1 · Q22(d1); derivation / show that: Compartment 2025 · 55/S/1 · Q22(d2); numerical: Board 2025 · 55/7/3 · Q23(b); predict a change: Compartment 2025 · 55/S/1 · Q22(d3).
-- **§1.10** explain or give reason: Board 2023 · 55/5/2 · Q22(i); derivation / show that: Board 2023 · 55/1/1 · Q31B(i); graph: Board 2023 · 55/5/2 · Q22(d1); MCQ: Compartment 2024 · 55/S/1 · Q29(i); numerical: Board 2025 · 55/7/1 · Q31B(ii); predict a change: Board 2023 · 55/1/1 · Q31B(ii).
+- **§1.7** define or state: Compartment 2025 · 55/S/3 · Q22 (part 1); draw a diagram: Compartment 2025 · 55/S/1 · Q32A(ii-I); derivation / show that: Compartment 2025 · 55/S/1 · Q32B(i-d2); MCQ: Board 2024 · 55/2/1 · Q1; numerical: Compartment 2025 · 55/S/3 · Q22(d2-i).
+- **§1.9** define or state: Compartment 2025 · 55/S/1 · Q22 (part 1); derivation / show that: Compartment 2025 · 55/S/1 · Q22 (part 2); numerical: Board 2025 · 55/7/3 · Q23(b); predict a change: Compartment 2025 · 55/S/1 · Q22 (part 3).
+- **§1.10** explain or give reason: Board 2023 · 55/5/2 · Q22(i); derivation / show that: Board 2023 · 55/1/1 · Q31B(i); graph: Board 2023 · 55/5/2 · Q22 (part 1); MCQ: Compartment 2024 · 55/S/1 · Q29(i); numerical: Board 2025 · 55/7/1 · Q31B(ii); predict a change: Board 2023 · 55/1/1 · Q31B(ii).
 - **§1.12** MCQ: Board 2024 · 55/1/1 · Q1.
 - **§1.13** explain or give reason: Board 2023 · 55/1/1 · Q31A(ii); MCQ: Compartment 2025 · 55/S/1 · Q9.
 - **§1.14** define or state: Board 2024 · 55/2/1 · Q31B(i-d1); derivation / show that: Board 2024 · 55/3/1 · Q31B(i-i); graph: Board 2023 · 55/2/1 · Q31A(iii); MCQ: Compartment 2025 · 55/S/2 · Q9; numerical: Board 2024 · 55/5/1 · Q31B(ii).

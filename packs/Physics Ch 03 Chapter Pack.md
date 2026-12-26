@@ -25,11 +25,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -66,11 +66,12 @@
 2. **The board's words:** "the current flowing through the conductor is" (1), "the number of electrons passing through ... is" (1).
 3. **Value points:** Find current or number of electrons from the charge that flows (MCQ): 1 mark for the option; I = q/t with q = N*e; for an orbiting electron I = e times the revolutions per second.
 4. **Twists:**
-    - MCQ (4): Board 2023 · 55/1/3 · Q10
+    - MCQ (4): the model question
     - numerical (1): all reserved for mocks
     - explain or give reason (2): all reserved for mocks
 6. **Not asked in:** 2022, 2024.
-7. **Model question:** Board 2023 · 55/1/3 · Q10 [1]: The number of electrons flowing through a conductor per second is 3.3e19. The current flowing through the conductor is : (scheme lines in the Bank)
+7. **Model question:** Board 2023 · 55/1/3 · Q10 [1]: The number of electrons flowing through a conductor per second is 3.3e19. The current flowing through the conductor is : — A) 2.0 A | B) 3.4 A | C) 4.8 A | D) 5.3 A
+    - (D) **[1]**
 8. **2027 watch:** LOW (topic 97, this idea 0.1 marks, in 3 of 5 years).
 11. **Twin lineup:** the model question | Board 2023 · 55/2/2 · Q7: steady current I = 8 mA; time t = 10 s
 
@@ -83,13 +84,12 @@
 2. **The board's words:** "find the effective resistance of the circuit and the ..." (1), "in the given network, calculate : (i) effective resistance ..." (1).
 3. **Value points:** Find equivalent resistance and currents in a series-parallel circuit: series and parallel reductions, step by step (1/2 each); equivalent resistance with unit (1/2); current I = V/R_eq, then the branch current or voltage (1/2 to 1).
 4. **Twists:**
-    - MCQ (8): Board 2024 · 55/5/2 · Q1
+    - MCQ (8): the model question
     - assertion-reason (1): Board 2023 · 55/5/1 · Q17
     - numerical (4): Board 2023 · 55/4/1 · Q31A(iii)
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2024 · 55/5/2 · Q1 [1]: An ammeter and a voltmeter are connected in series to a battery. Their readings are noted as 'A' and 'V' respectively. ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 55 is MEDIUM, this idea 0.2 marks, in 4 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
 
 
 ## §3.5 Drift of Electrons and the Origin of Resistivity
@@ -123,11 +123,11 @@
     - Calculate drift velocity of electrons from the current they carry: v_d = I/(n*e*A) (1/2); substitution (1/2); value with unit (1/2); for wires in series the current is the same, so v_d1/v_d2 = A_2/A_1 (1/2 + 1/2).
     - Derive the relation between current and drift velocity: charge crossing area A in time Delta t from n free electrons per unit volume: Q = -n*e*A*v_d*Delta t (1/2 to 1); electrons move opposite to the field, so I*Delta t = n*e*A*v_d*Delta t (1/2); I = n*e*A*v_d (1/2).
 4. **Twists:**
-    - define or state (5): Compartment 2025 · 55/S/1 · Q27(d1) [1]: Define the term 'drift velocity' of electrons in a current carrying ...
+    - define or state (5): Compartment 2025 · 55/S/1 · Q27 (part 1) [1]: Define the term 'drift velocity' of electrons in a current carrying ...
     - MCQ (2): Board 2023 · 55/3/1 · Q3 [1]: The current density due to drift of electrons in a conductor is given ...
     - numerical (8): Board 2025 · 55/7/2 · Q17(i) [1]: Two wires made of the same material have the same length (l) but ...
     - compare (1): all reserved for mocks
-    - derivation / show that (7): Board 2023 · 55/3/3 · Q29(d1) [1.5]: Obtain a relation between the current flowing in a conductor and ...
+    - derivation / show that (7): Board 2023 · 55/3/3 · Q29 (part 1) [1.5]: Obtain a relation between the current flowing in a conductor and ...
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2023 · 55/5/1 · Q31A(ii) [2]: (ii) Consider two conducting wires A and B of the same diameter but made of different materials joined in series across a battery. The number density of electrons in A is 1.5 times that in B. Find the ratio of drift velocity of electrons in wire A to that in wire B.
     - (ii) v_d = I/(enA) = (4I/(e pi D^2)) x 1/n **[0.5]**
@@ -142,7 +142,7 @@
 2. **The board's words:** "define mobility of electrons. Give its SI units" (1), "how will this affect ... Justify your answers." (1).
 3. **Value points:** Predict whether mobility changes with temperature, voltage or wire shape: the change stated: none with voltage or cross-section, a rise when the temperature falls (1/2 to 1); reason from mobility = v_d*l/V = l/(e*n*A*R) or e*tau/m (1/2).
 4. **Twists:**
-    - define or state (2): Board 2023 · 55/4/1 · Q31A(i)
+    - define or state (2): the model question
     - MCQ (3): Board 2025 · 55/7/1 · Q29(i)
     - predict a change (2): Compartment 2024 · 55/S/1 · Q24A(iii)
     - 2 more forms in the Bank: numerical (3), graph (1)
@@ -182,7 +182,6 @@
 6. **Not asked in:** 2022, 2023.
 7. **Model question:** Board 2024 · 55/2/2 · Q17(b) [1]: (b) 'V = IR is a statement of Ohm's Law' is not true. Explain. (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 104, this idea 0.1 marks, in 3 of 5 years).
-10. **Case passages on it:** all reserved for mocks.
 
 
 ## §3.7 Resistivity of Various Materials
@@ -197,7 +196,7 @@
 4. **Twists:**
     - predict a change (3): Board 2024 · 55/2/1 · Q17(d2-a) [0.5]: ... How does the resistivity of a conductor depend upon the following ...
     - MCQ (14): SQP 2025-26 · Q2 [1]: A coil contains N turns of insulated copper wire of diameter d and ...
-    - derivation / show that (10): Board 2023 · 55/3/3 · Q29(d2) [1.5]: Obtain a relation between the current flowing in a conductor and ...
+    - derivation / show that (10): Board 2023 · 55/3/3 · Q29 (part 2) [1.5]: Obtain a relation between the current flowing in a conductor and ...
     - define or state (4): Board 2023 · 55/4/1 · Q31B(i) [1.5]: (b) (i) Define electrical conductivity of a wire. Give its SI unit.
     - numerical (9): Board 2024 · 55/4/2 · Q20(ii) [1]: Two wires A and B of different metals have their lengths in ratio 1 : ... *(figure in the paper: ask the instructor)*
 5. **Traps:** The 2025 55/B Q22(b) scheme also accepts the derivation from v_d = e*E*tau/m; it prints the area as a vector and 1/rho as I/rho (sic) · Using the coil's diameter for the cross-section, or radius for diameter (SQP 2025-26 Q2).
@@ -242,7 +241,7 @@
 3. **Value points:** Calculate electrical power or energy in a circuit: resistance or current found first, from the rating R = V^2/P or from the circuit (1/2); P = VI = I^2*R = V^2/R, or H = I^2*R*t (1/2); value with unit (1/2).
 4. **Twists:**
     - numerical (6): Board 2024 · 55/4/3 · Q25(ii)
-    - predict a change (1): Board 2024 · 55/4/1 · Q20(d2)
+    - predict a change (1): Board 2024 · 55/4/1 · Q20 (part 2)
     - MCQ (10): SQP 2026-27 · Q2
     - 4 more forms in the Bank: graph (3), assertion-reason (2), explain or give reason (3), compare (2)
 6. **Not asked in:** 2022.
@@ -269,8 +268,8 @@
     - numerical (10): Board 2024 · 55/3/2 · Q22(a) [0.5]: A battery of unknown emf E and internal resistance r is connected in ... *(figure in the paper: ask the instructor)*
     - MCQ (10): Board 2024 · 55/2/1 · Q29(i) [1]: (i) Choose the incorrect statement :
     - assertion-reason (1): Board 2023 · 55/3/1 · Q16 [1]: Assertion (A) : The internal resistance of a cell is constant. Reason ...
-    - compare (2): Board 2023 · 55/4/1 · Q20(d1) [1]: Write two differences between the emf and terminal potential ...
-    - graph (10): Board 2025 · 55/7/1 · Q17(a) [1]: A cell of emf E and internal resistance r is connected across a ...
+    - compare (2): Board 2023 · 55/4/1 · Q20 (part 1) [1]: Write two differences between the emf and terminal potential ...
+    - graph (10): the model question
     - derivation / show that (4): all reserved for mocks
     - define or state (1): all reserved for mocks
 5. **Traps:** Reading E at a non-zero current; sign of the slope (SQP 2025-26 Q18).
@@ -341,12 +340,12 @@
 3. **Value points:** Use the balance of a Wheatstone bridge to simplify a network: ratio check showing the bridge is balanced, so the middle arm carries no current (1/2); equivalent resistance of the remaining parallel paths (1/2); current I = E/(R_eq + r), or the unknown resistance from the balance condition (1/2); value with unit (1/2).
 4. **Twists:**
     - assertion-reason (2): Board 2023 · 55/5/3 · Q17
-    - define or state (1): Board 2024 · 55/1/1 · Q23B(d1)
+    - define or state (1): Board 2024 · 55/1/1 · Q23B (part 1)
     - numerical (6): Board 2025 · 55/7/3 · Q17
     - 3 more forms in the Bank: MCQ (3), predict a change (1), derivation / show that (7)
 5. **Traps:** Saying the balance point shifts (SQP 2025-26 Q23(II)).
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2024 · 55/1/1 · Q23B(d2) [2]: (b) Obtain the necessary conditions under which the Wheatstone bridge is balanced.
+7. **Model question:** Board 2024 · 55/1/1 · Q23B (part 2) [2]: (b) Obtain the necessary conditions under which the Wheatstone bridge is balanced.
     - for loop ADBA: -I_1*R_1 + I_2*R_2 + I_g*G = 0 (1) **[0.5]**
     - for loop CBDC: I_4*R_4 - I_3*R_3 - I_g*G = 0 (2) **[0.5]**
     - for balanced wheatstone bridge, I_g = 0; and by applying Kirchoff's junction rule to junction D and B, I_1 = I_3 and I_2 = I_4 **[0.5]**
@@ -359,15 +358,15 @@
 
 - **§3.2** MCQ: Board 2023 · 55/1/3 · Q10.
 - **§3.4** MCQ: Board 2024 · 55/5/2 · Q1.
-- **§3.5** assertion-reason: Compartment 2024 · 55/S/1 · Q13; explain or give reason: Board 2024 · 55/2/2 · Q17(a); define or state: Compartment 2025 · 55/S/1 · Q27(d1); derivation / show that: Board 2023 · 55/3/3 · Q29(d1); MCQ: Board 2025 · 55/7/1 · Q29B(iv); numerical: Board 2025 · 55/7/2 · Q17(i); predict a change: Compartment 2024 · 55/S/1 · Q24A(i).
+- **§3.5** assertion-reason: Compartment 2024 · 55/S/1 · Q13; explain or give reason: Board 2024 · 55/2/2 · Q17(a); define or state: Compartment 2025 · 55/S/1 · Q27 (part 1); derivation / show that: Board 2023 · 55/3/3 · Q29 (part 1); MCQ: Board 2025 · 55/7/1 · Q29B(iv); numerical: Board 2025 · 55/7/2 · Q17(i); predict a change: Compartment 2024 · 55/S/1 · Q24A(i).
 - **§3.6** explain or give reason: Board 2024 · 55/2/2 · Q17(b); graph: Board 2024 · 55/1/1 · Q21(b).
-- **§3.7** define or state: Board 2023 · 55/4/1 · Q31B(i); derivation / show that: Board 2023 · 55/3/3 · Q29(d2); MCQ: Board 2025 · 55/7/1 · Q29(ii); numerical: Board 2024 · 55/3/3 · Q22(a); predict a change: Board 2024 · 55/2/1 · Q17(d2-a).
+- **§3.7** define or state: Board 2023 · 55/4/1 · Q31B(i); derivation / show that: Board 2023 · 55/3/3 · Q29 (part 2); MCQ: Board 2025 · 55/7/1 · Q29(ii); numerical: Board 2024 · 55/3/3 · Q22(a); predict a change: Board 2024 · 55/2/1 · Q17(d2-a).
 - **§3.8** assertion-reason: Board 2024 · 55/4/1 · Q14; define or state: Board 2024 · 55/5/2 · Q24(i); graph: Board 2024 · 55/5/2 · Q24(ii); MCQ: Board 2025 · 55/7/1 · Q29(iii); numerical: Board 2024 · 55/5/2 · Q24(iii).
-- **§3.9** assertion-reason: Board 2023 · 55/4/1 · Q16; explain or give reason: Compartment 2023 · 55/C/1 · Q23A; graph: Board 2023 · 55/3/2 · Q30(a); MCQ: Board 2025 · 55/7/3 · Q3; numerical: Board 2024 · 55/4/1 · Q20(d1); predict a change: Board 2024 · 55/4/1 · Q20(d2).
-- **§3.10** assertion-reason: Board 2023 · 55/3/1 · Q16; compare: Board 2023 · 55/4/1 · Q20(d1); explain or give reason: Board 2023 · 55/4/1 · Q20(d2); graph: Board 2025 · 55/7/1 · Q17(a); MCQ: Board 2024 · 55/2/1 · Q29(i); numerical: Compartment 2024 · 55/S/1 · Q21A(i).
+- **§3.9** assertion-reason: Board 2023 · 55/4/1 · Q16; explain or give reason: Compartment 2023 · 55/C/1 · Q23A; graph: Board 2023 · 55/3/2 · Q30(a); MCQ: Board 2025 · 55/7/3 · Q3; numerical: Board 2024 · 55/4/1 · Q20 (part 1); predict a change: Board 2024 · 55/4/1 · Q20 (part 2).
+- **§3.10** assertion-reason: Board 2023 · 55/3/1 · Q16; compare: Board 2023 · 55/4/1 · Q20 (part 1); explain or give reason: Board 2023 · 55/4/1 · Q20 (part 2); graph: Board 2025 · 55/7/1 · Q17(a); MCQ: Board 2024 · 55/2/1 · Q29(i); numerical: Compartment 2024 · 55/S/1 · Q21A(i).
 - **§3.11** derivation / show that: Board 2023 · 55/5/1 · Q31B(ii-i); MCQ: Board 2024 · 55/1/2 · Q3.
 - **§3.12** numerical: Board 2025 · 55/7/1 · Q22.
-- **§3.13** define or state: Board 2024 · 55/1/1 · Q23B(d1); derivation / show that: Board 2024 · 55/1/1 · Q23B(d2).
+- **§3.13** define or state: Board 2024 · 55/1/1 · Q23B (part 1); derivation / show that: Board 2024 · 55/1/1 · Q23B (part 2).
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 
