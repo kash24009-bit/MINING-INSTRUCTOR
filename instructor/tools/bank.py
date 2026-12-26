@@ -48,7 +48,7 @@ def years(y):
 CSS = qrender.CSS + """<style>
 body{counter-reset:none} .how{font-size:9.6pt;line-height:1.5;margin:0 0 3mm} .how p{margin:0 0 1.5mm} h1{margin-bottom:1.5mm} .map td{padding-top:.72mm;padding-bottom:.72mm} .map a,.src a,.kt a,.how a{color:#1757ac;text-decoration:none}
 .topic{display:block} .topic b{margin-right:2mm} .q{margin-bottom:4.2mm} .q>.qn{font-size:9.6pt} .q>.qn i{display:block;font-style:normal;color:#1757ac;line-height:1.1} .src{margin-top:1mm} .codes{font-size:8.2pt;color:#444;line-height:1.36;margin:.6mm 0 0} .codes b{font-weight:normal}
-.ans{margin:0 0 4.6mm} .kt{font-family:Inter,sans-serif;font-size:8.6pt;font-weight:600;margin:0 0 .6mm;break-after:avoid} .kt span{font-weight:400;color:#666} .ans .step .t{font-size:9.9pt} .slip{font-size:9pt}
+.ans{margin:0 0 4.6mm} .kt{font-family:Inter,sans-serif;font-size:8.6pt;font-weight:600;margin:0 0 .6mm;break-after:avoid;break-inside:avoid} .kt span{font-weight:400;color:#666} .ans .step .t{font-size:9.9pt} .slip{font-size:9pt}
 .atopic{font-family:Inter,sans-serif;font-size:9.4pt;font-weight:600;color:#1757ac;border-top:.4mm solid #1757ac;padding-top:1.2mm;margin:5.5mm 0 2mm;break-after:avoid}
 </style>"""
 
@@ -85,7 +85,7 @@ def build(s):
             qs.append(f'<div class="q{" long" if "crop tall" in body else ""}" id="q{no}"><span class="qn">{no}{"<i>★</i>" if r["star_years"] else ""}</span><span class="m">{qrender.marks(r["marks"])}</span>{body}<div class="src">{src}</div></div>')
             slip = f'<div class="slip"><b>Often lost:</b> {qrender.tx(sub, r["half_mark"])}</div>' if r['half_mark'] else ''
             m = qrender.marks(r['marks'])
-            an.append(f'<div class="ans{" keep" if len(srows) < 3 else ""}" id="a{no}"><div class="kt">{no} <span>· {esc(r["label"])} · {m} mark{"" if m in ("1", "½") else "s"} · <a href="#q{no}">question</a></span></div>{qrender.key(v, srows, pics)}{slip}</div>')
+            an.append(f'<div class="ans{" keep" if len(srows) < 3 else ""}" id="a{no}"><div class="kt">{no} <span>· {esc(r["label"])} · {m} mark{"" if m in ("1", "½") else "s"} · <a href="#q{no}">question</a></span></div>{qrender.slipnote(sub, rows)}{qrender.key(v, srows, pics)}{slip}</div>')
             stat['questions'] += 1; stat['stars'] += bool(r['star_years'])
     if bad:
         raise SystemExit(f'{s}: {len(bad)} questions have no picture yet, e.g. ' + ', '.join(b[1] for b in bad[:6]))
@@ -104,8 +104,8 @@ def build(s):
                 + (f'<p class="small sans">No question is printed for {len(lost)} LOW topics (rank {", ".join(sorted((t["rank"] for t in lost), key=int))}). Learn them from NCERT.</p>' if lost else ''))
     out = os.path.join('instructor', 'predictions', '2027', name + '.pdf'); P = {}
     for draft in (True, False):
-        body = CSS + front(P) + '<div class="newpage"></div>' + ''.join(qs) + ('<h1 class="newpage" id="answers">Answers</h1><p class="how sans">Every line of the board’s marking scheme, with its marks on the right. '
-               'A line with * has marks the board printed only as a total; the split is worked out. The grey words beside an answer letter repeat that option. Small grey notes in brackets tell where the board’s own print has a slip or was rounded.</p>') + ''.join(an)
+        body = CSS + front(P) + '<div class="newpage"></div>' + ''.join(qs) + ('<h1 class="newpage" id="answers">Answers</h1><p class="how sans">The board’s marking scheme line by line, with its marks on the right. '
+               'Where the board has published no scheme for a question, that is said there, and a line with * is worked out. The grey words beside an answer letter repeat that option. Small grey notes in brackets tell where the board’s own print has a slip or was rounded.</p>') + ''.join(an)
         rep = sheet.pdf(body, out, kind='bank', cls='schola', left=name, right='', head_left='', head_right='', title=name, draft=draft); P = pages(os.path.join(ROOT, out))
     sheet.require(rep)
     print(name, dict(stat), 'pages', count(os.path.join(ROOT, out)), 'answers from page', P.get('answers'), '| MB', round(os.path.getsize(os.path.join(ROOT, out)) / 1e6, 1))

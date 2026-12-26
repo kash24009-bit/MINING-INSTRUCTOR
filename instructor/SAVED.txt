@@ -1,5 +1,5 @@
-2026-12-25T20:54:48Z
-pack.py: lane P2's eight changes taken over (2023 answer keys counted, whole questions before case parts as models, repeated value points once, the miner's drawings marked as notes); the nine older Packs rebuilt, gate PASS
+2026-12-26T01:58:08Z
+prediction papers: the eleven places a second helper found unfit drawn again by the same odds (all 57 checks PASS), KEY rules mended (labels, answer letters, notes, questions without a board scheme); papers not rebuilt yet
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

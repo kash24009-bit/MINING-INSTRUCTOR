@@ -11,19 +11,19 @@
    "type": "MCQ",
    "choice": false,
    "inside": false,
-   "paper_id": "2025-5672",
-   "q_no": 4,
+   "paper_id": "2024-5633",
+   "q_no": 10,
    "sides": {
     "": [
-     "2025-5672-Q04"
+     "2024-5633-Q10"
     ]
    },
-   "label": "Board 2025 · 56/7/2 · Q4",
+   "label": "Board 2024 · 56/3/3 · Q10",
    "from": "reserve",
    "quoted": false,
    "repeats": 0.0,
    "topics": {
-    "T-03-03": 1.0
+    "T-03-04": 1.0
    },
    "chapter": "03",
    "chapters": {
@@ -34,7 +34,7 @@
     "HIGH": 1.0
    },
    "codes": [
-    "CH-03-028"
+    "CH-03-044"
    ],
    "crop": false,
    "crop_ok": "",
@@ -551,30 +551,30 @@
    "type": "AR",
    "choice": false,
    "inside": false,
-   "paper_id": "2023-5631",
-   "q_no": 18,
+   "paper_id": "2023-5641",
+   "q_no": 17,
    "sides": {
     "": [
-     "2023-5631-Q18"
+     "2023-5641-Q17"
     ]
    },
-   "label": "Board 2023 · 56/3/1 · Q18",
+   "label": "Board 2023 · 56/4/1 · Q17",
    "from": "free",
    "quoted": false,
    "repeats": 0.0,
    "topics": {
-    "T-04-01": 1.0
+    "T-04-05": 1.0
    },
    "chapter": "04",
    "chapters": {
     "04": 1.0
    },
-   "level": "LOW",
+   "level": "MEDIUM",
    "levels": {
-    "LOW": 1.0
+    "MEDIUM": 1.0
    },
    "codes": [
-    "CH-04-012"
+    "CH-04-061"
    ],
    "crop": false,
    "crop_ok": "",
@@ -1341,5 +1341,9 @@
    "crop_ok": "",
    "scheme": "own"
   }
+ ],
+ "mended": [
+  1,
+  16
  ]
 }

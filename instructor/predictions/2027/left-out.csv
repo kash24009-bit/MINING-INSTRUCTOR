@@ -1,0 +1,16 @@
+subject,paper,no,uid,why
+MAT,A,8,2025-6513-Q07,the board's own data contradict each other
+MAT,A,11,2023-6521-Q18,the board's own slip: no option is right
+MAT,B,11,2024-6543-Q05,the board's own data contradict each other; it accepts two letters
+CHE,A,1,2025-5672-Q04,the same thing asked twice in this paper
+CHE,A,16,2023-5631-Q18,gives away the answer to another question of this paper
+CHE,B,2,2023-5643-Q05,the same thing asked twice in this paper
+CHE,B,4,2024-5612-Q12,gives away the answer to another question of this paper
+CHE,C,3,2024-5613-Q01,the same thing asked twice in this paper
+CHE,C,15,2024-5623-Q14,the same thing asked twice in this paper
+CHE,C,16,2023-5653-Q15,"worked strictly, another letter than the board's comes out"
+CHE,C,30,2023-5653-Q32-a,the board's own error: full marks to everybody for three of its four marks
+CHE,C,30,2023-5653-Q32-b,the board's own error: full marks to everybody for three of its four marks
+CHE,C,30,2023-5653-Q32A-c,the board's own error: full marks to everybody for three of its four marks
+CHE,C,30,2023-5653-Q32B-c-d1,the board's own error: full marks to everybody for three of its four marks
+CHE,C,30,2023-5653-Q32B-c-d2,the board's own error: full marks to everybody for three of its four marks

@@ -5,6 +5,8 @@ Physics, Chemistry and Maths, papers A, B, C with the seeds 2027, 2028, 2029. Se
   python3 instructor/tools/predict.py draw [PHY CHE MAT] [--redo]   -> work/predict/<SUB>-<A|B|C>.json, control-<SUB>.json
                                                                       and instructor/ledgers/held-2027.csv
   python3 instructor/tools/predict.py check [PHY CHE MAT]           -> everything again, from the JSON files alone
+  python3 instructor/tools/predict.py mend [PHY CHE MAT]            -> only the places named in instructor/predictions/2027/left-out.csv
+                                                                      are drawn again, with the same odds; all others stay as they are
 Both print counts and PASS / FAIL only: she sits these papers and reads the chat. `draw` leaves a drawn paper alone unless
 --redo is given: a paper that is laid out must not change under the pages.
 
@@ -207,6 +209,10 @@ def quarantined(sub):
     return bad
 
 
+LEFT = os.path.join(PRED, 'left-out.csv')        # places a second helper found unfit: subject, paper, no, uid, why
+# the board's own words in a scheme when its question was faulty: such a question isn't drawn for a place that is drawn again
+SLIP = re.compile(r"\b(?:error|wrong|incorrect|mistake|misprint|fault)\w*\b[^.]{0,50}\bquestion|\bquestion\b[^.]{0,40}\b(?:error|wrong|incorrect|misprint|fault)|full marks?\b|marks? (?:to|for) (?:every|all) |\bif attempted|\bany attempt|"
+                  r"\bno (?:correct |right )?option|\bnone of the (?:given )?(?:options|alternatives)|\bdoes(?:n't| not) match (?:any|the) (?:given )?option|\beither \(?[A-D]\)? or \(?[A-D]\)?|\bboth \(?[A-D]\)? and \(?[A-D]\)? (?:are )?accepted", re.I)
 OWN = ('prediction paper', 'bank 2027')        # lines of served.csv this job entered itself: a second run must give the same draw
 
 
@@ -387,6 +393,83 @@ class Subject:
         return dict(subject=self.sub, paper=letter, seed=SEEDS[letter], total=self.total, places=out)
 
 
+def in_mocks(sub):
+    """free questions that mocks.py put into a mock for one on a deleted topic"""
+    return [r['uid'] for r in read_csv(HELD) if r['subject'] == sub and r['why'] == 'mock']
+
+
+def mend(subs):
+    """places a second helper found unfit (the board's own faulty question, the same thing asked twice in one paper) drawn again by the
+    same odds and rules, while every other place stays as it is. Prints counts only"""
+    todo = [r for r in read_csv(LEFT) if r['subject'] in subs]
+    for sub in subs:
+        mine = [r for r in todo if r['subject'] == sub]; files = {x: os.path.join(OUT, f'{sub}-{x}.json') for x in SEEDS}
+        P = {x: json.load(open(f, encoding='utf-8')) for x, f in files.items()}; now = {(x, q['no']): {u for us in q['sides'].values() for u in us} for x, p in P.items() for q in p['places']}
+        again = sorted({(r['paper'], int(r['no'])) for r in mine if r['uid'] in now[(r['paper'], int(r['no']))]})
+        if not again:
+            print(sub, 'nothing to draw again'); continue
+        t0 = time.time(); S = Subject(sub); v = S.v; at = {}
+        for i, u in enumerate(S.U):
+            for x in u['f']:
+                at.setdefault(x, set()).add(i)
+        def find(q):
+            f = frozenset(v.family(v.by[u]) for us in q['sides'].values() for u in us); c = [i for i in set().union(*(at.get(x, set()) for x in f)) if S.U[i]['f'] == f]
+            return c[0] if c else None
+        idx = {x: [find(q) for q in p['places']] for x, p in P.items()}; lost = [(x, q['no']) for x, p in P.items() for q, i in zip(p['places'], idx[x]) if i is None]
+        if lost:
+            raise SystemExit(f'{sub}: {len(lost)} places of the papers are not in the pool any more: {lost}')
+        out = {v.family(v.by[r['uid']]) for r in mine} | {v.family(v.by[u]) for u in in_mocks(sub)}
+        never = {i for i, u in enumerate(S.U) if u['f'] & out or any(SLIP.search(s['step_text'] + ' ' + (s['alt_accepted'] or '')) for r in u['rows'] for s in v.scheme(r)[0])}
+        never |= set().union(*(S.same[i] for i in range(len(S.U)) if S.U[i]['f'] & out), set()); S.beside = 0
+        for x in SEEDS:
+            ns = [k for k, q in enumerate(P[x]['places']) if (x, q['no']) in again]
+            if not ns:
+                continue
+            used = never | set().union(*(S.same[i] for y in SEEDS for i in idx[y])); rng = random.Random(f'{SEEDS[x]} mend {len(mine)}'); old = S.miss(idx[x])
+
+            def again_(ns, most):
+                """these places drawn until the paper fits the forecast again; -> (marks off, paper)"""
+                paper = list(idx[x])
+                for n in ns:
+                    paper[n] = None
+                for n in ns:
+                    paper[n] = S.pick(rng, n, paper, used)
+                    if paper[n] is None:
+                        return math.inf, None
+                d = S.miss(paper); best = (d, paper)
+                for step in range(most):
+                    if best[0] <= 1e-9:
+                        break
+                    n = rng.choice(ns); u = S.pick(rng, n, paper, used)
+                    if u is None:
+                        continue
+                    new = paper[:n] + [u] + paper[n + 1:]; e = S.miss(new)
+                    if e <= d or rng.random() < math.exp((d - e) / .3):
+                        paper, d = new, e
+                    best = min(best, (d, paper), key=lambda z: z[0])
+                return best
+            best = again_(ns, 4000); others = [k for k in range(len(P[x]['places'])) if k not in ns]
+            for more in (1, 2, 3):                     # a case or a long answer weighs so much that a few other places may have to move with it: as few as possible
+                sets = [[k] for k in rng.sample(others, len(others))] if more == 1 else [rng.sample(others, more) for _ in range(120)]
+                for s in sets if best[0] > 1e-9 else []:
+                    b = again_(ns + s, 700)
+                    if b[0] < best[0] - 1e-9:
+                        best, moved = b, s
+                    if best[0] <= 1e-9:
+                        ns = ns + moved; break
+            if best[0] > 1e-9:
+                raise SystemExit(f'{sub} {x}: {best[0]:.2f} marks from the forecast even with three more places drawn again; nothing changed')
+            fresh = S.plan(x, best[1])
+            for n in ns:
+                P[x]['places'][n] = fresh['places'][n]
+            idx[x] = best[1]; P[x]['mended'] = sorted(P[x].get('mended', []) + [P[x]['places'][n]['no'] for n in ns])
+            print(f'{sub} {x}: {len(ns)} places drawn again; {best[0]:.2f} marks from the forecast (before: {old:.2f}); {sum(P[x]["places"][n]["from"] == "reserve" for n in ns)} from the reserve')
+        for x, f in files.items():
+            json.dump(P[x], open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        H = [r for r in read_csv(HELD) if r['subject'] != sub or r['why'] != WHY] + held(sub, list(P.values()), v); write_csv(HELD, ['subject', 'uid', 'why'], sorted(H, key=lambda r: (r['subject'], r['uid'])))
+        print(f'{sub}: {len(never)} of {len(S.U)} questions of the pool barred (the board\'s own faulty ones, those that went, those of the mocks), {time.time() - t0:.0f} s')
+
+
 def held(sub, plans, v):
     """every copy of the free questions drawn, so that no Pack or Bank quotes them"""
     fam = {v.family(v.by[u]) for p in plans for q in p['places'] if q['from'] == 'free' for us in q['sides'].values() for u in us}
@@ -415,7 +498,7 @@ def draw(subs, redo):
                   f" % HIGH / MEDIUM / LOW; {', '.join(f'{n} {k}' for k, n in sorted(c.items()))}; {y['partly_repeated']} partly repeated; drawn {how['whole_papers_drawn']} times, {how['places_drawn_again']} places again; {'PASS' if how['off'] == 0 else 'FAIL, ' + str(how['off']) + ' marks off'}")
         for x, p, f in zip(SEEDS, plans, files):
             json.dump(p, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        H = [r for r in read_csv(HELD) if r['subject'] != sub] + held(sub, plans, S.v); write_csv(HELD, ['subject', 'uid', 'why'], sorted(H, key=lambda r: (r['subject'], r['uid'])))
+        H = [r for r in read_csv(HELD) if r['subject'] != sub or r['why'] != WHY] + held(sub, plans, S.v); write_csv(HELD, ['subject', 'uid', 'why'], sorted(H, key=lambda r: (r['subject'], r['uid'])))
         ctl['checks'] = check_one(sub, S.v, say=False); ctl['seconds'] = round(time.time() - t0, 1); json.dump(ctl, open(os.path.join(OUT, f'control-{sub}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         bad = [k for k, r in ctl['checks'].items() if not r.startswith('PASS')]
         print(f"{sub}: bank {'read, ' + str(len(S.bank)) + ' families' if os.path.exists(S.bank_file) else 'not there yet'}; {len(ctl['checks']) - len(bad)} of {len(ctl['checks'])} checks PASS{'; FAIL: ' + ', '.join(bad) if bad else ''}; {ctl['seconds']} s")
@@ -480,7 +563,7 @@ def check_one(sub, v=None, say=True):
     fam = {(x, q['no']): {v.family(r) for r in rs(x, q)} for x, q in allq}; c = collections.Counter(f for s in fam.values() for f in s)
     say_('no question, shuffle or variant in two places of the three papers', [f for f, n in c.items() if n > 1], len(c))
     mp = mock_papers(sub); F = lambda us: {v.family(v.by[u]) for u in us if u in v.by}; bankf = os.path.join(PRED, f'bank-{NAMES[sub].lower()}.csv')
-    ban = {'a mock': {v.family(r) for r in v.I if r['paper_id'] in mp}, 'served.csv': F(uids_of(os.path.join(LEDGERS, 'served.csv'), sub))}
+    ban = {'a mock': {v.family(r) for r in v.I if r['paper_id'] in mp} | F(in_mocks(sub)), 'served.csv': F(uids_of(os.path.join(LEDGERS, 'served.csv'), sub))}
     if os.path.exists(bankf):
         ban['the bank'] = F(uids_of(bankf, sub, 'uids'))
     for n, s in ban.items():
@@ -511,7 +594,7 @@ def check_one(sub, v=None, say=True):
     say_("every unit carries the board's own marks", [1] * wrong, 3 * len(unit)); say_('chapter marks within one mark of the forecast', [1] * far, 3 * len(want)); say_('HIGH / MEDIUM / LOW about 60 / 27 / 13 % (never 5 points off)', [1] * off, 9)
     # 5 where from
     res = F(uids_of(os.path.join(LEDGERS, 'reserve.csv'), sub)); say_("'reserve' and 'free' said right", [1 for x, q in allq if (q['from'] == 'reserve') != bool(fam[(x, q['no'])] & res)], N)
-    H = {r['uid'] for r in read_csv(HELD) if r['subject'] == sub}; need = {r['instance_id'] for x, q in allq if q['from'] == 'free' for f in fam[(x, q['no'])] for r in v.copies[f]}
+    H = {r['uid'] for r in read_csv(HELD) if r['subject'] == sub and r['why'] == WHY}; need = {r['instance_id'] for x, q in allq if q['from'] == 'free' for f in fam[(x, q['no'])] for r in v.copies[f]}
     say_('held-2027.csv has every copy of the free ones and nothing else', sorted(H ^ need), len(need))
     if say:
         for n, r in R.items():
@@ -523,6 +606,8 @@ if __name__ == '__main__':
     a = sys.argv[1:]; subs = [x for x in a if x in NAMES] or ['PHY', 'CHE', 'MAT']
     if a[:1] == ['draw']:
         draw(subs, '--redo' in a)
+    elif a[:1] == ['mend']:
+        mend(subs)
     elif a[:1] == ['check']:
         ok = True
         for s_ in subs:

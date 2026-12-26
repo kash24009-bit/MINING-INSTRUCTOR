@@ -63,6 +63,25 @@ def together(stems):
     return [' '.join(x) for x in res + [first[i:]] + out[1:] if x]
 
 
+def closing(stems, ps):
+    """(the paragraphs, the closing sentence): "Justify your answer." that the vault repeats on every part stands once, after the last"""
+    T = [s.split() for s in stems]
+    if len(T) < 2 or len(ps) < 2:
+        return ps, ''
+    n = 0
+    while n < min(map(len, T)) - 1 and len({t[-1 - n] for t in T}) == 1:
+        n += 1
+    while n and T[0][-n - 1][-1] not in '.?:!)' or n and T[0][-n][:1].islower():
+        n -= 1
+    if n < 2 or any(isl(x) for x in T[0][-n:]):
+        return ps, ''
+    end = ' '.join(T[0][-n:])
+    if not re.search(r"\byour\b|\babove\b|\beach\b|\bsupport\b|\bboth\b|^[\[(]|^(?:Given|Take|Use|Justify|Explain why|Give reasons?)\b", end):
+        return ps, ''                                         # "Give one example." can stand in every part of the board's print
+    cut = [p[:-len(end)].rstrip() if p.endswith(end) and p != end else p for p in ps]
+    return (cut, end) if sum(a != b for a, b in zip(ps, cut)) == len(T) and all(cut) else (ps, '')
+
+
 def series(p):
     """a paragraph cut before (i), (ii), (iii) … when the first of them follows a colon or a full stop, or opens the paragraph"""
     t = p.split(); at = []
@@ -88,11 +107,40 @@ def series(p):
     return out + [' '.join(t[i:])]
 
 
-def para(sub, p):
+def opened(ps):
+    """a label inside a paragraph, when the next one of its row opens a later paragraph, opens a line too: "… : (a) x" before "(b) y" """
+    head = lambda p: re.findall(r'\((\w+)\)', LEAD.match(p).group(1)) if LEAD.match(p) else []
+    out = list(ps); i = 0
+    while i < len(out):
+        t = out[i].split(); later = [head(p) for p in out[i + 1:]]
+        for q in range(1, len(t)):
+            if not isl(t[q]) or all(isl(x) for x in t[:q]) or q == len(t) - 1:
+                continue
+            n = t[q][1:-1]; k = ltype(n); j = STEP[k].index(n) + 1 if k >= 0 else 99; nxt = STEP[k][j] if j < len(STEP[k]) and k >= 0 else None
+            if nxt and any(nxt in h[:2] for h in later) and not any(n in h[:1] for h in later[:next(x for x, h in enumerate(later) if nxt in h[:2])]):
+                out[i:i + 1] = [' '.join(t[:q]), ' '.join(t[q:])]; break
+        i += 1
+    return out
+
+
+def para(sub, p, deep=0):
     m = LEAD.match(p)
     if m and m.group(2):
-        return f'<div class="pt"><b>{sheet.esc(m.group(1).strip())}</b>{tx(sub, m.group(2))}</div>'
+        two = len(re.findall(LAB, m.group(1))) > 1
+        return f'<div class="pt{f" in{deep}" if deep else ""}"{" style=" + chr(34) + "padding-left:18mm;text-indent:-18mm" + chr(34) if two else ""}><b{" class=" + chr(34) + "two" + chr(34) if two else ""}>{sheet.esc(" ".join(re.findall(LAB, m.group(1))))}</b>{tx(sub, m.group(2))}</div>'
     return f'<p>{tx(sub, p)}</p>'
+
+
+def levels(ps):
+    """how deep each paragraph stands: "(a) (i) …", "(ii) …", "(b) …" are 0, 1, 0"""
+    out, at = [], []
+    for p in ps:
+        m = LEAD.match(p); ls = [x for x in re.findall(r'\((\w+)\)', m.group(1))] if m and m.group(2) else []
+        if not ls:
+            out.append(0); continue
+        k = ltype(ls[0]); d = at.index(k) if k in at else len(at) if at else 0
+        at = at[:d] + [ltype(x) for x in ls]; out.append(min(d, 2))
+    return out
 
 
 def options(sub, s):
@@ -111,7 +159,7 @@ DESCRIBED = re.compile(r'\b(?:printed|drawn|pasted|legible|crop|blurred|picture|
 
 def own(t):
     """the board's words of a stem or its options without the miner's "(sic)"; None where the vault only describes what is printed"""
-    if re.search(r'\[(?:table|figure|graph|diagram|picture)\b', t):
+    if re.search(r'\[(?:table|figure|graph|diagram|picture)\b|\[[^\]]*(?:\bdrawn\b|\bF-\d{4}C?-\w)', t):
         return None
     out, i = [], 0
     for a, b in groups(t):
@@ -129,24 +177,26 @@ def misprint(rows):
     return any(re.search(r'\(sic\b', r['stem'] + (r['options'] or '')) for r in rows)
 
 
+def sidelabel(rows):
+    """does the stem of this side open with the side's own name, "(a) …" or "(b) …" (not with the label of a part (a))?"""
+    r = rows[0]; m = re.match(r'\(([a-zA-Z])\)', (r['stem'] or '').strip())
+    return bool(m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1))
+
+
 def question(v, rows, side=''):
     """HTML of the question's words and answers, or None"""
     sub = v.sub; st = [own(r['stem']) for r in rows]; op = [own(r['options'] or '') for r in rows]
     if None in st + op or any('...' in s for s in st) or any(r.get('case_id') for r in rows):
         return None
-    if side:                                                  # "(a) …" and "(b) …" only name the two sides of a choice
-        lead = {s.split()[0] for s in st}
-        if len(lead) == 1 and re.fullmatch(r'\([abAB]\)', next(iter(lead))) and all(len(s.split()) > 1 for s in st):
-            st = [s.split(None, 1)[1] for s in st]
-        elif re.fullmatch(r'\([abAB]\)', st[0].split()[0]) and not any(re.match(r'\([abAB]\)', s) for s in st[1:]):
-            st[0] = st[0].split(None, 1)[1]
+    if sidelabel(rows):                                       # "(a) …" and "(b) …" only name the two sides of a choice
+        st = [s.split(None, 1)[1] if s.split()[0].lower() == f'({rows[0]["side"].lower()})' and len(s.split()) > 1 else s for s in st]
     if len(rows) == 1 and st[0].startswith('Assertion (A)'):
         m = re.match(r'Assertion \(A\)\s*:?\s*(.*?)\s*Reason \(R\)\s*:?\s*(.*)$', st[0], re.S)
         return m and f'<p><b>Assertion (A):</b> {tx(sub, m.group(1))}</p><p><b>Reason (R):</b> {tx(sub, m.group(2))}</p>'
     ps = together(st)
     if ps is None:
         return None
-    body = ''.join(para(sub, q) for p in ps for q in series(p)); ops = [options(sub, o) for o in op]
+    ps, end = closing(st, opened([q for p in ps for q in series(p)])); body = ''.join(para(sub, q, d) for q, d in zip(ps, levels(ps))) + (f'<p>{tx(sub, end)}</p>' if end else ''); ops = [options(sub, o) for o in op]
     if any(o is None for o in ops) or (any(ops) and len(rows) > 1):
         return None
     return body + ''.join(ops)
@@ -275,44 +325,95 @@ CLERK = re.compile(r'\bcell\b|\bof (?:its|their) own\b|^(?:hand-)?drawn$|^pasted
 SEEN = collections.Counter()
 
 
+def lines(s):
+    """a long pattern written over several lines (the line ends and their indents don't count, every other space does)"""
+    return re.compile(''.join(x.strip() for x in s.splitlines()), re.I)
+
+
+# more of the miner's notes on where a mark stands on the page, how a label is printed, how the box above the scheme splits: nothing the board tells the student
+SPOT = lines(r"""^(?:its|their|the|this|one|each|first|second|third|two|three|both|half|½|1½|a|an|OR|printed|with|and)\b.*\b(?:half|halves|1/2|0\.5s?|1s?|2|mark|marks|brace|bracket)\b.*\b(?:sits?|stands?|printed|beside|level|between|low|just (?:above|below)|on the blank line)\b
+    |^½ .*\bbeside\b|^half\b.*\b(?:level|printed|beside|below|above)\b|^(?:the )?(?:description )?box\b|^cell(?=\s+[\d½])|^\d+ ?\([AB]\) prints\b|^the (?:answer|scheme's) heading prints|^the answer is headed|^the OR side (?:repeats|prints)|^OR printed\b
+    |^beside (?:the heading|the brace|no text|this|text)|^one (?:brace|bracket|mark|½|1½)\b|^(?:the three )?matrices labelled|^(?:printed |both )?with no mark of (?:its|their) own|^this set prints|^the line .* is printed with no mark|^the arrows over
+    |^axis letter|^x; leftmost|^leftmost label|^one more label|^end of the label|^label blurred|^its raster|^read (?:as|in order|from)|\bread from the\b|\btext layer\b|^labelled \(\w+\) in the scheme|^(?:no )?step labels? printed|^the label \(\w\) is printed
+    |^the scheme (?:prints the formula line|prints no \(|gives \(\w+\) no separate)|^equations? \(\d\) and|^takes the question's|^under this heading the scheme|^(?:two|three|four|five|six|\d) (?:½|1/2|0\.5s?) are printed|^the paper prints the split|^printed once\b|^printed (?:label|just|'|as upsilon)|^one minus sign$
+    |^(?:X|Cl|Br|OH|NH2|CH3|NO2) drawn (?:below|above|on)|^chains? drawn|^equations? pasted|^label printed|^degree sign printed|^no text layer|^faint marks|^scanned$|^pasted picture$|^printed$|^award one mark$|^the \w+ of \w+ overprinted|^every H drawn$|^nothing printed over
+    |^no condition printed over|^the (?:drawing|figure|graph) is pasted|^drawn$|^continued$|^flowchart(?:, continued)?$|^\d+ dpi crop$|^scanned\b|^note printed once|^single arrow$|^identification$|^it answers \(|\bfiled under\b|^halves printed|^read at \d+ dpi|^the \d\d/\w+/\d+ scheme prints|^x ticks|^the scheme labels this|^the scheme prints no \(|^textbook extract printed as an image$|^triple bond, printed as|^the question has no part|^its upper end labelled|^its label is|^wording as printed$|^no reaction printed$|^hidden by|^ends? cut off
+    |\braster\b|\bglyph\b|\bpasted (?:picture|box)|\bsuperscript (?:height|0)\b|\b400 dpi\b|\b(?:is|as) a picture\b|^printed with a (?:space|superscript)|\bserves both\b|^covers lines?\b|\bcarr(?:y|ies) (?:the )?[\d.]+\b|\bhas its own [\d.]+|\balready has its\b|^given to \(\w+\), as
+    |^taken in order|^after the OR|^second bullet|^printed in the line|^y ticks|^the (?:X|P\(X\)) row of|^the 2 here$|^dot, no coord|^two empty boxes|^this column sits|^charges? printed|^the charge printed|^the subscript of|^the labels under|^S_N1 and S_N2 printed|^part \(\w\) carries""")
+# a drawing put into words, for the lines whose picture is there or not
+DRAWING = lines(r"""^(?:(?:hand-)?drawn\b|(?:figure|diagram|graph|picture|sign chart|number line|flowchart|table|rectangle figure|completed DNA strand|sketch|drawing)s?\b(?=[^;]*:|\s+(?:beside|on|marked|with|printed)\b|$)|with a number line marked|a? ?curved arrows?\b|arrows?\b|triangle ABC with|printed: (?:the|lines?|y =|a |circle|parabola|region)
+    |printed below it with no mark of its own: a|sign of f)""")
+# a remark of the miner on the scheme's content: worth a small note, never a part of the board's line
+REMARK = lines(r"""^inferred\b|\bnot a slip\b|^doubtful key|\bis not (?:written|mentioned|printed|used)\b|^the (?:page|figure|drawing|text|working|set-up|graph|paper|given list|question|axis|length|relation)\b.*\b(?:does not|do not|writes?|labels?|prints?|says?|integrates|marked|asks|shows?|is written)\b
+    |^with the correct\b|^the positive half of|^without the\b|\b(?:SA|EQ|Q)-\d|^exact\b|^expansion along\b|^dilute form\b|^[\d.]+ is [\d.]+/2|\bstruck through\b|^in place of\b|^the local \w+;|^given in the question|^Z = 1$|^the product\b|\bthe question does not print\b|^see the (?:first|last|next) line""")
+BOARDS = re.compile(r"^\(?(?:answer |or |differences? \()?any (?:one|two|three|four|five|other)\b(?!.*\b(?:above|below) equation)|^correct answer\b|^as per\b|^award\b|^deduct\b|^note\b|^full credit\b", re.I)
+VAULTID = re.compile(r"(?:\s*[;,:])?\s*(?:\b(?:see|as in|as|in|and)\s+)*\b(?:SA|EQ|Q)-\d[\w-]*(?:\s+(?:to|and)\s+-?\d+)?")
+
+
 # the vault's way to write one table or one "any two" list over two marks
 FIRST = re.compile(r"^first (?:mark|property|point|difference|reason|use)\b(?: of the difference between [^:]*?:)?\s*", re.I)
 AGAIN = re.compile(r"^(?:second|third) (?:mark|property|point|difference|reason|use)\b.*(?:\bsame\b|\blisted\b)", re.I | re.S)
 CUT = [re.compile(r";?\s*printed [\d/½ +x]+$"), re.compile(r"(?<=\)) printed below the table"), re.compile(r"the two halves stand beside the working printed after 'Alternatively':\s*")]
-ASIDE = re.compile(r"\s*\[((?:the scheme|scheme|the OR)[^\]]*)\]")
+ASIDE = re.compile(r"\s*\[((?:the scheme|scheme|the OR|figure printed|figure beside|sign chart|sign of f|graph printed|number line|textbook extract|flowchart|completed DNA|triple bond, printed)[^\[\]]*(?:\[[^\]]*\][^\[\]]*)*)\]")
 
 
 def clean(t, pic=False):
-    """(the board's words, [notes worth keeping])"""
+    """(the board's words, [notes worth keeping]): the miner's notes leave the line. What only says where a mark stands is dropped, a drawing put into
+    words becomes a note where the picture isn't there (pic), a remark on the content becomes a small note"""
     notes, out, i = [], [], 0
     t = FIRST.sub('', t)
     for c in CUT:
         t = c.sub('', t)
-    t = ASIDE.sub(lambda m: notes.append(m.group(1)) or '', t)
 
     def kept(x):
-        """None when the bracket is the board's own, else what is worth keeping of the note"""
-        arrow = re.search(r'above the arrow|below it|over the arrow|under the arrow', x) and not re.search(r'\bpasted\b|legible|\bmark is\b', x)
-        if not WORDS.search(x) or arrow:
+        """None when the bracket is the board's own, else (words that go back into the line, what is worth keeping of the note)"""
+        arrow = re.search(r'above the arrow|below it|over the arrow|under the arrow|beside the (?:downward |upward )?arrow', x) and not re.search(r'\bpasted\b|legible|\bmark is\b|\bpaper asks\b', x)
+        if arrow or BOARDS.match(x) and not WORDS.search(x) or not (WORDS.search(x) or SPOT.search(x) or REMARK.search(x) or DRAWING.match(x) and re.search(r':|\bbeside\b|\bmarked\b|^sign|^curved|^a curved', x)):
             return None
-        keep = []
-        for p in re.split(r';\s+', x):
-            q = p.strip().rstrip('.')
-            if q in ('downward arrow', 'upward arrow') or CLERK.search(q) and not q.startswith('sic'):
+        back, keep, boxed, slip = [], [], False, bool(re.match(r'sic\b', x)); parts = [x] if re.match(r'inferred\b|doubtful key', x, re.I) else re.split(r';\s+', x); drawn = False
+        for k, p in enumerate(parts):
+            q = p.strip().rstrip('.'); q = re.sub(r'^sic,\s*', 'sic; ', q)
+            if slip:                                         # the board's own slip and what was meant: kept whole
+                q = VAULTID.sub('', re.sub(r',? see Q\d+[AB]?(?:-\w+)*', '', q)).strip(' ,;:')
+                if q and not re.search(r'\btext layer\b|^checked in Python|^read (?:at|from)\b|\bstruck\b', q):
+                    keep.append('so printed' if q == 'sic' else 'meant: ' + q if k == 1 and len(q) < 25 and ':' not in q else re.sub(r'^sic;\s*', 'so printed; ', q))
                 continue
-            if re.match(r'(?:hand-)?drawn\b|figure\b|graph\b|picture\b|curved arrow', q):
+            if BOARDS.match(q):
+                back.append(q.strip('()') if q.count('(') == q.count(')') else q); continue
+            q = re.sub(r'^printed: (?=award|deduct)', '', q)
+            boxed = boxed or bool(re.match(r'(?:the )?(?:description )?box\b|cell\s+[\d½]|this set prints|under this heading the scheme', q, re.I))
+            if boxed and not q.startswith('sic'):
+                continue                                     # how the box above the scheme splits the marks, to the end of the bracket
+            if q in ('downward arrow', 'upward arrow') or not q.startswith('sic') and 'struck through' not in q and (CLERK.search(q) or SPOT.search(q)):
+                if re.match(r'printed: ', q) and DRAWING.match(q):
+                    pass
+                else:
+                    continue
+            if DRAWING.match(q) or drawn and not REMARK.search(q):
+                drawn = True                                 # the rest of a described drawing belongs to it
                 if not pic:
-                    keep.append(re.sub(r'^(?:hand-)?drawn[:,;]?\s*', 'drawing: ', q))
+                    q = re.sub(r'^(?:(?:hand-)?drawn|printed below it with no mark of its own|printed|with a(?= number line)|number line printed(?=:)|(?:figure|diagram|graph|picture|drawing)s?(?: (?:printed )?beside)?(?: lines? [IVX, -]+)?)\s*[:,;]?\s*', '', q, flags=re.I)
+                    if q and q not in ('beside', 'pasted', 'pasted picture', 'pasted pictures', 'scanned', 'flowchart'):
+                        keep.append(q if keep and keep[-1].startswith('drawing: ') else 'drawing: ' + q)
                 continue
-            keep.append('so printed' if q == 'sic' else re.sub(r'^(rounded|truncated) in the scheme, not a slip', r'\1', q))
-        return '; '.join(keep)
+            q = re.sub(r'^inferred(?: split)?\s*:\s*', 'worked out: ', q); q = VAULTID.sub('', q).strip(' ,;:')
+            if len(q) > 2:
+                keep.append('so printed' if q == 'sic' else re.sub(r'^sic;\s*', 'so printed; ', re.sub(r'^(rounded|truncated) in the scheme, not a slip', r'\1', q)))
+        return '; '.join(back), '; '.join(keep)
+
+    def aside(m):
+        k = kept(m.group(1)) or ('', m.group(1))
+        if k[1]:
+            notes.append(k[1])
+        return ''
+    t = ASIDE.sub(aside, t)
     for a, b in groups(t):
         k = kept(t[a + 1:b - 1].strip())
         if k is None:
             continue
-        out.append(t[i:a].rstrip()); i = b
-        if k:
-            notes.append(k); SEEN[re.sub(r'[\d.]+', '#', ' '.join(k.split()[:5]))] += 1
+        out.append(t[i:a].rstrip() + (f' ({k[0]})' if k[0] else '')); i = b
+        if k[1]:
+            notes.append(k[1]); SEEN[re.sub(r'[\d.]+', '#', ' '.join(k[1].split()[:5]))] += 1
     t = ''.join(out) + t[i:]
     return re.sub(r'\s+([.,;:])', r'\1', ' '.join(t.split())).strip(' ;'), notes
 
@@ -322,26 +423,113 @@ def path(r):
     return [x for x in (r.get('part') or '').split('-') if x and not re.fullmatch(r'd\d+', x)]
 
 
-def bare(t, r):
-    """a scheme line without the label that already stands beside it"""
-    names = path(r) + ([r['side'], r['side'].lower()] if r.get('side') else []); pick = r['q_type'] in ('MCQ', 'AR') or bool((r['options'] or '').strip())
-    m = re.match(rf'((?:{LAB}\s*)+)(?=' + (r'\(?[A-D]\)' if pick else r'\S') + ')', t)
-    if pick and m and re.fullmatch(r'\s*\([A-D]\)\s*', m.group(1)):
-        return t
-    while m and not all(x in names for x in re.findall(r'\(([^)]+)\)', m.group(1))):
-        n = re.match(rf'((?:{LAB}\s*)+?)(?={LAB}\s*$)', m.group(1)); m = n
-    return t[m.end():] if m else t
+SMALL = r'\(?(?:[a-hA-H]|[ivx]{1,4}|[IVX]{1,4}|\d)\)'                        # "(a)" and "a)"
+CHAIN = re.compile(rf'\s*((?:OR|Or)\b\s*:?\s*)?((?:{SMALL}\s*)+)(?=\S)')
+STEP = ([*'abcdefgh'], ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii'], ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'], [*'12345678'], [*'ABCDEFGH'])
+
+
+def ltype(x):
+    """the row of labels a label belongs to: a, i, I, 1 or A"""
+    return next((k for k, s in enumerate(STEP) if x in s), -1)
+
+
+def picks(r):
+    return r['q_type'] in ('MCQ', 'AR') or bool((r['options'] or '').strip())
+
+
+def chain(t):
+    """[(label, end of it)] at the head of a line, and where the word OR before them ends"""
+    m = CHAIN.match(t)
+    return ([(x.group(1), m.start(2) + x.end()) for x in re.finditer(r'\(?(\w+)\)\s*', m.group(2))], m.start(2) if m.group(1) else 0) if m else ([], 0)
+
+
+def bare(t, r, first=True, others=()):
+    """(a scheme line without the labels that already stand beside or above it, '' or the other label the scheme gives this part).
+    others: the row's other lines; a label whose next one also opens a line there belongs to a list inside the part and stays"""
+    mine = path(r); side = {r['side'], r['side'].lower()} - {''}; ls, cut = chain(t); wrong = ''
+    if not ls:
+        return (re.sub(r'^\s*(?:OR|Or)\b\s*:?\s+(?=\S)', '', t) if first and 'B' in side else t), ''
+    if picks(r) and re.fullmatch('[A-Da-d]', ls[-1][0]) and not t[ls[-1][1]:].startswith('('):
+        ls = ls[:-1]                                          # the last one is the answer itself
+    heads = {x for o in others for x, _ in chain(o)[0][:2]}; cut = cut if first and 'B' in side else 0
+
+    def listed(n):
+        k = ltype(n); s = STEP[k] if k >= 0 else []; i = s.index(n) + 1 if n in s else 99
+        return i < len(s) and s[i] in heads and s[i] not in mine
+    for n, e in ls:
+        if n in mine and not listed(n) or n in side:
+            cut = e
+        elif first and mine and not listed(n) and (n.lower() in [x.lower() for x in mine]):
+            cut = e                                           # "(i)" in the scheme for the paper's "(I)"
+        elif first and mine and not listed(n) and ltype(n) in [ltype(x) for x in mine] and not {x for x, _ in ls} & {x for x in mine if ltype(x) == ltype(n)}:
+            cut, wrong = e, n
+        else:
+            break
+    return t[cut:].lstrip(), wrong
 
 
 def chosen(sub, r, t):
     """the words of the option an answer letter names"""
-    m = re.fullmatch(r'\(?([A-D])\)?\.?', t.strip())
+    m = re.fullmatch(r'\(?([A-Da-d])\)?\.?', t.strip())
     if not m:
         return ''
+    k = m.group(1).upper()
     if r['q_type'] == 'AR' or r['stem'].startswith('Assertion'):
-        return dict(A='both true, and R explains A', B='both true, but R does not explain A', C='A is true, R is false', D='both are false' if sub == 'PHY' else 'A is false, R is true')[m.group(1)]
-    o = dict(re.findall(r'([A-D])\)\s*(.*?)(?=\s*\|\s*[A-D]\)|$)', r['options'] or '', re.S)); x = own(o.get(m.group(1), '')) or ''
+        return dict(A='both true, and R explains A', B='both true, but R does not explain A', C='A is true, R is false', D='both are false' if sub == 'PHY' else 'A is false, R is true')[k]
+    o = dict(re.findall(r'([A-D])\)\s*(.*?)(?=\s*\|\s*[A-D]\)|$)', r['options'] or '', re.S)); x = own(o.get(k, '')) or ''
     return '' if len(o) != 4 or not x or re.search(r'\b(?:figure|drawn|graph|structure|curve|picture|circuit|diagram)\b', x) else tx(sub, x)
+
+
+@functools.lru_cache(None)
+def _inner(sub):
+    """the questions with a choice inside: parts everybody answers, and a part with two sides"""
+    from milib import Vault
+    S = collections.defaultdict(set)
+    for r in Vault(sub).I:
+        S[r['paper_id'], r['q_no']].add(r['side'])
+    return {k for k, s in S.items() if '' in s and s & {'A', 'B'}}
+
+
+def name(sub, r):
+    """the label of a part as the board prints it: (i), (b)(ii), and (iii)(a) for one side of a choice inside a question"""
+    p = path(r)
+    if r['side'] and (r['paper_id'], r['q_no']) in _inner(sub):
+        m = re.match(rf'(?:{LAB}\s*)+', (r['stem'] or '').strip()); ls = re.findall(r'\((\w+)\)', m.group(0)) if m else []; s = r['side'].lower()
+        if s in [x.lower() for x in ls[1:]] and s not in [x.lower() for x in p]:
+            i = next(k for k, x in enumerate(ls) if k and x.lower() == s); p = p[:i] + [ls[i]] + p[i:]
+    return ''.join(f'({sheet.esc(x)})' for x in p)
+
+
+def unprinted(v, rows, said=None):
+    """what a KEY has to say where the board has published no scheme for a question (MI-02: never without saying so)"""
+    from milib import label
+    P = [s['provenance'] for r in rows for s in v.scheme(r)[0] if s['provenance'] != 'PRINTED']
+    if not P or said is not None and said & {'unprinted'}:
+        return ''
+    if said is not None:
+        said.add('unprinted')
+    src = []
+    for p in P:
+        m = re.match(r'TRANSFERRED:SA-(.+)-\d+$', p); u = m and m.group(1)
+        if u in v.by:
+            l = re.sub(r'\([^)]*\)$', '', label(dict(v.by[u], side='', part='')))
+            src += [l] if l not in src else []
+    a = 'The board has published no marking scheme for this question.'
+    if src:
+        return f'<p class="small sans">{a} The lines are the board’s own for the same kind of question ({sheet.esc("; ".join(src[:3]))})' + ('; those with * are worked out.' if 'INFERRED' in P else '.') + '</p>'
+    return f'<p class="small sans">{a} The lines with * are worked out.</p>'
+
+
+def slipnote(sub, rows):
+    """for a KEY: the board's own slip in the question, and what was meant where the vault says it"""
+    N = []
+    for r in rows:
+        for s in (r['stem'] or '', r['options'] or ''):
+            N += [re.sub(r'^so printed;?\s*', '', n) for n in clean(s)[1] if n.startswith('so printed')]
+    if not N:
+        return ''
+    N = [n for n in dict.fromkeys(N) if n]
+    return '<p class="small sans">The slip in the question’s wording is the board’s own' + (': ' + '; '.join(tx(sub, n) for n in N) if N else '') + '.</p>'
 
 
 ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:method|solution|answer))\s*(?:\(\s*(?:printed\s*)?([^)]*)\))?\s*:?-?\s*(.*)', re.S | re.I)
@@ -350,16 +538,17 @@ ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:m
 FIG = re.compile(r'(?:^|(?<=[;:.] )|(?<=\) ))(?:figure|graph|diagram|circuit diagram|ray diagram|circuit)(?: [^:;=]{0,40})?:\s[^;]*(?:;\s*|$)', re.I)
 
 
-def key(v, rows, pics=None, heads=True):
-    """the printed scheme of these rows; pics: {uid: [dict(path, width_mm)]}"""
-    sub, out, pics, shown = v.sub, [], pics or {}, set()
-    lab = heads and len(rows) > 1 and any(path(r) for r in rows); last = None
+def key(v, rows, pics=None, heads=True, parts=0, said=None):
+    """the printed scheme of these rows; pics: {uid: [dict(path, width_mm)]}; parts: how many parts the whole question has, when these rows are only
+    some of them; said: a set that remembers what this question's KEY has already said"""
+    sub, pics, shown = v.sub, pics or {}, set(); out = [unprinted(v, rows, said)]
+    lab = heads and max(len(rows), parts) > 1 and any(path(r) for r in rows); last = None
 
-    def row(l, body, mk):
-        out.append(f'<div class="step{" lab" if lab else ""}">' + (f'<div class="lb">{l}</div>' if lab else '') + f'<div class="t">{body}</div><div class="mk">{mk}</div></div>')
+    def row(l, body, mk, near=''):
+        out.append(f'<div class="step{" lab" if lab else ""}{near}">' + (f'<div class="lb">{l}</div>' if lab else '') + f'<div class="t">{body}</div><div class="mk">{mk}</div></div>')
     for r in rows:
         st, src = v.scheme(r); mine = [p for p in pics.get(r['instance_id'], []) if p.get('ok')]
-        name = ''.join(f'({sheet.esc(x)})' for x in path(r)); l = name if name != last else ''; last = name
+        nm = name(sub, r); l = nm if nm != last else ''; last = nm
         if not st:
             row(l, '<span class="note">The board prints no scheme for this one.</span>', ''); continue
         cnt = collections.Counter(s['alt_accepted'] for s in st if s['alt_accepted']); block = [a for a in cnt if cnt[a] > 1 or ALT.match(a)]
@@ -368,19 +557,27 @@ def key(v, rows, pics=None, heads=True):
             t, notes = clean(s['step_text'], bool(mine)); a = s['alt_accepted']
             if L and (t and L[-1]['t'] == t or AGAIN.match(s['step_text'])):
                 L[-1]['m'].append(s['marks']); continue
-            L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=s['provenance'] != 'PRINTED' and src == 'own', draw=s['step_kind'] in ('diagram', 'graph')))
+            L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=s['provenance'] == 'INFERRED', draw=s['step_kind'] in ('diagram', 'graph')))
         for i, x in enumerate(L):
-            mk = ' + '.join(marks(m) for m in x['m'] if re.fullmatch(r'[\d.]+', m)) or '–'; t = bare(x['t'], r) if i == 0 else x['t']
+            mk = ' + '.join(marks(m) for m in x['m'] if re.fullmatch(r'[\d.]+', m)) or '–'
+            t, wrong = bare(x['t'], r, i == 0, [y['t'] for y in L if y is not x])
+            if wrong:
+                x['n'].append(f'the scheme calls this part ({wrong})')
+            seen = bool(mine) and (x['draw'] or bool(FIG.search(t)))
             if mine:
                 t = '' if x['draw'] else FIG.sub('', t).strip(' ;:')
-            body = tx(sub, t) if t else ('<span class="note">the drawing below</span>' if mine else ''); c = chosen(sub, r, t) if i == 0 else ''
-            if c:
-                body += f' <span class="note">&nbsp;{c}</span>'
+            elif FIG.search(t):                               # a drawing put into words, and no picture of it
+                x['n'] = ['drawing: ' + re.sub(r'^[^:]*:\s*', '', m.strip(' ;')) for m in FIG.findall(t)] + x['n']; t = FIG.sub('', t).strip(' ;:')
+            m = i == 0 and picks(r) and re.match(r'\(?([A-Da-d])\)?(?=\s|\.?$)\.?\s*', t); c = chosen(sub, r, t) if m else ''
+            if m:                                             # an answer letter, always as our papers print the options: (A) to (D)
+                rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {tx(sub, rest)}' if rest else '') + (f' <span class="note">&nbsp;{c}</span>' if c else '')
+            else:
+                body = tx(sub, t) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
             if x['a']:
                 al, an = clean(x['a'], bool(mine)); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
             if x['n']:
                 body += ''.join(f' <span class="note small{" long" if len(n) > 60 else ""}">[{tx(sub, n)}]</span>' for n in x['n'])
-            row(l, body, mk + ('*' if x['inf'] else '')); l = ''
+            row(l, body, mk + ('*' if x['inf'] else ''), ' near' if mine and i == len(L) - 1 else ''); l = ''
         for p in mine:
             if p['path'] in shown or p.get('same_as') in shown:
                 continue
@@ -389,7 +586,7 @@ def key(v, rows, pics=None, heads=True):
         for a in block:
             m = ALT.match(a)
             t, n = clean(m.group(2) if m else a, bool(mine)); head = 'Another way the board accepts' if m else 'Note from the scheme'
-            t = re.sub(r'^Note\s*:\s*', '', t)
+            t = re.sub(r'^Note\s*:\s*', '', t); t = bare(t, r, False)[0] if m else t
             sp = m and m.group(1) and re.sub(r'^printed\s*', '', m.group(1)).strip()
             out.append(f'<div class="alt"><b>{head}</b>{" · marks as printed: " + sheet.esc(sp.replace("1/2", "½").replace("0.5", "½")) if sp else ""}: {tx(sub, t)}'
                        + ''.join(f' <span class="note small">[{tx(sub, x)}]</span>' for x in n) + '</div>')
@@ -400,7 +597,7 @@ CSS = """<style>
 .pt{padding-left:9mm;text-indent:-9mm;margin:0 0 1.4mm} .pt>b{display:inline-block;min-width:9mm;padding-right:1.4mm;text-indent:0;font-weight:normal} .pt .katex{text-indent:0}
 .opts.two{grid-template-columns:1fr 1fr} .crop{margin:0} .q .crop img{margin:.3mm 0 0}
 .step.lab .lb{flex:none;min-width:13mm;margin-right:-2mm;font-weight:bold} .alt{font-size:9.6pt;color:#333;border-left:.5mm solid #cfcfcf;padding:.3mm 0 .3mm 2.6mm;margin:1mm 0} .note.small{font-size:8.6pt;color:#666} .note.long{display:block;margin-top:.9mm}
-.fig img{max-width:150mm}
+.fig img{max-width:150mm} .step.near{break-after:avoid} .pt.in1{margin-left:9mm} .pt.in2{margin-left:18mm} .pt>b.two{min-width:18mm}
 </style>"""
 
 

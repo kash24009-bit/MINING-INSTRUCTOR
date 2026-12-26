@@ -371,15 +371,15 @@
    "type": "MCQ",
    "choice": false,
    "inside": false,
-   "paper_id": "2024-6543",
+   "paper_id": "2024-6551",
    "q_no": 5,
    "sides": {
     "": [
-     "2024-6543-Q05"
+     "2024-6551-Q05"
     ]
    },
-   "label": "Board 2024 · 65/4/3 · Q5",
-   "from": "reserve",
+   "label": "Board 2024 · 65/5/1 · Q5",
+   "from": "free",
    "quoted": false,
    "repeats": 0.0,
    "topics": {
@@ -1434,5 +1434,8 @@
    "crop_ok": "y",
    "scheme": "own"
   }
+ ],
+ "mended": [
+  11
  ]
 }

@@ -15,6 +15,9 @@ structure, reaction scheme) the vault only describes the drawing. This tool cuts
 
 bank   = column scheme_uids of instructor/predictions/2027/bank-<subject>.csv
 papers = the `sides` of work/predict/<SUB>-<A|B|C>.json; after a new draw run `cut <SUB> papers` again: only what is new is cut
+
+Look at every new picture beside its page. What the finding gets wrong is set by hand in the table BY_HAND (uid: page and box in mm) and cut again with
+`cut <SUB> --redo <uid>`; NOTHING names the lines for which the board drew nothing.
 """
 import collections
 import csv
@@ -219,10 +222,9 @@ class Page:
         self.im = np.frombuffer(pm.samples, np.uint8).reshape(pm.height, pm.stride)[:, :pm.width].copy()
         self.H, self.W = self.im.shape
         ws = [[w[0] * S, w[1] * S, w[2] * S, w[3] * S, w[4]] for w in pg.get_text('words') if w[4].strip()]
-        big = [i for i in pg.get_image_info() if (i['bbox'][2] - i['bbox'][0]) * (i['bbox'][3] - i['bbox'][1]) > 0.55 * pg.rect.width * pg.rect.height]
-        self.scan = sum(len(re.findall('[A-Za-z]', w[4])) for w in ws) < 120 and bool(big)
-        if self.scan:
-            ws = [[a * S for a in w[:4]] + [w[4]] for w in self.ocr(pg, sha)]
+        part = [(i['bbox'], (i['bbox'][2] - i['bbox'][0]) * (i['bbox'][3] - i['bbox'][1]) / (pg.rect.width * pg.rect.height)) for i in pg.get_image_info()]
+        mute = sum(len(re.findall('[A-Za-z]', w[4])) for w in ws) < 120
+        self.scan = mute and any(a > 0.55 for _, a in part)
         self.imgs = []
         if not self.scan:
             for i in pg.get_image_info():
@@ -238,6 +240,10 @@ class Page:
                         v[q] = 255
         self.ink = self.im < DARK
         self.table()
+        if mute and len(self.cols) > 1 and any(a > 0.4 and b[0] * S < self.cols[0] and b[2] * S > self.cols[-1] for b, a in part):
+            self.scan, self.imgs = True, []          # a scan too: the whole table, rules and all, is one picture
+        if self.scan:
+            ws = [[a * S for a in w[:4]] + [w[4]] for w in self.ocr(pg, sha)]
         self.components(ws)
 
     def ocr(self, pg, sha):
@@ -951,7 +957,7 @@ def cut(sub, Q, i, p, ds):
     x0, y0, x1, y1 = box
     im = g.im[y0:y1, x0:x1].copy()
     lab = g.lab[y0:y1, x0:x1]
-    foreign = (lab > 0) & ~keep[lab]
+    foreign = (lab > 0) & ~keep[lab] & (np.concatenate([[9], g.area]) > 3)[lab]     # a speck is nobody's: the white round it would eat a comma
     if foreign.any():
         im[ndimage.binary_dilation(foreign, iterations=3) & ~keep[lab]] = 255
     im[ndimage.binary_dilation(g.rule[y0:y1, x0:x1], iterations=1) & ~keep[lab]] = 255
@@ -977,6 +983,8 @@ def cut(sub, Q, i, p, ds):
     t = Q.beside(i, p, box)
     if t:
         bad.append(t)
+    if g.scan:
+        note.append('scanned page: look at it, and set it by hand (BY_HAND) if it is not whole')
     return np.pad(im, 12, constant_values=255), box, bad, note
 
 
@@ -1070,6 +1078,112 @@ def light(g, ids, ws, box):
     return box
 
 
+# ------------------------------------------------------------------ places set by hand
+
+# uid: [(page, x0, y0, x1, y1[, white, ...])] in mm on the page of the scheme, one for each picture, in the order of the key. Set by eye where the
+# finding goes wrong: most scanned pages (the Physics schemes of 2026), a neighbour's drawing, a caption cut through, a value table beside a graph.
+# The box may end anywhere in the white round the drawing (it is drawn in to the ink); what lies in a `white` (x0, y0, x1, y1) is left out.
+BY_HAND = {
+    '2024-5611-Q25-a': [(5, 32.5, 108.5, 78, 124.5)],
+    '2024-5611-Q30A-c': [(6, 30.5, 128, 112.5, 144.5, (57, 128, 63, 130.7))],
+    '2024-5621-Q32B-v': [(7, 39, 224.5, 84.5, 233.6)],
+    '2024-5621-Q33A-i': [(7, 40, 238.5, 68, 253.4)],
+    '2024-5621-Q33B-i': [(8, 39.5, 135.2, 82.5, 159)],
+    '2024-5631-Q25-b': [(5, 36, 58.5, 142, 75.5)],
+    '2024-5631-Q28-b': [(6, 101.5, 47.2, 142.5, 60.2)],
+    '2024-5631-Q32A-ii-1': [(8, 34, 37.3, 142, 82.6)],
+    '2024-5641-Q20A': [(4, 38, 23, 112.5, 62)],
+    '2024-5641-Q24-b': [(5, 41, 109.8, 143.5, 120.6)],
+    '2024-5641-Q24-d': [(5, 42, 164.5, 150, 191.3)],
+    '2024-5641-Q33A': [(8, 41, 100.6, 123, 157.8)],
+    '2024-6511-Q34': [(14, 27.8, 157.5, 78.5, 193.2)],
+    '2024-6511-Q38A-iii': [(18, 54, 16.6, 91, 61.5)],
+    '2024-6531-Q30': [(13, 37, 18.8, 140, 112.2)],
+    '2024-6531-Q35B': [(16, 37, 218, 122.5, 249.5)],
+    '2025-5511-Q28-a': [(12, 30, 170.5, 115, 218.7, (53, 211.3, 59, 214)), (13, 30, 27, 115, 75.5, (49, 69.2, 58, 70.7))],
+    '2025-5521-Q33B-ii-1': [(19, 67, 153.5, 149, 195.5)],
+    '2025-5551-Q22-a-d1': [(5, 45, 165, 160, 192.7), (5, 42, 202.5, 176.5, 238)],
+    '2025-5551-Q25-d1': [(7, 41, 99, 172, 174, (40, 97, 173, 99.4), (40, 97, 106.5, 122.5), (75, 121, 84, 125.3))],
+    '2025-5551-Q31A-ii': [(11, 62, 178.5, 107, 215, (60, 177, 84.2, 180.4))],
+    '2025-5551-Q32A-ii-II': [(13, 41.5, 204.5, 140, 252.6)],
+    '2025-5611-Q21-a': [(4, 31.5, 13.3, 100, 45)],
+    '2025-5611-Q26B-c': [(5, 24.5, 189.5, 106.5, 209.3)],
+    '2025-5621-Q30-a': [(6, 29, 102.5, 94, 137.3)],
+    '2025-5621-Q33A': [(8, 28, 119.5, 167.5, 177.5)],
+    '2025-5621-Q33B-a-iii': [(9, 29, 13.6, 138.5, 33.2)],
+    '2025-5641-Q29B-b-ii': [(4, 22.5, 242, 77, 259.2, (22, 242.5, 33.6, 249.7))],
+    '2025-5651-Q32B-ii': [(7, 33, 124.8, 67.5, 150.2, (28, 124, 34.1, 131))],
+    '2025-5661-Q33A-i': [(7, 23.5, 203.3, 70.5, 249.3, (60, 211.3, 73, 215.4))],
+    '2025-5661-Q33B-i-I': [(8, 28.5, 28.5, 72, 39)],
+    '2025-6511-Q27': [(11, 30, 71, 119, 149.5)],
+    '2025-6511-Q31': [(15, 118.6, 33.4, 182, 66.5)],
+    '2025-6521-Q21B': [(8, 30, 240.8, 102, 256.3)],
+    '2025-6521-Q28': [(13, 28.2, 25.4, 151, 132)],
+    '2025-6541-Q36-i': [(18, 34, 230, 182, 285.5)],
+    '2025-6571-Q30': [(14, 30.3, 27.2, 103.5, 110.7)],
+    '2026-5511-Q21': [(6, 73, 169.5, 121, 204.4)],
+    '2026-5511-Q22A-a': [(7, 75, 70, 128, 113.5)],
+    '2026-5511-Q22B-a': [(8, 74, 33, 119, 67.3)],
+    '2026-5511-Q25-b': [(9, 78, 176, 116, 204.2)],
+    '2026-5511-Q27-a': [(11, 68, 26, 140, 62.5)],
+    '2026-5511-Q31A-a': [(12, 82, 157.3, 127, 185)],
+    '2026-5511-Q32A-a': [(15, 72, 87, 130, 118)],
+    '2026-5511-Q32A-b': [(16, 69, 26.5, 133, 53), (16, 78, 168.5, 141, 202)],
+    '2026-5511-Q32B-a': [(17, 68, 43, 129, 79)],
+    '2026-5511-Q33B-a': [(19, 71, 14, 132, 48), (19, 71, 53, 128, 80)],
+    '2026-5521-Q25B': [(9, 50, 183, 156, 214.5, (106, 182, 118, 186)), (10, 119, 79, 153, 110)],
+    '2026-5521-Q31A-a-d2': [(13, 62, 107.5, 149, 135.5)],
+    '2026-5521-Q32A-a': [(15, 59, 46, 134, 90)],
+    '2026-5521-Q33A-a': [(17, 62, 52, 134, 111)],
+    '2026-5521-Q33B-i': [(18, 58, 59, 130, 125)],
+    '2026-5531-Q25-a': [(8, 58, 18.5, 120, 40)],
+    '2026-5531-Q28': [(9, 44, 59, 96, 87.7), (9, 44, 103, 93, 135.5)],
+    '2026-5531-Q32B-i': [(13, 54, 22, 122, 53)],
+    '2026-5531-Q33B-i': [(14, 51, 132, 117, 160)],
+    '2026-5541-Q18B-i': [(5, 48, 29, 157, 98, (47, 27, 53, 33))],
+    '2026-5541-Q19': [(5, 48, 137, 83, 162)],
+    '2026-5541-Q20': [(6, 52, 50, 117, 104)],
+    '2026-5541-Q22-d2': [(7, 63, 85, 129, 133.2, (45, 132.5, 78, 137))],
+    '2026-5541-Q28': [(11, 64, 137, 146, 173.5), (12, 46, 29, 128, 94)],
+    '2026-5541-Q31A-ii': [(13, 60, 153, 133, 196)],
+    '2026-5541-Q31A-iii': [(14, 69, 98, 140, 168), (15, 57, 29, 122, 82.5)],
+    '2026-5541-Q31B-i': [(15, 73.5, 156.5, 136, 182)],
+    '2026-5541-Q32B-i': [(18, 48, 34, 163, 70.2, (46, 31, 54, 37))],
+    '2026-5551-Q18-a': [(6, 80, 36.5, 152, 67.2), (6, 85, 109, 159, 143)],
+    '2026-5551-Q18-b': [(6, 79.5, 67.2, 152, 97), (6, 84, 148, 159, 180)],
+    '2026-5551-Q20': [(7, 52.5, 120.3, 141, 153)],
+    '2026-5551-Q26B-i': [(13, 85, 52, 151, 97)],
+    '2026-5551-Q28': [(14, 67, 38.4, 158, 79, (99, 77.3, 107, 80)), (14, 60, 129.3, 150, 205, (92, 128, 100, 131.2))],
+    '2026-5551-Q31A-i': [(16, 69, 63.5, 129, 135)],
+    '2026-5551-Q31A-ii': [(17, 68, 29, 147, 95.5)],
+    '2026-5551-Q31B-i': [(18, 80, 43, 142, 67.5)],
+    '2026-5551-Q32A-i': [(19, 52, 110.5, 161, 156, (51, 108, 60, 113))],
+    '2026-5551-Q33A-i-I': [(22, 64, 47.5, 146, 96)],
+    '2026-5551-Q33B-i': [(23, 61, 121, 156, 182, (110, 172, 170, 184))],
+}
+NOTHING = {                                          # flagged by its words, but the board draws nothing there
+    '2025-5651-Q17B': 'the board pasted no drawing here but a second formula, which the key sets in type',
+}
+
+
+def by_hand(sub, fid, b):
+    """(image, box) of a place set by hand, all its ink as printed, without the rules of the scheme's table"""
+    g, k = page(sub, fid, b[0]), DPI / 25.4
+    x0, y0, x1, y1 = (int(round(v * k)) for v in b[1:5])
+    im = g.im[y0:y1, x0:x1].copy()
+    im[ndimage.binary_dilation(g.rule[y0:y1, x0:x1], iterations=2)] = 255
+    for w in b[5:]:
+        a = [max(0, int(round(v * k)) - o) for v, o in zip(w, (x0, y0, x0, y0))]
+        im[a[1]:a[3], a[0]:a[2]] = 255
+    im[im >= 250] = 255
+    lab, n = ndimage.label(im < 225, structure=np.ones((3, 3)))
+    size = np.bincount(lab.ravel(), minlength=n + 1)
+    size[0] = 0
+    ys, xs = np.where((size >= 20)[lab])
+    t = int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1
+    return np.pad(im[t[1]:t[3], t[0]:t[2]], 12, constant_values=255), [x0 + t[0], y0 + t[1], x0 + t[2], y0 + t[3]]
+
+
 def row_of(sub, fid, p, y):
     """the question number printed last at or above this height, looking back over at most four pages"""
     for back in range(5):
@@ -1141,7 +1255,20 @@ def cut_uid(sub, uid):
 
     def fail(why, l=None):
         rows.append({'sub': sub, 'uid': uid, 'k': str(len(rows) + 1), 'path': '', 'page': l['source_page'] if l else '', 'box': '', 'ok': 'n', 'note': why, 'same_as': ''})
-    for l0 in needs(sub, [uid]).get(uid, []):
+    lines = needs(sub, [uid]).get(uid, [])
+    if uid in NOTHING:
+        fail(NOTHING[uid], lines[0])
+        lines = []
+    elif uid in BY_HAND:
+        fid = next(o['file_id'] for o in (origin(sub, l) for l in lines) if o)
+        for k, b in enumerate(BY_HAND[uid], 1):
+            img, box = by_hand(sub, fid, b)
+            path = os.path.join('figures', sub, f'MS-{uid}-{k}.png')
+            save_png(img, os.path.join(ROOT, path))
+            rows.append({'sub': sub, 'uid': uid, 'k': str(k), 'path': path, 'page': str(b[0]), 'box': ' '.join(map(str, box)), 'width_mm': f'{img.shape[1] * MM:.1f}',
+                         'height_mm': f'{img.shape[0] * MM:.1f}', 'ok': 'y', 'note': 'place set by hand', 'same_as': ''})
+        lines = []
+    for l0 in lines:
         l = origin(sub, l0)
         if l is None:
             fail('the board printed no scheme for this question (line worked out by the miner)', l0)
@@ -1164,7 +1291,8 @@ def cut_uid(sub, uid):
             if near:
                 gs, shared, i = Q.groups(near[0]), 'the drawing of the line beside it', near[0]
         if not gs:
-            fail('no drawing found on the page', l0)
+            other = [t for t in re.findall(r'\bp(\d{1,2})\b', l['step_text']) if t != l['source_page']]
+            fail('no drawing found on the page' + (f'; the scheme line names page {other[0]}' if other else ''), l0)
             continue
         for p, ds in gs:
             img, box, bad, note = cut(sub, Q, i, p, ds)

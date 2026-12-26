@@ -92,7 +92,7 @@ def build(sub, ns):
         P = M.plans[n]; t = f'Mock {NAME[sub]} {n}'; q, stat = papers.body(sub, t, P, v, M.draw); k, faults = papers.keybody(sub, t, P, v, M.T, M.pics)
         docs += [dict(body=papers.CSS + q, out=base(sub, n) + '.pdf', kind='paper', cls='schola', left=t, right='', title=t), dict(body=papers.CSS + k, out=base(sub, n) + ' KEY.pdf', kind='key', cls='schola', left='KEY · ' + t, right='', title='KEY · ' + t)]
         info.append((n, P, stat, faults))
-    reps = sheet.pdfs(docs)
+    reps = papers.pdfs(docs)
     for i, (n, P, stat, faults) in enumerate(info):
         res = check(M, n, P, faults, reps[2 * i], reps[2 * i + 1])
         write_csv(os.path.join(ROOT, base(sub, n) + '.plan.csv'), ['slot', 'uid', 'label', 'marks', 'section', 'print', 'printed', 'why chosen', 'checks passed'],

@@ -41,15 +41,16 @@ CSS = qrender.CSS + """<style>
 .ins{font-family:Inter,sans-serif;font-size:8.9pt;line-height:1.5;margin:0 0 4mm;padding:0 0 0 5.5mm} .ins li{margin:0 0 .8mm;padding-left:1mm}
 .dir{font-size:9.6pt;margin:1mm 0 4mm;break-inside:avoid;break-after:avoid} .dir .codes div{padding-left:7.5mm;text-indent:-7.5mm;margin:.3mm 0}
 .side{position:relative;padding-left:9mm} .side>b.l{position:absolute;left:0;top:0;font-weight:normal} .or{margin:1.4mm 0;font-size:10pt}
-.kq{margin:0 0 4.4mm} .kt{font-family:Inter,sans-serif;font-size:8.8pt;font-weight:600;margin:0 0 .6mm;break-after:avoid} .kt span{font-weight:400;color:#555} .kt .chip{color:inherit;margin-left:1mm}
-.sd{font-weight:bold;margin:1.4mm 0 .3mm;break-after:avoid} .kq .or{font-size:8.8pt;margin:1mm 0} .ans{font-size:9.9pt} table.list td.w{width:22mm;border-left:.18mm solid #d9d9d9}
+.kq{margin:0 0 4.4mm} .kt{font-family:Inter,sans-serif;font-size:8.8pt;font-weight:600;margin:0 0 .6mm;break-after:avoid;break-inside:avoid} .kt span{font-weight:400;color:#555} .kt .chip{font-weight:600;margin-left:1mm} .kt .chip.HIGH{color:#fff} .kt .chip.MEDIUM{color:#0e3d7e}
+.kq p{break-after:avoid} .sd{font-weight:bold;margin:1.4mm 0 .3mm;break-after:avoid} .kq .or{font-size:8.8pt;margin:1mm 0;break-after:avoid} .ans{font-size:9.9pt} table.list td.w{width:22mm;border-left:.18mm solid #d9d9d9}
+.end{text-align:center;font-weight:bold;font-size:10pt;margin:3mm 0 0} .slipped{font-size:8.6pt;color:#666;margin:.8mm 0 0}
 </style>"""
+TIGHT = '<style>.q{margin-bottom:3.3mm} .sec{margin:4.2mm 0 2.2mm} .q p{margin-bottom:1.1mm} .kq{margin-bottom:3mm} .step{padding:.45mm 0} table.list td{padding-top:.5mm;padding-bottom:.5mm}</style>'
 
 
 def named(sides):
     """does the board name the two sides "(a) … OR (b) …"? In some papers only the word OR stands between them"""
-    first = [re.match(r'\(([a-zA-Z]+)\)', sides[k][0]['stem'].strip()) for k in 'AB']
-    return all(m and m.group(1).lower() == x for m, x in zip(first, 'ab'))
+    return all(qrender.sidelabel(sides[k]) for k in 'AB')
 
 
 def choice(sides, html):
@@ -93,9 +94,9 @@ def body(sub, title, P, v, draw=qhtml):
             out.append(f'<div class="sec">Section {now}<small>questions {g[0]["no"]} to {g[-1]["no"]} · {m} mark{"s" if m > 1 else ""} each</small></div>')
         if p['no'] == first_ar:
             out.append(f'<div class="dir">Questions {spans([x["no"] for x in P if x["type"] == "AR"])}: {esc(bank.AR[0][0].lower() + bank.AR[0][1:])}{bank.ar_codes(sub)}</div>')
-        h, how = draw(v, p); stat[how] += 1
-        out.append(f'<div class="q{" long" if "crop tall" in h else ""}"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}</div>')
-    return ''.join(out) + f'<p class="or">End of the paper</p>', stat
+        h, how = draw(v, p); stat[how] += 1; slip = '<p class="slipped">The slip in the wording is the board’s.</p>' if qrender.misprint([v.by[u] for us in p['sides'].values() for u in us]) else ''
+        out.append(f'<div class="q{" long" if "crop tall" in h else ""}"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}{slip}{"<p class=end>End of the paper</p>" if p is P[-1] else ""}</div>')
+    return ''.join(out), stat
 
 
 def segments(v, q):
@@ -117,8 +118,9 @@ def awarded(v, rows):
 
 def keybody(sub, title, P, v, T, pics):
     s, name, code, total = SUB[sub]; faults = []
-    out = [f'<h1>KEY · {title}</h1><p class="sans" style="font-size:9.4pt;line-height:1.5">For Kashvi, to be opened only when the paper is written. Every line of the board’s marking scheme stands here with its marks: mark your '
-           'paper line by line and fill in the table at the end. A line with * has marks the board printed only as a total; the split is worked out. The grey words beside an answer letter repeat that option.</p>']
+    out = [f'<h1>KEY · {title}</h1><p class="sans" style="font-size:9.4pt;line-height:1.5">For Kashvi, to be opened only when the paper is written. The board’s marking scheme stands here line by line, with its marks on the right: '
+           'mark your paper line by line and fill in the table at the end. Where the board has published no scheme for a question, that is said there, and a line with * is worked out. '
+           'The grey words beside an answer letter repeat that option; small grey notes in brackets tell where the board’s own print has a slip or was rounded.</p>']
     tab, chap = [], collections.OrderedDict(); level = collections.Counter()
     for p in P:
         tops = sorted(p['topics'].items(), key=lambda x: -float(x[1] if not isinstance(x[1], dict) else 1)) if isinstance(p['topics'], dict) else [(t, 1) for t in p['topics']]
@@ -129,14 +131,15 @@ def keybody(sub, title, P, v, T, pics):
         for t in ([plain + x for x in both.values()] or [plain]):
             if abs(t - p['marks']) > 1e-6 and not (some and t > p['marks']):
                 faults.append((p['no'], t, p['marks']))
-        if some:
+        rows_ = [v.by[u] for us in p['sides'].values() for u in us]; said = set(); html.append(qrender.unprinted(v, rows_, said) + qrender.slipnote(sub, rows_))
+        if some and any(t > p['marks'] + 1e-6 for t in ([plain + x for x in both.values()] or [plain])):
             html.append(f'<p class="small sans">The board asked for only some of these parts: they count up to {qrender.marks(p["marks"])} marks together.</p>')
         for i, (k, rows) in enumerate(seg):
             if k == 'B' and i and seg[i - 1][0] == 'A':
                 html.append('<div class="or">OR</div>')
-            if set(p['sides']) == {'A', 'B'} and named({x: [v.by[u] for u in us] for x, us in p['sides'].items()}):
-                html.append(f'<div class="sd">({"ab"["AB".index(k)]})</div>')
-            html.append(qrender.key(v, rows, pics))
+            if set(p['sides']) == {'A', 'B'}:
+                html.append('<div class="sd">' + (f'({"ab"["AB".index(k)]})' if named({x: [v.by[u] for u in us] for x, us in p['sides'].items()}) else ('The first side', 'The other side')["AB".index(k)]) + '</div>')
+            html.append(qrender.key(v, rows, pics, parts=len(rows_), said=said))
         m = qrender.marks(p['marks'])
         out.append(f'<div class="kq ans"><div class="kt">{p["no"]} <span>· {esc(src)} · Chapter {ch}: {"; ".join(tn)}</span> <span class="chip {p["level"]}">{p["level"]}</span> <span>· {m} mark{"" if m == "1" else "s"}</span></div>{"".join(html)}</div>')
         tab.append(f'<tr><td class="n">{p["no"]}</td><td class="n">{ch}</td><td>{"; ".join(tn)}</td><td><span class="chip {p["level"]}">{p["level"]}</span></td><td class="n">{m}</td><td class="w"></td></tr>')
@@ -160,7 +163,7 @@ def build(todo):
         docs.append(dict(body=CSS + q, out=po, kind='paper', cls='schola', left=f'Prediction paper {name} {a}', right='', title=f'Prediction paper {name} {a}'))
         docs.append(dict(body=CSS + k, out=ko, kind='key', cls='schola', left=f'KEY · Prediction paper {name} {a}', right='', title=f'KEY · Prediction paper {name} {a}'))
         info.append((sub, a, stat, faults, P, total))
-    reps = sheet.pdfs(docs)
+    reps = pdfs(docs)
     for i, (sub, a, stat, faults, P, total) in enumerate(info):
         res = {'marks add up': sum(p['marks'] for p in P) == total, 'every side: scheme marks = printed marks': not faults, 'nothing cut off or broken': not sheet.faults(reps[2 * i]) and not sheet.faults(reps[2 * i + 1])}
         txt = ' '.join(text(x) for x in names(sub, a)); res['no "official", no board name'] = not re.search(r'\bofficial|\bCBSE\b|Central Board', txt, re.I)
@@ -170,6 +173,27 @@ def build(todo):
             f = sheet.faults(r)
             if f:
                 print('     faults:', len(f), [x.split(':')[0] for x in f][:5])
+
+
+def last(rel):
+    """how much of the last page is used, 0 to 1 (its foot line left out)"""
+    import pymupdf
+    d = pymupdf.open(os.path.join(ROOT, rel)); p = d[-1]; h = p.rect.height; y = [b[3] for b in p.get_text('blocks') if b[4].strip() and b[3] < h - 40] + [i['bbox'][3] for i in p.get_image_info()]
+    return max(y, default=0) / h if len(d) > 1 else 1
+
+
+def pdfs(docs, least=.2):
+    """the PDFs; one whose last page would hold only a few lines is set a little tighter, and kept so when that saves the page"""
+    reps = sheet.pdfs(docs); again = [i for i, d in enumerate(docs) if last(d['out']) < least]
+    if again:
+        old = {i: bank.count(os.path.join(ROOT, docs[i]['out'])) for i in again}; new = sheet.pdfs([dict(docs[i], body=docs[i]['body'] + TIGHT) for i in again]); back = []
+        for i, r in zip(again, new):
+            reps[i] = r
+            if bank.count(os.path.join(ROOT, docs[i]['out'])) >= old[i]:
+                back.append(i)
+        for i, r in zip(back, sheet.pdfs([docs[i] for i in back]) if back else []):
+            reps[i] = r
+    return reps
 
 
 def text(rel):
@@ -188,9 +212,11 @@ def ledger():
                     for u in us:
                         if (why, u) not in have:
                             new.append([day, why, u, label(v.by[u]), f"{v.marks(v.by[u]):g}", '']); have.add((why, u))
-    with open(SERVED, 'a', encoding='utf-8', newline='') as f:
-        csv.writer(f, lineterminator='\n').writerows(new)
-    print(len(new), 'lines entered in served.csv for the prediction papers')
+    mine = {f'prediction paper {SUB[sub][1]} {a}' for sub in SUB for a in 'ABC'}; now = {(f'prediction paper {SUB[sub][1]} {a}', u) for sub in SUB for a in 'ABC' for p in plan(sub, a)['places'] for us in p['sides'].values() for u in us}
+    rest = [r for r in L[1:] if r[1] not in mine or (r[1], r[2]) in now]           # a question that left a paper (predict.py mend) leaves the ledger too
+    with open(SERVED, 'w', encoding='utf-8', newline='') as f:
+        csv.writer(f, lineterminator='\n').writerows([L[0]] + rest + new)
+    print(len(new), 'lines entered in served.csv for the prediction papers,', len(L) - 1 - len(rest), 'taken out')
 
 
 if __name__ == '__main__':
