@@ -1,0 +1,101 @@
+op,subject,chapter,topic_id,section_no,section_name
+add,CHE,01,T-01-01,1.1,Types of Solutions
+add,CHE,01,T-01-02,1.2,Expressing Concentration of Solutions
+add,CHE,01,T-01-03,1.3,Solubility
+add,CHE,01,T-01-04,1.4,Vapour Pressure of Liquid Solutions
+add,CHE,01,T-01-05,1.5,Ideal and Non-ideal Solutions
+add,CHE,01,T-01-06,1.6,Colligative Properties and Determination of Molar Mass
+add,CHE,01,T-01-07,1.6,Colligative Properties and Determination of Molar Mass
+add,CHE,01,T-01-08,1.7,Abnormal Molar Masses
+add,CHE,02,T-02-01,2.1,Electrochemical Cells
+add,CHE,02,T-02-02,2.2,Galvanic Cells
+add,CHE,02,T-02-03,2.3,Nernst Equation
+add,CHE,02,T-02-04,2.3.2,Electrochemical Cell and Gibbs Energy of the Reaction
+add,CHE,02,T-02-05,2.4,Conductance of Electrolytic Solutions
+add,CHE,02,T-02-06,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,T-02-07,2.5,Electrolytic Cells and Electrolysis
+add,CHE,02,T-02-08,2.6,Batteries
+add,CHE,02,T-02-09,2.7,Fuel Cells
+add,CHE,02,T-02-10,2.8,Corrosion
+add,CHE,03,T-03-01,3.1,Rate of a Chemical Reaction
+add,CHE,03,T-03-02,3.2,Factors Influencing Rate of a Reaction
+add,CHE,03,T-03-03,3.2,Factors Influencing Rate of a Reaction
+add,CHE,03,T-03-04,3.3,Integrated Rate Equations
+add,CHE,03,T-03-05,3.3,Integrated Rate Equations
+add,CHE,03,T-03-06,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,T-03-07,3.5,Collision Theory of Chemical Reactions
+add,CHE,01,idea:Solubility of a solid in a liquid,1.3.1,Solubility of a Solid in a Liquid
+add,CHE,01,idea:Henry's law and the constant K_H,1.3.2,Solubility of a Gas in a Liquid
+add,CHE,01,idea:Effect of temperature on the solubility of a gas,1.3.2,Solubility of a Gas in a Liquid
+add,CHE,01,"idea:Applications of Henry's law: soft drinks, scuba divers, high altitudes",1.3.2,Solubility of a Gas in a Liquid
+add,CHE,01,idea:Raoult's law for two volatile liquids,1.4.1,Vapour Pressure of Liquid-Liquid Solutions
+add,CHE,01,idea:Raoult's law as a special case of Henry's law,1.4.2,Raoult's Law as a Special Case of Henry's Law
+add,CHE,01,idea:Why a non-volatile solute lowers the vapour pressure,1.4.3,Vapour Pressure of Solutions of Solids in Liquids
+add,CHE,01,idea:Vapour pressure and boiling point: the pressure cooker,1.4,Vapour Pressure of Liquid Solutions
+add,CHE,01,idea:Ideal solutions and how they differ from non-ideal ones,1.5.1,Ideal Solutions
+add,CHE,01,idea:Positive deviation from Raoult's law,1.5.2,Non-ideal Solutions
+add,CHE,01,idea:Negative deviation from Raoult's law,1.5.2,Non-ideal Solutions
+add,CHE,01,idea:Azeotropes: minimum boiling and maximum boiling,1.5.2,Non-ideal Solutions
+add,CHE,01,idea:Relative lowering of vapour pressure,1.6.1,Relative Lowering of Vapour Pressure
+add,CHE,01,idea:Elevation of boiling point,1.6.2,Elevation of Boiling Point
+add,CHE,01,idea:Depression of freezing point,1.6.3,Depression of Freezing Point
+add,CHE,01,"idea:Osmosis in cells, raisins and fruit",1.6.4,Osmosis and Osmotic Pressure
+add,CHE,01,idea:Osmotic pressure and isotonic solutions,1.6.4,Osmosis and Osmotic Pressure
+add,CHE,01,idea:Osmotic pressure for the molar mass of proteins and polymers,1.6.4,Osmosis and Osmotic Pressure
+add,CHE,01,idea:Reverse osmosis and water purification,1.6.5,Reverse Osmosis and Water Purification
+add,CHE,01,idea:The van't Hoff factor for complete dissociation or association,1.7,Abnormal Molar Masses
+add,CHE,01,idea:Comparing colligative properties by the number of particles,1.7,Abnormal Molar Masses
+add,CHE,01,idea:Colligative properties of electrolytes: numericals with the van't Hoff factor,1.7,Abnormal Molar Masses
+add,CHE,01,idea:Degree of dissociation or association from the van't Hoff factor,1.7,Abnormal Molar Masses
+add,CHE,02,idea:A galvanic cell against a larger external potential,2.1,Electrochemical Cells
+add,CHE,02,"idea:Galvanic cells: electrodes, salt bridge and cell notation",2.2,Galvanic Cells
+add,CHE,02,idea:Standard cell potential from the two electrode potentials,2.2,Galvanic Cells
+add,CHE,02,idea:Standard electrode potentials: oxidising and reducing power,2.2.1,Measurement of Electrode Potential
+add,CHE,02,idea:Nernst equation: potential of a single electrode,2.3,Nernst Equation
+add,CHE,02,idea:Nernst equation: potential of a cell,2.3,Nernst Equation
+add,CHE,02,idea:How concentration changes the cell potential,2.3,Nernst Equation
+add,CHE,02,idea:Equilibrium constant from the standard cell potential,2.3.1,Equilibrium Constant from Nernst Equation
+add,CHE,02,idea:Gibbs energy of the cell reaction,2.3.2,Electrochemical Cell and Gibbs Energy of the Reaction
+add,CHE,02,idea:Conductivity and molar conductivity: meaning and units,2.4,Conductance of Electrolytic Solutions
+add,CHE,02,idea:Measuring conductivity: the conductivity cell and alternating current,2.4.1,Measurement of the Conductivity of Ionic Solutions
+add,CHE,02,"idea:Resistance, cell constant and conductivity: numericals",2.4.1,Measurement of the Conductivity of Ionic Solutions
+add,CHE,02,idea:Conductivity and molar conductivity on dilution,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Strong and weak electrolytes: the graph of molar conductivity,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Limiting molar conductivity,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Kohlrausch's law and its applications,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Limiting molar conductivity from ionic conductivities,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Degree of dissociation of a weak electrolyte,2.4.2,Variation of Conductivity and Molar Conductivity with Concentration
+add,CHE,02,idea:Faraday's laws of electrolysis,2.5,Electrolytic Cells and Electrolysis
+add,CHE,02,"idea:Faraday's laws in numericals: charge, mass and time",2.5,Electrolytic Cells and Electrolysis
+add,CHE,02,idea:Products of electrolysis,2.5.1,Products of Electrolysis
+add,CHE,02,idea:Primary and secondary batteries,2.6,Batteries
+add,CHE,02,idea:Dry cell (Leclanche cell),2.6.1,Primary Batteries
+add,CHE,02,idea:Mercury cell and its constant potential,2.6.1,Primary Batteries
+add,CHE,02,idea:Lead storage battery,2.6.2,Secondary Batteries
+add,CHE,02,idea:Fuel cells and their advantages,2.7,Fuel Cells
+add,CHE,02,idea:Corrosion (rusting) of iron,2.8,Corrosion
+add,CHE,02,idea:Protecting iron with a more reactive metal,2.8,Corrosion
+add,CHE,03,idea:Average and instantaneous rate of a reaction,3.1,Rate of a Chemical Reaction
+add,CHE,03,idea:Rate in terms of each reactant and product,3.1,Rate of a Chemical Reaction
+add,CHE,03,idea:Factors that change the rate of a reaction,3.2,Factors Influencing Rate of a Reaction
+add,CHE,03,idea:Rate law and rate constant,3.2.2,Rate Expression and Rate Constant
+add,CHE,03,idea:Order of a reaction: its meaning and finding it from the rate law,3.2.3,Order of a Reaction
+add,CHE,03,idea:Order and rate law from initial rate data,3.2.3,Order of a Reaction
+add,CHE,03,idea:How the rate changes when a concentration or the volume changes,3.2.3,Order of a Reaction
+add,CHE,03,idea:Units of the rate constant,3.2.3,Order of a Reaction
+add,CHE,03,"idea:Molecularity, and how order differs from it",3.2.4,Molecularity of a Reaction
+add,CHE,03,idea:Complex reactions: the slowest step decides the rate,3.2.4,Molecularity of a Reaction
+add,CHE,03,idea:Zero order reactions,3.3.1,Zero Order Reactions
+add,CHE,03,idea:First order reactions: the integrated rate equation,3.3.2,First Order Reactions
+add,CHE,03,idea:First order reactions: comparing the times for two extents,3.3.2,First Order Reactions
+add,CHE,03,idea:Graphs of zero and first order reactions,3.3.2,First Order Reactions
+add,CHE,03,idea:First order gas reactions: the rate constant from total pressure,3.3.2,First Order Reactions
+add,CHE,03,idea:Half-life of a first order reaction,3.3.3,Half-Life of a Reaction
+add,CHE,03,idea:Half-life and the initial concentration: zero order against first order,3.3.3,Half-Life of a Reaction
+add,CHE,03,idea:Pseudo first order reactions: one reactant in large excess,3.3.3,Half-Life of a Reaction
+add,CHE,03,idea:How temperature changes the rate: the Arrhenius equation,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Activation energy,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Activation energy from the graph of ln k against 1/T,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Activation energy from rate constants at two temperatures,3.4,Temperature Dependence of the Rate of a Reaction
+add,CHE,03,idea:Effect of a catalyst,3.4.1,Effect of Catalyst
+add,CHE,03,idea:Collision theory: collision frequency and effective collisions,3.5,Collision Theory of Chemical Reactions
