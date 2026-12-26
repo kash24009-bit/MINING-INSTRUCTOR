@@ -183,7 +183,7 @@ Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gan
 - Aunt was alone in her struggle and suffered silently while Gandhi's fight became a mass movement where peasants and lawyers united for the cause
 - Aunt used art to vent out her feelings while Gandhi used civil disobedience to seek justice (three points showing contrast between the two characters) *(Any 3 of the 4 points. Also paid: Gandhi won by getting 25% compensation for the peasants - thus empowering them, making them self-reliant but Aunt will remain mastered by her ordeals even after her death; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/2 · Q12(A) · 5 marks** · with Lost Spring
 
@@ -199,8 +199,8 @@ In 'Indigo', Gandhi as the sole representative of peasants fought against the in
 - Champaran: had a clear vision, was a good strategist
 - Champaran: was ready to go to jail for their sake
 - Champaran: made them aware of their rights – won the case for them/ taught them courage and self- reliance
-- Content: [A leader is courageous, decisive and has a clear vision. Lack of effective leadership the bangle- makers to resolve their misery, while the sharecroppers emerged victorious in asserting themselves through effective leadership. (any three points and at least one from each text)] **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: A leader is courageous, decisive and has a clear vision. Lack of effective leadership the bangle- makers to resolve their misery, while the sharecroppers emerged victorious in asserting themselves through effective leadership. (any three points and at least one from each text) **[3]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/2 · Q12(A) · 5 marks** · with Deep Water
 
@@ -222,8 +222,8 @@ Gandhi said, "The real relief for them is to be free from fear." (Indigo) Roosev
 - Douglas: patient in learning step-by-step
 - Douglas: tested himself to gain confidence in the pool and other water bodies
 - Douglas: showed perseverance and willpower
-- Content: [In both cases, freedom from fear helped them make their life better; (any three - at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: In both cases, freedom from fear helped them make their life better; (any three - at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/3 · Q12(A) · 5 marks** · with Deep Water
 
@@ -246,8 +246,8 @@ Gandhi said, "The real relief for them is to be free from fear." (Indigo) Roosev
 - Douglas: patient in learning step-by-step
 - Douglas: tested himself alone to gain confidence in the pool and other water bodies
 - Douglas: showed perseverance and willpower
-- Content: [In both cases, freedom from fear helped them make their lives better; (any three-at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: In both cases, freedom from fear helped them make their lives better; (any three-at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/1 · Q12(A) · 5 marks** · with Deep Water
 
@@ -258,8 +258,8 @@ How do the characters of Rajkumar Shukla from 'Indigo' and William Douglas from 
 - Douglas had fear of water since childhood/ deepened by two misadventures/ could not enjoy water sports / wherever he went, the haunting fear of water followed him
 - Shukla- unwavering in his commitment to seeking justice / followed Gandhi until he consented/ decided he would not go back to Champaran without Gandhi and finally achieved his goal.
 - Shukla was illiterate and poor/fear stricken/ suffered in the hands of landlords/ culturally and socially backward
-- Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Content: (any three with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/2 · Q12(A) · 5 marks** · with Deep Water
 
@@ -293,8 +293,8 @@ In the stories 'The Rattrap' by Selma Lagerlöf and 'Indigo' by Louis Fischer, b
 - Character Reflection and Social context: Rajkumar: strong will, courage, sense of justice
 - Character Reflection and Social context: Rajkumar: works to bring change for his community
 - Character Reflection and Social context: Rajkumar: commitment not just to his own cause but to welfare of his fellow farmers.
-- Content: [(any 3 points contrasting the two characters)] **[3]** *(Any other relevant point)*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any 3 points contrasting the two characters) **[3]** *(Any other relevant point)*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2024 · 1/1/2 · Q12(B) · 5 marks** · with Lost Spring
 

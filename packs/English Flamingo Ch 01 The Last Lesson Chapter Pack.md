@@ -98,8 +98,8 @@
     - Peddler: Edla's kindness reformed him/ changed his manners
     - Peddler: Edla treated him like a captain
     - Peddler: Edla's kindness transformed him/changed his ways, made him confess his act of stealing, returned the Crofter's money, gave a gift instead of stealing, signed as Captain as an indication of his transformation
-    - Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, papers 123 and 161); an answer on two texts must refer to both texts (2024, paper 143).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -122,8 +122,8 @@
     - Lost Spring: burden of tradition forces underprivileged children to engage in child labour
     - Lost Spring: loss of happy, carefree and secure childhood
     - both the stories highlight that socio-political factors adversely impact educational opportunities.
-    - Content: [(at least one point from each text); (any three points)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (at least one point from each text); (any three points) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, papers 151 and 171); An answer on two texts must refer to both texts (2024, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 

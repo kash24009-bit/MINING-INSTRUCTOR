@@ -106,8 +106,8 @@
     - A Thing of Beauty: keeps a shady place for man to relax and destress/ offers good sleep and sweet dream
     - A Thing of Beauty: moves away the pall from dark spirits/gives man strength and inspiration to face day-to-day struggles
     - A Thing of Beauty: grandeur of dooms, tales - offers an escape from negativity and inspire humans
-    - Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Content: (any three with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, paper 143); A Roadside Stand is not named by its title, only by Robert Frost and the roadside stand owners (2024, paper 152).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -134,8 +134,8 @@
     - Keeping Quiet: it also teaches us to gather strength from within
     - Keeping Quiet: taking a break is not the end, it is to come back with new vitality
     - Keeping Quiet: Earth teaches us to inculcate self- restraint and patience
-    - Content: [(any three and at least one from each poem)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three and at least one from each poem) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each poem (2025, paper 112); The three content points must include at least one from each poem (2025, paper 113); An answer on two texts must refer to both texts (2024, paper 151); the answer is asked as a speech, with its opening given (2024, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -154,8 +154,8 @@
     - A Thing of Beauty: nature removes the pall of darkness from our lives
     - A Thing of Beauty: things of beauty give solace to Man
     - A Thing of Beauty: wreathing a flowery band connects us with Earth
-    - Content: [(any three – at least one from each part)] **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three – at least one from each part) **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The scheme repeats the slip and also accepts an answer on My Mother at Sixty-six (2025, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -184,8 +184,8 @@
     - Both highlight looking inward / lead to a more enlightened / better state of being / life / introspection is essential for growth.
     - Douglas realises - that the only thing to fear is fear itself - leads to conquering his fear / in death there is peace
     - Keeping Quiet - introspection helps us realise we are hurting ourselves as well as nature - leads to a more peaceful / harmonious life / world
-    - Content: [(three points with at least one from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (three points with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2026, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 

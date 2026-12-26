@@ -157,8 +157,8 @@
     - Subbu's resourcefulness: Creative
     - Subbu's resourcefulness: inspired when commanded/resourceful- had multiple solutions to every problem/was spontaneous
     - Subbu's resourcefulness: Multi-faceted/multi talent- poet/ novelist/actor/composer
-    - Content: [(any three with at least one from each character)] **[3]**
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Content: (any three with at least one from each character) **[3]**
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each character (2025, paper 143).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -175,8 +175,8 @@
     - Office boy: aspired to be an actor, director or a story- writer but ended up being an office boy
     - Office boy: frustrated at his inherent talent being ignored/undervalued/ sidelined and vented out his feeling to Asokamitran
     - Office boy: felt resentment against Subbu, the No. 2, who he felt had an advantage because of his caste and sycophant nature
-    - Content: [Both characters are disgruntled with their stations in life. (any three with at least one from each character)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: Both characters are disgruntled with their stations in life. (any three with at least one from each character) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each character (2025, paper 111).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

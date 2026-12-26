@@ -28,7 +28,7 @@ def answer(u):
             t = re.sub(r'^(Format|Expression|Content): (?:(?:FORMAT|Format|EXPRESSION|Expression|Content)\b\s*:?\s*[-–]?\s*(?:1\s*[-–])?\s*:?\s*)+', r'\1: ', t)
             m = re.match(r'^\(?([A-Da-d])\)?(?=[\s.):]|$)', t)
             if om and m and om.get(m[1].upper()) and om[m[1].upper()].lower()[:10] not in t.lower(): t = f'({m[1].upper()}) {om[m[1].upper()]}' if len(t) < 5 else t
-            t = re.sub(r'\[\s*|\s*\]$', '', t) if t.count('[') == t.count(']') else t; t = t[:1].upper() + t[1:]
+            t = re.sub(r'\[\s*|\s*\]$', '', t) if t.count('[') == t.count(']') else t; t = re.sub(r'^(Format|Expression|Content|Organisation|Accuracy): (?:(?:FORMAT|EXPRESSION|CONTENT|ORGANI[SZ]ATION|ACCURACY)\b\s*:?\s*[-–]?\s*(?:1\s*[-–])?\s*:?\s*)+(?=\S)', r'\1: ', t, flags=re.I); t = t[:1].upper() + t[1:]
             if not t and not mk: continue
             out.append(f'<div class="step"><div class="t">{lab}{esc(t)}</div><div class="mk">{E.half(mk) if mk else ""}</div></div>'); lab = ''; a = ST.also(s['alt_accepted']) if s['alt_accepted'].strip() else ''
             if a and a.strip('() ').lower() not in t.lower(): out.append(f'<div class="acc">{esc(a)}</div>')

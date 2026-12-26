@@ -130,8 +130,8 @@
     - Keeping Quiet: it also teaches us to gather strength from within
     - Keeping Quiet: taking a break is not the end, it is to come back with new vitality
     - Keeping Quiet: Earth teaches us to inculcate self- restraint and patience
-    - Content: [(any three and at least one from each poem)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three and at least one from each poem) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each poem (2025, paper 112); The three content points must include at least one from each poem (2025, paper 113); An answer on two texts must refer to both texts (2024, paper 151); the answer is asked as a speech, with its opening given (2024, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -150,8 +150,8 @@
     - A Thing of Beauty: nature removes the pall of darkness from our lives
     - A Thing of Beauty: things of beauty give solace to Man
     - A Thing of Beauty: wreathing a flowery band connects us with Earth
-    - Content: [(any three – at least one from each part)] **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three – at least one from each part) **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The scheme repeats the slip and also accepts an answer on My Mother at Sixty-six (2025, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -222,8 +222,8 @@
     - A Thing of Beauty: keeps a shady place for man to relax and destress/ offers good sleep and sweet dream
     - A Thing of Beauty: moves away the pall from dark spirits/gives man strength and inspiration to face day-to-day struggles
     - A Thing of Beauty: grandeur of dooms, tales - offers an escape from negativity and inspire humans
-    - Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Content: (any three with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, paper 143).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

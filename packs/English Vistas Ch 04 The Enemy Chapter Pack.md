@@ -84,7 +84,7 @@
     - held his ground despite opposition from his servants / the possibility of being declared a traitor
     - being patriotic informed the General but continued to care for the POW (any three) *(Any 3 of the 5 points. Also paid: waited for assassins before making arrangements for the POW to escape; balanced his duty with patriotism without compromising his conscience - proves that humanity is above enmity; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** At least one point from each side is needed when the question asks for both the patriot and the compassionate man (2025, paper 161); the answer is asked as a diary entry, and no title is printed (2024, paper 111).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
@@ -102,7 +102,7 @@
     - gives one have a broader outlook and helps to rise above narrow prejudices
     - Dr. Sadao studied in America/ was taught by American professors – this helped him to see beyond caste or creed (any three points) *(Any 3 of the 7 points. Also paid: his professional ethics urged him to save the soldier – risked his career and family – respected humanity; he opted to treat the prisoner of war as a patient rather than as an enemy; was true to his conscience and profession as he tended to the young man's wound; the values of his profession were so deeply ingrained in him that he consciously never thought of the consequences; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The answer is asked as an article in appreciation of Sadao, with its opening given (2024, paper 152).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
@@ -205,7 +205,7 @@
     - attired the prisoner in Japanese clothing, black cloth to cover the blond hair
     - gives flashlight (any three points) *(Any 3 of the 6 points. Also paid: directed him to nearby uninhabited, unguarded island; instructed him to wait for Korean boat, eat raw fish/not light fire; told to signal flashes at sunset – two –if he ran out of food; one – if he is still there.)*
     - Content **[3]**
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The scheme prints only these steps, with no other relevant point beside them (2025, paper 151).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

@@ -92,8 +92,8 @@
     - Peddler: Edla's kindness reformed him/ changed his manners
     - Peddler: Edla treated him like a captain
     - Peddler: Edla's kindness transformed him/changed his ways, made him confess his act of stealing, returned the Crofter's money, gave a gift instead of stealing, signed as Captain as an indication of his transformation
-    - Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, papers 123 and 161); an answer on two texts must refer to both texts (2024, paper 143).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -113,8 +113,8 @@
     - Office boy: aspired to be an actor, director or a story- writer but ended up being an office boy
     - Office boy: frustrated at his inherent talent being ignored/undervalued/ sidelined and vented out his feeling to Asokamitran
     - Office boy: felt resentment against Subbu, the No. 2, who he felt had an advantage because of his caste and sycophant nature
-    - Content: [Both characters are disgruntled with their stations in life. (any three with at least one from each character)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: Both characters are disgruntled with their stations in life. (any three with at least one from each character) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each character (2025, paper 111); The three content points must contrast the two characters (2025 compartment, paper 1S1).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -132,8 +132,8 @@
     - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
     - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
     - In both the cases dissatisfaction with life led to their sufferings
-    - Content: [(any three points, with at least one from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2026, paper 131).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 

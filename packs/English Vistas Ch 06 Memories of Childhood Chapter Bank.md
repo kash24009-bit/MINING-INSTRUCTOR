@@ -176,7 +176,7 @@ What idea do you form about the author’s friend Judewin from her comment about
 - dragged out and tied in a chair / treated like an animal / tossed about like a wooden puppet
 - forced cutting of her hair (any three) *(Any 3 of the 5 points. Also paid: cried aloud but no one cared / everybody stared at her without sympathy / she was left alone traumatised; her humiliation was not just physical but psychological; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Compartment 2026 · 1/7/1 · Q13(B) · 5 marks**
 
@@ -186,7 +186,7 @@ What idea do you form about the author’s friend Judewin from her comment about
 - as children, Zitkala Sa revolts and resists the cutting of her hair; Bama feels upset about the oppression of their caste
 - both realise the importance of education to gain courage and confidence (any three) *(Any 3 of the 4 points. Also paid: as adults, both fight oppression by writing about discrimination; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/3 · Q13(A) · 5 marks**
 
@@ -204,7 +204,7 @@ Compare the characters of Zit-ka-la-sa and Bama in terms of their struggle, pain
 - Bama: she was enraged but was guided by her elder brother
 - Bama: she worked hard to excel in education
 - Bama: she used education as a tool to gain respect in the society
-- Content: [( any three with at least one from each)] **[3]**
+- Content: ( any three with at least one from each) **[3]**
 - Expression: and Accuracy – 2 [EXPRESSION- grammar, spelling and punctuation, organisation of ideas and coherence of ideas] **[2]**
 
 **Board 2025 · 1/2/3 · Q13(B) · 5 marks**
@@ -225,8 +225,8 @@ Bama and Zit-Ka-la-Sa have proven that education is the antidote to all social e
 - Bama: fought social injustice,social evils through her writings
 - In both cases: earned respect, recognition and status in society through education
 - In both cases: rebelled and voiced their opposition to discrimination, social injustice
-- Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/3 · Q13(A) · 5 marks**
 
@@ -236,7 +236,7 @@ How did Zitkala-Sa react to the cultural impositions at school ? (Memories of Ch
 - began crying eating by formula
 - resisted and rebelled the shingling of her long, heavy hair- asserted that she will not submit/ will struggle/ hid herself/ had to be dragged out/ kicked, scratched, shook her head to prevent cutting of her hair (any three) *(Any 3 of the 4 points. Also paid: determined to fight for the cause after growing up- highlights in her writing)*
 - Content **[3]**
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2025 · 1/5/1 · Q13(A) · 5 marks**
 
@@ -250,8 +250,8 @@ The author vividly describes the trauma of Zitkala-Sa and Bama in 'Memories of C
 - Zitkala-Sa: cold, indifferent attitude at the school made her upset/feel out of place
 - Bama: incident of community elder carrying food packet for the landlord exposed her to the harsh reality of caste discrimination
 - Bama: feels upset / helpless / powerless
-- Content: [(any one point from each part of the text); (any three points)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any one point from each part of the text); (any three points) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/6/1 · Q13(B) · 5 marks**
 
@@ -271,8 +271,8 @@ The author vividly describes the trauma of Zitkala-Sa and Bama in 'Memories of C
 - Bama: received first-hand experience - an elder of her community carrying a food packet for his master in an awkward manner -finds it amusing
 - Bama: shares the incidence with her brother – who explains about untouchability / maltreatment / advises -upliftment through hard work and education.
 - Conclusion: both fought against oppression in their respective countries / empowered themselves with education / escape the past shadows of their psychological struggles in life.
-- Content: [(any three with at least one from each character)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three with at least one from each character) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Compartment 2025 · 1/S/1 · Q13(A) · 5 marks**
 
@@ -282,7 +282,7 @@ Bama is grateful to her brother for raising her awareness about the discriminati
 - realises the injustice / humiliation of her community
 - teaches her empowerment through education (any 3) *(Any 3 of the 8 points. Also paid: education is a key to overcome indignities; advises her to focus on studies to change her future; stood first in class, many people became her friends; earns respect through her work and success of her books; shifts from being a victim to being an agent of change)*
 - Content **[3]**
-- Expression: [Expression- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2024 · 1/3/1 · Q13(B) · 5 marks**
 

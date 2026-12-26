@@ -99,8 +99,8 @@
     - Aunt Jennifer's Tigers: Landscape (setting) – confined to domestic space and symbolic world of art
     - Aunt Jennifer's Tigers: Vulnerability – Social: trapped in an oppressive marriage, Psychological: dominated by fear and oppression
     - Aunt Jennifer's Tigers: Strength – expresses freedom through art/ embroidery, finds an outlet in her embroidery, creating tigers that embody the freedom and power she lacks.
-    - Content: [(any three points, at least one point from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three points, at least one point from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, papers 151 and 161); An answer on two texts must refer to both texts (2024, papers 123 and 133); the answer is asked as a diary entry, with its opening given (2024, paper 133); The three content points must include at least one from each text (2026 compartment, paper 171).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
@@ -118,7 +118,7 @@
     - Aunt was alone in her struggle and suffered silently while Gandhi's fight became a mass movement where peasants and lawyers united for the cause
     - Aunt used art to vent out her feelings while Gandhi used civil disobedience to seek justice (three points showing contrast between the two characters) *(Any 3 of the 4 points. Also paid: Gandhi won by getting 25% compensation for the peasants - thus empowering them, making them self-reliant but Aunt will remain mastered by her ordeals even after her death; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The scheme asks for three points of contrast between the two characters, so each point sets the two texts against each other (2026, paper 151); Aunt Jennifer's Tigers is not named by its title, only by Aunt Jennifer (2024, paper 122); the answer is asked as a letter to Pablo Neruda in her voice (2024, paper 122).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -192,8 +192,8 @@
     - Fear caused in Douglas by mishap at beach, pool- leads to inability to enjoy life whereas Aunt's fear caused by oppressive marriage / husband-leads to suppressed emotions/ desires/loss of identity
     - Douglas hires instructor, works persistently, finally overcomes fear, even crossed lake whereas Aunt vented out feelings through her art, opposite to her personality but couldn't free herself from fear, not even after death
     - Both suffered trauma but one overcame, the other couldn't While Douglas's journey reflects victory over fear and achievement of personal freedom, Aunt Jennifer's life reveals how deeply ingrained social structures can only offer freedom in imagination.
-    - Content: [(three points of contrast)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (three points of contrast) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The scheme asks for three points of contrast, so each point sets the two texts against each other (2026, paper 131).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

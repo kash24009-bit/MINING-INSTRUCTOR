@@ -165,7 +165,7 @@
     - Yes: according to psychiatrist- a waking dream wish fulfillment/ unhappy/ wanted to escape the worries, insecurities, fear, war of present world
     - Yes: according to friends- hobby of stamp collection proved his desire to escape/ a temporary refuge from reality (any three) *(Any 3 of the 10 points. Also paid: Yes: himself accepted that third level had been an exit/a medium of escape for people; Yes: thought of Galesburg nostalgically which reminded of his carefree childhood; Yes: could not find third level again; No: is a Science fiction; No: everyone had worries but only Charley wandered into Third Level; No: the vivid description of Third Level proved he visited it; No: Sam exchanged money/ his disappearance/ his letter found as first day cover)*
     - Content **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** The question is printed with a slip, Do your think (sic) (2025, paper 142).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

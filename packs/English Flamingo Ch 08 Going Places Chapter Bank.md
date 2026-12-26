@@ -157,8 +157,8 @@ The peddler’s temptation for money and Sophie’s unrealistic dreams were the 
 - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
 - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
 - In both the cases dissatisfaction with life led to their sufferings
-- Content: [(any three points, with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/2 · Q12(B) · 5 marks** · with The Last Lesson
 
@@ -178,8 +178,8 @@ Sophie is an escapist and a dreamer. Franz loves to miss school. Analyse the res
 - Franz: loses opportunity to learn/write/speak his own language
 - Franz: last lesson resulted in change of his perspective towards learning and M. Hamel
 - Franz: full of regret, remorse, eager to learn the language on the day, respect for M. Hamel grows
-- Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2024 · 1/3/1 · Q12(B) · 5 marks** · with The Interview
 

@@ -83,7 +83,7 @@
     - was open minded- did not have curtains/did not like shutting things in or shutting things out
     - was open-minded- considered buzzing of bees humming, asked Derry to pay attention only to positive things that he heard/did not think of plants as – flowers/weeds (any three) *(Any 3 of the 4 points. Also paid: influenced Derry with his positivity and wise thoughts/ Derry was transformed due to positive and peculiar ways of Mr. Lamb/ developed courage to take a stand for himself/ wanted to sit in the garden, listen to things and look / started thinking beyond his burnt face.)*
     - Content **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** The three points must include at least one from each character when both are to be analysed (2025, paper 143); the answer is asked as Derry's funeral speech or as his diary entry, with its opening given (2024, papers 151 and 153).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
@@ -105,7 +105,7 @@
     - Mr. Lamb is an epitome of hope and optimism
     - being positive helps one in facing difficulties of life (any three) *(Any 3 of the 8 points. Also paid: self- pity and pessimism hamper one's progress; having an awareness of one's potential unlike Derry; Mr. Lamb learnt to be independent in spite of all odds; lived his life to the fullest despite being lonely; his optimism radiated through the real- life examples which were instrumental in drawing Derry out of his shell; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The answer is asked as a speech, with its opening given (2024, papers 141, 142 and 152); one speech must cite references from the play (2024, paper 142); one question asks for broad-mindedness beside a positive attitude (2024, paper 152).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -123,7 +123,7 @@
     - Derry indulges in self-pity /Lamb finds ways to overcome his handicap and makes the most of his life
     - Mr Lamb is welcoming - garden open for all, not defined by handicap (any three) *(Any 3 of the 6 points. Also paid: Mr. Lamb refuses to show pity/refuses to treat Derry as a victim; Mr Lamb manages to shift focus from disability to capability asks him to help in picking apples; people with physical impairment need to be accepted as they too can contribute meaningfully to the society; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -142,8 +142,8 @@
     - Shows courage and determination: starts seeing himself as a 'whole person', not just a burnt face / overcomes his obsession with his burnt face
     - Shows courage and determination: realises his potential and returns to garden / asserts his independence / ready to face the world
     - Shows courage and determination: determined to live on his own terms - no longer cares what others say but focuses on what he wants, thinks, feels
-    - Content: [(any three points with one point from 'challenge' and any two points from 'overcoming the challenge')] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three points with one point from 'challenge' and any two points from 'overcoming the challenge') **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three points must include one on the challenge and two on overcoming it (2026, paper 151); the answer is asked as Derry's diary entry, with its opening given (2024, paper 143).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -190,7 +190,7 @@
     - Derry: was over conscious of his scar/over-sensitive
     - Derry: he was afraid of looking at himself in the mirror (any three) *(Any 3 of the 10 points. Also paid: he felt that the acid not only ate up his face but also destroyed his confidence/inner-self; considered himself a handicap; develops inferiority complex; affected deeply by people's comments/reactions; he doesn't like his mother kissing him; suspicious of Mr. Lamb's friendly nature and people's intentions; hated people as he imagined people hating his face/pitying him for it; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

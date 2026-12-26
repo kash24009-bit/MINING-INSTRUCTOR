@@ -119,7 +119,7 @@
     - humans have harmed ecological balance of millions of years / strong reminder of damage caused by humans
     - realisation of the fragility of the environment and interconnectedness of ecosystem, impact of climate change, retreating glaciers, collapsing ice sheets, phytoplankton impacted, damage to the food chain and all marine life, loss of bio- diversity (any three) *(Any 3 of the 4 points. Also paid: call to the youth to bring about a change as future policy makers/ change makers; (any other relevant points))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -149,7 +149,7 @@
     - rapid increase in human population- creating a ruckus and leaving us battling with limited resources
     - unmitigating burning of fossil fuels leading to increase in global temperature (any three) *(Any 3 of the 5 points. Also paid: climate change resulting in polar ice-caps melting, glaciers retreating and ice shelves collapsing; man's apathy resulting in imbalance in nature/eco systems/ bio diversity)*
     - Content **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -169,7 +169,7 @@
     - to visit Antarctica is to be part of that history
     - history of the Earth trapped in its ice layers (any three) *(Any 3 of the 8 points. Also paid: to get a grasp of the past, present and future; still in its pristine form as it is not inhabited; to understand significance of Cordilleran folds and pre-Cambian granite shields; ozone and carbon; evolution and extinction; India pushing northwards, jamming against Asia to buckle its crust and form the Himalayas; South America drifting off to join North America, etc.; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

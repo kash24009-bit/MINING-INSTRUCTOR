@@ -210,8 +210,8 @@ Both ‘The Last Lesson’ and ‘Deep Water’ explore the transformative power
 - Douglas in 'Deep Water': reaction to fear – physical and mental: paralysis and terror/ couldn't lead a normal life
 - Douglas in 'Deep Water': change in attitude - realises only thing to be afraid of is fear itself/motivates him to learn swimming and conquer the phobia/ desire to lead a normal life/ undergoes rigorous training to conquer his fear
 - Douglas in 'Deep Water': transformation through discipline, persistence and refusal to give up
-- Content: [(any three points, at least one point from each text)] **[3]** *((any other relevant point of contrast/ comparison))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three points, at least one point from each text) **[3]** *((any other relevant point of contrast/ comparison))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/2 · Q12(B) · 5 marks** · with Going Places
 
@@ -231,8 +231,8 @@ Sophie is an escapist and a dreamer. Franz loves to miss school. Analyse the res
 - Franz: loses opportunity to learn/write/speak his own language
 - Franz: last lesson resulted in change of his perspective towards learning and M. Hamel
 - Franz: full of regret, remorse, eager to learn the language on the day, respect for M. Hamel grows
-- Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/3 · Q12(B) · 5 marks** · with The Rattrap
 
@@ -251,8 +251,8 @@ Franz from the 'Last Lesson' and the peddler from the 'Rattrap' learn from their
 - Peddler: Edla's kindness reformed him/ changed his manners
 - Peddler: Edla treated him like a captain
 - Peddler: Edla's kindness transformed him/changed his ways, made him confess his act of stealing, returned the Crofter's money, gave a gift instead of stealing, signed as Captain as an indication of his transformation
-- Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/5/1 · Q12(B) · 5 marks** · with Lost Spring
 
@@ -265,8 +265,8 @@ How do the stories 'The Last Lesson' by Alphonse Daudet and 'Lost Spring' by Ane
 - Lost Spring: burden of tradition forces underprivileged children to engage in child labour
 - Lost Spring: loss of happy, carefree and secure childhood
 - both the stories highlight that socio-political factors adversely impact educational opportunities.
-- Content: [(at least one point from each text); (any three points)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (at least one point from each text); (any three points) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/6/1 · Q12(A) · 5 marks** · with The Rattrap
 
@@ -275,8 +275,8 @@ M. Hamel in 'The Last Lesson' and Edla in 'The Rattrap' are the guiding lights o
 - both have positive impact on the transformation of the characters
 - The Rattrap: Edla shows unconditional compassion / corrects his mistakes / catalyst for redemption / rekindles his faith in humanity / brings out his essential goodness /peddler is transformed
 - The Last Lesson: M. Hamel's last lesson transforms Franz / regrets procrastinating / not attending his classes / desires to learn from each lesson / realizes importance of - language, books, his teacher
-- Content: [(any three with at least one point from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three with at least one point from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/7/1 · Q12(A) · 5 marks** · with Lost Spring
 
@@ -289,7 +289,7 @@ Analyse how freedom is curbed in the context of Franz in 'The Last Lesson' and S
 - Saheb: poverty stricken/ partner in survival
 - Saheb: started working at a tea stall / lost his carefree look / steel canister was heavier than the plastic bag
 - Saheb: no longer his own master
-- Content: [(any three with at least one from each )] **[3]**
+- Content: (any three with at least one from each ) **[3]**
 - Expression **[2]**
 
 **Board 2024 · 1/1/3 · Q12(A) · 5 marks** · with Indigo

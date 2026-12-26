@@ -298,8 +298,8 @@ Umberto Eco : "I consider myself a University professor who writes novels on Sun
 - Douglas: an advocate with a record of longest- serving Justice of American Court
 - Douglas: advisor to Roosevelt
 - Douglas: a childhood incident left him crippled mentally, displayed a resolute spirit by taking up swimming to overcome his fear of water.
-- Content: [Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text)] **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text) **[3]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/3 · Q12(A) · 5 marks** · with Poets and Pancakes
 
@@ -312,8 +312,8 @@ How do the characters of Umberto Eco from 'The Interview' and Subbu from 'Poets 
 - Subbu's resourcefulness: Creative
 - Subbu's resourcefulness: inspired when commanded/resourceful- had multiple solutions to every problem/was spontaneous
 - Subbu's resourcefulness: Multi-faceted/multi talent- poet/ novelist/actor/composer
-- Content: [(any three with at least one from each character)] **[3]**
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Content: (any three with at least one from each character) **[3]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2024 · 1/2/2 · Q12(B) · 5 marks** · with The Last Lesson
 

@@ -263,8 +263,8 @@ How do the peddler from 'The Rattrap' and 'the office boy' from 'Poets and Panca
 - Office boy: aspired to be an actor, director or a story- writer but ended up being an office boy
 - Office boy: frustrated at his inherent talent being ignored/undervalued/ sidelined and vented out his feeling to Asokamitran
 - Office boy: felt resentment against Subbu, the No. 2, who he felt had an advantage because of his caste and sycophant nature
-- Content: [Both characters are disgruntled with their stations in life. (any three with at least one from each character)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: Both characters are disgruntled with their stations in life. (any three with at least one from each character) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/3 · Q12(A) · 5 marks** · with The Interview
 
@@ -277,8 +277,8 @@ How do the characters of Umberto Eco from 'The Interview' and Subbu from 'Poets 
 - Subbu's resourcefulness: Creative
 - Subbu's resourcefulness: inspired when commanded/resourceful- had multiple solutions to every problem/was spontaneous
 - Subbu's resourcefulness: Multi-faceted/multi talent- poet/ novelist/actor/composer
-- Content: [(any three with at least one from each character)] **[3]**
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Content: (any three with at least one from each character) **[3]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Sample paper 2026-27 · Q12(B) · 5 marks** · with Indigo
 

@@ -84,8 +84,8 @@
     - Franz: loses opportunity to learn/write/speak his own language
     - Franz: last lesson resulted in change of his perspective towards learning and M. Hamel
     - Franz: full of regret, remorse, eager to learn the language on the day, respect for M. Hamel grows
-    - Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, paper 122); The answer is asked as an article, with its opening words printed in the question (2024, paper 153).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -212,8 +212,8 @@
     - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
     - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
     - In both the cases dissatisfaction with life led to their sufferings
-    - Content: [(any three points, with at least one from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2026, paper 131).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

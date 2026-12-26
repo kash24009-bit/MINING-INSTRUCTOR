@@ -228,5 +228,5 @@ Do your think (sic) that the third level was a medium of escape for Charley ? Ju
 - Yes: according to psychiatrist- a waking dream wish fulfillment/ unhappy/ wanted to escape the worries, insecurities, fear, war of present world
 - Yes: according to friends- hobby of stamp collection proved his desire to escape/ a temporary refuge from reality (any three) *(Any 3 of the 10 points. Also paid: Yes: himself accepted that third level had been an exit/a medium of escape for people; Yes: thought of Galesburg nostalgically which reminded of his carefree childhood; Yes: could not find third level again; No: is a Science fiction; No: everyone had worries but only Charley wandered into Third Level; No: the vivid description of Third Level proved he visited it; No: Sam exchanged money/ his disappearance/ his letter found as first day cover)*
 - Content **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 

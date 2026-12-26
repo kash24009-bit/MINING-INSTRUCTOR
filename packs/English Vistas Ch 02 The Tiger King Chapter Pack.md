@@ -167,7 +167,7 @@
     - the Tiger King, consumed by the obsession to disprove the prophecy, misuses his position and power
     - instead of looking after the welfare of his state and people, he spent all his energy in hunting down tigers of not only his own state but also neighbouring states (any three) *(Any 3 of the 7 points. Also paid: his primary motivation to be married was also guided by his obsession with killing tigers; put his kingdom under threat and misused public funds to pay for the diamond rings to please the Duraisani; changed the taxes on the basis of his whims and fancies; his entire life and actions are an indication of how self-obsession and misplaced priorities can be detrimental to a person in power; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

@@ -187,7 +187,7 @@ To choose between professional loyalty and patriotism was a dilemma for Dr. Sada
 - held his ground despite opposition from his servants / the possibility of being declared a traitor
 - being patriotic informed the General but continued to care for the POW (any three) *(Any 3 of the 5 points. Also paid: waited for assassins before making arrangements for the POW to escape; balanced his duty with patriotism without compromising his conscience - proves that humanity is above enmity; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/1 · Q13(A) · 5 marks**
 
@@ -197,7 +197,7 @@ Why did Dr. Sadao treat the American soldier, even though it was an unpatriotic 
 - in spite of getting to know his identity, he still could not stop himself from treating him as a patient rather than as an enemy
 - open defiance from the servants (any three points) *(Any 3 of the 6 points. Also paid: jeopardised his own reputation in the society by running the risk of being termed as a traitor/ ran the risk of being arrested on charges of treason; despite his deep love for Hana, his wife, he had to make her undergo the trauma of witnessing the surgery/ put her through many difficulties; due to the careless attitude of the authority in connection with Tom, he took risk in planning his escape; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/2 · Q13(A) · 5 marks**
 
@@ -207,7 +207,7 @@ Dr. Sadao's basic human values and the education he received gave him the abilit
 - gives one have a broader outlook and helps to rise above narrow prejudices
 - Dr. Sadao studied in America/ was taught by American professors – this helped him to see beyond caste or creed (any three points) *(Any 3 of the 7 points. Also paid: his professional ethics urged him to save the soldier – risked his career and family – respected humanity; he opted to treat the prisoner of war as a patient rather than as an enemy; was true to his conscience and profession as he tended to the young man's wound; the values of his profession were so deeply ingrained in him that he consciously never thought of the consequences; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/3 · Q13(B) · 5 marks**
 
@@ -227,7 +227,7 @@ The element of dilemma, between humanity and Patriotism elevates the character o
 - displayed his compassion to treat American soldier
 - rose above prejudices (any three) *(Any 3 of the 12 points. Also paid: faced opposition/disobedience of servants; handled Hana's hesitation/fears/anxiety; risked his career and family to save the soldier; helped the American soldier escape on humanitarian grounds; had planned to inform the authorities through a letter; kept the General informed about his presence; agreed to his plan to send private assassins; informed General about the soldier's escape to show his loyalty; his concern, humanity, compassion superseded patriotism.; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/5/1 · Q13(B) · 5 marks**
 
@@ -237,7 +237,7 @@ How did Dr. Sadao plan the American prisoner's escape ? (The Enemy)
 - attired the prisoner in Japanese clothing, black cloth to cover the blond hair
 - gives flashlight (any three points) *(Any 3 of the 6 points. Also paid: directed him to nearby uninhabited, unguarded island; instructed him to wait for Korean boat, eat raw fish/not light fire; told to signal flashes at sunset – two –if he ran out of food; one – if he is still there.)*
 - Content **[3]**
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/6/1 · Q13(A) · 5 marks**
 
@@ -251,8 +251,8 @@ Dr. Sadao emerges as both a true patriot and a compassionate human being. Elabor
 - Compassionate: believes that saving life is paramount
 - Compassionate: chooses his duty as a doctor
 - Compassionate: brings POW at home – treats him, feeds him, tends to his needs, helps him escape and provides for him (checks his vitals, directs him, gives a flash light etc.)
-- Content: [(any three with at least one from each character trait)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three with at least one from each character trait) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2024 · 1/1/1 · Q13(A) · 5 marks**
 

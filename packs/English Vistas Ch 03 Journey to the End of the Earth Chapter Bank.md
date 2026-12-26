@@ -245,7 +245,7 @@ Describe the idea that emerges from the author's portrayal of Antarctica as a wa
 - humans have harmed ecological balance of millions of years / strong reminder of damage caused by humans
 - realisation of the fragility of the environment and interconnectedness of ecosystem, impact of climate change, retreating glaciers, collapsing ice sheets, phytoplankton impacted, damage to the food chain and all marine life, loss of bio- diversity (any three) *(Any 3 of the 4 points. Also paid: call to the youth to bring about a change as future policy makers/ change makers; (any other relevant points))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/1 · Q13(B) · 5 marks**
 
@@ -255,7 +255,7 @@ How did Tishani Doshi's visit to Antartica (sic) as part of the Students on Ice 
 - Visit to Antarctica: helps her understand the past, present and future of the Earth
 - Visit to Antarctica: helps her to understand the reasons for environmental damage (any three) *(Any 3 of the 7 points. Also paid: helps her to evaluate the impact of humans on the Earth - population, urbanisation, burning of fossil fuels, etc.; recognises that the threat of global warming is real; understands that 'little changes in environment have big repercussions'; 'take care of the small things and the big things fall into place'; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/2 · Q13(B) · 5 marks**
 
@@ -265,7 +265,7 @@ How did Tishani Doshi's visit to Antartica (sic) as part of the Students on Ice 
 - glaciers retreating and ice shelves collapsing-leading to global warming
 - affects global carbon cycle (any three) *(Any 3 of the 7 points. Also paid: man's dominance over Nature-led to climate change; urbanization, human population leading to limited resources; unmitigated burning of fossil fuels creates a blanket of carbon-dioxide; everything does indeed connect; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/3 · Q13(A) · 5 marks**
 
@@ -275,7 +275,7 @@ The world's geological history is trapped in Antarctica. Discuss with reference 
 - to visit Antarctica is to be part of that history
 - history of the Earth trapped in its ice layers (any three) *(Any 3 of the 8 points. Also paid: to get a grasp of the past, present and future; still in its pristine form as it is not inhabited; to understand significance of Cordilleran folds and pre-Cambian granite shields; ozone and carbon; evolution and extinction; India pushing northwards, jamming against Asia to buckle its crust and form the Himalayas; South America drifting off to join North America, etc.; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/1 · Q13(B) · 5 marks**
 
@@ -285,7 +285,7 @@ According to Tishani Doshi in 'Journey to the end of the Earth', man's supremacy
 - rapid increase in human population- creating a ruckus and leaving us battling with limited resources
 - unmitigating burning of fossil fuels leading to increase in global temperature (any three) *(Any 3 of the 5 points. Also paid: climate change resulting in polar ice-caps melting, glaciers retreating and ice shelves collapsing; man's apathy resulting in imbalance in nature/eco systems/ bio diversity)*
 - Content **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Compartment 2025 · 1/S/1 · Q13(B) · 5 marks**
 
@@ -295,5 +295,5 @@ Tishani Doshi, after her transformative experience in Antarctica, understands th
 - realises the fragility of the planet
 - Antarctica as a warning of the potential damage due to climate change if not addressed urgently (any 3) *(Any 3 of the 9 points. Also paid: lessons from Antarctica's ecosystem,life on earth is interconnected; environment awareness and proactive steps against climate change; responsible stewardship – encourage students to adopt sustainable lifestyles, reduce carbon footprint; take care of small things and the big things will take care of themselves; youth as catalysts of change – spread awareness, environmental activism.; future of the planet in their hands)*
 - Content **[3]**
-- Expression: [Expression- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 

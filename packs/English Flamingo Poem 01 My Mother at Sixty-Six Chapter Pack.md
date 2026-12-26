@@ -100,8 +100,8 @@
     - Aunt Jennifer's Tigers: Landscape (setting) – confined to domestic space and symbolic world of art
     - Aunt Jennifer's Tigers: Vulnerability – Social: trapped in an oppressive marriage, Psychological: dominated by fear and oppression
     - Aunt Jennifer's Tigers: Strength – expresses freedom through art/ embroidery, finds an outlet in her embroidery, creating tigers that embody the freedom and power she lacks.
-    - Content: [(any three points, at least one point from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any three points, at least one point from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, papers 151 and 161); An answer on two texts must refer to both texts (2024, papers 123 and 133); the answer is asked as a diary entry, with its opening given (2024, paper 133); The three content points must include at least one from each text (2026 compartment, paper 171).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 

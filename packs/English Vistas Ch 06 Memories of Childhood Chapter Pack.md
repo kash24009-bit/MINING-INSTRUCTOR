@@ -88,7 +88,7 @@
     - as children, Zitkala Sa revolts and resists the cutting of her hair; Bama feels upset about the oppression of their caste
     - both realise the importance of education to gain courage and confidence (any three) *(Any 3 of the 4 points. Also paid: as adults, both fight oppression by writing about discrimination; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three points must include at least one from each character (2025, papers 113 and 123); the question names only the chapter, and the scheme prints points on both accounts (2024, paper 121); the answer is asked as a diary entry (2024, paper 131).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
@@ -103,7 +103,7 @@
     - realises the injustice / humiliation of her community
     - teaches her empowerment through education (any 3) *(Any 3 of the 8 points. Also paid: education is a key to overcome indignities; advises her to focus on studies to change her future; stood first in class, many people became her friends; earns respect through her work and success of her books; shifts from being a victim to being an agent of change)*
     - Content **[3]**
-    - Expression: [Expression- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The question is printed under a wrong title, On The Face Of It (sic): Bama and her brother show the text (2025 compartment, papers 1S1, 1S2 and 1S3); why and how are both asked, and the scheme prints points under each (2025, paper 171).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -125,8 +125,8 @@
     - Zitkala-Sa: cold, indifferent attitude at the school made her upset/feel out of place
     - Bama: incident of community elder carrying food packet for the landlord exposed her to the harsh reality of caste discrimination
     - Bama: feels upset / helpless / powerless
-    - Content: [(any one point from each part of the text); (any three points)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: (any one point from each part of the text); (any three points) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three points must include at least one from each account (2025, papers 151 and 161).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -193,7 +193,7 @@
     - dragged out and tied in a chair / treated like an animal / tossed about like a wooden puppet
     - forced cutting of her hair (any three) *(Any 3 of the 5 points. Also paid: cried aloud but no one cared / everybody stared at her without sympathy / she was left alone traumatised; her humiliation was not just physical but psychological; (any other relevant point))*
     - Content **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 
@@ -208,7 +208,7 @@
     - began crying eating by formula
     - resisted and rebelled the shingling of her long, heavy hair- asserted that she will not submit/ will struggle/ hid herself/ had to be dragged out/ kicked, scratched, shook her head to prevent cutting of her hair (any three) *(Any 3 of the 4 points. Also paid: determined to fight for the cause after growing up- highlights in her writing)*
     - Content **[3]**
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
 

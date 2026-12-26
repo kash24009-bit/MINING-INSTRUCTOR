@@ -125,8 +125,8 @@ Analyse the portrayal of fear and freedom in ‘Deep Water’ and ‘Aunt Jennif
 - Fear caused in Douglas by mishap at beach, pool- leads to inability to enjoy life whereas Aunt's fear caused by oppressive marriage / husband-leads to suppressed emotions/ desires/loss of identity
 - Douglas hires instructor, works persistently, finally overcomes fear, even crossed lake whereas Aunt vented out feelings through her art, opposite to her personality but couldn't free herself from fear, not even after death
 - Both suffered trauma but one overcame, the other couldn't While Douglas's journey reflects victory over fear and achievement of personal freedom, Aunt Jennifer's life reveals how deeply ingrained social structures can only offer freedom in imagination.
-- Content: [(three points of contrast)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (three points of contrast) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2026 · 1/5/1 · Q12(B) · 5 marks** · with Indigo
 
@@ -136,7 +136,7 @@ Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gan
 - Aunt was alone in her struggle and suffered silently while Gandhi's fight became a mass movement where peasants and lawyers united for the cause
 - Aunt used art to vent out her feelings while Gandhi used civil disobedience to seek justice (three points showing contrast between the two characters) *(Any 3 of the 4 points. Also paid: Gandhi won by getting 25% compensation for the peasants - thus empowering them, making them self-reliant but Aunt will remain mastered by her ordeals even after her death; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Compartment 2026 · 1/7/1 · Q12(A) · 5 marks** · with My Mother at Sixty-Six
 
@@ -148,8 +148,8 @@ Both poems, ‘My Mother at Sixty-six’ and ‘Aunt Jennifer’s Tigers’, exp
 - Aunt Jennifer's Tigers: Landscape (setting) – confined to domestic space and symbolic world of art
 - Aunt Jennifer's Tigers: Vulnerability – Social: trapped in an oppressive marriage, Psychological: dominated by fear and oppression
 - Aunt Jennifer's Tigers: Strength – expresses freedom through art/ embroidery, finds an outlet in her embroidery, creating tigers that embody the freedom and power she lacks.
-- Content: [(any three points, at least one point from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three points, at least one point from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/5/1 · Q12(A) · 5 marks** · with My Mother at Sixty-Six
 
@@ -160,8 +160,8 @@ Both the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers,' delve int
 - Aunt Jennifer's Tigers: themes of freedom and confinement explored
 - Aunt Jennifer's Tigers: tigers symbolise freedom and strength the Aunt desires, but cannot achieve in her oppressive marriage.
 - vivid imagery, tone, symbols used in the two poems to highlight characters' inner conflicts/ lives / desires / emotional burden they carry.
-- Content: [(at least one point from each text); (any three points)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (at least one point from each text); (any three points) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/6/1 · Q12(B) · 5 marks** · with My Mother at Sixty-Six
 
@@ -175,8 +175,8 @@ The poems 'My Mother at Sixty-six' by Kamala Das and 'Aunt Jennifer's Tigers' by
 - Aunt Jennifer's Tiger: poem showcases pain and oppression in marriage in patriarchal society
 - Aunt Jennifer's Tiger: massive weight of uncle's wedding band signifies emotional confinement causing lack of confidence / fear
 - Aunt Jennifer's Tiger: aunt's art reflects her inner turmoil / repressed emotions / desire of longing for freedom and autonomy
-- Content: [(any three with at least one point from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three with at least one point from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/7/1 · Q12(B) · 5 marks** · with My Mother at Sixty-Six
 
@@ -191,7 +191,7 @@ Illustrate how symbols and images in the poems, 'My Mother at Sixty-six' and 'Au
 - My Mother at Sixty-six: her smile and her words see you soon amma
 - Aunt Jennifer's Tigers: tigers in the panel created by Aunt Jennifer - a symbol of bravery/ freedom/ honour/ fearlessness/ confidence/aspirations
 - Aunt Jennifer's Tigers: her fingers fluttering/ ivory needle hard to pull/ wedding band- constraints of married life/ oppressive marriage
-- Content: [(any three with at least one from each )] **[3]**
+- Content: (any three with at least one from each ) **[3]**
 - Expression **[2]**
 
 **Board 2024 · 1/1/1 · Q12(B) · 5 marks** · with My Mother at Sixty-Six

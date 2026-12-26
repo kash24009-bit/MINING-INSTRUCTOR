@@ -100,8 +100,8 @@ Analyse the portrayal of fear and freedom in ‘Deep Water’ and ‘Aunt Jennif
 - Fear caused in Douglas by mishap at beach, pool- leads to inability to enjoy life whereas Aunt's fear caused by oppressive marriage / husband-leads to suppressed emotions/ desires/loss of identity
 - Douglas hires instructor, works persistently, finally overcomes fear, even crossed lake whereas Aunt vented out feelings through her art, opposite to her personality but couldn't free herself from fear, not even after death
 - Both suffered trauma but one overcame, the other couldn't While Douglas's journey reflects victory over fear and achievement of personal freedom, Aunt Jennifer's life reveals how deeply ingrained social structures can only offer freedom in imagination.
-- Content: [(three points of contrast)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (three points of contrast) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2026 · 1/5/1 · Q12(A) · 5 marks** · with Keeping Quiet
 
@@ -110,8 +110,8 @@ Analyse the portrayal of fear and freedom in ‘Deep Water’ and ‘Aunt Jennif
 - Both highlight looking inward / lead to a more enlightened / better state of being / life / introspection is essential for growth.
 - Douglas realises - that the only thing to fear is fear itself - leads to conquering his fear / in death there is peace
 - Keeping Quiet - introspection helps us realise we are hurting ourselves as well as nature - leads to a more peaceful / harmonious life / world
-- Content: [(three points with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (three points with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Compartment 2026 · 1/7/1 · Q12(B) · 5 marks** · with The Last Lesson
 
@@ -125,8 +125,8 @@ Both ‘The Last Lesson’ and ‘Deep Water’ explore the transformative power
 - Douglas in 'Deep Water': reaction to fear – physical and mental: paralysis and terror/ couldn't lead a normal life
 - Douglas in 'Deep Water': change in attitude - realises only thing to be afraid of is fear itself/motivates him to learn swimming and conquer the phobia/ desire to lead a normal life/ undergoes rigorous training to conquer his fear
 - Douglas in 'Deep Water': transformation through discipline, persistence and refusal to give up
-- Content: [(any three points, at least one point from each text)] **[3]** *((any other relevant point of contrast/ comparison))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three points, at least one point from each text) **[3]** *((any other relevant point of contrast/ comparison))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/1 · Q12(B) · 5 marks** · with Lost Spring
 
@@ -139,8 +139,8 @@ Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Los
 - Mukesh: born in a family of bangle- makers, he dared to think of becoming a motor- mechanic
 - Mukesh: had the courage of conviction to defy the family norms and displayed firmness of purpose in spite of conventional approach of his family
 - Mukesh: ready to walk long distance to the garage / ready to face obstacles and break the shackles of tradition
-- Content: [Both Douglas and Mukesh display determination and courage in pursuing their goals. However, by virtue of his background and education has a well- planned and systematic approach to dealing with his fears and challenges, whereas Mukesh's ability to fulfill his dreams is uncertain due to lack of resources. (any three with at least one from each character)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: Both Douglas and Mukesh display determination and courage in pursuing their goals. However, by virtue of his background and education has a well- planned and systematic approach to dealing with his fears and challenges, whereas Mukesh's ability to fulfill his dreams is uncertain due to lack of resources. (any three with at least one from each character) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/3 · Q12(A) · 5 marks** · with The Interview
 
@@ -155,8 +155,8 @@ Umberto Eco : "I consider myself a University professor who writes novels on Sun
 - Douglas: an advocate with a record of longest- serving Justice of American Court
 - Douglas: advisor to Roosevelt
 - Douglas: a childhood incident left him crippled mentally, displayed a resolute spirit by taking up swimming to overcome his fear of water.
-- Content: [Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text)] **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text) **[3]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/1 · Q12(A) · 5 marks** · with Lost Spring
 
@@ -176,8 +176,8 @@ Umberto Eco : "I consider myself a University professor who writes novels on Sun
 - Mukesh: realistic in his ambition-did not think of flying a plane
 - Mukesh: Mukesh belonged to a poor and illiterate community
 - Mukesh: Mukesh was hampered by lack of resources andthe legacy he had to carry
-- Content: [(any three – at least one from each character)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three – at least one from each character) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/2 · Q12(A) · 5 marks** · with Indigo
 
@@ -199,8 +199,8 @@ Gandhi said, "The real relief for them is to be free from fear." (Indigo) Roosev
 - Douglas: patient in learning step-by-step
 - Douglas: tested himself to gain confidence in the pool and other water bodies
 - Douglas: showed perseverance and willpower
-- Content: [In both cases, freedom from fear helped them make their life better; (any three - at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: In both cases, freedom from fear helped them make their life better; (any three - at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/3 · Q12(A) · 5 marks** · with Indigo
 
@@ -223,8 +223,8 @@ Gandhi said, "The real relief for them is to be free from fear." (Indigo) Roosev
 - Douglas: patient in learning step-by-step
 - Douglas: tested himself alone to gain confidence in the pool and other water bodies
 - Douglas: showed perseverance and willpower
-- Content: [In both cases, freedom from fear helped them make their lives better; (any three-at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: In both cases, freedom from fear helped them make their lives better; (any three-at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/1 · Q12(A) · 5 marks** · with Indigo
 
@@ -235,8 +235,8 @@ How do the characters of Rajkumar Shukla from 'Indigo' and William Douglas from 
 - Douglas had fear of water since childhood/ deepened by two misadventures/ could not enjoy water sports / wherever he went, the haunting fear of water followed him
 - Shukla- unwavering in his commitment to seeking justice / followed Gandhi until he consented/ decided he would not go back to Champaran without Gandhi and finally achieved his goal.
 - Shukla was illiterate and poor/fear stricken/ suffered in the hands of landlords/ culturally and socially backward
-- Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Content: (any three with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/2 · Q12(A) · 5 marks** · with Indigo
 

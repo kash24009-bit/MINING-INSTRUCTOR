@@ -117,8 +117,8 @@
     - Douglas: an advocate with a record of longest- serving Justice of American Court
     - Douglas: advisor to Roosevelt
     - Douglas: a childhood incident left him crippled mentally, displayed a resolute spirit by taking up swimming to overcome his fear of water.
-    - Content: [Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text)] **[3]**
-    - Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+    - Content: Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text) **[3]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2025, paper 113); The three content points must include at least one from each character (2025, paper 143).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 3 years. A probability, never a promise.
 

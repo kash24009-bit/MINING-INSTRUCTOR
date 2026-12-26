@@ -239,8 +239,8 @@ Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Los
 - Mukesh: born in a family of bangle- makers, he dared to think of becoming a motor- mechanic
 - Mukesh: had the courage of conviction to defy the family norms and displayed firmness of purpose in spite of conventional approach of his family
 - Mukesh: ready to walk long distance to the garage / ready to face obstacles and break the shackles of tradition
-- Content: [Both Douglas and Mukesh display determination and courage in pursuing their goals. However, by virtue of his background and education has a well- planned and systematic approach to dealing with his fears and challenges, whereas Mukesh's ability to fulfill his dreams is uncertain due to lack of resources. (any three with at least one from each character)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: Both Douglas and Mukesh display determination and courage in pursuing their goals. However, by virtue of his background and education has a well- planned and systematic approach to dealing with his fears and challenges, whereas Mukesh's ability to fulfill his dreams is uncertain due to lack of resources. (any three with at least one from each character) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/2 · Q12(A) · 5 marks** · with Indigo
 
@@ -256,8 +256,8 @@ In 'Indigo', Gandhi as the sole representative of peasants fought against the in
 - Champaran: had a clear vision, was a good strategist
 - Champaran: was ready to go to jail for their sake
 - Champaran: made them aware of their rights – won the case for them/ taught them courage and self- reliance
-- Content: [A leader is courageous, decisive and has a clear vision. Lack of effective leadership the bangle- makers to resolve their misery, while the sharecroppers emerged victorious in asserting themselves through effective leadership. (any three points and at least one from each text)] **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: A leader is courageous, decisive and has a clear vision. Lack of effective leadership the bangle- makers to resolve their misery, while the sharecroppers emerged victorious in asserting themselves through effective leadership. (any three points and at least one from each text) **[3]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/1 · Q12(A) · 5 marks** · with Deep Water
 
@@ -277,8 +277,8 @@ In 'Indigo', Gandhi as the sole representative of peasants fought against the in
 - Mukesh: realistic in his ambition-did not think of flying a plane
 - Mukesh: Mukesh belonged to a poor and illiterate community
 - Mukesh: Mukesh was hampered by lack of resources andthe legacy he had to carry
-- Content: [(any three – at least one from each character)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three – at least one from each character) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/1 · Q12(B) · 5 marks** · with A Roadside Stand
 
@@ -287,8 +287,8 @@ Analyse the lesson 'Lost Spring' and the poem 'A Roadside Stand' with reference 
 - Social inequality: people living in Seemapuri and Firozabad are suppressed, neglected and exploited / caught in the web of poverty
 - Social inequality: Children are pushed into child labour/ deprived of formal education /live without basic amenities/ caught in a vicious circle
 - Social inequality: Roadside stand people- underprivileged/ unable to improve their standard of living / no support from the urban rich/ wide divide between the urban and rural people / unsophisticated/pathetic condition/exploited, manipulated by greedy good doers and beneficial beasts of prey / promises made but not kept
-- Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Content: (any three with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2025 · 1/5/1 · Q12(B) · 5 marks** · with The Last Lesson
 
@@ -301,8 +301,8 @@ How do the stories 'The Last Lesson' by Alphonse Daudet and 'Lost Spring' by Ane
 - Lost Spring: burden of tradition forces underprivileged children to engage in child labour
 - Lost Spring: loss of happy, carefree and secure childhood
 - both the stories highlight that socio-political factors adversely impact educational opportunities.
-- Content: [(at least one point from each text); (any three points)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (at least one point from each text); (any three points) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/7/1 · Q12(A) · 5 marks** · with The Last Lesson
 
@@ -315,7 +315,7 @@ Analyse how freedom is curbed in the context of Franz in 'The Last Lesson' and S
 - Saheb: poverty stricken/ partner in survival
 - Saheb: started working at a tea stall / lost his carefree look / steel canister was heavier than the plastic bag
 - Saheb: no longer his own master
-- Content: [(any three with at least one from each )] **[3]**
+- Content: (any three with at least one from each ) **[3]**
 - Expression **[2]**
 
 **Board 2024 · 1/1/2 · Q12(B) · 5 marks** · with Indigo

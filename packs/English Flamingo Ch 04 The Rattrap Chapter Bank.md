@@ -147,8 +147,8 @@ The peddler’s temptation for money and Sophie’s unrealistic dreams were the 
 - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
 - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
 - In both the cases dissatisfaction with life led to their sufferings
-- Content: [(any three points, with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/1 · Q12(A) · 5 marks** · with Poets and Pancakes
 
@@ -160,8 +160,8 @@ How do the peddler from 'The Rattrap' and 'the office boy' from 'Poets and Panca
 - Office boy: aspired to be an actor, director or a story- writer but ended up being an office boy
 - Office boy: frustrated at his inherent talent being ignored/undervalued/ sidelined and vented out his feeling to Asokamitran
 - Office boy: felt resentment against Subbu, the No. 2, who he felt had an advantage because of his caste and sycophant nature
-- Content: [Both characters are disgruntled with their stations in life. (any three with at least one from each character)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: Both characters are disgruntled with their stations in life. (any three with at least one from each character) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/3 · Q12(B) · 5 marks** · with The Last Lesson
 
@@ -180,8 +180,8 @@ Franz from the 'Last Lesson' and the peddler from the 'Rattrap' learn from their
 - Peddler: Edla's kindness reformed him/ changed his manners
 - Peddler: Edla treated him like a captain
 - Peddler: Edla's kindness transformed him/changed his ways, made him confess his act of stealing, returned the Crofter's money, gave a gift instead of stealing, signed as Captain as an indication of his transformation
-- Content: [(any three-at least one point from each part)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/6/1 · Q12(A) · 5 marks** · with The Last Lesson
 
@@ -190,8 +190,8 @@ M. Hamel in 'The Last Lesson' and Edla in 'The Rattrap' are the guiding lights o
 - both have positive impact on the transformation of the characters
 - The Rattrap: Edla shows unconditional compassion / corrects his mistakes / catalyst for redemption / rekindles his faith in humanity / brings out his essential goodness /peddler is transformed
 - The Last Lesson: M. Hamel's last lesson transforms Franz / regrets procrastinating / not attending his classes / desires to learn from each lesson / realizes importance of - language, books, his teacher
-- Content: [(any three with at least one point from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three with at least one point from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Compartment 2025 · 1/S/1 · Q12(B) · 5 marks** · with Indigo
 
@@ -210,8 +210,8 @@ In the stories 'The Rattrap' by Selma Lagerlöf and 'Indigo' by Louis Fischer, b
 - Character Reflection and Social context: Rajkumar: strong will, courage, sense of justice
 - Character Reflection and Social context: Rajkumar: works to bring change for his community
 - Character Reflection and Social context: Rajkumar: commitment not just to his own cause but to welfare of his fellow farmers.
-- Content: [(any 3 points contrasting the two characters)] **[3]** *(Any other relevant point)*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any 3 points contrasting the two characters) **[3]** *(Any other relevant point)*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2024 · 1/4/3 · Q12(A) · 5 marks** · with The Last Lesson
 

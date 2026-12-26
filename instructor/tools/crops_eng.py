@@ -22,7 +22,7 @@ def lay(d):
         L = CP.lines([w[:5] for w in p.get_text('words')]); H = p.rect.height
         for l in L:
             if isfoot(l, H): break
-            if l['m'] < 40 and re.fullmatch(r'6{2,}', l['t']): continue      # the little wave at the page's head is '666' in a symbol font
+            if re.fullmatch(r'6{2,}', l['t']): continue      # the little wave at the page's head is '666' in a symbol font
             out.append(dict(l, p=i + 1))
     return out
 
@@ -76,6 +76,8 @@ def cut(d, L, U, j):
             if f_ > end + 6 and (CP.ink(d, p)[int((end + 3) * k_):int((f_ - 2) * k_), int((xl + 1) * k_):int((W - 40) * k_)] < 170).any(axis=1).sum() > 12: end = f_
         end = min(end, foot(d, p)); first = p == body[0]['p']; low = min([l['x'] for l in (g[1:] if first else g) if re.search(r'\w|•', l['t'])] or [xl + 8])
         x0 = xl + 2 if first and low > xl + 1 else low - 9      # a boxed advertisement may start left of the label's edge
+        ik_ = CP.ink(d, p)[int(max(0, top) * DPI / 72):int(end * DPI / 72)] < 170; a_, b_ = int(max(0, x0 - 26) * DPI / 72), int(x0 * DPI / 72); ln = [c for c in range(a_, b_) if ik_[:, c].mean() > .3]
+        if ln: x0 = ln[0] * 72 / DPI - 2                    # the left side of a box is part of the picture
         pm = d[p - 1].get_pixmap(dpi=DPI, clip=pymupdf.Rect(x0, max(0, top), W, end), colorspace=pymupdf.csGRAY); im = Image.open(io.BytesIO(pm.tobytes('png'))).convert('L'); a = np.array(im); kk = DPI / 72
         if first and x0 < xl: a[:int((g[0]['m'] + 9 - top) * kk), :int((xl + 1.5 - x0) * kk)] = 255   # the label itself goes
         a = tidy(a, [(l['m'] - top) * kk for l in g if re.search(r'\w', l['t'])], (min([l['x'] for l in (g[1:] if first else g) if re.search(r'\w', l['t'])] or [xl + 8]) - x0) * kk, kk); im = Image.fromarray(a); bb = CP.trim(im)

@@ -26,6 +26,9 @@ def lines(r, steps, notes=False):
     for s in steps:
         t = one(ST.strip(s['step_text'])); t = re.sub(r'^Step\s*-?\d+\s*[:,]\s*', '', t); n = E.num(s['marks']); a = ST.also(s['alt_accepted']) if s['alt_accepted'].strip() else ''
         t = re.sub(r'^(Format|Content|Expression|Organisation|Accuracy)\b[\s–-]*\d?(\.5)?\s*(marks?)?[\s:–-]*', lambda m: m[1] + ': ', t, flags=re.I); t = re.sub(r'^(Format|Content|Expression): (?:(?:FORMAT|EXPRESSION|Format|Expression|Content)\b[\s:–-]*(?:1[\s–-]+)?)+', r'\1: ', t)
+        m = re.match(r'^(Format|Content|Expression|Organisation|Accuracy): \[\s*(.*?)\s*\]?$', t, re.S)
+        if m and m[2].count('[') == m[2].count(']'): t = f'{m[1]}: {m[2]}'       # the scheme's square brackets around a whole line
+        t = re.sub(r'^(Format|Expression|Content|Organisation|Accuracy): (?:(?:FORMAT|EXPRESSION|CONTENT|ORGANI[SZ]ATION|ACCURACY)\b\s*:?\s*[-–]?\s*(?:1\s*[-–])?\s*:?\s*)+(?=\S)', r'\1: ', t, flags=re.I)
         if t or n: out.append((s['step_kind'], t.strip(' :') if t.endswith(': ') else t, n, a))
     return out
 def md(r, steps): return [f"{t}{f' **[{half(n)}]**' if n else ''}{f' *({a})*' if a and a.strip('() ').lower() not in t.lower() else ''}" for _, t, n, a in lines(r, steps)]

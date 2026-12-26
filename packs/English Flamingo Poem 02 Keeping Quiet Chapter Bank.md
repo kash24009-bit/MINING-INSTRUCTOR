@@ -179,8 +179,8 @@ How would humanity benefit if people maintained silence ? (Keeping Quiet)
 - Both highlight looking inward / lead to a more enlightened / better state of being / life / introspection is essential for growth.
 - Douglas realises - that the only thing to fear is fear itself - leads to conquering his fear / in death there is peace
 - Keeping Quiet - introspection helps us realise we are hurting ourselves as well as nature - leads to a more peaceful / harmonious life / world
-- Content: [(three points with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (three points with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/2 · Q12(B) · 5 marks** · with A Thing of Beauty
 
@@ -197,8 +197,8 @@ How would humanity benefit if people maintained silence ? (Keeping Quiet)
 - Keeping Quiet: it also teaches us to gather strength from within
 - Keeping Quiet: taking a break is not the end, it is to come back with new vitality
 - Keeping Quiet: Earth teaches us to inculcate self- restraint and patience
-- Content: [(any three and at least one from each poem)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three and at least one from each poem) **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/3 · Q12(B) · 5 marks** · with A Thing of Beauty
 
@@ -210,8 +210,8 @@ What do the images of nature signify in Keats' 'A Thing of Beauty' and Pablo Ner
 - Keeping Quiet: the images used by Pablo such as the fishermen in cold sea/ whales/Earth
 - Keeping Quiet: the ‘fishermen in cold sea’, ‘whales’ indicate how Man is exploiting nature
 - Keeping Quiet: the image of the Earth is used as a teacher that shows the way to bring peace and harmony/importance of meaningful inactivity
-- Content: [(any three with at least one from each)] **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three with at least one from each) **[3]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/1 · Q12(B) · 5 marks** · with A Thing of Beauty
 
@@ -225,8 +225,8 @@ Kamala Das (sic) in 'Keeping Quiet' and Keats in 'A Thing of Beauty' depict natu
 - A Thing of Beauty: nature removes the pall of darkness from our lives
 - A Thing of Beauty: things of beauty give solace to Man
 - A Thing of Beauty: wreathing a flowery band connects us with Earth
-- Content: [(any three – at least one from each part)] **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three – at least one from each part) **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/3 · Q12(B) · 5 marks** · with A Thing of Beauty
 
@@ -239,8 +239,8 @@ Discuss how the poems 'Keeping Quiet' and 'A Thing of Beauty' draw attention to 
 - A Thing of Beauty: keeps a shady place for man to relax and destress/ offers good sleep and sweet dream
 - A Thing of Beauty: moves away the pall from dark spirits/gives man strength and inspiration to face day-to-day struggles
 - A Thing of Beauty: grandeur of dooms, tales - offers an escape from negativity and inspire humans
-- Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Content: (any three with at least one from each text) **[3]** *((any other relevant point))*
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2024 · 1/1/3 · Q12(B) · 5 marks** · with My Mother at Sixty-Six
 

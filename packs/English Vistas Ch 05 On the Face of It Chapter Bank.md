@@ -156,7 +156,7 @@ People with physical impairments deserve acceptance, not sympathy. How does the 
 - Derry indulges in self-pity /Lamb finds ways to overcome his handicap and makes the most of his life
 - Mr Lamb is welcoming - garden open for all, not defined by handicap (any three) *(Any 3 of the 6 points. Also paid: Mr. Lamb refuses to show pity/refuses to treat Derry as a victim; Mr Lamb manages to shift focus from disability to capability asks him to help in picking apples; people with physical impairment need to be accepted as they too can contribute meaningfully to the society; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2026 · 1/5/1 · Q13(A) · 5 marks**
 
@@ -167,8 +167,8 @@ Derry’s journey reflects an intense personal challenge that he overcomes throu
 - Shows courage and determination: starts seeing himself as a 'whole person', not just a burnt face / overcomes his obsession with his burnt face
 - Shows courage and determination: realises his potential and returns to garden / asserts his independence / ready to face the world
 - Shows courage and determination: determined to live on his own terms - no longer cares what others say but focuses on what he wants, thinks, feels
-- Content: [(any three points with one point from 'challenge' and any two points from 'overcoming the challenge')] **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Content: (any three points with one point from 'challenge' and any two points from 'overcoming the challenge') **[3]** *((any other relevant point))*
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/1/2 · Q13(B) · 5 marks**
 
@@ -178,7 +178,7 @@ Analyse the theme of optimism being the right approach to life in the play 'On t
 - Mr. Lamb is an epitome of hope and optimism
 - being positive helps one in facing difficulties of life (any three) *(Any 3 of the 8 points. Also paid: self- pity and pessimism hamper one's progress; having an awareness of one's potential unlike Derry; Mr. Lamb learnt to be independent in spite of all odds; lived his life to the fullest despite being lonely; his optimism radiated through the real- life examples which were instrumental in drawing Derry out of his shell; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION- grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/2 · Q13(A) · 5 marks**
 
@@ -188,7 +188,7 @@ Derry in 'On the Face of it' is a victim of self-pity. Analyse Derry's behaviour
 - Derry: was over conscious of his scar/over-sensitive
 - Derry: he was afraid of looking at himself in the mirror (any three) *(Any 3 of the 10 points. Also paid: he felt that the acid not only ate up his face but also destroyed his confidence/inner-self; considered himself a handicap; develops inferiority complex; affected deeply by people's comments/reactions; he doesn't like his mother kissing him; suspicious of Mr. Lamb's friendly nature and people's intentions; hated people as he imagined people hating his face/pitying him for it; (any other relevant point))*
 - Content **[3]**
-- Expression: [EXPRESSION - grammar, spelling, punctuation, organisation and coherence of ideas] **[2]**
+- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/1 · Q13(A) · 5 marks**
 
@@ -198,7 +198,7 @@ In what way did Mr. Lamb's ideas of watching, listening, and thinking help Derry
 - was open minded- did not have curtains/did not like shutting things in or shutting things out
 - was open-minded- considered buzzing of bees humming, asked Derry to pay attention only to positive things that he heard/did not think of plants as – flowers/weeds (any three) *(Any 3 of the 4 points. Also paid: influenced Derry with his positivity and wise thoughts/ Derry was transformed due to positive and peculiar ways of Mr. Lamb/ developed courage to take a stand for himself/ wanted to sit in the garden, listen to things and look / started thinking beyond his burnt face.)*
 - Content **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/2 · Q13(B) · 5 marks**
 
@@ -208,7 +208,7 @@ In what way did Mr. Lamb's ideas of watching, listening, and thinking help Derry
 - accepts reality/ takes comments of children in his stride
 - sees the brighter side of all things around him- for him bees hum not buzz /enjoys his garden and gardening / appreciates nature -values weeds as much as flowers/ never wallows in self-pity/ does not brood (any three) *(Any 3 of the 5 points. Also paid: influences Derry with his positivity and wise thoughts/ developed courage in him to stand against his mother/ Derry now wants to sit in the garden, listen to things and look / does not care about his burnt face; through his life experiences, is able to change Derry's negative perspective and motivates him to come out of his shell.)*
 - Content **[3]** *((any other relevant point))*
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/3 · Q13(B) · 5 marks**
 
@@ -227,8 +227,8 @@ In what way did Mr. Lamb's ideas of watching, listening, and thinking help Derry
 - Derry: influenced later by Mr. Lamb's positivity and wise thoughts
 - Derry: changed his negative perspective/motivated to come out of his shell
 - Derry: realized the importance of inner beauty
-- Content: [(any three with at least one from each character)] **[3]**
-- Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+- Content: (any three with at least one from each character) **[3]**
+- Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
 **Board 2025 · 1/7/1 · Q13(A) · 5 marks**
 
@@ -239,7 +239,7 @@ Compare and contrast the characters of Mr Lamb and Derry in the play 'On The Fac
 - Contrast: Mr. Lamb mature and practical but Derry - teenager boy- withdrawn and defiant
 - Contrast: Mr. Lamb -positive attitude/ good listener/is observant/ appreciates nature / open minded/ gate is always open/ no curtains
 - Contrast: Derry - self- pity/ scared to be with others/ hates going out/negative outlook towards life / upset about his over protective parents
-- Content: [(any three with at least one from each )] **[3]** *((any other relevant point))*
+- Content: (any three with at least one from each ) **[3]** *((any other relevant point))*
 - Expression **[2]**
 
 **Board 2024 · 1/3/1 · Q13(A) · 5 marks**

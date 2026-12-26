@@ -112,8 +112,8 @@
     - Social inequality: people living in Seemapuri and Firozabad are suppressed, neglected and exploited / caught in the web of poverty
     - Social inequality: Children are pushed into child labour/ deprived of formal education /live without basic amenities/ caught in a vicious circle
     - Social inequality: Roadside stand people- underprivileged/ unable to improve their standard of living / no support from the urban rich/ wide divide between the urban and rural people / unsophisticated/pathetic condition/exploited, manipulated by greedy good doers and beneficial beasts of prey / promises made but not kept
-    - Content: [(any three with at least one from each text)] **[3]** *((any other relevant point))*
-    - Expression: [EXPRESSION - Grammar, spelling, punctuation, organization and coherence of ideas] **[2]**
+    - Content: (any three with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
