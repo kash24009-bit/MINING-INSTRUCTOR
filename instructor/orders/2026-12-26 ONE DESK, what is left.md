@@ -2,7 +2,7 @@
 
 Saturday 26 December 2026. Kashvi, 9:59 am: *"I stopped it because for 30% is I need for 2 days, Saturday and Sunday … I want you to tidy all up because it has open 13 to 15 lanes."*
 
-**There are no lanes any more.** Everything that P1 to P8 and PE and English had built is merged here, on `claude/one-desk-26-dec`. The old branches stay as they are; nothing on them is missing here. This page replaces `2026-12-25 LANES, who builds what.md` and the order of work in 37b.
+**There are no lanes any more.** Everything that P1 to P8 and PE and English had built is merged here, on `claude/one-desk-26-dec`. The old branches stay as they are; nothing on them is missing here, apart from twelve scheme pictures that the main session itself took out at 7:28 am (commit 4524b12). This page replaces `2026-12-25 LANES, who builds what.md` and the order of work in 37b.
 
 ## How one session works
 1. **One session at a time.** Duet or Claude Code, never both: the newest save carries the ledgers, the other one's work would be left behind.
