@@ -34,6 +34,12 @@ Kashvi, 8:43 pm: *"Resume everything."* The sessions of round one carry some 400
 6. **The usage window** refills at 9:10 pm, 2:10 am, 7:10 am, 12:10 pm, 5:10 pm. The prediction comes first, so your first wake-up is at 10:15 pm: at the start set one `send_later` for 25 December 22:15 India time, and whenever you wake, one for five minutes after the next refill. A cut-off then only pauses you. Cancel it when your lane is done. The clock of rule 2 below no longer holds: work until the lane is finished.
 7. **Save** at least every 15 minutes with `lane.py save <LANE> …`.
 
+## Round three (26 December, 00:38 am, her word: *"resume everything."*)
+- **Two lanes at a time, in her order,** because the week's limit is nearer than the window's: the prediction first; P1 and P2 from 02:30, P3 and P4 from 07:15, P5 and P6 from 12:15, P7 and P8 from 17:15 (each has its own wake-up). A lane that is done early makes room: lane ONE then wakes the next one by message.
+- **The sessions of this round:** P1 `session_0182X2XzfWcxRbugdKeQ1rtF` · P2 `session_0182X2Y286KAdxYZmcJ2rJbT` · P3 `session_0182X2XzGggppojRmRErffGT` · P4 `session_0182X2XxhMw47k3sS32DCmEr` · P5 `session_0182X2XyZNVgUQmYAUYhMdVu` · P6 `session_0182X2XyTjB3F83fH9tKrpUA` · P7 `session_0182X2XzJJRJp2fMVKevL2BP` · P8 `session_0182X2XxDcb3q31WMo2Sj2Bn` · PE and English `session_0182X2Y1V7LAY6bQ1btq4i2a`.
+- **Mocks and prediction papers of Physics, Chemistry and Maths** are lane ONE's (`papers.py`, `mocks.py`); the lanes never open them.
+- `held-2027.csv` grew on 26 December: take it with `lane.py start` before you build.
+
 ## Rules for every lane but ONE
 1. **Start:** `python3 tools/mi.py boot`; read CLAUDE.md's list, both orders, this file. Load your vault: `python3 tools/mi.py vaults --subjects PHY` (or MAT, CHE); PE and English: `python3 instructor/tools/vaults_pe_eng.py`. Read vaults only through `milib.Vault` (corrections applied), never raw, never copy a vault table into a tracked file.
 2. **Clock:** `TZ=Asia/Kolkata date` before every new piece. Start nothing new after 12:50 pm. What is running then is finished, checked and saved by 1:10 pm at the latest; after that stop until 9:35 pm, even if something wakes you. If your lane isn't finished, set one single `send_later` for yourself at `2026-12-25T21:35:00[Asia/Kolkata]`. Nothing between 7:30 and 8:40 am either.
