@@ -29,9 +29,9 @@ for subj,sub in NAMES.items():
         ch=re.search(r'Ch (\d+)',f).group(1); c=collections.Counter(); cur=None
         for line in open(f,encoding='utf-8'):
             if 'Bank' in f and line.startswith('## Reserved'): break
-            m=re.match(r'\s*(?:- \*\*|7\. \*\*Model question:\*\* |- |)((?:Board|SQP|Compartment) \d{4}[^\[\]]*?Q\d+[AB]?(?:\([^)]*\))*(?: \(part \d\))?(?: \(VI paper\))?) \[([\d.]+)\]: (.*)',line)
+            m=re.match(r'\s*(?:- \*\*|7\. \*\*Model question:\*\* |- |)((?:Board|SQP|Compartment) \d{4}[^\[\]]*?Q\d+[AB]?(?:\([^)]*\))*(?: \(part \d\))?(?: \(VI paper\))?) \[([\d.]+|part marks not printed|marks not printed)[^\]]*\]: (.*)',line)
             if m:
-                L,mk,tx=m.group(1).strip(),float(m.group(2)),m.group(3); rows=lab.get(L); c['q']+=1
+                L,tx=m.group(1).strip(),m.group(3); mk=float(m.group(2)) if m.group(2)[0].isdigit() else None; rows=lab.get(L); c['q']+=1
                 if not rows: c['label not found']+=1; bad.append((f,L,'label')); cur=None; continue
                 r=rows[0]; cur=r; k=(r['paper_id'],r['q_no'])
                 if r['instance_id'] in res[sub] or r['instance_id'] in held[sub]: c['SECRET']+=1; bad.append((f,'(a kept question)','SECRET'))
@@ -42,7 +42,8 @@ for subj,sub in NAMES.items():
                         try: vm.append(float(v))
                         except: pass
                     st,_=V.scheme(x); g=[fl(s) for s in st]; vm.append(sum(z for z in g if z is not None))
-                if not any(abs(v-mk)<.01 for v in vm): c['marks differ']+=1; bad.append((f,L,f"marks: {mk} vault {vm}"))
+                if mk is None: c['no printed mark']+=1
+                elif not any(abs(v-mk)<.01 for v in vm): c['marks differ']+=1; bad.append((f,L,f"marks: {mk} vault {vm}"))
                 tx=tx.replace('(scheme lines in the Bank)','').replace('*[ask the instructor for the figure]*',''); tx=re.sub(r'\*\*( \(also in .*)?$','',tx.rstrip()); tx=re.sub(r'\*\(.*?\)\*|\*\[.*?\]\*','|',tx)
                 for p in re.split(r'\.\.\.|…| — |\||\*\*|(?<=\s)[A-D]\) ',tx):
                     q=n(p)

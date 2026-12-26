@@ -15,7 +15,7 @@ Saturday 26 December 2026. Kashvi, 9:59 am: *"I stopped it because for 30% is I 
 
 ## What is finished
 - **Packs and Banks: all 37 chapters** of Physics (14), Chemistry (10) and Maths (13), all built on 26 December with the shared `pack.py` from the newest vaults, each with its page Priorities, gate PASS on 37 of 37. New that morning: Chemistry 3, 6, 7 and Physics 9, 10, 11, 12.
-- **Checked by separate code** (`instructor/tools/fresh_check.py`, not the gate): 6,835 question entries, 9,303 pieces of wording and 9,254 pieces of scheme lines held against the vault. Not one differs, no mark is wrong, no reserved or held question and no deleted topic stands in one. (8 scheme pieces and 2 wordings were named by the check; all ten were its own reading mistakes.)
+- **Checked by separate code** (`instructor/tools/fresh_check.py`, not the gate): 6,899 question entries (every one of the 6,343 in the Banks, and those in the Packs), 9,442 pieces of wording and 9,256 pieces of scheme lines held against the vault. Not one differs, no mark is wrong, no reserved or held question and no deleted topic stands in one. (The check still names eight places, all its own: the two sample papers of 2021-22 share one label, and twice it reads "also in 2 other sets" as board text.)
 - **PE:** a Pack and a Bank for all ten units, the list, the bank, prediction papers A and B, mocks 1 to 3, all with their KEYs, checked by a fresh reader and mended.
 - **English:** a Pack and a Bank for all 19 chapters, for reading and for writing, the list, the bank. The papers are job 4.
 - **What to learn first** and **The most likely questions** for Physics, Chemistry and Maths.
