@@ -1,0 +1,21 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,8.2,Displacement Current,Displacement current: what it is and where it exists,Displacement current: what it is and where it exists,T-08-01,PH-08-001 PH-08-010 PH-08-014 PH-08-015 PH-08-016,18
+2,8.2,Displacement Current,Conduction current and displacement current compared,Conduction current and displacement current compared,T-08-01,PH-08-011,6
+3,8.2,Displacement Current,The current is continuous through a charging capacitor,The current is continuous through a charging capacitor,T-08-01,PH-08-012 PH-08-013,7
+4,8.3.1,Sources of Electromagnetic Waves,How electromagnetic waves are produced,How electromagnetic waves are produced,T-08-02,PH-08-018 PH-08-019 PH-08-020 PH-08-021 PH-08-022,11
+5,8.3.2,Nature of Electromagnetic Waves,"Drawing the wave: E, B and the direction of travel","Drawing the wave: E, B and the direction of travel",T-08-03,PH-08-004,5
+6,8.3.2,Nature of Electromagnetic Waves,"Directions and phase of E, B and travel","Directions and phase of E, B and travel",T-08-02 T-08-03,PH-08-033 PH-08-035 PH-08-036,11
+7,8.3.2,Nature of Electromagnetic Waves,The equation of a plane wave: reading and writing it,The equation of a plane wave: reading and writing it,T-08-02 T-08-04,PH-08-009 PH-08-028 PH-08-029 PH-08-030 PH-08-031,16
+8,8.3.2,Nature of Electromagnetic Waves,"Amplitudes, wavelength and frequency (E0 = c B0)","Amplitudes, wavelength and frequency (E0 = c B0)",T-08-02,PH-08-005 PH-08-032,9
+9,8.3.2,Nature of Electromagnetic Waves,Speed of electromagnetic waves in vacuum and in a medium,Speed of electromagnetic waves in vacuum and in a medium,T-08-02,PH-08-008 PH-08-025 PH-08-026 PH-08-027,8
+10,8.3.2,Nature of Electromagnetic Waves,Properties of electromagnetic waves,Properties of electromagnetic waves,T-08-02,PH-08-003 PH-08-017,8
+11,8.3.2,Nature of Electromagnetic Waves,"Energy, momentum and pressure of electromagnetic waves","Energy, momentum and pressure of electromagnetic waves",T-08-02,PH-08-023 PH-08-024 PH-08-034,4
+12,8.4,Electromagnetic Spectrum,"Order of the spectrum: wavelength, frequency and photon energy","Order of the spectrum: wavelength, frequency and photon energy",T-08-04,PH-08-007 PH-08-008 PH-08-037 PH-08-042,16
+13,8.4,Electromagnetic Spectrum,"Wavelength, the size of the source and how a wave meets matter","Wavelength, the size of the source and how a wave meets matter",T-08-04,PH-08-041,2
+14,8.4,Electromagnetic Spectrum,"Several bands in one question: uses, sources and detection","Several bands in one question: uses, sources and detection",T-08-04,PH-08-006 PH-08-038 PH-08-039 PH-08-043,7
+15,8.4.1,Radio Waves,"Radio waves: uses, production and wavelength","Radio waves: uses, production and wavelength",T-08-04,PH-08-006 PH-08-038 PH-08-041,6
+16,8.4.2,Microwaves,"Microwaves: uses, production and wavelength","Microwaves: uses, production and wavelength",T-08-04,PH-08-006 PH-08-038 PH-08-040 PH-08-041 PH-08-043,14
+17,8.4.3,Infrared Waves,"Infrared waves: uses, production and wavelength","Infrared waves: uses, production and wavelength",T-08-04,PH-08-006 PH-08-038 PH-08-040 PH-08-041 PH-08-043,23
+18,8.4.5,Ultraviolet Rays,"Ultraviolet rays: uses, production and wavelength","Ultraviolet rays: uses, production and wavelength",T-08-04,PH-08-006 PH-08-038 PH-08-039 PH-08-041 PH-08-043,22
+19,8.4.6,X-rays,"X-rays: uses, production and wavelength","X-rays: uses, production and wavelength",T-08-04,PH-08-006 PH-08-037 PH-08-040 PH-08-041 PH-08-043,16
+20,8.4.7,Gamma Rays,"Gamma rays: uses, production and wavelength","Gamma rays: uses, production and wavelength",T-08-04,PH-08-006 PH-08-038,5
