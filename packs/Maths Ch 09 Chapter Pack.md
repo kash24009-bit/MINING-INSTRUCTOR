@@ -28,11 +28,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -69,7 +69,6 @@
 7. **Model question:** Board 2026 · 65/4/1 · Q12 [1]: Product of the order and degree of differential equation 1 + (dy/dx)^3 = lambda (d^3y/dx^3)^2 is : — A) 5 | B) 6 | C) 2 | D) 3
     - (B) **[1]**
 8. **2027 watch:** LOW (topic 39, this idea 0.4 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2026 · 65/4/2 · Q12: 4 [d^2y/dx^2]^2 + 3 [1 + (dy/dx)^2 - y] = 0
 
 ### 2. A derivative inside sin, cos, log or e: the order exists, the degree is not defined
@@ -78,7 +77,7 @@
 2. **The board's words:** "degree of ... is" (1), "the order and degree (if defined) of the differential ..." (1).
 3. **Value points:** Find the order and degree of a differential equation (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (9): Board 2024 · 65/5/1 · Q14
+    - MCQ (9): the model question
 6. **Not asked in:** 2026.
 7. **Model question:** Board 2024 · 65/5/1 · Q14 [1]: The order of the differential equation d^4y/dx^4 - sin(d^2y/dx^2) = 5 is : — A) 4 | B) 3 | C) 2 | D) not defined
     - (A) **[1]**
@@ -91,7 +90,7 @@
 2. **The board's words:** "the order and degree of ... respectively are" (3), "the sum of the order and the degree of the differential ..." (1).
 3. **Value points:** Find the order and degree of a differential equation (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (5): Board 2026 · 65/1/1 · Q12
+    - MCQ (5): the model question
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/1/1 · Q12 [1]: The order and degree of the differential equation d/dx(e^y) = 0 respectively are — A) 0, 1 | B) 1, 1 | C) 2, 1 | D) 1, not defined
     - (B) **[1]**
@@ -110,10 +109,10 @@
     - MCQ (4): Compartment 2024 · 65/S/1 · Q14
     - assertion-reason (2): SQP 2026-27 · Q20
 6. **Not asked in:** 2025.
-7. **Model question:** Compartment 2024 · 65/S/1 · Q14 [1]: The number of arbitrary constants in the general solution of the differential equation dy/dx + y = 0 is : — A) 0 | B) 1 | C) 2 | D) 3
-    - (B) **[1]**
+7. **Model question:** Board 2026 · 65/3/1 · Q19 [1]: Assertion (A): One of the particular solutions of the differential equation dy/dx = e^(x+y) can be e^x + e^-y = -2. Reason (R): e^x + e^-y = C is the general solution of the differential equation dy/dx = e^(x+y).
+    - (D) **[1]**
 8. **2027 watch:** LOW (topic 39, this idea under 0.1 marks, in 3 of 4 years).
-11. **Twin lineup:** the model question | Board 2023 · 65/4/2 · Q13: dy/dx = (y + 1)/(x - 1); y(1) = 2
+11. **Twin lineup:** the model question | Compartment 2024 · 65/S/1 · Q14: dy/dx + y = 0
 
 
 ## §9.4.1 Differential Equations with Variables Separable
@@ -125,7 +124,7 @@
 3. **Value points:** Solve a differential equation by separating variables: equation rearranged so the variables can be separated (1/2); both sides set up as integrals with the variables separated (1); both sides integrated to the general solution with the constant (1 1/2).
 4. **Twists:**
     - MCQ (9): Board 2026 · 65/2/1 · Q11
-    - numerical (2): Compartment 2024 · 65/S/3 · Q29
+    - numerical (2): the model question
 7. **Model question:** Compartment 2024 · 65/S/3 · Q29 [3]: Find the general solution of the differential equation dy/dx = xy log x log y.
     - Separating the variables and integrating, int dy/(y log y) = int x log x dx **[1]**
     - => log |log y| = log x (x^2/2) - int (1/x) . (x^2/2) dx + c **[1.5]**
@@ -140,7 +139,7 @@
 3. **Value points:** Find the particular solution of a separable differential equation: variables separated (1/2 to 1); both sides integrated to the general solution with the constant (1 to 1 1/2); constant found from the given condition and the particular solution stated (1/2).
 4. **Twists:**
     - MCQ (4): Board 2026 · 65/5/1 · Q14
-    - numerical (1): Board 2023 · 65/1/3 · Q29B
+    - numerical (1): the model question
 7. **Model question:** Board 2023 · 65/1/3 · Q29B [3]: (b) Find the particular solution of the differential equation : dy/dx = sin(x + y) + sin(x - y), given that when x = pi/4, y = 0.
     - (b) Given differential equation becomes dy/dx = 2 sin x cos y **[1]**
     - => sec y dy = 2 sin x dx *[note: the ½ is printed between this line and "Integrating we get"]* **[0.5]**
@@ -153,10 +152,10 @@
 
 1. **Weight:** asked 9 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 25 marks in all; VI papers only: 2.
 2. **The board's words:** "find the particular solution of ... given that" (3), "find the particular solution of the differential equation ..." (1).
-3. **Value points:** Find the particular solution of a separable differential equation: variables separated (1/2 to 1); both sides integrated to the general solution with the constant (1 to 1 1/2); constant found from the given condition and the particular solution stated (1/2).
+3. **Value points:** Find the particular solution of a separable differential equation: as under idea 6.
 4. **Twists:**
     - MCQ (1): all reserved for mocks
-    - numerical (8): Board 2026 · 65/1/1 · Q29B
+    - numerical (8): the model question
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/1/1 · Q29B [3]: Find the particular solution of the differential equation xy dy/dx = (x + 2)(y + 2), given that y(1) = -1.
     - Given differential equation is y/(y + 2) dy = (x + 2)/x dx **[1]**
@@ -176,7 +175,6 @@
 6. **Not asked in:** 2023, 2026.
 7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
 8. **2027 watch:** LOW (topic 32 is MEDIUM, this idea 0.3 marks, in 2 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 
 
 ## §9.4.2 Homogeneous Differential Equations
@@ -188,9 +186,9 @@
 3. **Value points:** Show a differential equation is homogeneous: equation rewritten as dy/dx equal to a quotient in x and y (1); right side written as a function of y over x (1).
 4. **Twists:**
     - MCQ (3): Board 2026 · 65/3/1 · Q13
-    - proof (1): Board 2023 · 65/5/1 · Q38(I)
+    - proof (1): the model question
 7. **Model question:** Board 2023 · 65/5/1 · Q38(I) [2]: (I) Show that (x^2 - y^2) dx + 2xy dy = 0 is a differential equation of the type dy/dx = g(y/x).
-    - (I) (x^2 - y^2) dx + 2xy dy = 0 => dy/dx = (y^2 - x^2)/(2xy) *[note: the scheme marks Q38 as 2 + 2: (I) 1 + 1, (II) ½ + 1 + ½]* **[1]**
+    - (I) (x^2 - y^2) dx + 2xy dy = 0 => dy/dx = (y^2 - x^2)/(2xy) (the scheme marks Q38 as 2 + 2: (I) 1 + 1, (II) ½ + 1 + ½) **[1]**
     - = ((y/x)^2 - 1)/(2(y/x)) = g(y/x) **[1]**
 8. **2027 watch:** LOW (topic 19 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/5/1 · Q38(I).
@@ -202,7 +200,7 @@
 2. **The board's words:** "find the general solution of the differential equation" (3), "solve the following differential equation" (2), "find the general solution of" (2), "solve the differential equation given by" (1).
 3. **Value points:** Solve a homogeneous differential equation: dy/dx (or dx/dy) written as a function of y/x (1/2); y = vx (or x = vy) substituted with dy/dx = v + x dv/dx (1/2 to 1); equation reduced to separable form in v and x (1/2 to 1); both sides integrated, by partial fractions where needed (1 to 2); v replaced by y/x to give the general solution (1/2).
 4. **Twists:**
-    - numerical (15): Board 2026 · 65/1/1 · Q29A [3]: Find the general solution of the following differential equation : ...
+    - numerical (15): Board 2023 · 65/5/1 · Q38(II) [2]: (II) Solve the above equation to find its general solution.
 7. **Model question:** Board 2026 · 65/1/1 · Q29A [3]: Find the general solution of the following differential equation : x^2 dy/dx = x^2 + xy + y^2
     - Given differential equation is dy/dx = 1 + y/x + (y/x)^2 **[0.5]**
     - Put y = vx => dy/dx = v + x dv/dx **[0.5]**
@@ -217,9 +215,9 @@
 
 1. **Weight:** asked 2 times in 2 of 4 mined years (2023, 2026), in 2 of 75 papers, 6 marks in all.
 2. **The board's words:** "find the general solution of the differential equation" (1), "find the general solution of" (1).
-3. **Value points:** Solve a homogeneous differential equation: dy/dx (or dx/dy) written as a function of y/x (1/2); y = vx (or x = vy) substituted with dy/dx = v + x dv/dx (1/2 to 1); equation reduced to separable form in v and x (1/2 to 1); both sides integrated, by partial fractions where needed (1 to 2); v replaced by y/x to give the general solution (1/2).
+3. **Value points:** Solve a homogeneous differential equation: as under idea 10.
 4. **Twists:**
-    - numerical (2): Board 2026 · 65/1/2 · Q27A
+    - numerical (2): the model question
 5. **Traps:** Accepted (2026 65/1/2 Q27A, printed note): an attempt that works with dy/dx in place of dx/dy earns proportionate marks.
 6. **Not asked in:** 2024, 2025.
 7. **Model question:** Board 2026 · 65/1/2 · Q27A [3]: Find the general solution of the differential equation : y^2 dx + (x^2 - xy + y^2) dy = 0
@@ -257,7 +255,7 @@
 2. **The board's words:** "which of the following is not ..." (1).
 3. **Value points:** Recognise a linear differential equation (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (2): Board 2026 · 65/4/1 · Q13
+    - MCQ (2): the model question
 6. **Not asked in:** 2023, 2025.
 7. **Model question:** Board 2026 · 65/4/1 · Q13 [1]: Which of the following is not a Linear Differential Equation ? — A) (1 + x^2) dy + 2xy dx = cot x dx | B) y + d/dx (xy) = x (sin x + log x) | C) x (1 + y^2) dx - y (1 + x^2) dy = 0 | D) y dx - (x + 3y^2) dy = 0
     - (C) **[1]**
@@ -269,7 +267,7 @@
 2. **The board's words:** "the integrating factor of ... is" (3), "the integrating factor of the differential equation ... is" (2), "the integrating factor for solving the differential ..." (1), "integrating factor of the differential equation ... is" (1).
 3. **Value points:** Find the integrating factor of a linear differential equation (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (18): Board 2026 · 65/1/1 · Q11 [1]: The integrating factor of differential equation R dx/dy + Px = Q ...
+    - MCQ (18): the model question
 7. **Model question:** Board 2026 · 65/1/1 · Q11 [1]: The integrating factor of differential equation R dx/dy + Px = Q where P, Q, R are functions of y is — A) e^(int (P/Q) dy) | B) e^(int P dy) | C) e^(int (P/R) dy) | D) e^(int (P/R) dx)
     - (C) **[1]**
 8. **2027 watch:** HIGH (topic 18, this idea 0.4 marks, in 4 of 4 years).
@@ -281,7 +279,7 @@
 2. **The board's words:** "find the general solution of the differential equation" (4), "solve the differential equation" (1).
 3. **Value points:** Solve a linear differential equation using an integrating factor: equation written in the linear form dy/dx + Py = Q or dx/dy + Px = Q (1/2 to 1); integrating factor found (1); solution written as y (or x) times the I.F. equals the integral of Q times the I.F. (1); integral evaluated, by parts where needed, to the general solution with the constant (1/2 to 3).
 4. **Twists:**
-    - numerical (8): Compartment 2025 · 65/S/1 · Q29A [3]: (a) Find the general solution of the differential equation (2x^2 + y) ...
+    - numerical (8): the model question
 5. **Traps:** (sic) 2026 compartment 65/7/3 Q34: the printed scheme gives the integral of x^2 log x as log x . x^3/9, where (x^3/3) log x - x^3/9 is meant.
 7. **Model question:** Compartment 2025 · 65/S/1 · Q29A [3]: (a) Find the general solution of the differential equation (2x^2 + y) dx = x dy.
     - (2x^2 + y) dx = x dy => dy/dx - (1/x) . y = 2x **[1]**
@@ -311,9 +309,9 @@
 
 1. **Weight:** asked 8 times in 3 of 4 mined years (2024, 2025, 2026), in 14 of 75 papers, 28 marks in all.
 2. **The board's words:** "solve the differential equation" (3), "find the general solution of the differential equation" (1).
-3. **Value points:** Solve a linear differential equation using an integrating factor: equation written in the linear form dy/dx + Py = Q or dx/dy + Px = Q (1/2 to 1); integrating factor found (1); solution written as y (or x) times the I.F. equals the integral of Q times the I.F. (1); integral evaluated, by parts where needed, to the general solution with the constant (1/2 to 3).
+3. **Value points:** Solve a linear differential equation using an integrating factor: as under idea 15.
 4. **Twists:**
-    - numerical (8): Board 2026 · 65/2/1 · Q29B [3]: Find the general solution of the differential equation : y log y ...
+    - numerical (8): the model question
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/2/1 · Q29B [3]: Find the general solution of the differential equation : y log y dx/dy + x = 2/y.
     - Given differential equation can be written as dx/dy + (1/(y log y)) * x = 2/(y^2 log y) **[1]**
@@ -330,8 +328,8 @@
 - **§9.2** MCQ: Board 2026 · 65/4/1 · Q12.
 - **§9.3** assertion-reason: Board 2026 · 65/3/1 · Q19; MCQ: Compartment 2024 · 65/S/1 · Q14.
 - **§9.4.1** MCQ: Board 2026 · 65/2/1 · Q11; numerical: Board 2026 · 65/1/1 · Q29B.
-- **§9.4.2** MCQ: Board 2026 · 65/3/1 · Q13; numerical: Board 2026 · 65/1/1 · Q29A; proof: Board 2023 · 65/5/1 · Q38(I).
-- **§9.4.3** MCQ: Board 2026 · 65/1/1 · Q11; numerical: Board 2026 · 65/3/2 · Q27B.
+- **§9.4.2** MCQ: Board 2026 · 65/3/1 · Q13; numerical: Board 2023 · 65/5/1 · Q38(II); proof: Board 2023 · 65/5/1 · Q38(I).
+- **§9.4.3** MCQ: Board 2026 · 65/4/1 · Q13; numerical: Board 2026 · 65/3/2 · Q27B.
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 

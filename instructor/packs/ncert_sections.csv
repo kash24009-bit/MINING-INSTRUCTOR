@@ -741,3 +741,15 @@ PHY,14,idea:Diode circuits,14.6.2,p-n Junction Diode under Reverse Bias: V-I Cha
 PHY,14,idea:Half-wave and full-wave rectifiers,14.7,Application of Junction Diode as a Rectifier
 PHY,14,idea:Why a diode can rectify,14.7,Application of Junction Diode as a Rectifier
 PHY,14,idea:Rectifier output: ripple frequency and filter capacitor,14.7,Application of Junction Diode as a Rectifier
+PHY,11,T-11-02,11.3,Photoelectric Effect
+PHY,11,T-11-04,11.4,Experimental Study of Photoelectric Effect
+PHY,11,T-11-03,11.6,Einstein's Photoelectric Equation: Energy Quantum of Radiation
+PHY,11,T-11-01,11.7,Particle Nature of Light: The Photon
+PHY,11,FAM-11-05,11.7,Particle Nature of Light: The Photon
+PHY,11,FAM-11-06,11.7,Particle Nature of Light: The Photon
+PHY,11,T-11-05,11.8,Wave Nature of Matter
+PHY,12,T-12-01,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
+PHY,12,T-12-02,12.2,Alpha-particle Scattering and Rutherford's Nuclear Model of Atom
+PHY,12,T-12-03,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,T-12-04,12.4,Bohr Model of the Hydrogen Atom
+PHY,12,T-12-05,12.5,The Line Spectra of the Hydrogen Atom

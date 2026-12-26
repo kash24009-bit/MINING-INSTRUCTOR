@@ -1,6 +1,6 @@
-# Maths · Chapter 11 Three-dimensional Geometry · Chapter Bank
+# Maths · Chapter 11 Three Dimensional Geometry · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes (§11.2)
@@ -34,7 +34,7 @@
 
 ## 3. Equation of a line through a point along a given direction: r = a + λb (§11.3)
 
-- **Compartment 2026 · 65/7/1 · Q36(ii) [1]: (ii) Write the vector equation of the path of student B swimming parallel to the path of student A, if at a certain instant he passes through the point with coordinates (2, 4, -1). *[note: given above this part in the paper: the path of student A is (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), with p from part (i)]*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36(ii) [1]: (ii) Write the vector equation of the path of student B swimming parallel to the path of student A, if at a certain instant he passes through the point with coordinates (2, 4, -1).** (also in 2 other sets)
     - (ii) Vector equation of student B's path: vec(r) = (2i^ + 4j^ - k^) + lambda(i^ + 4j^ - 9k^) *[note: step label printed II, continuing from (i)]* **[1]**
 - **Compartment 2026 · 65/B/7 · Q25 (VI paper) [2]: Find the vector equation of a line, passing through the point with position vector i^ - 2j^ - 3k^ and parallel to the line joining the points with position vectors i^ - j^ + 4k^ and 2i^ + j^ + 2k^. Also, write its cartesian equation.**
     - Vector equation is vec(r) = i^ - 2j^ - 3k^ + lambda(i^ + 2j^ - 2k^) **[1]**
@@ -58,15 +58,15 @@
 
 ## 4. Equation of a line through two points: r = a + λ(b − a) (§11.3)
 
-- **Compartment 2026 · 65/B/7 · Q38(i) (VI paper) [1]: (i) Write the cartesian equation of diagonal AC'. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6)]***
+- **Compartment 2026 · 65/B/7 · Q38(i) (VI paper) [1]: (i) Write the cartesian equation of diagonal AC'.**
     - (i) Cartesian equation of diagonal AC' is (x - 1)/(2 - 1) = (y - 2)/(4 - 2) = (z - 3)/(6 - 3) => (x - 1)/1 = (y - 2)/2 = (z - 3)/3 **[1]**
-- **Compartment 2026 · 65/B/7 · Q38(ii) (VI paper) [1]: (ii) Write the cartesian equation of diagonal A'C. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6)]***
+- **Compartment 2026 · 65/B/7 · Q38(ii) (VI paper) [1]: (ii) Write the cartesian equation of diagonal A'C.**
     - (ii) Cartesian equation of diagonal A'C is (x - 1)/(2 - 1) = (y - 2)/(4 - 2) = (z - 6)/(3 - 6) => (x - 1)/1 = (y - 2)/2 = (z - 6)/(-3) **[1]**
 - **Compartment 2024 · 65/S/2 · Q17 [1]: The vector equation of the line passing through the points (0, 0, 2) and (3, -2, 5) is : — A) vec(r) = 2k^ + lambda (3i^ + 2j^ - 5k^) | B) vec(r) = 2k^ + lambda (3i^ - 2j^ + 5k^) | C) vec(r) = 2k^ + lambda (3i^ - 2j^ + 3k^) | D) vec(r) = 3i^ - 2j^ + 5k^ + lambda (2k^)**
     - (C) **[1]**
 - **Board 2023 · 65/1/1 · Q20 [1]: Assertion (A): Equation of a line passing through the points (1, 2, 3) and (3, -1, 3) is (x - 3)/2 = (y + 1)/3 = (z - 3)/0. Reason (R): Equation of a line passing through points (x_1, y_1, z_1), (x_2, y_2, z_2) is given by (x - x_1)/(x_2 - x_1) = (y - y_1)/(y_2 - y_1) = (z - z_1)/(z_2 - z_1).** (also in 2 other sets)
     - (d) **[1]**
-- **Board 2023 · 65/3/1 · Q35B(d1) [2]: (b) Find the equations of all the sides of the parallelogram ABCD whose vertices are A(4, 7, 8), B(2, 3, 4), C(-1, -2, 1) and D(1, 2, 5). Also, find the coordinates of the foot of the perpendicular from A to CD.** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q35B (part 1) [2]: (b) Find the equations of all the sides of the parallelogram ABCD whose vertices are A(4, 7, 8), B(2, 3, 4), C(-1, -2, 1) and D(1, 2, 5). Also, find the coordinates of the foot of the perpendicular from A to CD.** (also in 2 other sets)
     - Or: (b) Equation of the line AB : (x - 4)/2 = (y - 7)/4 = (z - 8)/4 **[0.5]**
     - Equation of the line BC : (x - 2)/3 = (y - 3)/5 = (z - 4)/3 **[0.5]**
     - Equation of the line CD : (x + 1)/1 = (y + 2)/2 = (z - 1)/2 **[0.5]**
@@ -101,10 +101,10 @@
     - Equations of given line can be written as (x - 3/5)/(1/5) = (y + 7/15)/(1/15) = (z - 3/10)/(-1/10) **[1]**
     - d.r.'s are <1/5, 1/15, -1/10> or <6, 2, -3> **[0.5]**
     - d.c.'s are <6/7, 2/7, -3/7> **[0.5]**
-- **Board 2023 · 65/4/1 · Q25B(d1) [1.5]: (b) The equations of a line are 5x - 3 = 15y + 7 = 3 - 10z. Write the direction cosines of the line and find the coordinates of a point through which it passes.** (also in 2 other sets)
+- **Board 2023 · 65/4/1 · Q25B (part 1) [1.5]: (b) The equations of a line are 5x - 3 = 15y + 7 = 3 - 10z. Write the direction cosines of the line and find the coordinates of a point through which it passes.** (also in 2 other sets)
     - Or: (b) The equation of the given line is (x - 3/5)/(1/5) = (y + 7/15)/(1/15) = (z - 3/10)/(-1/10) *[note: the first line is printed with no mark of its own]* **[1]**
     - Its direction ratios are. <1/5, 1/15, -1/10> or <6, 2, -3>; Direction cosines are <+/-6/7, +/-2/7, -/+3/7> *[note: the direction-ratio lines are printed with no mark of their own]* **[0.5]**
-- **Board 2023 · 65/4/1 · Q25B(d2) [0.5]: (b) The equations of a line are 5x - 3 = 15y + 7 = 3 - 10z. Write the direction cosines of the line and find the coordinates of a point through which it passes.** (also in 2 other sets)
+- **Board 2023 · 65/4/1 · Q25B (part 2) [0.5]: (b) The equations of a line are 5x - 3 = 15y + 7 = 3 - 10z. Write the direction cosines of the line and find the coordinates of a point through which it passes.** (also in 2 other sets)
     - The point through which it passes is (3/5, -7/15, 3/10) **[0.5]**
 - **Compartment 2023 · 65/B/C · Q18 (VI paper) [1]: The direction ratios of a line whose Cartesian equations are 3x - 3 = 2y + 1 = 5 - 6z, are : — A) 2, 3, -1 | B) 3, -2, 1 | C) 2, 1, -3 | D) 3, 2, -1**
     - (a) **[1]**
@@ -145,7 +145,7 @@
 
 ## 8. Angle between two lines: cos θ = |b₁·b₂|/(|b₁||b₂|) (§11.4)
 
-- **SQP 2026-27 · Q30B(d1) [1.5]: Find the angle between the lines: (x - 1)/2 = (y - 1)/2 = (z - 2)/1 and (x - 5)/2 = y - 1/2 = (3 - z)/2.**
+- **SQP 2026-27 · Q30B (part 1) [1.5]: Find the angle between the lines: (x - 1)/2 = (y - 1)/2 = (z - 2)/1 and (x - 5)/2 = y - 1/2 = (3 - z)/2.**
     - Given lines are (x - 1)/2 = (y - 1)/2 = (z - 2)/1 and (x - 5)/2 = y - 1/2 = (3 - z)/2 => (x - 5)/2 = (y - 1/2)/1 = (z - 3)/(-2) **[0.5]**
     - Let the angle between the lines be theta, then cos theta = (2 x 2 + 2 x 1 + 1 x (-2))/(sqrt(9) x sqrt(9)) = 4/9 => theta = cos^-1(4/9) **[1]**
 - **Board 2026 · 65/3/1 · Q16 [1]: If l_1, m_1, n_1 and l_2, m_2, n_2 are direction cosines of lines L_1 and L_2 respectively and theta is the acute angle between them, then — A) cos theta = l_1 l_2 + m_1 m_2 + n_1 n_2 | B) sin theta = l_1 l_2 + m_1 m_2 + n_1 n_2 | C) tan theta = l_1/l_2 + m_1/m_2 + n_1/n_2 | D) cos theta = |l_1 l_2 + m_1 m_2 + n_1 n_2|** (also in 2 other sets)
@@ -200,13 +200,13 @@
     - Direction Ratios of line (2 - x)/3 = (y + 1)/5 = (z + 56)/(2p) are <-3, 5, 2p> **[0.5]**
     - Since Given both lines are perpendicular to each other. Therefore 1 * (-3) + (-1) * 5 + p * 2p = 0 **[0.5]**
     - => p = +/-2 **[0.5]**
-- **Board 2026 · 65/3/1 · Q35B(d2) [1]: (b) Opposite sides of a square are along the lines : vec(r) = i^ + 2j^ - 4k^ + lambda(2i^ + 3j^ + 6k^) vec(r) = 3i^ + 3j^ - 5k^ + mu(2i^ + 3j^ + 6k^) Find the area of the square if direction ratios of other pair of opposite sides of the square are given by <-3, 6, p>. Also, find the value of p.** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q35B (part 2) [1]: (b) Opposite sides of a square are along the lines : vec(r) = i^ + 2j^ - 4k^ + lambda(2i^ + 3j^ + 6k^) vec(r) = 3i^ + 3j^ - 5k^ + mu(2i^ + 3j^ + 6k^) Find the area of the square if direction ratios of other pair of opposite sides of the square are given by <-3, 6, p>. Also, find the value of p.** (also in 2 other sets)
     - Since Adjacent sides of square are perpendicular to each other. Therefore -3 * 2 + 6 * 3 + 6p = 0 => p = -2 **[1]**
 - **Compartment 2026 · 65/7/1 · Q29B [3]: (b) Find the equations of the lines AC and BD, if coordinates of points A, B, C and D respectively, are (3, -4, 2), (-1, -2, 0), (4, 1, -1) and (4, 0, 5). Show that the lines AC and BD are perpendicular to each other.** (also in 2 other sets)
     - (b) Required eq. of line AC: (x - 3)/1 = (y + 4)/5 = (z - 2)/(-3) OR (x - 4)/1 = (y - 1)/5 = (z + 1)/(-3) **[1]**
     - Required eq. of line BD: (x + 1)/5 = (y + 2)/2 = z/5 OR (x - 4)/5 = y/2 = (z - 5)/5 **[1]**
     - Since, 1 x 5 + 5 x 2 + (-3) x 5 = 5 + 10 - 15 = 0. Therefore, the lines AC and BD are perpendicular to each other. **[1]**
-- **Compartment 2026 · 65/7/1 · Q36(i) [1]: (i) If the path of student A is represented by line (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), find the value of p. *[note: given above this part in the paper: the breadth of the pool lies along (-x + 2)/(-5) = y = z - 3, the path of student A along its length]*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36(i) [1]: (i) If the path of student A is represented by line (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), find the value of p.** (also in 2 other sets)
     - (i) 5 x 1 + 1 x 4 + 1 x (-3p) = 0 => p = 3 **[1]**
 - **Compartment 2026 · 65/B/7 · Q12 (VI paper) [1]: The value of lambda for which the lines (x - 3)/(3*lambda) = (y + 2)/1 = (3 - z)/7 and (4 - x)/3 = (y - 5)/(2*lambda) = (z - 1)/2 are perpendicular to each other, is : — A) -2 | B) 2 | C) 1/2 | D) -1/2**
     - (A) **[1]**
@@ -234,9 +234,9 @@
     - Given points A(2,6,5), B(3,p,7), C(-4,3,4), D(-1,0,q); direction ratios of AB <1, p - 6, 2> and of CD <3, -3, q - 4>; as the lines are parallel, 1/3 = (p - 6)/(-3) = 2/(q - 4) **[1]**
     - => -1 = p - 6 and q - 4 = 3 x 2 => p = -1 + 6 = 5, q = 6 + 4 = 10 **[0.5]**
     - Thus, q/p = 10/5 = 2 **[0.5]**
-- **SQP 2026-27 · Q36(i) [1]: (i) Show that the lines l_1 and l_2 are not parallel to each other. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_2: vec(r) = 2(mu + 1)i^ + (3*mu - 1)j^ + (mu + 1)k^]* *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36(i) [1]: (i) Show that the lines l_1 and l_2 are not parallel to each other. *(figure in the paper: ask the instructor)***
     - l_1: vec(r) = i^ + 2j^ + 3k^ + lambda(i^ + 3j^ - k^) = vec(a) + lambda vec(b) and l_2: vec(r) = 2i^ - j^ + k^ + mu(2i^ + 3j^ + k^) = vec(c) + mu vec(d); for direction vectors vec(b) = i^ + 3j^ - k^ and vec(d) = 2i^ + 3j^ + k^, vec(b) != lambda vec(d) for any lambda in R => vec(b) is not parallel to vec(d); so, lines are not parallel **[1]**
-- **SQP 2026-27 · Q36(ii) [1]: (ii) Show that the lines l_1 and l_3 are parallel to each other. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_3: vec(r) = (gamma + 3)i^ + (3*gamma - 1)j^ + (1 - gamma)k^]* *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36(ii) [1]: (ii) Show that the lines l_1 and l_3 are parallel to each other. *(figure in the paper: ask the instructor)***
     - l_1: vec(r) = i^ + 2j^ + 3k^ + lambda(i^ + 3j^ - k^) = vec(a) + lambda vec(b) and l_3: vec(r) = 3i^ - j^ + k^ + gamma(i^ + 3j^ - k^) = vec(e) + gamma vec(f); since vec(b) = vec(f), the lines l_1 and l_3 are parallel *[note: statement runs onto p12]* **[1]**
 - **Board 2026 · 65/3/2 · Q10 [1]: Direction ratios of lines l_1 and l_2 respectively are <1, -2, 3> and <-2, p, -6>. The value of p for which l_1 || l_2, is — A) -4 | B) 4 | C) -10 | D) 10**
     - (B) **[1]**
@@ -247,7 +247,7 @@
 
 ## 11. A line perpendicular to two given lines: its direction is b₁ × b₂ (§11.4)
 
-- **SQP 2026-27 · Q30B(d2) [1.5]: Also find the cartesian equation of a line passing through the point (1,1,1) and perpendicular to both lines [(x - 1)/2 = (y - 1)/2 = (z - 2)/1 and (x - 5)/2 = y - 1/2 = (3 - z)/2].**
+- **SQP 2026-27 · Q30B (part 2) [1.5]: Also find the cartesian equation of a line passing through the point (1,1,1) and perpendicular to both lines [(x - 1)/2 = (y - 1)/2 = (z - 2)/1 and (x - 5)/2 = y - 1/2 = (3 - z)/2].**
     - Now required line will be in the direction of the vector det[[i^, j^, k^], [2, 2, 1], [2, 1, -2]] = -5i^ + 6j^ - 2k^ **[1]**
     - So required line is (x - 1)/(-5) = (y - 1)/6 = (z - 1)/(-2) OR (x - 1)/5 = (y - 1)/(-6) = (z - 1)/2 **[0.5]**
 - **Board 2026 · 65/3/1 · Q25B [2]: (b) Find the vector equation of a line passing through the origin and perpendicular to both the lines vec(r) = 2i^ - j^ + 2k^ + lambda(3i^ + 4j^ + 2k^) and vec(r) = mu(i^ - j^ + k^).** (also in 2 other sets)
@@ -299,25 +299,25 @@
     - As lines are perpendicular, therefore 5(5 lambda - 3) + 2(2 lambda - 1) + 3(3 lambda - 7) = 0 gives, lambda = 1 **[1]**
     - Therefore coordinates of foot of perpendicular are (2, 3, -1) **[1]**
     - length of perpendicular = sqrt(21) **[1]**
-- **Compartment 2026 · 65/7/1 · Q36A(iii) [2]: (iii) (a) Find the foot of the perpendicular drawn from (2, 4, -1) to the path represented by student A. *[note: given above this part in the paper: the path of student A is (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), with p from part (i)]*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36A(iii) [2]: (iii) (a) Find the foot of the perpendicular drawn from (2, 4, -1) to the path represented by student A.** (also in 2 other sets)
     - (iii) (a) Let the point be Q(2, 4, -1). Let P(lambda - 5, 4 lambda - 3, -9 lambda + 6) be the foot of the perpendicular **[0.5]**
     - So, drs of PQ = <lambda - 7, 4 lambda - 7, -9 lambda + 7> **[0.5]**
     - Since PQ is perpendicular to path of student A, so lambda - 7 + 16 lambda - 28 + 81 lambda - 63 = 0 => 98 lambda = 98 => lambda = 1 **[0.5]**
     - Thus, required foot of the perpendicular from Q to path of A is (-4, 1, -3). **[0.5]**
 - **Board 2025 · 65/B · Q35B (VI paper) [5]: (b) Find the coordinates of the foot of the perpendicular and the length of the perpendicular drawn from the point P(5, 4, 2) to the line vec(r) = -i^ + 3j^ + k^ + lambda (2i^ + 3j^ - k^).**
-    - (b) [figure printed, with no mark of its own: P (5,4,2) joined to Q (x,y,z) on a line, a right angle marked at Q] Let coordinates of Q be (2lambda - 1, 3lambda + 3, 1 - lambda) **[1]**
+    - (b) *[note: figure printed, with no mark of its own: P (5,4,2) joined to Q (x,y,z) on a line, a right angle marked at Q]* Let coordinates of Q be (2lambda - 1, 3lambda + 3, 1 - lambda) **[1]**
     - D. Ratios of PQ <2lambda - 6, 3lambda - 1, -1 - lambda> **[1]**
     - PQ perpendicular to line => 2(2lambda - 6) + 3(3lambda - 1) - (-1 - lambda) = 0 => lambda = 1 **[1.5]**
     - Foot of perpendicular is Q (1, 6, 0) **[1]**
     - Length of perpendicular = sqrt((4)^2 + (-2)^2 + (2)^2) = sqrt(16 + 4 + 4) = sqrt(24) = 2 sqrt(6) **[0.5]**
 - **Board 2024 · 65/5/1 · Q34A [5]: (a) Find the co-ordinates of the foot of the perpendicular drawn from the point (2, 3, -8) to the line (4 - x)/2 = y/6 = (1 - z)/3. Also, find the perpendicular distance of the given point from the line.** (also in 2 other sets)
     - (a) The standard form of the equation of the line is (x - 4)/(-2) = y/6 = (z - 1)/(-3) **[0.5]**
-    - Let foot of the perpendicular from the point A(2,3,-8) to the given line be B(-2lambda + 4, 6lambda, -3lambda + 1) (diagram beside: A above B on the line, right angle at B) **[0.5]**
+    - Let foot of the perpendicular from the point A(2,3,-8) to the given line be B(-2lambda + 4, 6lambda, -3lambda + 1) *[note: diagram beside: A above B on the line, right angle at B]* **[0.5]**
     - D-ratios of AB is: -2lambda + 2, 6lambda - 3, -3lambda + 9 **[1]**
     - As AB is perpendicular to the given line: -2(-2lambda + 2) + 6(6lambda - 3) - 3(-3lambda + 9) = 0 => lambda = 1 **[1]**
     - therefore Foot of the perpendicular is: B(2,6,-2) **[1]**
     - Perpendicular distance = AB = 3 sqrt(5) **[1]**
-- **Board 2023 · 65/3/1 · Q35B(d2) [3]: (b) Find the equations of all the sides of the parallelogram ABCD whose vertices are A(4, 7, 8), B(2, 3, 4), C(-1, -2, 1) and D(1, 2, 5). Also, find the coordinates of the foot of the perpendicular from A to CD.** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q35B (part 2) [3]: (b) Find the equations of all the sides of the parallelogram ABCD whose vertices are A(4, 7, 8), B(2, 3, 4), C(-1, -2, 1) and D(1, 2, 5). Also, find the coordinates of the foot of the perpendicular from A to CD.** (also in 2 other sets)
     - Let P be foot of perpendicular from A to CD. therefore Coordinates of P are (lambda - 1, 2 lambda - 2, 2 lambda + 1) for some lambda *[note: the first line is printed with no mark of its own; the 1 is printed midway between this line and the next]* **[1]**
     - d.r.'s of AP are (lambda - 5, 2 lambda - 9, 2 lambda - 7) *[note: the ½ is printed midway between this line and the next]* **[0.5]**
     - since AP perpendicular to CD => 1(lambda - 5) + 2(2 lambda - 9) + 2(2 lambda - 7) = 0 *[note: the first line is printed with no mark of its own]* **[0.5]**
@@ -398,10 +398,10 @@
     - vec(b_1) x vec(b_2) = det[[i^, j^, k^], [-3, 1, 5], [-1, 2, 5]] = -5i^ + 10j^ - 5k^ **[1]**
     - Since (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 0 **[0.5]**
     - Therefore Both lines are intersecting. **[0.5]**
-- **Compartment 2026 · 65/B/7 · Q38A(iii) (VI paper) [2]: (iii) (a) Show that AC' and A'C are intersecting lines. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6); AC' and A'C from (i) and (ii)]***
+- **Compartment 2026 · 65/B/7 · Q38A(iii) (VI paper) [2]: (iii) (a) Show that AC' and A'C are intersecting lines.**
     - (iii) (a) To check AC' and A'C are intersecting lines or not: A point on the line AC' is (k + 1, 2k + 2, 3k + 3). A point on the line A'C is (m + 1, 2m + 2, -3m + 6). For common points k + 1 = m + 1, 2k + 2 = 2m + 2, 3k + 3 = -3m + 6 **[1]**
     - => k = m and k + m = 1 => k = m = 1/2. And these values satisfy all the three relations. Thus lines AC' and A'C are intersecting. **[1]**
-- **Compartment 2026 · 65/B/7 · Q38B(iii) (VI paper) [2]: (iii) (b) Find the point of intersection of lines AC' and A'C. *[note: given above this part in the paper: box corners A(1, 2, 3), B(2, 2, 3), C(2, 4, 3), D(1, 4, 3), A'(1, 2, 6), B'(2, 2, 6), C'(2, 4, 6), D'(1, 4, 6); AC' and A'C from (i) and (ii)]***
+- **Compartment 2026 · 65/B/7 · Q38B(iii) (VI paper) [2]: (iii) (b) Find the point of intersection of lines AC' and A'C.**
     - (iii) (b) To check AC' and A'C are intersecting lines or not: A point on the line AC' is (k + 1, 2k + 2, 3k + 3). A point on the line A'C is (m + 1, 2m + 2, -3m + 6). For common points k + 1 = m + 1 k + 1 = m + 1 *[note: sic; printed twice]*, 2k + 2 = 2m + 2, 3k + 3 = -3m + 6 => k = m and k + m = 1 => k = m = 1/2 **[1]**
     - Point of Intersection of AC' and A'C is (3/2, 3, 9/2) **[1]**
 - **Compartment 2025 · 65/B/S · Q35B (VI paper) [5]: (b) Show that the lines vec(r) = (2j^ - 3k^) + lambda(i^ + 2j^ + 3k^) and vec(r) = (2i^ + 6j^ + 3k^) + mu(2i^ + 3j^ + 4k^) intersect. Also find their point of intersection.**
@@ -422,20 +422,20 @@
     - General points on PR & QS are (8k + 4, 2k + 2, 11k - 6) and (6t + 5, 12t - 3, -3t + 1) for real numbers 'k' and 't' respectively. **[1]**
     - For point of intersection of PR and QS: 8k + 4 = 6t + 5, 2k + 2 = 12t - 3 **[0.5]**
     - Solving, we get k = 1/2, t = 1/2 therefore The point of intersection is (8, 3, -1/2) **[1.5]**
-- **Board 2023 · 65/3/1 · Q35A(d1) [2]: (a) Find the value of b so that the lines (x - 1)/2 = (y - b)/3 = (z - 3)/4 and (x - 4)/5 = (y - 1)/2 = z are intersecting lines. Also, find the point of intersection of these given lines.** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q35A (part 1) [2]: (a) Find the value of b so that the lines (x - 1)/2 = (y - b)/3 = (z - 3)/4 and (x - 4)/5 = (y - 1)/2 = z are intersecting lines. Also, find the point of intersection of these given lines.** (also in 2 other sets)
     - (a) As lines are intersecting, (vec(a_2) - vec(a_1)) . (vec(b_1) x vec(b_2)) = 0 => det[[3, 1 - b, -3], [2, 3, 4], [5, 2, 1]] = 0 *[note: the first line is printed with no mark of its own]* **[1]**
     - => b = 2 **[1]**
-- **Board 2023 · 65/3/1 · Q35A(d2) [3]: (a) Find the value of b so that the lines (x - 1)/2 = (y - b)/3 = (z - 3)/4 and (x - 4)/5 = (y - 1)/2 = z are intersecting lines. Also, find the point of intersection of these given lines.** (also in 2 other sets)
+- **Board 2023 · 65/3/1 · Q35A (part 2) [3]: (a) Find the value of b so that the lines (x - 1)/2 = (y - b)/3 = (z - 3)/4 and (x - 4)/5 = (y - 1)/2 = z are intersecting lines. Also, find the point of intersection of these given lines.** (also in 2 other sets)
     - Any point on the line (x - 1)/2 = (y - 2)/3 = (z - 3)/4 is (2 lambda + 1, 3 lambda + 2, 4 lambda + 3), lambda in R **[1]**
     - For the point of intersection, this point must lie on the line (x - 4)/5 = (y - 1)/2 = z => (2 lambda + 1 - 4)/5 = (3 lambda + 2 - 1)/2 = 4 lambda + 3 *[note: the first line is printed with no mark of its own]* **[1]**
     - => lambda = -1 **[0.5]**
     - therefore point of intersection is (-1, -1, -1) **[0.5]**
-- **Compartment 2023 · 65/C/1 · Q33A(d1) [4]: (a) Show that the lines (x + 1)/3 = (y + 3)/5 = (z + 5)/7 and (x - 2)/1 = (y - 4)/3 = (z - 6)/5 intersect. Also find their point of intersection.** (also in 2 other sets)
+- **Compartment 2023 · 65/C/1 · Q33A (part 1) [4]: (a) Show that the lines (x + 1)/3 = (y + 3)/5 = (z + 5)/7 and (x - 2)/1 = (y - 4)/3 = (z - 6)/5 intersect. Also find their point of intersection.** (also in 2 other sets)
     - (a) line 1: (x + 1)/3 = (y + 3)/5 = (z + 5)/7 = lambda ...(1); line 2: (x - 2)/1 = (y - 4)/3 = (z - 6)/5 = mu ...(2); General points on (1) and (2) are (3lambda - 1, 5lambda - 3, 7lambda - 5) and (mu + 2, 3mu + 4, 5mu + 6) **[1]**
     - for the lines to intersect, 3lambda - 1 = mu + 2 ...(3); 5lambda - 3 = 3mu + 4 ...(4); 7lambda - 5 = 5mu + 6 ...(5) (one bracket for the three lines) **[1]**
     - solving (3) and (4) gives lambda = 1/2 and mu = -3/2 **[1]**
     - clearly these values of lambda and mu satisfies *[note: sic; satisfy]* (5) => given lines intersect. **[1]**
-- **Compartment 2023 · 65/C/1 · Q33A(d2) [1]: (a) Show that the lines (x + 1)/3 = (y + 3)/5 = (z + 5)/7 and (x - 2)/1 = (y - 4)/3 = (z - 6)/5 intersect. Also find their point of intersection.** (also in 2 other sets)
+- **Compartment 2023 · 65/C/1 · Q33A (part 2) [1]: (a) Show that the lines (x + 1)/3 = (y + 3)/5 = (z + 5)/7 and (x - 2)/1 = (y - 4)/3 = (z - 6)/5 intersect. Also find their point of intersection.** (also in 2 other sets)
     - Point of intersection is (1/2, -1/2, -3/2) **[1]**
 
 ## 16. A line through the meeting point of two lines (§11.5)
@@ -474,7 +474,7 @@
 
 ## 17. Shortest distance between two skew lines: |(a₂ − a₁)·(b₁ × b₂)|/|b₁ × b₂| (§11.5.1)
 
-- **SQP 2026-27 · Q36A(iii) [2]: (a) Find the shortest distance between the lines l_1 and l_2. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_2: vec(r) = 2(mu + 1)i^ + (3*mu - 1)j^ + (mu + 1)k^]* *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36A(iii) [2]: (a) Find the shortest distance between the lines l_1 and l_2. *(figure in the paper: ask the instructor)***
     - vec(c) - vec(a) = 2i^ - j^ + k^ - (i^ + 2j^ + 3k^) = i^ - 3j^ - 2k^; vec(b) x vec(d) = det[[i^, j^, k^], [1, 3, -1], [2, 3, 1]] = 6i^ - 3j^ - 3k^ = 3(2i^ - j^ - k^) **[1]**
     - (vec(c) - vec(a)).(vec(b) x vec(d)) = (i^ - 3j^ - 2k^).3(2i^ - j^ - k^) = 3(2 + 3 + 2) = 21 != 0; so, the lines are skew lines **[1]**
     - |vec(b) x vec(d)| = 3 sqrt(2^2 + (-1)^2 + (-1)^2) = 3sqrt(6); thus the shortest distance D = |((vec(c) - vec(a)).(vec(b) x vec(d)))/|vec(b) x vec(d)|| = |21/(3sqrt(6))| = 7/sqrt(6) = (7sqrt(6))/6 units *[note: printed with no mark of its own]* **[0]**
@@ -507,7 +507,7 @@
 - **Board 2024 · 65/5/1 · Q34B [5]: (b) Find the shortest distance between the lines L_1 & L_2 given below : L_1 : The line passing through (2, -1, 1) and parallel to x/1 = y/1 = z/3 L_2 : vec(r) = i^ + (2 mu + 1) j^ - (mu + 2) k^.** (also in 2 other sets)
     - (b) Equation of L_1 : vec(r) = 2i^ - j^ + k^ + lambda(i^ + j^ + 3k^) **[1]**
     - Equation of L_2 : vec(r) = (i^ + j^ - 2k^) + mu(2j^ - k^) **[0.5]**
-    - Taking vec(a)_1 = 2i^ - j^ + k^, vec(b)_1 = i^ + j^ + 3k^; vec(a)_2 = i^ + j^ - 2k^, vec(b)_2 = 2j^ - k^ (one ½ beside the brace) **[0.5]**
+    - Taking vec(a)_1 = 2i^ - j^ + k^, vec(b)_1 = i^ + j^ + 3k^; vec(a)_2 = i^ + j^ - 2k^, vec(b)_2 = 2j^ - k^ *[note: one ½ beside the brace]* **[0.5]**
     - vec(a)_2 - vec(a)_1 = -i^ + 2j^ - 3k^, vec(b)_1 x vec(b)_2 = -7i^ + j^ + 2k^ *[note: printed ½ + 1 in one cell]* **[0.5 + 1]**
     - Shortest Distance = |(vec(a)_2 - vec(a)_1).(vec(b)_1 x vec(b)_2)|/|vec(b)_1 x vec(b)_2| = 1/sqrt(6) **[1.5]**
 - **Board 2024 · 65/B · Q35A (VI paper) [5]: (a) Write the vector equations of the following lines and hence find the shortest distance between them : (x + 1)/2 = (y + 1)/(-6) = (z + 1)/1 and (x - 3)/1 = (y - 5)/(-2) = (z - 7)/1**
@@ -534,7 +534,7 @@
 - **Compartment 2023 · 65/B/C · Q35A (VI paper) [5]: (a) Show that the lines vec(r) = i^ + 2j^ + k^ + lambda(i^ - j^ + k^) and vec(r) = i^ + j^ + k^ + mu(i^ - j^ + 2k^) do not intersect.**
     - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(a_2) - vec(a_1) = -j^]* **[1]**
     - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(b_1) x vec(b_2) = -i^ - j^]* **[1]**
-    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting *[note: printed 2+1 in one cell; this row (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0]* **[2]**
+    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting (printed 2+1 in one cell; this row (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0) **[2]**
     - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting *[note: printed 2+1 in one cell; this row Lines are not intersecting]* **[1]**
 - **Compartment 2023 · 65/C/1 · Q33B [5]: (b) Find the shortest distance between the pair of lines (x - 1)/2 = (y + 1)/3 = z and (x + 1)/5 = (y - 2)/1; z = 2.** (also in 2 other sets)
     - (b) Given lines are (x - 1)/2 = (y + 1)/3 = (z - 0)/1 and (x + 1)/5 = (y - 2)/1 = (z - 2)/0 **[1]**
@@ -546,7 +546,7 @@
 
 ## 18. Distance between two parallel lines: |b × (a₂ − a₁)|/|b| (§11.5.2)
 
-- **SQP 2026-27 · Q36B(iii) [2]: (b) Find the shortest distance between the lines l_1 and l_3. *[note: given above this part in the paper: l_1: vec(r) = (lambda + 1)i^ + (3*lambda + 2)j^ + (3 - lambda)k^; l_3: vec(r) = (gamma + 3)i^ + (3*gamma - 1)j^ + (1 - gamma)k^]* *(figure in the paper: ask the instructor)***
+- **SQP 2026-27 · Q36B(iii) [2]: (b) Find the shortest distance between the lines l_1 and l_3. *(figure in the paper: ask the instructor)***
     - l_1: vec(r) = i^ + 2j^ + 3k^ + lambda(i^ + 3j^ - k^) = vec(a) + lambda vec(b) and l_3: vec(r) = 3i^ - j^ + k^ + gamma(i^ + 3j^ - k^) = vec(e) + gamma vec(b) **[1]**
     - Since the lines are parallel, the shortest distance = |vec(b) x (vec(e) - vec(a))|/|vec(b)| **[1]**
     - = (1/sqrt(11)) |det[[i^, j^, k^], [1, 3, -1], [2, -3, -2]]| = |-9i^ - 9k^|/sqrt(11) = (9sqrt(22))/11 units *[note: printed with no mark of its own]* **[0]**
@@ -557,13 +557,13 @@
     - Lines in vector form are vec(r) = 4j^ + k^ + lambda(2i^ - j^ - 2k^), vec(r) = 4i^ + 5j^ + mu(2i^ - j^ - 2k^); vec(a_2) - vec(a_1) = 4i^ + j^ - k^, vec(b) = 2i^ - j^ - 2k^ **[1]**
     - (vec(a_2) - vec(a_1)) x vec(b) = det[[i^, j^, k^], [4, 1, -1], [2, -1, -2]] = -3i^ + 6j^ - 6k^ **[1]**
     - Distance between these parallel lines = |(vec(a_2) - vec(a_1)) x vec(b)|/|vec(b)| = sqrt(81)/sqrt(9) = 3 **[1]**
-- **Board 2026 · 65/3/1 · Q35B(d1) [4]: (b) Opposite sides of a square are along the lines : vec(r) = i^ + 2j^ - 4k^ + lambda(2i^ + 3j^ + 6k^) vec(r) = 3i^ + 3j^ - 5k^ + mu(2i^ + 3j^ + 6k^) Find the area of the square if direction ratios of other pair of opposite sides of the square are given by <-3, 6, p>. Also, find the value of p.** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q35B (part 1) [4]: (b) Opposite sides of a square are along the lines : vec(r) = i^ + 2j^ - 4k^ + lambda(2i^ + 3j^ + 6k^) vec(r) = 3i^ + 3j^ - 5k^ + mu(2i^ + 3j^ + 6k^) Find the area of the square if direction ratios of other pair of opposite sides of the square are given by <-3, 6, p>. Also, find the value of p.** (also in 2 other sets)
     - vec(a_1) = i^ + 2j^ - 4k^; vec(a_2) = 3i^ + 3j^ - 5k^; vec(b) = 2i^ + 3j^ + 6k^; vec(a_2) - vec(a_1) = 2i^ + j^ - k^ **[1]**
     - (vec(a_2) - vec(a_1)) x vec(b) = det[[i^, j^, k^], [2, 1, -1], [2, 3, 6]] = 9i^ - 14j^ + 4k^ **[1]**
     - |(vec(a_2) - vec(a_1)) x vec(b)| = sqrt(293) **[0.5]**
     - Distance between given parallel lines = |(vec(a_2) - vec(a_1)) x vec(b)|/|vec(b)| = sqrt(293)/7 **[0.5]**
     - Therefore Length of side of square = distance between parallel lines = sqrt(293)/7 or sqrt(293)/7 units; Area of square = 293/49 or 293/49 square units **[1]**
-- **Compartment 2026 · 65/7/1 · Q36B(iii) [2]: (iii) (b) If a bird flies across the top of the swimming pool with its path represented by (x + 4)/2 = (y + 3)/8 = (z - 5)/(-18), then find the shortest distance between its path and the path of student A. *[note: given above this part in the paper: the path of student A is (x + 5)/1 = (y + 3)/4 = (z - 6)/(-3p), with p from part (i)]*** (also in 2 other sets)
+- **Compartment 2026 · 65/7/1 · Q36B(iii) [2]: (iii) (b) If a bird flies across the top of the swimming pool with its path represented by (x + 4)/2 = (y + 3)/8 = (z - 5)/(-18), then find the shortest distance between its path and the path of student A.** (also in 2 other sets)
     - (iii) (b) As, drs of bird path and drs of student A's path are proportional So, both paths (line) are parallel. **[0.5]**
     - Here, vec(a_1) = -5i^ - 3j^ + 6k^, vec(a_2) = -4i^ - 3j^ + 5k^, vec(b) = i^ + 4j^ - 9k^ *[note: foot of p20]*. Now, (vec(a_2) - vec(a_1)) x vec(b) = det[[i^, j^, k^], [1, 0, -1], [1, 4, -9]] = 4i^ + 8j^ + 4k^ **[1]**
     - Thus, required shortest distance = sqrt(96)/sqrt(98) or 4 sqrt(3)/7 **[0.5]**

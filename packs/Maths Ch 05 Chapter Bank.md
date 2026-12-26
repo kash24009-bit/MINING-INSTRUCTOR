@@ -1,6 +1,6 @@
 # Maths · Chapter 5 Continuity and Differentiability · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Is it continuous at x = a? Left limit = right limit = f(a) (§5.2)
@@ -9,7 +9,7 @@
     - f(x) = {-(x - 3)/(2(x - 3)), x < 3; (x - 6)/6, x >= 3} => f(x) = {-1/2, x < 3; (x - 6)/6, x >= 3}; f(3) = -1/2; LHL = lim(x->3^-) f(x) = lim(x->3^-) (-1/2) = -1/2 **[1]**
     - RHL = lim(x->3^+) f(x) = lim(x->3^+) (x - 6)/6 = -1/2 **[0.5]**
     - LHL = RHL = f(3), hence the function f(x) is continuous at x = 3 **[0.5]**
-- **Board 2026 · 65/2/1 · Q38A(iii) [2]: (iii) (a) Test for continuity of f(x) at x = 3. *[note: given above this part in the paper: f(x) = x^4 - 4x^2 + 4 for 0 <= x < 3; x^2 + 40 for x >= 3 (equation of a racing track)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/2/1 · Q38A(iii) [2]: (iii) (a) Test for continuity of f(x) at x = 3. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(a) Here f(3) = 49; LHL : lim(x->3^-) (x^4 - 4x^2 + 4) = 49; RHL : lim(x->3^+) (x^2 + 40) = 49 **[1.5]**
     - Since lim(x->3^-) f(x) = lim(x->3^+) f(x) = f(3), so f(x) is continuous at x = 3. **[0.5]**
 - **Board 2026 · 65/4/1 · Q22A [2]: (a) Show that the function f(x) = {(cos x)/(-x + pi/2), x != pi/2; 1, x = pi/2} is continuous at x = pi/2.** (also in 2 other sets)
@@ -42,7 +42,7 @@
     - => lambda^2 = 1 => lambda = +/-1 **[0.5]**
 - **Board 2023 · 65/5/3 · Q21A [2]: (a) Find the value of k for which the function f given as f(x) = {(1 - cos x)/(2x^2), if x != 0; k, if x = 0} is continuous at x = 0.**
     - Here, f(x) = (1 - cos x)/(2x^2) = (2 sin^2 (x/2))/(2x^2) = ((sin (x/2))/(2 (x/2)))^2 **[1]**
-    - => lim(x->0) f(x) = lim(x->0) (1/4) ((sin (x/2))/(x/2)) = 1/4 *[note: sic; (1/4) ((sin (x/2))/(x/2))^2: the square of the line above is dropped; the limit 1/4 is right]* **[0.5]**
+    - => lim(x->0) f(x) = lim(x->0) (1/4) ((sin (x/2))/(x/2)) = 1/4 (sic; (1/4) ((sin (x/2))/(x/2))^2: the square of the line above is dropped; the limit 1/4 is right) **[0.5]**
     - So, if f is continuous at x = 0, then f(0) = lim(x->0) f(x) => k = 1/4 *[note: the condition line is printed with no mark of its own; the 1/2 is beside k = 1/4]* **[0.5]**
 - **Board 2023 · 65/B · Q7 (VI paper) [1]: The value of k for which the function f given by f(x) = {k cos x/(pi - 2x), if x != pi/2; 5, if x = pi/2} is continuous at x = pi/2, is : — A) 6 | B) 5 | C) 5/2 | D) 10**
     - (d) **[1]**
@@ -85,7 +85,7 @@
 
 ## 5. Is it differentiable at x = a? Left derivative = right derivative (§5.3)
 
-- **Board 2026 · 65/2/1 · Q38B(iii) [2]: (iii) (b) Test for differentiability of f(x) at x = 3. *[note: given above this part in the paper: f(x) = x^4 - 4x^2 + 4 for 0 <= x < 3; x^2 + 40 for x >= 3 (equation of a racing track)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/2/1 · Q38B(iii) [2]: (iii) (b) Test for differentiability of f(x) at x = 3. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(b) Here f(3) = 49; getting LHD = 84; getting RHD = 6 **[1.5]**
     - Since LHD != RHD at x = 3, so f(x) is not differentiable at x = 3. **[0.5]**
 - **Board 2026 · 65/4/1 · Q22B [2]: (b) Find whether the function f(x) = {x - 1, x < 2; 2x - 3, x >= 2} at x = 2 is differentiable or not.** (also in 2 other sets)
@@ -99,11 +99,11 @@
     - (b) LHD = lim(x->5^-) (|x - 5| - 0)/(x - 5) = lim(x->5^-) (-(x - 5))/(x - 5) = -1 **[1]**
     - RHD = lim(x->5^+) (|x - 5| - 0)/(x - 5) = lim(x->5^+) (x - 5)/(x - 5) = 1 **[0.5]**
     - LHD != RHD, therefore f is not differentiable at x = 5 **[0.5]**
-- **Board 2023 · 65/4/1 · Q36(i) [1]: (i) What is R.H.D. of f(x) at x = 1 ? *[note: given above this part in the paper: Lf'(a) = lim(h->0) (f(a - h) - f(a))/(-h); Rf'(a) = lim(h->0) (f(a + h) - f(a))/h; f(x) = {|x - 3|, x >= 1; x^2/4 - 3x/2 + 13/4, x < 1}]*** (also in 2 other sets)
+- **Board 2023 · 65/4/1 · Q36(i) [1]: (i) What is R.H.D. of f(x) at x = 1 ?** (also in 2 other sets)
     - (i) R.H.D. of f(x) at x = 1 = lim(h->0) (f(1 + h) - f(1))/h = lim(h->0) (|1 + h - 3| - |-2|)/h = lim(h->0) (2 - h - 2)/h = -1 **[1]**
-- **Board 2023 · 65/4/1 · Q36(ii) [1]: (ii) What is L.H.D. of f(x) at x = 1 ? *[note: given above this part in the paper: Lf'(a) = lim(h->0) (f(a - h) - f(a))/(-h); Rf'(a) = lim(h->0) (f(a + h) - f(a))/h; f(x) = {|x - 3|, x >= 1; x^2/4 - 3x/2 + 13/4, x < 1}]*** (also in 2 other sets)
+- **Board 2023 · 65/4/1 · Q36(ii) [1]: (ii) What is L.H.D. of f(x) at x = 1 ?** (also in 2 other sets)
     - (ii) L.H.D. of f(x) at x = 1 = lim(h->0) (f(1 - h) - f(1))/(-h) = lim(h->0) [(1 - h)^2/4 - 3(1 - h)/2 + 13/4 - 2]/(-h) = lim(h->0) [(h^2 - 2h + 1 - 6 + 6h + 13 - 8)/(-4h)] = lim(h->0) [(h^2 + 4h)/(-4h)] = -1. **[1]**
-- **Board 2023 · 65/4/1 · Q36A(iii) [2]: (iii) (a) Check if the function f(x) is differentiable at x = 1. *[note: given above this part in the paper: Lf'(a) = lim(h->0) (f(a - h) - f(a))/(-h); Rf'(a) = lim(h->0) (f(a + h) - f(a))/h; f(x) = {|x - 3|, x >= 1; x^2/4 - 3x/2 + 13/4, x < 1}]*** (also in 2 other sets)
+- **Board 2023 · 65/4/1 · Q36A(iii) [2]: (iii) (a) Check if the function f(x) is differentiable at x = 1.** (also in 2 other sets)
     - (iii) (a) Since L.H.D. of f(x) at x = 1 is same as R.H.D. of f(x) at x = 1, f(x) is differentiable at x = 1. **[2]**
 - **Board 2023 · 65/5/1 · Q22A [2]: (a) If f(x) = {x^2, if x >= 1; x, if x < 1}, then show that f is not differentiable at x = 1.** (also in 1 other set)
     - Here RHD = lim(h->0) (f(1 + h) - f(1))/h = 2; LHD = lim(h->0) [(f(1 - h) - f(1))/(-h)] = 1 *[note: one brace over both lines, printed 1½]* **[1.5]**
@@ -147,22 +147,22 @@
 
 - **SQP 2026-27 · Q10 [1]: The values of x for which the derivative of the function y = x^4 is greater than the value of the function are — A) 0 < x < 4 | B) 0 < x <= 4 | C) x < 0 or x > 4 | D) x < 0 or x >= 4**
     - (A) **[1]**
-- **Board 2026 · 65/2/1 · Q38(i) [1]: (i) Find f'(x) for 0 < x < 3. *[note: given above this part in the paper: f(x) = x^4 - 4x^2 + 4 for 0 <= x < 3; x^2 + 40 for x >= 3 (equation of a racing track)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/2/1 · Q38(i) [1]: (i) Find f'(x) for 0 < x < 3. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) For 0 < x < 3, f(x) = x^4 - 4x^2 + 4; Therefore f'(x) = 4x^3 - 8x **[1]**
-- **Board 2026 · 65/2/1 · Q38(ii) [1]: (ii) Find f'(4) *[note: given above this part in the paper: f(x) = x^4 - 4x^2 + 4 for 0 <= x < 3; x^2 + 40 for x >= 3 (equation of a racing track)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/2/1 · Q38(ii) [1]: (ii) Find f'(4) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) For x >= 3, f(x) = x^2 + 40; Therefore f'(x) = 2x; Hence, f'(4) = 2 * 4 = 8 **[1]**
 - **Board 2024 · 65/5/3 · Q7 [1]: Let f(x) = det[[x^2, sin x], [p, -1]], where p is a constant. The value of p for which f'(0) = 1 is : — A) R | B) 1 | C) 0 | D) -1**
     - (D) **[1]**
-- **Board 2023 · 65/4/1 · Q36B(iii) [2]: (iii) (b) Find f'(2) and f'(-1). *[note: given above this part in the paper: Lf'(a) = lim(h->0) (f(a - h) - f(a))/(-h); Rf'(a) = lim(h->0) (f(a + h) - f(a))/h; f(x) = {|x - 3|, x >= 1; x^2/4 - 3x/2 + 13/4, x < 1}]*** (also in 1 other set)
+- **Board 2023 · 65/4/1 · Q36B(iii) [2]: (iii) (b) Find f'(2) and f'(-1).** (also in 1 other set)
     - Or: (iii) (b) f(x) = {x - 3, x >= 3; 3 - x, 1 <= x < 3; x^2/4 - 3x/2 + 13/4, x < 1}; [f'(x)]_(x=2) = 0 - 1 = -1 *[note: the first line is printed with no mark of its own]* **[1]**
     - [f'(x)]_(x=-1) = 2(-1)/4 - 3/2 = -2 **[1]**
-- **Board 2023 · 65/4/3 · Q37B(iii) [2]: (iii) (b) Find the f'(2) and f'(-1). *[note: given above this part in the paper: Lf'(a) = lim(h->0) (f(a - h) - f(a))/(-h); Rf'(a) = lim(h->0) (f(a + h) - f(a))/h; f(x) = {|x - 3|, x >= 1; x^2/4 - 3x/2 + 13/4, x < 1}]***
+- **Board 2023 · 65/4/3 · Q37B(iii) [2]: (iii) (b) Find the f'(2) and f'(-1).**
     - Or: (iii) (b) f(x) = {x - 3, x >= 3; 3 - x, 1 <= x < 3; x^2/4 - 3x/2 + 13/4, x < 1}; [f'(x)]_(x=2) = 0 - 1 = -1 *[note: the first line is printed with no mark of its own]* **[1]**
     - [f'(x)]_(x=-1) = 2(-1)/4 - 3/2 = -2 **[1]**
 
 ## 9. Chain rule: dy/dx = (dy/du) · (du/dx) (§5.3.1)
 
-- **Board 2026 · 65/3/1 · Q36(ii) [1]: (ii) Find p'(x). *[note: given above this part in the paper: light poles of 22 m and 16 m stand on opposite sides of a 20 m wide road; ladders of lengths l_1 and l_2 reach them from one point R of the road, x m from the smaller pole; p(x) = l_1 + l_2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q36(ii) [1]: (ii) Find p'(x). *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) p'(x) = (x - 20)/sqrt(x^2 - 40x + 884) + x/sqrt(x^2 + 256) **[1]**
 - **Compartment 2026 · 65/7/2 · Q27 [3]: If y = {x + sqrt(x^2 - a^2)}^n, then prove that dy/dx = ny/sqrt(x^2 - a^2).**
     - dy/dx = n(x + sqrt(x^2 - a^2))^(n-1) x d/dx (x + sqrt(x^2 - a^2)) **[1]**
@@ -281,7 +281,7 @@
     - (C) **[1]**
 - **Compartment 2026 · 65/7/1 · Q27 [3]: Differentiate y = e^(cos^-1 sqrt(1 - x^2)) with respect to x and hence show that dy/dx = y/sqrt(1 - x^2).**
     - y = e^(cos^-1 sqrt(1 - x^2)); dy/dx = e^(cos^-1 sqrt(1 - x^2)) x (-1)/sqrt(1 - (sqrt(1 - x^2))^2) x 1/(2 sqrt(1 - x^2)) x (-2x) **[1.5]**
-    - => dy/dx = e^(cos^-1 sqrt(1 - x^2)) x 1/sqrt(1 - x^2) *[note: no interval printed: sqrt(1 - (sqrt(1 - x^2))^2) = |x| is taken as x, so this holds for 0 < x < 1; for -1 < x < 0 the chain rule gives -e^(cos^-1 sqrt(1 - x^2))/sqrt(1 - x^2)]* **[1]**
+    - => dy/dx = e^(cos^-1 sqrt(1 - x^2)) x 1/sqrt(1 - x^2) (no interval printed: sqrt(1 - (sqrt(1 - x^2))^2) = |x| is taken as x, so this holds for 0 < x < 1; for -1 < x < 0 the chain rule gives -e^(cos^-1 sqrt(1 - x^2))/sqrt(1 - x^2)) **[1]**
     - => dy/dx = y/sqrt(1 - x^2) **[0.5]**
 - **Compartment 2026 · 65/7/3 · Q27 [3]: If y = sqrt(log {sin ((x^2)/3 + 1)}), then show that dy/dx = (x cot ((x^2)/3 + 1))/(3y).**
     - (a) dy/dx = 1/(2 sqrt(log {sin(x^2/3 + 1)})) . d/dx log {sin(x^2/3 + 1)} *[note: the label (a) is printed although Q27 has no parts]* **[1]**
@@ -397,7 +397,7 @@
     - (ii) dx/dt = 1 - 1/t^2, dy/dt = 1 + 1/t^2 => dy/dx = (t^2 + 1)/(t^2 - 1) **[1]**
 - **Board 2026 · 65/B · Q37A(iii) (VI paper) [2]: (iii) (a) If x = 2 sin t + sin 2t and y = 2 cos t + cos 2t, then find dy/dx at t = pi/6.**
     - (iii)(a) dx/dt = 2 cos t + 2 cos 2t, dy/dt = -2 sin t - 2 sin 2t => dy/dx = -(sin 2t + sin t)/(cos t + cos 2t) **[1]**
-    - (dy/dx)_(t = pi/6) = (sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3)) *[note: sic; the minus sign is missing: -(sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3))]* => dy/dx = -(sqrt(3)/2 + 1/2)/(sqrt(3)/2 + 1/2) = -1 **[1]**
+    - (dy/dx)_(t = pi/6) = (sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3)) (sic; the minus sign is missing: -(sin (pi/3) + sin (pi/6))/(cos (pi/6) + cos (pi/3))) => dy/dx = -(sqrt(3)/2 + 1/2)/(sqrt(3)/2 + 1/2) = -1 **[1]**
 - **Board 2026 · 65/B · Q37B(iii) (VI paper) [2]: (iii) (b) If x = a (cos t + log tan (t/2)), y = a sin t, then find dy/dx.**
     - (iii)(b) dx/dt = a(-sin t + (sec^2 (t/2))/(tan (t/2)) . (1/2)) = a(-sin t + 1/sin t) = a (cos^2 t)/(sin t) **[1]**
     - dy/dt = a cos t; dy/dx = sin t/cos t = tan t **[1]**
@@ -449,10 +449,10 @@
     - => d^2y/dx^2 = 2 sec^2 x tan x **[1]**
     - => cos^2 x d^2y/dx^2 = 2 tan x **[1]**
     - => cos^2 x d^2y/dx^2 = 2x + 2 tan x - 2x => cos^2 x d^2y/dx^2 = 2y - 2x => cos^2 x d^2y/dx^2 - 2y + 2x = 0 **[1]**
-- **Board 2023 · 65/1/1 · Q38(i) [2]: (i) Find the value of 'a'. *[note: given above this part in the paper: f(x) = a(x + 9)(x + 1)(x - 3), the path of a roller-coaster; it crosses the y-axis at (0, -1)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/1/1 · Q38(i) [2]: (i) Find the value of 'a'. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) -1 = a(-27) => a = 1/27 *[note: printed 1 + 1 in one cell; this row -1 = a(-27)]* **[1]**
     - (i) -1 = a(-27) => a = 1/27 *[note: printed 1 + 1 in one cell; this row a = 1/27]* **[1]**
-- **Board 2023 · 65/1/1 · Q38(ii) [2]: (ii) Find f''(x) at x = 1. *[note: given above this part in the paper: f(x) = a(x + 9)(x + 1)(x - 3), the path of a roller-coaster; it crosses the y-axis at (0, -1)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2023 · 65/1/1 · Q38(ii) [2]: (ii) Find f''(x) at x = 1. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) f(x) = (1/27)(x + 9)(x + 1)(x - 3) = (1/27)(x^3 + 7x^2 - 21x - 27) *[note: the expanded form is printed below with no mark of its own]* **[0.5]**
     - f'(x) = (1/27)(3x^2 + 14x - 21) **[0.5]**
     - f''(x) = (6x + 14)/27 **[0.5]**

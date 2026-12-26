@@ -1,6 +1,6 @@
 # Maths · Chapter 9 Differential Equations · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Order and degree of a differential equation (§9.2)
@@ -134,7 +134,7 @@
     - => int dy/y = int tan x dx => log|y| = log|sec x| + log C, => log|y/sec x| = log C => y/sec x = C => y = C sec x **[1.5]**
     - When x = 0, y = 2 => C = 2; hence, the required particular solution is y = 2sec x **[0.5]**
 - **Board 2026 · 65/1/3 · Q30B [3]: Find the particular solution of the differential equation (1 + e^(2x)) dy + (1 + y^2) e^x dx = 0, given that y(1) = 0.**
-    - Given differential equation is dy/(1 + y^2) = e^x/(1 + e^(2x)) dx *[note: sic; the minus sign is missing: (1 + e^(2x)) dy + (1 + y^2) e^x dx = 0 gives dy/(1 + y^2) = -e^x/(1 + e^(2x)) dx, as the next printed line has it]* **[1]**
+    - Given differential equation is dy/(1 + y^2) = e^x/(1 + e^(2x)) dx (sic; the minus sign is missing: (1 + e^(2x)) dy + (1 + y^2) e^x dx = 0 gives dy/(1 + y^2) = -e^x/(1 + e^(2x)) dx, as the next printed line has it) **[1]**
     - => int dy/(1 + y^2) = -int e^x/(1 + e^(2x)) dx => tan^-1 y = -int 1/(1 + t^2) dt, [e^x = t => e^x dx = dt] => tan^-1 y + tan^-1(e^x) = C **[1]**
     - When x = 1, y = 0 => C = tan^-1(e); hence, the required particular solution is tan^-1 y + tan^-1(e^x) = tan^-1(e) **[1]**
 - **Board 2026 · 65/3/3 · Q30B [3]: (b) Solve the differential equation sin x cos y dx + cos x sin y dy = 0, given that y = pi/4 when x = 0.**
@@ -166,7 +166,7 @@
 - **Board 2025 · 65/B · Q20 (VI paper) [1]: Assertion (A): x^2 dy = (2xy + y^2) dx is a homogeneous differential equation. Reason (R): A differential equation of the form dy/dx = F(y/x) is a homogeneous differential equation.**
     - (A) **[1]**
 - **Board 2023 · 65/5/1 · Q38(I) [2]: (I) Show that (x^2 - y^2) dx + 2xy dy = 0 is a differential equation of the type dy/dx = g(y/x).** (also in 2 other sets)
-    - (I) (x^2 - y^2) dx + 2xy dy = 0 => dy/dx = (y^2 - x^2)/(2xy) *[note: the scheme marks Q38 as 2 + 2: (I) 1 + 1, (II) ½ + 1 + ½]* **[1]**
+    - (I) (x^2 - y^2) dx + 2xy dy = 0 => dy/dx = (y^2 - x^2)/(2xy) (the scheme marks Q38 as 2 + 2: (I) 1 + 1, (II) ½ + 1 + ½) **[1]**
     - = ((y/x)^2 - 1)/(2(y/x)) = g(y/x) **[1]**
 
 ## 10. Homogeneous equation: put y = vx, the general solution (§9.4.2)
@@ -238,7 +238,7 @@
     - The given equation becomes v + x dv/dx = v - e^v => -e^-v dv = dx/x *[note: the first line is printed with no mark of its own]* **[0.5]**
     - Integrating both sides, we get e^-v = log|x| + C *[note: the words are printed with no mark of their own]* **[1]**
     - => e^(-y/x) = log|x| + C **[0.5]**
-- **Board 2023 · 65/5/1 · Q38(II) [2]: (II) Solve the above equation to find its general solution. *[note: given above this part in the paper: (x^2 - y^2) dx + 2xy dy = 0, the equation of part (I)]*** (also in 2 other sets)
+- **Board 2023 · 65/5/1 · Q38(II) [2]: (II) Solve the above equation to find its general solution.** (also in 2 other sets)
     - (II) y = vx => dy/dx = v + x dy/dx *[note: sic; v + x dv/dx]* **[0.5]**
     - v + x dv/dx = (v^2 - 1)/(2v) - v = (-1 - v^2)/(2v) *[note: sic; x dv/dx = (v^2 - 1)/(2v) - v = (-1 - v^2)/(2v), from v + x dv/dx = (v^2 - 1)/(2v)]* => int 2v/(1 + v^2) dv = -int dx/x **[1]**
     - => log |1 + v^2| + log |x| = log C or x(1 + y^2/x^2) = C or x^2 + y^2 = Cx **[0.5]**

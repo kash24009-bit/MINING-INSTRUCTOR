@@ -32,11 +32,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -69,7 +69,7 @@
 3. **Value points:** Check continuity of a piecewise function at a point: value at the point and the left-hand and right-hand limits found, a modulus piece first rewritten without the modulus (1 1/2); conclusion from comparing them (1/2).
 4. **Twists:**
     - assertion-reason (2): all reserved for mocks
-    - explain or give reason (3): Board 2026 · 65/1/1 · Q21A
+    - explain or give reason (3): the model question
     - proof (1): Board 2026 · 65/4/1 · Q22A
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/1/1 · Q21A [2]: Check whether function f(x) defined as f(x) = {|x - 3|/(2(x - 3)), x < 3; (x - 6)/6, x >= 3} is continuous at x = 3 or ... (scheme lines in the Bank)
@@ -84,7 +84,7 @@
 3. **Value points:** Evaluate a limit to find or check the value for continuity: limit at the point evaluated by factorising or a standard trigonometric limit (1 to 2); value of the function at the point (1/2); constant found or continuity concluded from their equality (1/2).
 4. **Twists:**
     - MCQ (8): Board 2026 · 65/3/1 · Q7
-    - numerical (3): Board 2023 · 65/5/1 · Q22B
+    - numerical (3): the model question
 7. **Model question:** Board 2023 · 65/5/1 · Q22B [2]: (b) Find the value(s) of 'lambda', if the function f(x) = {sin^2 lambda x/x^2, if x != 0; 1, if x = 0} is continuous at ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 36, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 65/5/3 · Q21A: f(x) = {(1 - cos x)/(2x^2), if x != 0; k, if x = 0}; ...
@@ -96,7 +96,7 @@
 3. **Value points:** Find constants that make a piecewise function continuous where pieces meet: equation from continuity at the first meeting point (1/2); equation at the second meeting point (1/2); each constant (1/2 + 1/2).
 4. **Twists:**
     - MCQ (6): Board 2023 · 65/1/1 · Q13
-    - numerical (4): Compartment 2026 · 65/7/1 · Q22A
+    - numerical (4): the model question
 7. **Model question:** Compartment 2026 · 65/7/1 · Q22A [2]: (a) Determine a and b if f(x) is a continuous function, where f(x) = {2, x <= 3; ax + b, 3 < x < 5; 5, x >= 5} (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 36, this idea 0.2 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2023 · 65/C/1 · Q23: f(x) = {2x + 2, if x < 2; k, if x = 2; 3x, if x > 2}
@@ -109,10 +109,9 @@
 4. **Twists:**
     - MCQ (7): Compartment 2026 · 65/7/1 · Q5
     - explain or give reason (1): all reserved for mocks
-    - numerical (1): Compartment 2023 · 65/C/2 · Q22
+    - numerical (1): the model question
 7. **Model question:** Compartment 2023 · 65/C/2 · Q22 [2]: Find the points at which the function f(x) = (4 + x^2)/(4x - x^3) is discontinuous. (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 36, this idea 0.3 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q5: f(x) = {|x|/x, x != 0; 0, x = 0} | Compartment 2024 · 65/S/1 · Q4: f(x) = {x + 2, if x < 0; e^x, if 0 <= x <= 1; 2 - x, ...
 
 
@@ -127,7 +126,7 @@
     - Find a one-sided derivative at a point from its limit: one-sided derivative written as its limit with the value at the point, the piece on that side substituted, any modulus opened, and the limit evaluated (1).
 4. **Twists:**
     - numerical (2): Board 2023 · 65/4/1 · Q36(i) [1]: (i) What is R.H.D. of f(x) at x = 1 ?
-    - explain or give reason (10): Board 2026 · 65/4/1 · Q22B [2]: (b) Find whether the function f(x) = {x - 1, x < 2; 2x - 3, x >= 2} ...
+    - explain or give reason (10): Board 2026 · 65/2/1 · Q38B(iii) [2]: (iii) (b) Test for differentiability of f(x) at x = 3. *(figure in the paper: ask the instructor)*
     - proof (2): Board 2023 · 65/5/1 · Q22A [2]: (a) If f(x) = {x^2, if x >= 1; x, if x < 1}, then show that f is not ...
 7. **Model question:** Board 2026 · 65/4/1 · Q22B [2]: (b) Find whether the function f(x) = {x - 1, x < 2; 2x - 3, x >= 2} at x = 2 is differentiable or not.
     - Getting LHD = 1 **[1]**
@@ -143,9 +142,10 @@
 2. **The board's words:** "the function ... is" (2), "if ..., then the right hand derivative of ... at ... is" (1).
 3. **Value points:** Decide where a modulus or greatest integer function is differentiable (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (14): Board 2026 · 65/4/1 · Q8
+    - MCQ (14): the model question
     - assertion-reason (1): Compartment 2025 · 65/S/1 · Q20
-7. **Model question:** Board 2026 · 65/4/1 · Q8 [1]: The greatest integer function, f(x) = [x], 0 < x < 3 is not differentiable at how many points ? (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 65/4/1 · Q8 [1]: The greatest integer function, f(x) = [x], 0 < x < 3 is not differentiable at how many points ? — A) At only one point | B) At only two points | C) At no point | D) At three points
+    - (B) **[1]**
 8. **2027 watch:** LOW (topic 35, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2024 · 65/S/2 · Q8: f(x) = |x| - x, x in R
 
@@ -170,7 +170,7 @@
 4. **Twists:**
     - numerical (5): Board 2026 · 65/2/1 · Q38(i)
     - MCQ (3): SQP 2026-27 · Q10
-7. **Model question:** Board 2023 · 65/4/1 · Q36B(iii) [2]: (iii) (b) Find f'(2) and f'(-1). *[note: given above this part in the paper: Lf'(a) = lim(h->0) (f(a - h) - f(a))/(-h); Rf'(a) = lim(h->0) (f(a + h) - f(a))/h; f(x) = {|x - 3|, x >= 1; x^2/4 - 3x/2 + 13/4, x < 1}]* (scheme lines in the Bank)
+7. **Model question:** Board 2023 · 65/4/1 · Q36B(iii) [2]: (iii) (b) Find f'(2) and f'(-1). (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 35, this idea 0.1 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2023 · 65/4/1 · Q36B(iii); Board 2023 · 65/4/3 · Q37B(iii); Board 2026 · 65/2/1 · Q38(i); Board 2026 · 65/2/1 · Q38(ii).
 11. **Twin lineup:** Board 2026 · 65/2/1 · Q38(i): f(x) = x^4 - 4x^2 + 4 for 0 <= x < 3; x^2 + 40 for x ... | the model question
@@ -186,7 +186,7 @@
 4. **Twists:**
     - MCQ (4): Compartment 2024 · 65/S/1 · Q5
     - numerical (3): Board 2026 · 65/3/1 · Q36(ii)
-    - proof (4): Compartment 2026 · 65/7/2 · Q27
+    - proof (4): the model question
 7. **Model question:** Compartment 2026 · 65/7/2 · Q27 [3]: If y = {x + sqrt(x^2 - a^2)}^n, then prove that dy/dx = ny/sqrt(x^2 - a^2).
     - dy/dx = n(x + sqrt(x^2 - a^2))^(n-1) x d/dx (x + sqrt(x^2 - a^2)) **[1]**
     - dy/dx = n(x + sqrt(x^2 - a^2))^(n-1) x (1 + x/sqrt(x^2 - a^2)) **[1]**
@@ -207,8 +207,8 @@
     - Use a zero implicit derivative to prove the dependent variable's value: equation rewritten with the inverse trigonometric function and differentiated with respect to y, giving dx/dy in terms of y (1); dy/dx as its reciprocal, set equal to zero, giving the values of y (1).
 4. **Twists:**
     - MCQ (9): Board 2026 · 65/2/1 · Q7 [1]: If e^-x + e^-y = 2, then dy/dx is
-    - numerical (8): Board 2026 · 65/1/1 · Q21B [2]: If sqrt(3)(x^2 + y^2) = 4xy, then find dy/dx at (1/2, sqrt(3)/2).
-    - proof (5): Compartment 2025 · 65/S/1 · Q22 [2]: If e^y (x + 1) = 1, prove that dy/dx = -e^y.
+    - numerical (8): the model question
+    - proof (5): SQP 2026-27 · Q22 [2]: If y = sin(x + y) and dy/dx = 0, then prove that y = +/-1.
 5. **Traps:** Accepted alternative (2026 65/4/1 Q28A): logarithms of both sides taken first (1 + 1 + 1); accepted reading (2026 65/5/1 Q33A, printed note): the whole bracket taken inside the logarithm (2 + 1 + 1 + 1); (2025 compartment 65/S/2 Q21) the printed point is not on the curve (sic) and the scheme evaluates there without comment.
 7. **Model question:** Board 2026 · 65/1/1 · Q21B [2]: If sqrt(3)(x^2 + y^2) = 4xy, then find dy/dx at (1/2, sqrt(3)/2).
     - Differentiating both sides w.r.to x, we get sqrt(3)(2x + 2y dy/dx) = 4(x dy/dx + y) **[1]**
@@ -225,7 +225,10 @@
 4. **Twists:**
     - proof (6): all reserved for mocks
 6. **Not asked in:** 2023, 2026.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
+7. **Model question:** Board 2023 · 65/B · Q22 (VI paper) [2]: If cos y = x cos (a + y), and cos a != +/-1, prove that dy/dx = cos^2 (a + y)/sin a.
+    - x = cos y/cos (a + y) **[0.5]**
+    - => dx/dy = (cos (a + y).(-sin y) - cos y.[-sin (a + y)])/cos^2 (a + y) **[1]**
+    - => dx/dy = sin (a + y - y)/cos^2 (a + y) => dy/dx = cos^2 (a + y)/sin a *[note: the first equation of this line is printed with no mark of its own]* **[0.5]**
 8. **2027 watch:** LOW (topic 37, this idea 0.3 marks, in 2 of 4 years).
 
 
@@ -238,12 +241,11 @@
 3. **Value points:** Differentiate an inverse trigonometric function directly (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
     - numerical (2): all reserved for mocks
-    - MCQ (6): Board 2026 · 65/3/1 · Q8
+    - MCQ (6): the model question
     - proof (1): all reserved for mocks
 6. **Not asked in:** 2023, 2025.
 7. **Model question:** Board 2026 · 65/3/1 · Q8 [1]: If sin^-1 x = y, then dy/dx is (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 40, this idea 0.2 marks, in 2 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2026 · 65/3/2 · Q1: tan^-1 x = y
 
 ### 13. Inverse trigonometric functions: simplify by a substitution or an identity, then differentiate
@@ -253,7 +255,7 @@
 3. **Value points:** Differentiate inverse trigonometric functions, often after a substitution: substitution chosen (1/2 to 1); expression simplified with an identity to a multiple of the new variable (1 to 2); written back in x (1/2); derivative (1/2 to 1).
 4. **Twists:**
     - MCQ (1): Board 2026 · 65/5/1 · Q8
-    - numerical (3): Compartment 2024 · 65/S/2 · Q27A
+    - numerical (3): the model question
     - proof (1): all reserved for mocks
 6. **Not asked in:** 2023.
 7. **Model question:** Compartment 2024 · 65/S/2 · Q27A [3]: (a) If y = cos^-1 ((1 - x^2)/(1 + x^2)), 0 < x < 1, then find dy/dx. (scheme lines in the Bank)
@@ -267,11 +269,11 @@
 
 1. **Weight:** asked 11 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 18 marks in all; VI papers only: 4.
 2. **The board's words:** "differentiate ... with respect to x and hence show that" (1), "if ..., then show that" (1).
-3. **Value points:** Differentiate a composite function using the chain rule: chain rule applied layer by layer with each layer differentiated (1 to 2 1/2, often printed in one cell); derivative simplified or shown equal to the stated expression (1/2 to 1).
+3. **Value points:** Differentiate a composite function using the chain rule: as under idea 9.
 4. **Twists:**
     - MCQ (7): Board 2026 · 65/4/1 · Q5
     - numerical (2): all reserved for mocks
-    - proof (2): Compartment 2026 · 65/7/1 · Q27
+    - proof (2): the model question
 7. **Model question:** Compartment 2026 · 65/7/1 · Q27 [3]: Differentiate y = e^(cos^-1 sqrt(1 - x^2)) with respect to x and hence show that dy/dx = y/sqrt(1 - x^2). (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 42, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2026 · 65/7/3 · Q27: y = sqrt(log {sin ((x^2)/3 + 1)})
@@ -301,7 +303,7 @@
 4. **Twists:**
     - MCQ (1): Compartment 2023 · 65/C/1 · Q14 [1]: If (cos x)^y = (cos y)^x, then dy/dx is equal to :
     - proof (5): Compartment 2024 · 65/S/2 · Q27B [3]: (b) If x^y = e^(x - y), prove that dy/dx = log x/{log (xe)}^2.
-    - numerical (4): Board 2026 · 65/3/1 · Q30 [3]: If (sin x)^y = y^(cos x), then find dy/dx.
+    - numerical (4): the model question
 7. **Model question:** Board 2026 · 65/3/1 · Q30 [3]: If (sin x)^y = y^(cos x), then find dy/dx.
     - (sin x)^y = y^(cos x) => y log sin x = cos x log y **[1]**
     - On diff. wrt x both sides, we get (y cos x)/(sin x) + log sin x (dy/dx) = (cos x/y)(dy/dx) - log y . sin x **[1.5]**
@@ -320,7 +322,7 @@
 4. **Twists:**
     - MCQ (3): Compartment 2024 · 65/S/1 · Q7
     - proof (2): all reserved for mocks
-    - numerical (7): Board 2026 · 65/2/1 · Q22
+    - numerical (7): the model question
 5. **Traps:** Note (2026 65/2/3 Q23, printed): proportionate marks when the sum of inverse sine and inverse cosine is used; (2026 65/B Q37 (iii)(a)) the scheme drops the minus sign in the evaluation line (sic) while its answer keeps it.
 6. **Not asked in:** 2025.
 7. **Model question:** Board 2026 · 65/2/1 · Q22 [2]: If x = a sin^3 t, y = b cos^3 t, then find dy/dx at t = pi/4.
@@ -338,15 +340,14 @@
     - Differentiate one inverse trigonometric function with respect to another: substitution made (1/2); first expression simplified to the new variable (1 1/2); where the second is not the new variable itself, it is simplified the same way (1 1/2) and each derivative written (1/2 + 1/2); derivative of one with respect to the other (1/2 to 1).
     - Differentiate one function with respect to another function: each function named and differentiated with respect to the common variable (1/2 to 2 each); derivative of one with respect to the other as the ratio (1/2 to 1).
 4. **Twists:**
-    - MCQ (9): Compartment 2026 · 65/7/3 · Q14 [1]: Differential of log sin x with respect to sqrt(cos x) is :
+    - MCQ (9): SQP 2026-27 · Q7 [1]: The derivative of cos^-1(2x^2 - 1) with respect to cos^-1(x) is
     - numerical (7): Board 2026 · 65/5/1 · Q22A [2]: (a) Differentiate x^x with respect to x log x.
-7. **Model question:** Board 2026 · 65/5/1 · Q22A [2]: (a) Differentiate x^x with respect to x log x.
-    - (a) Let u = x^x and v = x log x **[0.5]**
-    - du/dx = x^x (1 + log x) **[0.5]**
-    - dv/dx = 1 + log x **[0.5]**
-    - Therefore du/dv = x^x **[0.5]**
+7. **Model question:** Board 2026 · 65/4/1 · Q28B [3]: (b) Differentiate tan^-1 ((sqrt(1 + x^2) - sqrt(1 - x^2))/(sqrt(1 + x^2) + sqrt(1 - x^2))) with respect to cos^-1 x^2.
+    - Let y = tan^-1 ((sqrt(1 + x^2) - sqrt(1 - x^2))/(sqrt(1 + x^2) + sqrt(1 - x^2))) & put x^2 = cos theta; y = tan^-1 ((sqrt(1 + cos theta) - sqrt(1 - cos theta))/(sqrt(1 + cos theta) + sqrt(1 - cos theta))) **[0.5]**
+    - y = tan^-1 ((cos (theta/2) - sin (theta/2))/(cos (theta/2) + sin (theta/2))) = tan^-1 (tan (pi/4 - theta/2)) **[1.5]**
+    - Thus, y = (pi/4 - theta/2) => dy/dtheta = -1/2 **[1]**
 8. **2027 watch:** LOW (topic 40, this idea 0.4 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Board 2026 · 65/4/1 · Q28B: tan^-1 ((sqrt(1 + x^2) - sqrt(1 - x^2))/(sqrt(1 + x^2) + sqrt(1 - ... | Compartment 2026 · 65/7/3 · Q14: log sin x; sqrt(cos x)
+11. **Twin lineup:** the model question | Board 2026 · 65/5/1 · Q22A: x^x; x log x | Compartment 2026 · 65/7/3 · Q14: log sin x; sqrt(cos x)
 
 
 ## §5.7 Second Order Derivative
@@ -358,8 +359,8 @@
 3. **Value points:** Find a second derivative and show a relation or its value: function rewritten or expanded first where needed (inside the first line, or 1/2); first derivative (1/2 to 2); second derivative (1/2 to 1); written in terms of the function, substituted, or evaluated at the point (1/2 to 1); stated relation shown where asked (1/2 to 1).
 4. **Twists:**
     - MCQ (4): Board 2023 · 65/5/1 · Q8
-    - numerical (3): Board 2023 · 65/1/1 · Q38(ii)
-    - proof (5): Board 2026 · 65/5/1 · Q22B
+    - numerical (3): Board 2023 · 65/1/1 · Q38(i)
+    - proof (5): the model question
 7. **Model question:** Board 2026 · 65/5/1 · Q22B [2]: (b) If y = P cos ux + Q sin ux, show that d^2y/dx^2 + u^2y = 0.
     - (b) dy/dx = -P u sin ux + Q u cos ux **[0.5]**
     - d^2y/dx^2 = -P u^2 cos ux - Q u^2 sin ux **[0.5]**
@@ -392,7 +393,7 @@
 4. **Twists:**
     - MCQ (3): Compartment 2025 · 65/S/1 · Q7 [1]: If x = t^3 and y = t^2, then d^2y/dx^2 at t = 1 is :
     - numerical (5): Board 2023 · 65/5/3 · Q21B [2]: (b) If x = a cos t and y = b sin t, then find d^2y/dx^2.
-    - proof (1): Board 2026 · 65/1/2 · Q32 [5]: If x = 3 sin t - sin 3t, y = 3 cos t - cos 3t find dy/dx and prove ...
+    - proof (1): the model question
 7. **Model question:** Board 2026 · 65/1/2 · Q32 [5]: If x = 3 sin t - sin 3t, y = 3 cos t - cos 3t find dy/dx and prove that d^2y/dx^2 = (-cosec^3 2t * cosec t)/3
     - dx/dt = 3cos t - 3cos 3t **[1]**
     - dy/dt = -3sin t + 3sin 3t **[1]**
@@ -407,15 +408,15 @@
 ## Practice sets by section
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
-- **§5.2** explain or give reason: Board 2024 · 65/5/1 · Q22A; MCQ: Board 2026 · 65/3/1 · Q7; numerical: Board 2023 · 65/5/1 · Q22B; proof: Board 2026 · 65/4/1 · Q22A.
-- **§5.3** assertion-reason: Compartment 2025 · 65/S/1 · Q20; explain or give reason: Board 2026 · 65/4/1 · Q22B; MCQ: Board 2026 · 65/4/1 · Q8; numerical: Board 2023 · 65/2/1 · Q25B; proof: Board 2023 · 65/5/1 · Q22A.
+- **§5.2** explain or give reason: Board 2026 · 65/1/1 · Q21A; MCQ: Board 2026 · 65/3/1 · Q7; numerical: Compartment 2026 · 65/7/1 · Q22A; proof: Board 2026 · 65/4/1 · Q22A.
+- **§5.3** assertion-reason: Compartment 2025 · 65/S/1 · Q20; explain or give reason: Board 2026 · 65/4/1 · Q22B; MCQ: Board 2026 · 65/4/1 · Q8; numerical: Board 2023 · 65/4/1 · Q36(i); proof: Board 2023 · 65/5/1 · Q22A.
 - **§5.3.1** MCQ: Compartment 2024 · 65/S/1 · Q5; proof: Compartment 2026 · 65/7/2 · Q27.
 - **§5.3.2** MCQ: Board 2026 · 65/2/1 · Q7; numerical: Board 2026 · 65/1/1 · Q21B; proof: Compartment 2025 · 65/S/1 · Q22.
 - **§5.3.3** MCQ: Board 2026 · 65/3/1 · Q8; numerical: Compartment 2024 · 65/S/2 · Q27A.
 - **§5.4** MCQ: Board 2026 · 65/4/1 · Q5; proof: Compartment 2026 · 65/7/1 · Q27.
 - **§5.5** MCQ: Compartment 2024 · 65/S/3 · Q7; numerical: Board 2023 · 65/3/1 · Q25A; proof: Compartment 2024 · 65/S/2 · Q27B.
 - **§5.6** MCQ: Compartment 2026 · 65/7/3 · Q14; numerical: Board 2026 · 65/2/1 · Q22.
-- **§5.7** MCQ: Board 2023 · 65/5/1 · Q8; numerical: Compartment 2024 · 65/S/1 · Q22A; proof: Board 2023 · 65/2/1 · Q25A.
+- **§5.7** MCQ: Compartment 2025 · 65/S/1 · Q7; numerical: Compartment 2024 · 65/S/1 · Q22A; proof: Board 2026 · 65/5/1 · Q22B.
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 

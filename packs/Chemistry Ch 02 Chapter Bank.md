@@ -1,19 +1,14 @@
 # Chemistry · Chapter 2 Electrochemistry · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. A galvanic cell against a larger external potential (§2.1)
 
 - **Compartment 2026 · 56/7/1 · Q4 [1]: A galvanic cell functions like an electrolytic cell when : — A) E_cell = E_ext | B) E_cell > E_ext | C) E_ext > E_cell | D) E_cell = 0** (also in 2 other sets)
     - (C) **[1]**
-- 2025-5662-Q10: reserved for mocks: don't use
 - **Compartment 2025 · 56/B/S · Q32B(ii-d2) (VI paper) [1]: (b) (ii) Define Galvanic cell. What will happen if external potential applied becomes greater than E0_cell of galvanic cell ?**
     - A galvanic cell will turn to an electrolytic cell. **[1]**
-- 2024-5641-Q16: reserved for mocks: don't use
-- 2024-5641-Q30-b: reserved for mocks: don't use
-- **Compartment 2024 · 56/B/S · Q30(b) (VI paper) [1]: (b) When does a galvanic cell behave like an electrolytic cell ?**
-    - (b) E_ext. > E_cell **[1]**
 - **Board 2023 · 56/B · Q35B(iii) (VI paper) [1]: (b) (iii) What happens if external potential applied becomes greater than E0_cell of electrochemical cell ?**
     - (iii) Electrochemical cell will start working as an electrolytic cell / current will start flowing in opposite direction. **[1]**
 - **Compartment 2023 · 56/C/1 · Q14 [1]: A galvanic cell can behave as an electrolytic cell when : — A) E_cell = E_ext | B) E_cell > E_ext | C) E_cell = 0 | D) E_ext > E_cell** (also in 2 other sets)
@@ -25,10 +20,8 @@
     - (b) (i) Current will flow from Silver to Zinc /cathode to anode **[1]**
 - **Board 2026 · 56/3/1 · Q33B(ii-II) [1]: (b) (ii) Give reasons for the following : (II) Why is it necessary to use salt bridge in a galvanic cell ?** (also in 2 other sets)
     - (II) Because salt bridge completes the circuit / maintains electrical neutrality. **[1]**
-- 2025-5651-Q31A-ii-d1: reserved for mocks: don't use
 - **Compartment 2025 · 56/B/S · Q32B(ii-d1) (VI paper) [1]: (b) (ii) Define Galvanic cell. What will happen if external potential applied becomes greater than E0_cell of galvanic cell ?**
     - (ii) The cell which converts chemical energy directly into electrical energy. **[1]**
-- 2024-5641-Q30-a: reserved for mocks: don't use
 - **Board 2024 · 56/B · Q33A(i-1) (VI paper) [1]: (a) (i) Depict the galvanic cell in which the reaction Zn (s) + 2Ag^+ (aq) -> Zn^2+ (aq) + 2Ag (s) takes place. Further show : (1) which of the electrodes is negatively charged ?**
     - (i) Anode (Zn) *[note: the scheme labels the paper's (1) as (i)]* **[1]**
 - **Board 2024 · 56/B · Q33A(i-2) (VI paper) [1]: (a) (i) Depict the galvanic cell in which the reaction Zn (s) + 2Ag^+ (aq) -> Zn^2+ (aq) + 2Ag (s) takes place. Further show : (2) the carriers of the current in the cell.**
@@ -43,13 +36,9 @@
     - (c) (ii) Ni(s) + 2 Ag^+ (aq) -> Ni^2+ (aq) + 2 Ag(s) *[note: printed 1+1 in one cell beside the Nernst equation; OR printed inside the answer cell]* **[1]**
 - **Board 2023 · 56/1/1 · Q3 [1]: The correct cell to represent the following reaction is : Zn + 2Ag^+ -> Zn^2+ + 2Ag — A) 2Ag | Ag^+ || Zn | Zn^2+ | B) Ag^+ | Ag || Zn^2+ | Zn | C) Ag | Ag^+ || Zn | Zn^2+ | D) Zn | Zn^2+ || Ag^+ | Ag** (also in 1 other set)
     - (D) **[1]**
-- **Compartment 2023 · 56/C/1 · Q33A(i) [1]: (a) (i) A cell and its emf is given below : Pt (s) | H2 (g, 1 bar) | H^+ (aq, 1 M) || Cu^2+ (aq, 1M) | Cu (s) emf of the cell = +0.34 V. Write the reduction half-reaction at cathode.** (also in 2 other sets)
-    - (a) (i) Cu^2+ (aq) + 2 e^- -> Cu (s) **[1]**
 
 ## 3. Standard cell potential from the two electrode potentials (§2.2)
 
-- 2025-5611-Q02: reserved for mocks: don't use
-- 2025-5621-Q32B-a-i: reserved for mocks: don't use
 - **Compartment 2024 · 56/B/S · Q5 (VI paper) [1]: Consider the following standard electrode potential values : Fe^3+ + 1e^- -> Fe^2+; E0 = +0.77 V MnO4^- + 8H^+ + 5e^- -> Mn^2+ + 4H2O; E0 = +1.51 V What is the cell potential for the redox reaction ? — A) +2.28 V | B) -0.74 V | C) -2.28 V | D) +0.74 V**
     - (D) **[1]**
 - **Compartment 2024 · 56/S/1 · Q1 [1]: The standard electrode potential for Sn^4+/Sn^2+ couple is +0.15 V and for Cr^3+/Cr couple is -0.73 V. These two couples are connected to make an electrochemical cell. The redox reaction is spontaneous. The cell potential will be : — A) +0.88 V | B) +0.58 V | C) -0.88 V | D) -0.58 V** (also in 1 other set)
@@ -67,21 +56,16 @@
 
 ## 4. Standard electrode potentials: oxidising and reducing power (§2.2.1)
 
-- **Board 2026 · 56/1/1 · Q23A(ii) [1]: Answer the following : (ii) Two metals 'A' and 'B' have standard electrode potential values of -0.24 V and +0.80 V respectively. Which of these will liberate hydrogen gas from dil. H2SO4 ?** (also in 2 other sets)
-    - (ii) Metal 'A' **[1]**
 - **Compartment 2026 · 56/7/1 · Q12 [1]: Which of the following statements is true about a galvanic cell consisting of Cu and H2 electrodes ? [Given : E0(Cu^2+/Cu) = +0.34 V, E0(H^+/H2, Pt) = +0.00 V] — A) Oxidation occurs at copper electrode | B) Reduction occurs at H2 electrode | C) H2 is cathode and Cu is anode | D) H2 is anode and Cu is cathode** (also in 2 other sets)
     - (D) **[1]**
 - **Board 2026 · 56/B · Q3 (VI paper) [1]: The standard electrode potentials of three metals A, B and C are, respectively, +0.34 V, -1.18 V and -0.25 V. The correct order of reducing power of these metals is : — A) B > C > A | B) A > B > C | C) C > B > A | D) A > C > B**
     - (A) **[1]**
-- 2025-5621-Q32A-b: reserved for mocks: don't use
-- 2025-5651-Q31A-i: reserved for mocks: don't use
 - **Compartment 2025 · 56/S/1 · Q6 [1]: The standard electrode potential of 'A', 'B' and 'C' are + 0.68 V, - 2.54 V and - 0.50 V respectively. The order of their reducing power is : — A) A > B > C | B) A > C > B | C) B > C > A | D) C > B > A** (also in 1 other set)
     - (C) **[1]**
 - **Compartment 2025 · 56/S/2 · Q10 [1]: Silver nitrate is not stored in Zn vessel because : — A) Silver nitrate gets decomposed | B) Ag^+ gets reduced | C) Ag gets oxidised | D) Zn gets reduced**
     - (B) **[1]**
 - **Compartment 2025 · 56/S/3 · Q9 [1]: The standard electrode potentials of 'P', 'Q' and 'R' are - 0.50 V, + 0.68 V and - 2.54 V respectively. The order of their reducing power is : — A) R > P > Q | B) Q > P > R | C) Q > R > P | D) P < Q < R**
     - (A) **[1]**
-- 2024-5641-Q30A-c: reserved for mocks: don't use
 
 ## 5. Nernst equation: potential of a single electrode (§2.3)
 
@@ -93,13 +77,6 @@
     - (b) (ii) E_(Ag^+/(Ag) = E^theta_(Ag^+/(Ag) - (0.059/1) log([Ag]/[Ag^+]) **[0.5]**
     - E_(Ag^+/(Ag) = 0.80 - 0.059 log(1/(0.01)) *[note: the 0.5 is printed between the formula line and this line, nearer this one]* **[0.5]**
     - E_(Ag^+/(Ag) = 0.80 - 0.059 log 1e2; E_(Ag^+/(Ag) = 0.80 - 0.059 x 2 => E_(Ag^+/(Ag) = 0.80 - 0.118; E_(Ag^+/(Ag) = 0.682V *[note: the 1 is printed about half a line below the 0.682V line; the two lines above it have no mark of their own]* **[1]**
-- 2025-5611-Q31B-b: reserved for mocks: don't use
-- 2025-5661-Q31B-ii: reserved for mocks: don't use
-- 2024-5611-Q17: reserved for mocks: don't use
-- **Board 2023 · 56/4/1 · Q33B(ii) [2]: (b) (ii) Calculate the half-cell potential at 298 K for the reaction Zn^2+ + 2e^- -> Zn if [Zn^2+] = 0.1 M and E0(Zn^2+/Zn) = -0.76 V.** (also in 2 other sets)
-    - (ii) E(Zn^2+|Zn) = E0(Zn^2+/Zn) - (0.059/2) log (1/[Zn^2+]) **[0.5]**
-    - E(Zn^2+|Zn) = -0.76 V - (0.059/2) log (1/0.1) **[0.5]**
-    - E(Zn^2+|Zn) = -0.76 V - 0.0295 *[note: the minus sign and the 0 printed double-underlined]* = -0.7895 V **[1]**
 
 ## 6. Nernst equation: potential of a cell (§2.3)
 
@@ -117,12 +94,12 @@
     - 2 Cr(s) + 3Fe^2+(aq) -> 3 Fe(s) + 2Cr^3+(aq); E0_cell = E0_cathode - E0_anode = (-0.44) - (-0.74) V = 0.30 V **[0.5]**
     - E_cell = E0_cell - - (0.059/6) . log([Cr^3+]^2/[Fe^2+]^3) *[note: pasted picture]* *[note: sic; a second minus sign is printed after the first: E_cell = E0_cell - (0.059/6) log([Cr^3+]^2/[Fe^2+]^3)]* **[0.5]**
     - E_cell = 0.30 - (0.059/6) log([1e-1]^2/[1e-2]^3) *[note: pasted picture]* **[1]**
-    - = 0.30 - (0.059/6) log 1e4 = 0.30 - (0.059/6) x 4 *[note: pasted pictures]* = 0.30 - 0.236/6 = 0.30 - 0.0393 = 0.2606 V or 0.26 V (rounded down in the scheme, not a slip; exact: 0.30 - (0.059/6) x 4 = 0.30 - 0.03933 = 0.26067 V, 0.2607 V to four places) **[1]**
+    - = 0.30 - (0.059/6) log 1e4 = 0.30 - (0.059/6) x 4 *[note: pasted pictures]* = 0.30 - 0.236/6 = 0.30 - 0.0393 = 0.2606 V or 0.26 V *[note: rounded down in the scheme, not a slip; exact: 0.30 - (0.059/6) x 4 = 0.30 - 0.03933 = 0.26067 V, 0.2607 V to four places]* **[1]**
 - **Board 2026 · 56/5/2 · Q22 [3]: Calculate emf of the following cell at 298 K : Al (s) | Al^3+ (aq) (0.1 M) || Ni^2+ (aq) (0.01 M) | Ni (s) (Given : E0(Ni^2+/Ni) = -0.25 V, E0(Al^3+/Al) = -1.66 V, [log 10 = 1])**
     - E0_cell = (-0.25) - (-1.66) = 1.41 V *[note: E0_cell printed as a picture; no cell reaction printed; the 0.5 is printed a little below this line]* **[0.5]**
     - E_cell = E0_cell - (0.059/n) log([Al^3+]^2/[Ni^2+]^3) *[note: pasted picture; one minus sign; the 0.5 is printed level with the foot of the picture, above the next line, which has its own 1]* **[0.5]**
     - E_cell = 1.41 - (0.059/6) log([1e-1]^2/[1e-2]^3) **[1]**
-    - = 1.41 - (0.059/6) log(1e4) = 1.41 - (0.059/6) x 4 log 10 = 1.41 - 0.039 = 1.371 V (rounded in the scheme, not a slip; exact: 1.41 - 0.03933 = 1.37067 V) **[1]**
+    - = 1.41 - (0.059/6) log(1e4) = 1.41 - (0.059/6) x 4 log 10 = 1.41 - 0.039 = 1.371 V *[note: rounded in the scheme, not a slip; exact: 1.41 - 0.03933 = 1.37067 V]* **[1]**
 - **Board 2026 · 56/5/3 · Q22 [3]: Calculate emf of the following cell at 298 K : Zn (s) | Zn^2+ (aq) (0.1 M) || Ag^+ (aq) (0.01 M) | Ag (s) (Given : E0(Zn^2+/Zn) = -0.76 V, E0(Ag^+/Ag) = +0.80 V, [log 10 = 1])**
     - E0_cell = E0_cathode - E0_anode; 0.80 - (- 0.76) = 1.56V *[note: the E0 relation is a picture; no cell reaction printed; the 0.5 is printed a little above the '0.80 - (- 0.76)' line]* **[0.5]**
     - E_cell = E0_cell - (0.059/n) log([Zn^2+]/[Ag^+]^2) *[note: pasted picture; one minus sign; the 0.5 is printed level with the foot of the picture, above the next line, which has its own 1]* **[0.5]**
@@ -136,25 +113,10 @@
     - (b) (i) E_(cell) = E0_(cell) - (0.059/n) log([Cu^2+]/[Mg^2+]) *[note: sic; for Mg(s) + Cu^2+ -> Mg^2+ + Cu(s) the quotient is [Mg^2+]/[Cu^2+], as the paper's EQ-2026C-56B7-008]* *[note: the 1 is printed level with the top of the fraction]* **[1]**
     - = 2.71 - (0.059/2) log([0.001M]/[0.01M]) *[note: sic; [Mg^2+]/[Cu^2+] = 0.01/0.001 = 10]* *[note: the 1 is printed level with the top of this line]* **[1]**
     - = 2.71 - (0.059/2) log[1e-1]; = 2.71 + 0.0295; = 2.7395 V *[note: sic; E_cell = 2.71 - (0.059/2) log(0.01/0.001) = 2.71 - 0.0295 = 2.6805 V]* *[note: the 1 is printed between 'log[1e-1]' and '= 2.71 + 0.0295']* **[1]**
-- 2025-5611-Q31A-a: reserved for mocks: don't use
-- 2025-5621-Q32B-b: reserved for mocks: don't use
-- 2025-5641-Q23: reserved for mocks: don't use
-- 2025-5642-Q24: reserved for mocks: don't use
-- 2025-5643-Q28: reserved for mocks: don't use
-- 2025-5651-Q31A-ii-d2: reserved for mocks: don't use
-- 2025-5661-Q31A-i: reserved for mocks: don't use
-- 2025-5671-Q33A-i: reserved for mocks: don't use
 - **Compartment 2025 · 56/B/S · Q32A(i) (VI paper) [3]: (a) (i) Calculate emf of the following cell at 25 deg C : Sn | Sn^2+ (0.001 M) || H^+ (0.01 M) | H2(g) (1 bar), Pt(s) E0(Sn^2+/Sn) = -0.14 V, E0(H^+/H2,Pt) = 0.00 V [Given : log 10 = 1]**
     - (a) (i) E_Cell = E0_Cell - (0.059/2) log(|Sn^2+|/|H^+|^2) *[note: concentrations printed between vertical bars]* **[1]**
     - = +0.14 - (0.059/2) log(|1e-3|/|1e-2|^2) **[1]**
     - = 0.14 - (0.059/2) log 10 = 0.14 - 0.0295 = 0.11 V (Deduct 0.5 mark for no or incorrect unit) *[note: the 1 is printed beside the bold penalty line, just below 0.11 V; rounded in the scheme, not a slip; exact: 0.1105 V]* **[1]**
-- **Compartment 2025 · 56/S/1 · Q24 [3]: Calculate emf of the following cell at 298 K : Mg(s)|Mg^2+ (0.001 M)||Cu^2+ (0.0001 M)|Cu(s) Given : E0_cell = 2.71 V, log 10 = 1** (also in 2 other sets)
-    - E_cell = E0_cell - (0.059/2) log([Mg^2+]/[Cu^2+]) **[1]**
-    - E_cell = 2.71 - (0.059/2) log([0.001]/[0.0001]) **[1]**
-    - E_cell = 2.71 - (0.059/2) log 10; E_cell = 2.71 - 0.0295; E_cell = 2.68 V (Deduct 0.5 mark for no or incorrect unit) *[note: the first two lines have no mark of their own; the 1 is printed beside E_cell = 2.68 V; rounded in the scheme, not a slip; exact: 2.6805 V]* **[1]**
-- 2024-5621-Q27: reserved for mocks: don't use
-- 2024-5631-Q31A-i: reserved for mocks: don't use
-- 2024-5641-Q23: reserved for mocks: don't use
 - **Board 2024 · 56/5/1 · Q25 [3]: Calculate the emf of the following cell : Ni(s) + 2Ag^+(0.01 M) -> Ni^2+ (0.1 M) + 2Ag(s) Given that E0_cell = 1.05 V, log 10 = 1** (also in 2 other sets)
     - E0_cell=1.05 V; E_cell=1.05 - (0.059/2) log ([Ni]^2+/[Ag+]^2) *[note: the first line has no mark of its own; charges printed outside the bracket of Ni and inside the bracket of Ag; the 1 is printed beside the E_cell line]* **[1]**
     - =1.05 - 0.059/2 log ((0.1)/(0.01)^2) **[1]**
@@ -168,24 +130,15 @@
 - **Board 2023 · 56/3/1 · Q35(a) [3]: (a) Calculate the emf of the following cell at 25 deg C : Zn (s) | Zn^2+ (0.1 M) || H^+ (0.01 M) | H2 (g) (1 bar), Pt (s) [Given : E0(Zn^2+/Zn) = -0.76 V, E0(H^+/H2) = 0.00 V, log 10 = 1]** (also in 2 other sets)
     - (a) E_cell = E0_cell - (0.059/2) log ([Zn^2+]/[H^+]^2) **[1]**
     - = 0.76 V - (0.059/2) log ([0.1]/[0.01]^2) = 0.76 V - (0.059/2) log 1e3 **[1]**
-    - = 0.76 V - (0.059 x 3)/2; E_cell = 0.671 V (Deduct 0.5 mark for no or incorrect unit) (rounded in the scheme, not a slip; exact: 0.6715 V) **[1]**
-- **Board 2023 · 56/4/1 · Q33A(i) [3]: (a) (i) Calculate the emf of the following cell at 298 K : Al (s) | Al^3+ (0.001 M) || Ni^2+ (0.1 M) | Ni (s) [Given : E0(Al^3+/Al) = -1.66 V, E0(Ni^2+/Ni) = -0.25 V, log 10 = 1]** (also in 2 other sets)
-    - (a) (i) E_cell = E0_cell - (0.059/6) log ([Al^3+]^2/[Ni^2+]^3) **[1]**
-    - E_cell = [-0.25 + 1.66] - (0.059/6) log ([0.001]^2/[0.1]^3) = 1.41 - (0.059/6) log 1e(-6+3) *[note: printed as ten to the power -6+3]* **[1]**
-    - = 1.41 + (0.059/6) x 3 = 1.41 + 0.0295 = 1.4395 V (Deduct 0.5 mark for no or incorrect unit) **[1]**
+    - = 0.76 V - (0.059 x 3)/2; E_cell = 0.671 V (Deduct 0.5 mark for no or incorrect unit) *[note: rounded in the scheme, not a slip; exact: 0.6715 V]* **[1]**
 - **Board 2023 · 56/5/1 · Q19B [2]: (b) Calculate the emf of the following cell at 298 K : Fe(s) | Fe^2+ (0.01M) || H^+(1M) | H2(g) (1 bar), Pt(s) Given E0_Cell = 0.44 V.** (also in 2 other sets)
     - (b) E_cell = E0_cell - (0.059/2) log ([Fe^2+ (aq)]/[H^+ (aq.)]^2) **[0.5]**
     - = 0.44 - (0.059/2) log ((0.01)/(1)^2) **[1]**
     - = 0.44 - (0.059/2) log 1e-2 *[note: printed with no mark of its own]* = 0.499 V **[0.5]**
 - **Board 2023 · 56/B · Q35A(i) (VI paper) [3]: (a) (i) Calculate E0_cell for the following reaction at 298 K : 2Al (s) + 3Cu^2+ (0.01 M) -> 2Al^3+ (0.01 M) + 3Cu (s) Given : E_cell = 1.98 V, log 10 = 1**
-    - (i) E_cell = E0_cell - (0.059/6) log ([Al^3+]^2/[Cu^2+]^3) (the scheme prints no (a) label) **[1]**
+    - (i) E_cell = E0_cell - (0.059/6) log ([Al^3+]^2/[Cu^2+]^3) *[note: the scheme prints no (a) label]* **[1]**
     - 1.98 V = E0_cell - (0.059/6) log ([1e-2]^2/[1e-2]^3) **[1]**
-    - 1.98 V = E0_cell - (0.059/6) log 1e2; 1.98 = E0_cell - 0.059/3; 1.98 = E0_cell - 0.0196 V; E0_cell = 1.98 + 0.0196 *[note: printed with no marks of their own]*; E0_cell = 1.9996 V (rounded in the scheme, not a slip: 0.059/3 = 0.019667 written 0.0196; exact: 1.99967 V) **[1]**
-- **Compartment 2023 · 56/C/1 · Q33A(iii) [3]: (a) (iii) Calculate emf of the given cell : Mg (s) | Mg^2+ (0.1 M) || Cu^2+ (1.0e-3 M) | Cu (s) Given : E0(Cu^2+/Cu) = +0.34 V, E0(Mg^2+/Mg) = -2.37 V (log 100 = 2)** (also in 2 other sets)
-    - (iii) E_cell = (E0_cathode - E0_anode) - (0.059/2) log([Mg^2+]/[Cu^2+]) **[1]**
-    - E_cell = 0.34 - (-2.37) - (0.059/2) log([1e-1]/[1e-3]) **[0.5]**
-    - E_cell = 2.71 - (0.059/2) log 1e2; E_cell = 2.71 - (0.059/2) x 2 log 10; E_cell = 2.71 - 0.059 *[note: the 0.5 is printed between the first two of these lines; the other two have no mark of their own]* **[0.5]**
-    - E_cell = 2.65 V (Deduct 0.5 mark, if no or incorrect unit) **[1]**
+    - 1.98 V = E0_cell - (0.059/6) log 1e2; 1.98 = E0_cell - 0.059/3; 1.98 = E0_cell - 0.0196 V; E0_cell = 1.98 + 0.0196 *[note: printed with no marks of their own]*; E0_cell = 1.9996 V *[note: rounded in the scheme, not a slip: 0.059/3 = 0.019667 written 0.0196; exact: 1.99967 V]* **[1]**
 
 ## 7. How concentration changes the cell potential (§2.3)
 
@@ -193,38 +146,29 @@
     - I. a) Cell potential from the Nernst equation increases when the reaction quotient Q=[Zn^2+][Cu^2+] *[note: sic; Q = [Zn^2+]/[Cu^2+]]* decreases. In experiment 4, [Zn^2+]=0.01 M (very low) and [Cu^2+]=1.00 M (high), so Qc is very small , log Qc is very negative , the -0.0591/2 log Q term is positive and large, giving the highest E. **[1]**
 - **Board 2026 · 56/4/1 · Q9 [1]: Consider the following cell at 298 K : Mg(s) | Mg^2+(1.0 M) || Cu^2+(1.0 M) | Cu(s) How can we increase the emf of the cell using the same substances ? — A) By decreasing only the [Mg^2+] to 0.1 M | B) By decreasing only the [Cu^2+] to 0.1 M | C) By increasing both [Mg^2+] and [Cu^2+] to 2.0 M | D) By increasing only the [Mg^2+] to 2.0 M** (also in 2 other sets)
     - (A) **[1]**
-- 2025-5641-Q01: reserved for mocks: don't use
-- 2025-5642-Q09: reserved for mocks: don't use
 
 ## 8. Equilibrium constant from the standard cell potential (§2.3.1)
 
-- **Board 2026 · 56/1/1 · Q23A(i) [1]: Answer the following : (i) Why is the Equilibrium Constant (K_c) related to E0_cell and not to E_cell ?** (also in 2 other sets)
-    - (i) Because at equilibrium, E_cell = 0 **[1]**
 - **Board 2026 · 56/3/1 · Q33A(iii) [1]: (a) (iii) Equilibrium constant (K_c) is related to E0_cell, but not to E_cell. Why ?** (also in 2 other sets)
     - (iii) Because E0_cell is a constant value, whereas E_cell becomes zero at equilibrium. **[1]**
 - **Board 2026 · 56/4/1 · Q33A(i) [2]: (a) (i) Calculate E0_cell for the following reaction which is at equilibrium : Cu(s) + 2Ag^+(aq) <=> Cu^2+(aq) + 2Ag(s) Equilibrium constant (K_c) for the cell is 1e15. [Given : log 10 = 1]** (also in 2 other sets)
     - (a)(i) E0_(cell) = (0.059/n) log K_c **[0.5]**
     - E0_(cell) = (0.059/2) log(1e15) *[note: the 0.5 is printed midway between the formula line and this line]* **[0.5]**
     - E0_(cell) = (0.059/2)(15 log 10) => E0_(cell) = (0.059V/2) x 15; E0_(cell) = 0.0295 x 15 = 0.4425 V *[note: the 1 is printed between these two lines, nearer the second]* **[1]**
-- **Compartment 2023 · 56/C/1 · Q33B(iii) [3]: (b) (iii) Calculate log K_c for the following reaction at 298 K : Zn (s) + Cu^2+ (aq) <=> Zn^2+ (aq) + Cu (s) Given : E0(Zn^2+/Zn) = -0.76 V, E0(Cu^2+/Cu) = +0.34 V** (also in 2 other sets)
-    - (iii) log K_c = n E0_cell/0.059 **[1]**
-    - E0_cell = 0.34 - (-0.76) V = 1.10 V **[0.5]**
-    - n = 2; log K_c = (2 x 1.10)/0.059 *[note: the 0.5 is printed beside the log K_c line]* **[0.5]**
-    - = 37.22 *[note: sic; (2 x 1.10)/0.059 = 37.29]* **[1]**
 
 ## 9. Gibbs energy of the cell reaction (§2.3.2)
 
 - **Board 2026 · 56/1/1 · Q33A [5]: Calculate emf and Delta G for the following cell at 298 K : Mg(s) / Mg^2+(0.01 M) // Ag^+(0.001 M) / Ag(s) Given : E0(Mg^2+/Mg) = -2.37 V E0(Ag^+/Ag) = +0.80 V [1 F = 96500 C mol^-1, log 10 = 1]** (also in 2 other sets)
     - E_cell = E0_cell - (0.059/2) log([Mg^2+]/[Ag^+]^2) **[1]**
     - = [0.80 + 2.37] - (0.059/2) log([0.01]/[0.001]^2) **[1]**
-    - = 3.17 - (0.059/2) log(1e4) = 3.17 - (0.059/2) x 4 (the 2 and the 4 struck through, 2 written beside the 4) = 3.17 - 0.118 = 3.052 V **[1]**
+    - = 3.17 - (0.059/2) log(1e4) = 3.17 - (0.059/2) x 4 *[note: the 2 and the 4 struck through, 2 written beside the 4]* = 3.17 - 0.118 = 3.052 V **[1]**
     - Delta G = -nFE_cell = -2 x 96500 x 3.052 *[note: the 0.5 is printed beside the second of these two lines]* **[0.5]**
     - = -589036 J mol^-1 **[0.5]**
     - = Or -589.036 kJ mol^-1 **[1]**
 - **Board 2026 · 56/1/1 · Q33B [5]: For the reaction : 2AgCl(s) + H2(g) (0.4 atm) -> 2Ag(s) + 2H^+(0.1 M) + 2Cl^-(0.2 M) Calculate emf of the cell at 25 deg C. Given : Delta G0 = -43500 J mol^-1 [log 10 = 1, 1 F = 96500 C mol^-1]** (also in 2 other sets)
     - Delta G0 = -nF E0_cell **[0.5]**
     - -43500 = -2 x 96500 x E0_cell **[1]**
-    - E0_cell = 0.225 V (rounded in the scheme, not a slip; exact: 43500/(2 x 96500) = 0.2254 V) **[0.5]**
+    - E0_cell = 0.225 V *[note: rounded in the scheme, not a slip; exact: 43500/(2 x 96500) = 0.2254 V]* **[0.5]**
     - E_cell = E0_cell - (0.059/2) log(([H^+]^2 [Cl^-]^2)/P_H2) **[1]**
     - = 0.225 - (0.059/2) log(([0.1]^2 [0.2]^2)/0.4) = 0.225 - (0.059/2) log(1e-3) **[1]**
     - = 0.225 + (0.059/2) x 3 = 0.225 + 0.0885 = 0.3135 V **[1]**
@@ -241,10 +185,6 @@
     - (ii) DeltaG0 = - nFE0_cell *[note: the '=' and the '-' printed at superscript height]* **[0.5]**
     - = - 2 x 96500 x 1.1 **[0.5]**
     - =212300 J mol^-1 = 212.3 kJ mol^-1 *[note: the second '=' printed at superscript height]* *[note: sic; no minus sign printed: Delta_r G0 = -2 x 96500 x 1.1 = -212300 J mol^-1 = -212.3 kJ mol^-1, as the line above]* **[1]**
-- 2025-5612-Q23: reserved for mocks: don't use
-- 2025-5613-Q23: reserved for mocks: don't use
-- 2025-5621-Q32A-a: reserved for mocks: don't use
-- 2025-5671-Q33B-ii: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q12 (VI paper) [1]: Delta_r G0 and E0_cell for a spontaneous reaction will respectively be — A) positive and positive | B) positive and negative | C) negative and positive | D) negative and negative**
     - (C) **[1]**
 - **Board 2025 · 56/B · Q27 (VI paper) [3]: Calculate Delta_r G0 and log K_C for the following cell at 25 deg C : Zn/Zn^2+ || Cd^2+/Cd Given that : E0(Zn^2+/Zn) = -0.76 V, E0(Cd^2+/Cd) = 0.40 V (sic) 1 F = 96500 C mol^-1.**
@@ -254,7 +194,6 @@
     - log Kc = n E0_cell/0.059 *[note: a stray dot printed over the E]* **[0.5]**
     - = (2 x 1.16)/0.059 **[0.5]**
     - = 39.322 **[0.5]**
-- 2024-5631-Q31B-i: reserved for mocks: don't use
 - **Compartment 2024 · 56/B/S · Q30(a) (VI paper) [1]: (a) Predict whether the reaction is spontaneous or non-spontaneous if E0_cell is positive ?**
     - (a) Spontaneous reaction. **[1]**
 - **Compartment 2024 · 56/S/1 · Q32B(ii) [2]: (b) (ii) Calulate (sic) Delta G0 of the following cell at 25 deg C : Zn (s) | Zn^2+(aq) || Cu^2+ (aq) | Cu (s) Given : E0(Zn^2+/Zn) = -0.76 V, E0(Cu^2+/Cu) = +0.34 V, 1 F = 96500 C mol^-1** (also in 2 other sets)
@@ -290,8 +229,6 @@
     - log K_c = n E0_(cell)/0.059 *[note: pasted picture]* **[0.5]**
     - log K_c = (2 x 1.05)/0.059 *[note: pasted picture]* **[0.5]**
     - = 35.59 (bold) **[0.5]**
-- **Compartment 2023 · 56/C/1 · Q33A(ii) [1]: (a) (ii) How is standard Gibbs energy for a reaction related to equilibrium constant ?** (also in 2 other sets)
-    - (ii) Delta_r G0 = -RT ln K *[note: pasted picture]* **[1]**
 
 ## 10. Conductivity and molar conductivity: meaning and units (§2.4)
 
@@ -303,7 +240,7 @@
     - (b) Conductivity of a solution at a given concentration is the conductance of the volume V of solution containing one mole of electrolyte kept between two electrodes with area of cross section A and distance of unit length. **[1]**
 - **Board 2026 · 56/5/3 · Q18(b-d1) [0.5]: (b) Define conductivity. Why is direct current (DC) not used for the measurement of resistance of an ionic solution ?**
     - (b) The conductivity of a solution at any given concentration is the conductance of one unit volume of solution kept between two platinum electrodes with unit area of cross section and at a distance of unit length / The inverse of resistivity is called conductivity. *[note: no mark of its own beside it: printed 0.5+0.5 in one cell beside the next line, 'DC changes the composition of the solution.', at the foot of (b); one half for each of the two demands of (b)]* **[0.5]**
-- **Board 2026 · 56/B · Q23(d1) (VI paper) [2]: Define conductivity and molar conductivity for a solution of an electrolyte.**
+- **Board 2026 · 56/B · Q23 (part 1) (VI paper) [2]: Define conductivity and molar conductivity for a solution of an electrolyte.**
     - Conductance of one unit volume of solution kept between two platinum electrodes with unit area of cross section and at a distance of unit length. **[1]**
     - Molar conductivity is the conductivity observed in 1 molar solution **[1]**
 - **Compartment 2026 · 56/B/7 · Q33A(i-I) (VI paper) [1]: (a) (i) Define the following terms : (I) Conductivity**
@@ -312,8 +249,7 @@
     - (II) Conductivity observed in 1M solution. *[note: no mark is printed at this line's height: the 1 printed just below the last line of (I), 'section and separated by unit length.', about 3 mm above (II), is read as this part's, since (I) has its own 1 beside its first line and (I) to (III) share the paper's 3]* **[1]**
 - **Compartment 2026 · 56/B/7 · Q33B(ii-II) (VI paper) [1]: (b) (ii) Define the following terms : (II) Ionic conductance**
     - (II) The conductance of electricity by ions present the solutions. *[note: no mark is printed at this line's height: the 1 printed beside the second line of (I), after the '/', about 5 mm above (II), is read as this part's, since (I) has its own 1 beside its first line, the line after '/' is an alternative, and (I) and (II) share the paper's 2]* **[1]**
-- 2025-5661-Q31B-iii: reserved for mocks: don't use
-- **Board 2024 · 56/B · Q23(d1) (VI paper) [2]: Define conductivity and molar conductivity for the solution of an electrolyte. Discuss their variation with concentration.**
+- **Board 2024 · 56/B · Q23 (part 1) (VI paper) [2]: Define conductivity and molar conductivity for the solution of an electrolyte. Discuss their variation with concentration.**
     - The conductivity of a solution at any given concentration is the conductance of one unit volume of solution kept between two platinum electrodes with unit area of cross section and at a distanceof unit length. / Conductance of 1 cm^3 of an electrolytic solution. **[1]**
     - Molar conductivity of a solution at a given concentration is the conductance of the volume V of solution containing one mole of electrolyte kept between two electrodes with area of cross section A and distance of unit length. **[1]**
 - **Board 2023 · 56/2/3 · Q8 [1]: Which of the following relations is incorrect ? — A) R = (1/k)(l/a) | B) G = k(a/l) | C) G = k(l/a) | D) Lambda_m = k/c**
@@ -327,14 +263,8 @@
     - (a) DC can change the composition of the solution. **[1]**
 - **Board 2026 · 56/5/3 · Q18(b-d2) [0.5]: (b) Define conductivity. Why is direct current (DC) not used for the measurement of resistance of an ionic solution ?**
     - DC changes the composition of the solution. *[note: printed 0.5+0.5 in one cell beside this line; one half for this reason, the other for the definition above, SA-2026-5653-Q18-b-d1-01]* **[0.5]**
-- 2025-5623-Q23-c: reserved for mocks: don't use
-- 2025-5651-Q13: reserved for mocks: don't use
-- 2025-5663-Q09: reserved for mocks: don't use
-- 2025-5673-Q03: reserved for mocks: don't use
 - **Compartment 2025 · 56/S/1 · Q1 [1]: A conductivity cell contains electrodes made up of : — A) Silver | B) Copper | C) Platinum | D) Zinc** (also in 1 other set)
     - (C) **[1]**
-- **Board 2023 · 56/2/1 · Q20A(ii) [1]: (a) Give reasons : (ii) In the experimental determination of electrolytic conductance, Direct Current (DC) is not used.** (also in 2 other sets)
-    - (ii) Because DC changes the composition of the electrolytic solution. **[1]**
 
 ## 12. Resistance, cell constant and conductivity: numericals (§2.4.1)
 
@@ -361,11 +291,6 @@
 - **Compartment 2026 · 56/7/3 · Q27(a) [1]: Conductivity of 2.5e-4 M methanoic acid solution is 5.25e-5 S cm^-1. (a) Calculate its molar conductivity.**
     - Lambda_m = (k x 1000)/Concentration **[0.5]**
     - = (5.25e-5 x 1000)/(2.5e-4) = 210 S cm^2 mol^-1 *[note: the 0.5 is printed between the denominator 2.5e-4 and '= 210 S cm^2 mol^-1', about midway]* **[0.5]**
-- 2025-5621-Q23: reserved for mocks: don't use
-- 2025-5661-Q31B-i: reserved for mocks: don't use
-- 2024-5611-Q22: reserved for mocks: don't use
-- 2024-5621-Q33A-i: reserved for mocks: don't use
-- 2024-5623-Q09: reserved for mocks: don't use
 - **Board 2024 · 56/5/1 · Q21 [2]: Resistance of a conductivity cell filled with 0.2 mol L^-1 KCl solution is 200 ohm. If the resistance of the same cell when filled with 0.05 mol L^-1 KCl solution is 620 ohm, calculate the conductivity and molar conductivity of 0.05 mol L^-1 KCl solution. The conductivity of 0.2 mol L^-1 KCl solution is 0.0248 S cm^-1.** (also in 2 other sets)
     - Cell constant = G* = conductivity x resistance= 0.0248 S/cm x 200 ohm = 4.96 cm^-1 **[0.5]**
     - Conductivity of 0.05 mol L^-1 KCl solution = cell constant / resistance =* G/R=4.96/620= 0.008 S cm^-1 *[note: the asterisk printed after "=", for G*/R; the 0.5 is printed beside the second line]* **[0.5]**
@@ -377,38 +302,32 @@
     - Conductivity: k = 1/rho *[note: k printed for the conductivity kappa; the 0.5 is printed between "Conductivity:" and this line]* **[0.5]**
     - = 1/90; k = 0.011 ohm^-1 cm^-1 or 0.011 S cm^-1 **[0.5]**
     - Molar Conductivity: Lambda_m = (k/c) X 1000 S cm^2 mol^-1 **[0.5]**
-    - = (0.011/0.05) X 1000 = 220 ohm^-1 cm^2 mol^-1 or 220 S cm^2 mol^-1 (rounded in the scheme, not a slip: from the rounded k = 0.011; with k = 1/90: 222.2 S cm^2 mol^-1) **[0.5]**
+    - = (0.011/0.05) X 1000 = 220 ohm^-1 cm^2 mol^-1 or 220 S cm^2 mol^-1 *[note: rounded in the scheme, not a slip: from the rounded k = 0.011; with k = 1/90: 222.2 S cm^2 mol^-1]* **[0.5]**
 - **Compartment 2024 · 56/S/2 · Q27 [3]: The electrical resistance of a column of 0.05 M KOH solution of cell constant 60 cm^-1 is 5.4e3 ohm. Calculate its resistivity, conductivity and molar conductivity.**
     - R = rho (l/A) *[note: printed with no mark of its own]*; Resistivity: rho = R (A/l) **[0.5]**
     - rho = 5.4e3/60; rho = 0.09e3 ohm cm or 90 ohm cm *[note: the 0.5 is printed beside the second of these two lines]* **[0.5]**
     - Conductivity: k = 1/rho *[note: k printed for the conductivity kappa; the 0.5 is printed between "Conductivity:" and this line]* **[0.5]**
     - = 1/90; k = 0.011 ohm^-1 cm^-1 or 0.011 S cm^-1 **[0.5]**
     - Molar Conductivity: Lambda_m = (k/c) X 1000 **[0.5]**
-    - = (0.011/0.05) X 1000 = 220 ohm^-1 cm^2 mol^-1 or 220 S cm^2 mol^-1 (rounded in the scheme, not a slip: from the rounded k = 0.011; with k = 1/90: 222.2 S cm^2 mol^-1) **[0.5]**
+    - = (0.011/0.05) X 1000 = 220 ohm^-1 cm^2 mol^-1 or 220 S cm^2 mol^-1 *[note: rounded in the scheme, not a slip: from the rounded k = 0.011; with k = 1/90: 222.2 S cm^2 mol^-1]* **[0.5]**
 - **Board 2023 · 56/1/1 · Q20B [2]: (b) The electrical resistance of a column of 0.05 mol L^-1 NaOH solution of diameter 1 cm and length 50 cm is 5.55e3 ohm. Calculate the conductivity.** (also in 2 other sets)
     - A = pi r^2 = 3.14 x (0.5)^2 = 0.785 cm^2, l = 50 cm *[note: printed with no mark of its own]*; k = l/(R x A) **[0.5]**
     - = 50/(0.785 x (5.55e3)) **[1]**
-    - = 11.47e-3 S cm^-1 (rounded in the scheme, not a slip; exact with A = 0.785 cm^2: 1.148e-2 S cm^-1; with A = pi x (0.5)^2: 1.147e-2 S cm^-1) **[0.5]**
+    - = 11.47e-3 S cm^-1 *[note: rounded in the scheme, not a slip; exact with A = 0.785 cm^2: 1.148e-2 S cm^-1; with A = pi x (0.5)^2: 1.147e-2 S cm^-1]* **[0.5]**
 
 ## 13. Conductivity and molar conductivity on dilution (§2.4.2)
 
 - **Board 2026 · 56/1/3 · Q9 [1]: How the conductivity varies on decreasing concentration for both weak and strong electrolytes ? — A) It increases for weak electrolyte and decreases for strong electrolyte. | B) It decreases for weak electrolyte and increases for strong electrolyte. | C) It increases for both weak and strong electrolytes. | D) It decreases for both weak and strong electrolytes.**
     - (D) **[1]**
-- **Board 2026 · 56/B · Q23(d2) (VI paper) [1]: Why does the conductivity of a solution decrease with decrease in concentration ?**
+- **Board 2026 · 56/B · Q23 (part 2) (VI paper) [1]: Why does the conductivity of a solution decrease with decrease in concentration ?**
     - Due to decrease in number of ions per unit volume. **[1]**
-- 2025-5611-Q31A-b-ii: reserved for mocks: don't use
-- 2025-5651-Q18: reserved for mocks: don't use
-- 2025-5661-Q24-c: reserved for mocks: don't use
 - **Board 2024 · 56/5/1 · Q11 [1]: Dilution affects both conductivity as well as molar conductivity. Effect of dilution on both is as follows : — A) both increase with dilution. | B) both decrease with dilution. | C) conductivity increases whereas molar conductivity decreases on dilution. | D) conductivity decreases whereas molar conductivity increases on dilution.** (also in 1 other set)
     - (D) **[1]**
 - **Board 2024 · 56/5/2 · Q9 [1]: Dilution affects both molar conductivity as well as conductivity. Effect of dilution on both is — A) molar conductivity decreases whereas conductivity increases on dilution. | B) molar conductivity increases whereas conductivity decreases on dilution. | C) both decrease with dilution. | D) both increase with dilution.**
     - (B) **[1]**
-- **Board 2024 · 56/B · Q23(d2) (VI paper) [1]: Define conductivity and molar conductivity for the solution of an electrolyte. Discuss their variation with concentration.**
-    - Conductivity decreases with decrease in concentration whereas molar conductivity increases with decrease in concentration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-    - Conductivity decreases with decrease in concentration whereas molar conductivity increases with decrease in concentration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2024 · 56/B · Q23 (part 2) (VI paper) [1]: Define conductivity and molar conductivity for the solution of an electrolyte. Discuss their variation with concentration.**
+    - Conductivity decreases with decrease in concentration whereas molar conductivity increases with decrease in concentration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
 - **Board 2023 · 56/2/1 · Q8 [1]: Which of the following solutions of KCl will have the highest value of molar conductivity ? — A) 0.01 M | B) 1 M | C) 0.5 M | D) 0.1 M** (also in 1 other set)
-    - (A) **[1]**
-- **Board 2023 · 56/2/1 · Q16 [1]: Assertion (A): Conductivity decreases with decrease in concentration of electrolyte. Reason (R): Number of ions per unit volume that carry the current in a solution decreases on dilution.** (also in 1 other set)
     - (A) **[1]**
 - **Board 2023 · 56/2/3 · Q16 [1]: Assertion (A): Molar conductivity decreases with increase in concentration. Reason (R): When concentration approaches zero, the molar conductivity is known as limiting molar conductivity.**
     - (B) **[1]**
@@ -434,10 +353,10 @@
     - 3.2 = 0.100A; A = 3.2/0.100; A = 32.0 S cm^2 mol^-1 M^(-1/2) **[0.5]**
     - Now substitute A into (1) to get Lambda0_m: 123.9 = Lambda0_m - 32 (0.100); Lambda0_m = 123.9 + 3.2 **[0.5]**
     - Lambda0_m = 127.1 S cm^2 mol^-1 **[0.5]**
-- **Board 2026 · 56/3/1 · Q23(d2) [2]: With the help of a curve, explain why it is not easy to determine Lambda0_m for weak electrolytes by extrapolating the concentration - molar conductivity curve, as it is for strong electrolytes.** (also in 2 other sets)
+- **Board 2026 · 56/3/1 · Q23 (part 2) [2]: With the help of a curve, explain why it is not easy to determine Lambda0_m for weak electrolytes by extrapolating the concentration - molar conductivity curve, as it is for strong electrolytes.** (also in 2 other sets)
     - Graph *[note: drawn, no text layer]*: y axis labelled Lambda°_m (upper) and Lambda_m, x axis sqrt(C) with an arrow; 'Strong electrolyte': a straight line falling from Lambda°_m on the y axis; 'Weak electrolyte': a curve falling steeply from the top next to the y axis and flattening out **[1]**
     - Because for weak electrolyte, on extrapolation, the curve runs parallel to the y-axis and does not intercept as strong electrolyte does. **[1]**
-- **Compartment 2025 · 56/B/S · Q22(d2) (VI paper) [2]: State Kohlrausch's Law of independent migration of ions. Solutions of two electrolytes 'A' and 'B' are diluted. The limiting molar conductivity (sic) of 'B' increases 2.5 times while that of 'A' increases 25 times. Which of the two is a strong electrolyte ? Justify your answer.**
+- **Compartment 2025 · 56/B/S · Q22 (part 2) (VI paper) [2]: State Kohlrausch's Law of independent migration of ions. Solutions of two electrolytes 'A' and 'B' are diluted. The limiting molar conductivity (sic) of 'B' increases 2.5 times while that of 'A' increases 25 times. Which of the two is a strong electrolyte ? Justify your answer.**
     - 'B' is a strong electrolyte. *[note: the 1 is printed midway between 'contributions of cation and anion.' and this line]* **[1]**
     - On dilution, there is a slight increase in the number of ions of strong electrolytes. *[note: the 1 is printed just below this line]* **[1]**
 - **Compartment 2025 · 56/S/1 · Q18 [2]: Visha diluted the solutions of two electrolytes 'A' and 'B'. She observed that Lambda_m of 'A' increased 28 times whereas Lambda_m of 'B' increased 1.8 times. Which of the two is a strong electrolyte ? Justify your answer by graphically explaining the behaviour of 'A' and 'B'.**
@@ -454,9 +373,6 @@
 - **Board 2023 · 56/1/1 · Q20A [2]: (a) On diluting two electrolytes 'A' and 'B', the Lambda_m of 'A' increases 25 times while that of 'B' increases by 1.5 times. Which of the two electrolytes is strong ? Justify your answer graphically.** (also in 1 other set)
     - 'B' is a strong electrolyte. **[1]**
     - Graph *[note: pasted picture]*: Lambda_m (y-axis) against c^(1/2) (x-axis), origin 0; A (Weak electrolyte): steep curve falling towards the c^(1/2) axis; B (Strong Electrolyte): straight line falling slowly **[1]**
-- **Board 2023 · 56/4/1 · Q33A(ii) [2]: (a) (ii) With the help of a graph explain why it is not possible to determine Lambda0_m for a weak electrolyte by extrapolating the molar conductivity (Lambda_m) versus C^(1/2) curve as for strong electrolyte.** (also in 2 other sets)
-    - (b) (i) *[note: sic; the paper's part is (a) (ii)]* Graph: Lambda_m (y-axis, arrow up) against sqrt(C) (x-axis, arrow right); one curve labelled Weak electrolyte, falling steeply near the Lambda_m axis and levelling off *[note: no strong-electrolyte line drawn]* *[note: pasted picture]* **[1]**
-    - (ii) As seen from the curve, it runs parallel to the y-axis. So, even on extrapolation, it will not intercept, hence Lambda0_m cannot be obtained. **[1]**
 - **Board 2023 · 56/4/3 · Q17 [1]: Assertion (A): Limiting molar conductivity (Lambda0_m) is obtained by the extrapolation of the Lambda_m versus C^(1/2) curve of strong electrolyte. Reason (R): Lambda0_m for weak electrolytes is obtained by using Kohlrausch's law.**
     - (B) **[1]**
 - **Board 2023 · 56/5/1 · Q32B(c-d1) [1]: (c) Amit, a classmate of Rahul repeated the same experiment with CH3COOH solution instead of KCl solution. Give one point that would be similar and one that would be different in his observations as compared to Rahul.** (also in 2 other sets)
@@ -466,8 +382,6 @@
 - **Compartment 2023 · 56/B · Q33(b) (VI paper) [2]: (b) Explain the variation of molar conductivity with concentration for strong electrolyte and weak electrolyte with the help of diagram.**
     - (b) Graph *[note: pasted picture]*: Lambda_m (y-axis) against c^(1/2) (x-axis), origin 0, ticks on both axes; Strong electrolyte: straight line falling slowly; Weak electrolyte: steep curve falling towards the c^(1/2) axis *[note: the scheme prints an OR row between 33 (a) and 33 (b); the paper prints (a) and (b) with no OR, 3+2=5]* **[1]**
     - on dilution, Lambda_m decreases slowly for strong electrolytes while it increases sharply for weak electrolytes. *[note: sic; on dilution Lambda_m increases for both, slowly for a strong electrolyte and sharply for a weak one; it decreases slowly with increasing concentration for a strong electrolyte]* **[1]**
-- **Compartment 2023 · 56/C/1 · Q5 [1]: Solutions of two electrolytes X and Y are diluted. Molar conductivity of X increases 25 times whereas that of Y increases 1.5 times. Which one is a stronger electrolyte ? — A) X | B) Y | C) Both X and Y | D) None of the above** (also in 2 other sets)
-    - (B) **[1]**
 
 ## 15. Limiting molar conductivity (§2.4.2)
 
@@ -475,7 +389,6 @@
     - (b) When concentration approaches zero, the molar conductivity is known as limiting molar conductivity / Conductivity of a solution, when concentration approaches zero. **[1]**
 - **Compartment 2026 · 56/B/7 · Q33A(i-III) (VI paper) [1]: (a) (i) Define the following terms : (III) Limiting molar conductivity**
     - (III) Molar conductivity when concentration approaches zero. *[note: the 1 is printed a little below this line]* **[1]**
-- 2025-5672-Q03: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q7 (VI paper) [1]: Kohlrausch gave the following relation for strong electrolytes at low concentration : Lambda_m = Lambda0_m - A sqrt(C) Which of the following equality holds true ? — A) Lambda_m = Lambda0_m as C -> sqrt(A) | B) Lambda_m = Lambda0_m as C -> 0 | C) Lambda_m = Lambda0_m as C -> infinity | D) Lambda_m = Lambda0_m as C -> 1**
     - (B) **[1]**
 - **Board 2024 · 56/5/3 · Q18(a) [1]: Define the following terms : (a) Limiting molar conductivity (Lambda0_m)**
@@ -485,14 +398,9 @@
 
 ## 16. Kohlrausch's law and its applications (§2.4.2)
 
-- **Board 2026 · 56/3/1 · Q23(d1) [1]: State Kohlrausch's law of independent migration of ions.** (also in 2 other sets)
-    - Limiting molar conductivity is equal to the sum of individual contributions of cation and anion. *[note: the 1 is printed beside the second line]* **[1]**
 - **Board 2026 · 56/B · Q32B(ii-II) (VI paper) [1]: (b) (ii) State the following laws : (II) Kohlrausch's law of independent migration of ions**
     - (II) Limiting molar conductivity is equal to sum of the individual contributions of anion and cation. **[1]**
-- 2025-5611-Q23-a-i: reserved for mocks: don't use
-- 2025-5651-Q31B-i-d1: reserved for mocks: don't use
-- 2025-5651-Q31B-i-d2: reserved for mocks: don't use
-- **Compartment 2025 · 56/B/S · Q22(d1) (VI paper) [1]: State Kohlrausch's Law of independent migration of ions. Solutions of two electrolytes 'A' and 'B' are diluted. The limiting molar conductivity (sic) of 'B' increases 2.5 times while that of 'A' increases 25 times. Which of the two is a strong electrolyte ? Justify your answer.**
+- **Compartment 2025 · 56/B/S · Q22 (part 1) (VI paper) [1]: State Kohlrausch's Law of independent migration of ions. Solutions of two electrolytes 'A' and 'B' are diluted. The limiting molar conductivity (sic) of 'B' increases 2.5 times while that of 'A' increases 25 times. Which of the two is a strong electrolyte ? Justify your answer.**
     - Kohlrausch's Law: Limiting molar conductivity is equal to the sum of the individual contributions of cation and anion. *[note: the 1 is printed at the top of the cell, a little above this line]* **[1]**
 - **Board 2024 · 56/5/1 · Q17(a) [1]: State : (a) Kohlrausch law of independent migration of ions.**
     - a) Limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte / Lambda0_m = nu_+ lambda0_+ + nu_- lambda0_- Here, lambda0_+ and lambda0_- are the limiting molar conductivities of the cation and anion respectively. *[note: the equation is a pasted picture; its 1 is printed beside the equation line]* **[1]**
@@ -506,16 +414,9 @@
     - (a) (i) Limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte. **[1]**
 - **Board 2023 · 56/3/1 · Q35(b-d1) [1]: (b) State Kohlrausch law of independent migration of ions. Why does the conductivity of a solution decrease with dilution ?** (also in 2 other sets)
     - (b) Limiting molar conductivity of an electrolyte is equal to the sum of individual contributions of cation and anion of the electrolyte. **[1]**
-- **Compartment 2023 · 56/C/1 · Q33B(i) [1]: (b) (i) State Kohlrausch's law of independent migration of ions.** (also in 2 other sets)
-    - (b) (i) Limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte. **[1]**
 
 ## 17. Limiting molar conductivity from ionic conductivities (§2.4.2)
 
-- 2025-5622-Q23: reserved for mocks: don't use
-- 2025-5651-Q31B-ii: reserved for mocks: don't use
-- 2024-5641-Q01: reserved for mocks: don't use
-- 2024-5642-Q01: reserved for mocks: don't use
-- 2024-5643-Q01: reserved for mocks: don't use
 - **Compartment 2024 · 56/S/1 · Q32B(i-d2) [2]: (b) (i) State Kohlrausch's law of independent migration of ions. Molar conductivity at infinite dilution for NH4Cl, NaOH and NaCl solution at 298 K are 110, 100 and 105 S cm^2 mol^-1 respectively. Calculate the molar conductivity of NH4OH solution.** (also in 2 other sets)
     - Lambda0(NH4OH) = Lambda0(NH4Cl) + Lambda0(NaOH) - Lambda0(NaCl) *[note: pasted picture]* *[note: bold note printed below this working: "(2 marks to be awarded for attempting the numerical part)"]* **[1]**
     - = 110 + 100 - 105 S cm^2 mol^-1 *[note: bold note printed below this working: "(2 marks to be awarded for attempting the numerical part)"]* **[0.5]**
@@ -535,7 +436,7 @@
     - = (1.06e-2 x 1000)/0.1 **[0.5]**
     - = 106 S cm^2 mol^-1 *[note: the 0.5 is printed about 3 mm below this line]* **[0.5]**
     - alpha = Lambda_m/Lambda0_m **[0.5]**
-    - alpha = 106/126.6 = 0.8372 or 83.72 % (cut to four places in the scheme, not a slip; exact: 106/126.6 = 0.83728 = 83.73 %) **[0.5]**
+    - alpha = 106/126.6 = 0.8372 or 83.72 % *[note: cut to four places in the scheme, not a slip; exact: 106/126.6 = 0.83728 = 83.73 %]* **[0.5]**
 - **Board 2026 · 56/3/1 · Q33B(i) [3]: (b) (i) The conductivity of 0.001 M solution of acetic acid is 3.905e-5 S cm^-1. Calculate its molar conductivity and degree of dissociation (alpha). Given : lambda0(CH3COO^-) = 40.9 S cm^2 mol^-1 lambda0(H^+) = 349.6 S cm^2 mol^-1** (also in 2 other sets)
     - (b) (i) Lambda0_m = lambda0_CH3COO^- + lambda0_H^+ = (349.6 + 40.9) S cm^2 mol^-1 = 390.5 S cm^2 mol^-1 **[0.5]**
     - Lambda_m = (K/C) x 1000 S cm^2 mol^-1; = (3.905e-5/0.001) x 1000 *[note: the 1 is printed beside the substitution; the formula line has no mark of its own]* **[1]**
@@ -552,16 +453,13 @@
     - = 400 S cm^2 mol^-1 *[note: the 0.5 is printed about 5 mm below this line]* **[0.5]**
     - alpha = Lambda_m/Lambda0_m *[note: the 0.5 is printed between this line and '= 210/400', nearer this line]* **[0.5]**
     - = 210/400 = 0.525 or 52.5% **[0.5]**
-- 2025-5671-Q33B-i: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q17(b) (VI paper) [1]: (b) Calculate the degree of dissociation (alpha) of CH3COOH if Lambda_m and Lambda0_m of CH3COOH are 50 S cm^2 mol^-1 and 400 S cm^2 mol^-1 respectively.**
     - b) alpha = Lambda_m/Lambda0_m *[note: pasted picture]* **[0.5]**
     - alpha = 50/400 = 0.125 **[0.5]**
 - **Compartment 2025 · 56/B/S · Q32B(i) (VI paper) [3]: (b) (i) The conductivity of 0.001 mol L^-1 solution of CH3COOH is 3.905e-5 S cm^-1. Calculate its molar conductivity and degree of dissociation (alpha). Given : lambda0(H^+) = 349.63 S cm^2 mol^-1 lambda0(CH3COO^-) = 40.9 S cm^2 mol^-1**
-    - (b) Lambda_m = (k/C) x 1000 S cm^2 mol^-1 = (3.905e-5/0.001) x 1000 = 39.05 S cm^2 mol^-1 (the scheme prints (b) with no (i)) **[1]**
+    - (b) Lambda_m = (k/C) x 1000 S cm^2 mol^-1 = (3.905e-5/0.001) x 1000 = 39.05 S cm^2 mol^-1 *[note: the scheme prints (b) with no (i)]* **[1]**
     - Lambda_m0 = lambda0_H^+ + lambda0_CH3COO^- = 349.6 + 40.9 = 390.5 S cm^2 mol^-1 *[note: the paper gives 349.63; rounded in the scheme, not a slip; exact: 390.53 S cm^2 mol^-1]* **[1]**
     - alpha = Lambda_m/Lambda_m0 = 39.05/390.5 = 0.1 **[1]**
-- 2024-5621-Q33B-i: reserved for mocks: don't use
-- 2024-5631-Q23: reserved for mocks: don't use
 - **Compartment 2024 · 56/B/S · Q23 (VI paper) [3]: Conductivity of 2e-3 M methanoic acid is 8e-5 S cm^-1. Calculate its molar conductivity and degree of dissociation if Lambda0_m for methanoic acid is 404 S cm^2 mol^-1.**
     - Lambda_m = (k/M) x 1000 S cm^2 mol^-1 *[note: k printed for the conductivity kappa]* **[0.5]**
     - = (8e-5/2e-3) x 1000 S cm^2 mol^-1 **[0.5]**
@@ -575,13 +473,6 @@
     - = 40 S cm^2 mol^-1 **[1]**
     - alpha = Lambda_m/Lambda0_m **[0.5]**
     - = 40/404 *[note: no mark of its own]* = 0.099 **[0.5]**
-- **Board 2023 · 56/4/1 · Q33B(i) [3]: (b) (i) The molar conductivities of NH4^+ and Cl^- ion are 73.8 S cm^2 mol^-1 and 76.2 S cm^2 mol^-1 respectively. The conductivity of 0.1 M NH4Cl is 1.29e-2 S cm^-1. Calculate its molar conductivity and degree of dissociation.** (also in 2 other sets)
-    - (b) (i) Lambda0_m (NH4Cl) = 73.8 + 76.2 = 150.0 S cm^2 mol^-1 **[0.5]**
-    - Lambda_m = (k/c) x 1000 S cm^2 mol^-1 **[0.5]**
-    - Lambda_m = (1.29e-2/0.1) x 1000 S cm^2 mol^-1 **[0.5]**
-    - Lambda_m = 1.29e2 = 129 S cm^2 mol^-1 **[0.5]**
-    - alpha = Lambda_m/Lambda0_m **[0.5]**
-    - alpha = 129/150 = 0.86 **[0.5]**
 - **Board 2023 · 56/5/1 · Q32(b) [1]: Answer the following questions : (b) If Lambda_m0 of KCl is 150.0 S cm^2 mol^-1, calculate the degree of dissociation of 0.01 M KCl.** (also in 2 other sets)
     - (b) alpha = Lambda_m/Lambda0_m *[note: pasted picture]*; alpha = 141/150 = 0.94 **[1]**
 - **Board 2023 · 56/B · Q35B(i) (VI paper) [3]: (b) (i) The conductivity of 0.001 M solution of CH3COOH is 3.905e-5 S cm^-1. Calculate its degree of dissociation (alpha). Given : lambda0(CH3COO^-) = 40.9 S cm^2 mol^-1, lambda0(H^+) = 349.6 S cm^2 mol^-1**
@@ -598,11 +489,6 @@
     - (b)(ii)The amounts of different substances liberated by the same quantity of electricity passing through the electrolytic solution are proportional to their chemical equivalent weight. **[1]**
 - **Board 2026 · 56/B · Q32B(ii-I) (VI paper) [1]: (b) (ii) State the following laws : (I) Faraday's first law of electrolysis**
     - (ii) (I) The amount of substance deposited or liberated is directly proportional to the amount of electricity passed though *[note: sic; through]* it. **[1]**
-- 2025-5611-Q23-a-ii: reserved for mocks: don't use
-- 2025-5661-Q31A-ii-d1: reserved for mocks: don't use
-- 2025-5671-Q33A-ii-d1: reserved for mocks: don't use
-- 2024-5621-Q33A-ii-d1: reserved for mocks: don't use
-- 2024-5631-Q31A-ii-d1: reserved for mocks: don't use
 - **Board 2024 · 56/5/1 · Q17(b) [1]: State : (b) Faraday's first law of electrolysis.**
     - b) The amount of chemical reaction which occurs at any electrode during electrolysis by a current is proportional to the quantity of electricity passed through the electrolyte. / m=ZIt where m= mass of the substance deposited , Z= electrochemical equivalent, I= current, t= time. **[1]**
 - **Board 2024 · 56/5/2 · Q17(a) [1]: Define the following terms : (a) Faraday's second law of electrolysis**
@@ -611,12 +497,6 @@
     - (2) Faraday's first law : The amount of substance deposited or liberated at the electrode is directly proportional to the quantity of electricity passed. **[1]**
 - **Board 2023 · 56/1/1 · Q33B(i-d1) [1]: (b) (i) State Faraday's first law of electrolysis. How much charge, in terms of Faraday, is required for the reduction of 1 mol Cu^2+ to Cu ?** (also in 2 other sets)
     - (b) (i) It states that the mass of a substance deposited / liberated at the electrodes is directly proportional to the charge / quantity of electricity passed through the electrolyte. **[1]**
-- **Board 2023 · 56/5/1 · Q19A(ii) [1]: (a) (ii) State Faraday's first law of electrolysis.** (also in 2 other sets)
-    - (ii) It states that the mass of a substance deposited / liberated at the electrodes is directly proportional to the charge/quantity of electricity passed through the electrolyte. **[1]**
-- **Board 2023 · 56/B · Q35B(ii) (VI paper) [1]: (b) (ii) State Faraday's second law of electrolysis.**
-    - (ii) The mass of substance deposited or liberated at electrode is directly proportional to the amount of electricity passed through the solution. *[note: sic; this is Faraday's first law; the second law relates the masses deposited by the same charge to their equivalent masses]* **[1]**
-- **Compartment 2023 · 56/B · Q20B(i) (VI paper) [1]: (b) (i) State Faraday's first law of electrolysis.**
-    - (b) (i) The amount of chemical reaction which occurs at any electrode during electrolysis by a current is proportional to the quantity of electricity passed through the electrolyte. (the OR side repeats the number "20.") **[1]**
 
 ## 20. Faraday's laws in numericals: charge, mass and time (§2.5)
 
@@ -632,21 +512,11 @@
     - (C) **[1]**
 - **Compartment 2026 · 56/B/7 · Q3 (VI paper) [1]: How many Faradays are required to reduce 1 mol of Sn^4+ to Sn^2+ ? — A) 2F | B) 3F | C) 4F | D) 6F**
     - (A) **[1]**
-- 2025-5621-Q01: reserved for mocks: don't use
-- 2025-5641-Q11: reserved for mocks: don't use
-- 2025-5642-Q12: reserved for mocks: don't use
-- 2025-5643-Q10: reserved for mocks: don't use
-- 2025-5661-Q31A-ii-d2: reserved for mocks: don't use
-- 2025-5671-Q33A-ii-d2: reserved for mocks: don't use
-- 2024-5621-Q33A-ii-d2: reserved for mocks: don't use
-- 2024-5631-Q31B-iii: reserved for mocks: don't use
-- 2024-5641-Q30B-c-i: reserved for mocks: don't use
-- 2024-5641-Q30B-c-ii: reserved for mocks: don't use
 - **Board 2024 · 56/B · Q2 (VI paper) [1]: The quantity of charge required to obtain one mole of Al from Al2O3 is : — A) 1 F | B) 6 F | C) 3 F | D) 2 F**
     - (C) **[1]**
 - **Compartment 2024 · 56/S/1 · Q32A(ii) [2]: (a) (ii) Calculate the time to deposit 1.5 g of silver at cathode when a current of 1.5 A was passed through the solution of AgNO3. [Molar mass of Ag = 108 g mol^-1, 1 F = 96500 C mol^-1]** (also in 2 other sets)
     - (ii) Reaction at Cathode: Ag^+ (aq) + e^- -> Ag (s); 108 g of Ag required = 96500 C; 1.5 g of Ag required = (96500/108) x (1.5/1) **[0.5]**
-    - = 1340. 27 C (rounded in the scheme, not a slip; exact: 96500 x 1.5/108 = 1340.28 C) **[0.5]**
+    - = 1340. 27 C *[note: rounded in the scheme, not a slip; exact: 96500 x 1.5/108 = 1340.28 C]* **[0.5]**
     - Time = Q/I = 1340.27/1.5 **[0.5]**
     - = 893.51 s or 14.85 min. *[note: sic; 893.51 s = 14.89 min]* **[0.5]**
 - **Board 2023 · 56/1/1 · Q33B(i-d2) [1]: (b) (i) State Faraday's first law of electrolysis. How much charge, in terms of Faraday, is required for the reduction of 1 mol Cu^2+ to Cu ?** (also in 2 other sets)
@@ -657,9 +527,6 @@
     - (D) **[1]**
 - **Board 2023 · 56/B · Q3 (VI paper) [1]: How many Faradays are required to reduce one mole of Sn^4+ to Sn^2+ ? — A) 2.0 | B) 4.0 | C) 1.0 | D) 6.0**
     - (A) **[1]**
-- **Compartment 2023 · 56/C/1 · Q33B(ii) [1]: (b) (ii) How much electricity in terms of Faraday is required to produce 40 g of Al from molten Al2O3 ? (Given : atomic mass of Al = 27 u)** (also in 2 other sets)
-    - (ii) According to the question, Al^3+ + 3e^- -> Al (27 g) *[note: pasted picture, no mark of its own]*; Electricity required to produce 27 g of Al = 3 F **[0.5]**
-    - Therefore, electricity required to produce 40 g of Al = (3 x 40)/27 F = 4.44 F **[0.5]**
 
 ## 21. Products of electrolysis (§2.5.1)
 
@@ -679,27 +546,13 @@
     - (ii) Anode : Peroxodisulphate ion / 2SO4^2- -> S2O8^2- + 2 e^- *[note: the 0.5 is printed about half a line above this line]* **[0.5]**
     - Cathode: Hydrogen / H2(g) / H2O + 1e^- -> 1/2 H2(g) + OH^- *[note: the 0.5 is printed a little below this line]* **[0.5]**
 - **Board 2026 · 56/5/1 · Q30(c) [1]: Answer the following questions : (c) The following reactions occur at the anode during the electrolysis of aqueous sodium chloride solution : Cl^- (aq) -> 1/2 Cl2 (g) + e^- E0_(cell) = 1.36 V (I) 2H2O (l) -> O2 (g) + 4H^+ (aq) + 4e^- E0_(cell) = 1.23 V (II) Which reaction is feasible at the anode and why ?** (also in 2 other sets)
-    - (c) Reaction (I) is feasible and due to overpotential of oxygen . *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-    - (c) Reaction (I) is feasible and due to overpotential of oxygen . *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-- 2025-5611-Q31A-b-i: reserved for mocks: don't use
-- 2025-5641-Q13: reserved for mocks: don't use
-- 2025-5661-Q24-a: reserved for mocks: don't use
-- 2025-5671-Q03: reserved for mocks: don't use
-- 2025-5671-Q23B: reserved for mocks: don't use
+    - (c) Reaction (I) is feasible and due to overpotential of oxygen . *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
 - **Compartment 2025 · 56/S/1 · Q19B(i) [1]: (b) Predict the products of electrolysis in each of the following : (i) A dilute solution of H2SO4 with platinum electrodes** (also in 2 other sets)
-    - (b) (i) H2 at cathode, O2 at anode *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5]**
-    - (b) (i) H2 at cathode, O2 at anode *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5]**
+    - (b) (i) H2 at cathode, O2 at anode *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5 + 0.5]**
 - **Compartment 2025 · 56/S/1 · Q19B(ii) [1]: (b) Predict the products of electrolysis in each of the following : (ii) An aqueous solution of CuCl2 with platinum electrodes** (also in 2 other sets)
-    - (ii) Cu at cathode, Cl2 at anode. *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5]**
-    - (ii) Cu at cathode, Cl2 at anode. *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5]**
-- 2024-5621-Q10: reserved for mocks: don't use
-- 2024-5622-Q09: reserved for mocks: don't use
-- 2024-5631-Q12: reserved for mocks: don't use
-- 2024-5631-Q31A-ii-d2: reserved for mocks: don't use
+    - (ii) Cu at cathode, Cl2 at anode. *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5 + 0.5]**
 - **Board 2023 · 56/3/1 · Q16 [1]: Assertion (A): Electrolysis of aqueous solution of NaCl gives chlorine gas at anode instead of oxygen gas. Reason (R): Formation of oxygen gas at anode requires overpotential.** (also in 1 other set)
     - (A) **[1]**
-- **Board 2023 · 56/5/1 · Q4 [1]: Four half reactions I to IV are shown below : I. 2Cl^- -> Cl2 + 2e^- II. 4OH^- -> O2 + 2H2O + 2e^- (sic) III. Na^+ + e^- -> Na IV. 2H^+ + 2e^- -> H2. Which two of these reactions are most likely to occur when concentrated brine is electrolysed ? — A) I and III | B) I and IV | C) II and III | D) II and IV** (also in 2 other sets)
-    - (B) **[1]**
 - **Compartment 2023 · 56/B · Q2 (VI paper) [1]: The products of the electrolysis of aqueous NaCl are : — A) H2 and O2 | B) H2, Cl2 and NaOH | C) H2, O2 and Na | D) O2 and NaOH**
     - (B) **[1]**
 
@@ -709,14 +562,9 @@
     - (ii) Primary battery - the reaction occurs only once, it cannot be reused again. Secondary battery - It can be recharged and can be used again. **[1]**
 - **Compartment 2026 · 56/B/7 · Q23(b) (VI paper) [1]: (b) Write one difference between primary batteries and secondary batteries.**
     - (b) In the primary batteries, the reaction occurs only once and after use over a period of time battery becomes dead and cannot be used again while secondary battery after use can be recharged and can be used again. **[1]**
-- 2025-5671-Q33B-iii-d1: reserved for mocks: don't use
-- 2024-5611-Q29-a: reserved for mocks: don't use
-- 2024-5632-Q12: reserved for mocks: don't use
 - **Board 2024 · 56/B · Q33B(ii-2) (VI paper) [2]: (b) (ii) Define the following : (2) Primary batteries and secondary batteries Give one example in each case.**
-    - (2) Primary batteries are batteries which are non-rechargeable. e.g. : dry cell/mercury cell. *[note: printed 0.5 + 0.5 in one cell beside this line]* **[0.5]**
-    - (2) Primary batteries are batteries which are non-rechargeable. e.g. : dry cell/mercury cell. *[note: printed 0.5 + 0.5 in one cell beside this line]* **[0.5]**
-    - Secondary batteries are batteries which are rechargeable. e.g. : lead storage/Ni- Cd battery *[note: printed 0.5 + 0.5 in one cell beside this line]* **[0.5]**
-    - Secondary batteries are batteries which are rechargeable. e.g. : lead storage/Ni- Cd battery *[note: printed 0.5 + 0.5 in one cell beside this line]* **[0.5]**
+    - (2) Primary batteries are batteries which are non-rechargeable. e.g. : dry cell/mercury cell. *[note: printed 0.5 + 0.5 in one cell beside this line]* **[0.5 + 0.5]**
+    - Secondary batteries are batteries which are rechargeable. e.g. : lead storage/Ni- Cd battery *[note: printed 0.5 + 0.5 in one cell beside this line]* **[0.5 + 0.5]**
 - **Compartment 2024 · 56/S/1 · Q32A(i-d1) [1]: (a) (i) What type of battery is the lead storage battery ? Write the anode and the cathode reactions and the overall reaction occurring in a lead storage battery when current is drawn from it.** (also in 2 other sets)
     - (a) (i) Secondary cell /Battery **[1]**
 - **Compartment 2023 · 56/B · Q3 (VI paper) [1]: Which of the following cells is not rechargeable ? — A) Dry cell | B) Lead storage battery | C) Ni-Cd battery | D) Fuel cell**
@@ -740,10 +588,6 @@
 
 ## 24. Mercury cell and its constant potential (§2.6.1)
 
-- **Board 2026 · 56/1/1 · Q23B [3]: What type of battery is Mercury cell ? Why it is more advantageous than dry cell ? Write overall reaction taking place in Mercury cell.** (also in 2 other sets)
-    - Mercury cell - Primary cell **[1]**
-    - It provides constant potential difference throughout its life. **[1]**
-    - Zn(Hg) + HgO(s) -> ZnO(s) + Hg(l) **[1]**
 - **Board 2026 · 56/2/1 · Q32B(b-ii) [1]: (B) (b) (ii) Why does the cell potential of mercury cell remain constant throughout the life ?** (also in 2 other sets)
     - (ii) The cell potential remains constant during its life as the overall reaction does not involve any ion in solution whose concentration can change in its life time. **[1]**
 - **Board 2026 · 56/3/1 · Q33B(ii-I) [1]: (b) (ii) Give reasons for the following : (I) Why does a mercury cell deliver a constant voltage for its entire life ?** (also in 2 other sets)
@@ -753,18 +597,12 @@
 - **Compartment 2026 · 56/7/2 · Q19 [2]: Write the reactions taking place at anode and cathode in a Mercury cell.**
     - Anode: Zn(Hg) + 2OH^- -> ZnO(s) + H2O + 2e^- *[note: pasted picture]* **[1]**
     - Cathode: HgO + H2O + 2e^- -> Hg(l) + 2OH^- *[note: pasted picture]* **[1]**
-- 2025-5661-Q24-b: reserved for mocks: don't use
-- 2025-5671-Q33B-iii-d2: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q17(a) (VI paper) [1]: (a) Why does the cell potential of mercury cell remains constant throughout its life ?**
     - a) Because overall reaction does not involve any ion in solution whose concentration can change during its life time. **[1]**
 - **Compartment 2025 · 56/B/S · Q1 (VI paper) [1]: Which of the following cells has a constant voltage throughout its life ? — A) Dry cell | B) Daniell cell | C) Electrolytic cell | D) Mercury cell**
     - (D) **[1]**
-- 2024-5611-Q29-b: reserved for mocks: don't use
-- 2024-5633-Q11: reserved for mocks: don't use
 - **Board 2024 · 56/5/3 · Q6 [1]: Which of the following cell is used in hearing aids ? — A) Mercury cell | B) H2 - O2 fuel cell | C) Dry cell | D) Ni-Cd cell**
     - (A) **[1]**
-- **Board 2023 · 56/2/1 · Q20A(i) [1]: (a) Give reasons : (i) Mercury cell delivers a constant potential during its life time.** (also in 2 other sets)
-    - (a) (i) Because the overall reaction does not involve any ion in the solution whose concentration can change. **[1]**
 - **Board 2023 · 56/4/1 · Q21(c) [0.5]: Name the cell which : (c) is suitable for hearing aids and watches.** (also in 2 other sets)
     - (c) Mercury cell *[note: printed 0.5 x 4 in one cell beside (b)]* **[0.5]**
 - **Board 2023 · 56/B · Q2 (VI paper) [1]: Which of the following cells has a constant voltage throughout its life ? — A) Dry cell | B) Electrolytic cell | C) Mercury cell | D) Daniell cell**
@@ -777,10 +615,7 @@
 ## 25. Lead storage battery (§2.6.2)
 
 - **SQP 2026-27 · Q33A(III) [1]: What happens to the specific gravity of electrolyte in lead storage battery during charging and discharging of battery?**
-    - III. During charging, the specific gravity of electrolyte in a lead storage battery increases, while discharging it decreases. *[note: printed ½ + ½ in one cell]* **[0.5]**
-    - III. During charging, the specific gravity of electrolyte in a lead storage battery increases, while discharging it decreases. *[note: printed ½ + ½ in one cell]* **[0.5]**
-- **Board 2026 · 56/1/1 · Q23A(iii) [1]: Answer the following : (iii) Write the cell reaction which occurs in lead storage battery when it is in charging.** (also in 2 other sets)
-    - (iii) 2PbSO4(s) + 2H2O(l) -> PbO2(s) + Pb(s) + 2H2SO4(aq) **[1]**
+    - III. During charging, the specific gravity of electrolyte in a lead storage battery increases, while discharging it decreases. *[note: printed ½ + ½ in one cell]* **[0.5 + 0.5]**
 - **Board 2026 · 56/4/1 · Q33A(ii) [2]: (a) (ii) Write anode, cathode and overall reaction of lead storage battery when it is in use.** (also in 2 other sets)
     - (ii) Anode: Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e^- *[note: pasted picture; the marks of (ii) and (iii) are printed about half a line high: this 0.5 sits between the 0.4425 V line and this line, nearer this one]* **[0.5]**
     - Cathode: PbO2(s) + SO4^2-(aq) + 4H^+(aq) + 2e^- -> PbSO4(s) + 2H2O(l) *[note: pasted picture]* **[0.5]**
@@ -788,10 +623,6 @@
 - **Compartment 2026 · 56/7/3 · Q19 [2]: Write the reactions taking place at anode and cathode in a lead storage battery, when it is in use.**
     - Anode: Pb(s) + SO4^2-(aq) -> PbSO4(s) + 2e^- *[note: pasted picture]* **[1]**
     - Cathode: PbO2(s) + SO4^2-(aq) + 4H^+(aq) + 2e^- -> PbSO4 (s) + 2H2O (l) *[note: pasted picture]* **[1]**
-- 2025-5611-Q31B-a: reserved for mocks: don't use
-- 2025-5671-Q23A: reserved for mocks: don't use
-- 2024-5611-Q29A-c: reserved for mocks: don't use
-- 2024-5621-Q33B-ii: reserved for mocks: don't use
 - **Board 2024 · 56/5/2 · Q10 [1]: Which of the following cell is used in inverter ? — A) Fuel cell | B) Mercury cell | C) Lead storage cell | D) Dry cell**
     - (C) **[1]**
 - **Compartment 2024 · 56/S/1 · Q32A(i-d2) [2]: (a) (i) What type of battery is the lead storage battery ? Write the anode and the cathode reactions and the overall reaction occurring in a lead storage battery when current is drawn from it.** (also in 2 other sets)
@@ -802,10 +633,6 @@
     - Award mark for any given option (as there is no correct option). **[1]**
 - **Board 2023 · 56/4/1 · Q21(b) [0.5]: Name the cell which : (b) is used in automobiles and inverters.** (also in 2 other sets)
     - (b) Lead storage *[note: printed 0.5 x 4 in one cell beside (b)]* **[0.5]**
-- **Board 2023 · 56/B · Q20A (VI paper) [2]: (a) Write anode, cathode and overall reaction of lead storage battery.**
-    - Anode : Pb + SO4^2- -> PbSO4 + 2e^- (the scheme prints no (a) label) **[0.5]**
-    - Cathode : SO4^2- + PbO2 + 4H^+ + 2e^- -> PbSO4 + 2H2O **[0.5]**
-    - Overall : Pb + PbO2 + 2H2SO4 -> 2PbSO4 + 2H2O **[1]**
 
 ## 26. Fuel cells and their advantages (§2.7)
 
@@ -815,73 +642,50 @@
     - The two advantages of fuel cells compared to conventional batteries are: Higher efficiency: Fuel cells can convert chemical energy to electrical energy more efficiently than many conventional batteries. **[0.5]**
     - Continuous operation: As long as fuel (hydrogen) and oxidant (oxygen) are supplied, fuel cells can operate indefinitely, unlike batteries which need recharging. **[0.5]**
 - **Board 2026 · 56/2/1 · Q32B(b-i) [1]: (B) (b) (i) Write any two advantages of H2 - O2 fuel cell.** (also in 2 other sets)
-    - (b) (i) 1. Fuel cells are pollution free. 2. High efficiency. *[note: printed 0.5+0.5 in one cell]* **[0.5]**
-    - (b) (i) 1. Fuel cells are pollution free. 2. High efficiency. *[note: printed 0.5+0.5 in one cell]* **[0.5]**
+    - (b) (i) 1. Fuel cells are pollution free. 2. High efficiency. *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
 - **Board 2026 · 56/4/1 · Q33B(iii-II) [0.5]: (b) (iii) Write the name of the electrolyte used in : (II) Fuel cell (H2 - O2)** (also in 2 other sets)
     - (II) Aq NaOH solution/KOH solution *[note: the 0.5 is printed about half a line below this line]* **[0.5]**
 - **Board 2026 · 56/5/1 · Q18(a) [1]: (a) Name the cell which was used in the Apollo space programme for providing electrical power.**
     - (a) Fuel cell / H2-O2 fuel cell **[1]**
 - **Board 2026 · 56/5/2 · Q18(a) [1]: (a) Name any two materials other than hydrogen that can be used as fuel in fuel cells.**
-    - (a) Methane and Methanol *[note: printed 0.5+0.5 in one cell]* **[0.5]**
-    - (a) Methane and Methanol *[note: printed 0.5+0.5 in one cell]* **[0.5]**
+    - (a) Methane and Methanol *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
 - **Board 2026 · 56/B · Q32A(ii) (VI paper) [2]: (a) (ii) Define fuel cell and write its two advantages.**
     - (ii) Fuel cell is a galvanic cell which is used to convert energy of combustion of fuel into electrical energy. **[1]**
-    - High efficiency & pollution free. *[note: printed 0.5+0.5 in one cell, between 'fuel into electrical energy.' and this line]* **[0.5]**
-    - High efficiency & pollution free. *[note: printed 0.5+0.5 in one cell, between 'fuel into electrical energy.' and this line]* **[0.5]**
+    - High efficiency & pollution free. *[note: printed 0.5+0.5 in one cell, between 'fuel into electrical energy.' and this line]* **[0.5 + 0.5]**
 - **Compartment 2026 · 56/B/7 · Q23(a) (VI paper) [2]: (a) Define a fuel cell with an example. Write two advantages of fuel cells.**
     - 23. (a) A Galvanic cell used to convert energy of combustion of fuel **[0.5]**
     - directly to electricity H2-O2 fuel cell. **[0.5]**
-    - (i) High efficiency (ii) Pollution free *[note: printed 0.5+0.5 in one cell]* **[0.5]**
-    - (i) High efficiency (ii) Pollution free *[note: printed 0.5+0.5 in one cell]* **[0.5]**
-- 2025-5621-Q32B-a-ii: reserved for mocks: don't use
-- 2025-5623-Q23-a: reserved for mocks: don't use
-- 2025-5641-Q19-d1: reserved for mocks: don't use
-- 2025-5641-Q19-d2: reserved for mocks: don't use
-- 2025-5643-Q19-d1: reserved for mocks: don't use
-- 2025-5643-Q19-d2: reserved for mocks: don't use
-- 2025-5651-Q11: reserved for mocks: don't use
-- 2025-5661-Q10: reserved for mocks: don't use
+    - (i) High efficiency (ii) Pollution free *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
 - **Compartment 2025 · 56/B/S · Q32A(ii-d1) (VI paper) [1]: (a) (ii) Define fuel cell and write its two advantages.**
     - (ii) A Galvanic cell which converts the energy of combustion of fuel directly into electrical energy. **[1]**
 - **Compartment 2025 · 56/B/S · Q32A(ii-d2) (VI paper) [1]: (a) (ii) Define fuel cell and write its two advantages.**
-    - High efficiency, pollution free. *[note: printed 0.5, 0.5 in one cell]* **[0.5]**
-    - High efficiency, pollution free. *[note: printed 0.5, 0.5 in one cell]* **[0.5]**
-- **Compartment 2025 · 56/S/1 · Q19A(d1) [1]: (a) Define Fuel cell. Write two advantages of fuel cell over ordinary cell.** (also in 2 other sets)
+    - High efficiency, pollution free. *[note: printed 0.5, 0.5 in one cell]* **[0.5 + 0.5]**
+- **Compartment 2025 · 56/S/1 · Q19A (part 1) [1]: (a) Define Fuel cell. Write two advantages of fuel cell over ordinary cell.** (also in 2 other sets)
     - (a) A Galvanic cell which converts the energy of combustion of fuel directly into electrical energy. **[1]**
-- **Compartment 2025 · 56/S/1 · Q19A(d2) [1]: (a) Define Fuel cell. Write two advantages of fuel cell over ordinary cell.** (also in 2 other sets)
-    - High efficiency, pollution free. *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5]**
-    - High efficiency, pollution free. *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5]**
-- 2024-5611-Q29B-c: reserved for mocks: don't use
-- 2024-5631-Q31B-ii: reserved for mocks: don't use
+- **Compartment 2025 · 56/S/1 · Q19A (part 2) [1]: (a) Define Fuel cell. Write two advantages of fuel cell over ordinary cell.** (also in 2 other sets)
+    - High efficiency, pollution free. *[note: printed 0.5, 0.5 in one cell beside this line]* **[0.5 + 0.5]**
 - **Board 2024 · 56/5/1 · Q7 [1]: Which of the following cell was used in Apollo space programme ? — A) Mercury cell | B) H2 - O2 fuel cell | C) Dry cell | D) Ni-Cd cell**
     - (B) **[1]**
 - **Board 2024 · 56/5/3 · Q18(b) [1]: Define the following terms : (b) Fuel cell**
     - b) Cell that converts the energy of combustion of fuels directly into electrical energy . **[1]**
 - **Board 2024 · 56/B · Q33A(ii) (VI paper) [2]: (a) (ii) Define fuel cell. Write two fuels that can be used in fuel cells.**
     - (b)A cell which converts energy of combustion of fuel directly into electrical energy. *[note: the scheme labels the paper's (a)(ii) as (b)]* **[1]**
-    - Hydrogen, methane, methanol (any two) *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
-    - Hydrogen, methane, methanol (any two) *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+    - Hydrogen, methane, methanol (any two) *[note: printed 0.5 , 0.5 in one cell]* **[0.5 + 0.5]**
 - **Compartment 2024 · 56/B/S · Q4 (VI paper) [1]: Which of the following cell was used in Apollo space programme ? — A) Dry cell | B) Ni - Cd cell | C) H2 - O2 fuel cell | D) Mercury cell**
     - (C) **[1]**
-- **Board 2023 · 56/2/1 · Q20B(d1) [1]: (b) Define fuel cell with an example. What advantages do the fuel cells have over primary and secondary batteries ?** (also in 2 other sets)
-    - (b) A Galvanic cell used to convert the energy of combustion of fuel directly into electrical energy. *[note: printed 0.5 x 4 in one cell beside the Advantages line]* **[0.5]**
-    - For example, H2-O2 fuel cell *[note: printed 0.5 x 4 in one cell beside the Advantages line]* **[0.5]**
-- **Board 2023 · 56/2/1 · Q20B(d2) [1]: (b) Define fuel cell with an example. What advantages do the fuel cells have over primary and secondary batteries ?** (also in 2 other sets)
-    - Advantages: High efficiency *[note: printed 0.5 x 4 in one cell beside the Advantages line]* **[0.5]**
-    - and pollution free *[note: printed 0.5 x 4 in one cell beside the Advantages line]* **[0.5]**
-- **Board 2023 · 56/3/1 · Q21A(d1) [1]: (a) Define fuel cell and write its two advantages.** (also in 2 other sets)
+- **Board 2023 · 56/3/1 · Q21A (part 1) [1]: (a) Define fuel cell and write its two advantages.** (also in 2 other sets)
     - (a) A Galvanic cell that converts the energy of combustion of fuel directly to electrical energy. **[1]**
-- **Board 2023 · 56/3/1 · Q21A(d2) [1]: (a) Define fuel cell and write its two advantages.** (also in 2 other sets)
+- **Board 2023 · 56/3/1 · Q21A (part 2) [1]: (a) Define fuel cell and write its two advantages.** (also in 2 other sets)
     - Advantages: (1) More efficient. *[note: printed 0.5+ 0.5 in one cell beside (2)]* **[0.5]**
     - (2) Pollution free. *[note: printed 0.5+ 0.5 in one cell beside (2)]* **[0.5]**
 - **Board 2023 · 56/4/1 · Q21(a) [0.5]: Name the cell which : (a) was used in Apollo Space programme.** (also in 2 other sets)
     - (a) Fuel cell *[note: printed 0.5 x 4 in one cell beside (b)]* **[0.5]**
 - **Board 2023 · 56/5/1 · Q12 [1]: Which of the following cell was used in Apollo space programme ? — A) Mercury cell | B) Daniel cell | C) H2-O2 Fuel cell | D) Dry cell** (also in 2 other sets)
     - (C) **[1]**
-- **Board 2023 · 56/B · Q20B(d1) (VI paper) [1]: (b) Define fuel cell with an example. Write two advantages of fuel cell compared to other ordinary cells.**
-    - A Galvanic cell used to convert energy of combustion of fuel directly to electrical energy. (the scheme prints no (b) label) *[note: printed 0.5 x 4 in one cell beside the Advantages line]*; a further cell "1/2 + 1/2" is printed in an empty row at the top of p4 with no answer text beside it (box against line marks: the 0.5 x 4 beside the lines decides) **[0.5]**
+- **Board 2023 · 56/B · Q20B (part 1) (VI paper) [1]: (b) Define fuel cell with an example. Write two advantages of fuel cell compared to other ordinary cells.**
+    - A Galvanic cell used to convert energy of combustion of fuel directly to electrical energy. *[note: the scheme prints no (b) label]* *[note: printed 0.5 x 4 in one cell beside the Advantages line]*; a further cell "1/2 + 1/2" is printed in an empty row at the top of p4 with no answer text beside it *[note: box against line marks: the 0.5 x 4 beside the lines decides]* **[0.5]**
     - Example, H2-O2 fuel cell *[note: printed 0.5 x 4 in one cell beside the Advantages line]* **[0.5]**
-- **Board 2023 · 56/B · Q20B(d2) (VI paper) [1]: (b) Define fuel cell with an example. Write two advantages of fuel cell compared to other ordinary cells.**
+- **Board 2023 · 56/B · Q20B (part 2) (VI paper) [1]: (b) Define fuel cell with an example. Write two advantages of fuel cell compared to other ordinary cells.**
     - More efficient *[note: printed 0.5 x 4 in one cell beside the Advantages line]* **[0.5]**
     - Pollution-free *[note: printed 0.5 x 4 in one cell beside the Advantages line]* **[0.5]**
 - **Compartment 2023 · 56/B · Q20A (VI paper) [2]: (a) Write anode, cathode and overall reaction of fuel cell.**
@@ -911,16 +715,44 @@
     - I. Magnesium being more reactive than iron acts as a sacrificial anode and undergoes oxidation (Mg -> Mg^2+ + 2e^-), supplying electrons to the iron pipe, which behaves like cathode, thus preventing corrosion. **[1]**
 - **Board 2026 · 56/4/1 · Q24(c) [1]: Answer the following questions : (c) Why are magnesium blocks fixed to the iron pipelines carrying water ?** (also in 2 other sets)
     - (c) To prevent oxidation of Iron or rusting, as Mg gets readily oxidised in comparison to Iron. **[1]**
-- 2025-5611-Q23-b: reserved for mocks: don't use
-- 2025-5623-Q23-b: reserved for mocks: don't use
 - **Board 2025 · 56/B · Q18 (VI paper) [2]: Using the E0 values of P and Q, predict which one is better for coating the surface of iron [E0(Fe^2+/Fe) = -0.44 V] to prevent corrosion and why ? E0(P^2+/P) = -2.37 V, E0(Q^2+/Q) = -0.14 V**
     - P is the better choice for coating iron to prevent corrosion **[1]**
     - Because it will oxidize first, protecting the iron from corrosion/ The more negative the E0 value, the stronger the reducing agent./ P has a more negative E0 (-2.37 V) as compared to iron (-0.44 V), which means P is a stronger reducing agent than iron. **[1]**
-- **Board 2023 · 56/3/1 · Q21B [2]: (b) Using E0 values of X and Y given below, predict which is better for coating the surface of Iron to prevent corrosion and why ? Given : E0(X^2+/X) = -2.36 V, E0(Y^2+/Y) = -0.14 V, E0(Fe^2+/Fe) = -0.44 V** (also in 2 other sets)
-    - (b) X is better. **[1]**
-    - Due to higher standard reduction potential of iron than X, iron will not get oxidised. **[1]**
 - **Board 2023 · 56/B · Q35A(ii) (VI paper) [2]: (a) (ii) Using the E0 values of A and B, predict which is better for coating the surface of iron (E0(Fe^2+/Fe) = -0.44 V) to prevent corrosion and why ? Given : E0(A^2+/A) = -2.37 V, E0(B^2+/B) = -0.14 V**
     - (ii) A *[note: printed 1+1 in one cell]* **[1]**
     - as its reduction potential is more than iron and therefore prevents iron to oxidise. *[note: sic; A has E0(A^2+/A) = -2.37 V, lower than E0(Fe^2+/Fe) = -0.44 V: A is oxidised in preference to iron, so its reduction potential is less, not more, than that of iron]* *[note: printed 1+1 in one cell]* **[1]**
 - **Compartment 2023 · 56/C/1 · Q23(a) [1]: (a) Why are iron pipes usually coated with zinc ?**
     - (a) Zinc is more electropositive than iron and gets preferentially oxidised / zinc prevents the oxidation of iron. **[1]**
+
+## Reserved for mocks: don't use
+
+- 2024-5611-Q17, 2024-5611-Q22, 2024-5611-Q29-a, 2024-5611-Q29-b, 2024-5611-Q29A-c, 2024-5611-Q29B-c
+- 2024-5612-Q20, 2024-5612-Q28, 2024-5612-Q30-a, 2024-5612-Q30-b, 2024-5612-Q30A-c, 2024-5612-Q30B-c
+- 2024-5613-Q21, 2024-5613-Q23, 2024-5613-Q29-a, 2024-5613-Q29-b, 2024-5613-Q29A-c, 2024-5613-Q29B-c
+- 2024-5621-Q10, 2024-5621-Q27, 2024-5621-Q33A-i, 2024-5621-Q33A-ii-d1, 2024-5621-Q33A-ii-d2, 2024-5621-Q33B-i, 2024-5621-Q33B-ii
+- 2024-5622-Q09, 2024-5622-Q23, 2024-5622-Q31A-i, 2024-5622-Q31A-ii-d1, 2024-5622-Q31A-ii-d2, 2024-5622-Q31B-i, 2024-5622-Q31B-ii
+- 2024-5623-Q09, 2024-5623-Q26, 2024-5623-Q32A-i, 2024-5623-Q32A-ii-d1, 2024-5623-Q32A-ii-d2, 2024-5623-Q32B-i, 2024-5623-Q32B-ii
+- 2024-5631-Q12, 2024-5631-Q23, 2024-5631-Q31A-i, 2024-5631-Q31A-ii-d1, 2024-5631-Q31A-ii-d2, 2024-5631-Q31B-i, 2024-5631-Q31B-ii, 2024-5631-Q31B-iii
+- 2024-5632-Q12, 2024-5632-Q27, 2024-5632-Q32A-i, 2024-5632-Q32A-ii-d1, 2024-5632-Q32A-ii-d2, 2024-5632-Q32B-i, 2024-5632-Q32B-ii, 2024-5632-Q32B-iii
+- 2024-5633-Q11, 2024-5633-Q28, 2024-5633-Q33A-i, 2024-5633-Q33A-ii-d1, 2024-5633-Q33A-ii-d2, 2024-5633-Q33B-i, 2024-5633-Q33B-ii, 2024-5633-Q33B-iii
+- 2024-5641-Q01, 2024-5641-Q16, 2024-5641-Q23, 2024-5641-Q30-a, 2024-5641-Q30-b, 2024-5641-Q30A-c, 2024-5641-Q30B-c-i, 2024-5641-Q30B-c-ii
+- 2024-5642-Q01, 2024-5642-Q15, 2024-5642-Q25, 2024-5642-Q29-a, 2024-5642-Q29-b, 2024-5642-Q29A-c, 2024-5642-Q29B-c-i, 2024-5642-Q29B-c-ii
+- 2024-5643-Q01, 2024-5643-Q14, 2024-5643-Q28, 2024-5643-Q29-a, 2024-5643-Q29-b, 2024-5643-Q29A-c, 2024-5643-Q29B-c-i, 2024-5643-Q29B-c-ii
+- 2025-5611-Q02, 2025-5611-Q23-a-i, 2025-5611-Q23-a-ii, 2025-5611-Q23-b, 2025-5611-Q31A-a, 2025-5611-Q31A-b-i, 2025-5611-Q31A-b-ii, 2025-5611-Q31B-a, 2025-5611-Q31B-b
+- 2025-5612-Q15, 2025-5612-Q23, 2025-5612-Q33A-a, 2025-5612-Q33A-b-i, 2025-5612-Q33A-b-ii, 2025-5612-Q33B-a, 2025-5612-Q33B-b
+- 2025-5613-Q01, 2025-5613-Q23, 2025-5613-Q33A-a, 2025-5613-Q33A-b-i, 2025-5613-Q33A-b-ii, 2025-5613-Q33B-a, 2025-5613-Q33B-b
+- 2025-5621-Q01, 2025-5621-Q23, 2025-5621-Q32A-a, 2025-5621-Q32A-b, 2025-5621-Q32B-a-i, 2025-5621-Q32B-a-ii, 2025-5621-Q32B-b
+- 2025-5622-Q16, 2025-5622-Q23, 2025-5622-Q33A-a, 2025-5622-Q33A-b, 2025-5622-Q33B-a-i, 2025-5622-Q33B-a-ii, 2025-5622-Q33B-b
+- 2025-5623-Q02, 2025-5623-Q23-a, 2025-5623-Q23-b, 2025-5623-Q23-c, 2025-5623-Q31A-a, 2025-5623-Q31A-b, 2025-5623-Q31B-a-i, 2025-5623-Q31B-a-ii, 2025-5623-Q31B-b
+- 2025-5641-Q01, 2025-5641-Q11, 2025-5641-Q13, 2025-5641-Q19-d1, 2025-5641-Q19-d2, 2025-5641-Q23
+- 2025-5642-Q09, 2025-5642-Q12, 2025-5642-Q15, 2025-5642-Q20-d1, 2025-5642-Q20-d2, 2025-5642-Q24
+- 2025-5643-Q01, 2025-5643-Q10, 2025-5643-Q16, 2025-5643-Q19-d1, 2025-5643-Q19-d2, 2025-5643-Q28
+- 2025-5651-Q11, 2025-5651-Q13, 2025-5651-Q18, 2025-5651-Q31A-i, 2025-5651-Q31A-ii-d1, 2025-5651-Q31A-ii-d2, 2025-5651-Q31B-i-d1, 2025-5651-Q31B-i-d2, 2025-5651-Q31B-ii
+- 2025-5652-Q03, 2025-5652-Q14, 2025-5652-Q17, 2025-5652-Q33A-i, 2025-5652-Q33A-ii-d1, 2025-5652-Q33A-ii-d2, 2025-5652-Q33B-i-d1, 2025-5652-Q33B-i-d2, 2025-5652-Q33B-ii
+- 2025-5653-Q12, 2025-5653-Q15, 2025-5653-Q18, 2025-5653-Q32A-i, 2025-5653-Q32A-ii-d1, 2025-5653-Q32A-ii-d2, 2025-5653-Q32B-i-d1, 2025-5653-Q32B-i-d2, 2025-5653-Q32B-ii
+- 2025-5661-Q10, 2025-5661-Q24-a, 2025-5661-Q24-b, 2025-5661-Q24-c, 2025-5661-Q31A-i, 2025-5661-Q31A-ii-d1, 2025-5661-Q31A-ii-d2, 2025-5661-Q31B-i, 2025-5661-Q31B-ii, 2025-5661-Q31B-iii
+- 2025-5662-Q10, 2025-5662-Q27-a, 2025-5662-Q27-b, 2025-5662-Q27-c, 2025-5662-Q32A-i, 2025-5662-Q32A-ii-d1, 2025-5662-Q32A-ii-d2, 2025-5662-Q32B-i, 2025-5662-Q32B-ii, 2025-5662-Q32B-iii
+- 2025-5663-Q09, 2025-5663-Q23-a, 2025-5663-Q23-b, 2025-5663-Q23-c, 2025-5663-Q33A-i, 2025-5663-Q33A-ii-d1, 2025-5663-Q33A-ii-d2, 2025-5663-Q33B-i, 2025-5663-Q33B-ii, 2025-5663-Q33B-iii
+- 2025-5671-Q03, 2025-5671-Q23A, 2025-5671-Q23B, 2025-5671-Q33A-i, 2025-5671-Q33A-ii-d1, 2025-5671-Q33A-ii-d2, 2025-5671-Q33B-i, 2025-5671-Q33B-ii, 2025-5671-Q33B-iii-d1, 2025-5671-Q33B-iii-d2
+- 2025-5672-Q03, 2025-5672-Q27A, 2025-5672-Q27B, 2025-5672-Q31A-i, 2025-5672-Q31A-ii-d1, 2025-5672-Q31A-ii-d2, 2025-5672-Q31B-i, 2025-5672-Q31B-ii, 2025-5672-Q31B-iii-d1, 2025-5672-Q31B-iii-d2
+- 2025-5673-Q03, 2025-5673-Q22A, 2025-5673-Q22B, 2025-5673-Q32A-i, 2025-5673-Q32A-ii-d1, 2025-5673-Q32A-ii-d2, 2025-5673-Q32B-i, 2025-5673-Q32B-ii, 2025-5673-Q32B-iii-d1, 2025-5673-Q32B-iii-d2

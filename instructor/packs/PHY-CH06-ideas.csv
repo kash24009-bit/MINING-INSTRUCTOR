@@ -17,7 +17,7 @@ idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
 16,6.7.1,Inductance: Mutual Inductance,Mutual inductance of concentric loops,FAM-06-17 Mutual inductance of concentric loops,T-06-05,PH-06-066 PH-06-067 PH-06-068,8
 17,6.7.1,Inductance: Mutual Inductance,Mutually induced emf,FAM-06-18 Mutually induced emf,T-06-05,PH-06-072 PH-06-073 PH-06-074,6
 18,6.7.2,Inductance: Self-Inductance,"Self-inductance: definition, unit and dimensions","Self-inductance: definition, unit and dimensions",T-06-04,PH-06-017 PH-06-049 PH-06-050,8
-19,6.7.2,Inductance: Self-Inductance,Self-inductance of a long solenoid,Self-inductance of a long solenoid,T-06-04,PH-06-006 PH-06-056 PH-06-059,15
-20,6.7.2,Inductance: Self-Inductance,Self-induced emf and flux linkage,FAM-06-13 Self-induced emf and flux linkage,T-06-04,PH-06-008 PH-06-051 PH-06-054 PH-06-057 PH-06-058,12
+19,6.7.2,Inductance: Self-Inductance,Self-induced emf and flux linkage,FAM-06-13 Self-induced emf and flux linkage,T-06-04,PH-06-008 PH-06-051 PH-06-054 PH-06-057 PH-06-058,12
+20,6.7.2,Inductance: Self-Inductance,Self-inductance of a long solenoid,Self-inductance of a long solenoid,T-06-04,PH-06-006 PH-06-056 PH-06-059,15
 21,6.7.2,Inductance: Self-Inductance,Energy stored in an inductor,FAM-06-14 Energy stored in an inductor,T-06-04,PH-06-052 PH-06-053 PH-06-055,6
 22,6.8,AC Generator,Coil rotating in a field,FAM-06-07 Coil rotating in a field,T-06-02,PH-06-039 PH-06-040,2

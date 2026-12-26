@@ -67,10 +67,6 @@
     - I = int cosec^3(3x + 1) cot(3x + 1) dx; Put cosec (3x + 1) = t, -cosec (3x + 1) cot(3x + 1) dx = (1/3) dt **[1]**
     - I = -(1/3) int t^2 dt = -(1/9) t^3 + c **[0.5]**
     - = -(1/9) cosec^3(3x + 1) + c **[0.5]**
-- **Board 2023 · 65/1/2 · Q1 [1]: int (1 + tan x)/(1 - tan x) dx is equal to : — A) sec^2 (pi/4 + x) + C | B) sec^2 (pi/4 - x) + C | C) log |sec (pi/4 + x)| + C | D) log |sec (pi/4 - x)| + C**
-    - (c) **[1]**
-- **Board 2023 · 65/2/1 · Q13 [1]: Anti-derivative of (tan x - 1)/(tan x + 1) with respect to x is — A) sec^2(pi/4 - x) + c | B) -sec^2(pi/4 - x) + c | C) log|sec(pi/4 - x)| + c | D) -log|sec(pi/4 - x)| + c** (also in 1 other set)
-    - (C) **[1]**
 - **Board 2023 · 65/3/1 · Q28 [3]: Evaluate : int_1^e 1/sqrt(4x^2 - (x log x)^2) dx**
     - Let I = int_1^e 1/sqrt(4x^2 - (x log x)^2) dx = int_1^e 1/(x sqrt(4 - (log x)^2)) dx [Let log x = t => (1/x) dx = dt] *[note: the first line is printed with no mark of its own]* **[1.5]**
     - = int_0^1 dt/sqrt(4 - t^2) **[0.5]**
@@ -98,6 +94,10 @@
     - = (1/sin (a - b)) [int ((sin (x - b) cos(x - a))/(cos(x - a) cos(x - b)) - (cos(x - b) sin(x - a))/(cos(x - a) cos(x - b))) dx] **[0.5]**
     - = (1/sin (a - b)) [int [tan(x - b) - tan(x - a)] dx] **[0.5]**
     - = (1/sin (a - b)) [log |sec(x - b)| - log |sec(x - a)|] + C **[1]**
+- **Board 2023 · 65/1/2 · Q1 [1]: int (1 + tan x)/(1 - tan x) dx is equal to : — A) sec^2 (pi/4 + x) + C | B) sec^2 (pi/4 - x) + C | C) log |sec (pi/4 + x)| + C | D) log |sec (pi/4 - x)| + C**
+    - (c) **[1]**
+- **Board 2023 · 65/2/1 · Q13 [1]: Anti-derivative of (tan x - 1)/(tan x + 1) with respect to x is — A) sec^2(pi/4 - x) + c | B) -sec^2(pi/4 - x) + c | C) log|sec(pi/4 - x)| + c | D) -log|sec(pi/4 - x)| + c** (also in 1 other set)
+    - (C) **[1]**
 - **Board 2023 · 65/B · Q26 (VI paper) [3]: Find : int dx/(1 + cot x)**
     - I = int dx/(1 + cot x) = int sin x/(sin x + cos x) dx = (1/2) int ((sin x + cos x) - (cos x - sin x))/(sin x + cos x) dx *[note: the first equation of this line is printed with no mark of its own]* **[1]**
     - = (1/2) int 1.dx + (1/2) int (sin x - cos x)/(sin x + cos x) dx **[0.5]**
@@ -394,16 +394,14 @@
 - **Board 2024 · 65/5/1 · Q28A [3]: (a) Evaluate : int_0^pi e^(cos x)/(e^(cos x) + e^(-cos x)) dx** (also in 2 other sets)
     - (a) Let I = int_0^pi e^(cos x)/(e^(cos x) + e^(-cos x)) dx ---(i) => I = int_0^pi e^(cos(pi - x))/(e^(cos(pi - x)) + e^(-cos(pi - x))) dx = int_0^pi e^(-cos x)/(e^(-cos x) + e^(cos x)) dx ---(ii) *[note: line (i) is printed with no mark of its own]* **[1.5]**
     - Adding (i) and (ii), we get 2I = int_0^pi dx = x]_0^pi = pi, therefore I = pi/2 **[1.5]**
-- **Board 2024 · 65/5/3 · Q11 [1]: If int_-2^3 x^2 dx = k int_0^2 x^2 dx + int_2^3 x^2 dx, then the value of k is : — A) 2 | B) 1 | C) 0 | D) 1/2**
-    - (A) **[1]**
+- **Compartment 2024 · 65/S/3 · Q11 [1]: int_(pi/6)^(pi/3) log (tan x) dx is equal to : — A) pi/2 | B) pi/4 | C) 0 | D) pi/12**
+    - (C) **[1]**
 - **Board 2023 · 65/1/1 · Q26 [3]: Evaluate : int_0^(pi/2) [log (sin x) - log (2 cos x)] dx.** (also in 1 other set)
     - Let I = int_0^(pi/2) [log sin x - log (2cos x)] dx = int_0^(pi/2) log ((tan x)/2) dx **[0.5]**
     - Using property int_0^a f(x) dx = int_0^a f(a - x) dx; We get, I = int_0^(pi/2) log ((cot x)/2) dx **[1]**
     - therefore 2I = int_0^(pi/2) log ((tan x)/2 x (cot x)/2) dx = int_0^(pi/2) log (1/4) dx **[0.5]**
     - 2I = log (1/4) x |_0^(pi/2) = (pi/2) log (1/4) **[0.5]**
     - I = (pi/4) log (1/4) OR -(pi/2) log 2 **[0.5]**
-- **Board 2023 · 65/2/3 · Q4 [1]: If int_0^(2pi) cos^2 x dx = k int_0^(pi/2) cos^2 x dx, then the value of k is — A) 4 | B) 2 | C) 1 | D) 0**
-    - (A) **[1]**
 - **Board 2023 · 65/2/3 · Q27B [3]: (b) Evaluate int_(-a)^a f(x) dx, where f(x) = 9^x/(1 + 9^x).**
     - Or: (b) I = int_(-a)^a 9^x/(1 + 9^x) dx ---(i); Replacing 'x' by -a + a - x *[note: the line (i) is printed with no mark of its own]* **[1]**
     - I = int_(-a)^a 9^(a - a - x)/(1 + 9^(a - a - x)) dx = int_(-a)^a 9^-x/(1 + 9^-x) dx = int_(-a)^a 1/(1 + 9^x) dx ---(ii) **[1]**
@@ -440,8 +438,6 @@
 
 ## 15. Definite integrals with |x − a|: split the interval at each corner (§7.7)
 
-- **Board 2026 · 65/1/1 · Q9 [1]: The value of int_(-1)^1 x^3/(x^2 + 2|x| + 1) dx is — A) 0 | B) log 2 | C) 2 log 2 | D) (1/2) log 2** (also in 2 other sets)
-    - (A) **[1]**
 - **Board 2026 · 65/2/1 · Q27B [3]: Evaluate : int_(-pi/6)^(pi/2) (sin |x| + cos |x|) dx** (also in 2 other sets)
     - I = int_(-pi/6)^(pi/2) (sin|x| + cos|x|) dx = int_(-pi/6)^0 (-sin x + cos x) dx + int_0^(pi/2) (sin x + cos x) dx **[1]**
     - = [cos x + sin x]_(-pi/6)^0 + [-cos x + sin x]_0^(pi/2) **[1]**
@@ -460,8 +456,6 @@
     - Let I = int_2^4 (|x - 2| + |x - 3| + |x - 4|) dx = int_2^3 (x - 2 + 3 - x + 4 - x) dx + int_3^4 (x - 2 + x - 3 + 4 - x) dx **[1]**
     - = int_2^3 (5 - x) dx + int_3^4 (x - 1) dx = (-(5 - x)^2/2)_2^3 + ((x - 1)^2/2)_3^4 *[note: the 1 printed between these two lines]* **[1]**
     - = 5 **[1]**
-- **Board 2024 · 65/5/1 · Q12 [1]: The value of int_-1^1 x|x| dx is : — A) 1/6 | B) 1/3 | C) -1/6 | D) 0**
-    - (D) **[1]**
 - **Board 2024 · 65/B · Q28A (VI paper) [3]: (a) Evaluate : int_-6^6 |x + 2| dx**
     - I = int_-6^6 |x + 2| dx = int_-6^-2 |x + 2| dx + int_-2^6 |x + 2| dx **[1]**
     - = int_-6^-2 -(x + 2) dx + int_-2^6 (x + 2) dx **[0.5]**
@@ -502,6 +496,8 @@
     - I_1 = 2a [sin^-1(x/a)]_0^a = 2a(pi/2) = pi*a **[1]**
     - and I_2 = int_(-a)^a x/sqrt(a^2 - x^2) dx = 0 using int_(-a)^a f(x) dx = 0 if f(-x) = -f(x) **[1]**
     - I = I_1 - I_2 = pi*a **[0.5]**
+- **Board 2026 · 65/1/1 · Q9 [1]: The value of int_(-1)^1 x^3/(x^2 + 2|x| + 1) dx is — A) 0 | B) log 2 | C) 2 log 2 | D) (1/2) log 2** (also in 2 other sets)
+    - (A) **[1]**
 - **Board 2026 · 65/1/1 · Q28 [3]: If I_1 = int_(-pi/4)^(pi/4) dx/(1 + cos 2x) and I_2 = int_(-1/2)^(1/2) |x| dx, then show that I_1 - 4I_2 = 0.** (also in 2 other sets)
     - I_1 = 2 int_0^(pi/4) dx/(1 + cos 2x), (1/(1 + cos 2x) is an even function) = 2 int_0^(pi/4) dx/(2cos^2 x) = int_0^(pi/4) sec^2 x dx = [tan x]_0^(pi/4) = 1 **[1.5]**
     - I_2 = 2 int_0^(1/2) |x| dx, (|x| is an even function) **[0.5]**
@@ -514,6 +510,12 @@
     - I = 2 pi int_1^(-1) (-1)/(1 + t^2) dt; I = 2 pi int_(-1)^1 1/(1 + t^2) dt **[0.5]**
     - = 2 pi [tan^-1 t]_(-1)^1 **[1]**
     - = pi^2 **[0.5]**
+- **Compartment 2025 · 65/B/S · Q11 (VI paper) [1]: The value of int_-2^2 sin^5 x cos x dx is : — A) 64/3 | B) 0 | C) 2 sin^6 2 | D) sin^6 (-2) - sin^6 2**
+    - (B) **[1]**
+- **Board 2024 · 65/5/1 · Q12 [1]: The value of int_-1^1 x|x| dx is : — A) 1/6 | B) 1/3 | C) -1/6 | D) 0**
+    - (D) **[1]**
+- **Board 2024 · 65/5/3 · Q11 [1]: If int_-2^3 x^2 dx = k int_0^2 x^2 dx + int_2^3 x^2 dx, then the value of k is : — A) 2 | B) 1 | C) 0 | D) 1/2**
+    - (A) **[1]**
 - **Compartment 2024 · 65/S/1 · Q11 [1]: int_(-pi/4)^(pi/4) x^3 cos^2 x dx is equal to : — A) 0 | B) -1 | C) 1 | D) 2**
     - (A) **[1]**
 - **Board 2023 · 65/5/2 · Q28A [3]: (a) Evaluate : int_(-pi/4)^(pi/4) cos 2x/(1 + cos 2x) dx**
@@ -525,18 +527,12 @@
 - **Board 2023 · 65/B · Q9 (VI paper) [1]: int_(-pi/4)^(pi/4) sin^3 x dx equals : — A) 2 int_0^(pi/4) sin^3 x dx | B) 0 | C) 1 | D) int_0^(pi/4) sin^3 x dx**
     - (b) **[1]**
 
-## 17. Evaluate a definite integral, then use its properties (§7.7)
+## 17. The property ∫ from 0 to 2a of f(x) dx (§7.7)
 
-- **Compartment 2025 · 65/B/S · Q11 (VI paper) [1]: The value of int_-2^2 sin^5 x cos x dx is : — A) 64/3 | B) 0 | C) 2 sin^6 2 | D) sin^6 (-2) - sin^6 2**
-    - (B) **[1]**
-- **Compartment 2024 · 65/S/3 · Q11 [1]: int_(pi/6)^(pi/3) log (tan x) dx is equal to : — A) pi/2 | B) pi/4 | C) 0 | D) pi/12**
-    - (C) **[1]**
+- **Board 2023 · 65/2/3 · Q4 [1]: If int_0^(2pi) cos^2 x dx = k int_0^(pi/2) cos^2 x dx, then the value of k is — A) 4 | B) 2 | C) 1 | D) 0**
+    - (A) **[1]**
 
-## 18. The property ∫ from 0 to 2a of f(x) dx (§7.7)
-
-*All reserved for mocks.*
-
-## 19. Evaluate with the fundamental theorem, often to find k or a (§7.8)
+## 18. Evaluate with the fundamental theorem, often to find k or a (§7.8)
 
 - **Board 2026 · 65/2/1 · Q9 [1]: If int_0^(2a) 1/(1 + 4x^2) dx = pi/6, then the value of a is — A) sqrt(3)/4 | B) sqrt(3)/2 | C) sqrt(3) | D) 2*sqrt(3)**
     - (A) **[1]**

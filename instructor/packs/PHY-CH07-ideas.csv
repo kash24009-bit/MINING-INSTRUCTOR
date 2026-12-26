@@ -2,27 +2,27 @@ idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
 1,6.8,AC Generator,"AC generator: principle, parts and working","AC generator: principle, parts and working",T-07-07,PH-07-009 PH-07-056 PH-07-057,14
 2,6.8,AC Generator,Instantaneous emf of a rotating coil,Instantaneous emf of a rotating coil,T-07-07,PH-07-051 PH-07-052 PH-07-053 PH-07-055,14
 3,6.8,AC Generator,Peak emf of an ac generator,Peak emf of an ac generator,T-07-07,PH-07-013 PH-07-014 PH-07-054,11
-4,7.2,AC Voltage Applied to a Resistor,Nature and equation of an alternating current,Nature and equation of an alternating current,T-07-01,PH-07-022 PH-07-023 PH-07-024,3
-5,7.2,AC Voltage Applied to a Resistor,"Peak, rms and average values","Peak, rms and average values",T-07-01,PH-07-001 PH-07-016 PH-07-017 PH-07-018 PH-07-019 PH-07-020 PH-07-021,13
-6,7.3,Representation of AC Current and Voltage by Rotating Vectors: Phasors,Phase between current and voltage: which element is it,Phase between current and voltage: which element is it,T-07-02 T-07-03,PH-07-003 PH-07-012 PH-07-025 PH-07-026,17
-7,7.4,AC Voltage Applied to an Inductor,Pure inductor: the current lags by a quarter cycle,Pure inductor: the current lags by a quarter cycle,T-07-02,PH-07-027,3
-8,7.5,AC Voltage Applied to a Capacitor,Pure capacitor: its current and reactance,Pure capacitor: its current and reactance,T-07-02,PH-07-028,2
-9,7.5,AC Voltage Applied to a Capacitor,Reactance of an inductor or a capacitor: calculations,Reactance of an inductor or a capacitor: calculations,T-07-02,PH-07-002 PH-07-029,7
-10,7.5,AC Voltage Applied to a Capacitor,How reactance changes with frequency: graphs and claims,How reactance changes with frequency: graphs and claims,T-07-02,PH-07-032 PH-07-033 PH-07-034 PH-07-035,16
-11,7.5,AC Voltage Applied to a Capacitor,An inductor or a capacitor on dc and on ac,An inductor or a capacitor on dc and on ac,T-07-02,PH-07-031,7
-12,7.5,AC Voltage Applied to a Capacitor,"How a bulb's glow or the current changes with L, C, R or frequency","How a bulb's glow or the current changes with L, C, R or frequency",T-07-02 T-07-03 T-07-04,PH-07-036,10
+4,7.2,AC Voltage Applied to a Resistor,Nature and equation of an alternating current,Nature and equation of an alternating current,T-07-01,PH-07-001 PH-07-022 PH-07-023 PH-07-024,4
+5,7.2,AC Voltage Applied to a Resistor,"Peak, rms and average values","Peak, rms and average values",T-07-01,PH-07-001 PH-07-016 PH-07-017 PH-07-018 PH-07-019 PH-07-020 PH-07-021,12
+6,7.3,Representation of AC Current and Voltage by Rotating Vectors: Phasors,Phase between current and voltage: which element is it,Phase between current and voltage: which element is it,T-07-02 T-07-03,PH-07-003 PH-07-012 PH-07-025 PH-07-026,14
+7,7.4,AC Voltage Applied to an Inductor,Pure inductor: the current lags by a quarter cycle,Pure inductor: the current lags by a quarter cycle,T-07-02,PH-07-012 PH-07-027,5
+8,7.5,AC Voltage Applied to a Capacitor,Pure capacitor: its current and reactance,Pure capacitor: its current and reactance,T-07-02,PH-07-026 PH-07-028,3
+9,7.5,AC Voltage Applied to a Capacitor,An inductor or a capacitor on dc and on ac,An inductor or a capacitor on dc and on ac,T-07-02,PH-07-031,6
+10,7.5,AC Voltage Applied to a Capacitor,Reactance of an inductor or a capacitor: calculations,Reactance of an inductor or a capacitor: calculations,T-07-02,PH-07-002 PH-07-029,7
+11,7.5,AC Voltage Applied to a Capacitor,How reactance changes with frequency: graphs and claims,How reactance changes with frequency: graphs and claims,T-07-02,PH-07-031 PH-07-032 PH-07-033 PH-07-034 PH-07-035,16
+12,7.5,AC Voltage Applied to a Capacitor,"How a bulb's glow or the current changes with L, C, R or frequency","How a bulb's glow or the current changes with L, C, R or frequency",T-07-02 T-07-03 T-07-04,PH-07-034 PH-07-036,11
 13,7.6,AC Voltage Applied to a Series LCR Circuit,Impedance of a series LCR circuit from the phasor diagram,Impedance of a series LCR circuit from the phasor diagram,T-07-02 T-07-03,PH-07-004 PH-07-038,12
 14,7.6,AC Voltage Applied to a Series LCR Circuit,"Resistance, reactance and impedance: the difference","Resistance, reactance and impedance: the difference",T-07-02,PH-07-030,4
-15,7.6,AC Voltage Applied to a Series LCR Circuit,"Series LCR, RL and RC circuits: impedance, current, voltages and phase","Series LCR, RL and RC circuits: impedance, current, voltages and phase",T-07-01 T-07-02 T-07-03 T-07-05,PH-07-015 PH-07-041,29
+15,7.6,AC Voltage Applied to a Series LCR Circuit,"Series LCR, RL and RC circuits: impedance, current, voltages and phase","Series LCR, RL and RC circuits: impedance, current, voltages and phase",T-07-01 T-07-02 T-07-03,PH-07-015 PH-07-041,26
 16,7.6,AC Voltage Applied to a Series LCR Circuit,"A coil on dc, then on ac: finding Z and L","A coil on dc, then on ac: finding Z and L",T-07-02,PH-07-015 PH-07-037,6
 17,7.6,AC Voltage Applied to a Series LCR Circuit,"Voltages across R, L and C add as phasors","Voltages across R, L and C add as phasors",T-07-03,PH-07-039 PH-07-040,9
 18,7.6.2,Resonance,"Resonance: its condition, resonant frequency and impedance","Resonance: its condition, resonant frequency and impedance",T-07-04 T-07-05,PH-07-005 PH-07-042 PH-07-043 PH-07-044,24
 19,7.6.2,Resonance,Resonance curve and behaviour near resonance,Resonance curve and behaviour near resonance,T-07-02 T-07-03 T-07-04,PH-07-006 PH-07-045 PH-07-046,8
 20,7.6.2,Resonance,"Uses of resonance: tuning a radio, the metal detector","Uses of resonance: tuning a radio, the metal detector",T-07-04,PH-07-047 PH-07-048,2
-21,7.7,Power in AC Circuit: The Power Factor,Average power and power factor,Average power and power factor,T-07-05,PH-07-007 PH-07-049 PH-07-050,12
+21,7.7,Power in AC Circuit: The Power Factor,Average power and power factor,Average power and power factor,T-07-05,PH-07-007 PH-07-015 PH-07-049 PH-07-050,15
 22,7.7,Power in AC Circuit: The Power Factor,Wattless current: no power in a pure inductor or capacitor,Wattless current: no power in a pure inductor or capacitor,T-07-05 T-07-06,PH-07-008,5
 23,7.8,Transformers,"Transformer: principle, working and turns ratio","Transformer: principle, working and turns ratio",T-07-08,PH-07-010 PH-07-058 PH-07-060 PH-07-061 PH-07-062,20
 24,7.8,Transformers,Transformer calculations,Transformer calculations,T-07-08,PH-07-011 PH-07-059,23
-25,7.8,Transformers,Energy losses in a real transformer,Energy losses in a real transformer,T-07-08,PH-07-063 PH-07-064,7
-26,7.8,Transformers,Transformer and energy conservation,Transformer and energy conservation,T-07-08,PH-07-065 PH-07-066,4
+25,7.8,Transformers,Transformer and energy conservation,Transformer and energy conservation,T-07-08,PH-07-065 PH-07-066,4
+26,7.8,Transformers,Energy losses in a real transformer,Energy losses in a real transformer,T-07-08,PH-07-063 PH-07-064,7
 27,7.8,Transformers,Long-distance power transmission,Long-distance power transmission,T-07-08,PH-07-067 PH-07-068,4

@@ -1,27 +1,18 @@
 # Physics · Chapter 8 Electromagnetic Waves · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Displacement current: what it is and where it exists (§8.2)
 
-- 2026-5553-Q22-d1: reserved for mocks: don't use
 - **Board 2026 · 55/B · Q13 (VI paper) [1]: Assertion (A) : Displacement current does not have the same physical effect as the conduction current. Reason (R) : The concept of displacement current is introduced only to satisfy Kirchhoff's rules.**
     - (D) **[1]**
 - **SQP 2024-25 · Q5 [1]: A capacitor consists of two parallel plates, with an area of cross-section of 0.001 m^2, separated by a distance of 0.0001 m. If the voltage across the plates varies at the rate of 1e8 V/s, then the value of displacement current through the capacitor is — A) 8.85e-3 A | B) 8.85e-4 A | C) 7.85e-3 A | D) 9.85e-3 A**
     - (A) **[1]**
-- 2025-5541-Q25-b: reserved for mocks: don't use
-- 2025-5542-Q07: reserved for mocks: don't use
-- **Board 2025 · 55/B · Q26(b-d1) (VI paper) [1]: (b) What is meant by 'displacement current' ?**
-    - displacement current - it is defined as the current due to changing electric field and hence electric flux with time **[1]**
 - **Board 2025 · 55/B · Q26(b-d2) (VI paper) [1]: (b) ... Explain briefly how is displacement current set up during charging of a capacitor in a circuit.**
     - during charging of capacitor, time varying electric field/electric flux between the plates of capacitor induces the displacement current **[1]**
 - **Board 2024 · 55/1/1 · Q8 [1]: In the four regions, I, II, III and IV, the electric fields are described as : Region I : E_x = E_0 sin(k*z - omega*t) Region II : E_x = E_0 Region III : E_x = E_0 sin(k*z) Region IV : E_x = E_0 cos(k*z) The displacement current will exist in the region : — A) I | B) IV | C) II | D) III**
     - (A) **[1]**
-- **Board 2024 · 55/4/2 · Q26(d1) [1]: What is meant by displacement current ?**
-    - Displacemnt *[note: sic]* current is the current which arises due to rate of change of electric field. **[1]**
-- **Board 2024 · 55/B · Q25(d1) (VI paper) [1]: What is meant by 'displacement current' ?**
-    - The current produced due to time varying electric field is called displacement current. **[1]**
 - **Compartment 2024 · 55/S/1 · Q26(a) [1]: Explain the following, giving proper reason : (a) During charging of a capacitor, displacement current exists in the capacitor. But there is no displacement current when it gets fully charged.** (also in 1 other set)
     - (a) i_d = eps0 d(phi_E)/dt; Displacement current is due to changing electric flux. During charging of capacitor, there is change in electric flux. When fully charged electric field hence electric flux does not change. Hence no displacement current. **[1]**
 - **Board 2023 · 55/1/1 · Q8 [1]: In the process of charging of a capacitor, the current produced between the plates of the capacitor is : ... where symbols have their usual meanings. — A) mu0 * dphi_E/dt | B) (1/mu0) * dphi_E/dt | C) eps0 * dphi_E/dt | D) (1/eps0) * dphi_E/dt** (also in 2 other sets)
@@ -29,45 +20,39 @@
 - **Board 2023 · 55/1/1 · Q20 [2]: Consider an induced magnetic field due to changing electric field and an induced electric field due to changing magnetic field. Which one is more easily observed ? Justify your answer.**
     - Induced electric field due to changing magnetic field is easily observed. **[1]**
     - Induced electric field due to changing magnetic field can be easily produced by various ways like rotating/moving a coil in magnetic field, changing the shape of coil in magnetic field, bringing bar magnet near a coil etc. **[1]**
-- **Board 2023 · 55/3/1 · Q20(d1) [1]: What is meant by the term 'displacement current' ? Briefly explain how this current is different from a conduction current.** (also in 2 other sets)
+- **Board 2023 · 55/3/1 · Q20 (part 1) [1]: What is meant by the term 'displacement current' ? Briefly explain how this current is different from a conduction current.** (also in 2 other sets)
     - Displacement current: It is the current that arises due to the rate of change of electric field/flux. **[1]**
 - **Board 2023 · 55/3/3 · Q5 [1]: A capacitor is charged by a battery. Between the plates, during process of charging : — A) only displacement current exists. | B) only conduction current exists. | C) both displacement current and conduction current exist. | D) no current exists.**
     - (A) **[1]**
-- **Board 2023 · 55/4/1 · Q22A(d1) [1]: (a) What is a displacement current ? How is it different from a conduction current ?** (also in 2 other sets)
+- **Board 2023 · 55/4/1 · Q22A (part 1) [1]: (a) What is a displacement current ? How is it different from a conduction current ?** (also in 2 other sets)
     - (a) Displacement current is the current produced due to changing electric field/ electric flux in a region. **[1]**
-- **Board 2023 · 55/B · Q20A(d1) (VI paper) [1.5]: (a) What is meant by displacement current ? Explain. Give an example where such current exists.**
+- **Board 2023 · 55/B · Q20A (part 1) (VI paper) [1.5]: (a) What is meant by displacement current ? Explain. Give an example where such current exists.**
     - (a) The current due to change in electric field / flux is called displacement current. **[0.5]**
     - During charging and discharging of a capacitor the electric field between the plates of the capacitor changes with time which results in displacement current. I_d = eps0 (d phi_E/dt) **[1]**
-- **Board 2023 · 55/B · Q20A(d2) (VI paper) [0.5]: (a) What is meant by displacement current ? Explain. Give an example where such current exists.**
+- **Board 2023 · 55/B · Q20A (part 2) (VI paper) [0.5]: (a) What is meant by displacement current ? Explain. Give an example where such current exists.**
     - Displacement current is produced between the plates of a capacitor during it charging and discharging of capacitor. **[0.5]**
 
 ## 2. Conduction current and displacement current compared (§8.2)
 
-- 2026-5552-Q27-d1: reserved for mocks: don't use
 - **Compartment 2026 · 55/B/7 · Q24(b) (VI paper) [2]: (b) What is the difference between conduction current and displacement current ?**
     - (b) conduction current: due to the flow of charge carriers (electrons) through a conductor, I_c = dQ/dt **[1]**
     - displacement current: due to a time-varying electric field (electric flux) in a region, even in vacuum or between the plates of a capacitor, with no flow of charge, I_d = eps0*d(phi_E)/dt **[1]**
 - **Board 2025 · 55/7/1 · Q25(a) [2]: (a) Differentiate between 'conduction current' and 'displacement current', giving one similarity and one dissimilarity between them.**
     - (a) similarity: both give rise to magnetic field **[1]**
     - dissimilarity (any one): conduction current is due to flow of charges in the conductor; displacement current arises due to change in electric field/ time varying electric flux **[1]**
-- **Board 2024 · 55/4/2 · Q26(d2) [1]: ... How is this current different from the conduction current ?**
+- **Board 2024 · 55/4/2 · Q26 (part 2) [1]: ... How is this current different from the conduction current ?**
     - Displacement current is due to varying electric field. **[0.5]**
     - Conduction current is due to motion of electrons in the presence of electric field. **[0.5]**
-- **Board 2023 · 55/3/1 · Q20(d2) [1]: What is meant by the term 'displacement current' ? Briefly explain how this current is different from a conduction current.** (also in 2 other sets)
+- **Board 2023 · 55/3/1 · Q20 (part 2) [1]: What is meant by the term 'displacement current' ? Briefly explain how this current is different from a conduction current.** (also in 2 other sets)
     - Difference: Displacement current is due to change in electric flux. Conduction current is due to flow of electrons. **[1]**
-- **Board 2023 · 55/4/1 · Q22A(d2) [1]: (a) What is a displacement current ? How is it different from a conduction current ?** (also in 2 other sets)
+- **Board 2023 · 55/4/1 · Q22A (part 2) [1]: (a) What is a displacement current ? How is it different from a conduction current ?** (also in 2 other sets)
     - Difference: Current carried by a conductor due to flow of charges is called conduction current. Displacement current is not due to flow of charges but due to changing electric field/electric flux. **[1]**
 
 ## 3. The current is continuous through a charging capacitor (§8.2)
 
-- 2026-5551-Q25: reserved for mocks: don't use
-- 2026-5552-Q27-d2: reserved for mocks: don't use
-- 2026-5553-Q22-d2: reserved for mocks: don't use
-- 2025-5511-Q25-a: reserved for mocks: don't use
-- 2025-5511-Q25-b: reserved for mocks: don't use
-- **Board 2024 · 55/4/2 · Q26(d3) [1]: ... A capacitor is being charged by a source of emf. Justify the continuity of current in the circuit.**
+- **Board 2024 · 55/4/2 · Q26 (part 3) [1]: ... A capacitor is being charged by a source of emf. Justify the continuity of current in the circuit.**
     - When the capacitor is being charged by a source of emf, the electric field between the plates of capacitor changes with time. It produces a displacement current i_d whose magnitude is equal to conduction current i_c. Therefore the current is continious *[note: sic]* in the circuit. **[1]**
-- **Board 2024 · 55/B · Q25(d2) (VI paper) [2]: ... Show that during charging of a capacitor, displacement current is equal to conduction current in the circuit.**
+- **Board 2024 · 55/B · Q25 (part 2) (VI paper) [2]: ... Show that during charging of a capacitor, displacement current is equal to conduction current in the circuit.**
     - Electric field between the plates of a capacitor E = sigma/eps0 = q/(A*eps0) **[0.5]**
     - Electric flux phi = EA **[0.5]**
     - Displacement current I_D = eps0*dphi/dt **[0.5]**
@@ -77,31 +62,27 @@
 
 - **Compartment 2026 · 55/B/7 · Q24(a) (VI paper) [1]: (a) Only an accelerated charge can produce an electromagnetic wave. Explain.**
     - (a) a charge at rest produces only a static electric field and a charge in uniform motion (a steady current) only a static magnetic field; an accelerated (oscillating) charge produces a time-varying electric field, which produces a time-varying magnetic field and so on, so only an accelerated charge radiates an electromagnetic wave **[1]**
-- 2025-5522-Q25-a: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q25(b) [1]: (b) Explain the existence of electromagnetic waves in free space, using the concept of displacement current.**
     - (b) a magnetic field, changing with time, gives rise to an electric field; then, an electric field changing with time gives rise to a magnetic field and is a consequence of the displacement current being a source of a magnetic field; thus, time-dependent electric and magnetic fields give rise to each other and hence em wave is generated **[1]**
 - **Board 2025 · 55/7/2 · Q25(a) [1]: (a) How are electromagnetic waves produced ?**
     - (a) electromagnetic waves are produced by an oscillating or accelerated charge **[1]**
-- **Compartment 2025 · 55/B/S · Q24(d1) (VI paper) [1]: How are electromagnetic waves produced ?**
+- **Compartment 2025 · 55/B/S · Q24 (part 1) (VI paper) [1]: How are electromagnetic waves produced ?**
     - EMW are produced by accelerating/ oscillating charges **[1]**
 - **Board 2024 · 55/1/3 · Q8 [1]: The first scientist who produced and observed electromagnetic waves of wavelengths in the range 25 mm - 5 mm was : — A) J.C. Maxwell | B) H.R. Hertz | C) J.C. Bose | D) G. Marconi**
     - (C) **[1]**
-- **Board 2024 · 55/2/1 · Q23(b) [1]: (b) How is an electromagnetic wave produced ?** (also in 2 other sets)
-    - (b) accelerated charges or oscillating charges produce electromagnetic waves **[1]**
 - **Board 2023 · 55/2/3 · Q3 [1]: An electromagnetic wave is produced by a charge — A) moving with a constant velocity | B) moving with a constant speed parallel to a magnetic field | C) moving with an acceleration | D) at rest**
     - (C) **[1]**
 - **Board 2023 · 55/3/2 · Q12 [1]: Electromagnetic waves of wavelength of the order of a few meters were first produced and detected in the laboratory by : — A) J.C. Maxwell | B) J.C. Bose | C) H.R. Hertz | D) G. Marconi**
     - (C) **[1]**
-- **Board 2023 · 55/5/3 · Q21(d1) [1]: How are electromagnetic waves produced ?**
+- **Board 2023 · 55/5/3 · Q21 (part 1) [1]: How are electromagnetic waves produced ?**
     - Methods to produce electromagnetic wave (any one): 1. Charged particle moving with varying speed. 2. Oscillating charge 3. By using LC circuit **[1]**
 - **Compartment 2022 · 55/6/1 · Q1A(ii) [1]: (ii) The experimental demonstration of electromagnetic waves is possible only in the low frequency region (the radio wave region). Explain.** (also in 2 other sets)
     - ii) The frequency that we get even with modern electronic circuits is hardly about 1e11 Hz, this is why experimental demonstration of electromagnetic waves had to come in low frequency region. **[1]**
 
 ## 5. Drawing the wave: E, B and the direction of travel (§8.3.2)
 
-- 2026-5531-Q25-a: reserved for mocks: don't use
-- **Compartment 2025 · 55/S/1 · Q23(d1) [1]: Depict the variation of electric and magnetic fields in an electromagnetic wave as it propagates along z-axis.** (also in 1 other set)
-    - figure (labelled a) in the scheme): E along x and B along y, both sinusoidal and in phase, wave travelling along z (E shaded in the x-z plane, B hatched in the y-z plane) **[1]**
+- **Compartment 2025 · 55/S/1 · Q23 (part 1) [1]: Depict the variation of electric and magnetic fields in an electromagnetic wave as it propagates along z-axis.** (also in 1 other set)
+    - figure *[note: labelled a]* in the scheme): E along x and B along y, both sinusoidal and in phase, wave travelling along z (E shaded in the x-z plane, B hatched in the y-z plane) **[1]**
 - **Board 2024 · 55/2/1 · Q23(c) [1]: (c) Sketch a schematic diagram depicting the electric and magnetic fields for an electromagnetic wave propagating along z-axis.** (also in 2 other sets)
     - (c) sketch: wave travelling along the z-axis; E (shaded) oscillating along the x-axis and B (hatched) along the y-axis **[1]**
 - **Board 2022 (Term 2) · 55/2/1 · Q4A(i-d1) [0.5]: (a) (i) Depict a plane electromagnetic wave propagating along the x-axis. Write the expressions for its oscillating electric and magnetic fields.** (also in 2 other sets)
@@ -111,15 +92,12 @@
 
 ## 6. Directions and phase of E, B and travel (§8.3.2)
 
-- 2026-5521-Q11: reserved for mocks: don't use
 - **Compartment 2026 · 55/7/1 · Q4 [1]: In an electromagnetic wave, the electric field (vec(E)) and the magnetic field (vec(B)) oscillate along x-axis and y-axis respectively. The wave is propagating along : — A) z-axis | B) -z-axis | C) x-axis | D) -y-axis** (also in 2 other sets)
     - (A) (inferred: propagation along vec(E) x vec(B) = i^ x j^ = k^, the +z-axis) **[1]**
 - **Board 2026 · 55/B · Q25(b) (VI paper) [2]: (b) At some point and at some instant the electric field in the above electromagnetic wave has its maximum value of 750 N/C and is along the y-axis. Calculate the magnitude and direction of the magnetic field at this position and time.**
     - E_0 = 750 N/C; magnitude of magnetic field B_0 = E_0/c **[0.5]**
     - = 750/(3e8) = 250e-8 = 2.5e-6 T **[0.5]**
     - vec(E) and vec(B) are perpendicular to each other and perpendicular to the direction of propagation; therefore vec(B) is in +z direction **[1]**
-- 2025-5521-Q25-a: reserved for mocks: don't use
-- 2025-5522-Q25-b: reserved for mocks: don't use
 - **SQP 2023-24 · Q10 [1]: The diagram below shows the electric field (E) and magnetic field (B) components of an electromagnetic wave at a certain time and location. The direction of the propagation of the electromagnetic wave is — A) perpendicular to E and B and out of plane of the paper | B) perpendicular to E and B and into the plane of the paper | C) parallel and in the same direction as E | D) parallel and in the same direction as B *(figure in the paper: ask the instructor)***
     - (A) **[1]**
 - **Board 2024 · 55/1/2 · Q8 [1]: The electric and magnetic fields of electromagnetic waves are : — A) In the same phase and perpendicular to each other. | B) In the same phase and not perpendicular to each other. | C) Not in the same phase but are perpendicular to each other. | D) Neither in the same phase nor perpendicular to each other.**
@@ -146,15 +124,11 @@
 - **SQP 2025-26 · Q17 [2]: The amplitude of the magnetic field of a plane electromagnetic wave propagating along positive X axis in vacuum is 510 nT k^ and its angular frequency is 60 x 10^6 rad/sec. Write the expression for the electric field vec(E).**
     - E_o = c*B_o = 153 N/C; k = omega/c = 20e-2 rad/m **[1]**
     - E = E_o*sin(omega*t - k*z) *[note: sic; k*x for propagation along +x, as the next line has]*; E = 153*sin(60e6*t - 20e-2*x) N/C **[1]**
-- 2026-5522-Q07: reserved for mocks: don't use
-- 2026-5523-Q07: reserved for mocks: don't use
-- 2026-5531-Q03: reserved for mocks: don't use
-- 2026-5551-Q06: reserved for mocks: don't use
 - **Board 2024 · 55/2/3 · Q7 [1]: In four regions I, II, III and IV, the magnetic field is given by : I. B_y = B_0 sin(k*z) II. B_y = B_0 cos(k*z) III. B_y = B_0 sin(k*z - omega*t) IV. B_y = B_0 sin(k*z) + B_0 cos(k*z) The electromagnetic wave will exist in the region : — A) IV | B) I | C) III | D) II**
     - (C) **[1]**
 - **Board 2024 · 55/3/1 · Q25(a) [2]: The electric field in an electromagnetic wave in vacuum is given by : vec(E) = (6.3 N/C) [cos (1.5 rad/m) y + (4.5e8 rad/s) t] i^ (a) Find the wavelength and frequency of the wave.** (also in 2 other sets)
     - (a) k = 2*pi/lambda **[0.5]**
-    - lambda = 2*pi/K = 4*pi/3 m = 4.18 m (truncated in the scheme, not a slip; exact: 4*pi/3 m = 4.189 m) **[0.5]**
+    - lambda = 2*pi/K = 4*pi/3 m = 4.18 m *[note: truncated in the scheme, not a slip; exact: 4*pi/3 m = 4.189 m]* **[0.5]**
     - omega = 2*pi*nu; nu = omega/(2*pi) = 4.5e8/(2*pi) Hz **[0.5]**
     - nu = (9/(4*pi)) x 1e8 Hz; nu = 7.16e-1 Hz *[note: sic; 9/(4*pi) x 1e8 Hz = 7.16e7 Hz]* **[0.5]**
 - **Board 2024 · 55/3/1 · Q25(c) [0.5]: The electric field in an electromagnetic wave in vacuum is given by : vec(E) = (6.3 N/C) [cos (1.5 rad/m) y + (4.5e8 rad/s) t] i^ ... (c) Write an expression for the magnetic field of this wave.** (also in 2 other sets)
@@ -173,12 +147,9 @@
 
 ## 8. Amplitudes, wavelength and frequency (E0 = c B0) (§8.3.2)
 
-- 2026-5541-Q07: reserved for mocks: don't use
 - **Board 2026 · 55/B · Q25(a) (VI paper) [1]: (a) A sinusoidal electromagnetic wave of frequency 40 MHz travels in free space in the x-direction. Calculate the wavelength and time period of the wave.**
     - nu = 40 MHz; wavelength lambda = c/nu = 3e8/(40e6) = 7.5 m **[0.5]**
     - time period T = 1/nu = 1/(40e6) = 2.5e-8 s **[0.5]**
-- 2025-5541-Q07: reserved for mocks: don't use
-- 2025-5543-Q07: reserved for mocks: don't use
 - **Compartment 2025 · 55/S/1 · Q23(d2-a) [1]: In a plane electromagnetic wave in free space, the electric field oscillates sinusoidally at a frequency of 1.5e10 Hz with amplitude 36 V m^-1. Find : (a) the wavelength of the wave, and** (also in 1 other set)
     - lambda = c/nu *[note: nu printed as v; this line carries no label in the scheme]* **[0.5]**
     - = 3e8/1.5e10 = 2e-2 = 0.02 m **[0.5]**
@@ -194,9 +165,6 @@
 
 ## 9. Speed of electromagnetic waves in vacuum and in a medium (§8.3.2)
 
-- 2026-5511-Q05: reserved for mocks: don't use
-- 2026-5531-Q25-b: reserved for mocks: don't use
-- 2025-5551-Q08: reserved for mocks: don't use
 - **Board 2024 · 55/2/1 · Q23(a) [1]: (a) On what factors does the speed of an electromagnetic wave in a medium depend ?** (also in 2 other sets)
     - (a) speed of EM waves v = 1/sqrt(mu*epsilon); speed depends upon (i) permittivity (epsilon) of medium *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
     - (ii) magnetic permeability (mu) of medium *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
@@ -212,21 +180,19 @@
 
 ## 10. Properties of electromagnetic waves (§8.3.2)
 
-- 2025-5541-Q25-a: reserved for mocks: don't use
 - **Board 2025 · 55/7/1 · Q15 [1]: Assertion (A) : EM waves do not require a medium for their propagation. Reason (R) : EM waves are transverse waves.** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2025 · 55/B · Q26(a) (VI paper) [1]: (a) Write two characteristics of electromagnetic waves.**
     - characteristics of em waves (any two) *[note: one mark 1 printed beside the list; box: 1/2 + 1/2]*: (i) electromagnetic waves carries energy and momentum; (ii) velocity of electromagnetic wave is same as velocity of light in vaccum; (iii) in electromagnetic wave electric field vector vec(E), magnetic field vector vec(B) and direction of propagation, all are mutually perpendicular **[1]**
-- **Compartment 2025 · 55/B/S · Q24(d2) (VI paper) [1]: ... Write any two characteristics of electromagnetic waves.**
-    - characteristics (cell 1/2 + 1/2): 1. travel with speed of light in free space. 2. transverse in nature. 3. exert pressure on the surface they fall. 4. carry momentum and energy (first of any two) **[0.5]**
-    - characteristics (cell 1/2 + 1/2): 1. travel with speed of light in free space. 2. transverse in nature. 3. exert pressure on the surface they fall. 4. carry momentum and energy (second of any two) **[0.5]**
-- **Board 2023 · 55/4/1 · Q22B(d1) [1]: (b) Write any two characteristics of an electromagnetic wave. Why are microwaves used in radar systems ?** (also in 2 other sets)
+- **Compartment 2025 · 55/B/S · Q24 (part 2) (VI paper) [1]: ... Write any two characteristics of electromagnetic waves.**
+    - characteristics *[note: cell 1/2 + 1/2]*: 1. travel with speed of light in free space. 2. transverse in nature. 3. exert pressure on the surface they fall. 4. carry momentum and energy (first of any two) **[0.5]**
+    - characteristics *[note: cell 1/2 + 1/2]*: 1. travel with speed of light in free space. 2. transverse in nature. 3. exert pressure on the surface they fall. 4. carry momentum and energy (second of any two) **[0.5]**
+- **Board 2023 · 55/4/1 · Q22B (part 1) [1]: (b) Write any two characteristics of an electromagnetic wave. Why are microwaves used in radar systems ?** (also in 2 other sets)
     - (b) Any two characteristics *[note: printed 0.5 + 0.5 in one cell]*: 1) No medium is required for their propagation. 2) Transverse in nature. 3) Consist of Electric and Magnetic field perpendicular to each other. 4) Energy is equally shared by electrical and magnetic field. 5) Travel with speed of light in vacuum. **[0.5]**
     - second characteristic from the same list *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-- **Board 2023 · 55/5/3 · Q21(d2) [1]: Write their two characteristics.**
-    - Characteristics of em waves (Any two): (1) Travel with speed of light in vacuum (2) Transverse in nature (3) No medium required for propagation (4) Can be polarized (5) Exert pressure *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-    - Characteristics of em waves (Any two): (1) Travel with speed of light in vacuum (2) Transverse in nature (3) No medium required for propagation (4) Can be polarized (5) Exert pressure *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-- **Compartment 2023 · 55/B · Q20B(d1) (VI paper) [1]: (b) Write two characteristics of electromagnetic waves. Name the radiation used to kill germs in water purifiers. Write the range of their frequency.**
+- **Board 2023 · 55/5/3 · Q21 (part 2) [1]: Write their two characteristics.**
+    - Characteristics of em waves (Any two): (1) Travel with speed of light in vacuum (2) Transverse in nature (3) No medium required for propagation (4) Can be polarized (5) Exert pressure *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
+- **Compartment 2023 · 55/B · Q20B (part 1) (VI paper) [1]: (b) Write two characteristics of electromagnetic waves. Name the radiation used to kill germs in water purifiers. Write the range of their frequency.**
     - (b) Two characteristics of EM wave, any two *[note: printed 0.5 + 0.5 in one cell]*: 1. EMW travel with speed of light in vaccum *[note: sic]*. 2. EMW carries energy and momentum. 3. Speed of EMW in vaccum *[note: sic]* is given by c = 1/sqrt(mu0 eps0). 4. EMW are transverse in nature. 5. In EMW electric and magnetic field are perpendicular to each other and to the direct *[note: sic]* propagation. (any two) **[0.5]**
     - second characteristic from the same list *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 - **Board 2022 (Term 2) · 55/2/1 · Q4A(ii) [1.5]: (ii) Write three characteristics of electromagnetic waves.** (also in 2 other sets)
@@ -236,8 +202,6 @@
 
 ## 11. Energy, momentum and pressure of electromagnetic waves (§8.3.2)
 
-- 2025-5523-Q25-b-i: reserved for mocks: don't use
-- 2025-5523-Q25-b-ii: reserved for mocks: don't use
 - **Board 2023 · 55/1/2 · Q22(b) [1]: A plane electromagnetic wave propagates in vacuum along x-axis. ... (b) E_0 and B_0 are the magnitudes of electric and magnetic fields respectively in a plane electromagnetic wave. Find the ratio of energy densities of electric field and magnetic field.**
     - b) u_E = (1/2) eps0 E_0^2, u_B = (1/2) B_0^2/mu0 **[0.5]**
     - u_E/u_B = mu0 eps0 E_0^2/B_0^2; using E_0/B_0 = c and c = 1/sqrt(mu0 eps0): u_E/u_B = mu0 eps0 c^2 = 1 **[0.5]**
@@ -252,12 +216,6 @@
     - (B) (inferred: gamma rays have the highest frequency, then X-rays, then UV: nu_G > nu_X > nu_U) **[1]**
 - **Compartment 2026 · 55/B/7 · Q5 (VI paper) [1]: Choose the correct statement : — A) Visible light has higher frequencies and shorter wavelengths than that of X-rays. | B) Visible light has lower frequencies and shorter wavelengths than that of X-rays. | C) Visible light has higher frequencies and longer wavelengths than that of X-rays. | D) Visible light has lower frequencies and longer wavelengths than that of X-rays.**
     - (D) (inferred: X-rays lie beyond the ultraviolet; visible light has lower frequencies and longer wavelengths (about 400-700 nm against about 1e-8 to 1e-13 m)) **[1]**
-- 2025-5511-Q07: reserved for mocks: don't use
-- 2025-5512-Q07: reserved for mocks: don't use
-- 2025-5513-Q07: reserved for mocks: don't use
-- 2025-5521-Q15: reserved for mocks: don't use
-- 2025-5521-Q25-b: reserved for mocks: don't use
-- 2025-5522-Q25-c: reserved for mocks: don't use
 - **Compartment 2025 · 55/B/S · Q7 (VI paper) [1]: In free space, which of the following quantities is always larger for X-rays than for a radio wave ? — A) Speed | B) Frequency | C) Amplitude | D) Wavelength**
     - (B) **[1]**
 - **Board 2024 · 55/3/1 · Q8 [1]: Which one of the following has the highest frequency ? — A) Infrared rays | B) Gamma rays | C) Radio waves | D) Microwaves**
@@ -299,7 +257,7 @@
     - Source of lambda_2 (Ultra Violet): high voltage gas discharge tube *[note: printed 1/2 + 1/2 in one cell with the wave]* **[0.5]**
     - Source of lambda_3 (Infra red): hot bodies and molecules *[note: printed 1/2 + 1/2 in one cell with the wave]* **[0.5]**
 - **Board 2022 (Term 2) · 55/5/1 · Q11A(ii) [2]: (a) ... (ii) Write two uses of any two of these radiation.** (also in 2 other sets)
-    - (ii) Two uses each of any two of the radiation: Radio waves- TV transmission, Radio broadcast, Mobile communication, Radio telescope; Microwaves- Microwave oven, Speed of automobiles, Radar, Air craft navigation; Gamma rays- Treatment of cancer, Sterilisation and disinfection; X rays- Diagnostic tool in medicine, Treatment for certain forms of cancer (Two uses of any two of these radiations) (the box prints 1/2 + 1/2 + 1/2 + 1/2 for the uses; the cell beside the line prints 2) **[2]**
+    - (ii) Two uses each of any two of the radiation: Radio waves- TV transmission, Radio broadcast, Mobile communication, Radio telescope; Microwaves- Microwave oven, Speed of automobiles, Radar, Air craft navigation; Gamma rays- Treatment of cancer, Sterilisation and disinfection; X rays- Diagnostic tool in medicine, Treatment for certain forms of cancer (Two uses of any two of these radiations) *[note: the box prints 1/2 + 1/2 + 1/2 + 1/2 for the uses; the cell beside the line prints 2]* **[2]**
 - **Board 2022 (Term 2) · 55/B/5 · Q11A(i) [1.5]: (a) (i) Write the wavelength range of the following electromagnetic radiation : Gamma-rays, Microwaves and Ultraviolet rays**
     - (a) Gamma rays - less than 1e-11 m **[0.5]**
     - Microwave - 1e-1 - 1e-4 m **[0.5]**
@@ -329,9 +287,6 @@
 
 ## 16. Microwaves: uses, production and wavelength (§8.4.2)
 
-- 2026-5521-Q24-iii: reserved for mocks: don't use
-- 2026-5542-Q26: reserved for mocks: don't use
-- 2025-5561-Q25-i: reserved for mocks: don't use
 - **Board 2025 · 55/7/2 · Q25(b-i) [1]: (b) Write the wavelength range and one use of : (i) Microwaves, and**
     - (b) (i) microwaves: wavelength: 0.1 m to 1 mm **[0.5]**
     - use: radar used in aircraft navigation; microwave ovens (any one) **[0.5]**
@@ -343,7 +298,7 @@
     - (b) The frequency of the microwaves is selected to match the resonant frequency of water molecules so that energy from the waves is transferred efficiently to the kinetic energy of the molecules. **[1]**
 - **Board 2023 · 55/4/1 · Q5 [1]: The electromagnetic waves used in radar systems are : — A) Infrared waves | B) Ultraviolet rays | C) Microwaves | D) X-rays** (also in 1 other set)
     - (C) **[1]**
-- **Board 2023 · 55/4/1 · Q22B(d2) [1]: (b) Write any two characteristics of an electromagnetic wave. Why are microwaves used in radar systems ?** (also in 2 other sets)
+- **Board 2023 · 55/4/1 · Q22B (part 2) [1]: (b) Write any two characteristics of an electromagnetic wave. Why are microwaves used in radar systems ?** (also in 2 other sets)
     - Reason: Short wavelength, do not diffract/ unidirectional property. **[1]**
 - **Board 2023 · 55/5/1 · Q21(b) [1]: Identify the electromagnetic wave whose wavelengths range is from about ... (b) 1e-3 m to about 1e-1 m. Write one use of each.**
     - (b) Microwaves **[0.5]**
@@ -364,14 +319,8 @@
 
 ## 17. Infrared waves: uses, production and wavelength (§8.4.3)
 
-- 2026-5521-Q24-ii: reserved for mocks: don't use
-- 2026-5522-Q24-ii: reserved for mocks: don't use
-- 2026-5523-Q27-i: reserved for mocks: don't use
-- 2026-5541-Q25: reserved for mocks: don't use
 - **Compartment 2026 · 55/7/1 · Q5 [1]: Which of the following is also referred to as 'heat waves' ? — A) Gamma rays | B) X-rays | C) UV rays | D) Infrared rays** (also in 2 other sets)
     - (D) (inferred: infrared rays are called heat waves) **[1]**
-- 2025-5521-Q25-c-i: reserved for mocks: don't use
-- 2025-5551-Q07: reserved for mocks: don't use
 - **Board 2025 · 55/7/3 · Q26(b) [1]: Name the electromagnetic radiations and write their frequency range : ... (b) Produced by hot bodies**
     - (b) name: infra-red radiation **[0.5]**
     - frequency range: 10^12 - 10^14 Hz **[0.5]**
@@ -400,9 +349,9 @@
     - second use of infrared waves *[note: printed 1/2 + 1/2 in one cell]*: Uses 1) Dehydration of fruits. 2) In greenhouse Effect. 3) In remote switches. (any other relevant two uses) **[0.5]**
 - **Board 2023 · 55/4/3 · Q8 [1]: Name the electromagnetic waves also known as 'heat waves'. — A) Radio waves | B) Microwaves | C) X-rays | D) Infrared waves**
     - (D) **[1]**
-- **Board 2023 · 55/B · Q20B(d1) (VI paper) [0.5]: (b) Write the wavelength range of infrared waves. Why are these waves often called 'heat waves' ? Explain.**
+- **Board 2023 · 55/B · Q20B (part 1) (VI paper) [0.5]: (b) Write the wavelength range of infrared waves. Why are these waves often called 'heat waves' ? Explain.**
     - (b) Range of infrared wave is 1 mm to 700 nm. **[0.5]**
-- **Board 2023 · 55/B · Q20B(d2) (VI paper) [1.5]: (b) Write the wavelength range of infrared waves. Why are these waves often called 'heat waves' ? Explain.**
+- **Board 2023 · 55/B · Q20B (part 2) (VI paper) [1.5]: (b) Write the wavelength range of infrared waves. Why are these waves often called 'heat waves' ? Explain.**
     - Because water molecules present in most of the materials readily absorb infrared waves. After absorption their thermal motion increases. They heat up and heat their surroundings. **[1.5]**
 - **Compartment 2023 · 55/B · Q20A(ii) (VI paper) [1]: (a) Identify the part of electromagnetic spectrum which is : (ii) sometimes referred to as 'heat waves'. Write their wavelength range.**
     - (ii) Infrared wave **[0.5]**
@@ -418,11 +367,6 @@
 
 ## 18. Ultraviolet rays: uses, production and wavelength (§8.4.5)
 
-- 2026-5512-Q07: reserved for mocks: don't use
-- 2026-5513-Q09: reserved for mocks: don't use
-- 2026-5522-Q24-iii: reserved for mocks: don't use
-- 2026-5523-Q27-ii: reserved for mocks: don't use
-- 2025-5561-Q25-ii: reserved for mocks: don't use
 - **Board 2025 · 55/7/2 · Q25(b-ii) [1]: (b) Write the wavelength range and one use of : ... (ii) Ultraviolet waves.**
     - (ii) ultraviolet waves: wavelength: 400 nm to 1 nm **[0.5]**
     - use: kill germs in UV purifiers; LASIK eye surgery (any one) **[0.5]**
@@ -430,14 +374,10 @@
     - (A) **[1]**
 - **Compartment 2025 · 55/S/1 · Q6 [1]: Electromagnetic radiation used to kill germs in water purifiers is : — A) Microwaves | B) Ultraviolet rays | C) Gamma rays | D) Radio waves**
     - (B) **[1]**
-- **Compartment 2025 · 55/S/2 · Q6 [1]: Welders wear special glass goggles or face masks with glass windows to protect their eyes from : — A) UV rays | B) X-rays | C) IR rays | D) Gamma rays**
-    - (A) (inferred: welding arcs give out a large amount of UV radiation, which glass windows absorb; glass is transparent to visible light) **[1]**
 - **SQP 2023-24 · Q27(b) [1]: Identify the part of the electromagnetic spectrum which: ... b) is absorbed by the ozone layer in the atmosphere, ... Write any one method of the production of each of the above radiations.**
     - (b) Ultraviolet *[note: printed ½ + ½ + ½ in one cell for "(a) Infrared (b) Ultraviolet (c) X rays"]* **[0.5]**
     - any one method of the production of (b) *[note: printed ½ + ½ + ½ in one cell for "Any one method of the production of each one"]* **[0.5]**
 - **Board 2024 · 55/2/1 · Q7 [1]: Electromagnetic waves with wavelength 10 nm are called : — A) Infrared waves | B) Ultraviolet rays | C) Gamma rays | D) X-rays**
-    - (B) **[1]**
-- **Board 2024 · 55/2/2 · Q7 [1]: Welders wear special glass goggles or face masks with glass windows to protect their eyes from radiations produced by welding arcs. These radiations are : — A) X-rays | B) Ultraviolet rays | C) Infrared waves | D) Gamma rays**
     - (B) **[1]**
 - **Board 2024 · 55/4/3 · Q27(iii) [1]: Explain the following giving reasons : ... (iii) 'Welders wear face mask with glasses during welding'.**
     - (iii) To protect their eyes from large amount of ultraviolet rays produced by welding arcs. **[1]**
@@ -450,13 +390,13 @@
     - order of wavelength 400 nm - 1 nm **[0.5]**
 - **Board 2023 · 55/3/1 · Q7 [1]: The electromagnetic radiations used to kill germs in water purifiers are called : — A) Infrared waves | B) X-rays | C) Gamma rays | D) Ultraviolet rays**
     - (D) **[1]**
-- **Board 2023 · 55/5/2 · Q21(d1) [1]: Identify the electromagnetic radiation and write its wavelength range, which is used to kill germs in water purifier.**
+- **Board 2023 · 55/5/2 · Q21 (part 1) [1]: Identify the electromagnetic radiation and write its wavelength range, which is used to kill germs in water purifier.**
     - Ultraviolet rays **[0.5]**
     - Wavelength range 4e-7 m - 6e-10 m **[0.5]**
-- **Board 2023 · 55/5/2 · Q21(d2) [1]: Name the two sources of these radiations.**
+- **Board 2023 · 55/5/2 · Q21 (part 2) [1]: Name the two sources of these radiations.**
     - Sources: 1. The Sun **[0.5]**
     - 2. Any device in which inner shell electrons in atoms move from one energy level to a lower level. **[0.5]**
-- **Compartment 2023 · 55/B · Q20B(d2) (VI paper) [1]: (b) Write two characteristics of electromagnetic waves. Name the radiation used to kill germs in water purifiers. Write the range of their frequency.**
+- **Compartment 2023 · 55/B · Q20B (part 2) (VI paper) [1]: (b) Write two characteristics of electromagnetic waves. Name the radiation used to kill germs in water purifiers. Write the range of their frequency.**
     - Ultraviolet(UV) **[0.5]**
     - Frequency range 1e15-1e17 Hz **[0.5]**
 - **Board 2022 (Term 2) · 55/2/1 · Q4B(ii) [1]: (b) Name the electromagnetic waves which are produced by the following : ... (ii) Welding arcs ... Write one use each of these waves.** (also in 2 other sets)
@@ -468,12 +408,6 @@
 
 ## 19. X-rays: uses, production and wavelength (§8.4.6)
 
-- 2026-5511-Q07: reserved for mocks: don't use
-- 2026-5521-Q24-i: reserved for mocks: don't use
-- 2026-5522-Q24-i: reserved for mocks: don't use
-- 2026-5543-Q25: reserved for mocks: don't use
-- 2025-5561-Q15: reserved for mocks: don't use
-- 2025-5561-Q25-iii: reserved for mocks: don't use
 - **Board 2025 · 55/7/3 · Q26(a) [1]: Name the electromagnetic radiations and write their frequency range : (a) Used to take the photograph of the bones**
     - (a) name: X-rays **[0.5]**
     - frequency range: 10^16 - 10^20 Hz **[0.5]**
@@ -506,8 +440,6 @@
 
 ## 20. Gamma rays: uses, production and wavelength (§8.4.7)
 
-- 2026-5523-Q27-iii: reserved for mocks: don't use
-- 2025-5521-Q25-c-ii: reserved for mocks: don't use
 - **Board 2022 (Term 2) · 55/2/1 · Q4B(i) [1]: (b) Name the electromagnetic waves which are produced by the following : (i) Radioactive decays of nucleus ... Write one use each of these waves.** (also in 2 other sets)
     - (a) Gamma Rays - Used for cancer treatment *[note: printed 1/2 + 1/2 in one cell; name: Gamma Rays]* *[note: scheme labels (a), (b), (c) for the paper's (i), (ii), (iii)]* **[0.5]**
     - (a) Gamma Rays - Used for cancer treatment *[note: printed 1/2 + 1/2 in one cell; use: cancer treatment]* **[0.5]**
@@ -517,3 +449,36 @@
 - **Compartment 2022 · 55/B/6 · Q11A(i) (VI paper) [1]: (a) Name the electromagnetic waves which are (i) produced during decay of a nucleus, ... Write one use each of these electromagnetic waves.**
     - (a) (i) gamma - rays **[0.5]**
     - Uses - Radiotherapy / Sterilization and disinfection / Research purpose (Any one) **[0.5]**
+
+## Reserved for mocks: don't use
+
+- 2025-5511-Q07, 2025-5511-Q25-a, 2025-5511-Q25-b
+- 2025-5512-Q07, 2025-5512-Q25-a, 2025-5512-Q25-b
+- 2025-5513-Q07, 2025-5513-Q25-a, 2025-5513-Q25-b
+- 2025-5521-Q15, 2025-5521-Q25-a, 2025-5521-Q25-b, 2025-5521-Q25-c-i, 2025-5521-Q25-c-ii
+- 2025-5522-Q13, 2025-5522-Q25-a, 2025-5522-Q25-b, 2025-5522-Q25-c
+- 2025-5523-Q14, 2025-5523-Q25-b-i, 2025-5523-Q25-b-ii
+- 2025-5541-Q07, 2025-5541-Q25-a, 2025-5541-Q25-b
+- 2025-5542-Q07, 2025-5542-Q25-a, 2025-5542-Q25-b
+- 2025-5543-Q07, 2025-5543-Q28-a, 2025-5543-Q28-b
+- 2025-5551-Q07, 2025-5551-Q08
+- 2025-5552-Q01, 2025-5552-Q11
+- 2025-5553-Q08, 2025-5553-Q09
+- 2025-5561-Q15, 2025-5561-Q25-i, 2025-5561-Q25-ii, 2025-5561-Q25-iii
+- 2025-5562-Q16, 2025-5562-Q28-i, 2025-5562-Q28-ii, 2025-5562-Q28-iii
+- 2025-5563-Q13, 2025-5563-Q22-i, 2025-5563-Q22-ii, 2025-5563-Q22-iii
+- 2026-5511-Q05, 2026-5511-Q07
+- 2026-5512-Q07, 2026-5512-Q11
+- 2026-5513-Q02, 2026-5513-Q09
+- 2026-5521-Q11, 2026-5521-Q24-i, 2026-5521-Q24-ii, 2026-5521-Q24-iii
+- 2026-5522-Q07, 2026-5522-Q24-i, 2026-5522-Q24-ii, 2026-5522-Q24-iii
+- 2026-5523-Q07, 2026-5523-Q27-i, 2026-5523-Q27-ii, 2026-5523-Q27-iii
+- 2026-5531-Q03, 2026-5531-Q25-a, 2026-5531-Q25-b
+- 2026-5532-Q10, 2026-5532-Q26-a, 2026-5532-Q26-b
+- 2026-5533-Q01, 2026-5533-Q22-a, 2026-5533-Q22-b
+- 2026-5541-Q07, 2026-5541-Q25
+- 2026-5542-Q10, 2026-5542-Q26
+- 2026-5543-Q02, 2026-5543-Q25
+- 2026-5551-Q06, 2026-5551-Q25
+- 2026-5552-Q11, 2026-5552-Q27-d1, 2026-5552-Q27-d2
+- 2026-5553-Q04, 2026-5553-Q22-d1, 2026-5553-Q22-d2

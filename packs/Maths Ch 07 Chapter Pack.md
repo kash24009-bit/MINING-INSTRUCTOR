@@ -8,25 +8,24 @@
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x) (§7.7) | 90 | 29× in 40 papers | 2023–2026 | 24 numerical (3 m), 4 MCQ (1 m), 1 prove (3 m) | **HIGH** | topic 5 of 54: 3.1 marks expected, on 81% of papers; this idea 1.1, in 4 of 4 years |
+| 1 | The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x) (§7.7) | 92 | 31× in 42 papers | 2023–2026 | 24 numerical (3 m), 5 MCQ (1 m), 1 A-R (1 m), 1 in other forms | **HIGH** | topic 5 of 54: 3.1 marks expected, on 81% of papers; this idea 1.1, in 4 of 4 years |
 | 2 | Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…) (§7.4) | 66 | 24× in 34 papers | 2023–2026 | 18 numerical (3 m), 6 MCQ (1 m) | **MEDIUM** | topic 30 of 54: 1.1 marks expected, on 50% of papers; this idea 1.1, in 4 of 4 years |
 | 3 | Partial fractions with linear and quadratic factors (§7.5) | 58 | 16× in 25 papers | 2023–2026 | 16 numerical (3 m) | **MEDIUM** | topic 22 of 54: 1.5 marks expected, on 70% of papers; this idea 0.7, in 4 of 4 years |
 | 4 | Integration by parts: choose u by ILATE (§7.6) | 55 | 18× in 27 papers | 2023–2026 | 15 numerical (3 m), 3 MCQ (1 m) | **MEDIUM** | topic 28 of 54: 1.3 marks expected, on 70% of papers; this idea 0.6, in 4 of 4 years |
-| 5 | Substitution t = g(x) (§7.3) | 42 | 18× in 23 papers | 2023–2026 | 11 numerical (3 m), 7 MCQ (1 m) | **MEDIUM** | topic 29 of 54: 1.2 marks expected, on 53% of papers; this idea 0.8, in 4 of 4 years |
-| 6 | Definite integrals with \|x − a\|: split the interval at each corner (§7.7) | 40 | 17× in 32 papers | 2023–2026 | 11 numerical (3 m), 6 MCQ (1 m) | **MEDIUM** | topic 5 of 54 is HIGH (3.1 marks expected, on 81% of papers), this idea only 0.7, in 4 of 4 years |
+| 5 | Substitution t = g(x) (§7.3) | 40 | 16× in 21 papers | 2023–2026 | 11 numerical (3 m), 5 MCQ (1 m) | **MEDIUM** | topic 29 of 54: 1.2 marks expected, on 53% of papers; this idea 0.7, in 4 of 4 years |
+| 6 | Definite integrals with \|x − a\|: split the interval at each corner (§7.7) | 38 | 15× in 28 papers | 2023–2026 | 11 numerical (3 m), 4 MCQ (1 m) | **MEDIUM** | topic 5 of 54 is HIGH (3.1 marks expected, on 81% of papers), this idea only 0.6, in 4 of 4 years |
 | 7 | The form ∫ e^x [f(x) + f′(x)] dx (§7.6) | 32 | 14× in 25 papers | 2023–2026 | 8 numerical (3 m), 6 MCQ (1 m) | **MEDIUM** | topic 28 of 54: 1.3 marks expected, on 70% of papers; this idea 0.6, in 4 of 4 years |
 | 8 | Substitute first (t = sin x, log x, x² …), then partial fractions (§7.5) | 32 | 9× in 16 papers | 2023–2026 | 9 numerical (3 m) | **MEDIUM** | topic 22 of 54: 1.5 marks expected, on 70% of papers; this idea 0.4, in 4 of 4 years |
 | 9 | Evaluate with the fundamental theorem, often to find k or a (§7.8) | 30 | 26× in 35 papers | 2023–2026 | 24 MCQ (1 m), 2 numerical (3 m) | **LOW** | topic 47 of 54: 0.3 marks expected, on 32% of papers; this idea 0.5, in 4 of 4 years |
-| 10 | Odd and even functions over a symmetric interval (−a to a) (§7.7) | 30 | 11× in 16 papers | 2023–2026 | 6 numerical (5 m), 4 MCQ (1 m), 1 prove (3 m) | **HIGH** | topic 5 of 54: 3.1 marks expected, on 81% of papers; this idea 0.8, in 4 of 4 years |
+| 10 | Odd and even functions over a symmetric interval (−a to a) (§7.7) | 28 | 13× in 16 papers | 2023, 2024, 2026 | 7 MCQ (1 m), 5 numerical (5 m), 1 prove (3 m) | **HIGH** | topic 5 of 54: 3.1 marks expected, on 81% of papers; this idea 0.7, in 3 of 4 years |
 | 11 | Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c) (§7.4) | 24 | 10× in 16 papers | 2023–2026 | 8 numerical (3 m), 2 MCQ (1 m) | **LOW** | topic 30 of 54 is MEDIUM (1.1 marks expected, on 50% of papers), this idea only 0.3, in 4 of 4 years |
-| 12 | Simplify with a trig identity first, then integrate (§7.3) | 21 | 11× in 14 papers | 2023–2026 | 6 numerical (3 m), 5 MCQ (1 m) | **LOW** | topic 29 of 54 is MEDIUM (1.2 marks expected, on 53% of papers), this idea only 0.3, in 4 of 4 years |
+| 12 | Simplify with a trig identity first, then integrate (§7.3) | 23 | 13× in 16 papers | 2023–2026 | 7 MCQ (1 m), 6 numerical (3 m) | **LOW** | topic 29 of 54 is MEDIUM (1.2 marks expected, on 53% of papers), this idea only 0.3, in 4 of 4 years |
 | 13 | Two quadratic factors: put t = x² (§7.5) | 20 | 6× in 11 papers | 2023–2026 | 6 numerical (3 m) | **LOW** | topic 22 of 54 is MEDIUM (1.5 marks expected, on 70% of papers), this idea only 0.3, in 4 of 4 years |
 | 14 | Integration as the reverse of differentiation: simplify, then use standard forms (§7.2) | 15 | 15× in 24 papers | 2023–2025 | 15 MCQ (1 m) | **LOW** | topic 44 of 54: 0.5 marks expected, on 41% of papers; this idea 0.3, in 3 of 4 years |
 | 15 | Find a function from its derivative and a given value (§7.2) | 9 | 6× in 15 papers | 2023–2026 | 4 MCQ (1 m), 2 numerical (3 m) | **LOW** | topic 44 of 54: 0.5 marks expected, on 41% of papers; this idea 0.2, in 4 of 4 years |
 | 16 | Substitutions with e^x and 2^x (§7.3) | 9 | 5× in 12 papers | 2023–2025 | 3 numerical (2 m), 2 MCQ (1 m) | **LOW** | topic 29 of 54 is MEDIUM (1.2 marks expected, on 53% of papers), this idea only 0.2, in 3 of 4 years |
-| 17 | Split and integrate (x ± sin x)/(1 ± cos x) (§7.6) | 6 | 2× in 4 papers | 2025, 2026 | 2 numerical (3 m) | **LOW** | topic 28 of 54 is MEDIUM (1.3 marks expected, on 70% of papers), this idea under 0.1, in 2 of 4 years |
-| 18 | Evaluate a definite integral, then use its properties (§7.7) | 4 | 4× in 7 papers | 2023, 2024 | 3 MCQ (1 m), 1 A-R (1 m) | **LOW** | topic 5 of 54 is HIGH (3.1 marks expected, on 81% of papers), this idea under 0.1, in 2 of 4 years |
-| 19 | The property ∫ from 0 to 2a of f(x) dx (§7.7) | 1 | 1× in 1 paper | 2025 | 1 MCQ (1 m) | **LOW** | topic 5 of 54 is HIGH (3.1 marks expected, on 81% of papers), this idea under 0.1, in 1 of 4 years |
+| 17 | The property ∫ from 0 to 2a of f(x) dx (§7.7) | 7 | 3× in 3 papers | 2023, 2025 | 2 MCQ (1 m), 1 numerical (5 m) | **MEDIUM** | topic 5 of 54 is HIGH (3.1 marks expected, on 81% of papers), this idea only 0.2, in 2 of 4 years |
+| 18 | Split and integrate (x ± sin x)/(1 ± cos x) (§7.6) | 6 | 2× in 4 papers | 2025, 2026 | 2 numerical (3 m) | **LOW** | topic 28 of 54 is MEDIUM (1.3 marks expected, on 70% of papers), this idea under 0.1, in 2 of 4 years |
 
 ## How this Pack was built
 
@@ -51,7 +50,7 @@
 
 **Most-asked question types:** numerical 147, MCQ 92, proof 2, assertion-reason 1.
 
-**Most-asked ideas:** The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x) (29); Evaluate with the fundamental theorem, often to find k or a (26); Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…) (24); Substitution t = g(x) (18); Integration by parts: choose u by ILATE (18); Definite integrals with |x − a|: split the interval at each corner (17).
+**Most-asked ideas:** The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x) (31); Evaluate with the fundamental theorem, often to find k or a (26); Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…) (24); Integration by parts: choose u by ILATE (18); Substitution t = g(x) (16); Partial fractions with linear and quadratic factors (16).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -95,26 +94,26 @@
 
 ### 3. Substitution t = g(x)
 
-1. **Weight:** asked 18 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 23 of 75 papers, 42 marks in all; VI papers only: 4; sample papers: 1.
-2. **The board's words:** "... is equal to" (4), "evaluate" (3), "find" (1), "anti-derivative of ... with respect to x is" (1).
+1. **Weight:** asked 16 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 21 of 75 papers, 40 marks in all; VI papers only: 4; sample papers: 1.
+2. **The board's words:** "evaluate" (3), "... is equal to" (3), "find" (1), "then the value of ... is" (1).
 3. **Value points:** Integrate by substitution: integrand rearranged and a substitution chosen with its differential (1/2); integral rewritten in the new variable as a standard form and integrated (1); result back in the original variable with the constant of integration (1/2).
 4. **Twists:**
-    - MCQ (7): Board 2026 · 65/1/1 · Q8 [1]: If int (3ax)/(b^2 + c^2x^2) dx = A log|b^2 + c^2x^2| + K, then the ...
+    - MCQ (5): Board 2026 · 65/1/1 · Q8 [1]: If int (3ax)/(b^2 + c^2x^2) dx = A log|b^2 + c^2x^2| + K, then the ...
     - numerical (12): SQP 2026-27 · Q21A [2]: Evaluate int 1/(x sqrt(x^6 - 1)) dx
 7. **Model question:** Board 2026 · 65/3/1 · Q26A [3]: (a) Find : int dx/(x^(1/2) + x^(1/3))
     - Put x = t^6 => dx = 6t^5 dt **[1]**
     - int dx/(x^(1/2) + x^(1/3)) = 6 int t^5/(t^3 + t^2) dt = 6 int t^3/(t + 1) dt = 6 int (t^2 - t + 1 - 1/(t + 1)) dt **[1]**
     - = 6(t^3/3 - t^2/2 + t - log |t + 1|) + c = 2x^(1/2) - 3x^(1/3) + 6x^(1/6) - 6log|x^(1/6) + 1| + c **[1]**
-8. **2027 watch:** MEDIUM (topic 29, this idea 0.8 marks, in 4 of 4 years).
+8. **2027 watch:** MEDIUM (topic 29, this idea 0.7 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 65/3/1 · Q28: int_1^e 1/sqrt(4x^2 - (x log x)^2) dx | Board 2023 · 65/4/3 · Q27A: int_(1/3)^1 (x - x^3)^(1/3)/x^4 dx
 
 ### 4. Simplify with a trig identity first, then integrate
 
-1. **Weight:** asked 11 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 14 of 75 papers, 21 marks in all; VI papers only: 1.
-2. **The board's words:** "... is equal to" (5), "find" (1).
+1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 16 of 75 papers, 23 marks in all; VI papers only: 1.
+2. **The board's words:** "... is equal to" (6), "find" (1).
 3. **Value points:** Integrate trigonometric functions using identities: integrand rewritten with a double-angle or half-angle identity (1); simplified to a form with a standard antiderivative, such as a derivative over its function (1/2 to 1); result with the constant of integration, or the value between the limits (1).
 4. **Twists:**
-    - MCQ (5): Board 2026 · 65/2/2 · Q1
+    - MCQ (7): Board 2026 · 65/2/2 · Q1
     - numerical (6): the model question
 7. **Model question:** Board 2023 · 65/1/1 · Q31B [3]: (b) Find : int 1/(cos(x - a) cos(x - b)) dx
     - (b) Let I = int 1/(cos(x - a) cos(x - b)) dx = (1/sin(a - b)) int sin[(x - b) - (x - a)]/(cos(x - a) cos(x - b)) dx **[1]**
@@ -280,11 +279,12 @@
 
 ### 14. The property ∫ from 0 to a of f(x) = ∫ from 0 to a of f(a − x)
 
-1. **Weight:** asked 29 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 40 of 75 papers, 90 marks in all; VI papers only: 3.
-2. **The board's words:** "evaluate" (13), "if ..., then the value of k is" (1), "the value of ... is" (1), "if ..., then the value of ... is" (1).
+1. **Weight:** asked 31 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 42 of 75 papers, 92 marks in all; VI papers only: 3.
+2. **The board's words:** "evaluate" (13), "the value of ... is" (1), "... is equal to" (1).
 3. **Value points:** Evaluate a definite integral using the sum of limits minus variable property: property that the integral of f(x) from a to b equals that of f(a + b - x) applied (1 to 2); the two forms added (1/2 to 1); the simpler integral evaluated, by a substitution or identity where needed (1 to 3); value (1/2 to 1 1/2).
 4. **Twists:**
-    - MCQ (4): Board 2024 · 65/5/3 · Q11 [1]: If int_-2^3 x^2 dx = k int_0^2 x^2 dx + int_2^3 x^2 dx, then the ...
+    - MCQ (5): Compartment 2024 · 65/S/3 · Q11 [1]: int_(pi/6)^(pi/3) log (tan x) dx is equal to :
+    - assertion-reason (1): all reserved for mocks
     - numerical (24): the model question
     - proof (1): all reserved for mocks
 7. **Model question:** Board 2026 · 65/2/1 · Q27A [3]: Evaluate : int_(pi/12)^(5*pi/12) dx/(1 + sqrt(cot x))
@@ -297,29 +297,30 @@
 
 ### 15. Definite integrals with |x − a|: split the interval at each corner
 
-1. **Weight:** asked 17 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 32 of 75 papers, 40 marks in all; VI papers only: 4.
+1. **Weight:** asked 15 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 28 of 75 papers, 38 marks in all; VI papers only: 4.
 2. **The board's words:** "evaluate" (7), "... is equal to" (2).
 3. **Value points:** Evaluate a definite integral of a modulus function by splitting the interval: interval split at the zeros of the expressions inside the moduli, with the signs removed (1 to 1 1/2); each part integrated between its limits (1); value (1/2 to 1).
 4. **Twists:**
-    - MCQ (6): Board 2026 · 65/1/1 · Q9
+    - MCQ (4): Board 2026 · 65/3/1 · Q11
     - numerical (11): Compartment 2024 · 65/S/1 · Q24B
 7. **Model question:** Board 2026 · 65/2/1 · Q27B [3]: Evaluate : int_(-pi/6)^(pi/2) (sin |x| + cos |x|) dx
     - I = int_(-pi/6)^(pi/2) (sin|x| + cos|x|) dx = int_(-pi/6)^0 (-sin x + cos x) dx + int_0^(pi/2) (sin x + cos x) dx **[1]**
     - = [cos x + sin x]_(-pi/6)^0 + [-cos x + sin x]_0^(pi/2) **[1]**
     - = (1 - sqrt(3)/2 + 1/2) + (1 + 1) = (1/2)(7 - sqrt(3)) **[1]**
-8. **2027 watch:** MEDIUM (topic 5 is HIGH, this idea 0.7 marks, in 4 of 4 years).
+8. **2027 watch:** MEDIUM (topic 5 is HIGH, this idea 0.6 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2025 · 65/S/2 · Q26A: I = int_2^4 (|x - 2| + |x - 3| + |x - 4|) dx
 
 ### 16. Odd and even functions over a symmetric interval (−a to a)
 
-1. **Weight:** asked 11 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 16 of 75 papers, 30 marks in all; VI papers only: 1; sample papers: 2.
-2. **The board's words:** "evaluate" (3), "then show that" (1), "... is equal to" (1).
+1. **Weight:** asked 13 times in 3 of 4 mined years (2023, 2024, 2026), in 16 of 75 papers, 28 marks in all; VI papers only: 2; sample papers: 2.
+2. **The board's words:** "evaluate" (3), "the value of ... is" (2), "then show that" (1), "if ..., then the value of ... is" (1).
 3. **Value points:** Evaluate a definite integral using even, odd or symmetry properties: integrand rationalised (1/2); integral split into two parts (1); first part even, so int_(-a)^a f(x) dx = 2 int_0^a f(x) dx used (1); first part evaluated by the standard inverse sine integral between the limits (1); second part odd, so its integral is zero (1); value of the integral (1/2).
 4. **Twists:**
-    - MCQ (4): Compartment 2024 · 65/S/1 · Q11 [1]: int_(-pi/4)^(pi/4) x^3 cos^2 x dx is equal to :
+    - MCQ (7): Board 2026 · 65/1/1 · Q9 [1]: The value of int_(-1)^1 x^3/(x^2 + 2|x| + 1) dx is
     - assertion-reason (1): SQP 2026-27 · Q19 [1]: Assertion: The value of the integral int_(-1)^1 |x - 2| dx is 4. ...
-    - numerical (7): Board 2023 · 65/5/2 · Q28A [3]: (a) Evaluate : int_(-pi/4)^(pi/4) cos 2x/(1 + cos 2x) dx
+    - numerical (6): Board 2023 · 65/5/2 · Q28A [3]: (a) Evaluate : int_(-pi/4)^(pi/4) cos 2x/(1 + cos 2x) dx
     - proof (1): Board 2026 · 65/1/1 · Q28 [3]: If I_1 = int_(-pi/4)^(pi/4) dx/(1 + cos 2x) and I_2 = ...
+6. **Not asked in:** 2025.
 7. **Model question:** Compartment 2026 · 65/7/3 · Q32 [5]: Evaluate : I = int_(-pi)^pi (2x (1 + sin x))/(1 + cos^2 x) dx
     - I = int_(-pi)^pi 2x/(1 + cos^2 x) dx + int_(-pi)^pi (2x sin x)/(1 + cos^2 x) dx = 0 + 2 int_0^pi (2x sin x)/(1 + cos^2 x) dx **[1]**
     - = 2 int_0^pi (2(pi - x) sin x)/(1 + cos^2 x) dx; I = int_0^pi (2 pi sin x)/(1 + cos^2 x) dx **[1]**
@@ -327,37 +328,26 @@
     - I = 2 pi int_1^(-1) (-1)/(1 + t^2) dt; I = 2 pi int_(-1)^1 1/(1 + t^2) dt **[0.5]**
     - = 2 pi [tan^-1 t]_(-1)^1 **[1]**
     - = pi^2 **[0.5]**
-8. **2027 watch:** HIGH (topic 5, this idea 0.8 marks, in 4 of 4 years).
+8. **2027 watch:** HIGH (topic 5, this idea 0.7 marks, in 3 of 4 years).
 11. **Twin lineup:** Board 2026 · 65/1/1 · Q28: I_1 = int_(-pi/4)^(pi/4) dx/(1 + cos 2x); I_2 = int_(-1/2)^(1/2) |x| ... | the model question | Board 2023 · 65/5/2 · Q28A: int_(-pi/4)^(pi/4) cos 2x/(1 + cos 2x) dx
 
-### 17. Evaluate a definite integral, then use its properties
+### 17. The property ∫ from 0 to 2a of f(x) dx
 
-1. **Weight:** asked 4 times in 2 of 4 mined years (2023, 2024), in 7 of 75 papers, 4 marks in all; VI papers only: 1.
-2. **The board's words:** "... is equal to" (1).
+1. **Weight:** asked 3 times in 2 of 4 mined years (2023, 2025), in 3 of 75 papers, 7 marks in all.
+2. **The board's words:** "if ..., then the value of k is" (1).
 3. **Value points:** Use a property of definite integrals to evaluate or rewrite one (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - assertion-reason (1): all reserved for mocks
-    - MCQ (3): the model question
-6. **Not asked in:** 2025, 2026.
-7. **Model question:** Compartment 2024 · 65/S/3 · Q11 [1]: int_(pi/6)^(pi/3) log (tan x) dx is equal to : — A) pi/2 | B) pi/4 | C) 0 | D) pi/12
-    - (C) **[1]**
-8. **2027 watch:** LOW (topic 5 is HIGH, this idea under 0.1 marks, in 2 of 4 years).
-
-### 18. The property ∫ from 0 to 2a of f(x) dx
-
-1. **Weight:** asked 1 time in 1 of 4 mined years (2025), in 1 of 75 papers, 1 mark in all.
-2. **The board's words:** all reserved for mocks.
-3. **Value points:** all reserved for mocks.
-4. **Twists:**
-    - MCQ (1): all reserved for mocks
-6. **Not asked in:** 2023, 2024, 2026.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
-8. **2027 watch:** LOW (topic 5 is HIGH, this idea under 0.1 marks, in 1 of 4 years).
+    - MCQ (2): the model question
+    - numerical (1): all reserved for mocks
+6. **Not asked in:** 2024, 2026.
+7. **Model question:** Board 2023 · 65/2/3 · Q4 [1]: If int_0^(2pi) cos^2 x dx = k int_0^(pi/2) cos^2 x dx, then the value of k is — A) 4 | B) 2 | C) 1 | D) 0
+    - (A) **[1]**
+8. **2027 watch:** MEDIUM (topic 5 is HIGH, this idea 0.2 marks, in 2 of 4 years).
 
 
 ## §7.8 Fundamental Theorem of Calculus
 
-### 19. Evaluate with the fundamental theorem, often to find k or a
+### 18. Evaluate with the fundamental theorem, often to find k or a
 
 1. **Weight:** asked 26 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 35 of 75 papers, 30 marks in all; VI papers only: 1.
 2. **The board's words:** "the value of ... is" (5), "if ..., then the value of k is" (4).
@@ -381,7 +371,7 @@
 - **§7.4** MCQ: Board 2026 · 65/4/1 · Q9; numerical: Board 2024 · 65/5/1 · Q24B.
 - **§7.5** numerical: Compartment 2024 · 65/S/1 · Q24A.
 - **§7.6** MCQ: Compartment 2026 · 65/7/3 · Q13; numerical: Board 2026 · 65/1/1 · Q26.
-- **§7.7** MCQ: Board 2026 · 65/1/1 · Q9; numerical: Compartment 2024 · 65/S/1 · Q24B; proof: Board 2026 · 65/1/1 · Q28.
+- **§7.7** MCQ: Board 2026 · 65/3/1 · Q11; numerical: Compartment 2024 · 65/S/1 · Q24B; proof: Board 2026 · 65/1/1 · Q28.
 - **§7.8** MCQ: Board 2026 · 65/2/1 · Q9; numerical: Board 2023 · 65/3/3 · Q30.
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)

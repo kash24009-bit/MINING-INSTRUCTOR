@@ -34,11 +34,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
+**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked, simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
+**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12).
 
 ## The chapter at a glance
 
@@ -70,10 +70,9 @@
 2. **The board's words:** "if ... is equally inclined to the coordinate axes, then the ..." (1), "if ... then the angle which it makes with ... is" (1).
 3. **Value points:** Find a vector from its direction angles and its magnitude (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (5): Board 2026 · 65/2/1 · Q14
+    - MCQ (5): SQP 2026-27 · Q14
     - numerical (3): all reserved for mocks
-7. **Model question:** Board 2026 · 65/2/1 · Q14 [1]: Vector of magnitude 3 making equal angles with x and y axes and perpendicular to z axis is — A) i^ + 2*sqrt(2) j^ | B) 3k^ | C) (3*sqrt(2))/2 i^ + (3*sqrt(2))/2 j^ | D) sqrt(3) i^ + sqrt(3) j^ + sqrt(3) k^
-    - (C) **[1]**
+7. **Model question:** Board 2026 · 65/2/1 · Q14 [1]: Vector of magnitude 3 making equal angles with x and y axes and perpendicular to z axis is (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 41, this idea 0.2 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2024 · 65/S/2 · Q16: a vector makes equal angles with the positive ...
 
@@ -88,12 +87,11 @@
 4. **Twists:**
     - MCQ (3): Board 2023 · 65/2/2 · Q5
     - draw a diagram (1): all reserved for mocks
-    - numerical (4): Board 2026 · 65/1/1 · Q24
+    - numerical (4): SQP 2026-27 · Q23B
 5. **Traps:** accepted (2026 65/1/1 Q24): each diagonal vector with either sign.
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/1/1 · Q24 [2]: Vectors vec(a) = 3i^ - 2j^ + 2k^ and vec(b) = i^ + 2k^ represent the two adjacent sides of a parallelogram. Find the ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 26, this idea 0.2 marks, in 3 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2026 · 65/4/3 · Q24: parallelogram PQRS; vec(PQ) = 2i^ + 3j^ + k^; vec(QR) ...
 
 
@@ -105,7 +103,7 @@
 2. **The board's words:** "if ... and ..., then the sum of greatest and the smallest ..." (1).
 3. **Value points:** Find the range of the magnitude of a scalar multiple (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (3): Board 2026 · 65/2/1 · Q13
+    - MCQ (3): the model question
 6. **Not asked in:** 2023.
 7. **Model question:** Board 2026 · 65/2/1 · Q13 [1]: If |vec(a)| = 5 and -2 <= lambda <= 1, then the sum of greatest and the smallest value of |lambda vec(a)| is (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 26 is MEDIUM, this idea under 0.1 marks, in 3 of 4 years).
@@ -133,11 +131,12 @@
 3. **Value points:** Find an unknown that makes two vectors parallel (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
     - MCQ (4): Compartment 2024 · 65/S/3 · Q16
-    - assertion-reason (1): Board 2026 · 65/3/1 · Q20
+    - assertion-reason (1): the model question
     - numerical (1): all reserved for mocks
-7. **Model question:** Compartment 2024 · 65/S/3 · Q16 [1]: The vectors vec(a) = 2i^ - 4j^ + lambda k^ and vec(b) = 3i^ - 6j^ + k^ are collinear if value of lambda is : (scheme lines in the Bank)
+7. **Model question:** Board 2026 · 65/3/1 · Q20 [1]: Assertion (A): The vectors vec(a) and (-2 vec(a)), where vec(a) != vec(0) are collinear vectors. Reason (R): vec(a).(-2 vec(a)) = 0.
+    - (C) **[1]**
 8. **2027 watch:** LOW (topic 26 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q13: vec(a) = a_1 i^ + a_2 j^ + a_3 k^; vec(b) = b_1 i^ + ...
+11. **Twin lineup:** the model question | Compartment 2024 · 65/S/3 · Q16: vec(a) = 2i^ - 4j^ + lambda k^; vec(b) = 3i^ - 6j^ + k^
 
 ### 6. Unit vector a/|a|, and a vector of given length along or against a
 
@@ -145,11 +144,10 @@
 2. **The board's words:** "find all the vectors of magnitude ... which are collinear ..." (1), "find the vector of magnitude ... in the direction of" (1).
 3. **Value points:** Find a vector of given magnitude along or opposite a given direction: vector joining the two points, taken in the asked direction (1/2 to 1); its magnitude (1/2); unit vector scaled to the stated magnitude (1/2 to 1).
 4. **Twists:**
-    - numerical (4): Board 2026 · 65/1/1 · Q23
+    - numerical (4): the model question
     - MCQ (2): Board 2023 · 65/2/1 · Q8
 7. **Model question:** Board 2026 · 65/1/1 · Q23 [2]: Find the vector of magnitude 14 in the direction of vec(QP), where P and Q are the points (1, 3, 2) and (-1, 0, 8) ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 26, this idea 0.2 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Board 2023 · 65/1/1 · Q22: magnitude 3 sqrt(3); collinear to i^ + j^ + k^
 
 
@@ -164,10 +162,9 @@
     - assertion-reason (1): Compartment 2023 · 65/C/1 · Q20
     - MCQ (2): all reserved for mocks
     - numerical (1): all reserved for mocks
-    - proof (2): Board 2023 · 65/2/3 · Q21
+    - proof (2): the model question
 7. **Model question:** Board 2023 · 65/2/3 · Q21 [2]: If points A, B and C have position vectors 2i^, j^ and 2k^ respectively, then show that triangle ABC is an isosceles ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 26 is MEDIUM, this idea 0.2 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** the model question | Compartment 2023 · 65/C/1 · Q20: A(0, 0, 0), B(3, 4, 5), C(8, 8, 8), D(5, 4, 3); ...
 
 ### 8. Three points in a straight line: AB is a multiple of BC
@@ -179,7 +176,7 @@
     - MCQ (1): Board 2026 · 65/1/1 · Q14
     - assertion-reason (1): Compartment 2026 · 65/7/1 · Q20
     - numerical (1): all reserved for mocks
-    - application (1): Board 2026 · 65/5/1 · Q30A
+    - application (1): the model question
 6. **Not asked in:** 2023, 2024.
 7. **Model question:** Board 2026 · 65/5/1 · Q30A [3]: (a) Let three toys A, B and C be placed in the same straight line. If the position vectors of A, B and C are 55i^ - ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 26, this idea 0.2 marks, in 2 of 4 years).
@@ -194,7 +191,7 @@
 2. **The board's words:** "if ... express ... in terms of" (1), "if ... then position vector of ... is" (1).
 3. **Value points:** Find a point dividing a segment internally or externally in a ratio: ratio and kind of division found from the given lengths (1, or within the first point); position vector or coordinates by the section formula (1 for each point).
 4. **Twists:**
-    - MCQ (5): Board 2024 · 65/5/1 · Q15
+    - MCQ (5): the model question
     - numerical (4): Board 2023 · 65/1/1 · Q23A
     - application (2): all reserved for mocks
 6. **Not asked in:** 2026.
@@ -209,7 +206,7 @@
 3. **Value points:** Find the median vector of a triangle from two side vectors: sum of the two side vectors (1); half of it as the median vector (1).
 4. **Twists:**
     - MCQ (2): Board 2023 · 65/3/1 · Q12
-    - proof (1): Board 2026 · 65/2/1 · Q24
+    - proof (1): the model question
     - numerical (1): Board 2026 · 65/4/2 · Q24
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 65/2/1 · Q24 [2]: If vec(AB) = j^ + k^ and vec(AC) = 3i^ - j^ + 4k^ represent the two vectors along the sides AB and AC of Delta ABC, ... (scheme lines in the Bank)
@@ -225,7 +222,7 @@
 2. **The board's words:** "if ..., then ... only when" (1), "if ... then ... is" (1).
 3. **Value points:** Find the values that make the angle between vectors obtuse (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (6): Board 2023 · 65/4/1 · Q13
+    - MCQ (6): the model question
     - assertion-reason (3): all reserved for mocks
 7. **Model question:** Board 2023 · 65/4/1 · Q13 [1]: If theta is the angle between two vectors vec(a) and vec(b), then vec(a) . vec(b) >= 0 only when : (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 13 is HIGH, this idea 0.1 marks, in 4 of 4 years).
@@ -241,9 +238,9 @@
     - numerical (3): all reserved for mocks
     - application (1): all reserved for mocks
 6. **Not asked in:** 2023, 2026.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
+7. **Model question:** Board 2026 · 65/B · Q30 (VI paper) [3]: If vec(a), vec(b) and vec(c) are mutually perpendicular vectors of equal magnitudes, show that the vector vec(a) + ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 13 is HIGH, this idea 0.3 marks, in 2 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
+11. **Twin lineup:** the model question | Board 2024 · 65/B · Q37A(iii) (VI paper): A(3, 4, 0), B(5, 3, 3), C(6, -4, 1), D(13, -5, -4); ...
 
 ### 13. Perpendicular vectors: a·b = 0
 
@@ -252,12 +249,10 @@
 3. **Value points:** Find the angle with a difference of vectors from equal dot products: dot condition rewritten as a zero dot product with the difference giving a zero vector equal vectors or perpendicularity (1 1/2); zero and equal cases ruled out so the angle is a right angle (1/2).
 4. **Twists:**
     - MCQ (6): Board 2026 · 65/1/1 · Q13
-    - numerical (1): Board 2023 · 65/2/1 · Q23
+    - numerical (1): the model question
     - proof (1): all reserved for mocks
     - application (1): all reserved for mocks
-7. **Model question:** Board 2023 · 65/2/1 · Q23 [2]: If vec(a), vec(b), vec(c) are three non-zero unequal vectors such that vec(a).vec(b) = vec(a).vec(c), then find the angle between vec(a) and vec(b) - vec(c).
-    - vec(a).vec(b) = vec(a).vec(c) => vec(a).(vec(b) - vec(c)) = 0 => vec(a) = vec(0); vec(b) = vec(c) or vec(a) perpendicular to (vec(b) - vec(c)) **[1.5]**
-    - As, vec(a) != vec(0); vec(b) != vec(c) therefore the angle between vec(a) and vec(b) - vec(c) is pi/2 **[0.5]**
+7. **Model question:** Board 2023 · 65/2/1 · Q23 [2]: If vec(a), vec(b), vec(c) are three non-zero unequal vectors such that vec(a).vec(b) = vec(a).vec(c), then find the ... (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 13, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** Board 2026 · 65/1/1 · Q13: i^ + 2j^ + 3k^ and 2i^ - pj^ + k^ perpendicular | Board 2026 · 65/5/1 · Q17: vec(a) = 3i^ + 2j^ + lambda k^; vec(b) = 2i^ - 4j^ + ...
 
@@ -269,7 +264,7 @@
 4. **Twists:**
     - MCQ (1): all reserved for mocks
     - assertion-reason (1): Board 2024 · 65/5/1 · Q20
-    - proof (1): Compartment 2024 · 65/S/2 · Q30
+    - proof (1): the model question
 6. **Not asked in:** 2023, 2025, 2026.
 7. **Model question:** Compartment 2024 · 65/S/2 · Q30 [3]: Show that the vectors 3i^ + j^ - 2k^, 2i^ - j^ - 8k^ and 4i^ - 2j^ - 7k^ form the vertices of a right triangle. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 13 is HIGH, this idea 0.1 marks, in 1 of 4 years).
@@ -284,7 +279,7 @@
     - Find a magnitude or dot product sum by squaring a vector relation: square of the sum expanded by dot products, or the parallelogram law, with values (1 to 1 1/2); solved for the asked magnitude or sum (1/2 to 1).
 4. **Twists:**
     - MCQ (6): Board 2026 · 65/3/1 · Q15 [1]: If (vec(a) + vec(b)).(vec(a) - vec(b)) = 198 and |vec(a)| = ...
-    - numerical (4): Board 2026 · 65/3/1 · Q24 [2]: If for two unit vectors vec(a) and vec(b), |vec(a) + 2 vec(b)| = |2 ...
+    - numerical (4): the model question
     - proof (1): all reserved for mocks
 7. **Model question:** Board 2026 · 65/3/1 · Q24 [2]: If for two unit vectors vec(a) and vec(b), |vec(a) + 2 vec(b)| = |2 vec(a) - vec(b)|, then find the angle between vec(a) and vec(b).
     - Given that |vec(a)| = |vec(b)| = 1 **[0.5]**
@@ -298,14 +293,14 @@
 
 1. **Weight:** asked 6 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 14 marks in all; VI papers only: 3.
 2. **The board's words:** "evaluate the quantity ... if" (1), "if ... such that ... then find the value of" (1).
-3. **Value points:** Find a magnitude or dot product sum by squaring a vector relation: square of the sum expanded by dot products, or the parallelogram law, with values (1 to 1 1/2); solved for the asked magnitude or sum (1/2 to 1).
+3. **Value points:** Find a magnitude or dot product sum by squaring a vector relation: as under idea 15.
 4. **Twists:**
     - MCQ (1): all reserved for mocks
     - numerical (4): Compartment 2023 · 65/C/1 · Q25A
-    - proof (1): Board 2026 · 65/5/1 · Q30B
-7. **Model question:** Board 2023 · 65/5/1 · Q30B [3]: (b) Three vectors vec(a), vec(b) and vec(c) satisfy the condition vec(a) + vec(b) + vec(c) = vec(0). Evaluate the ... (scheme lines in the Bank)
+    - proof (1): the model question
+7. **Model question:** Board 2026 · 65/5/1 · Q30B [3]: (b) If vec(a), vec(b) and vec(c) are unit vectors, then prove that |vec(a) - vec(b)|^2 + |vec(b) - vec(c)|^2 + |vec(c) ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 13 is HIGH, this idea 0.3 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Compartment 2023 · 65/C/1 · Q25A: |vec(a)| = 7; |vec(b)| = 24; |vec(c)| = 25; vec(a) + ...
+11. **Twin lineup:** the model question | Board 2023 · 65/5/1 · Q30B: vec(a) + vec(b) + vec(c) = vec(0); |vec(a)| = 3, ...
 
 
 ## §10.6.2 Projection of a Vector on a Line
@@ -326,7 +321,6 @@
     - Projection of (vec(b) + vec(c)) on vec(a) = ((vec(b) + vec(c)).vec(a))/|vec(a)| = (4 + 6 + 2)/sqrt(4 + 4 + 1) **[1.5]**
     - = 4 **[0.5]**
 8. **2027 watch:** HIGH (topic 13, this idea 0.4 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** Board 2026 · 65/1/2 · Q21: |vec(a)| = 14; direction ratios of vec(a) <2, 3, -6> | the model question | Compartment 2024 · 65/S/1 · Q15: vec(a) = 2i^ - 3j^ - 6k^; vec(b) = 2i^ - 2j^ + k^
 
 
@@ -338,7 +332,7 @@
 2. **The board's words:** "the value of ... is" (1), "if ..., then the values of p and q are" (1).
 3. **Value points:** Find an unknown that makes two vectors parallel (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
-    - MCQ (3): Board 2026 · 65/4/1 · Q16
+    - MCQ (3): the model question
     - numerical (1): all reserved for mocks
 6. **Not asked in:** 2025.
 7. **Model question:** Board 2026 · 65/4/1 · Q16 [1]: If (3i^ - 2j^ + 5k^) x (4i^ + pj^ + qk^) = vec(0), then the values of p and q are : (scheme lines in the Bank)
@@ -361,7 +355,6 @@
     - Let theta be the angle between vec(a) and vec(b). Since vec(a) x vec(b) is a unit vector, we have |vec(a) x vec(b)| = 1 => |vec(a)| |vec(b)| sin theta = 1 **[1]**
     - => sin theta = 1/2, or theta = 30 deg (or pi/6) **[1]**
 8. **2027 watch:** HIGH (topic 12, this idea 0.4 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
 11. **Twin lineup:** Board 2026 · 65/1/1 · Q15: |vec(a)| = 8; |vec(b)| = 3; |vec(a) x vec(b)| = 12 | Board 2026 · 65/2/1 · Q19: vectors vec(a), vec(b); Assertion: |vec(a) x vec(b)|^2 + ... | Compartment 2025 · 65/S/1 · Q17: |vec(a) x vec(b)| = vec(a) . vec(b)
 
 ### 20. A vector perpendicular to two given vectors: along a × b, with the length asked
@@ -376,15 +369,11 @@
     - numerical (8): Board 2023 · 65/4/2 · Q25 [2]: If vec(a) = 4i^ - j^ + k^ and vec(b) = 2i^ - 2j^ + k^, then find a ...
     - application (1): all reserved for mocks
 5. **Traps:** accepted (2026 65/B Q24): the answer with either sign · Accepted alternative: the opposite vector, printed in brackets (2024 65/5/1).
-7. **Model question:** Board 2023 · 65/5/3 · Q28B [3]: (b) If vec(a) = i^ + j^ + k^ and vec(b) = i^ + 2j^ + 3k^ then find a unit vector perpendicular to both vec(a) + vec(b) and vec(a) - vec(b).
-    - vec(a) + vec(b) = 2i^ + 3j^ + 4k^ **[0.5]**
-    - vec(a) - vec(b) = -j^ - 2k^ **[0.5]**
-    - therefore perpendicular vector, vec(c) = det[[i^, j^, k^], [2, 3, 4], [0, -1, -2]] **[1]**
-    - vec(c) = -2i^ + 4j^ - 2k^, |vec(c)| = sqrt(24) = 2 sqrt(6) **[0.5]**
-    - Unit vector = (-2/(2 sqrt(6))) i^ + (4/(2 sqrt(6))) j^ - (2/(2 sqrt(6))) k^ or -(1/sqrt(6)) i^ + (2/sqrt(6)) j^ - (1/sqrt(6)) k^ **[0.5]**
+7. **Model question:** Compartment 2024 · 65/S/3 · Q30 [3]: Find all vectors of magnitude 8 sqrt(14) units that are perpendicular to the vectors 2i^ - k^ and 2j^ + 3k^.
+    - Vector parallel to the required vector is det[[i, j, k], [2, 0, -1], [0, 2, 3]] = 2i^ - 6j^ + 4k^, |2i^ - 6j^ + 4k^| = 2 sqrt(14) *[note: printed 1½ + ½ in one cell]* **[1.5 + 0.5]**
+    - The required vectors are = +-8 sqrt(14) ((-2i^ - 6j^ + 4k^)/(2 sqrt(14))) = +-(8i^ + 24j^ - 16k^) (sic; +-8 sqrt(14) (2i^ - 6j^ + 4k^)/(2 sqrt(14)) = +-(8i^ - 24j^ + 16k^): the printed -2i^ - 6j^ + 4k^ and 8i^ + 24j^ - 16k^ have dot products -8 and 32 with 2i^ - k^, so neither is perpendicular to it; checked in Python) **[1]**
 8. **2027 watch:** HIGH (topic 12, this idea 0.6 marks, in 4 of 4 years).
-10. **Case passages on it:** all reserved for mocks.
-11. **Twin lineup:** Compartment 2024 · 65/S/3 · Q30: magnitude 8 sqrt(14) units; vectors 2i^ - k^ and 2j^ + 3k^ | Board 2023 · 65/4/2 · Q25: vec(a) = 4i^ - j^ + k^; vec(b) = 2i^ - 2j^ + k^ | the model question
+11. **Twin lineup:** the model question | Board 2023 · 65/4/2 · Q25: vec(a) = 4i^ - j^ + k^; vec(b) = 2i^ - 2j^ + k^ | Board 2023 · 65/5/3 · Q28B: vec(a) = i^ + j^ + k^; vec(b) = i^ + 2j^ + 3k^
 
 ### 21. Area of a triangle ½|a × b| and of a parallelogram |a × b|
 
@@ -393,7 +382,7 @@
 3. **Value points:** Find the area of a triangle or parallelogram using the cross product: side vectors from the vertices (1/2 each, when vertices are given); cross product by the determinant (1/2 to 1); area as its magnitude, halved for a triangle (1/2 to 1).
 4. **Twists:**
     - MCQ (2): Board 2026 · 65/4/1 · Q17
-    - numerical (5): Board 2026 · 65/1/3 · Q24
+    - numerical (5): the model question
 5. **Traps:** (sic) 2026 compartment 65/B/7 Q24(b): the printed cross product has -2j^ where +2j^ is meant; the area sqrt(38) stands.
 7. **Model question:** Board 2026 · 65/1/3 · Q24 [2]: Using vectors, find the area of Delta ABC with vertices A(1, 2, 3), B(2, -1, 4) and C(4, 5, -1). (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 12 is HIGH, this idea 0.4 marks, in 4 of 4 years).
@@ -408,23 +397,26 @@
     - numerical (1): all reserved for mocks
     - proof (1): all reserved for mocks
 6. **Not asked in:** 2023, 2024, 2026.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
+7. **Model question:** Board 2026 · 65/B · Q13 (VI paper) [1]: The area (in square units) of a parallelogram, whose diagonals are vec(a) = i^ + j^ - 2k^ and vec(b) = i^ - 3j^ + 4k^ is : — A) 2 sqrt(14) | B) sqrt(14) | C) sqrt(38) | D) 2 sqrt(6)
+    - (B) **[1]**
 8. **2027 watch:** MEDIUM (topic 12 is HIGH, this idea 0.1 marks, in 1 of 4 years).
 
 ### 23. Proofs with the cross product: perpendicular to both vectors, zero for parallel ones
 
 1. **Weight:** asked 6 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 12 of 75 papers, 17 marks in all.
-2. **The board's words:** "if ... such that ... then show that" (1), "if ..., then show that" (1).
-3. **Value points:** Prove mutual perpendicularity and magnitudes from two cross product relations: each cross product perpendicular to its factors (1); mutually perpendicular concluded (1); magnitudes of the cross products written (1); unit magnitude found (1); equal magnitudes (1/2); projection zero (1/2).
+2. **The board's words:** "if ... such that ... then show that" (1), "if ..., then show that" (1), "if ..., then prove that" (1), "show that ... Find projection of vector ... on ... Give ..." (1).
+3. **Value points:**
+    - Prove mutual perpendicularity and magnitudes from two cross product relations: each cross product perpendicular to its factors (1); mutually perpendicular concluded (1); magnitudes of the cross products written (1); unit magnitude found (1); equal magnitudes (1/2); projection zero (1/2).
+    - Prove two vectors equal from equal dot and cross products: dot condition gives equal vectors or a perpendicular difference (1); cross condition gives equal vectors or a parallel difference (1/2); both cannot hold, so the vectors are equal (1/2).
 4. **Twists:**
-    - proof (6): Compartment 2023 · 65/C/1 · Q21
+    - proof (6): Compartment 2023 · 65/C/1 · Q21 [2]: If three non-zero vectors are vec(a), vec(b) and vec(c) such that ...
 7. **Model question:** Compartment 2025 · 65/S/1 · Q30 [3]: If a^, b^ and c^ are unit vectors such that a^ . b^ = a^ . c^ = 0 and the angle between b^ and c^ is pi/6, then prove that a^ = +/- 2(b^ x c^).
     - a^ . b^ = 0 => a^ perpendicular to b^, a^ . c^ = 0 => a^ perpendicular to c^ => a^ is perpendicular to both b^ and c^ => a^ || (b^ x c^) **[1]**
     - Let a^ = lambda(b^ x c^) **[0.5]**
     - => |a^| = |lambda||(b^ x c^)| => |a^| = |lambda||b^||c^| sin (pi/6) **[1]**
     - => |lambda| = 2 => lambda = +/- 2; therefore a^ = +/- 2(b^ x c^) **[0.5]**
 8. **2027 watch:** HIGH (topic 12, this idea 0.4 marks, in 4 of 4 years).
-11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q35A: vec(alpha), vec(beta), vec(gamma) non-zero; vec(alpha) ... | the model question
+11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q35A: vec(alpha), vec(beta), vec(gamma) non-zero; vec(alpha) x vec(beta) = ... | the model question | Compartment 2024 · 65/S/1 · Q30: vec(a), vec(b), vec(c) represent the three sides of a triangle
 
 
 ## Practice sets by section
@@ -433,12 +425,12 @@
 - **§10.2** MCQ: Board 2026 · 65/2/1 · Q14.
 - **§10.4** MCQ: Board 2023 · 65/2/2 · Q5; numerical: Board 2026 · 65/1/1 · Q24.
 - **§10.5** MCQ: Board 2026 · 65/2/1 · Q13.
-- **§10.5.1** assertion-reason: Board 2026 · 65/3/1 · Q20; MCQ: Compartment 2024 · 65/S/3 · Q16; numerical: Board 2026 · 65/1/1 · Q23.
+- **§10.5.1** assertion-reason: Board 2026 · 65/3/1 · Q20; MCQ: Board 2026 · 65/5/1 · Q16; numerical: Board 2026 · 65/1/1 · Q23.
 - **§10.5.2** application: Board 2026 · 65/5/1 · Q30A; assertion-reason: Compartment 2026 · 65/7/1 · Q20; MCQ: Board 2026 · 65/1/1 · Q14; proof: Board 2023 · 65/2/3 · Q21.
 - **§10.5.3** MCQ: Board 2024 · 65/5/1 · Q15; numerical: Board 2026 · 65/4/2 · Q24; proof: Board 2026 · 65/2/1 · Q24.
 - **§10.6.1** assertion-reason: Board 2024 · 65/5/1 · Q20; MCQ: Board 2026 · 65/1/1 · Q13; numerical: Board 2026 · 65/3/1 · Q24; proof: Board 2026 · 65/5/1 · Q30B.
 - **§10.6.2** MCQ: Compartment 2024 · 65/S/1 · Q15; numerical: Board 2026 · 65/1/2 · Q21.
-- **§10.6.3** assertion-reason: Board 2026 · 65/2/1 · Q19; MCQ: Board 2026 · 65/1/1 · Q15; numerical: Board 2023 · 65/4/2 · Q25; proof: Compartment 2023 · 65/C/1 · Q21.
+- **§10.6.3** assertion-reason: Board 2026 · 65/2/1 · Q19; MCQ: Board 2026 · 65/4/1 · Q16; numerical: Board 2026 · 65/1/3 · Q24; proof: Compartment 2023 · 65/C/1 · Q21.
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 
@@ -450,7 +442,7 @@
 
 ## MCQ and assertion-reason patterns
 
-- MCQs asked: 73; assertion-reason: 10, keys of those not kept for mocks: (B) 3, (C) 1.
+- MCQs asked: 73; assertion-reason: 10, keys of those not kept for mocks: (A) 1, (B) 3, (C) 1.
 
 ## Derivations and their syllabus limits (questions kept for mocks aren't counted here)
 
