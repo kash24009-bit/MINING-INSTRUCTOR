@@ -1,5 +1,5 @@
-2026-12-26T02:13:48Z
-unfinished work of the three helpers put safe (typesetting of formulas, scheme drawings), window nearly used up
+2026-12-26T02:14:02Z
+lanes P3 to P8 moved to Monday 28 December after the week's refill, the prediction papers first
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
