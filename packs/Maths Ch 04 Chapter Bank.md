@@ -1,6 +1,6 @@
 # Maths · Chapter 4 Determinants · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Expand a determinant of order 2 or 3 and simplify it (§4.2)
@@ -221,15 +221,15 @@
 ## 16. Solve a given system by the matrix method: X = A⁻¹B (§4.6)
 
 - **Compartment 2026 · 65/7/1 · Q30B [3]: (b) Two lines are represented by equations 5x - 7y - 2 = 0 and 7x - 5y - 3 = 0 in the xy-plane. Using matrix method, find their point of intersection.** (also in 2 other sets)
-    - (b) Given equations can be written in matrix form as [[5, -7], [7, -5]] [[x], [y]] = [[2], [3]] (matrices labelled A, X, B below) => AX = B => X = A^-1 B (|A| = 24 != 0, therefore A^-1 exists) *[note: printed ½ + ½ in one cell; this row AX = B]* **[0.5]**
-    - (b) Given equations can be written in matrix form as [[5, -7], [7, -5]] [[x], [y]] = [[2], [3]] (matrices labelled A, X, B below) => AX = B => X = A^-1 B (|A| = 24 != 0, therefore A^-1 exists) *[note: printed ½ + ½ in one cell; this row |A| = 24 != 0, A^-1 exists]* **[0.5]**
+    - (b) Given equations can be written in matrix form as [[5, -7], [7, -5]] [[x], [y]] = [[2], [3]] *[note: matrices labelled A, X, B below]* => AX = B => X = A^-1 B (|A| = 24 != 0, therefore A^-1 exists) *[note: printed ½ + ½ in one cell; this row AX = B]* **[0.5]**
+    - (b) Given equations can be written in matrix form as [[5, -7], [7, -5]] [[x], [y]] = [[2], [3]] *[note: matrices labelled A, X, B below]* => AX = B => X = A^-1 B (|A| = 24 != 0, therefore A^-1 exists) *[note: printed ½ + ½ in one cell; this row |A| = 24 != 0, A^-1 exists]* **[0.5]**
     - Now, A^-1 = (1/24) [[-5, 7], [-7, 5]] **[1]**
     - Thus, X = (1/24) [[-5, 7], [-7, 5]] [[2], [3]] = [[11/24], [1/24]] => x = 11/24, y = 1/24. Therefore The point of intersection of the two lines is (11/24, 1/24). **[1]**
 - **Board 2026 · 65/B · Q32A (VI paper) [5]: (a) If A = [[1, -1, 1], [2, 1, -3], [1, 1, 1]], find A^-1. Using A^-1 solve the system of equations : x - y + z = 4, 2x + y - 3z = 0, x + y + z = 2**
     - For given matrix A, |A| = 10 != 0 (A^-1 exists) **[1]**
     - so, adj A = [[4, 2, 2], [-5, 0, 5], [1, -2, 3]] **[2]**
     - => A^-1 = (1/|A|)(adj A) = (1/10) [[4, 2, 2], [-5, 0, 5], [1, -2, 3]] **[0.5]**
-    - Now, given equations can be written in matrix form as [[1, -1, 1], [2, 1, -3], [1, 1, 1]] [[x], [y], [z]] = [[4], [0], [2]] (the three matrices labelled A, X, B below them) => X = A^-1 B *[note: text begins on p13; the 0.5 is printed on p14]* **[0.5]**
+    - Now, given equations can be written in matrix form as [[1, -1, 1], [2, 1, -3], [1, 1, 1]] [[x], [y], [z]] = [[4], [0], [2]] *[note: the three matrices labelled A, X, B below them]* => X = A^-1 B *[note: text begins on p13; the 0.5 is printed on p14]* **[0.5]**
     - [[x], [y], [z]] = (1/10) [[4, 2, 2], [-5, 0, 5], [1, -2, 3]] [[4], [0], [2]] = [[2], [-1], [1]]; x = 2, y = -1, z = 1 **[1]**
 - **Board 2025 · 65/B · Q32 (VI paper) [5]: If A = [[2, -3, 5], [3, 2, -4], [1, 1, -2]], then find A^-1. Using A^-1, solve the system of equations : 2x - 3y + 5z = 11; 3x + 2y - 4z = -5; x + y - 2z = -3**
     - adjA = [[0, -1, 2], [2, -9, 23], [1, -5, 13]] **[1.5]**
@@ -272,14 +272,14 @@
     - therefore adj A = [[7, 1, -3], [-19, -1, 11], [-11, -1, 7]] => A^-1 = (1/4) [[7, 1, -3], [-19, -1, 11], [-11, -1, 7]] **[2.5]**
     - X = A^-1 B = (1/4) [[7, 1, -3], [-19, -1, 11], [-11, -1, 7]] [[7], [-5], [12]] = (1/4) [[8], [4], [12]] = [[2], [1], [3]] => x = 2, y = 1, z = 3 *[note: 1 printed beside a brace over these two lines]* **[1]**
 - **Compartment 2023 · 65/C/1 · Q32 [5]: If matrix A = [[3, 2, 1], [4, 1, 3], [1, 1, 1]], find A^-1 and hence solve the following system of linear equations : 3x + 2y + z = 2000, 4x + y + 3z = 2500, x + y + z = 900.**
-    - |A| = 3(-2) - 4(1) + 1(5) = -5 != 0 => A^-1 exists. (expansion along the first column, 3A_11 + 4A_21 + 1A_31 = -6 - 4 + 5; not a slip) **[1]**
+    - |A| = 3(-2) - 4(1) + 1(5) = -5 != 0 => A^-1 exists. *[note: expansion along the first column, 3A_11 + 4A_21 + 1A_31 = -6 - 4 + 5; not a slip]* **[1]**
     - A_11 = -2, A_12 = -1, A_13 = 3; A_21 = -1, A_22 = 2, A_23 = -1; A_31 = 5, A_32 = -5, A_33 = -5; adj A = [[-2, -1, 5], [-1, 2, -5], [3, -1, -5]] *[note: printed "1 ½"]* **[1.5]**
     - A^-1 = (1/|A|) adj A = -(1/5) [[-2, -1, 5], [-1, 2, -5], [3, -1, -5]] **[1]**
     - Given system of equations can be written as AX = B, where B = [[2000], [2500], [900]]; X = A^-1 B **[0.5]**
     - = -(1/5) [[-2, -1, 5], [-1, 2, -5], [3, -1, -5]] [[2000], [2500], [900]] = -(1/5) [[-2000], [-1500], [-1000]] = [[400], [300], [200]] **[0.5]**
     - therefore x = 400, y = 300 and z = 200 **[0.5]**
 - **Compartment 2023 · 65/C/2 · Q34 [5]: Let A = [[1, 1, 1], [6, 7, 8], [6, 7, -8]], find A^-1 and hence solve the following system of linear equations : x + y + z = 5000, 6x + 7y + 8z = 35800, 6x + 7y - 8z = 7000**
-    - |A| = (-56 - 56) - 6(-8 - 7) + 6(8 - 7) = -16 != 0 => A^-1 exists. (expansion along the first column, 1A_11 + 6A_21 + 6A_31 = -112 + 90 + 6; not a slip) **[1]**
+    - |A| = (-56 - 56) - 6(-8 - 7) + 6(8 - 7) = -16 != 0 => A^-1 exists. *[note: expansion along the first column, 1A_11 + 6A_21 + 6A_31 = -112 + 90 + 6; not a slip]* **[1]**
     - A_11 = -112, A_12 = 96, A_13 = 0; A_21 = 15, A_22 = -14, A_23 = -1; A_31 = 1, A_32 = -2, A_33 = 1; adj A = [[-112, 15, 1], [96, -14, -2], [0, -1, 1]] *[note: printed "1 ½"]* **[1.5]**
     - A^-1 = (1/|A|) adj A = -(1/16) [[-112, 15, 1], [96, -14, -2], [0, -1, 1]] **[1]**
     - Given system of equations can be written as AX = B, where B = [[5000], [35800], [7000]]; X = A^-1 B **[0.5]**

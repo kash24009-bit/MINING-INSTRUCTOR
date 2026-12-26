@@ -32,7 +32,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
 
@@ -126,7 +126,7 @@
 
 1. **Weight:** asked 5 times in 2 of 4 mined years (2023, 2026), in 11 of 75 papers, 7 marks in all; VI papers only: 1.
 2. **The board's words:** "solve the matrix equation for x and y" (1), "solve the given matrix equation for x, given" (1).
-3. **Value points:** Find unknowns from a matrix equation by equating corresponding entries: matrix equation reduced to two equal matrices and corresponding entries equated (1); each equation solved (1/2 to 1); the common value checked against the other entries and stated (1/2).
+3. **Value points:** Find unknowns from a matrix equation by equating corresponding entries: as under idea 3.
 4. **Twists:**
     - MCQ (3): Board 2026 · 65/5/1 · Q4
     - numerical (2): Compartment 2026 · 65/7/1 · Q21

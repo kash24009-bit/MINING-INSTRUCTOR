@@ -31,7 +31,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; their words, kinds and keys are never shown.
 
@@ -71,7 +71,9 @@
 4. **Twists:**
     - application (2): Compartment 2023 · 65/C/1 · Q36(i)
 6. **Not asked in:** 2024, 2025.
-7. **Model question:** Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ? (scheme lines in the Bank)
+7. **Model question:** Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ? *[note: given above this part in the paper: ten cards numbered 1 to 10 mixed in a box; one card drawn at random, as in the passage]*
+    - S = {1, 2, 3, ..., 9, 10}; (i) P(getting number > 4) = P(5 or 6 or 7 or 8 or 9 or 10) *[note: the first two equations of this line are printed with no mark of their own]* **[1]**
+    - = 6/10 or 3/5 **[1]**
 8. **2027 watch:** LOW (topic 21 is MEDIUM, this idea under 0.1 marks, in 2 of 4 years).
 10. **Case passages on it:** Compartment 2023 · 65/C/1 · Q36(i).
 
@@ -260,7 +262,7 @@
 
 1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 15.5 marks in all; VI papers only: 4.
 2. **The board's words:** "find the probability that" (4), "the probability that ... is" (1), "the probability of getting ... is" (1).
-3. **Value points:** Combine independent events for exactly, at least or at most cases: probability of success and of failure of each independent event (1/2 to 1, where printed); required probability as the sum of the products over the cases, or as one minus the product for the complementary case (1 to 2 1/2); value (1/2 to 1).
+3. **Value points:** Combine independent events for exactly, at least or at most cases: as under idea 12.
 4. **Twists:**
     - MCQ (3): Compartment 2025 · 65/S/1 · Q18 [1]: A coin is tossed three times. The probability of getting at least two ...
     - application (7): Board 2026 · 65/1/1 · Q37(iii) [1]: (iii) In another jackpot, Rohan also bought a ticket having a prize ... *(figure in the paper: ask the instructor)*
@@ -296,7 +298,11 @@
 4. **Twists:**
     - application (1): Board 2023 · 65/2/1 · Q30B
 6. **Not asked in:** 2024, 2025, 2026.
-7. **Model question:** Board 2023 · 65/2/1 · Q30B [3]: (b) A and B throw a die alternately till one of them gets a '6' and wins the game. Find their respective probabilities ... (scheme lines in the Bank)
+7. **Model question:** Board 2023 · 65/2/1 · Q30B [3]: (b) A and B throw a die alternately till one of them gets a '6' and wins the game. Find their respective probabilities of wining (sic), if A starts the game first.
+    - Or: (b) P(getting a six) = 1/6; P(not getting a six) = 5/6 *[note: printed ½ + ½ in one cell; this row P(getting a six) = 1/6]* **[0.5]**
+    - Or: (b) P(getting a six) = 1/6; P(not getting a six) = 5/6 *[note: printed ½ + ½ in one cell; this row P(not getting a six) = 5/6]* **[0.5]**
+    - P(A wins) = 1/6 + (5/6)^2 . 1/6 + (5/6)^4 . 1/6 + ... = (1/6)/(1 - 25/36) = 6/11 **[1.5]**
+    - P(B wins) = 1 - P(A wins) = 1 - 6/11 = 5/11 **[0.5]**
 8. **2027 watch:** LOW (topic 16 is HIGH, this idea under 0.1 marks, in 1 of 4 years).
 
 
@@ -339,7 +345,7 @@
 
 1. **Weight:** asked 2 times in 2 of 4 mined years (2024, 2025), in 2 of 75 papers, 6 marks in all; VI papers only: 2.
 2. **The board's words:** "find the probability that" (1).
-3. **Value points:** Use the theorem of total probability: events defined: each cause and the event of interest, the causes forming a partition of the sample space, with the probability of each cause (1); conditional probability of the event under each cause written (1); theorem of total probability: sum over the causes of the probability of the cause times the conditional probability of the event, evaluated to its value (1 1/2).
+3. **Value points:** Use the theorem of total probability: as under idea 17.
 4. **Twists:**
     - application (2): Board 2024 · 65/5/2 · Q31
 6. **Not asked in:** 2023, 2026.
@@ -368,12 +374,12 @@
 
 1. **Weight:** asked 2 times in 2 of 4 mined years (2023, 2024), in 6 of 75 papers, 8 marks in all; VI papers only: 2.
 2. **The board's words:** "what is the probability that ... given that" (1).
-3. **Value points:** Use Bayes' theorem to find the probability of a cause: Bayes' theorem: probability of the chosen cause times the conditional probability of the event under it, over the total probability of the event, evaluated to the fraction (1 1/2).
+3. **Value points:** Use Bayes' theorem to find the probability of a cause: as under idea 19.
 4. **Twists:**
     - application (2): Board 2023 · 65/5/1 · Q35A
 6. **Not asked in:** 2025, 2026.
 7. **Model question:** Board 2023 · 65/5/1 · Q35A [5]: (a) In answering a question on a multiple choice test, a student either knows the answer or guesses. Let 3/5 be the probability that he knows the answer and 2/5 be the probability that he guesses. Assuming that a student who guesses at the answer will be correct with probability 1/3. What is the probability that the student knows the answer, given that he answered it correctly ?
-    - Let events A, B and E be defined as: A : Student knows the answer; B : Student guesses the answer; E : student answered correctly (one brace over the four lines) **[1]**
+    - Let events A, B and E be defined as: A : Student knows the answer; B : Student guesses the answer; E : student answered correctly *[note: one brace over the four lines]* **[1]**
     - P(A) = 3/5, P(B) = 2/5 **[0.5]**
     - Here, P(E/A) = 1 and P(E/B) = 1/3 **[1]**
     - By Bayes' Theorem P(A/E) = P(A) . P(E/A)/(P(A) . P(E/A) + P(B) . P(E/B)) = (3/5 x 1)/((3/5 x 1) + (2/5 x 1/3)) *[note: begins on p19; the mark is printed on p20]* **[1.5]**

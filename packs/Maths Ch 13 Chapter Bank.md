@@ -1,6 +1,6 @@
 # Maths · Chapter 13 Probability · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-25; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Probability of one event: favourable outcomes over all outcomes (§13.1)
@@ -8,7 +8,7 @@
 - **Board 2023 · 65/B · Q38(i) (VI paper) [2]: (i) What is the probability that the number on the drawn card is greater than 4 ? *[note: given above this part in the paper: ten cards numbered 1 to 10 mixed in a box; one card drawn at random, as in the passage]***
     - S = {1, 2, 3, ..., 9, 10}; (i) P(getting number > 4) = P(5 or 6 or 7 or 8 or 9 or 10) *[note: the first two equations of this line are printed with no mark of their own]* **[1]**
     - = 6/10 or 3/5 **[1]**
-- **Compartment 2023 · 65/C/1 · Q36(i) [1]: (i) Find the probability that the age of the selected student is a composite number. *[note: given above this part in the paper: ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph F-2023C-65C1-03)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2023 · 65/C/1 · Q36(i) [1]: (i) Find the probability that the age of the selected student is a composite number. *[note: given above this part in the paper: ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph)]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) P(age of selected student is a composite number) = P(age is 14, 15 or 16) = 6/10 = 3/5 **[1]**
 
 ## 2. P(A ∪ B), exactly one, neither: the addition rule and Venn diagrams (§13.1)
@@ -43,7 +43,7 @@
     - A intersection B = {6, 8, 10}; Now P(A|B) = P(A intersection B)/P(B) = (3/10)/(6/10) = 1/2 *[note: the first two equations of this line are printed with no mark of their own]* **[1]**
 - **Compartment 2023 · 65/C/1 · Q5 [1]: A family has 2 children and the elder child is a girl. The probability that both children are girls is : — A) 1/4 | B) 1/8 | C) 1/2 | D) 3/4** (also in 1 other set)
     - (c) **[1]**
-- **Compartment 2023 · 65/C/1 · Q36B(iii) [2]: (iii) (b) A student was selected at random and his age was found to be greater than 15 years. Find the probability that his age is a prime number. *[note: given above this part in the paper: ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph F-2023C-65C1-03); the selected student's age is greater than 15 years]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Compartment 2023 · 65/C/1 · Q36B(iii) [2]: (iii) (b) A student was selected at random and his age was found to be greater than 15 years. Find the probability that his age is a prime number. *[note: given above this part in the paper: ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph); the selected student's age is greater than 15 years]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) (b) A : getting Prime number = {17, 19}; B : age is greater than 15 years = {16, 17, 19}; A n B = {17, 19} **[1]**
     - P(A|B) = P(A n B)/P(B) = 2/3 *[note: sic; counting the 10 equally likely students, P(B) = 7/10 (ages 16, 16, 16, 17, 17, 19, 19) and P(A n B) = 4/10, so P(A|B) = 4/7; 2/3 takes the three ages 16, 17, 19 as equally likely]* **[1]**
 
@@ -82,7 +82,7 @@
 
 ## 7. Read P(E|F) or its complement off the data of a case (§13.2)
 
-- **Board 2026 · 65/3/1 · Q37(ii) [1]: (ii) A student is selected at random from a group of dropout students. What is the probability that the student will not qualify the examination ? *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify; picture F-2026-6531-10]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q37(ii) [1]: (ii) A student is selected at random from a group of dropout students. What is the probability that the student will not qualify the examination ? *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (ii) Probability that the selected student from the group of dropout will not qualify the examination = 95/100 or 19/20 **[1]**
 - **Board 2026 · 65/5/1 · Q37(i) [1]: Find the probability that : (i) The person taking vaccine A_2 will get infected. *[note: given above this part in the paper: vaccines A_1, A_2, A_3 given to 25%, 35%, 40% of the population; probabilities of protection 60%, 55%, 50% respectively]*** (also in 2 other sets)
     - (i) P (Person taking vaccine A_2 will be infected) = 45% or 0.45 **[1]**
@@ -253,7 +253,7 @@
 
 ## 16. Name the events E₁, E₂, … of a case and write their probabilities (§13.5.1)
 
-- **Board 2026 · 65/3/1 · Q37(i) [1]: (i) Find the probability that a student selected at random is a regular student. *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify; picture F-2026-6531-10]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q37(i) [1]: (i) Find the probability that a student selected at random is a regular student. *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (i) Probability that a student selected at random is a regular student = 3/5 **[1]**
 - **Board 2024 · 65/5/1 · Q38(i) [1]: (i) Let E_1 and E_2 respectively denote the event of customer paying or not paying the first month bill in time. Find P(E_1), P(E_2). *[note: given above this part in the paper: 70% of customers pay the first month bill in time; P(pay in time next month | paid in time) = 0.8; P(pay in time next month | not paid in time) = 0.4; E_1, E_2 the events of paying or not paying the first month bill in time]*** (also in 2 other sets)
     - (i) P(E_1) = 7/10 = 0.7, P(E_2) = 3/10 = 0.3 **[1]**
@@ -302,10 +302,10 @@
 
 - **SQP 2026-27 · Q35(ii) [1.5]: A fitness app syncs with four types of smartwatches: Alpha, Beta, Gamma and Delta. 45% of the users use Alpha, 30% use Beta, 15% use Gamma and 10% use Delta. Due to device errors, the probabilities of getting a false heart-rate alert from the Alpha, Beta, Gamma and Delta smartwatches are respectively 0.01, 0.02, 0.05, and 0.01. Based on the given information, answer the following questions: (ii) If a false alert occurs, what is the probability that it came from a Beta smartwatch?**
     - (ii) By Bayes Theorem, P(E_2|A) = P(E_2)P(A|E_2)/(P(E_1)P(A|E_1) + P(E_2)P(A|E_2) + P(E_3)P(A|E_3) + P(E_4)P(A|E_4)) = (0.3 x 0.02)/0.019 = 0.006/0.019 = 6/19 **[1.5]**
-- **Board 2026 · 65/3/1 · Q37A(iii) [2]: (iii) (a) A student selected at random qualified the examination. Find the probability that student is not a dropout. *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify; picture F-2026-6531-10]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q37A(iii) [2]: (iii) (a) A student selected at random qualified the examination. Find the probability that student is not a dropout. *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(a) Let A: The student has qualified the examination. E_1: The student appearing in the examination is dropout. E_2: The student is regular. Using Bayes' Theorem, *[note: the 1.5 is printed at the foot of p18, below this line; the formula opens p19]* **[1.5]**
     - P(E_1'/A) = P(E_2/A) = ((60/100) * (10/100))/((40/100) * (5/100) + (60/100) * (10/100)) = 3/4 **[0.5]**
-- **Board 2026 · 65/3/1 · Q37B(iii) [2]: (iii) (b) A student selected at random did not qualify the examination. Find the probability that the student was a regular student. *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify; picture F-2026-6531-10]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+- **Board 2026 · 65/3/1 · Q37B(iii) [2]: (iii) (b) A student selected at random did not qualify the examination. Find the probability that the student was a regular student. *[note: given above this part in the paper: 40% of students appearing were dropouts, the rest regular students of class XII; 5% of dropouts qualify; 10% of regular students qualify]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii)(b) P(E_2/A') = ((60/100) * (90/100))/((40/100) * (95/100) + (60/100) * (90/100)) **[1.5]**
     - = 27/46 **[0.5]**
 - **Board 2026 · 65/4/1 · Q38(ii) [2]: (ii) If he selects a green cap, what is the probability that the cap has come from Box II ? *[note: given above this part in the paper: Box I: 30 red caps; Box II: 20 red and 10 green caps; Box III: 30 green caps; probability that Box i is selected and a cap picked out is i/6, i = 1, 2, 3; a person selects a cap; the cap selected is green]*** (also in 2 other sets)
@@ -333,7 +333,7 @@
     - P(E_1) = 20/100; P(E_2) = 80/100; P(B|E_1) = 80/100; P(B|E_2) = 20/100 **[1.5]**
     - P(E_2|B) = P(E_2) P(B|E_2)/(P(E_1) P(B|E_1) + P(E_2) P(B|E_2)) = (0.8 x 0.2)/(0.2 x 0.8 + 0.8 x 0.2) = 1/2 *[note: printed ½ + ½ in one cell beside the last line]* **[0.5 + 0.5]**
 - **Board 2023 · 65/3/1 · Q31B [3]: (b) There are two coins. One of them is a biased coin such that P (head) : P (tail) is 1 : 3 and the other coin is a fair coin. A coin is selected at random and tossed once. If the coin showed head, then find the probability that it is a biased coin.** (also in 2 other sets)
-    - Or: (b) E_1 = Biased coin is selected => P(E_1) = 1/2; E_2 = Fair coin is selected => P(E_2) = 1/2 (½ beside the bracketed pair) **[0.5]**
+    - Or: (b) E_1 = Biased coin is selected => P(E_1) = 1/2; E_2 = Fair coin is selected => P(E_2) = 1/2 *[note: ½ beside the bracketed pair]* **[0.5]**
     - A = Head appeared on tossing a selected coin. P(A/E_1) = 1/4, P(A/E_2) = 1/2 *[note: the first line is printed with no mark of its own]* **[1]**
     - By Bayes' Theorem P(E_1/A) = P(E_1) P(A/E_1)/(P(E_1) P(A/E_1) + P(E_2) P(A/E_2)) = ((1/2) . (1/4))/((1/2) . (1/4) + (1/2) . (1/2)) *[note: the theorem line is printed with no mark of its own]* **[1]**
     - = 1/3 **[0.5]**
@@ -355,7 +355,7 @@
     - = ((1/4) x (12/51) x (11/50))/((1/4) x (12/51) x (11/50) + (3/4) x (13/51) x (12/50)) = 132/600 = 11/50 *[note: printed 1 + ½ in one cell; this row the substitution]* **[1]**
     - = ((1/4) x (12/51) x (11/50))/((1/4) x (12/51) x (11/50) + (3/4) x (13/51) x (12/50)) = 132/600 = 11/50 *[note: printed 1 + ½ in one cell; this row 132/600 = 11/50]* **[0.5]**
 - **Board 2023 · 65/5/1 · Q35A [5]: (a) In answering a question on a multiple choice test, a student either knows the answer or guesses. Let 3/5 be the probability that he knows the answer and 2/5 be the probability that he guesses. Assuming that a student who guesses at the answer will be correct with probability 1/3. What is the probability that the student knows the answer, given that he answered it correctly ?** (also in 2 other sets)
-    - Let events A, B and E be defined as: A : Student knows the answer; B : Student guesses the answer; E : student answered correctly (one brace over the four lines) **[1]**
+    - Let events A, B and E be defined as: A : Student knows the answer; B : Student guesses the answer; E : student answered correctly *[note: one brace over the four lines]* **[1]**
     - P(A) = 3/5, P(B) = 2/5 **[0.5]**
     - Here, P(E/A) = 1 and P(E/B) = 1/3 **[1]**
     - By Bayes' Theorem P(A/E) = P(A) . P(E/A)/(P(A) . P(E/A) + P(B) . P(E/B)) = (3/5 x 1)/((3/5 x 1) + (2/5 x 1/3)) *[note: begins on p19; the mark is printed on p20]* **[1.5]**
