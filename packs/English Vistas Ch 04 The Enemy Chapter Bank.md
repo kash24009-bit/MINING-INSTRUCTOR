@@ -1,8 +1,8 @@
 # English Core (301) · Vistas · Chapter 4 · The Enemy · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 8 · Vistas extract (4)
+## Question 8 · Vistas extract (5)
 
 **Board 2026 · 1/3/1 · Q8(A) · 4 marks**
 
@@ -56,7 +56,20 @@
 - (iv) From the extract, what can you infer about Dr. Sadao and Hana's relationship ?
     - They both shared love, care, trust, companionship and loyalty. **[1]**
 
-## Question 11 · Short answers, Vistas (16)
+**Board 2023 · 1/3/1 · Q8(A) · 4 marks**
+
+*In short: Extract from The Enemy: a messenger calls Dr. Sadao to the palace because the old General is in pain again, and Hana, relieved, lets slip a careless question and apologises. When Sadao comes to say goodbye she is sitting in the kitchen, worn out more by fright than by work.*
+
+- (i) Seeing the messenger, Hana was apprehensive of ______.
+    - Dr. Sadao's arrest / the authorities coming to know about the presence of POW in their house / of the servants having informed about the presence of the POW **[1]**
+- (ii) The summons for Dr. Sadao were because A) the servants had reported. · B) there was a medical emergency. · C) the General wanted to express his admiration. · D) the prisoner of war had escaped.
+    - (B) there was a medical emergency. **[1]**
+- (iii) Which of the following summarizes Hana's reason for resting momentarily ? A) Her physical exhaustion · B) Her fear · C) Her infirmity · D) Her sadness
+    - (B) her fear (the extract has her 'more exhausted from her fright than from work', which supports B over option A, 'Her physical exhaustion') **[1]**
+- (iv) Complete the analogy correctly with a word from the extract. asleep : awake : : rejuvenated : ______
+    - exhausted **[1]**
+
+## Question 11 · Short answers, Vistas (23)
 
 **Board 2026 · 1/5/1 · Q11(ii) · 2 marks**
 
@@ -177,7 +190,75 @@ Dr. Sadao is a fine example of – “the doctors of the world have no nationali
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 13 · Long answer, Vistas (11)
+**Board 2023 · 1/3/1 · Q11(b) · 2 marks**
+
+What impression do you form of Dr. Sadao's father from the story "The Enemy" ?
+
+- Content: concerned about his son's education / loving father (any one) **[1]** *(Any 1 of the 4 points. Also paid: serious, never joked or played with his son; patriotic; conservative; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/3 · Q11(c) · 2 marks**
+
+What dilemma did Dr. Sadao face about the wounded American soldier ?
+
+- Content: to treat him or to throw him back into the sea (any one) **[1]** *(Any 1 of the 3 points. Also paid: split between his duty as a doctor and as a loyal citizen; dilemma was whether to treat him or hand him over to the authority; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/3 · Q11(c) · 2 marks**
+
+What risk did Dr. Sadao run in harbouring the enemy American soldier in his house ? (The Enemy)
+
+- Content: being termed as traitor (any one) **[1]** *(Any 1 of the 4 points. Also paid: professional life would be affected; family would suffer; would be arrested and sent to jail; (any other relevant point))*
+- Expression **[1]**
+
+**Board 2023 · 1/5/1 · Q11(a) · 2 marks**
+
+Why was Dr. Sadao not sent abroad with the troops ?
+
+- Content: General was old and sick might need an operation for a medical condition (any one) **[1]** *(Any 1 of the 3 points. Also paid: perfecting a discovery which would render wounds entirely clean; Trusted Dr. Sadao but not the German doctors)*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/1 · Q11(c) · 2 marks**
+
+Why did the servants decide to leave Dr. Sadao's house ?
+
+- Content: not happy with Dr. Sadao's decision (any one) **[1]** *(Any 1 of the 3 points. Also paid: not to become a part of the crime; too poor to defend themselves; (any other suitable point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/2 · Q11(c) · 2 marks**
+
+What dilemma did Dr. Sadao have about the white man ?
+
+- Content: to save him or to put him back into the sea (any one) **[1]** *(Any 1 of the 3 points. Also paid: to fulfill his duties as a doctor or as a patriot; to hand him over to authorities or not; (any other suitable point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/3 · Q11(c) · 2 marks**
+
+What did Dr. Sadao and Hana see come out of the mist ? How did they react ?
+
+- Content: ½: What – saw a man / a black shape flung up out of the ocean **[½]**
+- Content: ½: How – ran quickly towards in that direction **[½]** *((any other suitable point))*
+- EXPRESSION **[1]**
+
+## Question 12 · Long answer, Flamingo (1)
+
+**Board 2023 · 1/1/1 · Q12(A) · 5 marks**
+
+Dr. Sadao is torn between his duty as a doctor and his responsibility as a patriotic citizen. Elaborate.
+
+- As a doctor: finds white man washed ashore
+- As a doctor: wounded, profusely bleeding
+- As a doctor: dilemma whether to save him
+- As a doctor: could be arrested as a traitor
+- As a doctor: decides to give treatment and care with impersonal attitude
+- As a patriot: realizes his duty towards country
+- As a patriot: tries to inform General through letter, informs personally
+- As a patriot: waits for promised action from him
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+## Question 13 · Long answer, Vistas (14)
 
 **Compartment 2026 · 1/7/1 · Q13(A) · 5 marks**
 
@@ -289,6 +370,44 @@ After having escaped from Japan with the help of Dr. Sadao, Tom (the prisoner of
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/1/2 · Q13(B) · 5 marks**
+
+Dr. Sadao is torn between his duty as a doctor and his responsibility as a patriotic citizen. Elaborate.
+
+- As a doctor: finds white man washed ashore
+- As a doctor: wounded, profusely bleeding
+- As a doctor: dilemma whether to save him
+- As a doctor: could be arrested as a traitor
+- As a doctor: decides to give treatment and care with impersonal attitude
+- As a patriot: realizes his duty towards country
+- As a patriot: tries to inform General through letter, informs personally
+- As a patriot: waits for promised action from him
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Board 2023 · 1/2/1 · Q13(A) · 5 marks**
+
+After seeing off the enemy soldier, Dr. Sadao must have felt relieved. He was able to uphold the oath that he had taken as a doctor. Dr. Sadao made an entry into his daily diary explaining the dilemma faced by him and how he resolved it. Imagine yourself to be Dr. Sadao and express his thoughts. (You may begin like this : I was able to uphold the oath that I had taken as a doctor....)
+
+- difficult experience
+- dilemma whether to treat or hand over
+- training as a doctor compelled to treat POW *(Any 3 of the 9 points. Also paid: against everyone's wishes decided to operate; decided to report to the General as a true patriot; was relieved when the General took over the responsibility; waited anxiously for three days; resolved the situation by planning an escape route for POW; relieved of the burden)*
+- CONTENT: [] (a line in brackets stands above the points: '(Should be in first person)') **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Board 2023 · 1/5/1 · Q13(B) · 5 marks**
+
+Dr. Sadao emerges as a saviour of humanity. Substantiate your answer with evidence from the text.
+
+- war time- Japan and America enemies
+- wounded American soldier washed ashore
+- conflict of duty as a doctor and a patriot *(Any 3 of the 6 points. Also paid: risks his career and family- treats the soldier; clears his conscience by informing the General; helps Tom to escape safely / rises above narrow prejudices)*
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 
 **Sample paper 2026-27 · Q13(B) · 5 marks**
 

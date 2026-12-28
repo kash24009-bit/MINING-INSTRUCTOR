@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 1 · The Third Level · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
+*Built by the Mining Instructor on 2026-12-29; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
 
 ## Priorities
 
@@ -8,8 +8,8 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Sam the psychiatrist goes to Galesburg himself | short answer (2) | 14 | 7 questions in 2 of 3 years (2025, 2026) | **HIGH** · 16% of the marks here, 9 of 57 papers |
-| Old-style money needed for the world of 1894 | short answer (2) | 8 | 4 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 9% of the marks here, 6 of 57 papers |
+| Sam the psychiatrist goes to Galesburg himself | short answer (2) | 14 | 7 questions in 3 of 3 years (2023, 2025, 2026) | **HIGH** · 16% of the marks here, 10 of 57 papers |
+| Old-style money needed for the world of 1894 | short answer (2) | 8 | 4 questions in 4 of 3 years (2023, 2024, 2025, 2026) | **HIGH** · 9% of the marks here, 7 of 57 papers |
 | Reasons for what people do or for how things are in an extract | part of an extract (1) | 8 | 8 questions in 2 of 3 years (2024, 2026) | **HIGH** · 9% of the marks here, 15 of 57 papers |
 | The peaceful, leisurely Galesburg of 1894 | short answer (2) | 8 | 4 questions in 2 of 3 years (2024, 2025) | **HIGH** · 9% of the marks here, 4 of 57 papers |
 | The third level as Charley's escape from the modern world | short answer (2) | 6 | 3 questions in 1 of 3 years (2025) | **HIGH** · 7% of the marks here, 4 of 57 papers |
@@ -68,7 +68,7 @@
 
 ## 2 · Sam the psychiatrist goes to Galesburg himself · short answer (2)
 
-1. **Weight:** asked 7 times in 2 of 3 years (2025, 2026), 14 marks, 9 of 57 papers.
+1. **Weight:** asked 7 times in 3 of 3 years (2023, 2025, 2026), 14 marks, 10 of 57 papers.
 2. **The board's words:** "Why does ... urge ... to", "What is so ironical about", "Why does ... say", "What was the most shocking discovery made by", "What did ... learn about", "What did ... reveal".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/2/1 · Q11(i): Content: Sam despite being the psychiatrist reached the third level (any one)
@@ -87,11 +87,11 @@
     - Content: Sam had found third level and felt it was worth coming to / believed it was a peaceful and joyful place, far from the stress of modern life. **[1]**
     - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 3 · Old-style money needed for the world of 1894 · short answer (2)
 
-1. **Weight:** asked 4 times in 3 of 3 years (2024, 2025, 2026), 8 marks, 6 of 57 papers.
+1. **Weight:** asked 4 times in 4 of 3 years (2023, 2024, 2025, 2026), 8 marks, 7 of 57 papers.
 2. **The board's words:** "Why was ... keen to", "What happened when", "Why did ... refuse", "What prompted ... to compromise on".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/5/3 · Q11(i): Content: clerk didn't accept Charley's money and warned him for trying to dupe him
@@ -106,7 +106,7 @@
     - Content: wanted to travel to his dream destination Galesburg, Illinois in 1894/ old currency was needed to buy tickets at Grand central station/ existing currency wouldn't have worked at the third level/ in olden times **[1]**
     - Expression **[1]**
 6. **Traps:** The paper prints the name as Charlie, where the story has Charley (2024, paper 142).
-7. **2027 watch inside this chapter: HIGH** · asked in 3 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: HIGH** · asked in 4 of 3 years. A probability, never a promise.
 
 ## 4 · The peaceful, leisurely Galesburg of 1894 · short answer (2)
 

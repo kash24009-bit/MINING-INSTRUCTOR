@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Poem 4 · A Roadside Stand · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 4 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 4 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 7 · Poem extract (6)
+## Question 7 · Poem extract (8)
 
 **Board 2026 · 1/3/1 · Q7(B) · 6 marks**
 
@@ -89,6 +89,40 @@
 - (vi) Based on the rhyme scheme evident in the last two lines of the extract, which word would rhyme with the last line ? brass reply sound A) brass · B) reply · C) sound
     - sound to C) **[1]**
 
+**Board 2023 · 1/2/1 · Q7(B) · 6 marks**
+
+*In short: Extract from A Roadside Stand: the poet can hardly bear the thought of the childish longing in vain of those who keep the stand, and the sadness that waits all day near the open window. They pray for the sound of one car stopping, of all the selfish cars that pass, to ask what a farmer's prices are.*
+
+- (i) What is the sentiment expressed in the above extract ? (i) remorse; (ii) regret; (iii) empathy; (iv) disappointment; (v) guilt. Choose the correct appropriate option. A) (iii) and (iv) · B) (ii) and (iii) · C) (iv) and (v) · D) (i) and (v)
+    - (A) (iii) and (iv) **[1]**
+- (ii) Identify the phrase in the extract that suggests 'innocent desires'.
+    - 'childish longing' **[1]**
+- (iii) The roadside stand owners pray for ______. A) a relief from the heat · B) free housing · C) cars stopping · D) benefits from pollution
+    - (C) cars stopping **[1]**
+- (iv) Complete the following analogy correctly : He fought like a lion : Simile :: selfish cars : ______
+    - Transferred epithet / personification **[1]**
+- (v) On the basis of the extract, choose the correct option with reference to (1) and (2) given below : (1) The people who have put up the roadside stand keep waiting for customers.; (2) They become sad when someone turns up. A) (1) is true, but (2) is false. · B) (1) is false, but (2) is true. · C) Both (1) and (2) are true. · D) Both (1) and (2) are false.
+    - (A) (1) is true, but (2) is false. **[1]**
+- (vi) Fill the blank appropriately with reference to the extract. 'Squeal of brakes' implies ______
+    - applying of brakes / stopping of cars **[1]**
+
+**Board 2023 · 1/4/1 · Q7(A) · 6 marks**
+
+*In short: Extract from A Roadside Stand, nine lines near the poem's opening: a stand at the edge of a busy road pleads, not for charity, but for some of the money that keeps the cities alive. The traffic passes with its mind ahead, or is only annoyed that the view is spoilt by the crudely painted signs; the extract breaks off without a full stop.*
+
+- (i) What is the tone of the poet in the extract ? Choose the correct option : A) optimistic · B) resigned · C) sympathetic · D) indifferent
+    - (C) sympathetic **[1]**
+- (ii) With reference to the given extract, what harm has been caused by the 'artless paint' ?
+    - spoilt the view / marred the scenic beauty / damaged the landscape **[1]** *((any other relevant point))*
+- (iii) The city is compared to ______. A) a landscape · B) signs of N and S · C) a flower · D) a dole of bread
+    - (C) a flower **[1]**
+- (iv) Choose the correct option : The roadside stand is A) at the edge of the road. · B) marred with artless paint. · C) like the flower of cities. · D) well maintained.
+    - (A) at the edge of the road **[1]**
+- (v) What type of expectations do the stand owners have from the city dwellers who come there ?
+    - buy their produce and give some cash in return / stop and promote their business **[1]** *((any other relevant point))*
+- (vi) Complete the analogy with a word from the given extract. donate : contribute : : dying : ______
+    - withering **[1]**
+
 **Sample paper 2026-27 · Q7(B) · 6 marks**
 
 *In short: Extract from A Roadside Stand: six lines from the poem's opening stanza, on the little old house with its new shed at the edge of the road and the stand's plea for city money.*
@@ -106,7 +140,7 @@
 - (vi) Which idea is most strongly conveyed through the extract? A) Rural dependence on city charity · B) Rural-urban economic imbalance · C) Traffic as modern progress · D) Urban indifference to nature
     - B. Rural-urban economic imbalance [The extract exposes the unequal relationship between prosperous cities and impoverished rural communities, where rural labour sustains urban wealth without fair returns.] **[1]**
 
-## Question 10 · Short answers, Flamingo (10)
+## Question 10 · Short answers, Flamingo (13)
 
 **Board 2026 · 1/5/1 · Q10(vi) · 2 marks**
 
@@ -177,6 +211,28 @@ What is the complaint of the country folk against the 'party in power' ? (A Road
 
 - Content: exploitation / false hopes and promises (any one) **[1]** *(Any 1 of the 2 points. Also paid: negligent attitude of people in power)*
 - Expression **[1]**
+
+**Board 2023 · 1/3/1 · Q10(c) · 2 marks**
+
+What was the expectation of the people who had set up the roadside stand ?
+
+- Content: city folk to stop and buy their ware (any one) **[1]** *(Any 1 of the 3 points. Also paid: sympathy / concern/ attention of the city folk; support and promote their business; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/1 · Q10(e) · 2 marks**
+
+Who does the poet accuse of having double standards in "The Roadside Stand" (sic) ?
+
+- Content: politicians (any one) **[1]** *(Any 1 of the 5 points. Also paid: ruling party; bureaucrats; NGOs; city folk; (any other relevant point))*
+- Expression **[1]**
+
+**Compartment 2023 · 1/C/1 · Q10(f) · 2 marks**
+
+What does Robert Frost mean by the expression 'Selfish Cars' ? What poetic device is used in this expression ? (A Roadside Stand)
+
+- Content: ½: Selfish Cars – selfish / unsympathetic attitude of people in the cars **[½]**
+- Content: ½: Poetic Device – transferred epithet / personification **[½]**
+- EXPRESSION **[1]**
 
 ## Question 12 · Long answer, Flamingo (7)
 

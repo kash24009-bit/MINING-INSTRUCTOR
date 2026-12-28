@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Poem 2 · Keeping Quiet · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 7 · Poem extract (8)
+## Question 7 · Poem extract (11)
 
 **Board 2026 · 1/3/1 · Q7(A) · 6 marks**
 
@@ -140,7 +140,58 @@
 - (vi) Complete the sentence appropriately. In 'Life is what it is about', the poet is talking about ______ .
     - life as an ongoing process, cycle of life **[1]**
 
-## Question 10 · Short answers, Flamingo (4)
+**Board 2023 · 1/1/1 · Q7(B) · 6 marks**
+
+*In short: Extract from Keeping Quiet: the poem's opening lines, up to 'we would all be together'. The poet asks everyone to count to twelve and keep still, to speak no language and not move their arms for one second, an exotic moment without rush or engines.*
+
+- (i) The poet counts up to twelve as a countdown to A) lift arms. · B) speak in different languages. · C) stop all activities. · D) be without engines.
+    - (C) stop all activities. **[1]**
+- (ii) The poet appeals to the people that they should I. keep quiet.; II. not move.; III. celebrate festivals.; IV. not hibernate. Choose the most appropriate option : A) Only II · B) I and II · C) Only I · D) I and IV
+    - (B) I and II **[1]**
+- (iii) Choose the option that displays the same poetic device as used in the third line of the extract : A) lightning danced across the sky · B) greedy good doers · C) children spilling out of their homes · D) fight like cats and dogs
+    - (A) lightning danced across the sky **[1]**
+- (iv) The benefits of 'Keeping Quiet' include I. harmony; II. non-violence; III. brotherhood; IV. meditation. Choose the most appropriate option : A) I and II · B) II and IV · C) I, II and III · D) I, II, III and IV
+    - (C) I, II and III **[1]**
+- (v) Complete the statement with reference to the extract : The poet suggests we will all be together when ______.
+    - we stop all movements/activities (any one) **[1]** *(Any 1 of the 4 points. Also paid: we keep still; we all become silent; we do not move arms; (any other relevant point))*
+- (vi) The word 'exotic' in the extract most nearly means A) unique · B) luxurious · C) rich · D) illusive
+    - (A) unique **[1]**
+
+**Board 2023 · 1/3/1 · Q7(A) · 6 marks**
+
+*In short: Extract from Keeping Quiet: the poem's opening lines, up to the 'sudden strangeness'. The poet asks everyone to count to twelve and keep still, to use no language and not move their arms for one second, a moment free of rush and engines.*
+
+- (i) Significance of counting up to twelve is A) it is time to start the race. · B) it is symbolic of life. · C) it is a measure of time. · D) that time does not wait for anyone.
+    - (C) it is a measure of time. **[1]**
+- (ii) The word ______ in the extract means unusual and exciting.
+    - exotic **[1]**
+- (iii) Excessive activity would create an atmosphere of A) productivity. · B) mechanisation. · C) confusion. · D) competition.
+    - (B) mechanisation **[1]**
+- (iv) The poet would want to create all of the following EXCEPT A) a peaceful environment. · B) a harmonious world. · C) an atmosphere for introspection. · D) a world full of hustle and bustle.
+    - (D) a world full of hustle and bustle **[1]**
+- (v) Complete the following analogy correctly : face of the Earth : ______ : : sudden strangeness : alliteration
+    - personification **[1]**
+- (vi) On the basis of the extract, study the two statements, I and II given below : I. People must keep silent at twelve everyday.; II. Introspection will lead to peaceful coexistence. Choose the most appropriate option : A) I is false, but II is true · B) Both I and II are false · C) Both I and II are true · D) I is true, but II is false
+    - (A) I is false, but II is true **[1]**
+
+**Compartment 2023 · 1/C/1 · Q7(B) · 6 marks**
+
+*In short: Extract from Keeping Quiet: four lines from near the poem's opening, on the exotic moment without rush and without engines. In it everyone would be together in a sudden strangeness.*
+
+- (i) What does 'it' refer to ? A) travelling in the train · B) spending time together · C) moment of silence · D) without rush
+    - (C) moment of silence **[1]**
+- (ii) Complete the analogy correctly. DO NOT repeat the used example. Without rush, without engines : repetition :: Sudden strangeness : ______
+    - alliteration **[1]**
+- (iii) Identify the phrase from the extract which suggests 'no hustle and bustle'.
+    - without rush / without engines **[1]**
+- (iv) Who is 'we' referred to ? A) all human beings · B) fishermen · C) people who create war · D) poets who write poems
+    - (A) all human beings **[1]**
+- (v) On the basis of the extract, choose the correct option with reference to I and II. I. There is an urgent need for mankind to introspect and live in harmony.; II. We should put an end to all destructive activities. A) I is true but II is false · B) II is true but I is false · C) Both I and II are true · D) Both I and II are false
+    - (C) Both I and II are true **[1]**
+- (vi) Fill in the blank with one word with reference to the context. The moment when everyone keeps silent will be ______.
+    - exotic **[1]** *((any other suitable answer))*
+
+## Question 10 · Short answers, Flamingo (6)
 
 **Board 2026 · 1/4/2 · Q10(i) · 2 marks**
 
@@ -169,6 +220,20 @@ How would humanity benefit if people maintained silence ? (Keeping Quiet)
 
 - Content: will help in introspection / understanding ourselves / creating a feeling of mutual understanding / universal brotherhood / overcome linguistic barriers (any one) **[1]**
 - Expression **[1]**
+
+**Board 2023 · 1/2/1 · Q10(d) · 2 marks**
+
+'There can be life under apparent stillness'. Explain. (Keeping Quiet)
+
+- Content: life is an ongoing process (any one) **[1]** *(Any 1 of the 4 points. Also paid: things may appear still on the surface but underneath life is pulsating; preservation of life; example of earth; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/1 · Q10(f) · 2 marks**
+
+What according to Pablo Neruda in the poem 'Keeping Quiet' is the lesson that we should learn from mother earth ?
+
+- Content: life under apparent stillness (any one) **[1]** *(Any 1 of the 4 points. Also paid: to preserve life; hibernation; rejuvenation / regeneration; (any other relevant point))*
+- EXPRESSION **[1]**
 
 ## Question 12 · Long answer, Flamingo (12)
 

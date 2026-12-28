@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Chapter 4 · The Rattrap · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 9 · Flamingo prose extract (2)
+## Question 9 · Flamingo prose extract (4)
 
 **Board 2025 · 1/1/1 · Q9(A) · 6 marks**
 
@@ -38,7 +38,41 @@
 - (vi) Select the correct option from those given in brackets to fill in the blank. "Please don't think that I have such a fine home." The ironmaster uttered the above statement to make the peddler feel ______ . (awkward/comfortable) A) awkward · B) comfortable
     - comfortable **[1]**
 
-## Question 10 · Short answers, Flamingo (13)
+**Board 2023 · 1/2/1 · Q9(B) · 6 marks**
+
+*In short: Extract from The Rattrap: Edla speaks for the stranger, who walks the whole year long, is welcome nowhere, is chased away and is always afraid of arrest and questioning. She would like him to enjoy one day of peace with them in the whole year.*
+
+- (i) Complete the following sentence with the most appropriate option : Edla wished the Pedlar to have a peaceful day because ______ A) the Pedlar had worked for Edla. · B) the Pedlar had not been released from jail. · C) the Pedlar had been staying at the forge. · D) the Pedlar had always been looked (sic) with suspicion.
+    - (D) the peddler had always been looked with suspicion. **[1]**
+- (ii) Select the suitable word from the extract to complete analogy. single : multiple :: abroad : ______
+    - home **[1]**
+- (iii) In the above extract, Edla comes across as A) conscientious · B) pretentions (sic) · C) compassionate · D) selfless
+    - (C) compassionate **[1]**
+- (iv) Based on the above extract, choose the statement which is true. A) relationships are rattraps. · B) money is important in the world. · C) criminal is not born but made. · D) christmas is a time of charity
+    - (D) Christmas is a time of charity **[1]**
+- (v) In the context of the given extract, which day is referred to in the expression 'just one in the whole year' ?
+    - Christmas **[1]**
+- (vi) What does the expression 'he is cross examined' suggest ?
+    - questioned / interrogated **[1]** *((any other suitable answer))*
+
+**Compartment 2023 · 1/C/1 · Q9(B) · 6 marks**
+
+*In short: Extract from The Rattrap: the ironmaster, who takes the stranger's refusal for embarrassment at his miserable clothing, says that Elizabeth is dead, his boys abroad and only his oldest daughter at home, and invites him to share their Christmas. The stranger says no, and the ironmaster sees that he must give in.*
+
+- (i) Select the option that completes the given sentence appropriately. The iron master assumed that the peddler did not want to come to his home because A) the peddler had something to hide. · B) the peddler had a shabby appearance. · C) the peddler feared his secret would be out. · D) he lived alone with his daughter.
+    - (B) the peddler had a shabby appearance. **[1]**
+- (ii) The peddler's refusal to accompany the ironmaster made the ironmaster A) angry. · B) more stubborn. · C) feel humiliated. · D) accept defeat.
+    - (D) accept defeat. **[1]**
+- (iii) On the basis of the extract, choose the correct option with reference to the two statements given below. I. The ironmaster has a very expensive home.; II. The ironmaster looked forward to company at Christmas. A) I can be inferred from the extract but II cannot. · B) I cannot be inferred from the extract but II can. · C) I is true but II is false. · D) II is the reason for I.
+    - (B) I cannot be inferred from the extract but II can. **[1]**
+- (iv) Select the suitable word from the extract to complete the following analogy. dead : alive : : appear : ______.
+    - disappear **[1]**
+- (v) Identify the textual clue that allows the reader to infer that the ironmaster is sympathetic towards the peddler.
+    - please don't think that I have such a fine home that you cannot show yourself there (any one) **[1]** *(Any 1 of the 2 points. Also paid: now come along with me and help us make the Christmas food disappear a little faster)*
+- (vi) Based on the above extract choose the statement that is true for the ironmaster. A) He is a good judge of character. · B) He prefers spending Christmas with this (sic) family. · C) He is soft spoken and compassionate. · D) He is firm and decisive.
+    - (C) He is soft spoken and compassionate. **[1]**
+
+## Question 10 · Short answers, Flamingo (18)
 
 **Board 2026 · 1/1/2 · Q10(vi) · 2 marks**
 
@@ -128,13 +162,49 @@ What is the significance of the title ‘The Rattrap’ ? (The Rattrap)
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
+**Board 2023 · 1/1/1 · Q10(d) · 2 marks**
+
+Who was Edla Williamson (sic) ? Why did she visit the forge at night ?
+
+- Content: ½: who – Ironmaster's daughter **[½]**
+- Content: ½: why – to bring father's old comrade home / to persuade captain to come home / father sent her to bring his friend home **[½]**
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/1 · Q10(e) · 2 marks**
+
+Explain the metaphor of the rattrap.
+
+- Content: world is like a rattrap (any one) **[1]** *(Any 1 of the 3 points. Also paid: material things act as baits; human beings feel tempted and get trapped; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/1 · Q10(b) · 2 marks**
+
+What made the ironmaster invite the peddler to his house ?
+
+- Content: mistaken identity – mistook him to be his old regimental comrade, Niels Olof (any one) **[1]** *(Any 1 of the 3 points. Also paid: fallen upon difficult times; Christmas time; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/1 · Q10(b) · 2 marks**
+
+Why was the peddler hesitant to accompany the ironmaster to the manor house ? (The Rattrap)
+
+- Content: had the stolen money (any one) **[1]** *(Any 1 of the 4 points. Also paid: would be put into prison; was likely to be caught; was not the person Ironmaster thought him to be; (any other relevant point))*
+- Expression **[1]**
+
+**Board 2023 · 1/5/1 · Q10(c) · 2 marks**
+
+Why did the iron master compare Edla to a parson ?
+
+- Content: moralistic stand (any one) **[1]** *(Any 1 of the 4 points. Also paid: her persuasive / convincing skills; compassionate nature; goodness of heart)*
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q10(iv) · 2 marks**
 
 How does the Christmas episode influence the peddler's perception of human relationships? (The Rattrap)
 
 - The Christmas episode transforms the peddler's cynical view of relationships as traps. Edla's kindness and trust awaken his conscience, making him realise that compassion can inspire moral responsibility and change, even in someone hardened by suspicion and loneliness. **[2]**
 
-## Question 12 · Long answer, Flamingo (7)
+## Question 12 · Long answer, Flamingo (8)
 
 **Board 2026 · 1/3/1 · Q12(A) · 5 marks** · with Going Places
 
@@ -249,4 +319,15 @@ She gave a little cry of joy. She found a small rattrap, ... (The Rattrap) Saheb
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/4/1 · Q12(B) · 5 marks**
+
+Edla is a contrast to her father, the ironmaster. Explain. (The Rattrap)
+
+- Edla is observant, perceptive, father is impulsive
+- Edla is forgiving and compassionate, father is not
+- Edla is persuasive, father is not (any three with examples) *(Any 3 of the 5 points. Also paid: Father is realistic and practical, Edla is intuitive; Father wanted to hand the peddler to police when he came to know his true identity, Edla wanted him to stay)*
+- CONTENT: [(any three with examples)] **[3]** *((any other relevant point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

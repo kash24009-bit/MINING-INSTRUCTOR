@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 1 · The Last Lesson · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 9 · Flamingo prose extract (3)
 
@@ -55,7 +55,7 @@
 - (vi) M. Hamel says, ‘We’ve all a great deal to reproach ourselves with’ as : A) he was reproachful because he made them do his personal work, and went fishing when he felt like. · B) he was dissatisfied with their lack of interest in studies. · C) he was unhappy with their lack of attendance. · D) he was unhappy with their lackadaisical attitude.
     - (D) he was unhappy with their lackadaisical attitude. **[1]**
 
-## Question 10 · Short answers, Flamingo (19)
+## Question 10 · Short answers, Flamingo (23)
 
 **Board 2026 · 1/1/2 · Q10(iv) · 2 marks**
 
@@ -196,7 +196,37 @@ Explain the inference that can be drawn from the line : "Will they make them sin
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 12 · Long answer, Flamingo (11)
+**Board 2023 · 1/1/1 · Q10(a) · 2 marks**
+
+What were Franz's feelings as he set out for school and why ?
+
+- Content: ½: what – scared/petrified/afraid to go to school **[½]**
+- Content: ½: why – was late for class / hadn't learnt his lesson on participles / was scared of a scolding **[½]** *((any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/1 · Q10(a) · 2 marks**
+
+When do the residents of Alsace realise how precious their language is to them ?
+
+- Content: when orders came from Berlin to teach only German (any one) **[1]** *(Any 1 of the 2 points. Also paid: M Hamel announced that it was the last French lesson)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/1 · Q10(d) · 2 marks**
+
+Why was M. Hamel dressed in formal clothes in school ? (The Last Lesson)
+
+- Content: order from Berlin (any one) **[1]** *(Any 1 of the 5 points. Also paid: last French lesson; a tribute; wanted to make the last day special; make an impact on the last day; (any other relevant point))*
+- Expression **[1]**
+
+**Compartment 2023 · 1/C/1 · Q10(a) · 2 marks**
+
+What was strange and unusual about M. Hamel's dress and conduct on the last day ? (The Last Lesson)
+
+- Content: ½: Dress – special dress / wore on inspection and prize days only / green coat, frilled shirt, embroidered black silk cap **[½]**
+- Content: ½: Conduct – taught with great patience / didn't scold / spoke kindly / emotional / iron ruler under his arm **[½]** *((any other suitable point))*
+- EXPRESSION **[1]**
+
+## Question 12 · Long answer, Flamingo (12)
 
 **Compartment 2026 · 1/7/1 · Q12(B) · 5 marks** · with Deep Water
 
@@ -375,4 +405,15 @@ While M. Hamel talks of language being the key to nationalism. Gandhi tells the 
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/5/1 · Q12(A) · 5 marks**
+
+Answer any ONE in about 120-150 words : The last lesson reflects the flaws in human character that led to the sad plight of people in Alsace. Substantiate your answer with evidences from the text.
+
+- not giving importance to the learning of the mother tongue / school and education / putting off learning till tomorrow
+- preferring to put children to work on farms or mills
+- M Hamel himself sent children to water his flowers instead of help them to learn their lessons. *(Any 3 of the 4 points. Also paid: declaring a holiday when he wanted to go fishing)*
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

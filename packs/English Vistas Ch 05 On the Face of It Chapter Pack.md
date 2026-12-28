@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 5 · On the Face of It · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
+*Built by the Mining Instructor on 2026-12-29; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
 
 ## Priorities
 
@@ -14,7 +14,7 @@
 | Derry's courage and new independence | long answer (5) | 10 | 2 questions in 2 of 3 years (2024, 2026) | **HIGH** · 8% of the marks here, 4 of 57 papers |
 | Mr Lamb's positive, unusual way of seeing things | short answer (2) | 8 | 4 questions in 2 of 3 years (2024, 2025) | **HIGH** · 6% of the marks here, 4 of 57 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 8 | 8 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 6% of the marks here, 12 of 57 papers |
-| Derry's shame at his face and withdrawal from people | short answer (2) | 6 | 3 questions in 2 of 3 years (2024, 2025) | **MEDIUM** · 5% of the marks here, 5 of 57 papers |
+| Derry's shame at his face and withdrawal from people | short answer (2) | 6 | 3 questions in 3 of 3 years (2023, 2024, 2025) | **MEDIUM** · 5% of the marks here, 8 of 57 papers |
 | Derry's shame at his face and withdrawal from people | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 57 papers |
 | Mr Lamb and Derry set side by side | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 4% of the marks here, 3 of 57 papers |
 | Mr Lamb's positive, unusual way of seeing things | long answer (5) | 5 | 1 question in 1 of 3 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 57 papers |
@@ -168,7 +168,7 @@
 
 ## 7 · Derry's shame at his face and withdrawal from people · short answer (2)
 
-1. **Weight:** asked 3 times in 2 of 3 years (2024, 2025), 6 marks, 5 of 57 papers.
+1. **Weight:** asked 3 times in 3 of 3 years (2023, 2024, 2025), 6 marks, 8 of 57 papers.
 2. **The board's words:** "Why does ... not like being with people".
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
@@ -177,7 +177,7 @@
     - SPELLING AND GRAMMAR- ½ **[½]**
     - COHERENCE OF IDEAS- ½ **[½]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 8 · Derry's shame at his face and withdrawal from people · long answer (5)
 

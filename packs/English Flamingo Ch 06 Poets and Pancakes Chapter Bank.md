@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Chapter 6 · Poets and Pancakes · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 9 · Flamingo prose extract (7)
+## Question 9 · Flamingo prose extract (9)
 
 **Compartment 2026 · 1/7/1 · Q9(A) · 6 marks**
 
@@ -106,6 +106,40 @@
     - (B) The Story Department, of which he was a part, was discontinued. **[1]**
 - (vi) The word 'pancake' has been used in the extract in the same context, as which of the following sentences : A) She flipped the pancake perfectly, golden brown and ready to eat. · B) After the storm, the tent was pancaked under the weight of the fallen tree. · C) She applied a thick layer of pancake makeup for the stage performance. · D) The cyclist pancaked onto the pavement after losing his balance.
     - (C) She applied a thick layer of pancake makeup for the stage performance. **[1]**
+
+**Board 2023 · 1/1/1 · Q9(A) · 6 marks**
+
+*In short: Extract from Poets and Pancakes: the make-up department, first headed by a Bengali and then by a Maharashtrian with helpers from many communities, shows national integration long before A.I.R. and Doordarshan broadcast on it. This gang of make-up men could turn any decent-looking person into a hideous crimson monster with truck-loads of pancake and locally made potions and lotions.*
+
+- (i) How was there national integration long before A.I.R. and Doordarshan in the make-up department ? A) The staff consisted of a Bengali, a Maharashtrian, a Dharwar Kannadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and Tamils. · B) They recited slogans of national integration. · C) The staff studied make-up techniques of various states. · D) Their clients were from various states.
+    - (A) The staff consisted of a Bengali, a Maharashtrian, a Dharwar Kannadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and Tamils. **[1]**
+- (ii) Select a suitable word from the extract to complete the analogy : front : rear : : ravishing : ______
+    - hideous **[1]**
+- (iii) Select the correct option to fill in the blanks : The make-up artists could turn ______ looking people into ______ looking men and women. A) ordinary; pleasant · B) ugly; good · C) pleasant; ugly · D) monstrous; beautiful
+    - (C) pleasant; ugly **[1]**
+- (iv) The word 'pancake' in the extract most nearly means A) brand name · B) lemon cake · C) savoury · D) preservative
+    - (A) brand name **[1]**
+- (v) Based on the above extract, choose the statement that is true for the make-up department. A) The make-up artists were welcomed by the actors. · B) The make-up artists were poorly paid. · C) The work done by the make-up artists was not appreciated. · D) The department exhibited national integration.
+    - (D) The department exhibited national integration. **[1]**
+- (vi) Bring out the irony in the above given extract.
+    - could turn any decent looking person into a hideous monster / overdid makeup to make them presentable in the films **[1]**
+
+**Board 2023 · 1/3/1 · Q9(B) · 6 marks**
+
+*In short: Extract from Poets and Pancakes: the English poet's talk at the film studio, about an hour long, which nobody could follow for its subject and his accent. The audience leaves puzzled about what he was doing in a studio that made Tamil films for simple people, the poet looks puzzled too, and the visit stays a mystery.*
+
+- (i) Choose the appropriate option with reference to the extract. 'The audience were dazed' because A) they were not accustomed to listening to poetry. · B) they had never before seen an Englishman. · C) they failed to comprehend what the poet was speaking. · D) they were already bored.
+    - (C) they failed to comprehend what the poet was speaking **[1]**
+- (ii) Complete the sentence with reference to the extract : The English poet was ______ when he was addressing the dazed audience.
+    - baffled / confused / was feeling the sheer incongruity of his talk **[1]**
+- (iii) Where did the talk take place ? Choose the correct option. A) The Main Mall · B) Story Writing Department · C) Film studio · D) Subbu's office
+    - (C) Film studio **[1]**
+- (iv) The English poet's visit is an 'unexplained mystery' because ______.
+    - they could not understand what an English poet was doing in a film studio making Tamil films / could not understand the purpose of his visit **[1]**
+- (v) Complete the analogy with a word from the extract : noisy : silent : : assembled : ______
+    - dispersed **[1]**
+- (vi) Explain the following phrase with reference to the extract : The poet felt 'the sheer incongruity of his talk'.
+    - the audience did not understand the language the poet was speaking / were feeling out of place / the poet's inability to connect with the audience **[1]**
 
 **Sample paper 2026-27 · Q9(B) · 6 marks**
 
@@ -251,7 +285,7 @@ How has Ashokamitran used humans (sic) to entertain his readers and which figure
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 12 · Long answer, Flamingo (3)
+## Question 12 · Long answer, Flamingo (5)
 
 **Board 2025 · 1/1/1 · Q12(A) · 5 marks** · with The Rattrap
 
@@ -280,6 +314,26 @@ How do the characters of Umberto Eco from 'The Interview' and Subbu from 'Poets 
 - Content: (any three with at least one from each character) **[3]**
 - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
+**Board 2023 · 1/1/2 · Q12(B) · 5 marks**
+
+In the chapter 'Poets and Pancakes', the author has used gentle humour to point out human foibles. Pick out instances of this to show how it served to make the extract engaging.
+
+- highlights work of the makeup department, any decent looking person turned into hideous crimson hued monster
+- incongruency of the situation – English speaking poets addressing Tamil speaking audience
+- forty years old man called an office boy *(Any 3 of the 6 points. Also paid: office boy's anger directed towards Subbu; lawyer losing his job by the virtue of being in story department when poets were asked to go home; description of people (any suitable example))*
+- Total 5 [] **[5]**
+
+**Compartment 2023 · 1/C/1 · Q12(B) · 5 marks**
+
+What attributes of Subbu raised him to the status of No. 2 at Gemini Studio ? Substantiate your answer with evidence from the text.
+
+- ability to look cheerful
+- tailor- made for films- came easy to him
+- had a sense of loyalty- entire creativity to his principal's advantage / inspired when commanded / resourceful (scene of fight between tigress and rat underwater) (any three) *(Any 3 of the 5 points. Also paid: addressed his poetry to masses (composed original stories, poems in folk refrain and diction); charitable and improvident (his house, a permanent residence for dozens))*
+- CONTENT: [(any three)] **[3]** *((any other suitable point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
 **Sample paper 2026-27 · Q12(B) · 5 marks** · with Indigo
 
 Indigo and Poets and Pancakes present power operating in very different contexts. Gandhi's actions in Champaran and the ironic portrayal of Gemini Studios bring out ways in which authority is questioned in these texts. Discuss.
@@ -289,4 +343,15 @@ Indigo and Poets and Pancakes present power operating in very different contexts
 - In Poets and Pancakes, authority within Gemini Studios operates through hierarchy, status, and insecurity rather than force. Figures like the Legal Adviser, whose influence far exceeds his actual contribution, reflect hollow authority sustained by fear and pretence. The author's ironic tone exposes these power structures by subtly mocking their self-importance.
 - Together, the texts reveal that authority can be challenged either through ethical resistance or by exposing its emptiness, depending on the context.
 - Total 5 **[5]**
+
+## Question 13 · Long answer, Vistas (1)
+
+**Board 2023 · 1/1/1 · Q13(B) · 5 marks**
+
+In the chapter 'Poets and Pancakes', the author has used gentle humour to point out human foibles. Pick out instances of this to show how it served to make the extract engaging.
+
+- highlights work of the makeup department, any decent looking person turned into hideous crimson hued monster
+- incongruency of the situation – English speaking poets addressing Tamil speaking audience
+- forty years old man called an office boy *(Any 3 of the 6 points. Also paid: office boy's anger directed towards Subbu; lawyer losing his job by the virtue of being in story department when poets were asked to go home; description of people (any suitable example))*
+- Total 5 [] **[5]**
 

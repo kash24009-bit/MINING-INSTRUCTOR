@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Chapter 3 · Deep Water · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 9 · Flamingo prose extract (1)
+## Question 9 · Flamingo prose extract (2)
 
 **Board 2024 · 1/3/1 · Q9(B) · 6 marks**
 
@@ -21,7 +21,24 @@
 - (vi) The writing style of the extract is autobiographical because ______ .
     - he shares his own experiences / first person **[1]**
 
-## Question 10 · Short answers, Flamingo (9)
+**Board 2023 · 1/4/1 · Q9(B) · 6 marks**
+
+*In short: Extract from Deep Water: Douglas comes round beside the pool, vomiting, while the one who threw him in says that he was only fooling and someone says that he nearly died. He walks home weak and trembling, cannot eat, and for days is upset by the least effort; he never goes back to the pool and avoids water.*
+
+- (i) With reference to the extract, Douglas was vomiting because A) he had got severe food poisoning. · B) he had just been rescued from nearly drowning in the pool. · C) he was frightened when he saw the big man. · D) he had gone for a swim on an empty stomach.
+    - (B) he had just been rescued from nearly drowning in the pool. **[1]**
+- (ii) Rewrite the sentence by replacing the underlined phrase with its inference. For days a haunting fear was in my heart. (underlined: haunting fear)
+    - constant / persistent fear **[1]** *((any other relevant point))*
+- (iii) On the basis of the extract, choose the correct option with reference to the two statements given below : I. The boy did not know how to swim.; II. The boy took a long time to recover from his fear. A) I can be inferred from the extract but II cannot. · B) I cannot be inferred from the extract but II can. · C) I is true but II is false. · D) Both I and II are true.
+    - (D) Both I and II are true. **[1]**
+- (iv) Identify the textual clue that allows the reader to infer that the chap threw the boy into the pool just for fun (clue : a phrase)
+    - I was only fooling **[1]**
+- (v) Complete the sentence with an appropriate explanation as per the extract. The slightest exertion upset the boy because ______.
+    - he had an experience of near drowning / he was reminded of his near drowning or near death experience **[1]** *((any other relevant point))*
+- (vi) Replace the underlined word with its synonym from the extract. The boy felt unsteady in the knees. (underlined: unsteady)
+    - Wobbly **[1]**
+
+## Question 10 · Short answers, Flamingo (12)
 
 **Board 2026 · 1/1/2 · Q10(iii) · 2 marks**
 
@@ -84,6 +101,29 @@ Why did Douglas have an initial aversion to water ? (Deep Water)
 - Content: at the age of three or four, father took him to the beach of California (any one) **[1]** *(Any 1 of the 5 points. Also paid: was knocked down and swept over by waves; father laughed it off; Douglas was out of breath and frightened; terror in his heart at the overpowering waves; (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
+
+**Board 2023 · 1/1/1 · Q10(c) · 2 marks**
+
+What were Douglas's initial thoughts when he was pushed into the pool ?
+
+- Content: ½: Douglas frightened but not out of his wits **[½]**
+- Content: ½: planned to jump up when his feet touched the bottom (any two) **[½]** *(Any 2 of the 3 points. Also paid: come to surface, lie flat, paddle to the edge of the pool)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/1 · Q10(f) · 2 marks**
+
+Why did Douglas decide to go to the YMCA pool to learn swimming ? (Deep Water)
+
+- Content: Yakima river treacherous/ many drownings (any one) **[1]** *(Any 1 of the 2 points. Also paid: YMCA pool was safer; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/1 · Q10(e) · 2 marks**
+
+What handicap did Doughlas (sic) suffer from ? How did he overcome that ?
+
+- Content: ½: What ? – fear of water / hydrophobia / aversion to water / did not know swimming **[½]**
+- Content: ½: How ? – hired an instructor / practised regularly to overcome the fear / swam alone across lakes and rivers (any one) **[½]**
+- EXPRESSION **[1]**
 
 **Sample paper 2026-27 · Q10(iii) · 2 marks**
 

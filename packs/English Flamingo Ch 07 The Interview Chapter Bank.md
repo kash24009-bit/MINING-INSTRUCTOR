@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Chapter 7 · The Interview · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 9 · Flamingo prose extract (6)
+## Question 9 · Flamingo prose extract (9)
 
 **Board 2026 · 1/5/1 · Q9(B) · 6 marks**
 
@@ -105,6 +105,57 @@
     - (iii) Scholars should have a narrative aspect in their work. in the row **[1]**
 - (vi) What prepared Umberto Eco to become a novelist so late in life ?
     - He had written all his research papers and essays in a narrative style. **[1]**
+
+**Board 2023 · 1/1/1 · Q9(B) · 6 marks**
+
+*In short: Extract from The Interview: Umberto Eco explains that our lives have empty spaces, which he calls interstices, and that he works in them. While a visitor's elevator comes up from the first to the third floor and he waits, he has already written an article.*
+
+- (i) Umberto Eco, was A) a professor of semiotics, an author · B) an interviewer, a novelist · C) a journalist, a professor · D) a publisher, an author
+    - (A) a professor of semiotics, an author **[1]**
+- (ii) Rationalise, to support the given statement : Similarly, we have a lot of empty spaces in our lives.
+    - he uses his spare/free time to do variety of work / makes best use of free time **[1]** *((any other relevant answer))*
+- (iii) Rewrite the sentence by replacing the underlined phrase with its inference : I call them interstices. (underlined: interstices)
+    - I call them empty spaces **[1]** *((any other relevant answer))*
+- (iv) On the basis of the extract, study the two statements, I and II given below : I. Umberto Eco works even in the spare time between activities.; II. Umberto Eco does not like to be interviewed. Choose the most appropriate option : A) I can be inferred from the extract, but II cannot · B) I cannot be inferred from the extract, but II can · C) I and II are true · D) II is the reason for I
+    - (A) I can be inferred from the extract, but II cannot **[1]**
+- (v) Replace the underlined word with its antonym from the extract. Umberto Eco does not like to waste time. He writes an article while he is proceeding to the elevator. (underlined: proceeding)
+    - waiting **[1]**
+- (vi) Umberto Eco's views on his manner of work are based on ______. A) facts · B) an interview · C) his blog · D) hypothesis
+    - (A) facts **[1]**
+
+**Board 2023 · 1/3/1 · Q9(A) · 6 marks**
+
+*In short: Extract from The Interview: Rudyard Kipling's hostility to interviewers, shown by his wife's diary entry for 14 October, 1892 about two reporters from Boston and by his own words calling an interview immoral, a crime and an assault. Yet he had interviewed Mark Twain a few years before, and H.G. Wells, who in 1894 spoke of an ordeal, was often interviewed and forty years later interviewed Joseph Stalin.*
+
+- (i) Kipling viewed interviews with A) compassion. · B) condemnation. · C) reconciliation. · D) gratitude.
+    - (B) condemnation **[1]**
+- (ii) Kipling assaulted ______ with an interview. A) H.G. Wells · B) Joseph Stalin · C) T.S. Eliot · D) Mark Twain
+    - (D) Mark Twain **[1]**
+- (iii) Complete the analogy with a word from the extract : attack : assault : : committed : ______
+    - perpetrated **[1]**
+- (iv) The word 'wrecked' in the extract most nearly means A) ravaged. · B) annihilated. · C) killed. · D) ruined.
+    - (D) ruined **[1]**
+- (v) Rudyard Kipling uses the phrase 'it is a crime' because he feels it is A) illegal. · B) an offence against his person. · C) an act of espionage. · D) a waste of time.
+    - (B) an offence against his person **[1]**
+- (vi) Kipling violated his own observation on interviewing by ______.
+    - committing the same assault on Mark Twain / taking an interview of Mark Twain **[1]**
+
+**Board 2023 · 1/4/1 · Q9(A) · 6 marks**
+
+*In short: Extract from The Interview: why some people, usually celebrities, despise being interviewed, as an intrusion or as something that lessens them, like the belief of some primitive cultures about photographs. V.S. Naipaul's view that interviews wound people and Lewis Carroll's refusal ever to be interviewed are given as examples.*
+
+- (i) Choose the appropriate option with reference to the given extract : Most of the celebrities dislike being interviewed because A) it is sheer nonsense. · B) nobody reveals his/her inner self. · C) it is sheer waste of time. · D) it is an unwanted intrusion into their lives.
+    - (D) it is an unwanted intrusion into their lives. **[1]**
+- (ii) Complete the analogy with a word from the extract : light : darkness : : ______ : refused
+    - Consented **[1]**
+- (iii) In primitive cultures being photographed implied A) announcing victory. · B) soul has been stolen. · C) saving a memory for posterity. · D) becoming popular.
+    - (B) soul has been stolen. **[1]**
+- (iv) From the given extract, we know that ______ never agreed to be interviewed. A) Lewis Carroll · B) V.S. Naipaul · C) T.S. Eliot · D) Charlie Sheen
+    - (A) Lewis Carroll **[1]**
+- (v) In the given extract, the word 'diminish' most nearly means A) deepens · B) disappoints · C) lessens · D) languishes
+    - (C) lessens **[1]**
+- (vi) In the given extract, the writer indicates that most people ______ interviews. A) celebrated · B) read · C) gave · D) despised
+    - (D) despised **[1]**
 
 ## Question 10 · Short answers, Flamingo (24)
 

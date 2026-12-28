@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Chapter 8 · Going Places · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 9 · Flamingo prose extract (2)
+## Question 9 · Flamingo prose extract (3)
 
 **Board 2025 · 1/4/1 · Q9(B) · 6 marks**
 
@@ -21,6 +21,23 @@
 - (vi) "They were both 'earmarked' for the biscuit factory." What does the word 'earmarked' convey ?
     - chosen to do/ destined for/ labelled for/ bound to do/ fixed for (any one) **[1]** *((any other relevant point))*
 
+**Board 2023 · 1/5/1 · Q9(B) · 6 marks**
+
+*In short: Extract from Going Places: Sophie speaks to Jansie of becoming an actress or a fashion designer and owning a boutique, then goes in and leaves Jansie in the rain. At home her talk of coming into money is mocked, first with the wish for a decent house and then by little Derek, while their father eats and their mother sighs.*
+
+- (i) Sophie wants to become an actress to A) become famous · B) to earn money · C) to support her father · D) to compete with Jansie
+    - (B) to earn money **[1]**
+- (ii) Jansie wanted Sophie to spend her money on A) her marriage · B) her career · C) to open a boutique · D) buying a house
+    - Note: If the child has attempted the question, marks should be awarded. **[1]**
+- (iii) Sophie is daydreaming about ______.
+    - becoming an actress (any one) **[1]** *(Any 1 of the 4 points. Also paid: opening a boutique; becoming a manager in boutique; becoming a fashion designer)*
+- (iv) The phrase 'money grows on trees' indicates that Sophie ______.
+    - is daydreaming (any one) **[1]** *(Any 1 of the 4 points. Also paid: fantasizing; is impractical; does not know the value of money)*
+- (v) Sophie's mother's sigh is one of A) regret · B) delight · C) relief · D) helplessness
+    - (D) helplessness **[1]**
+- (vi) From the extract Jansie comes across as a ______ person. A) practical · B) dominating · C) immature · D) starstruck
+    - (A) practical **[1]**
+
 **Sample paper 2026-27 · Q9(A) · 6 marks**
 
 *In short: Extract from Going Places: the family scene at home in which Geoff tells their father that Sophie met Danny Casey and the father dismisses the claim, mid-story.*
@@ -38,7 +55,7 @@
 - (vi) Which central conflict is most likely highlighted through the interaction among Sophie, Geoff, and their father? A) Tension between imagination and realism · B) Emotional distance within working-class families · C) Generational disagreement over attitudes and beliefs · D) Contrast between admiration and sceptical realism
     - A. Tension between imagination and realism [The interaction contrasts Sophie's imaginative claim of meeting Danny Casey with her father's sceptical and dismissive reaction. Geoff's hesitant support further highlights the divide between youthful fantasy and practical realism. The scene foregrounds the conflict between aspiration-driven imagination and grounded, everyday reality.] **[1]**
 
-## Question 10 · Short answers, Flamingo (14)
+## Question 10 · Short answers, Flamingo (17)
 
 **Compartment 2026 · 1/7/1 · Q10(iii) · 2 marks**
 
@@ -144,7 +161,28 @@ Bring out the contrast between Jansie and Sophie in the story 'Going Places'. (G
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 12 · Long answer, Flamingo (7)
+**Board 2023 · 1/1/1 · Q10(e) · 2 marks**
+
+Why did Sophie wish to delve more deeply in 'her brother's affections' ?
+
+- Content: fascinated with her brother's world (any one) **[1]** *(Any 1 of the 4 points. Also paid: hadn't seen it and was out of her reach; thought it had exotic and interesting people; curious to know his secrets)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/1 · Q10(f) · 2 marks**
+
+Why did Sophie long for her brother's affection ? (Going Places)
+
+- Content: intrigued by his silence and her imagination of his life (any one) **[1]** *(Any 1 of the 3 points. Also paid: holds a special place in her life; the only one who believes her; (any other relevant point))*
+- Expression **[1]**
+
+**Compartment 2023 · 1/C/1 · Q10(e) · 2 marks**
+
+Why was Jansie feeling sad when she heard about Sophie's desire to open a boutique ? (Going Places)
+
+- Content: Sophie was impractical / had unrealistic dreams / both earmarked for biscuit factory **[1]** *((any other suitable point))*
+- EXPRESSION **[1]**
+
+## Question 12 · Long answer, Flamingo (8)
 
 **Board 2026 · 1/3/1 · Q12(A) · 5 marks** · with The Rattrap
 
@@ -237,6 +275,17 @@ Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother m
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/3/1 · Q12(A) · 5 marks**
+
+Fantasising and unrealistic dreams sometimes lead to disappointment and disillusionment. Discuss this with reference to the story 'Going Places'.
+
+- fantasising, living in a world of imagination away from reality
+- an act of escapism from ground realities
+- unrealistic goals, delusional *(Any 3 of the 9 points. Also paid: brings in disappointment, depression; looks for instant success/gratification; unwilling to put in the required efforts; impatient; Sophie's imaginary encounter with Danny Casey; failure to prove her story)*
+- CONTENT: [ ] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 
 **Sample paper 2026-27 · Q12(A) · 5 marks** · with Keeping Quiet
 

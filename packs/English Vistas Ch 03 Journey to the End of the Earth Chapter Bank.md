@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 3 · Journey to the End of the Earth · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (8)
 
@@ -108,7 +108,7 @@
 - (iv) What is the reaction of human beings when they come to Antarctica ?
     - wonder (any one) **[1]** *(Any 1 of the 2 points. Also paid: amazement; (any other relevant point))*
 
-## Question 11 · Short answers, Vistas (17)
+## Question 11 · Short answers, Vistas (24)
 
 **Board 2025 · 1/1/1 · Q11(ii) · 2 marks**
 
@@ -229,13 +229,78 @@ How can you say 'Students on Ice Programme' was a step towards the future ? (Jou
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
+**Board 2023 · 1/2/1 · Q11(a) · 2 marks**
+
+Describe Gondwana.
+
+- Content: ½: giant, amalgamated southern supercontinent **[½]**
+- Content: ½: centered roughly around present day Antarctica (any two) **[½]** *(Any 2 of the 5 points. Also paid: warm climate; home to variety of flora and fauna; thrived for more than 500 years)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/2 · Q11(a) · 2 marks**
+
+What prevented the Shokalskiy from going further ? What did the captain instruct the passenger (sic) to do ? (Journey to the End of The Earth)
+
+- Content: ½: thick white stretch of ice **[½]**
+- Content: ½: climb down and walk on the ocean **[½]**
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/3 · Q11(c) · 2 marks**
+
+What did Geoff Green switch over to ? Why ? (Journey to the End of the Earth)
+
+- Content: ½: he switched to taking children on 'Students on Ice' programme **[½]**
+- Content: ½: he got tired of taking celebrity retired, rich, adults / They could give in a limited way / with students he was sure of impacting the future generation of policy makers / as children are ready to absorb, learn and act (any one) **[½]**
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/1 · Q11(a) · 2 marks**
+
+What were the author's initial emotions on setting foot in Antarctica ? (Journey to the end of the Earth)
+
+- Content: relief (any one) **[1]** *(Any 1 of the 2 points. Also paid: wonder – immediate profound wonder / wonder at the immensity and isolation of Antarctica; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/2 · Q11(b) · 2 marks**
+
+What makes the author say, "The world's geological history is trapped in Antarctica" ? (A (sic) Journey to the End of the Earth)
+
+- Content: Antarctica is still in its pristine form, uninhabited by humans (any one) **[1]** *(Any 1 of the 3 points. Also paid: it holds in its ice-cores half million years old carbon records; ideal place to study the past, present and future of the planet; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/1 · Q11(c) · 2 marks**
+
+What are the significant features of 'Students on Ice Programme' ?
+
+- Content: providing students with inspiring educational opportunities (any one) **[1]** *(Any 1 of the 3 points. Also paid: help them foster a new understanding and respect for our planet; offer future generations of policy makers a life changing experience at an age when they are ready to absorb, learn and act; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/2 · Q11(c) · 2 marks**
+
+Why did Geoff Green include young students in his programme ?
+
+- Content: he was tired of carting celebrities and retired rich (any one) **[1]** *(Any 1 of the 3 points. Also paid: young students were the future generation of policy makers; life changing experience at an age when they are ready to absorb, learn, and act; (any other relevant point))*
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q11(iii) · 2 marks**
 
 Describe the idea that emerges from the author's portrayal of Antarctica as a warning rather than a destination. (Journey to the End of the Earth)
 
 - Antarctica is portrayed as a warning about environmental destruction rather than a tourist destination. The continent highlights the fragile balance of nature and the consequences of human interference, urging reflection on ecological responsibility before irreversible damage occurs. **[2]**
 
-## Question 13 · Long answer, Vistas (6)
+## Question 12 · Long answer, Flamingo (1)
+
+**Board 2023 · 1/1/1 · Q12(B) · 5 marks**
+
+How has human civilization impacted our environment ? Comment with reference to the lesson "Journey to the End of the Earth".
+
+- managed to create ruckus
+- etching our dominance over nature
+- rapid increasing population *(Any 3 of the 9 points. Also paid: battling with limited resources; increasing global temperature, global warming; polar ice-caps melting; impacted small and bigger organisms; increasing pollution; climate change)*
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+## Question 13 · Long answer, Vistas (9)
 
 **Board 2026 · 1/3/1 · Q13(B) · 5 marks**
 
@@ -296,4 +361,37 @@ Tishani Doshi, after her transformative experience in Antarctica, understands th
 - Antarctica as a warning of the potential damage due to climate change if not addressed urgently (any 3) *(Any 3 of the 9 points. Also paid: lessons from Antarctica's ecosystem,life on earth is interconnected; environment awareness and proactive steps against climate change; responsible stewardship – encourage students to adopt sustainable lifestyles, reduce carbon footprint; take care of small things and the big things will take care of themselves; youth as catalysts of change – spread awareness, environmental activism.; future of the planet in their hands)*
 - Content **[3]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+
+**Board 2023 · 1/1/2 · Q13(A) · 5 marks**
+
+How has human civilization impacted our environment ? Comment with reference to the lesson "Journey to the End of the Earth".
+
+- managed to create ruckus
+- etching our dominance over nature
+- rapid increasing population *(Any 3 of the 9 points. Also paid: battling with limited resources; increasing global temperature, global warming; polar ice-caps melting; impacted small and bigger organisms; increasing pollution; climate change)*
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Board 2023 · 1/4/1 · Q13(A) · 5 marks**
+
+How can a visit to Antarctica be an enlightening experience ? Elaborate. (Journey to the end of the Earth)
+
+- develops new understanding and respect for the planet
+- helps us understand how little changes in the environment can have major repercussions
+- realize threat of global warming is real (any three) *(Any 3 of the 7 points. Also paid: get a grasp of where we have come from and where we could possibly be heading; it holds in its ice core half million year old carbon records; understanding / enlightened about evolution and extinction; develops an understanding of past, present and future)*
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Compartment 2023 · 1/C/1 · Q13(B) · 5 marks**
+
+How is visiting Antarctica important to understand the Earth's past, present and future ? Support your answer with a rationale.
+
+- relatively pristine- never sustained human population
+- holds in its ice-cores half-million-year-old carbon records
+- provide insights into Cordilleran folds and pre-Cambrian granite shields, ozone and carbon, evolution and extinction (any three) *(Any 3 of the 5 points. Also paid: melting glaciers- a sign of threat / global warming; simple ecosystem- lack of biodiversity, shows big repercussions of smaller changes in environment)*
+- CONTENT: [(any three)] **[3]** *((any other suitable point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

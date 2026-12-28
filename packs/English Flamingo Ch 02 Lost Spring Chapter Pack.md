@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 2 · Lost Spring · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
+*Built by the Mining Instructor on 2026-12-29; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
 
 ## Priorities
 
@@ -22,9 +22,9 @@
 | Freedom from fear and the courage it brings | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 57 papers |
 | Rajkumar Shukla's resolve against injustice | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 57 papers |
 | Sophie's hopes of a boutique and a better life | long answer (5) | 5 | 1 question in 1 of 3 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 57 papers |
-| The rich city world against the poor country world | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 57 papers |
+| The rich city world against the poor country world | long answer (5) | 5 | 1 question in 2 of 3 years (2023, 2024) | **MEDIUM** · 3% of the marks here, 4 of 57 papers |
 | Women held down and the call to stand up for their rights | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 3% of the marks here, 3 of 57 papers |
-| Bangle makers kept trapped by poverty, tradition and exploiters | short answer (2) | 4 | 2 questions in 1 of 3 years (2026) | **MEDIUM** · 3% of the marks here, 2 of 57 papers |
+| Bangle makers kept trapped by poverty, tradition and exploiters | short answer (2) | 4 | 2 questions in 2 of 3 years (2023, 2026) | **MEDIUM** · 3% of the marks here, 5 of 57 papers |
 | Facts an extract states | part of an extract (1) | 4 | 4 questions in 1 of 3 years (2024) | **LOW** · 3% of the marks here, 9 of 57 papers |
 | Migration from Dhaka to Seemapuri | short answer (2) | 4 | 2 questions in 1 of 3 years (2026) | **LOW** · 3% of the marks here, 2 of 57 papers |
 | Rag-picking as the way to live in Seemapuri | short answer (2) | 4 | 2 questions in 2 of 3 years (2024, 2026) | **LOW** · 3% of the marks here, 4 of 57 papers |
@@ -222,14 +222,14 @@
 
 ## 13 · The rich city world against the poor country world · long answer (5)
 
-1. **Weight:** asked 1 time in 1 of 3 years (2024), 5 marks, 1 of 57 papers.
+1. **Weight:** asked 1 time in 2 of 3 years (2023, 2024), 5 marks, 4 of 57 papers.
 2. **The board's words:** "Justify this statement with reference to".
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Board 2024 · 1/4/1 · Q12(B) [5]: 'A Roadside Stand' and 'Lost Spring' depict two contrasting worlds existing in society. Justify this statement with reference to the poem 'A Roadside Stand' and the text 'The Lost Spring' (sic). You may begin. social satire in the two texts portrays two contrasting worlds that exist in society.
     - its scheme lines stand in the Bank.
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 141); the question gives the words to begin with (2024, paper 141).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 14 · Women held down and the call to stand up for their rights · long answer (5)
 
@@ -244,14 +244,14 @@
 
 ## 15 · Bangle makers kept trapped by poverty, tradition and exploiters · short answer (2)
 
-1. **Weight:** asked 2 times in 1 of 3 years (2026), 4 marks, 2 of 57 papers.
+1. **Weight:** asked 2 times in 2 of 3 years (2023, 2026), 4 marks, 5 of 57 papers.
 2. **The board's words:** "... Why".
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
 5. **Model question** · Compartment 2026 · 1/7/1 · Q10(ii) [2]: The bangle-makers of Firozabad are not able to organise themselves into a cooperative. Why ? (Lost Spring)
     - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 16 · Migration from Dhaka to Seemapuri · short answer (2)
 

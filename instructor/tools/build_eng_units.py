@@ -6,7 +6,7 @@ the same, is counted and never quoted. usage: python3 instructor/tools/build_eng
 import collections, csv, json, os, re, sys
 import eng_core as E, scheme_text as ST
 import priority_eng as PE_                                   # examples and "words that earn" use the same reading of the schemes
-TODAY = '2026-12-25'; YS = ('2024', '2025', '2026'); PLAN = json.load(open(os.path.join(E.ROOT, 'instructor/predictions/2027/eng-plan.json')))
+TODAY = '2026-12-29'; YS = ('2024', '2025', '2026'); PLAN = json.load(open(os.path.join(E.ROOT, 'instructor/predictions/2027/eng-plan.json')))
 SECRET = [E.BY[x] for p in PLAN['papers'].values() for v in p.values() for x in v] + [u for u in E.US if u.pid in PLAN['mocks'].values()]
 def runs(r, n=5):
     w = re.findall(r'[a-z0-9]{2,}', re.sub(r"(attempt|answer) any (one )?of the (two|following)[^.:]*[.:]|choose the correct option|select the (correct|most appropriate)? ?option[^.:]*[.:]?|complete the (following )?(sentence|statement)[^.:]*[.:]|read the assertion.*?(?=assertion\s*:)", ' ', (r['stem'] + ' ' + (r['options'] or '')).lower().replace("’", "'"))); return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
@@ -24,7 +24,7 @@ def stem(r): return one(re.sub(r'(Attempt|Answer) any (one )?of the (two|followi
 def lines(r, steps, notes=False):
     out = []
     for s in steps:
-        t = one(ST.strip(s['step_text'])); t = re.sub(r'^Step\s*-?\d+\s*[:,]\s*', '', t); n = E.num(s['marks']); a = ST.also(s['alt_accepted']) if s['alt_accepted'].strip() else ''
+        t = one(ST.strip(s['step_text'])); t = re.sub(r'^Step\s*-?\d+\s*[:,]\s*', '', t); t = re.sub(r'\s*[\[(][^\[\]()]*\bon p\d+\b[^\[\]()]*[\])]?', '', t); n = E.num(s['marks']); a = ST.also(s['alt_accepted']) if s['alt_accepted'].strip() else ''
         t = re.sub(r'^(Format|Content|Expression|Organisation|Accuracy)\b[\s–-]*\d?(\.5)?\s*(marks?)?[\s:–-]*', lambda m: m[1] + ': ', t, flags=re.I); t = re.sub(r'^(Format|Content|Expression): (?:(?:FORMAT|EXPRESSION|Format|Expression|Content)\b[\s:–-]*(?:1[\s–-]+)?)+', r'\1: ', t)
         m = re.match(r'^(Format|Content|Expression|Organisation|Accuracy): \[\s*(.*?)\s*\]?$', t, re.S)
         if m and m[2].count('[') == m[2].count(']'): t = f'{m[1]}: {m[2]}'       # the scheme's square brackets around a whole line
@@ -45,7 +45,7 @@ def build(key, full=99, asks=14):
     elif key == 'writing': title, qs, chs, fname = 'Writing · notice, invitation and reply, letter, article and report (questions 3 to 6)', (3, 4, 5, 6), None, 'English Writing Creative Writing Skills'
     else:
         book = 'Vistas' if key in E.VISTAS else 'Flamingo'; no = int(key) - 19 if book == 'Vistas' else int(key) - 6 if key in E.PROSE else int(key) - 14; bk = book if key not in E.POEM else 'Flamingo Poem'; title = f'{book} · {"Poem" if key in E.POEM else "Chapter"} {no} · {E.CH[key]}'; qs, chs = range(7, 14), [key]; fname = f'English {bk}{" Ch" if key not in E.POEM else ""} {no:02d} {E.CH[key]}'
-    L = group_units(chs, qs); G = E.groups([u for u in L if u.exam != 'SQP']); sq = [u for u in L if u.exam == 'SQP']; free = lambda g: [u for u in g if u.uid not in HID]; used = []; P = []; w = P.append
+    L = group_units(chs, qs); G = E.groups([u for u in L if u.exam != 'SQP' and u.year in YS]); sq = [u for u in L if u.exam == 'SQP']; free = lambda g: [u for u in g if u.uid not in HID]; used = []; P = []; w = P.append
     ideas = collections.OrderedDict()                        # (name, form) -> [(group, row index or None, marks)]
     for g in G:
         u = g[0]
@@ -61,7 +61,7 @@ def build(key, full=99, asks=14):
     for k in order: lev[k] = 'HIGH' if cum < .6 * S else 'MEDIUM' if cum < .85 * S else 'LOW'; cum += tot[k]
     yr = lambda v: sorted({y for u, r, _ in v for y in ({E.BY[x].year for x in E.TW[u.uid] if E.BY[x].exam != 'SQP'} if r is None else {u.year})}); pap = lambda v: len({x for u, _, _ in v for x in E.TW[u.uid] for x in [E.BY[x].pid] if E.BY[[y for y in E.TW[u.uid] if E.BY[y].pid == x][0]].exam != 'SQP'})
     w(f'# English Core (301) · {title} · Chapter Pack\n')
-    w(f"*Built by the Mining Instructor on {TODAY}; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: {ALL} board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. {'Extracts and passages' if key != 'writing' else 'Advertisements in letter tasks'} are kept only in short: read them in the {'book' if chs else 'paper'}.*\n")
+    w(f"*Built by the Mining Instructor on {TODAY}; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: {ALL} board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. {'Extracts and passages' if key != 'writing' else 'Advertisements in letter tasks'} are kept only in short: read them in the {'book' if chs else 'paper'}.*\n")
     w('## Priorities\n'); w(('*Every kind of question this chapter has brought, the most marks first. HIGH, MEDIUM and LOW rank the kinds inside the chapter only' if chs else '*Every kind of question, the most marks first. HIGH, MEDIUM and LOW rank the kinds against each other') + ': HIGH down to 60% of the marks carried, MEDIUM down to 85%, LOW the rest.' + (' The chapter itself is never ranked: which chapter stands in which question can\'t be told, so every chapter must be ready.*\n' if chs else ' This is where to start, not what to leave out.*\n'))
     w('| Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this ' + ('chapter' if chs else 'part') + ' |'); w('|---|---|---|---|---|')
     for k in order: v = ideas[k]; w(f"| {k[0]} | {k[1]} | {half(tot[k])} | {len(v)} question{'s' if len(v) > 1 else ''} in {len(yr(v))} of 3 years ({', '.join(yr(v))}) | **{lev[k]}** · {100 * tot[k] / S:.0f}% of the marks here, {pap(v)} of {ALL} papers |")
@@ -117,7 +117,7 @@ def build(key, full=99, asks=14):
         lo = collections.Counter(E.CH[c] for g in G if g[0].q in (12,) for c in g[0].ch if c not in chs)
         if lo: w('\n**Its partners in the long answer** (question 12 almost always joins two texts): ' + ', '.join(f'{a} {b}' for a, b in lo.most_common()) + '. Learn it beside them.')
         w('')
-    B = [f'# English Core (301) · {title} · Chapter Bank\n', f"*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built {TODAY} by `instructor/tools/build_eng_units.py`. {len(ng)} more are kept for her papers and mocks and stand nowhere here.*\n"]
+    B = [f'# English Core (301) · {title} · Chapter Bank\n', f"*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built {TODAY} by `instructor/tools/build_eng_units.py`. {len(ng)} more are kept for her papers and mocks and stand nowhere here.*\n"]
     for q in qs:
         gs = [free(g) for g in E.groups([u for u in L if u.q == q])]; gs = sorted([g for g in gs if g], key=lambda g: (g[0].exam == 'SQP', -int(g[0].year), g[0].exam == 'COMPT', g[0].uid))
         if not gs: continue

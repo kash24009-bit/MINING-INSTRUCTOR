@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Poem 3 · A Thing of Beauty · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
+*Built by the Mining Instructor on 2026-12-29; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
 
 ## Priorities
 

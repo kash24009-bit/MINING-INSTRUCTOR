@@ -1,8 +1,8 @@
 # English Core (301) · Vistas · Chapter 5 · On the Face of It · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 8 · Vistas extract (5)
+## Question 8 · Vistas extract (10)
 
 **Board 2025 · 1/2/1 · Q8(B) · 4 marks**
 
@@ -56,6 +56,71 @@
 - (iv) People are afraid of Derry because ______.
     - his face is burnt **[1]**
 
+**Board 2023 · 1/1/1 · Q8(B) · 4 marks**
+
+*In short: Extract from On the Face of It: Derry's speech on what people think when they see his face, that it is a terrible, ugly thing and he a poor boy. He says he is not poor, that anybody would be afraid, and that he is afraid of himself when he looks in the mirror.*
+
+- (i) Who is the speaker and who is he speaking to ? A) Derry; His mother · B) Derry; Mr. Lamb · C) Derry; Ladies at the bus stop · D) Mother; Mr. Lamb
+    - (B) Derry; Mr. Lamb **[1]**
+- (ii) According to the speaker, what do people feel about him ? A) People are empathetic towards him. · B) People are repulsed by his appearance. · C) People are annoyed by his presence. · D) People are unhappy at his association with his neighbours.
+    - (B) People are repulsed by his appearance. **[1]**
+- (iii) Complete the following statement with reference to the extract : When I look in the mirror, and see it, I'm afraid of me ______.
+    - and my burned face / and my appearance / and the way I look / because….. (any relevant reason) **[1]**
+- (iv) Explain the following statement with reference to the given extract : You think, 'Poor boy.' But I'm not.
+    - not referring to literal meaning of poor i.e. money/ Derry doesn't want to be pitied / he is scared / afraid of his scar **[1]** *((accept any other relevant explanation))*
+
+**Board 2023 · 1/2/1 · Q8(B) · 4 marks**
+
+*In short: Extract from On the Face of It, set as a dialogue with the speakers' names: Derry says that people look at his face and run and that Mr. Lamb could lose his other friends by having him, and Mr. Lamb answers that he has not moved. Mr. Lamb tells him that the kids shout 'Lamey-Lamb' in the street but still come into his garden and house, since he is not afraid of them.*
+
+- (i) The kids tease Mr. Lamb but still come into his garden. Why ?
+    - they are not afraid of him (any one) **[1]** *(Any 1 of the 4 points. Also paid: it is a game; to steal the crab apples; to play in the garden; (any other relevant point))*
+- (ii) Choose the best option that describes Mr. Lamb. A) headstrong · B) pessimist · C) negligent · D) positive
+    - (D) positive **[1]**
+- (iii) Choose the correct option with reference to the extract : What makes Derry tell Mr. Lamb that if he comes, others would stop coming ? A) Mr. Lamb would not let others come. · B) They would be repulsed by Derry. · C) Mr. Lamb will have to choose between him and others. · D) Derry would flare up.
+    - (B) They would be repulsed by Derry. **[1]**
+- (iv) What does Mr. Lamb mean by 'They might, they might not' ?
+    - Mr. Lamb is not sure of kids' reaction to Derry's presence in the garden (any one) **[1]** *(Any 1 of the 2 points. Also paid: Kids may or may not run away; (any other relevant point))*
+
+**Board 2023 · 1/3/1 · Q8(B) · 4 marks**
+
+*In short: Extract from On the Face of It, five speeches of dialogue: Mr. Lamb asks Derry what he sees, and Derry sees only grass and weeds. Mr. Lamb says that he grows weeds on purpose and that weed, flower and people are all life growing alike, and Derry answers that the two of them are not the same.*
+
+- (i) In the above extract, what best summarizes Mr. Lamb's attitude towards growing weeds ? A) a celebration of life · B) an acceptance of his poverty · C) a manifestation of his loneliness · D) an example of his gardening skills
+    - (A) a celebration of life **[1]**
+- (ii) Which of the following best describes Derry's tone when he says "We're not the same" ? A) bitter · B) confused · C) defiant · D) snobbish
+    - (A) bitter **[1]**
+- (iii) Mr. Lamb brings out the contrast between flowers and weeds in order to A) explain weeds are important in a garden. · B) demonstrate that weeds have medicinal values. · C) emphasize the specific purpose of each. · D) illustrate that there should be no distinction.
+    - (D) illustrate that there should be no distinction **[1]**
+- (iv) What word from the above extract most nearly means the opposite of 'difference' ?
+    - same **[1]**
+
+**Board 2023 · 1/4/1 · Q8(B) · 4 marks**
+
+*In short: Extract from On the Face of It, four speeches of dialogue with the speakers' names: Derry asks Mr. Lamb what he does all day, and Mr. Lamb says that he sits in the sun and reads, in a house full of books and other things. Derry remarks that there are no curtains, and Mr. Lamb answers that he dislikes things being shut out or in and keeps the windows open to hear the wind.*
+
+- (i) The description of the house indicates that Mr. Lamb ______.
+    - is fond of reading / is welcoming / doesn't like to shut things / is open minded / is large hearted / is positive / enjoys nature / is alone / accepts life as it comes **[1]** *((any other relevant point))*
+- (ii) The expression 'does not like shutting things out, shutting things in' (sic) suggests Mr. Lamb's A) welcoming nature. · B) poverty-stricken existence. · C) lack of resources. · D) confused state of mind.
+    - (A) welcoming nature **[1]**
+- (iii) Mr. Lamb spends his time ______. I. reading books; II. cooking meals; III. shutting things out; IV. enjoying beauties of nature. Which of the following options are appropriate ? A) I and IV · B) II, III and IV · C) I and II · D) I and III
+    - (A) I and IV **[1]**
+- (iv) On the basis of the extract, study the two statements, I and II given below : I. Mr. Lamb liked meeting people.; II. Mr. Lamb accepted life as it came. Choose the most appropriate option : A) I can be inferred from the extract, but II cannot. · B) II can be inferred from the extract, but I cannot. · C) Both I and II can be inferred from the extract. · D) Neither I nor II can be inferred from the extract.
+    - (C) Both I and II can be inferred from the extract. **[1]**
+
+**Compartment 2023 · 1/C/1 · Q8(B) · 4 marks**
+
+*In short: Extract from On the Face of It, set as a dialogue: Derry tells Mr. Lamb that acid burned his face away and ate him up, and asks whether he is not interested. Mr. Lamb answers that he is a boy who came into the garden, and that anybody and anything God made interests him.*
+
+- (i) Complete the sentence appropriately, with reference to the extract. Derry refers to acid eating him up because ______.
+    - acid destroyed his life / people started staring at him / he felt rejected and dejected **[1]** *((any other suitable answer))*
+- (ii) Derry tells Mr. Lamb, 'Aren't you interested?' What are the things that interest Mr. Lamb as per the extract ?
+    - anybody / anything / everything made by God **[1]** *((any other suitable answer))*
+- (iii) Select the option that best describes Derry and Mr. Lamb in the extract. A) Derry : bitter ; Mr. Lamb : positive · B) Derry : friendly ; Mr. Lamb : talkative · C) Derry : scared ; Mr. Lamb : authoritative · D) Derry : mature ; Mr. Lamb : calm
+    - (A) Derry: bitter; Mr. Lamb: positive **[1]**
+- (iv) Which of the following is an apt title for the extract? A) Acid and Fire · B) Boy who came to the garden · C) God and his Presence · D) Different Interests
+    - (B) Boy who came to the garden (answers Q-159) **[1]**
+
 **Sample paper 2026-27 · Q8(A) · 4 marks**
 
 *In short: Extract from On the Face of It: an exchange between Derry and Mr Lamb early in the play, in which Mr Lamb says the gate is open and speaks of his bees singing.*
@@ -69,7 +134,7 @@
 - (iv) What can be inferred about Derry's emotional state from his statement, 'I like it here'?
     - Derry feels a sense of comfort and acceptance in Mr Lamb's presence. For the first time, he experiences emotional ease and belonging, indicating a shift from fear and isolation to tentative trust. **[1]**
 
-## Question 11 · Short answers, Vistas (10)
+## Question 11 · Short answers, Vistas (17)
 
 **Board 2026 · 1/5/1 · Q11(iii) · 2 marks**
 
@@ -146,7 +211,56 @@ Why does Derek (sic) ask Mr. Lamb if he has any friends ? What answer does Mr. L
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 13 · Long answer, Vistas (16)
+**Board 2023 · 1/1/1 · Q11(b) · 2 marks**
+
+How does Mr. Lamb try to put Derek (sic) at ease when he entered Mr. Lamb's garden ?
+
+- Content: Lamb does not get angry (any one) **[1]** *(Any 1 of the 5 points. Also paid: puts Derry's fear to rest; cautions Derry against tripping on the fallen apples; makes him comfortable, cracks jokes; says his gate is always open to welcome people; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/1/3 · Q11(c) · 2 marks**
+
+Derek (sic) wants to go back to Mr. Lamb's house against his mother's will. What does this tell you about Mr. Lamb ?
+
+- Content: positive influence of Lamb on Derry (any one) **[1]** *(Any 1 of the 4 points. Also paid: transformed his thoughts / outlook; did not allow his own fear to show; transformed a withdrawn / scared / defiant child; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/2 · Q11(c) · 2 marks**
+
+How does Mr. Lamb react when children call him Lamey-Lamb ? (On the Face of It)
+
+- Content: Mr. Lamb is very sporting (any one) **[1]** *(Any 1 of the 3 points. Also paid: he is unaffected / realistic about his disability; says "it fits" – shows that he has accepted his disability; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/3 · Q11(b) · 2 marks**
+
+What were the apprehensions of Derry's mother about his visit to Mr. Lamb ?
+
+- Content: people had warned about Mr. Lamb (any one) **[1]** *(Any 1 of the 2 points. Also paid: she feared that his visit might make him feel bad later on; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/3 · Q11(b) · 2 marks**
+
+Why was Derry startled as soon as he entered the garden ? (On The Face Of It)
+
+- Content: thought the garden was empty (any one) **[1]** *(Any 1 of the 3 points. Also paid: no one was there; was surprised to find Mr. Lamb; (any other relevant point))*
+- Expression **[1]**
+
+**Board 2023 · 1/5/2 · Q11(a) · 2 marks**
+
+What gave Derry the courage to go back to Mr. Lamb's house despite his mother's refusal ?
+
+- Content: after conversation with Mr. Lamb change of outlook towards life / gained confidence / new perspective (any one) **[1]** *(Any 1 of the 5 points. Also paid: wanted to think, feel and find out more about life / world; did not care about his burned face anymore; help Mr. Lamb with his crab apples; feared that if he didn't go back he would never go anywhere in the world again)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/3 · Q11(c) · 2 marks**
+
+How does Mr. Lamb try and convince Derry that there is no essential difference between them ?
+
+- Content: both were disabled – burned face, tin leg (any one) **[1]** *(Any 1 of the 4 points. Also paid: only difference- Derry young, Mr Lamb old; what is important was the inside not the outside; both were mocked at; (any other relevant point))*
+- EXPRESSION **[1]**
+
+## Question 13 · Long answer, Vistas (17)
 
 **Board 2026 · 1/3/1 · Q13(A) · 5 marks**
 
@@ -325,6 +439,17 @@ Derry : It's got nothing to do with my face and what I look like. (On the Face o
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/5/1 · Q13(A) · 5 marks**
+
+Answer any ONE in about 120-150 words : Mr. Lamb stands as a symbol of optimism and hope. Support your answer with examples from the text.
+
+- disabled, has positive attitude towards life
+- is empathetic
+- always keeps gate open / no curtains / welcomes people *(Any 3 of the 7 points. Also paid: spends time listening to the sounds of nature and enjoys its beauty; does not hate anyone; considers everyone a friend even though he was mocked at; tries to celebrate life)*
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 
 **Sample paper 2026-27 · Q13(A) · 5 marks**
 

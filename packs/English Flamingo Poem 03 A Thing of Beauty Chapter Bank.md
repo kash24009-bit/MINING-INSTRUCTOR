@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Poem 3 · A Thing of Beauty · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 7 · Poem extract (8)
+## Question 7 · Poem extract (9)
 
 **Board 2026 · 1/5/1 · Q7(B) · 6 marks**
 
@@ -123,6 +123,23 @@
 - (vi) The poet attributes the trials and tribulations one encounters in the journey of life to : A) unhealthy and o’er darkened ways. · B) a flowery band. · C) we wreathing. · D) on every morrow.
     - (A) unhealthy and o'er darkened ways. **[1]**
 
+**Board 2023 · 1/5/1 · Q7(A) · 6 marks**
+
+*In short: Extract from A Thing of Beauty: the poem's opening lines, on a beautiful thing as a lasting joy that gives a quiet shelter, sleep, sweet dreams and health. Each day people weave a band of flowers that ties them to the earth, in spite of gloom, the lack of noble natures and dark ways.*
+
+- (i) Keats defines beauty as A) transient · B) eternal · C) illusionary · D) short lived
+    - (B) eternal **[1]**
+- (ii) 'will keep a bower quiet for us' means all of the following EXCEPT A) create a peaceful, shady place · B) provide a shelter · C) will decrease noise pollution · D) nature's canopy
+    - (C) will decrease noise pollution **[1]**
+- (iii) On the basis of the extract, choose the correct option with reference to the two statements given below : 1. Beautiful things uplift the soul.; 2. Beauty is everchanging. A) 1 can be inferred from the extract but 2 cannot. · B) 2 can be inferred from the extract but 1 cannot. · C) both 1 and 2 can be inferred from the extract. · D) both 1 and 2 cannot be inferred from the extract.
+    - (A) 1 can be inferred from the extract but 2 cannot. **[1]**
+- (iv) The things that cause unhappiness are (1) lack of noble nature; (2) old tunes; (3) dull days; (4) calm mind; (5) a flowery band; (6) strong relationships. Choose the most appropriate option : A) (1) and (2) · B) (1) and (3) · C) (4) and (5) · D) (3) and (6)
+    - (B) (1) and (3) **[1]**
+- (v) Complete the analogy. Do not repeat from used example : flowery band : metaphor :: ______ : alliteration
+    - noble natures, band to bind **[1]**
+- (vi) According to the poet 'every morrow' we are ______.
+    - wreathing a flowery band / getting close to nature **[1]** *((any other relevant point))*
+
 **Sample paper 2026-27 · Q7(A) · 6 marks**
 
 *In short: Extract from A Thing of Beauty: the five opening lines of the poem, from 'A thing of beauty is a joy for ever' to 'quiet breathing'.*
@@ -140,7 +157,7 @@
 - (vi) What contrast does the poet imply between 'beauty' and 'nothingness'?
     - The poet contrasts beauty, which endures and nurtures the human spirit, with nothingness, which suggests emptiness and absence. While beauty offers continuity and comfort, nothingness represents loss and negation. **[1]**
 
-## Question 10 · Short answers, Flamingo (10)
+## Question 10 · Short answers, Flamingo (13)
 
 **Board 2026 · 1/3/1 · Q10(iv) · 2 marks**
 
@@ -214,7 +231,29 @@ How and why does Keats relate 'mighty dead' to the 'Thing of Beauty' ? (A Thing 
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 12 · Long answer, Flamingo (8)
+**Board 2023 · 1/2/1 · Q10(f) · 2 marks**
+
+Do we experience things of beauty only for short moments or do they make a lasting impression ? Explain. (A Thing of Beauty)
+
+- Content: ½: lasting impression **[½]**
+- Content: ½: joy forever / loveliness increases/ never pass into nothingness / calming effect/ endless fountain of immortal drink (any one) **[½]** *((any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/1 · Q10(c) · 2 marks**
+
+In the poem "A Thing of Beauty", how is grandeur connected with the mighty dead ?
+
+- Content: selfless deeds of legendry people, soldiers, great personalities of the past are a source of inspiration (any one) **[1]** *(Any 1 of the 2 points. Also paid: monuments made in their memories to honor them; (any other relevant point))*
+- Expression **[1]**
+
+**Compartment 2023 · 1/C/1 · Q10(d) · 2 marks**
+
+How does nature contribute to our good health ? (A Thing of Beauty)
+
+- Content: keeps bower quiet for us (any one) **[1]** *(Any 1 of the 3 points. Also paid: helps in sleep full of sweet dreams / sound sleep; de-stresses / provides solace / makes us calm; (any other suitable point))*
+- EXPRESSION **[1]**
+
+## Question 12 · Long answer, Flamingo (9)
 
 **Board 2025 · 1/1/2 · Q12(B) · 5 marks** · with Keeping Quiet
 
@@ -344,4 +383,15 @@ Contrast the theme of nature in the poems "A Thing of Beauty" and "A Roadside St
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/2/1 · Q12(B) · 5 marks** · with Aunt Jennifer's Tigers
+
+'Aunt Jennifer's Tigers' and 'A Thing of Beauty', can be read together to show the permanence and everlasting impact of art and of things of beauty. Comment.
+
+- tigers created by aunt Jennifer on the tapestry will continue to prance and inspire / symbol of freedom
+- Keats in ' A Thing of Beauty' shows how natural as well as man-made things of beauty have an everlasting impact
+- nature's work of art is uplifting, man's work of art is inspiring *(Any 3 of the 4 points. Also paid: both the poems, as creative works of art, will have an everlasting impact)*
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

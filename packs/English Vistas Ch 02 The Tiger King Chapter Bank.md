@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 2 · The Tiger King · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (7)
 
@@ -95,7 +95,7 @@
 - (iv) Explain the phrase ‘in humble supplication’.
     - in agreement with the king (any one) **[1]** *(Any 1 of the 3 points. Also paid: following the king's orders; ready to serve the king; (any other relevant point))*
 
-## Question 11 · Short answers, Vistas (16)
+## Question 11 · Short answers, Vistas (29)
 
 **Board 2026 · 1/3/1 · Q11(ii) · 2 marks**
 
@@ -207,13 +207,106 @@ What were the two 'amazing' things of the royal infant ? (The Tiger King)
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
+**Board 2023 · 1/1/1 · Q11(a) · 2 marks**
+
+In what way did the infant Tiger King surprise the astrologer ?
+
+- Content: ten day old baby speaking (any one) **[1]** *(Any 1 of the 2 points. Also paid: raising intelligent questions)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/1/2 · Q11(a) · 2 marks**
+
+Did the Tiger King manage to kill the hundredth tiger ? Why / Why not ?
+
+- Content: ½: No **[½]**
+- Content: ½: hundredth tiger fainted / killed by one of the hunters. **[½]**
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/1/3 · Q11(a) · 2 marks**
+
+Why did the shopkeeper sell the wooden tiger at a cheap price ?
+
+- Content: did not want to offend the King (any one) **[1]** *(Any 1 of the 3 points. Also paid: did not want to get punished under the rules of the Emergency; tried to sell it as a good bargain; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/1 · Q11(b) · 2 marks**
+
+Do you agree with the Tiger King's statement ? You may kill even a cow in self defence.
+
+- Content: If yes- any act in self defence is justified / as per the prophecy tigers were a threat to his life **[1]** *(Either answer. Also paid: If no- killing animals is an act of cruelty/ hunted tigers and not killed them in self defence / a prophecy should not be taken on its face value / king could have enhanced his security rather than indiscriminately killing the tigers; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/2 · Q11(b) · 2 marks**
+
+What did the Maharaja and dewan do to avoid the danger of losing the throne ?
+
+- Content: held deliberations and decided to bribe the officer; fifty diamond ring worth rupees three lakh were sent to duraisani (British Officer's wife) **[1]**
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/3 · Q11(b) · 2 marks**
+
+What did the Maharaja do to realize his ambition of killing hundred tigers ?
+
+- Content: banned tiger killing by anyone except the Maharaja (any one) **[1]** *(Any 1 of the 5 points. Also paid: married a princess from a state with large tiger population; risked his throne by refusing permission to the British officials; used bribery to please the wife (duraisani) of the British official; threatened his minions and oppressed his subjects by imposing taxes; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/2 · Q11(a) · 2 marks**
+
+Who was the Tiger King ? How did he get the name Tiger King ?
+
+- Content: ½: the tiger king was the king of Pratibandapuram **[½]**
+- Content: ½: focused on killing tigers to prove the prediction of astrologer wrong **[½]** *((any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/1 · Q11(c) · 2 marks**
+
+What message does the story "The Tiger King" give to the readers ?
+
+- Content: not to be cruel to animals (any one) **[1]** *(Any 1 of the 4 points. Also paid: people in power to be judicious / sensitive towards the needs of society; duty before self; those in power should not be conceited; (any other relevant point))*
+- Expression **[1]**
+
+**Board 2023 · 1/4/2 · Q11(b) · 2 marks**
+
+Which problem did the Maharaja face after killing seventy tigers when he had vowed to kill 100 tigers ?
+
+- Content: no tigers left in his kingdom (any one) **[1]** *(Any 1 of the 3 points. Also paid: extinction of tiger population; difficult to meet his target of killing 100 tigers; (any other relevant point))*
+- Expression **[1]**
+
+**Board 2023 · 1/4/3 · Q11(a) · 2 marks**
+
+Why did the Maharaja have to pay a bill of three lakh rupees to the British jewellers ? (The Tiger King)
+
+- Content: British officer wanted to hunt tiger but Maharaja refused; to save his kingdom sent 50 diamond rings as a gift **[1]** *((any other relevant point))*
+- Expression **[1]**
+
+**Board 2023 · 1/5/1 · Q11(b) · 2 marks**
+
+What was the hidden agenda behind the Tiger King's marriage with the princess in the neighbouring state ?
+
+- Content: to marry a girl from a royal family of a state with a large tiger population (any one) **[1]** *(Any 1 of the 2 points. Also paid: in order to meet the target of killing 100 tigers; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/2 · Q11(b) · 2 marks**
+
+What did the astrologers depict (sic) about the child when he was born ? (The Tiger King)
+
+- Content: one day the tiger king would actually have to die (any one) **[1]** *(Any 1 of the 2 points. Also paid: child will grow up to become warrior of warriors / hero of heroes / champion of champions; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/3 · Q11(b) · 2 marks**
+
+How did the 'duraisani' behave on receiving the gifts ?
+
+- Content: kept all the 50 diamond rings (any one) **[1]** *(Any 1 of the 2 points. Also paid: sent a "thank you" reply to the Tiger King for the gifts.; (any other relevant point))*
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q11(ii) · 2 marks**
 
 Examine the outcome of the Tiger King's actions in the light of the prophecy and comment on his belief about controlling fate. (The Tiger King)
 
 - The Tiger King's actions ironically fulfil the prophecy he tries to defeat. His obsessive attempts to control fate lead to his death, proving that arrogance and blind faith in power cannot alter destiny, and that human control over fate is ultimately illusory. **[2]**
 
-## Question 13 · Long answer, Vistas (6)
+## Question 13 · Long answer, Vistas (8)
 
 **Board 2025 · 1/1/1 · Q13(B) · 5 marks**
 
@@ -288,4 +381,31 @@ The boy drank the milk of an English cow, was brought up by an English nanny, tu
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/3/1 · Q13(B) · 5 marks**
+
+What was the Maharaja's mission ? How did he resolve to overcome the obstacles in the fulfilment of his mission ? (The Tiger King)
+
+- to kill hundred tigers in context of the astrologer's prediction
+- to prove the astrologer wrong (any one point)
+- banned tiger hunting
+- neglected affairs of his kingdom
+- married princess of a state with maximum tiger population
+- did not allow the British officers to hunt tiger in his state, bribed to save his state
+- imposed taxes, exempted from taxes
+- fired officers
+- CONTENT: [ ] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Compartment 2023 · 1/C/1 · Q13(A) · 5 marks**
+
+'Tiger King' (sic) is the story of a leader who is whimsical and autocratic. Justify the above statement quoting evidences from the text.
+
+- mission of killing hundred tigers to prove astrologer wrong / may kill even a cow in self defence
+- banned tiger hunting- disobedience would lead to confiscation of wealth and property
+- gave up looking after state affairs (any three) *(Any 3 of the 8 points. Also paid: offered different kinds of hunts to British officer / happy that although lost three lakh of rupees, retained his kingdom; got married to complete his mission; confused where tigers went after killing all tigers in his kingdom; feared by his subjects- fired officers in anger / threatened Dewan; demanded wooden tiger from the shopkeeper as a gift)*
+- CONTENT: [(any three)] **[3]** *((any other suitable point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

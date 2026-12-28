@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Poem 4 · A Roadside Stand · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
+*Built by the Mining Instructor on 2026-12-29; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
 
 ## Priorities
 
@@ -17,9 +17,9 @@
 | What quoted words mean in an extract | part of an extract (1) | 6 | 6 questions in 2 of 3 years (2025, 2026) | **HIGH** · 6% of the marks here, 12 of 57 papers |
 | Help for the have-nots across two poems | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **HIGH** · 5% of the marks here, 3 of 57 papers |
 | Silence and pause that lead to introspection and understanding | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 5% of the marks here, 1 of 57 papers |
-| The rich city world against the poor country world | long answer (5) | 5 | 1 question in 1 of 3 years (2024) | **MEDIUM** · 5% of the marks here, 1 of 57 papers |
+| The rich city world against the poor country world | long answer (5) | 5 | 1 question in 2 of 3 years (2023, 2024) | **MEDIUM** · 5% of the marks here, 4 of 57 papers |
 | Reasons for what people do or for how things are in an extract | part of an extract (1) | 4 | 4 questions in 2 of 3 years (2024, 2026) | **MEDIUM** · 4% of the marks here, 9 of 57 papers |
-| The selfish indifference of city people | short answer (2) | 4 | 2 questions in 2 of 3 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 4 of 57 papers |
+| The selfish indifference of city people | short answer (2) | 4 | 2 questions in 3 of 3 years (2023, 2025, 2026) | **MEDIUM** · 4% of the marks here, 7 of 57 papers |
 | Facts an extract states | part of an extract (1) | 3 | 3 questions in 2 of 3 years (2024, 2026) | **MEDIUM** · 3% of the marks here, 9 of 57 papers |
 | The rhyme and form of the lines in an extract | part of an extract (1) | 3 | 3 questions in 1 of 3 years (2024) | **MEDIUM** · 3% of the marks here, 6 of 57 papers |
 | What a line or word shows about a place or a situation in an extract | part of an extract (1) | 3 | 3 questions in 2 of 3 years (2024, 2026) | **LOW** · 3% of the marks here, 9 of 57 papers |
@@ -191,7 +191,7 @@
 
 ## 8 · The rich city world against the poor country world · long answer (5)
 
-1. **Weight:** asked 1 time in 1 of 3 years (2024), 5 marks, 1 of 57 papers.
+1. **Weight:** asked 1 time in 2 of 3 years (2023, 2024), 5 marks, 4 of 57 papers.
 2. **The board's words:** "Justify this statement with reference to".
 3. **Value points:** see the model question.
 4. **Every free asking:** the model question is the only one.
@@ -207,11 +207,11 @@
     - SPELLING – ½ **[½]**
     - GRAMMAR- ½ **[½]**
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 141); the question gives the words to begin with (2024, paper 141).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 
 ## 9 · The selfish indifference of city people · short answer (2)
 
-1. **Weight:** asked 2 times in 2 of 3 years (2025, 2026), 4 marks, 4 of 57 papers.
+1. **Weight:** asked 2 times in 3 of 3 years (2023, 2025, 2026), 4 marks, 7 of 57 papers.
 2. **The board's words:** "What does the expression ... reveal about", "How does ... highlight".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/6/1 · Q10(i): Content: do not let money flow into the hands of country folk / do not stop by to buy anything (any one)
@@ -222,7 +222,7 @@
     - Content: affluence / indifferent to the plight of the villagers / self-centred **[1]**
     - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 3 of 3 years. A probability, never a promise.
 
 ## 10 · Money as the life of the city · short answer (2)
 

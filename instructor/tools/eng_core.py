@@ -8,7 +8,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.pat
 import vaults_pe_eng, mi, scheme_text, sheet  # noqa: E402,F401
 from milib import Vault  # noqa: E402
 from sheet import esc  # noqa: E402
-V = Vault('ENG'); CROPS = os.path.join(ROOT, 'work', 'crops', 'ENG'); C = json.load(open(os.path.join(CROPS, 'crops.json')))
+V = Vault('ENG'); V.I = [r for r in V.I if r['year'] != '2022']   # 2022 (Term 2) had another paper, and only 53 of its 268 questions have a scheme so far: out until it is complete
+CROPS = os.path.join(ROOT, 'work', 'crops', 'ENG'); C = json.load(open(os.path.join(CROPS, 'crops.json')))
 REG = {r['code']: r for r in mi.load_table('ENG', 'j/REGISTRY.csv')}; CL = {c['instance_id']: c['code'] for c in mi.load_table('ENG', 'j/CLASSIFY.csv')}
 MARKS = {1: 12, 2: 10, 3: 4, 4: 4, 5: 5, 6: 5, 7: 6, 8: 4, 9: 6, 10: 2, 11: 2, 12: 5, 13: 5}
 CH = {r['chapter']: r['chapter_name'] for r in V.syl.values() if r['status'] == 'IN'}; PROSE = [f'{i:02d}' for i in range(7, 15)]; POEM = [f'{i:02d}' for i in range(15, 20)]; VISTAS = [f'{i:02d}' for i in range(20, 26)]

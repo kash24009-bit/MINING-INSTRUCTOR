@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Poem 1 · My Mother at Sixty-Six · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 7 · Poem extract (5)
+## Question 7 · Poem extract (10)
 
 **Board 2026 · 1/5/1 · Q7(A) · 6 marks**
 
@@ -89,7 +89,92 @@
 - (vi) There is a contrast between the images within the car and outside. What does the image of ‘Young Trees’ signify ?
     - youth / passage of time / growth / energy / hope **[1]** *((any other relevant point))*
 
-## Question 10 · Short answers, Flamingo (11)
+**Board 2023 · 1/1/1 · Q7(A) · 6 marks**
+
+*In short: Extract from My Mother at Sixty-Six: the poem's closing lines, the poet looking again at her mother, wan and pale as a late winter's moon. She feels the old familiar ache of her childhood's fear, but says only that they will see each other soon, and smiles.*
+
+- (i) The poem 'My Mother at Sixty-Six' captures the ______ of the narrator. I. happiness; II. fear; III. dismay; IV. anxiety. Choose the most appropriate option : A) Only I · B) I and IV · C) II and IV · D) Only III
+    - (C) II and IV **[1]**
+- (ii) Identify the phrase from the extract that suggests the following : She was overwhelmed with emotion and could not speak much.
+    - "All I said was, see you soon, Amma" **[1]**
+- (iii) The word 'wan' in the given context most nearly means A) pale · B) old · C) unwell · D) anxious
+    - (A) pale **[1]**
+- (iv) Complete the following analogy correctly. Do not repeat from the example used. Trees sprinting : personification : : ______ : simile
+    - pale as a late winter's moon **[1]**
+- (v) On the basis of the extract, study the two statements, I and II given below : I. The poet accepts the reality of her mother's declining health and old age.; II. She is nostalgic about her childhood days spent with her mother. Choose the most appropriate option : A) I is true, but II is false · B) Both I and II are true · C) II is the reason for I · D) II cannot be inferred from the extract
+    - (A) I is true, but II is false **[1]**
+- (vi) Explain the following statement with reference to the above extract : All I did was smile and smile and smile.
+    - hiding emotions (any one) **[1]** *(Any 1 of the 5 points. Also paid: camouflaging feelings; fear of separation; showing hope / assurance of meeting again; putting up a brave front; (accept any relevant explanation))*
+
+**Board 2023 · 1/2/1 · Q7(A) · 6 marks**
+
+*In short: Extract from My Mother at Sixty-Six: the poem's closing lines, after the airport's security check, the poet looking again at her mother, wan and pale as a late winter's moon. She feels the old familiar ache of her childhood's fear, but says only that they will see each other soon, and smiles.*
+
+- (i) Choose the correct option : In the above extract the narrator feels A) satisfied · B) fearful · C) nostalgic · D) regretful
+    - (B) fearful **[1]**
+- (ii) Identify the word in the extract that means 'colourless'.
+    - wan / pale **[1]**
+- (iii) Complete the following analogy correctly : She sang like a bird : Simile All I did was smile and smile and smile : ______
+    - repetition **[1]**
+- (iv) Read the following statement (sic) and choose the correct option : (1) The poet had gone through the security check.; (2) She did not want to look at her mother. A) (1) is true, but (2) is false. · B) (1) is false, but (2) is true. · C) Both (1) and (2) are true. · D) Both (1) and (2) are false.
+    - (A) (1) is true, but (2) is false. **[1]**
+- (v) What childhood fear is the poet referring to ?
+    - fear of separation from mother (any one) **[1]** *(Any 1 of the 2 points. Also paid: losing her mother; (any other relevant point))*
+- (vi) Fill the blank with appropriate words with reference to the extract : Pale as a winter's moon suggests ______.
+    - Loss of - youthfulness / charm/ sheen/ brightness (any one) **[1]** *(Any 1 of the 2 points. Also paid: approaching - dullness/ weakness and old age; (any other relevant point))*
+
+**Board 2023 · 1/3/1 · Q7(B) · 6 marks**
+
+*In short: Extract from My Mother at Sixty-Six: the poem's opening lines, broken off after the children leaving their homes. On the drive to Cochin the poet sees her mother asleep, her face like a corpse's, feels her age with pain, and turns away to the trees and children outside.*
+
+- (i) The poet's mother looks I. exhausted; II. healthy; III. rejuvenated; IV. pale; V. relaxed. Choose the most appropriate option : A) Only V · B) I, III and V · C) I, II and IV · D) I and IV
+    - (D) I and IV **[1]**
+- (ii) The poet looks out of the car because ______.
+    - she wants to put that thought away / to put away the thought of her mother's imminent death / to divert or distract or deviate her mind **[1]** *((any other relevant point))*
+- (iii) Choose the option that displays the same poetic device as 'her face ashen like that of a corpse'. A) stars winked in the midnight sky · B) a bitter sweet experience · C) as cold as ice · D) grey geese in the green field
+    - (C) as cold as ice **[1]**
+- (iv) The phrase 'she realized with pain' (sic) indicates the poet's A) anxiety of missing the flight. · B) fear of losing her mother. · C) fear of illness. · D) anxiety of taking her mother on the flight.
+    - (B) fear of losing her mother. **[1]**
+- (v) On the basis of the extract, study the two statements, I and II given below : I. The poet was in a hurry to reach the airport.; II. The poet did not want to think about her mother growing old and infirm. Choose the most appropriate option : A) I is correct, but II is incorrect · B) Both I and II are correct · C) Both I and II are incorrect · D) II is correct, but I is incorrect
+    - (D) II is correct, but I is incorrect **[1]**
+- (vi) What does the phrase 'sprinting trees' (sic) symbolize ? A) youthfulness and forgetfulness · B) vitality and youthfulness · C) energy and casualness · D) pallor and exuberance
+    - (B) vitality and youthfulness **[1]**
+
+**Board 2023 · 1/4/1 · Q7(B) · 6 marks**
+
+*In short: Extract from My Mother at Sixty-Six: lines from the poem's opening, begun in mid-sentence and broken off after the children leaving their homes. The poet sees her mother asleep beside her, her face like a corpse's, feels her age with pain, and turns away to the trees and children outside.*
+
+- (i) Identify the phrase that indicates youthful energy.
+    - young trees sprinting / merry children spilling **[1]**
+- (ii) Which thought is the poet trying to put away ? A) missing the flight · B) fear of losing her mother · C) leaving her mother behind · D) reaching Cochin
+    - (B) fear of losing her mother **[1]**
+- (iii) The poet's mother is described as 'open mouthed' because ______. A) she is curious · B) she is surprised · C) she was dead · D) she was dozing
+    - (D) she was dozing **[1]**
+- (iv) Complete the following analogy : children spilling : metaphor : : ______ : personification
+    - trees sprinting **[1]**
+- (v) The sight of the trees and the children helped the poet ______.
+    - distract or divert herself / cope with the thought of separation or sadness / put that thought away / put the thought of separation away **[1]** *((any other relevant point))*
+- (vi) In the given extract, the phrase 'realised with pain' indicates the poet's A) anxiety · B) desperation · C) troubled past · D) ill-health
+    - (A) anxiety **[1]**
+
+**Compartment 2023 · 1/C/1 · Q7(A) · 6 marks**
+
+*In short: Extract from My Mother at Sixty-Six: the poem's opening lines, the drive from the parents' home to Cochin, the mother dozing beside the poet, her face ashen like that of a corpse. The poet realises with pain how old she is, puts the thought away and looks out at the young trees and the merry children.*
+
+- (i) Choose the option that displays the same poetic device as used in the extract. A) deafening silence · B) swaying softly and slowly · C) pitter-patter rain · D) as white as snow
+    - (D) as white as snow (a simile, as 'her face ashen like that of a corpse' in the extract) **[1]**
+- (ii) What does the phrase 'realise with pain' (sic) indicate ? A) guilt · B) anguish · C) wounded · D) revelation
+    - (B) anguish **[1]**
+- (iii) The poet describes her mother as I. old; II. wise; III. quick; IV. weak; V. strong. Choose the most appropriate option : A) I and IV · B) II and V · C) III and IV · D) I and V
+    - (A) I and IV **[1]**
+- (iv) Answer in one word. On seeing her mother dozing, open mouthed, the poet felt ______.
+    - sad / pained / anguished / grieved / that she was as old as she looked / that she was going to die soon **[1]** *((any other suitable answer))*
+- (v) The merry children symbolise all of the following except A) freedom and energy · B) playfulness and cheerfulness · C) vigour and health · D) maturity and innocence
+    - (D) maturity and innocence **[1]**
+- (vi) Which of the following is an apt title for the extract ? A) Spring and Winter · B) Merry Thoughts · C) Trip to Cochin · D) My Beautiful Mother
+    - (A) Spring and Winter **[1]**
+
+## Question 10 · Short answers, Flamingo (13)
 
 **Board 2026 · 1/2/2 · Q10(v) · 2 marks**
 
@@ -163,6 +248,20 @@ It is said that the 'Face is a mirror of one's emotions.' Why did the poet 'smil
 - Content: fears separation / quite disturbed **[1]** *(Speaks words of reassurance, positivity and hope; (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
+
+**Board 2023 · 1/2/1 · Q10(b) · 2 marks**
+
+What are the feelings of the poet about her aged mother with reference to the poem 'My Mother at Sixty Six' ?
+
+- Content: Fear of separation (losing her mother) (any one) **[1]** *(Any 1 of the 5 points. Also paid: worried; helplessness; concerned; sad; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/1 · Q10(d) · 2 marks**
+
+What is the significance of the word 'but' in 'but all I said was see you soon, Amma ? (sic) (My Mother at Sixty-Six)
+
+- Content: hope against fear of losing mother (any one) **[1]** *(Any 1 of the 3 points. Also paid: optimism; wanted to hide her emotions, fear or anxiety of losing her mother)*
+- EXPRESSION **[1]**
 
 **Sample paper 2026-27 · Q10(v) · 2 marks**
 

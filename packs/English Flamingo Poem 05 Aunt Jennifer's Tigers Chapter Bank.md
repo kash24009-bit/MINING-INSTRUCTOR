@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Poem 5 · Aunt Jennifer's Tigers · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 7 · Poem extract (3)
+## Question 7 · Poem extract (4)
 
 **Board 2025 · 1/4/1 · Q7(A) · 6 marks**
 
@@ -55,7 +55,24 @@
 - (vi) The use of the word 'fluttering fingers' in the extract suggest that the fingers of Aunt Jennifer are trembling. This creates an image of ______.
     - weak, terrified, nervous Aunt Jennifer (any one) **[1]** *(Any 1 of the 2 answers. Also paid: Aunt Jennifer's fear/ unhappy marriage / dominating husband)*
 
-## Question 10 · Short answers, Flamingo (8)
+**Board 2023 · 1/5/1 · Q7(B) · 6 marks**
+
+*In short: Extract from Aunt Jennifer's Tigers: the poem's first two stanzas, the bright, unafraid tigers that she embroiders on a screen. Her own fingers flutter at the wool and find the needle hard to pull under the weight of her husband's wedding ring.*
+
+- (i) Denizens of the world of green refer to ______. A) huntsmen · B) Aunt Jennifer · C) uncle · D) tigers
+    - (D) tigers **[1]**
+- (ii) Choose the option that displays the same poetic device as used in the second line of the extract. A) heart of stone · B) trees sprouting · C) silver spoon · D) white murder
+    - (A) heart of stone **[1]**
+- (iii) The men setting (sic) beneath the tree are ______.
+    - the hunters / symbolic of patriarchal society **[1]** *(Any other relevant answer)*
+- (iv) What quality of uncle can be inferred through these lines ? A) compassionate nature · B) courageous · C) confident · D) dominating
+    - (D) dominating **[1]**
+- (v) The tigers in the extract are symbolic of A) creativity and courage · B) confidence and gentleness · C) cruelty and fear · D) aggression and starving
+    - (B) confidence and gentleness **[1]**
+- (vi) Aunt Jennifer's tigers prance across (1) the screen; (2) the fields; (3) the embroidered tunic; (4) the cage. Which of the following is the most appropriate choice ? A) (1) and (2) · B) (2) and (4) · C) (1), (2) and (3) · D) (1) and (3)
+    - (D) (1) and (3) **[1]**
+
+## Question 10 · Short answers, Flamingo (11)
 
 **Board 2026 · 1/1/2 · Q10(v) · 2 marks**
 
@@ -110,13 +127,35 @@ What is suggested by the image “massive weight of Uncle’s wedding band” ? 
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
+**Board 2023 · 1/1/1 · Q10(f) · 2 marks**
+
+Why do Aunt Jennifer's tigers not fear the men beneath the tree ?
+
+- Content: stark contrast to her personality (any one) **[1]** *(Any 1 of the 2 points. Also paid: steady/fearless and chivalric, heroic; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/1 · Q10(d) · 2 marks**
+
+Why did Aunt Jennifer create tigers so different from her own character ?
+
+- Content: of her alter ego / pent-up emotions / innermost desire/ aspiration (any one) **[1]** *(Any 1 of the 2 points. Also paid: to live a life of freedom and courage; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/1 · Q10(b) · 2 marks**
+
+Why were Aunt Jennifer's fingers fluttering ? What does this speak of her married life ? (Aunt Jennifer's Tigers)
+
+- Content: ½: fingers fluttering – nervous / terrified / massive weight of uncle's wedding band **[½]**
+- Content: ½: married life – unhappy / oppressed / burdened / ordeals of married life **[½]** *((any other suitable point))*
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q10(vi) · 2 marks**
 
 What does Aunt Jennifer's portrayal of the tigers suggest about her suppressed desires? (Aunt Jennifer's Tigers)
 
 - Aunt Jennifer's tigers symbolise her suppressed desire for freedom, strength, and fearlessness. Unlike her constrained life, the tigers move confidently and dominantly, reflecting her inner longing to escape patriarchal oppression and assert her identity beyond marital limitations. **[2]**
 
-## Question 12 · Long answer, Flamingo (12)
+## Question 12 · Long answer, Flamingo (13)
 
 **Board 2026 · 1/3/1 · Q12(B) · 5 marks** · with Deep Water
 
@@ -292,4 +331,15 @@ Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother m
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/2/1 · Q12(B) · 5 marks** · with A Thing of Beauty
+
+'Aunt Jennifer's Tigers' and 'A Thing of Beauty', can be read together to show the permanence and everlasting impact of art and of things of beauty. Comment.
+
+- tigers created by aunt Jennifer on the tapestry will continue to prance and inspire / symbol of freedom
+- Keats in ' A Thing of Beauty' shows how natural as well as man-made things of beauty have an everlasting impact
+- nature's work of art is uplifting, man's work of art is inspiring *(Any 3 of the 4 points. Also paid: both the poems, as creative works of art, will have an everlasting impact)*
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

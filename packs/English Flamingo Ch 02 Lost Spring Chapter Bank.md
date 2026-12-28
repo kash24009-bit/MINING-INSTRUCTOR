@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Chapter 2 · Lost Spring · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 9 · Flamingo prose extract (6)
+## Question 9 · Flamingo prose extract (8)
 
 **Board 2026 · 1/3/1 · Q9(A) · 6 marks**
 
@@ -106,7 +106,42 @@
 - (vi) Saheb explained that someone had given the shoes to him because ________________.
     - he wanted to justify himself (any one) **[1]** *(Any 1 of the 3 points. Also paid: made it clear that he had not stolen it; his shoes looked strange over his discoloured shirt and shorts; (any other relevant point))*
 
-## Question 10 · Short answers, Flamingo (16)
+**Board 2023 · 1/2/1 · Q9(A) · 6 marks**
+
+*In short: Extract from Lost Spring: in dark hutments, beside flickering oil lamps, boys and girls sit with their parents welding pieces of coloured glass into bangles. Their eyes are more used to the dark than to the light outside, and they often lose their eyesight before they grow up.*
+
+- (i) Complete the sentence with reference to the extract : Their eyes are more adjusted to the dark than to the light outside because ______.
+    - most of the time is spent in dark hutments (any one) **[1]** *(Any 1 of the 3 points. Also paid: of the flickering oil lamps; of dim light; (any other relevant point))*
+- (ii) Which of the following would NOT be true ? A) The hutments were shining and inviting. · B) The children's lives were as bleak as their surrounding (sic). · C) There were no electricity connections. · D) The boys and girls had got used to the dark.
+    - (A) The hutments were shining and inviting. **[1]**
+- (iii) The bangle workers lose their eyesight before they became (sic) adults because A) they already have poor eyesight. · B) they work in dim light. · C) they are married in childhood. · D) they are malnourished.
+    - (B) they work in dim light. **[1]**
+- (iv) Which of the following most nearly means 'adjusted' in the context of the extract ? A) conditioned · B) favoured · C) accepted · D) reconciled
+    - (A) conditioned **[1]**
+- (v) 'Flickering oil lamps' suggests ______.
+    - dim / blinking / fluctuating / varying (any one) **[1]** *((any other relevant point))*
+- (vi) What is the antonym from the extract of the word 'rarely' ?
+    - often **[1]**
+
+**Board 2023 · 1/5/1 · Q9(A) · 6 marks**
+
+*In short: Extract from Lost Spring: Saheb tells of sometimes finding a rupee or even a ten-rupee note in the garbage, which means wonder for the children and survival for their elders. One winter morning he stands at the fenced gate of the neighbourhood club watching two young men play tennis, and says that the gatekeeper lets him use the swing.*
+
+- (i) Saheb found a rupee A) on the street · B) in the garbage dump · C) in Firozabad · D) on the tennis court
+    - (B) in the garbage dump **[1]**
+- (ii) Which emotion of Saheb is revealed in the phrase 'his eyes lighting up' ? A) anxiety · B) envy · C) happiness · D) greed
+    - (C) happiness **[1]**
+- (iii) For the elders garbage is ______ and for children it is ______.
+    - survival (for the elders, the first blank) **[½]**
+    - wrapped in wonder (for children, the second blank) **[½]**
+- (iv) On the basis of the extract, choose the correct option with reference to I and II given below : I. Saheb watches the game from outside.; II. Saheb had lost the previous match. A) I is true but II is not · B) II is true but I is not · C) Both I and II are true · D) Both I and II are untrue
+    - (A) I is true but II is not **[1]**
+- (v) 'Scrounging' in the passage most nearly means. A) digging · B) searching · C) flinging · D) burying
+    - (B) searching **[1]**
+- (vi) 'There is hope for finding more'. Explain with reference to the above extract.
+    - more money (any one) **[1]** *(Any 1 of the 4 points. Also paid: more silver coins; something precious; something valuable)*
+
+## Question 10 · Short answers, Flamingo (19)
 
 **Board 2026 · 1/2/3 · Q10(iv) · 2 marks**
 
@@ -220,13 +255,34 @@ When I sense a flash of it in Mukesh, I am cheered. How is Mukesh's attitude of 
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
+**Board 2023 · 1/1/1 · Q10(b) · 2 marks**
+
+What vicious circle are the bangle-makers trapped in ?
+
+- Content: vicious circle of sahukars, middlemen, policemen, keepers of law, bureaucrats, politicians (any one) **[1]** *(Any 1 of the 2 points. Also paid: powerful and influential people)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/1 · Q10(a) · 2 marks**
+
+The description of Seemapuri creates a very dismal picture. Explain. (The Lost Spring) (sic)
+
+- Content: structures of mud with roofs of tin and tarpaulin (any one) **[1]** *(Any 1 of the 3 points. Also paid: devoid of sewage, drainage or running water; only ragpickers living there in utter poverty; (any other relevant point))*
+- Expression **[1]**
+
+**Compartment 2023 · 1/C/1 · Q10(c) · 2 marks**
+
+What does Anees Jung mean by the expression 'children becoming partners in survival ?' (Lost Spring)
+
+- Content: work / earn their livelihood as ragpickers (any one) **[1]** *(Any 1 of the 2 points. Also paid: supplement / contribute to family income / support their parents; (any other suitable point))*
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q10(ii) · 2 marks**
 
 Explain why the bangle makers of Firozabad are unable to imagine an alternative future despite their hardships. (Lost Spring)
 
 - The bangle makers of Firozabad remain trapped by poverty, caste stigma, and exploitative systems. Social conditioning, lack of education, and fear of breaking inherited occupations prevent them from imagining alternative futures, making suffering seem inevitable rather than changeable. **[2]**
 
-## Question 12 · Long answer, Flamingo (13)
+## Question 12 · Long answer, Flamingo (16)
 
 **Board 2025 · 1/1/1 · Q12(B) · 5 marks** · with Deep Water
 
@@ -432,4 +488,44 @@ Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother m
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/2/1 · Q12(A) · 5 marks** · with Indigo
+
+'Last Spring' (sic) and 'Indigo' bring out how the common man is a victim of exploitation. Explain.
+
+- both lessons depict how the common man is oppressed due to lack of awareness, education, empowerment and money
+- Lost Spring: plight of skilled and unskilled workers
+- Lost Spring: basic needs are neglected
+- Lost Spring: miserable living and working conditions
+- Lost Spring: caught in a vicious circle
+- Lost Spring: oppressed by people in power (any two)
+- Indigo: plight of sharecroppers
+- Indigo: oppressed by British landlords
+- Indigo: forced to pay compensation to be free from the long term contract
+- Indigo: huge fees to the lawyers (any two)
+- CONTENT **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Board 2023 · 1/3/1 · Q12(B) · 5 marks**
+
+Firozabad presents a strange paradox — the beauty of the glass bangles and the misery of the people who make bangles. Discuss.
+
+- miserable, impoverished, sub-human living conditions
+- work in glass furnaces with high temperatures, in dingy cells, without air and light
+- eyes more adjusted to darkness, lose eyesight *(Any 3 of the 6 points. Also paid: spirals of bangles in different hues kept in unkempt yards, their own life lacks colour; bangles – symbolic of auspiciousness yet their lives are drained of joy, reference to Savita; social stigma suppresses their life)*
+- CONTENT: [ ] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Compartment 2023 · 1/C/1 · Q12(A) · 5 marks**
+
+Saheb and Mukesh are victims of the apathy of the Government and society. Support your answer with a rationale.
+
+- both Saheb and Mukesh worked as child labour / partners in survival
+- both caught in endless spiral that moves from poverty to apathy to greed to injustice
+- lack of – awareness and implementation of child labour laws / schemes for basic amenities / political will (any three) *(Any 3 of the 6 points. Also paid: education inaccessible to both; Saheb employed by tea stall owner despite labour laws / lost his freedom; bangle making imposed upon Mukesh / burdened by stigma of caste / caught in vicious circle of Sahukars, policemen etc.)*
+- CONTENT: [(any three)] **[3]** *((any other suitable point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

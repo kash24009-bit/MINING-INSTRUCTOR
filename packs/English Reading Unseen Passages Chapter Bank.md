@@ -1,8 +1,8 @@
 # English Core (301) · Reading · the two unseen passages (questions 1 and 2) · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 10 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 10 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 1 · Unseen passage (14)
+## Question 1 · Unseen passage (20)
 
 **Board 2026 · 1/3/1 · Q1 · 12 marks**
 
@@ -354,6 +354,162 @@
 - (ix) Read the headlines A – E given below : Identify the option that displays the headline that does not correspond with occurrences in the passage. A) NEWSPAPERS – FREEDOM OF SPEECH · B) INTERNET – THE NEWS ENTERTAINER · C) ONLINE NEWS – A LIMITED PERCEPTION · D) NEWSPAPER VS ONLINE NEWS APPS · E) NEWS – A BIASED PERSPECTIVE
     - (E) NEWS-A BIASED PERSPECTIVE **[1]**
 
+**Board 2023 · 1/1/1 · Q1 · 12 marks**
+
+*In short: A narrative passage in four numbered paragraphs about Jonathan Livingston Seagull, a gull who cares for flight where the others care for food: his parents are dismayed, he tries for a few days to live like the flock, and goes back alone to the sea to learn about speed.*
+
+- (i) Complete the sentence by choosing an appropriate option : Majority of seagulls fly only short distances as ______ A) they are more interested in food than flight. · B) they don't have energy. · C) they are not meant to fly low. · D) food is not available at high speed.
+    - (A) they are more interested in food than flight. **[1]**
+- (ii) Why were Jonathan Livingston's parents' (sic) dismayed ?
+    - spend whole day alone, making hundreds of low level gliders, experimenting (any one) **[1]** *(Any 1 of the 3 points. Also paid: not bothered about food; unconventional behaviour)*
+- (iii) Give two reasons for Jonathan's unconventional behaviour. (Clue : think about Jonathan's point of view.)
+    - flight mattered more than eating **[½]**
+    - loved to fly **[½]** *(Any 2 of the 4 points. Also paid: did not mind being bone and feathers; testing his own strength / ability / what he can do in the air and what he can't)*
+- (iv) Select the option that conveys the opposite of 'glory' from words used in paragraph 1. A) disgrace · B) dishonour · C) learning · D) unashamed
+    - (A) disgrace / (B) dishonour **[1]**
+- (v) The writer would not agree with the given statements based on paragraph 2, EXCEPT A) Jonathan could not fly but only glide. · B) Jonathan wanted to be popular with other birds. · C) Jonathan realised that even the albatross flew at high altitudes. · D) The reason seagulls flew was to find food.
+    - (D) The reason seagulls flew was to find food. **[1]**
+- (vi) Jonathan was different from other seagulls. Based on your understanding of paragraph 2, list what Jonathan wanted to know.
+    - what he could do in the air and what he could not **[1]**
+- (vii) What was the mother's concern about Jonathan ?
+    - why couldn't he conform (any one) **[1]** *(Any 1 of the 4 points. Also paid: he was not like other birds; was bone and feathers; not looking for food)*
+- (viii) Complete the given sentence with an appropriate inference with respect to the following : Father reminds Jonathan that he 'can't eat a glide' in order to ______ .
+    - survive / live (any one) **[1]** *(Any 1 of the 3 points. Also paid: survive in winter; get his priorities right; (any other relevant answer))*
+- (ix) It wasn't long before Jonathan Gull was off by himself again, far out at sea. Which trait of Jonathan does this statement reveal ? A) practical bird · B) persistent learner · C) lonely and sad · D) carefree and irresponsible
+    - (B) persistent learner **[1]**
+- (x) Was it fair to fly like a falcon when he was just a seagull ? Why does he say so ?
+    - Accept yes or no with correct justification. (No marks will be deducted if Yes/No is not mentioned): realized his limit of flying due to size of wings **[1]** *((accept any according to valid viewpoint); to fly like falcon needed to have short wings; realized he could fold wings to fly high)*
+
+**Board 2023 · 1/2/1 · Q1 · 12 marks**
+
+*In short: A reflective passage in three numbered paragraphs on cricket and games: a match adds nothing to human knowledge, yet people attach deep emotions to it, and games, like a morality play, let us test conduct and feel the thrill of war without its dangers, a safe outlet for aggressiveness.*
+
+- (i) Complete the sentence by choosing an appropriate option : Most people conclude that cricket is primarily a game because ______. A) it is played as a match · B) it requires two teams · C) it includes physical activity · D) it depends only on skill and strength
+    - (C) it includes physical activity **[1]**
+- (ii) Comment on the writer's reference to that (sic) cricket does not reveal any secret of existence.
+    - does not carry any deep meaning (any one) **[1]** *(Any 1 of the 5 points. Also paid: to be viewed as a physical activity; winning and losing should not be taken seriously; deep meaning attached by lovers of sports; it is just a game / should be played in the spirit of a game)*
+- (iii) List two responses which watching a game of cricket gives rise to.
+    - thrill **[½]**
+    - entertainment **[½]** *(Any 2 of the 5 points. Also paid: excitement; joy; disappointment)*
+- (iv) Select the option that conveys the opposite of 'destroy' from words used in the passage. A) reveals · B) experience · C) generate · D) purging
+    - (C) generate **[1]**
+- (v) The writer would not agree with the given statements based on paragraph 2, EXCEPT A) Rules of any game are made by people. · B) Watching a cricket match makes the viewer believe that he is fighting a battle ? (sic) · C) It is necessary for a game to be aggressive in order to build excitement. · D) A game can test people's sense of fair judgement.
+    - Note: If the question has been attempted, one mark to be awarded. **[1]**
+- (vi) With reference to the passage, a spectator is compared to a 'surrogate warrior'. Choose the option that best describes this phrase : A) a spectator who is paid to watch. · B) a spectator who is in pain while watching the match. · C) a spectator who enjoys the match as an armchair soldier. · D) a spectator who makes judgement about reward and punishment.
+    - (C) a spectator who enjoys the match as an armchair soldier **[1]**
+- (vii) Why does the writer compare games to a morality play ?
+    - setting and rules are made by people (any one) **[1]** *(Any 1 of the 4 points. Also paid: test fair and foul conduct; include principles of award and punishment; bring joy and disappointment)*
+- (viii) Complete the given sentence with an appropriate inference with respect to the following : The writer says that games can calm our impatience without creating any conflict by ______.
+    - purging us of our aggressiveness (any one) **[1]** *(Any 1 of the 2 points. Also paid: providing safe outlet for our aggressiveness; (any other relevant point))*
+- (ix) The writer advises the players that games should not become aggressive because ______.
+    - the very purpose of providing entertainment or fun is lost (any one) **[1]** *(Any 1 of the 2 points. Also paid: lose the spirit of sportsmanship; (any other relevant point))*
+- (x) Select the most suitable title for the above passage. A) Excellent Performance by Cricketers · B) The Benefits of Playing Cricket · C) Cricket – The King of Games · D) The True Spirit of Playing Games
+    - (D) The True Spirit of Playing Games **[1]**
+
+**Board 2023 · 1/3/1 · Q1 · 12 marks**
+
+*In short: A factual-descriptive passage in five numbered paragraphs on graffiti: once linked with rebellion, damage to property and work done in secret, it turned first into free advertising and then into wall art on open display.*
+
+- (i) Complete the sentence by choosing an appropriate option. Graffiti in the earlier years was A) considered a valuable legacy. · B) done by prominent artists. · C) an expression of rebellion. · D) supported by society.
+    - (C) an expression of rebellion. **[1]**
+- (ii) Comment on the writer's statement, 'It was all done stealthily'.
+    - done secretly without getting noticed (any one) **[1]** *(Any 1 of the 4 points. Also paid: wall artists were never caught red-handed; done during night time; done on the sly / quietly)*
+- (iii) List two reasons why graffiti was not popular among people.
+    - an act of rebellion; linked to destruction of property (any two) **[1]** *(Any 2 of the 5 points. Also paid: countered societal rules; considered as vandalism; characterized by outlaw values)*
+- (iv) Select the word from para 2 of the passage that conveys the opposite of 'boring'.
+    - interesting / captivating **[1]**
+- (v) The writer would agree with all of the following EXCEPT : A) Graffiti art was a paid activity. · B) Wall art was an age-old tradition. · C) Graffiti became popular as a marketing tool. · D) People were curious by (sic) what was scribbled on walls.
+    - (A) Graffiti art was a paid activity **[1]**
+- (vi) Which word from the following most nearly means 'reconciliation' with reference to the given context ? (para 4) A) cease fire · B) resolution · C) combination · D) reunion
+    - (C) combination / (D) reunion **[1]**
+- (vii) Why does the writer say that the stigma of 'illegality' was dropped ?
+    - considered as an art form (any one) **[1]** *(Any 1 of the 6 points. Also paid: a shift in perception; depicted cultural themes/ social awareness issues; depicted reconciliation of nature with manmade forces; was a mode to preserve culture and history; to be embraced rather than condemned)*
+- (viii) Complete the following sentence with reference to the passage : The city became one large canvas because ______.
+    - graffiti became an opportunity to display their work in free and open settings (any one) **[1]** *(Any 1 of the 2 points. Also paid: graffiti became an art form on display in walking galleries)*
+- (ix) The passage states a shift in attitude. Identify the best option that indicates this shift. A) rejection to dismissal · B) confusion to clarity · C) imposition to acceptance · D) dislike to acceptance
+    - (D) dislike to acceptance **[1]**
+- (x) List two ways in which wall art is beneficial to society.
+    - helps to preserve cultural history **[½]**
+    - create social awareness / message conveyed in an animated colourful manner without being an imposition / reaches out to common man (any one) **[½]**
+
+**Board 2023 · 1/4/1 · Q1 · 12 marks**
+
+*In short: A factual-persuasive passage in six numbered paragraphs on conserving nature, opening with World Conservation Day: the Earth's resources are limited, population growth, technology and luxurious lifestyles use them up fast, and examples such as saving wetlands and old buildings, lights and tap water show what can be done.*
+
+- (i) Complete the sentence by choosing the appropriate option. There is an urgent need to conserve our natural resources because A) we are aimlessly using the natural resources and not replenishing them. · B) they will be replaced by man-made resources. · C) serious efforts are needed to cut down the consumption of these resources. · D) we must become alert before it is too late.
+    - (A) we are aimlessly using the natural resources and not replenishing them. **[1]**
+- (ii) In the opinion of the writer, which are the primary natural resources without which our life is not possible ?
+    - forests **[½]**
+    - rivers **[½]** *(Any 2 of the 8 points. Also paid: oceans; water; air; soil; trees; wetlands)*
+- (iii) In paragraph 1, the writer talks about 'celebrating the progress'. Explain in context.
+    - appreciate the steps taken to conserve the environment/ to give back to nature /World Nature Conservation Movement/ to conserve nature **[1]**
+- (iv) The writer would not agree with the given statements based on paragraph 6, EXCEPT A) Stress can be relieved by working overtime. · B) Nature can affect man's emotional well-being. · C) Lifestyle cannot be changed permanently. · D) Destruction of the environment is a temporary measure undertaken by man.
+    - (B) Nature can affect man's emotional well being. **[1]**
+- (v) In the context of the given passage, what is the synonym of 'replenish' (para 1) ? Choose the correct option. A) scarcity · B) restore · C) reconcile · D) minimize
+    - (B) restore **[1]**
+- (vi) List two ways in which forests and rivers help mankind.
+    - give us food to eat **[½]**
+    - water to irrigate **[½]** *(Any 2 of the 5 points. Also paid: air to breathe; provides goods; health, happiness & prosperity)*
+- (vii) How can the solutions suggested in paragraph 4 be best described ? A) unrealistic · B) short term · C) practical · D) challenging
+    - (C) practical **[1]**
+- (viii) Why is it fair to say that population explosion remains one of the major reasons why natural resources are getting depleted rapidly ?
+    - limited natural resources / leads to increase in needs, exploitation of natural resources and degradation of environment / technological advancement and luxurious life styles causing global warming, ozone layer depletion, river water pollution and deforestation **[1]**
+- (ix) Complete the given sentence with an appropriate reference with respect to the following : The writer quotes the example of family awareness in order to ______ (Paragraph 6).
+    - promote or practise a sustainable lifestyle (any one) **[1]** *(Any 1 of the 3 points. Also paid: protect and conserve nature; to save nature)*
+- (x) Select the most suitable title for the above passage A) Ways to Save the Environment · B) Save Nature Save Life · C) Nature – A Pharmacy · D) Nature – A Food Factory
+    - (B) Save Nature Save Life **[1]**
+
+**Board 2023 · 1/5/1 · Q1 · 12 marks**
+
+*In short: A light expository passage in six numbered paragraphs on coffee, written against instant coffee: the plant made caffeine to keep pests away but drew human beings, the bland green bean gains its taste and aroma when heat turns its fats and carbohydrates into essential oils, and beans are ground evenly in a burr grinder for equal extraction.*
+
+- (i) Complete the sentence by choosing an appropriate option. The author complained that his friends ______. A) consumed only Flora classics. · B) were not aware of different forms of coffee. · C) were severely addicted to drinking coffee. · D) considered Coco gold as premium coffee.
+    - (B) were not aware of different forms of coffee. (paragraph 1 says that the friends do not know that coffee exists in forms other than instant coffee; option D's 'premium coffee' is said there of 'many', not of the friends; answers Q-149) **[1]**
+- (ii) Comment on the writer's reference to the unique feature of coffee plant. (paragraph 2)
+    - not only a beverage but also created a chemical that would keep pests away (any one) **[1]** *(Any 1 of the 3 points. Also paid: ended up getting humans attracted; addicted to caffeine.)*
+- (iii) List the reason why the author refers to humans as 'great threat to coffee' (sic) plants.
+    - large consumers (any one) **[1]** *(Any 1 of the 3 points. Also paid: drink coffee regularly; a stimulant)*
+- (iv) Select an option that conveys the same meaning as 'energiser' from words used in paragraph 3. A) bland · B) mature · C) antioxidant · D) stimulants
+    - (D) stimulants **[1]**
+- (v) Complete the given sentence with an appropriate inference with respect to the following : Fats and carbohydrates turn into essential oils leading to ______.
+    - taste and aroma to the coffee bean **[1]**
+- (vi) Comment on the writer's reference to the interesting phenomenon in paragraph 4.
+    - how a bland bean turns to a flavourful coffee bean. / when exposed to heat turn it to oil **[1]** *((any other relevant answer))*
+- (vii) Over extraction does not give a stronger coffee. Based on your understanding of paragraph 6, list one method to get stronger coffee.
+    - add more coffee powder **[1]**
+- (viii) The writer would not agree with the given statements based on paragraph five EXCEPT A) The burr grinder grinds coffee beans uniformly. · B) Less surface area makes extraction easier. · C) Grinding gives stronger aroma. · D) Good coffee is a mix of smaller and bigger particles.
+    - (A) The burr grinder grinds coffee beans uniformly. **[1]**
+- (ix) Why is it fair to say that the right degree of extraction of coffee is important ?
+    - under extraction will not get all the flavours / over- extraction will make coffee bitter **[1]**
+- (x) Select the most suitable title of the above passage. A) The Art of Coffee Making · B) Benefits of Consuming Coffee · C) Green Coffee – The perfect antioxidant · D) The Coffee Addict
+    - (A) The Art of Coffee Making **[1]**
+
+**Compartment 2023 · 1/C/1 · Q1 · 12 marks**
+
+*In short: An expository passage in ten numbered paragraphs on the art of conversation, a skill of elegance, nuance and creative execution that anyone can develop and master by listening attentively, asking fitting questions, showing interest and keeping eye contact.*
+
+- (i) Complete the sentence by choosing an appropriate option : The art of conversation is a skill of ______. A) uniformity and compatibility · B) friendliness and consensus · C) assertion and ease · D) sophistication and creativity
+    - (D) sophistication and creativity **[1]**
+- (ii) Comment on the writer's reference to conversation skills as something you are 'born' with.
+    - not only born with gift of gab / innate, can be developed / mastered **[1]**
+- (iii) List two reasons why people enter into conversation.
+    - pleasant engagement **[½]**
+    - meet new people **[½]** *(Any 2 of the 5 points. Also paid: find out information; enjoy social interaction; form of communication)*
+- (iv) Select the option that conveys the opposite of 'witty', as used in paragraph 3. A) educated · B) creative · C) ignorant · D) boring
+    - (C) ignorant **[1]**
+- (v) The writer would not agree with the given statements based on paragraphs 3 to 5, except A) Conversations are meant only for purposes of research. · B) It is important to be outgoing to be a good conversationist. · C) Conversational skills can be improved with regular practice. · D) Attentive listening is important only while debating.
+    - (C) Conversational skills can be improved with regular practice. **[1]**
+- (vi) According to the author, showing interest in others leads to interesting conversation. Based on your understanding of paragraphs 5 and 6, list one way how a good listener can make the other person speak more freely.
+    - ask fitting questions (any one) **[1]** *(Any 1 of the 6 points. Also paid: pay attention to the answers; showing interest encourages other to be relaxed; display attentiveness; keep good eye contact; listen actively)*
+- (vii) How can one warm up before one shares one's views ?
+    - ask open-ended questions (any one) **[1]** *(Any 1 of the 4 points. Also paid: encourage other person to elaborate; go up to someone and introduce yourself; be polite)*
+- (viii) Complete the given sentence with an appropriate inference, with respect to the following : The writer gives an example of going up to someone and introducing oneself in order to ______.
+    - put other person at ease to start a conversation (any one) **[1]** *(Any 1 of the 3 points. Also paid: be polite; start off things smoothly)*
+- (ix) How can the ways to start a conversation, as suggested in the passage, be best described ? A) challenging · B) practical · C) exhausting · D) humbling
+    - (B) practical **[1]**
+- (x) Select the most suitable title for the above passage. A) Conversation – A Challenging Pursuit · B) Conversation vs Communication · C) Effective Listening · D) Mastering the Art of Conversation
+    - (D) Mastering the Art of Conversation **[1]**
+
 **Sample paper 2026-27 · Q1 · 12 marks**
 
 *In short: A factual passage in six numbered paragraphs on the Geminids meteor shower: its source in the rocky asteroid 3200 Phaethon, the radiant in Gemini, naked-eye viewing conditions and its record since the mid-nineteenth century. Printed source line: an India Today science story dated 2025-12-13, [417 words]; no chart or table.*
@@ -379,7 +535,7 @@
 - (x) Complete the following with the most suitable option. The main idea of the passage is the ______. A) technical process of how asteroids shed cosmic debris · B) impact of light pollution on modern scientific learning · C) historical evolution of astronomy since the nineteenth century · D) scientific explanation and practical observation of Geminids
     - D. scientific explanation and practical observation of Geminids [The passage combines a scientific explanation of the origin and nature of the Geminids with practical guidance on when, where, and how to observe the meteor shower, making option D the most comprehensive representation of the main idea.] **[1]**
 
-## Question 2 · Factual passage with data (14)
+## Question 2 · Factual passage with data (20)
 
 **Board 2026 · 1/3/1 · Q2 · 10 marks**
 
@@ -683,6 +839,170 @@
     - there's a need to highlight further vocational training initiatives. **[1]** *((any other relevant point))*
 - (viii) State True or False : The title ‘Improve Your Skills, Gain Better Jobs’ is appropriate for this passage.
     - True **[1]**
+
+**Board 2023 · 1/1/1 · Q2 · 10 marks**
+
+*In short: A case-based factual passage in four numbered paragraphs on Fast-Moving Consumer Goods (FMCG), the fourth-largest sector in the Indian economy: food and beverages 19%, healthcare 31%, household and personal care 50% of the sector; urban 55% and rural 45% of the revenue share; the processed food market projected at US$ 470 billion by 2025, up from US$ 263 billion in 2019 – 20; growth of 16% in 2021, a 9-year high; real household spending projected to rise 9·1% after 2021 after a fall of 9·3% in 2020. It goes on to Government support (FDI inflows April 2000 – March 2022, the Union Budget 2022 – 23, the Production-Linked Incentive Scheme of 2021 – 22) and rising rural demand for branded products, and is followed by a pie chart (F-2023-111-01) and 'Table I.*
+
+- (i) Does the following statement agree with the information given in para 1 ? Food and beverages segment dominates the Global FMCG market and is expected to retain its dominance. Select from the following : A) True – If the statement agrees with the information · B) False – If the statement contradicts the information · C) Not Given – If there is no information on this
+    - II. False - If the statement contradicts the information **[1]**
+- (ii) What do you think gives opportunities to boost exports ?
+    - PLI scheme **[1]**
+- (iii) Select the option that displays the most likely reason for FMCG rural sector being on track. A) FMCG sector has been unable to get investments from the Government. · B) PLI schemes don't reach the rural sector. · C) Gross Merchandise Value (GMV) of the online grocery segment in India is expected to double in the next five years. · D) There is a desire to buy branded products in the villages too.
+    - (D) There is a desire to buy branded products in the villages too. **[1]**
+- (iv) Complete the sentence based on the following statement : The Indian FMCG industry grew by 16% in 2021, a 9-year high, despite nationwide lockdowns because ______.
+    - it was supported by consumption led growth and value expansion from higher product prices. **[1]**
+- (v) From the given pie chart, which segment of FMCG accounts for the maximum percentage of the sector ?
+    - household and personal care **[1]**
+- (v) Select the option that identifies the categories of food and beverages from the given table. A) 1, 3, 5, 7, 9 · B) 1, 2, 4, 6, 8 · C) 1, 2, 3, 4, 5 · D) 1, 6, 7, 8, 9
+    - (C) 1, 2, 3, 4, 5 **[1]**
+- (vi) Complete the given sentence by selecting the most appropriate option : The combination of increasing income and higher aspiration levels in the rural areas has led to ______. A) the Government taking a direct interest · B) the demand for branded products · C) price increases across product categories · D) the fall of supply in urban areas
+    - (B) the demand for branded products **[1]**
+- (vii) How is the Government trying to help Indian brands of food products in the international markets ?
+    - by giving PLI scheme **[1]**
+- (viii) Complete the given sentence by selecting the most appropriate option : The concluding paragraph of the passage makes a clear case ______. A) that the rural people also want branded products · B) that the FMCG industry will not focus on brand consciousness · C) for the role of data analytics in the FMCG industry · D) for the Government's role by providing incentives
+    - (A) that the rural people also want branded products **[1]**
+- (ix) What will be the impact of increased level of brand consciousness ?
+    - the growth of organized sector in FMCG **[1]**
+- (x) Based on the reading of the passage, correct the following statement : The urban segment contributes to about 45% of the revenue share, while the rural segment accounts for 55%.
+    - urban segment 55% **[½]**
+    - rural segment 45% **[½]**
+
+**Board 2023 · 1/2/1 · Q2 · 10 marks**
+
+*In short: A case-based factual passage, called a report in the header, in four numbered paragraphs with bold question headings, dated 'New Delhi June 20', on bird strikes: two incidents on a Sunday (a Guwahati to Delhi aircraft hit at 1600 feet and a Patna to Delhi flight), why strikes are a concern (loss of thrust when an engine ingests a bird, a cracked window or wind screen), how critical they are (smaller planes, take-off and landing) and their causes (monsoon insects, landfills and waste disposal sites).*
+
+- (i) Does the following statement agree with the information given in paragraph 1. When an airplane is hit by a bird or is suspected to have been hit, the passengers must be asked to get down at once. Select from the following : A) True : If the statement agrees with the information. · B) False : If the statement contradicts the information. · C) Not Given : If there is no information on this.
+    - Not Given: If there is no information on this. **[1]**
+- (ii) Select the option that displays the most likely reason for Bird hits. A) when the aircraft is overloaded · B) at the time of landing or taking off · C) when the crew become negligent · D) when the passengers become panicky
+    - (B) at the time of landing or taking off **[1]**
+- (iii) Complete the sentence appropriately with one word. Smaller planes are generally more ______ than the larger ones.
+    - susceptible / at risk **[1]** *((any other suitable answer))*
+- (iv) Complete the sentence by selecting the most appropriate option : When the window or the windscreen of the air plane is cracked due to a bird hit ______. A) the crew must rush to the cockpit. · B) the pilot must land at the earliest airport. · C) the pilot must inform the maintenance engineer. · D) the pilot must get instructions from the aviation wing what should do (sic) in emergency.
+    - (B) the pilot must land at the earliest airport **[1]**
+- (v) Based on the reading of the text, state a point to further the statement. Dozens of bird hits take place every day ______. A) but only a few are dangerous. · B) all of them are fatal. · C) but after every bird hit it is imperative to land the aircraft. · D) the pilot should ignore them.
+    - (A) but only a few are dangerous **[1]**
+- (vi) Complete the sentence based on the following statement : Complete attention of the crew is demanded during take off and landing. We can say this because ______.
+    - most bird strikes happen at this time (any one) **[1]** *(Any 1 of the 3 points. Also paid: may distract the pilots; these are highly critical phases of flights; (any other relevant point))*
+- (vii) Complete the sentence appropriately with one/two words. In cases where the aircraft engine infests (sic) the bird, it leads to the loss of thrust and causes problems in ______.
+    - maneuverability / the aircraft **[1]** *((any other suitable answer))*
+- (viii) Which are the areas more prone to bird hits ?
+    - landfills or waste disposal sites (any one) **[1]** *(Any 1 of the 3 points. Also paid: areas with water puddles; also happens at higher altitude)*
+- (ix) Based on the reading of the text, state a point to challenge the given statement : The area around air fields should be clear of any waste disposal sites.
+    - Note: Marks to be awarded if student has picked any answer from the passage. **[1]**
+- (x) Look at the graph. It shows that between 2016 and 2021, whereas air flights have come down, the bird-hits have gone up. This implies that the incidence of bird hits has ______. A) decreased · B) increased · C) remained constant · D) been alarming
+    - (B) increased / (D) been alarming **[1]**
+- (x) In order to save the lives of the passengers the pilots should A) be instructed not to cruise at high altitudes. · B) should (sic) not rotate engines. · C) not permit the passengers to open windows. · D) vigilance should be beefed up. (sic)
+    - (A) be instructed not to cruise at high altitudes. (paragraph 4 calls the hits at higher altitudes more dangerous than the low-altitude ones) **[1]**
+
+**Board 2023 · 1/3/1 · Q2 · 10 marks**
+
+*In short: A case-based factual passage in eight numbered paragraphs on educational technology (EdTech) in India: the market expected to grow 3·7 times in the next five years; a 2019 – 2020 report giving 22·3 percent of schools with an internet connection and 61 percent without computers; the internet rate estimated above 55 percent by the end of 2025; Budget 2021 – 22 giving Rs 93,224·31 crore to the Ministry of Education, over Rs 8,100 crore more than the revised estimates, and Rs 38,350·65 crore to the Department of Higher Education. It goes on to rural India, teachers' and students' use of apps, animation and games, and jobs for educators and technical teams, and is followed by a bar graph (F-2023-131-01) and 'TABLE I.*
+
+- (i) Does the following statement agree with the information given in para 1 ? Education technology is the practice of introducing information and communication technology tools into the classroom. Select from the following : A) True – If the statement agrees with the information · B) False – If the statement contradicts the information · C) Not Given – If there is no information on this
+    - True **[1]**
+- (ii) What are the two essentials for digitisation of education ?
+    - computer / computer hardware / computer software (any one); internet (any two) **[1]** *(Any 2 of the 3 points. Also paid: budget allocation)*
+- (iii) Select the option which displays that use of technology in education in rural India is one of the biggest boons of recent times. A) Frees up the teacher to be able to concentrate on farming. · B) Teachers can enhance their teaching ability and provide more value to the students. · C) It understands what is needed and technology is subsequently developed effectively. · D) Simplifies assignment management with user-friendly methods.
+    - (B) Teachers can enhance their teaching ability and provide more value to the students. **[1]**
+- (iv) Complete the sentence based on the following statement : The role of EdTech is more critical now ______.
+    - than ever in addressing educational disparity **[1]**
+- (v) The word 'critical' in para 6 most nearly means A) difficult · B) crucial · C) complementary · D) causative
+    - (B) crucial **[1]**
+- (vi) Complete the given sentence by selecting the most appropriate option : Technology in education works for the betterment of many sectors such as ______. A) farmers, educators and businessmen · B) educating learners, job opportunities for educators and technical teams · C) doctors, engineers and technocrats · D) banking, construction workers and software technicians
+    - (B) educating learners, job opportunities for educators and technical teams **[1]**
+- (vii) Digital education will become a top priority for the government because ______.
+    - it will impact the country's development **[1]**
+- (viii) Complete the given sentence by selecting the most appropriate option : The concluding sentence of the passage makes a clear case that ______. A) the growth of educational technology and online education will take some time · B) nobody imagined a growth as exponential as in the last two years · C) development of EdTech will work for the betterment of many other sectors as well · D) the private sector has to play a decisive role
+    - (C) development of EdTech will work for the betterment of many other sectors as well **[1]**
+- (ix) Based on the graph, state the items which have the highest percentage of technology used by students of grades 9 – 12 and by students of grades 3 – 5.
+    - 9-12 create presentations (agrees with the graph: the tallest Grade 9 – 12 bar stands over 'Create Presentation') **[½]**
+    - 3-5 educational games (agrees with the graph: the tallest Grade 3 – 5 bar stands over 'Educational Games') **[½]**
+- (ix) Complete the sentence approximately in two-three words. With the help of technology, students enjoy ______.
+    - interactive learning experience / through games **[1]**
+- (x) Based on the reading of the passage, state a point to challenge the given statement : India's EdTech market size is expected to double in the next five years.
+    - India's EdTech market size is expected to increase 3.7 times in the next five years. **[1]**
+
+**Board 2023 · 1/4/1 · Q2 · 10 marks**
+
+*In short: A case-based factual passage in four numbered paragraphs on what affects job performance: competition between companies, internal and external factors, salary and motivation, and a survey of workers of 18 – 30 and 45 – 60 years on ten factors, in six of which the younger group is more affected and in two of which (team spirit and work environment) both are equally influenced.*
+
+- (i) Does the following statement agree with the information given in para 1 ? When the company has a lot of competitors, it tries to invent the most efficient technology to stay ahead. Select from the following : A) True – If the statement agrees with the information · B) False – If the statement contradicts the information · C) Not Given – If there is no information on this
+    - Not Given - If there is no information on this (paragraph 1 speaks of competition and of motivating employees, and names no technology) **[1]**
+- (ii) Why do you think the companies demand exemplary performance from their employees ? Support your answer with reference to the passage.
+    - to be better than their competitors (any one) **[1]** *(Any 1 of the 2 points. Also paid: because there is competition among enterprises)*
+- (iii) Select the option that displays the most likely reason for employees to perform better. A) companies demand an outstanding performance · B) if the company grows, their growth is assured · C) when there are chances to get financial gratification · D) to drive the company towards long-term goals
+    - (C) when there are chances to get financial gratification **[1]**
+- (iv) Select two factors that display that work performance of both the categories of workers remains the same.
+    - team spirit (agrees with paragraph 3 and the graph) **[½]**
+    - work environment (agrees with paragraph 3 and the graph) **[½]**
+- (v) Based on the bar graph, complete the following statement : The 18 – 30 age group is shown to be more affected than the 45 – 60 age group in most factors. We can say this because ______.
+    - they are more affected in 6 out of 10 factors surveyed (any one) **[1]** *(Any 1 of the 3 points. Also paid: they are scoring higher in most factors; they are scoring higher in the following factors -chance for personal development, relaxed work environment, promotion aspects, job security, monetary benefits (any two to be mentioned))*
+- (v) How does salary increase impact employees ?
+    - motivated to stay longer / more productivity / perform better **[1]**
+- (vi) Complete the given sentence by selecting the most appropriate option : Loyalty as an attribute is there in employees who are A) senior · B) healthy · C) motivated · D) happy
+    - (D) happy **[1]**
+- (vii) The 45 – 60 age group workers are motivated by ______.
+    - respect from colleagues **[1]**
+- (viii) Based on the reading of the passage, state a point to challenge the given statement. Increase in salary is the only motivation for better job performance.
+    - There are numerous factors affecting job performance. (any one) **[1]** *(Any 1 of the 4 points. Also paid: One possible method to increase motivation is the salary.; Factors besides the salary which affect the work performance of the two different age groups are interesting.; The graph shows there are other factors affecting job performance.; (accept any other relevant answer))*
+- (ix) Complete the sentence. The internal factors affecting work performance are ______.
+    - Team spirit **[½]**
+    - competent boss **[½]** *(Any 2 of the 4 points. Also paid: respect from colleagues; job satisfaction)*
+- (x) Complete the given sentence by selecting the most appropriate option : The concluding sentence of the passage makes a clear case for ______ by listing it as a core component of steering the company towards long-term goals. A) collaboration · B) flexibility · C) happiness · D) adaptability
+    - (C) happiness **[1]**
+
+**Board 2023 · 1/5/1 · Q2 · 10 marks**
+
+*In short: A factual passage in eight numbered paragraphs, opening with the word 'News', on teenagers giving up print for digital media: less than 20 percent read a book, magazine or newspaper daily for pleasure and more than 80 percent use social media every day; a study of about 50,000 eighth, tenth and twelfth grade students a year, 1976 to 2016, more than 1 million teenagers; internet use from one to two hours a day among twelfth-graders from 2006 to 2016, up 75 percent for tenth-graders and 68 percent for eighth-graders; six, five and four hours a day on three digital activities; newspaper reading from 33 percent to 2 percent among tenth-graders and a book or magazine from 60 percent to 16 percent among twelfth-graders.*
+
+- (i) Does the following statement agree with the information given in paragraph 1 ? The writer believes that very few teens indulge in reading as a pleasurable activity. Select from the following : A) True : if the statement agrees with the information. · B) False : if the statement contradicts the information. · C) Not given : if there is no information on this.
+    - True **[1]**
+- (ii) Select the option that displays the most likely reason for this research. In order to find out ...... A) reading choices of teenagers. · B) digital competency of teenagers. · C) speed of reading text. · D) the decline of time spent on traditional media.
+    - (D) the decline of time spent on traditional media. **[1]**
+- (iii) Complete the statement based on the following statement : Traditional media has been replaced by digital media, we can say this because ______.
+    - time on digital media has displaced time once spent on reading or watching TV. **[1]**
+- (iv) Do you think that the researchers of study added tenth and eighth graders to the survey deliberately ? Support your answer with reference to the text.
+    - Yes, because 75% of 10th graders and 68% of 8th graders spent their leisure time in the use of digital media (any one) **[1]** *(Any 1 of the 3 points. Also paid: decline in reading print media was specially steep; to widen the scope of research)*
+- (v) Complete the given sentence by selecting the most appropriate option : The concluding sentence of the text makes a clear case for ______ by listing it as a core competency for analysis and application. A) following social media · B) reading long texts · C) building focus and concentration · D) developing constructive habits
+    - (B) reading long texts / (C) building focus and concentration (any one) **[1]**
+- (vi) Complete the given sentence by selecting the most appropriate option : The digital activities that the twelfth-graders indulge in are ______. A) texting, gaming, television · B) texting, gaming, social media · C) newspaper, books, magazine · D) television, books, gaming
+    - (B) texting, gaming, social media **[1]**
+- (vii) Complete the sentence appropriately with one/two words : Teens today hardly read print media for ______.
+    - pleasure **[1]**
+- (viii) Based on the reading of the text, state a point to challenge the given statement : "Time on digital media has displaced time once spent enjoying a book or watching T.V."
+    - time reduced but not completely displaced **[1]** *((any other relevant answer to be accepted))*
+- (ix) What does the author mean by 'degrading the time' in para 6 ? A) spending less time · B) waste of time · C) consuming more time · D) saving time
+    - (A) spending less time / (B) waste of time **[1]**
+- (x) As per Fig. 1, the percentage of people above 50 yrs is ______ the percentage of teenagers using social media. A) greater than · B) less than · C) equal to · D) negligible to
+    - (B) less than **[1]**
+- (x) The decline in reading print media was especially steep. What does 'steep' mean in the above sentence ? A) slow · B) sharp · C) steady · D) gradual
+    - (B) sharp **[1]**
+
+**Compartment 2023 · 1/C/1 · Q2 · 10 marks**
+
+*In short: A case-based factual passage in four numbered paragraphs on travel: a survey conducted in 2021 finds that travel takes up 25 – 30% of the annual budget of a family, that money goes on experiences rather than consumables, and that the reasons to travel differ by age (18 – 30 fun, adventure and risks; 30 – 40 fun with education; 40 – 50 to expand their minds and have a break; 60 and above the 'NOW travellers'; 50 – 60 the best of both worlds).*
+
+- (i) Does the following statement agree with the information given in paragraph 1 ? 25 – 30% of people have adopted a long term travel lifestyle and have accordingly prioritised their budgets. Select from the following : A) True – If the statement agrees with the information. · B) False – If the statement contradicts the information. · C) Not Given – If there is no information on this.
+    - II. False- If the statement contradicts the information. **[1]**
+- (ii) Do you think the researchers of the survey aimed to popularise a particular type of tourism? Support your answer with reference to the text.
+    - No, changing trends / different kinds of tourisms – for relaxation / new cultures / foreign food / incredible landscapes / medical tourism / pleasure travel / medical purposes **[1]** *((any other relevant point))*
+- (iii) Select the option that displays the most likely reason for people to make travel budgets. A) In order to gain relief from work pressure. · B) Learn about new people and their language. · C) Buy the latest designs in the market. · D) Undertake journeys that give relaxation, adventure, or knowledge.
+    - (D) Undertake journeys that give relaxation, adventure, or knowledge. **[1]**
+- (iv) Complete the sentence based on the following statement : Travel today, underlines an ethos, a culture, a Pandora's box full of surprises. We can say this because ______.
+    - it is trending to spend on experiences. (any one) **[1]** *(Any 1 of the 2 points. Also paid: people travel for visiting a new place / relaxation / new cultures / foreign food / incredible landscapes / medical tourism / pleasure travel; (any other relevant point))*
+- (v) Select the option from the table that displays the most popular reason for travelling for the 30 – 50 year-olds.
+    - relaxation **[1]**
+- (vi) Complete the given sentence by selecting the most appropriate option : The 2021 survey aims to identify A) the most popular tourist travel destination. · B) the age group that travels the most. · C) the different reasons why people travel. · D) the challenges of the travel tourism industry.
+    - (C) the different reasons why people travel. **[1]**
+- (vii) The reasons why people travel led to individual responses. List one way in which 18 – 30 year-olds satisfy their yearning for adventure.
+    - taking on risks (any one) **[1]** *(Any 1 of the 3 points. Also paid: challenges; adventurous activities; (any other relevant point))*
+- (viii) Complete the given sentence by selecting the most appropriate option : The concluding sentence of the text makes a clear case for ______ by listing it as the underlying feature of all forms of travel. A) competency · B) universality · C) expenditure · D) acceptability
+    - (B) universality (the concluding sentence of paragraph 4 names none of the four options; answers Q-157) **[1]**
+- (ix) Complete the sentence appropriately with one/two words : In the context of 'Education' in the given table, the ______ year-olds are least interested in it.
+    - above 50 (the table's 'Above 50' row has the lowest figure of the Education column, 10) **[1]**
+- (x) Based on the reading of the text, state a point to challenge the given statement. People feel they can travel whenever they want, at any time in their lives.
+    - NOW travellers feel: they might drop dead the day before they retire (any one) ('NOW travellers feel' stands on a line of its own above the points) **[1]** *(Any 1 of the 3 points. Also paid: too old and unfit to travel; unfit to take on physical challenges)*
 
 **Sample paper 2026-27 · Q2 · 10 marks**
 

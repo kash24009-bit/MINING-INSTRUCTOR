@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Chapter 5 · Indigo · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 9 · Flamingo prose extract (3)
+## Question 9 · Flamingo prose extract (4)
 
 **Board 2024 · 1/1/1 · Q9(B) · 6 marks**
 
@@ -55,7 +55,24 @@
 - (vi) What do we infer about the attitude of planters towards sharecroppers ?
     - condescending / authoritative / domineering / looked down upon them **[1]**
 
-## Question 10 · Short answers, Flamingo (16)
+**Compartment 2023 · 1/C/1 · Q9(A) · 6 marks**
+
+*In short: Extract from Indigo: the December 1916 annual convention of the Indian National Congress party in Lucknow, with 2,301 delegates and many visitors. Gandhi recounts how a peasant, poor and emaciated, came up to him, said that he was Raj Kumar Shukla from Champaran, and asked him to come to his district.*
+
+- (i) Which of the following do you infer from the last sentence ? A) Champaran was a major city. · B) Champaran was a popular destination. · C) He wanted the Indian National Congress to be in Champaran. · D) There was a problem in Champaran which needed Gandhi's attention.
+    - (D) There was a problem in Champaran which needed Gandhi's attention. **[1]**
+- (ii) Select a suitable word from the extract to complete the following analogy. adventurous : risk-taking :: starved : ______
+    - emaciated **[1]**
+- (iii) On the basis of the extract, choose the correct option with reference to I and II I. Raj Kumar Shukla met Gandhi during the proceedings of the annual convention of Indian National Congress.; II. Raj Kumar Shukla was a lawyer from Champaran. A) I is true but II is false. · B) II is true but I is false. · C) Both I and II are true. · D) Both I and II are false.
+    - (A) I is true but II is false. **[1]**
+- (iv) The purpose of Raj Kumar Shukla's visit was to ______.
+    - take Gandhi to Champaran **[1]** *((any other suitable answer))*
+- (v) Rewrite the sentence by replacing the underlined phrase with its inference. A peasant came up to me looking like any other peasant. (underlined: looking like any other peasant)
+    - who looked poor / starved / emaciated **[1]** *((any other suitable point))*
+- (vi) Answer in one word. Gandhi met Shukla in ______.
+    - Lucknow **[1]**
+
+## Question 10 · Short answers, Flamingo (18)
 
 **Board 2026 · 1/1/2 · Q10(ii) · 2 marks**
 
@@ -173,7 +190,21 @@ Why did Gandhiji visit Muzaffarpur on his way to Champaran ? Who received him th
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 12 · Long answer, Flamingo (15)
+**Board 2023 · 1/3/1 · Q10(a) · 2 marks**
+
+Why did Gandhi agree to a settlement of twenty-five percent refund to the peasants ? (Indigo)
+
+- Content: money was not important (any one) **[1]** *(Any 1 of the 3 points. Also paid: the British were surrendering their prestige; to break the deadlock; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/5/1 · Q10(a) · 2 marks**
+
+What does Gandhi refer to as 'conflict of duties' ?
+
+- Content: not to set a bad example as a lawbreaker, on the other hand to render humanitarian and national service (any one) **[1]** *(Any 1 of the 2 points. Also paid: listen to the voice of conscience)*
+- EXPRESSION **[1]**
+
+## Question 12 · Long answer, Flamingo (18)
 
 **Board 2026 · 1/5/1 · Q12(B) · 5 marks** · with Aunt Jennifer's Tigers
 
@@ -408,6 +439,51 @@ Where the peasants are so crushed and fear-stricken, law courts are useless. The
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
 
+**Board 2023 · 1/1/2 · Q12(A) · 5 marks**
+
+"Civil disobedience had triumphed for the first time in modern India." When and how did it happen ?
+
+- When: Gandhi summoned to court for defying order to leave Motihari
+- How: spontaneous demonstration by peasants to support Gandhi
+- How: liberated from fear of British
+- How: officials felt powerless without Gandhi's cooperation
+- How: government baffled
+- How: Gandhi's refusal to furnish bail
+- How: judgment postponed
+- How: lawyers made to realize their prime duty to help peasants
+- How: ready to follow Gandhi to prison
+- How: case was dropped
+- Total 5 [] **[5]**
+
+**Board 2023 · 1/2/1 · Q12(A) · 5 marks** · with Lost Spring
+
+'Last Spring' (sic) and 'Indigo' bring out how the common man is a victim of exploitation. Explain.
+
+- both lessons depict how the common man is oppressed due to lack of awareness, education, empowerment and money
+- Lost Spring: plight of skilled and unskilled workers
+- Lost Spring: basic needs are neglected
+- Lost Spring: miserable living and working conditions
+- Lost Spring: caught in a vicious circle
+- Lost Spring: oppressed by people in power (any two)
+- Indigo: plight of sharecroppers
+- Indigo: oppressed by British landlords
+- Indigo: forced to pay compensation to be free from the long term contract
+- Indigo: huge fees to the lawyers (any two)
+- CONTENT **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Board 2023 · 1/4/1 · Q12(A) · 5 marks**
+
+Why is the Champaran episode considered as the beginning of the Indian struggle for independence ? (Indigo)
+
+- triumph of Civil Disobedience
+- peasants found freedom from fear / learnt courage
+- made the British realize they were not above law (any three) *(Any 3 of the 6 points. Also paid: united people -lawyers and peasants; made common people understand that they had rights and defenders; taught self reliance)*
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
 **Sample paper 2026-27 · Q12(B) · 5 marks** · with Poets and Pancakes
 
 Indigo and Poets and Pancakes present power operating in very different contexts. Gandhi's actions in Champaran and the ironic portrayal of Gemini Studios bring out ways in which authority is questioned in these texts. Discuss.
@@ -417,4 +493,22 @@ Indigo and Poets and Pancakes present power operating in very different contexts
 - In Poets and Pancakes, authority within Gemini Studios operates through hierarchy, status, and insecurity rather than force. Figures like the Legal Adviser, whose influence far exceeds his actual contribution, reflect hollow authority sustained by fear and pretence. The author's ironic tone exposes these power structures by subtly mocking their self-importance.
 - Together, the texts reveal that authority can be challenged either through ethical resistance or by exposing its emptiness, depending on the context.
 - Total 5 **[5]**
+
+## Question 13 · Long answer, Vistas (1)
+
+**Board 2023 · 1/1/1 · Q13(A) · 5 marks**
+
+"Civil disobedience had triumphed for the first time in modern India." When and how did it happen ?
+
+- When: Gandhi summoned to court for defying order to leave Motihari
+- How: spontaneous demonstration by peasants to support Gandhi
+- How: liberated from fear of British
+- How: officials felt powerless without Gandhi's cooperation
+- How: government baffled
+- How: Gandhi's refusal to furnish bail
+- How: judgment postponed
+- How: lawyers made to realize their prime duty to help peasants
+- How: ready to follow Gandhi to prison
+- How: case was dropped
+- Total 5 [] **[5]**
 

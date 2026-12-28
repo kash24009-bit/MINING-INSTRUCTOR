@@ -1,8 +1,8 @@
 # English Core (301) · Vistas · Chapter 6 · Memories of Childhood · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 8 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 8 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 8 · Vistas extract (4)
+## Question 8 · Vistas extract (6)
 
 **Compartment 2026 · 1/7/1 · Q8(A) · 4 marks**
 
@@ -43,6 +43,32 @@
 - (iv) State whether the statement given below is True or False : The speaker hoodwinked the people looking for her.
     - False **[1]**
 
+**Board 2023 · 1/1/1 · Q8(A) · 4 marks**
+
+*In short: Extract from Memories of Childhood, We Too are Human Beings: an elder brother's advice in direct speech, that people born into their community are given no honour, dignity or respect. Study and progress can throw off these indignities, so she should work hard and stay ahead in her lessons.*
+
+- (i) Who is the speaker ? Who is he speaking to ? A) Appa; Bama · B) Bama; Amma · C) Bama; The Zamindar · D) Annan; Bama
+    - (D) Annan; Bama **[1]**
+- (ii) Select the option that best describes the speaker in the above extract : I. marginalized; II. practical; III. idealistic; IV. curious; V. aggressive. Select the most appropriate option : A) I and II · B) III and IV · C) II and IV · D) IV and V
+    - (A) I and II **[1]**
+- (iii) Complete the following statement with reference to the community : The treatment meted out to the community was ______.
+    - prejudiced / biased / suppressive/ unjust / unfair / discriminated **[1]** *(Any other relevant answer)*
+- (iv) Which of the following summarizes the author's opinion about study ? A) Childhood should be spent in experiential learning. · B) Studying is better than playing. · C) Studying is essential to the nation's development. · D) Studying leads to social reforms and progress.
+    - (D) Studying leads to social reforms and progress. **[1]**
+
+**Board 2023 · 1/5/1 · Q8(B) · 4 marks**
+
+*In short: Extract from We Too are Human Beings, in Memories of Childhood: in the third class Bama has not yet heard people speak openly of untouchability, though she has already felt its humiliation. She tells how the ten-minute walk home from school takes her half an hour to an hour, as she stops for the sights of the streets, shops and bazaar.*
+
+- (i) The narrator was humiliated because ______.
+    - she was born in a community that was treated as untouchable / victim of caste discrimination **[1]** *((any other relevant point))*
+- (ii) The narrator 'dawdled along' as she ______. A) enjoyed looking at the various sights · B) was getting late for school · C) she didn't like going home · D) she enjoyed haggling and shopping
+    - (A) enjoyed looking at the various sights **[1]**
+- (iii) On the basis of the extract, choose the correct option with reference to the two statements given below : (I) The distance from school to home was very short.; (II) She was feeling upset and so dawdling (sic) her way home. A) (I) can be inferred from the extract but (II) cannot · B) (II) can be inferred from the extract but (I) cannot · C) Both (I) and (II) cannot be inferred from the extract · D) Both (I) and (II) can be inferred from the extract
+    - (A) (I) can be inferred from the extract but (II) cannot **[1]**
+- (iv) The word 'novelties' in the passage most nearly means A) colourful trinkets · B) wooden toys · C) unique and interesting items · D) expensive souvenirs
+    - (C) unique and interesting items **[1]**
+
 **Sample paper 2026-27 · Q8(B) · 4 marks**
 
 *In short: Extract from Memories of Childhood II: Annan's advice to the narrator to study hard to overcome the indignities of caste, near the end of the account.*
@@ -56,7 +82,7 @@
 - (iv) List any one way how Annan's advice, "Work hard and learn," contributes to his characterisation in this extract.
     - It portrays Annan as a visionary and compassionate guide who believes in education as a means of empowerment and social equality. **[1]**
 
-## Question 11 · Short answers, Vistas (14)
+## Question 11 · Short answers, Vistas (21)
 
 **Board 2026 · 1/3/1 · Q11(iii) · 2 marks**
 
@@ -166,7 +192,57 @@ What idea do you form about the author’s friend Judewin from her comment about
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-## Question 13 · Long answer, Vistas (9)
+**Board 2023 · 1/2/2 · Q11(c) · 2 marks**
+
+What did Judewin tell the narrator ? What was the effect ?
+
+- Content: ½: Information by Judewin: told the narrator about the decision to cut her long, heavy hair (any one) **[½]** *(Any 1 of the 2 points. Also paid: would have to submit as they were stronger)*
+- Content: ½: effects: Zitkala decided not to submit (give in) but to oppose (any one) **[½]** *(Any 1 of the 4 points. Also paid: hid herself in a room; crawled under a bed; huddled herself in a dark corner)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/3 · Q11(a) · 2 marks**
+
+How did Zitkala-Sa try to save her long hair ?
+
+- Content: decided to resist and struggle first (any one) **[1]** *(Any 1 of the 5 points. Also paid: disappeared quietly / unnoticed; crawled under the bed to hide; kicked, screamed and scratched wildly when caught; shook her head till she felt the blades of the scissor; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/1 · Q11(c) · 2 marks**
+
+What does Zitkala-Sa mean by "eating by formula" ?
+
+- Content: eating in accordance with the ringing of bell / as per rules/ in a regimental manner (any one) **[1]** *(Any 1 of the 2 points. Also paid: first bell – pulling out the chair from under the table, second bell – to sit on the chair, third bell – started eating; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/3/3 · Q11(a) · 2 marks**
+
+What warning did Judewin give to Zitkala-Sa ?
+
+- Content: Judewin warned her that they would cut their girl's long hair; that they had to submit as the authorities were strong **[1]** *((any other relevant point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/1 · Q11(b) · 2 marks**
+
+How was Zitkala different from Judewin ?
+
+- Content: Zitkala protested (any one) **[1]** *(Any 1 of the 5 points. Also paid: did not accept the dominance; decided not to submit; decided to struggle; Judewin gave up without a fight; (any other suitable point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/2 · Q11(b) · 2 marks**
+
+Zitkala-Sa had heard from her mother that only unskilled warriors who were captured, had their hair shingled by the enemy. Why ?
+
+- Content: cutting of hair not accepted in their culture (any one) **[1]** *(Any 1 of the 4 points. Also paid: symbolizes embarrassment / shame; so that she does not cut her hair; so that she knows about her culture; (any other suitable point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/3 · Q11(b) · 2 marks**
+
+Why did Zitkala-Sa resist the shingling of her hair ?
+
+- Content: heard from her mother that in their culture unskilled warriors / cowards had their hair cut or shingled (any one) **[1]** *(Any 1 of the 2 points. Also paid: she did not want to submit without protesting / struggling first; (any other suitable point))*
+- EXPRESSION **[1]**
+
+## Question 13 · Long answer, Vistas (11)
 
 **Board 2026 · 1/5/1 · Q13(B) · 5 marks**
 
@@ -295,4 +371,34 @@ In the two stories of Bama and Zitkala-Sa in the lesson of "Memories of Childhoo
 - FLUENCY – 1 **[1]**
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
+
+**Board 2023 · 1/2/1 · Q13(B) · 5 marks**
+
+Both Bama and Zitkala-Sa were from marginalised communities. They challenged the system to bring dignity into their lives. Justify.
+
+- Exploitation for being from marginalized communities: Both Bama and Zitkala-Sa had a traumatic childhood
+- Exploitation for being from marginalized communities: were made to realize about their caste/colour through discriminatory attitude
+- Exploitation for being from marginalized communities: their childhood experience scarred them for life
+- How they challenged: rebelled and were determined to fight against (examples for both from text)
+- How they challenged: Both worked hard to come at par with others
+- How they challenged: they grew up to become accomplished writers
+- How they challenged: through their work they challenged the system
+- CONTENT: [] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
+
+**Board 2023 · 1/4/1 · Q13(B) · 5 marks**
+
+Bama and Zitkala-Sa, though victims of a system that crushes their aspirations, are determined to break out. Comment.
+
+- Victims of discrimination: faced humiliation / trauma in childhood
+- Victims of discrimination: Zitakala-Sa because of background / colour
+- Victims of discrimination: Bama because of her caste (to be illustrated with suitable examples)
+- Determined to breakout: both rebelled / worked hard / took a stand (cite example)
+- Determined to breakout: realized importance of education and became successful writers
+- Determined to breakout: challenged the system through their work
+- Determined to breakout: brought dignity to their lives and their communities
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

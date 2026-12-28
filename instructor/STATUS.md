@@ -46,7 +46,7 @@ Vault read: `CHE-VAULT-B07-20261228-1407-25952r.json` on branch `claude/project-
 <!-- INVENTORY END -->
 
 ## WHERE IT STANDS (Sat 26 Dec 2026, after the lanes were closed)
-- **Packs and Banks:** all 37 chapters of Physics, Chemistry and Maths, ten PE units, 19 English chapters with reading and writing. In `packs/`. What is said further down about "six built on 11 Dec" is history.
+- **Packs and Banks:** all 37 chapters of Physics, Chemistry and Maths, ten PE units, 19 English chapters with reading and writing. In `packs/`. English built again on 29 December: its Banks hold 2023, its Packs still count 2024 to 2026 (`instructor/orders/2026-12-28 PACKS, 2022 is in.md`). What is said further down about "six built on 11 Dec" is history.
 - **Open:** four jobs, `instructor/orders/2026-12-26 ONE DESK, what is left.md`. No prediction paper of Physics, Chemistry or Maths is cleared yet.
 - **Sessions:** one at a time, no wake-ups (MI-00 D19).
 

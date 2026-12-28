@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 7 · The Interview · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
+*Built by the Mining Instructor on 2026-12-29; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Extracts and passages are kept only in short: read them in the book.*
 
 ## Priorities
 
@@ -186,8 +186,7 @@
     - Compartment 2024 · 1/S/1 · Q10(v): Explain the meaning of the word ‘Interview’ as signified in the lesson. (The Interview)
     - Compartment 2024 · 1/S/2 · Q10(v): What are some of the positive views on Interviews ? (The Interview)
 5. **Model question** · Board 2026 · 1/5/1 · Q10(iv) [2]: Despite criticism, why does the author suggest that interviews remain important in journalism ? (The Interview)
-    - Content: offer insights into a person's thoughts, motivations and character traits / give most vivid impressions of people through interviews / a vital method to gain first-hand information / source of truth / a serviceable medium of communication **[1]**
-    - Expression **[1]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** Two points share the one content mark when the positive views are asked (2024 compartment, paper 1S2).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 3 years. A probability, never a promise.
 
@@ -201,8 +200,7 @@
     - Board 2026 · 1/5/2 · Q10(iv): What type of style did Umberto Eco use for his writing ? (The Interview)
     - Board 2025 · 1/4/1 · Q10(iv): How did Umberto Eco display his innovative style in the presentation of his dissertation ? (The Interview)
 5. **Model question** · Board 2026 · 1/5/2 · Q10(iv) [2]: What type of style did Umberto Eco use for his writing ? (The Interview)
-    - Content: narrative style / informal approach / playful and personal style **[1]**
-    - Expression **[1]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 3 years. A probability, never a promise.
 

@@ -1,8 +1,8 @@
 # English Core (301) · Vistas · Chapter 1 · The Third Level · Chapter Bank
 
-*Every free board question of 2024 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 8 · Vistas extract (2)
+## Question 8 · Vistas extract (6)
 
 **Board 2026 · 1/5/1 · Q8(A) · 4 marks**
 
@@ -30,7 +30,59 @@
 - (iv) Give one reason why the writing style of the extract can be called autobiographical.
     - The writer uses personal pronoun i.e. 'I' and connects the narration to his personal life. (his plans with Louisa, his wife) **[1]**
 
-## Question 11 · Short answers, Vistas (26)
+**Board 2023 · 1/2/1 · Q8(A) · 4 marks**
+
+*In short: Extract from The Third Level: Charley, the narrator, has enough money for two coach tickets, one way, but the clerk stares at him and says that it is not money. The clerk warns him not to try to cheat and glances at the cash drawer, where the money is old-style bills, bigger and different looking.*
+
+- (i) Why did Charley ask for two tickets ?
+    - wanted to take his wife (Louisa) with him **[1]**
+- (ii) Complete the sentence by choosing the correct option : When Charley offered money to the booking clerk, the latter stared at Charley because the booking clerk A) thought it wasn't money . · B) did not trust Charley. · C) thought Charley was trying to tease him. · D) thought that Charley had given him less money.
+    - (A) thought it wasn't money. **[1]**
+- (iii) Select the option that best describes Charley in this extract. He is A) a cheat · B) gullible · C) an opportunist · D) an escapist
+    - (D) an escapist **[1]**
+- (iv) 'If you're trying to skin me' suggests ______.
+    - to cheat / dupe / fleece / make fool of **[1]** *((any other relevant point))*
+
+**Board 2023 · 1/4/1 · Q8(A) · 4 marks**
+
+*In short: Extract from The Third Level: Sam's letter to Charley, dated July 18, 1894 from 941 Willard Street, Galesburg, Illinois, saying that he has found the third level and has been there for two weeks. He describes a neighbour's piano and singing on the porch and urges Charley and Louisa to keep looking till they find it.*
+
+- (i) What was the feeling of Sam as conveyed in the letter ? Choose the appropropriate (sic) option in the context of the extract. A) surprise · B) doubt · C) excitement · D) anger
+    - (C) excitement **[1]**
+- (ii) What was Sam Weiner's reaction when Charley told him about the third level ? A) dismissal · B) acceptance · C) wonderstruck · D) puzzled
+    - (B) acceptance **[1]**
+- (iii) The phrase 'Charley, it's true' in the context of the extract implies which of the given options ? I. Sam is relaxed; II. Charley had migrated with Louisa; III. The existence of the third level; IV. Sam had met Charley's grandfather. Choose the most appropriate option : A) I and II · B) II and IV · C) I and III · D) IV only
+    - (C) I and III **[1]**
+- (iv) Sam wrote the letter to Charley in order to ______.
+    - motivate him to keep looking for the third level till he found it / confirm the existence of the third level / invite him to Galesburg **[1]** *((any other relevant point))*
+
+**Board 2023 · 1/5/1 · Q8(A) · 4 marks**
+
+*In short: He turns to the ticket windows, sure that from this third level at Grand Central he can take Louisa to Galesburg, Illinois, in 1894.*
+
+- (i) The newspaper that covered the lead story about President Cleveland was A) The Pioneer · B) The New York Times · C) The World · D) The Times
+    - (C) The World **[1]**
+- (ii) The narrator wanted to buy tickets to ______.
+    - Galesburg **[1]**
+- (iii) Which of the following in the extract most nearly means the opposite of 'stare' ? A) glance · B) peek · C) ignore · D) examine
+    - (A) glance **[1]**
+- (iv) Charley wanted two tickets because he wanted to go with A) Sam · B) Cleveland · C) Louisa · D) the Psychiatrist
+    - (C) Louisa **[1]**
+
+**Compartment 2023 · 1/C/1 · Q8(A) · 4 marks**
+
+*In short: Extract from The Third Level: to make sure of where he is, the narrator walks over to a newsboy and glances at a copy of The World, a paper not published for years, with a lead story about President Cleveland.*
+
+- (i) Answer in one word : The World is the name of a ______ that the narrator glanced at.
+    - Newspaper / paper **[1]**
+- (ii) Complete the sentence : The significance of the year 1894 was ______.
+    - that it was- the year printed on the newspaper (any one) **[1]** *(Any 1 of the 5 points. Also paid: the year he had travelled to, at the Third Level; a peaceful era; the time prior to World War I; a confirmation of the time mentioned; (any other suitable answer))*
+- (iii) The phrase 'Lead Story' means A) story about VIPs · B) story about the President · C) news given greatest prominence · D) news read by a prominent actor
+    - (C) news given greatest prominence **[1]**
+- (iv) Identify the textual clue that allows the reader to infer that the author had reached the third level. (Clue : a line)
+    - …it was printed June 11, 1894 / …The World hasn't been published for years **[1]**
+
+## Question 11 · Short answers, Vistas (34)
 
 **Board 2026 · 1/3/1 · Q11(i) · 2 marks**
 
@@ -212,13 +264,70 @@ My stamp collecting, for example, that's a temporary refuge from reality. (The T
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
+**Board 2023 · 1/1/1 · Q11(c) · 2 marks**
+
+What did Charley find in his collection of first day covers ?
+
+- Content: found one first day cover that shouldn't have been there (any one) **[1]** *(Any 1 of the 3 points. Also paid: a letter inside instead of blank paper; mailed to his grandfather; contained note from Sam to Charley)*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/1/2 · Q11(b) · 2 marks**
+
+Why did Charley buy old-style currency ?
+
+- Content: could not purchase tickets for Galesburg with modern currency / wanted to go to Galesburg with his wife in the pre war days **[1]**
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/1/3 · Q11(b) · 2 marks**
+
+Do you think that the third level was a medium of escape ? Why / Why not ?
+
+- Content: YES – waking dream wish fulfillment / an escape from modern world of fear, war, insecurity (any one) **[1]** *(Any 1 of the 2 points. Also paid: NO – figment of imagination / Charley could not escape in reality / couldn't find the third level again; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/2/1 · Q11(c) · 2 marks**
+
+What extraordinary experience did Charley have when he went to the Grand station (sic) ?
+
+- Content: reached third level; setting and the people were from late 19th century / any example from the description of the third level may be accepted **[1]** *((any other relevant point))*
+- EXPRESSION **[1]**
+
+**Board 2023 · 1/4/2 · Q11(a) · 2 marks**
+
+What do you learn about Galesburg, Illinois during 1894 from the lesson 'The Third Level' ?
+
+- Content: nice and peaceful (any one) **[1]** *(Any 1 of the 4 points. Also paid: people enjoyed a relaxed, tension free life; different life style; camaraderie and welcoming; (any other relevant point))*
+- Expression **[1]**
+
+**Board 2023 · 1/5/3 · Q11(a) · 2 marks**
+
+What role does Sam's letter play in the story ?
+
+- Content: justifies existence of Third Level (any one) **[1]** *(Any 1 of the 4 points. Also paid: temporary refuge to believe that third level existed; escape from reality; gives hope to Charlie to keep on looking for it; (any other relevant point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/1 · Q11(a) · 2 marks**
+
+Why was Louisa worried about Charley ?
+
+- Content: his insistence on the existence of third level (any one) **[1]** *(Any 1 of the 3 points. Also paid: kept looking for third level; his attempt to buy old style currency; (any other suitable point))*
+- EXPRESSION **[1]**
+
+**Compartment 2023 · 1/C/2 · Q11(a) · 2 marks**
+
+Where did Charlie (sic) go after reading Sam's note and what information did he get ?
+
+- Content: ½: Where – went to Stamp and Coin store **[½]**
+- Content: ½: What – found that Sam had bought eight hundred dollars worth of old style currency **[½]**
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q11(i) · 2 marks**
 
 Based on the events of the story, elaborate on Charley's fascination with the third level and the way he relates to the past? (The Third Level)
 
 - Charley's fascination with the third level reflects his desire to escape modern stress into a simpler, secure past. The third level symbolises psychological refuge, where nostalgia replaces anxiety, showing how individuals often romanticise the past to cope with present uncertainties. **[2]**
 
-## Question 13 · Long answer, Vistas (1)
+## Question 13 · Long answer, Vistas (2)
 
 **Board 2025 · 1/4/2 · Q13(A) · 5 marks**
 
@@ -229,4 +338,20 @@ Do your think (sic) that the third level was a medium of escape for Charley ? Ju
 - Yes: according to friends- hobby of stamp collection proved his desire to escape/ a temporary refuge from reality (any three) *(Any 3 of the 10 points. Also paid: Yes: himself accepted that third level had been an exit/a medium of escape for people; Yes: thought of Galesburg nostalgically which reminded of his carefree childhood; Yes: could not find third level again; No: is a Science fiction; No: everyone had worries but only Charley wandered into Third Level; No: the vivid description of Third Level proved he visited it; No: Sam exchanged money/ his disappearance/ his letter found as first day cover)*
 - Content **[3]** *((any other relevant point))*
 - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
+
+**Board 2023 · 1/3/1 · Q13(A) · 5 marks**
+
+Describe briefly the Third Level. How did it differ from the Second Level ?
+
+- Second Level: symbol of modern development
+- Second Level: characterized by stress, anxiety war and worry (minimum 1 point)
+- Third Level: situated in the 19th cent.
+- Third Level: old fashioned, rudimentary
+- Third Level: fewer ticket windows
+- Third Level: wooden and old looking information booth
+- Third Level: people in old fashioned clothes and accessories
+- Third Level: brass spittoon, flickering gas lamp lights
+- CONTENT: [; '(minimum 1 point)' closes the Second Level list] **[3]**
+- EXPRESSION: fluency – 1 **[1]**
+- EXPRESSION: 1 **[1]**
 

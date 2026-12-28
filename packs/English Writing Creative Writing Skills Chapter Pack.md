@@ -1,6 +1,6 @@
 # English Core (301) · Writing · notice, invitation and reply, letter, article and report (questions 3 to 6) · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-25; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Advertisements in letter tasks are kept only in short: read them in the paper.*
+*Built by the Mining Instructor on 2026-12-29; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: 57 board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. Advertisements in letter tasks are kept only in short: read them in the paper.*
 
 ## Priorities
 
@@ -12,7 +12,7 @@
 | Job application with bio-data | letter (5) | 275 | 55 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 16% of the marks here, 57 of 57 papers |
 | Letter to the editor | letter (5) | 275 | 55 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 16% of the marks here, 57 of 57 papers |
 | Article | article or report (5) | 225 | 45 questions in 3 of 3 years (2024, 2025, 2026) | **HIGH** · 13% of the marks here, 57 of 57 papers |
-| Report | article or report (5) | 225 | 45 questions in 3 of 3 years (2024, 2025, 2026) | **MEDIUM** · 13% of the marks here, 57 of 57 papers |
+| Report | article or report (5) | 220 | 44 questions in 3 of 3 years (2024, 2025, 2026) | **MEDIUM** · 13% of the marks here, 57 of 57 papers |
 | Invitation | invitation or reply (4) | 188 | 47 questions in 3 of 3 years (2024, 2025, 2026) | **MEDIUM** · 11% of the marks here, 56 of 57 papers |
 | Reply: acceptance | invitation or reply (4) | 132 | 33 questions in 3 of 3 years (2024, 2025, 2026) | **MEDIUM** · 8% of the marks here, 39 of 57 papers |
 | Notice: a change, a service or a rule | notice (4) | 72 | 18 questions in 3 of 3 years (2024, 2025, 2026) | **LOW** · 4% of the marks here, 19 of 57 papers |
@@ -22,7 +22,7 @@
 ## At a glance
 
 - **New sample paper 2026-27:** Q3(A), Q3(B), Q4(A), Q4(B), Q5(A), Q5(B), Q6(A), Q6(B).
-- **Kept for her papers and mocks:** 41 of the 388 tasks. They are counted in every number and never quoted, so she meets them unseen.
+- **Kept for her papers and mocks:** 41 of the 387 tasks. They are counted in every number and never quoted, so she meets them unseen.
 
 ## 1 · Notice: an event or meeting · notice (4)
 
@@ -102,8 +102,8 @@
 
 ## 5 · Report · article or report (5)
 
-1. **Weight:** asked 45 times in 3 of 3 years (2024, 2025, 2026), 225 marks, 57 of 57 papers.
-2. **The board's words:** "Write a comprehensive report" (17), "Write a detailed report on the event" (2), "write a report on the event" (2), "Write a comprehensive report detailing", "write a report", "write a comprehensive report".
+1. **Weight:** asked 44 times in 3 of 3 years (2024, 2025, 2026), 220 marks, 57 of 57 papers.
+2. **The board's words:** "Write a comprehensive report" (16), "Write a detailed report on the event" (2), "write a report on the event" (2), "Write a comprehensive report detailing", "write a report", "write a comprehensive report".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/5/1 · Q6(B): Content: Suggested value points: What - name and theme of exhibition; When - day, date, time,; Where - venue of event; Why - purpose of the exhibition; Who - chief guest, judges, invitees, number of schools/students participating; How - important guests / details of participants/ description of innovative exhibits / judgement …
     - Compartment 2026 · 1/7/1 · Q6(B): Content: Suggested Value Points: what – name and theme of event - 'Each One Teach One'; when- date, day / period of time; where- venue of event; who – details of participation; why- purpose of event; how – details of activities / impact; (inputs given in the question to be included)
@@ -111,7 +111,7 @@
 4. **Every free asking** (newest first):
     - Board 2026 · 1/3/1 · Q6(B): Write a comprehensive report of the Inter-House Cuisine Competition on the theme ‘Healthy Eating’ held in your school. Include details of the event, participation details, students’ feedback and its overall impact on the student community. …
     - Board 2026 · 1/5/1 · Q6(B): You are Mansi/Manas of Class XII C, student reporter of your school magazine. Your school recently organized an inter-school science exhibition in the school auditorium. Write a comprehensive report on the event including details of the …
-    - … and 38 more in the Bank.
+    - … and 37 more in the Bank.
 5. **Model question** · Board 2026 · 1/3/1 · Q6(B) [5]: Write a comprehensive report of the Inter-House Cuisine Competition on the theme ‘Healthy Eating’ held in your school. Include details of the event, participation details, students’ feedback and its overall impact on the student community. You are Sunidhi/Sudhakar, Student Editor. You may use the following cues along with your own ideas to draft the report.
     - Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested value points: What- name and theme of competition; When- day, date, time; Where- venue of the event; Who- host, chief guest, judges, invitees, number of students participating; How- description of presentations/ judgement criteria, winners, prizes/ overall response/ feedback from students, teachers and visitors; (inputs given in the question may be included) **[2]** *((any other relevant point))*
