@@ -1,6 +1,6 @@
 # Chemistry · Chapter 2 Electrochemistry · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. A galvanic cell against a larger external potential (§2.1)
@@ -13,6 +13,14 @@
     - (iii) Electrochemical cell will start working as an electrolytic cell / current will start flowing in opposite direction. **[1]**
 - **Compartment 2023 · 56/C/1 · Q14 [1]: A galvanic cell can behave as an electrolytic cell when : — A) E_cell = E_ext | B) E_cell > E_ext | C) E_cell = 0 | D) E_ext > E_cell** (also in 2 other sets)
     - (D) **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q2(ii) [1]: (ii) What happens if external potential applied becomes greater than E0_cell of electrochemical cell ?**
+    - (ii) Electrochemical cell will start functioning as electrolytic cell / cell reaction is reversed. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q12(c) [1]: (c) When does electrochemical cell behaves (sic) like an electrolytic cell?** (also in 2 other sets)
+    - (c) E_external > E_cell / E_ext > E_int. **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q2 (part 2) [1]: Define electrochemical cell. What happens if external potential applied becomes greater than E0_cell ?**
+    - Electrochemical cell starts functioning as electrolytic cell. **[1]**
+- **Compartment 2022 · 56/B/6 · Q12(ii) (VI paper) [1]: (ii) What happens when external potential applied is greater than E0_cell of electrochemical cell ?**
+    - (ii) Electrochemical cell starts working as electrolytic cell. **[1]**
 
 ## 2. Galvanic cells: electrodes, salt bridge and cell notation (§2.2)
 
@@ -36,6 +44,16 @@
     - (c) (ii) Ni(s) + 2 Ag^+ (aq) -> Ni^2+ (aq) + 2 Ag(s) *[note: printed 1+1 in one cell beside the Nernst equation; OR printed inside the answer cell]* **[1]**
 - **Board 2023 · 56/1/1 · Q3 [1]: The correct cell to represent the following reaction is : Zn + 2Ag^+ -> Zn^2+ + 2Ag — A) 2Ag | Ag^+ || Zn | Zn^2+ | B) Ag^+ | Ag || Zn^2+ | Zn | C) Ag | Ag^+ || Zn | Zn^2+ | D) Zn | Zn^2+ || Ag^+ | Ag** (also in 1 other set)
     - (D) **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q12(a) [1]: (a) Is silver plate the anode or cathode? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (a) Ag acts as cathode **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q12(b) [1]: (b) What will happen if the salt bridge is removed? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) Cell will stop working / No current flows / E_cell become zero / Electrical neutrality gets disturbed. **[1]**
+- **Compartment 2022 · 56/6/1 · Q1(c) [1]: Answer the following questions (Any two) : (c) Depict the Galvanic cell in which the following reaction takes place : Mg(s) + Cu^2+(aq) -> Mg^2+(aq) + Cu(s)** (also in 1 other set)
+    - (c) Mg(s) | Mg^2+(aq.) || Cu^2+(aq.) | Cu(s) *[note: printed 1 x 2 in one cell beside (Any two), below (c); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q2 (part 1) [1]: Define electrochemical cell. What happens if external potential applied becomes greater than E0_cell ?**
+    - A cell which converts chemical energy into electrical energy during redox reaction. **[1]**
+- **Compartment 2022 · 56/B/6 · Q12(i) (VI paper) [1]: (i) Depict the galvanic cell in which the following reaction takes place : Zn(s) + 2Ag^+(aq) -> Zn^2+(aq) + 2Ag(s)**
+    - (i) Zn (s) | Zn^2+ (aq.) || Cu^2+ (aq.) | Cu (s) *[note: sic; the reaction asked is Zn(s) + 2Ag^+(aq) -> Zn^2+(aq) + 2Ag(s): Zn(s) | Zn^2+(aq) || Ag^+(aq) | Ag(s)]* **[1]**
 
 ## 3. Standard cell potential from the two electrode potentials (§2.2)
 
@@ -139,6 +157,38 @@
     - (i) E_cell = E0_cell - (0.059/6) log ([Al^3+]^2/[Cu^2+]^3) *[note: the scheme prints no (a) label]* **[1]**
     - 1.98 V = E0_cell - (0.059/6) log ([1e-2]^2/[1e-2]^3) **[1]**
     - 1.98 V = E0_cell - (0.059/6) log 1e2; 1.98 = E0_cell - 0.059/3; 1.98 = E0_cell - 0.0196 V; E0_cell = 1.98 + 0.0196 *[note: printed with no marks of their own]*; E0_cell = 1.9996 V *[note: rounded in the scheme, not a slip: 0.059/3 = 0.019667 written 0.0196; exact: 1.99967 V]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q3 (part 1) [1]: Write the Nernst equation for the following cell reaction : Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s) How will the E_cell be affected when concentration of (i) Cu^2+ ions is increased and (ii) Zn^2+ ions is increased ?**
+    - E_cell = E0_cell - (0.059/2)*log([Zn^2+]/[Cu^2+]) **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q5 [3]: Calculate the emf of the following cell : Zn(s) | Zn^2+ (0.01 M) || (0.001 M) Ag^+ | Ag(s) Given : E0(Zn^2+/Zn) = -0.76 V and E0(Ag^+/Ag) = +0.80 V [log 2 = 0.3010, log 3 = 0.4771, log 10 = 1]** (also in 2 other sets)
+    - E_cell = (E0_C - E0_A) - (0.059/2)*log([Zn^2+]/[Ag^+]^2) **[1]**
+    - = [0.80 - (-0.76)] - (0.059/2)*log((0.01)/(0.001)^2) **[1]**
+    - = 1.56 - (0.059/2)*log(1e4) = (1.56 - 0.118) V *[note: both lines printed with no mark of their own]*; E_cell = 1.442 V (Deduct 0.5 marks if no or incorrect unit) **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q5B [3]: (b) Calculate the e.m.f. of the following cell at 298 K : Fe(s) | Fe^2+ (0.001 M) || H^+ (0.01 M) | H2(g) (1 bar) | Pt(s) Given that E0_cell = +0.44 V [log 2 = 0.3010, log 3 = 0.4771, log 10 = 1]** (also in 2 other sets)
+    - (b) E_cell = E0_cell - (0.059/2)*log([Fe^2+]/[H^+]^2) **[1]**
+    - E_cell = 0.44 V - (0.059/2)*log([0.001]/[0.01]^2) **[1]**
+    - E_cell = 0.44 V - (0.059/2)*log 10 *[note: printed with no mark of its own]*; E_cell = 0.44 V - 0.0295 V = 0.4105 V (Deduct 0.5 mark if no or incorrect unit) **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q10 [3]: Write the Nernst equation and calculate emf of the following cell at 298 K : Cr | Cr^3+ (0.1 M) || Fe^2+ (0.01 M) | Fe Given : E0(Cr^3+/Cr) = -0.75 V, E0(Fe^2+/Fe) = -0.45 V (log 10 = 1)**
+    - E_cell = E0_cell - (0.059/6) log([Cr^3+]^2/[Fe^2+]^3) *[note: pasted picture]* **[1]**
+    - E0_cell = -0.45 - (-0.75); = 0.30 V; E_cell = 0.3 - (0.059/6) log((0.1)^2/(0.01)^3) *[note: these lines on p5, pasted picture, with no mark of their own]*; = 0.3 - .00985 log((1e-1)^2/(1e-2)^3) *[note: the 1 is printed beside this line, p6]* (.00985 is 0.0591/6; 0.059/6 = 0.00983) **[1]**
+    - = 0.3 - .00985 x 4 log 10; = 0.3 - 0.0394; = 0.2606 V (Deduct 0.5 marks for no or incorrect unit) *[note: the 1 is printed beside = 0.2606 V; right for the .00985 used; with 0.059/6, E_cell = 0.2607 V]* **[1]**
+- **Board 2022 (Term 2) · 56/4/2 · Q10 [3]: Write the Nernst equation and calculate the emf of the following cell at 298 K : Zn | Zn^2+ (0.001 M) || H^+ (0.01 M) | H2(g) (1 bar) | Pt(s) Given : E0(Zn^2+/Zn) = -0.76 V, E0(H^+/H2) = 0.00 V [log 10 = 1]**
+    - E_cell = E0_cell - (0.059/2) log([Zn^2+]/[H^+]^2) *[note: pasted picture]* **[0.5]**
+    - E0_cell = 0.0 - (-0.76) = 0.76 V *[note: pasted picture]* *[note: the 0.5 is printed just below this line]* **[0.5]**
+    - = 0.76 - (0.059/2) log([0.001]/[0.01]^2) *[note: pasted picture]*; = 0.76 - 0.0295 x 1 *[note: one 1, printed between the two lines, nearer the second]* **[1]**
+    - = 0.7305 V (Deduct 0.5 mark for no or incorrect unit) *[note: the 1 is printed below this line, at the foot of the cell]* **[1]**
+- **Board 2022 (Term 2) · 56/4/3 · Q10 [3]: Write the Nernst equation and calculate the emf of the following cell at 298 K : Zn | Zn^2+ (0.1 M) || Cd^2+ (0.01 (sic)) | Cd Given : E0(Zn^2+/Zn) = -0.76 V, E0(Cd^2+/Cd) = -0.40 V (log 10 = 1)**
+    - E_cell = E0_cell - (0.059/2) log([Zn^2+]/[Cd^2+]) *[note: pasted picture]* **[0.5]**
+    - E0_cell = -0.40 - (-0.76) = 0.36 V *[note: pasted picture]* *[note: the 0.5 is printed just above this line]* **[0.5]**
+    - E_cell = 0.36 - (0.059/2) log([Zn^2+]/[Cd^2+]); = 0.36 - (0.059/2) log((0.1)/(.01)) *[note: pasted pictures]* *[note: one 1, printed beside the second line]* **[1]**
+    - = 0.36 - 0.0295 log 10; E_cell = 0.3305 V (Deduct 0.5 mark for no or incorrect unit) *[note: the 1 is printed just below this line, at the foot of the cell]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q8 [3]: Calculate the emf of the following cell : Zn(s) | Zn^2+ (0.01 M) || (0.001 M) Ag^+ | Ag(s) Given : E0_cell = 1.56 V, [log 2 = 0.3010, log 4 = 0.6021, log 10 = 1]**
+    - E_cell = E0_cell - (0.059/2)*log([Zn^2+]/[Ag^+]^2) **[1]**
+    - = 1.56 V - (0.059/2)*log([1e-2]/(1e-3)^2) **[1]**
+    - = 1.56 - (0.059/2)*log(1e4) = 1.56 - (0.059/2) x 4 *[note: pasted picture]* *[note: both lines printed with no mark of their own]* = (1.56 - 0.118) V = 1.442 V *[note: the 1 is printed between the last two lines]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q12B(iv) (VI paper) [2]: (iv) (b) Calculate the emf of the following cell at 25 deg C : Zn(s) + 2Ag^+(0.01 M) -> Zn^2+(0.1 M) + 2Ag(s) Given : E0_cell = 1.56 V [log 2 = 0.3010, log 3 = 0.4771, log 10 = 1]**
+    - (b) E_cell = E0_cell - (0.059/n)*log([Zn^2+]/[Ag^+]^2) *[note: pasted picture; the 0.5 is printed above this line, beside (b)]* **[0.5]**
+    - E_cell = 1.56 - (0.059/2)*log([0.1]/[0.01]^2) *[note: pasted picture; the 1 is printed between this line and the formula]* **[1]**
+    - E_cell = 1.56 - 0.0295 x 3 log 10; E_cell = 1.56 - 0.0885; E_cell = 1.4715 V *[note: pasted pictures; the 0.5 is printed between the first two of these lines]* **[0.5]**
 
 ## 7. How concentration changes the cell potential (§2.3)
 
@@ -146,6 +196,10 @@
     - I. a) Cell potential from the Nernst equation increases when the reaction quotient Q=[Zn^2+][Cu^2+] *[note: sic; Q = [Zn^2+]/[Cu^2+]]* decreases. In experiment 4, [Zn^2+]=0.01 M (very low) and [Cu^2+]=1.00 M (high), so Qc is very small , log Qc is very negative , the -0.0591/2 log Q term is positive and large, giving the highest E. **[1]**
 - **Board 2026 · 56/4/1 · Q9 [1]: Consider the following cell at 298 K : Mg(s) | Mg^2+(1.0 M) || Cu^2+(1.0 M) | Cu(s) How can we increase the emf of the cell using the same substances ? — A) By decreasing only the [Mg^2+] to 0.1 M | B) By decreasing only the [Cu^2+] to 0.1 M | C) By increasing both [Mg^2+] and [Cu^2+] to 2.0 M | D) By increasing only the [Mg^2+] to 2.0 M** (also in 2 other sets)
     - (A) **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q3(i) [0.5]: Write the Nernst equation for the following cell reaction : Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s) How will the E_cell be affected when concentration of (i) Cu^2+ ions is increased**
+    - (i) E_cell will increase *[note: printed 0.5 + 0.5 in one cell beside (ii), one half for each of (i) and (ii)]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q3(ii) [0.5]: Write the Nernst equation for the following cell reaction : Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s) How will the E_cell be affected when concentration of (ii) Zn^2+ ions is increased ?**
+    - (ii) E_cell will decrease *[note: printed 0.5 + 0.5 in one cell beside (ii), one half for each of (i) and (ii)]* **[0.5]**
 
 ## 8. Equilibrium constant from the standard cell potential (§2.3.1)
 
@@ -229,6 +283,22 @@
     - log K_c = n E0_(cell)/0.059 *[note: pasted picture]* **[0.5]**
     - log K_c = (2 x 1.05)/0.059 *[note: pasted picture]* **[0.5]**
     - = 35.59 (bold) **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q11(a) [2]: (a) The standard Gibbs energy (Delta_r G0) for the following cell reaction is -300 kJ mol^-1 : Zn(s) + 2Ag^+(aq) -> Zn^2+(aq) + 2Ag(s) Calculate E0_cell for the reaction. (Given: 1F = 96500 mol^-1 (sic))** (also in 2 other sets)
+    - (a) Delta_r G0 = -n F E0_cell **[0.5]**
+    - -300e3 J mol^-1 = -2 x 96500 C mol^-1 x E0_cell *[note: both minus signs printed struck out, as cancelled]* **[0.5]**
+    - E0_cell = (300e3)/(2 x 96500) V *[note: printed with no mark of its own]*; E0_cell = 1.55 V (Deduct 0.5 mark for incorrect unit or no unit) **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q5A [3]: (a) Calculate Delta_r G0 and log K_c for the following cell : Ni(s) + 2Ag^+(aq) -> Ni^2+(aq) + 2Ag(s) Given that E0_cell = 1.05 V, IF (sic) = 96,500 C mol^-1.** (also in 2 other sets)
+    - (a) Delta_r G0 = -n F E0_cell **[0.5]**
+    - = -2 x 96500 x 1.05 J mol^-1 *[note: printed with no mark of its own]* = -202,650 J mol^-1 Or -202.65 kJ mol^-1 (Deduct 0.5 marks if no or incorrect unit) **[1]**
+    - log K_c = n E0_cell/0.059 **[0.5]**
+    - = (2 x 1.05)/0.059 **[0.5]**
+    - = 35.6 *[note: rounded in the scheme, not a slip; exact: 35.59]* **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q12A(d-i) [1]: (d) (i) What will happen to the concentration of Zn^2+ and Ag^+ when E_cell = 0. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (d) (i) Concentration of Zn^2+ and Ag^+ ions will not change / Cell attains equilibrium. **[1]**
+- **Compartment 2022 · 56/B/6 · Q12A(iv) (VI paper) [2]: (iv) (a) Calculate Delta_r G0 of the following reaction : Zn(s) + 2Ag^+(aq) -> Zn^2+(aq) + 2Ag(s) Given : E0_cell = 1.56 V, 1 F = 96500 C mol^-1**
+    - (iv) (a) Delta_r G0 = -n F E0_cell *[note: the 0.5 is printed just below this line]* **[0.5]**
+    - = -2 x 1.56 x 96500 *[note: the 1 is printed just below this line]* **[1]**
+    - Delta_r G0 = -301,080 J **[0.5]**
 
 ## 10. Conductivity and molar conductivity: meaning and units (§2.4)
 
@@ -256,15 +326,28 @@
     - (C) **[1]**
 - **Board 2023 · 56/5/3 · Q6 [1]: The unit of molar conductivity is — A) S cm^-2 mol^-1 | B) S cm^2 mol^-1 | C) S^-1 cm^2 mol^-1 | D) S cm^2 mol**
     - (B) **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q2(ii) [1]: Out of the following pairs, predict with reason which will allow greater conduction of electricity : (ii) Copper wire at 27 deg C or Copper wire at 50 deg C.**
+    - (ii) Cu at 27 deg C *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - metallic conductance decreases with increase in temperature *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/2 · Q2 (part 1) [1]: Define molar conductivity for the solution of an electrolyte. How does it vary with concentration ?**
+    - Molar conductivity is the conductivity of solution observed in 1 M solution. **[1]**
+- **Board 2022 (Term 2) · 56/3/2 · Q3 (part 1) [1]: Define conductivity for the solution of an electrolyte. Why does the conductivity of a solution decrease with dilution ?**
+    - Conductivity is the conductance of one unit volume of solution kept between two platinum electrodes with unit area of cross-section and at a distance of unit length. **[1]**
+- **Compartment 2022 · 56/6/2 · Q2(a) [1]: Answer the following questions (Any two) : (a) Define Molar Conductivity (Lambda_m).**
+    - (a) Molar conductivity of a solution at a given concentration is the conductance of the volume V of solution containing one mole of electrolyte kept between two electrodes with area of cross section A and distance of unit length / Conductivity observed for one molar solution. *[note: printed 1 x 2 in one cell beside (Any two), below (c); any two of the three parts are paid]* **[1]**
+- **Compartment 2022 · 56/6/2 · Q2(b) [1]: Answer the following questions (Any two) : (b) Write the unit of Lambda_m.**
+    - (b) S cm^2 mol^-1 *[note: printed 1 x 2 in one cell beside (Any two), below (c); any two of the three parts are paid]* **[1]**
 
 ## 11. Measuring conductivity: the conductivity cell and alternating current (§2.4.1)
 
 - **Board 2026 · 56/4/1 · Q24(a) [1]: Answer the following questions : (a) Why is direct current (DC) not used to measure the resistance of an ionic solution ?** (also in 2 other sets)
     - (a) DC can change the composition of the solution. **[1]**
 - **Board 2026 · 56/5/3 · Q18(b-d2) [0.5]: (b) Define conductivity. Why is direct current (DC) not used for the measurement of resistance of an ionic solution ?**
-    - DC changes the composition of the solution. *[note: printed 0.5+0.5 in one cell beside this line; one half for this reason, the other for the definition above, SA-2026-5653-Q18-b-d1-01]* **[0.5]**
+    - DC changes the composition of the solution. **[0.5]**
 - **Compartment 2025 · 56/S/1 · Q1 [1]: A conductivity cell contains electrodes made up of : — A) Silver | B) Copper | C) Platinum | D) Zinc** (also in 1 other set)
     - (C) **[1]**
+- **Compartment 2022 · 56/6/1 · Q1(a) [1]: Answer the following questions (Any two) : (a) Why is alternating current used instead of direct current for measuring resistance of an electrolytic solution ?** (also in 1 other set)
+    - (a) Alternate current prevents the electrolysis so that the concentration of ions in the solution remains constant / AC current does not change the composition of the solution. *[note: printed 1 x 2 in one cell beside (Any two), below (c); any two of the three parts are paid]* **[1]**
 
 ## 12. Resistance, cell constant and conductivity: numericals (§2.4.1)
 
@@ -314,6 +397,15 @@
     - A = pi r^2 = 3.14 x (0.5)^2 = 0.785 cm^2, l = 50 cm *[note: printed with no mark of its own]*; k = l/(R x A) **[0.5]**
     - = 50/(0.785 x (5.55e3)) **[1]**
     - = 11.47e-3 S cm^-1 *[note: rounded in the scheme, not a slip; exact with A = 0.785 cm^2: 1.148e-2 S cm^-1; with A = pi x (0.5)^2: 1.147e-2 S cm^-1]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/3 · Q2 [2]: The resistance and conductivity of a conductivity cell containing 0.001 M KCl solution at 298 K are 1200 ohm and 1.5e-4 S cm^-1. Calculate its cell constant and molar conductivity.**
+    - kappa = (1/R)*(l/A) **[0.5]**
+    - 1.5e-4 S cm^-1 = (1/1200 ohm)*(l/A); (l/A) = 1.5e-4 x 1200 cm^-1 *[note: both lines printed with no mark of their own]*; (l/A) = 0.18 cm^-1 **[0.5]**
+    - Lambda_m = (kappa/C) x 1000 ohm^-1 cm^2 mol^-1 **[0.5]**
+    - = (1.5e-4/0.001) x 1000 ohm^-1 cm^2 mol^-1 *[note: printed with no mark of its own]*; Lambda_m = 150 ohm^-1 cm^2 mol^-1 or 150 S cm^2 mol^-1 **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q12B(d) [2]: (d) The molar conductivity of a 1.5 M solution of an electrolyte is found to be 138.9 S cm^2 mol^-1. Calculate the conductivity of this solution.** (also in 2 other sets)
+    - OR Lambda_m = (kappa x 1000)/M *[note: pasted picture]* **[0.5]**
+    - kappa = (Lambda_m x M)/1000 *[note: printed with no mark of its own]*; kappa = (138.9 S cm^2 mol^-1 x 1.5 mol L^-1)/(1000 cm^3 L^-1) *[note: pasted pictures]* **[0.5]**
+    - = 0.208 S cm^-1 (Deduct 0.5 mark for incorrect unit) *[note: rounded in the scheme, not a slip; exact: 0.20835 S cm^-1]* **[1]**
 
 ## 13. Conductivity and molar conductivity on dilution (§2.4.2)
 
@@ -343,6 +435,29 @@
     - (a) Award full mark if the question is attempted (Error in question). **[1]**
 - **Compartment 2023 · 56/B · Q20B(ii) (VI paper) [1]: (b) (ii) Why does the conductivity of a solution decrease with dilution ?**
     - (ii) Due to the decrease in the number of ions per unit volume. **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q11(b) [1]: (b) Calculate lambda0_m for MgCl2 if lambda0 values for Mg^2+ ion and Cl^- ion are 106 S cm^2 mol^-1 and 76.3 S cm^2 mol^-1 respectively.** (also in 2 other sets)
+    - (b) Lambda0_m = lambda0(Mg^2+) + 2 lambda0(Cl^-) **[0.5]**
+    - Lambda0_m = (106 + 2 x 76.3) S cm^2 mol^-1 = (106 + 152.6) S cm^2 mol^-1 *[note: printed with no mark of their own]*; Lambda0_m = 258.6 S cm^2 mol^-1 **[0.5]**
+- **Board 2022 (Term 2) · 56/1/2 · Q2(i) [1]: Out of the following pairs, predict with reason which will allow greater conduction of electricity : (i) 1M CH3COOH solution or 0.1M CH3COOH solution on dilution.**
+    - (i) 0.1 M CH3COOH *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - because on dilution degree of dissociation increases *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/3 · Q2(i) [1]: In the plot of molar conductivity (Lambda_m) Vs. square root of concentration (sqrt(C)), following curves are obtained for two electrolytes X and Y : [graph printed on p5: Lambda_m against sqrt(C), line X and curve Y, F-T2-2022-5613-01] Answer the following : (i) Predict the nature of electrolyte X and Y. *(figure in the paper: ask the instructor)***
+    - (i) X = Strong electrolyte *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - Y = Weak electrolyte *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/2 · Q2 (part 2) [1]: Define molar conductivity for the solution of an electrolyte. How does it vary with concentration ?**
+    - Molar conductivity decreases with increase in concentration or molar conductivity increases with dilution. **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q2(i) [1]: (i) Why on dilution the Lambda_m of CH3COOH increases very fast, while that of CH3COONa increases gradually ?**
+    - (i) On dilution, degree of ionization increases for weak CH3COOH whereas CH3COONa is strong electrolyte and almost completely dissociated / Graphical explanation. **[1]**
+- **Board 2022 (Term 2) · 56/3/2 · Q3 (part 2) [1]: Define conductivity for the solution of an electrolyte. Why does the conductivity of a solution decrease with dilution ?**
+    - Because of decrease in the number of ions per unit volume. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q2 (part 1) [1]: In a plot of Lambda_m against the square root of concentration (C^(1/2)) for strong and weak electrolyte, the value of limiting molar conductivity of a weak electrolyte cannot be obtained graphically. Suggest a way to obtain this value. Also state the related law, if any.** (also in 1 other set)
+    - Limiting molar conductivity for weak electrolyte can be obtained by using Kohlrausch law. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q12A(d-ii) [1]: (d) (ii) Why does conductivity of a solution decreases (sic) with dilution?** (also in 2 other sets)
+    - (ii) Because the number of ions per unit volume decreases. **[1]**
+- **Compartment 2022 · 56/6/2 · Q2(c) [1]: Answer the following questions (Any two) : (c) How does Lambda_m vary with concentration ?**
+    - (c) Lambda_m *[note: pasted picture]* decreases with an increase in concentration or increases with decrease in concentration. *[note: printed 1 x 2 in one cell beside (Any two), below (c); any two of the three parts are paid]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q12(iii) (VI paper) [1]: (iii) How do conductivity and molar conductivity vary with concentration ?**
+    - (iii) Conductivity increases with increase in concentration whereas molar conductivity decreases with increase in concentration. **[1]**
 
 ## 14. Strong and weak electrolytes: the graph of molar conductivity (§2.4.2)
 
@@ -382,6 +497,9 @@
 - **Compartment 2023 · 56/B · Q33(b) (VI paper) [2]: (b) Explain the variation of molar conductivity with concentration for strong electrolyte and weak electrolyte with the help of diagram.**
     - (b) Graph *[note: pasted picture]*: Lambda_m (y-axis) against c^(1/2) (x-axis), origin 0, ticks on both axes; Strong electrolyte: straight line falling slowly; Weak electrolyte: steep curve falling towards the c^(1/2) axis *[note: the scheme prints an OR row between 33 (a) and 33 (b); the paper prints (a) and (b) with no OR, 3+2=5]* **[1]**
     - on dilution, Lambda_m decreases slowly for strong electrolytes while it increases sharply for weak electrolytes. *[note: sic; on dilution Lambda_m increases for both, slowly for a strong electrolyte and sharply for a weak one; it decreases slowly with increasing concentration for a strong electrolyte]* **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q2(ii) [1]: In the plot of molar conductivity (Lambda_m) Vs. square root of concentration (sqrt(C)), following curves are obtained for two electrolytes X and Y : [graph printed on p5: Lambda_m against sqrt(C), line X and curve Y, F-T2-2022-5613-01] Answer the following : (ii) What happens on extrapolation of Lambda_m to concentration approaching zero for electrolytes X and Y ? *(figure in the paper: ask the instructor)***
+    - (ii) Curve X intercepts at Y-axis to obtain Lambda0_m *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - whereas curve Y runs parallel to Y-axis and no Lambda0_m is obtained. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 
 ## 15. Limiting molar conductivity (§2.4.2)
 
@@ -414,6 +532,10 @@
     - (a) (i) Limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte. **[1]**
 - **Board 2023 · 56/3/1 · Q35(b-d1) [1]: (b) State Kohlrausch law of independent migration of ions. Why does the conductivity of a solution decrease with dilution ?** (also in 2 other sets)
     - (b) Limiting molar conductivity of an electrolyte is equal to the sum of individual contributions of cation and anion of the electrolyte. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q2 (part 2) [1]: In a plot of Lambda_m against the square root of concentration (C^(1/2)) for strong and weak electrolyte, the value of limiting molar conductivity of a weak electrolyte cannot be obtained graphically. Suggest a way to obtain this value. Also state the related law, if any.** (also in 1 other set)
+    - It states that limiting molar conductivity of an electrolyte is the sum of conductivity of constituent ions. **[1]**
+- **Compartment 2022 · 56/6/1 · Q1(b) [1]: Answer the following questions (Any two) : (b) State Kohlrausch's law of independent migration of ions.** (also in 1 other set)
+    - (b) The law states that limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte. *[note: printed 1 x 2 in one cell beside (Any two), below (c); any two of the three parts are paid]* **[1]**
 
 ## 17. Limiting molar conductivity from ionic conductivities (§2.4.2)
 
@@ -482,6 +604,25 @@
     - = (3.905e-5/0.001) x 1000 S cm^2 mol^-1 *[note: printed with no mark of its own]*; Lambda_m = 39.05 S cm^2 mol^-1 **[0.5]**
     - alpha = Lambda_m/Lambda0_m **[0.5]**
     - = 39.05/390.5 = 0.1 **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q3(ii) [1]: (ii) Calculate the degree of dissociation (alpha) of CH3COOH if Lambda_m and Lambda0_m of CH3COOH are 48 S cm^2 mol^-1 and 400 S cm^2 mol^-1 respectively.**
+    - (ii) alpha = Lambda_m/Lambda0_m *[note: printed with no mark of its own]* = 48/400 = 0.12 **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q3 [2]: The conductivity of 0.001 M acetic acid is 7.8e-5 S cm^-1. Calculate its degree of dissociation if Lambda0_m for acetic acid is 390 S cm^2 mol^-1.**
+    - Lambda_m = (k/C) x 1000 ohm^-1 cm^2 mol^-1 *[note: the scheme's k is the paper's kappa]* **[0.5]**
+    - = (7.8e-5/0.001) x 1000 ohm^-1 cm^2 mol^-1 *[note: printed with no mark of its own]*; = 78 ohm^-1 cm^2 mol^-1 or 78 S cm^2 mol^-1 **[0.5]**
+    - alpha = Lambda_m/Lambda0_m *[note: the 0.5 is printed between this line and the next]* **[0.5]**
+    - = 78/390 = 0.2 *[note: the 0.5 is printed at the foot of this line]* **[0.5]**
+- **Compartment 2022 · 56/6/1 · Q7 [3]: The conductivity of 0.001 mol L^-1 solution of acetic acid is 3.905e-5 S cm^-1. Calculate its molar conductivity. If Lambda0_m for acetic acid is 390.5 S cm^2 mol^-1, then calculate its degree of dissociation (alpha).** (also in 1 other set)
+    - Lambda_m = (kappa x 1000)/c *[note: Lambda_m and the numerator are pasted pictures]* **[0.5]**
+    - = (3.905e-5 x 1000)/0.001 **[0.5]**
+    - = 39.05 S cm^2 mol^-1 (Deduct 0.5 marks if no or incorrect unit) **[1]**
+    - Degree of dissociation: alpha = Lambda_m/Lambda0_m **[0.5]**
+    - = 39.05/390.5 = 0.1 **[0.5]**
+- **Compartment 2022 · 56/6/3 · Q7 [3]: The conductivity of 2.5e-4 M methanoic acid is 5.25e-5 S cm^-1 and its Lambda0_m has a value 400 S cm^2 mol^-1. Calculate its molar conductivity and degree of dissociation.**
+    - Lambda_m = (kappa x 1000)/c *[note: Lambda_m and the numerator are pasted pictures]* **[0.5]**
+    - = (5.25e-5 x 1000)/2.5e-4 **[0.5]**
+    - = 210 S cm^2 mol^-1 (Deduct 0.5 marks if no or incorrect unit) **[1]**
+    - Degree of dissociation: alpha = Lambda_m/Lambda0_m *[note: the heading and the 0.5 at the foot of p4, the 0.5 beside a blank line; the relation at the top of p5]* **[0.5]**
+    - = 210/400 = 0.525 *[note: the 0.5 is printed beside the relation, just above this line]* **[0.5]**
 
 ## 19. Faraday's laws of electrolysis (§2.5)
 
@@ -569,6 +710,8 @@
     - (a) (i) Secondary cell /Battery **[1]**
 - **Compartment 2023 · 56/B · Q3 (VI paper) [1]: Which of the following cells is not rechargeable ? — A) Dry cell | B) Lead storage battery | C) Ni-Cd battery | D) Fuel cell**
     - (A) **[1]**
+- **Compartment 2023 · 56/C/2 · Q23(a) [1]: (a) Why is mercury cell better than dry cell ?**
+    - (a) It provides constant voltage / steady voltage **[1]**
 - **Compartment 2023 · 56/C/3 · Q23(a) [1]: (a) Why is lead storage battery regarded as a secondary cell ?**
     - (a) It can be recharged. **[1]**
 
@@ -609,8 +752,6 @@
     - (C) **[1]**
 - **Compartment 2023 · 56/C/1 · Q23(b) [1]: (b) Why does mercury cell give a constant voltage throughout its life ?**
     - (b) It does not involve any ion in the solution whose concentration can change during its lifetime. **[1]**
-- **Compartment 2023 · 56/C/2 · Q23(a) [1]: (a) Why is mercury cell better than dry cell ?**
-    - (a) It provides constant voltage / steady voltage **[1]**
 
 ## 25. Lead storage battery (§2.6.2)
 

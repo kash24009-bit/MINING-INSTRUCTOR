@@ -1,4 +1,7 @@
 topic_id,keywords,idea
+*,code:MA-11-056,"Line from the angles it makes with the axes: find l, m, n first"
+*,code:MA-11-044,General point of a line: a point on it that meets a condition or lies at a given distance
+*,code:MA-11-043,"Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes"
 *,uid:2025-6521-Q13,General point of a line: a point on it that meets a condition or lies at a given distance
 *,code:MA-11-028 intersecting,"Do two lines meet? Equate their general points, or show (a₂ − a₁)·(b₁ × b₂) = 0"
 *,code:MA-11-017 lies on the line,General point of a line: a point on it that meets a condition or lies at a given distance

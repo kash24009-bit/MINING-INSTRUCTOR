@@ -1,6 +1,6 @@
 # Maths · Chapter 7 Integrals · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Integration as the reverse of differentiation: simplify, then use standard forms (§7.2)
@@ -33,13 +33,13 @@
     - (B) **[1]**
 - **Board 2023 · 65/2/2 · Q1 [1]: If d/dx f(x) = 2x + 3/x and f(1) = 1, then f(x) is — A) x^2 + 3 log|x| + 1 | B) x^2 + 3 log|x| | C) 2 - 3/x^2 | D) x^2 + 3 log|x| - 4**
     - (B) **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q3A [2]: (a) If d/dx [F(x)] = (sec^4 x)/(cosec^4 x) and F(pi/4) = pi/4, then find F(x).** (also in 2 other sets)
+    - F(x) = int tan^4 x dx = int tan^2 x.(sec^2 x - 1) dx **[0.5]**
+    - = int (tan^2 x sec^2 x - sec^2 x + 1) dx; F(x) = (tan^3 x)/3 - tan x + x + C **[1]**
+    - x = pi/4, F(x) = pi/4 gives C = 2/3; F(x) = (tan^3 x)/3 - tan x + x + 2/3 **[0.5]**
 
 ## 3. Substitution t = g(x) (§7.3)
 
-- **SQP 2026-27 · Q21A [2]: Evaluate int 1/(x sqrt(x^6 - 1)) dx**
-    - Let x^6 - 1 = t^2 => 6x^5 dx = 2t dt (after I = int 1/(x sqrt(x^6 - 1)) dx = (1/6) int (6x^5)/(x^6 sqrt(x^6 - 1)) dx) **[0.5]**
-    - I = (1/3) int 1/(t^2 + 1) dt = (1/3) tan^-1(sqrt(x^6 - 1)) + C *[note: printed 1+½ in one cell; this row the integral in t]* **[1]**
-    - I = (1/3) int 1/(t^2 + 1) dt = (1/3) tan^-1(sqrt(x^6 - 1)) + C *[note: printed 1+½ in one cell; this row the result]* **[0.5]**
 - **Board 2026 · 65/1/1 · Q8 [1]: If int (3ax)/(b^2 + c^2x^2) dx = A log|b^2 + c^2x^2| + K, then the value of A is — A) 3a | B) (3a)/(2b^2) | C) (3a)/(b^2c^2) | D) (3a)/(2c^2)** (also in 2 other sets)
     - (D) **[1]**
 - **Board 2026 · 65/3/1 · Q26A [3]: (a) Find : int dx/(x^(1/2) + x^(1/3))** (also in 2 other sets)
@@ -67,15 +67,26 @@
     - I = int cosec^3(3x + 1) cot(3x + 1) dx; Put cosec (3x + 1) = t, -cosec (3x + 1) cot(3x + 1) dx = (1/3) dt **[1]**
     - I = -(1/3) int t^2 dt = -(1/9) t^3 + c **[0.5]**
     - = -(1/9) cosec^3(3x + 1) + c **[0.5]**
-- **Board 2023 · 65/3/1 · Q28 [3]: Evaluate : int_1^e 1/sqrt(4x^2 - (x log x)^2) dx**
-    - Let I = int_1^e 1/sqrt(4x^2 - (x log x)^2) dx = int_1^e 1/(x sqrt(4 - (log x)^2)) dx [Let log x = t => (1/x) dx = dt] *[note: the first line is printed with no mark of its own]* **[1.5]**
-    - = int_0^1 dt/sqrt(4 - t^2) **[0.5]**
-    - = sin^-1 (t/2)]_0^1 = pi/6 **[1]**
 - **Board 2023 · 65/4/3 · Q27A [3]: (a) Evaluate : int_(1/3)^1 (x - x^3)^(1/3)/x^4 dx**
     - (a) I = int_(1/3)^1 (x - x^3)^(1/3)/x^4 dx = int_(1/3)^1 (x^3)^(1/3) (1/x^2 - 1)^(1/3)/x^4 dx = int_(1/3)^1 (1/x^2 - 1)^(1/3)/x^3 dx *[note: the first line is printed with no mark of its own]* **[1]**
     - Put (1/x^2 - 1) = t so that -2/x^3 dx = dt **[0.5]**
     - Thus, I = int_0^8 t^(1/3) x dt/(2) **[0.5]**
     - = 48/8 = 6. **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q9A [3]: (a) Find : int dx/(sqrt(x) + cbrt(x)).** (also in 1 other set)
+    - (a) I = int dx/(sqrt(x) + cbrt(x)); x = y^6 so that dx = 6y^5 dy; I = int (6y^5 dy)/(y^3 + y^2) **[1]**
+    - = 6 int y^3/(y + 1) dy = 6 int [(y^2 - y + 1) - 1/(y + 1)] dy **[1]**
+    - = 6[y^3/3 - y^2/2 + y - log |y + 1|] + C **[0.5]**
+    - = 2 sqrt(x) - 3 cbrt(x) + 6x^(1/6) - 6 log (x^(1/6) + 1) + C **[0.5]**
+- **Board 2022 (Term 2) · 65/2/3 · Q6A [2]: (a) Find : int sqrt(cot x)/(sin x cos x) dx**
+    - Let cot x = t, then -cosec^2 x dx = dt **[0.5]**
+    - therefore int sqrt(cot x)/(sin x cos x) dx = int (sqrt(cot x)/cot x) cosec^2 x dx = -int sqrt(t)/t dt = -int 1/sqrt(t) dt **[0.5]**
+    - = -2 sqrt(t) + C **[0.5]**
+    - = -2 sqrt(cot x) + C **[0.5]**
+- **Board 2022 (Term 2) · 65/2/3 · Q6B [2]: (b) Find : int 1/(x(x^2 + 4)) dx**
+    - Let I = int 1/(x(x^2 + 4)) dx = int 1/(x^3 (1 + 4/x^2)) dx **[0.5]**
+    - Let 1 + 4/x^2 = t => (-8/x^3) dx = dt **[0.5]**
+    - therefore I = (-1/8) int dt/t = (-1/8) log |t| + C *[note: the ½ is printed beside (-1/8) log |t| + C; the line above it carries no mark of its own]* **[0.5]**
+    - = (-1/8) log [1 + 4/x^2] + C **[0.5]**
 
 ## 4. Simplify with a trig identity first, then integrate (§7.3)
 
@@ -103,6 +114,19 @@
     - = (1/2) int 1.dx + (1/2) int (sin x - cos x)/(sin x + cos x) dx **[0.5]**
     - = x/2 - (1/2) log |sin x + cos x| + C *[note: printed 1/2 + 1 in one cell; this row x/2]* **[0.5]**
     - = x/2 - (1/2) log |sin x + cos x| + C *[note: printed 1/2 + 1 in one cell; this row -(1/2) log |sin x + cos x|]* **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q2A [2]: (a) Find : int (sin 3x)/(sin x) dx** (also in 1 other set)
+    - int (sin 3x)/(sin x) dx = int (3 sin x - 4 sin^3 x)/(sin x) dx **[0.5]**
+    - = int [3 - 4 (1 - cos 2x)/2] dx **[0.5]**
+    - = int (1 + 2 cos 2x) dx = x + sin 2x + C *[note: the 1 is printed beside x + sin 2x + C; the line above it carries no mark of its own]* **[1]**
+- **Compartment 2022 · 65/6/1 · Q8 [3]: Find : int (sin x)/(sin(x - 2a)) dx**
+    - I = int (sin x)/(sin (x - 2a)) dx = int (sin [(x - 2a) + 2a])/(sin (x - 2a)) dx **[0.5]**
+    - = int (sin (x - 2a) cos 2a + cos (x - 2a) sin 2a)/(sin (x - 2a)) dx **[1]**
+    - = int cos 2a dx + sin 2a int cot (x - 2a) dx **[0.5]**
+    - = x cos 2a + sin 2a . log |sin (x - 2a)| + C **[1]**
+- **Compartment 2022 · 65/6/3 · Q10 [3]: Find : int sin 2x sin 3x dx**
+    - I = int sin 2x sin 3x dx = (1/2) int 2 sin 2x sin 3x dx *[note: the 1 is printed beside the second form]* **[1]**
+    - = (1/2) int (cos x - cos 5x) dx **[1]**
+    - = (1/2)[sin x - (sin 5x)/5] + C **[1]**
 
 ## 5. Substitutions with e^x and 2^x (§7.3)
 
@@ -114,11 +138,6 @@
     - = -t^4/4 + C = -cos^4 x/4 + C **[0.5]**
 - **Compartment 2024 · 65/S/2 · Q11 [1]: int e^(3 log x) (x^4 + 1)^-1 dx is equal to : — A) (1/4) log (x^4 + 1) + C | B) (1/4) log (1/(x^4 + 1)) + C | C) x^3/(x^4 + 1) + C | D) e^x/(x^4 + 1) + C**
     - (A) **[1]**
-- **Board 2023 · 65/2/1 · Q28 [3]: Evaluate int_(log sqrt(2))^(log sqrt(3)) 1/((e^x + e^-x)(e^x - e^-x)) dx** (also in 2 other sets)
-    - Let I = int_(log sqrt(2))^(log sqrt(3)) 1/((e^x + e^-x)(e^x - e^-x)) dx = int_(log sqrt(2))^(log sqrt(3)) e^(2x)/((e^(2x))^2 - 1) dx **[1]**
-    - Put e^(2x) = t => e^(2x) dx = (1/2) dt, Upper limit = 3, Lower Limit = 2 **[0.5]**
-    - therefore I = (1/2) int_2^3 1/(t^2 - 1) dt = (1/4) log|(t - 1)/(t + 1)|]_2^3 **[1]**
-    - => I = (1/4)[log(2/4) - log(1/3)] = (1/4) log(3/2) **[0.5]**
 
 ## 6. Special integrals with a square root: ∫ dx/√(ax² + bx + c) and ∫ (px + q)/√(…) (§7.4)
 
@@ -127,6 +146,10 @@
     - Let sin x + cos x = t => (cos x - sin x) dx = dt **[0.5]**
     - I = int 1/sqrt(t^2 - 1) dt = log|t + sqrt(t^2 - 1)| + C **[0.5]**
     - = log|sin x + cos x + sqrt((sin x + cos x)^2 - 1)| + C = log|sin x + cos x + sqrt(sin(2x))| + C **[0.5]**
+- **SQP 2026-27 · Q21A [2]: Evaluate int 1/(x sqrt(x^6 - 1)) dx**
+    - Let x^6 - 1 = t^2 => 6x^5 dx = 2t dt (after I = int 1/(x sqrt(x^6 - 1)) dx = (1/6) int (6x^5)/(x^6 sqrt(x^6 - 1)) dx) **[0.5]**
+    - I = (1/3) int 1/(t^2 + 1) dt = (1/3) tan^-1(sqrt(x^6 - 1)) + C *[note: printed 1+½ in one cell; this row the integral in t]* **[1]**
+    - I = (1/3) int 1/(t^2 + 1) dt = (1/3) tan^-1(sqrt(x^6 - 1)) + C *[note: printed 1+½ in one cell; this row the result]* **[0.5]**
 - **Board 2026 · 65/1/1 · Q27A [3]: Find int sqrt((x + 2)/(x - 2)) dx** (also in 2 other sets)
     - I = int sqrt((x + 2)/(x - 2)) dx = int sqrt((x + 2)/(x - 2) * (x + 2)/(x + 2)) dx = int (x + 2)/sqrt(x^2 - 4) dx **[1]**
     - = (1/2) int 2x/sqrt(x^2 - 4) dx + 2 int 1/sqrt(x^2 - 4) dx **[1]**
@@ -170,9 +193,18 @@
     - = (1/2)[((2x - 1)/2) sqrt(4x^2 - 4x + 10) + (9/2) log |(2x - 1) + sqrt(4x^2 - 4x + 10)|] + C *[note: printed 1+1 in one cell; this row the second term, (9/2) log |(2x - 1) + sqrt(4x^2 - 4x + 10)|]* **[1]**
 - **Board 2024 · 65/5/2 · Q12 [1]: The integral int dx/sqrt(9 - 4x^2) is equal to : — A) (1/6) sin^-1(2x/3) + c | B) (1/2) sin^-1(2x/3) + c | C) sin^-1(2x/3) + c | D) (3/2) sin^-1(2x/3) + c**
     - (B) **[1]**
+- **Board 2023 · 65/2/1 · Q28 [3]: Evaluate int_(log sqrt(2))^(log sqrt(3)) 1/((e^x + e^-x)(e^x - e^-x)) dx** (also in 2 other sets)
+    - Let I = int_(log sqrt(2))^(log sqrt(3)) 1/((e^x + e^-x)(e^x - e^-x)) dx = int_(log sqrt(2))^(log sqrt(3)) e^(2x)/((e^(2x))^2 - 1) dx **[1]**
+    - Put e^(2x) = t => e^(2x) dx = (1/2) dt, Upper limit = 3, Lower Limit = 2 **[0.5]**
+    - therefore I = (1/2) int_2^3 1/(t^2 - 1) dt = (1/4) log|(t - 1)/(t + 1)|]_2^3 **[1]**
+    - => I = (1/4)[log(2/4) - log(1/3)] = (1/4) log(3/2) **[0.5]**
 - **Board 2023 · 65/2/3 · Q27A [3]: (a) Find int (x + 2)/sqrt(x^2 - 4x - 5) dx.**
     - (a) int (x + 2)/sqrt(x^2 - 4x - 5) dx = (1/2) int (2x - 4)/sqrt(x^2 - 4x - 5) dx + 4 int 1/sqrt((x - 2)^2 - 3^2) dx **[2]**
     - = sqrt(x^2 - 4x - 5) + 4 log|x - 2 + sqrt(x^2 - 4x - 5)| + c **[1]**
+- **Board 2023 · 65/3/1 · Q28 [3]: Evaluate : int_1^e 1/sqrt(4x^2 - (x log x)^2) dx**
+    - Let I = int_1^e 1/sqrt(4x^2 - (x log x)^2) dx = int_1^e 1/(x sqrt(4 - (log x)^2)) dx [Let log x = t => (1/x) dx = dt] *[note: the first line is printed with no mark of its own]* **[1.5]**
+    - = int_0^1 dt/sqrt(4 - t^2) **[0.5]**
+    - = sin^-1 (t/2)]_0^1 = pi/6 **[1]**
 - **Compartment 2023 · 65/B/C · Q28B (VI paper) [3]: (b) Find : int sqrt(3 - 2x - x^2) dx**
     - (b) int sqrt(3 - 2x - x^2) dx = int sqrt(2^2 - (x + 1)^2) dx **[1.5]**
     - = ((x + 1) sqrt(3 - 2x - x^2))/2 + 2 sin^-1 ((x + 1)/2) + C *[note: this line is printed at the top of p9; its mark 1 1/2 at the foot of p8]* **[1.5]**
@@ -182,6 +214,21 @@
     - I = int dt/sqrt(t^2 - 3t + 2) = int dt/sqrt((t - 3/2)^2 - (1/2)^2) **[0.5]**
     - = log|(t - 3/2) + sqrt(t^2 - 3t + 2)| + C **[1]**
     - = log|(sin theta - 3/2) + sqrt(sin^2 theta - 3 sin theta + 2)| + C **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q12B [4]: Evaluate : int_(-2)^1 sqrt(5 - 4x - x^2) dx** (also in 2 other sets)
+    - int_(-2)^1 sqrt(5 - 4x - x^2) dx = int_(-2)^1 sqrt(9 - (x + 2)^2) dx **[1.5]**
+    - = ((x + 2)/2) sqrt(9 - (x + 2)^2) + (9/2) sin^-1 ((x + 2)/3)]_(-2)^1 **[1.5]**
+    - = 0 + (9/2).(pi/2) - 0 = 9pi/4 **[1]**
+- **Board 2022 (Term 2) · 65/5/1 · Q1 [2]: Find : int dx/sqrt(4x - x^2)** (also in 2 other sets)
+    - int dx/sqrt(4x - x^2) = int dx/sqrt(2^2 - (x - 2)^2) **[1]**
+    - = sin^-1 ((x - 2)/2) + C **[1]**
+- **Board 2022 (Term 2) · 65/B/5 · Q1A [2]: (a) Find : int 1/sqrt(12 + 4x - x^2) dx**
+    - I = int 1/sqrt(12 + 4x - x^2) dx = int 1/sqrt(-(x^2 - 4x + 4 - 16)) dx = int 1/sqrt(16 - (x - 2)^2) dx **[1]**
+    - = sin^-1 ((x - 2)/4) + C **[1]**
+- **Compartment 2022 · 65/B/6 · Q2A (VI paper) [2]: (a) Find : int x^3/sqrt(1 - x^8) dx**
+    - Let x^4 = t, 4x^3 dx = dt, so x^3 dx = dt/4 **[0.5]**
+    - therefore int x^3/sqrt(1 - x^8) dx = (1/4) int dt/sqrt(1 - t^2) **[0.5]**
+    - = (1/4) sin^-1 t + C **[0.5]**
+    - = (1/4) sin^-1 (x^4) + C **[0.5]**
 
 ## 7. Special integrals ∫ dx/(ax² + bx + c) and ∫ (px + q)/(ax² + bx + c) (§7.4)
 
@@ -207,6 +254,19 @@
     - Let I_1 = int (x + 2)/(x^2 + 6x + 12) dx; x + 2 = A d/dx (x^2 + 6x + 12) + B => x + 2 = A(2x + 6) + B => A = 1/2 and B = -1; So, I_1 = (1/2) int (2x + 6)/(x^2 + 6x + 12) dx - int 1/(x^2 + 6x + 12) dx *[note: the first lines are printed with no mark of their own]* **[1]**
     - = (1/2) log |x^2 + 6x + 12| - int 1/((x + 3)^2 + (sqrt(3))^2) dx = (1/2) log |x^2 + 6x + 12| - (1/sqrt(3)) tan^-1 ((x + 3)/sqrt(3)) + C *[note: the first line is printed with no mark of its own]* **[0.5]**
     - From (1), we have I = x - 3 log |x^2 + 6x + 12| + 2 sqrt(3) tan^-1 ((x + 3)/sqrt(3)) + C **[0.5]**
+- **Board 2022 (Term 2) · 65/1/2 · Q9A [3]: (a) Find : int (x^3 + x)/(x^4 - 9) dx.**
+    - I = int (x^3 + x)/(x^4 - 9) dx = int x^3/(x^4 - 9) dx + int x/(x^4 - 9) dx **[0.5]**
+    - = (1/4) log |x^4 - 9| + (1/2) int dt/(t^2 - 3^2), where x^2 = t **[1]**
+    - = (1/4) log |x^4 - 9| + (1/2)[(1/(2(3))) log |(t - 3)/(t + 3)|] + C **[1]**
+    - = (1/4) log |x^4 - 9| + (1/12) log |(x^2 - 3)/(x^2 + 3)| + C **[0.5]**
+- **Board 2022 (Term 2) · 65/2/1 · Q2B [2]: (b) Evaluate : int_0^((1/2) log 3) (e^x)/(e^(2x) + 1) dx** (also in 1 other set)
+    - Let e^x = t, e^x dx = dt **[0.5]**
+    - therefore int_0^((1/2) log 3) (e^x)/(e^(2x) + 1) dx = int_1^(sqrt(3)) dt/(t^2 + 1) **[0.5]**
+    - = tan^-1 t |_1^(sqrt(3)) **[0.5]**
+    - = pi/3 - pi/4 = pi/12 **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q1 [2]: Find : int dx/(x^2 - 6x + 13)** (also in 2 other sets)
+    - int dx/(x^2 - 6x + 13) = int dx/((x - 3)^2 + (2)^2) **[1]**
+    - = (1/2) tan^-1 ((x - 3)/2) + C **[1]**
 
 ## 8. Partial fractions with linear and quadratic factors (§7.5)
 
@@ -249,6 +309,20 @@
     - => x = (x - 1)(Ax + B) + C(x^2 + 1); This gives A = -1/2, B = 1/2, C = 1/2 **[1]**
     - therefore I = -(1/2) int (x - 1)/(x^2 + 1) dx + (1/2) int 1/(x - 1) dx = -(1/2) {(1/2) int 2x/(x^2 + 1) dx - int 1/(x^2 + 1) dx} + (1/2) int 1/(x - 1) dx **[0.5]**
     - = -(1/4) log(x^2 + 1) + (1/2) tan^-1 x + (1/2) log|x - 1| + C **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q8B [3]: (b) Find : int (2x)/(x^2 + 3x + 2) dx** (also in 2 other sets)
+    - I = int (2x . dx)/(x^2 + 3x + 2) = int (2x)/((x + 1)(x + 2)) dx **[0.5]**
+    - = int ((-2)/(x + 1) + 4/(x + 2)) dx, using partial fraction **[1.5]**
+    - = -2 log |x + 1| + 4 log |x + 2| + C **[1]**
+- **Board 2022 (Term 2) · 65/B/5 · Q11 [4]: Find : int (x^2 + x + 1)/((x + 1)(x^2 + 4)) dx**
+    - I = int (x^2 + x + 1)/((x + 1)(x^2 + 4)) dx; (x^2 + x + 1)/((x + 1)(x^2 + 4)) = A/(x + 1) + (Bx + C)/(x^2 + 4) = (1/5)/(x + 1) + ((4/5)x + 1/5)/(x^2 + 4) *[note: printed ½ + 1½ in one cell; this row the form with A, B and C]* **[0.5]**
+    - I = int (x^2 + x + 1)/((x + 1)(x^2 + 4)) dx; (x^2 + x + 1)/((x + 1)(x^2 + 4)) = A/(x + 1) + (Bx + C)/(x^2 + 4) = (1/5)/(x + 1) + ((4/5)x + 1/5)/(x^2 + 4) *[note: printed ½ + 1½ in one cell; this row the values 1/5, 4/5 and 1/5]* **[1.5]**
+    - => I = int (1/5)/(x + 1) dx + (2/5) int 2x/(x^2 + 4) dx + (1/5) int dx/(x^2 + 4) **[0.5]**
+    - = (1/5) log |x + 1| + (2/5) log |x^2 + 4| + (1/10) tan^-1 (x/2) + C **[1.5]**
+- **Compartment 2022 · 65/B/6 · Q11 (VI paper) [4]: Find : int x/((x + 2) (3 - 2x)) dx**
+    - x/((x + 2)(3 - 2x)) = A/(x + 2) + B/(3 - 2x), so x = A(3 - 2x) + B(x + 2) *[note: no printed scheme; structure inferred from MA-07-004's skeleton]* **[1]**
+    - A = -2/7, B = 3/7 **[1]**
+    - I = -(2/7) int dx/(x + 2) + (3/7) int dx/(3 - 2x) **[0.5]**
+    - = -(2/7) log |x + 2| - (3/14) log |3 - 2x| + C **[1.5]**
 
 ## 9. Substitute first (t = sin x, log x, x² …), then partial fractions (§7.5)
 
@@ -266,6 +340,28 @@
     - therefore I = 2 int dt/((t + 1)(t + 2)) = 2 int (1/(t + 1) - 1/(t + 2)) dt **[1]**
     - = 2[log |t + 1| - log |t + 2|] + C **[1]**
     - = 2[log (sqrt(x) + 1) - log (sqrt(x) + 2)] + C or 2 log ((sqrt(x) + 1)/(sqrt(x) + 2)) + C **[0.5]**
+- **Board 2022 (Term 2) · 65/1/1 · Q9B [3]: (b) Evaluate : int_0^(pi/2) (cos x)/((1 + sin x)(4 + sin x)) dx.** (also in 1 other set)
+    - (b) Let sin x = t, then cos x dx = dt **[0.5]**
+    - therefore int_0^(pi/2) (cos x)/((1 + sin x)(4 + sin x)) dx = int_0^1 dt/((1 + t)(4 + t)) **[0.5]**
+    - = (1/3)[int_0^1 1/(1 + t) dt - int_0^1 1/(4 + t) dt] **[1]**
+    - = (1/3)[log (1 + t) |_0^1 - log (4 + t) |_0^1] **[0.5]**
+    - = (1/3)[log 2 - log 5 + log 4] or = (1/3) log (8/5) **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q8A [3]: (a) Find : int 1/(e^x + 1) dx** (also in 2 other sets)
+    - (a) Let, e^x = t, e^x dx = dt **[0.5]**
+    - int 1/(e^x + 1) dx = int 1/(t(t + 1)) dt **[0.5]**
+    - = int dt/t - int dt/(t + 1) **[0.5]**
+    - = log |t| - log |t + 1| + C **[1]**
+    - = log e^x - log (e^x + 1) + C or log |(e^x)/(1 + e^x)| + C **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q10B [3]: (b) Find : int 2x/((x^2 + 1)(x^2 + 2)) dx** (also in 2 other sets)
+    - int 2x/((x^2 + 1)(x^2 + 2)) dx; Let x^2 = t, 2x dx = dt **[0.5]**
+    - therefore int 2x/((x^2 + 1)(x^2 + 2)) dx = int dt/((t + 1)(t + 2)) *[note: at the foot of p7, no mark of its own]*; Getting 1/((t + 1)(t + 2)) = 1/(t + 1) + (-1)/(t + 2) (by Partial Fraction) **[1]**
+    - int dt/((t + 1)(t + 2)) = int dt/(t + 1) - int dt/(t + 2) = log |t + 1| - log |t + 2| + C *[note: the 1 is printed beside the logarithms]* **[1]**
+    - = log (x^2 + 1) - log (x^2 + 2) + C or log ((x^2 + 1)/(x^2 + 2)) + C **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q12B [4]: (b) Find : int (e^x)/((e^x + 1)(e^x + 3)) dx** (also in 2 other sets)
+    - I = int (e^x)/((e^x + 1)(e^x + 3)) dx; Put e^x = t => e^x dx = dt **[1]**
+    - I = int dt/((t + 1)(t + 3)) = (1/2) int (1/(t + 1) - 1/(t + 3)) dt **[1.5]**
+    - = (1/2)[log |t + 1| - log |t + 3|] + C **[1]**
+    - = (1/2)[log |e^x + 1| - log |e^x + 3|] + C or (1/2) log |(e^x + 1)/(e^x + 3)| + C *[note: the ½ is printed beside the first form]* **[0.5]**
 
 ## 10. Two quadratic factors: put t = x² (§7.5)
 
@@ -280,6 +376,12 @@
     - therefore (2y + 1)/(y(y + 4)) = 1/(4y) + 7/(4(y + 4)) = 1/(4x^2) + 7/(4(x^2 + 4)) **[0.5]**
     - => I = (1/4) int 1/x^2 dx + (7/4) int 1/(x^2 + 4) dx **[0.5]**
     - = -1/(4x) + (7/8) tan^-1 (x/2) + C **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q12A [4]: Find : int x^2/((x^2 + 1)(3x^2 + 4)) dx** (also in 2 other sets)
+    - int (x^2 dx)/((x^2 + 1)(3x^2 + 4)); Let x^2 = t **[0.5]**
+    - t/((t + 1)(3t + 4)) = -1/(t + 1) + 4/(3t + 4) (by Partial fraction) **[1]**
+    - int x^2/((x^2 + 1)(3x^2 + 4)) dx = int -1/(x^2 + 1) dx + int 4/(3x^2 + 4) dx **[0.5]**
+    - = -tan^-1 x + (4/3) x (sqrt(3)/2) tan^-1 ((sqrt(3) x)/2) + C *[note: a cross printed between 4/3 and sqrt(3)/2: 4/3 times sqrt(3)/2]* **[1.5]**
+    - = -tan^-1 x + (2/sqrt(3)) tan^-1 ((sqrt(3) x)/2) + C **[0.5]**
 
 ## 11. The form ∫ e^x [f(x) + f′(x)] dx (§7.6)
 
@@ -296,6 +398,11 @@
     - I = -x^-4 e^x + c or -e^x/x^4 + c **[1.5]**
 - **Compartment 2024 · 65/S/1 · Q12 [1]: int ((x - 3)/(x - 1)^3) e^x dx is equal to : — A) 2 e^x/(x - 1)^3 + C | B) -2 e^x/(x - 1)^2 + C | C) e^x/(x - 1) + C | D) e^x/(x - 1)^2 + C** (also in 2 other sets)
     - (D) **[1]**
+- **Board 2023 · 65/1/1 · Q31A [3]: (a) Evaluate : int_0^(pi/2) e^x sin x dx** (also in 2 other sets)
+    - (a) Let I = int e^x sin x dx = e^x sin x - int cos x e^x dx **[1]**
+    - = e^x sin x - cos x e^x - I **[0.5]**
+    - therefore I = (1/2) e^x (sin x - cos x) **[0.5]**
+    - therefore int_0^(pi/2) e^x sin x dx = (1/2) e^(pi/2) + 1/2 or (1/2)(e^(pi/2) + 1) **[1]**
 - **Board 2023 · 65/2/1 · Q27 [3]: Find int e^(cot^-1 x) ((1 - x + x^2)/(1 + x^2)) dx.** (also in 1 other set)
     - Put cot^-1 x = t therefore x = cot t and (1/(1 + x^2)) dx = -dt **[1]**
     - therefore int e^(cot^-1 x) ((1 - x + x^2)/(1 + x^2)) dx = -int e^t (1 - cot t + cot^2 t) dt = int e^t (cot t - cosec^2 t) dt **[1]**
@@ -312,6 +419,25 @@
     - int e^x (x - 5)/(x - 2)^4 dx = int e^x [((x - 2) - 3)/(x - 2)^4] dx **[1]**
     - = int e^x [1/(x - 2)^3 - 3/(x - 2)^4] dx **[1]**
     - = e^x/(x - 2)^3 + C **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q3B [2]: (b) Find : int (log x - 3)/(log x)^4 dx.** (also in 2 other sets)
+    - Put x = e^t or log x = t; dx = e^t dt **[0.5]**
+    - therefore int (log x - 3)/(log x)^4 dx = int ((t - 3)/t^4) e^t dt = int (1/t^3 - 3/t^4) e^t dt **[0.5]**
+    - = e^t/t^3 + C **[0.5]**
+    - = x/(log x)^3 + C **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q10A [3]: (a) Find : int e^x . sin 2x dx** (also in 2 other sets)
+    - I = int e^x sin 2x dx *[note: e^x labelled II, sin 2x labelled I]*; I = sin 2x e^x - int 2 cos 2x e^x dx *[note: cos 2x labelled I, e^x labelled II]* **[1]**
+    - = e^x sin 2x - 2[cos 2x e^x - int (-2 sin 2x) e^x dx] **[0.5]**
+    - I = e^x sin 2x - 2 cos 2x e^x - 4I **[0.5]**
+    - 5I = e^x sin 2x - 2 cos 2x e^x **[0.5]**
+    - therefore I = (1/5) e^x [(sin 2x - 2 cos 2x)] + C **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q1B [2]: (b) Find : int (xe^x)/(x + 4)^5 dx**
+    - I = int (xe^x)/(x + 4)^5 dx = int (((x + 4) - 4)/(x + 4)^5) e^x dx **[0.5]**
+    - = int [1/(x + 4)^4 - 4/(x + 4)^5] e^x dx **[0.5]**
+    - = int [f(x) + f'(x)] e^x dx = f(x).e^x + C (where f(x) = 1/(x + 4)^4 => f'(x) = -4/(x + 4)^5); = (1/(x + 4)^4) e^x + C *[note: the 1 is printed beside this last line; the line above it carries no mark of its own]* **[1]**
+- **Compartment 2022 · 65/B/6 · Q2B (VI paper) [2]: (b) Find : int (e^x . x)/(x + 1)^2 dx**
+    - I = int (e^x . x)/(x + 1)^2 dx = int (((x + 1) - 1)/(x + 1)^2) e^x dx **[0.5]**
+    - = int [1/(x + 1) - 1/(x + 1)^2] e^x dx **[0.5]**
+    - = int [f(x) + f'(x)] e^x dx = f(x).e^x + C, where f(x) = 1/(x + 1) => f'(x) = -1/(x + 1)^2; = e^x/(x + 1) + C **[1]**
 
 ## 12. Integration by parts: choose u by ILATE (§7.6)
 
@@ -340,15 +466,27 @@
     - (A) **[1]**
 - **Compartment 2026 · 65/7/2 · Q13 [1]: int [sin (log x) + cos (log x)] dx is equal to : — A) -cos (log x) + C | B) 1/(cos x) + 1/(sin x) + C | C) sin (log x) + C | D) x sin (log x) + C**
     - (D) **[1]**
-- **Board 2023 · 65/1/1 · Q31A [3]: (a) Evaluate : int_0^(pi/2) e^x sin x dx** (also in 2 other sets)
-    - (a) Let I = int e^x sin x dx = e^x sin x - int cos x e^x dx **[1]**
-    - = e^x sin x - cos x e^x - I **[0.5]**
-    - therefore I = (1/2) e^x (sin x - cos x) **[0.5]**
-    - therefore int_0^(pi/2) e^x sin x dx = (1/2) e^(pi/2) + 1/2 or (1/2)(e^(pi/2) + 1) **[1]**
 - **Board 2023 · 65/2/2 · Q30B [3]: (b) Find int (sin^-1 x)/(1 - x^2)^(3/2) dx.**
     - Or: (b) int (sin^-1 x)/(1 - x^2)^(3/2) dx = int t sec^2 t dt, (Putting sin^-1 x = t, x = sin t, also (1/sqrt(1 - x^2)) dx = dt) **[1]**
     - = t . tan t + log|cos t| + c **[1.5]**
     - = (x sin^-1 x)/sqrt(1 - x^2) + (1/2) log|1 - x^2| + c **[0.5]**
+- **Board 2022 (Term 2) · 65/2/1 · Q8A [3]: (a) Evaluate : int_0^1 tan^-1 x dx** (also in 2 other sets)
+    - Consider int (tan^-1 x) dx = tan^-1 x . x - int 1/(1 + x^2) . x dx **[1]**
+    - = x tan^-1 x - (1/2) log (1 + x^2) **[1]**
+    - int_0^1 (tan^-1 x) dx = [x tan^-1 x - (1/2) log (1 + x^2)]_0^1 = pi/4 - (1/2) log 2 **[1]**
+- **Board 2022 (Term 2) · 65/4/1 · Q6 [2]: Evaluate : int_0^1 x^2 e^x dx** (also in 2 other sets)
+    - int_0^1 x^2 e^x dx = [x^2 e^x]_0^1 - int_0^1 2x e^x dx **[1]**
+    - = [x^2 e^x - 2x e^x + 2e^x]_0^1 **[0.5]**
+    - = e - 2 **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q12A [4]: (a) Find : int cos x . tan^-1 (sin x) dx** (also in 2 other sets)
+    - I = int cos x . tan^-1 (sin x) dx; Put sin x = t => cos x dx = dt **[1]**
+    - therefore I = int tan^-1 t . 1 dt = tan^-1 t . t - (1/2) int 2t/(1 + t^2) dt **[1.5]**
+    - = t . tan^-1 t - (1/2) log |1 + t^2| + C **[1]**
+    - = sin x . tan^-1 (sin x) - (1/2) log |1 + sin^2 x| + C **[0.5]**
+- **Compartment 2022 · 65/6/2 · Q9 [3]: Find : int sin^-1 x dx**
+    - I = int sin^-1 x . 1 dx = sin^-1 x . x - int (1/sqrt(1 - x^2)) . x dx *[note: the 1½ is printed beside the second form]* **[1.5]**
+    - = x . sin^-1 x + (1/2) int (-2x)/sqrt(1 - x^2) dx **[0.5]**
+    - = x . sin^-1 x + (1/2) . 2 sqrt(1 - x^2) + C or x sin^-1 x + sqrt(1 - x^2) + C *[note: the 1 is printed beside the first form]* **[1]**
 
 ## 13. Split and integrate (x ± sin x)/(1 ± cos x) (§7.6)
 
@@ -386,6 +524,13 @@
     - Put tan x = p => sec^2 x dx = dp; I = (1/2) int_0^inf 1/(p^2 + p + 1) dp **[1]**
     - I = (1/2) int_0^inf 1/((p + 1/2)^2 + (sqrt(3)/2)^2) dp = [(1/sqrt(3)) tan^-1 ((2p + 1)/sqrt(3))]_0^inf **[1]**
     - I = (1/sqrt(3))(pi/3) = pi/(3 sqrt(3)) **[0.5]**
+- **Compartment 2026 · 65/7/3 · Q32 [5]: Evaluate : I = int_(-pi)^pi (2x (1 + sin x))/(1 + cos^2 x) dx**
+    - I = int_(-pi)^pi 2x/(1 + cos^2 x) dx + int_(-pi)^pi (2x sin x)/(1 + cos^2 x) dx = 0 + 2 int_0^pi (2x sin x)/(1 + cos^2 x) dx **[1]**
+    - = 2 int_0^pi (2(pi - x) sin x)/(1 + cos^2 x) dx; I = int_0^pi (2 pi sin x)/(1 + cos^2 x) dx **[1]**
+    - Put cos x = t and sin x dx = - dt **[1]**
+    - I = 2 pi int_1^(-1) (-1)/(1 + t^2) dt; I = 2 pi int_(-1)^1 1/(1 + t^2) dt **[0.5]**
+    - = 2 pi [tan^-1 t]_(-1)^1 **[1]**
+    - = pi^2 **[0.5]**
 - **Board 2026 · 65/B · Q29 (VI paper) [3]: Evaluate : int_0^pi x dx/(1 + sin x)**
     - Let, I = int_0^pi x dx/(1 + sin x) = int_0^pi (pi - x) dx/(1 + sin x) **[0.5]**
     - 2I = pi int_0^pi 1/(1 + sin x) dx = pi int_0^pi (1 - sin x)/cos^2 x dx **[1]**
@@ -435,6 +580,70 @@
     - adding (1) and (2): 2I = (pi/2) int_0^(pi/2) (sin x cos x)/(sin^4 x + cos^4 x) dx = pi int_0^(pi/4) (sin x cos x)/(sin^4 x + cos^4 x) dx; => I = (pi/2) int_0^(pi/4) (tan x sec^2 x)/((tan^2 x)^2 + 1) dx (because dividing by cos^4 x) **[1]**
     - Putting tan^2 x = t gives I = (pi/4) int_0^1 1/(t^2 + 1) dt **[0.5]**
     - => I = pi^2/16 **[0.5]**
+- **Board 2022 (Term 2) · 65/1/1 · Q13 [4]: Evaluate : int_0^pi x/(1 + sin x) dx.** (also in 2 other sets)
+    - I = int_0^pi x/(1 + sin x) dx = int_0^pi (pi - x)/(1 + sin (pi - x)) dx = pi int_0^pi 1/(1 + sin x) dx - int_0^pi x/(1 + sin x) dx **[1]**
+    - therefore 2I = pi int_0^pi dx/(1 + sin x) **[0.5]**
+    - therefore I = (pi/2) int_0^pi dx/(1 + sin x) = (pi/2) int_0^pi 1/(1 + cos (pi/2 - x)) dx **[0.5]**
+    - = (pi/2) int_0^pi 1/(2 cos^2 (pi/4 - x/2)) dx = (pi/4)[-2 tan (pi/4 - x/2)]_0^pi **[1]**
+    - = (pi/4)[2 - (-2)] = pi **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q12 [4]: Evaluate : int_0^1 x (1 - x)^n dx** (also in 1 other set)
+    - I = int_0^1 x(1 - x)^n dx = int_0^1 (1 - x)[1 - (1 - x)]^n dx [using property] **[1]**
+    - = int_0^1 x^n (1 - x) dx = int_0^1 x^n dx - int_0^1 x^(n+1) dx **[1]**
+    - = [(x^(n+1))/(n+1)]_0^1 - [(x^(n+2))/(n+2)]_0^1 **[1]**
+    - = 1/(n + 1) - 1/(n + 2) Or 1/((n + 1)(n + 2)) **[1]**
+- **Board 2022 (Term 2) · 65/3/1 · Q7 [3]: Evaluate : int_0^(2pi) dx/(1 + e^(sin x))**
+    - I = int_0^(2pi) dx/(1 + e^(sin x)) ... (1); I = int_0^(2pi) dx/(1 + e^(sin (2pi - x))) **[0.5]**
+    - I = int_0^(2pi) dx/(1 + e^(-sin x)) **[0.5]**
+    - I = int_0^(2pi) (e^(sin x))/(1 + e^(sin x)) dx ... (2) **[0.5]**
+    - Adding (1) and (2): 2I = int_0^(2pi) 1 dx => 2I = 2pi **[1]**
+    - I = pi **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q13 [4]: Evaluate : int_0^(pi/2) (2 log cos x - log sin 2x) dx**
+    - int_0^(pi/2) (2 log cos x - log sin 2x) dx = int_0^(pi/2) log ((cos^2 x)/(2 sin x cos x)) dx **[1]**
+    - = int_0^(pi/2) log ((cot x)/2) dx = I (say) ... (1) **[0.5]**
+    - I = int_0^(pi/2) log ((tan x)/2) dx (using property) ... (2) **[1]**
+    - Adding (1) and (2): 2I = int_0^(pi/2) log (((tan x)/2)((cot x)/2)) dx **[0.5]**
+    - 2I = log (1/4) [x]_0^(pi/2) **[0.5]**
+    - I = (pi/4) log (1/4) or -(pi/2) log 2 **[0.5]**
+- **Board 2022 (Term 2) · 65/4/2 · Q12 [4]: Evaluate : int_0^pi x/(9 sin^2 x + 16 cos^2 x) dx**
+    - Let, I = int_0^pi x/(9 sin^2 x + 16 cos^2 x) dx ... (1); I = int_0^pi (pi - x)/(9 sin^2 x + 16 cos^2 x) dx (using property) ... (2) *[note: the 1 is printed beside (2); (1) carries no mark of its own]* **[1]**
+    - Adding equation (1) and (2): 2I = int_0^pi pi/(9 sin^2 x + 16 cos^2 x) dx => I = pi int_0^(pi/2) 1/(9 sin^2 x + 16 cos^2 x) dx (using property) *[note: the 1 is printed at the foot of the I line; the 2I line carries no mark of its own]* **[1]**
+    - I = pi[int_0^(pi/4) (sec^2 x)/(9 tan^2 x + 16) dx + int_(pi/4)^(pi/2) (cosec^2 x)/(9 + 16 cot^2 x) dx] = pi[I_1 + I_2] (say) **[0.5]**
+    - = pi[int_0^1 dt/(9t^2 + 16) - int_1^0 dz/(9 + 16z^2)] (t = tan x in I_1, z = cot x in I_2) **[0.5]**
+    - = (pi/12){[tan^-1 (3t/4)]_0^1 - [tan^-1 (4z/3)]_1^0} **[0.5]**
+    - = (pi/12)(tan^-1 (3/4) + tan^-1 (4/3)) or (pi/12) x (pi/2) = pi^2/24 (the ½ is printed beside (pi/12)(tan^-1 (3/4) + tan^-1 (4/3)); the "or" line carries no mark of its own) **[0.5]**
+- **Board 2022 (Term 2) · 65/4/3 · Q11 [4]: Evaluate : int_(-3)^3 x^4/(1 + e^x) dx**
+    - Let, I = int_(-3)^3 x^4/(1 + e^x) dx ... (1); I = int_(-3)^3 x^4/(1 + e^(-x)) dx (using property) *[note: the 1 is printed beside the second line; (1) carries no mark of its own]* **[1]**
+    - = int_(-3)^3 (e^x x^4)/(1 + e^x) dx ... (2) **[0.5]**
+    - Adding equations (1) and (2): 2I = int_(-3)^3 (x^4 (1 + e^x))/(1 + e^x) dx **[1]**
+    - => 2I = (x^5)/5 |_(-3)^3 **[1]**
+    - => I = 243/5 **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q7 [3]: Evaluate : int_0^(pi/4) dx/(1 + tan x)**
+    - I = int_0^(pi/4) dx/(1 + tan x); I = int_0^(pi/4) dx/(1 + tan (pi/4 - x)) (using property) **[0.5]**
+    - I = int_0^(pi/4) dx/(1 + (1 - tan x)/(1 + tan x)) **[0.5]**
+    - I = (1/2) int_0^(pi/4) (1 + tan x) dx **[0.5]**
+    - I = (1/2)[x + log sec x]_0^(pi/4) **[1]**
+    - = (1/2)[pi/4 + log sqrt(2)] = (1/2)(pi/4 + (1/2) log 2) = pi/8 + (1/4) log 2 *[note: the ½ is printed beside the last form]* **[0.5]**
+- **Board 2022 (Term 2) · 65/5/2 · Q10 [3]: Evaluate : int_0^(pi/2) 1/(1 + (tan x)^(2/3)) dx**
+    - I = int_0^(pi/2) dx/(1 + (tan x)^(2/3)) = int_0^(pi/2) (cos^(2/3) x)/(cos^(2/3) x + sin^(2/3) x) dx ... (I) *[note: the ½ is printed beside (I); the line above it carries no mark of its own]* **[0.5]**
+    - = int_0^(pi/2) (cos^(2/3) (pi/2 - x))/(cos^(2/3) (pi/2 - x) + sin^(2/3) (pi/2 - x)) dx **[1]**
+    - = int_0^(pi/2) (sin^(2/3) x)/(sin^(2/3) x + cos^(2/3) x) dx ... (II) **[0.5]**
+    - (I) + (II) => 2I = int_0^(pi/2) 1 dx = pi/2 => I = pi/4 **[1]**
+- **Board 2022 (Term 2) · 65/5/3 · Q9 [3]: Evaluate : int_1^3 sqrt(x)/(sqrt(x) + sqrt(4 - x)) dx**
+    - I = int_1^3 sqrt(x)/(sqrt(x) + sqrt(4 - x)) dx = int_1^3 sqrt(4 - x)/(sqrt(4 - x) + sqrt(x)) dx (using property) *[note: the 1 is printed beside the second integral; the line above it carries no mark of its own]* **[1]**
+    - => 2I = int_1^3 1 dx = x]_1^3 = 2 **[1.5]**
+    - => I = 1 **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q1 [2]: Evaluate : int_0^(pi/2) 1/(1 + cot^(5/2) x) dx**
+    - I = int_0^(pi/2) 1/(1 + cot^(5/2) x) dx = int_0^(pi/2) (sin^(5/2) x)/(sin^(5/2) x + cos^(5/2) x) dx ...(i); => I = int_0^(pi/2) (cos^(5/2) x)/(sin^(5/2) x + cos^(5/2) x) dx ...(ii) *[note: the 1 is printed beside (ii); line (i) carries no mark of its own]* **[1]**
+    - adding (i) and (ii), 2I = int_0^(pi/2) 1.dx => 2I = x]_0^(pi/2) = pi/2 **[0.5]**
+    - => I = pi/4 **[0.5]**
+- **Compartment 2022 · 65/6/2 · Q4 [2]: Evaluate : int_0^5 x . sqrt(5 - x) dx**
+    - I = int_0^5 x sqrt(5 - x) dx = int_0^5 (5 - x) sqrt(x) dx *[note: the ½ is printed beside the second form; the property used is not named]* **[0.5]**
+    - = int_0^5 (5 sqrt(x) - x^(3/2)) dx = 5 x (2/3) x^(3/2) - (2/5) x^(5/2)]_0^5 *[note: the 1 is printed beside the second form; only the closing bracket is printed]* **[1]**
+    - = (10/3) x 5 sqrt(5) - (2/5).25 sqrt(5) = (20 sqrt(5))/3 *[note: the ½ is printed beside the last value; the line above it carries no mark of its own]* **[0.5]**
+- **Compartment 2022 · 65/6/3 · Q3 [2]: Evaluate : int_1^2 log(3/x - 1) dx**
+    - I = int_1^2 log(3/x - 1) dx = int_1^2 [log (3 - x) - log x] dx *[note: the ½ is printed beside the second form]* **[0.5]**
+    - = int_1^2 log (3 - x) dx - int_1^2 log x dx = int_1^2 log (3 - x) dx - int_1^2 log (3 - x) dx, therefore Using int_a^b f(x) dx = int_a^b f(a + b - x) dx *[note: sic; because: the reason stands behind an opening bracket that is never closed]* *[note: the 1 is printed beside the second form, on the line that names the property; the first form carries no mark of its own]* **[1]**
+    - = 0 **[0.5]**
 
 ## 15. Definite integrals with |x − a|: split the interval at each corner (§7.7)
 
@@ -484,6 +693,24 @@
     - = int_1^2 1 dx + int_2^3 (2x - 3) dx **[0.5]**
     - = [x]_1^2 + [x^2 - 3x]_2^3 **[0.5]**
     - = 1 + 2 = 3 **[1]**
+- **Board 2022 (Term 2) · 65/3/2 · Q8 [3]: Evaluate : int_(-1)^2 |x^3 - x| dx**
+    - Here, x^3 - x >= 0 on [-1, 0], x^3 - x <= 0 on [0, 1] and x^3 - x >= 0 on (1, 2) *[note: round brackets printed on the last interval only]* **[1.5]**
+    - So, I = int_(-1)^0 (x^3 - x) dx + int_0^1 (x - x^3) dx + int_1^2 (x^3 - x) dx **[0.5]**
+    - = x^4/4 - x^2/2 |_(-1)^0 + |x^2/2 - x^4/4|_0^1 + |x^4/4 - x^2/2|_1^2 *[note: the bars are evaluation bars, the second and third brackets printed with a bar on both sides]* **[0.5]**
+    - = 1/4 + 1/4 + 9/4 = 11/4 *[note: one ½, printed between these two lines, nearer to = 11/4]* **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q8B [3]: (b) Evaluate : int_1^4 {|x| + |3 - x|} dx** (also in 2 other sets)
+    - (b) I = int_1^4 {|x| + |3 - x|} dx = int_1^3 {|x| + |3 - x|} dx + int_3^4 {|x| + |3 - x|} dx **[1]**
+    - = int_1^3 3 dx + int_3^4 (2x - 3) dx **[1]**
+    - = |3x|_1^3 + |x^2 - 3x|_3^4 *[note: the bars are evaluation bars, each bracket printed with a bar on both sides]* **[0.5]**
+    - = 6 + 4 = 10 **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q7 [3]: Evaluate : int_0^(pi/3) |cos 3x| dx**
+    - I = int_0^(pi/3) |cos 3x| dx = int_0^(pi/6) cos 3x dx - int_(pi/6)^(pi/3) cos 3x dx **[1.5]**
+    - = (sin 3x)/3 ]_0^(pi/6) - (sin 3x)/3 ]_(pi/6)^(pi/3) **[0.5]**
+    - = (1/3)[1 - 0] - (1/3)[0 - 1] = 2/3 **[1]**
+- **Compartment 2022 · 65/B/6 · Q7 (VI paper) [3]: Evaluate : int_(-4)^4 |x + 2| dx**
+    - I = int_(-4)^4 |x + 2| dx = -int_(-4)^(-2) (x + 2) dx + int_(-2)^4 (x + 2) dx **[1.5]**
+    - = -[(x + 2)^2/2]_(-4)^(-2) + [(x + 2)^2/2]_(-2)^4 **[0.5]**
+    - = -[0 - 2] + [18 - 0] = 20 **[1]**
 
 ## 16. Odd and even functions over a symmetric interval (−a to a) (§7.7)
 
@@ -503,13 +730,6 @@
     - I_2 = 2 int_0^(1/2) |x| dx, (|x| is an even function) **[0.5]**
     - = 2 int_0^(1/2) x dx = [x^2]_0^(1/2) = 1/4 **[0.5]**
     - I_1 - 4I_2 = 0 **[0.5]**
-- **Compartment 2026 · 65/7/3 · Q32 [5]: Evaluate : I = int_(-pi)^pi (2x (1 + sin x))/(1 + cos^2 x) dx**
-    - I = int_(-pi)^pi 2x/(1 + cos^2 x) dx + int_(-pi)^pi (2x sin x)/(1 + cos^2 x) dx = 0 + 2 int_0^pi (2x sin x)/(1 + cos^2 x) dx **[1]**
-    - = 2 int_0^pi (2(pi - x) sin x)/(1 + cos^2 x) dx; I = int_0^pi (2 pi sin x)/(1 + cos^2 x) dx **[1]**
-    - Put cos x = t and sin x dx = - dt **[1]**
-    - I = 2 pi int_1^(-1) (-1)/(1 + t^2) dt; I = 2 pi int_(-1)^1 1/(1 + t^2) dt **[0.5]**
-    - = 2 pi [tan^-1 t]_(-1)^1 **[1]**
-    - = pi^2 **[0.5]**
 - **Compartment 2025 · 65/B/S · Q11 (VI paper) [1]: The value of int_-2^2 sin^5 x cos x dx is : — A) 64/3 | B) 0 | C) 2 sin^6 2 | D) sin^6 (-2) - sin^6 2**
     - (B) **[1]**
 - **Board 2024 · 65/5/1 · Q12 [1]: The value of int_-1^1 x|x| dx is : — A) 1/6 | B) 1/3 | C) -1/6 | D) 0**
@@ -526,6 +746,18 @@
     - = (pi/2 - 1) **[0.5]**
 - **Board 2023 · 65/B · Q9 (VI paper) [1]: int_(-pi/4)^(pi/4) sin^3 x dx equals : — A) 2 int_0^(pi/4) sin^3 x dx | B) 0 | C) 1 | D) int_0^(pi/4) sin^3 x dx**
     - (b) **[1]**
+- **Board 2022 (Term 2) · 65/1/2 · Q9B [3]: (b) Evaluate, using properties : int_(-pi)^pi (3 sin x - 2)^2 dx.**
+    - I = int_(-pi)^pi (9 sin^2 x - 12 sin x + 4) dx = int_(-pi)^pi 9 sin^2 x dx - int_(-pi)^pi 12 sin x dx + int_(-pi)^pi 4 dx *[note: the first line is printed with no mark of its own]* **[0.5]**
+    - = 2 int_0^pi 9 sin^2 x dx - 0 + 2 int_0^pi 4 dx (As 9 sin^2 x and 4 are even and 12 sin x is odd) **[1]**
+    - = 9 int_0^pi (1 - cos 2x) dx + 8x |_0^pi **[0.5]**
+    - = 9(x - (sin 2x)/2) |_0^pi + 8pi **[0.5]**
+    - = 9pi + 8pi = 17pi **[0.5]**
+- **Board 2022 (Term 2) · 65/3/3 · Q10 [3]: Evaluate : int_(-pi/2)^(pi/2) (sin |x| + cos |x|) dx**
+    - I = int_(-pi/2)^(pi/2) (sin |x| + cos |x|) dx; f(x) = sin |x| + cos |x|; f(x) is an even function *[note: the ½ is printed beside "f(x) is an even function"; the two lines above it carry no mark of their own]* **[0.5]**
+    - I = 2 int_0^(pi/2) (sin |x| + cos |x|) dx **[0.5]**
+    - = 2 int_0^(pi/2) (sin x + cos x) dx **[0.5]**
+    - = 2[[-cos x]_0^(pi/2) + [sin x]_0^(pi/2)] **[1]**
+    - = 2[1 + 1] = 4 *[note: the ½ is printed beside = 4; = 2[1 + 1] carries no mark of its own]* **[0.5]**
 
 ## 17. The property ∫ from 0 to 2a of f(x) dx (§7.7)
 

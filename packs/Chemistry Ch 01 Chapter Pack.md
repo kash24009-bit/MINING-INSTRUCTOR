@@ -2,7 +2,7 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
@@ -21,14 +21,14 @@
 | 11 | The van't Hoff factor for complete dissociation or association (§1.7) | 14 | 14× in 22 papers | 2023–2025 | 9 MCQ (1 m), 3 numerical (1 m), 1 explain (1 m), 1 in other forms | **MEDIUM** | topic 7 of 73 is HIGH (1.9 marks expected, on 75% of papers), this idea only 0.3, in 3 of 4 years |
 | 12 | Ideal solutions and how they differ from non-ideal ones (§1.5.1) | 13 | 12× in 21 papers | 2023–2026 | 5 A-R (1 m), 3 MCQ (1 m), 2 compare (2 m), 2 in other forms | **MEDIUM** | topic 19 of 73 is HIGH (1.5 marks expected, on 70% of papers), this idea only 0.2, in 4 of 4 years |
 | 13 | Raoult's law for two volatile liquids (§1.4.1) | 11 | 6× in 16 papers | 2023–2025 | 4 numerical (2 m), 2 define or state (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea 0.2, in 3 of 4 years |
-| 14 | Comparing colligative properties by the number of particles (§1.7) | 9 | 9× in 15 papers | 2023–2026 | 5 MCQ (1 m), 3 explain (1 m), 1 compare (1 m) | **MEDIUM** | topic 7 of 73 is HIGH (1.9 marks expected, on 75% of papers), this idea only 0.1, in 4 of 4 years |
+| 14 | Comparing colligative properties by the number of particles (§1.7) | 9 | 9× in 15 papers | 2023–2026 | 5 MCQ (1 m), 4 explain (1 m) | **MEDIUM** | topic 7 of 73 is HIGH (1.9 marks expected, on 75% of papers), this idea only 0.1, in 4 of 4 years |
 | 15 | Effect of temperature on the solubility of a gas (§1.3.2) | 8 | 8× in 12 papers | 2023–2025 | 4 explain (1 m), 2 A-R (1 m), 2 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea 0.1, in 3 of 4 years |
-| 16 | Osmotic pressure for the molar mass of proteins and polymers (§1.6.4) | 6 | 6× in 10 papers | 2023–2026 | 4 explain (1 m), 2 MCQ (1 m) | **MEDIUM** | topic 34 of 73: 1.0 marks expected, on 37% of papers; this idea 0.1, in 4 of 4 years |
-| 17 | Applications of Henry's law: soft drinks, scuba divers, high altitudes (§1.3.2) | 5 | 5× in 9 papers | 2023, 2024, 2026 | 4 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea 0.2, in 3 of 4 years |
-| 18 | Colligative properties and their expressions (§1.6) | 5 | 5× in 9 papers | 2024–2026 | 4 MCQ (1 m), 1 define or state (1 m) | **LOW** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea under 0.1, in 3 of 4 years |
+| 16 | Colligative properties and their expressions (§1.6) | 6 | 6× in 12 papers | 2024–2026 | 4 MCQ (1 m), 1 explain (1 m), 1 define or state (1 m) | **LOW** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea under 0.1, in 3 of 4 years |
+| 17 | Osmotic pressure for the molar mass of proteins and polymers (§1.6.4) | 6 | 6× in 10 papers | 2023–2026 | 4 explain (1 m), 2 MCQ (1 m) | **MEDIUM** | topic 34 of 73: 1.0 marks expected, on 37% of papers; this idea 0.1, in 4 of 4 years |
+| 18 | Applications of Henry's law: soft drinks, scuba divers, high altitudes (§1.3.2) | 5 | 5× in 9 papers | 2023, 2024, 2026 | 4 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea 0.2, in 3 of 4 years |
 | 19 | Osmosis in cells, raisins and fruit (§1.6.4) | 5 | 5× in 15 papers | 2024–2026 | 3 predict (1 m), 1 explain (1 m), 1 MCQ (1 m) | **MEDIUM** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea only 0.1, in 3 of 4 years |
-| 20 | Reverse osmosis and water purification (§1.6.5) | 5 | 5× in 12 papers | 2024–2026 | 3 explain (1 m), 2 define or state (1 m) | **MEDIUM** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea only 0.1, in 3 of 4 years |
-| 21 | Vapour pressure and boiling point: the pressure cooker (§1.4) | 4 | 4× in 8 papers | 2025, 2026 | 2 A-R (1 m), 1 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea under 0.1, in 2 of 4 years |
+| 20 | Vapour pressure and boiling point: the pressure cooker (§1.4) | 4 | 4× in 8 papers | 2025, 2026 | 2 A-R (1 m), 1 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea under 0.1, in 2 of 4 years |
+| 21 | Reverse osmosis and water purification (§1.6.5) | 4 | 4× in 12 papers | 2024–2026 | 2 explain (1 m), 2 define or state (1 m) | **MEDIUM** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea only 0.1, in 3 of 4 years |
 | 22 | Concentration terms: mole fraction, molarity, molality and ppm (§1.2) | 1 | 1× in 3 papers | 2026 | 1 MCQ (1 m) | **LOW** | topic 60 of 73: 0.2 marks expected, on 11% of papers; this idea under 0.1, in 1 of 4 years |
 | 23 | Solubility of a solid in a liquid (§1.3.1) | 1 | 1× in 1 paper | 2023 | 1 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea under 0.1, in 1 of 4 years |
 | 24 | Raoult's law as a special case of Henry's law (§1.4.2) | 1 | 1× in 3 papers | 2025 | 1 explain (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea under 0.1, in 1 of 4 years |
@@ -36,7 +36,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -48,14 +48,17 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 5.4 | 1.4 | 1.4 |
 | 2024 | 15 | 3.6 | 3.4 | 3.4 |
 | 2025 | 18 | 5.7 | 1.5 | 1.5 |
 | 2026 | 15 | 5.0 | 2.0 | 2.0 |
 
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
+
 **In all:** asked 218 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 323 marks in all (each question counted once). Visually-impaired papers only: 43 more.
 
-**Most-asked question types:** numerical 62, explain or give reason 58, MCQ 53, assertion-reason 20, define or state 17, predict a change 5.
+**Most-asked question types:** numerical 62, explain or give reason 59, MCQ 53, assertion-reason 20, define or state 17, predict a change 5.
 
 **Most-asked ideas:** Azeotropes: minimum boiling and maximum boiling (19); Depression of freezing point (18); Osmotic pressure and isotonic solutions (14); The van't Hoff factor for complete dissociation or association (14); Colligative properties of electrolytes: numericals with the van't Hoff factor (14); Positive deviation from Raoult's law (13).
 
@@ -180,6 +183,7 @@
     - assertion-reason (5): Compartment 2026 · 56/7/1 · Q13
     - MCQ (3): Board 2023 · 56/3/3 · Q10
     - 2 more forms in the Bank: define or state (1), explain or give reason (1)
+5. **Traps:** Accepted alternatives: any other correct differences (2026 56/5/1; 2023 56/1/1).
 7. **Model question:** Board 2023 · 56/1/1 · Q26(a) [1]: (a) Differentiate between Ideal solution and Non-ideal solution. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 19 is HIGH, this idea 0.2 marks, in 4 of 4 years).
 11. **Twin lineup:** Board 2026 · 56/5/1 · Q31A(ii): (a) (ii) Write two differences between ideal and ... | the model question
@@ -191,7 +195,7 @@
 
 1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 21 of 75 papers, 17.5 marks in all; VI papers only: 1; sample papers: 1.
 2. **The board's words:** "what type of deviation from Raoult's law is shown by a ..." (2), "which of the following show positive deviation from ..." (1).
-3. **Value points:** Explain positive and negative deviations from Raoult's law: type of deviation (1/2); reason from A-B interactions against A-A and B-B (1/2 to 1); consequence for boiling point, volume, enthalpy or temperature on mixing, or an example (1/2 each).
+3. **Value points:** Explain positive and negative deviations from Raoult's law: type of deviation (1/2 to 1); reason from A-B interactions against A-A and B-B (1/2 to 1); consequence for boiling point, volume, enthalpy or temperature on mixing, or an example (1/2 each); where the meaning is asked: vapour pressure higher or lower than expected from ideal behaviour (1).
 4. **Twists:**
     - explain or give reason (9): SQP 2026-27 · Q25(I-a)
     - MCQ (3): all reserved for mocks
@@ -228,9 +232,7 @@
     - define or state (2): all reserved for mocks
     - assertion-reason (3): Board 2026 · 56/1/1 · Q13
 5. **Traps:** Accepted alternatives: any other correct example; the percentage in the example can be ignored.
-7. **Model question:** Board 2026 · 56/5/1 · Q31B(ii) [2]: (b) (ii) What type of azeotrope will be formed by a solution of acetone and chloroform ? Give reason.
-    - (ii) Maximum boiling azeotrope **[1]**
-    - Because this mixture shows negative deviation / Acetone - chloroform interactions are stronger. **[1]**
+7. **Model question:** Board 2026 · 56/5/1 · Q31B(ii) [2]: (b) (ii) What type of azeotrope will be formed by a solution of acetone and chloroform ? Give reason. (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 19, this idea 0.4 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2024 · 56/S/1 · Q30(a).
 11. **Twin lineup:** the model question | Board 2026 · 56/3/1 · Q8: azeotrope of water and ethanol boils below both pure ...
@@ -240,9 +242,9 @@
 
 ### 14. Colligative properties and their expressions
 
-1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 9 of 75 papers, 5 marks in all.
+1. **Weight:** asked 6 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 6 marks in all.
 3. **Value points:** Match colligative properties with their expressions (MCQ): key (1).
-4. **Forms asked:** MCQ (4), e.g. Compartment 2026 · 56/7/1 · Q6; define or state (1), all reserved for mocks.
+4. **Forms asked:** MCQ (4), e.g. Compartment 2026 · 56/7/1 · Q6; define or state (1), all reserved for mocks; explain or give reason (1), all reserved for mocks.
 8. **2027 watch:** LOW (topic 18 is HIGH, this idea under 0.1 marks, in 3 of 4 years).
 
 
@@ -256,11 +258,8 @@
 4. **Twists:**
     - MCQ (1): all reserved for mocks
     - numerical (11): SQP 2026-27 · Q28(I)
-5. **Traps:** Deduct half a mark for no or incorrect unit.
-7. **Model question:** Compartment 2026 · 56/7/1 · Q20 [2]: 10 g of a non-volatile solute is dissolved in 200 g of water to make a solution. It has a vapour pressure of 31.84 mm Hg at 308 K. Calculate the molar mass of the solute. [Given : Vapour pressure of pure water at 308 K = 32 mm Hg]
-    - (p0_1 - p_1)/p0_1 = x_2 = (w_2 x M_1)/(M_2 x w_1) **[0.5]**
-    - (32 - 31.84)/32 = (10 x 18)/(M_2 x 200) **[0.5]**
-    - 0.16/32 = (10 x 18)/(M_2 x 200); M_2 = 180 g/mol **[1]**
+5. **Traps:** Deduct half a mark for no or incorrect unit (2024 compartment 56/S/1).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q20 [2]: 10 g of a non-volatile solute is dissolved in 200 g of water to make a solution. It has a vapour pressure of 31.84 mm ... (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 18, this idea 0.8 marks, in 4 of 4 years).
 10. **Case passages on it:** Compartment 2023 · 56/C/1 · Q32A(c); Compartment 2024 · 56/S/1 · Q30A(c-i).
 11. **Twin lineup:** the model question | Compartment 2024 · 56/S/1 · Q30A(c-i): p0(benzene) = 1.25 atm; 1.2 g non-volatile, ...
@@ -323,7 +322,7 @@
 ### 18. Osmosis in cells, raisins and fruit
 
 1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 15 of 75 papers, 5 marks in all; VI papers only: 1.
-3. **Value points:** Explain osmosis in cells, raisins and fruit: result: phenomenon named, or the cells swell (1/2 to 1); reason: the solution is hypotonic, so water flows in (1/2).
+3. **Value points:** Explain osmosis in cells, raisins and fruit: result: phenomenon named, or the cells swell or shrink (1/2 to 1); reason: the solution is hypotonic, so water flows in (1/2).
 4. **Forms asked:** predict a change (3), all reserved for mocks; MCQ (1), all reserved for mocks; explain or give reason (1), e.g. Board 2026 · 56/2/1 · Q29A(b).
 8. **2027 watch:** MEDIUM (topic 18 is HIGH, this idea 0.1 marks, in 3 of 4 years).
 
@@ -337,6 +336,7 @@
     - MCQ (3): Board 2023 · 56/3/2 · Q10
     - explain or give reason (2): Compartment 2025 · 56/S/1 · Q32A(i-d2)
     - 2 more forms in the Bank: define or state (2), numerical (6)
+5. **Traps:** as under idea 15.
 6. **Not asked in:** 2026.
 7. **Model question:** Compartment 2023 · 56/C/1 · Q28(b) [2]: (b) Osmotic pressure of a solution containing 3.5 g of dissolved protein in 0.05 L of a solution is 0.035 atm at 310 K. ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 18 is HIGH, this idea 0.4 marks, in 3 of 4 years).
@@ -354,9 +354,9 @@
 
 ### 21. Reverse osmosis and water purification
 
-1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 5 marks in all.
-3. **Value points:** Name a use or a membrane of reverse osmosis: use, phenomenon or membrane: desalination of sea water, reverse osmosis, or cellulose acetate (1).
-4. **Forms asked:** explain or give reason (3), e.g. Board 2026 · 56/2/1 · Q29(c); define or state (2), all reserved for mocks.
+1. **Weight:** asked 4 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 4 marks in all.
+3. **Value points:** Name a use of reverse osmosis or the phenomenon behind desalination: use or phenomenon: desalination of sea water, or reverse osmosis (1).
+4. **Forms asked:** define or state (2), all reserved for mocks; explain or give reason (2), e.g. Board 2026 · 56/2/1 · Q29(c).
 8. **2027 watch:** MEDIUM (topic 18 is HIGH, this idea 0.1 marks, in 3 of 4 years).
 
 
@@ -374,8 +374,7 @@
     - predict a change (1): all reserved for mocks
 5. **Traps:** Accepted alternatives: one half or 0.5 for complete dimerisation (2023 compartment 56/C/1).
 6. **Not asked in:** 2026.
-7. **Model question:** Compartment 2023 · 56/C/1 · Q28(a) [1]: (a) Find the value of van't Hoff factor for acetic acid in benzene as per the given equation : 2CH3COOH <=> (CH3COOH)2, assuming its complete association.
-    - (a) 1/2 or 0.5 *[note: printed "½ or 0.5"]* **[1]**
+7. **Model question:** Compartment 2023 · 56/C/1 · Q28(a) [1]: (a) Find the value of van't Hoff factor for acetic acid in benzene as per the given equation : 2CH3COOH <=> (CH3COOH)2, ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 7 is HIGH, this idea 0.3 marks, in 3 of 4 years).
 11. **Twin lineup:** the model question | Compartment 2023 · 56/C/2 · Q28(a): aqueous KCl; complete dissociation
 
@@ -383,11 +382,10 @@
 
 1. **Weight:** asked 9 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 9 marks in all; VI papers only: 1.
 2. **The board's words:** "give reason :" (1), "why is boiling point of 1M NaCl solution more than that of ..." (1).
-3. **Value points:** Compare osmotic pressure of electrolyte and non-electrolyte solutions: result: the electrolyte solution (1/2); reason: it dissociates into more particles, larger i (1/2).
+3. **Value points:** Compare colligative effect of electrolyte and non-electrolyte solutions: result: the electrolyte solution (1/2); reason: it dissociates into more particles, larger i (1/2).
 4. **Twists:**
-    - explain or give reason (3): the model question
+    - explain or give reason (4): the model question
     - MCQ (5): Board 2026 · 56/1/1 · Q2
-    - compare (1): all reserved for mocks
 7. **Model question:** Board 2023 · 56/1/2 · Q26(c) [1]: Give reason : (c) Elevation of boiling point of 1 M KCl solution is nearly double than that of 1 M sugar solution. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 7 is HIGH, this idea 0.1 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 56/5/1 · Q33A(i): 1 M NaCl solution, 1 M glucose solution
@@ -397,11 +395,12 @@
 1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 30 of 75 papers, 34 marks in all; VI papers only: 3.
 2. **The board's words:** "calculate the boiling point elevation for a solution ..." (1), "determine the osmotic pressure of a solution prepared by ..." (1), "calculate elevation of the boiling point of solution" (1), "calculate the amount of CaCl2 (i = 2.59) dissolved ... such ..." (1).
 3. **Value points:**
-    - Find boiling or freezing point of a fully dissociated electrolyte: van 't Hoff factor from the ions (1/2); relation Delta T = i K m (1/2); substitution and Delta T (1 to 1 1/2); boiling or freezing point of the solution (1/2 to 1).
+    - Find boiling or freezing point of a fully dissociated electrolyte: van 't Hoff factor from the ions (1/2); relation Delta T = i K m (1/2); substitution and Delta T (1 to 1 1/2); boiling or freezing point of the solution (1/2 to 1), or the mass of salt with unit (1).
     - Find osmotic pressure of a fully dissociated electrolyte: dissociation and van 't Hoff factor (1/2); relation pi V = i n R T (1/2); substitution (1); osmotic pressure with unit (1).
 4. **Twists:**
     - MCQ (2): Board 2026 · 56/4/1 · Q7 [1]: The boiling point of one molal NaCl solution, assuming NaCl to be ...
     - numerical (12): Board 2026 · 56/2/1 · Q29(a) [2]: (a) Calculate the amount of CaCl2 (i = 2.59) dissolved in 2.46 litre ...
+5. **Traps:** as under idea 15.
 7. **Model question:** Board 2026 · 56/5/1 · Q31A(i) [3]: (a) (i) Calculate the freezing point of a solution when 10.5 g of MgBr2 was dissolved in 250 g of water, assuming MgBr2 undergoes complete dissociation. (Given : Molar mass of MgBr2 = 184 g mol^-1, K_f for water = 1.86 K kg mol^-1)
     - (a) (i) Vant Hoff factor (i) = 3 **[0.5]**
     - Delta T_f = i K_f x m **[0.5]**
@@ -477,9 +476,9 @@
 | Type | Asked | By marks |
 |---|---|---|
 | numerical | 62 | 1 m × 4, 2 m × 25, 3 m × 33 |
-| explain or give reason | 58 | 0.5 m × 2, 1 m × 43, 2 m × 13 |
+| explain or give reason | 59 | 0.5 m × 2, 1 m × 44, 2 m × 13 |
 | MCQ | 53 | 1 m × 53 |
 | assertion-reason | 20 | 1 m × 20 |
 | define or state | 17 | 1 m × 15, 1.5 m × 2 |
 | predict a change | 5 | 1 m × 5 |
-| compare | 3 | 1 m × 2, 2 m × 1 |
+| compare | 2 | 1 m × 1, 2 m × 1 |

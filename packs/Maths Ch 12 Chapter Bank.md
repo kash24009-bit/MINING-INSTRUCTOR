@@ -1,6 +1,6 @@
 # Maths · Chapter 12 Linear Programming · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. The terms: objective function, constraints, decision variables, feasible region (§12.2.1)
@@ -27,7 +27,13 @@
     - (A) **[1]**
 - **Board 2025 · 65/B · Q17 (VI paper) [1]: The common region for the inequalities x >= 0, x + y <= 1 and y >= 0, lies in — A) IV Quadrant | B) II Quadrant | C) III Quadrant | D) I Quadrant**
     - (D) **[1]**
+- **Compartment 2025 · 65/S/1 · Q13 [1]: The maximum value of Z = 3x + 4y subject to the constraints x + y <= 1, x, y >= 0 is : — A) 3 | B) 4 | C) 7 | D) 0** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 65/B · Q11 (VI paper) [1]: The maximum value of the objective function z = 3x + 5y subject to the constraints x >= 0, y >= 0 and 4x + 3y <= 12 is : — A) 15 | B) 29 | C) 9 | D) 20**
+    - (D) **[1]**
 - **Board 2023 · 65/1/1 · Q18 [1]: The number of corner points of the feasible region determined by the constraints x - y >= 0, 2y <= x + 2, x >= 0, y >= 0 is : — A) 2 | B) 3 | C) 4 | D) 5** (also in 2 other sets)
+    - (a) **[1]**
+- **Board 2023 · 65/B · Q17 (VI paper) [1]: The minimum value of z = 3x + 8y subject to the constraints x <= 20, y >= 10 and x >= 0, y >= 0 is : — A) 80 | B) 140 | C) 0 | D) 60**
     - (a) **[1]**
 
 ## 4. Shade the feasible region and write its corner points (§12.2.2)
@@ -75,10 +81,6 @@
     - Here Z_A = 100, Z_B = 112, Z_C = 72 **[1]**
     - So, maximum value of Z = 112 at B(16,16) **[1]**
     - and minimum value of Z = 72 at C(0,24) **[1]**
-- **Compartment 2025 · 65/S/1 · Q13 [1]: The maximum value of Z = 3x + 4y subject to the constraints x + y <= 1, x, y >= 0 is : — A) 3 | B) 4 | C) 7 | D) 0** (also in 2 other sets)
-    - (B) **[1]**
-- **Board 2024 · 65/B · Q11 (VI paper) [1]: The maximum value of the objective function z = 3x + 5y subject to the constraints x >= 0, y >= 0 and 4x + 3y <= 12 is : — A) 15 | B) 29 | C) 9 | D) 20**
-    - (D) **[1]**
 - **Board 2024 · 65/B · Q30 (VI paper) [3]: The corner points of the feasible region determined by the system of linear constraints are A(0, 40), B(20, 40), C(60, 20) and D(60, 0). The objective function of the L.P.P. is z = 4x + 3y. Find the point of the feasible region at which the value of objective function is maximum and the point at which the value is minimum. Hence, find the maximum and the minimum values.**
     - Z = 4x + 3y; Table: Z_A = 120, Z_B = 200, Z_C = 300, Z_D = 240 **[2]**
     - Max Z = 300 at point C; Min Z = 120 at point A *[note: printed in one brace with one mark]* **[1]**
@@ -86,8 +88,6 @@
     - (c) **[1]**
 - **Board 2023 · 65/2/1 · Q18 [1]: The corner points of the feasible region of a linear programming problem are (0, 4), (8, 0) and (20/3, 4/3). If Z = 30x + 24y is the objective function, then (maximum value of Z - minimum value of Z) is equal to — A) 40 | B) 96 | C) 120 | D) 136** (also in 2 other sets)
     - Give 1 Mark to those who have attempted as the correct option is not given **[1]**
-- **Board 2023 · 65/B · Q17 (VI paper) [1]: The minimum value of z = 3x + 8y subject to the constraints x <= 20, y >= 10 and x >= 0, y >= 0 is : — A) 80 | B) 140 | C) 0 | D) 60**
-    - (a) **[1]**
 - **Board 2023 · 65/B · Q30 (VI paper) [3]: The objective function z = 4x + 3y of a linear programming problem under some constraints is to be maximized and minimized. The corner points of the feasible region are A(0, 700), B(100, 700), C(200, 600) and D(400, 200). Find the point at which z is maximum and the point at which z is minimum. Also, find the corresponding maximum and minimum values of z.**
     - Corner Point | Value of z = 4x + 3y: A(0, 700) 2100; B(100, 700) 2500; C(200, 600) 2600; D(400, 200) 2200 *[note: 2 printed beside a brace over the table]* **[2]**
     - z_min = 2100 at A(0, 700) and z_max = 2600 at C(200, 600) **[1]**

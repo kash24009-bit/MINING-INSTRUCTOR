@@ -1,6 +1,6 @@
 # Maths · Chapter 5 Continuity and Differentiability · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Is it continuous at x = a? Left limit = right limit = f(a) (§5.2)
@@ -174,6 +174,8 @@
     - (a) **[1]**
 - **Board 2023 · 65/4/1 · Q7 [1]: If y = sin^2 (x^3), then dy/dx is equal to : — A) 2 sin x^3 cos x^3 | B) 3x^3 sin x^3 cos x^3 | C) 6x^2 sin x^3 cos x^3 | D) 2x^2 sin^2 (x^3)** (also in 1 other set)
     - (c) **[1]**
+- **Board 2023 · 65/B · Q6 (VI paper) [1]: If y = sec (tan^-1 x), then dy/dx at x = 1 is equal to : — A) sqrt(2) | B) 1/sqrt(2) | C) 1 | D) 1/2**
+    - (b) **[1]**
 
 ## 10. Implicit functions: differentiate both sides, then solve for dy/dx (§5.3.2)
 
@@ -241,8 +243,6 @@
     - (D) **[1]**
 - **Compartment 2026 · 65/7/1 · Q10 [1]: Differential of cos^-1 (e^x) with respect to x is : — A) e^x/sqrt(1 - e^(2x)) | B) -e^x/sqrt(1 + e^x) | C) -e^x/sqrt(1 - e^(2x)) | D) e^x/sqrt(1 + e^(2x))** (also in 2 other sets)
     - (C) **[1]**
-- **Board 2023 · 65/B · Q6 (VI paper) [1]: If y = sec (tan^-1 x), then dy/dx at x = 1 is equal to : — A) sqrt(2) | B) 1/sqrt(2) | C) 1 | D) 1/2**
-    - (b) **[1]**
 
 ## 13. Inverse trigonometric functions: simplify by a substitution or an identity, then differentiate (§5.3.3)
 

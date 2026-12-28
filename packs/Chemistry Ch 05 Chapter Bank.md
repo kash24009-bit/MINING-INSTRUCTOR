@@ -1,6 +1,6 @@
 # Chemistry · Chapter 5 Coordination Compounds · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Werner's primary and secondary valencies (§5.1)
@@ -27,6 +27,8 @@
     - (A) **[1]**
 - **Compartment 2023 · 56/C/2 · Q22 (part 2) [1]: Write IUPAC name of the given complex : [Co(NH3)5Cl]Cl2 What is the secondary valency of Co in this complex ?**
     - Six /6 **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q5B(ii) [1]: (b) When a co-ordination compound NiCl2.6H2O mixed with AgNO3, 2 moles of AgCl are precipitated per mole of the compound. Write (ii) Secondary valency of 'Ni' in the complex.** (also in 2 other sets)
+    - (ii) 6 **[1]**
 
 ## 2. Ions in solution: the silver chloride test, the formula and the conductivity (§5.1)
 
@@ -50,6 +52,16 @@
     - (B) **[1]**
 - **Board 2023 · 56/5/3 · Q18 [1]: Assertion (A): [Co(NH3)5SO4]Cl gives a white precipitate with silver nitrate solution. Reason (R): The complex dissociates to give Cl^- and SO4^2- ions.**
     - (C) **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q5B(i) [1]: (b) When a co-ordination compound NiCl2.6H2O mixed with AgNO3, 2 moles of AgCl are precipitated per mole of the compound. Write (i) Structural formula of the complex.** (also in 2 other sets)
+    - (b) (i) [Ni(H2O)6]Cl2 **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q6(c) [1]: (c) How many ions are produced from the complex [Co(NH3)6]Cl2 in solution ?** (also in 1 other set)
+    - (c) 3 **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q5A(iii) [1]: (a) (iii) Write the number of ions produced from the complex [Co(NH3)6]Cl2 in solution.**
+    - (iii) 3. **[1]**
+- **Board 2022 (Term 2) · 56/4/2 · Q5A(iii) [1]: (a) (iii) Write the number of ions produced in the solution from the following complex : [PtCl2(NH3)4]Cl2**
+    - (iii) 3 **[1]**
+- **Board 2022 (Term 2) · 56/4/3 · Q5A(iii) [1]: (a) (iii) Write the number of ions produced from the complex [Pt(NH3)6]Cl4 in solution.**
+    - (iii) 5 **[1]**
 
 ## 3. Double salt and complex (§5.1)
 
@@ -92,6 +104,13 @@
     - a) Ligand which has two different donor atoms and either of the two ligates in the complex. Examples :- NO2^- / SCN^- / CN^-(any one) *[note: printed 0.5 , 0.5 in one cell]* **[0.5 + 0.5]**
 - **Compartment 2024 · 56/B/S · Q18A(ii) (VI paper) [1]: (a) Define the following terms : (ii) Ambidentate ligand**
     - (ii) The ligand which ligate with metal with two different donor atoms. **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q4B(ii) [1]: (b) (ii) What is the difference between an Ambidentate ligand and a Bidentate ligand ?** (also in 2 other sets)
+    - (ii) Ambidentate ligand is a ligand which has two different donor atoms and either of the two ligates with metal atom or ion in the complex whereas when a ligand ligates through two donor atoms is called a bidentate ligand. **[1]**
+- **Board 2022 (Term 2) · 56/5/3 · Q5(c) [1]: (c) What are ambidentate ligands ?**
+    - (c) A ligand which contains two different donor atoms but only one of them forms a coordinate bond at a time with central metal atom or ion / Ligand which can ligate through two different atoms. **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q5A(i-I) [1]: (a) (i) Define the following terms with an example : (I) Ambidentate ligand**
+    - (a) (i) (I) A ligand which contains two different donor atoms but only one of them forms a coordinate bond at a time with central metal atom or ion / Ligand which can ligate through two different atoms. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - ex. CN^-, NO2^-, SCN^- (Any one). *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 
 ## 6. Chelate ligands and the chelate effect (§5.2)
 
@@ -129,6 +148,24 @@
 - **Board 2023 · 56/B · Q28(a) (VI paper) [1]: (a) What is a 'chelate complex' ? Give an example.**
     - (a) A complex formed by di or polydentate ligand with central metal ion. **[0.5]**
     - Example: [Co(en)3]^3+ **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q4B(iii) [1]: (b) (iii) Out of [Fe(NH3)6]^3+ and [Fe(C2O4)3]^3-, which complex is more stable and why ?** (also in 2 other sets)
+    - (iii) [Fe*[note: C2O4]3]^3- (sic; the bracket after O4 is printed ] for ): [Fe(C2O4)3]^3-]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - due to chelate effect / due to cyclic structure. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/3/3 · Q10(c) [1]: (c) Why [Co(en)3]^3+ is a more stable complex than [Co(NH3)6]^3+ ?**
+    - (c) Because of chelate effect / due to cyclic structure. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q5B(iii) [1]: (b) (iii) Which out of the two complexes is more stable and why ? [Fe(H2O)6]^3+, [Fe(C2O4)3]^3-**
+    - (iii) [Fe(C2O4)3]^3- *[note: printed 0.5, 0.5 in one cell]* **[0.5]**
+    - due to chelate effect / cyclic structure. *[note: printed 0.5, 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/4/2 · Q5B(iii) [1]: (b) (iii) Why is the complex [Co(en)3]^3+ more stable than [CoF6]^3- ?**
+    - (iii) [Co(en)3]^3+, chelate effect / formation of cyclic structure. **[1]**
+- **Board 2022 (Term 2) · 56/4/3 · Q5B(ii) [1]: (b) (ii) Which out of the following two complexes is more stable and why ? [CoF6]^3-, [Co(C2O4)3]^3-**
+    - (ii) [Co(C2O4)3]^3- *[note: printed 0.5 . 0.5 in one cell]* **[0.5]**
+    - due to chelate effect / cyclic structure. *[note: printed 0.5 . 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q5B(i) [1]: (b) (i) Why chelate complexes are more stable than complexes with unidentate ligands ?**
+    - (b) (i) two or more donor atoms simultaneously bind to a single metal ion / cyclic structure / stronger bond between metal and ligand / Gibbs energy in chelates is lower than unidentate ligand complexes. **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q5A(i-II) [1]: (a) (i) Define the following terms with an example : (II) Chelate effect**
+    - (II) The stabilisation of coordination compound due to chelation. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - [Co(en)3]^3+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 
 ## 7. Coordination number and oxidation number of the central atom (§5.2)
 
@@ -169,6 +206,10 @@
 - **Board 2023 · 56/2/1 · Q22B(ii) [1]: (b) (ii) What are heteroleptic complexes ? Give one example.** (also in 2 other sets)
     - (ii) Complexes in which a metal is bound to more than one kind of donor groups or ligands. *[note: printed 0.5, 0.5 in one cell beside the example line]* **[0.5]**
     - [Co(NH3)4Cl2]^+ *[note: Cl printed with a script l]* *[note: printed 0.5, 0.5 in one cell beside the example line]* **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q5A(iii) [1]: (a) (iii) What are Homoleptic complexes?**
+    - (iii) Homoleptic complex: The complex in which metal atom / ion is bound to only one kind of donor groups or same kind of ligands. **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q5A(iii) [1]: (a) (iii) What are Heteroleptic complexes?**
+    - (iii) Complexes in which a metal atom / ion is bound to more than one kind of donor groups / ligands. **[1]**
 
 ## 9. Write the formula from the name (§5.3.1)
 
@@ -184,6 +225,18 @@
     - (B) **[1]**
 - **Board 2023 · 56/2/3 · Q14 [1]: The formula of the complex Iron (III) hexacyanidoferrate (II) is : — A) Fe2[Fe(CN)6]3 | B) Fe4[Fe(CN)6]3 | C) Fe[Fe(CN)6] | D) Fe3[Fe(CN)6]2**
     - (B) **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q5A(iii) [1]: (a) (iii) Write the formula of the following complex using IUPAC norms : Dichloridobis (ethane-1,2-diamine) cobalt (III)** (also in 2 other sets)
+    - (iii) [CoCl2(en)2]^+ **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q5B(i-i) [1]: (b) (i) Using IUPAC norms write the formulas for the following : (i.i) Pentaamminenitrito-N-Cobalt (III)**
+    - (b) (i) (i.i) [Co(NH3)5NO2]^2+ *[note: printed 1 + 1 in one cell just below (i.ii), taken in printed order]* **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q5B(i-ii) [1]: (b) (i) Using IUPAC norms write the formulas for the following : (i.ii) Tetrahydroxidozincate (II)**
+    - (i.ii) [Zn(OH)4]^2- *[note: printed 1 + 1 in one cell just below (i.ii), taken in printed order]* **[1]**
+- **Compartment 2022 · 56/6/1 · Q9(b) [1]: (b) Write the formula of Pentaamminechloridocobalt(III)chloride.** (also in 1 other set)
+    - (b) [Co(NH3)5Cl]Cl2 **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q5A(ii) [1]: (a) (ii) Write the formula of the following complex : Hexaammineplatinum(II)chloride**
+    - (ii) [Pt(NH3)6]Cl2 **[1]**
+- **Compartment 2022 · 56/B/6 · Q8(b) (VI paper) [1]: (b) Write the formula of the following complex : Hexaamminecobalt(III)chloride**
+    - (b) [Co(NH3)6]Cl3 **[1]**
 
 ## 10. Write the IUPAC name (§5.3.2)
 
@@ -273,6 +326,34 @@
     - Pentaamminechloridocobalt(III)chloride **[1]**
 - **Compartment 2023 · 56/C/3 · Q22(b) [1]: (b) Write IUPAC name of the given complex : K2[Ni(CN)4]**
     - (b) Potassium tetracyanidonickelate(II) / Potassium tetracyanonickelate(II) **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q5B(iii) [1]: (b) When a co-ordination compound NiCl2.6H2O mixed with AgNO3, 2 moles of AgCl are precipitated per mole of the compound. Write (iii) IUPAC name of the complex.** (also in 2 other sets)
+    - (iii) hexaaquanickel(II) chloride **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q4B(i) [1]: (b) (i) Write the IUPAC name of the following complex : [Co(NH3)4(H2O)Cl]Cl2** (also in 2 other sets)
+    - (b) (i) Tetraammineaquachloridocobalt (III) chloride **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q6(b) [1]: (b) Write IUPAC name of the following complex : [CoBr2(en)2]^+** (also in 1 other set)
+    - (b) dibromidobis(ethane-1,2-diamine)cobalt (III) ion **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q10(b) [1]: (b) Write IUPAC name of [Pt(NH3)2Cl(NO2)].**
+    - (b) diamminechloridonitrito-N-platinum (II) **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q5B(ii) [1]: (b) (ii) Write the IUPAC name of the given complex : [CrCl2(H2O)4]Cl**
+    - (ii) tetraaquadichloridochromium (III) chloride. **[1]**
+- **Board 2022 (Term 2) · 56/4/2 · Q5B(ii) [1]: (b) (ii) Write the IUPAC name of the given complex : [Co(NH3)5Cl]Cl2**
+    - (ii) Pentaamminechloridocobalt(III) chloride **[1]**
+- **Board 2022 (Term 2) · 56/4/3 · Q5B(iii) [1]: (b) (iii) Write the IUPAC name of the given complex : [Pt(NH3)2Cl2]**
+    - (iii) diamminedichloridoplatinum (II) **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q5A(i) [1]: (a) (i) Write the IUPAC name of the following complex : K2[PdCl4]**
+    - (a) (i) Potassium tetrachloridopalladate (II) / Potassium tetrachloropalladate (II) **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q5A(i) [1]: (a) (i) Write the IUPAC name of the following complex : [Pt(NH3)6]Cl4**
+    - (a) (i) Hexaammineplatinum (IV) chloride **[1]**
+- **Board 2022 (Term 2) · 56/5/3 · Q5(a) [1]: (a) Write the IUPAC name of the following complex : K3[Cr(C2O4)3]**
+    - (a) Potassium trioxalatochromate (III) **[1]**
+- **Compartment 2022 · 56/6/2 · Q9(a) [1]: Using IUPAC norms write the systematic names of the following : (a) [Co(NH3)6]Cl3**
+    - (a) hexaamminecobalt(III) chloride **[1]**
+- **Compartment 2022 · 56/6/2 · Q9(b) [1]: Using IUPAC norms write the systematic names of the following : (b) [NiCl4]^2-**
+    - (b) tetrachloridonicklate (II) *[note: sic; spelling: tetrachloridonickelate(II)]* **[1]**
+- **Compartment 2022 · 56/6/2 · Q9(c) [1]: Using IUPAC norms write the systematic names of the following : (c) K3[Fe(CN)6]**
+    - (c) Potasssium hexacyanidoferrate (III) *[note: sic; spelling: Potassium]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q5B(ii) [1]: (b) (ii) Write the IUPAC name of the following complex : [Co(NH3)5Cl]Cl2**
+    - (ii) Pentaamminechloridocobalt (III) chloride **[1]**
 
 ## 11. Geometrical isomerism: cis and trans, fac and mer (§5.4.1)
 
@@ -445,6 +526,37 @@
 - **Compartment 2023 · 56/C/1 · Q27(b) [1]: Using valence bond theory, predict : (b) Its shape and magnetic behaviour. [Atomic number : Co = 27]** (also in 2 other sets)
     - (b) Octahedral *[note: printed 0.5 + 0.5 in one cell beside "Octahedral, diamagnetic"]* **[0.5]**
     - diamagnetic *[note: printed 0.5 + 0.5 in one cell beside "Octahedral, diamagnetic"]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q5A(ii) [1]: (a) (ii) Using valence bond theory, predict the hybridization and magnetic character of [Ni(CN)4]^2-. (Atomic number of Ni = 28)** (also in 2 other sets)
+    - (ii) dsp2 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - diamagnetic *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q4A(i) [1]: (a) Write the hybridisation and magnetic character of the following complexes : (i) [NiCl4]^2- [Atomic number : Ni = 28, Co = 27, Fe = 26]** (also in 2 other sets)
+    - (a) (i) sp3 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - paramagnetic *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q4A(ii) [1]: (a) Write the hybridisation and magnetic character of the following complexes : (ii) [Co(NH3)6]^3+ [Atomic number : Ni = 28, Co = 27, Fe = 26]** (also in 2 other sets)
+    - (ii) d2sp3 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - diamagnetic *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q4A(iii) [1]: (a) Write the hybridisation and magnetic character of the following complexes : (iii) [FeF6]^3- [Atomic number : Ni = 28, Co = 27, Fe = 26]** (also in 2 other sets)
+    - (iii) sp3d2 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - paramagnetic *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/3/1 · Q6(a) [1]: (a) Using valence bond theory, predict the hybridization and magnetic character of following : [CoF6]^3- [Atomic number of Co = 27]** (also in 1 other set)
+    - (a) sp3d2 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - paramagnetic *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/3/3 · Q10(a) [1]: (a) Using valence bond theory, predict the hybridization and magnetic character of the complex : [Ni(CO)4] (Atomic number : Ni = 28)**
+    - (a) sp3 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - diamagnetic *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Compartment 2022 · 56/6/1 · Q9(a) [2]: (a) Write the hybridisation, shape and magnetic character of [CoF6]^3-. [Atomic number of Co = 27]** (also in 1 other set)
+    - (a) Hybridization : sp3d2 **[1]**
+    - Shape : Octahedral **[0.5]**
+    - Magnetic behaviour : Paramagnetic **[0.5]**
+- **Board 2022 (Term 2) · 56/B/5 · Q5B(i) [1]: (b) (i) Write the hybridization and geometry of [Ni(CN)4]^2-. (Atomic number of Ni = 28)**
+    - (b) (i) dsp2 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - square planar *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Compartment 2022 · 56/B/6 · Q8(a-i) (VI paper) [1]: (a) Write the hybridization and magnetic character of the following complexes on the basis of valence bond theory : (i) [FeF6]^3- [Atomic number : Fe = 26, Co = 27]**
+    - (a) (i) sp3d2 *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+    - paramagnetic *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+- **Compartment 2022 · 56/B/6 · Q8(a-ii) (VI paper) [1]: (a) Write the hybridization and magnetic character of the following complexes on the basis of valence bond theory : (ii) [Co(ox)3]^-3 (sic) [Atomic number : Fe = 26, Co = 27]**
+    - (ii) d2sp3 *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+    - diamagnetic *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
 
 ## 18. Inner and outer orbital complexes; low spin and high spin (§5.5.1)
 
@@ -464,6 +576,8 @@
     - [FeF6]^3-: F^- is a weak field ligand / F^- does not cause the pairing of the 3d electrons. **[1]**
 - **Compartment 2023 · 56/C/1 · Q27(c) [1]: Using valence bond theory, predict : (c) Whether it is a high spin or a low spin complex. [Atomic number : Co = 27]** (also in 2 other sets)
     - (c) Low spin complex **[1]**
+- **Board 2022 (Term 2) · 56/4/3 · Q5A(ii) [1]: (a) (ii) [Co(NH3)6]^3+ is an inner orbital complex whereas [Ni(NH3)6]^2+ is an outer orbital complex. (Atomic number : Co = 27, Ni = 28)**
+    - (ii) In [Co(NH3)6]^3+, inner 3d orbitals are used in hybridisation whereas in [Ni(NH3)6]^2+ outer 4d orbitals are used in hybridisation. *[note: one 1, printed between the two lines of the answer]* **[1]**
 
 ## 19. Magnetic properties: paramagnetic or diamagnetic, and why (§5.5.2)
 
@@ -495,6 +609,19 @@
     - (B) **[1]**
 - **Compartment 2023 · 56/B · Q28B(ii) (VI paper) [1]: (b) (ii) [NiCl4]^2- is paramagnetic while [Ni(CO)4] is diamagnetic. Why ?**
     - (ii) Cl^- is a weak field ligand and does not pair the electrons in Ni^2+ ions while CO is strong field ligand and pair up the electrons of Ni. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q5A(ii) [1]: (a) (ii) [Fe(CN)6]^3- is weakly paramagnetic whereas [Fe(CN)6]^4- is diamagnetic. Give reason to support this statement. [Atomic no. : Fe = 26]**
+    - (ii) [Fe(CN)6]^3-, it has one unpaired electron and hence is paramagnetic. In [Fe(CN)6]^4-, all electrons are paired so diamagnetic. *[note: one 1, printed beside the second sentence]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q5B(i) [1]: (b) (i) Calculate the spin only magnetic moment of the complex [CoF6]^3-. (Atomic no. of Co = 27)**
+    - (b) (i) No. of unpaired electron (n) = 4 **[0.5]**
+    - mu = sqrt(n(n + 2)) = sqrt(4(4 + 2)) = sqrt(24); = 4.9 BM *[note: one 0.5, printed between the two lines]* *[note: rounded in the scheme, not a slip; exact: 4.899 BM]* **[0.5]**
+- **Board 2022 (Term 2) · 56/4/2 · Q5A(ii) [1]: (a) (ii) [Ni(CN)4]^2- with square-planar structure is diamagnetic and [NiCl4]^2- with tetrahedral geometry is paramagnetic. Give reason to support the statement. [Atomic number : Ni = 28]**
+    - (ii) Ni^2+ is 3d^8 and has dsp^2 hybridisation. Cyanide is a strong field ligand; electrons pair up so it is diamagnetic. In [NiCl4]^2-, Cl^- is a weak field ligand, electrons do not pair up, hence hybridisation is sp^3. Thus, it is paramagnetic. *[note: one 1, printed beside the second line of the answer]* **[1]**
+- **Board 2022 (Term 2) · 56/4/2 · Q5B(i) [1]: (b) (i) Calculate the spin only magnetic moment of the complex [FeF6]^3-. (Atomic number of Fe = 26)**
+    - (b) (i) Fe^3+ - No. of unpaired electrons = 5; mu = sqrt(n(n + 2)) = sqrt(5(5 + 2)) *[note: one 0.5, printed between the two lines]* **[0.5]**
+    - = 5.916 BM **[0.5]**
+- **Board 2022 (Term 2) · 56/4/3 · Q5B(i) [1]: (b) (i) Calculate the spin only magnetic moment of the complex [Fe(H2O)6]^2+. (Atomic number of Fe = 26)**
+    - (b) (i) n = 4 **[0.5]**
+    - mu = sqrt(n(n + 2)) = sqrt(4(4 + 2)) = sqrt(24); = 4.9 BM *[note: one 0.5, printed between the two lines]* *[note: rounded in the scheme, not a slip; exact: 4.899 BM]* **[0.5]**
 
 ## 20. Crystal field splitting energy, and the splitting in an octahedral field (§5.5.4)
 
@@ -549,6 +676,16 @@
 - **Compartment 2023 · 56/B · Q28B(i) (VI paper) [2]: (b) (i) Write the electronic configuration of Fe^3+ on the basis of crystal field theory when it forms an octahedral complex in the presence of (i) strong field ligand, and (ii) weak field ligand. [Atomic number : Fe = 26]**
     - (b) (i) (i) Strong field ligand : t_2g^5 e_g^0 *[note: the OR side repeats the number "28."; "(i)" printed twice]* **[1]**
     - (ii) Weak field ligand : t_2g^3 e_g^2 **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q5A(i) [1]: (a) (i) Write the electronic configuration of d^5 on the basis of crystal field splitting theory if Delta_o < P.**
+    - (a) (i) t_2g^3 e_g^2 **[1]**
+- **Board 2022 (Term 2) · 56/4/2 · Q5A(i) [1]: (a) (i) Write the electronic configuration of d^4 on the basis of crystal field splitting theory, if Delta_o < P.**
+    - (a) (i) t_2g^3 e_g^1 **[1]**
+- **Board 2022 (Term 2) · 56/4/3 · Q5A(i) [1]: (a) (i) Write the electronic configuration of d^4 on the basis of crystal field splitting theory if Delta_o > P.**
+    - (a) (i) t_2g^4 e_g^0 **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q5A(ii) [1]: (a) (ii) Using crystal field theory, write the electronic configuration of d^5 ion, if Delta_0 > P.**
+    - (ii) t_2g^5 e_g^0 **[1]**
+- **Board 2022 (Term 2) · 56/5/3 · Q5(b) [1]: (b) On the basis of crystal field theory, write the electronic configuration of d^5 ion if Delta_0 < P.**
+    - (b) t_2g^3 e_g^2 **[1]**
 
 ## 22. Splitting in a tetrahedral field; why low spin is rare (§5.5.4)
 
@@ -566,6 +703,8 @@
     - (A) **[1]**
 - **Board 2023 · 56/4/3 · Q14 [1]: The crystal field splitting energy in tetrahedral crystal field (Delta_t) is equal to : — A) (4/9)*Delta_o | B) (9/4)*Delta_o | C) (4/3)*Delta_o | D) 2*Delta_o**
     - (A) **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q5B(iii) [1]: (b) (iii) Why are low spin configurations rarely observed for tetrahedral coordination entities ?**
+    - (iii) Because crystal field splitting energy is not sufficient for pairing the unpaired electrons. **[1]**
 
 ## 23. Spectrochemical series: strong field and weak field ligands (§5.5.4)
 
@@ -583,6 +722,10 @@
     - (b) Ligands can be arranged in a series in the order of increasing field strength / Series based on the absorption of light by complexes with different ligands. (the OR side repeats the number "22.") **[1]**
 - **Compartment 2023 · 56/B · Q22B (part 2) (VI paper) [1]: (b) What is spectrochemical series ? What is the difference between a strong field ligand and a weak field ligand ?**
     - Table Weak field ligand / Strong field ligand: Delta_o < P / Delta_o > P; Does not favour the pairing of electrons in d orbitals / Does favour the pairing of electrons in d orbitals *[note: the 1 is printed beside the third row]* **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q5B(ii-d1) [1]: (b) (ii) What is "spectrochemical series" ? What is the difference between a weak field ligand and a strong field ligand ?**
+    - (ii) ligands can be arranged in a series in the order of increasing field strength / Series based on the absorption of light by complexes with different ligands. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q5B(ii-d2) [1]: (b) (ii) What is "spectrochemical series" ? What is the difference between a weak field ligand and a strong field ligand ?**
+    - Table: Weak field ligand | Strong field ligand: Delta_o < P | Delta_o > P; lower d-d orbitals splitting energy does not favour pairing of electrons. | higher d-d orbitals splitting energy does not favour pairing of electrons. *[note: sic; with a strong field ligand Delta_o > P, so the higher splitting energy favours pairing of electrons]*; (Any one difference) printed below the table **[1]**
 
 ## 24. Colour of complexes by crystal field theory (§5.5.5)
 

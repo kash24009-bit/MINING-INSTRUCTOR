@@ -2,14 +2,14 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | Solve a given system by the matrix method: X = A⁻¹B (§4.6) | 61 | 13× in 26 papers | 2023–2026 | 12 numerical (5 m), 1 apply (3 m) | **HIGH** | topic 4 of 54: 3.2 marks expected, on 88% of papers; this idea 1.4, in 4 of 4 years |
-| 2 | Word problems solved by the matrix method (§4.6) | 44 | 10× in 18 papers | 2024–2026 | 10 apply (5 m) | **HIGH** | topic 4 of 54: 3.2 marks expected, on 88% of papers; this idea 0.7, in 3 of 4 years |
+| 1 | Solve a given system by the matrix method: X = A⁻¹B (§4.6) | 65 | 15× in 32 papers | 2023–2026 | 12 numerical (5 m), 3 apply (2 m) | **HIGH** | topic 4 of 54: 3.2 marks expected, on 88% of papers; this idea 1.4, in 4 of 4 years |
+| 2 | Word problems solved by the matrix method (§4.6) | 40 | 8× in 12 papers | 2025, 2026 | 8 apply (5 m) | **HIGH** | topic 4 of 54: 3.2 marks expected, on 88% of papers; this idea 0.4, in 2 of 4 years |
 | 3 | Use a product such as AB = kI to solve a system (§4.6) | 35 | 7× in 14 papers | 2023–2026 | 7 numerical (5 m) | **MEDIUM** | topic 4 of 54 is HIGH (3.2 marks expected, on 88% of papers), this idea only 0.4, in 4 of 4 years |
 | 4 | Solve a system whose coefficients form the transpose A′ (§4.6) | 25 | 5× in 11 papers | 2023–2026 | 5 numerical (5 m) | **MEDIUM** | topic 4 of 54 is HIGH (3.2 marks expected, on 88% of papers), this idea only 0.3, in 4 of 4 years |
 | 5 | Properties of the inverse: (AB)⁻¹ = B⁻¹A⁻¹, (A′)⁻¹ = (A⁻¹)′ (§4.5) | 22 | 6× in 15 papers | 2023–2026 | 2 MCQ (1 m), 2 numerical (5 m), 2 prove (5 m) | **MEDIUM** | topic 23 of 54: 1.4 marks expected, on 62% of papers; this idea 0.3, in 4 of 4 years |
@@ -32,7 +32,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -44,16 +44,19 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 3.6 | 2.4 | 2.0 |
 | 2024 | 15 | 3.5 | 3.4 | 2.0 |
 | 2025 | 18 | 4.4 | 1.7 | 0.8 |
 | 2026 | 15 | 2.8 | 3.4 | 3.0 |
 
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
+
 **In all:** asked 128 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 297 marks in all (each question counted once). Visually-impaired papers only: 25 more.
 
 **Most-asked question types:** MCQ 67, numerical 39, application 16, proof 3, explain or give reason 2, assertion-reason 1.
 
-**Most-asked ideas:** Expand a determinant of order 2 or 3 and simplify it (13); Solve a given system by the matrix method: X = A⁻¹B (13); Word problems solved by the matrix method (10); Find an unknown from the value of a determinant (8); Singular and non-singular matrices: when the inverse exists (8); Area of a triangle by a determinant, and an unknown vertex from it (7).
+**Most-asked ideas:** Solve a given system by the matrix method: X = A⁻¹B (15); Expand a determinant of order 2 or 3 and simplify it (13); Find an unknown from the value of a determinant (8); Singular and non-singular matrices: when the inverse exists (8); Word problems solved by the matrix method (8); Area of a triangle by a determinant, and an unknown vertex from it (7).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -221,7 +224,7 @@
 
 1. **Weight:** asked 6 times in 3 of 4 mined years (2023, 2024, 2025), in 14 of 75 papers, 6 marks in all; sample papers: 1.
 2. **The board's words:** "let ... such that ... Then ... is equal to" (1), "if ... then the value of ... is" (1).
-3. **Value points:** Find the determinant of the adjoint of a matrix product (MCQ): correct option from the key (1); no working is marked.
+3. **Value points:** Link the determinant of an adjoint to that of its matrix (MCQ): correct option from the key (1); no working is marked.
 4. **Twists:**
     - MCQ (7): SQP 2026-27 · Q5
 6. **Not asked in:** 2026.
@@ -250,7 +253,7 @@
 2. **The board's words:** "if ... and ... find" (1), "if ..., then which of the following is not true" (1).
 3. **Value points:**
     - Verify a result about the adjoint or inverse of a matrix: product of the matrices and its inverse (2); inverse of each matrix (2); product of the inverses in reverse order worked out and shown equal (1).
-    - Find the inverse of a product from one given inverse: reversal law for the inverse of a product and the determinant shown non-zero (1); cofactors and adjoint (2); inverse (1/2); inverse of the product as the product of the inverses in reverse order (1); its determinant (1/2).
+    - Find the inverse of a product from one given inverse: reversal law for the inverse of a product and the determinant shown non-zero (1 to 1 1/2); cofactors and adjoint (2); inverse (1/2); inverse of the product as the product of the inverses in reverse order (1); where asked, its determinant (1/2).
 4. **Twists:**
     - MCQ (2): Board 2026 · 65/5/1 · Q5 [1]: If A is a non-singular matrix, then which of the following is not ...
     - numerical (2): the model question
@@ -309,12 +312,12 @@
 
 ### 17. Solve a given system by the matrix method: X = A⁻¹B
 
-1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 26 of 75 papers, 61 marks in all; VI papers only: 4.
+1. **Weight:** asked 15 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 32 of 75 papers, 65 marks in all; VI papers only: 4.
 2. **The board's words:** "if ... find ... and hence solve the following system of ..." (2), "solve the following system of equations by matrix method" (1), "find the inverse of the matrix ... Using the inverse, ..., ..." (1), "let ... find ... and hence solve the following system of ..." (1).
-3. **Value points:** Find the inverse of the coefficient matrix and solve a given system: determinant shown non-zero, so the inverse exists (1/2 to 1); adjoint (1 1/2 to 2); inverse (1/2); system written as AX = B with X = A^-1 B (1/2 to 1); values of the unknowns (1 to 1 1/2); for two unknowns at 3 marks: matrix form (1/2 to 1), inverse and X = A^-1 B multiplied out (1 to 1 1/2), point stated (1/2 to 1).
+3. **Value points:** Find the inverse of the coefficient matrix and solve a given system: determinant shown non-zero, so the inverse exists (1/2 to 1); adjoint (1 1/2 to 2 1/2); inverse (1/2 to 1); system written as AX = B with X = A^-1 B (1/2 to 1); values of the unknowns (1 to 1 1/2); for two unknowns at 2 or 3 marks: matrix form (1/2 to 1), inverse and X = A^-1 B multiplied out (1 to 1 1/2), point or values stated (1/2 to 1).
 4. **Twists:**
+    - application (3): Compartment 2024 · 65/S/1 · Q38(ii) [2]: (ii) Find the dimensions of the plot of land by matrix method. *(figure in the paper: ask the instructor)*
     - numerical (12): Compartment 2026 · 65/7/1 · Q30B [3]: (b) Two lines are represented by equations 5x - 7y - 2 = 0 and 7x - ...
-    - application (1): all reserved for mocks
 7. **Model question:** Compartment 2025 · 65/S/2 · Q32 [5]: If A = [[2, -3, 5], [3, 2, -4], [1, 1, -2]], find A^-1. Using A^-1, solve the given system of equations : 2x - 3y + 5z = 11; 3x + 2y - 4z = -5; x + y - 2z = -3.
     - A = [[2, -3, 5], [3, 2, -4], [1, 1, -2]]; |A| = -1 != 0, hence A^-1 exists **[1]**
     - adj(A) = [[0, -1, 2], [2, -9, 23], [1, -5, 13]] **[2]**
@@ -322,13 +325,14 @@
     - Given system in the form AX = B is [[2, -3, 5], [3, 2, -4], [1, 1, -2]][[x], [y], [z]] = [[11], [-5], [-3]]; X = A^-1 B *[note: printed with no mark of its own]* = (1/-1)[[0, -1, 2], [2, -9, 23], [1, -5, 13]][[11], [-5], [-3]] **[1]**
     - = [[1], [2], [3]]; x = 1, y = 2, z = 3 **[0.5]**
 8. **2027 watch:** HIGH (topic 4, this idea 1.4 marks, in 4 of 4 years).
+10. **Case passages on it:** Compartment 2024 · 65/S/1 · Q38(ii).
 11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q30B: 5x - 7y - 2 = 0; 7x - 5y - 3 = 0 (lines in the xy-plane) | the model question | Board 2024 · 65/5/1 · Q32A: A = [[1, 2, -3], [2, 0, -3], [1, 2, 0]]; x + 2y - 3z = 1; 2x - 3z = ...
 
 ### 18. Write a situation as linear equations and as AX = B
 
 1. **Weight:** asked 5 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 6 marks in all; VI papers only: 2; sample papers: 1.
 2. **The board's words:** "convert ... into a matrix equation of the form" (1), "formulate the linear equations in ... to represent the ..." (1).
-3. **Value points:** Write the equations of a situation as a matrix equation: unknowns defined and the equations written as the matrix equation AX = B (1).
+3. **Value points:** Write the equations of a situation, or their matrix equation: unknowns defined and the equations written as the matrix equation AX = B (1); or, where only the equations are asked, the equations alone (1 each, or 1 for the pair).
 4. **Twists:**
     - application (6): the model question
 7. **Model question:** Board 2026 · 65/4/1 · Q37(i) [1]: (i) Write the equations representing the various dimensions and express them as the matrix equation AX = B. *[note: given above this part in the paper: box as in the passage: cuboid box: length + breadth is 3 cm more than height; 2 x length + 3 x breadth + height = 10 cm; breadth + 7 x height is 1 cm less than 3 x length]*
@@ -339,22 +343,21 @@
 
 ### 19. Word problems solved by the matrix method
 
-1. **Weight:** asked 10 times in 3 of 4 mined years (2024, 2025, 2026), in 18 of 75 papers, 44 marks in all; sample papers: 1.
-2. **The board's words:** "find the dimensions of ... by matrix method" (1), "using matrix method, find" (1), "find cost (per kg) of each fertilizer ... Use matrix method ..." (1), "use matrix method to find" (1).
+1. **Weight:** asked 8 times in 2 of 4 mined years (2025, 2026), in 12 of 75 papers, 40 marks in all; sample papers: 1.
+2. **The board's words:** "using matrix method, find" (1), "find cost (per kg) of each fertilizer ... Use matrix method ..." (1), "use matrix method to find" (1), "using inverse of the matrix, calculate" (1).
 3. **Value points:**
     - Form and solve linear equations from a word problem: unknowns defined and the equations formed from the situation (1 to 1 1/2); equations written as AX = B (1/2 to 1); determinant shown non-zero, so the inverse exists (1/2 to 1); adjoint and inverse (1 1/2 to 2); X = A^-1 B multiplied out and each quantity stated in context (1).
     - Solve a system of linear equations using the inverse of a matrix: solution X = A^-1 B written as (1/|A|) adj A times B and multiplied out to the value of each unknown (1); each unknown stated as the quantity asked, with its unit, in context (1).
 4. **Twists:**
-    - application (11): SQP 2026-27 · Q38(ii) [2]: (ii) Using inverse of the matrix, calculate the price of each fruit ... *(figure in the paper: ask the instructor)*
-6. **Not asked in:** 2023.
+    - application (9): SQP 2026-27 · Q38(ii) [2]: (ii) Using inverse of the matrix, calculate the price of each fruit ... *(figure in the paper: ask the instructor)*
+6. **Not asked in:** 2023, 2024.
 7. **Model question:** Board 2026 · 65/5/1 · Q32 [5]: A man goes to buy fruits from the market. The shopkeeper informs him that 4 apples, 3 oranges and 2 bananas cost Rs 60; 2 apples, 4 oranges and 6 bananas cost Rs 90; whereas 6 apples, 2 oranges and 3 bananas cost Rs 70. Using matrix method, find the cost of one fruit of each kind.
     - Let cost of one apple, one orange, one banana be Rs x, Rs y and Rs z respectively. According to the question, 4x + 3y + 2z = 60, 2x + 4y + 6z = 90, 6x + 2y + 3z = 70 **[1]**
     - Let A = [[4, 3, 2], [2, 4, 6], [6, 2, 3]], X = [[x], [y], [z]], B = [[60], [90], [70]]; |A| = 50 != 0 => A^-1 exists **[1]**
     - System becomes AX = B. So, X = A^-1 B; adj A = [[0, -5, 10], [30, 0, -20], [-20, 10, 10]] **[1.5]**
     - A^-1 = (1/50) [[0, -5, 10], [30, 0, -20], [-20, 10, 10]] **[0.5]**
     - X = (1/50) [[0, -5, 10], [30, 0, -20], [-20, 10, 10]] [[60], [90], [70]]; X = [[5], [8], [8]]; therefore cost of one apple, one orange, one banana is Rs 5, Rs 8 and Rs 8 respectively *[note: the last sentence printed at the top of p14]* **[1]**
-8. **2027 watch:** HIGH (topic 4, this idea 0.7 marks, in 3 of 4 years).
-10. **Case passages on it:** Compartment 2024 · 65/S/1 · Q38(ii).
+8. **2027 watch:** HIGH (topic 4, this idea 0.4 marks, in 2 of 4 years).
 11. **Twin lineup:** the model question | Board 2026 · 65/5/2 · Q32: 1 kg each of fertilizers A and C with 2 kg of B cost Rs 400; the cost ... | Board 2026 · 65/5/3 · Q32: A buys one art, one story and one puzzle solving book for Rs 21; B ...
 
 ### 20. Use a product such as AB = kI to solve a system

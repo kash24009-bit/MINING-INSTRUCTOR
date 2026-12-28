@@ -32,7 +32,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -49,6 +49,8 @@
 | 2024 | 15 | 5.4 | 4.6 | 3.0 |
 | 2025 | 18 | 4.8 | 5.2 | 2.7 |
 | 2026 | 15 | 5.5 | 3.8 | 3.8 |
+
+*The 2022 papers were Term 2: half the syllabus, 35 marks in place of 70, so that line can't be set beside the others.*
 
 **In all:** asked 375 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 93 of 93 papers, 570.5 marks in all (each question counted once). Visually-impaired papers only: 85 more.
 

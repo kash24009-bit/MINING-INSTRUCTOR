@@ -1,6 +1,6 @@
 # Maths · Chapter 13 Probability · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Probability of one event: favourable outcomes over all outcomes (§13.1)
@@ -44,6 +44,22 @@
 - **Compartment 2023 · 65/C/1 · Q36B(iii) [2]: (iii) (b) A student was selected at random and his age was found to be greater than 15 years. Find the probability that his age is a prime number. *[note: given above this part in the paper: ages of 10 students: 16, 17, 15, 14, 19, 17, 16, 19, 16, 15 years; one student selected at random, each equally likely (photograph); the selected student's age is greater than 15 years]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (iii) (b) A : getting Prime number = {17, 19}; B : age is greater than 15 years = {16, 17, 19}; A n B = {17, 19} **[1]**
     - P(A|B) = P(A n B)/P(B) = 2/3 *[note: sic; counting the 10 equally likely students, P(B) = 7/10 (ages 16, 16, 16, 17, 17, 19, 19) and P(A n B) = 4/10, so P(A|B) = 4/7; 2/3 takes the three ages 16, 17, 19 as equally likely]* **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q4 [2]: A pair of dice is thrown. It is given that the sum of numbers appearing on both dice is an even number. Find the probability that the number appearing on at least one die is 3.** (also in 2 other sets)
+    - A: number appearing on at least one die is 3; B: sum of numbers appearing on both dice is even; Clearly, A n B = {(3,1), (3,5), (1,3), (5,3), (3,3)} **[0.5]**
+    - P(A/B) = P(A n B)/P(B) = (5/36)/(18/36) **[1]**
+    - = 5/18 **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q6A [2]: A pair of dice is thrown and the sum of the numbers appearing on the dice is observed to be 7. Find the probability that the number 5 has appeared on atleast (sic) one die.** (also in 2 other sets)
+    - A: sum is 7; B: 5 has appeared at least on one die (one bracket for the two lines) **[0.5]**
+    - A n B = {(2,5), (5,2)} **[0.5]**
+    - P(B/A) = P(A n B)/P(A) = (2/36)/(6/36) = 1/3 **[1]**
+- **Board 2022 (Term 2) · 65/4/3 · Q3 [2]: Three friends A, B and C got their photograph clicked. Find the probability that B is standing at the central position, given that A is standing at the left corner.**
+    - E_1: B is standing at centre position; E_2: A is standing at left corner (one bracket for the two lines) **[0.5]**
+    - P(E_1|E_2) = P(E_1 n E_2)/P(E_2) = (1/6)/(2/6) = 1/2 *[note: one 1½, printed beside the numbers; the formula line above them carries no mark of its own]* **[1.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q5 [2]: In a toss of three different coins, find the probability of coming up of three heads, if it is known that at least one head comes up.**
+    - Let E_1: getting three heads, E_2: getting at least one head; P(E_2) = 7/8; P(E_1 n E_2) = 1/8 *[note: printed ½ + ½ in one cell; this row P(E_2) = 7/8]* **[0.5]**
+    - Let E_1: getting three heads, E_2: getting at least one head; P(E_2) = 7/8; P(E_1 n E_2) = 1/8 *[note: printed ½ + ½ in one cell; this row P(E_1 n E_2) = 1/8]* **[0.5]**
+    - P(E_1 | E_2) = P(E_1 n E_2)/P(E_2) = (1/8)/(7/8) **[0.5]**
+    - = 1/7 **[0.5]**
 
 ## 4. The definition P(E|F) = P(E ∩ F)/P(F), with given probabilities (§13.2)
 
@@ -55,6 +71,17 @@
     - (c) **[1]**
 - **Board 2023 · 65/5/1 · Q19 [1]: Assertion (A): Two coins are tossed simultaneously. The probability of getting two heads, if it is known that at least one head comes up, is 1/3. Reason (R): Let E and F be two events with a random experiment, then P(F/E) = P(E n F)/P(E).** (also in 2 other sets)
     - (a) **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q4 [2]: Let A and B be two events such that P(A) = 5/8, P(B) = 1/2 and P(A/B) = 3/4. Find the value of P(B/A).** (also in 2 other sets)
+    - P(A/B) = P(A n B)/P(B) = 3/4 => P(A n B) = 3/8 **[1]**
+    - P(B/A) = P(B n A)/P(A) = (3/8)/(5/8) = 3/5 **[1]**
+- **Board 2022 (Term 2) · 65/4/1 · Q1 [2]: A bag contains 3 red and 4 white balls. Three balls are drawn at random, one-by-one without replacement from the bag. If the first ball drawn is red in colour, then find the probability that the remaining two balls drawn are also red in colour.**
+    - A: First ball drawn is red; B: Remaining two balls are red (one bracket for the two lines) **[0.5]**
+    - P(B/A) = P(B n A)/P(A) = (1/35)/(3/7) = 1/15 *[note: printed 1+½ in one cell; this row the substituted fraction (1/35)/(3/7); the formula above it carries no mark of its own]* **[1]**
+    - P(B/A) = P(B n A)/P(A) = (1/35)/(3/7) = 1/15 *[note: printed 1+½ in one cell; this row the value 1/15]* **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q14(b) [2]: (b) If a face showing an even number has turned up, then what is the probability that it is the face with 2 or 4 ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) A: face shows 2 or 4; B: even face have *[note: sic; has]* turned up; Required probability = P(A/B) = P(A n B)/P(B); here P(A n B) = P(2) + P(4) = 0.24 + 0.18 = 0.42 *[note: the 1 is printed beside this last value; the lines above it carry no mark of their own]* **[1]**
+    - P(B) = P(2) + P(4) + P(6) = 0.56 **[0.5]**
+    - therefore P(A/B) = 0.42/0.56 = 3/4 **[0.5]**
 
 ## 5. P(A ∪ B) together with a conditional probability: first find P(A ∩ B) (§13.2)
 
@@ -108,6 +135,12 @@
 - **Compartment 2025 · 65/B/S · Q31A(ii) (VI paper) [1.5]: (a) Two balls are drawn at random without replacement from a box containing 3 black and 7 red balls. Find the probability that : (ii) first ball is black and the second is red.**
     - (ii) P(first ball is black and second is red) = (3/10) x (7/9) = 7/30 *[note: printed 1+ ½ in one cell; this row the 1, (3/10) x (7/9)]* **[1]**
     - (ii) P(first ball is black and second is red) = (3/10) x (7/9) = 7/30 *[note: printed 1+ ½ in one cell; this row the ½, = 7/30]* **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q3 [2]: A bag contains cards numbered 1 to 25. Two cards are drawn at random, one after the other, without replacement. Find the probability that the number on each card is a multiple of 7.** (also in 2 other sets)
+    - Multiples of 7 from 1 to 2 *[note: sic; 1 to 25, the numbers on the cards]* are 7, 14, 21 **[0.5]**
+    - P (number on each card is a multiple of 7) = 3/25 x 2/24 = 1/100 **[1.5]**
+- **Compartment 2022 · 65/B/6 · Q3 (VI paper) [2]: Two cards are drawn at random without replacement from a well-shuffled deck of 52 playing cards. Find the probability of getting both cards of the same colour.**
+    - Of the 52 cards 26 are red and 26 are black; same colour means both red or both black **[0.5]**
+    - P (both cards of the same colour) = 26/52 x 25/51 + 26/52 x 25/51 = 25/51 **[1.5]**
 
 ## 10. Check whether two events are independent, or mutually exclusive (§13.4)
 
@@ -139,6 +172,11 @@
     - => 1 - P(A intersection B) = 1/4 => P(A intersection B) = 3/4 != 0, therefore A and B are not mutually exclusive. *[note: sic; the data are impossible: P(A intersection B) = 3/4 > P(A) = 1/2; the scheme marks it as printed, with no note; Q-151]* **[1]**
 - **Compartment 2023 · 65/B/C · Q31A(ii) (VI paper) [1]: (a) Let A and B be the events such that P(A) = 1/2, P(B) = 7/12 and P(not A or not B) = 1/4. Find whether A and B are (ii) independent.** *[instructor's note: the data are impossible: P(A ∩ B) = 3/4 is more than P(A) = 1/2; the scheme marks the question as printed]*
     - P(A) . P(B) = (1/2) . (7/12) = 7/24 != P(A intersection B), therefore A and B are not independent. **[1]**
+- **Board 2022 (Term 2) · 65/5/1 · Q6A [2]: (a) Events A and B are such that P(A) = 1/2, P(B) = 7/12 and P(bar(A) U bar(B)) = 1/4 (sic). Find whether the events A and B are independent or not.** (also in 2 other sets)
+    - P(A) = 1/2, P(B) = 7/12, P(bar(A) U bar(B)) = 1/4; P(bar(A) U bar(B)) = P(bar(A n B)) = 1 - P(A n B) **[0.5]**
+    - P(A n B) = 1 - 1/4 = 3/4 *[note: sic; 3/4 exceeds P(A) = 1/2, which is impossible: the paper's data are inconsistent and the scheme marks them as printed, with no remark]* **[0.5]**
+    - P(A) x P(B) = 1/2 x 7/12 = 7/24 **[0.5]**
+    - P(A) x P(B) != P(A n B); therefore A and B are not independent *[note: the ½ is printed beside the conclusion]* **[0.5]**
 
 ## 11. Properties of independent events: their complements are independent too (§13.4)
 
@@ -189,6 +227,21 @@
     - (ii) P(all hit the target) = (4/5)(3/4)(2/3) = 2/5 **[1]**
 - **Board 2023 · 65/5/1 · Q18 [1]: Five fair coins are tossed simultaneously. The probability of the events that atleast (sic) one head comes up is — A) 27/32 | B) 5/32 | C) 31/32 | D) 1/32** (also in 1 other set)
     - (c) **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q5 [2]: Probabilities of A and B solving a specific problem are 2/3 and 3/5, respectively. If both of them try independently to solve the problem, then find the probability that the problem is solved.** (also in 2 other sets)
+    - P(Problem is solved) = 1 - P(Problem not solved) = 1 - P(A') P(B') *[note: printed A and B with bars]* **[1]**
+    - = 1 - (1/3).(2/5) = 13/15 **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q14(b) [2]: (b) Find the probability of getting at least one head in three tosses of such a coin. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT}; P(at least one head) = 1 - P(no head) **[1]**
+    - = 1 - 1/8 = 7/8 **[1]**
+- **Board 2022 (Term 2) · 65/3/1 · Q6B [2]: The probability that A hits the target is 1/3 and the probability that B hits it, is 2/5. If both try to hit the target independently, find the probability that the target is hit.** (also in 2 other sets)
+    - E_1 = A hits the target; E_2 = B hits the target; P(target is hit) = 1 - P(target is not hit) (the lines for E_1 and E_2 carry no mark of their own) **[1]**
+    - = 1 - (2/3 . 3/5) = 3/5 **[1]**
+- **Board 2022 (Term 2) · 65/4/1 · Q14(b) [2]: If both of them hit the Archery target, then find the probability that (b) both of them earn 10 points. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) P(A n B) = P(A) P(B) = 0.8 x 0.9 **[1]**
+    - = 0.72 **[1]**
+- **Board 2022 (Term 2) · 65/5/1 · Q6B [2]: (b) A box B_1 contains 1 white ball and 3 red balls. Another box B_2 contains 2 white balls and 3 red balls. If one ball is drawn at random from each of the boxes B_1 and B_2, then find the probability that the two balls drawn are of the same colour.** (also in 2 other sets)
+    - P*[note: both balls drawn are of same colour]* = P(both white) + P(both red) **[1]**
+    - = 1/4 x 2/5 + 3/4 x 3/5 = 11/20 **[1]**
 
 ## 13. Exactly one, exactly two, at most one: add the separate cases (§13.4)
 
@@ -218,6 +271,9 @@
     - = 12/60 + 6/60 + 8/60 = 26/60 = 13/30 **[0.5]**
 - **Board 2023 · 65/1/3 · Q3 [1]: Ashima can hit a target 2 out of 3 times. She tried to hit the target twice. The probability that she missed the target exactly once is — A) 2/3 | B) 1/3 | C) 4/9 | D) 1/9**
     - (c) **[1]**
+- **Board 2022 (Term 2) · 65/4/1 · Q14(a) [2]: If both of them hit the Archery target, then find the probability that (a) exactly one of them earns 10 points. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - P(A) = 0.8, P(B) = 0.9; (a) P(exactly one of them earns 10 points) = P(A) P(B-bar) + P(A-bar) P(B) = 0.8 x 0.1 + 0.2 x 0.9 *[note: the 1½ is printed beside the products; the lines above carry no mark of their own]* **[1.5]**
+    - = 0.26 **[0.5]**
 
 ## 14. Find an unknown probability of independent events (§13.4)
 
@@ -284,6 +340,26 @@
     - (iii) P(A) = P(E_1) . P(A|E_1) + P(E_2) . P(A|E_2) = 0.7 x 0.8 + 0.3 x 0.4 = 0.68 or 17/25 **[2]**
 - **Compartment 2023 · 65/B/C · Q38(i) (VI paper) [2]: (i) What is the probability of a randomly chosen seed to germinate ? *[note: given above this part in the paper: seeds A_1, A_2, A_3 in proportion 4 : 4 : 2; germination rates 45%, 60%, 35%, as in the passage]***
     - (i) Probability of randomly chosen seed to germinate = (4/10) x (45/100) + (4/10) x (60/100) + (2/10) x (35/100) == 0.49 *[note: sic; the equals sign printed twice; value 0.49 correct]* **[2]**
+- **Board 2022 (Term 2) · 65/3/1 · Q14(a) [2]: (a) Calculate the probability that a randomly chosen seed will germinate; *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - *[note: shared set-up printed before (a); the scheme marks Q14 as 0.5 + 0.5 + 0.5 for the set-up, 1 + 0.5 for (a) and 0.5 + 0.5 for (b), total 4, against the 2 + 2 printed beside (a) and (b)]* E_1: Seed is of type A_1; E_2: Seed is of type A_2; E_3: Seed is of type A_3; A: Seed germinates (one bracket for the four lines) **[0.5]**
+    - *[note: shared set-up printed before (a)]* P(E_1) = 4/10, P(E_2) = 4/10, P(E_3) = 2/10 **[0.5]**
+    - *[note: shared set-up printed before (a)]* P(A|E_1) = 45/100, P(A|E_2) = 60/100, P(A|E_3) = 35/100 **[0.5]**
+    - (a) P(A) = P(E_1)P(A|E_1) + P(E_2)P(A|E_2) + P(E_3)P(A|E_3) = 4/10 x 45/100 + 4/10 x 60/100 + 2/10 x 35/100 **[1]**
+    - = (180 + 240 + 70)/1000 = 490/1000 = 49/100 **[0.5]**
+- **Board 2022 (Term 2) · 65/4/2 · Q6 [2]: There are two bags. Bag I contains 1 red and 3 white balls, and Bag II contains 3 red and 5 white balls. A bag is selected at random and a ball is drawn from it. Find the probability that the ball so drawn is red in colour.**
+    - E_1: Bag 1 is selected; E_2: Bag 2 is selected; A: Ball drawn is red in colour (one bracket for the three lines) **[0.5]**
+    - P(A) = P(E_1) P(A|E_1) + P(E_2) P(A|E_2) = 1/2 x 1/4 + 1/2 x 3/8 *[note: the 1 is printed beside the numbers; the formula line above them carries no mark of its own]* **[1]**
+    - = 5/16 **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q14(a) [2]: (a) One person, from the population, is taken at random and given the test. Find the probability of his getting a positive test result.**
+    - *[note: shared set-up printed before (a); the scheme marks Q14 as 1 + 0.5 + 0.5 for the set-up, 0.5 + 0.5 for (a) and 0.5 + 0.5 for (b), total 4, against the 2 + 2 the paper prints beside (a) and (b)]* Let E_1: person has the disease; E_2: person does not have the disease; A: getting a +ve test report (one bracket for the three lines) **[1]**
+    - *[note: shared set-up printed before (a)]* P(E_1) = 2/1000, P(E_2) = 998/1000 **[0.5]**
+    - *[note: shared set-up printed before (a)]* P(A|E_1) = 98/100, P(A|E_2) = 4/1000 **[0.5]**
+    - (a) P(A) = P(E_1)P(A|E_1) + P(E_2)P(A|E_2) = 2/1000 x 98/100 + 998/1000 x 4/1000 = 5952/1000000 *[note: printed ½ + ½ in one cell, beside the substituted line; this row the substitution in the formula]* **[0.5]**
+    - (a) P(A) = P(E_1)P(A|E_1) + P(E_2)P(A|E_2) = 2/1000 x 98/100 + 998/1000 x 4/1000 = 5952/1000000 *[note: printed ½ + ½ in one cell, beside the substituted line; this row the value]* **[0.5]**
+- **Compartment 2022 · 65/B/6 · Q14(a) (VI paper) [2]: (a) Find the probability that the selected student has an IQ more than 150.**
+    - E_1: the selected student is a boy; E_2: the selected student is a girl; A: the student has an IQ more than 150 **[0.5]**
+    - P(A) = P(E_1) P(A|E_1) + P(E_2) P(A|E_2) = 60/100 x 5/100 + 40/100 x 10/100 **[1]**
+    - = 7/100 or 0.07 **[0.5]**
 
 ## 18. Total probability when balls are moved from one bag to another first (§13.5.2)
 
@@ -295,6 +371,11 @@
     - E_1: Two Balls transferred from Bag I are Red. E_2: Two Balls transferred from Bag I are Black. E_3: Two Balls transferred from Bag I are Red and Black. A: Ball drawn from Bag II is Red *[note: one ½ printed level with the E_2 and E_3 lines]* **[0.5]**
     - P(E_1) = 1/7, P(E_2) = 2/7, P(E_3) = 4/7, P(A|E_1) = 7/9, P(A|E_2) = 5/9, P(A|E_3) = 6/9 **[1.5]**
     - P(A) = (1/7).(7/9) + (2/7).(5/9) + (4/7).(6/9) = 41/63 **[1]**
+- **Compartment 2022 · 65/6/1 · Q4 [2]: One bag contains 4 white and 5 black balls. Another bag contains 6 white and 7 black balls. A ball, drawn at random, is transferred from the first bag to the second bag and then a ball is drawn at random from the second bag. Find the probability that the ball drawn is white.** (also in 2 other sets)
+    - Case I: White ball is transferred from bag I to bag II; P(white ball from bag II) = 4/9 x 7/14 **[0.5]**
+    - Case II: Black ball is transferred from bag I to bag II; P(white ball from bag II) = 5/9 x 6/14 **[0.5]**
+    - Total Probability = 4/9 x 7/14 + 5/9 x 6/14 **[0.5]**
+    - = 29/63 **[0.5]**
 
 ## 19. Bayes' theorem: the probability of a cause, P(E₁|A) (§13.5.2)
 
@@ -342,6 +423,32 @@
     - here, P(E_1) = P(E_2) = 1/2; P(A|E_1) = 3/5, P(A|E_2) = 5/9 **[1]**
     - P(E_2|A) = P(E_2) P(A|E_2)/(P(E_1) P(A|E_1) + P(E_2) P(A|E_2)) = ((5/9) x (1/2))/((3/5) x (1/2) + (5/9) x (1/2)) = 25/52 *[note: the formula line is printed with no mark of its own; printed 1 + ½ in one cell; this row 1]* **[1]**
     - P(E_2|A) = P(E_2) P(A|E_2)/(P(E_1) P(A|E_1) + P(E_2) P(A|E_2)) = ((5/9) x (1/2))/((3/5) x (1/2) + (5/9) x (1/2)) = 25/52 *[note: the formula line is printed with no mark of its own; printed 1 + ½ in one cell; this row ½]* **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q14(b) [2]: (b) Calculate the probability that the seed is of type A2, given that a randomly chosen seed germinates. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - *[note: the set-up of 1.5 printed before (a) serves (b) too and is recorded on -Q14-a, so (b) shows 1 of its printed 2]* (b) P(E_2/A) = P(E_2)P(A|E_2)/P(A) = ((4/10) x (60/100))/(490/1000) = 24/49 *[note: printed ½ + ½ in one cell; this row the substitution in the formula]* **[0.5]**
+    - (b) P(E_2/A) = P(E_2)P(A|E_2)/P(A) = ((4/10) x (60/100))/(490/1000) = 24/49 *[note: printed ½ + ½ in one cell; this row the value]* **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q11 [4]: Three persons A, B and C apply for a job of manager in a private company. Chances of their selection are in the ratio 1 : 2 : 4. The probability that A, B and C can introduce changes to increase the profits of a company are (sic) 0.8, 0.5 and 0.3 respectively. If increase in the profit does not take place, find the probability that it is due to the appointment of A.**
+    - E_1: A is selected; E_2: B is selected; E_3: C is selected (one bracket for the three lines); F: increase in profit does not take place *[note: printed below the bracket, no mark of its own]* **[0.5]**
+    - P(E_1) = 1/7, P(E_2) = 2/7, P(E_3) = 4/7 **[1]**
+    - P(F|E_1) = 0.2, P(F|E_2) = 0.5, P(F|E_3) = 0.7 **[1]**
+    - P(E_1|F) = P(E_1) P(F|E_1)/(P(E_1) P(F|E_1) + P(E_2) P(F|E_2) + P(E_3) P(F|E_3)) = (1/7 x 2/10)/(1/7 x 2/10 + 2/7 x 5/10 + 4/7 x 7/10) *[note: the 1 is printed beside the substitution; the formula carries no mark of its own]* **[1]**
+    - = 2/40 = 1/20 **[0.5]**
+- **Board 2022 (Term 2) · 65/5/2 · Q13 [4]: In a factory, machine A produces 30% of total output, machine B produces 25% and the machine C produces the remaining output. The defective items produced by machines A, B and C are 1%, 1.2%, 2% respectively. An item is picked at random from a day's output and found to be defective. Find the probability that it was produced by machine B? (sic)**
+    - E_1: Item was produced by A; E_2: Item was produced by B; E_3: Item was produce *[note: sic; produced]* by C; F: Item was defective (one bracket for the four lines) **[0.5]**
+    - P(E_1) = 30/100, P(E_2) = 25/100, P(E_3) = 45/100 **[1]**
+    - P(F|E_1) = 1/100, P(F|E_2) = 1.2/100, P(F|E_3) = 2/100 *[note: 1.2 printed with a raised dot]* **[1]**
+    - P(E_2|F) = P(E_2) P(F|E_2)/(P(E_1) P(F|E_1) + P(E_2) P(F|E_2) + P(E_3) P(F|E_3)) = (25/100 x 1.2/100)/(30/100 x 1/100 + 25/100 x 1.2/100 + 45/100 x 2/100) *[note: the 1 is printed beside the substitution; the formula carries no mark of its own]* **[1]**
+    - = 3/(3 + 3 + 9) = 1/5 **[0.5]**
+- **Board 2022 (Term 2) · 65/5/3 · Q13 [4]: There are two boxes, namely box-I and box-II. Box-I contains 3 red and 6 black balls. Box-II contains 5 red and 5 black balls. One of the two boxes, (sic) is selected at random and a ball is drawn at random. The ball drawn is found to be red. Find the probability that this red ball comes out from box-II.**
+    - E_1: Box I is selected; E_2: Box II is selected; A: A red ball is drawn from the selected bag *[note: sic; box]* (one bracket for the three lines) **[0.5]**
+    - P(E_1) = P(E_2) = 1/2 **[1]**
+    - P(A|E_1) = 3/9 = 1/3, P(A|E_2) = 5/10 = 1/2 **[1]**
+    - P(E_2|A) = P(E_2) P(A|E_2)/(P(E_1) P(A|E_1) + P(E_2) P(A|E_2)) = (1/2 x 1/2)/(1/2 x 1/3 + 1/2 x 1/2) *[note: the 1 is printed beside the substitution; the formula carries no mark of its own]* **[1]**
+    - = (1/2)/(1/3 + 1/2) = 3/5 **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q14(b) [2]: (b) What is the probability that the person actually has the disease, given that his test result is positive ?**
+    - *[note: the set-up of 2 printed before (a) serves (b) too and is recorded on -Q14-a, so (b) shows 1 of its printed 2]* (b) P(E_1|A) = P(E_1)P(A|E_1)/(Sigma P(E_i)P(A|E_i)) = ((2/1000) x (980/1000))/(5952/1000000) = 1960/5952 = 245/744 *[note: printed ½ + ½ in one cell; this row the substitution in the formula]* **[0.5]**
+    - (b) P(E_1|A) = P(E_1)P(A|E_1)/(Sigma P(E_i)P(A|E_i)) = ((2/1000) x (980/1000))/(5952/1000000) = 1960/5952 = 245/744 *[note: printed ½ + ½ in one cell; this row the value]* **[0.5]**
+- **Compartment 2022 · 65/B/6 · Q14(b) (VI paper) [2]: (b) If it is given that the selected student has IQ more than 150, find the probability that the student is a girl.**
+    - P(E_2|A) = (P(E_2) P(A|E_2))/P(A) = ((40/100) x (10/100))/(7/100) = 4/7 **[2]**
 
 ## 20. Bayes' theorem with a guess, a lie or a lost card (§13.5.2)
 
@@ -363,6 +470,18 @@
     - here, P(E_1) = 1/4, P(E_2) = 3/4; P(A|E_1) = 3/5, P(A|E_2) = 2/5 *[note: the first equation of this line is printed with no mark of its own]* **[1]**
     - P(E_1|A) = (P(E_1).P(A|E_1))/(P(E_1).P(A|E_1) + P(E_2).P(A|E_2)) = ((1/4) x (3/5))/((1/4) x (3/5) + (3/4) x (2/5)) *[note: the first equation of this line is printed with no mark of its own]* **[1]**
     - = 3/9 or 1/3 **[0.5]**
+- **Board 2022 (Term 2) · 65/1/1 · Q12 [4]: A card from a pack of 52 playing cards is lost. From the remaining cards, 2 cards are drawn at random without replacement, and are found to be both aces. Find the probability that lost card being (sic) an ace.** (also in 1 other set)
+    - E_1: Lost card is an ace; E_2: Lost card is not an ace; A: 2 ace cards are drawn (one bracket for the three lines) **[0.5]**
+    - P(E_1) = 1/13, P(E_2) = 12/13 **[1]**
+    - P(A/E_1) = 3C2/51C2, P(A/E_2) = 4C2/51C2 **[1]**
+    - P(E_1/A) = P(E_1) P(A/E_1)/(P(E_1) P(A/E_1) + P(E_2) P(A/E_2)) = ((1/13)(3C2/51C2))/((1/13).(3C2/51C2) + (12/13).(4C2/51C2)) *[note: printed 1 + ½ in one cell; this row the substitution in the formula]* **[1]**
+    - = 3/75 or 1/25 *[note: printed 1 + ½ in one cell; this row the value]* **[0.5]**
+- **Board 2022 (Term 2) · 65/1/2 · Q12 [4]: A man is known to speak truth 7 out of 10 times. He threw a pair of dice and reports that doublet appeared. Find the probability that it was actually a doublet.**
+    - E_1: doublet appeared; E_2: doublet did not appear; A: He reports doublet (one bracket for the three lines) **[0.5]**
+    - P(E_1) = 1/6, P(E_2) = 5/6 **[1]**
+    - P(A/E_1) = 7/10, P(A/E_2) = 3/10 **[1]**
+    - P(E_1/A) = P(E_1) P(A/E_1)/(P(E_1) P(A/E_1) + P(E_2) P(A/E_2)) = ((1/6).(7/10))/((1/6).(7/10) + (5/6).(3/10)) *[note: the formula line is printed with no mark of its own; the 1 is beside the substitution]* **[1]**
+    - = 7/22 **[0.5]**
 
 ## Reserved for mocks: don't use
 

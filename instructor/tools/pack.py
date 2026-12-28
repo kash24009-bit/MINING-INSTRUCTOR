@@ -75,6 +75,7 @@ def mark_notes(t):
     def sub(m):
         inner = m.group(0)[1:-1].strip()
         return f"*[note: {inner}]*" if NOTE_WORDS.search(inner) else m.group(0)
+    t = re.sub(r'\s*\([^()]*\b(?:T2-|SQP)?20?\d\d\w*-\w+-Q\w[\w-]*[^()]*\)', '', t)   # "(structure of 2023-6521-Q29B)": the miner's own pointer to another question, no board words
     t = NOTE_RE.sub(sub, t)
     return re.sub(r'\[((?:figure|graph|number line|sign chart|sign of|diagram|drawing|curve|sketch)\b[^\[\]]*)\]', r'*[note: \1]*', t)
 
@@ -331,10 +332,16 @@ class Chapter:
 
     # -------------------------------------------------- numbers
     def years_mined(self):
-        return sorted({r['year'] for r in self.v.I if kind(r) in ('MAIN', 'COMPT')})
+        """the board years whose papers could ask this chapter: the 2022 papers were Term 2, half the syllabus, and a chapter they left out
+        isn't "missing" there (28 Dec 2026; the same rule as the miner's teacher editions)"""
+        return sorted({r['year'] for r in self.v.I if kind(r) in ('MAIN', 'COMPT') and r['chapter'] == self.ch})
+
+    def left_out(self):
+        return sorted({r['year'] for r in self.v.I if kind(r) in ('MAIN', 'COMPT')} - set(self.years_mined()))
 
     def papers(self):
-        return sorted({r['paper_id'] for r in self.v.I if kind(r) in ('MAIN', 'COMPT')})
+        ys = set(self.years_mined())
+        return sorted({r['paper_id'] for r in self.v.I if kind(r) in ('MAIN', 'COMPT') and r['year'] in ys})
 
     def weight(self):
         """chapter marks per regular main paper, by year: compulsory, and OR sides A and B apart"""
@@ -638,7 +645,8 @@ def build(sub, ch, nrich=None, nfull=None):
     rich = set([k for k in deep if k in full and models(ideas[k])][:RICH.get(sub, 8) if nrich is None else nrich])
     L.append("## Priorities\n")
     L.append(f"*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is {len(years)} mined board years ({span(years)}) "
-             f"and {npapers} board papers, main and compartment. \"4 MCQ (1 m)\" means asked four times as an MCQ, usually for 1 mark.*\n")
+             f"and {npapers} board papers, main and compartment. \"4 MCQ (1 m)\" means asked four times as an MCQ, usually for 1 mark."
+             + (f" The papers of {', '.join(C.left_out())} were Term 2, half the syllabus, and left this chapter out, so they aren't counted here." if C.left_out() else '') + "*\n")
     L.append("*2027: an idea has the level of its topic in the tested forecast (\"What to learn first\"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the "
              "others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW." + (" An idea outside the forecast is judged by the years it was asked in." if any(k not in LV for k in keys) else '') + "*\n" if LV else
              "*2027: HIGH = asked in three years or more and lately, MEDIUM = in two years, or twice lately, LOW = the rest.*\n")
@@ -663,8 +671,8 @@ def build(sub, ch, nrich=None, nfull=None):
     L.append("| Year | Papers | Compulsory | OR side A | OR side B |\n|---|---|---|---|---|")
     for y, (n, a, b, c) in W.items():
         L.append(f"| {y} | {n} | {a:.1f} | {b:.1f} | {c:.1f} |")
-    if sub == 'PHY' and any(a + b + c == 0 for n, a, b, c in W.values()):
-        L.append("\n*A year with 0.0 throughout did not examine this chapter: the 2022 board papers were Term 2, half the syllabus.*")
+    if '2022' in W:
+        L.append("\n*The 2022 papers were Term 2: half the syllabus" + (", and this chapter wasn't in it." if not any(W['2022'][1:]) else f", {40 if sub == 'MAT' else 35} marks in place of {80 if sub == 'MAT' else 70}, so that line can't be set beside the others.") + "*")
     L.append(f"\n**In all:** {base(allreg, allys, allps, allmk, once=True)}." + (f" Visually-impaired papers only: {len(allvio)} more." if allvio else ''))
     L.append("\n**Most-asked question types:** " + ', '.join(f"{TYPE.get(t, t)} {n}" for t, n in tc.most_common(6)) + '.')
     L.append("\n**Most-asked ideas:** " + '; '.join(f"{k[3]} ({len(stats(ideas[k])[0])})" for k in rank[:6]) + '.')

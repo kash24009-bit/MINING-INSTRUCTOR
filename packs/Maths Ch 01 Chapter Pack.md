@@ -2,14 +2,14 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …) (§1.2) | 40 | 13× in 18 papers | 2023–2025 | 9 explain (5 m), 2 MCQ (1 m), 1 A-R (1 m), 1 in other forms | **HIGH** | topic 7 of 54: 2.7 marks expected, on 80% of papers; this idea 0.8, in 3 of 4 years |
-| 2 | Equivalence relation: check or prove it (§1.2) | 37 | 13× in 27 papers | 2023–2026 | 8 explain (2 m), 3 prove (5 m), 2 A-R (1 m) | **HIGH** | topic 7 of 54: 2.7 marks expected, on 80% of papers; this idea 0.9, in 4 of 4 years |
+| 1 | Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …) (§1.2) | 45 | 16× in 24 papers | 2023–2026 | 12 explain (5 m), 2 MCQ (1 m), 1 A-R (1 m), 1 in other forms | **HIGH** | topic 7 of 54: 2.7 marks expected, on 80% of papers; this idea 0.8, in 4 of 4 years |
+| 2 | Equivalence relation: check or prove it (§1.2) | 32 | 10× in 24 papers | 2023–2026 | 5 explain (3 m), 3 prove (5 m), 2 A-R (1 m) | **HIGH** | topic 7 of 54: 2.7 marks expected, on 80% of papers; this idea 0.9, in 4 of 4 years |
 | 3 | One-one and onto: rational functions such as (x − 2)/(x − 3) (§1.3) | 27 | 8× in 19 papers | 2023–2026 | 4 explain (3 m), 3 prove (5 m), 1 numerical (5 m) | **HIGH** | topic 9 of 54: 2.6 marks expected, on 90% of papers; this idea 0.5, in 4 of 4 years |
 | 4 | One-one and onto: quadratic functions, and their pre-images (§1.3) | 26 | 11× in 15 papers | 2023–2026 | 5 prove (5 m), 3 MCQ (1 m), 1 A-R (1 m), 2 in other forms | **HIGH** | topic 9 of 54: 2.6 marks expected, on 90% of papers; this idea 0.4, in 4 of 4 years |
 | 5 | One-one and onto: other formulas (x/(1 + x²), √(16 − x²), [x], log x) (§1.3) | 25 | 7× in 13 papers | 2023–2026 | 5 prove (5 m), 1 explain (5 m), 1 numerical (1 m) | **HIGH** | topic 9 of 54: 2.6 marks expected, on 90% of papers; this idea 0.4, in 4 of 4 years |
@@ -29,7 +29,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -41,16 +41,19 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 3.7 | 1.8 | 1.4 |
 | 2024 | 15 | 2.0 | 3.4 | 3.4 |
 | 2025 | 18 | 2.7 | 2.5 | 2.5 |
 | 2026 | 15 | 2.0 | 2.4 | 2.8 |
 
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
+
 **In all:** asked 112 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 260 marks in all (each question counted once). Visually-impaired papers only: 25 more.
 
 **Most-asked question types:** explain or give reason 42, proof 26, MCQ 18, numerical 14, assertion-reason 9, application 3.
 
-**Most-asked ideas:** Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …) (13); Equivalence relation: check or prove it (13); One-one and onto: quadratic functions, and their pre-images (11); Reflexive, symmetric, transitive: a relation on a finite set, pair by pair (9); One-one and onto: functions on N or Z (9); One-one and onto: rational functions such as (x − 2)/(x − 3) (8).
+**Most-asked ideas:** Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …) (16); One-one and onto: quadratic functions, and their pre-images (11); Equivalence relation: check or prove it (10); Reflexive, symmetric, transitive: a relation on a finite set, pair by pair (9); One-one and onto: functions on N or Z (9); One-one and onto: rational functions such as (x − 2)/(x − 3) (8).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -122,7 +125,7 @@
 
 1. **Weight:** asked 9 times in 3 of 4 mined years (2024, 2025, 2026), in 15 of 75 papers, 13 marks in all; VI papers only: 3.
 2. **The board's words:** "A relation ... defined as ... is" (2), "is ... a symmetric relation ? Justify" (1).
-3. **Value points:** Decide which of reflexive, symmetric and transitive a relation is: reflexive: every element related to itself, from the defining condition, or one element that is not (1); symmetric: the reversed pair shown to be in R, or a pair whose reverse is not (1); transitive: two given relations combined to give the third, or a counterexample triple (1).
+3. **Value points:** Decide which of reflexive, symmetric and transitive a relation is: reflexive: every element related to itself, from the defining condition, or one element that is not (1/2 to 1 1/2); symmetric: the reversed pair shown to be in R, or a pair whose reverse is not (1/2 to 2); transitive: two given relations combined to give the third, or a counterexample triple (1 to 2); in a case part, two or all three may share one line (1 to 2).
 4. **Twists:**
     - explain or give reason (6): the model question
     - MCQ (3): Board 2026 · 65/2/1 · Q1
@@ -134,22 +137,21 @@
 
 ### 6. Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …)
 
-1. **Weight:** asked 13 times in 3 of 4 mined years (2023, 2024, 2025), in 18 of 75 papers, 40 marks in all; VI papers only: 1.
+1. **Weight:** asked 16 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 45 marks in all; VI papers only: 1.
 2. **The board's words:** "check whether the relation ... is reflexive, symmetric or ..." (2), "check whether ... is reflexive, symmetric and transitive or ..." (1), "show that the relation ... is neither reflexive, nor ..." (1), "find whether the relation ... is symmetric or not" (1).
 3. **Value points:** Decide which of reflexive, symmetric and transitive a relation is: as under idea 5.
 4. **Twists:**
-    - explain or give reason (9): Board 2024 · 65/5/1 · Q36A(i) [1]: (i) Find whether the relation R is symmetric or not. *(figure in the paper: ask the instructor)*
+    - explain or give reason (12): Compartment 2026 · 65/7/1 · Q26A (part 2) [1]: (a) If R is a relation on set of natural numbers N such that R = {(x, ...
     - MCQ (2): all reserved for mocks
     - assertion-reason (1): all reserved for mocks
     - proof (1): Compartment 2023 · 65/C/1 · Q35A [5]: (a) Show that the relation S in set R of real numbers defined by S = ...
-6. **Not asked in:** 2026.
 7. **Model question:** Compartment 2024 · 65/S/1 · Q32 [5]: Check whether the relation S in the set of all real numbers (R) defined by S = {(a, b) : a <= b^3} is reflexive, symmetric or transitive.
     - Reflexive: Let 1/2 not<= (1/2)^3, therefore S is not reflexive. **[1]**
     - Symmetric: 1 <= 2^3 => (1, 2) in S but 2 not<= 1^3 => (2, 1) not in S. therefore S is not symmetric. **[2]**
     - Transitive: 10 <= 6^3 => (10, 6) in S & 6 <= 2^3 => (6, 2) in S but 10 not<= 2^3 => (10, 2) not in S; therefore S is not Transitive. **[2]**
-8. **2027 watch:** HIGH (topic 7, this idea 0.8 marks, in 3 of 4 years).
+8. **2027 watch:** HIGH (topic 7, this idea 0.8 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2024 · 65/5/1 · Q36A(i); Board 2024 · 65/5/1 · Q36A(ii); Board 2024 · 65/5/1 · Q36B.
-11. **Twin lineup:** Board 2024 · 65/5/1 · Q36A(i): L the set of all rail lines on the railway track; R = {(l_1, l_2) : ... | the model question | Compartment 2024 · 65/S/2 · Q32: S on R; S = {(a, b) : a <= b^2}
+11. **Twin lineup:** Compartment 2026 · 65/7/1 · Q23: A = set of thumb pins on a graph sheet; R = {(P, Q) : P, Q in A and ... | Board 2024 · 65/5/1 · Q36A(i): L the set of all rail lines on the railway track; R = {(l_1, l_2) : ... | the model question
 
 ### 7. Number of reflexive relations on a finite set
 
@@ -178,12 +180,12 @@
 
 ### 9. Equivalence relation: check or prove it
 
-1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 27 of 75 papers, 37 marks in all; VI papers only: 3; sample papers: 1.
+1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 32 marks in all; VI papers only: 3; sample papers: 1.
 2. **The board's words:** "show that ... is an equivalence relation" (1), "check whether ... is an equivalence relation or not" (1), "determine if ... is an equivalence relation" (1), "verify if R is an equivalence relation" (1).
-3. **Value points:** Check whether a relation is an equivalence relation: reflexive: every element related to itself, with reason from the defining condition (1 1/2); symmetric: from the given relation derive the reversed relation (1 1/2); transitive: combine the two given relations to get the third (1 1/2); conclusion that R is reflexive, symmetric and transitive, hence an equivalence relation (1/2).
+3. **Value points:** Check whether a relation is an equivalence relation: reflexive: every element related to itself, with reason from the defining condition (1 to 1 1/2 at 5 marks, 1/2 to 1 at 2 or 3); symmetric: from the given relation derive the reversed relation (1 1/2, or 1/2 to 1); transitive: combine the two given relations to get the third (1 1/2 to 2, or 1/2 to 1); conclusion that R is reflexive, symmetric and transitive, hence an equivalence relation (1/2, or inside the transitive line).
 4. **Twists:**
-    - explain or give reason (9): Compartment 2026 · 65/7/1 · Q26A (part 2) [1]: (a) If R is a relation on set of natural numbers N such that R = {(x, ...
     - assertion-reason (2): Board 2026 · 65/5/1 · Q19 [1]: Assertion (A): A relation R on the set {1, 2, 3} defined as R = {(1, ...
+    - explain or give reason (6): Board 2026 · 65/5/1 · Q36A(iii) [2]: (iii) (a) Let the relation R from A -> A be such that R = {(x, y), x, ...
     - proof (3): Board 2023 · 65/4/1 · Q34A [5]: (a) If N denotes the set of all natural numbers and R is the relation ...
 7. **Model question:** Board 2026 · 65/1/1 · Q32A [5]: A relation R is defined on Z, the set of integers, as R = {(x, y) : |x - y| is divisible by a prime number 'p', x, y in Z} check whether R is an equivalence relation or not.
     - Let x in Z. Then |x - x| = 0, which is divisible by a prime number p. Hence, (x, x) in R. Thus, R is reflexive. **[1.5]**
@@ -262,7 +264,7 @@
 2. **The board's words:** "prove that ... is both one-one and onto" (1), "show that f is neither injective nor surjective" (1), "show that ... is both one-one and onto" (1), "also, find ... such that" (1).
 3. **Value points:**
     - Show a function is one-one, onto or both: as under idea 11.
-    - Find the pre-image of a value under a function: equation f(x) = given value solved, the root outside the domain rejected, the pre-image stated (1).
+    - Find the pre-image of a value under a function: equation f(x) = given value solved, any root outside the domain rejected, every pre-image left stated (1).
 4. **Twists:**
     - MCQ (3): Board 2024 · 65/5/1 · Q1 [1]: A function f : R -> R defined as f(x) = x^2 - 4x + 5 is :
     - assertion-reason (1): all reserved for mocks
@@ -281,7 +283,7 @@
 2. **The board's words:** "show that f is ... but not" (1), "further, find all possible values of" (1), "check whether a function ... defined as ... is one-one and ..." (1), "show that ... is one-one but not onto" (1).
 3. **Value points:**
     - Show a function is one-one, onto or both: as under idea 11.
-    - Find the pre-image of a value under a function: equation f(x) = given value solved, the root outside the domain rejected, the pre-image stated (1).
+    - Find the pre-image of a value under a function: equation f(x) = given value solved, any root outside the domain rejected, every pre-image left stated (1).
 4. **Twists:**
     - numerical (1): Board 2023 · 65/2/1 · Q35 (part 2) [1]: A function f: [-4, 4] -> [0, 4] is given by f(x) = sqrt(16 - x^2). ...
     - proof (5): Board 2023 · 65/2/1 · Q35 (part 1) [4]: A function f: [-4, 4] -> [0, 4] is given by f(x) = sqrt(16 - x^2). ...
@@ -376,7 +378,7 @@
 
 **The relations its numericals use:**
 
-- equation f(x) = given value solved, the root outside the domain rejected, the pre-image stated · Find the pre-image of a value under a function · 2×
+- equation f(x) = given value solved, any root outside the domain rejected, every pre-image left stated · Find the pre-image of a value under a function · 2×
 
 ## MCQ and assertion-reason patterns
 

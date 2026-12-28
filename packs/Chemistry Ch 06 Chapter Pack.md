@@ -2,7 +2,7 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
@@ -41,7 +41,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -53,10 +53,13 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 5.3 | 0.8 | 0.8 |
 | 2024 | 15 | 5.6 | 0.4 | 0.4 |
 | 2025 | 18 | 5.0 | 1.0 | 1.0 |
 | 2026 | 15 | 5.0 | 1.0 | 1.0 |
+
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
 
 **In all:** asked 270 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 285 marks in all (each question counted once). Visually-impaired papers only: 48 more.
 
@@ -84,15 +87,9 @@
 ### 2. IUPAC names and structures of halogen compounds
 
 1. **Weight:** asked 9 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 16 of 75 papers, 9 marks in all; sample papers: 2.
-2. **The board's words:** "write the structure of 1-chloro-4-ethylcyclohexane." (1), "draw the structure of the given compound :" (1).
 3. **Value points:** Write the IUPAC name or structure of a halogen compound: IUPAC name or structure (1).
-4. **Twists:**
-    - structure (9): SQP 2026-27 · Q27A(I)
-    - MCQ (2): Compartment 2024 · 56/S/1 · Q7
-5. **Traps:** 2026 compartment 56/7/2 accepted the name with or without the locant of the double bond, 3,4-Dibromo-2-methylbut-1-ene or 3,4-Dibromo-2-methylbutene.
-7. **Model question:** Board 2026 · 56/2/1 · Q21(a) [1]: (a) Draw the structure of the given compound : 4-Bromo-3-methylpent-2-ene (scheme lines in the Bank)
+4. **Forms asked:** structure (9), e.g. SQP 2026-27 · Q27A(I); MCQ (2), e.g. Compartment 2024 · 56/S/1 · Q7.
 8. **2027 watch:** LOW (topic 55, this idea 0.2 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Compartment 2026 · 56/7/2 · Q21(a): H2C=C(CH3)CH(Br)CH2Br
 
 
 ## §6.3 Nature of C-X Bond
@@ -128,7 +125,7 @@
 
 1. **Weight:** asked 15 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 15 marks in all.
 2. **The board's words:** "draw the structures of major monohalo products in each of ..." (3), "answer any 3 of the following : ... Which isomer of C5H10 ..." (1).
-3. **Value points:** Write the product of allylic or benzylic bromination with heat: structure of the product with bromine on the allylic or benzylic carbon (1).
+3. **Value points:** Write the product of allylic or benzylic halogenation by heat or light: structure of the product with the halogen on the allylic or benzylic carbon (1).
 4. **Twists:**
     - structure (5): Board 2026 · 56/4/3 · Q21(b)
     - reaction / product (9): Board 2026 · 56/2/1 · Q26(a)
@@ -178,7 +175,7 @@
 
 1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 14 marks in all.
 2. **The board's words:** "account for the following :" (2), "arrange the following in increasing order of their boiling ..." (1).
-3. **Value points:** Arrange haloalkanes in order of boiling point: the order (1).
+3. **Value points:** Arrange haloalkanes in order of boiling point: the order, or the isomer picked (1).
 4. **Twists:**
     - arrange in order (6): the model question
     - structure (1): all reserved for mocks
@@ -217,13 +214,14 @@
 1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 18 of 75 papers, 10 marks in all; VI papers only: 3; sample papers: 1.
 2. **The board's words:** "account for the following :" (2), "what is an ambident nucleophile ?" (1), "give one example." (1), "give reasons for the following :" (1).
 3. **Value points:**
-    - Explain why KCN gives cyanides and AgCN gives isocyanides: KCN ionic, attack through carbon gives the cyanide (1/2 to 1); AgCN covalent, attack through nitrogen gives the isocyanide (1/2 to 1); products where asked (1/2 each).
-    - Define an ambident nucleophile: definition: a nucleophile with two nucleophilic centres (1).
+    - Explain why KCN gives cyanides and AgCN gives isocyanides: KCN ionic, attack through carbon gives the cyanide (1/2 to 1); AgCN covalent, attack through nitrogen gives the isocyanide (1/2 to 1); products where asked (1/2 each); where both form: the cyanide ion is ambident and donates through carbon or nitrogen (1).
+    - Define an ambident nucleophile: definition: a nucleophile with two nucleophilic centres (1/2 to 1); example, the cyanide or nitrite ion, where asked (1/2).
 4. **Twists:**
     - define or state (2): Compartment 2023 · 56/C/1 · Q21B(ii-d1) [0.5]: (b) (ii) What is an ambident nucleophile ? Give one example.
     - explain or give reason (7): Compartment 2023 · 56/C/1 · Q21B(ii-d2) [0.5]: (b) (ii) What is an ambident nucleophile ? Give one example.
     - MCQ (1): all reserved for mocks
     - reaction / product (1): SQP 2026-27 · Q27A(II) [2]: When CH3CH2CH2Cl reacts with AgCN and KCN, Compound "X" and "Y" ...
+5. **Traps:** any other suitable example accepted (2023 compartment 56/B, 2023 compartment 56/C/1) · 2023 compartment 56/B prints CH3NC for ethyl isocyanide (sic).
 7. **Model question:** Board 2026 · 56/3/3 · Q28(a) [1]: Give reasons for the following : (a) Haloalkanes react with KCN to form alkyl cyanides, while with AgCN, they form isocyanides.
     - (a) Because the bond in KCN is ionic and the attack takes place mainly through carbon atom while in AgCN being covalent, the attack is mainly from nitrogen atom. **[1]**
 8. **2027 watch:** HIGH (topic 6, this idea 0.2 marks, in 4 of 4 years).
@@ -255,7 +253,7 @@
 2. **The board's words:** "account for the following :" (3), "which compound in each of the following pairs will react ..." (2), "why do tertiary alkyl halides undergo S_N1 reaction at a ..." (1), "for the compound having molecular formula C4H9Br, write :" (1).
 3. **Value points:**
     - Explain SN1 reactivity by the stability of the carbocation: the faster compound, where asked (1/2 to 1); reason: the more stable carbocation, tertiary, allylic or benzylic by resonance (1/2 to 1).
-    - Pick or arrange halides by SN1 or SN2 reactivity: the compound or the order (1).
+    - Pick or arrange halides by SN1 or SN2 reactivity: the compound (1/2 to 1), or the order (1).
 4. **Twists:**
     - explain or give reason (15): Board 2023 · 56/3/1 · Q31(ii-1) [0.5]: (ii) Which compound in each of the following pairs will react faster ...
     - arrange in order (3): all reserved for mocks
@@ -270,7 +268,7 @@
 ### 17. The leaving group: iodide, bromide and chloride compared
 
 1. **Weight:** asked 7 times in 3 of 4 mined years (2023, 2024, 2026), in 11 of 75 papers, 7 marks in all; VI papers only: 1.
-3. **Value points:** Pick or explain the faster halide by the leaving group: reason: the larger halide ion is the better leaving group (1); where you pick: the faster halide, the iodide (1/2), and that reason (1/2).
+3. **Value points:** Pick or explain the faster halide by the leaving group: reason: the larger halide ion is the better leaving group (1); where you pick: the faster halide, the iodide (1/2), and that reason (1/2); the faster halide alone where no reason is asked (1).
 4. **Forms asked:** explain or give reason (4), e.g. Board 2026 · 56/3/2 · Q22(c); assertion-reason (2), e.g. Board 2023 · 56/2/1 · Q18; arrange in order (1), all reserved for mocks.
 8. **2027 watch:** MEDIUM (topic 6 is HIGH, this idea 0.1 marks, in 3 of 4 years).
 
@@ -284,7 +282,7 @@
 ### 19. Enantiomers and racemic mixtures
 
 1. **Weight:** asked 9 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 20 of 75 papers, 9 marks in all; VI papers only: 5.
-3. **Value points:** Define a racemic mixture: definition: equal amounts of the dextro and laevo enantiomers, zero optical rotation (1).
+3. **Value points:** Define a racemic mixture or explain why it is optically inactive: definition or reason: equal amounts of the dextro and laevo enantiomers, so zero optical rotation (1).
 4. **Forms asked:** define or state (5), e.g. Board 2026 · 56/2/1 · Q26(b); MCQ (2), e.g. Board 2026 · 56/1/1 · Q9; explain or give reason (2), e.g. Board 2023 · 56/4/1 · Q27(b).
 8. **2027 watch:** MEDIUM (topic 37, this idea 0.3 marks, in 4 of 4 years).
 
@@ -309,7 +307,7 @@
 2. **The board's words:** "write main product formed when :" (1), "write the main product formed when :" (1), "write the structure of the major products in each of the ..." (1), "write the major alkene that would be formed by ..." (1).
 3. **Value points:**
     - Write the alkene formed by dehydrohalogenation with alcoholic KOH: the alkene, its name or the equation (1).
-    - Explain why aqueous and alcoholic KOH give different products: aqueous: hydroxide acts as a nucleophile, substitution gives the alcohol (1); alcoholic: elimination gives the alkene (1).
+    - Explain why aqueous and alcoholic KOH give different products: aqueous: hydroxide acts as a nucleophile, substitution gives the alcohol (1); alcoholic: elimination gives the alkene (1), as alcoholic potassium hydroxide or its alkoxide ion is the stronger base.
 4. **Twists:**
     - reaction / product (9): the model question
     - MCQ (2): Board 2023 · 56/2/1 · Q1 [1]: The conversion of an alkyl halide into an alkene by alcoholic KOH is ...
@@ -333,7 +331,7 @@
 ### 23. Wurtz reaction
 
 1. **Weight:** asked 2 times in 1 of 4 mined years (2026), in 4 of 75 papers, 2 marks in all; VI papers only: 3.
-3. **Value points:** Write the product of a Wurtz, Fittig or Wurtz Fittig reaction: the coupled product, its name or the equation (1).
+3. **Value points:** Write the product of a Wurtz, Fittig or Wurtz Fittig reaction: the coupled product, its name or the equation, or the halide that gives the stated product (1).
 4. **Forms asked:** structure (1), e.g. Board 2026 · 56/3/1 · Q17(b); reaction / product (1), e.g. Compartment 2026 · 56/7/1 · Q21(a).
 8. **2027 watch:** LOW (topic 6 is HIGH, this idea under 0.1 marks, in 1 of 4 years).
 
@@ -342,12 +340,13 @@
 1. **Weight:** asked 12 times in 2 of 4 mined years (2023, 2025), in 20 of 75 papers, 20 marks in all.
 2. **The board's words:** "identify 'A' and 'B' in the above reactions." (2), "complete the following reactions :" (2), "identify 'A' to 'F' in the following reaction sequence :" (2), "write the equations for the preparation of 1-iodobutane from" (1).
 3. **Value points:**
-    - Write A and B in a two step haloalkane sequence: structure of A (1/2); structure of B (1/2).
+    - Write A and B in a two step haloalkane sequence: structure of A (1/2 to 1); structure of B (1/2); structure of C where asked (1/2).
     - Identify A to F in a reaction scheme from one haloalkane: structure of each of A to F (1/2 each).
 4. **Twists:**
     - structure (6): Board 2023 · 56/1/1 · Q22(a) [1]: (a) CH3 - CH(OH) - CH3 -[PCl5]-> 'A' -[AgCN]-> 'B' ... Identify 'A' ...
     - reaction / product (5): Board 2023 · 56/3/1 · Q31A(iii-2) [1]: (iii) Write the equations for the preparation of 1-iodobutane from ...
     - conversion (1): all reserved for mocks
+5. **Traps:** 2023 56/1/2 labels its third product (B), which is (C) of the paper (sic) · 2023 56/4/1 accepts its two alkenes B and C in either order.
 6. **Not asked in:** 2024, 2026.
 7. **Model question:** Board 2023 · 56/4/1 · Q19 [2]: An alkyl halide (A) of molecular formula C6H13Cl on treatment with alcoholic KOH gives two isomeric alkenes (B) and (C) of molecular formula C6H12. Both alkenes on hydrogenation give 2,3-dimethylbutane. Write the structures of (A), (B) and (C).
     - A = (CH3)2CH-C(CH3)2Cl / H3C-CH(CH3)-C(CH3)(Cl)-CH3 *[note: drawn: Cl below the second carbon, which carries a CH3; CH3 on the third carbon; name not printed]* *[note: pasted picture]* **[1]**
@@ -369,8 +368,8 @@
     - assertion-reason (2): Board 2023 · 56/2/2 · Q16
     - explain or give reason (11): the model question
     - MCQ (2): Board 2026 · 56/3/1 · Q1
-7. **Model question:** Board 2024 · 56/5/1 · Q26(c) [1]: Account for the following : (c) Haloarenes are extremely less reactive towards nucleophilic substitution reactions.
-    - c)Due to Resonance, a partial double bond is formedbetween C-X / sp^2 hybridization of carbon atom in C-X bond / Instability of phenyl cation. **[1]**
+5. **Traps:** Any other correct reason accepted (2023 56/5/3, 2023 compartment 56/C/1).
+7. **Model question:** Board 2024 · 56/5/1 · Q26(c) [1]: Account for the following : (c) Haloarenes are extremely less reactive towards nucleophilic substitution reactions. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 23, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2024 · 56/5/2 · Q28(b): haloarenes
 
@@ -399,7 +398,7 @@
 ### 28. Fittig and Wurtz-Fittig reactions
 
 1. **Weight:** asked 7 times in 3 of 4 mined years (2024, 2025, 2026), in 13 of 75 papers, 7 marks in all; VI papers only: 2.
-3. **Value points:** Write the product of a Wurtz, Fittig or Wurtz Fittig reaction: the coupled product, its name or the equation (1).
+3. **Value points:** Write the product of a Wurtz, Fittig or Wurtz Fittig reaction: the coupled product, its name or the equation, or the halide that gives the stated product (1).
 4. **Forms asked:** reaction / product (3), e.g. Board 2026 · 56/2/3 · Q21(a); MCQ (2), all reserved for mocks; conversion (1), all reserved for mocks; structure (1), e.g. Board 2026 · 56/4/2 · Q21(a).
 8. **2027 watch:** LOW (topic 23 is MEDIUM, this idea 0.1 marks, in 3 of 4 years).
 

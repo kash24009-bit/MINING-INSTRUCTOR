@@ -2,7 +2,7 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
@@ -44,7 +44,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -56,10 +56,13 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 3.7 | 2.2 | 2.2 |
 | 2024 | 15 | 6.0 | 0.0 | 0.0 |
 | 2025 | 18 | 4.7 | 1.3 | 1.3 |
 | 2026 | 15 | 4.3 | 1.6 | 1.6 |
+
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
 
 **In all:** asked 260 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 285 marks in all (each question counted once). Visually-impaired papers only: 51 more.
 
@@ -104,6 +107,7 @@
     - MCQ (3): Board 2024 · 56/5/1 · Q3
     - reaction / product (1): Compartment 2023 · 56/C/1 · Q26(a)
     - 2 more forms in the Bank: structure (1), mechanism (4)
+5. **Traps:** 2023 56/1/2 accepted any other correct method.
 7. **Model question:** Board 2026 · 56/2/1 · Q33B(b) [2]: (B) (b) Explain the mechanism of acid catalyzed hydration of alkene to form corresponding alcohol. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 38, this idea 0.2 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 56/3/2 · Q26(a): CH2=CH2 + H2O -[H^+]-> CH3CH2OH
@@ -118,7 +122,7 @@
 ### 5. Alcohols by reduction of aldehydes, ketones and acids
 
 1. **Weight:** asked 1 time in 1 of 4 mined years (2026), in 3 of 75 papers, 1 mark in all; VI papers only: 1.
-3. **Value points:** Name the reagent that reduces a ketone to an alcohol: reagent: hydrogen with a metal catalyst, or a metal hydride (1).
+3. **Value points:** Name the reagent that reduces a ketone to an alcohol: reagent: hydrogen with a metal catalyst, or a metal hydride; or the equation with it (1).
 4. **Forms asked:** conversion (1), e.g. Board 2026 · 56/2/1 · Q33B(a-iii).
 8. **2027 watch:** LOW (topic 38 is MEDIUM, this idea under 0.1 marks, in 1 of 4 years).
 
@@ -132,6 +136,7 @@
     - structure (4): the model question
     - MCQ (6): SQP 2026-27 · Q8
     - reaction / product (3): Compartment 2024 · 56/S/1 · Q26(a)
+5. **Traps:** 2023 56/1/1 accepted any other correct method.
 7. **Model question:** Board 2024 · 56/5/1 · Q23(a) [1]: Give the structure of the major product expected from the following reactions : (a) Reaction of Ethanal with ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 38, this idea 0.4 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2024 · 56/5/3 · Q27(a): propanal + methylmagnesium bromide, then hydrolysis
@@ -190,7 +195,7 @@
     - assertion-reason (3): all reserved for mocks
     - MCQ (2): Board 2024 · 56/5/1 · Q10
     - arrange in order (1): all reserved for mocks
-5. **Traps:** 2025 compartment 56/S/1 and 2025 compartment 56/S/2 accepted any other suitable reason.
+5. **Traps:** 2025 compartment 56/S/1 and 2025 compartment 56/S/2 accepted any other suitable reason; 2023 56/1/1 and 2023 56/5/1 any other correct explanation.
 6. **Not asked in:** 2026.
 7. **Model question:** Compartment 2025 · 56/S/1 · Q23(c) [1]: Give reasons for the following : (c) Alcohol is less acidic than phenol. (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 5, this idea 0.2 marks, in 3 of 4 years).
@@ -201,7 +206,7 @@
 1. **Weight:** asked 20 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 34 of 75 papers, 20 marks in all; VI papers only: 4; sample papers: 3.
 2. **The board's words:** "give reasons for the following :" (1), "why is ortho-nitrophenol more acidic than ..." (1), "arrange the following compounds in the decreasing order of ..." (1), "predict whether ... is more or less acidic ... Use the ..." (1).
 3. **Value points:**
-    - Compare the acidity of substituted phenols with a reason: the stronger acid (1/2 or 1, where asked); reason: electron withdrawing groups stabilise the phenoxide ion, electron releasing groups destabilise it (1/2 or 1).
+    - Compare the acidity of substituted phenols with a reason: the stronger acid (1/2, where asked); reason: electron withdrawing groups stabilise the phenoxide ion, electron releasing groups destabilise it (1/2 or 1).
     - Arrange substituted phenols in order of acid strength: the correct order of the given phenols (1).
 4. **Twists:**
     - explain or give reason (4): Board 2026 · 56/4/1 · Q29(c) [1]: Answer the following questions : (c) Why is ortho-nitrophenol more ...
@@ -245,6 +250,7 @@
 4. **Twists:**
     - mechanism (6): Board 2023 · 56/1/1 · Q23B(i)
     - MCQ (5): Board 2026 · 56/3/1 · Q2
+5. **Traps:** 2023 56/1/1 paid any two correct steps.
 7. **Model question:** Board 2023 · 56/3/1 · Q26(a) [2]: (a) Write the mechanism of the following reaction : CH3 - CH2 - OH -[H^+, 443 K]-> CH2 = CH2 + H2O (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 25, this idea 0.2 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/4/1 · Q29(a).
@@ -254,13 +260,13 @@
 
 1. **Weight:** asked 16 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 25 of 75 papers, 16 marks in all; VI papers only: 5.
 2. **The board's words:** "name the reagents used in the following reactions :" (2), "why are tertiary alcohols resistant to oxidation ?" (2).
-3. **Value points:** Name the oxidising agent that converts an alcohol to a product: reagent for the stated oxidation, a mild one for the aldehyde and a strong one for the acid (1).
+3. **Value points:** Name the oxidising agent that converts an alcohol to a product: reagent for the stated oxidation, a mild one for the aldehyde and a strong one for the acid, or the equation with the reagent and the product (1).
 4. **Twists:**
     - reaction / product (5): the model question
     - conversion (3): Board 2026 · 56/3/1 · Q30(a-i)
     - MCQ (6): Board 2023 · 56/5/1 · Q2
     - explain or give reason (2): Board 2026 · 56/3/1 · Q30A(c-i)
-5. **Traps:** 2026 56/3/1 accepted any other suitable reagent.
+5. **Traps:** 2026 56/3/1 accepted any other suitable reagent; 2023 56/1/2 any other correct method · 2023 56/1/2 printed 273 K for 573 K (sic) and paid no reaction at 273 K or ethanal at 573 K.
 7. **Model question:** Compartment 2026 · 56/7/1 · Q23(c) [1]: (c) Name the reagent used in the oxidation of a primary unsaturated alcohol to an aldehyde. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 25, this idea 0.4 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/3/1 · Q30(a-i); Board 2026 · 56/3/1 · Q30(a-ii); Board 2026 · 56/3/1 · Q30A(c-i); Board 2026 · 56/4/1 · Q29A(b-i).
@@ -303,7 +309,7 @@
     - named reaction (6): the model question
     - MCQ (2): Board 2023 · 56/3/2 · Q2
     - reaction / product (1): all reserved for mocks
-5. **Traps:** 2026 56/B accepted 2-hydroxybenzoic acid for the name.
+5. **Traps:** 2026 56/B accepted 2-hydroxybenzoic acid for the name; 2024 compartment 56/B/S accepted an explanation.
 7. **Model question:** Board 2026 · 56/1/1 · Q27(b) [1]: Write the reaction involved in the following : (b) Kolbe's reaction (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 5, this idea 0.2 marks, in 4 of 4 years).
 10. **Case passages on it:** Board 2026 · 56/3/1 · Q30(b).
@@ -319,7 +325,7 @@
     - conversion (2): Board 2023 · 56/1/2 · Q28(a) [1]: How do you convert the following : (Any three) (a) Phenol to ...
     - reaction / product (1): all reserved for mocks
     - structure (1): all reserved for mocks
-5. **Traps:** 2026 56/B accepted 2-hydroxybenzaldehyde for the name.
+5. **Traps:** 2026 56/B accepted 2-hydroxybenzaldehyde for the name; 2024 compartment 56/B/S accepted an explanation; 2023 56/1/2 any other correct method.
 7. **Model question:** Board 2026 · 56/1/1 · Q27(a) [1]: Write the reaction involved in the following : (a) Reimer-Tiemann reaction
     - (a) phenol *[note: drawn]* -[(i) CHCl3 + aq NaOH, (ii) H^+]-> salicylaldehyde *[note: drawn: OH and CHO on adjacent ring carbons; names not printed]* **[1]**
 8. **2027 watch:** HIGH (topic 5, this idea 0.3 marks, in 4 of 4 years).
@@ -360,13 +366,13 @@
 
 1. **Weight:** asked 10 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 17 of 75 papers, 11 marks in all; VI papers only: 5.
 2. **The board's words:** "how do you convert the following : (Any three)" (1), "write the chemical equation involved in the following :" (1).
-3. **Value points:** Write Williamson synthesis with an equation: alkyl halide with sodium alkoxide gives the ether, in words or as an equation (1).
+3. **Value points:** Write Williamson synthesis with an equation: alkyl halide with sodium alkoxide gives the ether, in words or as an equation; from phenol, alkali first and then the methyl halide (1).
 4. **Twists:**
     - conversion (1): the model question
     - named reaction (3): Board 2023 · 56/2/2 · Q24(b)
     - reaction / product (2): Compartment 2023 · 56/C/1 · Q26(b)
     - MCQ (4): Board 2026 · 56/4/2 · Q4
-5. **Traps:** 2025 compartment 56/B/S gave full marks for conversions written as statements.
+5. **Traps:** 2024 compartment 56/B/S accepted an explanation and 2025 compartment 56/B/S statements in place of equations; 2023 56/1/1 any other correct method.
 7. **Model question:** Board 2023 · 56/1/1 · Q28(c) [1]: How do you convert the following : (Any three) (c) Phenol to anisole (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 21, this idea 0.3 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 56/2/2 · Q24(b): Williamson synthesis
@@ -405,13 +411,14 @@
 1. **Weight:** asked 24 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 36 of 75 papers, 24 marks in all; VI papers only: 3.
 2. **The board's words:** "write the structures of the products obtained by heating ..." (1), "how can phenol be prepared from anisole ? Give reaction." (1), "write the chemical equation for the following :" (1), "write chemical equations for the following :" (1).
 3. **Value points:**
-    - Write the products of cleaving an ether with a hydrogen halide: both products with the halide on the correct group (1/2 + 1/2 or 1).
+    - Write the products of cleaving an ether with a hydrogen halide: both products with the halide on the correct group, or the equation (1/2 + 1/2 or 1).
     - Explain why anisole gives phenol and methyl iodide with HI: reason: the oxygen to phenyl bond is stronger, with partial double bond character by resonance or sp2 carbon (1).
 4. **Twists:**
     - reaction / product (11): Board 2026 · 56/3/1 · Q30B(c-ii) [1]: (c) (ii) Write the products of the following reaction : ...
     - MCQ (11): Board 2026 · 56/1/2 · Q8 [1]: (CH3)3C-OC2H5 on reaction with HI gives
     - assertion-reason (1): Board 2026 · 56/4/3 · Q13 [1]: Assertion (A): (CH3)3 C - O - CH3 gives (CH3)3 C - I and CH3OH on ...
     - explain or give reason (1): Board 2026 · 56/5/1 · Q29B(b-ii) [1]: Answer the following questions : (b) (ii) Anisole on reaction with HI ...
+5. **Traps:** 2026 56/5/1 accepted either the resonance reason or the hybridisation reason.
 7. **Model question:** Compartment 2024 · 56/S/2 · Q22(d) [1]: What happens when : (any three) (d) Anisole is treated with HI
     - (d) C6H5OCH3 *[note: drawn]* + HI -> C6H5OH *[note: drawn]* + CH3I / Phenol and iodomethane /Phenol and Methyl iodide is formed. *[note: pasted picture]* *[note: printed 1 x 3 in one cell beside (d); (Any three) printed after (d)]* **[1]**
 8. **2027 watch:** HIGH (topic 21, this idea 0.4 marks, in 4 of 4 years).
@@ -427,6 +434,7 @@
     - conversion (2): Board 2023 · 56/1/2 · Q28(b) [1]: How do you convert the following : (Any three) (b) Anisole to ...
     - reaction / product (7): Board 2026 · 56/5/1 · Q29(a-i) [1]: Answer the following questions : (a) Complete the following equations ... *(figure in the paper: ask the instructor)*
     - named reaction (2): the model question
+5. **Traps:** 2023 56/1/2 accepted any other correct method and 2023 56/B any other suitable method of conversion.
 7. **Model question:** Board 2026 · 56/1/1 · Q27(c) [1]: Write the reaction involved in the following : (c) Friedal-Crafts (sic) acylation of anisole
     - (c) anisole *[note: drawn, OCH3]* + CH3COCl -[anhyd AlCl3]-> 2-methoxyacetophenone + 4-methoxyacetophenone *[note: drawn: COCH3 ortho and para to OCH3; names not printed]* **[1]**
 8. **2027 watch:** HIGH (topic 21, this idea 0.2 marks, in 4 of 4 years).
@@ -468,6 +476,7 @@
 ## MCQ and assertion-reason patterns
 
 - MCQs asked: 69; assertion-reason: 28, keys of those not kept for mocks: (A) 4, (B) 2, (C) 3, (D) 5.
+- 2026 56/3/3 keyed B, hydrogen bonding in alcohols true but not the explanation.
 
 ## Derivations and their syllabus limits (questions kept for mocks aren't counted here)
 

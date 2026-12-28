@@ -1,6 +1,6 @@
 # Chemistry · Chapter 4 d- and f-Block Elements · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Transition elements: what counts as one, and why zinc, cadmium and mercury do not (§4.1)
@@ -31,6 +31,26 @@
     - (A) **[1]**
 - **Compartment 2023 · 56/C/1 · Q17 [1]: Assertion (A): Zn, Cd and Hg are not regarded as transition elements. Reason (R): Zn, Cd and Hg do not have partially filled d-orbitals in their ground state or in any one of their common oxidation states.** (also in 2 other sets)
     - (A) **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q8B (part 1) [1]: (b) Define transition elements. Which of the d-block elements may not be regarded as the transition elements ? Why transition metals generally form coloured compounds ?**
+    - (b) The elements with partially filled or incompletely filled d-subshell either in the ground state or in the oxidation state. **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q8B (part 2) [1]: (b) Define transition elements. Which of the d-block elements may not be regarded as the transition elements ? Why transition metals generally form coloured compounds ?**
+    - Zinc, cadmium and mercury are not considered as transition elements. **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q8 (part 1) [1]: Define transition metals. Why Zn, Cd and Hg are not called transition metals ? How is the variability in oxidation states of transition metals different from that of p-block elements ?** (also in 1 other set)
+    - Metals which have incomplete d-orbital in ground state or in its oxidation state. **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q8 (part 2) [1]: Define transition metals. Why Zn, Cd and Hg are not called transition metals ? How is the variability in oxidation states of transition metals different from that of p-block elements ?** (also in 1 other set)
+    - Because of completely filled d-orbitals in ground state or in its oxidation state. **[1]**
+- **Board 2022 (Term 2) · 56/3/2 · Q4(iii) [1]: Account for the following : (iii) Zn, Cd and Hg are not called transition elements.**
+    - (iii) Because of completely filled d-orbital in the ground state or in any of its oxidation state. *[note: text runs from p3 to p4; printed 1 x 3 = 3 in one cell on p4 beside the last line of (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q11A(i) [1]: (a) (i) Silver atom has completely filled d-orbitals in its ground state, it is still considered to be a transition element. Justify the statement.** (also in 2 other sets)
+    - (a) (i) Silver has incompletely filled d-orbitals / d^9 configuration in +2 oxidation state. **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q8(a) [1]: Give reasons for the following statements : (a) Scandium (Z=21) is a transition element but Zn (Z=30) is not.**
+    - (a) Sc has incompletely filled 3d-orbital in its ground state but Zn atom has completely filled d-orbitals in its ground state as well as in its oxidised state. **[1]**
+- **Compartment 2022 · 56/6/1 · Q5B(ii) [1]: (b) (ii) Why is copper regarded as a transition element although copper atom has completely filled d-orbitals in its ground state ?** (also in 2 other sets)
+    - (ii) Copper in +2 oxidation state has incompletely filled d-orbital. **[1]**
+- **Compartment 2022 · 56/6/3 · Q10B (part 1) [1]: Define transition elements. Write two characteristics of transition elements.**
+    - Transition elements have partially filled or incompletely filled d-orbital in their ground state or in any of their oxidation states. **[1]**
+- **Compartment 2022 · 56/B/6 · Q7 (part 1) (VI paper) [1]: Define transition elements. Why do transition metals have higher enthalpies of atomisation ? Which element in 3d series has lowest enthalpy of atomisation and why ?**
+    - The elements with partially filled or incompletely filled d-subshell either in the ground state or in the oxidation state. **[1]**
 
 ## 2. Electronic configurations of 3d elements and ions; the exceptions chromium and copper (§4.2)
 
@@ -84,11 +104,38 @@
 - **Board 2023 · 56/B · Q34B(i-3) (VI paper) [1]: (b) (i) The elements of 3d transition series are given as : Sc Ti V Cr Mn Fe Co Ni Cu Zn Answer the following : (3) Which element has lowest enthalpy of atomisation and why ?**
     - (3) Zn *[note: printed 0.5,0.5 in one cell]* **[0.5]**
     - because of the absence of unpaired electrons. *[note: printed 0.5,0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q8A(i) [1]: (a) Account for the following : (i) Transition elements have higher enthalpies of atomisation.**
+    - (a) (i) Because of greater number of unpaired electrons which cause strong metallic bonding / strong interatomic interaction forces. **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q11A(iii) [1]: (a) Account for the following : (iii) Chromium is hard whereas Zinc is soft metal.**
+    - (iii) Because of strong metallic bonding in Cr and weak metallic bonding in Zn / presence of unpaired electrons in Cr whereas no unpaired electron in Zn. **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q8A(iii) [1]: (a) Account for the following : (iii) Zinc has lowest enthalpy of atomisation.**
+    - (iii) No unpaired electrons in 3d subshell / weak metallic bonding. *[note: printed 1 x 3 in one cell on p5 beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q4(i) [1]: (i) Why are melting points of transition metals high ?**
+    - (i) Because of strong intermetallic bonding / strong interatomic interactions forces. *[note: printed 1 x 3 in one cell beside the last line of (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q11B(i) [1]: (b) Answer the following questions on the basis of the figure given below : [graph printed on p9: Delta_a H0 against atomic number for Series 1, 2 and 3, F-T2-2022-5641-04] (i) Which element in 3d series has lowest enthalpy of atomisation ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) (i) Zn **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q11B(ii) [1]: (b) Answer the following questions on the basis of the figure given below : [graph printed on p9: Delta_a H0 against atomic number for Series 1, 2 and 3, F-T2-2022-5641-04] (ii) Why do metals of the second and third series have greater enthalpies of atomisation ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) It is because of frequent metal-metal bonding / due to poor shielding effect of d and f orbitals. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q11B(iii) [1]: (b) Answer the following questions on the basis of the figure given below : [graph printed on p9: Delta_a H0 against atomic number for Series 1, 2 and 3, F-T2-2022-5641-04] (iii) Why are enthalpies of atomisation of transition metals quite high ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (iii) Due to strong intermetallic bonding / strong interatomic interaction. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q8(c) [1]: Give reasons for the following statements : (c) Zn, Cd and Hg are soft metals.**
+    - (c) They have fully filled d-orbitals and hence weak metallic bonding / low enthalpy of atomisation due to fully filled d-orbitals / Weak Metal-Metal bonding. **[1]**
+- **Compartment 2022 · 56/6/3 · Q10A(b) [1]: The elements of 3d transition series are given below : Sc Ti V Cr Mn Fe Co Ni Cu Zn Answer the following questions : (b) Which element has the highest melting point and why ?**
+    - (b) Cr, due to maximum number of unpaired electrons. **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q4(ii) [1]: Account for the following : (ii) Zn has the lowest enthalpy of atomisation.**
+    - (ii) Because of no unpaired electron / weak metallic bonding. *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q7 (part 2) (VI paper) [1]: Define transition elements. Why do transition metals have higher enthalpies of atomisation ? Which element in 3d series has lowest enthalpy of atomisation and why ?**
+    - Due to large number of unpaired electrons, there is strong interatomic interaction. **[1]**
+- **Compartment 2022 · 56/B/6 · Q7 (part 3) (VI paper) [1]: Define transition elements. Why do transition metals have higher enthalpies of atomisation ? Which element in 3d series has lowest enthalpy of atomisation and why ?**
+    - Zn *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+    - due to absence of unpaired electrons. *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
 
 ## 4. Atomic and ionic sizes across a series (§4.3.2)
 
 - **Compartment 2026 · 56/7/1 · Q29(c) [1]: (c) Why is there not much change in the atomic radius of the transition metals with the increase in atomic number ?** (also in 2 other sets)
     - (c) Increase in effective nuclear charge is compensated by shielding effect. **[1]**
+- **Compartment 2022 · 56/6/1 · Q5A(ii) [1]: (a) (ii) Why is there a gradual decrease in the atomic sizes of transition metals in a series with increasing atomic numbers ?** (also in 2 other sets)
+    - (ii) Due to the poor shielding effect of d-electrons and increase in effective nuclear charge. **[1]**
 
 ## 5. Ionisation enthalpies and their exceptions (§4.3.3)
 
@@ -98,6 +145,8 @@
     - (a) Because of stable half-filled d^5 in Cr^+ and completely filled d-orbitals in Cu^+. Removal of electron is difficult so ionisation enthalpies are higher. **[1]**
 - **Board 2026 · 56/3/1 · Q31A(i-III) [1]: (a) (i) Describe giving reason which one of the following pairs has the property indicated : (III) Cr or Zn - higher third ionisation enthalpy** (also in 2 other sets)
     - (III) Zn, Because of stable configuration 3d^10 in +2 state. *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
+- **Compartment 2022 · 56/6/3 · Q10A(c) [1]: The elements of 3d transition series are given below : Sc Ti V Cr Mn Fe Co Ni Cu Zn Answer the following questions : (c) Which element of the first transition series has the highest third ionisation enthalpy ?**
+    - (c) Zn. **[1]**
 
 ## 6. Variable oxidation states: which metal shows the most, which shows one (§4.3.4)
 
@@ -151,6 +200,28 @@
     - (a) +2, +3, +4, +5 (any two) **[1]**
 - **Board 2023 · 56/B · Q6 (VI paper) [1]: Which of the following transition metals do not show variable oxidation states ? — A) Cu | B) Ti | C) Mn | D) Sc**
     - (D) **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q8A(ii) [1]: (a) Account for the following : (ii) Transition metals show variable oxidation states.**
+    - (ii) Due to incomplete filling of d orbitals / participation of both (n-1)d and ns orbitals. *[note: text runs from p4 to p5]* *[note: printed 1 x 3 in one cell on p5 beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q8B (part 2) [2]: (b) Why transition metals and their compounds act as good catalyst ? How is the variability in oxidation states of transition metals different from that of the non-transition metals ? Illustrate with examples.**
+    - In transition elements the oxidation states differ from each other by unity while in non-transition elements it differs by a unit of two / Heavier members of transition elements are stable in higher oxidation states whereas that of p-block are stable in lower oxidation states. **[1]**
+    - Mn shows +2, +3, +4, etc. oxidation states whereas Pb shows +2 and +4 oxidation states. **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q8 (part 3) [1]: Define transition metals. Why Zn, Cd and Hg are not called transition metals ? How is the variability in oxidation states of transition metals different from that of p-block elements ?** (also in 1 other set)
+    - Oxidation states differ by +1 unit in transition metals whereas by +2 units in p-block elements / heavier elements are stable in higher oxidation state in transition elements whereas heavier elements are stable in lower oxidation states in p-block elements. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q7(b) [1]: (b) Name the element of 3d series which exhibits the largest number of oxidation states. Give reason.** (also in 2 other sets)
+    - (b) Mn *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - it has maximum number of unpaired electrons / It has maximum number of electrons that will participate in bonding. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Compartment 2022 · 56/6/1 · Q10A(a) [1]: Account for the following : (a) Transition elements show variable oxidation states.** (also in 1 other set)
+    - (a) Due to incompletely filled d-orbitals / due to the participation of both (n-1)d and ns electrons. **[1]**
+- **Compartment 2022 · 56/6/3 · Q10B (part 2) [2]: Define transition elements. Write two characteristics of transition elements.**
+    - (i) They show variable oxidation states. *[note: printed 1 x 2 in one cell below (ii), one mark for each characteristic]* **[1]**
+    - (ii) They form complex compounds. *[note: printed 1 x 2 in one cell below (ii), one mark for each characteristic]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q11(i) [1]: (i) Which metal in the first series of transition metals exhibits +1 oxidation state most frequently and why ?**
+    - (i) Cu *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - because in +1 oxidation state it has stable 3d^10 configuration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/B/5 · Q11(iii-I) [0.5]: (iii) Name a transition element in 3d series (I) which does not exhibit variable oxidation states, and**
+    - (iii) (I) Sc *[note: printed 0.5 + 0.5 in one cell beside (I) and (II)]* **[0.5]**
+- **Board 2022 (Term 2) · 56/B/5 · Q11(iii-II) [0.5]: (iii) Name a transition element in 3d series (II) which shows a larger number of oxidation states.**
+    - (II) Mn *[note: printed 0.5 + 0.5 in one cell beside (I) and (II)]* **[0.5]**
 
 ## 7. E°(M²⁺/M): the irregular trend, copper positive, manganese and zinc very negative (§4.3.5)
 
@@ -163,8 +234,6 @@
 - **Board 2026 · 56/4/1 · Q31B(ii) [1]: (b) Answer the following questions : (ii) E0(M^2+/M) values are not regular for first row transition elements (3d series). Why ?** (also in 2 other sets)
     - (ii) Because the sum of ionisation enthalpies (Delta_iH_1 + Delta_iH_2) and sublimation enthalpies are irregular across 3d series. **[1]**
 - **Board 2026 · 56/4/2 · Q16 [1]: Assertion (A): E0(Cu^2+/Cu) has positive value (+0.34 V). Reason (R): It is due to low Delta_hyd H0 and high Delta_a H0.**
-    - (A) **[1]**
-- **Board 2026 · 56/4/3 · Q16 [1]: Assertion (A): E0(Mn^2+/Mn) value is highly negative. Reason (R): Because Mn^2+ is highly stable due to half-filled 3d^5 configuration.**
     - (A) **[1]**
 - **Board 2026 · 56/5/1 · Q32B(iii) [1]: (b) (iii) Why are E0(M^2+/M) values for Mn and Zn more negative than expected ?** (also in 2 other sets)
     - (iii) Mn^2+: Half filled configuration; Zn^2+: Fully filled configuration *[note: printed 0.5+0.5 in one cell beside the Mn^2+ line]* **[0.5 + 0.5]**
@@ -179,6 +248,24 @@
     - (A) **[1]**
 - **Board 2023 · 56/5/3 · Q35(c-ii) [1]: (c) Account for the following : (ii) Copper has exceptionally positive E0(M^2+/M) value.**
     - (ii) Due to high enthalpy of atomization and low hydration enthalpy. **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q8A(iii) [1]: (a) Account for the following : (iii) The E0(M^2+/M) value for copper is positive.**
+    - (iii) Because of high Delta_a H0 and low Delta_hyd H0 **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q9(i) [1]: [table: E0(M^2+/M) | Cr -0.91 | Mn -1.18 | Fe -0.44 | Co -0.28 | Ni -0.25 | Cu +0.34 | Zn -0.76] From the given E0 values of the first row transition elements, answer the following questions : (i) Why is E0(Mn^2+/Mn) value highly negative as compared to other elements ?** (also in 2 other sets)
+    - (i) Because of the stable half-filled 3d^5 configuration in Mn^2+. **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q9(ii) [1]: [table: E0(M^2+/M) | Cr -0.91 | Mn -1.18 | Fe -0.44 | Co -0.28 | Ni -0.25 | Cu +0.34 | Zn -0.76] From the given E0 values of the first row transition elements, answer the following questions : (ii) What is the reason for the irregularity in the above E0 values ?** (also in 2 other sets)
+    - (ii) Because of the irregular sum of (Delta_i H_1 + Delta_i H_2) values and much less sublimation enthalpies for Mn and V. **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q9(iii) [1]: [table: E0(M^2+/M) | Cr -0.91 | Mn -1.18 | Fe -0.44 | Co -0.28 | Ni -0.25 | Cu +0.34 | Zn -0.76] From the given E0 values of the first row transition elements, answer the following questions : (iii) Why is E0(Cu^2+/Cu) value exceptionally positive ?** (also in 2 other sets)
+    - (iii) Because of high Delta_a H0 and low Delta_hyd H0 **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q11A(ii) [1]: (a) (ii) Why are E0(M^2+/M) values of Mn and Zn more negative than expected ?** (also in 2 other sets)
+    - (ii) Mn^2+ and Zn^2+ has stable half-filled and fully filled configurations / relatively less sublimation enthalpy of Mn and Zn. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q8(a) [1]: Give reasons for the following statements : (a) Copper does not displace hydrogen from acids.**
+    - (a) Copper shows positive E0 value / Cu is less reactive than hydrogen. **[1]**
+- **Board 2022 (Term 2) · 56/5/3 · Q8(b) [1]: Give reasons for the following statements : (b) E0(Mn^2+/Mn) value is highly negative as compared to other elements.**
+    - (b) 3d^5 or half-filled stable configuration in Mn^2+. **[1]**
+- **Compartment 2022 · 56/6/1 · Q10A(b) [1]: Account for the following : (b) E0(Cu^2+/Cu) value for copper is highly positive.** (also in 1 other set)
+    - (b) Due to high Delta_a H0 and low Delta_hyd H0. **[1]**
+- **Compartment 2022 · 56/B/6 · Q4(iii) (VI paper) [1]: Account for the following : (iii) E0 value for Mn^2+/Mn couple is highly negative.**
+    - (iii) Because Mn is more stable in +2 due to stable 3d^5 configuration. **[1]**
 
 ## 8. E°(M³⁺/M²⁺): which 3d ions oxidise, which reduce, which are stable (§4.3.6)
 
@@ -188,6 +275,8 @@
     - (A) **[1]**
 - **Board 2026 · 56/4/1 · Q31A(i-III) [1]: (a) (i) Account for the following : (III) Mn^3+ is a stronger oxidising agent than Cr^3+.** (also in 2 other sets)
     - (III) Greater stability of Mn in +2 Oxidation state is due to 3d^5 configuration whereas Cr is already stable in +3 oxidation state due to stable t2g^3 configuration. **[1]**
+- **Board 2026 · 56/4/3 · Q16 [1]: Assertion (A): E0(Mn^2+/Mn) value is highly negative. Reason (R): Because Mn^2+ is highly stable due to half-filled 3d^5 configuration.**
+    - (A) **[1]**
 - **Board 2026 · 56/5/1 · Q32A(i-III) [1]: (a) (i) (III) Which ion is the strongest oxidising agent in the options given below : Cr^3+, V^3+, Mn^3+ Give reason. [Atomic No. : Cr = 24, V = 23, Mn = 25]** (also in 2 other sets)
     - (III) Mn^3+, it has d^4 configuration and can gain one electron to get stable d^5 configuration *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
 - **Compartment 2026 · 56/7/1 · Q17A(ii) [1]: (a) (ii) "E0 for Mn^3+/Mn^2+ couple is more positive than that for Fe^3+/Fe^2+." Justify the statement. [Atomic number : Mn = 25, Fe = 26]** (also in 2 other sets)
@@ -229,6 +318,32 @@
     - (C) **[1]**
 - **Compartment 2023 · 56/C/1 · Q35(b) [1]: Answer the following questions : (b) Why is E0 for Mn^3+/Mn^2+ redox couple more positive ?** (also in 2 other sets)
     - (b) Mn^3+ can be easily reduced to Mn^2+ due to stable d^5 configuration / Much larger third ionization enthalpy of Mn. **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q4(i) [1]: Following ions of 3d-transition series are given : Ti^4+, V^3+, Cr^3+, Mn^3+ (Atomic number : Ti = 22, V = 23, Cr = 24, Mn = 25) Identify the ion which is (i) most stable in aqueous solution. Give suitable reason in each.**
+    - (i) Cr^3+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - due to stable t_2g^3 configuration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q4(ii) [1]: Following ions of 3d-transition series are given : Ti^4+, V^3+, Cr^3+, Mn^3+ (Atomic number : Ti = 22, V = 23, Cr = 24, Mn = 25) Identify the ion which is (ii) a strong oxidising agent. Give suitable reason in each.**
+    - (ii) Mn^3+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - as Mn is more stable in +2 oxidation state / stable half-filled d^5 configuration of Mn^2+. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/2 · Q8(b) [1]: Following ions of 3d transition series are given : V^3+, Cr^2+, Cu^+, Fe^2+, (Atomic number : V = 23, Cr = 24, Cu = 29, Fe = 26) Identify the ion which is (b) a strong reducing agent in aqueous solution. Give suitable reason in each.**
+    - (b) Cr^2+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - Cr^2+ changes to Cr^3+ with half filled t_2g^3 configuration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/3 · Q10(i) [1]: Following ions of 3d transition series are given : Ti^2+, Fe^2+, Cu^2+, Zn^2+ (Atomic number : Ti = 22, Fe = 26, Cu = 29, Zn = 30) Identify the ion, which is (i) a strong reducing agent in aqueous solution. Give a suitable reason in each.**
+    - (i) Fe^2+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - Fe is more stable in Fe^3+ due to half-filled d^5 configuration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/3/1 · Q4(ii) [1]: Account for the following : (ii) E0 value for the Mn^3+/Mn^2+ couple is much more positive than that for Cr^3+/Cr^2+.**
+    - (ii) Because Mn is more stable in +2 due to stable 3d^5 configuration whereas Cr is more stable in +3 due to stable t_2g^3 configuration / Much larger third ionization energy of Mn as compared to Cr. **[1]**
+- **Board 2022 (Term 2) · 56/3/2 · Q4(i) [1]: Account for the following : (i) Cr^2+ is a strong reducing agent.**
+    - (i) Because Cr is more stable in +3 oxidation state due to stable t_2g^3 configuration *[note: text on p3; printed 1 x 3 = 3 in one cell on p4 beside the last line of (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q4(iii) [1]: (iii) Why E0 value for Mn^3+/Mn^2+ couple is highly positive ?**
+    - (iii) Because of much larger third ionization enthalpy of Mn / stable half-filled 3d^5 configuration in Mn^2+. *[note: printed 1 x 3 in one cell beside the last line of (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q6(ii) [1]: (ii) Why is Mn^2+ much more resistant than Fe^2+ towards oxidation ?** (also in 2 other sets)
+    - (ii) Mn^2+ is d^5 and is more stable than Mn^3+ (d^4) whereas Fe^3+ (d^5) is more stable than Fe^2+ (d^4) *[note: sic; Fe has atomic number 26, so Fe^2+ is 3d^6, not d^4]*. **[1]**
+- **Board 2022 (Term 2) · 56/5/3 · Q8(c) [1]: Give reasons for the following statements : (c) Cr^2+ is a strong reducing agent.**
+    - (c) because it changes to more stable +3 oxidation state having t_2g^3 configuration. **[1]**
+- **Compartment 2022 · 56/6/1 · Q10A(c) [1]: Account for the following : (c) Cr^2+ is a strong reducing agent.** (also in 1 other set)
+    - (c) Cr^3+ is more stable in +3 oxidation state due to t_2g^3 configuration. *[note: sic; chromium, not Cr^3+, is more stable in the +3 state: Cr^2+ (d^4) is oxidised to Cr^3+ (t_2g^3)]* **[1]**
+- **Compartment 2022 · 56/6/3 · Q10A(a) [1]: The elements of 3d transition series are given below : Sc Ti V Cr Mn Fe Co Ni Cu Zn Answer the following questions : (a) Which element is a strong reducing agent in +2 oxidation state and why ?**
+    - (a) Cr, due to half filled t_2g^3 configuration / stable d^3 configuration. **[1]**
 
 ## 9. Highest oxidation states: oxygen and fluorine bring them out (§4.3.7)
 
@@ -244,6 +359,8 @@
     - (A) **[1]**
 - **Board 2023 · 56/B · Q34A(i-1) (VI paper) [1]: (a) (i) Account for the following : (1) Mn shows the highest oxidation state of +7 with oxygen but with fluorine it shows the highest oxidation state of +4.**
     - (a) (i) (1) Because of the ability of oxygen to form multiple bonds with Mn. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q6(iii) [1]: (iii) Highest oxidation state of a metal is shown in its oxide or fluoride only. Justify the statement.** (also in 2 other sets)
+    - (iii) Because fluorine and oxygen are highly electronegative / both are strong oxidising agents. **[1]**
 
 ## 10. Copper(I) and copper(II): stability in water, disproportionation, copper iodide (§4.3.7)
 
@@ -267,6 +384,12 @@
     - (B) **[1]**
 - **Board 2023 · 56/5/2 · Q35(c-ii) [1]: (c) Account for the following : (ii) Cu^+ ion is unstable in aqueous solution.**
     - (ii) Cu^+ ion (aq.) undergoes disproportionation to Cu^2+ (aq.) and Cu / 2 Cu^+ (aq.) -> Cu^2+ (aq.) + Cu. **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q8(a) [1]: Following ions of 3d transition series are given : V^3+, Cr^2+, Cu^+, Fe^2+, (Atomic number : V = 23, Cr = 24, Cu = 29, Fe = 26) Identify the ion which is (a) unstable in aqueous solution. Give suitable reason in each.**
+    - (a) Cu^+ / Fe^2+ *[note: printed 0.5 + 0.5 in one cell; the scheme prints "Cu^+, shows disproportionation / Fe^2+, stable half filled d^5 configuration"]* **[0.5]**
+    - Cu^+: shows disproportionation / Fe^2+: stable half filled d^5 configuration *[note: sic; Fe^2+ itself is 3d^6, the stable half-filled 3d^5 configuration is that of Fe^3+, to which Fe^2+ is oxidised]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/3 · Q10(ii) [1]: Following ions of 3d transition series are given : Ti^2+, Fe^2+, Cu^2+, Zn^2+ (Atomic number : Ti = 22, Fe = 26, Cu = 29, Zn = 30) Identify the ion, which is (ii) more stable than its +1 oxidation state. Give a suitable reason in each.**
+    - (ii) Cu^2+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - due to high Delta_hyd H0 of Cu^2+ than Cu^+. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 
 ## 11. Magnetic properties: unpaired electrons and the spin-only magnetic moment (§4.3.9)
 
@@ -287,6 +410,14 @@
 - **Compartment 2023 · 56/C/1 · Q35(e) [1]: Answer the following questions : (e) Calculate the 'spin only' magnetic moment of a divalent ion of a metal M in aqueous solution. The atomic number of the metal M is 25.** (also in 2 other sets)
     - (e) mu = sqrt(n(n + 2)) *[note: pasted picture]*, n = 5; = sqrt(5(5+2)) *[note: the 0.5 is printed between these two lines]* **[0.5]**
     - = 5.91 BM *[note: rounded in the scheme, not a slip; exact: sqrt(35) = 5.916 BM]* **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q8(b) [1]: Give reasons for the following statements : (b) Transition metals and most of their compounds show paramagnetic behaviour.**
+    - (b) Because of presence of unpaired electrons. **[1]**
+- **Compartment 2022 · 56/6/1 · Q5A(iii) [1]: (a) (iii) Calculate the number of unpaired electrons in the following gaseous ions : V^3+, Ti^3+** (also in 2 other sets)
+    - (iii) V^3+ : 2 unpaired electrons *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+    - Ti^3+ : 1 unpaired electron. *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+- **Compartment 2022 · 56/6/1 · Q5B(i) [1]: (b) (i) The electronic configuration of Ce is : 58Ce = [Xe]^54 4f^1 5d^1 6s^2 Calculate the spin only magnetic moment of Ce^3+ ion.** (also in 2 other sets)
+    - (i) Ce^3+ = [Xe] 4f^1 = 1 unpaired electron *[note: printed with no mark of its own]*; mu = sqrt(n(n + 2)) *[note: pasted picture; the 0.5 is printed at the top of this line]* **[0.5]**
+    - mu = sqrt(1(1 + 2)) = sqrt(3) *[note: pasted pictures]* = 1.73 B M **[0.5]**
 
 ## 12. Coloured and colourless ions (§4.3.10)
 
@@ -312,6 +443,32 @@
     - (a) (i) (1) Due to the absence of an unpaired electron in Ti^4+ / absence of d-d transition. **[1]**
 - **Compartment 2023 · 56/C/3 · Q22(a) [1]: (a) Why is ZnSO4 salt white in colour ?**
     - (a) Due to the absence of unpaired electron in d-orbital. **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q4(iii) [1]: Following ions of 3d-transition series are given : Ti^4+, V^3+, Cr^3+, Mn^3+ (Atomic number : Ti = 22, V = 23, Cr = 24, Mn = 25) Identify the ion which is (iii) colourless in aqueous solution. Give suitable reason in each.**
+    - (iii) Ti^4+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - no unpaired electrons / no d-d transition / d^0 configuration. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q8B (part 3) [1]: (b) Define transition elements. Which of the d-block elements may not be regarded as the transition elements ? Why transition metals generally form coloured compounds ?**
+    - Due to d-d transition or presence of unpaired d electrons. **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q8(c) [1]: Following ions of 3d transition series are given : V^3+, Cr^2+, Cu^+, Fe^2+, (Atomic number : V = 23, Cr = 24, Cu = 29, Fe = 26) Identify the ion which is (c) colourless in aqueous solution ? Give suitable reason in each.**
+    - (c) Cu^+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - absence of unpaired electrons. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/3 · Q10(iii) [1]: Following ions of 3d transition series are given : Ti^2+, Fe^2+, Cu^2+, Zn^2+ (Atomic number : Ti = 22, Fe = 26, Cu = 29, Zn = 30) Identify the ion, which is (iii) colourless in aqueous solution. Give a suitable reason in each.**
+    - (iii) Zn^2+ *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - no unpaired electrons / no d-d transition. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/3/1 · Q4(i) [1]: Account for the following : (i) Cu^2+ salts are coloured while Zn^2+ salts are white.**
+    - (i) Because Cu^2+ has one unpaired electron in 3d-orbital whereas Zn^2+ has no unpaired electron / Cu^2+ shows d-d transition whereas Zn^2+ does not. **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q4(ii) [1]: (ii) Why the transition metals generally form coloured compounds ?**
+    - (ii) Because of the presence of unpaired electrons in d-orbital / due to d-d transition. *[note: printed 1 x 3 in one cell beside the last line of (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q6(i) [1]: (i) Which ion amongst the following is colourless and why ? Ti^4+, Cr^3+, V^3+ (Atomic number of Ti = 22, Cr = 24, V = 23)** (also in 2 other sets)
+    - (i) Ti^4+ **[0.5]**
+    - no unpaired electrons in d-orbital / no d-d transition / d^0 configuration. **[0.5]**
+- **Board 2022 (Term 2) · 56/5/2 · Q8(b) [1]: Give reasons for the following statements : (b) [Ti(H2O)]^3+ (sic) is coloured while [Sc(H2O)6]^3+ is colourless.**
+    - (b) Due to d-d transition of electron in Ti^3+ but no d-d transition in Sc^3+ / Due to presence of unpaired electron in Ti^3+ while Sc^3+ does not have unpaired electrons. (Give one mark if question is attempted in any way because the formula of Ti complex is wrong) *[note: the note printed in bold, the 1 beside it]* **[1]**
+- **Compartment 2022 · 56/6/1 · Q5B(iii) [1]: (b) (iii) Why is Sc^3+ colourless in aqueous solution whereas Ti^3+ is coloured ?** (also in 2 other sets)
+    - (iii) Sc^3+ has no unpaired electrons / no d-d transition / d^0 configuration whereas in Ti^3+ with one unpaired electron shows d-d transition. **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q4(i) [1]: Account for the following : (i) Transition metals generally form coloured compounds.**
+    - (i) Because of the presence of unpaired electrons in d-orbital / d-d transition *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q4(ii) (VI paper) [1]: Account for the following : (ii) Cu^2+ is coloured while Cu^+ is colourless in aqueous solution.**
+    - (ii) Cu^2+ has unpaired electron while Cu^+ has no unpaired electron / Cu^2+ shows d-d transition whereas Cu^+ does not. **[1]**
 
 ## 13. Why transition metals form complex compounds (§4.3.11)
 
@@ -346,6 +503,16 @@
     - (D) **[1]**
 - **Board 2023 · 56/5/1 · Q5 [1]: Which property of transition metals enables them to behave as catalysts ? — A) High melting point | B) High ionisation enthalpy | C) Alloy formation | D) Variable oxidation states** (also in 2 other sets)
     - (D) **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q11A(i) [1]: (a) Account for the following : (i) Transition metals and their compounds act as good catalysts.**
+    - (a) (i) Variable or multiple oxidation state / ability to form complexes / they provide large surface area for adsorption (utilises (n-1)d and ns electrons for bonding). **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q8B (part 1) [1]: (b) Why transition metals and their compounds act as good catalyst ? How is the variability in oxidation states of transition metals different from that of the non-transition metals ? Illustrate with examples.**
+    - (b) Variable or multiple oxidation state / ability to form complexes / they provide large surface area for adsorption (utilises (n-1)d and ns electrons for bonding). **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q11(i) [1]: Account for the following : (i) Transition metals and their compounds show catalytic activities.** (also in 2 other sets)
+    - (i) Variable or multiple oxidation state / ability to form complexes / they provide large surface area for adsorption (utilises (n-1) d and ns electrons for bonding). *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/5/3 · Q8(a) [1]: Give reasons for the following statements : (a) Transition elements and their compounds act as good catalysts.**
+    - (a) Variable or multiple oxidation state / ability to form complexes / they provide large surface area for adsorption (utilises (n-1)d and ns electrons for bonding). **[1]**
+- **Compartment 2022 · 56/B/6 · Q4(i) (VI paper) [1]: Account for the following : (i) Transition metals and their compounds show catalytic activities.**
+    - (i) Variable or multiple oxidation state / ability to form complexes / they provide large surface area for adsorption / utilise (n-1)d and ns electrons for bonding **[1]**
 
 ## 15. Interstitial compounds (§4.3.13)
 
@@ -362,6 +529,10 @@
 
 - **Board 2026 · 56/4/2 · Q1 [1]: Which property of transition metals enables them to form alloys ? — A) High ionization enthalpy | B) Similar atomic radii | C) Catalytic property | D) Complex formation**
     - (B) **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q4(iii) [1]: Account for the following : (iii) Transition metals form alloys.**
+    - (iii) Because of similar atomic radii. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q11A(iii) [1]: (a) (iii) Why do transition metals form alloys ?** (also in 2 other sets)
+    - (iii) Because of similar atomic radii. **[1]**
 
 ## 17. Oxides of transition metals: basic, amphoteric or acidic (§4.4.1)
 
@@ -516,6 +687,14 @@
     - (C) **[1]**
 - **Compartment 2023 · 56/B · Q34B(i-d1) (VI paper) [1]: (b) (i) Define lanthanoid contraction. Write its two consequences. Why is actinoid contraction greater than lanthanoid contraction ?**
     - (b) (i) The steady decrease in the atomic/ionic radii of the lanthanoid series with the increase in atomic number. (the OR side repeats the number "34.") **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q11B (part 1) [1]: (b) What is Lanthanoid contraction ? Write two consequences of Lanthanoid contraction.**
+    - (b) The filling of the 4f orbital before the 5d orbital resulting into regular decrease in atomic radii is called lanthanoid contraction. **[1]**
+- **Board 2022 (Term 2) · 56/3/2 · Q7 (part 1) [1]: What is Lanthanoid contraction ? What is the cause of Lanthanoid contraction ? Write two consequences of Lanthanoid contraction.**
+    - *The filling of the 4f orbital before the 5d orbital resulting into regular decrease in atomic radii is called lanthanoid contraction. **[1]**
+- **Board 2022 (Term 2) · 56/3/2 · Q7 (part 2) [1]: What is Lanthanoid contraction ? What is the cause of Lanthanoid contraction ? Write two consequences of Lanthanoid contraction.**
+    - *Cause: This is due to poor screening effect of 4f-orbitals. **[1]**
+- **Compartment 2022 · 56/6/1 · Q10B (part 1) [1]: What is Lanthanoid contraction ? Write its two consequences.** (also in 1 other set)
+    - The steady decrease in the atomic / ionic radii of the lanthanoid series with the increase in atomic number. **[1]**
 
 ## 26. Consequences of lanthanoid contraction (§4.5.2)
 
@@ -544,6 +723,28 @@
 - **Compartment 2023 · 56/B · Q34B(i-d2) (VI paper) [1]: (b) (i) Define lanthanoid contraction. Write its two consequences. Why is actinoid contraction greater than lanthanoid contraction ?**
     - (1) 4d and 5d series elements have almost identical atomic radii. (2) Difficulty in the separation of Lanthanoids. (3) Similar physical and chemical properties. (4) Basic character of the lanthanide hydroxides M(OH)3 decreases with an increase in atomic number. *[note: printed 0.5 + 0.5 in one cell beside (3); (Any two consequences) printed after (4)]*: the first consequence **[0.5]**
     - (1) 4d and 5d series elements have almost identical atomic radii. (2) Difficulty in the separation of Lanthanoids. (3) Similar physical and chemical properties. (4) Basic character of the lanthanide hydroxides M(OH)3 decreases with an increase in atomic number. *[note: printed 0.5 + 0.5 in one cell beside (3); (Any two consequences) printed after (4)]*: the second consequence **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q8A(ii) [1]: (a) Account for the following : (ii) Separation of a mixture of Lanthanoid elements is difficult.**
+    - (ii) Because of lanthanoid contraction / similar atomic or ionic radii / similar properties. **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q11B (part 2) [2]: (b) What is Lanthanoid contraction ? Write two consequences of Lanthanoid contraction.**
+    - (i) Similarity in the radii of the atoms of the elements of 2nd / 4d and 3rd / 5d transition series. (ii) Difficulty in separation of Lanthanoids in pure state. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanoid hydroxides M(OH)3 decreases with increase in atomic number. *[note: printed 1 x 2 in one cell beside (Any two consequences), on the last line of (iv)]*: the first consequence **[1]**
+    - (i) Similarity in the radii of the atoms of the elements of 2nd / 4d and 3rd / 5d transition series. (ii) Difficulty in separation of Lanthanoids in pure state. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanoid hydroxides M(OH)3 decreases with increase in atomic number. *[note: printed 1 x 2 in one cell beside (Any two consequences), on the last line of (iv)]*: the second consequence **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q8A(i) [1]: (a) Account for the following : (i) Zr and Hf have almost similar atomic radii.**
+    - (a) (i) Due to lanthanoid contraction / poor shielding by 4f orbitals. *[note: text on p4]* *[note: printed 1 x 3 in one cell on p5 beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q11(iii) [1]: Account for the following : (iii) Zr and Hf are of almost identical atomic radii.** (also in 2 other sets)
+    - (iii) Because of lanthanoid contraction / poor shielding effect of 4f orbitals. *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/2 · Q7 (part 3) [1]: What is Lanthanoid contraction ? What is the cause of Lanthanoid contraction ? Write two consequences of Lanthanoid contraction.**
+    - *Consequences: (i) Similarity in the radii of the atoms of the elements of 2nd / 4d and 3rd / 5d transition series. (ii) Difficulty in separation of Lanthanoids in pure state. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanoid hydroxides M(OH)3 decreases with increase in atomic number. *[note: printed 0.5 + 0.5 in one cell beside (iii); (Any two consequences) printed after (iv)]*: the first consequence **[0.5]**
+    - *Consequences: (i) Similarity in the radii of the atoms of the elements of 2nd / 4d and 3rd / 5d transition series. (ii) Difficulty in separation of Lanthanoids in pure state. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanoid hydroxides M(OH)3 decreases with increase in atomic number. *[note: printed 0.5 + 0.5 in one cell beside (iii); (Any two consequences) printed after (iv)]*: the second consequence **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q7(a) [2]: (a) Write any two consequences of Lanthanoid Contraction.** (also in 2 other sets)
+    - (a) Consequences: (i) Similarity in the size of the atoms of the elements belonging to same group of 2nd / 4d and 3rd / 5d transition series / the second and the third d-series exhibit similar atomic / ionic radii. (ii) Difficulty in separation of Lanthanoids in pure state. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanide hydroxides M(OH)3 decreases with increase in atomic number. *[note: printed 1 x 2 in one cell beside (iv); (Any two consequences) printed after (iv)]*: the first consequence **[1]**
+    - (a) Consequences: (i) Similarity in the size of the atoms of the elements belonging to same group of 2nd / 4d and 3rd / 5d transition series / the second and the third d-series exhibit similar atomic / ionic radii. (ii) Difficulty in separation of Lanthanoids in pure state. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanide hydroxides M(OH)3 decreases with increase in atomic number. *[note: printed 1 x 2 in one cell beside (iv); (Any two consequences) printed after (iv)]*: the second consequence **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q8(c) [1]: Give reasons for the following statements : (c) Physical and chemical properties of the 4d and 5d series of the transition elements are quite similar than expected (sic).**
+    - (c) Due to lanthanoid contraction / due to poor shielding effect of 4f orbitals. **[1]**
+- **Compartment 2022 · 56/6/1 · Q10B (part 2) [2]: What is Lanthanoid contraction ? Write its two consequences.** (also in 1 other set)
+    - (i) 4d and 5d series elements have almost identical atomic radii. (ii) Difficulty in the separation of Lanthanoids. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanide hydroxides M(OH)3 decreases with an increase in atomic number. *[note: printed 1 x 2 in one cell beside the last line of (iv); (Any two consequences) printed after (iv)]*: the first consequence **[1]**
+    - (i) 4d and 5d series elements have almost identical atomic radii. (ii) Difficulty in the separation of Lanthanoids. (iii) Similar physical and chemical properties. (iv) Basic character of the lanthanide hydroxides M(OH)3 decreases with an increase in atomic number. *[note: printed 1 x 2 in one cell beside the last line of (iv); (Any two consequences) printed after (iv)]*: the second consequence **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q4(iii) [1]: Account for the following : (iii) Atomic radii of 5d and 4d series of elements are almost identical.**
+    - (iii) Because of lanthanoid contraction / poor shielding effect of 4f orbitals. *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
 
 ## 27. Oxidation states of the lanthanoids: cerium +4, europium +2 and others (§4.5.3)
 
@@ -573,6 +774,10 @@
     - (iii) Eu^2+ has the tendency to change to common oxidation state of +3 / Award full marks if the question is attempted as the given electronic configuration is of Eu. *[note: printed 1, 1 in one cell: one 1 beside the second line, one beside a full stop on the line below]* **[2]**
 - **Compartment 2023 · 56/C/1 · Q3 [1]: The most common oxidation state for all lanthanoids is : — A) +5 | B) +2 | C) +3 | D) +4** (also in 2 other sets)
     - (C) **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q11A(ii) [1]: (a) Account for the following : (ii) Eu^2+ is a strong reducing agent.**
+    - (ii) Because Eu is more stable in common +3 oxidation state. **[1]**
+- **Compartment 2022 · 56/6/1 · Q5A(i) [1]: (a) (i) Which is the most common oxidation state in Lanthanoids ?** (also in 2 other sets)
+    - (i) +3 **[1]**
 
 ## 28. Misch metal: what it is and its use (§4.5.4)
 

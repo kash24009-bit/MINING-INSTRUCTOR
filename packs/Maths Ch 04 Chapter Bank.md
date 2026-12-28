@@ -1,6 +1,6 @@
 # Maths · Chapter 4 Determinants · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Expand a determinant of order 2 or 3 and simplify it (§4.2)
@@ -257,6 +257,10 @@
     - adj(A) = [[6, -28, -16], [-3, 16, 9], [-2, 10, 6]]; => A^-1 = (1/2) [[6, -28, -16], [-3, 16, 9], [-2, 10, 6]] *[note: the A^-1 line is printed with no mark of its own]* **[2]**
     - therefore [[x], [y], [z]] = (1/2) [[6, -28, -16], [-3, 16, 9], [-2, 10, 6]] [[8], [3], [-2]] = [[-2], [3], [1]] **[1]**
     - => x = -2, y = 3, z = 1 **[0.5]**
+- **Compartment 2024 · 65/S/1 · Q38(ii) [2]: (ii) Find the dimensions of the plot of land by matrix method. *[note: given above this part in the paper: rectangular plot with sides x and y (figure); length decreased by 25 m and breadth increased by 25 m: area increases by 625 m^2; length decreased by 20 m and breadth increased by 10 m: area decreases by 200 m^2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) The system of linear equations can be written in matrix form as [[1, -1], [1, -2]] [[x], [y]] = [[50], [0]] **[0.5]**
+    - => [[x], [y]] = [[1, -1], [1, -2]]^-1 [[50], [0]] = -[[-2, 1], [-1, 1]] [[50], [0]] = [[100], [50]] **[1]**
+    - x = 100m, y = 50m **[0.5]**
 - **Board 2023 · 65/1/1 · Q33B [5]: (b) Solve the following system of equations by matrix method : x + 2y + 3z = 6, 2x - y + z = 2, 3x + 2y - 2z = 3** (also in 2 other sets)
     - (b) Given system is [[1, 2, 3], [2, -1, 1], [3, 2, -2]][[x], [y], [z]] = [[6], [2], [3]]; A . X = B => X = A^-1 B; |A| = 35 != 0 **[0.5]**
     - A_11 = 0, A_12 = 7, A_13 = 7 **[1]**
@@ -336,10 +340,6 @@
     - System becomes AX = B. So, X = A^-1 B; adj A = [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] **[1.5]**
     - A^-1 = (1/(-5)) [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] **[0.5]**
     - X = (1/(-5)) [[5, -1, -1], [0, -3, 2], [-10, 4, -1]] [[21], [60], [70]]; X = [[5], [8], [8]]; therefore cost of one art book, one story book, one puzzle solving book is Rs 5, Rs 8 and Rs 8 respectively **[1]**
-- **Compartment 2024 · 65/S/1 · Q38(ii) [2]: (ii) Find the dimensions of the plot of land by matrix method. *[note: given above this part in the paper: rectangular plot with sides x and y (figure); length decreased by 25 m and breadth increased by 25 m: area increases by 625 m^2; length decreased by 20 m and breadth increased by 10 m: area decreases by 200 m^2]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (ii) The system of linear equations can be written in matrix form as [[1, -1], [1, -2]] [[x], [y]] = [[50], [0]] **[0.5]**
-    - => [[x], [y]] = [[1, -1], [1, -2]]^-1 [[50], [0]] = -[[-2, 1], [-1, 1]] [[50], [0]] = [[100], [50]] **[1]**
-    - x = 100m, y = 50m **[0.5]**
 
 ## 20. Use a product such as AB = kI to solve a system (§4.6)
 

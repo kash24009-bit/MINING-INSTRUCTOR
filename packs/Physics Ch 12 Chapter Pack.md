@@ -26,7 +26,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -43,6 +43,8 @@
 | 2024 | 15 | 4.7 | 0.0 | 0.0 |
 | 2025 | 18 | 3.5 | 0.2 | 0.2 |
 | 2026 | 15 | 2.0 | 0.0 | 0.6 |
+
+*The 2022 papers were Term 2: half the syllabus, 35 marks in place of 70, so that line can't be set beside the others.*
 
 **In all:** asked 177 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 91 of 93 papers, 228.5 marks in all (each question counted once). Visually-impaired papers only: 44 more.
 
@@ -86,7 +88,9 @@
     - numerical (1): the model question
     - MCQ (1): SQP 2026-27 · Q11
 6. **Not asked in:** 2023, 2024, 2025, 2026.
-7. **Model question:** Board 2022 (Term 2) · 55/3/3 · Q11(b) [1]: (b) The electron in a hydrogen atom is typically found at a distance of about 5.3e-11 m from the nucleus which has a ... (scheme lines in the Bank)
+7. **Model question:** Board 2022 (Term 2) · 55/3/3 · Q11(b) [1]: (b) The electron in a hydrogen atom is typically found at a distance of about 5.3e-11 m from the nucleus which has a diameter of about 1.0e-15 m. Assuming the hydrogen atom to be a sphere of radius 5.3e-11 m, what fraction of its volume is occupied by the nucleus ?
+    - Fraction of volume occupied by the nucleus = (4/3 pi r^3 nucleus)/(4/3 pi r^3 atom) **[0.5]**
+    - = (r_nucleus/r_atom)^3 = (0.5e-15/5.3e-11)^3 *[note: printed with no mark of their own]* = 8.3e-16 *[note: truncated in the scheme, not a slip; exact: (0.5e-15/5.3e-11)^3 = 8.396e-16, which rounds to 8.4e-16]* **[0.5]**
 8. **2027 watch:** LOW (topic 93, this idea under 0.1 marks, in 1 of 5 years).
 
 ### 3. Impact parameter and scattering angle
@@ -138,8 +142,7 @@
     - explain or give reason (4): the model question
 5. **Traps:** Accepted alternative: any one of Bohr's three postulates (2024 55/1/1 Q27).
 6. **Not asked in:** 2025, 2026.
-7. **Model question:** Board 2024 · 55/1/1 · Q27 (part 1) [1]: Write the drawbacks of Rutherford's atomic model.
-    - drawbacks: i) according to classical electromagnetic theory, an accelerating charged particle emits radiation in the form of electromagnetic waves; the energy of an accelerating electron should therefore continuously decrease; the electron would spiral inward and eventually fall into the nucleus; thus such an atom cannot be stable; ii) as the electrons spiral inwards, their angular velocities and hence their frequencies would change continuously; thus they would emit a continuous spectrum, in contradiction to the line spectrum actually observed **[1]**
+7. **Model question:** Board 2024 · 55/1/1 · Q27 (part 1) [1]: Write the drawbacks of Rutherford's atomic model. (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 93, this idea under 0.1 marks, in 3 of 5 years).
 11. **Twin lineup:** the model question | Board 2022 (Term 2) · 55/5/1 · Q4 (part 3): Rutherford nuclear model of an atom
 

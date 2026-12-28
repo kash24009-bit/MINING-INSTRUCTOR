@@ -1,6 +1,6 @@
 # Chemistry · Chapter 3 Chemical Kinetics · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Average and instantaneous rate of a reaction (§3.1)
@@ -9,6 +9,10 @@
     - (a) (i) The decrease in the concentration of reactant or increase in the concentration of product in unit time / Change in the concentration of the reactant or the product in unit time. **[1]**
 - **Board 2023 · 56/1/1 · Q31(i) [1]: What is average rate of reaction ?** (also in 2 other sets)
     - (i) Change in the concentration of a reactant or product per unit time. **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q1 (part 1) [1]: Define rate of reaction. Write two factors that affect the rate of reaction.**
+    - Decrease in concentration of reactant with time or increase in concentration of product with time. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q12(iii) [1]: (iii) What is meant by rate of a reaction ?** (also in 2 other sets)
+    - (iii) The change in concentration of the reactants or products per unit time. **[1]**
 
 ## 2. Rate in terms of each reactant and product (§3.1)
 
@@ -37,6 +41,13 @@
     - = (1/2) x 1.4e-3 = 0.7e-3 M s^-1 or 7e-4 M s^-1 (Unit may be ignored) **[0.5]**
 - **Board 2023 · 56/B · Q4 (VI paper) [1]: For the reaction A + 2B -> 3C + D, d[C]/dt is equal to : — A) -d[A]/dt | B) -d[B]/dt | C) +3d[A]/dt | D) (-3/2) d[B]/dt**
     - (D) **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q2(i) [1]: In the given reaction N2(g) + 3H2(g) -> 2NH3(g) the rate of formation of NH3 is 3.6e-4 mol L^-1 s^-1. Calculate the (i) rate of reaction, and**
+    - (i) Rate = -Delta(N2)/Delta t = -(1/3)*Delta(H2)/Delta t = +(1/2)*Delta(NH3)/Delta t *[note: printed with no mark of its own]*; Rate = (1/2) x 3.6e-4 mol L^-1 s^-1 = 1.8e-4 mol L^-1 s^-1 **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q2(ii) [1]: In the given reaction N2(g) + 3H2(g) -> 2NH3(g) the rate of formation of NH3 is 3.6e-4 mol L^-1 s^-1. Calculate the (ii) rate of disappearance of H2(g).**
+    - (ii) -Delta(H2)/Delta t = 3 x 1.8e-4 mol L^-1 s^-1 = 5.4e-4 mol L^-1 s^-1 **[1]**
+- **Board 2022 (Term 2) · 56/2/2 · Q3 [2]: In a reaction 2N2O5(g) -> 4NO2(g) + O2(g), the concentration of N2O5 decreases from 0.5 mol L^-1 to 0.4 mol L^-1 in 10 minutes. Calculate the average rate of this reaction and rate of production of NO2 during this period.**
+    - Average rate = (-1/2)*Delta(N2O5)/Delta t = (-1/2)*(0.4 - 0.5)/10 *[note: both lines printed with no mark of their own]*; = 0.1/20 = 0.005 mol L^-1 min^-1 **[1]**
+    - Delta[NO2]/Delta t = 4 x 0.005 = 0.02 mol L^-1 min^-1 **[1]**
 
 ## 3. Factors that change the rate of a reaction (§3.2)
 
@@ -46,6 +57,9 @@
     - Temperature/concentration of the reactant/catalyst / surface area. (any two) *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
 - **Board 2023 · 56/1/1 · Q31(ii) [1]: Write two factors that affect the rate of reaction.** (also in 2 other sets)
     - (ii) Concentration of reactants, Surface area, catalyst and temperature (any two). **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q1 (part 2) [1]: Define rate of reaction. Write two factors that affect the rate of reaction.**
+    - Factors: Concentration *[note: printed 0.5 + 0.5 in one cell beside the Factors line]* **[0.5]**
+    - temperature *[note: printed 0.5 + 0.5 in one cell beside the Factors line]* **[0.5]**
 
 ## 4. Rate law and rate constant (§3.2.2)
 
@@ -70,6 +84,10 @@
     - a)3/ 2 **[1]**
 - **Board 2023 · 56/1/1 · Q31B(iii-1) [1]: (iii) (1) For a reaction P + 2Q -> Products Rate = k[P]^(1/2) [Q]^1. What is the order of the reaction ?** (also in 2 other sets)
     - (iii) (1) 3/2 / 1.5 **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q12(b) [1]: (b) For a reaction A + B -> Product, the rate law is given by, Rate = k[A]^2 [B]^(1/2). What is the order of the reaction ?** (also in 2 other sets)
+    - (b) 2 + 1/2 = 5/2 **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q12(i) [1]: (i) Calculate the overall order of a reaction which has the following rate expression : Rate = k[A]^(1/2) [B]^(3/2)** (also in 2 other sets)
+    - (i) Order = 1/2 + 3/2 = 2 **[1]**
 
 ## 6. Order and rate law from initial rate data (§3.2.3)
 
@@ -86,6 +104,10 @@
     - Overall order = 2 **[1]**
 - **Board 2023 · 56/5/1 · Q13 [1]: The following experimental rate data were obtained for a reaction carried out at 25 deg C : A(g) + B(g) -> C(g) + D(g). [table: Initial [A(g)]/mol dm^-3, Initial [B(g)]/mol dm^-3, Initial rate/mol dm^-3 s^-1; 3.0e-2, 2.0e-2, 1.89e-4; 3.0e-2, 4.0e-2, 1.89e-4; 6.0e-2, 4.0e-2, 7.56e-4] What are the orders with respect to A(g) and B(g) ? — A) A: Zero; B: Second | B) A: First; B: Zero | C) A: Second; B: Zero | D) A: Second; B: First** (also in 2 other sets)
     - (C) **[1]**
+- **Compartment 2022 · 56/B/6 · Q5B (VI paper) [3]: (b) The reaction between A and B is first order with respect to A and zero order with respect to B. For this reaction, fill in the blanks in the following table : [table: Experiment | [A]/M | [B]/M | Initial rate M/min; I | 0.1 | 0.1 | 2.0e-2; II | - | 0.2 | 4.0e-2; III | 0.4 | 0.4 | -; IV | - | 0.2 | 2.0e-2]**
+    - Rate = k [A]^1 [B]^0 => Rate = k [A]; From experiment I, we obtain, 2.0e-2 mol L^-1 min^-1 = k (0.1 mol L^-1) => k = 0.2 min^-1 *[note: both printed with no mark of their own]*; From experiment II, we obtain 4.0e-2 mol L^-1 min^-1 = 0.2 min^-1 [A] => [A] = 0.2 *[note: printed 1 x 3 in one cell beside the foot of the answer, one mark for each blank]* **[1]**
+    - From experiment III, we obtain Rate = 0.2 min^-1 x 0.4 mol L^-1 = 0.08 or 8e-2 *[note: printed 1 x 3 in one cell beside the foot of the answer, one mark for each blank]* **[1]**
+    - From experiment IV, we obtain 2.0e-2 mol L^-1 min^-1 = 0.2 min^-1 [A] => [A] = 0.1 *[note: printed 1 x 3 in one cell beside the foot of the answer, one mark for each blank]* **[1]**
 
 ## 7. How the rate changes when a concentration or the volume changes (§3.2.3)
 
@@ -135,6 +157,14 @@
     - (B) **[1]**
 - **Compartment 2023 · 56/C/3 · Q4 [1]: A reaction is first order in A and second order in B. How is rate affected when concentration of both A and B are doubled ? Choose the correct option : — A) eight times | B) three times | C) four times | D) two times**
     - (A) **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q1(a) [1]: (a) A reaction is second order in X and first order in Y. How is the rate affected when the concentrations of both X and Y are doubled ?**
+    - (a) Rate becomes 8 times **[1]**
+- **Board 2022 (Term 2) · 56/2/3 · Q3(i) [1]: A reaction is first order in X and second order in Y. (i) How is the rate affected on increasing the concentration of Y three times ?**
+    - (i) Rate increases 9 times **[1]**
+- **Board 2022 (Term 2) · 56/2/3 · Q3(ii) [1]: A reaction is first order in X and second order in Y. (ii) How is the rate affected when the concentrations of both X and Y are doubled ?**
+    - (ii) Rate increases 8 times **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q1(b) [1]: Answer the following questions (Do any two) : (b) The conversion of molecules A to B follow (sic) second order kinetics. If concentration of A is increased to three times, how will it affect the rate of formation of B?** (also in 2 other sets)
+    - (b) Nine or 9 times *[note: printed 1 x 2 in one cell below (c), just above (Any two); any two of the three parts are paid]* **[1]**
 
 ## 8. Units of the rate constant (§3.2.3)
 
@@ -168,6 +198,14 @@
     - (C) **[1]**
 - **Compartment 2023 · 56/C/1 · Q6 [1]: Unit of rate constant for the zero order reaction is : — A) s^-1 | B) mol^-1 L s^-1 | C) mol^-2 L^2 s^-1 | D) mol L^-1 s^-1** (also in 2 other sets)
     - (D) **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q1(b-i) [0.5]: (b) Write the units of 'k' for (i) zero order reaction**
+    - (b) (i) mol L^-1 time^-1 / mol L^-1 s^-1 *[note: printed 0.5 + 0.5 in one cell beside (ii), one half for each of (i) and (ii)]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/2 · Q1(b-ii) [0.5]: (b) Write the units of 'k' for (ii) first order reaction**
+    - (ii) time^-1 / s^-1 *[note: printed 0.5 + 0.5 in one cell beside (ii), one half for each of (i) and (ii)]* **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q1(a) [1]: Answer the following questions (Do any two) : (a) Identify the order of reaction from the following unit for its rate constant : L mol^-1 s^-1** (also in 2 other sets)
+    - (a) Second order *[note: printed 1 x 2 in one cell below (c), just above (Any two); any two of the three parts are paid]* **[1]**
+- **Compartment 2022 · 56/6/1 · Q4A(iii) [1]: (a) The variation in the concentration (R) vs. time (t) plot is given below. Answer the following questions on the basis of the given figure : [graph printed: Concentration of R against Time, straight line falling from [R_0] on the vertical axis, F-T2-2022C-5661-01] (iii) What are the units of the rate constant k ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (iii) mol L^-1 s^-1 **[1]**
 
 ## 9. Molecularity, and how order differs from it (§3.2.4)
 
@@ -196,6 +234,13 @@
     - (D) **[1]**
 - **Board 2023 · 56/5/3 · Q16 [1]: Assertion (A): Order of reaction is applicable to elementary as well as complex reactions. Reason (R): For a complex reaction molecularity has no meaning.**
     - (B) **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q3 (part 2) [1]: What do you mean by complex reactions ? Can we determine order and molecularity of a complex reaction ?**
+    - Yes order of complex reaction can be determined **[0.5]**
+    - but molecularity has no meaning for complex reaction. **[0.5]**
+- **Board 2022 (Term 2) · 56/3/1 · Q12(c) [1]: (c) How order and molecularity are different for complex reactions ?** (also in 2 other sets)
+    - (c) Order is applicable for complex reaction whereas molecularity has no meaning for complex reaction. **[1]**
+- **Compartment 2022 · 56/6/1 · Q2(b) [1]: (b) Write one difference between order and molecularity of a reaction.** (also in 2 other sets)
+    - (b) Table Order | Molecularity: The sum of powers of the concentration of the reactants in the rate law expression is called the order of a reaction. | The number of reacting species (atoms, ions or molecules) taking part in an elementary chemical reaction.; Order of a reaction can be zero or fraction or negative. | The Molecularity of a reaction cannot be zero or fraction or negative. (Any one) *[note: the 1 is printed beside this note, below the table]* **[1]**
 
 ## 10. Complex reactions: the slowest step decides the rate (§3.2.4)
 
@@ -215,6 +260,8 @@
     - (III) Step (1). **[1]**
 - **Compartment 2023 · 56/C/1 · Q12 [1]: Given below is the decomposition of hydrogen peroxide in alkaline medium, which is catalysed by iodide ions : 2H2O2 -[I^-, alkaline medium]-> 2H2O + O2 The above reaction takes place in two steps : Step I : H2O2 + I^- -> H2O + IO^- (slow) Step II : H2O2 + IO^- -> H2O + I^- + O2 Molecularity of Step I and Step II is : — A) Step I - 2, Step II - 2 | B) Step I - 1, Step II - 2 | C) Step I - 2, Step II - 1 | D) Step I - 3, Step II - 1** (also in 2 other sets)
     - (A) **[1]**
+- **Board 2022 (Term 2) · 56/1/3 · Q3 (part 1) [1]: What do you mean by complex reactions ? Can we determine order and molecularity of a complex reaction ?**
+    - The reactions which occur through a sequence of elementary reactions to give the products. **[1]**
 
 ## 11. Zero order reactions (§3.3.1)
 
@@ -273,6 +320,56 @@
     - k = (2.303/t) log ([R]_o/[R]) **[0.5]**
     - 0.693/60 = (2.303/t) log (100/10) **[0.5]**
     - t = (2.303 x 60/0.693) min *[note: printed with no mark of its own]*; t = 199.3 min *[note: rounded in the scheme, not a slip; exact: 199.39 min with 2.303 and 0.693; 60 x log 10/log 2 = 199.3 min with log 2 = 0.3010]* **[0.5]**
+- **Compartment 2023 · 56/C/1 · Q24(a) [1]: (a) Write the mathematical relation between rate constant and half-life period of a zero order reaction.**
+    - (a) t_1/2 = [R]_0/(2k) *[note: pasted picture with a faint grey watermark behind it]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q6 [3]: A first order reaction is 50% complete in 40 minutes. Calculate the time required for the completion of 90% of reaction. [Given : log 2 = 0.3010, log 10 = 1]** (also in 2 other sets)
+    - t_1/2 = 0.693/k **[0.5]**
+    - k = 0.693/t_1/2 = 0.693/40 min^-1 **[0.5]**
+    - 90% completion: t = (2.303/k)*log([R_0]/[R]) **[1]**
+    - = (2.303/0.693) x 40 x log(100/10) *[note: printed with no mark of its own]* = (2.303/0.693) x 40 = 132.9 min (Deduct 0.5 marks if no or incorrect unit) **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q7 [3]: A first order reduction (sic) takes 30 minutes for 75% decomposition. Calculate t_1/2. Given : [log 2 = 0.3, log 3 = 0.48, log 4 = 0.6, log 5 = 0.7]** (also in 2 other sets)
+    - k = (2.303/t)*log((R)_0/(R)) **[0.5]**
+    - k = (2.303/30)*log(100/25) **[0.5]**
+    - k = (2.303/30)*log 4 = 0.046 min^-1 **[0.5]**
+    - t_1/2 = 0.693/k **[0.5]**
+    - = 0.693/0.046 *[note: printed with no mark of its own]*; t_1/2 = 15 min (Deduct 0.5 marks if no or incorrect unit) **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q12A(d) [2]: (d) A first order reaction has a rate constant 2e-3 s^-1. How long will 6 g of this reactant take to reduce to 2 g ? [log 4 = 0.6021, log 3 = 0.4771, log 2 = 0.3010, log 10 = 1]** (also in 2 other sets)
+    - (d) k = (2.303/t)*log([R]_0/[R]) **[0.5]**
+    - t = (2.303/(2e-3))*log(6/2); t = (2.303/(2e-3)) x 0.4771 *[note: one 0.5, printed between the two lines]* **[0.5]**
+    - t = 549.38 s (Deduct 0.5 mark for incorrect unit or no unit) **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q12B(d) [2]: The half life for radioactive decay of ^14C is 6930 years. An archaeological artifact containing wood had only 75% of the ^14C found in a living tree. Find the age of the sample. [log 4 = 0.6021, log 3 = 0.4771, log 2 = 0.3010, log 10 = 1]** (also in 2 other sets)
+    - OR k = (2.303/t)*log([R]_0/[R]) **[0.5]**
+    - t_1/2 = 0.693/k *[note: printed with no mark of its own]*; k = 0.693/6930 year^-1 = 1e-4 year^-1 **[0.5]**
+    - t = (2.303/(1e-4))*log(100/75) **[0.5]**
+    - = (2.303/(1e-4))*[0.6021 - 0.4771] *[note: printed with no mark of its own]*; t = 2878.75 years **[0.5]**
+- **Board 2022 (Term 2) · 56/4/1 · Q12A(iv) [2]: (iv) (a) A first order reaction takes 77.78 minutes for 50% completion. Calculate the time required for 30% completion of this reaction. (log 10 = 1, log 7 = 0.8450 (sic))** (also in 2 other sets)
+    - (iv) (a) k = 0.693/t_1/2 = 0.693/77.78 = .008909 min^-1 *[note: pasted picture]* *[note: cut to six decimals in the scheme, not a slip; exact: 0.0089097]* **[0.5]**
+    - t = (2.303/k) log(a/(a - x)) *[note: pasted picture]* **[0.5]**
+    - t = (2.303/.008909) log(100/(100 - 30)); t = 258.5026 (log 10 - log 7) *[note: one 0.5, printed between the two lines, nearer the second]* **[0.5]**
+    - = 258.5026 x 0.155; = 40.06 min or 40.02 min *[note: the 0.5 is printed beside the last line]* *[note: rounded in the scheme, not a slip; 258.5026 x 0.155 = 40.07 min, 40.06 min with k not cut; 40.02 min is the value with unrounded logs, 40.0235 min]* **[0.5]**
+- **Board 2022 (Term 2) · 56/4/1 · Q12B(iv) [2]: (iv) (b) A first order reaction has a rate constant 1e-3 per sec. How long will 5 g of this reactant take to reduce to 3 g ? (log 3 = 0.4771; log 5 = 0.6990)** (also in 2 other sets)
+    - (b) k = (2.303/t) log([R]_0/[R]) *[note: pasted picture]* **[0.5]**
+    - t = (2.303/(1e-3)) log(5/3) **[0.5]**
+    - t = 2.303e3 [0.699 - 0.4771] **[0.5]**
+    - t = 511 s. *[note: rounded in the scheme, not a slip; exact with these logs: 511.04 s]* **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q1(c) [1]: Answer the following questions (Do any two) : (c) Write the expression of integrated rate equation for zero order reaction.** (also in 2 other sets)
+    - (c) k = ([R]_0 - [R])/t *[note: pasted picture]* *[note: printed 1 x 2 in one cell below (c), just above (Any two); any two of the three parts are paid]* **[1]**
+- **Compartment 2022 · 56/6/1 · Q2(a) [1]: (a) For a reaction R -> P, half life (t_1/2) is independent of the initial concentration of reactants. What is the order of the reaction ?** (also in 2 other sets)
+    - (a) First order. **[1]**
+- **Compartment 2022 · 56/6/1 · Q4B [3]: (b) A first order reaction takes 24 minutes for 50% decomposition. Calculate the time required for 25% decomposition. (Given : log 4 = 0.6021, log 3 = 0.4771)** (also in 2 other sets)
+    - k = 0.693/24 = 0.0288 min^-1 *[note: cut short in the scheme, not a slip; 0.693/24 = 0.028875]* **[0.5]**
+    - t = (2.303/k)*log(a/(a - x)) **[0.5]**
+    - t = (2.303/0.0288)*log(100/(100 - 25)); t = (2.303/0.0288)*log(4/3) *[note: both printed with no mark of their own]*; t = 79.96 (log 4 - log 3) **[1]**
+    - t = 79.96 x 0.125 *[note: printed with no mark of its own]* = 9.99 min (Deduct 0.5 marks if no or incorrect unit) *[note: rounded in the scheme, not a slip; 79.96 x 0.125 = 9.995 with k cut to 0.0288; with the uncut k and the printed logs t = 9.97 min, as in the second route]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q9 [3]: A first order reaction is 25% complete in 30 minutes. Calculate the value of rate constant and t_1/2. [log 2 = 0.3010, log 4 = 0.6021, log 3 = 0.4771]**
+    - k = (2.303/t)*log([R]_0/[R]) **[0.5]**
+    - k = (2.303/30)*log(100/75) *[note: 100 and 75 struck through, 4 printed above and 3 below]* **[0.5]**
+    - k = (2.303/30)*[log 4 - log 3] = (2.303/30)*[0.6021 - 0.4771] *[note: both lines printed with no mark of their own]*; k = 0.0096 min^-1 *[note: the 1 is printed between the last two lines]* *[note: rounded in the scheme, not a slip; exact: 0.009596 min^-1]* **[1]**
+    - t_1/2 = 0.693/k = 0.693/0.0096 min *[note: both lines printed with no mark of their own]*; t_1/2 = 72.2 min (boxed) *[note: rounded in the scheme, not a slip; exact: 72.19 min]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q5A (VI paper) [3]: (a) The rate constant for a first order reaction is 40 s^-1. How much time will it take to reduce the initial concentration of the reactant to its 1/10th value ? [log 10 = 1]**
+    - k = (2.303/t)*log([Ro]/[R]) *[note: the 1 is printed just below this line]* **[1]**
+    - k = (2.303/40)*log(1/(1/10)) (sic; 40 s^-1 is the rate constant k, not the time: t = (2.303/40)*log(1/(1/10))); k = (2.303/40)*log 10 *[note: sic; the same]* *[note: the 1 is printed between these two lines]* **[1]**
+    - k = 0.057 s^-1 (Deduct 0.5 marks if no or incorrect unit) *[note: sic; the question gives k = 40 s^-1 and asks for the time: t = 2.303/40 x log 10 = 0.0576 s, unit s]* **[1]**
 
 ## 13. First order reactions: comparing the times for two extents (§3.3.2)
 
@@ -316,6 +413,14 @@
     - (B) **[1]**
 - **Board 2023 · 56/2/3 · Q4 [1]: The slope in the plot of log([R]_0/[R]) vs. time for a first order reaction is — A) +k/2.303 | B) +k | C) -k/2.303 | D) -k**
     - (A) **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q4(a) [1]: Observe the graph shown in figure and answer the following questions : [graph printed: log([R]_0/[R]) against Time, straight line from the origin, F-T2-2022-5651-01] (a) What is the order of the reaction ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (a) First order **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q4(b) [1]: Observe the graph shown in figure and answer the following questions : [graph printed: log([R]_0/[R]) against Time, straight line from the origin, F-T2-2022-5651-01] (b) What is the slope of the curve? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) Slope = k/2.303 **[1]**
+- **Compartment 2022 · 56/6/1 · Q4A(i) [1]: (a) The variation in the concentration (R) vs. time (t) plot is given below. Answer the following questions on the basis of the given figure : [graph printed: Concentration of R against Time, straight line falling from [R_0] on the vertical axis, F-T2-2022C-5661-01] (i) Predict the order of the reaction. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (i) Zero order **[1]**
+- **Compartment 2022 · 56/6/1 · Q4A(ii) [1]: (a) The variation in the concentration (R) vs. time (t) plot is given below. Answer the following questions on the basis of the given figure : [graph printed: Concentration of R against Time, straight line falling from [R_0] on the vertical axis, F-T2-2022C-5661-01] (ii) What is the slope of the curve ? *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) -k **[1]**
 
 ## 15. First order gas reactions: the rate constant from total pressure (§3.3.2)
 
@@ -340,6 +445,8 @@
     - (a) t_1/2 = 0.693/k **[1]**
 - **Compartment 2023 · 56/C/3 · Q24(b) [1]: (b) Define half-life of a reaction.**
     - (b) The time in which the concentration of a reactant is reduced to half of its initial concentration. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q4(c) [1]: Observe the graph shown in figure and answer the following questions : [graph printed: log([R]_0/[R]) against Time, straight line from the origin, F-T2-2022-5651-01] (c) Write the relationship between k and t_1/2 (half life period) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (c) k = 0.693/t_1/2 *[note: pasted picture]* **[1]**
 
 ## 17. Half-life and the initial concentration: zero order against first order (§3.3.3)
 
@@ -355,8 +462,6 @@
     - (B) **[1]**
 - **Board 2023 · 56/5/2 · Q16 [1]: Assertion (A): The half life of a reaction is the time in which the concentration of the reactant is reduced to one half of its initial concentration. Reason (R): In first order kinetics when concentration of reactant is doubled, its half life is doubled.**
     - (C) **[1]**
-- **Compartment 2023 · 56/C/1 · Q24(a) [1]: (a) Write the mathematical relation between rate constant and half-life period of a zero order reaction.**
-    - (a) t_1/2 = [R]_0/(2k) *[note: pasted picture with a faint grey watermark behind it]* **[1]**
 
 ## 18. Pseudo first order reactions: one reactant in large excess (§3.3.3)
 
@@ -424,6 +529,8 @@
     - Reason: E_a only depends on the nature of reactants / depends on the difference between the energy of activated complex and reactants. **[0.5]**
 - **Compartment 2023 · 56/C/3 · Q24(a) [1]: (a) Write the Arrhenius equation.**
     - (a) k = A e^(-Ea/RT) *[note: printed in bold]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q12(ii) [1]: (ii) What is the effect of temperature on rate of reaction ?** (also in 2 other sets)
+    - (ii) The rate of a reaction increases with the increase in temperature. **[1]**
 
 ## 20. Activation energy (§3.4)
 

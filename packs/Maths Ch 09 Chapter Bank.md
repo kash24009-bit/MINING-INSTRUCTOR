@@ -1,6 +1,6 @@
 # Maths · Chapter 9 Differential Equations · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Order and degree of a differential equation (§9.2)
@@ -35,6 +35,17 @@
     - (c) **[1]**
 - **Compartment 2023 · 65/C/1 · Q9 [1]: The difference of the order and the degree of the differential equation (d^2y/dx^2)^2 + (dy/dx)^3 + x^4 = 0 is : — A) 1 | B) 2 | C) -1 | D) 0** (also in 2 other sets)
     - (d) **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q1 [2]: Find the sum of the order and the degree of the differential equation : (x + dy/dx)^2 = (dy/dx)^2 + 1** (also in 1 other set)
+    - Given differential equation can be written as x^2 + (dy/dx)^2 + 2x dy/dx = (dy/dx)^2 + 1, i.e. x^2 + 2x dy/dx = 1; Order = 1, degree = 1 *[note: printed ½ + ½ in one cell; this row Order = 1]* **[0.5]**
+    - Given differential equation can be written as x^2 + (dy/dx)^2 + 2x dy/dx = (dy/dx)^2 + 1, i.e. x^2 + 2x dy/dx = 1; Order = 1, degree = 1 *[note: printed ½ + ½ in one cell; this row degree = 1]* **[0.5]**
+    - Sum of order and degree = 1 + 1 = 2 **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q1 [2]: Find the product of the order and the degree of the differential equation [d/dx (xy^2)] . dy/dx + y = 0.** (also in 1 other set)
+    - Given differential equation can be written as 2xy (dy/dx)^2 + y^2 dy/dx + y = 0; Order = 1, Degree = 2 **[1]**
+    - Order x degree = 1 x 2 = 2 **[1]**
+- **Compartment 2022 · 65/6/1 · Q6B [2]: (b) Find the value of (2a - 3b), if a and b represent respectively the order and the degree of the differential equation x[y (d^2y/dx^2)^3 + x (dy/dx)^2 - (y/x) dy/dx] = 0.** (also in 2 other sets)
+    - order = 2, degree = 3 *[note: printed 1 + ½ in one cell; this row the 1, in printed order: order = 2]* **[1]**
+    - order = 2, degree = 3 *[note: printed 1 + ½ in one cell; this row the ½, in printed order: degree = 3]* **[0.5]**
+    - therefore 2a - 3b = 4 - 9 = -5 **[0.5]**
 
 ## 2. A derivative inside sin, cos, log or e: the order exists, the degree is not defined (§9.2)
 
@@ -91,6 +102,20 @@
     - => tan y = C (1 - e^x) **[0.5]**
 - **Compartment 2023 · 65/C/2 · Q4 [1]: Solution of the differential equation (1 + y^2) (1 + log x) dx + x dy = 0 is : — A) tan^-1 y + log |x| + (log |x|)^2/2 = C | B) tan^-1 y - log |x| + (log |x|)^2/2 = C | C) tan^-1 y - log |x| - (log |x|)^2/2 = C | D) tan^-1 y + log |x| - (log |x|)^2/2 = C**
     - (a) **[1]**
+- **Board 2022 (Term 2) · 65/4/1 · Q5 [2]: Find the general solution of the differential equation sec^2 x . tan y dx + sec^2 y . tan x dy = 0.** (also in 2 other sets)
+    - Given differential equation can be written as ((sec^2 x)/(tan x)) dx + ((sec^2 y)/(tan y)) dy = 0 **[1]**
+    - Integrating, log |log x| + log |tan y| = log C *[note: sic; int (sec^2 x)/(tan x) dx = log |tan x|, so log |tan x| + log |tan y| = log C]* **[0.5]**
+    - tan x . tan y = C **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q6A [2]: (a) Find the general solution of the differential equation x cos y dy = (x log x + 1) e^x dx.** (also in 2 other sets)
+    - x cos y dy = (x log x + 1) e^x dx => int cos y dy = int (log x + 1/x).e^x dx **[0.5]**
+    - => sin y = log x.e^x + C (because int [f(x) + f'(x)].e^x dx = f(x).e^x + C) *[note: printed 1 + ½ in one cell; this row the 1]* **[1]**
+    - => sin y = log x.e^x + C (because int [f(x) + f'(x)].e^x dx = f(x).e^x + C) *[note: printed 1 + ½ in one cell; this row the ½]* **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q2 [2]: Find the general solution of the following differential equation : (4 + y^2) (3 + log x) dx + x dy = 0**
+    - Given diff. equation can be written as ((3 + log x)/x) dx + (1/(4 + y^2)) dy = 0 **[1]**
+    - Integrating to get (1/2)(3 + log x)^2 + (1/2) tan^-1 (y/2) = C_1 *[note: the 1 is printed beside this line]*; Or, (3 + log x)^2 + tan^-1 (y/2) = C **[1]**
+- **Compartment 2022 · 65/B/6 · Q1 (VI paper) [2]: Find the general solution of the differential equation : dy/dx = (1 + x^2) (1 + y^2)**
+    - Variables separated: int dy/(1 + y^2) = int (1 + x^2) dx **[1]**
+    - tan^-1 y = x + x^3/3 + C **[1]**
 
 ## 6. Make it separable first: split e^(x + y), factorise, or use a trig identity (§9.4.1)
 
@@ -122,6 +147,25 @@
     - x = pi/4, y = 0 gives C = sqrt(2); therefore particular solution is log |sec y + tan y| = -2 cos x + sqrt(2) *[note: the line x = pi/4, y = 0 gives C = sqrt(2) is printed above with no mark of its own]* **[0.5]**
 - **Board 2023 · 65/B · Q10 (VI paper) [1]: The general solution of the differential equation dy/dx = e^(x - y) is : — A) e^x + e^y = C | B) e^x - e^(-y) = C | C) -e^x - e^y = C | D) e^x - e^y = C**
     - (d) **[1]**
+- **Board 2022 (Term 2) · 65/1/2 · Q5 [2]: Solve the differential equation : log (dy/dx) = x - y.**
+    - Given differential equation is dy/dx = e^(x - y) **[0.5]**
+    - i.e. e^y dy = e^x dx **[0.5]**
+    - integrating both sides, we get e^y = e^x + C **[1]**
+- **Board 2022 (Term 2) · 65/3/1 · Q2 [2]: Find the general solution of the differential equation : e^(dy/dx) = x^2.**
+    - e^(dy/dx) = x^2; dy/dx = log x^2 = 2 log x **[0.5]**
+    - int dy = 2 int log x dx **[0.5]**
+    - y = 2[log x x x - int 1 dx] *[note: a cross printed between log x and x: log x times x]* **[0.5]**
+    - y = 2[x log x - x] + C **[0.5]**
+- **Board 2022 (Term 2) · 65/3/2 · Q2 [2]: Find the general solution of the differential equation : log (dy/dx) = ax + by.**
+    - log (dy/dx) = ax + by; dy/dx = e^(ax + by) *[note: the ½ is printed beside dy/dx = e^(ax + by); the first line carries no mark of its own]* **[0.5]**
+    - dy/dx = e^(ax) . e^(by); int dy/e^(by) = int e^(ax) dx *[note: the 1 is printed beside the integrals; the line above them carries no mark of its own]* **[1]**
+    - (-e^(-by))/b = e^(ax)/a + C **[0.5]**
+- **Board 2022 (Term 2) · 65/3/3 · Q3 [2]: Find the general solution of the differential equation : dy/dx = (3e^(2x) + 3e^(4x))/(e^x + e^(-x))**
+    - dy/dx = (3e^(2x) + 3e^(4x))/(e^x + e^(-x)); dy/dx = (3e^(2x)(1 + e^(2x)))/(e^x + 1/e^x) = (3e^(2x)(1 + e^(2x)))/(e^(2x) + 1) x e^x *[note: a cross printed before the last e^x: times e^x]*; dy/dx = 3e^(3x) *[note: the 1 is printed beside dy/dx = 3e^(3x) on p4; the lines above it, the first two at the foot of p3, carry no mark of their own]* **[1]**
+    - int dy = int 3e^(3x) dx; y = e^(3x) + C *[note: the 1 is printed beside y = e^(3x) + C; the integral line above it carries no mark of its own]* **[1]**
+- **Board 2022 (Term 2) · 65/5/1 · Q2 [2]: Find the general solution of the following differential equation : dy/dx = e^(x - y) + x^2 e^(-y)** (also in 2 other sets)
+    - int dy/e^(-y) = int (x^2 + e^x) dx **[1]**
+    - e^y = x^3/3 + e^x + C **[1]**
 
 ## 7. Variables separable: the particular solution from a given value (§9.4.1)
 
@@ -154,6 +198,10 @@
     - therefore the particular solution is, sin y = 1 + e^x log x **[0.5]**
 - **Compartment 2023 · 65/B/C · Q14 (VI paper) [1]: A particular solution of the differential equation dy = y tan x dx; y = 1 when x = 0, is : — A) y = 0 | B) y = 1 + sec x | C) y = sec x | D) y cos x = 0**
     - (c) **[1]**
+- **Board 2022 (Term 2) · 65/2/2 · Q6 [2]: Find the particular solution of the differential equation dy/dx = 2y^2, given y = 1 when x = 1.**
+    - Given differential equation can be written as dy/y^2 = 2 dx **[0.5]**
+    - int dy/y^2 = 2 int dx; -1/y = 2x + C *[note: the 1 is printed beside -1/y = 2x + C; the line above it carries no mark of its own]* **[1]**
+    - putting x = 1, y = 1 gives C = -3; therefore -1/y = 2x - 3 Or y = -1/(2x - 3) *[note: the ½ is printed beside -1/y = 2x - 3; the first line is printed with no mark of its own]* **[0.5]**
 
 ## 8. Rate equations from real life: growth and decay (§9.4.1)
 
@@ -254,6 +302,49 @@
     - therefore v + x dv/dx = v - tan v => int dv/tan v = -int dx/x *[note: the first equation of this line is printed with no mark of its own]* **[0.5]**
     - => log |sin v| = -log |x| + log C **[1]**
     - => sin (y/x) = C/x => x sin (y/x) = C **[0.5]**
+- **Board 2022 (Term 2) · 65/1/3 · Q9 [3]: Solve the differential equation : dy/dx = (x^2 + y^2)/(xy).**
+    - Let y = vx, dy/dx = v + x dv/dx **[1]**
+    - v + x dv/dx = (1 + v^2)/v; Gives x dv/dx = 1/v *[note: the first line is printed with no mark of its own]* **[1]**
+    - v dv = dx/x; Integrating we get v^2/2 = log |x| + C *[note: the first line is printed with no mark of its own]* **[0.5]**
+    - y^2/(2x^2) = log |x| + C **[0.5]**
+- **Board 2022 (Term 2) · 65/2/2 · Q8 [3]: Find the general solution of the differential equation x dy/dx - y + x sin(y/x) = 0.**
+    - x dy/dx - y + x sin (y/x) = 0 => dy/dx = y/x - sin (y/x) (y/x = v) **[0.5]**
+    - => v + x dv/dx = v - sin v **[0.5]**
+    - cosec v dv = -dx/x **[0.5]**
+    - => log |cosec v - cot v| + log |x| = log C **[1]**
+    - => x (cosec (y/x) - cot (y/x)) = C **[0.5]**
+- **Board 2022 (Term 2) · 65/2/3 · Q9 [3]: Solve the following differential equation : (1 + e^(y/x)) dy + e^(y/x)(1 - y/x) dx = 0**
+    - Given differential equation can be written as dy/dx = (e^(y/x) (y/x - 1))/(1 + e^(y/x)) **[0.5]**
+    - put y = vx and dy/dx = v + x dv/dx, we get **[0.5]**
+    - v + x dv/dx = (e^v (v - 1))/(1 + e^v); x dv/dx = (-e^v - v)/(1 + e^v) *[note: the ½ is printed beside x dv/dx; the line above it carries no mark of its own]* **[0.5]**
+    - int (e^v + 1)/(e^v + v) dv = -int dx/x; log |e^v + v| = -log |x| + log C; e^v + v = C/x *[note: the 1 is printed between the last two lines; the line of integrals carries no mark of its own]* **[1]**
+    - e^(y/x) + y/x = C/x or x e^(y/x) + y = C **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q8B [3]: Find the general solution of the differential equation x dy/dx = y(log y - log x + 1).** (also in 2 other sets)
+    - x dy/dx = y[log y - log x + 1]; dy/dx = (y/x)[log (y/x) + 1] **[0.5]**
+    - y = vx; dy/dx = v + x dv/dx **[0.5]**
+    - v + x dv/dx = v[log v + 1]; x dv/dx = v log v **[0.5]**
+    - int dv/(v log v) = int (1/x) dx **[0.5]**
+    - log |log v| = log |x| + log C **[0.5]**
+    - log (y/x) = Cx **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q12B [4]: (b) Find the general solution of the differential equation x (y^3 + x^3) dy = (2y^4 + 5x^3 y) dx.** (also in 2 other sets)
+    - (b) Given differential equation can be written as dy/dx = (2y^4 + 5x^3 y)/(xy^3 + x^4) ... (1) **[0.5]**
+    - Let, y = vx => dy/dx = v + x dv/dx **[0.5]**
+    - Equation (1) becomes v + x dv/dx = (2v^4 + 5v)/(v^3 + 1) => x dv/dx = (v^4 + 4v)/(v^3 + 1); ((v^3 + 1)/(v^4 + 4v)) dv = dx/x *[note: the 1 is printed beside the separated form; the two lines above it carry no mark of their own]* **[1]**
+    - int (4v^3 + 4)/(v^4 + 4v) dv = 4 int dx/x **[0.5]**
+    - log |v^4 + 4v| = log (x)^4 + log C; log |(y^4 + 4yx^3)/x^4| = log Cx^4 *[note: one 1, printed between these two lines]* **[1]**
+    - y^4 + 4yx^3 = Cx^8 **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q13B [4]: (b) Find the general solution of the differential equation : (x^3 + y^3) dy = x^2 y dx** (also in 2 other sets)
+    - dy/dx = x^2 y/(x^3 + y^3) **[0.5]**
+    - Put y = vx, dy/dx = v + x dv/dx **[0.5]**
+    - v + x dv/dx = v/(1 + v^3) => x dv/dx = -v^4/(1 + v^3); int (1 + v^3)/v^4 dv = -int dx/x *[note: the 1 is printed beside the separated integrals; the line above it carries no mark of its own]* **[1]**
+    - int (1/v^4) dv + int (1/v) dv = -log |x| + C; 1/(-3v^3) + log |v| = -log |x| + C *[note: the 1½ is printed beside the integrated line; the line above it carries no mark of its own]* **[1.5]**
+    - -x^3/(3y^3) + log |y/x| = -log |x| + C or -x^3/(3y^3) + log |y| = C **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q8A [3]: (a) Find the general solution of the following differential equation : 2x e^(y/x) dy + (x - 2y e^(y/x)) dx = 0**
+    - Given diff. equation is dy/dx = (2y e^(y/x) - x)/(2x e^(y/x)) **[0.5]**
+    - Put, y/x = v => dy/dx = v + x dv/dx **[0.5]**
+    - therefore v + x dv/dx = (2v e^v - 1)/(2e^v) **[0.5]**
+    - => x dv/dx = (2v e^v - 1)/(2e^v) - v = -1/(2e^v) => 2e^v dv = -dx/x *[note: the ½ is printed beside this separated form; the line above it carries no mark of its own]* **[0.5]**
+    - Integrating to get, 2e^v = -log |x| + C => 2e^(y/x) + log |x| = C *[note: the 1 is printed beside this last line; the line above it carries no mark of its own]* **[1]**
 
 ## 11. Homogeneous in x/y: write dx/dy and put x = vy (§9.4.2)
 
@@ -312,6 +403,18 @@
     - => -1/(2v^2) + log|v| = -log|x| + log c **[0.5]**
     - putting v = y/x and simplifying gives -x^2/(2y^2) = log|c/y| **[0.5]**
     - now, x = 0, y = 1 gives c = 1; required solution is : x^2/(2y^2) = log|y| **[0.5]**
+- **Board 2022 (Term 2) · 65/1/1 · Q10 [3]: Find the particular solution of the differential equation x dy/dx + x cos^2(y/x) = y; given that when x = 1, y = pi/4.** (also in 1 other set)
+    - Given differential equation can be written as dy/dx = y/x - cos^2 (y/x) ... (1) **[0.5]**
+    - Let y = vx, therefore dy/dx = v + x dv/dx **[0.5]**
+    - (1) Becomes v + x dv/dx = v - cos^2 v (both v struck out); sec^2 v dv = -dx/x; Integrating both sides we get tan v = -log |x| + c *[note: the ½ is printed level with "Integrating both sides we get"; the lines above it carry no mark of their own]* **[0.5]**
+    - tan (y/x) = -log |x| + c; x = 1, y = pi/4 => c = 1 **[1]**
+    - therefore Particular solution is tan (y/x) = -log |x| + 1 **[0.5]**
+- **Compartment 2022 · 65/B/6 · Q8A (VI paper) [3]: (a) Find the particular solution of the differential equation : (x cos^2 (y/x) - y) dx + x dy = 0, given that y = pi/4 when x = 1.**
+    - Given differential equation can be written as dy/dx = y/x - cos^2 (y/x) ... (1) **[0.5]**
+    - Let y = vx, therefore dy/dx = v + x dv/dx **[0.5]**
+    - (1) becomes v + x dv/dx = v - cos^2 v; sec^2 v dv = -dx/x; integrating both sides, tan v = -log |x| + C **[0.5]**
+    - tan (y/x) = -log |x| + C; x = 1, y = pi/4 => C = 1 **[1]**
+    - therefore particular solution is tan (y/x) = 1 - log |x| **[0.5]**
 
 ## 13. Recognise a linear differential equation: dy/dx + Py = Q (§9.4.3)
 
@@ -375,6 +478,13 @@
     - Integrating factor = e^(int 1/(2x) dx) = e^(log sqrt(x)) = sqrt(x) **[1]**
     - Solution is given by y sqrt(x) = int (1/sqrt(x) + x^(3/2)) dx **[1]**
     - => y sqrt(x) = 2 sqrt(x) + (2x^(5/2))/5 + C, or y = 2 + (2x^2)/5 + C/sqrt(x) **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q13A [4]: (a) Solve the following differential equation : (y - sin^2 x) dx + tan x dy = 0** (also in 2 other sets)
+    - (y - sin^2 x) dx + tan x dy = 0; dy/dx + y/tan x = (sin^2 x)/(tan x) **[1]**
+    - dy/dx + (cot x) y = sin x cos x; I.F. = e^(int cot x dx) = e^(log (sin x)) = sin x *[note: the 1 is printed beside the I.F.; the line above it carries no mark of its own]* **[1]**
+    - Solution is given by y sin x = int sin^2 x cos x dx **[0.5]**
+    - y sin x = int t^2 dt, since sin x = t, cos x dx = dt **[0.5]**
+    - y sin x = t^3/3 + C **[0.5]**
+    - y sin x = (sin^3 x)/3 + C **[0.5]**
 
 ## 16. Linear equation dy/dx + Py = Q: the particular solution from a given value (§9.4.3)
 
@@ -440,6 +550,39 @@
     - => y . (1 + x^2) = tan^-1 x + C **[0.5]**
     - Now x = 1, y = 0 gives C = -pi/4 **[0.5]**
     - Reqired *[note: sic; Required]* solution : y . (1 + x^2) = tan^-1 x - pi/4 **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q8A [3]: Find the particular solution of the differential equation x dy/dx - y = x^2 . e^x, given y(1) = 0.** (also in 2 other sets)
+    - dy/dx - y/x = (x^2/x) e^x = x e^x **[0.5]**
+    - I.F = e^(int -(1/x) dx) = e^(-log x) = e^(log x^-1) = 1/x **[1]**
+    - Solution is y x 1/x = int e^x dx *[note: a cross printed between y and 1/x: y times 1/x]*; y/x = e^x + C *[note: one ½, printed between these two lines]* **[0.5]**
+    - y = x e^x + Cx; C = -e **[0.5]**
+    - Particular solution is y = x e^x - ex **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q12A [4]: (a) Find the particular solution of the differential equation x dy/dx + y + 1/(1 + x^2) = 0, given that y(1) = 0.** (also in 2 other sets)
+    - (a) Given differential equation can be written as dy/dx + (1/x) y = -1/(x(1 + x^2)) **[0.5]**
+    - I.F. = e^(int (1/x) dx) = e^(log x) = x **[1]**
+    - Solution is y.x = int -1/(1 + x^2) dx + C **[1]**
+    - => xy = -tan^-1 x + C **[1]**
+    - Now y(1) = 0 => C = pi/4; therefore Particular solution is xy = pi/4 - tan^-1 x *[note: the ½ is printed beside the particular solution; the line for C carries no mark of its own]* **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q13 [4]: Find the particular solution of the differential equation x dy/dx + 2y = x^2 log x, given y(1) = 1.**
+    - x dy/dx + 2y = x^2 log x => dy/dx + (2/x).y = x log x **[0.5]**
+    - I.F. = e^(int (2/x) dx) = e^(2 log x) = x^2 **[0.5]**
+    - Solution is given by y.x^2 = int x^2 (x log x) dx **[1]**
+    - => yx^2 = int x^3 log x dx = log x.(x^4/4) - int (1/x).(x^4/4) dx = (x^4/4) log x - (1/16).x^4 + C *[note: the 1 is printed beside this last line; the lines above it carry no mark of their own]* **[1]**
+    - => y = (x^2/4) log x - (1/16)x^2 + C/x^2; when x = 1, y = 1, we get C = 17/16 **[0.5]**
+    - Required particular solution is y = (x^2/4) log x - (1/16)x^2 + 17/(16x^2) **[0.5]**
+- **Compartment 2022 · 65/6/2 · Q11 [4]: Find the particular solution of the differential equation (1 + sin x) dy/dx = -x - y cos x, given y(0) = 1.**
+    - (1 + sin x) dy/dx = -x - y cos x; Given equation can be writte *[note: sic; written]* as dy/dx + (cos x)/(1 + sin x) . y = (-x)/(1 + sin x) **[0.5]**
+    - I.F. = e^(int (cos x)/(1 + sin x) dx) = e^(log (1 + sin x)) = 1 + sin x **[1]**
+    - Solution is given by y.(1 + sin x) = int (-x)/(1 + sin x) . (1 + sin x) dx **[1]**
+    - = int -x dx = -(x^2)/2 + C **[0.5]**
+    - Now, when x = 0, y = 1 => C = 1 **[0.5]**
+    - therefore Required particular solution is y.(1 + sin x) = -(x^2)/2 + 1 **[0.5]**
+- **Compartment 2022 · 65/6/3 · Q12 [4]: Find the particular solution of the differential equation (1 + x^2) dy/dx + 2xy = tan x, given y(0) = 1.**
+    - Given differential equation can be written as dy/dx + (2x)/(1 + x^2) . y = (tan x)/(1 + x^2) **[0.5]**
+    - I.F. = e^(int (2x)/(1 + x^2) dx) = e^(log (1 + x^2)) = 1 + x^2 **[1]**
+    - Solution is given by y . (1 + x^2) = int (tan x)/(1 + x^2) . (1 + x^2) dx **[1]**
+    - = int tan x dx = log |sec x| + C *[note: the ½ is printed beside the second form]* **[0.5]**
+    - When x = 0, y = 1 gives C = 1 **[0.5]**
+    - Required particular solution is y . (1 + x^2) = log |sec x| + 1 or y = (log |sec x|)/(1 + x^2) + 1/(1 + x^2) *[note: the ½ is printed beside the first form]* **[0.5]**
 
 ## 17. Linear in x: write the equation as dx/dy + Px = Q (§9.4.3)
 
@@ -463,6 +606,23 @@
     - Integrating factor = e^(int (1/tan y) dy) = e^(log sin y) = sin y **[1]**
     - Solution is x.sin y = int cos y sin y dy + C **[1]**
     - i.e., x.sin y = sin^2 y/2 + C or x = sin y/2 + C/sin y **[0.5]**
+- **Board 2022 (Term 2) · 65/2/1 · Q9 [3]: Find the particular solution of the differential equation (y + 3x^2) dx/dy = x, given that y = 1, when x = 1.**
+    - Given differential equation can be written as x dy/dx - y = 3x^2 or dy/dx - (1/x) y = 3x **[0.5]**
+    - I.F = e^(int -(1/x) dx) = e^(-log x) = -x^-1 *[note: sic; x^-1, since e^(-log x) = x^-1]* = 1/x **[1]**
+    - Solution is y . (1/x) = int 3x (1/x) dx + C **[0.5]**
+    - y/x = 3x + C **[0.5]**
+    - x = 1, y = 1 gives C = -2; Particular solution is y/x = 3x - 2 or y = 3x^2 - 2x **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q8B [3]: (b) Find the particular solution of the differential equation (2x^2 + y) . dx/dy = x; given that y = 2 when x = 1.**
+    - Given diff. equation can be written as x dy/dx - y = 2x^2 or dy/dx - (1/x) y = 2x **[1]**
+    - IF = e^(f -(1/x) dx) (sic; the integral sign is printed as a letter f: e^(int -(1/x) dx)) = e^(-log x) = e^(log (1/x)) = 1/x **[0.5]**
+    - therefore Solution is y . (1/x) = int 2x . (1/x) dx = 2x + C => y = 2x^2 + Cx *[note: the ½ is printed level with the exponent of this last line; the line above it carries no mark of its own]* **[0.5]**
+    - when x = 1, y = 2 => 2 = 2 + C => C = 0 **[0.5]**
+    - => Particular Solution is y = 2x^2 **[0.5]**
+- **Compartment 2022 · 65/B/6 · Q8B (VI paper) [3]: (b) Find the general solution of the differential equation : (x + y) dx/dy = 1**
+    - Rewriting the given differential equation: dy/dx = x + y => dy/dx - y = x **[0.5]**
+    - Integrating factor = e^(int -1 dx) = e^(-x) **[1]**
+    - therefore solution of the differential equation is y e^(-x) = int x e^(-x) dx + C **[0.5]**
+    - = -x e^(-x) - e^(-x) + C (by parts); therefore y = -x - 1 + C e^x, or x + y + 1 = C e^x **[1]**
 
 ## Reserved for mocks: don't use
 

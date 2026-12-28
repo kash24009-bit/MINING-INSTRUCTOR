@@ -1,4 +1,5 @@
 topic_id,keywords,idea
+*,code:MA-05-052,"Logarithmic differentiation: a function raised to a function, and sums of such terms"
 *,uid:2024-6511-Q36-ii,"Inverse trigonometric functions: the standard derivatives, with the chain rule"
 *,code:MA-05-018 verify|show that,Is it continuous at x = a? Left limit = right limit = f(a)
 *,code:MA-05-001|MA-05-017,Is it continuous at x = a? Left limit = right limit = f(a)

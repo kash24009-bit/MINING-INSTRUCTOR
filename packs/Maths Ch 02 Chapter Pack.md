@@ -2,7 +2,7 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
@@ -21,7 +21,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -33,10 +33,13 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 1.3 | 1.2 | 1.6 |
 | 2024 | 15 | 1.4 | 1.2 | 1.2 |
 | 2025 | 18 | 2.5 | 0.3 | 0.3 |
 | 2026 | 15 | 2.8 | 1.1 | 0.7 |
+
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
 
 **In all:** asked 102 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 159 marks in all (each question counted once). Visually-impaired papers only: 11 more.
 
@@ -71,7 +74,7 @@
 
 1. **Weight:** asked 4 times in 2 of 4 mined years (2023, 2024), in 10 of 75 papers, 6 marks in all.
 2. **The board's words:** "draw the graph of" (3).
-3. **Value points:** Draw the graph of an inverse trigonometric function on its principal branch: correct graph of the function on its principal value branch, between the end points of its domain (2).
+3. **Value points:** Draw the graph of an inverse trigonometric function on its principal branch: correct graph of the function on its principal value branch, between the end points of its domain or of the interval given (2, or 1 where the range is asked as well).
 4. **Twists:**
     - graph (4): Board 2023 · 65/2/1 · Q21B (part 1)
 6. **Not asked in:** 2025, 2026.

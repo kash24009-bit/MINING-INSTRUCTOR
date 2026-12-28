@@ -1,4 +1,10 @@
 topic_id,keywords,idea
+*,code:MA-10-092,"Proofs with the cross product: perpendicular to both vectors, zero for parallel ones"
+*,code:MA-10-088|MA-10-089,Area of a parallelogram from its diagonals: ½|d₁ × d₂|
+*,code:MA-10-090,"Angle from the cross product, dot and cross together: |a × b|² + (a·b)² = |a|²|b|²"
+*,code:MA-10-091,Area of a triangle ½|a × b| and of a parallelogram |a × b|
+*,code:MA-10-086,Three points in a straight line: AB is a multiple of BC
+*,code:MA-10-087,Square the relation: |a ± b|² = |a|² ± 2a·b + |b|²
 *,uid:2024-6541-Q37-i,"Vector joining two points: PQ = q − p, its length, and the figure the points form"
 *,code:MA-10-032 direction ratios,"Vector joining two points: PQ = q − p, its length, and the figure the points form"
 *,code:MA-10-009|MA-10-013|MA-10-014|MA-10-015|MA-10-075,Direction cosines of a vector: cos²α + cos²β + cos²γ = 1

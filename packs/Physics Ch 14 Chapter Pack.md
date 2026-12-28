@@ -30,7 +30,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -47,6 +47,8 @@
 | 2024 | 15 | 5.7 | 1.0 | 1.0 |
 | 2025 | 18 | 6.8 | 0.2 | 0.2 |
 | 2026 | 15 | 6.4 | 0.2 | 0.2 |
+
+*The 2022 papers were Term 2: half the syllabus, 35 marks in place of 70, so that line can't be set beside the others.*
 
 **In all:** asked 235 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 93 of 93 papers, 283 marks in all (each question counted once). Visually-impaired papers only: 50 more.
 
@@ -85,8 +87,7 @@
     - 2 more forms in the Bank: compare (4), draw a diagram (3)
 5. **Traps:** 'Energy bond (sic) diagram' printed for energy band diagram (2023 compartment 55/C/1 Q33).
 6. **Not asked in:** 2026.
-7. **Model question:** Board 2024 · 55/3/1 · Q28B(i) [1]: (b) On the basis of energy band diagrams, distinguish between (i) an insulator, ...
-    - (b) (i) energy band diagram of an insulator: empty conduction band (E_C) above the valence band (E_V), E_g > 3 eV, electron energies upwards **[1]**
+7. **Model question:** Board 2024 · 55/3/1 · Q28B(i) [1]: (b) On the basis of energy band diagrams, distinguish between (i) an insulator, ... (scheme lines in the Bank)
 8. **2027 watch:** HIGH (topic 12, this idea 0.8 marks, in 4 of 5 years).
 10. **Case passages on it:** Compartment 2025 · 55/S/1 · Q30(iii).
 11. **Twin lineup:** the model question | Compartment 2023 · 55/C/1 · Q33B(i): solids: metals, insulators and semiconductors

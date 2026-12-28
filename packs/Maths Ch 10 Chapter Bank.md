@@ -1,6 +1,6 @@
 # Maths · Chapter 10 Vectors · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Direction cosines of a vector: cos²α + cos²β + cos²γ = 1 (§10.2)
@@ -19,6 +19,11 @@
     - (c) **[1]**
 - **Compartment 2023 · 65/B/C · Q15 (VI paper) [1]: If a unit vector vec(a) makes angles pi/3 with i^, pi/4 with j^ and an acute angle theta with k^, then the value of theta is : — A) pi/3 | B) pi/4 | C) pi/2 | D) pi/6**
     - (a) **[1]**
+- **Board 2022 (Term 2) · 65/4/1 · Q4B [2]: (b) Find all the possible vectors of magnitude 5 sqrt(3) which are equally inclined to the coordinate axes.** (also in 2 other sets)
+    - (b) Let the required vector be x i^ + x j^ + x k^ **[0.5]**
+    - sqrt(3x^2) = 5 sqrt(3) **[0.5]**
+    - x^2 = 25 => x = +-5 **[0.5]**
+    - Required vectors are 5i^ + 5j^ + 5k^ or -5i^ - 5j^ - 5k^ **[0.5]**
 
 ## 2. Triangle and parallelogram laws: sides, diagonals and the fourth vertex (§10.4)
 
@@ -42,6 +47,12 @@
     - Required unit vector = (1/7)(3i^ - 6j^ + 2k^) **[1]**
 - **Compartment 2023 · 65/C/1 · Q16 [1]: If ABCD is a parallelogram and AC and BD are its diagonals, then vec(AC) + vec(BD) is : — A) 2 vec(DA) | B) 2 vec(AB) | C) 2 vec(BC) | D) 2 vec(BD)** (also in 2 other sets)
     - (c) **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q2 [2]: In a parallelogram PQRS, vec(PQ) = 3i^ - 2j^ + 2k^ and vec(PS) = -i^ - 2k^. Find |vec(PR)| and |vec(QS)|.** (also in 1 other set)
+    - vec(PR) = vec(PQ) + vec(PS) (since vec(PS) = vec(QR)) = 2i^ - 2j^; |vec(PR)| = 2 sqrt(2) **[1]**
+    - vec(QS) = vec(QP) + vec(PS) = vec(PS) - vec(PQ) = -4i^ + 2j^ - 4k^; |vec(QS)| = 6 **[1]**
+- **Board 2022 (Term 2) · 65/3/1 · Q9A (part 1) [2]: The two adjacent sides of a parallelogram are represented by vectors 2i^ - 4j^ + 5k^ and i^ - 2j^ - 3k^. Find the unit vector parallel to one of its diagonals. Also, find the area of the parallelogram.** (also in 1 other set)
+    - One diagonal of the parallelogram = (2i^ - 4j^ + 5k^) + (i^ - 2j^ - 3k^) = 3i^ - 6j^ + 2k^ **[1]**
+    - Unit vector parallel to the diagonal = (3i^ - 6j^ + 2k^)/sqrt(9 + 36 + 4) = (3/7)i^ - (6/7)j^ + (2/7)k^ **[1]**
 
 ## 3. Magnitude of a scalar multiple: |λa| = |λ||a| (§10.5)
 
@@ -114,6 +125,13 @@
     - -k/2 = 9/6 => k = -3 **[0.5]**
 - **Compartment 2023 · 65/B/C · Q17 (VI paper) [1]: The value of lambda for which the points A, B and C having position vectors (3i^ - 2j^ + 4k^), (i^ + lambda j^ + k^) and (-i^ + 4j^ - 2k^) respectively are collinear, is : — A) 4 | B) 1 | C) 3 | D) 2**
     - (b) **[1]**
+- **Board 2022 (Term 2) · 65/2/2 · Q10 [3]: Using vectors, find the value of 'b' if the points A(-1, -1, 2), B(2, b, 5) and C(3, 11, 6) are collinear. Also, determine the ratio in which the point B divides the line-segment AC internally.**
+    - Let vec(a), vec(b), vec(c) be the position vectors of points A, B, C respectively; vec(a) = -i^ - j^ + 2k^; vec(b) = 2i^ + bj^ + 5k^; vec(c) = 3i^ + 11j^ + 6k^; vec(AB) = vec(b) - vec(a) = 3i^ + (b + 1)j^ + 3k^ *[note: the ½ is printed just below vec(AB); the position vectors carry no mark of their own]* **[0.5]**
+    - vec(AC) = vec(c) - vec(a) = 4i^ + 12j^ + 4k^ *[note: the ½ is printed just below this line]* **[0.5]**
+    - As A, B, C are collinear 3/4 = (b + 1)/12 = 3/4 => b = 8 *[note: the ½ is printed just below b = 8]* **[0.5]**
+    - |vec(AB)| = sqrt(9 + 81 + 9) = sqrt(99) = 3 sqrt(11) **[0.5]**
+    - |vec(AC)| = sqrt(16 + 144 + 16) = sqrt(176) = 4 sqrt(11) **[0.5]**
+    - Here, B divides AC in the ratio 3 : 1 **[0.5]**
 
 ## 9. Section formula: internal and external division, and the mid-point (§10.5.3)
 
@@ -160,6 +178,12 @@
 - **Board 2024 · 65/B · Q37A(iii) (VI paper) [2]: (iii) (a) Find the angle between vectors vec(AB) and vec(CD).**
     - (iii) (a) vec(AB). vec(CD) = 14 + 1 - 15 = 0 **[1.5]**
     - vec(AB) perpendicular to vec(CD) => theta = 90 deg **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q9 [3]: If vec(a), vec(b) and vec(c) are mutually perpendicular vectors of equal magnitude, then prove that the vector (2vec(a) + vec(b) + 2vec(c)) is equally inclined to both vec(a) and vec(c). Also, find the angle between vec(a) and (2vec(a) + vec(b) + 2vec(c)).**
+    - Let, |vec(a)| = |vec(b)| = |vec(c)| = m **[0.5]**
+    - |2vec(a) + vec(b) + 2vec(c)|^2 = 4|vec(a)|^2 + |vec(b)|^2 + 4|vec(c)|^2 + 4vec(a).vec(b) + 4vec(b).vec(c) + 8vec(a).vec(c) = 9m^2 *[note: the ½ is printed beside 9m^2]* **[0.5]**
+    - |2vec(a) + vec(b) + 2vec(c)| = 3m; Let theta be angle between 2vec(a) + vec(b) + 2vec(c) and vec(a); cos theta = ((2vec(a) + vec(b) + 2vec(c)).vec(a))/(|2vec(a) + vec(b) + 2vec(c)||vec(a)|) = (2m^2)/(3m.m) = 2/3 *[note: the 1 is printed beside cos theta; the two lines above it carry no mark of their own]* **[1]**
+    - Let, alpha be angle between 2vec(a) + vec(b) + 2vec(c) and vec(c); Similarly, cos alpha = (2m^2)/(3m.m) = 2/3; therefore cos theta = cos alpha => theta = alpha *[note: the "Let, alpha" line stands at the foot of p6; the ½ is printed beside theta = alpha]* **[0.5]**
+    - therefore Required angle = cos^-1 (2/3) **[0.5]**
 
 ## 13. Perpendicular vectors: a·b = 0 (§10.6.1)
 
@@ -180,6 +204,21 @@
     - Let vec(a) = vec(c) + vec(d), vec(c) || vec(b) => vec(c) = lambda vec(b) therefore vec(c) = 3 lambda i^ + lambda k^ and vec(d) = (5 - 3 lambda) i^ - 2j^ + (5 - lambda) k^ **[1]**
     - vec(b).vec(d) = 0 => 15 - 9 lambda + 5 - lambda = 0 => lambda = 2 **[0.5]**
     - vec(a) = (6i^ + 2k^) + lambda(-i^ - 2j^ + 3k^) *[note: sic; lambda = 2 is already used, so vec(d) = -i^ - 2j^ + 3k^ and vec(a) = (6i^ + 2k^) + (-i^ - 2j^ + 3k^), with no lambda]* **[0.5]**
+- **Board 2022 (Term 2) · 65/1/3 · Q6 [2]: If vec(a) = 2i^ + yj^ + k^ and vec(b) = i^ + 2j^ + 3k^ are two vectors for which the vector (vec(a) + vec(b)) is perpendicular to the vector (vec(a) - vec(b)), then find all the possible values of y.**
+    - (vec(a) + vec(b)).(vec(a) - vec(b)) = 0 **[0.5]**
+    - => |vec(a)|^2 - |vec(b)|^2 = 0 **[0.5]**
+    - => y^2 + 5 - 14 = 0 **[0.5]**
+    - => y = +3 or -3 **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q9B [3]: If vec(a) = 2i^ + 2j^ + 3k^, vec(b) = -i^ + 2j^ + k^ and vec(c) = 3i^ + j^ are such that the vector (vec(a) + lambda vec(b)) is perpendicular to vector vec(c), then find the value of lambda.** (also in 1 other set)
+    - (vec(a) + lambda vec(b)).vec(c) = 0 => [(2 - lambda)i^ + (2 + 2 lambda)j^ + (3 + lambda)k^].(3i^ + j^) = 0 (printed ½ + 1 in one cell; this row the condition (vec(a) + lambda vec(b)).vec(c) = 0) **[0.5]**
+    - (vec(a) + lambda vec(b)).vec(c) = 0 => [(2 - lambda)i^ + (2 + 2 lambda)j^ + (3 + lambda)k^].(3i^ + j^) = 0 *[note: printed ½ + 1 in one cell; this row the substituted product]* **[1]**
+    - => 3(2 - lambda) + (2 + 2 lambda) . 1 = 0 **[1]**
+    - => -3 lambda + 2 lambda + 6 + 2 = 0 => lambda = 8 **[0.5]**
+- **Compartment 2022 · 65/B/6 · Q5 (VI paper) [2]: Find the value of lambda for which the vectors vec(a) + vec(b) and vec(a) - vec(b) are perpendicular to each other, where vec(a) = 2i^ - j^ + lambda k^ and vec(b) = 3i^ + j^ - 2k^.**
+    - (vec(a) + vec(b)).(vec(a) - vec(b)) = 0 **[0.5]**
+    - => |vec(a)|^2 - |vec(b)|^2 = 0 **[0.5]**
+    - => (5 + lambda^2) - 14 = 0 **[0.5]**
+    - => lambda = +3 or -3 **[0.5]**
 
 ## 14. Right-angled triangle: two of its sides have dot product 0 (§10.6.1)
 
@@ -215,6 +254,24 @@
     - (d) **[1]**
 - **Compartment 2023 · 65/C/1 · Q3 [1]: If vec(a), vec(b) and (vec(a) + vec(b)) are all unit vectors and theta is the angle between vec(a) and vec(b), then the value of theta is : — A) 2pi/3 | B) 5pi/6 | C) pi/3 | D) pi/6** (also in 2 other sets)
     - (a) **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q3 [2]: vec(a) and vec(b) are two unit vectors such that |2vec(a) + 3vec(b)| = |3vec(a) - 2vec(b)|. Find the angle between vec(a) and vec(b).** (also in 2 other sets)
+    - |2vec(a) + 3vec(b)| = |3vec(a) - 2vec(b)| => |2vec(a) + 3vec(b)|^2 = |3vec(a) - 2vec(b)|^2 => 4|vec(a)|^2 + 12 vec(a).vec(b) + 9|vec(b)|^2 = 9|vec(a)|^2 - 12 vec(a).vec(b) + 4|vec(b)|^2 **[1]**
+    - As |vec(a)| = |vec(b)| = 1; therefore 24 vec(a).vec(b) = 5|vec(a)|^2 - 5|vec(b)|^2 = 0 => vec(a).vec(b) = 0 **[0.5]**
+    - So, vec(a) perpendicular to vec(b) or Angle between them is pi/2 **[0.5]**
+- **Board 2022 (Term 2) · 65/4/2 · Q10 [3]: If vec(a) and vec(b) are two vectors of equal magnitude and alpha is the angle between them, then prove that (|vec(a) + vec(b)|)/(|vec(a) - vec(b)|) = cot(alpha/2).**
+    - Consider |vec(a) + vec(b)|^2/|vec(a) - vec(b)|^2 = (|vec(a)|^2 + |vec(b)|^2 + 2|vec(a)||vec(b)| cos alpha)/(|vec(a)|^2 + |vec(b)|^2 - 2|vec(a)||vec(b)| cos alpha) **[1]**
+    - = (2m^2 (1 + cos alpha))/(2m^2 (1 - cos alpha)), where |vec(a)| = |vec(b)| = m **[1]**
+    - = (2 cos^2 (alpha/2))/(2 sin^2 (alpha/2)) = cot^2 (alpha/2) *[note: the ½ is printed beside cot^2 (alpha/2); the half-angle line above it carries no mark of its own]* **[0.5]**
+    - therefore |vec(a) + vec(b)|/|vec(a) - vec(b)| = cot (alpha/2) **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q8A [3]: (a) If vec(a) and vec(b) are two vectors such that |vec(a) + vec(b)| = |vec(b)|, then prove that (vec(a) + 2vec(b)) is perpendicular to vec(a).** (also in 1 other set)
+    - |vec(a) + vec(b)| = |vec(b)|; (vec(a) + vec(b))^2 = (vec(b))^2 *[note: the 1 is printed beside the squared line]* **[1]**
+    - vec(a)^2 + vec(b)^2 + 2vec(a).vec(b) = vec(b)^2 **[0.5]**
+    - vec(a)^2 + 2vec(a).vec(b) = 0; (vec(a) + 2vec(b)).vec(a) = 0 *[note: the 1 is printed beside the product; the line above it carries no mark of its own]* **[1]**
+    - therefore (vec(a) + 2vec(b)) perpendicular to vec(a) *[note: printed with the perpendicular sign]* **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q8B [3]: (b) If vec(a) and vec(b) are unit vectors and theta is the angle between them, then prove that sin(theta/2) = (1/2)|vec(a) - vec(b)|.** (also in 1 other set)
+    - Consider |vec(a) - vec(b)|^2 = (vec(a) - vec(b)).(vec(a) - vec(b)) = |vec(a)|^2 - 2vec(a).vec(b) + |vec(b)|^2 **[1]**
+    - = 1 - 2|vec(a)||vec(b)| cos theta + 1 = 2 - 2 cos theta *[note: the 1 is printed beside 2 - 2 cos theta]* **[1]**
+    - = 2(2 sin^2 (theta/2)); therefore sin (theta/2) = (1/2)|vec(a) - vec(b)| *[note: the 1 is printed beside the conclusion]* **[1]**
 
 ## 16. Three vectors, mostly with a + b + c = 0: square the sum (§10.6.1)
 
@@ -241,6 +298,15 @@
 - **Compartment 2023 · 65/C/1 · Q25A [2]: (a) If vec(a), vec(b) and vec(c) are three vectors such that |vec(a)| = 7, |vec(b)| = 24, |vec(c)| = 25 and vec(a) + vec(b) + vec(c) = vec(0), then find the value of vec(a) . vec(b) + vec(b) . vec(c) + vec(c) . vec(a).** (also in 2 other sets)
     - (a) vec(a) + vec(b) + vec(c) = vec(0) => (vec(a) + vec(b) + vec(c))^2 = (vec(0))^2 => |vec(a)|^2 + |vec(b)|^2 + |vec(c)|^2 + 2(vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)) = 0 **[1]**
     - => 49 + 576 + 625 + 2(vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)) = 0 => vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a) = -625 **[1]**
+- **Board 2022 (Term 2) · 65/3/2 · Q7B [3]: If |vec(a)| = 3, |vec(b)| = 5, |vec(c)| = 4 and vec(a) + vec(b) + vec(c) = vec(0), then find the value of (vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)).**
+    - vec(a) + vec(b) + vec(c) = 0 gives |vec(a) + vec(b) + vec(c)|^2 = 0 **[0.5]**
+    - => |vec(a)|^2 + |vec(b)|^2 + |vec(c)| + 2vec(a).vec(b) + 2vec(b).vec(c) + 2vec(c).vec(a) = 0 *[note: sic; |vec(c)|^2, the square is not printed; the next line uses 16 = 4^2]* **[1]**
+    - => 9 + 25 + 16 + 2(vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)) = 0 **[1]**
+    - => vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a) = -25 **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q5 [2]: If vec(a), vec(b) and vec(c) are unit vectors such that vec(a) + vec(b) + vec(c) = vec(0), then find the value of vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a).** (also in 2 other sets)
+    - |vec(a)| = |vec(b)| = |vec(c)| = 1; vec(a) + vec(b) + vec(c) = 0 => (vec(a) + vec(b) + vec(c))(vec(a) + vec(b) + vec(c)) = 0 *[note: sic; a dot product: the dot between the two brackets is not printed, and the first 0 stands for vec(0)]*; => |vec(a)|^2 + |vec(b)|^2 + |vec(c)|^2 + 2(vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)) = 0 *[note: the 1 is printed beside this last line; the lines above it carry no mark of their own]* **[1]**
+    - => 3 + 2(vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a)) = 0 **[0.5]**
+    - => vec(a).vec(b) + vec(b).vec(c) + vec(c).vec(a) = -3/2 **[0.5]**
 
 ## 17. Projection of a on b: a·b/|b| (§10.6.2)
 
@@ -275,6 +341,15 @@
     - = ((7)(1) + (-1)(2) + (8)(2))/sqrt(1^2 + 2^2 + 2^2) = 7 **[1]**
 - **Compartment 2023 · 65/C/1 · Q4 [1]: The projection of vector i^ on the vector i^ + j^ + 2k^ is : — A) 1/sqrt(6) | B) sqrt(6) | C) 2/sqrt(6) | D) 3/sqrt(6)** (also in 1 other set)
     - (a) **[1]**
+- **Board 2022 (Term 2) · 65/3/1 · Q3 [2]: Write the projection of the vector (vec(b) + vec(c)) on the vector vec(a), where vec(a) = 2i^ - 2j^ + k^, vec(b) = i^ + 2j^ - 2k^ and vec(c) = 2i^ - j^ + 4k^.** (also in 2 other sets)
+    - vec(b) + vec(c) = 3i^ + j^ + 2k^ **[0.5]**
+    - Projection of vec(b) + vec(c) on vec(a) = ((vec(b) + vec(c)).vec(a))/|vec(a)| = ((3i^ + j^ + 2k^).(2i^ - 2j^ + k^))/sqrt(9) *[note: the 1 is printed level with the substituted fraction; the formula above it carries no mark of its own]* **[1]**
+    - = (6 - 2 + 2)/3 = 6/3 = 2 **[0.5]**
+- **Board 2022 (Term 2) · 65/4/3 · Q8 [3]: If vec(a) = 2i^ - j^ + k^, vec(b) = i^ + j^ - 2k^ and vec(c) = i^ + 3j^ - k^ and the projection of vector vec(c) + lambda vec(b) on vector vec(a) is 2 sqrt(6), then find the value of lambda.**
+    - According to question ((vec(c) + lambda vec(b)).vec(a))/|vec(a)| = 2 sqrt(6) **[1]**
+    - => (vec(c).vec(a) + lambda vec(b).vec(a))/sqrt(6) = 2 sqrt(6) **[0.5]**
+    - => -2 + lambda (-1) = 12 **[1]**
+    - => lambda = -14 **[0.5]**
 
 ## 18. Basic facts of the cross product: a × b = 0 for parallel vectors, i × j = k (§10.6.3)
 
@@ -312,6 +387,24 @@
 - **Board 2023 · 65/5/1 · Q24A [2]: (a) If the vectors vec(a) and vec(b) are such that |vec(a)| = 3, |vec(b)| = 2/3 and vec(a) x vec(b) is a unit vector, then find the angle between vec(a) and vec(b).** (also in 2 other sets)
     - Let theta be the angle between vec(a) and vec(b). Since vec(a) x vec(b) is a unit vector, we have |vec(a) x vec(b)| = 1 => |vec(a)| |vec(b)| sin theta = 1 **[1]**
     - => sin theta = 1/2, or theta = 30 deg (or pi/6) **[1]**
+- **Board 2022 (Term 2) · 65/2/3 · Q10 [3]: If vec(a) and vec(b) are two vectors such that vec(a) = i^ - j^ + k^ and vec(b) = 2i^ - j^ - 3k^, then find the vector vec(c), given that vec(a) x vec(c) = vec(b) and vec(a) . vec(c) = 4.**
+    - Let vec(c) = x i^ + y j^ + z k^ **[0.5]**
+    - vec(a) . vec(c) = 4 => x - y + z = 4 *[note: the line stands at the head of p8; its ½ is printed at the foot of p7, under the first ½]* **[0.5]**
+    - vec(a) x vec(c) = (-z - y)i^ + (x - z)j^ + (x + y)k^; vec(a) x vec(c) = vec(b) => det[[i^, j^, k^], [1, -1, 1], [x, y, z]] = (2i^ - j^ - 3k^) *[note: the 1 is printed beside the determinant; the i^ of 2i^ is printed with an arrow over its hat, here and in the next line]* **[1]**
+    - => -(y + z)i^ - (z - x)j^ + (y + x)k^ = 2i^ - j^ - 3k^ => y + z = -2, z - x = 1, y + x = -3; Solving we get, x = 0, y = -3, z = 1 *[note: the ½ is printed beside "Solving we get"; the two lines above it carry no mark of their own]* **[0.5]**
+    - therefore vec(c) = -3j^ + k^ **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q4A [2]: (a) If |vec(a) x vec(b)|^2 + |vec(a).vec(b)|^2 = 400 and |vec(b)| = 5, then find the value of |vec(a)|.** (also in 2 other sets)
+    - (a) |vec(a)|^2 |vec(b)|^2 sin^2 theta + |vec(a)|^2 |vec(b)|^2 cos^2 theta = 400 **[1]**
+    - |vec(a)|^2 . 25(1) = 400 **[0.5]**
+    - |vec(a)|^2 = 16; |vec(a)| = 4 **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q4 [2]: If vec(a) = i^ + j^ + k^, vec(a).vec(b) = 1 and vec(a) x vec(b) = j^ - k^, then find |vec(b)|** (also in 2 other sets)
+    - Let vec(b) = x i^ + y i^ + z k^ *[note: sic; y j^: vec(b) = x i^ + y j^ + z k^, as the determinant's row x, y, z uses it]*; vec(a).vec(b) = 1 => x + y + z = 1 ... (1) **[0.5]**
+    - vec(a) x vec(b) = j^ - k^; det[[i^, j^, k^], [1, 1, 1], [x, y, z]] = i^(z - y) - j^(z - x) + k^(y - x) = j^ - k^ **[0.5]**
+    - z - y = 0 => y = z => x - z = 1 ... (2); x - y = 1 ... (3); Solving (1), (2), (3) x = 1, y = 0, z = 0 *[note: the ½ is printed beside the values; the lines above carry no mark of their own]* **[0.5]**
+    - vec(b) = i^, so |vec(b)| = 1 **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q3 [2]: If |vec(a)| = 3, |vec(b)| = 2 sqrt(3) and vec(a).vec(b) = 6, then find the value of |vec(a) x vec(b)|.**
+    - 6 = |vec(a)| |vec(b)| cos theta => 6 = 3 . 2 sqrt(3) . cos theta => cos theta = 1/sqrt(3) *[note: the 1 is printed beside this last value; the line above it carries no mark of its own]* **[1]**
+    - |vec(a) x vec(b)| = |vec(a)| |vec(b)| sin theta = (3)(2 sqrt(3)) sqrt(1 - 1/3) = 6 sqrt(3) . (sqrt(2)/sqrt(3)) = 6 sqrt(2) *[note: the 1 is printed beside this last line; the line above it carries no mark of its own]* **[1]**
 
 ## 20. A vector perpendicular to two given vectors: along a × b, with the length asked (§10.6.3)
 
@@ -363,6 +456,18 @@
 - **Compartment 2023 · 65/C/3 · Q21 [2]: Find a vector of magnitude 6, which is perpendicular to each of the vectors vec(a) + vec(b) and vec(a) - vec(b), where vec(a) = i^ + j^ + k^ and vec(b) = i^ + 2j^ + 3k^.**
     - Let vec(c) = vec(a) + vec(b) = 2i^ + 3j^ + 4k^, and vec(d) = vec(a) - vec(b) = -j^ - 2k^; vec(c) x vec(d) = det[[i^, j^, k^], [2, 3, 4], [0, -1, -2]] = -2i^ + 4j^ - 2k^ **[1]**
     - |vec(c) x vec(d)| = sqrt(24); Required vector = 6 ((vec(c) x vec(d))/|vec(c) x vec(d)|) = (6/sqrt(24))(-2i^ + 4j^ - 2k^) or sqrt(6)(-i^ + 2j^ - k^) **[1]**
+- **Board 2022 (Term 2) · 65/5/2 · Q9A [3]: (a) Let vec(a) = i^ + j^, vec(b) = i^ - j^ and vec(c) = i^ + j^ + k^. If n^ is a unit vector such that vec(a).n^ = 0 and vec(b).n^ = 0, then find |vec(c).n^|.**
+    - vec(a).n^ = 0, vec(b).n^ = 0 => n^ is perpendicular to both vec(a) and vec(b) *[note: printed with the perpendicular sign]*; Now, n^ = (vec(a) x vec(b))/|vec(a) x vec(b)| (one bracket for the two lines) **[1]**
+    - Here, vec(n) = vec(a) x vec(b) = det[[i^, j^, k^], [1, 1, 0], [1, -1, 0]] = -2k^ **[1]**
+    - => n^ = -k^ (or n^ = k^) **[0.5]**
+    - therefore |vec(c).n^| = |vec(c).(-k^)| = 1 **[0.5]**
+- **Compartment 2022 · 65/6/1 · Q2 [2]: If vec(a) = i^ + j^ - 2k^, vec(b) = -i^ + 2j^ + 2k^ and vec(c) = -i^ + 2j^ - k^ are three vectors, then find a vector perpendicular to both the vectors (vec(a) + vec(b)) and (vec(b) - vec(c)).** (also in 2 other sets)
+    - vec(a) + vec(b) = 3j^, vec(b) - vec(c) = 3k^ *[note: printed ½ + ½ in one cell; this row vec(a) + vec(b) = 3j^]* **[0.5]**
+    - vec(a) + vec(b) = 3j^, vec(b) - vec(c) = 3k^ *[note: printed ½ + ½ in one cell; this row vec(b) - vec(c) = 3k^]* **[0.5]**
+    - Vector perpendicular to vec(a) + vec(b) and vec(b) - vec(c) = (3j^) x (3k^) = 9i^ **[1]**
+- **Compartment 2022 · 65/B/6 · Q9(i) (VI paper) [1.5]: For vectors vec(a) = i^ + 2j^ + 4k^, vec(b) = -2i^ + 3j^ + 2k^ and vec(c) = 2i^ + 2j^ + 3k^, determine (i) vec(b) x vec(c)**
+    - vec(b) x vec(c) = det[[i^, j^, k^], [-2, 3, 2], [2, 2, 3]] *[note: no printed scheme; structure inferred from MA-10-005's skeleton]* **[1]**
+    - = 5i^ + 10j^ - 10k^ **[0.5]**
 
 ## 21. Area of a triangle ½|a × b| and of a parallelogram |a × b| (§10.6.3)
 
@@ -390,11 +495,31 @@
 - **Board 2023 · 65/5/1 · Q24B [2]: (b) Find the area of a parallelogram whose adjacent sides are determined by the vectors vec(a) = i^ - j^ + 3k^ and vec(b) = 2i^ - 7j^ + k^.** (also in 2 other sets)
     - Here vec(a) x vec(b) = det[[i^, j^, k^], [1, -1, 3], [2, -7, 1]] = 20i^ + 5j^ - 5k^ **[1.5]**
     - => |vec(a) x vec(b)| = sqrt(400 + 25 + 25) = sqrt(450); Area of parallelogram = |vec(a) x vec(b)| = sqrt(450) = 15 sqrt(2) **[0.5]**
+- **Board 2022 (Term 2) · 65/3/1 · Q9A (part 2) [1]: The two adjacent sides of a parallelogram are represented by vectors 2i^ - 4j^ + 5k^ and i^ - 2j^ - 3k^. Find the unit vector parallel to one of its diagonals. Also, find the area of the parallelogram.** (also in 1 other set)
+    - Vector area of parallelogram = det[[i^, j^, k^], [2, -4, 5], [1, -2, -3]] = i^(22) - j^(-11) + k^(0) = 22i^ + 11j^; Area = sqrt(484 + 121) = sqrt(605) = 11 sqrt(5) *[note: one 1 for the whole working, printed between the last two lines]* **[1]**
+- **Board 2022 (Term 2) · 65/5/2 · Q9B [3]: (b) If vec(a) and vec(b) are unit vectors inclined at an angle 30 deg to each other, then find the area of the parallelogram with (vec(a) + 3vec(b)) and (3vec(a) + vec(b)) as adjacent sides.**
+    - Area of parallelogram = |(vec(a) + 3vec(b)) x (3vec(a) + vec(b))| **[1]**
+    - = |(vec(a) x 3vec(a)) + (3vec(b) x 3vec(a)) + (vec(a) x vec(b)) + (3vec(b) x vec(b))| **[0.5]**
+    - = |9(vec(b) x vec(a)) + (vec(a) x vec(b))| = 8|vec(b) x vec(a)| *[note: the ½ is printed beside 8|vec(b) x vec(a)|; the line above it carries no mark of its own]* **[0.5]**
+    - = 8[|vec(b)|.|vec(a)| sin theta] = 8 x 1 x 1 x 1/2 *[note: the ½ is printed beside the numbers; the line above it carries no mark of its own]* **[0.5]**
+    - = 4 **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q9 [3]: Using vectors, find the area of the triangle with vertices A(-1, 0, -2), B(0, 2, 1) and C(-1, 4, 1).**
+    - Taking any two sides (say AB and AC), vec(AB) = i^ + 2j^ + 3k^ and vec(AC) = 0i^ + 4j^ + 3k^ **[1]**
+    - vec(AB) x vec(AC) = det[[i^, j^, k^], [1, 2, 3], [0, 4, 3]] = -6i^ - 3j^ + 4k^ **[1]**
+    - Area of triangle = (1/2)|vec(AB) x vec(AC)| = (1/2) sqrt(36 + 9 + 16) = (1/2) sqrt(61) *[note: no square units printed]* **[1]**
 
 ## 22. Area of a parallelogram from its diagonals: ½|d₁ × d₂| (§10.6.3)
 
 - **Board 2026 · 65/B · Q13 (VI paper) [1]: The area (in square units) of a parallelogram, whose diagonals are vec(a) = i^ + j^ - 2k^ and vec(b) = i^ - 3j^ + 4k^ is : — A) 2 sqrt(14) | B) sqrt(14) | C) sqrt(38) | D) 2 sqrt(6)**
     - (B) **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q7B [3]: (b) The two adjacent sides of a parallelogram are represented by 2i^ - 4j^ - 5k^ and 2i^ + 2j^ + 3k^. Find the unit vectors parallel to its diagonals. Using the diagonal vectors, find the area of the parallelogram also.** (also in 2 other sets)
+    - (b) Let ABCD be a parallelogram with vec(AB) = vec(DC) = 2i^ - 4j^ - 5k^ and vec(BC) = vec(AD) = 2i^ + 2j^ + 3k^; vec(AC) = vec(AB) + vec(BC) = 4i^ - 2j^ - 2k^ and vec(BD) = 6j^ + 8k^ (the lines for vec(AC) and vec(BD) are bracketed for the 1) **[1]**
+    - therefore |vec(AC)| = 2 sqrt(6) and |vec(BD)| = 10; therefore Required unit vectors d_1^ and d_2^ are d_1^ = (2/sqrt(6))i^ - (1/sqrt(6))j^ - k^/sqrt(6) and d_2^ = (3/5)j^ + (4/5)k^ **[1]**
+    - Now, Area of || ABCD = (1/2)|vec(d_1) x vec(d_2)| = (1/2)|det[[i^, j^, k^], [4, -2, -2], [0, 6, 8]]| = (1/2)|-4i^ - 32j^ + 24k^| = (1/2) sqrt(1616) = 2 sqrt(101) **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q7 [3]: ABCD is a parallelogram such that vec(AC) = i^ + j^ and vec(BD) = 2i^ + j^ + k^. Find vec(AB) and vec(AD). Also, find the area of the parallelogram ABCD.**
+    - Let vec(AB) = vec(a) and vec(AD) = vec(b) *[note: sketch of ABCD with both diagonals, no mark of its own]*; vec(AC) = vec(AB) + vec(BC) = vec(a) + vec(b) = i^ + j^; vec(BD) = vec(BC) + vec(CD) = vec(b) - vec(a) = 2i^ + j^ + k^; Adding we get, 2vec(AD) = vec(AC) + vec(BD) = 3i^ + 2j^ + k^ => vec(AD) = (3/2)i^ + j^ + (1/2)k^ **[1]**
+    - Subtracting, we get 2vec(AB) = vec(AC) - vec(BD) = -i^ - k^ => vec(AB) = -(1/2)i^ - (1/2)k^ **[1]**
+    - |vec(AC) x vec(BD)| = det[[i^, j^, k^], [1, 1, 0], [2, 1, 1]] = i^ - j^ - k^ *[note: sic; no modulus bars on the left: vec(AC) x vec(BD) = i^ - j^ - k^ and |vec(AC) x vec(BD)| = sqrt(3)]*; Area = (1/2)|vec(AC) x vec(BD)| = sqrt(3)/2 **[1]**
 
 ## 23. Proofs with the cross product: perpendicular to both vectors, zero for parallel ones (§10.6.3)
 
@@ -419,6 +544,16 @@
     - vec(a) . vec(b) = vec(a) . vec(c) => vec(a) . (vec(b) - vec(c)) = 0 => vec(a) = 0 or vec(b) - vec(c) = 0 or vec(a) perpendicular to (vec(b) - vec(c)); as vec(a) != 0 => vec(b) - vec(c) = 0 or vec(a) perpendicular to (vec(b) - vec(c)) ...(1) *[note: the arrows over a and c in this last line print as dots]* **[1]**
     - Again, vec(a) x vec(b) = vec(a) x vec(c) => vec(a) x (vec(b) - vec(c)) = 0 => vec(a) = 0 or vec(b) - vec(c) = 0 or vec(a) || (vec(b) - vec(c)). as vec(a) != 0 => vec(b) - vec(c) = 0 or vec(a) || (vec(b) - vec(c)) ...(2) **[0.5]**
     - from (1) and (2), vec(b) = vec(c) (because vec(a) can't be parallel and perpendicular to (vec(b) - vec(c)) simultaneously.) **[0.5]**
+- **Board 2022 (Term 2) · 65/1/1 · Q7A [3]: (a) If vec(a), vec(b), vec(c) and vec(d) are four non-zero vectors such that vec(a) x vec(b) = vec(c) x vec(d) and vec(a) x vec(c) = 4vec(b) x vec(d), then show that (vec(a) - 2vec(d)) is parallel to (2vec(b) - vec(c)) where vec(a) != 2vec(d), vec(c) != 2vec(b).** (also in 2 other sets)
+    - (a) Consider (vec(a) - 2vec(d)) x (2vec(b) - vec(c)) **[0.5]**
+    - = vec(a) x 2vec(b) - vec(a) x vec(c) - 4vec(d) x vec(b) + 2vec(d) x vec(c) **[1]**
+    - = 0 **[1]**
+    - therefore (vec(a) - 2vec(d)) || (2vec(b) - vec(c)) **[0.5]**
+- **Board 2022 (Term 2) · 65/3/2 · Q7A [3]: If vec(a), vec(b), vec(c) are three vectors such that vec(a).vec(b) = vec(a).vec(c) and vec(a) x vec(b) = vec(a) x vec(c), vec(a) != 0, then show that vec(b) = vec(c).**
+    - vec(a).vec(b) = vec(a).vec(c) => vec(a).(vec(b) - vec(c)) = 0 **[0.5]**
+    - => vec(a) = 0, vec(b) = vec(c) or vec(a) perp (vec(b) - vec(c)) ... (1); but a != 0 => vec(b) = vec(c) or vec(a) perp (vec(b) - vec(c)) *[note: the 1 is printed beside (1); the line "but a != 0 ...", its a with no arrow, carries no mark of its own]* **[1]**
+    - vec(a) x vec(b) = vec(a) x vec(c); vec(a) x (vec(b) - vec(c)) = 0; vec(a) = 0, vec(b) = vec(c) or vec(a) || (vec(b) - vec(c)) ... (2) *[note: the 1 is printed beside (2); the two lines above it carry no mark of their own]* **[1]**
+    - From (1) and (2): vec(a) != 0 given and vec(a) cannot be both perp and || to (vec(b) - vec(c)); therefore vec(b) = vec(c) **[0.5]**
 
 ## Reserved for mocks: don't use
 

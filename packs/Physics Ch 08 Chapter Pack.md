@@ -31,7 +31,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -48,6 +48,8 @@
 | 2024 | 15 | 4.0 | 0.0 | 0.0 |
 | 2025 | 18 | 3.6 | 0.0 | 0.0 |
 | 2026 | 15 | 3.6 | 0.0 | 0.0 |
+
+*The 2022 papers were Term 2: half the syllabus, 35 marks in place of 70, so that line can't be set beside the others.*
 
 **In all:** asked 166 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 93 of 93 papers, 184 marks in all (each question counted once). Visually-impaired papers only: 34 more.
 
@@ -132,8 +134,7 @@
 4. **Twists:**
     - draw a diagram (5): Board 2022 (Term 2) · 55/2/1 · Q4A(i-d1)
 6. **Not asked in:** 2023.
-7. **Model question:** Compartment 2025 · 55/S/1 · Q23 (part 1) [1]: Depict the variation of electric and magnetic fields in an electromagnetic wave as it propagates along z-axis.
-    - figure *[note: labelled a]* in the scheme): E along x and B along y, both sinusoidal and in phase, wave travelling along z (E shaded in the x-z plane, B hatched in the y-z plane) **[1]**
+7. **Model question:** Compartment 2025 · 55/S/1 · Q23 (part 1) [1]: Depict the variation of electric and magnetic fields in an electromagnetic wave as it propagates along z-axis. (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 96, this idea 0.1 marks, in 4 of 5 years).
 11. **Twin lineup:** the model question | Board 2024 · 55/2/1 · Q23(c): electromagnetic wave propagating along the z-axis
 

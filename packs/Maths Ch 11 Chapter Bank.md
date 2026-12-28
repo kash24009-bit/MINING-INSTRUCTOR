@@ -1,6 +1,6 @@
 # Maths · Chapter 11 Three Dimensional Geometry · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Direction cosines: l² + m² + n² = 1, the cosines of the angles with the axes (§11.2)
@@ -11,8 +11,6 @@
     - (A) **[1]**
 - **Compartment 2025 · 65/B/S · Q20 (VI paper) [1]: Assertion (A): <1/sqrt(5), 1/sqrt(5), 1/sqrt(5)> cannot be the direction cosines of a line. Reason (R): If l, m, n are the direction cosines of a line, then l^2 + m^2 + n^2 = 1.**
     - (A) **[1]**
-- **Board 2023 · 65/1/2 · Q7 [1]: Direction cosines of a line perpendicular to both x-axis and z-axis are : — A) 1, 0, 1 | B) 1, 1, 1 | C) 0, 0, 1 | D) 0, 1, 0**
-    - (d) **[1]**
 - **Board 2023 · 65/1/3 · Q2 [1]: The direction ratios of a line parallel to z-axis are : — A) <1, 1, 0> | B) <1, 1, 1> | C) <0, 0, 0> | D) <0, 0, 1>**
     - (d) **[1]**
 - **Board 2023 · 65/2/1 · Q20 [1]: Assertion (A): If a line makes angles alpha, beta, gamma with positive direction of the coordinate axes, then sin^2 alpha + sin^2 beta + sin^2 gamma = 2. Reason (R): The sum of squares of the direction cosines of a line is 1.** (also in 2 other sets)
@@ -24,6 +22,15 @@
 - **Compartment 2023 · 65/C/1 · Q25B [2]: (b) If a line makes angles alpha, beta and gamma with x-axis, y-axis and z-axis respectively, then prove that sin^2 alpha + sin^2 beta + sin^2 gamma = 2.** (also in 2 other sets)
     - (b) d.c. are cos alpha, cos beta, cos gamma; cos^2 alpha + cos^2 beta + cos^2 gamma = 1 **[1]**
     - => (1 - sin^2 alpha) + (1 - sin^2 beta) + (1 - sin^2 gamma) = 1 => sin^2 alpha + sin^2 beta + sin^2 gamma = 2 *[note: the last line is printed below with no mark of its own]* **[1]**
+- **Board 2022 (Term 2) · 65/4/1 · Q10A [3]: (a) If a line makes 60 deg and 45 deg angles with the positive directions of x-axis and z-axis respectively, then find the angle that it makes with the positive direction of y-axis. Hence, write the direction cosines of the line.** (also in 2 other sets)
+    - (a) l = cos 60 deg = 1/2, n = cos 45 deg = 1/sqrt(2) *[note: printed ½+½ in one cell; this row l = cos 60 deg = 1/2]* **[0.5]**
+    - (a) l = cos 60 deg = 1/2, n = cos 45 deg = 1/sqrt(2) *[note: printed ½+½ in one cell; this row n = cos 45 deg = 1/sqrt(2)]* **[0.5]**
+    - Now, l^2 + m^2 + n^2 = 1 => 1/4 + m^2 + 1/2 = 1 **[0.5]**
+    - => m^2 = 1/4 => m = +-1/2 **[0.5]**
+    - theta = 60 deg; Required direction cosines are <1/2, 1/2, 1/sqrt(2)> *[note: sic; m = +-1/2 gives theta = 60 deg or 120 deg, so <1/2, 1/2, 1/sqrt(2)> or <1/2, -1/2, 1/sqrt(2)>; the 1 is printed beside the direction cosines, the line theta = 60 deg carries no mark of its own]* **[1]**
+- **Board 2022 (Term 2) · 65/5/1 · Q5 [2]: If a line makes an angle (sic) alpha, beta, gamma with the coordinate axes, then find the value of cos 2alpha + cos 2beta + cos 2gamma.**
+    - l = cos alpha, m = cos beta, n = cos gamma => cos^2 alpha + cos^2 beta + cos^2 gamma = 1 **[1]**
+    - cos 2alpha + cos 2beta + cos 2gamma = 2cos^2 alpha - 1 + 2cos^2 beta - 1 + 2cos^2 gamma - 1 = 2(cos^2 alpha + cos^2 beta + cos^2 gamma) - 3 = 2 - 3 = -1 *[note: the 1 is printed beside -1]* **[1]**
 
 ## 2. Direction cosines of the line joining two points (§11.2)
 
@@ -55,6 +62,9 @@
     - (b) **[1]**
 - **Compartment 2023 · 65/C/2 · Q10 [1]: The vector equation of a line which passes through the point (1, -2, 3) and is parallel to the vector 3i^ - 2j^ + 4k^ is : — A) vec(r) = (-i^ + 2j^ + 3k^) + lambda(3i^ - 2j^ + 4k^) | B) vec(r) = (-3i^ + 2j^ - 4k^) + lambda(i^ - 2j^ + 3k^) | C) vec(r) = (i^ - 2j^ + 3k^) + lambda(3i^ - 2j^ + 4k^) | D) vec(r) = (3i^ - 2j^ + 4k^) + lambda(i^ - 2j^ + 3k^)**
     - (c) **[1]**
+- **Board 2022 (Term 2) · 65/5/2 · Q1 [2]: Find the vector equation of a line passing through a point with position vector 2i^ - j^ + k^ and parallel to the line joining the points -i^ + 4j^ + k^ and i^ + 2j^ + 2k^.**
+    - Vector parallel to the required line is 2i^ - 2j^ + k^ *[note: the 1 is printed between this line and the heading of the next, 'Required vector equation of the line']* **[1]**
+    - Required vector equation of the line: vec(r) = (2i^ - j^ + k^) + lambda(2i^ - 2j^ + k^) **[1]**
 
 ## 4. Equation of a line through two points: r = a + λ(b − a) (§11.3)
 
@@ -108,6 +118,17 @@
     - The point through which it passes is (3/5, -7/15, 3/10) **[0.5]**
 - **Compartment 2023 · 65/B/C · Q18 (VI paper) [1]: The direction ratios of a line whose Cartesian equations are 3x - 3 = 2y + 1 = 5 - 6z, are : — A) 2, 3, -1 | B) 3, -2, 1 | C) 2, 1, -3 | D) 3, 2, -1**
     - (a) **[1]**
+- **Board 2022 (Term 2) · 65/5/3 · Q1 [2]: The Cartesian equation of a line AB is : (2x - 1)/12 = (y + 2)/2 = (z - 3)/3. Find the direction cosines of a line parallel to line AB.**
+    - Equation of line (x - 1/2)/(12/2) = (y + 2)/2 = (z - 3)/3 **[1]**
+    - Direction ratios of line are 6, 2, 3; Direction cosines of line are <6/7, 2/7, 3/7> *[note: printed in angle brackets; the 1 is printed beside the direction cosines; the direction ratios carry no mark of their own]* **[1]**
+- **Board 2022 (Term 2) · 65/B/5 · Q4 [2]: Find the direction cosines of a line whose cartesian equation is given as 3x + 1 = 6y - 2 = 1 - z.**
+    - Given equation is 3x + 1 = 6y - 2 = 1 - z => (x + 1/3)/(1/3) = (y - 1/3)/(1/6) = (z - 1)/(-1) **[1]**
+    - => DRs are <1/3, 1/6, -1> or <2, 1, -6> **[0.5]**
+    - => DCs are 2/sqrt(41), 1/sqrt(41), -6/sqrt(41) *[note: the ½ is printed beside this line]* Or -2/sqrt(41), -1/sqrt(41), 6/sqrt(41) **[0.5]**
+- **Compartment 2022 · 65/B/6 · Q6 (VI paper) [2]: Find the direction cosines of a line whose vector equation is given as vec(r) = (1 - lambda) i^ + (2 lambda - 1) j^ + (2 lambda + 3) k^.**
+    - Given equation is vec(r) = (i^ - j^ + 3k^) + lambda(-i^ + 2j^ + 2k^), that is (x - 1)/(-1) = (y + 1)/2 = (z - 3)/2 **[1]**
+    - => DRs are <-1, 2, 2> **[0.5]**
+    - => DCs are -1/3, 2/3, 2/3 Or 1/3, -2/3, -2/3 **[0.5]**
 
 ## 6. Line from the angles it makes with the axes: find l, m, n first (§11.3)
 
@@ -142,6 +163,20 @@
     - therefore Coordinates of points are (1, 3, 1) & (-1, -1, -3) **[0.5]**
 - **Board 2023 · 65/3/2 · Q9 [1]: If the point P(a, b, 0) lies on the line (x + 1)/2 = (y + 2)/3 = (z + 3)/4, then (a, b) is : — A) (1, 2) | B) (1/2, 2/3) | C) (1/2, 1/4) | D) (0, 0)**
     - (c) **[1]**
+- **Board 2022 (Term 2) · 65/1/2 · Q10 [3]: Find the co-ordinates of the point on the line (x + 2)/3 = (y + 1)/2 = (z - 3)/2 which is at a distance of 5 units from the point (1, 3, 3).**
+    - Let the required point on given line be (3 lambda - 2, 2 lambda - 1, 2 lambda + 3) for some lambda **[0.5]**
+    - According to question sqrt((3 lambda - 3)^2 + (2 lambda - 4)^2 + (2 lambda)^2) = 5 **[1]**
+    - 17 lambda^2 - 34 lambda + 25 = 25; 17 lambda (lambda - 2) = 0 gives lambda = 0, lambda = 2 *[note: the first line is printed with no mark of its own]* **[1]**
+    - therefore Coordinates of required points are (-2, -1, 3), (4, 3, 7) **[0.5]**
+- **Board 2022 (Term 2) · 65/2/1 · Q6 [2]: Write the cartesian equation of the line PQ passing through points P(2, 2, 1) and Q(5, 1, -2). Hence, find the y-coordinate of the point on the line PQ whose z-coordinate is -2.** (also in 2 other sets)
+    - Required equation of line is given by (x - 2)/3 = (y - 2)/(-1) = (z - 1)/(-3) **[1]**
+    - putting z = -2, we get (y - 2)/(-1) = (-3)/(-3) = 1 **[0.5]**
+    - y - 2 = -1 => y = 1 **[0.5]**
+- **Compartment 2022 · 65/B/6 · Q10A (VI paper) [3]: (a) Find the vector and the cartesian equation of the line passing through the points A(-1, 3, 2) and B(-4, 2, -2). Also, find the value of lambda, if the point P(5, 5, lambda) lies on the line AB.**
+    - Vector AB = -3i^ - j^ - 4k^, so direction ratios 3, 1, 4; vector equation of the line: vec(r) = (-i^ + 3j^ + 2k^) + mu(3i^ + j^ + 4k^) *[note: no printed scheme; structure inferred from MA-11-044's skeleton]* **[1]**
+    - Cartesian equation of the line: (x + 1)/3 = (y - 3)/1 = (z - 2)/4 **[1]**
+    - P(5, 5, lambda) lies on AB: (5 + 1)/3 = (5 - 3)/1 = (lambda - 2)/4 = 2 **[0.5]**
+    - => lambda = 10 **[0.5]**
 
 ## 8. Angle between two lines: cos θ = |b₁·b₂|/(|b₁||b₂|) (§11.4)
 
@@ -262,6 +297,8 @@
     - Equation is (x - 1)/136 = (y - 2)/36 = (z + 3)/24 or (x - 1)/34 = (y - 2)/9 = (z + 3)/6; vec(r) = i^ + 2j^ - 3k^ + lambda(34i^ + 9j^ + 6k^) *[note: the Equation line printed with no mark of its own]* **[0.5]**
 - **Compartment 2024 · 65/S/3 · Q17 [1]: The vector equation of the line passing through the origin and perpendicular to the lines x/1 = y/0 = z/0 and x/0 = y/0 = z/1 is : — A) vec(r) = lambda i^ | B) vec(r) = lambda j^ | C) vec(r) = lambda k^ | D) vec(r) = lambda (i^ + k^)**
     - (B) **[1]**
+- **Board 2023 · 65/1/2 · Q7 [1]: Direction cosines of a line perpendicular to both x-axis and z-axis are : — A) 1, 0, 1 | B) 1, 1, 1 | C) 0, 0, 1 | D) 0, 1, 0**
+    - (d) **[1]**
 - **Board 2023 · 65/2/1 · Q33B [5]: (b) A line l passes through point (-1, 3, -2) and is perpendicular to both the lines x/1 = y/2 = z/3 and (x + 2)/(-3) = (y - 1)/2 = (z + 1)/5. Find the vector equation of the line l. Hence, obtain its distance from origin.** (also in 2 other sets)
     - Or: (b) Let direction ratios of the required line be a, b, c; Since it is perpendicular to the two given lines, a + 2b + 3c = 0; -3a + 2b + 5c = 0 *[note: the first line is printed with no mark of its own]* **[1]**
     - Solving together, a = 4k, b = -14k, c = 8k **[1]**
@@ -430,6 +467,11 @@
     - For the point of intersection, this point must lie on the line (x - 4)/5 = (y - 1)/2 = z => (2 lambda + 1 - 4)/5 = (3 lambda + 2 - 1)/2 = 4 lambda + 3 *[note: the first line is printed with no mark of its own]* **[1]**
     - => lambda = -1 **[0.5]**
     - therefore point of intersection is (-1, -1, -1) **[0.5]**
+- **Compartment 2023 · 65/B/C · Q35A (VI paper) [5]: (a) Show that the lines vec(r) = i^ + 2j^ + k^ + lambda(i^ - j^ + k^) and vec(r) = i^ + j^ + k^ + mu(i^ - j^ + 2k^) do not intersect.**
+    - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(a_2) - vec(a_1) = -j^]* **[1]**
+    - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(b_1) x vec(b_2) = -i^ - j^]* **[1]**
+    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting (printed 2+1 in one cell; this row (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0) **[2]**
+    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting *[note: printed 2+1 in one cell; this row Lines are not intersecting]* **[1]**
 - **Compartment 2023 · 65/C/1 · Q33A (part 1) [4]: (a) Show that the lines (x + 1)/3 = (y + 3)/5 = (z + 5)/7 and (x - 2)/1 = (y - 4)/3 = (z - 6)/5 intersect. Also find their point of intersection.** (also in 2 other sets)
     - (a) line 1: (x + 1)/3 = (y + 3)/5 = (z + 5)/7 = lambda ...(1); line 2: (x - 2)/1 = (y - 4)/3 = (z - 6)/5 = mu ...(2); General points on (1) and (2) are (3lambda - 1, 5lambda - 3, 7lambda - 5) and (mu + 2, 3mu + 4, 5mu + 6) **[1]**
     - for the lines to intersect, 3lambda - 1 = mu + 2 ...(3); 5lambda - 3 = 3mu + 4 ...(4); 7lambda - 5 = 5mu + 6 ...(5) (one bracket for the three lines) **[1]**
@@ -437,6 +479,20 @@
     - clearly these values of lambda and mu satisfies *[note: sic; satisfy]* (5) => given lines intersect. **[1]**
 - **Compartment 2023 · 65/C/1 · Q33A (part 2) [1]: (a) Show that the lines (x + 1)/3 = (y + 3)/5 = (z + 5)/7 and (x - 2)/1 = (y - 4)/3 = (z - 6)/5 intersect. Also find their point of intersection.** (also in 2 other sets)
     - Point of intersection is (1/2, -1/2, -3/2) **[1]**
+- **Board 2022 (Term 2) · 65/1/1 · Q14(ii) [2]: (ii) Find the point of intersection of the lines l_1 and l_2. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) Any point on l_1: (3 lambda - 1, -2 lambda + 3, -lambda - 2) **[1]**
+    - Substituting in equation of l_2, (3 lambda - 1)/(-1) = (-2 lambda + 3 - 7)/3 => 9 lambda - 3 = 2 lambda + 4 => 7 lambda = 7 => lambda = 1 *[note: the words "Substituting in equation of l_2," stand at the foot of p10]* **[0.5]**
+    - Point is (2, 1, -3) **[0.5]**
+- **Board 2022 (Term 2) · 65/4/1 · Q10B [3]: (b) Check whether the lines (x - 1)/2 = (y - 2)/3 = (z - 3)/4 and (x - 4)/5 = (y - 1)/2 = z are skew or not.** (also in 2 other sets)
+    - (b) Let, vec(a_1) = i^ + 2j^ + 3k^, vec(a_2) = 4i^ + j^, vec(b_1) = 2i^ + 3j^ + 4k^, vec(b_2) = 5i^ + 2j^ + k^; vec(a_2) - vec(a_1) = 3i^ - j^ - 3k^ *[note: the ½ is printed beside vec(a_2) - vec(a_1); the two lines above it carry no mark of their own]* **[0.5]**
+    - vec(b_1) x vec(b_2) = -5i^ + 18j^ - 11k^ **[1.5]**
+    - Here, (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = -15 - 18 + 33 = 0 **[0.5]**
+    - Hence given lines are not skew lines. ("not" in bold) **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q14(b) [2]: (b) Find the point at which the motorcycles may collide. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) Any point on the line vec(r) = lambda(i^ + 2j^ - k^) is lambda i^ + 2 lambda j^ - lambda k^; Any point on the line vec(r) = 3i^ + 3j^ + mu(2i^ + j^ + k^) is (2 mu + 3)i^ + (mu + 3)j^ + mu k^ (one bracket for the two points) **[0.5]**
+    - As the lines are intersecting, lambda = 2 mu + 3, 2 lambda = mu + 3 **[0.5]**
+    - On solving mu = -1, lambda = 1 **[0.5]**
+    - Point of intersection is i^ + 2j^ - k^ or (1, 2, -1) **[0.5]**
 
 ## 16. A line through the meeting point of two lines (§11.5)
 
@@ -531,11 +587,6 @@
     - |vec(b_1) x vec(b_2)| = sqrt(964) **[0.5]**
     - S.D. = |((vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)))/|vec(b_1) x vec(b_2)|| = |((2)(6) + (-5)(-28) + (-1)(12))/sqrt(964)| = 140/sqrt(964) or 70/sqrt(241) *[note: printed 1+ 1/2 in one cell; this row the S.D. formula and its substitution]* **[1]**
     - S.D. = |((vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)))/|vec(b_1) x vec(b_2)|| = |((2)(6) + (-5)(-28) + (-1)(12))/sqrt(964)| = 140/sqrt(964) or 70/sqrt(241) *[note: printed 1+ 1/2 in one cell; this row 140/sqrt(964) or 70/sqrt(241)]* **[0.5]**
-- **Compartment 2023 · 65/B/C · Q35A (VI paper) [5]: (a) Show that the lines vec(r) = i^ + 2j^ + k^ + lambda(i^ - j^ + k^) and vec(r) = i^ + j^ + k^ + mu(i^ - j^ + 2k^) do not intersect.**
-    - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(a_2) - vec(a_1) = -j^]* **[1]**
-    - (a) (vec(a_2) - vec(a_1)) = -j^ and vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [1, -1, 2]] = -i^ - j^ *[note: printed 1+1 in one cell; this row vec(b_1) x vec(b_2) = -i^ - j^]* **[1]**
-    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting (printed 2+1 in one cell; this row (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0) **[2]**
-    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = 1 != 0 => Lines are not intersecting *[note: printed 2+1 in one cell; this row Lines are not intersecting]* **[1]**
 - **Compartment 2023 · 65/C/1 · Q33B [5]: (b) Find the shortest distance between the pair of lines (x - 1)/2 = (y + 1)/3 = z and (x + 1)/5 = (y - 2)/1; z = 2.** (also in 2 other sets)
     - (b) Given lines are (x - 1)/2 = (y + 1)/3 = (z - 0)/1 and (x + 1)/5 = (y - 2)/1 = (z - 2)/0 **[1]**
     - In vector form, lines are vec(r) = (i^ - j^) + lambda(2i^ + 3j^ + k^) = vec(a_1) + lambda vec(b_1) and vec(r) = (-i^ + 2j^ + 2k^) + mu(5i^ + j^) = vec(a_2) + lambda *[note: sic; mu]* vec(b_2) **[1]**
@@ -543,6 +594,26 @@
     - vec(b_1) x vec(b_2) = det[[i^, j^, k^], [2, 3, 1], [5, 1, 0]] = -i^ + 5j^ - 13k^ **[1]**
     - |vec(b_1) x vec(b_2)| = sqrt(195) **[0.5]**
     - S.D. = |((vec(a_2) - vec(a_1)) . (vec(b_1) x vec(b_2)))/|vec(b_1) x vec(b_2)|| = |(2 + 15 - 26)/sqrt(195)| = 9/sqrt(195) **[1]**
+- **Board 2022 (Term 2) · 65/3/3 · Q7 [3]: Find the shortest distance between the following lines : vec(r) = 3i^ + 5j^ + 7k^ + lambda(i^ - 2j^ + k^) and vec(r) = (-i^ - j^ - k^) + mu(7i^ - 6j^ + k^).**
+    - vec(a)_1 = 3i^ + 5j^ + 7k^, vec(b)_1 = (i^ - 2j^ + k^); vec(a)_2 = -i^ - j^ - k^, vec(b)_2 = 7i^ - 6j^ + k^ (no mark of their own); (vec(a)_2 - vec(a)_1) = -4i^ - 6j^ - 8k^, vec(b)_1 x vec(b)_2 = det[[i, j^, k^], [1, -2, 1], [7, -6, 1]] = 4i^ + 6j^ + 8k^ *[note: the i of the determinant printed with no hat]* *[note: printed ½ + 1 in one cell; this row vec(a)_2 - vec(a)_1]* **[0.5]**
+    - vec(a)_1 = 3i^ + 5j^ + 7k^, vec(b)_1 = (i^ - 2j^ + k^); vec(a)_2 = -i^ - j^ - k^, vec(b)_2 = 7i^ - 6j^ + k^ (no mark of their own); (vec(a)_2 - vec(a)_1) = -4i^ - 6j^ - 8k^, vec(b)_1 x vec(b)_2 = det[[i, j^, k^], [1, -2, 1], [7, -6, 1]] = 4i^ + 6j^ + 8k^ *[note: the i of the determinant printed with no hat]* *[note: printed ½ + 1 in one cell; this row the cross product vec(b)_1 x vec(b)_2]* **[1]**
+    - (vec(a)_2 - vec(a)_1).(vec(b_1) x vec(b_2)) = -16 - 36 - 64 = -116 **[0.5]**
+    - |vec(b_1) x vec(b_2)| = sqrt(16 + 36 + 64) = sqrt(116) **[0.5]**
+    - S.D. = |-116|/sqrt(116) = sqrt(116) **[0.5]**
+- **Board 2022 (Term 2) · 65/5/1 · Q14(a) [2]: (a) Find the shortest distance between the given lines. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (a) vec(a_1) = 0i^ + 0j^ + 0k^, vec(a_2) = 3i^ + 3j^; vec(a_2) - vec(a_1) = 3i^ + 3j^ **[0.5]**
+    - vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, 2, -1], [2, 1, 1]] = 3i^ - 3j^ - 3k^ **[1]**
+    - SD = |(vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2))|/|vec(b_1) x vec(b_2)|; Now, (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = (3i^ + 3j^)(3i^ - 3j^ - 3k^) *[note: sic; the dot between the two brackets is not printed]* = 9 - 9 = 0; Shortest distance between two lines = 0 *[note: the ½ is printed between 9 - 9 = 0 and the last line]* **[0.5]**
+- **Board 2022 (Term 2) · 65/B/5 · Q10A [3]: (a) Find the shortest distance between the lines vec(r) = (lambda + 1) i^ + (lambda + 4) j^ - (lambda - 3) k^, and vec(r) = (3 - mu) i^ + (2mu + 2) j^ + (mu + 6) k^.**
+    - Lines are vec(r) = i^ + 4j^ + 3k^ + lambda(i^ + j^ - k^) and vec(r) = 3i^ + 2j^ + 6k^ + mu(-i^ + 2j^ + k^) **[0.5]**
+    - vec(a_2) - vec(a_1) = 2i^ - 2j^ + 3k^ **[0.5]**
+    - vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, 1, -1], [-1, 2, 1]] = 3i^ + 0j^ + 3k^ **[1]**
+    - SD = |(vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2))|/|vec(b_1) x vec(b_2)| = (6 + 9)/sqrt(18) = 15/(3 sqrt(2)) = 5/sqrt(2) **[1]**
+- **Compartment 2022 · 65/B/6 · Q10B (VI paper) [3]: (b) Find the shortest distance between the lines : vec(r) = (i^ + 2j^ + k^) + lambda(i^ - j^ + k^) and vec(r) = (2i^ - j^ - k^) + mu(2i^ + j^ + 2k^).**
+    - vec(a_2) - vec(a_1) = (2i^ - j^ - k^) - (i^ + 2j^ + k^) = i^ - 3j^ - 2k^ *[note: no printed scheme; structure inferred from MA-11-004's skeleton]* **[0.5]**
+    - vec(b_1) x vec(b_2) = det[[i^, j^, k^], [1, -1, 1], [2, 1, 2]] = -3i^ + 0j^ + 3k^ **[1]**
+    - (vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2)) = -3 + 0 - 6 = -9; |vec(b_1) x vec(b_2)| = sqrt(18) = 3 sqrt(2) **[0.5]**
+    - SD = |(vec(a_2) - vec(a_1)).(vec(b_1) x vec(b_2))|/|vec(b_1) x vec(b_2)| = 9/(3 sqrt(2)) = 3/sqrt(2) units **[1]**
 
 ## 18. Distance between two parallel lines: |b × (a₂ − a₁)|/|b| (§11.5.2)
 
@@ -585,6 +656,15 @@
     - vec(a_2) - vec(a_1) = 2i^ + j^ - k^, vec(b) = 2i^ + 3j^ + 6k^ **[0.5]**
     - Thus, (vec(a_2) - vec(a_1)) x vec(b) = det[[i^, j^, k^], [2, 1, -1], [2, 3, 6]] = 9i^ - 14j^ + 4k^ **[1]**
     - Distance between the lines = |((vec(a_2) - vec(a_1)) x vec(b))/|vec(b)|| = sqrt(81 + 196 + 16)/sqrt(4 + 9 + 36) = sqrt(293)/7 units. **[1]**
+- **Board 2022 (Term 2) · 65/2/1 · Q10B [3]: (b) Find the distance between the lines x = (y - 1)/2 = (z - 2)/3 and x + 1 = (y + 2)/2 = (z - 1)/3.** (also in 2 other sets)
+    - For lines x/1 = (y - 1)/2 = (z - 2)/3 and (x + 1)/1 = (y + 2)/2 = (z - 1)/3; Let vec(a_1) = j^ + 2k^, vec(b) = i^ + 2j^ + 3k^; vec(a_2) = -i^ - 2j^ + k^, vec(b) = i^ + 2j^ + 3k^; Clearly lines are parallel **[0.5]**
+    - Hence, Shortest distance or distance is given by |(vec(a_2) - vec(a_1)) x vec(b)|/|vec(b)|; vec(a_2) - vec(a_1) = -i^ - 3j^ - k^ *[note: the ½ is printed beside vec(a_2) - vec(a_1); the formula above it carries no mark of its own]* **[0.5]**
+    - (vec(a_2) - vec(a_1)) x vec(b) = det[[i^, j^, k^], [-1, -3, -1], [1, 2, 3]] = -7i^ + 2j^ + k^ *[note: the determinant stands at the foot of p7]* **[1]**
+    - Required distance = sqrt(49 + 4 + 1)/sqrt(1 + 4 + 9) = sqrt(27)/sqrt(7) or (3 sqrt(21))/7 **[1]**
+- **Compartment 2022 · 65/6/1 · Q10A [3]: (a) Find the distance between the following parallel lines : vec(r) = (2i^ + j^ - k^) + lambda(i^ + j^ - k^) vec(r) = (i^ - 2j^ + k^) + mu(i^ + j^ - k^)** (also in 2 other sets)
+    - (a) vec(a_2) - vec(a_2) *[note: sic; vec(a_2) - vec(a_1)]* = -i^ - 3j^ + 2k^, vec(b) = i^ + j^ - k^ **[0.5]**
+    - (vec(a_2) - vec(a_1)) x vec(b) = det[[i^, j^, k^], [-1, -3, 2], [1, 1, -1]] = i^ + j^ + 2k^ **[1]**
+    - Required distance = |(vec(a_2) - vec(a_1)) x vec(b)|/|vec(b)| = sqrt(1 + 1 + 4)/sqrt(1 + 1 + 1) = sqrt(6/3) = sqrt(2) *[note: the 1½ is printed beside the values; the formula carries no mark of its own]* **[1.5]**
 
 ## Reserved for mocks: don't use
 

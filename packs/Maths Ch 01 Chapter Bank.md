@@ -1,6 +1,6 @@
 # Maths · Chapter 1 Relations and Functions · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Elements, domain and range of a relation (§1.1)
@@ -51,6 +51,12 @@
 
 ## 6. Reflexive, symmetric, transitive: a relation given by a rule (a ≤ b³, perpendicular lines …) (§1.2)
 
+- **Compartment 2026 · 65/7/1 · Q23 [2]: Students are trying to fix thumb pins on a graph sheet on the class notice board. A relation R is defined on the set A of thumb pins as R = {(P, Q) : P, Q in A and distance between P and Q is less than 3 cm} Determine if R is an equivalence relation.** (also in 2 other sets)
+    - Let d(P, Q) denotes distance between any point P and Q. For any point P on set A, the distance from P to itself is zero. d(P, P) = 0 < 3, (P, P) in R. Therefore, R is reflexive. **[0.5]**
+    - Let (P, Q) in R, then d(P, Q) < 3. As, d(P, Q) = d(Q, P). Thus, d(Q, P) < 3, which means (Q, P) in R. Therefore, R is symmetric. **[0.5]**
+    - Let (P, Q) in R, so d(P, Q) < 3 and (Q, S) in R so d(Q, S) < 3, then (P, S) not in R for example Let P, Q and R be any three different points on the same line such that d(P,Q) = 2 cm and d(Q, R) = 2 cm so d(P, R) = 4 cm > 3. Therefore, R is not transitive. Thus, R is not an equivalence relation. **[1]**
+- **Compartment 2026 · 65/7/1 · Q26A (part 2) [1]: (a) If R is a relation on set of natural numbers N such that R = {(x, y) : x, y in N, x + 2y = 25}, then find the Domain and Range of the relation R. Also, determine if it is an equivalence relation.** (also in 2 other sets)
+    - Since, 1 in N, but (1,1) not in R, So R is not reflexive. Therefore, R is not an equivalence relation. **[1]**
 - **Board 2024 · 65/5/1 · Q36A(i) [1]: (i) Find whether the relation R is symmetric or not. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (a) (i) Let (l_1, l_2) in R => l_1 || l_2 => l_2 || l_1 => (l_2, l_1) in R, therefore R is a symmetric relation **[1]**
 - **Board 2024 · 65/5/1 · Q36A(ii) [1]: (ii) Find whether the relation R is transitive or not. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
@@ -116,12 +122,6 @@
     - Let (x, y) in R so x and y are students from same colony. Hence y and x are students from same colony. Thus, (y, x) in R, therefore R is symmetric **[0.5]**
     - Let (x, y) in R and (y, z) in R so x and y are students from same colony, y and z are students from same colony. Thus, x and z are students from same colony, therefore (x, z) in R. Thus, R is transitive **[0.5]**
     - As R is reflexive, symmetric and transitive, hence R is an equivalence relation **[0.5]**
-- **Compartment 2026 · 65/7/1 · Q23 [2]: Students are trying to fix thumb pins on a graph sheet on the class notice board. A relation R is defined on the set A of thumb pins as R = {(P, Q) : P, Q in A and distance between P and Q is less than 3 cm} Determine if R is an equivalence relation.** (also in 2 other sets)
-    - Let d(P, Q) denotes distance between any point P and Q. For any point P on set A, the distance from P to itself is zero. d(P, P) = 0 < 3, (P, P) in R. Therefore, R is reflexive. **[0.5]**
-    - Let (P, Q) in R, then d(P, Q) < 3. As, d(P, Q) = d(Q, P). Thus, d(Q, P) < 3, which means (Q, P) in R. Therefore, R is symmetric. **[0.5]**
-    - Let (P, Q) in R, so d(P, Q) < 3 and (Q, S) in R so d(Q, S) < 3, then (P, S) not in R for example Let P, Q and R be any three different points on the same line such that d(P,Q) = 2 cm and d(Q, R) = 2 cm so d(P, R) = 4 cm > 3. Therefore, R is not transitive. Thus, R is not an equivalence relation. **[1]**
-- **Compartment 2026 · 65/7/1 · Q26A (part 2) [1]: (a) If R is a relation on set of natural numbers N such that R = {(x, y) : x, y in N, x + 2y = 25}, then find the Domain and Range of the relation R. Also, determine if it is an equivalence relation.** (also in 2 other sets)
-    - Since, 1 in N, but (1,1) not in R, So R is not reflexive. Therefore, R is not an equivalence relation. **[1]**
 - **Compartment 2026 · 65/B/7 · Q32A (VI paper) [5]: (a) Consider the set A = N x N as the set of all ordered pairs of natural numbers. Let R be a relation in A defined by (a, b) R (c, d), iff ad = bc, for all a, b, c, d in N. Prove that R is an equivalence relation.**
     - (a) Given R be a relation in A = N x N defined by (a, b) R (c, d), iff ad = bc, for all a, b, c, d in N. To Show: R is an Equivalence Relation. Reflexive: For two numbers a, b in N, ab = ba => (a, b) R (a, b) for all (a, b) in N *[note: sic; (a, b) in N x N]*. So, R is Reflexive. **[1]**
     - Symmetric: Let a, b, c, d in N; (a, b) R (c, d) => ad = bc => bc = ad => cb = da => (c, d) R (a, b). So, R is symmetric. **[1.5]**

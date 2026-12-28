@@ -2,7 +2,7 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
@@ -32,7 +32,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -44,10 +44,13 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 3.0 | 1.0 | 1.4 |
 | 2024 | 15 | 3.1 | 0.0 | 1.4 |
 | 2025 | 18 | 3.9 | 0.0 | 0.8 |
 | 2026 | 15 | 3.8 | 0.0 | 0.4 |
+
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
 
 **In all:** asked 143 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 190 marks in all (each question counted once). Visually-impaired papers only: 29 more.
 
@@ -96,7 +99,7 @@
 
 1. **Weight:** asked 7 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 13 of 75 papers, 8 marks in all; VI papers only: 2.
 2. **The board's words:** "find the value of x if ..., where" (1), "in the matrix equation ... the value of ... is" (1).
-3. **Value points:** Find unknowns from a matrix equation by equating corresponding entries: matrix equation reduced to two equal matrices and corresponding entries equated (1); each equation solved (1/2 to 1); the common value checked against the other entries and stated (1/2).
+3. **Value points:** Find unknowns from a matrix equation by equating corresponding entries: corresponding entries of the two equal matrices equated (1); the equations solved and the value that fits every entry stated (1/2 + 1/2); or, for two unknowns, the equation of each formed and solved, both roots kept (1 each).
 4. **Twists:**
     - MCQ (6): Compartment 2023 · 65/C/3 · Q14
     - numerical (1): the model question
@@ -268,7 +271,7 @@
 
 1. **Weight:** asked 2 times in 2 of 4 mined years (2024, 2025), in 6 of 75 papers, 5 marks in all; VI papers only: 8.
 2. **The board's words:** all reserved for mocks.
-3. **Value points:** Use matrix multiplication to find totals in a real-life situation: rate matrix written and multiplied with the data matrix in a conformable order (1 to 2); totals read from the product and stated (1/2 to 1); a further total or a profit found where asked (1/2).
+3. **Value points:** Use matrix multiplication to find totals in a real-life situation: rate matrix written and multiplied with the data matrix in a conformable order (1 to 2); totals read from the product and stated (1/2 to 1); a further total or a profit found where asked (1/2); or, where no matrix is asked for, the numbers times the rates added (1) and the total stated (1).
 4. **Twists:**
     - application (2): all reserved for mocks
 6. **Not asked in:** 2023, 2026.
