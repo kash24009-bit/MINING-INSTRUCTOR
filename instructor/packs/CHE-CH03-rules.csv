@@ -1,0 +1,36 @@
+topic_id,keywords,idea
+*,code:CH-03-065,Average and instantaneous rate of a reaction
+*,code:CH-03-001|CH-03-013,Rate in terms of each reactant and product
+*,code:CH-03-014,Factors that change the rate of a reaction
+*,code:CH-03-025|CH-03-030|CH-03-031,Rate law and rate constant
+*,code:CH-03-003,Order and rate law from initial rate data
+*,code:CH-03-026 rate data,Order and rate law from initial rate data
+*,code:CH-03-017|CH-03-024|CH-03-029|CH-03-035|CH-03-069|CH-03-070,Order of a reaction: its meaning and finding it from the rate law
+*,code:CH-03-020|CH-03-021|CH-03-022|CH-03-026|CH-03-078,How the rate changes when a concentration or the volume changes
+*,code:CH-03-004|CH-03-028|CH-03-066,Units of the rate constant
+*,code:CH-03-016 Assertion \(A\): For (a )?complex reactions?\W,Complex reactions: the slowest step decides the rate
+*,code:CH-03-018|CH-03-019|CH-03-032|CH-03-033|CH-03-068|CH-03-079,Complex reactions: the slowest step decides the rate
+*,code:CH-03-002|CH-03-015|CH-03-016|CH-03-027|CH-03-034|CH-03-036|CH-03-067,"Molecularity, and how order differs from it"
+*,code:CH-03-023|CH-03-046|CH-03-072|CH-03-080|CH-03-083,Zero order reactions
+*,code:CH-03-005|CH-03-038,First order reactions: the integrated rate equation
+*,code:CH-03-040,First order reactions: comparing the times for two extents
+*,code:CH-03-008|CH-03-041|CH-03-071,Graphs of zero and first order reactions
+*,code:CH-03-045,First order gas reactions: the rate constant from total pressure
+*,code:CH-03-082 zero order,Half-life and the initial concentration: zero order against first order
+*,code:CH-03-037|CH-03-043|CH-03-073,Half-life and the initial concentration: zero order against first order
+*,code:CH-03-006 zero order,Half-life and the initial concentration: zero order against first order
+*,code:CH-03-006|CH-03-039|CH-03-042|CH-03-044|CH-03-082,Half-life of a first order reaction
+*,code:CH-03-009|CH-03-047|CH-03-048|CH-03-049|CH-03-050|CH-03-077,Pseudo first order reactions: one reactant in large excess
+*,code:CH-03-011|CH-03-051|CH-03-052|CH-03-055|CH-03-058|CH-03-074|CH-03-075|CH-03-081|CH-03-084,How temperature changes the rate: the Arrhenius equation
+*,code:CH-03-054|CH-03-062,Activation energy
+*,code:CH-03-056|CH-03-059|CH-03-085,Activation energy from the graph of ln k against 1/T
+*,code:CH-03-010|CH-03-060,Activation energy from rate constants at two temperatures
+*,code:CH-03-053|CH-03-057,Effect of a catalyst
+*,code:CH-03-061|CH-03-063|CH-03-064|CH-03-076,Collision theory: collision frequency and effective collisions
+T-03-01,.,Rate in terms of each reactant and product
+T-03-02,.,Factors that change the rate of a reaction
+T-03-03,.,Order of a reaction: its meaning and finding it from the rate law
+T-03-04,.,First order reactions: the integrated rate equation
+T-03-05,.,Pseudo first order reactions: one reactant in large excess
+T-03-06,.,How temperature changes the rate: the Arrhenius equation
+T-03-07,.,Collision theory: collision frequency and effective collisions

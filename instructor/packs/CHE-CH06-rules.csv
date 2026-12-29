@@ -1,0 +1,36 @@
+topic_id,keywords,idea
+*,code:CH-06-016|CH-06-017,"Classes of halides: alkyl, allylic, benzylic, vinylic and aryl"
+*,code:CH-06-001|CH-06-015,IUPAC names and structures of halogen compounds
+*,code:CH-06-068,"The C–X bond: length, polarity and dipole moment"
+*,code:CH-06-002|CH-06-021|CH-06-022|CH-06-023|CH-06-069|CH-06-071|CH-06-080|CH-06-081,"Haloalkanes from alcohols: the reagents, and why thionyl chloride is preferred"
+*,code:CH-06-018|CH-06-070|CH-06-083,Free radical halogenation: allylic and benzylic bromination
+*,code:CH-06-019|CH-06-020,Adding HX to alkenes: Markovnikov's rule and the peroxide effect
+*,code:CH-06-012|CH-06-024,Halogen exchange: Finkelstein and Swarts reactions
+*,code:CH-06-082,Preparation of haloarenes
+*,code:CH-06-003|CH-06-027|CH-06-028|CH-06-029|CH-06-072,Boiling points of haloalkanes
+*,code:CH-06-030|CH-06-084|CH-06-085,Melting points of the dichlorobenzenes: why the para isomer melts highest
+*,code:CH-06-031,Solubility of haloalkanes in water
+*,code:CH-06-007 AgCN|AgNO2,"Ambident nucleophiles: KCN and AgCN, KNO₂ and AgNO₂"
+*,code:CH-06-039 alcoholic,Elimination with alcoholic KOH: Saytzeff's rule
+*,code:CH-06-007|CH-06-039|CH-06-076,Substitution products of haloalkanes with nucleophiles
+*,code:CH-06-042|CH-06-043|CH-06-044|CH-06-045,"Ambident nucleophiles: KCN and AgCN, KNO₂ and AgNO₂"
+*,code:CH-06-037 ^(Racemisation|Retention|Inversion)|bromohexane,"Inversion in SN2, racemisation in SN1"
+*,code:CH-06-036|CH-06-037|CH-06-038,"SN1 and SN2 compared: rate law, steps and stereochemistry"
+*,code:CH-06-006|CH-06-035|CH-06-078 S_?N_?2|SN2,Which halide is faster by SN2: steric hindrance
+*,code:CH-06-033,Which halide is faster by SN2: steric hindrance
+*,code:CH-06-006|CH-06-032|CH-06-035|CH-06-078,Which halide is faster by SN1: stability of the carbocation
+*,code:CH-06-034|CH-06-086,"The leaving group: iodide, bromide and chloride compared"
+*,code:CH-06-051|CH-06-063|CH-06-064|CH-06-079|CH-06-090,"Chiral carbon, chiral molecules and optical activity"
+*,code:CH-06-052|CH-06-062|CH-06-066,Enantiomers and racemic mixtures
+*,code:CH-06-004|CH-06-005|CH-06-065|CH-06-073,"Inversion in SN2, racemisation in SN1"
+*,code:CH-06-008|CH-06-040|CH-06-041|CH-06-088,Elimination with alcoholic KOH: Saytzeff's rule
+*,code:CH-06-046|CH-06-047,Grignard reagents: how they are made and why they must stay dry
+*,code:CH-06-025|CH-06-026 C6H5|benzene|phenyl|aryl|Fittig,Fittig and Wurtz-Fittig reactions
+*,code:CH-06-025|CH-06-026,Wurtz reaction
+*,"code:CH-06-048 Mg.{0,40}(H2O|D2O)",Grignard reagents: how they are made and why they must stay dry
+*,code:CH-06-014|CH-06-048|CH-06-049|CH-06-050,"Several steps: sequences, conversions and structures from clues"
+*,code:CH-06-010|CH-06-053|CH-06-054,Why haloarenes resist nucleophilic substitution
+*,code:CH-06-055|CH-06-056|CH-06-057|CH-06-058,Nitro groups make haloarenes react with nucleophiles: where they work and why
+*,code:CH-06-011|CH-06-059,"Electrophilic substitution of haloarenes: ortho and para products, and why"
+*,code:CH-06-013|CH-06-060|CH-06-089,"Chloroform: oxidation to phosgene, and how it is stored"
+*,code:CH-06-061,"Other polyhalogen compounds: iodoform, carbon tetrachloride, freons, DDT"

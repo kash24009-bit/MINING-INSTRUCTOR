@@ -52,7 +52,9 @@ def build(spec_path):
     v = Vault(S.SUB)
     sub, subj = S.SUB, NAMES[S.SUB]
     rate = S.MIN_PER_MARK
-    name = f'{S.DATE} Chapter Test {subj} Ch {S.CHAPTER}'
+    # a custom test (MI-03 §7) sets NAME, TITLE and KIND in its spec; a Chapter Test uses the defaults
+    name = getattr(S, 'NAME', f'{S.DATE} Chapter Test {subj} Ch {S.CHAPTER}')
+    title = getattr(S, 'TITLE', f'Chapter Test · {subj} · Ch {S.CHAPTER} {S.CHAPTER_NAME}')
     outdir = os.path.join('papers', S.DATE)
     os.makedirs(os.path.join(ROOT, outdir), exist_ok=True)
     plan, body, keyb = [], [], []
@@ -78,7 +80,7 @@ def build(spec_path):
         raise SystemExit(f'marks {fmt(total)} do not add to {S.TOTAL}')
     need = total * rate
     # ---- the paper
-    head = [f'---\ntitle: "Chapter Test · {subj} · Ch {S.CHAPTER} {S.CHAPTER_NAME}"\n---\n',
+    head = [f'---\ntitle: "{title}"\n---\n',
             f'**{S.DAY_LINE}**\n', f'**Maximum marks: {fmt(total)} · Time allowed: {S.MINUTES} minutes**\n',
             '*' + paper.FRONT.format(subj=subj) + '*\n', '**General Instructions:**\n']
     n_q = len(S.QUESTIONS)
@@ -115,7 +117,7 @@ def build(spec_path):
     md = os.path.join(ROOT, outdir, name + '.md')
     open(md, 'w').write('\n'.join(head) + '\n---\n' + '\n'.join(body) + '\n')
     # ---- the KEY
-    k = [f'---\ntitle: "KEY · Chapter Test · {subj} · Ch {S.CHAPTER} {S.CHAPTER_NAME} · {S.DATE}"\n---\n',
+    k = [f'---\ntitle: "KEY · {title} · {S.DATE}"\n---\n',
          '**Open only after pens down.**\n', f'**{paper.KEY_TOP}**\n', f'*{paper.MARK_RULE}*\n']
     k += [x + '\n' for x in S.KEY_FRONT]
     k.append(f'**Marks:** {fmt(total)} · **questions:** {n_q} · **sections:** ' +
@@ -132,7 +134,7 @@ def build(spec_path):
         k.append(paper.key_md(v, q['n'], q['rows']))
         k.append(f"**Where marks are lost.** {K['loss']}\n")
         if K.get('slips'):
-            k.append(f"**Her known slips, here.** {K['slips']}\n")
+            k.append(f"**{getattr(S, 'SLIPS_LABEL', 'Her known slips, here.')}** {K['slips']}\n")
         k.append('\n---\n')
     k += [x + '\n' for x in S.KEY_END]
     key = os.path.join(ROOT, outdir, name + ' KEY.md')
@@ -142,7 +144,7 @@ def build(spec_path):
     kpdf, kmiss = render(key)
     if miss or kmiss:
         raise SystemExit(f'missing glyphs: {miss + kmiss}')
-    fails = mi_gate.gate(os.path.join(outdir, name), sub, 'chapter', S.TOTAL, S.MINUTES, rate=rate, v=v)
+    fails = mi_gate.gate(os.path.join(outdir, name), sub, getattr(S, 'KIND', 'chapter'), S.TOTAL, S.MINUTES, rate=rate, v=v)
     print(f'BUILT {name}: {n_q} questions, {len(plan)} KEY rows, {fmt(total)} marks, sections ' +
           ', '.join(f'{x}={fmt(sec_marks[x])}' for x in letters) + f'; gate {"PASS" if not fails else "FAIL " + str(fails)}')
     return fails

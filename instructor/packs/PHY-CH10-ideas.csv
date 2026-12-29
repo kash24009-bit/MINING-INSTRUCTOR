@@ -1,0 +1,11 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,10.2,Huygens Principle,Wavefronts and Huygens' principle,FAM-10-01 Wavefronts and Huygens' principle,T-10-01 T-10-02,PH-10-001 PH-10-011 PH-10-012 PH-10-013 PH-10-014 PH-10-015 PH-10-045 PH-10-046,52
+2,10.3,Refraction and Reflection of Plane Waves using Huygens Principle,Light entering another medium,FAM-10-05 Light entering another medium,T-10-02,PH-10-018 PH-10-019,8
+3,10.3,Refraction and Reflection of Plane Waves using Huygens Principle,Wavefronts at lenses and mirrors,FAM-10-04 Wavefronts at lenses and mirrors,T-10-02,PH-10-016 PH-10-017,7
+4,10.4,Coherent and Incoherent Addition of Waves,Interference,FAM-10-02 Interference,T-10-03 T-10-04 T-10-05,PH-10-003 PH-10-010 PH-10-020 PH-10-021 PH-10-025 PH-10-026 PH-10-027,38
+5,10.4,Coherent and Incoherent Addition of Waves,Intensity of interfering waves,FAM-10-06 Intensity of interfering waves,T-10-03,PH-10-006 PH-10-022 PH-10-023 PH-10-024,35
+6,10.5,Interference of Light Waves and Young's Experiment,Fringe width and positions in Young's experiment,FAM-10-07 Fringe width and positions in Young's experiment,T-10-03 T-10-04,PH-10-004 PH-10-005 PH-10-028 PH-10-029 PH-10-030 PH-10-031 PH-10-032 PH-10-033,106
+7,10.6,Diffraction,Diffraction,FAM-10-03 Diffraction,T-10-05,PH-10-007 PH-10-008 PH-10-009 PH-10-036 PH-10-038 PH-10-039,45
+8,10.6,Diffraction,Positions and widths in single-slit diffraction,FAM-10-09 Positions and widths in single-slit diffraction,T-10-05,PH-10-037 PH-10-042 PH-10-043 PH-10-044,22
+9,10.6,Diffraction,Conditions for noticeable diffraction,FAM-10-08 Conditions for noticeable diffraction,T-10-05,PH-10-034 PH-10-035,11
+10,10.6,Diffraction,Double-slit fringes within the diffraction envelope,FAM-10-10 Double-slit fringes within the diffraction envelope,T-10-05,PH-10-040 PH-10-041,4

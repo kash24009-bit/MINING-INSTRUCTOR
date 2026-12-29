@@ -1,7 +1,7 @@
 # Vault marks check (instructor audit, 15 Dec 2026): per question (OR counted once per side), PRINTED scheme-line marks against the printed question marks.
 # Usage: python3 instructor/tools/vault_marks_check.py <MAT|CHE>
-import sys, re, collections
-sys.path.insert(0, '/home/user/mining-instructor/tools')
+import sys, os, re, collections
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools'))
 from mi import load_table
 def fnum(x):
     try: return float(x)

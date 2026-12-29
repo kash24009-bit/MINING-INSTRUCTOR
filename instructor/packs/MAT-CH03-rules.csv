@@ -1,0 +1,29 @@
+topic_id,keywords,idea
+*,code:MA-03-018,Elements a_ij of a matrix: build the matrix (or its transpose) from a rule
+*,code:MA-03-013|MA-03-014,"Types of matrices: row, column, square, diagonal, scalar, identity, zero"
+*,code:MA-03-016|MA-03-040|MA-03-041,Count the matrices or the orders possible with given elements
+*,code:MA-03-002|MA-03-017 \b\w \[\[|\]\] [+-] ,"Add matrices and multiply by a scalar, then solve for the unknown"
+*,code:MA-03-023,"Add matrices and multiply by a scalar, then solve for the unknown"
+*,code:MA-03-002|MA-03-017,Equality of matrices: equate corresponding elements to find unknowns
+*,code:MA-03-009|MA-03-022,"When a product AB is defined, and its order"
+*,code:MA-03-021 [A-Z]'|transpose,"Transpose and its properties: (A + B)′ = A′ + B′, (AB)′ = B′A′"
+*,code:MA-03-019|MA-03-021|MA-03-046,Find a product of matrices or one of its elements
+*,code:MA-03-008|MA-03-020|MA-03-025,Find an unknown element from a product or a square of matrices
+*,code:MA-03-006|MA-03-043,Find an unknown matrix X from AX = B or XA = B
+*,code:MA-03-033|MA-03-034,AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero
+*,code:MA-03-004|MA-03-026|MA-03-045,"Powers and polynomials of a square matrix: A², A³ − 6A² + 7A + 2I = O"
+*,code:MA-03-024|MA-03-042,"Find k, or a and b, so that A² = kA or A² + aA + bI = O"
+*,code:MA-03-027,Simplify with a given relation such as A² = A
+*,code:MA-03-007|MA-03-011,"Real-life situations: write the matrices, multiply for the totals"
+*,code:MA-03-030|MA-03-032,"Transpose and its properties: (A + B)′ = A′ + B′, (AB)′ = B′A′"
+*,code:MA-03-031,Find the angle from A + A′ = I
+*,code:MA-03-010|MA-03-029,"Symmetric and skew symmetric matrices: definition, unknown elements"
+*,code:MA-03-028|MA-03-044,"Which expressions are symmetric or skew symmetric: A + A′, AB − BA, BAB′"
+*,code:MA-03-003|MA-03-047,Write a matrix as the sum of a symmetric and a skew symmetric matrix
+*,code:MA-03-035|MA-03-038|MA-03-039,Invertible matrices: A⁻¹ from AB = I or from A² − 3A + I = O
+*,code:MA-03-036|MA-03-037,"Properties of the inverse: (kA)⁻¹ = (1/k)A⁻¹, inverse of a diagonal matrix"
+T-03-01,.,"Types of matrices: row, column, square, diagonal, scalar, identity, zero"
+T-03-03,.,"Symmetric and skew symmetric matrices: definition, unknown elements"
+T-03-02,.,Other questions on operations on matrices
+T-03-04,.,AB need not equal BA: expand (A + B)²; AB = O with A and B non-zero
+T-03-05,.,Invertible matrices: A⁻¹ from AB = I or from A² − 3A + I = O

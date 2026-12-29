@@ -1,0 +1,20 @@
+topic_id,keywords,idea
+*,code:MA-02-014,"Domain and principal value branch of each inverse function, and its other branches"
+*,code:MA-02-0(?:03|05|15) principle \(sic\)|function cos\^-1 x is|principal branch of|Principal Value Branch is not|Domain of y = cos|have their inverses|null set,"Domain and principal value branch of each inverse function, and its other branches"
+*,code:MA-02-013,Domain of a composite inverse function such as sin⁻¹(x² − 4)
+*,code:MA-02-0(?:03|05) domain,Domain of a composite inverse function such as sin⁻¹(x² − 4)
+*,code:MA-02-0(?:03|05|15),Range of an expression such as 2 sin⁻¹ x + 3π/2
+*,code:MA-02-001 \[2 cos|\[k tan|\[2 sin|: tan\(sin|: sin\(tan|: cos\[sin|sin \[cot,"Work from the inside out, as in tan⁻¹[2 cos(2 sin⁻¹ ½)]"
+*,code:MA-02-006 sin \[pi/3|cos \(pi/6|2 cos\(\(1/2\),"Work from the inside out, as in tan⁻¹[2 cos(2 sin⁻¹ ½)]"
+*,code:MA-02-0(?:01|06|17),Principal value: add the standard values
+*,code:MA-02-004,Draw the graph of an inverse function on its principal branch
+*,code:MA-02-007|MA-02-016,Recognise an inverse function from its graph
+*,code:MA-02-002|MA-02-008|MA-02-018,sin⁻¹(sin x) and its kind: bring the angle back into the principal branch
+*,code:MA-02-009|MA-02-012,"Write in the simplest form, or prove an identity"
+*,code:MA-02-010|MA-02-011,"Trigonometric value of a non-standard inverse, as in sec²(tan⁻¹ ½)"
+T-02-02,draw|sketch,Draw the graph of an inverse function on its principal branch
+T-02-02,.,Recognise an inverse function from its graph
+T-02-01,domain,Domain of a composite inverse function such as sin⁻¹(x² − 4)
+T-02-01,range,Range of an expression such as 2 sin⁻¹ x + 3π/2
+T-02-01,simpl|prove,"Write in the simplest form, or prove an identity"
+T-02-01,.,Principal value: add the standard values

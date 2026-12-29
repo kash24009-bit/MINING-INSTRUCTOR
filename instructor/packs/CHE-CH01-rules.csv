@@ -1,0 +1,44 @@
+topic_id,keywords,idea
+*,"uid:2025-5651-Q22A-i{1,3}|2025-5671-Q17-d1",Positive deviation from Raoult's law
+*,uid:2025-567[23]-Q17-(?:d1|a),Negative deviation from Raoult's law
+*,code:CH-01-001|CH-01-012|CH-01-013|CH-01-078,"Concentration terms: mole fraction, molarity, molality and ppm"
+*,code:CH-01-079,Solubility of a solid in a liquid
+*,code:CH-01-002|CH-01-015|CH-01-018|CH-01-064,Henry's law and the constant K_H
+*,code:CH-01-019 dynamic equilibrium|compress,Henry's law and the constant K_H
+*,code:CH-01-014|CH-01-016|CH-01-017,Effect of temperature on the solubility of a gas
+*,code:CH-01-003|CH-01-019|CH-01-063,"Applications of Henry's law: soft drinks, scuba divers, high altitudes"
+*,code:CH-01-004|CH-01-020|CH-01-062,Raoult's law for two volatile liquids
+*,code:CH-01-021,Raoult's law as a special case of Henry's law
+*,code:CH-01-038,Why a non-volatile solute lowers the vapour pressure
+*,code:CH-01-022|CH-01-023|CH-01-024,Vapour pressure and boiling point: the pressure cooker
+*,code:CH-01-028 not form an ideal|form an ideal|ideal solution \?|ideal solution is,Ideal solutions and how they differ from non-ideal ones
+*,code:CH-01-029|CH-01-030|CH-01-031|CH-01-032|CH-01-080,Ideal solutions and how they differ from non-ideal ones
+*,code:CH-01-005|CH-01-028 show(s|ing)? (a )?positive deviation,Positive deviation from Raoult's law
+*,code:CH-01-005|CH-01-028 show(s|ing)? (a )?negative deviation,Negative deviation from Raoult's law
+*,code:CH-01-005|CH-01-028 replaced by chloroform,Negative deviation from Raoult's law
+*,code:CH-01-005|CH-01-028 (ethanol|ethyl alcohol)\W+(and|or|\+)\W+acetone|acetone\W+(and|or|\+)\W+(ethanol|ethyl alcohol)|disulphide|CS2|volume .*(increases|more than),Positive deviation from Raoult's law
+*,code:CH-01-005|CH-01-028|CH-01-065 chloroform|CHCl3|phenol|nitric|HNO3|decreases|less than,Negative deviation from Raoult's law
+*,code:CH-01-025|CH-01-026|CH-01-027|CH-01-058|CH-01-059,Azeotropes: minimum boiling and maximum boiling
+*,code:CH-01-041|CH-01-042|CH-01-070,Colligative properties and their expressions
+*,code:CH-01-045|CH-01-046|CH-01-047|CH-01-071,Relative lowering of vapour pressure
+*,code:CH-01-037|CH-01-043|CH-01-066 boiling,Elevation of boiling point
+*,code:CH-01-035|CH-01-069|CH-01-082,Elevation of boiling point
+*,code:CH-01-007|CH-01-010 boil,Elevation of boiling point
+*,code:CH-01-036|CH-01-040|CH-01-044|CH-01-067|CH-01-068|CH-01-084,Depression of freezing point
+*,code:CH-01-007|CH-01-010|CH-01-043|CH-01-066 freez,Depression of freezing point
+*,code:CH-01-033|CH-01-034,"Osmosis in cells, raisins and fruit"
+*,"code:CH-01-008 \(i = |\bi = |dissociat|ionis|ioniz|CaCl2|K2SO4|NaCl|KCl|MgCl2",Colligative properties of electrolytes: numericals with the van't Hoff factor
+*,code:CH-01-008|CH-01-037|CH-01-039|CH-01-072|CH-01-073|CH-01-081|CH-01-083,Osmotic pressure and isotonic solutions
+*,code:CH-01-048|CH-01-049|CH-01-074,Osmotic pressure for the molar mass of proteins and polymers
+*,code:CH-01-060|CH-01-061,Reverse osmosis and water purification
+*,code:CH-01-056|CH-01-057|CH-01-077|CH-01-085,The van't Hoff factor for complete dissociation or association
+*,code:CH-01-053|CH-01-054,Comparing colligative properties by the number of particles
+*,code:CH-01-050|CH-01-051|CH-01-052|CH-01-055,Colligative properties of electrolytes: numericals with the van't Hoff factor
+*,code:CH-01-011|CH-01-075,Degree of dissociation or association from the van't Hoff factor
+T-01-02,.,"Concentration terms: mole fraction, molarity, molality and ppm"
+T-01-03,.,Henry's law and the constant K_H
+T-01-04,.,Raoult's law for two volatile liquids
+T-01-05,.,Ideal solutions and how they differ from non-ideal ones
+T-01-06,.,Colligative properties and their expressions
+T-01-07,.,Colligative properties and their expressions
+T-01-08,.,The van't Hoff factor for complete dissociation or association

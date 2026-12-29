@@ -55,7 +55,7 @@ def label(r):
         y = int(r['year'])
         return f"SQP {y - 1}-{str(y)[2:]} · {q}"
     if r['exam'] == 'COMPT':
-        return f"Compartment {r['year']} · {r['paper_code']} · {q}"
+        return f"Compartment {r['year']} · {r['paper_code']} · {q}" + (' (VI paper)' if k == 'VI' else '')
     if r['exam'] == 'T2':
         return f"Board {r['year']} (Term 2) · {r['paper_code']} · {q}"
     return f"Board {r['year']} · {r['paper_code']} · {q}" + (' (VI paper)' if k == 'VI' else '')
@@ -84,15 +84,48 @@ class Vault:
             if c['code'] in self.reg:
                 self.code[c['instance_id']] = c['code']
         self.nparts = collections.Counter((r['paper_id'], r['q_no'], r['side']) for r in self.I)
+        self.twin = self._twins()
         self.copies = collections.defaultdict(list)
         for r in self.I:
             self.copies[self.family(r)].append(r)
 
+    @staticmethod
+    def _same(t):
+        """Printed words with case, spaces and punctuation dropped and every maths sign kept: a < b and a > b stay two questions."""
+        return re.sub(r'[^a-z0-9<>+\-*/=^|\u0080-\uffff]+', '', (t or '').lower())
+
+    def _twins(self):
+        """Rows the miner kept as origins although another set of the same series prints the same question word for word (L-43).
+        Both whole questions (every part of that side, the options and any figure record) must read the same; the later row then
+        points to the first one, so the question is counted once."""
+        qs = collections.defaultdict(list)
+        for r in self.I:
+            if not is_vi(r) and r['exam'] != 'SQP':
+                qs[(r['paper_id'], r['q_no'], r['side'])].append(r)
+        first, twin = {}, {}
+        for k in sorted(qs):
+            rs = sorted(qs[k], key=lambda r: r['part'])
+            sig = tuple((r['part'], self._same(r['stem']), tuple(sorted(self._same(o) for o in re.split(r'\s*\|\s*(?=[A-Da-d]\))', r['options'] or ''))),
+                         tuple(sorted(self._same(f.get('description')) for f in self.figs.get(r['instance_id'], [])))) for r in rs)
+            if any(r['has_figure'] == 'y' and not self.figs.get(r['instance_id']) for r in rs) or sum(len(s[1]) for s in sig) < 18:
+                continue
+            key = (rs[0]['year'], rs[0]['exam'], series(rs[0]['paper_code']), sig)
+            if key not in first:
+                first[key] = rs
+                continue
+            for r, o in zip(rs, first[key]):
+                if r['rel'] not in ('shuffle', 'variant'):
+                    twin[r['instance_id']] = o['instance_id']
+        return twin
+
     def family(self, r):
         seen = set()
-        while r.get('rel') in ('shuffle', 'variant') and r.get('rel_to') in self.by and r['instance_id'] not in seen:
+        while r['instance_id'] not in seen:
             seen.add(r['instance_id'])
-            r = self.by[r['rel_to']]
+            if r.get('rel') in ('shuffle', 'variant') and r.get('rel_to') in self.by:
+                r = self.by[r['rel_to']]
+            elif r['instance_id'] in self.twin:
+                r = self.by[self.twin[r['instance_id']]]
         return r['instance_id']
 
     def scheme(self, r):

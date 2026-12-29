@@ -1,6 +1,6 @@
 """status.py - writes the computed inventory part of instructor/STATUS.md (INSTRUCTOR.md §4 step 2).
 Usage: python3 instructor/tools/status.py   (rewrites the block between the INVENTORY markers; keeps everything else)"""
-import collections, os, re, sys
+import collections, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from milib import Vault, kind, series, NAMES, ROOT, fmt  # noqa: E402
 
@@ -45,7 +45,9 @@ def inventory():
                 bits.append(f"{word}: {len(ser)} series, {len(ps)} papers ({', '.join(sorted(k[3] for k in ps))}); scheme lines on {nsch} of {len(ps)}")
             out.append(f"- **{y}:** " + '; '.join(bits))
         nb = v.board_years()
-        out.append(f"- Board years held (main or compartment): {len(nb)} ({', '.join(nb)}). Years closed by the pattern phase: none.")
+        sp = os.path.join(ROOT, 'work', 'vaults', sub, 'STATE.json')
+        yc = sorted(y for y in set(json.load(open(sp)).get('years_closed', [])) if y in nb) if os.path.exists(sp) else []   # the miner's own state (L-43)
+        out.append(f"- Board years held (main or compartment): {len(nb)} ({', '.join(nb)}). Years closed by the miner's year-end check: {', '.join(yc) or 'none'}.")
         unk = collections.Counter()
         for r in v.I:
             for c in ('topic_id', 'q_type', 'section', 'chapter'):

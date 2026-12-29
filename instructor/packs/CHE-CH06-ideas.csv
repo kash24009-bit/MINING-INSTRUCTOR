@@ -1,0 +1,31 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,6.1,Classification,"Classes of halides: alkyl, allylic, benzylic, vinylic and aryl","Classes of halides: alkyl, allylic, benzylic, vinylic and aryl",T-06-01 T-06-02,CH-06-016 CH-06-017,8
+2,6.2,Nomenclature,IUPAC names and structures of halogen compounds,IUPAC names and structures of halogen compounds,T-06-01,CH-06-001 CH-06-015,11
+3,6.3,Nature of C-X Bond,"The C–X bond: length, polarity and dipole moment","The C–X bond: length, polarity and dipole moment",T-06-02,CH-06-068,3
+4,6.4.1,From Alcohols,"Haloalkanes from alcohols: the reagents, and why thionyl chloride is preferred","Haloalkanes from alcohols: the reagents, and why thionyl chloride is preferred",T-06-03,CH-06-002 CH-06-021 CH-06-022 CH-06-023 CH-06-069 CH-06-071 CH-06-080 CH-06-081,11
+5,6.4.2,From Hydrocarbons,Free radical halogenation: allylic and benzylic bromination,Free radical halogenation: allylic and benzylic bromination,T-06-03,CH-06-018 CH-06-070 CH-06-083,15
+6,6.4.2,From Hydrocarbons,Adding HX to alkenes: Markovnikov's rule and the peroxide effect,Adding HX to alkenes: Markovnikov's rule and the peroxide effect,T-06-03,CH-06-019 CH-06-020,7
+7,6.4.3,Halogen Exchange,Halogen exchange: Finkelstein and Swarts reactions,Halogen exchange: Finkelstein and Swarts reactions,T-06-03 T-06-05,CH-06-012 CH-06-024,13
+8,6.5,Preparation of Haloarenes,Preparation of haloarenes,Preparation of haloarenes,T-06-03,CH-06-082,1
+9,6.6,Physical Properties,Boiling points of haloalkanes,Boiling points of haloalkanes,T-06-04,CH-06-003 CH-06-027 CH-06-028 CH-06-029 CH-06-072,14
+10,6.6,Physical Properties,Melting points of the dichlorobenzenes: why the para isomer melts highest,Melting points of the dichlorobenzenes: why the para isomer melts highest,T-06-04,CH-06-030 CH-06-084 CH-06-085,6
+11,6.6,Physical Properties,Solubility of haloalkanes in water,Solubility of haloalkanes in water,T-06-04,CH-06-031,3
+12,6.7.1,Reactions of Haloalkanes,Substitution products of haloalkanes with nucleophiles,Substitution products of haloalkanes with nucleophiles,T-06-05,CH-06-007 CH-06-039 CH-06-076,9
+13,6.7.1,Reactions of Haloalkanes,"Ambident nucleophiles: KCN and AgCN, KNO₂ and AgNO₂","Ambident nucleophiles: KCN and AgCN, KNO₂ and AgNO₂",T-06-05,CH-06-007 CH-06-042 CH-06-043 CH-06-044 CH-06-045,14
+14,6.7.1,Reactions of Haloalkanes,"SN1 and SN2 compared: rate law, steps and stereochemistry","SN1 and SN2 compared: rate law, steps and stereochemistry",T-06-05 T-06-06,CH-06-036 CH-06-037 CH-06-038,6
+15,6.7.1,Reactions of Haloalkanes,Which halide is faster by SN2: steric hindrance,Which halide is faster by SN2: steric hindrance,T-06-05,CH-06-006 CH-06-033 CH-06-035 CH-06-078,13
+16,6.7.1,Reactions of Haloalkanes,Which halide is faster by SN1: stability of the carbocation,Which halide is faster by SN1: stability of the carbocation,T-06-05,CH-06-006 CH-06-032 CH-06-035 CH-06-078,28
+17,6.7.1,Reactions of Haloalkanes,"The leaving group: iodide, bromide and chloride compared","The leaving group: iodide, bromide and chloride compared",T-06-05,CH-06-034 CH-06-086,8
+18,6.7.1,Reactions of Haloalkanes,"Chiral carbon, chiral molecules and optical activity","Chiral carbon, chiral molecules and optical activity",T-06-06,CH-06-051 CH-06-063 CH-06-064 CH-06-079 CH-06-090,10
+19,6.7.1,Reactions of Haloalkanes,Enantiomers and racemic mixtures,Enantiomers and racemic mixtures,T-06-06,CH-06-052 CH-06-062 CH-06-066,14
+20,6.7.1,Reactions of Haloalkanes,"Inversion in SN2, racemisation in SN1","Inversion in SN2, racemisation in SN1",T-06-05 T-06-06,CH-06-004 CH-06-005 CH-06-037 CH-06-065 CH-06-073,17
+21,6.7.1,Reactions of Haloalkanes,Elimination with alcoholic KOH: Saytzeff's rule,Elimination with alcoholic KOH: Saytzeff's rule,T-06-05,CH-06-008 CH-06-039 CH-06-040 CH-06-041 CH-06-088,20
+22,6.7.1,Reactions of Haloalkanes,Grignard reagents: how they are made and why they must stay dry,Grignard reagents: how they are made and why they must stay dry,T-06-05 T-06-07,CH-06-046 CH-06-047 CH-06-048,7
+23,6.7.1,Reactions of Haloalkanes,Wurtz reaction,Wurtz reaction,T-06-05,CH-06-025 CH-06-026,5
+24,6.7.1,Reactions of Haloalkanes,"Several steps: sequences, conversions and structures from clues","Several steps: sequences, conversions and structures from clues",T-06-03 T-06-05,CH-06-014 CH-06-048 CH-06-049 CH-06-050,12
+25,6.7.2,Reactions of Haloarenes,Why haloarenes resist nucleophilic substitution,Why haloarenes resist nucleophilic substitution,T-06-05 T-06-07,CH-06-010 CH-06-053 CH-06-054,16
+26,6.7.2,Reactions of Haloarenes,Nitro groups make haloarenes react with nucleophiles: where they work and why,Nitro groups make haloarenes react with nucleophiles: where they work and why,T-06-07,CH-06-055 CH-06-056 CH-06-057 CH-06-058,21
+27,6.7.2,Reactions of Haloarenes,"Electrophilic substitution of haloarenes: ortho and para products, and why","Electrophilic substitution of haloarenes: ortho and para products, and why",T-06-07,CH-06-011 CH-06-059,10
+28,6.7.2,Reactions of Haloarenes,Fittig and Wurtz-Fittig reactions,Fittig and Wurtz-Fittig reactions,T-06-07,CH-06-025 CH-06-026,9
+29,6.8.2,Trichloromethane (Chloroform),"Chloroform: oxidation to phosgene, and how it is stored","Chloroform: oxidation to phosgene, and how it is stored",T-06-08,CH-06-013 CH-06-060 CH-06-089,11
+30,6.8.3,"Triiodomethane, Tetrachloromethane, Freons and DDT (6.8.3 to 6.8.6)","Other polyhalogen compounds: iodoform, carbon tetrachloride, freons, DDT","Other polyhalogen compounds: iodoform, carbon tetrachloride, freons, DDT",T-06-08,CH-06-061,2
