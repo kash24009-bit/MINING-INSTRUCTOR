@@ -4,7 +4,7 @@
 
 ## Where her papers go
 **Papers go to: GitHub links (the default, MI-05 §2).** Every paper, KEY and Pack is saved in this repository and each reply gives a direct link she can open on her tablet (the GitHub viewer's Download button gives the PDF). `papers/LATEST.md` always lists the newest day. Her word of 11 Dec 2026: GitHub links for now; her teachers may change it later, and the new place will be written here.
-Branch she reads from: the newest session's branch (15 Dec 2026: `claude/pe-048-pack`); boot carries everything forward to the next one.
+Branch she reads from: the newest session's branch (29 Dec 2026: `claude/practical-archimedes-e40ac2`); boot carries everything forward to the next one.
 
 ## What the vaults hold (computed)
 <!-- INVENTORY START (computed by instructor/tools/status.py) -->
@@ -47,6 +47,7 @@ Vault read: `CHE-VAULT-B07-20261228-1407-25952r.json` on branch `claude/project-
 
 ## WHERE IT STANDS (Sat 26 Dec 2026, after the lanes were closed)
 - **Packs and Banks:** all 37 chapters of Physics, Chemistry and Maths, ten PE units, 19 English chapters with reading and writing. In `packs/`. English built again on 29 December: its Banks hold 2023, its Packs still count 2024 to 2026 (`instructor/orders/2026-12-28 PACKS, 2022 is in.md`). What is said further down about "six built on 11 Dec" is history.
+- **Checked again 29 Dec 2026, at her order:** Physics 3 and 4, Maths 9 and 10, Chemistry 1, 2 and 10, against the newest vaults (B13, B07, B07). Same as a fresh build but for the date, gate 11 of 11 on all seven, and every question of the vault is in the Bank or has its reason. No 2022 board question exists for Physics 3 and 4 or Chemistry 1 and 10 (Term 2 left them out).
 - **Open:** four jobs, `instructor/orders/2026-12-26 ONE DESK, what is left.md`. No prediction paper of Physics, Chemistry or Maths is cleared yet.
 - **Sessions:** one at a time, no wake-ups (MI-00 D19).
 
