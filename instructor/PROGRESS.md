@@ -84,7 +84,7 @@
 
 ## Sat 26 Dec 2026 · ONE DESK (MI-00 D19; `instructor/orders/2026-12-26 ONE DESK, what is left.md`). One session, one job at a time, no wake-ups
 - [x] DESK 1 · read the Packs as her Professor would, in the order her classes reach them: Physics 14, 8, 11, 5, 6, 12, 13, 7 · Chemistry 5, 4, 1, 3, 2 · Maths 12, 1, 9, 10, 11, 2 · then the rest (30 Dec 2026: all 37 read; one line a chapter below; words held against the vault by `fresh_check.py`, numbers by `recount.py`, none differs)
-- [ ] DESK 2 · the nine prediction papers of Physics, Chemistry and Maths: print again, fresh check, cleared (replaces D17 · 5 session one)
+- [ ] DESK 2 · the nine prediction papers of Physics, Chemistry and Maths: print again, fresh check, cleared (replaces D17 · 5 session one) **State 30 Dec, 1:20 pm:** Physics read three times (every number, sign and mark right), 39 places mended and printed again; next: (1) one fresh reader for the mended places and for the typeset questions against the board's own print (list in `instructor/predictions/2027/checks/`), (2) one for Chemistry, (3) one for Maths; then "cleared".
 - [ ] DESK 3 · the thirty mocks: the look of somebody who did not build them, number 1 of each subject first (needed 13, 15 and 17 January)
 - [ ] DESK 4 · English prediction papers A and B and mocks 1 to 3: the fresh check (replaces D17 · 5 session two)
 

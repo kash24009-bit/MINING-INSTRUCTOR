@@ -191,19 +191,19 @@
    "type": "MCQ",
    "choice": false,
    "inside": false,
-   "paper_id": "2025-5553",
-   "q_no": 1,
+   "paper_id": "2026-5513",
+   "q_no": 7,
    "sides": {
     "": [
-     "2025-5553-Q01"
+     "2026-5513-Q07"
     ]
    },
-   "label": "Board 2025 · 55/5/3 · Q1",
+   "label": "Board 2026 · 55/1/3 · Q7",
    "from": "reserve",
    "quoted": false,
    "repeats": 0.0,
    "topics": {
-    "T-09-02": 1.0
+    "T-09-04": 1.0
    },
    "chapter": "09",
    "chapters": {
@@ -214,7 +214,7 @@
     "MEDIUM": 1.0
    },
    "codes": [
-    "PH-09-040"
+    "PH-09-057"
    ],
    "crop": false,
    "crop_ok": "",
@@ -1316,5 +1316,8 @@
    "crop_ok": "y",
    "scheme": "own"
   }
+ ],
+ "mended": [
+  6
  ]
 }

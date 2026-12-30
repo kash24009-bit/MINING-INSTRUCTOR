@@ -331,6 +331,8 @@ class Conv:
         v = self.tok(i + 1).v; p = self.tok(i - 1)
         if not (len(v) == 1 and v.isalpha() or ROMAN.match(v) or v.isdigit() and len(v) == 1):
             return False
+        if self.sub == 'PHY' and self.tok(i).sp and len(v) == 1 and v.isupper() and p.v in QUANTITY and (self.tok(j + 1).k == 'end' or self.tok(j + 1).v in ('and', 'or', 'is', 'in', 'of', 'to', 'for', 'with', ',', '.', ';', '=')):
+            return False                                      # angle of prism (A) and angle of minimum deviation (delta_m): a symbol
         if self.tok(i).sp and (p.k == 'poss' or p.v == '/' and p.sp and self.tok(j + 1).sp and self.tok(j + 1).k == 'id' and self.word(j + 1)):
             return True                                       # the paper's (a); (a) flux leakage / (b) resistance
         if i and not self.tok(i).sp:
@@ -1179,6 +1181,7 @@ def slashed(x):
     return x if not m or not m.group(2) else '%s%s/%s' % (m.group(1).strip(), m.group(2).replace('\\,', '').strip(), m.group(3).strip())
 
 
+QUANTITY = set('prism radius current voltage resistance area length emf charge mass force field energy capacitance inductance impedance reactance power temperature flux torque moment work momentum'.split())
 CALL = re.compile(r"(?<![A-Za-z\\{])([PfgFh](?:\^\{[-\w]+\}|')*)\s*\\left(?=[(\[])")                      # f(pi/3): no gap between a function and its bracket
 
 

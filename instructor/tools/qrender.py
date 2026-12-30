@@ -601,7 +601,7 @@ def unprinted(v, rows, said=None):
     for p in P:
         m = re.match(r'TRANSFERRED:SA-(.+)-\d+$', p); u = m and m.group(1)
         if u in v.by:
-            l = re.sub(r'\([^)]*\)$', '', label(dict(v.by[u], side='', part='')))
+            l = re.sub(r'\([^)]*\)$', '', label(dict(v.by[u], side='', part=''))).strip()
             src += [l] if l not in src else []
     a = 'The board has published no marking scheme for this question.'
     if src:
@@ -643,7 +643,7 @@ def lent(v, r, pics):
     if u not in v.by:
         return [], ''
     from milib import label
-    return [p for p in pics.get(u, []) if p.get('ok')], re.sub(r'\([^)]*\)$', '', label(dict(v.by[u], side='', part='')))
+    return [p for p in pics.get(u, []) if p.get('ok')], re.sub(r'\([^)]*\)$', '', label(dict(v.by[u], side='', part=''))).strip()
 
 
 def drawings(v, r, pics, st):
