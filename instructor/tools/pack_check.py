@@ -35,9 +35,9 @@ for n, l in enumerate(pack, 1):
     h = re.match(r'^### \d+\. (.+)$', l)
     if h:
         idea = h.group(1)
-    w = re.match(r'1\. \*\*Weight:\*\* asked (\d+) times? in (\d+) of (\d+) mined years \((.*?)\), in (\d+) of (\d+) papers, ([\d.]+) marks? in all(?:; VI papers only: (\d+))?(?:; sample papers: (\d+))?', l)
+    w = re.match(r'1\. \*\*Weight:\*\* (\d+)× in (\d+) of (\d+) papers, (\d+) of (\d+) years \((.*?)\), ([\d.]+) marks?(?:; VI papers only (\d+))?(?:; sample papers (\d+))?', l)
     if w:
-        for what, v in (('questions asked in regular board papers', w.group(1)), ('years asked in', f'{w.group(2)}: {w.group(4)}'), ('regular board papers that printed it', w.group(5)),
+        for what, v in (('questions asked in regular board papers', w.group(1)), ('years asked in', f'{w.group(4)}: {w.group(6)}'), ('regular board papers that printed it', w.group(2)),
                         ('marks in all, each question once', w.group(7)), ('questions printed in VI papers only', w.group(8)), ('questions of sample papers only', w.group(9))):
             if v:
                 nums.append((n, f'idea "{idea}"', what, v))

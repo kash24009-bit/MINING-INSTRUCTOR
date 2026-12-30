@@ -1,6 +1,6 @@
 # Maths · Chapter 8 Application of Integrals · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Area of the region between a curve and a line (§8.2)
@@ -385,6 +385,8 @@
 
 - **Board 2026 · 65/2/1 · Q10 [1]: Which of the following expressions will give the area of region bounded by the curve y = x^2 and line y = 16 ? — A) int_0^4 x^2 dx | B) 2 int_0^4 x^2 dx | C) int_0^16 sqrt(y) dy | D) 2 int_0^16 sqrt(y) dy** (also in 2 other sets)
     - (D) **[1]**
+- **Board 2026 · 65/3/1 · Q12 [1]: The area of the shaded region of the circle given below is equal to [figure] — A) int_1^3 sqrt(9 - y^2) dy | B) 2 int_1^3 sqrt(9 - y^2) dy | C) int_0^3 sqrt(9 - x^2) dx | D) 2 int_0^3 sqrt(9 - x^2) dx *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (B) **[1]**
 
 ## Reserved for mocks: don't use
 

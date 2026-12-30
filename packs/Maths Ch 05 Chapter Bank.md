@@ -1,6 +1,6 @@
 # Maths · Chapter 5 Continuity and Differentiability · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Is it continuous at x = a? Left limit = right limit = f(a) (§5.2)
@@ -405,6 +405,10 @@
     - (B) **[1]**
 - **Compartment 2024 · 65/S/2 · Q7 [1]: If x = at^2 and y = 2at, then dy/dx is equal to : — A) 2at | B) 1/t | C) -1/t^2 | D) -1/(2at^3)**
     - (B) **[1]**
+- **Board 2023 · 65/1/3 · Q25 [2]: If x = sqrt(a^(tan^-1 t)), y = sqrt(a^(cot^-1 t)), then show that x dy/dx + y = 0.**
+    - dx/dt = (sqrt(a^(tan^-1 t))/2) (log a)/(1 + t^2) **[1]**
+    - dy/dt = -(sqrt(a^(cot^-1 t))/2) (log a)/(1 + t^2) **[0.5]**
+    - dy/dx = -sqrt(a^(cot^-1 t))/sqrt(a^(tan^-1 t)) = -y/x => x dy/dx + y = 0 *[note: the last line is printed below with no mark of its own]* **[0.5]**
 - **Board 2023 · 65/3/1 · Q25B [2]: (b) If x = a sin 2t, y = a(cos 2t + log tan t), then find dy/dx.** (also in 2 other sets)
     - Or: (b) dx/dt = 2a cos 2t **[0.5]**
     - dy/dt = 2a(-sin 2t + (sec^2 t)/(2 tan t)) = 2a (cos^2 2t)/(sin 2t) **[1]**

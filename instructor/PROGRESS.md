@@ -83,7 +83,46 @@
 
 
 ## Sat 26 Dec 2026 · ONE DESK (MI-00 D19; `instructor/orders/2026-12-26 ONE DESK, what is left.md`). One session, one job at a time, no wake-ups
-- [ ] DESK 1 · read the Packs as her Professor would, in the order her classes reach them: Physics 14, 8, 11, 5, 6, 12, 13, 7 · Chemistry 5, 4, 1, 3, 2 · Maths 12, 1, 9, 10, 11, 2 · then the rest
+- [x] DESK 1 · read the Packs as her Professor would, in the order her classes reach them: Physics 14, 8, 11, 5, 6, 12, 13, 7 · Chemistry 5, 4, 1, 3, 2 · Maths 12, 1, 9, 10, 11, 2 · then the rest (30 Dec 2026: all 37 read; one line a chapter below)
 - [ ] DESK 2 · the nine prediction papers of Physics, Chemistry and Maths: print again, fresh check, cleared (replaces D17 · 5 session one)
 - [ ] DESK 3 · the thirty mocks: the look of somebody who did not build them, number 1 of each subject first (needed 13, 15 and 17 January)
 - [ ] DESK 4 · English prediction papers A and B and mocks 1 to 3: the fresh check (replaces D17 · 5 session two)
+
+### DESK 1, chapter by chapter (30 Dec 2026)
+- [x] DESK 1 · Physics Ch 1 · read; 13 ideas became 15, set by question kind: charge and sharing, Coulomb force, net force, field and field lines, zero field, uniform field, flux, dipole, torque, ring, Gauss's law in five; every written kind of question named
+- [x] DESK 1 · Physics Ch 2 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Physics Ch 3 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Physics Ch 4 · read; four ideas renamed so that a Professor understands them (force on a conductor, axis of a loop, Ampere's law, magnetic moment); every written kind of question named
+- [x] DESK 1 · Physics Ch 5 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Physics Ch 6 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Physics Ch 7 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Physics Ch 8 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Physics Ch 9 · read; mirrors, critical angle, thin lens, lens in another medium, prism (path, numericals) and the reasons behind instruments set apart; one question moved to refraction at a spherical surface; every written kind of question named
+- [x] DESK 1 · Physics Ch 10 · read; 10 ideas became 14: proofs with Huygens' construction, coherent sources, fringe width, what changes the fringes, two wavelengths, the central maximum; every written kind of question named
+- [x] DESK 1 · Physics Ch 11 · read; threshold and work function, why the wave theory fails, and de Broglie numericals set apart; every written kind of question named
+- [x] DESK 1 · Physics Ch 12 · read; one kind moved under Bohr's postulates; every written kind of question named
+- [x] DESK 1 · Physics Ch 13 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Physics Ch 14 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 1 · read; one kind moved to reverse osmosis; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 2 · read; eight kinds moved: equilibrium constant, conductivity graphs, Kohlrausch, cells; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 3 · read; three kinds moved: half-life, zero order; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 4 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 5 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 6 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 7 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 8 · read; all questions set by kind instead of keywords, 22 ideas; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 9 · read; all questions set by kind instead of keywords, 19 ideas; every written kind of question named
+- [x] DESK 1 · Chemistry Ch 10 · read; one kind moved to the structure of proteins; every written kind of question named
+- [x] DESK 1 · Maths Ch 1 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 2 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 3 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 4 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 5 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 6 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 7 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 8 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 9 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 10 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 11 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 12 · read; nothing had to move; every written kind of question named
+- [x] DESK 1 · Maths Ch 13 · read; nothing had to move; every written kind of question named

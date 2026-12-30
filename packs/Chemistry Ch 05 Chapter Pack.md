@@ -37,11 +37,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30, every number by code from the Chemistry vault; based on 5 mined board years (2022–2026), 93 board papers, main and compartment, and the sample papers. Question text and scheme lines are the vault's, word for word, its maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). *[note: …]* is the miner's reading note, not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
+**The counts.** A question counts once, however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted syllabus is left out. Questions kept for mocks count in every number; their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). An idea with points 1, 3, 4 and 8 only is a short entry, one of those that carry the least: all its questions, with their scheme lines, are in the Bank.
+**An idea's points.** 1 weight · 2 the board's words · 3 what the schemes mark, for the kinds that carry the most marks, and, after *Also asked*, the other kinds by name, their answers in the Bank · 4 every form asked (sample papers counted in), simplest first, with a real example · 5 traps and accepted alternatives · 6 mined years without it · 7 the model question; where no scheme lines stand under it, they are in the Bank · 8 the 2027 watch, its evidence on the page Priorities · 10 case passages · 11 the same kind in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). A point that isn't there has nothing to show. An idea with points 1, 3, 4 and 8 only is one of those that carry the least; all its questions, with their scheme lines, are in the Bank.
 
 ## The chapter at a glance
 
@@ -57,11 +57,7 @@
 
 *The 2022 papers were Term 2: half the syllabus, 35 marks in place of 70, so that line can't be set beside the others.*
 
-**In all:** asked 398 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 93 of 93 papers, 424 marks in all (each question counted once). Visually-impaired papers only: 82 more.
-
-**Most-asked question types:** explain or give reason 141, structure 126, MCQ 72, define or state 29, compare 14, assertion-reason 7.
-
-**Most-asked ideas:** Write the IUPAC name (73); Hybridisation, shape and magnetic nature by valence bond theory (44); Electronic configuration in t2g and eg: high spin or low spin (33); Geometrical isomerism: cis and trans, fac and mer (24); Ions in solution: the silver chloride test, the formula and the conductivity (22); Chelate ligands and the chelate effect (20).
+**In all:** asked 398 times in 5 of 5 mined years (2022–2026), in 93 of 93 papers, 424 marks in all (each question counted once). Visually-impaired papers only: 82 more.
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -72,114 +68,130 @@
 
 ### 1. Werner's primary and secondary valencies
 
-1. **Weight:** asked 14 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 23 of 93 papers, 14 marks in all; VI papers only: 3; sample papers: 1.
+1. **Weight:** 14× in 23 of 93 papers, 5 of 5 years (2022–2026), 14 marks; VI papers only 3; sample papers 1.
 2. **The board's words:** "what is the secondary valency of Co in this complex ?" (1), "write (ii) Secondary valency of 'Ni' in the complex." (1).
 3. **Value points:** Find the primary and secondary valency of the metal in a compound: primary valency as the oxidation number (1/2); secondary valency as the coordination number (1/2 to 1).
+    - *Also asked:* State differences between Werner's primary and secondary valencies; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
-    - explain or give reason (5): SQP 2026-27 · Q32A(III)
+    - explain (5): SQP 2026-27 · Q32A(III)
     - MCQ (8): Board 2026 · 56/1/1 · Q7
     - structure (1): all reserved for mocks
     - compare (1): all reserved for mocks
 7. **Model question:** Compartment 2023 · 56/C/2 · Q22 (part 2) [1]: Write IUPAC name of the given complex : [Co(NH3)5Cl]Cl2 What is the secondary valency of Co in this complex ?
     - Six /6 **[1]**
-8. **2027 watch:** LOW (topic 43, this idea 0.3 marks, in 5 of 5 years).
+8. **2027 watch:** LOW.
 11. **Twin lineup:** the model question | Board 2022 (Term 2) · 56/1/1 · Q5B(ii): NiCl2.6H2O; with AgNO3, 2 moles of AgCl precipitated ...
 
 ### 2. Ions in solution: the silver chloride test, the formula and the conductivity
 
-1. **Weight:** asked 22 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 31 of 93 papers, 22 marks in all; VI papers only: 4; sample papers: 1.
+1. **Weight:** 22× in 31 of 93 papers, 5 of 5 years (2022–2026), 22 marks; VI papers only 4; sample papers 1.
 2. **The board's words:** "write the structural formula of the coordination compound." (3), "write the number of ions produced from the complex ... in ..." (2).
 3. **Value points:** Write a complex's structural formula from its silver chloride test: structural formula with as many chloride ions outside the bracket as moles of silver chloride precipitated (1).
+    - *Also asked:* Count the ions a complex gives in solution; Compare conductivities of complexes from the ions they give; 3 kinds of MCQ or assertion-reason.
 4. **Twists:**
     - structure (8): the model question
     - MCQ (7): Board 2023 · 56/3/1 · Q12
-    - assertion-reason (1): Board 2023 · 56/5/3 · Q18
-    - 2 more forms in the Bank: arrange in order (2), explain or give reason (5)
+    - A-R (1): Board 2023 · 56/5/3 · Q18
+    - 2 more forms in the Bank: put in order (2), explain (5)
 7. **Model question:** Board 2026 · 56/5/1 · Q26(a) [1]: (a) A coordination compound CrCl3 . 6H2O is mixed with excess of AgNO3 solution, two moles of AgCl are precipitated per mole of the compound. Write the structural formula of the coordination compound.
     - (a) [Cr(H2O)5Cl] Cl2.H2O **[1]**
-8. **2027 watch:** LOW (topic 43, this idea 0.3 marks, in 5 of 5 years).
+8. **2027 watch:** LOW.
 11. **Twin lineup:** the model question | Board 2026 · 56/5/2 · Q26(a): CrCl3 . 6H2O; excess AgNO3 precipitates one mole of ...
 
 ### 3. Double salt and complex
 
-1. **Weight:** asked 4 times in 2 of 5 mined years (2025, 2026), in 10 of 93 papers, 4 marks in all.
+1. **Weight:** 4× in 10 of 93 papers, 2 of 5 years (2025, 2026), 4 marks.
 3. **Value points:** Distinguish a double salt from a complex: difference: double salt dissociates completely into simple ions, a complex does not (1).
+    - *Also asked:* Define a double salt.
 4. **Forms asked:** compare (3), e.g. Board 2026 · 56/5/3 · Q25(b); define or state (1), e.g. Board 2026 · 56/3/1 · Q20B(ii).
-8. **2027 watch:** LOW (topic 43, this idea under 0.1 marks, in 2 of 5 years).
+8. **2027 watch:** LOW.
 
 
 ## §5.2 Definitions of Some Important Terms Pertaining to Coordination Compounds
 
 ### 4. Ligands and their denticity: unidentate, didentate, polydentate
 
-1. **Weight:** asked 10 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 11 of 93 papers, 10 marks in all.
+1. **Weight:** 10× in 11 of 93 papers, 4 of 5 years (2023–2026), 10 marks.
+2. **The board's words:** "which of the following species cannot act as a ligand ? ..." (1), "define didendate ligand. Give an example." (1).
 3. **Value points:** Define a didentate ligand: definition: a ligand that binds through two donor atoms (1/2); example such as oxalate (1/2).
-4. **Forms asked:** define or state (4), e.g. Board 2026 · 56/2/2 · Q20(a); MCQ (3), e.g. Board 2023 · 56/3/1 · Q13; explain or give reason (1), e.g. Board 2023 · 56/5/1 · Q21(a); assertion-reason (1), all reserved for mocks; structure (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 26 is MEDIUM, this idea 0.1 marks, in 4 of 5 years).
+    - *Also asked:* Define a polydentate ligand; Identify a species that cannot act as a ligand, with reason; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - MCQ (3): Board 2023 · 56/3/1 · Q13
+    - explain (1): Board 2023 · 56/5/1 · Q21(a)
+    - A-R (1): all reserved for mocks
+    - 2 more forms in the Bank: define or state (4), structure (1)
+5. **Traps:** any other correct example accepted (2026 56/2/2) · "cannot act as a Lewis base" accepted for the reason (2023 56/5/1).
+6. **Not asked in:** 2022.
+7. **Model question:** Board 2026 · 56/2/2 · Q20(a) [1]: (a) Define didendate (sic) ligand. Give an example.
+8. **2027 watch:** LOW.
+11. **Twin lineup:** the model question | Board 2026 · 56/5/2 · Q25(b): polydentate ligand
 
 ### 5. Ambidentate ligands
 
-1. **Weight:** asked 9 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 17 of 93 papers, 9 marks in all; VI papers only: 6.
+1. **Weight:** 9× in 17 of 93 papers, 5 of 5 years (2022–2026), 9 marks; VI papers only 6.
 3. **Value points:** Define an ambidentate ligand: definition: a ligand with two different donor atoms, either of which binds the metal (1/2 to 1); example where asked, such as nitrite or thiocyanate (1/2).
+    - *Also asked:* Define or distinguish didentate and ambidentate ligands.
 4. **Forms asked:** define or state (4), e.g. Board 2026 · 56/3/1 · Q20B(i); compare (3), e.g. Board 2022 (Term 2) · 56/2/1 · Q4B(ii); MCQ (2), all reserved for mocks.
-8. **2027 watch:** MEDIUM (topic 26, this idea 0.2 marks, in 5 of 5 years).
+8. **2027 watch:** MEDIUM.
 
 ### 6. Chelate ligands and the chelate effect
 
-1. **Weight:** asked 20 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 35 of 93 papers, 21 marks in all; VI papers only: 9.
+1. **Weight:** 20× in 35 of 93 papers, 5 of 5 years (2022–2026), 21 marks; VI papers only 9.
 2. **The board's words:** "the most stable complex among the following is :" (2), "what is a chelate complex ? Give one example." (1).
 3. **Value points:** Explain the chelate effect and the stability of chelate complexes: meaning: di- or polydentate ligands form more stable complexes with one metal ion (1/2); example (1/2); or the reason: chelate effect or ring structure (1); or the more stable complex named (1/2, or 1 when no reason is asked) and, where asked, that reason (1/2).
+    - *Also asked:* Define a chelate ligand or a chelate complex; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
     - define or state (5): Board 2024 · 56/5/1 · Q29A(c-d1)
     - MCQ (6): Board 2026 · 56/5/1 · Q8
-    - explain or give reason (8): Board 2024 · 56/5/1 · Q29A(c-d2)
-    - assertion-reason (1): Compartment 2026 · 56/7/1 · Q14
-5. **Traps:** one mark covers this pick and the high spin pick together · any other correct example accepted (2023 56/2/1, 2023 56/B).
-7. **Model question:** Board 2023 · 56/2/1 · Q22B(i) [1]: (b) (i) What is a chelate complex ? Give one example. (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 26, this idea 0.4 marks, in 5 of 5 years).
+    - explain (8): Board 2024 · 56/5/1 · Q29A(c-d2)
+    - A-R (1): Compartment 2026 · 56/7/1 · Q14
+5. **Traps:** one mark covers this pick and the high spin pick together.
+7. **Model question:** Board 2023 · 56/2/1 · Q22B(i) [1]: (b) (i) What is a chelate complex ? Give one example.
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Board 2024 · 56/5/1 · Q29A(c-d1); Board 2024 · 56/5/1 · Q29A(c-d2).
 11. **Twin lineup:** Board 2026 · 56/5/1 · Q8: Which of the following ligands forms a chelate complex ... | Compartment 2026 · 56/7/1 · Q14: Assertion (A): Out of [Co(en)3]^3+ and [Co(CN)6]^3-, ...
 
 ### 7. Coordination number and oxidation number of the central atom
 
-1. **Weight:** asked 16 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 24 of 93 papers, 18 marks in all; VI papers only: 1.
+1. **Weight:** 16× in 24 of 93 papers, 4 of 5 years (2023–2026), 18 marks; VI papers only 1.
 2. **The board's words:** "in which of the following does the central atom exhibit an ..." (2), "find the coordination number and oxidation state of ..." (1).
-3. **Value points:** Define coordination number: definition: number of ligand donor atoms to which the metal atom or ion is directly bonded (1).
+3. **Value points:** Find both the oxidation state and coordination number of the metal: coordination number (1); oxidation state (1).
+    - *Also asked:* Define coordination number; Find the coordination number of the central metal; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
     - MCQ (10): Board 2026 · 56/3/1 · Q3
-    - explain or give reason (3): the model question
+    - explain (3): the model question
     - define or state (1): Board 2026 · 56/2/1 · Q20(a)
     - structure (2): Board 2024 · 56/5/1 · Q29B(c)
 6. **Not asked in:** 2022.
-7. **Model question:** Compartment 2026 · 56/7/1 · Q32B(i-II) [1]: (b) (i) (II) What is the coordination number of the central metal ion in the following complexes ? [Fe(C2O4)3]^3- and [Cr(NH3)3 Cl3]
-    - (II) Coordination number of Fe is 6 **[0.5]**
-    - Coordination number of Cr is 6. **[0.5]**
-8. **2027 watch:** MEDIUM (topic 26, this idea 0.2 marks, in 4 of 5 years).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q32B(i-II) [1]: (b) (i) (II) What is the coordination number of the central metal ion in the following complexes ? [Fe(C2O4)3]^3- and ...
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Board 2024 · 56/5/1 · Q29B(c).
 11. **Twin lineup:** the model question | Board 2026 · 56/2/1 · Q20(a): (a) Define coordination number.
 
 ### 8. Homoleptic and heteroleptic complexes
 
-1. **Weight:** asked 7 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 15 of 93 papers, 7 marks in all; VI papers only: 1.
+1. **Weight:** 7× in 15 of 93 papers, 5 of 5 years (2022–2026), 7 marks; VI papers only 1.
 3. **Value points:** Define a homoleptic complex: definition: metal atom or ion bound to only one kind of donor group or ligand (1).
-4. **Forms asked:** define or state (3), e.g. Board 2023 · 56/2/1 · Q22B(ii); explain or give reason (1), all reserved for mocks; assertion-reason (1), all reserved for mocks; MCQ (1), e.g. Board 2026 · 56/2/1 · Q6; compare (1), e.g. Board 2026 · 56/5/1 · Q25(b).
-8. **2027 watch:** LOW (topic 26 is MEDIUM, this idea 0.1 marks, in 5 of 5 years).
+    - *Also asked:* Define a heteroleptic complex; Distinguish homoleptic and heteroleptic complexes; 1 kind of MCQ or assertion-reason.
+4. **Forms asked:** define or state (3), e.g. Board 2023 · 56/2/1 · Q22B(ii); explain (1), all reserved for mocks; A-R (1), all reserved for mocks; MCQ (1), e.g. Board 2026 · 56/2/1 · Q6; compare (1), e.g. Board 2026 · 56/5/1 · Q25(b).
+8. **2027 watch:** LOW.
 
 
 ## §5.3.1 Formulas of Mononuclear Coordination Entities
 
 ### 9. Write the formula from the name
 
-1. **Weight:** asked 12 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 22 of 93 papers, 12 marks in all; VI papers only: 4; sample papers: 1.
+1. **Weight:** 12× in 22 of 93 papers, 5 of 5 years (2022–2026), 12 marks; VI papers only 4; sample papers 1.
 2. **The board's words:** "using IUPAC norms write the formulas for the following :" (2), "write the formula of the given complex :" (1).
 3. **Value points:** Write the IUPAC name or formula of a coordination compound: IUPAC name with ligands in alphabetical order, the metal and its oxidation state, and the counter ion; or the formula with the complex in square brackets (1).
+    - *Also asked:* IUPAC name or formula of a complex (MCQ).
 4. **Twists:**
     - structure (11): SQP 2026-27 · Q32B(III)
     - MCQ (2): Board 2023 · 56/2/1 · Q14
 5. **Traps:** 2026 compartment 56/7/1 printed both orders of the two complex ions in the name of [Ag(CN)2][Ag(NH3)2] as accepted.
 7. **Model question:** Compartment 2026 · 56/7/1 · Q32A(i-II) [1]: (a) (i) (II) Write the formula of the given complex : Hexaamminenickel (II) chloride
     - (II) [Ni (NH3)6] Cl2 **[1]**
-8. **2027 watch:** LOW (topic 32 is MEDIUM, this idea 0.1 marks, in 5 of 5 years).
+8. **2027 watch:** LOW.
 11. **Twin lineup:** the model question | Board 2022 (Term 2) · 56/1/1 · Q5A(iii): Dichloridobis (ethane-1,2-diamine) cobalt (III)
 
 
@@ -187,16 +199,17 @@
 
 ### 10. Write the IUPAC name
 
-1. **Weight:** asked 73 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 78 of 93 papers, 75 marks in all; VI papers only: 8.
+1. **Weight:** 73× in 78 of 93 papers, 5 of 5 years (2022–2026), 75 marks; VI papers only 8.
 2. **The board's words:** "write IUPAC names of the following compounds :" (6), "write the IUPAC name of the following complex :" (5).
 3. **Value points:** Write the IUPAC name or formula of a coordination compound: as under idea 9.
+    - *Also asked:* IUPAC name or formula of a complex (MCQ).
 4. **Twists:**
     - structure (69): the model question
     - MCQ (4): Board 2026 · 56/2/1 · Q5
 5. **Traps:** as under idea 9.
 7. **Model question:** Board 2026 · 56/1/1 · Q19A(i) [1]: Write IUPAC names of the following coordination compounds : (i) [Ag(NH3)2] [Ag(CN)2]
     - (i) Diamminesilver(I) dicyanidoargentate(I) **[1]**
-8. **2027 watch:** MEDIUM (topic 32, this idea 0.8 marks, in 5 of 5 years).
+8. **2027 watch:** MEDIUM.
 11. **Twin lineup:** the model question | Board 2026 · 56/3/1 · Q20A(i): [PtCl2(en)2]SO4
 
 
@@ -204,17 +217,18 @@
 
 ### 11. Geometrical isomerism: cis and trans, fac and mer
 
-1. **Weight:** asked 24 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 36 of 93 papers, 24 marks in all; VI papers only: 1.
+1. **Weight:** 24× in 36 of 93 papers, 4 of 5 years (2023–2026), 24 marks; VI papers only 1.
 2. **The board's words:** "how many geometrical isomers are possible in each of the ..." (2), "draw the geometrical isomers of ... Which geometrical ..." (1).
 3. **Value points:** Identify and draw isomers of a coordination compound: type of isomerism or whether the isomer exists (1/2); structure of each isomer asked, cis and trans or the two mirror images (1/2 to 1).
+    - *Also asked:* Name the type of isomerism a complex shows; Draw geometrical isomers and explain which is optically inactive; Count the geometrical isomers of a complex; Explain why tetrahedral complexes show no geometrical isomerism; 1 kind of MCQ or assertion-reason.
 4. **Twists:**
     - structure (17): Board 2026 · 56/4/1 · Q25B(i-I)
     - MCQ (6): Board 2026 · 56/4/2 · Q5
-    - explain or give reason (1): all reserved for mocks
+    - explain (1): all reserved for mocks
 5. **Traps:** a charge written over the isomers still gets full marks (2023 56/2/1).
 6. **Not asked in:** 2022.
-7. **Model question:** Compartment 2026 · 56/7/1 · Q32B(i-III) [1]: (b) (i) (III) Draw a geometrical isomer of the complex [CoCl2(en)2]^+, which is optically active. (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 29, this idea 0.4 marks, in 4 of 5 years).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q32B(i-III) [1]: (b) (i) (III) Draw a geometrical isomer of the complex [CoCl2(en)2]^+, which is optically active.
+8. **2027 watch:** MEDIUM.
 11. **Twin lineup:** the model question | Compartment 2024 · 56/S/1 · Q22(a): [Pt(NH3)2Cl2]
 
 
@@ -222,81 +236,97 @@
 
 ### 12. Optical isomerism
 
-1. **Weight:** asked 10 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 16 of 93 papers, 9.5 marks in all; sample papers: 2.
+1. **Weight:** 10× in 16 of 93 papers, 4 of 5 years (2023–2026), 9.5 marks; sample papers 2.
+2. **The board's words:** "what type of isomerism is shown by" (1), "indicate the type of isomerism exhibited by the following ..." (1).
 3. **Value points:** Name the type of isomerism a complex shows: type of isomerism (1/2 to 1), with one example of an ambidentate ligand where asked.
-4. **Forms asked:** structure (6), e.g. Board 2026 · 56/2/1 · Q20(b); MCQ (2), e.g. Board 2023 · 56/3/2 · Q14; explain or give reason (2), e.g. SQP 2026-27 · Q32A(I); assertion-reason (1), e.g. Board 2023 · 56/5/1 · Q18; compare (1), e.g. SQP 2026-27 · Q32B(IV).
-8. **2027 watch:** MEDIUM (topic 29, this idea 0.2 marks, in 4 of 5 years).
+    - *Also asked:* Explain which complex is optically active from its symmetry; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - structure (6): the model question
+    - MCQ (2): Board 2023 · 56/3/2 · Q14
+    - A-R (1): Board 2023 · 56/5/1 · Q18
+    - 2 more forms in the Bank: explain (2), compare (1)
+6. **Not asked in:** 2022.
+7. **Model question:** Board 2026 · 56/2/1 · Q20(b) [1]: (b) Indicate the type of isomerism exhibited by the following complex : [Co(en)3]Cl3
+    - (b) Optical isomerism. **[1]**
+8. **2027 watch:** MEDIUM.
+11. **Twin lineup:** the model question | Board 2026 · 56/5/2 · Q25(c): [Co(en)3]Cl3
 
 
 ## §5.4.3 Linkage Isomerism
 
 ### 13. Linkage isomerism
 
-1. **Weight:** asked 8 times in 3 of 5 mined years (2023, 2024, 2025), in 18 of 93 papers, 7.5 marks in all; VI papers only: 3.
+1. **Weight:** 8× in 18 of 93 papers, 3 of 5 years (2023–2025), 7.5 marks; VI papers only 3.
 3. **Value points:** Name the type of isomerism a complex shows: type of isomerism (1/2 to 1), with one example of an ambidentate ligand where asked.
+    - *Also asked:* Name the linkage isomer of a complex; 2 kinds of MCQ or assertion-reason.
 4. **Forms asked:** MCQ (4), e.g. Board 2023 · 56/3/3 · Q14; structure (3), e.g. Board 2023 · 56/5/1 · Q21(b); define or state (1), e.g. Board 2023 · 56/4/1 · Q28(d).
-8. **2027 watch:** LOW (topic 29 is MEDIUM, this idea 0.1 marks, in 3 of 5 years).
+8. **2027 watch:** LOW.
 
 
 ## §5.4.4 Coordination Isomerism
 
 ### 14. Coordination isomerism
 
-1. **Weight:** asked 5 times in 3 of 5 mined years (2023, 2024, 2025), in 9 of 93 papers, 5 marks in all.
+1. **Weight:** 5× in 9 of 93 papers, 3 of 5 years (2023–2025), 5 marks.
 3. **Value points:** Name the type of isomerism a complex shows: type of isomerism (1/2 to 1), with one example of an ambidentate ligand where asked.
+    - *Also asked:* Structural isomerism of complexes (MCQ).
 4. **Forms asked:** structure (4), e.g. Compartment 2025 · 56/S/1 · Q22(c); MCQ (1), e.g. Board 2023 · 56/4/2 · Q5.
-8. **2027 watch:** LOW (topic 29 is MEDIUM, this idea under 0.1 marks, in 3 of 5 years).
+8. **2027 watch:** LOW.
 
 
 ## §5.4.5 Ionisation Isomerism
 
 ### 15. Ionisation isomerism
 
-1. **Weight:** asked 7 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 14 of 93 papers, 7 marks in all; VI papers only: 2.
+1. **Weight:** 7× in 14 of 93 papers, 4 of 5 years (2023–2026), 7 marks; VI papers only 2.
 3. **Value points:** Name the type of isomerism a complex shows: type of isomerism (1/2 to 1), with one example of an ambidentate ligand where asked.
-4. **Forms asked:** MCQ (3), e.g. Board 2023 · 56/1/1 · Q8; structure (3), e.g. Compartment 2025 · 56/S/3 · Q25(c); distinguishing test (1), e.g. Board 2026 · 56/1/1 · Q19B(i).
-8. **2027 watch:** LOW (topic 29 is MEDIUM, this idea 0.1 marks, in 4 of 5 years).
+    - *Also asked:* Give a chemical test to tell ionisation isomers apart; 1 kind of MCQ or assertion-reason.
+4. **Forms asked:** MCQ (3), e.g. Board 2023 · 56/1/1 · Q8; structure (3), e.g. Compartment 2025 · 56/S/3 · Q25(c); distinguish (1), e.g. Board 2026 · 56/1/1 · Q19B(i).
+8. **2027 watch:** LOW.
 
 
 ## §5.4.6 Solvate Isomerism
 
 ### 16. Solvate (hydrate) isomerism
 
-1. **Weight:** asked 2 times in 2 of 5 mined years (2023, 2024), in 2 of 93 papers, 2 marks in all; VI papers only: 1.
+1. **Weight:** 2× in 2 of 93 papers, 2 of 5 years (2023, 2024), 2 marks; VI papers only 1.
 3. **Value points:** Structural isomerism of complexes (MCQ): key (1).
+    - *Also asked:* Number of hydrate isomers of a complex (MCQ).
 4. **Forms asked:** MCQ (1), e.g. Board 2023 · 56/4/3 · Q5; structure (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 29 is MEDIUM, this idea under 0.1 marks, in 2 of 5 years).
+8. **2027 watch:** LOW.
 
 
 ## §5.5.1 Valence Bond Theory
 
 ### 17. Hybridisation, shape and magnetic nature by valence bond theory
 
-1. **Weight:** asked 44 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 67 of 93 papers, 58 marks in all; VI papers only: 14; sample papers: 1.
+1. **Weight:** 44× in 67 of 93 papers, 5 of 5 years (2022–2026), 58 marks; VI papers only 14; sample papers 1.
 2. **The board's words:** "write the oxidation state and hybridisation of the central ..." (3), "using valence bond theory, predict the hybridization and ..." (3), "write the hybridisation and magnetic character of the ..." (3), "using valence bond theory, predict :" (2).
 3. **Value points:**
     - State the hybridisation, shape, spin or magnetic nature of a complex: hybridisation (1/2 to 1); shape, orbital type, high or low spin, oxidation state or magnetic behaviour as asked (1/2 to 1 each).
     - Explain hybridisation, shape and magnetic nature using valence bond theory: box diagram of the metal ion with pairing and the hybrid orbitals (1/2 to 1); hybridisation (1/2); shape (1/2); magnetic nature (1/2).
+    - *Also asked:* From the silver chloride test write formula, name, hybridisation and magnetism; Explain inner or outer orbital type or shape from pairing; 1 kind of MCQ or assertion-reason.
 4. **Twists:**
-    - explain or give reason (40): Board 2026 · 56/1/1 · Q30B(c) [1]: Answer the following questions : (c) Write hybridization and magnetic ...
+    - explain (40): Board 2026 · 56/1/1 · Q30B(c) [1]: Answer the following questions : (c) Write hybridization and magnetic ...
     - MCQ (4): SQP 2026-27 · Q2 [1]: Which of the following complex is tetrahedral in shape?
     - structure (1): Board 2026 · 56/4/1 · Q25A [3]: (a) When a coordination compound CoCl3 . 6NH3 is mixed with excess of ...
 5. **Traps:** 2026 compartment 56/7/1 prints the metal of [Ni(CO)4] as Ni^2+ (sic).
 7. **Model question:** Board 2026 · 56/3/1 · Q25A(i) [1]: (a) Answer the following questions about the complexes [NiCl4]^2- and [Ni(CN)4]^2- (i) Write the hybridization involved in each case. [Atomic number : Ni = 28]
     - (a) (i) sp^3, dsp^2 *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
-8. **2027 watch:** HIGH (topic 20, this idea 0.9 marks, in 5 of 5 years).
+8. **2027 watch:** HIGH.
 10. **Case passages on it:** Board 2026 · 56/1/1 · Q30B(c).
 11. **Twin lineup:** Board 2026 · 56/1/1 · Q30B(c): [Fe(CN)6]^3-; Atomic No. Fe = 26 | the model question | Board 2026 · 56/5/1 · Q26(b): [Fe(H2O)6]^3+; atomic number of Fe = 26
 
 ### 18. Inner and outer orbital complexes; low spin and high spin
 
-1. **Weight:** asked 12 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 30 of 93 papers, 15 marks in all; sample papers: 1.
+1. **Weight:** 12× in 30 of 93 papers, 5 of 5 years (2022–2026), 15 marks; sample papers 1.
 2. **The board's words:** "explain [Fe(CN)6]^3- is an inner orbital complex whereas ..." (1), "using valence bond theory, predict :" (1).
 3. **Value points:** Explain inner or outer orbital type or shape from pairing: for each complex: ligand strength and pairing, the hybridisation, and the orbital type or shape (1/2 to 1 each).
+    - *Also asked:* State the hybridisation, shape, spin or magnetic nature of a complex.
 4. **Twists:**
-    - explain or give reason (13): SQP 2026-27 · Q32A(IV)
-7. **Model question:** Compartment 2026 · 56/7/1 · Q32A(i-I) [2]: (a) (i) (I) Explain why [Fe(CN)6]^3- is an inner orbital complex, whereas [FeF6]^3- is an outer orbital complex. ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 20 is HIGH, this idea 0.2 marks, in 5 of 5 years).
+    - explain (13): SQP 2026-27 · Q32A(IV)
+7. **Model question:** Compartment 2026 · 56/7/1 · Q32A(i-I) [2]: (a) (i) (I) Explain why [Fe(CN)6]^3- is an inner orbital complex, whereas [FeF6]^3- is an outer orbital complex. ...
+8. **2027 watch:** MEDIUM.
 11. **Twin lineup:** Board 2026 · 56/4/1 · Q25B(ii): [Co(NH3)6]^3+ inner orbital; [Ni(NH3)6]^2+ outer ... | the model question
 
 
@@ -304,16 +334,17 @@
 
 ### 19. Magnetic properties: paramagnetic or diamagnetic, and why
 
-1. **Weight:** asked 18 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 34 of 93 papers, 22 marks in all; VI papers only: 3; sample papers: 1.
+1. **Weight:** 18× in 34 of 93 papers, 5 of 5 years (2022–2026), 22 marks; VI papers only 3; sample papers 1.
 2. **The board's words:** "calculate the spin only magnetic moment of the complex ..." (3), "... is paramagnetic while ... is diamagnetic though both ..." (2).
 3. **Value points:** Explain the magnetic nature of complexes from ligand strength: for each complex: strong or weak field ligand, pairing or no pairing, the unpaired electrons left or none, and the magnetic nature (1/2 to 1 each).
+    - *Also asked:* Calculate the spin-only magnetic moment of a complex; State the hybridisation, shape, spin or magnetic nature of a complex; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
-    - explain or give reason (10): Board 2026 · 56/1/1 · Q30A(c)
+    - explain (10): Board 2026 · 56/1/1 · Q30A(c)
     - MCQ (3): Board 2023 · 56/5/1 · Q14
     - compare (2): the model question
-    - 2 more forms in the Bank: numerical (3), assertion-reason (1)
-7. **Model question:** Board 2026 · 56/3/1 · Q25A(iii) [1]: (a) Answer the following questions about the complexes [NiCl4]^2- and [Ni(CN)4]^2- (iii) Compare their magnetic ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 20 is HIGH, this idea 0.4 marks, in 5 of 5 years).
+    - 2 more forms in the Bank: numerical (3), A-R (1)
+7. **Model question:** Board 2026 · 56/3/1 · Q25A(iii) [1]: (a) Answer the following questions about the complexes [NiCl4]^2- and [Ni(CN)4]^2- (iii) Compare their magnetic ...
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Board 2026 · 56/1/1 · Q30A(c).
 11. **Twin lineup:** the model question | Board 2026 · 56/2/1 · Q25(a): [Co(NH3)6]^3+ diamagnetic; [CoF6]^3- paramagnetic; ...
 
@@ -322,55 +353,67 @@
 
 ### 20. Crystal field splitting energy, and the splitting in an octahedral field
 
-1. **Weight:** asked 8 times in 4 of 5 mined years (2022, 2024, 2025, 2026), in 17 of 93 papers, 9 marks in all; VI papers only: 6.
+1. **Weight:** 8× in 17 of 93 papers, 4 of 5 years (2022, 2024–2026), 9 marks; VI papers only 6.
 2. **The board's words:** "define crystal field splitting energy." (1), "in octahedral crystal field, energies of which d-orbitals ..." (1), "which of the following d-orbitals experience more repulsion ..." (1).
 3. **Value points:**
     - Define crystal field splitting energy: definition: energy difference between the two sets of d orbitals, t2g and eg (1).
     - Identify the d orbitals raised in an octahedral field, with reason: the two orbitals along the axes (1); reason: ligands approach along the axes and repel them more (1).
+    - *Also asked:* d orbitals facing more repulsion in a crystal field (MCQ).
 4. **Twists:**
     - define or state (6): the model question
     - MCQ (1): Board 2026 · 56/4/1 · Q3 [1]: Which of the following d-orbitals experience more repulsion in the ...
-    - explain or give reason (1): Board 2026 · 56/1/1 · Q30(a) [2]: Answer the following questions : (a) In octahedral crystal field, ...
+    - explain (1): Board 2026 · 56/1/1 · Q30(a) [2]: Answer the following questions : (a) In octahedral crystal field, ...
 6. **Not asked in:** 2023.
 7. **Model question:** Compartment 2025 · 56/S/1 · Q29(c) [1]: (c) Define crystal field splitting energy.
     - (c) The energy required to separate the degenerate d-orbitals into t2g and eg sets, when ligands approach the central metal atom/ion. *[note: printed after the OR side, in its cell; the 1 is printed beside the second line]* **[1]**
-8. **2027 watch:** HIGH (topic 14, this idea 0.3 marks, in 4 of 5 years).
+8. **2027 watch:** HIGH.
 10. **Case passages on it:** Board 2026 · 56/1/1 · Q30(a); Compartment 2025 · 56/S/1 · Q29(c).
 11. **Twin lineup:** Board 2026 · 56/1/1 · Q30(a): as in the passage (crystal field splitting) | Board 2026 · 56/4/1 · Q3: octahedral crystal field | the model question
 
 ### 21. Electronic configuration in t2g and eg: high spin or low spin
 
-1. **Weight:** asked 33 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 43 of 93 papers, 30 marks in all; VI papers only: 7; sample papers: 1.
+1. **Weight:** 33× in 43 of 93 papers, 5 of 5 years (2022–2026), 30 marks; VI papers only 7; sample papers 1.
 2. **The board's words:** "on the basis of crystal field theory, write the electronic ..." (3), "using crystal field theory, write the electronic ..." (3), "on the basis of crystal field theory write the electronic ..." (2), "write the electronic configuration of d^4 on the basis of ..." (2).
 3. **Value points:** Write the crystal field configuration of a d ion: t2g and eg configuration, with high or low spin where asked, or the number of unpaired electrons, for the case asked (1/2 to 1).
 4. **Twists:**
-    - explain or give reason (34): Board 2026 · 56/1/1 · Q30(b-i) [0.5]: Answer the following questions : (b) Using crystal field theory, ...
+    - explain (34): Board 2026 · 56/1/1 · Q30(b-i) [0.5]: Answer the following questions : (b) Using crystal field theory, ...
 7. **Model question:** Board 2026 · 56/2/3 · Q25(b) [1]: (b) On the basis of crystal field theory, write the electronic configuration for d^5 ion for which Delta_0 < P.
     - (b) t_2g^3 e_g^2 *[note: printed 't2g' with the 2 as a subscript and the g on the line]* **[1]**
-8. **2027 watch:** HIGH (topic 14, this idea 0.5 marks, in 5 of 5 years).
+8. **2027 watch:** HIGH.
 10. **Case passages on it:** Board 2026 · 56/1/1 · Q30(b-i); Board 2026 · 56/1/1 · Q30(b-ii); Compartment 2025 · 56/S/1 · Q29B(b-ii).
 11. **Twin lineup:** Board 2026 · 56/1/1 · Q30(b-i): [CoF6]^3-; At. No. Co = 27 | the model question | Compartment 2025 · 56/S/1 · Q29B(b-ii): d^5 ion; Delta_o < P; octahedral crystal field
 
 ### 22. Splitting in a tetrahedral field; why low spin is rare
 
-1. **Weight:** asked 11 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 22 of 93 papers, 11 marks in all; VI papers only: 3.
+1. **Weight:** 11× in 22 of 93 papers, 4 of 5 years (2023–2026), 11 marks; VI papers only 3.
+2. **The board's words:** "write the relationship between Delta_t and Delta_o." (1), "why are low spin tetrahedral complexes rarely formed ?" (1).
 3. **Value points:** Explain why low spin tetrahedral complexes are rare: reason: tetrahedral splitting energy is not large enough to force pairing (1).
-4. **Forms asked:** explain or give reason (7), e.g. Board 2026 · 56/3/1 · Q25B(iii); MCQ (2), e.g. Board 2026 · 56/4/2 · Q2; assertion-reason (1), e.g. Board 2023 · 56/1/1 · Q18; define or state (1), e.g. Compartment 2025 · 56/S/1 · Q29(a-d2).
-8. **2027 watch:** MEDIUM (topic 14 is HIGH, this idea 0.2 marks, in 4 of 5 years).
+    - *Also asked:* State the relation between tetrahedral and octahedral splitting; 3 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - A-R (1): Board 2023 · 56/1/1 · Q18
+    - explain (7): the model question
+    - MCQ (2): Board 2026 · 56/4/2 · Q2
+    - define or state (1): Compartment 2025 · 56/S/1 · Q29(a-d2)
+6. **Not asked in:** 2022.
+7. **Model question:** Board 2026 · 56/3/1 · Q25B(iii) [1]: (b) (iii) Why are low spin tetrahedral complexes rarely formed ?
+8. **2027 watch:** MEDIUM.
+10. **Case passages on it:** Compartment 2025 · 56/S/1 · Q29(a-d2).
+11. **Twin lineup:** the model question | Board 2026 · 56/4/2 · Q2: tetrahedral crystal field
 
 ### 23. Spectrochemical series: strong field and weak field ligands
 
-1. **Weight:** asked 12 times in 3 of 5 mined years (2022, 2024, 2025), in 17 of 93 papers, 12 marks in all; VI papers only: 2; sample papers: 1.
+1. **Weight:** 12× in 17 of 93 papers, 3 of 5 years (2022, 2024, 2025), 12 marks; VI papers only 2; sample papers 1.
 2. **The board's words:** "what is spectrochemical series ?" (1), "arrange ... in increasing order of wavelength of light ..." (1).
 3. **Value points:** Say what the spectrochemical series is: definition: arrangement of ligands in increasing order of field strength (1).
+    - *Also asked:* Arrange ligands or complexes using the spectrochemical series; Distinguish strong field and weak field ligands; 1 kind of MCQ or assertion-reason.
 4. **Twists:**
-    - arrange in order (2): Compartment 2025 · 56/S/1 · Q29A(b-i)
+    - put in order (2): Compartment 2025 · 56/S/1 · Q29A(b-i)
     - MCQ (2): Compartment 2024 · 56/S/1 · Q8
     - define or state (3): Compartment 2025 · 56/S/1 · Q29(a-d1)
-    - 2 more forms in the Bank: compare (4), explain or give reason (2)
+    - 2 more forms in the Bank: compare (4), explain (2)
 6. **Not asked in:** 2023, 2026.
-7. **Model question:** Board 2022 (Term 2) · 56/5/1 · Q5B(ii-d2) [1]: (b) (ii) What is "spectrochemical series" ? What is the difference between a weak field ligand and a strong field ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 14 is HIGH, this idea 0.2 marks, in 3 of 5 years).
+7. **Model question:** Board 2022 (Term 2) · 56/5/1 · Q5B(ii-d2) [1]: (b) (ii) What is "spectrochemical series" ? What is the difference between a weak field ligand and a strong field ...
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Compartment 2025 · 56/S/1 · Q29(a-d1); Compartment 2025 · 56/S/1 · Q29A(b-i).
 11. **Twin lineup:** Compartment 2025 · 56/S/1 · Q29(a-d1): as in the passage (colour of complexes, light absorbed) | Compartment 2024 · 56/S/1 · Q8: Considering the strength of the ligand, the highest ...
 
@@ -379,16 +422,16 @@
 
 ### 24. Colour of complexes by crystal field theory
 
-1. **Weight:** asked 12 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 21 of 93 papers, 15 marks in all; VI papers only: 1; sample papers: 2.
+1. **Weight:** 12× in 21 of 93 papers, 4 of 5 years (2023–2026), 15 marks; VI papers only 1; sample papers 2.
 2. **The board's words:** "why is [Ti(H2O)6]^3+ coloured ?" (2), "explain." (2), "give reason." (1), "why is [Ni(H2O)6]^2+ coloured ?" (1).
 3. **Value points:** Explain colour of complexes using crystal field theory: reason: unpaired electrons and a d-d transition, or no transition when there is no splitting or no unpaired electron (1 per complex); on heating: water is lost, no splitting, the colour goes (1); for two ligands: different splitting, so different wavelengths absorbed (1/2), by the nature or strength of the ligand (1/2).
 4. **Twists:**
-    - explain or give reason (13): SQP 2026-27 · Q32A(V) [1]: Why is anhydrous CuSO4 white, but CuSO4.5H2O blue in colour?
-    - predict a change (1): all reserved for mocks
+    - explain (13): SQP 2026-27 · Q32A(V) [1]: Why is anhydrous CuSO4 white, but CuSO4.5H2O blue in colour?
+    - predict (1): all reserved for mocks
 6. **Not asked in:** 2022.
 7. **Model question:** Board 2026 · 56/5/1 · Q26(c) [1]: (c) Why is [Ni(H2O)6]^2+ coloured ? [Atomic number of Ni = 28]
     - (c) Due to d-d transition / Due to presence of unpaired electrons which undergoes d-d transition. **[1]**
-8. **2027 watch:** HIGH (topic 14, this idea 0.3 marks, in 4 of 5 years).
+8. **2027 watch:** HIGH.
 11. **Twin lineup:** the model question | Board 2026 · 56/5/2 · Q26(c): [Ti(H2O)6]^3+; atomic number of Ti = 22 | Board 2026 · 56/5/3 · Q26(c): [Sc(H2O)6]^3+
 
 
@@ -396,20 +439,21 @@
 
 ### 25. Bonding in metal carbonyls
 
-1. **Weight:** asked 1 time in 1 of 5 mined years (2025), in 3 of 93 papers, 1 mark in all.
+1. **Weight:** 1× in 3 of 93 papers, 1 of 5 years (2025), 1 mark.
 3. **Value points:** all reserved for mocks.
-4. **Forms asked:** explain or give reason (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 70, this idea under 0.1 marks, in 1 of 5 years).
+4. **Forms asked:** explain (1), all reserved for mocks.
+8. **2027 watch:** LOW.
 
 
 ## §5.7 Importance and Applications of Coordination Compounds
 
 ### 26. Uses of coordination compounds
 
-1. **Weight:** asked 4 times in 2 of 5 mined years (2023, 2026), in 7 of 93 papers, 4 marks in all; VI papers only: 3.
+1. **Weight:** 4× in 7 of 93 papers, 2 of 5 years (2023, 2026), 4 marks; VI papers only 3.
 3. **Value points:** State uses of coordination compounds in analysis, extraction and biology: each example or formula with its use (1/2 each).
-4. **Forms asked:** explain or give reason (2), e.g. Board 2026 · 56/3/1 · Q25B(i); assertion-reason (1), e.g. Board 2023 · 56/1/2 · Q18; MCQ (1), e.g. Board 2026 · 56/4/1 · Q4.
-8. **2027 watch:** LOW (topic 63, this idea under 0.1 marks, in 2 of 5 years).
+    - *Also asked:* Uses of coordination compounds in medicine and biology (MCQ); Uses of coordination compounds (A-R).
+4. **Forms asked:** explain (2), e.g. Board 2026 · 56/3/1 · Q25B(i); A-R (1), e.g. Board 2023 · 56/1/2 · Q18; MCQ (1), e.g. Board 2026 · 56/4/1 · Q4.
+8. **2027 watch:** LOW.
 
 
 ## Practice sets by section
@@ -434,21 +478,18 @@
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 
-- Write the IUPAC name · structure · 46×
-- Geometrical isomerism: cis and trans, fac and mer · structure · 10×
-- Write the formula from the name · structure · 5×
-- Ions in solution: the silver chloride test, the formula and the conductivity · structure · 4×
-- Homoleptic and heteroleptic complexes · define or state · 3×
-- Ambidentate ligands · define or state · 3×
-- Optical isomerism · structure · 3×
-- Chelate ligands and the chelate effect · define or state · 2×
-- Ionisation isomerism · structure · 2×
-- Spectrochemical series: strong field and weak field ligands · define or state · 2×
-- Ligands and their denticity: unidentate, didentate, polydentate · define or state · 2×
-- Linkage isomerism · define or state · 1×
-- Linkage isomerism · structure · 1×
-- Coordination number and oxidation number of the central atom · structure · 1×
-- Coordination isomerism · structure · 1×
+- Write the IUPAC name · structure 46×
+- Geometrical isomerism: cis and trans, fac and mer · structure 10×
+- Write the formula from the name · structure 5×
+- Ions in solution: the silver chloride test, the formula and the conductivity · structure 4×
+- Homoleptic and heteroleptic complexes · define or state 3×
+- Ambidentate ligands · define or state 3×
+- Optical isomerism · structure 3×
+- Chelate ligands and the chelate effect · define or state 2×
+- Ionisation isomerism · structure 2×
+- Spectrochemical series: strong field and weak field ligands · define or state 2×
+- Ligands and their denticity: unidentate, didentate, polydentate · define or state 2×
+- Linkage isomerism · define or state 1×, structure 1×
 
 **The relations its numericals use:**
 

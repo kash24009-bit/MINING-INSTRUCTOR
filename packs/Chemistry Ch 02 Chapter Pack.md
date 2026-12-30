@@ -39,11 +39,11 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-30; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30, every number by code from the Chemistry vault; based on 5 mined board years (2022–2026), 93 board papers, main and compartment, and the sample papers. Question text and scheme lines are the vault's, word for word, its maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). *[note: …]* is the miner's reading note, not the board's words.*
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
+**The counts.** A question counts once, however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted syllabus is left out. Questions kept for mocks count in every number; their words and keys are never shown.
 
-**How to read an idea.** 1 weight · 2 the board's own words · 3 value points: what the schemes mark, from the mining registry · 4 twists: each form asked (sample papers counted in), simplest first, with one real example · 5 traps and accepted alternatives, where the schemes print any · 6 mined years without it, where there are any · 7 the model question, with its scheme lines where there is room · 8 the 2027 watch · 10 case passages · 11 the same kind of question side by side in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). An idea with points 1, 3, 4 and 8 only is a short entry, one of those that carry the least: all its questions, with their scheme lines, are in the Bank.
+**An idea's points.** 1 weight · 2 the board's words · 3 what the schemes mark, for the kinds that carry the most marks, and, after *Also asked*, the other kinds by name, their answers in the Bank · 4 every form asked (sample papers counted in), simplest first, with a real example · 5 traps and accepted alternatives · 6 mined years without it · 7 the model question; where no scheme lines stand under it, they are in the Bank · 8 the 2027 watch, its evidence on the page Priorities · 10 case passages · 11 the same kind in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). A point that isn't there has nothing to show. An idea with points 1, 3, 4 and 8 only is one of those that carry the least; all its questions, with their scheme lines, are in the Bank.
 
 ## The chapter at a glance
 
@@ -59,11 +59,7 @@
 
 *The 2022 papers were Term 2: half the syllabus, 35 marks in place of 70, so that line can't be set beside the others.*
 
-**In all:** asked 318 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 93 of 93 papers, 474 marks in all (each question counted once). Visually-impaired papers only: 78 more.
-
-**Most-asked question types:** numerical 92, explain or give reason 70, MCQ 62, define or state 43, predict a change 18, reaction / product 12.
-
-**Most-asked ideas:** Nernst equation: potential of a cell (28); Fuel cells and their advantages (26); Faraday's laws in numericals: charge, mass and time (19); Products of electrolysis (19); Gibbs energy of the cell reaction (18); Conductivity and molar conductivity on dilution (18).
+**In all:** asked 318 times in 5 of 5 mined years (2022–2026), in 93 of 93 papers, 474 marks in all (each question counted once). Visually-impaired papers only: 78 more.
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -74,51 +70,54 @@
 
 ### 1. A galvanic cell against a larger external potential
 
-1. **Weight:** asked 7 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 14 of 93 papers, 7 marks in all; VI papers only: 5.
+1. **Weight:** 7× in 14 of 93 papers, 5 of 5 years (2022–2026), 7 marks; VI papers only 5.
 3. **Value points:** Predict what happens when external potential exceeds cell potential: result: the galvanic cell turns into an electrolytic cell (1).
-4. **Forms asked:** MCQ (3), e.g. Compartment 2026 · 56/7/1 · Q4; explain or give reason (2), e.g. Board 2022 (Term 2) · 56/5/1 · Q12(c); assertion-reason (1), all reserved for mocks; predict a change (1), e.g. Board 2022 (Term 2) · 56/3/1 · Q2(ii).
-8. **2027 watch:** LOW (topic 22 is MEDIUM, this idea 0.2 marks, in 5 of 5 years).
+    - *Also asked:* Condition for a galvanic cell to act as electrolytic (MCQ).
+4. **Forms asked:** MCQ (3), e.g. Compartment 2026 · 56/7/1 · Q4; explain (2), e.g. Board 2022 (Term 2) · 56/5/1 · Q12(c); A-R (1), all reserved for mocks; predict (1), e.g. Board 2022 (Term 2) · 56/3/1 · Q2(ii).
+8. **2027 watch:** LOW.
 
 
 ## §2.2 Galvanic Cells
 
 ### 2. Galvanic cells: electrodes, salt bridge and cell notation
 
-1. **Weight:** asked 9 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 22 of 93 papers, 9 marks in all; VI papers only: 9.
+1. **Weight:** 9× in 22 of 93 papers, 5 of 5 years (2022–2026), 9 marks; VI papers only 9.
 3. **Value points:** Write a cell's notation from its reaction, or the reverse: cell representation: anode, its ion and concentration, salt bridge, cathode ion and concentration, cathode (1); where the reaction is asked, the balanced cell reaction with states (1).
-4. **Forms asked:** explain or give reason (5), e.g. Board 2026 · 56/3/1 · Q33B(ii-II); predict a change (2), e.g. Board 2026 · 56/2/1 · Q32A(b-i); MCQ (1), e.g. Board 2023 · 56/1/1 · Q3; reaction / product (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 54, this idea 0.1 marks, in 5 of 5 years).
+    - *Also asked:* Define a galvanic cell; Explain why a salt bridge is needed in a galvanic cell; Identify the anode, cathode or negative electrode of a galvanic cell; Predict the direction of current flow in a galvanic cell; Name the carriers of current in a galvanic cell; Define a redox reaction; 1 kind of MCQ or assertion-reason.
+4. **Forms asked:** explain (5), e.g. Board 2026 · 56/3/1 · Q33B(ii-II); predict (2), e.g. Board 2026 · 56/2/1 · Q32A(b-i); MCQ (1), e.g. Board 2023 · 56/1/1 · Q3; reaction (1), all reserved for mocks.
+8. **2027 watch:** LOW.
 
 ### 3. Standard cell potential from the two electrode potentials
 
-1. **Weight:** asked 8 times in 3 of 5 mined years (2023, 2024, 2025), in 13 of 93 papers, 8 marks in all; VI papers only: 1.
+1. **Weight:** 8× in 13 of 93 papers, 3 of 5 years (2023–2025), 8 marks; VI papers only 1.
 3. **Value points:** Standard cell potential from two electrode potentials (MCQ): key (1).
 4. **Forms asked:** MCQ (7), e.g. Compartment 2024 · 56/S/1 · Q1; define or state (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 52, this idea 0.2 marks, in 3 of 5 years).
+8. **2027 watch:** LOW.
 
 
 ## §2.2.1 Measurement of Electrode Potential
 
 ### 4. Standard electrode potentials: oxidising and reducing power
 
-1. **Weight:** asked 8 times in 3 of 5 mined years (2024, 2025, 2026), in 18 of 93 papers, 11 marks in all; VI papers only: 1.
+1. **Weight:** 8× in 18 of 93 papers, 3 of 5 years (2024–2026), 11 marks; VI papers only 1.
 3. **Value points:** Order of reducing power from standard electrode potentials (MCQ): key (1).
-4. **Forms asked:** MCQ (4), e.g. Compartment 2026 · 56/7/1 · Q12; explain or give reason (2), all reserved for mocks; numerical (1), all reserved for mocks; predict a change (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 52, this idea 0.2 marks, in 3 of 5 years).
+    - *Also asked:* Species oxidised or reduced from electrode potentials (MCQ).
+4. **Forms asked:** MCQ (4), e.g. Compartment 2026 · 56/7/1 · Q12; explain (2), all reserved for mocks; numerical (1), all reserved for mocks; predict (1), all reserved for mocks.
+8. **2027 watch:** LOW.
 
 
 ## §2.3 Nernst Equation
 
 ### 5. Nernst equation: potential of a single electrode
 
-1. **Weight:** asked 6 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 18 of 93 papers, 13 marks in all.
+1. **Weight:** 6× in 18 of 93 papers, 4 of 5 years (2023–2026), 13 marks.
 3. **Value points:** Calculate a single electrode potential with the Nernst equation: Nernst equation for the half cell with its quotient (1/2 to 1); substitution (1/2 to 1); electrode potential with unit (1/2 to 1).
 4. **Forms asked:** numerical (6), e.g. Board 2026 · 56/3/1 · Q33A(i).
-8. **2027 watch:** MEDIUM (topic 17 is HIGH, this idea 0.2 marks, in 4 of 5 years).
+8. **2027 watch:** MEDIUM.
 
 ### 6. Nernst equation: potential of a cell
 
-1. **Weight:** asked 28 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 64 of 93 papers, 81 marks in all; VI papers only: 7; sample papers: 1.
+1. **Weight:** 28× in 64 of 93 papers, 5 of 5 years (2022–2026), 81 marks; VI papers only 7; sample papers 1.
 2. **The board's words:** "calculate emf of the following cell at 298 K :" (4), "calculate the emf of the following cell :" (2), "write the Nernst equation and calculate the emf of the ..." (2), "calculate emf of the following cell at 298 K for" (1).
 3. **Value points:**
     - Calculate cell EMF using the Nernst equation: E0_cell = E0_cathode - E0_anode, or the cell reaction with n (1/2 to 1); Nernst equation with the reaction quotient (1/2 to 1); substitution (1); EMF with unit (1/2 to 1).
@@ -132,42 +131,45 @@
     - E_cell = E0_cell - (0.059/2) log([Sn^2+]/[H^+]^2) **[0.5]**
     - = 0.14 V - (0.059/2) log((0.001)/(0.01)^2) **[1]**
     - = 0.14 V - (0.059/2) log 10 = 0.14 V - 0.0295 V = 0.1105 V **[1]**
-8. **2027 watch:** HIGH (topic 17, this idea 1.3 marks, in 5 of 5 years).
+8. **2027 watch:** HIGH.
 11. **Twin lineup:** the model question | Board 2026 · 56/5/1 · Q22: Cr(s) | Cr^3+(aq) (0.1 M) || Fe^2+(aq) (0.01 M) | Fe(s); T = 298 K; ... | Board 2026 · 56/5/2 · Q22: Al(s) | Al^3+(aq) (0.1 M) || Ni^2+(aq) (0.01 M) | Ni(s); T = 298 K; ...
 
 ### 7. How concentration changes the cell potential
 
-1. **Weight:** asked 5 times in 3 of 5 mined years (2022, 2025, 2026), in 7 of 93 papers, 4 marks in all; sample papers: 1.
+1. **Weight:** 5× in 7 of 93 papers, 3 of 5 years (2022, 2025, 2026), 4 marks; sample papers 1.
 3. **Value points:** Explain how concentrations change cell potential: reason: the EMF rises as the reaction quotient falls, so the experiment with the smallest quotient gives the largest EMF (1); or, for each change, EMF increases with the cathode ion and decreases with the anode ion (1/2 each).
-4. **Forms asked:** MCQ (3), e.g. Board 2026 · 56/4/1 · Q9; predict a change (2), e.g. Board 2022 (Term 2) · 56/1/1 · Q3(i); explain or give reason (1), e.g. SQP 2026-27 · Q33A(I-a).
-8. **2027 watch:** MEDIUM (topic 17 is HIGH, this idea 0.1 marks, in 3 of 5 years).
+    - *Also asked:* Effect of concentration changes on cell EMF (MCQ).
+4. **Forms asked:** MCQ (3), e.g. Board 2026 · 56/4/1 · Q9; predict (2), e.g. Board 2022 (Term 2) · 56/1/1 · Q3(i); explain (1), e.g. SQP 2026-27 · Q33A(I-a).
+8. **2027 watch:** MEDIUM.
 
 
 ## §2.3.1 Equilibrium Constant from Nernst Equation
 
 ### 8. Equilibrium constant from the standard cell potential
 
-1. **Weight:** asked 5 times in 3 of 5 mined years (2022, 2023, 2026), in 15 of 93 papers, 8 marks in all.
+1. **Weight:** 5× in 15 of 93 papers, 3 of 5 years (2022, 2023, 2026), 8 marks.
 3. **Value points:** Find standard cell potential from the equilibrium constant: E0_cell = (0.059/n) log K_c (1/2); substitution (1/2); E0_cell with unit (1).
-4. **Forms asked:** numerical (2), e.g. Board 2026 · 56/4/1 · Q33A(i); explain or give reason (2), e.g. Board 2026 · 56/3/1 · Q33A(iii); predict a change (1), e.g. Board 2022 (Term 2) · 56/5/1 · Q12A(d-i).
-8. **2027 watch:** LOW (topic 35 is MEDIUM, this idea 0.1 marks, in 3 of 5 years).
+    - *Also asked:* Explain why the equilibrium constant depends on standard cell potential; Predict what happens to ion concentrations when cell potential is zero.
+4. **Forms asked:** numerical (2), e.g. Board 2026 · 56/4/1 · Q33A(i); explain (2), e.g. Board 2026 · 56/3/1 · Q33A(iii); predict (1), e.g. Board 2022 (Term 2) · 56/5/1 · Q12A(d-i).
+8. **2027 watch:** LOW.
 
 
 ## §2.3.2 Electrochemical Cell and Gibbs Energy of the Reaction
 
 ### 9. Gibbs energy of the cell reaction
 
-1. **Weight:** asked 18 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 41 of 93 papers, 43 marks in all; VI papers only: 7.
+1. **Weight:** 18× in 41 of 93 papers, 5 of 5 years (2022–2026), 43 marks; VI papers only 7.
 2. **The board's words:** "calculate the maximum work and log K_c for the given ..." (1), "calculate Delta_r G0 for the cell reaction at 25 deg C :" (1).
 3. **Value points:** Find Gibbs energy change and equilibrium constant from cell EMF: E0_cell from the electrode potentials where needed (1/2); Delta G0 = -nFE0_cell (1/2); Delta G0 with unit (1/2 to 1); log K_c = nE0_cell/0.059 or Delta G0 = -2.303RT log K_c (1/2); log K_c (1/2 to 1).
+    - *Also asked:* Combine the Nernst equation with the Gibbs energy relation; Calculate standard Gibbs energy from cell potential, or the reverse; Predict spontaneity from the sign of standard cell potential; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
     - MCQ (3): Board 2026 · 56/2/1 · Q1
-    - predict a change (1): Board 2023 · 56/5/1 · Q19A(i)
+    - predict (1): Board 2023 · 56/5/1 · Q19A(i)
     - define or state (1): all reserved for mocks
     - numerical (13): Compartment 2024 · 56/S/1 · Q32B(ii)
 5. **Traps:** Deduct half a mark for no or incorrect unit of Delta G0 (2022 Term 2 56/3/1) · Deduct half a mark for no or incorrect unit of E0_cell (2022 Term 2 56/1/1).
-7. **Model question:** Board 2023 · 56/1/1 · Q33A(ii) [3]: (a) (ii) Calculate the maximum work and log K_c for the given reaction at 298 K : Ni (s) + 2Ag^+ (aq) <=> Ni^2+ (aq) + ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 35, this idea 0.8 marks, in 5 of 5 years).
+7. **Model question:** Board 2023 · 56/1/1 · Q33A(ii) [3]: (a) (ii) Calculate the maximum work and log K_c for the given reaction at 298 K : Ni (s) + 2Ag^+ (aq) <=> Ni^2+ (aq) + ...
+8. **2027 watch:** MEDIUM.
 11. **Twin lineup:** the model question | Board 2023 · 56/2/1 · Q35(b): Ni(s) + 2Ag^+(aq) <=> Ni^2+(aq) + 2Ag(s); T = 298 K; ...
 
 
@@ -175,32 +177,35 @@
 
 ### 10. Conductivity and molar conductivity: meaning and units
 
-1. **Weight:** asked 10 times in 4 of 5 mined years (2022, 2023, 2025, 2026), in 11 of 93 papers, 9.5 marks in all; VI papers only: 5; sample papers: 2.
+1. **Weight:** 10× in 11 of 93 papers, 4 of 5 years (2022, 2023, 2025, 2026), 9.5 marks; VI papers only 5; sample papers 2.
 3. **Value points:** Define molar conductivity: definition: conductance of the volume of solution containing one mole of electrolyte, or the conductivity of a 1 M solution (1).
-4. **Forms asked:** define or state (6), e.g. Board 2026 · 56/5/3 · Q18(b-d1); MCQ (3), e.g. SQP 2026-27 · Q12; predict a change (2), e.g. Board 2022 (Term 2) · 56/1/2 · Q2(ii); derivation / show that (1), e.g. SQP 2026-27 · Q33A(II).
-8. **2027 watch:** LOW (topic 33 is MEDIUM, this idea under 0.1 marks, in 4 of 5 years).
+    - *Also asked:* Define both conductivity and molar conductivity; Define conductivity; Relate the two units of molar conductivity; Define ionic conductance; Predict the effect of temperature on metallic conductance; Write the unit of molar conductivity; 3 kinds of MCQ or assertion-reason.
+4. **Forms asked:** define or state (6), e.g. Board 2026 · 56/5/3 · Q18(b-d1); MCQ (3), e.g. SQP 2026-27 · Q12; predict (2), e.g. Board 2022 (Term 2) · 56/1/2 · Q2(ii); derive or show (1), e.g. SQP 2026-27 · Q33A(II).
+8. **2027 watch:** LOW.
 
 
 ## §2.4.1 Measurement of the Conductivity of Ionic Solutions
 
 ### 11. Measuring conductivity: the conductivity cell and alternating current
 
-1. **Weight:** asked 9 times in 4 of 5 mined years (2022, 2023, 2025, 2026), in 17 of 93 papers, 8.5 marks in all.
+1. **Weight:** 9× in 17 of 93 papers, 4 of 5 years (2022, 2023, 2025, 2026), 8.5 marks.
 3. **Value points:** Explain why direct current is not used for ionic resistance: reason: direct current changes the composition of the solution (1/2 to 1).
-4. **Forms asked:** explain or give reason (5), e.g. Board 2026 · 56/5/3 · Q18(b-d2); MCQ (3), e.g. Compartment 2025 · 56/S/1 · Q1; assertion-reason (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 33 is MEDIUM, this idea 0.1 marks, in 4 of 5 years).
+    - *Also asked:* Electrodes of a conductivity cell (MCQ).
+4. **Forms asked:** explain (5), e.g. Board 2026 · 56/5/3 · Q18(b-d2); MCQ (3), e.g. Compartment 2025 · 56/S/1 · Q1; A-R (1), all reserved for mocks.
+8. **2027 watch:** LOW.
 
 ### 12. Resistance, cell constant and conductivity: numericals
 
-1. **Weight:** asked 15 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 29 of 93 papers, 36 marks in all.
+1. **Weight:** 15× in 29 of 93 papers, 5 of 5 years (2022–2026), 36 marks.
 2. **The board's words:** "calculate its resistivity, conductivity and molar ..." (2), "calculate its molar conductivity." (2).
 3. **Value points:** Use resistance and cell constant to find conductivity and molar conductivity: cell constant l/A, or resistivity RA/l (1/2); its value (1/2); kappa = G*/R or 1/rho (1/2); kappa with unit, or the cell constant where kappa is given (1/2); Lambda_m = kappa x 1000/C (1/2); Lambda_m with unit (1/2).
+    - *Also asked:* Find conductivity and molar conductivity from resistance data; Calculate molar conductivity from conductivity and concentration, or the reverse.
 4. **Twists:**
     - numerical (14): Compartment 2026 · 56/7/3 · Q27(a)
     - MCQ (1): all reserved for mocks
 5. **Traps:** Deduct half a mark for no or incorrect unit; Accepted alternatives: any other correct method (2023 56/1/1) · Deduct half a mark for no or incorrect unit of molar conductivity.
-7. **Model question:** Compartment 2026 · 56/7/2 · Q27 [3]: The electrical resistance of a column of 0.05 M KOH solution of area 0.5 cm^2 and length 50 cm is 2.5e4 ohm. Calculate ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 33, this idea 0.5 marks, in 5 of 5 years).
+7. **Model question:** Compartment 2026 · 56/7/2 · Q27 [3]: The electrical resistance of a column of 0.05 M KOH solution of area 0.5 cm^2 and length 50 cm is 2.5e4 ohm. Calculate ...
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Board 2022 (Term 2) · 56/5/1 · Q12B(d).
 11. **Twin lineup:** the model question | Compartment 2024 · 56/S/1 · Q23: 0.05 M NaOH; cell constant 50 cm^-1; R = 4.5e3 ohm
 
@@ -209,79 +214,84 @@
 
 ### 13. Conductivity and molar conductivity on dilution
 
-1. **Weight:** asked 18 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 30 of 93 papers, 19 marks in all; VI papers only: 4.
+1. **Weight:** 18× in 30 of 93 papers, 5 of 5 years (2022–2026), 19 marks; VI papers only 4.
 2. **The board's words:** "why does the conductivity of a solution decrease with ..." (2), "why does conductivity decrease with dilution ?" (1), "why does conductivity increase though the conductivity ..." (1), "how does it vary with concentration ?" (1).
 3. **Value points:**
     - Explain why conductivity decreases on dilution: reason: the number of ions carrying current per unit volume decreases (1).
     - Explain opposite trends of conductivity and molar conductivity: trend of conductivity (1/2); its reason where asked, fewer ions per unit volume (1/2); trend of molar conductivity (1/2); its reason where asked, less inter-ionic attraction or more dissociation (1/2).
+    - *Also asked:* State how molar conductivity changes with concentration; 3 kinds of MCQ or assertion-reason.
 4. **Twists:**
     - MCQ (4): Board 2026 · 56/1/3 · Q9 [1]: How the conductivity varies on decreasing concentration for both weak ...
-    - assertion-reason (4): Board 2023 · 56/2/3 · Q16 [1]: Assertion (A): Molar conductivity decreases with increase in ...
-    - explain or give reason (8): the model question
-    - predict a change (2): Board 2022 (Term 2) · 56/2/2 · Q2 (part 2) [1]: Define molar conductivity for the solution of an electrolyte. How ...
+    - A-R (4): Board 2023 · 56/2/3 · Q16 [1]: Assertion (A): Molar conductivity decreases with increase in ...
+    - explain (8): the model question
+    - predict (2): Board 2022 (Term 2) · 56/2/2 · Q2 (part 2) [1]: Define molar conductivity for the solution of an electrolyte. How ...
 7. **Model question:** Board 2023 · 56/3/1 · Q35(b-d2) [1]: (b) State Kohlrausch law of independent migration of ions. Why does the conductivity of a solution decrease with dilution ?
     - Because no. of ions per unit volume decreases. **[1]**
-8. **2027 watch:** HIGH (topic 9, this idea 0.3 marks, in 5 of 5 years).
+8. **2027 watch:** HIGH.
 10. **Case passages on it:** Board 2022 (Term 2) · 56/5/1 · Q12A(d-ii); Board 2023 · 56/5/1 · Q32(a); Board 2023 · 56/5/3 · Q32(a).
 11. **Twin lineup:** the model question | Board 2023 · 56/5/1 · Q32(a): as in the passage; KCl at 298 K: conc 1.00, 0.10, 0.01 M; kappa ... | Board 2022 (Term 2) · 56/3/2 · Q3 (part 2): conductivity of a solution on dilution
 
 ### 14. Strong and weak electrolytes: the graph of molar conductivity
 
-1. **Weight:** asked 14 times in 4 of 5 mined years (2022, 2023, 2025, 2026), in 20 of 93 papers, 20 marks in all; VI papers only: 2; sample papers: 1.
+1. **Weight:** 14× in 20 of 93 papers, 4 of 5 years (2022, 2023, 2025, 2026), 20 marks; VI papers only 2; sample papers 1.
 2. **The board's words:** "which of the two is a strong electrolyte ? Justify your ..." (2), "which of the two electrolytes is strong ? Justify your ..." (1), "give one point that would be similar ... in his ..." (1), "... and one that would be different in his observations as ..." (1).
 3. **Value points:**
     - Identify the strong electrolyte from dilution data with a graph: the strong electrolyte named (1/2); reason: slight increase in ions for a strong electrolyte, much greater for a weak one (1/2); graph of Lambda_m against square root of concentration for both (1).
-    - Explain with a curve why weak electrolytes resist extrapolation: graph of Lambda_m against square root of concentration for a strong and a weak electrolyte, where it is not printed (1); the strong electrolyte's line meets the axis at the limiting value (1/2 where asked); reason: the weak electrolyte's curve runs parallel to the axis and does not meet it (1/2 to 1).
+    - Identify a strong or weak electrolyte from dilution data: the electrolyte named (1); reason: the number of ions rises slightly for a strong electrolyte and much more for a weak one (1).
+    - *Also asked:* Explain with a curve why weak electrolytes resist extrapolation; Find limiting molar conductivity from the square-root relation; Compare dilution behaviour of a weak and a strong electrolyte; Explain with a graph molar conductivity changes for strong and weak electrolytes; Explain why dilution raises a weak electrolyte's molar conductivity sharply; Identify strong and weak electrolytes from printed molar conductivity curves; 1 kind of MCQ or assertion-reason.
 4. **Twists:**
     - graph (7): Board 2022 (Term 2) · 56/1/3 · Q2(i) [1]: In the plot of molar conductivity (Lambda_m) Vs. square root of ... *(figure in the paper: ask the instructor)*
-    - assertion-reason (1): Board 2023 · 56/4/3 · Q17 [1]: Assertion (A): Limiting molar conductivity (Lambda0_m) is obtained by ...
+    - A-R (1): Board 2023 · 56/4/3 · Q17 [1]: Assertion (A): Limiting molar conductivity (Lambda0_m) is obtained by ...
     - compare (2): Board 2023 · 56/5/1 · Q32B(c-d1) [1]: (c) Amit, a classmate of Rahul repeated the same experiment with ...
     - MCQ (1): all reserved for mocks
-    - explain or give reason (3): Board 2022 (Term 2) · 56/1/2 · Q2(i) [1]: Out of the following pairs, predict with reason which will allow ...
+    - explain (3): Board 2022 (Term 2) · 56/1/2 · Q2(i) [1]: Out of the following pairs, predict with reason which will allow ...
     - numerical (1): SQP 2026-27 · Q33B(I) [3]: For aqueous NaCl at 25 deg C the molar conductivities at two ...
-5. **Traps:** Accepted alternatives: a graphical explanation (2022 Term 2 56/3/1) · 2023 compartment 56/B Q33(b): the scheme's printed reason says molar conductivity decreases slowly for strong electrolytes on dilution (sic); it increases for both on dilution.
+5. **Traps:** 2023 compartment 56/B Q33(b): the scheme's printed reason says molar conductivity decreases slowly for strong electrolytes on dilution (sic); it increases for both on dilution · Accepted alternatives: a graphical explanation (2022 Term 2 56/3/1).
 6. **Not asked in:** 2024.
 7. **Model question:** Board 2026 · 56/3/1 · Q23 (part 2) [2]: With the help of a curve, explain why it is not easy to determine Lambda0_m for weak electrolytes by extrapolating the concentration - molar conductivity curve, as it is for strong electrolytes.
     - Graph *[note: drawn, no text layer]*: y axis labelled Lambda°_m (upper) and Lambda_m, x axis sqrt(C) with an arrow; 'Strong electrolyte': a straight line falling from Lambda°_m on the y axis; 'Weak electrolyte': a curve falling steeply from the top next to the y axis and flattening out **[1]**
     - Because for weak electrolyte, on extrapolation, the curve runs parallel to the y-axis and does not intercept as strong electrolyte does. **[1]**
-8. **2027 watch:** HIGH (topic 9, this idea 0.3 marks, in 4 of 5 years).
+8. **2027 watch:** HIGH.
 10. **Case passages on it:** Board 2023 · 56/5/1 · Q32B(c-d1); Board 2023 · 56/5/1 · Q32B(c-d2).
 11. **Twin lineup:** the model question | Board 2022 (Term 2) · 56/1/3 · Q2(ii): plot of Lambda_m against sqrt(C) (F-T2-2022-5613-01): X a straight ...
 
 ### 15. Limiting molar conductivity
 
-1. **Weight:** asked 4 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 6 of 93 papers, 4 marks in all; VI papers only: 2.
+1. **Weight:** 4× in 6 of 93 papers, 4 of 5 years (2023–2026), 4 marks; VI papers only 2.
 3. **Value points:** Define limiting molar conductivity: definition: molar conductivity when concentration approaches zero (1).
+    - *Also asked:* Molar conductivity at infinite dilution (MCQ).
 4. **Forms asked:** MCQ (2), e.g. Board 2023 · 56/3/1 · Q8; define or state (2), e.g. Board 2026 · 56/5/1 · Q18(b).
-8. **2027 watch:** LOW (topic 9 is HIGH, this idea under 0.1 marks, in 4 of 5 years).
+8. **2027 watch:** LOW.
 
 ### 16. Kohlrausch's law and its applications
 
-1. **Weight:** asked 14 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 25 of 93 papers, 14 marks in all; VI papers only: 3.
+1. **Weight:** 14× in 25 of 93 papers, 5 of 5 years (2022–2026), 14 marks; VI papers only 3.
 3. **Value points:** State Kohlrausch's law of independent migration of ions: statement: limiting molar conductivity equals the sum of the individual contributions of the cation and the anion (1).
-4. **Forms asked:** define or state (12), e.g. Board 2024 · 56/5/1 · Q17(a); explain or give reason (2), e.g. Board 2022 (Term 2) · 56/4/1 · Q2 (part 1).
-8. **2027 watch:** MEDIUM (topic 9 is HIGH, this idea 0.2 marks, in 5 of 5 years).
+    - *Also asked:* Suggest a way to find a weak electrolyte's limiting molar conductivity.
+4. **Forms asked:** define or state (12), e.g. Board 2024 · 56/5/1 · Q17(a); explain (2), e.g. Board 2022 (Term 2) · 56/4/1 · Q2 (part 1).
+8. **2027 watch:** MEDIUM.
 
 ### 17. Limiting molar conductivity from ionic conductivities
 
-1. **Weight:** asked 10 times in 4 of 5 mined years (2022, 2023, 2024, 2025), in 19 of 93 papers, 16 marks in all.
+1. **Weight:** 10× in 19 of 93 papers, 4 of 5 years (2022–2025), 16 marks.
 2. **The board's words:** "write an expression for the limiting molar conductivity of ..." (1), "write an expression for the molar conductivity of acetic ..." (1).
-3. **Value points:** Write the Kohlrausch expression for a weak acid's limiting molar conductivity: formula: limiting molar conductivity of the acid as the sum of the limiting molar conductivities of its anion and the hydrogen ion (1).
+3. **Value points:** Find a weak electrolyte's limiting molar conductivity from strong electrolytes: Kohlrausch combination of the three strong electrolytes (1/2 to 1); Lambda0_m of the weak electrolyte (1/2 to 1); where asked, alpha = Lambda_m/Lambda0_m (1/2) and alpha (1/2 to 1).
+    - *Also asked:* Write the Kohlrausch expression for a weak acid's limiting molar conductivity; Predict molar conductivity of an acid against a salt from ion mobility; Calculate a salt's limiting molar conductivity from ionic conductivities.
 4. **Twists:**
-    - explain or give reason (2): Board 2023 · 56/1/1 · Q33A(i-d2)
+    - explain (2): Board 2023 · 56/1/1 · Q33A(i-d2)
     - MCQ (3): all reserved for mocks
     - numerical (4): Board 2022 (Term 2) · 56/1/1 · Q11(b)
-    - predict a change (1): Board 2023 · 56/5/1 · Q32A(c)
+    - predict (1): Board 2023 · 56/5/1 · Q32A(c)
 5. **Traps:** 2023 56/5/1 Q32 A(c): the scheme notes that the data given in the paper do not support the answer, and full marks are awarded.
 6. **Not asked in:** 2026.
-7. **Model question:** Compartment 2024 · 56/S/1 · Q32B(i-d2) [2]: (b) (i) State Kohlrausch's law of independent migration of ions. Molar conductivity at infinite dilution for NH4Cl, ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 9 is HIGH, this idea 0.2 marks, in 4 of 5 years).
+7. **Model question:** Compartment 2024 · 56/S/1 · Q32B(i-d2) [2]: (b) (i) State Kohlrausch's law of independent migration of ions. Molar conductivity at infinite dilution for NH4Cl, ...
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Board 2023 · 56/5/1 · Q32A(c).
 11. **Twin lineup:** the model question | Board 2023 · 56/1/1 · Q33A(i-d2): acetic acid
 
 ### 18. Degree of dissociation of a weak electrolyte
 
-1. **Weight:** asked 14 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 33 of 93 papers, 34 marks in all; VI papers only: 4.
+1. **Weight:** 14× in 33 of 93 papers, 5 of 5 years (2022–2026), 34 marks; VI papers only 4.
 2. **The board's words:** "calculate its molar conductivity and degree of dissociation ..." (2), "calculate its molar conductivity and degree of dissociation." (2), "calculate the degree of dissociation of 0.01 M KCl." (1), "... then calculate the degree of dissociation (alpha) of ..." (1).
 3. **Value points:**
     - Find degree of dissociation from molar conductivity: where conductivity is given, Lambda_m = kappa x 1000/C (1/2), substitution where paid on its own (1/2) and its value with unit (1/2 to 1); alpha = Lambda_m/Lambda0_m (1/2); alpha (1/2).
@@ -296,7 +306,7 @@
     - = 106 S cm^2 mol^-1 *[note: the 0.5 is printed about 3 mm below this line]* **[0.5]**
     - alpha = Lambda_m/Lambda0_m **[0.5]**
     - alpha = 106/126.6 = 0.8372 or 83.72 % *[note: cut to four places in the scheme, not a slip; exact: 106/126.6 = 0.83728 = 83.73 %]* **[0.5]**
-8. **2027 watch:** HIGH (topic 9, this idea 0.6 marks, in 5 of 5 years).
+8. **2027 watch:** HIGH.
 10. **Case passages on it:** Board 2023 · 56/5/1 · Q32(b).
 11. **Twin lineup:** the model question | Board 2026 · 56/3/1 · Q33B(i): acetic acid, C = 0.001 M; kappa = 3.905e-5 S cm^-1; lambda0(CH3COO^-) ... | Compartment 2026 · 56/7/3 · Q27(b): methanoic acid, C = 2.5e-4 M; kappa = 5.25e-5 S cm^-1; lambda0(H^+) = ...
 
@@ -305,23 +315,25 @@
 
 ### 19. Faraday's laws of electrolysis
 
-1. **Weight:** asked 10 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 24 of 93 papers, 10 marks in all; VI papers only: 4.
+1. **Weight:** 10× in 24 of 93 papers, 4 of 5 years (2023–2026), 10 marks; VI papers only 4.
 3. **Value points:** State Faraday's first law of electrolysis: statement: the amount of substance deposited or liberated is directly proportional to the quantity of electricity passed (1).
+    - *Also asked:* State Faraday's second law of electrolysis.
 4. **Forms asked:** define or state (10), e.g. Board 2026 · 56/5/1 · Q30B(b-ii).
-8. **2027 watch:** LOW (topic 22 is MEDIUM, this idea 0.2 marks, in 4 of 5 years).
+8. **2027 watch:** LOW.
 
 ### 20. Faraday's laws in numericals: charge, mass and time
 
-1. **Weight:** asked 19 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 42 of 93 papers, 20 marks in all; VI papers only: 3; sample papers: 1.
+1. **Weight:** 19× in 42 of 93 papers, 4 of 5 years (2023–2026), 20 marks; VI papers only 3; sample papers 1.
 2. **The board's words:** "how much charge, in terms of Faraday, is required for the ..." (1), "calculate the time to deposit 1.5 g of silver at cathode" (1).
 3. **Value points:** Find the charge needed to reduce or oxidise one mole: charge in faradays or coulombs from the electrons transferred per mole (1).
+    - *Also asked:* Use Faraday's laws to find charge or time for a given mass; 1 kind of MCQ or assertion-reason.
 4. **Twists:**
     - numerical (11): the model question
     - MCQ (9): SQP 2026-27 · Q3
 5. **Traps:** 2024 compartment 56/S/1: the scheme prints 14.85 min for 893.51 s (sic; 14.89 min); time accepted in s or min.
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2026 · 56/4/1 · Q33A(iii) [1]: (a) (iii) How much electricity is required in coulombs for the oxidation of 1 mol of FeO to Fe2O3 ? (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 22, this idea 0.5 marks, in 4 of 5 years).
+7. **Model question:** Board 2026 · 56/4/1 · Q33A(iii) [1]: (a) (iii) How much electricity is required in coulombs for the oxidation of 1 mol of FeO to Fe2O3 ?
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Board 2026 · 56/5/1 · Q30A(b-i).
 11. **Twin lineup:** the model question | Board 2026 · 56/5/1 · Q30A(b-i): as in the passage (Faraday's laws relate the charge ...
 
@@ -330,17 +342,18 @@
 
 ### 21. Products of electrolysis
 
-1. **Weight:** asked 19 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 35 of 93 papers, 20 marks in all; VI papers only: 1; sample papers: 1.
+1. **Weight:** 19× in 35 of 93 papers, 4 of 5 years (2023–2026), 20 marks; VI papers only 1; sample papers 1.
 2. **The board's words:** "predict the products of electrolysis in each of the ..." (4), "why are the products of electrolysis different for the ..." (1).
 3. **Value points:** Predict the products of electrolysis of a solution: product at the anode, with or without its reaction (1/2); product at the cathode, with or without its reaction (1/2).
+    - *Also asked:* Explain why chlorine, not oxygen, forms at the anode; Explain how electrode material changes the products of electrolysis; Write electrode reactions for electrolysis of a molten salt; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
-    - assertion-reason (2): Board 2023 · 56/3/1 · Q16
+    - A-R (2): Board 2023 · 56/3/1 · Q16
     - MCQ (7): Board 2026 · 56/1/1 · Q5
-    - predict a change (5): Board 2026 · 56/5/1 · Q30(a-i)
-    - 2 more forms in the Bank: explain or give reason (5), reaction / product (1)
+    - predict (5): Board 2026 · 56/5/1 · Q30(a-i)
+    - 2 more forms in the Bank: explain (5), reaction (1)
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2026 · 56/4/1 · Q24(b) [1]: Answer the following questions : (b) Why are the products of electrolysis different for the electrolysis of aqueous ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 22, this idea 0.4 marks, in 4 of 5 years).
+7. **Model question:** Board 2026 · 56/4/1 · Q24(b) [1]: Answer the following questions : (b) Why are the products of electrolysis different for the electrolysis of aqueous ...
+8. **2027 watch:** MEDIUM.
 10. **Case passages on it:** Board 2026 · 56/5/1 · Q30(a-i); Board 2026 · 56/5/1 · Q30(a-ii); Board 2026 · 56/5/1 · Q30(c).
 11. **Twin lineup:** the model question | Board 2026 · 56/5/1 · Q30(a-i): as in the passage (products depend on the material ...
 
@@ -349,34 +362,37 @@
 
 ### 22. Primary and secondary batteries
 
-1. **Weight:** asked 6 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 14 of 93 papers, 5.5 marks in all; VI papers only: 3.
+1. **Weight:** 6× in 14 of 93 papers, 4 of 5 years (2023–2026), 5.5 marks; VI papers only 3.
 3. **Value points:** Distinguish primary and secondary batteries: difference: a primary battery reacts only once and cannot be reused; a secondary battery can be recharged and used again (1).
-4. **Forms asked:** compare (2), e.g. Board 2026 · 56/2/1 · Q32A(b-ii); define or state (2), e.g. Compartment 2024 · 56/S/1 · Q32A(i-d1); explain or give reason (1), e.g. Compartment 2023 · 56/C/3 · Q23(a); MCQ (1), all reserved for mocks.
-8. **2027 watch:** LOW (topic 36 is MEDIUM, this idea 0.1 marks, in 4 of 5 years).
+    - *Also asked:* Define primary and secondary batteries with an example each; State whether a battery is primary or secondary; Explain why a battery is regarded as a secondary cell; 1 kind of MCQ or assertion-reason.
+4. **Forms asked:** compare (2), e.g. Board 2026 · 56/2/1 · Q32A(b-ii); define or state (2), e.g. Compartment 2024 · 56/S/1 · Q32A(i-d1); explain (1), e.g. Compartment 2023 · 56/C/3 · Q23(a); MCQ (1), all reserved for mocks.
+8. **2027 watch:** LOW.
 
 
 ## §2.6.1 Primary Batteries
 
 ### 23. Dry cell (Leclanche cell)
 
-1. **Weight:** asked 4 times in 2 of 5 mined years (2023, 2026), in 10 of 93 papers, 5 marks in all.
+1. **Weight:** 4× in 10 of 93 papers, 2 of 5 years (2023, 2026), 5 marks.
 3. **Value points:** Write the electrode reactions of a dry cell: anode reaction (1/2 to 1); cathode reaction (1/2 to 1); overall reaction where asked (1).
-4. **Forms asked:** explain or give reason (2), e.g. Board 2026 · 56/4/1 · Q33B(iii-I); reaction / product (2), e.g. Board 2026 · 56/3/1 · Q33A(ii).
-8. **2027 watch:** LOW (topic 36 is MEDIUM, this idea under 0.1 marks, in 2 of 5 years).
+    - *Also asked:* Name the electrolyte of a dry cell or fuel cell; Name the cell used for a given purpose.
+4. **Forms asked:** explain (2), e.g. Board 2026 · 56/4/1 · Q33B(iii-I); reaction (2), e.g. Board 2026 · 56/3/1 · Q33A(ii).
+8. **2027 watch:** LOW.
 
 ### 24. Mercury cell and its constant potential
 
-1. **Weight:** asked 14 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 30 of 93 papers, 16 marks in all; VI papers only: 3.
+1. **Weight:** 14× in 30 of 93 papers, 4 of 5 years (2023–2026), 16 marks; VI papers only 3.
 2. **The board's words:** "name the cell which :" (1), "why does mercury cell give a constant voltage throughout ..." (1).
 3. **Value points:** Explain why a mercury cell gives a constant voltage: reason: the overall reaction involves no ion in solution whose concentration changes during its life (1).
+    - *Also asked:* Write the electrode reactions of a mercury cell; Name the cell used for a given purpose; Say why a mercury cell is better than a dry cell; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
-    - explain or give reason (10): Board 2023 · 56/4/1 · Q21(c)
+    - explain (10): Board 2023 · 56/4/1 · Q21(c)
     - compare (1): all reserved for mocks
     - MCQ (2): Board 2024 · 56/5/3 · Q6
-    - reaction / product (1): Compartment 2026 · 56/7/2 · Q19
+    - reaction (1): Compartment 2026 · 56/7/2 · Q19
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2026 · 56/2/1 · Q32B(b-ii) [1]: (B) (b) (ii) Why does the cell potential of mercury cell remain constant throughout the life ? (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 36, this idea 0.3 marks, in 4 of 5 years).
+7. **Model question:** Board 2026 · 56/2/1 · Q32B(b-ii) [1]: (B) (b) (ii) Why does the cell potential of mercury cell remain constant throughout the life ?
+8. **2027 watch:** MEDIUM.
 11. **Twin lineup:** the model question | Board 2026 · 56/3/1 · Q33B(ii-I): (b) (ii) Give reasons for the following : (I) Why does ...
 
 
@@ -384,18 +400,19 @@
 
 ### 25. Lead storage battery
 
-1. **Weight:** asked 11 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 27 of 93 papers, 18.5 marks in all; VI papers only: 1; sample papers: 1.
+1. **Weight:** 11× in 27 of 93 papers, 4 of 5 years (2023–2026), 18.5 marks; VI papers only 1; sample papers 1.
 2. **The board's words:** "name the cell which :" (1), "write the anode and the cathode reactions and the overall ..." (1).
 3. **Value points:** Write the electrode reactions of a lead storage battery: anode reaction (1/2 to 1); cathode reaction (1/2 to 1); overall reaction where asked (1); where asked, the cell named (1).
+    - *Also asked:* Predict electrolyte density changes in a lead storage battery; Name the cell used for a given purpose; 2 kinds of MCQ or assertion-reason.
 4. **Twists:**
-    - explain or give reason (1): Board 2023 · 56/4/1 · Q21(b)
+    - explain (1): Board 2023 · 56/4/1 · Q21(b)
     - MCQ (2): Board 2024 · 56/5/2 · Q10
-    - reaction / product (8): the model question
-    - predict a change (1): SQP 2026-27 · Q33A(III)
+    - reaction (8): the model question
+    - predict (1): SQP 2026-27 · Q33A(III)
 5. **Traps:** 2023 56/3/3 Q9: no option is correct, and the scheme awards the mark for any option.
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2026 · 56/4/1 · Q33A(ii) [2]: (a) (ii) Write anode, cathode and overall reaction of lead storage battery when it is in use. (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 36, this idea 0.3 marks, in 4 of 5 years).
+7. **Model question:** Board 2026 · 56/4/1 · Q33A(ii) [2]: (a) (ii) Write anode, cathode and overall reaction of lead storage battery when it is in use.
+8. **2027 watch:** MEDIUM.
 11. **Twin lineup:** the model question | Compartment 2026 · 56/7/3 · Q19: Write the reactions taking place at anode and cathode ...
 
 
@@ -403,18 +420,19 @@
 
 ### 26. Fuel cells and their advantages
 
-1. **Weight:** asked 26 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 43 of 93 papers, 26 marks in all; VI papers only: 9; sample papers: 1.
+1. **Weight:** 26× in 43 of 93 papers, 4 of 5 years (2023–2026), 26 marks; VI papers only 9; sample papers 1.
 2. **The board's words:** "which of the following cell was used in Apollo space ..." (2), "define fuel cell" (1).
 3. **Value points:** Write advantages of fuel cells: advantages: high efficiency; pollution free (1/2 each, or one reason for 1).
+    - *Also asked:* Define a fuel cell; Define a fuel cell and give its advantages; Describe a hydrogen-oxygen fuel cell and its advantages; Name fuels used in fuel cells; Define a fuel cell and name fuels used in it; Write the electrode reactions of a hydrogen-oxygen fuel cell; 2 more of this sort; 1 kind of MCQ or assertion-reason.
 4. **Twists:**
-    - explain or give reason (15): Board 2026 · 56/4/1 · Q33B(iii-II)
+    - explain (15): Board 2026 · 56/4/1 · Q33B(iii-II)
     - define or state (7): Compartment 2025 · 56/S/1 · Q19A (part 1)
     - MCQ (4): Board 2024 · 56/5/1 · Q7
-    - reaction / product (1): SQP 2026-27 · Q33B(II)
+    - reaction (1): SQP 2026-27 · Q33B(II)
 5. **Traps:** Accepted alternatives: any other correct advantage (2023 56/3/1; 2026 56/2/1).
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2026 · 56/2/1 · Q32B(b-i) [1]: (B) (b) (i) Write any two advantages of H2 - O2 fuel cell. (scheme lines in the Bank)
-8. **2027 watch:** LOW (topic 44, this idea 0.4 marks, in 4 of 5 years).
+7. **Model question:** Board 2026 · 56/2/1 · Q32B(b-i) [1]: (B) (b) (i) Write any two advantages of H2 - O2 fuel cell.
+8. **2027 watch:** LOW.
 11. **Twin lineup:** the model question | Compartment 2025 · 56/S/1 · Q19A (part 2): fuel cell; ordinary cell
 
 
@@ -422,17 +440,19 @@
 
 ### 27. Corrosion (rusting) of iron
 
-1. **Weight:** asked 2 times in 2 of 5 mined years (2023, 2024), in 2 of 93 papers, 2 marks in all; VI papers only: 2.
+1. **Weight:** 2× in 2 of 93 papers, 2 of 5 years (2023, 2024), 2 marks; VI papers only 2.
 3. **Value points:** Define corrosion: definition: slow oxidation of a metal in the presence of moist air (1).
+    - *Also asked:* Nature of corrosion of iron (MCQ).
 4. **Forms asked:** MCQ (1), e.g. Board 2023 · 56/4/3 · Q9; define or state (1), e.g. Board 2024 · 56/5/2 · Q17(b).
-8. **2027 watch:** LOW (topic 57, this idea under 0.1 marks, in 2 of 5 years).
+8. **2027 watch:** LOW.
 
 ### 28. Protecting iron with a more reactive metal
 
-1. **Weight:** asked 5 times in 3 of 5 mined years (2023, 2025, 2026), in 9 of 93 papers, 6 marks in all; VI papers only: 2; sample papers: 1.
-3. **Value points:** Explain sacrificial protection of iron by a more reactive metal: reason: the more reactive metal is oxidised in preference to iron, protecting it (1).
-4. **Forms asked:** explain or give reason (6), e.g. SQP 2026-27 · Q21(I).
-8. **2027 watch:** LOW (topic 57, this idea 0.2 marks, in 3 of 5 years).
+1. **Weight:** 5× in 9 of 93 papers, 3 of 5 years (2023, 2025, 2026), 6 marks; VI papers only 2; sample papers 1.
+3. **Value points:** Choose a coating metal from electrode potentials: the better metal named (1/2 to 1); reason: its electrode potential is more negative than iron's, so it is oxidised first (1/2 to 1).
+    - *Also asked:* Explain sacrificial protection of iron by a more reactive metal.
+4. **Forms asked:** explain (6), e.g. SQP 2026-27 · Q21(I).
+8. **2027 watch:** LOW.
 
 
 ## Practice sets by section
@@ -457,18 +477,18 @@
 
 ## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 
-- Kohlrausch's law and its applications · define or state · 7×
-- Strong and weak electrolytes: the graph of molar conductivity · graph · 6×
-- Conductivity and molar conductivity: meaning and units · define or state · 6×
-- Faraday's laws of electrolysis · define or state · 4×
-- Fuel cells and their advantages · define or state · 3×
-- Lead storage battery · reaction / product · 3×
-- Limiting molar conductivity · define or state · 2×
-- Dry cell (Leclanche cell) · reaction / product · 2×
-- Corrosion (rusting) of iron · define or state · 1×
-- Primary and secondary batteries · define or state · 1×
-- Mercury cell and its constant potential · reaction / product · 1×
-- Nernst equation: potential of a cell · define or state · 1×
+- Kohlrausch's law and its applications · define or state 7×
+- Strong and weak electrolytes: the graph of molar conductivity · graph 6×
+- Conductivity and molar conductivity: meaning and units · define or state 6×
+- Faraday's laws of electrolysis · define or state 4×
+- Fuel cells and their advantages · define or state 3×
+- Lead storage battery · reaction / product 3×
+- Limiting molar conductivity · define or state 2×
+- Dry cell (Leclanche cell) · reaction / product 2×
+- Corrosion (rusting) of iron · define or state 1×
+- Primary and secondary batteries · define or state 1×
+- Mercury cell and its constant potential · reaction / product 1×
+- Nernst equation: potential of a cell · define or state 1×
 
 **The relations its numericals use:**
 

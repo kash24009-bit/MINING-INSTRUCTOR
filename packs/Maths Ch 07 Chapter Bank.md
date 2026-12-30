@@ -1,6 +1,6 @@
 # Maths · Chapter 7 Integrals · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Integration as the reverse of differentiation: simplify, then use standard forms (§7.2)
@@ -67,6 +67,13 @@
     - I = int cosec^3(3x + 1) cot(3x + 1) dx; Put cosec (3x + 1) = t, -cosec (3x + 1) cot(3x + 1) dx = (1/3) dt **[1]**
     - I = -(1/3) int t^2 dt = -(1/9) t^3 + c **[0.5]**
     - = -(1/9) cosec^3(3x + 1) + c **[0.5]**
+- **Board 2023 · 65/3/1 · Q29A [3]: (a) Find : int (cos x)/(sin 3x) dx** (also in 2 other sets)
+    - (a) I = int cos x/(3 sin x - 4 sin^3 x) dx; Let sin x = t => cos x dx = dt *[note: the first line is printed with no mark of its own]* **[0.5]**
+    - I = int dt/(3t - 4t^3) **[0.5]**
+    - = int 1/(t^3 (3/t^2 - 4)) dt **[0.5]**
+    - Let 3/t^2 - 4 = z => -(6/t^3) dt = dz *[note: the ½ is printed between this line and the one above]* **[0.5]**
+    - I = -(1/6) int dz/z = -(1/6) log|z| + C *[note: the first line is printed with no mark of its own]* **[0.5]**
+    - = -(1/6) log|3 cosec^2 x - 4| + C **[0.5]**
 - **Board 2023 · 65/4/3 · Q27A [3]: (a) Evaluate : int_(1/3)^1 (x - x^3)^(1/3)/x^4 dx**
     - (a) I = int_(1/3)^1 (x - x^3)^(1/3)/x^4 dx = int_(1/3)^1 (x^3)^(1/3) (1/x^2 - 1)^(1/3)/x^4 dx = int_(1/3)^1 (1/x^2 - 1)^(1/3)/x^3 dx *[note: the first line is printed with no mark of its own]* **[1]**
     - Put (1/x^2 - 1) = t so that -2/x^3 dx = dt **[0.5]**
@@ -470,6 +477,11 @@
     - Or: (b) int (sin^-1 x)/(1 - x^2)^(3/2) dx = int t sec^2 t dt, (Putting sin^-1 x = t, x = sin t, also (1/sqrt(1 - x^2)) dx = dt) **[1]**
     - = t . tan t + log|cos t| + c **[1.5]**
     - = (x sin^-1 x)/sqrt(1 - x^2) + (1/2) log|1 - x^2| + c **[0.5]**
+- **Board 2023 · 65/3/1 · Q29B [3]: (b) Find : int x^2 log (x^2 + 1) dx** (also in 2 other sets)
+    - Or: (b) Let I = int x^2 log(x^2 + 1) dx = log(x^2 + 1) . x^3/3 - int (2x/(x^2 + 1)) . (x^3/3) dx *[note: the first line is printed with no mark of its own]* **[1]**
+    - = (x^3/3) log(x^2 + 1) - (2/3) int x^4/(x^2 + 1) dx **[0.5]**
+    - = (x^3/3) log(x^2 + 1) - (2/3) int (x^2 - 1 + 1/(x^2 + 1)) dx **[0.5]**
+    - = (x^3/3) log(x^2 + 1) - (2/3)[x^3/3 - x + tan^-1 x] + C **[1]**
 - **Board 2022 (Term 2) · 65/2/1 · Q8A [3]: (a) Evaluate : int_0^1 tan^-1 x dx** (also in 2 other sets)
     - Consider int (tan^-1 x) dx = tan^-1 x . x - int 1/(1 + x^2) . x dx **[1]**
     - = x tan^-1 x - (1/2) log (1 + x^2) **[1]**
