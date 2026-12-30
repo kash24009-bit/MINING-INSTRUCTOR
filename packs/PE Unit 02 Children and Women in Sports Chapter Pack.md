@@ -20,19 +20,19 @@
 - **Most-asked types** (question parts): explain 13, MCQ 12, define, name 3, assertion-reason 2, compare 1, benefits, effects 1.
 - **New sample paper 2026-27:** Q3 (1 mark), Q19 (2 marks), Q26 (3 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 23 of the 32 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number here and quoted nowhere, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Exercise guidelines of WHO for different age groups
 
 1. **Weight:** 3 questions, 5 marks, in 3 of 5 mined years (2024, 2025, 2026), 3 of 10 board papers; sizes: MCQ × 2, 3 marks × 1.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - no written question on it is quoted here.
 4. **Twists**, one real example each, smallest first:
-    - every question on it is kept for her papers.
+    - no example is quoted here.
 5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question:** none free.
+6. **Model question:** none quoted here.
 7. **2027 watch: LOW** · 0.6 marks expected, chance 48% (main papers: 2 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
@@ -63,9 +63,9 @@
 ## 3 · Women's participation in sports: physical, psychological and social benefits
 
 1. **Weight:** 3 questions, 5 marks, in 3 of 5 mined years (2024, 2025, 2026), 3 of 10 board papers; sizes: MCQ × 2, 3 marks × 1.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - no written question on it is quoted here.
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q2: A girl is participating in sports for 2 years. Identify the psychological benefits for her from the following : (A) Helps in increasing bone density · (B) Helps in improving muscle tone · (C) Helps to improve self-esteem · (D) Helps in improving communication
 5. **Traps:** MCQ and case parts are all or nothing.

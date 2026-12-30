@@ -45,14 +45,14 @@
 | 2026 | 18 | 18 | 3 | 3 | 0 |
 
 - **New sample paper 2026-27:** Q11(i).
-- **Kept for her papers and mocks:** 6 of the 44 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** level (16), world (11), peaceful (9), looking (8), currency (7), escape (7), fear (7), found (7), modern (7), psychiatrist (6), time (6), worry (6), insecurity (5), long (5).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** level (16), world (11), peaceful (9), looking (8), currency (7), escape (7), fear (7), found (7), modern (7), psychiatrist (6), time (6), worry (6), insecurity (5), long (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 9 extracts in 3 of 4 years, each 4 marks; 6 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 9 extracts in 3 of 4 years, each 4 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/5/1 · Q8(A): Extract from The Third Level: the narrator's walk down the angling corridor to the third level at Grand Central Station, with its smaller room, fewer ticket windows and train gates, the wooden information booth and the man in the …
     - Board 2024 · 1/3/1 · Q8(A): Extract from The Third Level, two paragraphs: to make sure, the narrator glances at a newsboy's stack of papers, The World, which hasn't been published for years, its lead story about President Cleveland, a front page he has …
     - Board 2023 · 1/2/1 · Q8(A): Extract from The Third Level: Charley, the narrator, has enough money for two coach tickets, one way, but the clerk stares at him and says that it is not money. The clerk warns him not to try to cheat and glances at the cash …
@@ -86,7 +86,7 @@
     - Board 2025 · 1/5/1 · Q11(i): Content: no scope of working as a psychiatrist in the stress-free Galesburg, Illinois of 1894
     - Board 2025 · 1/5/2 · Q11(i): Content: found a first day cover in the collection which shouldn't have been there, with a note from Sam - saying that he had found the third level/ had reached Galesburg, Illinois, 1894
     - Board 2025 · 1/6/2 · Q11(ii): Content: Sam bought $800 worth of old style currency / changed new currency for old one
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/2/1 · Q11(i): What is so ironical about Sam reaching the third level ?
     - Board 2025 · 1/5/1 · Q11(i): Why does Charley say, "He (Sam) certainly can't go back to his old business" ? (The Third Level)
     - Board 2025 · 1/5/2 · Q11(i): What was the most shocking discovery made by Charley when he was going through the first day covers of his grandfather's collection ? (The Third Level)
@@ -110,7 +110,7 @@
     - Compartment 2025 · 1/S/1 · Q11(i): Content: Galesburg had childhood memories of a peaceful, stress-free life for Charley/ wanted to escape to live, a relaxed, peaceful and stress-free life.
     - Board 2024 · 1/5/1 · Q11(i): Content: big old frame houses (any one)
     - Board 2023 · 1/4/2 · Q11(a): Content: nice and peaceful (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/4/3 · Q11(iii): How can we say that the description of Galesburg gives us a peep into the stress-free world of the past ? (The Third Level)
     - Compartment 2025 · 1/S/1 · Q11(i): Interpret the significance of Charley choosing to go to Galesburg. (The Third Level)
     - Board 2024 · 1/5/1 · Q11(i): Why was Charlie (sic) fascinated with Galesburg ? (The Third Level)
@@ -129,7 +129,7 @@
     - Board 2025 · 1/5/3 · Q11(i): Content: clerk didn't accept Charley's money and warned him for trying to dupe him
     - Board 2025 · 1/6/1 · Q11(ii): Content: thought that Charley was trying to dupe him as the currency was not old style / of that time
     - Board 2024 · 1/4/2 · Q11(ii): Content: needed old currency to buy tickets to Galesburg (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/5/3 · Q11(i): What happened when Charley went to buy the tickets ? (The Third Level)
     - Board 2025 · 1/6/1 · Q11(ii): Why did the booking clerk refuse to accept the money ? (The Third Level)
     - Board 2024 · 1/4/2 · Q11(ii): 'My three hundred dollars bought less than two hundred in old style bills, but I didn't care.' (The Third Level) What prompted Charlie (sic) to compromise on less value of money ?
@@ -147,7 +147,7 @@
     - Board 2025 · 1/2/2 · Q11(i): Content: a medium of escape from stressful world/modern world full of fear, war, worry, insecurity, etc. (any one)
     - Board 2025 · 1/7/1 · Q11(iii): Content: waking dream wish fulfilment (any one)
     - Board 2023 · 1/1/3 · Q11(b): Content: YES – waking dream wish fulfillment / an escape from modern world of fear, war, insecurity (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/2/2 · Q11(i): What is the significance of the third level ? ('The Third Level')
     - Board 2025 · 1/7/1 · Q11(iii): What, according to the psychiatrist, was Charley's problem ? (The Third Level)
     - Board 2023 · 1/1/3 · Q11(b): Do you think that the third level was a medium of escape ? Why / Why not ?
@@ -160,19 +160,19 @@
 ## 6 · Louisa's care for Charley · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: HIGH.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 7 · Reality and fantasy woven together · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: HIGH.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 8 · The third level as Charley's escape from the modern world · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Do your think ... ? Justify".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/4/2 · Q13(A) [5]: Do your think (sic) that the third level was a medium of escape for Charley ? Justify. (The Third Level)
     - Yes: Presidents of NY railroads swore on the existence of two levels
     - Yes: according to psychiatrist- a waking dream wish fulfillment/ unhappy/ wanted to escape the worries, insecurities, fear, war of present world
@@ -185,23 +185,7 @@
 ## 9 · The third level as a station of the late nineteenth century · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
-2. **The board's words:** "Describe briefly".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2023 · 1/3/1 · Q13(A) [5]: Describe briefly the Third Level. How did it differ from the Second Level ?
-    - Second Level: symbol of modern development
-    - Second Level: characterized by stress, anxiety war and worry (minimum 1 point)
-    - Third Level: situated in the 19th cent.
-    - Third Level: old fashioned, rudimentary
-    - Third Level: fewer ticket windows
-    - Third Level: wooden and old looking information booth
-    - Third Level: people in old fashioned clothes and accessories
-    - Third Level: brass spittoon, flickering gas lamp lights
-    - CONTENT: [; '(minimum 1 point)' closes the Second Level list] **[3]**
-    - EXPRESSION: fluency – 1 **[1]**
-    - EXPRESSION: 1 **[1]**
-6. **Traps:** At least one of the three points has to be on the second level (2023, paper 131).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 10 · Grand Central as a maze that keeps growing · short answer (2)
 
@@ -209,7 +193,7 @@
 2. **The board's words:** "What shows that", "To what did ... compare ... and why".
 3. **Value points** (content lines of the schemes):
     - Compartment 2025 · 1/S/3 · Q11(i): Content: to a huge tree; pushing out new corridors and staircases like roots
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2025 · 1/S/3 · Q11(i): To what did Charley compare the Grand Central Station and why ? (The Third Level)
 5. **Model question** · Board 2025 · 1/7/2 · Q11(iii) [2]: What shows that Charley was clumsy and absent-minded ? (The Third Level)
     - Content: had been in and out of Grand Central hundreds of times yet always bumped into new doorways / stairs / corridors (any one) **[1]** *(Any 1 of the 3 points. Also paid: once by mistake got into a tunnel and came out in the lobby of Roosvelt Hotel; another time came up in a office building on Forty-sixth street, three blocks away; (any other relevant point))*
@@ -220,24 +204,14 @@
 ## 11 · Louisa's care for Charley · short answer (2)
 
 1. **Weight:** asked 2 times in 2 of 4 years (2023, 2024), 4 marks, 3 of 75 papers.
-2. **The board's words:** "Give evidence from ... in support of", "Why was ... worried about".
-3. **Value points** (content lines of the schemes):
-    - Compartment 2023 · 1/C/1 · Q11(a): Content: his insistence on the existence of third level (any one)
-4. **Every other free asking** (newest first):
-    - Compartment 2023 · 1/C/1 · Q11(a): Why was Louisa worried about Charley ?
-5. **Model question** · Board 2024 · 1/4/1 · Q11(ii) [2]: Louisa behaves like a perfect wife. Give evidence from The Third Level in support of the above statement.
-    - Content: upset, offended when psychiatrist friend Sam remarks – Charlie was 'unhappy' (any one) **[1]** *(Any 1 of the 3 points. Also paid: worried when Charlie searches Third Level; later accompanies Charlie in looking for Third Level; (any other relevant point))*
-    - SPELLING AND GRAMMAR- ½ **[½]**
-    - COHERENCE OF IDEAS- ½ **[½]**
-6. **Traps:** The paper prints the name as Charlie, where the story has Charley (2024, paper 143).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 12 · The old newspaper that proves the year is 1894 · short answer (2)
 
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 4 marks, 4 of 75 papers.
 2. **The board's words:** "What did ... realize".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/4/1 · Q11(ii) [2]: What did Charley realize when he saw an issue of the newspaper 'The World' ? (The Third Level)
     - Content: had reached third level/ had travelled back in time (any one) **[1]**
     - Expression **[1]**
@@ -249,7 +223,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 1 of 75 papers.
 2. **The board's words:** "How can a hobby give one an escape from".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/5/3 · Q11(i) [2]: My stamp collecting, for example, that's a temporary refuge from reality. (The Third Level) How can a hobby give one an escape from reality ?
     - Content: diverts mind (any one) **[1]** *(Any 1 of the 5 points. Also paid: gives relaxation; refreshes mind; breaks monotony; gives vent to creativity and emotions; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
@@ -262,7 +236,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 2 marks, 1 of 75 papers.
 2. **The board's words:** "How does ... describe".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/7/3 · Q11(iii) [2]: How does Charley describe himself ? (The Third Level)
     - Content: just an ordinary guy, thirty-one years old (any one) **[1]** *(Any 1 of the 2 points. Also paid: wearing a tan gabardine suit, straw hat with a fancy band; (any other relevant point))*
     - Expression **[1]**
@@ -274,7 +248,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 2 marks, 1 of 75 papers.
 2. **The board's words:** "What extraordinary experience did ... have".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2023 · 1/2/1 · Q11(c) [2]: What extraordinary experience did Charley have when he went to the Grand station (sic) ?
     - Content: reached third level; setting and the people were from late 19th century / any example from the description of the third level may be accepted **[1]** *((any other relevant point))*
     - EXPRESSION **[1]**

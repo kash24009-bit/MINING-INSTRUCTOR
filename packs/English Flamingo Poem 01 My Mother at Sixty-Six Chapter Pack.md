@@ -38,14 +38,14 @@
 | 2026 | 18 | 18 | 1 | 11 | 2 |
 
 - **New sample paper 2026-27:** Q10(v).
-- **Kept for her papers and mocks:** 5 of the 36 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** mother (25), fear (18), separation (10), death (9), thought (9), emotions (7), energy (7), helplessness (7), hope (6), marriage (6), winter's (6), anxiety (5), approaching (5), away (5).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** mother (25), fear (18), separation (10), death (9), thought (9), emotions (7), energy (7), helplessness (7), hope (6), marriage (6), winter's (6), anxiety (5), approaching (5), away (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 10 extracts in 4 of 4 years, each 6 marks; 10 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 10 extracts in 4 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/5/1 · Q7(A): Extract from My Mother at Sixty-six: the poem's opening nine short lines, the drive from her parent's home to Cochin last Friday morning, when the poet sees her dozing mother's ashen face and realises with pain how old she looks.
     - Board 2025 · 1/4/1 · Q7(B): Extract from My Mother at Sixty-six: the poem's opening lines in short printed lines, the poet on the drive to Cochin seeing her mother doze open mouthed with a face ashen like a corpse, then looking out at young trees sprinting …
     - Board 2024 · 1/3/1 · Q7(A): Extract from My Mother at Sixty-six: twelve short lines in which the speaker sees her mother beside her doze, open mouthed, her face ashen like that of a corpse, realizes with pain that she was as old as she looked, but soon puts …
@@ -90,7 +90,7 @@
     - Board 2025 · 1/6/1 · Q12(B): both poems – vivid imagery / poetic devices and symbols reflect pain / conflict · tone of both poems – melancholic / reflective · My Mother at Sixty-six: poem reflects - pain of poet /poet's realization – ageing and declining health of the mother · My Mother at Sixty-six: feels pain and helplessness at the thought of losing her …
     - Board 2025 · 1/7/1 · Q12(B): The use of vivid imagery and symbols in 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' allow readers to gain deeper insight into the characters' feelings and struggles. · My Mother at Sixty-six: old age/aging mother/ inevitable aging process · My Mother at Sixty-six: mother compared to a corpse/ face compared with late …
     - Board 2024 · 1/1/1 · Q12(B): Aunt Jennifer's tigers: suppressed by patriarchal society · Aunt Jennifer's tigers: endures the ordeals of her marriage · Aunt Jennifer's tigers: desirous of strength and freedom · Aunt Jennifer's tigers: resilience able to express herself beautifully through her art - creation of tigers · Aunt Jennifer's tigers: tigers …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/5/1 · Q12(A): Both the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers,' delve into experiences of life. How do these poems bring out the internal conflict in each of the women ? *(with Aunt Jennifer's Tigers)*
     - Board 2025 · 1/6/1 · Q12(B): The poems 'My Mother at Sixty-six' by Kamala Das and 'Aunt Jennifer's Tigers' by Adrienne Rich explore the themes of pain and conflict. Explain. *(with Aunt Jennifer's Tigers)*
     - Board 2025 · 1/7/1 · Q12(B): Illustrate how symbols and images in the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' enhance the reader's understanding of the characters' experiences and emotional landscapes. *(with Aunt Jennifer's Tigers)*
@@ -118,7 +118,7 @@
     - Compartment 2025 · 1/S/1 · Q10(v): Content: Helplessness – unable to take care of her ageing mother · Content: Anxiety – whether she would meet her again
     - Board 2024 · 1/1/1 · Q10(vi): Content: wanted to hide her own emotions from her mother (any one)
     - Board 2024 · 1/4/1 · Q10(iii): Content: fears separation / quite disturbed
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/3/3 · Q10(ii): In the last line of the poem, ‘My Mother at Sixty-six’, why does the poet use the word ‘smile’ repeatedly ?
     - Compartment 2025 · 1/S/1 · Q10(v): Discuss two emotions of the mother-daughter relationship that come across in the phrase 'smile and smile'. (My Mother at Sixty-six)
     - Board 2024 · 1/1/1 · Q10(vi): It is said that the 'Face is a mirror of one's emotions.' Why did the poet 'smile and smile' ? (My Mother at Sixty-six)
@@ -140,7 +140,7 @@
     - Board 2026 · 1/3/2 · Q10(ii): Content: the late winter's moon symbolises old age / lack of vitality / lack of energy while trees sprinting symbolise youth / energy / vitality (point should clearly show contrast)
     - Board 2026 · 1/4/2 · Q10(vi): Content: trees have been personified-seem to be running in the opposite direction (any one)
     - Board 2026 · 1/4/3 · Q10(v): Content: the winter's moon is dull and lacks lustre symbolising decay and frailty/ ageing/ approaching death (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/3/1 · Q10(iii): Why does Kamala Das compare her mother’s face to ‘late winter’s moon’ ? (My Mother at Sixty-six)
     - Board 2026 · 1/3/2 · Q10(ii): Explain the contrast between ‘the late winter’s moon’ and the ‘trees sprinting’ in the poem ‘My Mother at Sixty-six’.
     - Board 2026 · 1/4/2 · Q10(vi): Why does the poet describe the trees as ‘sprinting’ as she drives past ? (My Mother at Sixty-six)
@@ -154,14 +154,14 @@
 ## 5 · Ageing set against youth, and life that passes · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 6 · Silence and pause that lead to introspection and understanding · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
 2. **The board's words:** "Write a paragraph focusing on how".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/1/3 · Q12(B) [5]: Write a paragraph focusing on how the poems 'Keeping Quiet' and 'My Mother at Sixty-six' illuminate different facets of human introspection and the significance of quiet reflection in understanding oneself.
     - Keeping Quiet: rejuvenation of life
     - Keeping Quiet: mutual understanding and universal brotherhood
@@ -185,7 +185,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
 2. **The board's words:** "compose this draft. Give suggestions".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Compartment 2024 · 1/S/1 · Q12(B) [5]: Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother meet in a park nearby. They discuss one another’s lives. You are Kamala Das and are sitting with your mother and listening to their discussion. You decide to give a speech in the women’s forum about the ‘Responsibility of being a Woman’. With reference to the above text, compose this draft. Give suggestions. You may begin this way : Good morning everyone. Based on the lives of these women….. You may end this way : To conclude, I’d like to say that ……..
     - Aunt Jennifer: oppression
     - Aunt Jennifer: constraints of married life

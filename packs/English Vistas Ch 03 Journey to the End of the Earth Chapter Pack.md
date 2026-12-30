@@ -40,14 +40,14 @@
 | 2026 | 18 | 18 | 2 | 2 | 2 |
 
 - **New sample paper 2026-27:** Q11(iii).
-- **Kept for her papers and mocks:** 6 of the 42 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** earth (13), global (13), future (12), changes (10), warming (10), humans (9), planet (9), students (9), understanding (9), change (8), climate (8), limited (8), population (8), environment (7).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** earth (13), global (13), future (12), changes (10), warming (10), humans (9), planet (9), students (9), understanding (9), change (8), climate (8), limited (8), population (8), environment (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 9 extracts in 3 of 4 years, each 4 marks; 8 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 9 extracts in 3 of 4 years, each 4 marks.
+2. **Some of them** (in short, newest first):
     - Compartment 2026 · 1/7/1 · Q8(B): Extract from Journey to the End of the Earth: human civilisations' paltry 12,000 years on the geological clock and our dominance over Nature through villages, towns, cities and megacities. It ends on the battle with other species …
     - Board 2025 · 1/1/1 · Q8(B): Extract from Journey to the End of the Earth: one paragraph on human populations battling other species for resources and the burning of fossil fuels raising the global temperature, ending with questions on the west Antarctic ice …
     - Board 2025 · 1/5/1 · Q8(A): Extract from Journey to the end of the Earth: the writer's best epiphany just short of the Antarctic Circle at 65.55 degrees south, when the Shokalskiy, wedged in ice between the peninsula and Tadpole Island, was to turn back and …
@@ -86,7 +86,7 @@
     - Board 2025 · 1/4/1 · Q11(i): Content: gave opportunity to students to face reality and understand that global warming is real (any one)
     - Board 2025 · 1/4/2 · Q11(i): Content: gave opportunity for students to face reality and understand that global warming is real (any one)
     - Board 2025 · 1/6/2 · Q11(i): Content: they were rich curiosity seekers who could give back / contribute to the society in a limited way.
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/1/3 · Q11(i): Why did Geoff Green start the 'Students on Ice Programme' ? (Journey to the End of the Earth)
     - Board 2025 · 1/4/1 · Q11(i): How was the 'Students on Ice' programme significant in giving an awakening call to the younger generation ? (Journey to the end of the Earth)
     - Board 2025 · 1/4/2 · Q11(i): How did the 'Students on Ice' programme provide a unique educational opportunity ? (Journey to the end of the Earth)
@@ -110,7 +110,7 @@
     - Board 2025 · 1/2/1 · Q13(B): Visit to Antarctica: makes her realise intensity of ecological deterioration/destruction/climate change · Visit to Antarctica: helps her understand the past, present and future of the Earth · Visit to Antarctica: helps her to understand the reasons for environmental damage (any three)
     - Compartment 2025 · 1/S/1 · Q13(B): emphasises her experience in Antarctica, pristine environment, unspoiled beauty · realises the fragility of the planet · Antarctica as a warning of the potential damage due to climate change if not addressed urgently (any 3)
     - Board 2023 · 1/4/1 · Q13(A): develops new understanding and respect for the planet · helps us understand how little changes in the environment can have major repercussions · realize threat of global warming is real (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/2/1 · Q13(B): How did Tishani Doshi's visit to Antartica (sic) as part of the Students on Ice Programme make her realise the importance of preserving the Earth ? (Journey to the End of the Earth)
     - Compartment 2025 · 1/S/1 · Q13(B): Tishani Doshi, after her transformative experience in Antarctica, understands the importance of environmental awareness, responsible stewardship and proactive efforts to combat climate change for the preservation of the planet. Support your answer with details from the lesson 'Journey to the end of the Earth'.
     - Board 2023 · 1/4/1 · Q13(A): How can a visit to Antarctica be an enlightening experience ? Elaborate. (Journey to the end of the Earth)
@@ -129,7 +129,7 @@
 2. **The board's words:** "How has ... impacted".
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/1/1 · Q12(B): managed to create ruckus · etching our dominance over nature · rapid increasing population
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/1/1 · Q12(B): How has human civilization impacted our environment ? Comment with reference to the lesson "Journey to the End of the Earth".
 5. **Model question** · Board 2025 · 1/4/1 · Q13(B) [5]: According to Tishani Doshi in 'Journey to the end of the Earth', man's supremacy over nature is responsible for the problems we face today. Support your answer with evidence from the text.
     - man's dominance over nature has led to over exploitation of earth's resources
@@ -146,7 +146,7 @@
 2. **The board's words:** "Discuss with reference to the chapter".
 3. **Value points** (content lines of the schemes):
     - Compartment 2023 · 1/C/1 · Q13(B): relatively pristine- never sustained human population · holds in its ice-cores half-million-year-old carbon records · provide insights into Cordilleran folds and pre-Cambrian granite shields, ozone and carbon, evolution and extinction (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2023 · 1/C/1 · Q13(B): How is visiting Antarctica important to understand the Earth's past, present and future ? Support your answer with a rationale.
 5. **Model question** · Board 2025 · 1/2/3 · Q13(A) [5]: The world's geological history is trapped in Antarctica. Discuss with reference to the chapter 'Journey to the End of the Earth'.
     - Antarctica was once part of the giant, amalgamated supercontinent, Gondwana
@@ -165,7 +165,7 @@
     - Board 2024 · 1/1/1 · Q11(ii): Content: climbing down the gangplank and walking on the frozen ocean (any one)
     - Board 2023 · 1/2/2 · Q11(a): Content: ½: thick white stretch of ice · Content: ½: climb down and walk on the ocean
     - Board 2023 · 1/3/1 · Q11(a): Content: relief (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/1/1 · Q11(ii): "My Antarctic experience was full of such epiphanies," says Tishani Doshi. Which experience does she consider the best and why ? (Journey to the End of the Earth)
     - Board 2023 · 1/2/2 · Q11(a): What prevented the Shokalskiy from going further ? What did the captain instruct the passenger (sic) to do ? (Journey to the End of The Earth)
     - Board 2023 · 1/3/1 · Q11(a): What were the author's initial emotions on setting foot in Antarctica ? (Journey to the end of the Earth)
@@ -181,7 +181,7 @@
 2. **The board's words:** "What does ... refer to by", "How have ... contributed".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/6/3 · Q11(i): Content: have managed to create ruckus / dominated nature in the short span of time they have been on earth (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/6/3 · Q11(i): How have human beings contributed in the paltry amount of time they have been on this Earth ? (Journey to the end of the Earth)
 5. **Model question** · Board 2025 · 1/2/1 · Q11(iii) [2]: "In that short time, we've managed to create quite a rukus." What does Tishani Doshi refer to by 'rukus' ?
     - Content: man's activities leading to commotion/disorder on earth/depletion of resources (any one) **[1]** *(Any 1 of the 4 points. Also paid: man's dominance over nature/exploitation of resources; rapid increase in human population battling with other species for limited resources; unmitigated burning of fossil fuels)*
@@ -196,7 +196,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/2/1 · Q11(a): Content: ½: giant, amalgamated southern supercontinent · Content: ½: centered roughly around present day Antarctica (any two)
     - Board 2023 · 1/3/2 · Q11(b): Content: Antarctica is still in its pristine form, uninhabited by humans (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/2/1 · Q11(a): Describe Gondwana.
     - Board 2023 · 1/3/2 · Q11(b): What makes the author say, "The world's geological history is trapped in Antarctica" ? (A (sic) Journey to the End of the Earth)
 5. **Model question** · Board 2025 · 1/5/1 · Q11(ii) [2]: What could be the reason for the disintegration of Gondwana ? (Journey to the end of the Earth)
@@ -208,14 +208,14 @@
 ## 9 · Students on Ice as a programme for future policy makers · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 10 · Antarctica as a warning of climate change · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/4/2 · Q11(i) [2]: 'And for humans, the prognosis is not good;' What is in store for humans, as per the above statement ? (The Journey to the End of the Earth)
     - Content: rising average global temperature / global warming (any one) **[1]** *(Any 1 of the 3 points. Also paid: melting Antarctica ice sheets and glaciers; disruption in gulf stream ocean current; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
@@ -226,7 +226,7 @@
 ## 11 · Phytoplankton at the base of the food chain · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 2 marks, 1 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## Lines of the text the board has quoted in its questions
 

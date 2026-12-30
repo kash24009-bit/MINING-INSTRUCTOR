@@ -5738,8 +5738,6 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-111-Q10-ii
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-121-Q10-i
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-151-Q10-i
-2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-113-Q12A
-2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-152-Q12B
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2026-131-Q10-i
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2026-133-Q10-i
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2026-151-Q10-i
@@ -5751,9 +5749,11 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2026-113-Q10-iv
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2025-141-Q10-i
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2025C-1S3-Q10-i
-2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-122-Q12B
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2023-151-Q12A
 2026-12-30,English Flamingo Ch 01 The Last Lesson,2025-122-Q12B
+2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-113-Q12A
+2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-122-Q12B
+2026-12-30,English Flamingo Ch 01 The Last Lesson,2024-152-Q12B
 2026-12-30,English Flamingo Ch 02 Lost Spring,2026-131-Q09A-i
 2026-12-30,English Flamingo Ch 02 Lost Spring,2026-131-Q09A-ii
 2026-12-30,English Flamingo Ch 02 Lost Spring,2026-131-Q09A-iii
@@ -5796,12 +5796,6 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 02 Lost Spring,2023-121-Q09A-iv
 2026-12-30,English Flamingo Ch 02 Lost Spring,2023-121-Q09A-v
 2026-12-30,English Flamingo Ch 02 Lost Spring,2023-121-Q09A-vi
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-i
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-ii
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-iii
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-iv
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-v
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-vi
 2026-12-30,English Flamingo Ch 02 Lost Spring,2025-141-Q12B
 2026-12-30,English Flamingo Ch 02 Lost Spring,2024-143-Q12B
 2026-12-30,English Flamingo Ch 02 Lost Spring,2023-121-Q12A
@@ -5825,8 +5819,6 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 02 Lost Spring,2026-152-Q10-ii
 2026-12-30,English Flamingo Ch 02 Lost Spring,2024-121-Q10-ii
 2026-12-30,English Flamingo Ch 02 Lost Spring,2023C-1C1-Q10-c
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023C-1C1-Q12A
-2026-12-30,English Flamingo Ch 02 Lost Spring,2023-131-Q12B
 2026-12-30,English Flamingo Ch 02 Lost Spring,2024-151-Q12B
 2026-12-30,English Flamingo Ch 02 Lost Spring,2024-153-Q12B
 2026-12-30,English Flamingo Ch 02 Lost Spring,2024-112-Q12B
@@ -5835,7 +5827,15 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 02 Lost Spring,2024C-1S1-Q12B
 2026-12-30,English Flamingo Ch 02 Lost Spring,2026-153-Q10-ii
 2026-12-30,English Flamingo Ch 02 Lost Spring,2023-141-Q10-a
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-i
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-ii
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-iii
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-iv
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-v
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023-151-Q09A-vi
 2026-12-30,English Flamingo Ch 02 Lost Spring,SQP2627-301-Q10-II
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023-131-Q12B
+2026-12-30,English Flamingo Ch 02 Lost Spring,2023C-1C1-Q12A
 2026-12-30,English Flamingo Ch 03 Deep Water,2024-131-Q09B-i
 2026-12-30,English Flamingo Ch 03 Deep Water,2024-131-Q09B-ii
 2026-12-30,English Flamingo Ch 03 Deep Water,2024-131-Q09B-iii
@@ -5848,7 +5848,6 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 03 Deep Water,2023-141-Q09B-iv
 2026-12-30,English Flamingo Ch 03 Deep Water,2023-141-Q09B-v
 2026-12-30,English Flamingo Ch 03 Deep Water,2023-141-Q09B-vi
-2026-12-30,English Flamingo Ch 03 Deep Water,2026C-171-Q12B
 2026-12-30,English Flamingo Ch 03 Deep Water,2026-131-Q12B
 2026-12-30,English Flamingo Ch 03 Deep Water,2025-123-Q12A
 2026-12-30,English Flamingo Ch 03 Deep Water,2025-141-Q12A
@@ -5857,20 +5856,21 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 03 Deep Water,2024C-1S3-Q10-ii
 2026-12-30,English Flamingo Ch 03 Deep Water,2026-151-Q12A
 2026-12-30,English Flamingo Ch 03 Deep Water,2025-122-Q12A
-2026-12-30,English Flamingo Ch 03 Deep Water,2025-142-Q12A
 2026-12-30,English Flamingo Ch 03 Deep Water,2025-113-Q12A
 2026-12-30,English Flamingo Ch 03 Deep Water,2024-153-Q12A
-2026-12-30,English Flamingo Ch 03 Deep Water,2025-111-Q12B
 2026-12-30,English Flamingo Ch 03 Deep Water,2026-112-Q10-iii
 2026-12-30,English Flamingo Ch 03 Deep Water,2025C-1S1-Q10-vi
 2026-12-30,English Flamingo Ch 03 Deep Water,2023-151-Q10-e
 2026-12-30,English Flamingo Ch 03 Deep Water,2026-123-Q10-iii
 2026-12-30,English Flamingo Ch 03 Deep Water,2026-122-Q10-iii
-2026-12-30,English Flamingo Ch 03 Deep Water,2024C-1S2-Q10-ii
 2026-12-30,English Flamingo Ch 03 Deep Water,2024-151-Q10-ii
 2026-12-30,English Flamingo Ch 03 Deep Water,2023-131-Q10-f
 2026-12-30,English Flamingo Ch 03 Deep Water,2023-111-Q10-c
+2026-12-30,English Flamingo Ch 03 Deep Water,2024C-1S2-Q10-ii
 2026-12-30,English Flamingo Ch 03 Deep Water,SQP2627-301-Q10-III
+2026-12-30,English Flamingo Ch 03 Deep Water,2026C-171-Q12B
+2026-12-30,English Flamingo Ch 03 Deep Water,2025-111-Q12B
+2026-12-30,English Flamingo Ch 03 Deep Water,2025-142-Q12A
 2026-12-30,English Flamingo Ch 04 The Rattrap,2025-111-Q09A-i
 2026-12-30,English Flamingo Ch 04 The Rattrap,2025-111-Q09A-ii
 2026-12-30,English Flamingo Ch 04 The Rattrap,2025-111-Q09A-iii
@@ -5900,7 +5900,6 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 04 The Rattrap,2024-143-Q12A
 2026-12-30,English Flamingo Ch 04 The Rattrap,2025-111-Q12A
 2026-12-30,English Flamingo Ch 04 The Rattrap,2025C-1S1-Q12B
-2026-12-30,English Flamingo Ch 04 The Rattrap,2026-131-Q12A
 2026-12-30,English Flamingo Ch 04 The Rattrap,2024-151-Q12B
 2026-12-30,English Flamingo Ch 04 The Rattrap,T2-2022-151-Q06-i
 2026-12-30,English Flamingo Ch 04 The Rattrap,2026-112-Q10-vi
@@ -5928,9 +5927,10 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 04 The Rattrap,T2-2022C-161-Q05-ii
 2026-12-30,English Flamingo Ch 04 The Rattrap,2023-141-Q10-b
 2026-12-30,English Flamingo Ch 04 The Rattrap,T2-2022-111-Q05-i
-2026-12-30,English Flamingo Ch 04 The Rattrap,2023-141-Q12B
 2026-12-30,English Flamingo Ch 04 The Rattrap,T2-2022-141-Q06-ii
 2026-12-30,English Flamingo Ch 04 The Rattrap,SQP2627-301-Q10-IV
+2026-12-30,English Flamingo Ch 04 The Rattrap,2026-131-Q12A
+2026-12-30,English Flamingo Ch 04 The Rattrap,2023-141-Q12B
 2026-12-30,English Flamingo Ch 05 Indigo,2024-111-Q09B-i
 2026-12-30,English Flamingo Ch 05 Indigo,2024-111-Q09B-ii
 2026-12-30,English Flamingo Ch 05 Indigo,2024-111-Q09B-iii
@@ -5981,31 +5981,31 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 05 Indigo,2024-143-Q12B
 2026-12-30,English Flamingo Ch 05 Indigo,2023-121-Q12A
 2026-12-30,English Flamingo Ch 05 Indigo,2026-131-Q10-vi
+2026-12-30,English Flamingo Ch 05 Indigo,2025-161-Q10-iv
+2026-12-30,English Flamingo Ch 05 Indigo,2024C-1S2-Q10-i
+2026-12-30,English Flamingo Ch 05 Indigo,T2-2022C-163-Q05-ii
 2026-12-30,English Flamingo Ch 05 Indigo,2026-142-Q10-ii
 2026-12-30,English Flamingo Ch 05 Indigo,2026-112-Q10-ii
 2026-12-30,English Flamingo Ch 05 Indigo,2025-123-Q12A
 2026-12-30,English Flamingo Ch 05 Indigo,2026-151-Q12B
 2026-12-30,English Flamingo Ch 05 Indigo,2024-142-Q12A
-2026-12-30,English Flamingo Ch 05 Indigo,2025C-1S1-Q12B
 2026-12-30,English Flamingo Ch 05 Indigo,2026C-172-Q10-vi
 2026-12-30,English Flamingo Ch 05 Indigo,2026C-171-Q10-vi
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-132-Q06-iii
 2026-12-30,English Flamingo Ch 05 Indigo,2026-113-Q10-ii
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-151-Q05-ii
-2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-111-Q05-ii
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-141-Q05-ii
 2026-12-30,English Flamingo Ch 05 Indigo,2026-132-Q10-vi
 2026-12-30,English Flamingo Ch 05 Indigo,2026C-173-Q10-vi
 2026-12-30,English Flamingo Ch 05 Indigo,2025-111-Q10-ii
 2026-12-30,English Flamingo Ch 05 Indigo,2025-151-Q10-iv
-2026-12-30,English Flamingo Ch 05 Indigo,2025-161-Q10-iv
-2026-12-30,English Flamingo Ch 05 Indigo,2024C-1S2-Q10-i
+2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-111-Q05-ii
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-123-Q05-i
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-131-Q05-ii
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-133-Q05-ii
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022-153-Q05-ii
 2026-12-30,English Flamingo Ch 05 Indigo,T2-2022C-161-Q05-i
-2026-12-30,English Flamingo Ch 05 Indigo,T2-2022C-163-Q05-ii
+2026-12-30,English Flamingo Ch 05 Indigo,2025C-1S1-Q12B
 2026-12-30,English Flamingo Ch 05 Indigo,SQP2627-301-Q12B
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2026C-171-Q09A-i
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2026C-171-Q09A-ii
@@ -6072,8 +6072,6 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2023C-1C1-Q12B
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2025-111-Q12A
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2026-153-Q10-v
-2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2026-152-Q10-v
-2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2024C-1S1-Q10-vi
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2026-122-Q10-vi
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2026-132-Q10-v
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,SQP2627-301-Q09B-I
@@ -6082,6 +6080,8 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,SQP2627-301-Q09B-IV
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,SQP2627-301-Q09B-V
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,SQP2627-301-Q09B-VI
+2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2026-152-Q10-v
+2026-12-30,English Flamingo Ch 06 Poets and Pancakes,2024C-1S1-Q10-vi
 2026-12-30,English Flamingo Ch 06 Poets and Pancakes,SQP2627-301-Q12B
 2026-12-30,English Flamingo Ch 07 The Interview,2026-151-Q09B-i
 2026-12-30,English Flamingo Ch 07 The Interview,2026-151-Q09B-ii
@@ -6156,13 +6156,13 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 07 The Interview,2025-151-Q10-v
 2026-12-30,English Flamingo Ch 07 The Interview,2024-141-Q10-v
 2026-12-30,English Flamingo Ch 07 The Interview,2026-122-Q10-i
-2026-12-30,English Flamingo Ch 07 The Interview,2026-123-Q10-i
 2026-12-30,English Flamingo Ch 07 The Interview,2023-141-Q09A-i
 2026-12-30,English Flamingo Ch 07 The Interview,2023-141-Q09A-ii
 2026-12-30,English Flamingo Ch 07 The Interview,2023-141-Q09A-iii
 2026-12-30,English Flamingo Ch 07 The Interview,2023-141-Q09A-iv
 2026-12-30,English Flamingo Ch 07 The Interview,2023-141-Q09A-v
 2026-12-30,English Flamingo Ch 07 The Interview,2023-141-Q09A-vi
+2026-12-30,English Flamingo Ch 07 The Interview,2026-123-Q10-i
 2026-12-30,English Flamingo Ch 07 The Interview,SQP2627-301-Q10-I
 2026-12-30,English Flamingo Ch 08 Going Places,2025-141-Q09B-i
 2026-12-30,English Flamingo Ch 08 Going Places,2025-141-Q09B-ii
@@ -6198,13 +6198,13 @@ date,pack,uid
 2026-12-30,English Flamingo Ch 08 Going Places,2026C-172-Q10-iii
 2026-12-30,English Flamingo Ch 08 Going Places,2024-131-Q10-vi
 2026-12-30,English Flamingo Ch 08 Going Places,2024-131-Q12B
-2026-12-30,English Flamingo Ch 08 Going Places,2026-131-Q12A
 2026-12-30,English Flamingo Ch 08 Going Places,SQP2627-301-Q09A-I
 2026-12-30,English Flamingo Ch 08 Going Places,SQP2627-301-Q09A-II
 2026-12-30,English Flamingo Ch 08 Going Places,SQP2627-301-Q09A-III
 2026-12-30,English Flamingo Ch 08 Going Places,SQP2627-301-Q09A-IV
 2026-12-30,English Flamingo Ch 08 Going Places,SQP2627-301-Q09A-V
 2026-12-30,English Flamingo Ch 08 Going Places,SQP2627-301-Q09A-VI
+2026-12-30,English Flamingo Ch 08 Going Places,2026-131-Q12A
 2026-12-30,English Flamingo Ch 08 Going Places,SQP2627-301-Q12A
 2026-12-30,English Flamingo Poem 01 My Mother at Sixty-Six,2026-151-Q07A-i
 2026-12-30,English Flamingo Poem 01 My Mother at Sixty-Six,2026-151-Q07A-ii
@@ -6342,16 +6342,12 @@ date,pack,uid
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2025-112-Q12B
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2025-113-Q12B
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2024-151-Q12A
-2026-12-30,English Flamingo Poem 02 Keeping Quiet,2025-121-Q12B
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2025-111-Q10-iv
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2025-121-Q10-v
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2023-121-Q10-d
-2026-12-30,English Flamingo Poem 02 Keeping Quiet,2026-151-Q12A
-2026-12-30,English Flamingo Poem 02 Keeping Quiet,2024C-1S1-Q12A
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2024-122-Q12A
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2024-142-Q12A
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2025-171-Q10-vi
-2026-12-30,English Flamingo Poem 02 Keeping Quiet,2026-142-Q10-i
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2023-111-Q07B-i
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2023-111-Q07B-ii
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2023-111-Q07B-iii
@@ -6370,6 +6366,10 @@ date,pack,uid
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2023C-1C1-Q07B-iv
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2023C-1C1-Q07B-v
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,2023C-1C1-Q07B-vi
+2026-12-30,English Flamingo Poem 02 Keeping Quiet,2026-142-Q10-i
+2026-12-30,English Flamingo Poem 02 Keeping Quiet,2026-151-Q12A
+2026-12-30,English Flamingo Poem 02 Keeping Quiet,2025-121-Q12B
+2026-12-30,English Flamingo Poem 02 Keeping Quiet,2024C-1S1-Q12A
 2026-12-30,English Flamingo Poem 02 Keeping Quiet,SQP2627-301-Q12A
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2026-151-Q07B-i
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2026-151-Q07B-ii
@@ -6419,12 +6419,15 @@ date,pack,uid
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-131-Q06-i
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-132-Q06-i
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-133-Q06-i
+2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022C-163-Q06-i
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2026-132-Q10-iii
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2025-121-Q10-ii
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2025-141-Q10-iii
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2025-161-Q10-vi
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2023-121-Q10-f
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2023C-1C1-Q10-d
+2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-131-Q05-iv
+2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-133-Q05-iv
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2024-111-Q12A
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2024-112-Q12A
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2024-133-Q12B
@@ -6437,26 +6440,23 @@ date,pack,uid
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2024-151-Q10-v
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2023-141-Q10-c
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-142-Q05-iii
-2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2023-121-Q12B
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2025-121-Q12B
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2026-131-Q10-iv
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-121-Q05-ii
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-132-Q05-iv
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2025-143-Q12B
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2026-133-Q10-iii
+2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-111-Q05-iv
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-112-Q05-iv
+2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022C-161-Q05-iii
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,SQP2627-301-Q07A-I
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,SQP2627-301-Q07A-II
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,SQP2627-301-Q07A-III
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,SQP2627-301-Q07A-IV
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,SQP2627-301-Q07A-V
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,SQP2627-301-Q07A-VI
-2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-111-Q05-iv
-2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-131-Q05-iv
-2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-133-Q05-iv
 2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022-141-Q05-iii
-2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022C-161-Q05-iii
-2026-12-30,English Flamingo Poem 03 A Thing of Beauty,T2-2022C-163-Q06-i
+2026-12-30,English Flamingo Poem 03 A Thing of Beauty,2023-121-Q12B
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2026-131-Q07B-i
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2026-131-Q07B-ii
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2026-131-Q07B-iii
@@ -6514,16 +6514,16 @@ date,pack,uid
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2026C-173-Q10-iv
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2025-161-Q10-i
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2023C-1C1-Q10-f
-2026-12-30,English Flamingo Poem 04 A Roadside Stand,2024C-1S1-Q12A
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2024-152-Q12A
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,2024-141-Q12B
-2026-12-30,English Flamingo Poem 04 A Roadside Stand,2023-131-Q10-c
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,SQP2627-301-Q07B-I
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,SQP2627-301-Q07B-II
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,SQP2627-301-Q07B-III
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,SQP2627-301-Q07B-IV
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,SQP2627-301-Q07B-V
 2026-12-30,English Flamingo Poem 04 A Roadside Stand,SQP2627-301-Q07B-VI
+2026-12-30,English Flamingo Poem 04 A Roadside Stand,2023-131-Q10-c
+2026-12-30,English Flamingo Poem 04 A Roadside Stand,2024C-1S1-Q12A
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2024-121-Q07A-i
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2024-121-Q07A-ii
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2024-121-Q07A-iii
@@ -6566,14 +6566,14 @@ date,pack,uid
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,T2-2022-112-Q05-iii
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,T2-2022-113-Q05-iii
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2023-121-Q12B
-2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2026-151-Q12B
-2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2024-122-Q12A
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2024-141-Q12A
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2024C-1S1-Q12B
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,T2-2022-151-Q05-iii
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2026-131-Q12B
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,T2-2022-141-Q06-i
 2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,SQP2627-301-Q10-VI
+2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2026-151-Q12B
+2026-12-30,English Flamingo Poem 05 Aunt Jennifer's Tigers,2024-122-Q12A
 2026-12-30,English Vistas Ch 01 The Third Level,2026-151-Q08A-i
 2026-12-30,English Vistas Ch 01 The Third Level,2026-151-Q08A-ii
 2026-12-30,English Vistas Ch 01 The Third Level,2026-151-Q08A-iii
@@ -6621,16 +6621,16 @@ date,pack,uid
 2026-12-30,English Vistas Ch 01 The Third Level,2025-171-Q11-iii
 2026-12-30,English Vistas Ch 01 The Third Level,2023-113-Q11-b
 2026-12-30,English Vistas Ch 01 The Third Level,2025-142-Q13A
-2026-12-30,English Vistas Ch 01 The Third Level,2023-131-Q13A
 2026-12-30,English Vistas Ch 01 The Third Level,2025-172-Q11-iii
 2026-12-30,English Vistas Ch 01 The Third Level,2025C-1S3-Q11-i
-2026-12-30,English Vistas Ch 01 The Third Level,2024-141-Q11-ii
-2026-12-30,English Vistas Ch 01 The Third Level,2023C-1C1-Q11-a
 2026-12-30,English Vistas Ch 01 The Third Level,2025-141-Q11-ii
 2026-12-30,English Vistas Ch 01 The Third Level,2024-153-Q11-i
 2026-12-30,English Vistas Ch 01 The Third Level,2025-173-Q11-iii
 2026-12-30,English Vistas Ch 01 The Third Level,2023-121-Q11-c
+2026-12-30,English Vistas Ch 01 The Third Level,2024-141-Q11-ii
+2026-12-30,English Vistas Ch 01 The Third Level,2023C-1C1-Q11-a
 2026-12-30,English Vistas Ch 01 The Third Level,SQP2627-301-Q11-I
+2026-12-30,English Vistas Ch 01 The Third Level,2023-131-Q13A
 2026-12-30,English Vistas Ch 02 The Tiger King,2025-111-Q08A-i
 2026-12-30,English Vistas Ch 02 The Tiger King,2025-111-Q08A-ii
 2026-12-30,English Vistas Ch 02 The Tiger King,2025-111-Q08A-iii
@@ -6659,8 +6659,6 @@ date,pack,uid
 2026-12-30,English Vistas Ch 02 The Tiger King,2024C-1S1-Q08B-ii
 2026-12-30,English Vistas Ch 02 The Tiger King,2024C-1S1-Q08B-iii
 2026-12-30,English Vistas Ch 02 The Tiger King,2024C-1S1-Q08B-iv
-2026-12-30,English Vistas Ch 02 The Tiger King,2025-111-Q13B
-2026-12-30,English Vistas Ch 02 The Tiger King,2023C-1C1-Q13A
 2026-12-30,English Vistas Ch 02 The Tiger King,2025-121-Q11-ii
 2026-12-30,English Vistas Ch 02 The Tiger King,2025-142-Q11-iii
 2026-12-30,English Vistas Ch 02 The Tiger King,2023-141-Q11-c
@@ -6686,16 +6684,18 @@ date,pack,uid
 2026-12-30,English Vistas Ch 02 The Tiger King,2024-143-Q13B
 2026-12-30,English Vistas Ch 02 The Tiger King,2024-141-Q13B
 2026-12-30,English Vistas Ch 02 The Tiger King,2024-153-Q13B
-2026-12-30,English Vistas Ch 02 The Tiger King,2023-131-Q13B
-2026-12-30,English Vistas Ch 02 The Tiger King,2024-142-Q13B
-2026-12-30,English Vistas Ch 02 The Tiger King,2024-131-Q11-i
-2026-12-30,English Vistas Ch 02 The Tiger King,2023-111-Q11-a
 2026-12-30,English Vistas Ch 02 The Tiger King,2023-123-Q11-b
 2026-12-30,English Vistas Ch 02 The Tiger King,2023-132-Q11-a
 2026-12-30,English Vistas Ch 02 The Tiger King,2025C-1S2-Q11-ii
 2026-12-30,English Vistas Ch 02 The Tiger King,2025-171-Q11-i
+2026-12-30,English Vistas Ch 02 The Tiger King,2024-131-Q11-i
+2026-12-30,English Vistas Ch 02 The Tiger King,2023-111-Q11-a
 2026-12-30,English Vistas Ch 02 The Tiger King,2023-121-Q11-b
 2026-12-30,English Vistas Ch 02 The Tiger King,SQP2627-301-Q11-II
+2026-12-30,English Vistas Ch 02 The Tiger King,2025-111-Q13B
+2026-12-30,English Vistas Ch 02 The Tiger King,2024-142-Q13B
+2026-12-30,English Vistas Ch 02 The Tiger King,2023-131-Q13B
+2026-12-30,English Vistas Ch 02 The Tiger King,2023C-1C1-Q13A
 2026-12-30,English Vistas Ch 03 Journey to the End of the Earth,2026C-171-Q08B-i
 2026-12-30,English Vistas Ch 03 Journey to the End of the Earth,2026C-171-Q08B-ii
 2026-12-30,English Vistas Ch 03 Journey to the End of the Earth,2026C-171-Q08B-iii
@@ -6801,12 +6801,12 @@ date,pack,uid
 2026-12-30,English Vistas Ch 04 The Enemy,2025-122-Q11-ii
 2026-12-30,English Vistas Ch 04 The Enemy,2025-123-Q11-iii
 2026-12-30,English Vistas Ch 04 The Enemy,2024-151-Q11-ii
-2026-12-30,English Vistas Ch 04 The Enemy,2025-151-Q13B
 2026-12-30,English Vistas Ch 04 The Enemy,2024C-1S2-Q11-iii
 2026-12-30,English Vistas Ch 04 The Enemy,2024C-1S3-Q11-iii
 2026-12-30,English Vistas Ch 04 The Enemy,2025-172-Q11-ii
 2026-12-30,English Vistas Ch 04 The Enemy,2023-151-Q11-a
 2026-12-30,English Vistas Ch 04 The Enemy,2023C-1C3-Q11-c
+2026-12-30,English Vistas Ch 04 The Enemy,2025-151-Q13B
 2026-12-30,English Vistas Ch 04 The Enemy,SQP2627-301-Q13B
 2026-12-30,English Vistas Ch 05 On the Face of It,2025-121-Q08B-i
 2026-12-30,English Vistas Ch 05 On the Face of It,2025-121-Q08B-ii
@@ -6861,15 +6861,15 @@ date,pack,uid
 2026-12-30,English Vistas Ch 05 On the Face of It,2025-162-Q11-iii
 2026-12-30,English Vistas Ch 05 On the Face of It,2024C-1S1-Q11-ii
 2026-12-30,English Vistas Ch 05 On the Face of It,2023-132-Q11-c
+2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-141-Q05-v
 2026-12-30,English Vistas Ch 05 On the Face of It,2025-112-Q11-iii
 2026-12-30,English Vistas Ch 05 On the Face of It,2024C-1S3-Q11-ii
 2026-12-30,English Vistas Ch 05 On the Face of It,2023-111-Q11-b
 2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-113-Q05-v
 2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-133-Q05-v
+2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022C-162-Q05-v
 2026-12-30,English Vistas Ch 05 On the Face of It,2026-131-Q13A
 2026-12-30,English Vistas Ch 05 On the Face of It,2024-131-Q13A
-2026-12-30,English Vistas Ch 05 On the Face of It,2026-151-Q13A
-2026-12-30,English Vistas Ch 05 On the Face of It,2024-143-Q13A
 2026-12-30,English Vistas Ch 05 On the Face of It,2026-151-Q11-iii
 2026-12-30,English Vistas Ch 05 On the Face of It,2023-113-Q11-c
 2026-12-30,English Vistas Ch 05 On the Face of It,2023-152-Q11-a
@@ -6879,18 +6879,18 @@ date,pack,uid
 2026-12-30,English Vistas Ch 05 On the Face of It,2025-171-Q13A
 2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-121-Q06-iii
 2026-12-30,English Vistas Ch 05 On the Face of It,2024C-1S2-Q11-ii
+2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-142-Q05-v
 2026-12-30,English Vistas Ch 05 On the Face of It,2025-122-Q13A
 2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-152-Q06-iii
 2026-12-30,English Vistas Ch 05 On the Face of It,2023-153-Q11-c
-2026-12-30,English Vistas Ch 05 On the Face of It,2026C-171-Q11-iii
 2026-12-30,English Vistas Ch 05 On the Face of It,SQP2627-301-Q08A-I
 2026-12-30,English Vistas Ch 05 On the Face of It,SQP2627-301-Q08A-II
 2026-12-30,English Vistas Ch 05 On the Face of It,SQP2627-301-Q08A-III
 2026-12-30,English Vistas Ch 05 On the Face of It,SQP2627-301-Q08A-IV
-2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-141-Q05-v
-2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022-142-Q05-v
-2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022C-162-Q05-v
+2026-12-30,English Vistas Ch 05 On the Face of It,2026C-171-Q11-iii
 2026-12-30,English Vistas Ch 05 On the Face of It,T2-2022C-163-Q05-v
+2026-12-30,English Vistas Ch 05 On the Face of It,2026-151-Q13A
+2026-12-30,English Vistas Ch 05 On the Face of It,2024-143-Q13A
 2026-12-30,English Vistas Ch 05 On the Face of It,SQP2627-301-Q13A
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2026C-171-Q08A-i
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2026C-171-Q08A-ii
@@ -6918,7 +6918,6 @@ date,pack,uid
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2024-131-Q13B
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2023-121-Q13B
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2023-141-Q13B
-2026-12-30,English Vistas Ch 06 Memories of Childhood,2025C-1S1-Q13A
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2025-151-Q13A
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2025-161-Q13B
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2026-131-Q11-iii
@@ -6938,13 +6937,14 @@ date,pack,uid
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2023C-1C2-Q11-b
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2026-151-Q13B
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2025-143-Q13A
-2026-12-30,English Vistas Ch 06 Memories of Childhood,2024-111-Q11-iii
 2026-12-30,English Vistas Ch 06 Memories of Childhood,2024-151-Q11-iii
-2026-12-30,English Vistas Ch 06 Memories of Childhood,2025-141-Q11-iii
 2026-12-30,English Vistas Ch 06 Memories of Childhood,SQP2627-301-Q08B-I
 2026-12-30,English Vistas Ch 06 Memories of Childhood,SQP2627-301-Q08B-II
 2026-12-30,English Vistas Ch 06 Memories of Childhood,SQP2627-301-Q08B-III
 2026-12-30,English Vistas Ch 06 Memories of Childhood,SQP2627-301-Q08B-IV
+2026-12-30,English Vistas Ch 06 Memories of Childhood,2025-141-Q11-iii
+2026-12-30,English Vistas Ch 06 Memories of Childhood,2024-111-Q11-iii
+2026-12-30,English Vistas Ch 06 Memories of Childhood,2025C-1S1-Q13A
 2026-12-30,English Reading Unseen Passages,2026-131-Q01-i
 2026-12-30,English Reading Unseen Passages,2026-131-Q01-ii
 2026-12-30,English Reading Unseen Passages,2026-131-Q01-iii

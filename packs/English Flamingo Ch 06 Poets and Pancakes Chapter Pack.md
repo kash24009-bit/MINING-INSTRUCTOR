@@ -42,14 +42,14 @@
 | 2026 | 18 | 18 | 2 | 13 | 0 |
 
 - **New sample paper 2026-27:** Q12(B), Q9(B).
-- **Kept for her papers and mocks:** 5 of the 34 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** studio (8), department (7), visit (7), accent (6), films (6), actor (5), look (5), understand (5), audience (4), background (4), creativity (4), makeup (4), name (4), purpose (4).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** studio (8), department (7), visit (7), accent (6), films (6), actor (5), look (5), understand (5), audience (4), background (4), creativity (4), makeup (4), name (4), purpose (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 10 extracts in 4 of 4 years, each 6 marks; 8 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 10 extracts in 4 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Compartment 2026 · 1/7/1 · Q9(A): Extract from Poets and Pancakes: the English poet (or editor) arrives at the studio around four in the afternoon and The Boss reads out a long speech in general terms peppered with 'freedom' and 'democracy'. The poet then speaks …
     - Board 2025 · 1/2/1 · Q9(A): Extract from Poets and Pancakes: two paragraphs on the days of mainly indoor shooting, the strict hierarchy of the make-up department of the Gemini Studio, and the office boy slapping paint on the crowd players.
     - Board 2025 · 1/5/1 · Q9(A): Extract from Poets and Pancakes: the poet (or the editor), a tall, very English, very serious and unknown man, arrives around four in the afternoon, The Boss reads out a long speech in the most general terms peppered with …
@@ -88,7 +88,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/4/3 · Q10(iii): Content: being a Brahmin gave him exposure to more opportunities/affluent situations bringing him close to the boss
     - Board 2025 · 1/5/1 · Q10(iii): Content: close /loyal to the Boss (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/4/3 · Q10(iii): What advantage did the office boy think Subbu had ? (Poets and Pancakes)
     - Board 2025 · 1/5/1 · Q10(iii): Why was Kothamangalam Subbu considered No. 2 in Gemini Studios ? (Poets and Pancakes)
 5. **Model question** · Board 2026 · 1/2/3 · Q10(vi) [2]: Subbu was a multi - faceted genius. Comment. (Poets and Pancakes)
@@ -106,7 +106,7 @@
     - Board 2026 · 1/3/3 · Q10(v): Content: lack of clarity about purpose of visit/ the theme of his talk/ the background of the Englishman/ difficulty in understanding the language and the accent
     - Board 2026 · 1/5/1 · Q10(v): Content: no knowledge of his background / no one knew his purpose of visit / strong accent which they could not understand / speech was full of literary references which were of no interest to the Gemini staff / speech was too long and lacked context
     - Board 2025 · 1/7/1 · Q10(iii): Content: Englishman's visit raised many questions and doubts / baffled reaction of those working in Gemini Studio / name not familiar nor his credentials were confirmed / speech beyond comprehension / had no taste for English poetry / difficult to digest why he came to a small film studio (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/3/3 · Q10(v): What caused the lack of communication between the Englishman and the people at Gemini Studios ? (Poets and Pancakes)
     - Board 2026 · 1/5/1 · Q10(v): Why did the visit of the English poet lead to confusion among the staff at Gemini Studios ? (Poets and Pancakes)
     - Board 2025 · 1/7/1 · Q10(iii): Why is the Englishman's visit referred to as an unexplained mystery ? (Poets and Pancakes)
@@ -122,7 +122,7 @@
 2. **The board's words:** "What does ... refer to", "How did ... solve this mystery".
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/3/1 · Q10(iii): Content: absolutely unfamiliar with Stephen Spender's name (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/3/1 · Q10(iii): Stephen Spender's visit to the Gemini Studios was viewed as an unexplained mystery by the Gemini family. How did Asokamitran solve this mystery years later ? (Poets and Pancakes)
 5. **Model question** · Board 2024 · 1/1/1 · Q10(iv) [2]: What does 'The God That Failed' refer to? (Poets and Pancakes)
     - Content: low priced paperback student edition to commemorate 50th anniversary of the Russian revolution (any one) **[1]** *(Any 1 of the 3 points. Also paid: failure of communism; name of the book written by six eminent writers including Stephen Spender; (any other relevant point))*
@@ -138,7 +138,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/4/1 · Q10(vi): Content: first headed by a Bengali, then by a Maharashtrian, assisted by a Kanadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and the local Tamils (any one)
     - Board 2024 · 1/2/1 · Q10(v): Content: people of different caste and creed
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/4/1 · Q10(vi): What was the link between the makeup department and national integration as described in 'Poets and Pancakes' ?
     - Board 2024 · 1/2/1 · Q10(v): How was there a great deal of national integration in the make-up department ? (Poets and Pancakes)
 5. **Model question** · Board 2026 · 1/3/1 · Q10(v) [2]: In what manner was the make-up department ahead of AIR and Doordarshan, according to Asokamitran ? (Poets and Pancakes)
@@ -152,7 +152,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
 2. **The board's words:** "Pick out instances of this to show how".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2023 · 1/1/1 · Q13(B) [5]: In the chapter 'Poets and Pancakes', the author has used gentle humour to point out human foibles. Pick out instances of this to show how it served to make the extract engaging.
     - highlights work of the makeup department, any decent looking person turned into hideous crimson hued monster
     - incongruency of the situation – English speaking poets addressing Tamil speaking audience
@@ -166,7 +166,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "How do ... compare".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/4/3 · Q12(A) [5]: How do the characters of Umberto Eco from 'The Interview' and Subbu from 'Poets and Pancakes' compare in terms of their resourcefulness ?
     - Umberto Eco's resourcefulness: A professor who write novels on Sundays
     - Umberto Eco's resourcefulness: Multi-faceted/ multi-talented- a writer, academician/ a scholar
@@ -185,7 +185,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Compartment 2023 · 1/C/1 · Q12(B) [5]: What attributes of Subbu raised him to the status of No. 2 at Gemini Studio ? Substantiate your answer with evidence from the text.
     - ability to look cheerful
     - tailor- made for films- came easy to him
@@ -201,7 +201,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "How do ... compare".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/1/1 · Q12(A) [5]: How do the peddler from 'The Rattrap' and 'the office boy' from 'Poets and Pancakes' compare in terms of their frustration, status, and grudges against others.
     - Peddlar: a poor, homeless vagabond who was treated badly by the society and lived hand to mouth
     - Peddlar: derived pleasure in considering the world as a rattrap and people suffering as rats.
@@ -219,7 +219,7 @@
 1. **Weight:** asked 2 times in 1 of 4 years (2026), 4 marks, 2 of 75 papers.
 2. **The board's words:** "What does ... find amusing about".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/5/3 · Q10(v) [2]: What does the author find amusing about the lawyer losing his job ? (Poets and Pancakes)
     - Content: as he belonged to the story department, he lost his job when the poets were asked to go home as the story department was shut down **[1]**
     - Expression **[1]**
@@ -229,35 +229,19 @@
 ## 11 · Asokamitran's work that looked like no work · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 2 marks, 1 of 75 papers.
-2. **The board's words:** "Why did ... think of giving some work to".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2026 · 1/5/2 · Q10(v) [2]: Why did everybody in Gemini Studios think of giving some work to the author ? (Poets and Pancakes)
-    - Content: most people thought that he did nothing / used to sit idle as he was always seen reading newspaper / cutting out newspaper clippings and storing them in files **[1]**
-    - Expression **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## 12 · Humour and the title as a metaphor · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 1 of 75 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Compartment 2024 · 1/S/1 · Q10(vi) [2]: How has Ashokamitran used humans (sic) to entertain his readers and which figure of speech does he use in the title to hightlight (sic) it ? (Poets and Pancakes)
-    - Content: ½: 1. poets and pancakes – two different worlds; evidences- forty year old makeup man / lawyer in the story department / Subbu / Stephen Spender's visit / national integration in the make up department **[½]**
-    - Content: ½: 2. it is a metaphor **[½]** *((any other relevant point))*
-    - SPELLING AND GRAMMAR- ½ **[½]**
-    - COHERENCE OF IDEAS- ½ **[½]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## 13 · The MRA plays' mark on Tamil drama · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 2 marks, 1 of 75 papers.
 2. **The board's words:** "Explain with an example from the text".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/2/2 · Q10(vi) [2]: The Madras and the Tamil drama community were terribly impressed by the plays staged by MRA. Explain with an example from the text. (Poets and Pancakes)
     - Content: for many years, in the manner of MRA plays, they depicted the scene of sunset and sunrise with - bare stage and a white background curtain/ tune played on flute **[1]**
     - Expression **[1]**
@@ -269,7 +253,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 2 marks, 1 of 75 papers.
 2. **The board's words:** "What was the notion that prevailed ... about".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/3/2 · Q10(v) [2]: They were all averse to the term ‘communism’. What was the notion that prevailed in Gemini Studios about communists ? (Poets and Pancakes)
     - Content: godless men with no love for wife and children / no compassion / conscience didn't prick them about killing one's own parents and children / always out to cause violence and unrest **[1]**
     - Expression **[1]**

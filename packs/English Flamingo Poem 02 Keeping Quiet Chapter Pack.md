@@ -46,14 +46,14 @@
 | 2026 | 18 | 18 | 3 | 2 | 2 |
 
 - **New sample paper 2026-27:** Q12(A).
-- **Kept for her papers and mocks:** 6 of the 33 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** true (10), introspection (8), peace (8), reason (8), silence (8), understanding (8), assertion (7), death (7), introspect (7), nature (7), brotherhood (6), correct (6), explanation (6), break (5).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** true (10), introspection (8), peace (8), reason (8), silence (8), understanding (8), assertion (7), death (7), introspect (7), nature (7), brotherhood (6), correct (6), explanation (6), break (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 13 extracts in 4 of 4 years, each 6 marks; 11 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 13 extracts in 4 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/3/1 · Q7(A): Extract from Keeping Quiet: the poem's first six lines, the poet asking that we count to twelve, keep still, not speak in any language for once on the face of the Earth, stop for one second and not move our arms so much.
     - Compartment 2026 · 1/7/1 · Q7(B): It ends with a huge silence that might interrupt the sadness of never understanding ourselves.
     - Board 2025 · 1/1/1 · Q7(A): Extract from Keeping Quiet: eight lines from the middle of the poem imagining 'an exotic moment' without rush or engines, when fishermen would not harm whales and the man gathering salt would look back at his hurt hands.
@@ -96,7 +96,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/1/3 · Q12(B): Keeping Quiet: rejuvenation of life · Keeping Quiet: mutual understanding and universal brotherhood · Keeping Quiet: no association with death · Keeping Quiet: learning to avoid harmful activities · Keeping Quiet: learning lessons from Earth to preserve and nurture life · My Mother at Sixty Six: helps understand complex …
     - Board 2024 · 1/5/2 · Q12(A): not to be reactive · take a pause and think · we may come with better solutions / remedies (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/1/3 · Q12(B): Write a paragraph focusing on how the poems 'Keeping Quiet' and 'My Mother at Sixty-six' illuminate different facets of human introspection and the significance of quiet reflection in understanding oneself. *(with My Mother at Sixty-Six)*
     - Board 2024 · 1/5/2 · Q12(A): Imagine you are Pablo Neruda of 'Keeping Quiet'. He advises Robert Frost in the context of his conflict and pain at the plight of the roadside stand owners. Pen down your advice in a letter to Robert Frost. You may begin. Dear Frost, You seem very pained at the plight of the roadside stand owners, and I would like to advise … *(with A Roadside Stand)*
 5. **Model question** · Board 2025 · 1/4/3 · Q12(B) [5]: Discuss how the poems 'Keeping Quiet' and 'A Thing of Beauty' draw attention to the importance of beauty and introspection.
@@ -119,7 +119,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/1/3 · Q12(B): A Thing of Beauty: The images used by Keats such as bower/flowery band/trees old and young/ simple sheep/cooling covert/clear rills/musk rose blooms/‘fountain of immortality · A Thing of Beauty: signify the enduring quality and beautiful bounty of the earth · A Thing of Beauty: serve to convey the uplifting impact on …
     - Board 2024 · 1/5/1 · Q12(A): A Thing of Beauty: nature gives comfort to man · A Thing of Beauty: heals man · A Thing of Beauty: soothes emotional, physical and mental well being of man · A Thing of Beauty: gives strength to man to face day to day struggles · Keeping Quiet: man should pause and think · Keeping Quiet: stop degradation of environment · …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/1/3 · Q12(B): What do the images of nature signify in Keats' 'A Thing of Beauty' and Pablo Neruda's 'Keeping Quiet' ? *(with A Thing of Beauty)*
     - Board 2024 · 1/5/1 · Q12(A): ...... but will keep A bower quiet for us. (A Thing of Beauty) Perhaps the Earth can teach us as when everything seems dead and later proves to be alive. (Keeping Quiet) Based on ideas from 'Keeping Quiet' and 'A Thing of Beauty', as President of Eco Club of your school. Draft a speech on the importance of preserving nature for … *(with A Thing of Beauty)*
 5. **Model question** · Board 2025 · 1/1/2 · Q12(B) [5]: 'Nature is the best companion to man.' In the light of above quote, analyse the themes of 'A Thing of Beauty' and 'Keeping Quiet'.
@@ -142,22 +142,7 @@
 ## 4 · Stillness as life and renewal, learnt from nature · long answer (5)
 
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 10 marks, 4 of 75 papers.
-2. **The board's words:** "Analyse both the poems".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2025 · 1/2/1 · Q12(B) [5]: Kamala Das (sic) in 'Keeping Quiet' and Keats in 'A Thing of Beauty' depict nature as a source of inspiration and strength to man. Analyse both the poems in terms of the above perspective.
-    - Keeping Quiet: Earth inspires Man to take a break for rejuvenation/ better life
-    - Keeping Quiet: gather strength from within himself to make a difference
-    - Keeping Quiet: end misunderstandings and start afresh for a better future
-    - A Thing of Beauty: nature is an everlasting source of happiness
-    - A Thing of Beauty: gives strength and inspiration to Man to face the struggles of life
-    - A Thing of Beauty: nature removes the pall of darkness from our lives
-    - A Thing of Beauty: things of beauty give solace to Man
-    - A Thing of Beauty: wreathing a flowery band connects us with Earth
-    - Content: (any three – at least one from each part) **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The scheme repeats the slip and also accepts an answer on My Mother at Sixty-six (2025, paper 121).
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 5 · Stillness as life and renewal, learnt from nature · short answer (2)
 
@@ -166,7 +151,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/2/1 · Q10(v): Content: keeping quiet does not imply death or idleness/ inactivity but means living a meaningful life with introspection (any one)
     - Board 2023 · 1/2/1 · Q10(d): Content: life is an ongoing process (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/2/1 · Q10(v): 'What I want should not be confused'. What clarification does Pablo Neruda give to his readers ? (Keeping Quiet)
     - Board 2023 · 1/2/1 · Q10(d): 'There can be life under apparent stillness'. Explain. (Keeping Quiet)
 5. **Model question** · Board 2025 · 1/1/1 · Q10(iv) [2]: How can Earth play the role of a teacher according to Pablo Neruda ? (Keeping Quiet)
@@ -178,41 +163,19 @@
 ## 6 · Fear itself, not death, is what Douglas learns to face · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. **The board's words:** "... Discuss".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2026 · 1/5/1 · Q12(A) [5]: ‘Deep Water’ by William Douglas and ‘Keeping Quiet’ by Pablo Neruda represent a state of introspection that leads to growth, understanding and liberation. Discuss.
-    - Both highlight looking inward / lead to a more enlightened / better state of being / life / introspection is essential for growth.
-    - Douglas realises - that the only thing to fear is fear itself - leads to conquering his fear / in death there is peace
-    - Keeping Quiet - introspection helps us realise we are hurting ourselves as well as nature - leads to a more peaceful / harmonious life / world
-    - Content: (three points with at least one from each text) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each text (2026, paper 151).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 7 · Help for the have-nots across two poems · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Compartment 2024 · 1/S/1 · Q12(A) [5]: You are Pablo Neruda the poet of ‘Keeping Quiet’. After reading the poem of Frost you discovered that you and he share the same passion, to help the have-nots of the society. “Sometimes I feel myself I can hardly bear The thought of so much childish longing in vain, The sadness that lurks near the open window there, That waits all day in almost open prayer” Write a letter to Mr. Robert Frost expressing your desire to start a blog with him to appeal to the masses to help the ‘have-nots’ in their personal capacity. They can start by gradually selecting small pockets of neighbourhood localities and extending help to them. Begin your letter to Frost like this : Dear Robert, I recently read your poem ‘A Roadside Stand and ……. You may end this way : I hope we will make it together and rock the neighbourhood. Warmly, Pablo Neruda
-    - would earnestly like to reduce the plight of have-nots in the society / gap to be filled between have and have-nots
-    - spread awareness among rich
-    - sensitize the affluent to dole out in cash and kind (any three) *(Any 3 of the 8 points. Also paid: can develop feelings of love and acceptance as respected members of society; must encourage locals to purchase from them; to make them members of cooperatives; not to neglect the village folks as they are putting up their products for sale; to remove - the class difference - inequality, exploitation by the power people - cry for help)*
-    - CONTENT: [(any three); (inputs given in the question to be included)] **[3]** *((any other relevant point))*
-    - FLUENCY – 1 **[1]**
-    - SPELLING – ½ **[½]**
-    - GRAMMAR- ½ **[½]**
-6. **Traps:** The inputs given in the question have to be included in the letter (2024 compartment, paper 1S1).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 8 · Oppression in marriage and how a woman answers it · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/2/2 · Q12(A) [5]: If Aunt Jennifer speaks to Pablo Neruda, the poet of "Keeping Quiet", about her problems and constraints, would it be right for her to accept his response of introspection, reflection and silence ? Write a letter to Pablo Neruda expressing her views.
     - Acceptance- things would have been different: dominance of husband was wrong- fingers fluttering, massive weight of wedding band
     - Acceptance- things would have been different: could be countered at the right time
@@ -229,7 +192,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Write an article on".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/4/2 · Q12(A) [5]: Wars with gas, wars with fire, Victory with no survivors. (Keeping Quiet) Pablo Neruda in the above lines, highlights the futility of war. Gandhi also brought about the change in the plight of the Champaran sharecroppers through civil disobedience and not violence. Write an article on the importance of peace and the right way to resolve issues.
     - wars do not resolve issues, conflicts
     - dialogue ensures peace
@@ -244,14 +207,14 @@
 ## 10 · Quiet introspection across two poems · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 11 · Silence and pause that lead to introspection and understanding · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 2 marks, 3 of 75 papers.
 2. **The board's words:** "How would ... benefit if".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/7/1 · Q10(vi) [2]: How would humanity benefit if people maintained silence ? (Keeping Quiet)
     - Content: will help in introspection / understanding ourselves / creating a feeling of mutual understanding / universal brotherhood / overcome linguistic barriers (any one) **[1]**
     - Expression **[1]**
@@ -261,19 +224,12 @@
 ## 12 · The harm human beings do to nature · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## 13 · The strange and exotic moment without rush · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 2 marks, 2 of 75 papers.
-2. **The board's words:** "Why does the poet describe ... as".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2026 · 1/4/2 · Q10(i) [2]: Why does the poet describe the ‘exotic moment’ as ‘strange’ ? (Keeping Quiet)
-    - Content: Never experienced before/unfamiliar moment/without rush and hurry **[1]**
-    - Expression **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## Lines of the text the board has quoted in its questions
 

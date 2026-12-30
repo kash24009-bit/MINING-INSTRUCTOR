@@ -44,14 +44,14 @@
 | 2026 | 18 | 18 | 3 | 6 | 1 |
 
 - **New sample paper 2026-27:** Q7(B).
-- **Kept for her papers and mocks:** 4 of the 30 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** city (11), stand (9), folk (7), poor (7), rural (7), greedy (6), business (5), contrast (5), exploit (5), false (5), indifferent (5), money (5), plight (5), rich (5).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** city (11), stand (9), folk (7), poor (7), rural (7), greedy (6), business (5), contrast (5), exploit (5), false (5), indifferent (5), money (5), plight (5), rich (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 9 extracts in 4 of 4 years, each 6 marks; 7 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 9 extracts in 4 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/3/1 · Q7(B): Extract from A Roadside Stand: the poem's opening six lines, the little old house with a new shed at the edge of the road where the traffic sped, a stand that pathetically pled not for a dole of bread but for the cash that keeps …
     - Board 2025 · 1/2/1 · Q7(A): Extract from A Roadside Stand: nine lines from the middle of the poem in which the news says the pitiful kin are to be bought out and gathered into villages, where greedy good-doers swarm over their lives enforcing benefits that …
     - Compartment 2025 · 1/S/1 · Q7(B): Extract from A Roadside Stand: five lines in which the voice of the country complains that country money has never brought the requisite lift of spirit, and the poet owns the great relief it would be to put these people at one …
@@ -92,7 +92,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/1/2 · Q12(A): A Thing of Beauty: things of beauty bring eternal joy and happiness · A Thing of Beauty: presence of struggles, despondence, lack of noble nature in human beings · A Thing of Beauty: help forget sorrows / move away the pall from our dark spirits · A Thing of Beauty: learn from the stories of mighty dead/ancestors / get …
     - Board 2024 · 1/3/3 · Q12(B): A Thing of Beauty: objects and images of beauty · A Thing of Beauty: bring in peace, joy and contentment · A Thing of Beauty: source of motivation · A Thing of Beauty: nurture / provide solace · A Thing of Beauty: lift the pall of despair · A Thing of Beauty: help stay grounded and closer to nature · A Roadside Stand: …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/1/2 · Q12(A): 'A Thing of Beauty' and 'A Roadside Stand' are poetic expressions of human relationships. The first engages with nature while the latter highlights the individual's place in society. Describe with reference to the two poems. *(with A Thing of Beauty)*
     - Board 2024 · 1/3/3 · Q12(B): Contrast the theme of nature in the poems "A Thing of Beauty" and "A Roadside Stand". Write down your views by analysing the poems. You may begin this way : As I have analysed the two texts ... You may conclude : I'd like to say that ... *(with A Thing of Beauty)*
 5. **Model question** · Board 2024 · 1/1/1 · Q12(A) [5]: Imagine you are John Keats, the poet of 'A Thing of Beauty'. What advice might you offer to Robert Frost, the poet of 'A Roadside Stand' in the context of his 'The sadness that lurks near the open window' ? Pen down your advice in a letter to Frost on how to deal with sadness. You may begin this way : Dear Robert, I have recently read your poem 'A Roadside Stand' and … … You may end this way : Despite the fact that our lives are full of sorrow and suffering, the beautiful things around us give us the strength to endure the sadness of life. Warmly John Keats
@@ -111,7 +111,7 @@
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 10 marks, 4 of 75 papers.
 2. **The board's words:** "Analyse".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/4/1 · Q12(B) [5]: Analyse the lesson 'Lost Spring' and the poem 'A Roadside Stand' with reference to social inequality and the indifferent attitude of society.
     - Social inequality: people living in Seemapuri and Firozabad are suppressed, neglected and exploited / caught in the web of poverty
     - Social inequality: Children are pushed into child labour/ deprived of formal education /live without basic amenities/ caught in a vicious circle
@@ -129,7 +129,7 @@
     - Board 2025 · 1/4/1 · Q10(v): Content: Robert Frost complains about the indifferent attitude of people in power (any one)
     - Board 2025 · 1/7/1 · Q10(i): Content: exploitation / false hopes and promises (any one)
     - Board 2023 · 1/4/1 · Q10(e): Content: politicians (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/4/1 · Q10(v): What is Robert Frost's complaint in 'A Roadside Stand' ?
     - Board 2025 · 1/7/1 · Q10(i): What is the complaint of the country folk against the 'party in power' ? (A Roadside Stand)
     - Board 2023 · 1/4/1 · Q10(e): Who does the poet accuse of having double standards in "The Roadside Stand" (sic) ?
@@ -147,7 +147,7 @@
     - Compartment 2026 · 1/7/1 · Q10(iv): Content: city people are rich / prosperous whereas country folk are poor/ simple (any one)
     - Compartment 2026 · 1/7/2 · Q10(iv): Content: roadside stand represents desire to have a better life versus moving cars that are indifferent to it (any one contrast)
     - Board 2025 · 1/2/1 · Q10(iv): Content: 'Polished traffic' - sophisticated people of the city in their cars/rich urban people (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2026 · 1/7/1 · Q10(iv): Comment on the contrast between the city people and the country folk as brought out in the poem ‘A Roadside Stand’.
     - Compartment 2026 · 1/7/2 · Q10(iv): The roadside stand and the moving cars are a contrast around which the entire poem revolves. Explain. (A Roadside Stand)
     - Board 2025 · 1/2/1 · Q10(iv): How do the expressions 'polished traffic' and a stand that 'pathetically pled' depict the contrasting worlds that co-exist in the poem 'A Roadside Stand' ?
@@ -164,7 +164,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/6/1 · Q10(i): Content: do not let money flow into the hands of country folk / do not stop by to buy anything (any one)
     - Compartment 2023 · 1/C/1 · Q10(f): Content: ½: Selfish Cars – selfish / unsympathetic attitude of people in the cars · Content: ½: Poetic Device – transferred epithet / personification
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/6/1 · Q10(i): How does the poet highlight the mean and selfish nature of the city dwellers ? (A Roadside Stand)
     - Compartment 2023 · 1/C/1 · Q10(f): What does Robert Frost mean by the expression 'Selfish Cars' ? What poetic device is used in this expression ? (A Roadside Stand)
 5. **Model question** · Compartment 2026 · 1/7/3 · Q10(iv) [2]: What does the expression ‘polished traffic’ reveal about the city dwellers ? (A Roadside Stand)
@@ -176,26 +176,14 @@
 ## 7 · Help for the have-nots across two poems · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Compartment 2024 · 1/S/1 · Q12(A) [5]: You are Pablo Neruda the poet of ‘Keeping Quiet’. After reading the poem of Frost you discovered that you and he share the same passion, to help the have-nots of the society. “Sometimes I feel myself I can hardly bear The thought of so much childish longing in vain, The sadness that lurks near the open window there, That waits all day in almost open prayer” Write a letter to Mr. Robert Frost expressing your desire to start a blog with him to appeal to the masses to help the ‘have-nots’ in their personal capacity. They can start by gradually selecting small pockets of neighbourhood localities and extending help to them. Begin your letter to Frost like this : Dear Robert, I recently read your poem ‘A Roadside Stand and ……. You may end this way : I hope we will make it together and rock the neighbourhood. Warmly, Pablo Neruda
-    - would earnestly like to reduce the plight of have-nots in the society / gap to be filled between have and have-nots
-    - spread awareness among rich
-    - sensitize the affluent to dole out in cash and kind (any three) *(Any 3 of the 8 points. Also paid: can develop feelings of love and acceptance as respected members of society; must encourage locals to purchase from them; to make them members of cooperatives; not to neglect the village folks as they are putting up their products for sale; to remove - the class difference - inequality, exploitation by the power people - cry for help)*
-    - CONTENT: [(any three); (inputs given in the question to be included)] **[3]** *((any other relevant point))*
-    - FLUENCY – 1 **[1]**
-    - SPELLING – ½ **[½]**
-    - GRAMMAR- ½ **[½]**
-6. **Traps:** The inputs given in the question have to be included in the letter (2024 compartment, paper 1S1).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 8 · Silence and pause that lead to introspection and understanding · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Pen down your advice in a letter to".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/5/2 · Q12(A) [5]: Imagine you are Pablo Neruda of 'Keeping Quiet'. He advises Robert Frost in the context of his conflict and pain at the plight of the roadside stand owners. Pen down your advice in a letter to Robert Frost. You may begin. Dear Frost, You seem very pained at the plight of the roadside stand owners, and I would like to advise you...
     - not to be reactive
     - take a pause and think
@@ -212,7 +200,7 @@
 1. **Weight:** asked 1 time in 2 of 4 years (2023, 2024), 5 marks, 4 of 75 papers.
 2. **The board's words:** "Justify this statement with reference to".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/4/1 · Q12(B) [5]: 'A Roadside Stand' and 'Lost Spring' depict two contrasting worlds existing in society. Justify this statement with reference to the poem 'A Roadside Stand' and the text 'The Lost Spring' (sic). You may begin. social satire in the two texts portrays two contrasting worlds that exist in society.
     - both lessons highlight social and economic inequalities in society
     - A Roadside Stand: world of haves and have-nots
@@ -230,19 +218,12 @@
 ## 10 · Money as the life of the city · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 2 marks, 1 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## 11 · What the villagers hope for from city people · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 2 marks, 3 of 75 papers.
-2. **The board's words:** "What was the expectation of".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2023 · 1/3/1 · Q10(c) [2]: What was the expectation of the people who had set up the roadside stand ?
-    - Content: city folk to stop and buy their ware (any one) **[1]** *(Any 1 of the 3 points. Also paid: sympathy / concern/ attention of the city folk; support and promote their business; (any other relevant point))*
-    - EXPRESSION **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## Lines of the text the board has quoted in its questions
 

@@ -21,7 +21,7 @@
 - **Most-asked types** (question parts): MCQ 27, define, name 13, explain 11, benefits, effects 5, assertion-reason 1, compare 1.
 - **New sample paper 2026-27:** Q11 (1 mark), Q12 (1 mark), Q21 (2 marks), Q22 (2 marks), Q33 (4 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 24 of the 42 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number here and quoted nowhere, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Physiological factors determining the components of physical fitness
@@ -45,9 +45,9 @@
 ## 2 · Effect of exercise on the muscular system
 
 1. **Weight:** 5 questions, 12 marks, in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), 5 of 10 board papers; sizes: case part × 2, 3 marks × 2, MCQ × 1; also in the sample paper.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - no written question on it is quoted here.
 4. **Twists**, one real example each, smallest first:
     - **MCQ, 1 mark** · Compartment 2024 · 75/S · Q4: Which of the following is a short term effect of exercise on the muscular system ? (A) Hypertrophy of muscles · (B) Increase in glycogen storage · (C) Increase in muscle temperature · (D) Increase in lactic acid tolerance
 5. **Traps:** MCQ and case parts are all or nothing.

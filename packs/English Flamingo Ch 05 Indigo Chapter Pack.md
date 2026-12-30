@@ -50,14 +50,14 @@
 | 2026 | 18 | 18 | 2 | 12 | 1 |
 
 - **New sample paper 2026-27:** Q12(B).
-- **Kept for her papers and mocks:** 5 of the 60 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** peasants (25), fear (17), landlords (16), rights (14), courage (13), lawyers (11), taught (11), became (8), court (8), defenders (8), learned (8), self (8), cleanliness (7), community (7).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** peasants (25), fear (17), landlords (16), rights (14), courage (13), lawyers (11), taught (11), became (8), court (8), defenders (8), learned (8), self (8), cleanliness (7), community (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 6 extracts in 3 of 4 years, each 6 marks; 4 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 6 extracts in 3 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2024 · 1/1/1 · Q9(B): Extract from Indigo: the spontaneous demonstration in thousands around the courthouse begins the peasants' liberation from fear of the British; the officials, powerless without Gandhi's cooperation, accept his help in regulating …
     - Board 2024 · 1/2/1 · Q9(B): Extract from Indigo: the commission adopts the settlement unanimously; Gandhi explains that the amount of the refund matters less than the landlords' being obliged to surrender part of the money and with it part of their …
     - Board 2024 · 1/4/1 · Q9(B): Extract from Indigo: the planters thought Gandhi would demand repayment in full of the money they had illegally and deceitfully extorted from the sharecroppers, but he asked only 50 percent. Reverend J.Z. Hodge, a British …
@@ -89,7 +89,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/4/2 · Q12(A): Gandhi - courageous as well as a compassionate leader · Gandhi: did not deter from mission- ready to fight · Gandhi: persistent in his effort- went from British Landlord Association to British official commissioner and finally to …
     - Board 2022 Term 2 · 1/1/2 · Q6(iii): true humanitarian – listens to his conscience · selfless approach · worked to secure justice for poor peasants of Champaran (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/4/2 · Q12(A): Compare how Gandhi's courage and his determination in 'Indigo' helped him get justice for sharecroppers with William Douglas' courage and persistence in the chapter 'Deep Water'. *(with Deep Water)*
     - Board 2022 Term 2 · 1/1/2 · Q6(iii): How does the lesson 'Indigo' depict Gandhi's humanitarian approach ?
 5. **Model question** · Board 2025 · 1/1/2 · Q12(A) [5]: In 'Indigo', Gandhi as the sole representative of peasants fought against the injustice to share-croppers and saved them from the exploitation of the British. On the other hand bangle makers in Firozabad in 'Lost Spring' felt 'There is no leader among them, no one could help them see things differently' and they were caught in the vicious circle. With reference to the two texts, analyse the importance of a leader and how Gandhi emerged as an ideal leader.
@@ -116,7 +116,7 @@
     - Board 2022 Term 2 · 1/1/3 · Q6(iii): made the peasants independent and self-reliant · freed them from fear of British oppression · set to uplift the life of poor peasants (any three)
     - Board 2022 Term 2 · 1/3/1 · Q6(iii): saw the social backwardness in Champaran villages and wanted to do something about it · worked towards the improvement in conditions of health, hygiene, sanitation and education · appealed for teachers / volunteers (any three)
     - Board 2022 Term 2 · 1/5/1 · Q6(ii): the peasants became self reliant · were saved from spending money on court cases · land reverted to peasants (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/1/3 · Q6(iii): What were Gandhi's concerns regarding the upliftment of the people of Champaran ? How did he address them ?
     - Board 2022 Term 2 · 1/3/1 · Q6(iii): Gandhi worked for the social backwardness (sic) in the Champaran villages. Elaborate.
     - Board 2022 Term 2 · 1/5/1 · Q6(ii): Gandhi not only alleviated the economic conditions of the Champaran people but also their social and cultural background. Justify.
@@ -136,7 +136,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/1/2 · Q12(B): Rajkumar Shukla illiterate but resolute · went to congress session / begged Gandhi to accompany him to Champaran · sought help against exploitation of crushed and fear stricken peasants (any three)
     - Board 2024 · 1/2/3 · Q12(B): Raj Kumar Shukla persistent- followed Gandhi everywhere · Raj Kumar Shukla: determined to get a date from Gandhi · Raj Kumar Shukla: instrumental in initiating Champaran movement · Raj Kumar Shukla: resolute and tenacious · Raj …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/1/2 · Q12(B): Rajkumar Shukla in 'Indigo' decided to take up the cause of the peasants and raise his voice against injustice. The bangle makers were a stark contrast and accepted their plight of oppression because of tradition and caste. Write a comparative analysis of the two different attitudes towards unjust domination. *(with Lost Spring)*
     - Board 2024 · 1/2/3 · Q12(B): The persistent determination of both Raj Kumar Shukla in "Indigo" and Douglas in "Deep Water" reflects a strong will to overcome challenges and achieve one's goal. Elaborate with reference to the texts. *(with Deep Water)*
 5. **Model question** · Board 2025 · 1/4/1 · Q12(A) [5]: How do the characters of Rajkumar Shukla from 'Indigo' and William Douglas from 'Deep Water' compare and contrast in terms of their courage, constraints, and determination ?
@@ -157,7 +157,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/5/3 · Q12(B): Lost Spring: fear stops one from growing – will handicap a person · Lost Spring: lead to exploitation of the fearful one like the people in Firozabad who are afraid of “the vicious circle” and hence are suppressed · Indigo: fear …
     - Compartment 2022 Term 2 · 1/6/1 · Q6(iii): Gandhi chided the lawyers for collecting big fees · taking cases to law courts was useless · peasants crushed and fear stricken therefore no courts (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/5/3 · Q12(B): Where the peasants are so crushed and fear-stricken, law courts are useless. The real relief for them is to be free from fear (Indigo). The people of Firozabad (Lost Spring) are fear stricken to form a co-operative as there is a vicious circle of middlemen, politicians etc. These exploiters don't allow them to take any … *(with Lost Spring)*
     - Compartment 2022 Term 2 · 1/6/1 · Q6(iii): Gandhi came to the conclusion that the peasants should stop going to law courts. Explain.
 5. **Model question** · Board 2025 · 1/2/2 · Q12(A) [5]: Gandhi said, "The real relief for them is to be free from fear." (Indigo) Roosevelt knew when he said, "All we have to fear is fear itself." (Deep Water) Analyse the status of share-croppers and plight of William Douglas in the light of the above statements.
@@ -189,7 +189,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/4/1 · Q12(A): triumph of Civil Disobedience · peasants found freedom from fear / learnt courage · made the British realize they were not above law (any three)
     - Board 2022 Term 2 · 1/3/3 · Q6(iii): Indians learnt that British could not order them in their own country · learnt self-reliance · civil disobedience successful (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/4/1 · Q12(A): Why is the Champaran episode considered as the beginning of the Indian struggle for independence ? (Indigo)
     - Board 2022 Term 2 · 1/3/3 · Q6(iii): Why do you think Gandhi considered the Champaran episode a turning point in his life ?
 5. **Model question** · Board 2023 · 1/1/1 · Q13(A) [5]: "Civil disobedience had triumphed for the first time in modern India." When and how did it happen ?
@@ -206,11 +206,11 @@
     - Board 2024 · 1/3/1 · Q10(ii): Content: encouraged them to be self reliant to overcome the fear of oppression (any one)
     - Compartment 2024 · 1/S/1 · Q10(i): Content: felt empowered, confident and became self reliant (any one)
     - Board 2022 Term 2 · 1/1/3 · Q5(ii): CONTENT: peasants realized they have rights (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/4/3 · Q10(ii): The Champaran incident marked the beginning of their liberation from fear of the British. What does this statement reveal about the change in the attitude of the peasants ? (Indigo)
     - Board 2024 · 1/3/1 · Q10(ii): Why did Gandhi say : "Freedom from fear is more important than legal justice for the poor" ? (Indigo)
     - Compartment 2024 · 1/S/1 · Q10(i): How did the Champaran episode change the plight of the peasants ? (Indigo)
-    - … and 1 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/3/3 · Q10(vi) [2]: The peasants were themselves the most crucial agents in the success of the Champaran Civil Disobedience Movement. Explain. (Indigo)
     - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
@@ -222,7 +222,7 @@
 2. **The board's words:** no command word.
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/5/2 · Q12(B): M. Hamel: youngsters should equip themselves with the appropriate traits and qualities · M. Hamel: as M. Hamel feels the youth should preserve / uphold their identities like language / culture – should uphold patriotism · M. …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/5/2 · Q12(B): While M. Hamel talks of language being the key to nationalism. Gandhi tells the court it is a 'conflict of duties'. On the one hand, not to set a bad example as a law breaker, on the other hand, to render the humanitarian and national service. You get inspired and decide to write an article for a youth magazine urging the youth … *(with The Last Lesson)*
 5. **Model question** · Board 2024 · 1/1/3 · Q12(A) [5]: M. Hamel in 'The Last Lesson' and Gandhiji in 'Indigo' were both concerned about the state of education in the face of oppression. Write a speech to be shared with your peers on the importance of education. You may use cues from the two texts.
     - its scheme lines stand in the Bank.
@@ -235,29 +235,45 @@
 2. **The board's words:** "Elaborate", "Explain".
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/2/1 · Q12(A): both lessons depict how the common man is oppressed due to lack of awareness, education, empowerment and money · Lost Spring: plight of skilled and unskilled workers · Lost Spring: basic needs are neglected · Lost Spring: …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/2/1 · Q12(A): 'Last Spring' (sic) and 'Indigo' bring out how the common man is a victim of exploitation. Explain. *(with Lost Spring)*
 5. **Model question** · Board 2024 · 1/4/3 · Q12(B) [5]: 'Lost Spring' and 'Indigo' highlight the apathy of society and exploitation by those in power. Elaborate.
     - its scheme lines stand in the Bank.
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 143); the points stand under each text apart, any two of each (2023, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
 
-## 10 · The other kinds, one line each: their full scheme lines stand in the Bank
+## 10 · How Gandhi was received on his way to Champaran · short answer (2)
 
-- **How Gandhi was received on his way to Champaran** · short answer (2) · 4 times in 4 of 5 years (2022, 2024, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/3/1 · Q10(vi): The servants of Rajendra Prasad thought Gandhi was another peasant. How did they treat Gandhi ? (Indigo) → Content: Gandhi not allowed to draw water as he was believed to be an untouchable/ felt Gandhi may pollute the water
+1. **Weight:** asked 4 times in 4 of 5 years (2022, 2024, 2025, 2026), 8 marks, 7 of 93 papers.
+2. **The board's words:** "How did they treat", "Give a brief account of", "Why did ... tell".
+3. **Value points** (content lines of the schemes):
+    - Board 2025 · 1/6/1 · Q10(iv): Content: greeted by the vast multitude of people at the railway station / people welcomed him enthusiastically. (any one)
+    - Compartment 2024 · 1/S/2 · Q10(i): Content: ½: Why? to obtain more complete information about conditions of the sharecroppers than Shukla was capable of imparting · Content: ½: Who? Prof. J.B. Kriplani, of the Arts College in Muzzafarpur with a large body of …
+    - Compartment 2022 Term 2 · 1/6/3 · Q5(ii): CONTENT: Indians afraid to show sympathy for advocates of home rule (any one)
+4. **Other askings** (newest first):
+    - Board 2025 · 1/6/1 · Q10(iv): Give a brief account of the reception that Gandhi got in Motihari ? (Indigo)
+    - Compartment 2024 · 1/S/2 · Q10(i): Why did Gandhiji visit Muzaffarpur on his way to Champaran ? Who received him there ? (Indigo)
+    - Compartment 2022 Term 2 · 1/6/3 · Q5(ii): Why did Gandhi tell Prof. Malkani, a teacher in a government school, 'It was an extraordinary thing in those days for a government professor to harbour a man like me' ?
+5. **Model question** · Board 2026 · 1/3/1 · Q10(vi) [2]: The servants of Rajendra Prasad thought Gandhi was another peasant. How did they treat Gandhi ? (Indigo)
+    - its scheme lines stand in the Bank.
+6. **Traps:** Why and who carry half a mark each, so one alone earns half the content (2024 compartment, paper 1S2).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 4 of 5 years.
+
+## 11 · The other kinds, one line each: their full scheme lines stand in the Bank
+
 - **The refund that cost the landlords their prestige** · short answer (2) · 4 times in 4 of 5 years (2022, 2023, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/4/2 · Q10(ii): Gandhi felt that the surrender of part of the money to the peasants by the landlords was significant. Explain. (Indigo) → Content: the landlords had to surrender their prestige/ showed they were not above law (any one)
 - **Self-reliance taught by refusing outside help** · short answer (2) · 3 times in 3 of 5 years (2022, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/1/2 · Q10(ii): Gandhi opposed C.F. Andrews' help in the Champaran episode. What were his reasons ? (Indigo) → Content: rely on themselves / believed in self-reliance/ seeking help from Andrews showed the weakness of their hearts
 - **Fear overcome and the freedom it brings** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Board 2025 · 1/2/3 · Q12(A): 'Deep Water' and 'Indigo' bring out the importance of overcoming fear. Discuss the two texts with reference to the above statement. → Indigo: sharecroppers-feared landlords · Indigo: crushed and fear-stricken/maltreated · Indigo: forced to grow indigo · Indigo: could not raise their voice in courts · …
 - **Oppression in marriage and how a woman answers it** · long answer (5) · 1 time in 1 of 5 years (2026) · 2027 watch: MEDIUM. Board 2026 · 1/5/1 · Q12(B): Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gandhi from ‘Indigo’ struggle against oppression to fight for freedom, even though the contexts are different. Discuss. → Aunt Jennifer: oppressed by husband/ patriarchal society while Gandhi was fighting for peasants oppressed by British landlords · Aunt was alone in her struggle and …
 - **Peace, not war, as the way to settle issues** · long answer (5) · 1 time in 1 of 5 years (2024) · 2027 watch: MEDIUM. Board 2024 · 1/4/2 · Q12(A): Wars with gas, wars with fire, Victory with no survivors. (Keeping Quiet) Pablo Neruda in the above lines, highlights the futility of war. Gandhi also brought about the change in the plight of the Champaran … → wars do not resolve issues, conflicts · dialogue ensures peace · peace paves way for: growth and development (any three)
-- **The peddler's hard life and bitterness set beside another man's** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Compartment 2025 · 1/S/1 · Q12(B): In the stories 'The Rattrap' by Selma Lagerlöf and 'Indigo' by Louis Fischer, both the rattrap peddler and Rajkumar Shukla face significant struggles. Compare and contrast their approaches to handling these … → Approaches to Challenges: Peddler: self-centered and opportunistic · Approaches to Challenges: Peddler: poverty and desperation lead him to steal · Approaches to …
-- **Conscience against authority** · short answer (2) · 2 times in 3 of 5 years (2022, 2023, 2026) · 2027 watch: MEDIUM. Kept for her papers.
+- **The peddler's hard life and bitterness set beside another man's** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. No question of it is quoted in this Pack.
+- **Conscience against authority** · short answer (2) · 2 times in 3 of 5 years (2022, 2023, 2026) · 2027 watch: MEDIUM. No question of it is quoted in this Pack.
 - **Gandhi's work to better life in the Champaran villages** · short answer (2) · 2 times in 2 of 5 years (2022, 2026) · 2027 watch: MEDIUM. Compartment 2026 · 1/7/2 · Q10(vi): What role did Kasturbai play in the Champaran Movement ? (Indigo) → Content: taught about personal cleanliness and community sanitation
 - **Rajkumar Shukla's resolve against injustice** · short answer (2) · 2 times in 3 of 5 years (2023, 2025, 2026) · 2027 watch: LOW. Compartment 2026 · 1/7/1 · Q10(vi): Describe the role of Rajkumar Shukla in Indigo. (Indigo) → Content: took the initiative to convince Gandhi to come to Champaran / his determination and persistence convinced Gandhi to come to Champaran for the sharecroppers/ …
 - **The support that won the battle of Champaran** · long answer (5) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/3/2 · Q6(iii): How was Gandhi able to influence the lawyers ? Give instances. → chided/scolded the lawyers for charging big fee from the peasants · made the lawyers realize their duty towards the peasants · makes them feel guilty of shameful …
 - **The support that won the battle of Champaran** · short answer (2) · 2 times in 2 of 5 years (2022, 2026) · 2027 watch: LOW. Board 2026 · 1/1/3 · Q10(ii): What led Gandhi to exclaim, 'The battle of Champaran is won' ? (Indigo) → Content: The prominent lawyers who had come to advise and help Gandhi were ready to follow him to jail/ the support / unity for the cause led Gandhi to exclaim thus
 - **Gandhi as the leader who gives the poor courage and justice** · short answer (2) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/5/1 · Q5(ii): Gandhi effectively managed to redress the problems of the indigo sharecroppers with the Lieutenant Governor. What did he achieve ? → Content: Gandhi was able to get the Lieutenant-Governor to appoint an official commission of inquiry into the share croppers situation (any one)
-- **Synthetic indigo and the market for natural indigo** · short answer (2) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/1/1 · Q5(ii): What would be the impact of synthetic indigo on the prices of natural indigo ? → CONTENT: synthetic Indigo cheaper than natural Indigo (any one)
+- **Synthetic indigo and the market for natural indigo** · short answer (2) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. No question of it is quoted in this Pack.
 - **The first triumph of civil disobedience, at Champaran** · short answer (2) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/4/1 · Q5(ii): In the Motihari court, what caused the delay in the trial ? → CONTENT: Gandhi pleaded guilty / refused to furnish bail / judges and officials intimidated by the large number of peasants supporting Gandhi / court officials decided …
 - **The sharecropping agreement that bound the peasants** · short answer (2) · 1 time in 1 of 5 years (2026) · 2027 watch: LOW. Board 2026 · 1/3/2 · Q10(vi): What was the main agreement between the indigo planters and the peasants ? (Indigo) → Content: the agreement required peasants to plant indigo on three twentieth or 15% of their land and pay the entire indigo harvest as rent to the landlords.
 

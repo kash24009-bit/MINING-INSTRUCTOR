@@ -1,6 +1,6 @@
 # Physical Education (048) · Unit III · Yoga as Preventive Measure for Lifestyle Disease · Chapter Bank
 
-*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. 21 more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*
+*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built 2026-12-25 by `instructor/tools/build_pe_units.py`. What is kept for her papers and mocks stands nowhere here. Pictures are described; practise those with the paper open.*
 
 ## Obesity: procedure, benefits and contraindications of its asanas and pranayama (3)
 

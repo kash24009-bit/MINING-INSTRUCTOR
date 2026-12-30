@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): test: purpose, procedure 24, MCQ 14, calculate 3, define, name 2, assertion-reason 1.
 - **New sample paper 2026-27:** Q10 (1 mark), Q35 (5 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 20 of the 33 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number here and quoted nowhere, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Fitness test: SAI Khelo India fitness test in school (age 5-8 / classes 1-3 and age 9-18 / classes 4-12 test items, BMI included)
@@ -46,7 +46,7 @@
 ## 2 · Measurement of cardio-vascular fitness: Harvard step test
 
 1. **Weight:** 4 questions, 8 marks, in 3 of 5 mined years (2024, 2025, 2026), 4 of 10 board papers; sizes: 2 marks × 2, 3 marks × 1, MCQ × 1; also in the sample paper.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - see the model question.
 4. **Twists**, one real example each, smallest first:
@@ -64,9 +64,9 @@
 ## 3 · Computing basal metabolic rate (BMR)
 
 1. **Weight:** 2 questions, 2 marks, in 2 of 5 mined years (2024, 2026), 2 of 10 board papers; sizes: MCQ × 1, assertion-reason × 1.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - no written question on it is quoted here.
 4. **Twists**, one real example each, smallest first:
     - **assertion-reason, 1 mark** · Board 2024 · 75 · Q4: Given below are two statements labelled Assertion (A) and Reason (R). Assertion (A) : The Basal Metabolic Rate (BMR) is the number of calories needed to maintain body function at resting condition. Reason (R) : A person who does not engage in any work, still requires energy for the functioning of their internal organs. In the context of the above two statements, which of the following option is correct ? (A) Both …
 5. **Traps:** MCQ and case parts are all or nothing.

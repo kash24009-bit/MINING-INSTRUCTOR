@@ -21,7 +21,7 @@
 - **Most-asked types** (question parts): asana: procedure, benefits 25, MCQ 16, define, name 3, explain 1.
 - **New sample paper 2026-27:** Q5 (1 mark), Q6 (1 mark), Q34 (5 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 21 of the 39 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number here and quoted nowhere, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Obesity: procedure, benefits and contraindications of its asanas and pranayama
@@ -89,7 +89,7 @@
 ## 4 · Hypertension: procedure, benefits and contraindications of its asanas and pranayama
 
 1. **Weight:** 6 questions, 19 marks, in 4 of 5 mined years (2022, 2023, 2025, 2026), 6 of 10 board papers; sizes: 2 marks × 3, 5 marks × 2, 3 marks × 1.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
     - see the model question.
 4. **Twists**, one real example each, smallest first:

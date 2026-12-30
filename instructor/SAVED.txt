@@ -1,5 +1,5 @@
-2026-12-30T09:02:45Z
-D20: English Packs and Banks counted again (3,318 numbers equal, 1,414 quoted lines stand in their source); 29 pairs read as one question; ledger entered
+2026-12-30T09:04:43Z
+English and PE Packs: nothing in them tells any more which question or how many are kept for her papers; English counted again (3,318 numbers equal)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

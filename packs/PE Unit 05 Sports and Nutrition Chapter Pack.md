@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): define, name 13, MCQ 11, explain 10, assertion-reason 2, compare 1.
 - **New sample paper 2026-27:** Q4 (1 mark), Q8 (1 mark), Q9 (1 mark), Q20 (2 marks), Q28 (3 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 19 of the 33 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number here and quoted nowhere, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Concept of balanced diet and nutrition
@@ -28,7 +28,7 @@
 1. **Weight:** 2 questions, 2 marks, in 2 of 5 mined years (2024, 2025), 2 of 10 board papers; sizes: assertion-reason × 1, 5 marks × 1.
 2. **The board's words:** "What is".
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - no written question on it is quoted here.
 4. **Twists**, one real example each, smallest first:
     - **assertion-reason, 1 mark** · Compartment 2025 · 75/S · Q7: Given below are two statements labelled as Assertion (A) and Reason (R). Read both the statements carefully : Assertion (A) : Balanced diet is the diet which contains all the essential nutrients in adequate quantity and proportion. Reason (R) : Requirement of food depends upon age, type of work, etc. In the context of the above two statements, which one of the following is correct ? (A) Both Assertion (A) and Reason …
 5. **Traps:** MCQ and case parts are all or nothing.

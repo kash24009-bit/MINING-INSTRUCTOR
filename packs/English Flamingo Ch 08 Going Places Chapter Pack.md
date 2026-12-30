@@ -36,14 +36,14 @@
 | 2026 | 18 | 18 | 3 | 3 | 2 |
 
 - **New sample paper 2026-27:** Q12(A), Q9(A).
-- **Kept for her papers and mocks:** 5 of the 30 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** dreams (7), family (6), practical (6), world (5), actress (4), disappointment (4), knows (4), manager (4), money (4), unrealistic (4), boutique (3), designer (3), dreamer (3), fashion (3).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** dreams (7), family (6), practical (6), world (5), actress (4), disappointment (4), knows (4), manager (4), money (4), unrealistic (4), boutique (3), designer (3), dreamer (3), fashion (3).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 5 extracts in 3 of 4 years, each 6 marks; 2 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 5 extracts in 3 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2025 · 1/4/1 · Q9(B): Extract from Going Places: Sophie says she will be like Mary Quant with the most amazing shop, while Jansie, knowing both are earmarked for the biscuit factory, grows melancholy and tells her to be sensible as shop work pays …
     - Board 2023 · 1/5/1 · Q9(B): Extract from Going Places: Sophie speaks to Jansie of becoming an actress or a fashion designer and owning a boutique, then goes in and leaves Jansie in the rain. At home her talk of coming into money is mocked, first with the …
 3. **What the parts ask, with one real part each and the line that was paid:**
@@ -71,7 +71,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/5/3 · Q12(A): actions speak louder than words · success story of Douglas is based on hardwork / intense training / determination · whereas Sophie – falls into disappointment due to inaction – just living in her dreams (any three)
     - Board 2023 · 1/3/1 · Q12(A): fantasising, living in a world of imagination away from reality · an act of escapism from ground realities · unrealistic goals, delusional
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/5/3 · Q12(A): "Well I'll be a manager then – yes, of course – to begin with." (Going Places) Sophie (Going Places) lives in a world of fantasy. Douglas (Deep Water) faces reality and realises the importance of learning how to swim. Analyse based on the two texts the importance of doing things rather than mere dreaming. Write an article on … *(with Deep Water)*
     - Board 2023 · 1/3/1 · Q12(A): Fantasising and unrealistic dreams sometimes lead to disappointment and disillusionment. Discuss this with reference to the story 'Going Places'.
 5. **Model question** · Board 2025 · 1/2/2 · Q12(B) [5]: Sophie is an escapist and a dreamer. Franz loves to miss school. Analyse the result of both these characters as a result of their attitude towards life. ('Going Places' 'The Last Lesson')
@@ -103,7 +103,7 @@
     - Board 2024 · 1/4/1 · Q10(vi): Content: true and honest friendship (any one)
     - Board 2024 · 1/5/1 · Q10(vi): Content: realistic girl- doesn't live in dreams (any one)
     - Compartment 2023 · 1/C/1 · Q10(e): Content: Sophie was impractical / had unrealistic dreams / both earmarked for biscuit factory
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/2/1 · Q10(iv): Bring out the contrast between Jansie and Sophie in the story 'Going Places'. (Going Places)
     - Board 2024 · 1/4/1 · Q10(vi): 'Soaf, you really should be sensible !' What does Jansie's advice to her friend Sophie reveal about their friendship ? (Going Places)
     - Board 2024 · 1/5/1 · Q10(vi): 'Jansie, knowing they were both earmarked for the biscuit factory, became melancholy'. What inference about Jansie's character is drawn from the above line ? (Going Places)
@@ -119,7 +119,7 @@
 2. **The board's words:** "write an article to a newspaper on", "compose this draft. Give suggestions".
 3. **Value points** (content lines of the schemes):
     - Compartment 2024 · 1/S/1 · Q12(B): Aunt Jennifer: oppression · Aunt Jennifer: constraints of married life · Aunt Jennifer: permanence of art · Sophie's Mom, Mukesh's grandmother: poverty / impoverished · Sophie's Mom, Mukesh's grandmother: limited resources · Sophie's Mom, Mukesh's grandmother: helplessness · Sophie's Mom, Mukesh's grandmother: have no say in …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2024 · 1/S/1 · Q12(B): Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother meet in a park nearby. They discuss one another’s lives. You are Kamala Das and are sitting with your mother and listening to their discussion. You decide to give a speech in the women’s forum about the ‘Responsibility of being a Woman’. With reference to … *(with Aunt Jennifer's Tigers, Lost Spring, My Mother at Sixty-Six)*
 5. **Model question** · Board 2024 · 1/4/1 · Q12(A) [5]: After reading 'Aunt Jennifer's Tiger' (sic) and 'Going Places', you realise that Aunt Jennifer and Sophie's mother have been subdued by their respective husbands. As a social activist you have to write an article to a newspaper on the need to empower women. You may begin like this. Empowerment of women is a very essential social reform. It needs to be accelerated for any nation to progress ........
     - Need: women comprise 50% population (approx.)
@@ -139,7 +139,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/1/1 · Q10(vi): Content: he is caring/ protective about his sister (any one)
     - Board 2023 · 1/1/1 · Q10(e): Content: fascinated with her brother's world (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/1/1 · Q10(vi): "Christ, Sophie, you're still at school. (Going Places) What image do you form of Geoff as a brother from the above context ?
     - Board 2023 · 1/1/1 · Q10(e): Why did Sophie wish to delve more deeply in 'her brother's affections' ?
 5. **Model question** · Compartment 2026 · 1/7/3 · Q10(iii) [2]: “Sophie felt a tightening in her throat. She went to look for her brother Geoff.” In the light of this quote, discuss the relationship Sophie shared with Geoff. (Going Places)
@@ -155,7 +155,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/1/1 · Q10(i): Content: Sophie wanted her father's approval / support (any one)
     - Board 2024 · 1/1/2 · Q10(i): Content: no (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/1/1 · Q10(i): What inference can you draw about Sophie's relationship with her father from the story 'Going Places' ?
     - Board 2024 · 1/1/2 · Q10(i): Does Sophie's father believe her story of meeting Danny Casey ? Discuss. (Going Places)
 5. **Model question** · Board 2025 · 1/2/1 · Q10(i) [2]: "One of these days you're going to talk yourself into a load of trouble;" her father said aggressively. What do you learn about Sophie's father's from these lines ? (Going Places)
@@ -171,7 +171,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/6/1 · Q10(ii): Content: family - wrote her off / dismissed her / ignored her without paying much attention to her thoughts / feelings / thought Sophie's ideas were unrealistic, impractical / unacceptable \unfeasible. (either consolidated reaction as a family or any two members' reaction)
     - Board 2025 · 1/7/1 · Q10(ii): Content: attracted to glamour (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/6/1 · Q10(ii): How did Sophie's family react when she announced that if she ever had money she would buy a boutique ? (Going Places)
     - Board 2025 · 1/7/1 · Q10(ii): Why did Sophie dream of having a boutique after leaving school ? (Going Places)
 5. **Model question** · Board 2025 · 1/5/1 · Q10(ii) [2]: How does Sophie plan to get the kind of money she wanted for her boutique ? (Going Places)
@@ -186,7 +186,7 @@
 2. **The board's words:** "What is the significance of this".
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/3/1 · Q10(vi): Content: Sophie lives in a world of fantasy (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/3/1 · Q10(vi): 'Resignation was no sudden thing.' What is the implication of this remark in the context of Sophie's character ? (Going Places)
 5. **Model question** · Compartment 2026 · 1/7/2 · Q10(iii) [2]: Sophie notices the incongruity of the delicate bow that fastened her mother’s apron strings and her crooked back. What is the significance of this ? (Going Places)
     - Content: shows the contrast / gap between Sophie's dreams and her reality **[1]**
@@ -199,7 +199,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/3/1 · Q12(B) [5]: Umberto Eco (The Interview) has a talk with Danny Casey from the story "Going Places". Danny, being a football prodigy, feels his popularity may affect his game as he can't devote much time to it. What advice will Umberto Eco give Danny about time management ? Write a paragraph on the interaction between the two and the advice given by Umberto Eco.
     - use of interstices to develop strategies and to manage time
     - judicious use of time for thinking planning and practice
@@ -214,26 +214,12 @@
 ## 10 · Sophie's hopes of a boutique and a better life · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 11 · Theft for money and the fear and regret it brings · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2026 · 1/3/1 · Q12(A) [5]: The peddler’s temptation for money and Sophie’s unrealistic dreams were the root cause for the sufferings of both the characters. Analyse the lessons ‘The Rattrap’ and ‘Going Places’ in the light of the above statement.
-    - Peddler: temptation/greed for money urged him to steal thirty kronors
-    - Peddler: act caused him fear, guilt, forcing him to evade public road, ended up trapped/ stuck in forest
-    - Peddler: greed to earn a little more, deceived iron master
-    - Peddler: ended up in their house, almost handed over to sheriff
-    - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
-    - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
-    - In both the cases dissatisfaction with life led to their sufferings
-    - Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each text (2026, paper 131).
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## Lines of the text the board has quoted in its questions
 

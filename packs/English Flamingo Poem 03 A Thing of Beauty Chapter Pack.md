@@ -47,14 +47,14 @@
 | 2026 | 18 | 18 | 3 | 3 | 2 |
 
 - **New sample paper 2026-27:** Q7(A).
-- **Kept for her papers and mocks:** 8 of the 53 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** nature (19), despondence (11), inspiring (11), happiness (10), inspiration (10), sleep (10), beautiful (9), dead (9), deeds (9), mighty (9), never (9), source (9), clear (8), good (8).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** nature (19), despondence (11), inspiring (11), happiness (10), inspiration (10), sleep (10), beautiful (9), dead (9), deeds (9), mighty (9), never (9), source (9), clear (8), good (8).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 11 extracts in 4 of 4 years, each 6 marks; 7 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 11 extracts in 4 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/5/1 · Q7(B): Extract from A Thing of Beauty: eight lines from the poem's first part, the flowery band that binds us to the earth in spite of despondence, gloomy days and dark ways, with some shape of beauty moving away the pall from our dark …
     - Compartment 2026 · 1/7/1 · Q7(A): Extract from A Thing of Beauty: twelve lines naming the sun, the moon, trees old and young, daffodils, clear rills, the mid forest brake with musk-rose blooms, the grandeur of the dooms imagined for the mighty dead and all lovely …
     - Board 2025 · 1/7/1 · Q7(B): Extract from A Thing of Beauty: ten lines naming things of beauty, simple sheep, daffodils with the green world they live in, clear rills that make a cooling covert 'gainst the hot season, the mid forest brake rich with musk-rose …
@@ -98,13 +98,13 @@
     - Board 2022 Term 2 · 1/2/1 · Q6(ii): joy for ever/ never fades or devalues/ loveliness increases with time · Theme and title justification – poet enlists all beautiful things- sun/ moon/ tree/ grazing sheep / daffodils/clear rills/mid forest brakes/tales read or heard/grandeur of the dooms · gives respite in sad moments / uplifts the human spirit (any three …
     - Board 2022 Term 2 · 1/3/1 · Q6(i): Countless objects from nature such as sun, moon, old and young trees, daffodils, clear rill etc · blooming musk rose in the forest · lovely tales of the mighty dead · beautiful experiences (any two) · significance – source of never ending happiness · significance – peaceful sleep · significance – drive away the despondence and …
     - Board 2022 Term 2 · 1/3/2 · Q6(i): Gloom – caused by scarcity of good natured people and man deviating from the path of goodness · Beautiful things of nature such as sun, moon, old and young trees, daffodils, clear rill etc / inspiring deeds and stories of mighty dead · drive away the despondence and gloom (any three) · CONTENT: [(any three)] (nine dashed …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/1/2 · Q6(i): 'A thing of beauty is a joy forever." (sic) Explain with reference to the poem.
     - Board 2022 Term 2 · 1/2/1 · Q6(ii): Justify the title of the poem 'A Thing of Beauty'.
     - Board 2022 Term 2 · 1/3/1 · Q6(i): What according to Keats are things of beauty ? What is their significance in our lives ?
     - Board 2022 Term 2 · 1/3/2 · Q6(i): The objects of beauty remove the gloom from our lives. Discuss with reference to the poem 'A Thing of Beauty'.
     - Board 2022 Term 2 · 1/3/3 · Q6(i): Keat's (sic) things of beauty "move away the pall from our darkened spirits". Explain.
-    - … and 1 more in the Bank.
+    - Compartment 2022 Term 2 · 1/6/3 · Q6(i): What is the message of the poem 'A Thing of Beauty' ?
 5. **Model question** · Board 2022 Term 2 · 1/1/1 · Q6(i) [4]: In what way do the things of beauty leave a lasting impression on us ?
     - beauty grows on us / increases many times
     - removes dark cover / pall from our dull spirits
@@ -123,13 +123,15 @@
     - Board 2025 · 1/4/1 · Q10(iii): Content: is a constant joy (any one)
     - Board 2025 · 1/6/1 · Q10(vi): Content: joy for ever (any one)
     - Board 2023 · 1/2/1 · Q10(f): Content: ½: lasting impression · Content: ½: joy forever / loveliness increases/ never pass into nothingness / calming effect/ endless fountain of immortal drink (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/2/1 · Q10(ii): 'A thing of beauty is a joy forever.' Explain with reference to the poem. (A Thing of Beauty)
     - Board 2025 · 1/4/1 · Q10(iii): What is the importance of beauty in a man's life ? (A Thing of Beauty)
     - Board 2025 · 1/6/1 · Q10(vi): According to the poet, beauty is everlasting. Explain. (A Thing of Beauty)
     - Board 2023 · 1/2/1 · Q10(f): Do we experience things of beauty only for short moments or do they make a lasting impression ? Explain. (A Thing of Beauty)
     - Compartment 2023 · 1/C/1 · Q10(d): How does nature contribute to our good health ? (A Thing of Beauty)
-    - … and 3 more in the Bank.
+    - Board 2022 Term 2 · 1/3/1 · Q5(iv): What makes human beings love life in spite of troubles and sufferings ? (A Thing of Beauty)
+    - Board 2022 Term 2 · 1/3/3 · Q5(iv): What is the theme of the poem – 'A Thing of Beauty' ?
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/3/2 · Q10(iii) [2]: Beautiful things ‘never pass into nothingness’. Explain in the context of the poem, ‘A Thing of Beauty’.
     - Content: memory of the beautiful things remains in our hearts forever/ the experience is a source of everlasting happiness or joy/ constant source of comfort in difficulties **[1]** *((any other relevant point))*
     - Expression **[1]**
@@ -143,7 +145,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/1/2 · Q12(A): A Thing of Beauty: things of beauty bring eternal joy and happiness · A Thing of Beauty: presence of struggles, despondence, lack of noble nature in human beings · A Thing of Beauty: help forget sorrows / move away the pall from our dark spirits · A Thing of Beauty: learn from the stories of mighty dead/ancestors / get …
     - Board 2024 · 1/3/3 · Q12(B): A Thing of Beauty: objects and images of beauty · A Thing of Beauty: bring in peace, joy and contentment · A Thing of Beauty: source of motivation · A Thing of Beauty: nurture / provide solace · A Thing of Beauty: lift the pall of despair · A Thing of Beauty: help stay grounded and closer to nature · A Roadside Stand: …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/1/2 · Q12(A): 'A Thing of Beauty' and 'A Roadside Stand' are poetic expressions of human relationships. The first engages with nature while the latter highlights the individual's place in society. Describe with reference to the two poems. *(with A Roadside Stand)*
     - Board 2024 · 1/3/3 · Q12(B): Contrast the theme of nature in the poems "A Thing of Beauty" and "A Roadside Stand". Write down your views by analysing the poems. You may begin this way : As I have analysed the two texts ... You may conclude : I'd like to say that ... *(with A Roadside Stand)*
 5. **Model question** · Board 2024 · 1/1/1 · Q12(A) [5]: Imagine you are John Keats, the poet of 'A Thing of Beauty'. What advice might you offer to Robert Frost, the poet of 'A Roadside Stand' in the context of his 'The sadness that lurks near the open window' ? Pen down your advice in a letter to Frost on how to deal with sadness. You may begin this way : Dear Robert, I have recently read your poem 'A Roadside Stand' and … … You may end this way : Despite the fact that our lives are full of sorrow and suffering, the beautiful things around us give us the strength to endure the sadness of life. Warmly John Keats
@@ -164,7 +166,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/1/3 · Q12(B): A Thing of Beauty: The images used by Keats such as bower/flowery band/trees old and young/ simple sheep/cooling covert/clear rills/musk rose blooms/‘fountain of immortality · A Thing of Beauty: signify the enduring quality and beautiful bounty of the earth · A Thing of Beauty: serve to convey the uplifting impact on …
     - Board 2024 · 1/5/1 · Q12(A): A Thing of Beauty: nature gives comfort to man · A Thing of Beauty: heals man · A Thing of Beauty: soothes emotional, physical and mental well being of man · A Thing of Beauty: gives strength to man to face day to day struggles · Keeping Quiet: man should pause and think · Keeping Quiet: stop degradation of environment · …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/1/3 · Q12(B): What do the images of nature signify in Keats' 'A Thing of Beauty' and Pablo Neruda's 'Keeping Quiet' ? *(with Keeping Quiet)*
     - Board 2024 · 1/5/1 · Q12(A): ...... but will keep A bower quiet for us. (A Thing of Beauty) Perhaps the Earth can teach us as when everything seems dead and later proves to be alive. (Keeping Quiet) Based on ideas from 'Keeping Quiet' and 'A Thing of Beauty', as President of Eco Club of your school. Draft a speech on the importance of preserving nature for … *(with Keeping Quiet)*
 5. **Model question** · Board 2025 · 1/1/2 · Q12(B) [5]: 'Nature is the best companion to man.' In the light of above quote, analyse the themes of 'A Thing of Beauty' and 'Keeping Quiet'.
@@ -193,7 +195,7 @@
     - Board 2024 · 1/4/1 · Q10(iv): Content: Legendary heroes: sacrificed to mitigate others' sufferings (any one)
     - Board 2024 · 1/5/1 · Q10(v): Content: mighty dead is heroic death (any one)
     - Board 2023 · 1/4/1 · Q10(c): Content: selfless deeds of legendry people, soldiers, great personalities of the past are a source of inspiration (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/5/1 · Q10(vi): How is beauty seen in the 'grandeur of the dooms' ? (A Thing of Beauty)
     - Board 2024 · 1/4/1 · Q10(iv): 'And such too is the grandeur of the dooms ; we have imagined for the mighty dead.' Explain the inference you can draw from the phrase 'mighty dead'. (A Thing of Beauty)
     - Board 2024 · 1/5/1 · Q10(v): How and why does Keats relate 'mighty dead' to the 'Thing of Beauty' ? (A Thing of Beauty)
@@ -208,25 +210,14 @@
 ## 7 · Art that outlives and comforts the one who suffers · long answer (5)
 
 1. **Weight:** asked 2 times in 2 of 5 years (2023, 2025), 10 marks, 6 of 93 papers.
-2. **The board's words:** "Comment".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2023 · 1/2/1 · Q12(B) [5]: 'Aunt Jennifer's Tigers' and 'A Thing of Beauty', can be read together to show the permanence and everlasting impact of art and of things of beauty. Comment.
-    - tigers created by aunt Jennifer on the tapestry will continue to prance and inspire / symbol of freedom
-    - Keats in ' A Thing of Beauty' shows how natural as well as man-made things of beauty have an everlasting impact
-    - nature's work of art is uplifting, man's work of art is inspiring *(Any 3 of the 4 points. Also paid: both the poems, as creative works of art, will have an everlasting impact)*
-    - CONTENT: [] **[3]**
-    - EXPRESSION: fluency – 1 **[1]**
-    - EXPRESSION: 1 **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 8 · Stillness as life and renewal, learnt from nature · long answer (5)
 
 1. **Weight:** asked 2 times in 2 of 5 years (2025, 2026), 10 marks, 4 of 93 papers.
 2. **The board's words:** "Analyse both the poems".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/2/1 · Q12(B) [5]: Kamala Das (sic) in 'Keeping Quiet' and Keats in 'A Thing of Beauty' depict nature as a source of inspiration and strength to man. Analyse both the poems in terms of the above perspective.
     - Keeping Quiet: Earth inspires Man to take a break for rejuvenation/ better life
     - Keeping Quiet: gather strength from within himself to make a difference
@@ -248,7 +239,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2022 Term 2 · 1/2/1 · Q5(ii): CONTENT: things that cause unhappiness like depression (any one)
     - Board 2022 Term 2 · 1/3/2 · Q5(iv): CONTENT: lack of noble nature (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/2/1 · Q5(ii): What, according to Keats, causes a pall over our spirits ?
     - Board 2022 Term 2 · 1/3/2 · Q5(iv): What are the things that cause suffering and pain ? (A Thing of Beauty).
 5. **Model question** · Board 2026 · 1/3/1 · Q10(iv) [2]: What does Keats refer to in the expression ‘dark spirits’ ? (A Thing of Beauty)
@@ -260,18 +251,49 @@
 ## 10 · Ageing set against youth, and life that passes · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 5 years (2026), 5 marks, 3 of 93 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 11 · Quiet introspection across two poems · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 5 years (2024), 5 marks, 1 of 93 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 12 · The other kinds, one line each: their full scheme lines stand in the Bank
+## 12 · Silence and pause that lead to introspection and understanding · long answer (5)
 
-- **Silence and pause that lead to introspection and understanding** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Board 2025 · 1/4/3 · Q12(B): Discuss how the poems 'Keeping Quiet' and 'A Thing of Beauty' draw attention to the importance of beauty and introspection. → Keeping Quiet: focusses on the need for introspection and reflection- silence will nurture harmony/ peace/ brotherhood/ walk with brothers in shade · Keeping Quiet: …
-- **Nature as the band that ties us to the Earth** · short answer (2) · 2 times in 2 of 5 years (2022, 2026) · 2027 watch: LOW. Board 2026 · 1/3/3 · Q10(iii): Keats feels that nature binds us to the Earth. How does he justify this ? (A Thing of Beauty) → Content: on every morrow we are wreathing a flowery band that connects us to the Earth/ activities that bring us closer to the Earth
-- **The beautiful things that the poet names** · short answer (2) · 2 times in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/1/2 · Q5(iv): According to the poet, Keats, nature offers a vast array of beautiful things around us which we fail to notice in our mundane life. List the beautiful things. → CONTENT: sun, moon (any two)
+1. **Weight:** asked 1 time in 1 of 5 years (2025), 5 marks, 1 of 93 papers.
+2. **The board's words:** "Discuss how".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2025 · 1/4/3 · Q12(B) [5]: Discuss how the poems 'Keeping Quiet' and 'A Thing of Beauty' draw attention to the importance of beauty and introspection.
+    - its scheme lines stand in the Bank.
+6. **Traps:** The three content points must include at least one from each text (2025, paper 143).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 5 years.
+
+## 13 · Nature as the band that ties us to the Earth · short answer (2)
+
+1. **Weight:** asked 2 times in 2 of 5 years (2022, 2026), 4 marks, 2 of 93 papers.
+2. **The board's words:** "How does he justify this", "Explain".
+3. **Value points** (content lines of the schemes):
+    - Board 2022 Term 2 · 1/1/1 · Q5(iv): CONTENT: everyday a fresh commitment to beauties of nature (any one)
+4. **Other askings** (newest first):
+    - Board 2022 Term 2 · 1/1/1 · Q5(iv): Explain "On every morrow are we wreathing. (sic) A flowery band to bind us to the earth ...". (A Thing of Beauty)
+5. **Model question** · Board 2026 · 1/3/3 · Q10(iii) [2]: Keats feels that nature binds us to the Earth. How does he justify this ? (A Thing of Beauty)
+    - its scheme lines stand in the Bank.
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: LOW** · asked in 2 of 5 years.
+
+## 14 · The beautiful things that the poet names · short answer (2)
+
+1. **Weight:** asked 2 times in 1 of 5 years (2022), 4 marks, 2 of 93 papers.
+2. **The board's words:** "List", "What are ... that the poet mentions".
+3. **Value points** (content lines of the schemes):
+    - Compartment 2022 Term 2 · 1/6/1 · Q5(iii): CONTENT: ½: quiet bower · CONTENT: ½: sleep full of sweet dreams (any two)
+4. **Other askings** (newest first):
+    - Compartment 2022 Term 2 · 1/6/1 · Q5(iii): What are the things of beauty that the poet mentions in the poem 'A Thing of Beauty' ?
+5. **Model question** · Board 2022 Term 2 · 1/1/2 · Q5(iv) [2]: According to the poet, Keats, nature offers a vast array of beautiful things around us which we fail to notice in our mundane life. List the beautiful things.
+    - its scheme lines stand in the Bank.
+6. **Traps:** Two things are needed for the full content mark (2022, paper 112; 2022 compartment, paper 161).
+7. **2027 watch inside this chapter: LOW** · asked in 1 of 5 years.
 
 ## Lines of the text the board has quoted in its questions
 

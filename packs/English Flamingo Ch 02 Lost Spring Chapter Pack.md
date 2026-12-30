@@ -48,14 +48,14 @@
 | 2026 | 18 | 18 | 1 | 9 | 2 |
 
 - **New sample paper 2026-27:** Q10(ii).
-- **Kept for her papers and mocks:** 5 of the 46 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** poverty (13), dream (10), circle (9), vicious (9), bangle (8), children (8), poor (8), caught (7), conditions (7), survival (7), education (6), lack (6), middlemen (6), money (6).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** poverty (13), dream (10), circle (9), vicious (9), bangle (8), children (8), poor (8), caught (7), conditions (7), survival (7), education (6), lack (6), middlemen (6), money (6).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 8 extracts in 4 of 4 years, each 6 marks; 8 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 8 extracts in 4 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/3/1 · Q9(A): Extract from Lost Spring: in dark hutments by flickering oil lamps, boys and girls sit with their parents welding coloured glass into bangles, their eyes more adjusted to the dark than the light, often losing their eyesight …
     - Board 2025 · 1/1/1 · Q9(B): Extract from Lost Spring, titled '(The Last Spring)': the essay's opening, the narrator's empty promise of a school, Saheb-e-Alam's name and its meaning, and the barefoot boys' answers about chappals and mismatched shoes.
     - Board 2024 · 1/1/1 · Q9(A): Extract from Lost Spring: the people the narrator meets have lived there more than thirty years without an identity or permits but with ration cards that get them on voters' lists and buy them grain; a group of women in tattered …
@@ -63,7 +63,6 @@
     - Board 2024 · 1/5/1 · Q9(A): Extract from Lost Spring: the narrator asks Saheb, met every morning scrounging for gold in the garbage dumps of the narrator's neighbourhood, why he does this; Saheb left his home amidst the green fields of Dhaka long ago, his …
     - Compartment 2024 · 1/S/1 · Q9(B): Extract from Lost Spring, three paragraphs: Saheb sometimes finds a rupee, even a ten-rupee note, and the narrator observes that one who can find a silver coin in garbage does not stop scrounging, for there is hope, garbage being …
     - Board 2023 · 1/2/1 · Q9(A): Extract from Lost Spring: in dark hutments, beside flickering oil lamps, boys and girls sit with their parents welding pieces of coloured glass into bangles. Their eyes are more used to the dark than to the light outside, and …
-    - Board 2023 · 1/5/1 · Q9(A): Extract from Lost Spring: Saheb tells of sometimes finding a rupee or even a ten-rupee note in the garbage, which means wonder for the children and survival for their elders. One winter morning he stands at the fenced gate of the …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **What quoted words mean in an extract** (13): What do ‘flickering oil lamps’ suggest ? → poor working condition / lack of proper lighting **[1]** *(Board 2026 · 1/3/1 · Q9(A) i)*
     - **Reasons for what people do in an extract** (10): State one reason for the boy was (sic) wearing shoes that did not match. → wearing shoes discarded by others/ poverty (any one) **[1]** *(Board 2025 · 1/1/1 · Q9(B) iv)*
@@ -95,7 +94,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/4/3 · Q12(B): Lost spring: no schools, education for the rag pickers · Lost spring: apathy towards the poor · Lost spring: false hope for education · Lost spring: poor living and working conditions for bangle makers · Lost spring: child labour · Lost spring: apathy of the middlemen, sahukars, bureaucrats etc. · Indigo: apathy of planters …
     - Board 2023 · 1/2/1 · Q12(A): both lessons depict how the common man is oppressed due to lack of awareness, education, empowerment and money · Lost Spring: plight of skilled and unskilled workers · Lost Spring: basic needs are neglected · Lost Spring: miserable living and working conditions · Lost Spring: caught in a vicious circle · Lost Spring: oppressed …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/4/3 · Q12(B): 'Lost Spring' and 'Indigo' highlight the apathy of society and exploitation by those in power. Elaborate. *(with Indigo)*
     - Board 2023 · 1/2/1 · Q12(A): 'Last Spring' (sic) and 'Indigo' bring out how the common man is a victim of exploitation. Explain. *(with Indigo)*
 5. **Model question** · Board 2025 · 1/4/1 · Q12(B) [5]: Analyse the lesson 'Lost Spring' and the poem 'A Roadside Stand' with reference to social inequality and the indifferent attitude of society.
@@ -114,7 +113,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/7/1 · Q12(A): Franz: Alsace and Lorraine taken over by Prussians · Franz: imposition of German language / last lesson of French language · Franz: not allowed to study their mother tongue any more · Franz: school would no more be the same as before · Saheb: poverty stricken/ partner in survival · Saheb: started working at a tea stall / lost …
     - Board 2024 · 1/2/1 · Q12(A): Franz: takes school for granted · Franz: had a casual approach · Franz: distracted by attraction outside school · Franz: does not value what he has · Franz: realization comes only when he is deprived of the opportunity · Saheb: deprived of educational opportunity · Saheb: nurtures hope to join a school when author promises · …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/7/1 · Q12(A): Analyse how freedom is curbed in the context of Franz in 'The Last Lesson' and Saheb in 'Lost Spring'. *(with The Last Lesson)*
     - Board 2024 · 1/2/1 · Q12(A): Franz in "The Last Lesson" realizes the importance of going to school while Saheb in "Lost Spring" yearns to go to school. Write a paragraph exploring the different perspectives of these two young boys on learning and education. *(with The Last Lesson)*
 5. **Model question** · Board 2025 · 1/5/1 · Q12(B) [5]: How do the stories 'The Last Lesson' by Alphonse Daudet and 'Lost Spring' by Anees Jung illustrate the impact of socio-political factors on education ?
@@ -139,7 +138,7 @@
     - Board 2024 · 1/3/2 · Q10(i): Content: Mukesh dares to dream / realistic dreams (any one)
     - Board 2024 · 1/3/3 · Q10(i): Content: Saheb and Mukesh dare to dream / aspire (any one)
     - Board 2024 · 1/4/1 · Q10(i): Content: family and friends- fatalists, hopeless, took bangle making for a god given lineage. (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/3/1 · Q10(i): Why is Mukesh's dream compared to a mirage ? (Lost Spring)
     - Board 2024 · 1/3/2 · Q10(i): How is Mukesh different from other boys of his age ? (Lost Spring)
     - Board 2024 · 1/3/3 · Q10(i): In spite of the conditions prevailing in Seemapuri, children like Saheb and Mukesh are not devoid of hope. How far do you agree ? (Lost Spring)
@@ -155,7 +154,7 @@
 1. **Weight:** asked 2 times in 2 of 4 years (2024, 2025), 10 marks, 2 of 75 papers.
 2. **The board's words:** "analyse the importance ... and how".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/1/2 · Q12(A) [5]: In 'Indigo', Gandhi as the sole representative of peasants fought against the injustice to share-croppers and saved them from the exploitation of the British. On the other hand bangle makers in Firozabad in 'Lost Spring' felt 'There is no leader among them, no one could help them see things differently' and they were caught in the vicious circle. With reference to the two texts, analyse the importance of a leader and how Gandhi emerged as an ideal leader.
     - Firozabad: no one to raise voice for the poor bangle makers
     - Firozabad: they were easily exploited and suppressed
@@ -178,7 +177,7 @@
 2. **The board's words:** "... Why", "What vicious circle are ... trapped in".
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/1/1 · Q10(b): Content: vicious circle of sahukars, middlemen, policemen, keepers of law, bureaucrats, politicians (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/1/1 · Q10(b): What vicious circle are the bangle-makers trapped in ?
 5. **Model question** · Compartment 2026 · 1/7/1 · Q10(ii) [2]: The bangle-makers of Firozabad are not able to organise themselves into a cooperative. Why ? (Lost Spring)
     - Content: caught in a vicious web of poverty, indifference, injustice, etc. (any one) **[1]** *(Any 1 of the 4 points. Also paid: trapped in a vicious circle of sahukars, the middlemen, the policemen, the bureaucrats, etc.; have no leader; afraid of police)*
@@ -193,7 +192,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/5/1 · Q10(ii): Content: highlights the life of poor children who are denied basic rights like education (any one)
     - Board 2025 · 1/2/1 · Q10(vi): Content: Tennis is an expensive game. Saheb's poverty makes it unaffordable/out of reach
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/5/1 · Q10(ii): Anees Jung through the title ‘Lost Spring’ symbolises the plight of the marginalised children. Justify.
     - Board 2025 · 1/2/1 · Q10(vi): 'But the game he is watching so intently is out of his reach.' What are the factors that have made their game inaccessible to Saheb ? (Lost Spring)
 5. **Model question** · Board 2026 · 1/2/3 · Q10(iv) [2]: “Saheb is no longer his own master.” What does the author mean when she says so ? (Lost Spring)
@@ -209,7 +208,7 @@
 3. **Value points** (content lines of the schemes):
     - Compartment 2026 · 1/7/3 · Q10(ii): Content: the dust from polishing glass bangles / working in poor lighting for long hours in dingy rooms harmed their eyes
     - Compartment 2025 · 1/S/1 · Q10(ii): Content: Bangles of every colour – bright and beautiful – sunny gold, paddy green, royal blue, pink and purple. · Content: In contrast to the dark and dingy hutments where the bangle-makers work.
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2026 · 1/7/3 · Q10(ii): The children in Firozabad often lose their eyesight before becoming adults. Explain. (Lost Spring)
     - Compartment 2025 · 1/S/1 · Q10(ii): What contrast do you notice between the colours of the bangles and the atmosphere of the place where these bangles are made ? (Lost Spring)
 5. **Model question** · Compartment 2026 · 1/7/2 · Q10(ii) [2]: “Their eyes are more adjusted to the dark.” What does this phrase imply about the working conditions of the bangle makers ? (Lost Spring)
@@ -225,7 +224,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/2/1 · Q10(ii): Content: group of young boys or rag pickers, appear early morning and disappear in the afternoon
     - Compartment 2023 · 1/C/1 · Q10(c): Content: work / earn their livelihood as ragpickers (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/2/1 · Q10(ii): Explain the sentence "an army of barefoot boys who appear like the morning birds and disappear at noon." (Lost Spring)
     - Compartment 2023 · 1/C/1 · Q10(c): What does Anees Jung mean by the expression 'children becoming partners in survival ?' (Lost Spring)
 5. **Model question** · Board 2026 · 1/5/2 · Q10(ii) [2]: “Garbage to them is gold.” “Why (sic) does the narrator say so about the ragpickers. (sic) (Lost Spring)
@@ -237,31 +236,19 @@
 ## 10 · Childhood and freedom lost to poverty and work · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
-2. **The board's words:** "Support your answer with a rationale".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Compartment 2023 · 1/C/1 · Q12(A) [5]: Saheb and Mukesh are victims of the apathy of the Government and society. Support your answer with a rationale.
-    - its scheme lines stand in the Bank.
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 11 · Dark, unhealthy workrooms behind the bright bangles · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
-2. **The board's words:** "Discuss".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2023 · 1/3/1 · Q12(B) [5]: Firozabad presents a strange paradox — the beauty of the glass bangles and the misery of the people who make bangles. Discuss.
-    - its scheme lines stand in the Bank.
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 12 · Edla's kindness that changes the peddler · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/5/1 · Q12(B) [5]: She gave a little cry of joy. She found a small rattrap, ... (The Rattrap) Saheb-e-Alam received a pair of discarded shoes with a hole in one of them. In spite of this he was very happy. (Lost Spring) Compare the joy that both Edla and Saheb experience after receiving their respective gifts.
     - its scheme lines stand in the Bank.
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 151).
@@ -272,18 +259,52 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "give a speech advising students how to".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/5/3 · Q12(B) [5]: Where the peasants are so crushed and fear-stricken, law courts are useless. The real relief for them is to be free from fear (Indigo). The people of Firozabad (Lost Spring) are fear stricken to form a co-operative as there is a vicious circle of middlemen, politicians etc. These exploiters don't allow them to take any initiative. You agree that fear is the worst deterrent factor in one's life. As a motivational speaker, give a speech advising students how to overcome fear and lead a successful life. Use material from the two texts to support your views. You may begin like this. Dear Students, The emotion of fear will always interfere and interrupt your path to success ......
     - its scheme lines stand in the Bank.
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 153).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 14 · The other kinds, one line each: their full scheme lines stand in the Bank
+## 14 · Rajkumar Shukla's resolve against injustice · long answer (5)
 
-- **Rajkumar Shukla's resolve against injustice** · long answer (5) · 1 time in 1 of 4 years (2024) · 2027 watch: MEDIUM. Board 2024 · 1/1/2 · Q12(B): Rajkumar Shukla in 'Indigo' decided to take up the cause of the peasants and raise his voice against injustice. The bangle makers were a stark contrast and accepted their plight of oppression because of … → Rajkumar Shukla illiterate but resolute · went to congress session / begged Gandhi to accompany him to Champaran · sought help against exploitation of crushed and fear …
-- **Sophie's hopes of a boutique and a better life** · long answer (5) · 1 time in 1 of 4 years (2026) · 2027 watch: MEDIUM. Kept for her papers.
-- **The rich city world against the poor country world** · long answer (5) · 1 time in 2 of 4 years (2023, 2024) · 2027 watch: MEDIUM. Board 2024 · 1/4/1 · Q12(B): 'A Roadside Stand' and 'Lost Spring' depict two contrasting worlds existing in society. Justify this statement with reference to the poem 'A Roadside Stand' and the text 'The Lost Spring' (sic). You may begin. … → both lessons highlight social and economic inequalities in society · A Roadside Stand: world of haves and have-nots · A Roadside Stand: apathy of city dwellers towards …
-- **Will and perseverance that carry Douglas to his goal** · long answer (5) · 1 time in 1 of 4 years (2025) · 2027 watch: LOW. Board 2025 · 1/1/1 · Q12(B): Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Lost Spring' in terms of their determination and will power in pursing (sic) their goals. → Douglas: displayed a resolute spirit by taking up training in swimming · Douglas: tested himself in real water bodies: streams/ lakes, rivers, etc. · Douglas: faced fear …
+1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
+2. **The board's words:** "Write a comparative analysis of".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2024 · 1/1/2 · Q12(B) [5]: Rajkumar Shukla in 'Indigo' decided to take up the cause of the peasants and raise his voice against injustice. The bangle makers were a stark contrast and accepted their plight of oppression because of tradition and caste. Write a comparative analysis of the two different attitudes towards unjust domination.
+    - its scheme lines stand in the Bank.
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+
+## 15 · Sophie's hopes of a boutique and a better life · long answer (5)
+
+1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
+
+## 16 · The rich city world against the poor country world · long answer (5)
+
+1. **Weight:** asked 1 time in 2 of 4 years (2023, 2024), 5 marks, 4 of 75 papers.
+2. **The board's words:** "Justify this statement with reference to".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2024 · 1/4/1 · Q12(B) [5]: 'A Roadside Stand' and 'Lost Spring' depict two contrasting worlds existing in society. Justify this statement with reference to the poem 'A Roadside Stand' and the text 'The Lost Spring' (sic). You may begin. social satire in the two texts portrays two contrasting worlds that exist in society.
+    - its scheme lines stand in the Bank.
+6. **Traps:** An answer on two texts must refer to both texts (2024, paper 141); the question gives the words to begin with (2024, paper 141).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
+
+## 17 · Will and perseverance that carry Douglas to his goal · long answer (5)
+
+1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 2 of 75 papers.
+2. **The board's words:** "Analyse the characters".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2025 · 1/1/1 · Q12(B) [5]: Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Lost Spring' in terms of their determination and will power in pursing (sic) their goals.
+    - its scheme lines stand in the Bank.
+6. **Traps:** The three content points must include at least one from each character (2025, papers 111 and 121).
+7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+
+## 18 · The other kinds, one line each: their full scheme lines stand in the Bank
+
 - **Women held down and the call to stand up for their rights** · long answer (5) · 1 time in 1 of 4 years (2024) · 2027 watch: LOW. Compartment 2024 · 1/S/1 · Q12(B): Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother meet in a park nearby. They discuss one another’s lives. You are Kamala Das and are sitting with your mother and listening to their … → Aunt Jennifer: oppression · Aunt Jennifer: constraints of married life · Aunt Jennifer: permanence of art · Sophie's Mom, Mukesh's grandmother: poverty / impoverished · …
 - **Migration from Dhaka to Seemapuri** · short answer (2) · 2 times in 1 of 4 years (2026) · 2027 watch: LOW. Board 2026 · 1/5/3 · Q10(ii): Where have the inhabitants of Seemapuri come from ? Why ? (Lost Spring) → Content: They came from Dhaka / Bangladesh ['where'] · Content: as their homes and fields were destroyed by storm / natural calamity to earn a living / in search of food …
 - **Dismal living conditions in Seemapuri** · short answer (2) · 1 time in 1 of 4 years (2023) · 2027 watch: LOW. Board 2023 · 1/4/1 · Q10(a): The description of Seemapuri creates a very dismal picture. Explain. (The Lost Spring) (sic) → Content: structures of mud with roofs of tin and tarpaulin (any one)

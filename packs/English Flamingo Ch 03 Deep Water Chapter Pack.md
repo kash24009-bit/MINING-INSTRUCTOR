@@ -44,16 +44,15 @@
 | 2026 | 18 | 18 | 0 | 6 | 4 |
 
 - **New sample paper 2026-27:** Q10(iii).
-- **Kept for her papers and mocks:** 5 of the 29 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** fear (18), water (12), pool (10), swimming (9), overcome (8), learn (7), instructor (6), bodies (5), determined (5), enjoy (5), tested (5), training (5), conquering (4), court (4).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** fear (18), water (12), pool (10), swimming (9), overcome (8), learn (7), instructor (6), bodies (5), determined (5), enjoy (5), tested (5), training (5), conquering (4), court (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 2 extracts in 2 of 4 years, each 6 marks; 2 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 2 extracts in 2 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2024 · 1/3/1 · Q9(B): Extract from Deep Water: the narrator's introduction to the Y.M.C.A. swimming pool revives unpleasant memories and stirs childish fears, but in a little while he gathers confidence, paddling with his new water wings, watching the …
-    - Board 2023 · 1/4/1 · Q9(B): Extract from Deep Water: Douglas comes round beside the pool, vomiting, while the one who threw him in says that he was only fooling and someone says that he nearly died. He walks home weak and trembling, cannot eat, and for days …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **Facts an extract states** (3): How does the writer try to learn it ? Mention any two ways. → paddled with his new water wings; watching and aping the other boys **[1]** *(Board 2024 · 1/3/1 · Q9(B) ii)*
     - **Reasons for what people do in an extract** (3): Why did Douglas ape the other boys ? → trying to learn to swim **[1]** *(Board 2024 · 1/3/1 · Q9(B) v)*
@@ -78,22 +77,7 @@
 ## 2 · A loss or a fear, Franz's people set beside Douglas · long answer (5)
 
 1. **Weight:** asked 2 times in 1 of 4 years (2026), 10 marks, 6 of 75 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Compartment 2026 · 1/7/1 · Q12(B) [5]: Both ‘The Last Lesson’ and ‘Deep Water’ explore the transformative power of fear but in contrasting ways. How does Franz’s fear of losing his language differ from Douglas’s struggle to conquer his fear of water. Discuss with reference to the given texts.
-    - Franz in 'The Last Lesson': origin and nature of fear – change in political order
-    - Franz in 'The Last Lesson': reaction to fear – emotional: fear of loss of cultural heritage and language/ decides to hold on to his French identity/ effort awakened in the face of loss
-    - Franz in 'The Last Lesson': change in attitude - starts valuing books/ listens to the teacher attentively/ regrets not taking his studies seriously while there was time/ wishes to be able to recite rule of participles
-    - Franz in 'The Last Lesson': transformation through regret
-    - Douglas in 'Deep Water': origin and nature of fear – childhood trauma
-    - Douglas in 'Deep Water': reaction to fear – physical and mental: paralysis and terror/ couldn't lead a normal life
-    - Douglas in 'Deep Water': change in attitude - realises only thing to be afraid of is fear itself/motivates him to learn swimming and conquer the phobia/ desire to lead a normal life/ undergoes rigorous training to conquer his fear
-    - Douglas in 'Deep Water': transformation through discipline, persistence and refusal to give up
-    - Content: (any three points, at least one point from each text) **[3]** *((any other relevant point of contrast/ comparison))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each text (2026 compartment, paper 171).
-7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 3 · Fear overcome and the freedom it brings · long answer (5)
 
@@ -101,7 +85,7 @@
 2. **The board's words:** "Analyse the portrayal of".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/2/3 · Q12(A): Indigo: sharecroppers-feared landlords · Indigo: crushed and fear-stricken/maltreated · Indigo: forced to grow indigo · Indigo: could not raise their voice in courts · Indigo: Gandhi instilled confidence in them by defying the British openly · Indigo: their spontaneous demonstration around the courthouse- beginning of their …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/2/3 · Q12(A): 'Deep Water' and 'Indigo' bring out the importance of overcoming fear. Discuss the two texts with reference to the above statement. *(with Indigo)*
 5. **Model question** · Board 2026 · 1/3/1 · Q12(B) [5]: Analyse the portrayal of fear and freedom in ‘Deep Water’ and ‘Aunt Jennifer’s Tigers’.
     - Fear caused in Douglas by mishap at beach, pool- leads to inability to enjoy life whereas Aunt's fear caused by oppressive marriage / husband-leads to suppressed emotions/ desires/loss of identity
@@ -118,7 +102,7 @@
 2. **The board's words:** "How do ... compare and contrast", "Elaborate with reference to the texts".
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/2/3 · Q12(B): Raj Kumar Shukla persistent- followed Gandhi everywhere · Raj Kumar Shukla: determined to get a date from Gandhi · Raj Kumar Shukla: instrumental in initiating Champaran movement · Raj Kumar Shukla: resolute and tenacious · Raj Kumar Shukla: determination resulted in abolishing sharecropping · William Douglas determination to …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/2/3 · Q12(B): The persistent determination of both Raj Kumar Shukla in "Indigo" and Douglas in "Deep Water" reflects a strong will to overcome challenges and achieve one's goal. Elaborate with reference to the texts. *(with Indigo)*
 5. **Model question** · Board 2025 · 1/4/1 · Q12(A) [5]: How do the characters of Rajkumar Shukla from 'Indigo' and William Douglas from 'Deep Water' compare and contrast in terms of their courage, constraints, and determination ?
     - Both Rajkumar Shukla and William Douglas were courageous enough to face problems and overcome them/ both were determined and resolute in overcoming challenges/ both had immense patience
@@ -137,7 +121,7 @@
 2. **The board's words:** "Why did ... have an initial aversion to".
 3. **Value points** (content lines of the schemes):
     - Compartment 2024 · 1/S/3 · Q10(ii): Content: at the age of three or four, father took him to the beach of California (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2024 · 1/S/3 · Q10(ii): Why did Douglas have an initial aversion to water ? (Deep Water)
 5. **Model question** · Compartment 2024 · 1/S/1 · Q10(ii) [2]: Why did Douglas use the metaphor ‘Deep Water’ as the title to his autobiographical account ? (Deep Water)
     - Content: fear of water deep rooted / was knocked down by waves / mother's constant reminders of treacherous Yakima river / thrown into the deep end of the pool by a bully (any one) **[1]** *(Any 1 of the 3 points. Also paid: gradual struggle and fight with his fear; how to overcome fear; (any other relevant point))*
@@ -151,7 +135,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. **The board's words:** "... Discuss".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/5/1 · Q12(A) [5]: ‘Deep Water’ by William Douglas and ‘Keeping Quiet’ by Pablo Neruda represent a state of introspection that leads to growth, understanding and liberation. Discuss.
     - Both highlight looking inward / lead to a more enlightened / better state of being / life / introspection is essential for growth.
     - Douglas realises - that the only thing to fear is fear itself - leads to conquering his fear / in death there is peace
@@ -166,7 +150,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/2/2 · Q12(A) [5]: Gandhi said, "The real relief for them is to be free from fear." (Indigo) Roosevelt knew when he said, "All we have to fear is fear itself." (Deep Water) Analyse the status of share-croppers and plight of William Douglas in the light of the above statements.
     - Indigo: sharecroppers-feared landlords
     - Indigo: crushed and fear-stricken/maltreated
@@ -192,29 +176,14 @@
 ## 8 · Gandhi as the leader who gives the poor courage and justice · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
-2. **The board's words:** "Compare how".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2025 · 1/4/2 · Q12(A) [5]: Compare how Gandhi's courage and his determination in 'Indigo' helped him get justice for sharecroppers with William Douglas' courage and persistence in the chapter 'Deep Water'.
-    - Gandhi - courageous as well as a compassionate leader
-    - Gandhi: did not deter from mission- ready to fight
-    - Gandhi: persistent in his effort- went from British Landlord Association to British official commissioner and finally to Motihari
-    - Gandhi: made strategies-received the summon from the court and boldly wrote that he would disobey the order/ telegraphed Rajendra Prasad to come from Bihar with influential friend /wired a full report to viceroy/was ready to go to jail/admitted to his guilt/refused to pay bail/influenced lawyers to take the risk of going to jail/had four protracted meetings with Lieutenant Governor
-    - Gandhi: compromised on the compensation amount to break the deadlock
-    - Gandhi: finally achieved his goal
-    - William Douglas: suffered from fear of water -two misadventure but did not give up
-    - William Douglas: made strategies to overcome fear - tried learning alone in YMCA pool/ appointed instructor / spent months in training/
-    - William Douglas: challenged himself –not satisfied with learning - tested himself in different water bodies
-    - The whole answer: any three with at least one from each text **[5]** *((any other relevant points))*
-6. **Traps:** The three content points must include at least one from each text (2025, paper 142).
-7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 9 · Many-sided talent, Eco set beside another man · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Elaborate with reference to the texts".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/1/3 · Q12(A) [5]: Umberto Eco : "I consider myself a University professor who writes novels on Sundays". Umberto Eco in 'The Interview' and William Douglas in 'Deep Water' are multifaceted personalities. Elaborate with reference to the texts.
     - Umberto Eco: determined to use his time effectively/ interstices
     - Umberto Eco: is an academician and a scholar
@@ -235,7 +204,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Write an article on how".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/5/3 · Q12(A) [5]: "Well I'll be a manager then – yes, of course – to begin with." (Going Places) Sophie (Going Places) lives in a world of fantasy. Douglas (Deep Water) faces reality and realises the importance of learning how to swim. Analyse based on the two texts the importance of doing things rather than mere dreaming. Write an article on how the youth of today must inculcate an attitude of doing rather than dreaming. You may begin – The youth today must ......
     - actions speak louder than words
     - success story of Douglas is based on hardwork / intense training / determination
@@ -250,28 +219,14 @@
 ## 11 · Will and perseverance that carry Douglas to his goal · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 2 of 75 papers.
-2. **The board's words:** "Analyse the characters".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2025 · 1/1/1 · Q12(B) [5]: Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Lost Spring' in terms of their determination and will power in pursing (sic) their goals.
-    - Douglas: displayed a resolute spirit by taking up training in swimming
-    - Douglas: tested himself in real water bodies: streams/ lakes, rivers, etc.
-    - Douglas: faced fear with courage and ultimately overcame the fear/ phobia of water
-    - Mukesh: despite belonging to a deprived section of society, he aspired to achieve beyond his reach
-    - Mukesh: born in a family of bangle- makers, he dared to think of becoming a motor- mechanic
-    - Mukesh: had the courage of conviction to defy the family norms and displayed firmness of purpose in spite of conventional approach of his family
-    - Mukesh: ready to walk long distance to the garage / ready to face obstacles and break the shackles of tradition
-    - Content: Both Douglas and Mukesh display determination and courage in pursuing their goals. However, by virtue of his background and education has a well- planned and systematic approach to dealing with his fears and challenges, whereas Mukesh's ability to fulfill his dreams is uncertain due to lack of resources. (any three with at least one from each character) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each character (2025, papers 111 and 121).
-7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 12 · Fear itself, not death, is what Douglas learns to face · short answer (2)
 
 1. **Weight:** asked 2 times in 1 of 4 years (2026), 4 marks, 2 of 75 papers.
 2. **The board's words:** "Explain the paradox".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/1/2 · Q10(iii) [2]: Explain the paradox in the line 'Because I had experienced both the sensation of dying and the terror of fear ..........., the will to live grew in intensity.' (Deep Water)
     - Content: The thought of death is frightening, death itself is not so scary/death brings peace, the fear of death creates terror/ fear of death is worse than death itself **[1]** *((any other relevant point))*
     - Expression **[1]**
@@ -284,7 +239,7 @@
 2. **The board's words:** no command word.
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/5/1 · Q10(e): Content: ½: What ? – fear of water / hydrophobia / aversion to water / did not know swimming · Content: ½: How ? – hired an instructor / practised regularly to overcome the fear / swam alone across lakes and rivers (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/5/1 · Q10(e): What handicap did Doughlas (sic) suffer from ? How did he overcome that ?
 5. **Model question** · Compartment 2025 · 1/S/1 · Q10(vi) [2]: How does the experience at Warm Lake contrast with the earlier incident at the YMCA pool, and what does this contrast suggest about the narrator's growth ? (Deep Water)
     - Content: YMCA – nearly drowned in the pool/ severely traumatized/ deep-seated terror of being in water. Warm lake – swam across to the shore and back without a trace of fear/ had overcome his fear of water. **[1]**
@@ -297,7 +252,7 @@
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 4 marks, 4 of 75 papers.
 2. **The board's words:** "... Explain".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/2/3 · Q10(iii) [2]: The misadventure at the YMCA pool by Douglas had far reaching consequences. Explain. (Deep Water)
     - Content: developed deep fear of water - could not enjoy swimming, canoeing, boating, fishing, etc./ icy horror grabbed his heart/ began trembling and legs got paralysed when near water **[1]**
     - Expression **[1]**
@@ -309,7 +264,7 @@
 1. **Weight:** asked 2 times in 2 of 4 years (2024, 2026), 4 marks, 5 of 75 papers.
 2. **The board's words:** "What qualities made".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/2/2 · Q10(iii) [2]: What qualities made Douglas overcome his fear of water ? (Deep Water)
     - Content: hard work (any two points) **[½]**
     - Content: persistence (any two points) **[½]** *(Any 2 of the 7 points. Also paid: consistent practice/ determination/ perseverance/ strong will power / systematic and thorough approach)*
@@ -320,22 +275,18 @@
 ## 16 · Shame at his body before entering the pool · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 1 of 75 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Compartment 2024 · 1/S/2 · Q10(ii) [2]: What complex did Douglas have when he had to get into the pool ? What did he do about it ? (Deep Water)
-    - its scheme lines stand in the Bank.
-6. **Traps:** Each half of the question carries half the content mark: the complex, and what he did about it (2024 compartment, paper 1S2).
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## 17 · The father's part in the beach incident · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 3 of 75 papers.
 2. **The board's words:** "What does the above statement speak of".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/5/1 · Q10(ii) [2]: "Father laughed, but there was terror in my heart." What does the above statement speak of the father ? (Deep Water)
-    - its scheme lines stand in the Bank.
+    - Content: sporty father / giving him space to learn (any one) **[1]** *(Any 1 of the 3 points. Also paid: not instilling fear in his son / friendly; insensitive to his son's fear at that point of time; (any other relevant point))*
+    - SPELLING AND GRAMMAR- ½ **[½]**
+    - COHERENCE OF IDEAS- ½ **[½]**
 6. **Traps:** The quoted line also names the son's terror, but the question asks only about the father (2024, papers 151 and 152).
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
 
@@ -344,9 +295,10 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 2 marks, 3 of 75 papers.
 2. **The board's words:** "Why did ... decide to".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2023 · 1/3/1 · Q10(f) [2]: Why did Douglas decide to go to the YMCA pool to learn swimming ? (Deep Water)
-    - its scheme lines stand in the Bank.
+    - Content: Yakima river treacherous/ many drownings (any one) **[1]** *(Any 1 of the 2 points. Also paid: YMCA pool was safer; (any other relevant point))*
+    - EXPRESSION **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
 
@@ -355,9 +307,11 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 2 marks, 3 of 75 papers.
 2. **The board's words:** "What were ... initial thoughts when".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2023 · 1/1/1 · Q10(c) [2]: What were Douglas's initial thoughts when he was pushed into the pool ?
-    - its scheme lines stand in the Bank.
+    - Content: ½: Douglas frightened but not out of his wits **[½]**
+    - Content: ½: planned to jump up when his feet touched the bottom (any two) **[½]** *(Any 2 of the 3 points. Also paid: come to surface, lie flat, paddle to the edge of the pool)*
+    - EXPRESSION **[1]**
 6. **Traps:** Two points are needed for the full content mark, half for each (2023, paper 111).
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
 

@@ -20,7 +20,7 @@
 - **Most-asked types** (question parts): MCQ 26, define, name 17, explain 8, benefits, effects 3, assertion-reason 1, read a table 1.
 - **New sample paper 2026-27:** Q7 (1 mark), Q27 (3 marks), Q32 (4 marks).
 - **Not asked in the mined years (2022 to 2026):** every idea of the unit has been asked. Not asked so far does not mean it won't come.
-- **Kept for her papers and mocks:** 20 of the 33 questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number here and quoted nowhere, so she meets them unseen. Don't ask the instructor for them.
 - **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).
 
 ## 1 · Organisations promoting disability sports (Special Olympics, Paralympics, Deaflympics)
@@ -68,13 +68,13 @@
 ## 3 · Strategies to make physical activities accessible for children with special needs
 
 1. **Weight:** 6 questions, 15.5 marks, in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), 6 of 10 board papers; sizes: case part × 3, 2 marks × 1, 5 marks × 1, 3 marks × 1.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - no written question on it is quoted here.
 4. **Twists**, one real example each, smallest first:
-    - every question on it is kept for her papers.
+    - no example is quoted here.
 5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question:** none free.
+6. **Model question:** none quoted here.
 7. **2027 watch: MEDIUM** · 1.2 marks expected, chance 69% (main papers: 3 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.
@@ -83,13 +83,13 @@
 ## 4 · Concept of classification and divisioning in sports
 
 1. **Weight:** 4 questions, 6 marks, in 2 of 5 mined years (2025, 2026), 2 of 10 board papers; sizes: MCQ × 2, case part × 1, assertion-reason × 1.
-2. **The board's words:** only MCQ wording in the free questions.
+2. **The board's words:** only MCQ wording.
 3. **Value points** (scheme lines with their marks; the model question below has its own):
-    - no written question on it is free; the MCQs below show the facts asked.
+    - no written question on it is quoted here.
 4. **Twists**, one real example each, smallest first:
-    - every question on it is kept for her papers.
+    - no example is quoted here.
 5. **Traps:** MCQ and case parts are all or nothing.
-6. **Model question:** none free.
+6. **Model question:** none quoted here.
 7. **2027 watch: LOW** · 0.5 marks expected, chance 28% (main papers: 1 of 4 years). A probability, never a promise.
 8. **Case passages so far:** none in the free questions.
 9. **Twins** (nearly the same question in two years): none among the free questions.

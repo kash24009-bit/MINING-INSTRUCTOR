@@ -42,14 +42,14 @@
 | 2026 | 18 | 18 | 2 | 18 | 1 |
 
 - **New sample paper 2026-27:** Q10(i).
-- **Kept for her papers and mocks:** 7 of the 42 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** novels (9), interviews (7), time (7), writing (7), empty (6), interstices (6), academic (5), calls (5), spaces (5), assault (4), experiences (4), professor (4), same (4), source (4).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** novels (9), interviews (7), time (7), writing (7), empty (6), interstices (6), academic (5), calls (5), spaces (5), assault (4), experiences (4), professor (4), same (4), source (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 9 extracts in 3 of 4 years, each 6 marks; 9 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 9 extracts in 3 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/5/1 · Q9(B): Extract from The Interview: Mukund's exchange with Umberto Eco on David Lodge's remark, Eco's same ethical and philosophical interests across his academic work, novels and children's books, and his 'interstices', the empty spaces …
     - Compartment 2026 · 1/7/1 · Q9(B): Extract from The Interview: Rudyard Kipling's condemnation of interviews, his wife Caroline's diary entry of 14th October 1892 that their day was 'wrecked by two reporters from Boston', and Kipling calling an interview immoral, a …
     - Board 2025 · 1/5/1 · Q9(B): Extract from The Interview: Umberto Eco says he pursues his philosophical interests through his academic work and novels, that even his books for children are about non-violence and peace, and that eliminating the empty spaces of …
@@ -89,7 +89,7 @@
     - Board 2026 · 1/3/3 · Q10(iv): Content: uses interstices / empty spaces to write an article eg. in the short interval of waiting for an elevator.
     - Compartment 2026 · 1/7/2 · Q10(v): Content: the universe will shrink to the size of a fist
     - Board 2024 · 1/3/1 · Q10(iv): Content: What do you understand by "interstices"?: interstices means a crevice / creek / a gap / empty space; How does Umberto Eco utilize his interstices ?: Umberto Eco uses the word as a space, interval between two different pieces of work / to write (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/3/3 · Q10(iv): Umberto Eco uses passive waiting periods and turns them into essentially active writing time. Explain. (The Interview)
     - Compartment 2026 · 1/7/2 · Q10(v): What, according to Umberto Eco, will happen if all the empty spaces are eliminated from the universe ? (The Interview)
     - Board 2024 · 1/3/1 · Q10(iv): What do you understand by "interstices" ? How does Umberto Eco utilize his interstices ? (The Interview)
@@ -105,7 +105,7 @@
 2. **The board's words:** "Elaborate with reference to the texts", "How do ... compare".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/4/3 · Q12(A): Umberto Eco's resourcefulness: A professor who write novels on Sundays · Umberto Eco's resourcefulness: Multi-faceted/ multi-talented- a writer, academician/ a scholar · Umberto Eco's resourcefulness: Exhaustive, wide ranging and staggering works- academic texts, essays, children books, literary fiction, newspaper articles · …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/4/3 · Q12(A): How do the characters of Umberto Eco from 'The Interview' and Subbu from 'Poets and Pancakes' compare in terms of their resourcefulness ? *(with Poets and Pancakes)*
 5. **Model question** · Board 2025 · 1/1/3 · Q12(A) [5]: Umberto Eco : "I consider myself a University professor who writes novels on Sundays". Umberto Eco in 'The Interview' and William Douglas in 'Deep Water' are multifaceted personalities. Elaborate with reference to the texts.
     - Umberto Eco: determined to use his time effectively/ interstices
@@ -128,7 +128,7 @@
 2. **The board's words:** "Why does he still have apprehensions of".
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/2/1 · Q10(vi): Content: Umberto Eco was bothered by being called a novelist (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/2/1 · Q10(vi): Did Umberto Eco like to be identified as a novelist ? Give reasons in support of your answer. (The Interview)
 5. **Model question** · Board 2024 · 1/1/3 · Q10(v) [2]: Umberto Eco has a formidable reputation as a novelist after the success of 'The Name of the Rose'. Why does he still have apprehensions of being called a novelist ? (The Interview)
     - Content: considered himself a university professor who writes novels on Sundays (any one) (borrowed on her word of 2026-12-24 from the 1/2/1 scheme's answer to 2024-121-Q10-vi, 'Did Umberto Eco like to be identified as a novelist ? Give reasons in support of your answer. (The Interview)', '2' beside it; that scheme's first point, 'Umberto Eco was bothered by being called a novelist', is left out because it repeats what this question already says and gives no reason; the Q 10 distribution is the same in both schemes: 'CONTENT – 1' 'SPELLING AND GRAMMAR- ½ COHERENCE OF IDEAS- ½') **[1]** *(Any 1 of the 3 points. Also paid: participated in academic conferences instead of meetings of pen clubs and writers; identified with the academic community; (any other relevant point); busy with academically oriented activities/ conferences, etc.; identifies with the academic community / not with 'Pen Clubs and Writers'.; it wasn't a pre-planned career path/ began writing novels 'by accident' around the age of fifty)*
@@ -144,7 +144,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/4/2 · Q10(v): Content: photographing steals the soul of the person being photographed
     - Board 2025 · 1/1/1 · Q10(i): Content: according to Kipling's wife their day was wrecked by two reporters from Boston. (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/4/2 · Q10(v): What is the belief in some primitive cultures about being photographed ? (The Interview)
     - Board 2025 · 1/1/1 · Q10(i): What valid reason does Rudyard Kipling have to call an interview immoral ? (The Interview)
 5. **Model question** · Board 2026 · 1/3/2 · Q10(iv) [2]: Saul Bellow views interviews as ‘thumbprints on the windpipe’. Comment. (The Interview)
@@ -161,7 +161,7 @@
     - Board 2026 · 1/1/3 · Q10(i): Content: journalists and publishers believe people like trash but Eco says that people don't always want easy experiences. He himself enjoys light entertainment but not all day/ it wasn't a pre-planned career path/ began writing novels 'by accident' around the age of fifty
     - Board 2026 · 1/5/3 · Q10(iv): Content: serious / detective novel that deals with metaphysics, theology and medieval history
     - Board 2024 · 1/1/1 · Q10(v): Content: believe that people like trash / easy reading and don't like difficult reading experiences (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q10(i): "Journalists are puzzled. And sometimes publishers", says Umberto Eco. What argument does Eco offer to support his contention ? (The Interview)
     - Board 2026 · 1/5/3 · Q10(iv): What sort of a novel is Umberto Eco’s ‘The Name of the Rose’ ? (The Interview)
     - Board 2024 · 1/1/1 · Q10(v): What according to Umberto Eco is the belief that most journalists and publishers have ? (The Interview)
@@ -178,7 +178,7 @@
 3. **Value points** (content lines of the schemes):
     - Compartment 2024 · 1/S/1 · Q10(v): Content: one man asking question to another (any one)
     - Compartment 2024 · 1/S/2 · Q10(v): Content: a source of truth, and, its practice, an art; vivid impressions of our contemporaries (any two)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2024 · 1/S/1 · Q10(v): Explain the meaning of the word ‘Interview’ as signified in the lesson. (The Interview)
     - Compartment 2024 · 1/S/2 · Q10(v): What are some of the positive views on Interviews ? (The Interview)
 5. **Model question** · Board 2026 · 1/5/1 · Q10(iv) [2]: Despite criticism, why does the author suggest that interviews remain important in journalism ? (The Interview)
@@ -193,7 +193,7 @@
 2. **The board's words:** "What type of style did ... use for", "How did ... display".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/4/1 · Q10(iv): Content: Umberto Eco told the story of his research (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/4/1 · Q10(iv): How did Umberto Eco display his innovative style in the presentation of his dissertation ? (The Interview)
 5. **Model question** · Board 2026 · 1/5/2 · Q10(iv) [2]: What type of style did Umberto Eco use for his writing ? (The Interview)
     - Content: narrative style / informal approach / playful and personal style **[1]**
@@ -206,7 +206,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
 2. **The board's words:** "Write a paragraph on Hamel's views on".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/2/2 · Q12(B) [5]: Imagine you are Mukund Padmanabhan (The Interview) and you interviewed M. Hamel, after he had finished delivering the last lesson (The Last Lesson). Write a paragraph on Hamel's views on individual responsibility and nationalism.
     - Realization of individual responsibility: Display honesty: as parents- give importance to education, not to send children to mill / fields to earn money
     - Realization of individual responsibility: Display honesty: as students- neither to procrastinate nor to take education lightly
@@ -223,7 +223,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/3/1 · Q12(B) [5]: Umberto Eco (The Interview) has a talk with Danny Casey from the story "Going Places". Danny, being a football prodigy, feels his popularity may affect his game as he can't devote much time to it. What advice will Umberto Eco give Danny about time management ? Write a paragraph on the interaction between the two and the advice given by Umberto Eco.
     - use of interstices to develop strategies and to manage time
     - judicious use of time for thinking planning and practice
@@ -238,14 +238,14 @@
 ## 11 · Mother tongue as identity and the key to freedom · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 12 · Eco's modesty about his fame · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 2 marks, 3 of 75 papers.
 2. **The board's words:** "Bring out".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/5/1 · Q10(v) [2]: Bring out Umberto Eco's humility and modesty as evident in 'The Interview'.
     - Content: in spite of his unparalleled intellectual stardom, he is modest about his achievements (any one) **[1]** *(Any 1 of the 3 points. Also paid: attributes his fame to people's capability of appreciating different reading experiences; gives detailed responses to the journalist's questions patiently/willingly)*
     - Expression **[1]**
@@ -257,7 +257,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 3 of 75 papers.
 2. **The board's words:** "What evidence from the text reveals that".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/4/1 · Q10(v) [2]: What evidence from the text reveals that Rudyard Kipling did not walk the talk ? (The Interview)
     - Content: Kipling – an interviewer himself, interviewed Mark Twain **[1]** *(Calls interviews a crime, an assault, immoral, something that merits punishment; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
@@ -270,7 +270,7 @@
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 2 marks, 1 of 75 papers.
 2. **The board's words:** "Explain".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/2/2 · Q10(i) [2]: Umberto Eco does many things, but says, ‘I am always doing the same thing’. Explain. (The Interview)
     - Content: same core ideas/his philosophical interests (peace and non-violence)reflected in all his writings- fiction and non -fiction **[1]**
     - Expression **[1]**
@@ -280,15 +280,7 @@
 ## 15 · The craft of a good interviewer · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 2 marks, 1 of 75 papers.
-2. **The board's words:** "In the context of the chapter, reveal".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2026 · 1/2/3 · Q10(i) [2]: Mukund Padmanabhan was a reporter who interviews Umberto Eco. In the context of the chapter, reveal any two of his traits as an interviewer. (The Interview)
-    - Content: well researched and planned (any two points) **[½]**
-    - Content: made the interviewee comfortable (any two points) **[½]** *(Any 2 of the 4 points. Also paid: lets the interviewee expresses himself freely; asks questions that get insight into interviewee's life, personality and writing; (any other relevant point))*
-    - Expression **[1]**
-6. **Traps:** Two traits are needed for the full content mark, 0.5 each (2026, paper 123).
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## Lines of the text the board has quoted in its questions
 

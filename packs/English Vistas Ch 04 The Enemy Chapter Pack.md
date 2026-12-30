@@ -38,14 +38,14 @@
 | 2026 | 18 | 18 | 1 | 2 | 3 |
 
 - **New sample paper 2026-27:** Q13(B).
-- **Kept for her papers and mocks:** 6 of the 41 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** enemy (11), treat (11), soldier (10), doctor (9), country (7), dilemma (7), duty (7), escape (7), whether (7), arrested (6), fear (6), hand (6), prisoner (6), concern (5).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** enemy (11), treat (11), soldier (10), doctor (9), country (7), dilemma (7), duty (7), escape (7), whether (7), arrested (6), fear (6), hand (6), prisoner (6), concern (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 6 extracts in 4 of 4 years, each 4 marks; 5 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 6 extracts in 4 of 4 years, each 4 marks.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/3/1 · Q8(A): Extract from The Enemy: a messenger summons Sadao to the palace because the old General is in pain again; Hana, relieved, says she thought they had come to arrest him, while the wounded American sailor is hidden in their house.
     - Board 2025 · 1/4/1 · Q8(A): Extract from The Enemy: the cook says contemptuously that the young master saves any life, Yumi says sadly that they must think of the children if their father is condemned as a traitor, and Hana, arranging flowers nearby, knows …
     - Board 2024 · 1/2/1 · Q8(A): Extract from The Enemy: Sadao asks Hana 'If I am able, are you ?', Hana answers no, but if he can do it alone, and Sadao says that if the man were whole he could turn him over to the police without difficulty, for he cares …
@@ -77,7 +77,7 @@
     - Board 2025 · 1/6/1 · Q13(A): patriotic: loyal to the country · patriotic: willing to serve his country · patriotic: respect for authority – confides in General about the American soldier / agrees to the General's plan – of sending his private assassins · patriotic: dilemma - treating an American soldier · Compassionate: kind and true to his duty as a …
     - Board 2024 · 1/1/1 · Q13(A): conflict between duty as a patriot and duty as a doctor · could not ignore the wounded soldier even though he was an enemy / American prisoner of war · all the house helps were scared / refused to help the enemy and left work (any three)
     - Board 2023 · 1/1/1 · Q12(A): As a doctor: finds white man washed ashore · As a doctor: wounded, profusely bleeding · As a doctor: dilemma whether to save him · As a doctor: could be arrested as a traitor · As a doctor: decides to give treatment and care with impersonal attitude · As a patriot: realizes his duty towards country · As a patriot: tries to …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/1/1 · Q13(A): Why did Dr. Sadao treat the American soldier, even though it was an unpatriotic act ? Describe the difficulties faced by Dr. Sadao when he decided to help the enemy soldier. (The Enemy)
     - Board 2025 · 1/6/1 · Q13(A): Dr. Sadao emerges as both a true patriot and a compassionate human being. Elaborate. (The Enemy)
     - Board 2024 · 1/1/1 · Q13(A): Dr. Sadao is disturbed and in a dilemma since he has decided to help the enemy soldier. Describe his conflict and the challenges faced in the form of a diary entry.
@@ -97,7 +97,7 @@
 1. **Weight:** asked 3 times in 3 of 4 years (2024, 2025, 2026), 15 marks, 5 of 75 papers.
 2. **The board's words:** "Write an article in appreciation of".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2024 · 1/5/2 · Q13(B) [5]: "that if the man were whole I could turn him over to the Police ..... . But since he is wounded" (The Enemy) The above statement clearly displays Dr. Sadao's commitment to his profession and compassion. Write an article in appreciation of Dr. Sadao's professional ethics and his ability to rise above prejudices. You may begin like this. Dr. Sadao proved himself to be a man with great humanitarian values ......
     - Dr. Sadao has grit and courage to take decision to treat the enemy soldier
     - shows humanitarian concern
@@ -118,7 +118,7 @@
     - Board 2024 · 1/4/3 · Q11(ii): Content: Sadao is still undecided / in a dilemma about the future of the American soldier (any one)
     - Board 2023 · 1/3/3 · Q11(c): Content: to treat him or to throw him back into the sea (any one)
     - Board 2023 · 1/4/3 · Q11(c): Content: being termed as traitor (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/7/3 · Q11(ii): What was the dilemma faced by Sadao on seeing the prisoner of war ? (The Enemy)
     - Board 2024 · 1/4/3 · Q11(ii): 'Don't thank me too early'. Sadao said coldly. What inference is drawn about Sadao's state of mind from the above line ? (The Enemy)
     - Board 2023 · 1/3/3 · Q11(c): What dilemma did Dr. Sadao face about the wounded American soldier ?
@@ -135,7 +135,7 @@
 2. **The board's words:** "Analyse the theme", "writes an article highlighting how".
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/5/1 · Q13(B): thankful to Dr. Sadao for saving my life · appreciates his human consideration · all human beings to be considerate and empathetic (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/5/1 · Q13(B): After having escaped from Japan with the help of Dr. Sadao, Tom (the prisoner of war) writes an article highlighting how Sadao's actions demonstrated the importance of humanity and living in harmony. (The Enemy) You may begin like this : Humanity is a value that binds us together ......
 5. **Model question** · Board 2025 · 1/1/3 · Q13(B) [5]: 'It is only war that makes people enemies.' Analyse the theme of the lesson 'The Enemy' in the light of the above statement.
     - people across nationalities belong to one human race
@@ -153,7 +153,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/4/3 · Q11(ii): Content: inspired Sadao to dream big (any one)
     - Board 2023 · 1/3/1 · Q11(b): Content: concerned about his son's education / loving father (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/4/3 · Q11(ii): The man behind the success of Dr. Sadao is his father. Bring out the truth in the above statement with evidences from the text 'The Enemy'.
     - Board 2023 · 1/3/1 · Q11(b): What impression do you form of Dr. Sadao's father from the story "The Enemy" ?
 5. **Model question** · Board 2025 · 1/1/3 · Q11(iii) [2]: "Who can limit our future ? It depends on what we make it." What image do you form of Dr. Sadao's father based on the above expressions ? (The Enemy)
@@ -170,7 +170,7 @@
     - Board 2025 · 1/7/1 · Q11(ii): Content: was an enemy (any one)
     - Board 2024 · 1/4/1 · Q11(iii): Content: resented / scared (any one)
     - Board 2024 · 1/5/3 · Q11(ii): Content: shows patriotism / loyal citizen (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/7/1 · Q11(ii): Why were the servants not in favour of Sadao's decision to keep the American prisoner of war in their house ? (The Enemy)
     - Board 2024 · 1/4/1 · Q11(iii): What was the servants' reaction to Sadao's decision of treating the American soldier ? (The Enemy)
     - Board 2024 · 1/5/3 · Q11(ii): "I will have nothing to do with it," Yumi said, "I am a poor person and it is not my business." (The Enemy) What inference can be drawn about the character of the speaker from the above expression ?
@@ -187,7 +187,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/2/3 · Q11(iii): Content: his intention to save his family (any one)
     - Board 2024 · 1/5/1 · Q11(ii): Content: caring (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/2/3 · Q11(iii): Dr. Sadao had saved the life of the American soldier, but agreed to the General's proposal of sending assassins. What prompted Dr. Sadao to agree to the General's proposal ? (The Enemy)
     - Board 2024 · 1/5/1 · Q11(ii): "I must get rid of this man for your sake". Said Dr. Sadao. How will you describe Dr. Sadao as a husband with reference to the above line ? (The Enemy)
 5. **Model question** · Board 2025 · 1/2/2 · Q11(ii) [2]: 'Not at all,' Sadao said. "It is inconvenient to have you here any longer." (The Enemy) What image do you form of Dr. Sadao based on the above remark ?
@@ -199,17 +199,7 @@
 ## 9 · The escape planned for the prisoner · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 3 of 75 papers.
-2. **The board's words:** "How did ... plan".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2025 · 1/5/1 · Q13(B) [5]: How did Dr. Sadao plan the American prisoner's escape ? (The Enemy)
-    - puts his boat on shore with food, water, extra clothing, quilts
-    - attired the prisoner in Japanese clothing, black cloth to cover the blond hair
-    - gives flashlight (any three points) *(Any 3 of the 6 points. Also paid: directed him to nearby uninhabited, unguarded island; instructed him to wait for Korean boat, eat raw fish/not light fire; told to signal flashes at sunset – two –if he ran out of food; one – if he is still there.)*
-    - Content **[3]**
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The scheme prints only these steps, with no other relevant point beside them (2025, paper 151).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 10 · Sadao above prejudice and narrow nationalism · short answer (2)
 
@@ -217,7 +207,7 @@
 2. **The board's words:** "How did ... succeed in", "Justify".
 3. **Value points** (content lines of the schemes):
     - Compartment 2024 · 1/S/3 · Q11(iii): Content: was compelled by his duty as a doctor (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2024 · 1/S/3 · Q11(iii): Dr. Sadao is a fine example of – “the doctors of the world have no nationality, religion, caste or creed”. Justify. (The Enemy)
 5. **Model question** · Compartment 2024 · 1/S/2 · Q11(iii) [2]: How did Dr. Sadao succeed in an atmosphere of war and narrow nationalism ? (The Enemy)
     - Content: made the difficult choice of treating the enemy soldier (any one) **[1]** *(Any 1 of the 5 points. Also paid: human consideration; rose above the narrow prejudices; had self-belief to take risk; helped the enemy to escape the country; (any other relevant point))*
@@ -232,7 +222,7 @@
 2. **The board's words:** "Why didn't ... send", "Why was ... not sent abroad".
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/5/1 · Q11(a): Content: General was old and sick might need an operation for a medical condition (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/5/1 · Q11(a): Why was Dr. Sadao not sent abroad with the troops ?
 5. **Model question** · Board 2025 · 1/7/2 · Q11(ii) [2]: Why didn't the General send Sadao to the front ? (The Enemy)
     - Content: old General had a medical condition (any one) **[1]** *(Any 1 of the 4 points. Also paid: might need an operation; was being treated by Sadao; had full faith in Sadao / trusted him; (any other relevant point))*
@@ -243,14 +233,14 @@
 ## 12 · Hana's humane and rational nature · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 2 marks, 1 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: LOW.**
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## 13 · The wounded man washed ashore · short answer (2)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 2 marks, 1 of 75 papers.
 2. **The board's words:** "What did ... see".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Compartment 2023 · 1/C/3 · Q11(c) [2]: What did Dr. Sadao and Hana see come out of the mist ? How did they react ?
     - Content: ½: What – saw a man / a black shape flung up out of the ocean **[½]**
     - Content: ½: How – ran quickly towards in that direction **[½]** *((any other suitable point))*

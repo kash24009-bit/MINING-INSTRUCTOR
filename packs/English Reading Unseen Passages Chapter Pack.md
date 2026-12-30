@@ -35,12 +35,12 @@
 ## At a glance
 
 - **New sample paper 2026-27:** Q1, Q2.
-- **Kept for her papers and mocks:** 10 of the 54 tasks. They are counted in every number and never quoted, so she meets them unseen.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 
 ## 1 · The passages
 
-1. **Weight:** 54 passages in 5 of 5 years, each 12 marks (question 1) or 10 marks (question 2) today; 2023 paid 10 and 10, 2022 paid 8 and 6; 44 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 54 passages in 5 of 5 years, each 12 marks (question 1) or 10 marks (question 2) today; 2023 paid 10 and 10, 2022 paid 8 and 6.
+2. **Some of them** (in short, newest first):
     - Board 2026 · 1/3/1 · Q1: An informative passage in six numbered paragraphs on science fiction in India: its imaginative scope, its use as a bridge between literature and science (Asimov's Foundation, Samit Basu's Turbulence), the social concerns it …
     - Board 2026 · 1/3/1 · Q2: A case-based factual passage in six numbered parts headed Introduction, Methodology, Survey Examination, Results, Implications and Interventions and Conclusion, on a three-month dietitians' study of nutritional needs across four …
     - Board 2026 · 1/5/1 · Q1: An informative passage in seven numbered paragraphs on robotics in healthcare: robot-assisted surgery (the ‘Da Vinci Surgical Robot’), rehabilitation therapy, hospital automation and diagnostic robotics, assistive robots in …

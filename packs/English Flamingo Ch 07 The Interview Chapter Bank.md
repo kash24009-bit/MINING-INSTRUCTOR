@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 7 · The Interview · Chapter Bank
 
-*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
+*The board questions of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. What is kept for her papers and mocks stands nowhere here.*
 
 ## Question 9 · Flamingo prose extract (9)
 

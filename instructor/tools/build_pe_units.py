@@ -95,29 +95,29 @@ def build(u):
     ty = collections.Counter(WORDS.get(x['q_type'], x['q_type']) for b in B if b.exam != 'SQP' for x in b.rows if (x['topic_id'] or f'U-{u}') in idea or x['chapter'] == u); w('- **Most-asked types** (question parts): ' + ', '.join(f'{k} {n}' for k, n in ty.most_common(7)) + '.')
     sqp = [b for b in B if b.exam == 'SQP']; w('- **New sample paper 2026-27:** ' + (', '.join(f'Q{b.no} ({mk(b.marks)})' for b in sorted(sqp, key=lambda b: int(b.no))) or 'nothing from this unit') + '.')
     no = [t for t in idea if not board(t)]; w('- **Not asked in the mined years (2022 to 2026):** ' + ('; '.join(name(t) for t in no) or 'every idea of the unit has been asked') + '. Not asked so far does not mean it won\'t come.')
-    w(f"- **Kept for her papers and mocks:** {len(kept)} of the {len(B)} questions that touch this unit. They are counted in every number here and never quoted, so she meets them unseen. Don't ask the instructor for them.")
+    w("- **Her papers and mocks:** some board questions are kept for them. They are counted in every number here and quoted nowhere, so she meets them unseen. Don't ask the instructor for them.")
     w('- **NCERT lines:** the NCERT and the syllabus book are not in a repository, so no line or page is quoted from them (points 9 and 10 of each idea say what the board papers themselves show).\n')
     for i, t in enumerate(idea, 1):
         L = sorted(ask[t], key=lambda x: ORDER(x[0])); bd = board(t); fr = [b for b, _ in L if b.free and b.topic == t]; w(f'## {i} · {name(t)}\n')
         if not L: w(f'Not asked in the mined years (2022 to 2026) nor in the sample paper. **2027 watch: LOW** · no evidence yet.\n'); continue
         w(f"1. **Weight:** {len(bd)} questions, {half(round(carr[t], 2))} marks, in {len(yrs(t))} of 5 mined years ({', '.join(yrs(t)) or 'none'}), {len(papers(t))} of 10 board papers; sizes: {how(t)}{'; also in the sample paper' if any(b.exam == 'SQP' for b, _ in L) else ''}.")
-        cv = collections.Counter(one(re.split(';', x['command_verb'])[0]) for b, _ in L if b.free for x in b.rows if x['command_verb'] and (x['topic_id'] or f'U-{u}') == t and x['q_type'] not in ('MCQ', 'AR') and len(x['command_verb']) < 40); w('2. **The board\'s words:** ' + (', '.join(f'"{k}"' + (f' ({n})' if n > 1 else '') for k, n in cv.most_common(8)) or 'only MCQ wording in the free questions') + '.')
+        cv = collections.Counter(one(re.split(';', x['command_verb'])[0]) for b, _ in L if b.free for x in b.rows if x['command_verb'] and (x['topic_id'] or f'U-{u}') == t and x['q_type'] not in ('MCQ', 'AR') and len(x['command_verb']) < 40); w('2. **The board\'s words:** ' + (', '.join(f'"{k}"' + (f' ({n})' if n > 1 else '') for k, n in cv.most_common(8)) or 'only MCQ wording') + '.')
         wr = [b for b in fr if b.marks > 1 and not b.slip]; vp = []
         for b in sorted(wr, key=lambda b: (b.exam == 'SQP', -b.marks, ORDER(b)))[1:5]: vp.append(f"    - {b.src} [{b.marks}]: " + ' · '.join(x if len(x) < 230 else x[:230].rsplit(' ', 1)[0] + ' …' for x in b.scheme()[:6]))
-        w('3. **Value points** (scheme lines with their marks; the model question below has its own):'); P.extend(vp or ['    - see the model question.'] if any(b.marks > 1 for b in fr) else ['    - no written question on it is free; the MCQs below show the facts asked.'])
+        w('3. **Value points** (scheme lines with their marks; the model question below has its own):'); P.extend(vp or ['    - see the model question.'] if any(b.marks > 1 for b in fr) else ['    - no written question on it is quoted here.'])
         w('4. **Twists**, one real example each, smallest first:'); seen = set()
         for b in sorted(fr, key=lambda b: (b.marks, ORDER(b))):
             k = (b.marks, WORDS.get(b.type, b.type)) if not b.case else (4, 'case')
             if k in seen: continue
             seen.add(k); used.append(b.uid); tx = ' / '.join(b.text()) if not b.case else ' / '.join(x for x in b.text()[:2]) + ' / …'; f = b.figs(); w(f"    - **{k[1]}, {mk(b.marks)}** · {b.src}: {tx if len(tx) < 420 else tx[:420].rsplit(' ', 1)[0] + ' …'}" + (f' *(figure in the paper: {f[0][:110].rsplit(" ", 1)[0]} …)*' if f and not b.case else ''))
-        if not fr: w('    - every question on it is kept for her papers.')
+        if not fr: w('    - no example is quoted here.')
         sl = [b for b in fr if K.note_of(b.rows)]; cost = collections.Counter(tuple(half(K.num(s['marks'])) for x in b.rows for s in V.steps[x['instance_id']] if K.num(s['marks'])) for b in wr)
         w('5. **Traps:** ' + ('; '.join(K.note_of(b.rows).rstrip('.') + f' ({b.src})' for b in sl) + '. ' if sl else '') + (f"The schemes split a written answer point by point ({'; '.join(' + '.join(k) for k, _ in cost.most_common(3))}), so a point left out is a mark or half a mark gone." if cost else 'MCQ and case parts are all or nothing.'))
         mq = sorted(wr, key=lambda b: (-(b.marks >= 3), b.exam == 'SQP', -b.marks, ORDER(b)))
         if mq:
             b = mq[0]; used.append(b.uid); w(f"6. **Model question** · {b.src} [{b.marks}]: {' / '.join(b.text())}"); [w(f'    - {x}') for x in b.scheme()]
         elif fr: b = fr[0]; used.append(b.uid); w(f"6. **Model question** · {b.src} [{b.marks}]: {' / '.join(b.text())}"); [w(f'    - {x}') for x in b.scheme()]
-        else: w('6. **Model question:** none free.')
+        else: w('6. **Model question:** none quoted here.')
         w(f'7. **2027 watch: {lev(t)}** · {evid(t)}. A probability, never a promise.')
         cs = [ST.context(V.cases[x['case_id']]['context']) for b in fr if b.case for x in b.rows[:1] if x['case_id'] in V.cases]; w('8. **Case passages so far:** ' + (' · '.join(one(c).split('. ')[0] for c in cs[:3]) if cs else 'none in the free questions') + '.')
         tw = []; pool = [b for b in fr if b.q and not b.case]
@@ -142,7 +142,7 @@ def build(u):
     if akey: w('Answers of the free assertion-reason questions: ' + ', '.join(f'{k} {n}' for k, n in akey.most_common()) + '. Check each statement alone, then ask "because?". The order of the four options changes from paper to paper, so read them every time.')
     w('\n**Question sizes and time:** 1 mark one line or a letter; 2 marks 60 to 90 words; 3 marks 100 to 150 words; case 4 × 1; 5 marks 200 to 300 words.')
     # the Bank
-    Q = [f'# Physical Education (048) · Unit {rn} · {uname} · Chapter Bank\n', f"*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built {TODAY} by `instructor/tools/build_pe_units.py`. {len(kept)} more questions that touch the unit are kept for her papers and mocks and stand nowhere here. Pictures are described; practise those with the paper open.*\n"]
+    Q = [f'# Physical Education (048) · Unit {rn} · {uname} · Chapter Bank\n', f"*Every free board question of the unit (2022 Term 2 to 2026, main and compartment, and the sample paper 2026-27) with its scheme lines word for word; built {TODAY} by `instructor/tools/build_pe_units.py`. What is kept for her papers and mocks stands nowhere here. Pictures are described; practise those with the paper open.*\n"]
     for t in idea:
         fr = [b for b in B if b.free and b.topic == t]; Q.append(f'## {name(t)} ({len(fr)})\n')
         if not fr: Q.append('No free question.\n')

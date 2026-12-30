@@ -44,14 +44,14 @@
 | 2026 | 18 | 18 | 2 | 3 | 3 |
 
 - **New sample paper 2026-27:** Q10(vi).
-- **Kept for her papers and mocks:** 8 of the 42 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** tigers (16), freedom (13), fear (9), married (9), marriage (9), oppression (9), constraints (8), fearless (8), band (7), chivalric (7), confidence (7), death (7), husband (7), male (7).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** tigers (16), freedom (13), fear (9), married (9), marriage (9), oppression (9), constraints (8), fearless (8), band (7), chivalric (7), confidence (7), death (7), husband (7), male (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 7 extracts in 4 of 4 years, each 6 marks; 3 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 7 extracts in 4 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2024 · 1/2/1 · Q7(A): Extract from Aunt Jennifer's Tigers: the poem's second stanza, Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, and the massive weight of Uncle's wedding band sits heavily upon her hand.
     - Board 2024 · 1/4/1 · Q7(B): Extract from Aunt Jennifer's Tigers: eight lines in which Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, the massive weight of Uncle's wedding band sits heavily upon her hand, when …
     - Board 2023 · 1/5/1 · Q7(B): Extract from Aunt Jennifer's Tigers: the poem's first two stanzas, the bright, unafraid tigers that she embroiders on a screen. Her own fingers flutter at the wool and find the needle hard to pull under the weight of her …
@@ -86,7 +86,7 @@
     - Board 2025 · 1/6/1 · Q12(B): both poems – vivid imagery / poetic devices and symbols reflect pain / conflict · tone of both poems – melancholic / reflective · My Mother at Sixty-six: poem reflects - pain of poet /poet's realization – ageing and declining health of the mother · My Mother at Sixty-six: feels pain and helplessness at the thought of losing her …
     - Board 2025 · 1/7/1 · Q12(B): The use of vivid imagery and symbols in 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' allow readers to gain deeper insight into the characters' feelings and struggles. · My Mother at Sixty-six: old age/aging mother/ inevitable aging process · My Mother at Sixty-six: mother compared to a corpse/ face compared with late …
     - Board 2024 · 1/1/1 · Q12(B): Aunt Jennifer's tigers: suppressed by patriarchal society · Aunt Jennifer's tigers: endures the ordeals of her marriage · Aunt Jennifer's tigers: desirous of strength and freedom · Aunt Jennifer's tigers: resilience able to express herself beautifully through her art - creation of tigers · Aunt Jennifer's tigers: tigers …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/5/1 · Q12(A): Both the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers,' delve into experiences of life. How do these poems bring out the internal conflict in each of the women ? *(with My Mother at Sixty-Six)*
     - Board 2025 · 1/6/1 · Q12(B): The poems 'My Mother at Sixty-six' by Kamala Das and 'Aunt Jennifer's Tigers' by Adrienne Rich explore the themes of pain and conflict. Explain. *(with My Mother at Sixty-Six)*
     - Board 2025 · 1/7/1 · Q12(B): Illustrate how symbols and images in the poems, 'My Mother at Sixty-six' and 'Aunt Jennifer's Tigers' enhance the reader's understanding of the characters' experiences and emotional landscapes. *(with My Mother at Sixty-Six)*
@@ -114,7 +114,7 @@
     - Compartment 2025 · 1/S/1 · Q10(iv): Content: Symbols in Aunt Jennifer's Tigers: Aunt Jennifer – represents women who are victims of male oppression; Tigers – freedom, fearlessness (any 2)
     - Compartment 2024 · 1/S/2 · Q10(iv): Content: tigers are territorial and rule their territory (any one)
     - Board 2023 · 1/1/1 · Q10(f): Content: stark contrast to her personality (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q10(v): What do the tigers on the embroidered panel symbolise ? (Aunt Jennifer's Tigers)
     - Compartment 2025 · 1/S/1 · Q10(iv): Discuss any two symbols from the poem 'Aunt Jennifer's Tigers'.
     - Compartment 2024 · 1/S/2 · Q10(iv): How do ‘denizens’ and ‘chivalric’ add to our understanding of the tigers’ attitudes ? (Aunt Jennifer’s Tigers)
@@ -139,7 +139,7 @@
     - Compartment 2023 · 1/C/1 · Q10(b): Content: ½: fingers fluttering – nervous / terrified / massive weight of uncle's wedding band · Content: ½: married life – unhappy / oppressed / burdened / ordeals of married life
     - Board 2022 Term 2 · 1/1/1 · Q5(iii): CONTENT: female oppression / exploitation in a male dominated / patriarchal society (any one)
     - Board 2022 Term 2 · 1/1/2 · Q5(iii): CONTENT: terrified of male dominance and oppression (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2024 · 1/S/3 · Q10(iv): What is suggested by the image “massive weight of Uncle’s wedding band” ? (Aunt Jennifer’s Tigers)
     - Compartment 2023 · 1/C/1 · Q10(b): Why were Aunt Jennifer's fingers fluttering ? What does this speak of her married life ? (Aunt Jennifer's Tigers)
     - Board 2022 Term 2 · 1/1/1 · Q5(iii): What does Aunt Jennifer symbolize in the poem 'Aunt Jennifer's Tigers' ?
@@ -157,7 +157,7 @@
 1. **Weight:** asked 2 times in 2 of 5 years (2023, 2025), 10 marks, 6 of 93 papers.
 2. **The board's words:** "Comment".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2023 · 1/2/1 · Q12(B) [5]: 'Aunt Jennifer's Tigers' and 'A Thing of Beauty', can be read together to show the permanence and everlasting impact of art and of things of beauty. Comment.
     - tigers created by aunt Jennifer on the tapestry will continue to prance and inspire / symbol of freedom
     - Keats in ' A Thing of Beauty' shows how natural as well as man-made things of beauty have an everlasting impact
@@ -171,19 +171,7 @@
 ## 6 · Oppression in marriage and how a woman answers it · long answer (5)
 
 1. **Weight:** asked 2 times in 2 of 5 years (2024, 2026), 10 marks, 4 of 93 papers.
-2. **The board's words:** "... Discuss".
-3. **Value points** (content lines of the schemes):
-    - Board 2024 · 1/2/2 · Q12(A): Acceptance- things would have been different: dominance of husband was wrong- fingers fluttering, massive weight of wedding band · Acceptance- things would have been different: could be countered at the right time · Acceptance- things would have been different: her meek and submissive attitude could be the reason for dominance …
-4. **Every other free asking** (newest first):
-    - Board 2024 · 1/2/2 · Q12(A): If Aunt Jennifer speaks to Pablo Neruda, the poet of "Keeping Quiet", about her problems and constraints, would it be right for her to accept his response of introspection, reflection and silence ? Write a letter to Pablo Neruda expressing her views. *(with Keeping Quiet)*
-5. **Model question** · Board 2026 · 1/5/1 · Q12(B) [5]: Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gandhi from ‘Indigo’ struggle against oppression to fight for freedom, even though the contexts are different. Discuss.
-    - Aunt Jennifer: oppressed by husband/ patriarchal society while Gandhi was fighting for peasants oppressed by British landlords
-    - Aunt was alone in her struggle and suffered silently while Gandhi's fight became a mass movement where peasants and lawyers united for the cause
-    - Aunt used art to vent out her feelings while Gandhi used civil disobedience to seek justice (three points showing contrast between the two characters) *(Any 3 of the 4 points. Also paid: Gandhi won by getting 25% compensation for the peasants - thus empowering them, making them self-reliant but Aunt will remain mastered by her ordeals even after her death; (any other relevant point))*
-    - Content **[3]**
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The scheme asks for three points of contrast between the two characters, so each point sets the two texts against each other (2026, paper 151); Aunt Jennifer's Tigers is not named by its title, only by Aunt Jennifer (2024, paper 122); the answer is asked as a letter to Pablo Neruda in her voice (2024, paper 122).
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 7 · Women held down and the call to stand up for their rights · long answer (5)
 
@@ -191,7 +179,7 @@
 2. **The board's words:** "write an article to a newspaper on", "compose this draft. Give suggestions".
 3. **Value points** (content lines of the schemes):
     - Compartment 2024 · 1/S/1 · Q12(B): Aunt Jennifer: oppression · Aunt Jennifer: constraints of married life · Aunt Jennifer: permanence of art · Sophie's Mom, Mukesh's grandmother: poverty / impoverished · Sophie's Mom, Mukesh's grandmother: limited resources · Sophie's Mom, Mukesh's grandmother: helplessness · Sophie's Mom, Mukesh's grandmother: have no say in …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2024 · 1/S/1 · Q12(B): Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother meet in a park nearby. They discuss one another’s lives. You are Kamala Das and are sitting with your mother and listening to their discussion. You decide to give a speech in the women’s forum about the ‘Responsibility of being a Woman’. With reference to … *(with Going Places, Lost Spring, My Mother at Sixty-Six)*
 5. **Model question** · Board 2024 · 1/4/1 · Q12(A) [5]: After reading 'Aunt Jennifer's Tiger' (sic) and 'Going Places', you realise that Aunt Jennifer and Sophie's mother have been subdued by their respective husbands. As a social activist you have to write an article to a newspaper on the need to empower women. You may begin like this. Empowerment of women is a very essential social reform. It needs to be accelerated for any nation to progress ........
     - Need: women comprise 50% population (approx.)
@@ -209,7 +197,7 @@
 1. **Weight:** asked 3 times in 2 of 5 years (2022, 2024), 6 marks, 9 of 93 papers.
 2. **The board's words:** "Explain the irony at the end of".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2022 Term 2 · 1/5/1 · Q5(iii) [2]: Explain the irony at the end of the poem, 'Aunt Jennifer's Tigers'.
     - Content: Aunt Jennifer was suppressed by her husband whereas the Tigers are chivalric (any one) **[1]** *(Any 1 of the 5 points. Also paid: even after her death, she carries the scars of her sufferings; the tigers she created will remain proud and unafraid; an antithesis to their creator; creator dies and the tigers (her creation) are immortalized on the screen)*
     - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
@@ -221,7 +209,7 @@
 1. **Weight:** asked 1 time in 1 of 5 years (2026), 5 marks, 3 of 93 papers.
 2. **The board's words:** "Analyse the portrayal of".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2026 · 1/3/1 · Q12(B) [5]: Analyse the portrayal of fear and freedom in ‘Deep Water’ and ‘Aunt Jennifer’s Tigers’.
     - Fear caused in Douglas by mishap at beach, pool- leads to inability to enjoy life whereas Aunt's fear caused by oppressive marriage / husband-leads to suppressed emotions/ desires/loss of identity
     - Douglas hires instructor, works persistently, finally overcomes fear, even crossed lake whereas Aunt vented out feelings through her art, opposite to her personality but couldn't free herself from fear, not even after death
@@ -236,7 +224,7 @@
 1. **Weight:** asked 1 time in 1 of 5 years (2022), 4 marks, 3 of 93 papers.
 2. **The board's words:** "Explain".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2022 Term 2 · 1/4/1 · Q6(i) [4]: The tigers' description as 'chivalric' is a contrast to that of Aunt Jennifer. Explain.
     - Chivalric refers to being courteous / respectful to women unlike man in Aunt Jennifer's life **[1]**
     - Tigers – bold/confident/courageous/fearless (any two) **[1]**

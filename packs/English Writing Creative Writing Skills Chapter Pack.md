@@ -22,7 +22,7 @@
 ## At a glance
 
 - **New sample paper 2026-27:** Q3(A), Q3(B), Q4(A), Q4(B), Q5(A), Q5(B), Q6(A), Q6(B).
-- **Kept for her papers and mocks:** 41 of the 569 tasks. They are counted in every number and never quoted, so she meets them unseen.
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 
 ## 1 · Job application with bio-data · letter (5)
 
@@ -32,10 +32,10 @@
     - Board 2026 · 1/1/3 · Q5(B): Content: Suggested Value Points: Covering letter; Reference to advertisement; Mention qualifications; Offer candidature; Suitability for the post; Bio-Data / Resume / CV: Personal details; …
     - Board 2026 · 1/2/2 · Q5(B): Content: Suggested value points: Covering Letter-: -reference to the advertisement; -suitability for post; -offer candidature; Bio-data/ Resume/ CV: -personal profile; -qualifications; -experience; …
     - **Format line of the scheme:** Format: Formal letter format -sender's address, date, receiver's address, subject and salutation / salutation and subject, complimentary close, Sign/ Name; salutation and subject, complimentary close, name; No mark for format if content is irrelevant …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q5(B): You are Rashika / Paul from Kerala. You came across the following advertisement and wish to apply for the given post. Write this job application along with your bio-data.
     - Board 2026 · 1/2/2 · Q5(B): You are Sumita / Sumit from Karnataka. You read the given advertisement and wish to apply for the post advertised. Write a job application along with your bio-data.
-    - … and 76 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/1/2 · Q5(B) [5]: You are Sabhya / Sarit of 14, Lotus Enclave, Bhopal 40025. You read the following advertisement in the Bhopal Times and wish to apply for the post mentioned. Write a job application along with your bio-data.
     - Format: Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/Name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested Value Points: Covering letter: Reference to the advertisement; Mention qualifications; Offer candidature; Suitability for the post; Bio-Data / Resume / CV: Personal details; Educational qualification; Work experience; Skills and achievements; References; Enclosures if any; Note: no marks to be deducted if the Bio-data /Resume/CV is included in the covering letter; (inputs given in the question to be included) **[2]** *((any other relevant point))*
@@ -51,10 +51,10 @@
     - Board 2026 · 1/1/3 · Q3(A): Content: Suggested value points: name of event; date, time, venue, purpose; target classes/ other details; invite registrations; deadline for registration; description - expert led session; contact …
     - Board 2026 · 1/1/3 · Q3(B): Content: Suggested value points: name of event; date, time, venue, purpose; target classes/ other details; invite registrations; deadline for registration; contact information; (inputs given in the …
     - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q3(A): You are Simran Kaur / Daljeet Singh counsellor, Rahi International School. Draft a notice informing students and parents about a university fair to be held in your school. Representatives from over 45 universities both national and …
     - Board 2026 · 1/1/3 · Q3(B): Your school is organising a Night Sky Observation Camp in collaboration with 'Space India'. Students of Classes IX to XII can register to attend the stargazing event which includes telescope and guided sky tour. As Head Girl / Head Boy of …
-    - … and 83 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/1/2 · Q3(A) [4]: You are Sakshi Mathur / Saksham Kher Counsellor of Bright Public School. Draft a notice informing students of Class X about the Annual Aptitude Test to be conducted. This test would provide objective insights into individual strength and areas of improvement to help make better educational decisions. Include other necessary details. Put your notice in a box.
     - Format: Name of issuing authority- organization / agency, NOTICE, heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested value points: name of event; date, time, venue, purpose; target classes/ other details; invite registrations; deadline for registration; contact information; (inputs given in the question to be included) **[2]** *((any other relevant point))*
@@ -70,10 +70,10 @@
     - Board 2026 · 1/5/1 · Q6(B): Content: Suggested value points: What - name and theme of exhibition; When - day, date, time,; Where - venue of event; Why - purpose of the exhibition; Who - chief guest, judges, invitees, number …
     - Compartment 2026 · 1/7/1 · Q6(B): Content: Suggested Value Points: what – name and theme of event - 'Each One Teach One'; when- date, day / period of time; where- venue of event; who – details of participation; why- purpose of …
     - **Format line of the scheme:** Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/5/1 · Q6(B): You are Mansi/Manas of Class XII C, student reporter of your school magazine. Your school recently organized an inter-school science exhibition in the school auditorium. Write a comprehensive report on the event including details of the …
     - Compartment 2026 · 1/7/1 · Q6(B): You are Deepa/Dinesh of Class XII B and a member of the School Social Service Club. Write a comprehensive report detailing the activities undertaken by students as volunteers in the Each One Teach One initiative as part of the community …
-    - … and 66 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/3/1 · Q6(B) [5]: Write a comprehensive report of the Inter-House Cuisine Competition on the theme ‘Healthy Eating’ held in your school. Include details of the event, participation details, students’ feedback and its overall impact on the student community. You are Sunidhi/Sudhakar, Student Editor. You may use the following cues along with your own ideas to draft the report.
     - Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested value points: What- name and theme of competition; When- day, date, time; Where- venue of the event; Who- host, chief guest, judges, invitees, number of students participating; How- description of presentations/ judgement criteria, winners, prizes/ overall response/ feedback from students, teachers and visitors; (inputs given in the question may be included) **[2]** *((any other relevant point))*
@@ -89,10 +89,10 @@
     - Board 2026 · 1/1/3 · Q5(A): Content: Suggested Value Points: Difficulties: traffic congestion; emergency services not able to reach on time; parking crisis; safety hazards; increased social tension/road rage; Suggestions: …
     - Board 2026 · 1/2/2 · Q5(A): Content: Suggested value points: Concerns- synthetic plants and turf gaining popularity in urban homes - as easy to maintain, greater variety, etc.; impact on biodiversity and temperature - reduces …
     - **Format line of the scheme:** Format: Formal letter format -sender's address, date, receiver's address, subject and salutation / salutation and subject, complimentary close, Sign/ Name; salutation and subject, complimentary close, name; No mark for format if content is irrelevant …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q5(A): With a significant increase in the number of cars and less parking space, there is a concern about the daily parking problems in residential colonies. Write a letter to the editor of local daily highlighting difficulties faced by residents …
     - Board 2026 · 1/2/2 · Q5(A): Many apartment complexes and urban homes now use artificial turf and synthetic plants for decoration and landscaping, ignoring the ecological benefits of real greenery. This shift not only affects biodiversity but also contributes to …
-    - … and 65 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/1/2 · Q5(A) [5]: Noise pollution is increasingly becoming a focus of concern today. Write a letter to the editor of a local daily discussing the negative impact on people's health and daily life by the indiscriminate use of loud speakers in the city. Also suggest effective ways to raise awareness about noise pollution. You are Sneh Lal / Sahil Ved. You may use some of the given cues along with your own ideas to draft the letter. (i) Why are loud speakers used ?; (ii) What are the consequences of misuse of loudspeakers ? disturbs peace, causes stress, irritation, hearing loss; (iii) How can this nuisance be checked ?; (iv) Stricter enforcement, spread awareness, time and volume limits
     - Format: Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/Name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested Value Points: Negative impact: indiscriminate use of loud speakers; noise pollution; health issues; disturbs peace; causes stress, irritation; Suggestions: spread awareness- campaigns/workshops; strict laws for time and volume limits; enforcement of laws/penalty; (inputs given in the question may be included) (any four points and at least one from each part) **[2]** *((any other relevant point))*
@@ -108,10 +108,10 @@
     - Board 2026 · 1/5/1 · Q6(A): Content: [Suggested value points: importance of water conservation - without it life is not possible; causes of water scarcity - over extraction / wastage / poor planning; effective water-saving …
     - Compartment 2026 · 1/7/1 · Q6(A): Content: [Suggested Value Points: encourages cooperation and volunteerism fostering team spirit; promotes understanding, respect for diversity and social harmony; strengthens sense of belonging and …
     - **Format line of the scheme:** Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/5/1 · Q6(A): India is facing an increasing water crisis due to overuse, pollution and poor conservation policies. Water scarcity is becoming a servious (sic) concern. Write an article for ‘Nature’ Magazine on the need to conserve water and promote …
     - Compartment 2026 · 1/7/1 · Q6(A): From individual celebrations to community festivals — there is a move to strengthen community cohesion and bring people together. In a society of increasing loneliness, it is important to create these bonds for both the individual, and the …
-    - … and 56 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/3/1 · Q6(A) [5]: You are Rajni/Raghav and are very upset about the increase in cyber bullying among school students today. Write an article exploring the reasons and suggest solutions to help students live in a safe space in the world of digital technology. You may use some of the cues given along with your own ideas.
     - Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested value points: Introduction- cyber bullying, young adults and children as victims; Impact- social, emotional, mental stress; Reason- excessive and unmonitored use of internet, lack of guidance; Solutions- clear boundaries, role of family, school, universities, counsellors, awareness campaigns - workshops on online do's and don'ts, stricter government rules and stronger enforcement; (inputs given in the question may be included); (any four points) **[2]** *((any other relevant point))*
@@ -127,10 +127,10 @@
     - Board 2026 · 1/1/3 · Q4(A): Content: Suggested Value Points: host; purpose of invitation; venue, date, time; formal and cordial expression; request to confirm availability by a given date; one compelling highlight; (inputs …
     - Board 2026 · 1/2/2 · Q4(A): Content: Suggested value points: name of event; day, date, time, venue; details such as starting and end point, distance to be covered, etc.
     - **Format line of the scheme:** Format: INVITATION LETTER (FORMAL); Format - Formal letter; Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/ Name
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q4(A): Draft a formal invitation letter from Reeva Shah / Riyaan Sharma, Head, National Youth Advisory Panel, inviting young changemakers from Nathan College, to attend a global virtual event, 'Voices of Tomorrow : Youth for Change' organised by …
     - Board 2026 · 1/2/2 · Q4(A): You are Aanya Gupta / Aarav, a core member of the Green Steps Club, Indirapuram. Your RWA is organizing an ‘Eco-Run for Environmental Awareness’. Draft an informal invitation, inviting your friends to participate in this purposeful and …
-    - … and 63 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/1/2 · Q4(A) [4]: Draft an invitation on behalf of the Principal, Staff and Students inviting parents to attend a one-act play festival in your school. Mention one compelling highlight along with other necessary details.
     - Format: Formal Invitation (Card format- put it in a box) **[1]**
     - Content: Suggested Value Points: invite in third person -mention host; occasion, day, date, time, venue, chief guest; one compelling highlight; formal and cordial expression; RSVP; (inputs given in the question to be included) **[2]**
@@ -146,10 +146,10 @@
     - Board 2026 · 1/2/3 · Q4(B): Content: Suggested value points: congratulate and express thanks for the invitation; event, date, time, venue; acceptance of invitation; informal and friendly tone
     - Board 2026 · 1/3/1 · Q4(B): Content: Express thanks; Acknowledge the invitation; Acceptance with confirmation of date, time, venue; Formal tone
     - **Format line of the scheme:** Format: Formal reply accepting the invite; Formal letter format: Sender's address, date, receiver's address, subject and salutation/ salutation and subject, complimentary close, sign / name
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/2/3 · Q4(B): Your friend has invited you to attend his felicitation ceremony for his brilliant research on isotopes by the National Science Academy. Write an informal reply congratulating your friend and accepting the invitation.
     - Board 2026 · 1/3/1 · Q4(B): You are Meena/Manoj Tiwari, an experienced student counsellor. You have been invited by the Principal of MN Public School, Jawanshahr to take a workshop on the importance of emotional well-being of teenagers. Draft a reply in not more than …
-    - … and 40 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/1/2 · Q4(B) [4]: You are Jessy / Joe Lobo CEO of Choice Fitness Company. You have been invited to inaugurate 'Himat' Martial Arts and Self-defence Centre. Draft a reply consenting to attend.
     - Format: Formal Reply (Formal letter); Format -Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/Name **[1]**
     - Content: Suggested Value Points: express thanks; acknowledge the invitation with event, date, time and venue; accept the invitation; formal and cordial tone; (inputs given in the question to be included) **[2]**
@@ -165,10 +165,10 @@
     - Board 2025 · 1/5/2 · Q3(A): Content: Suggested value points: the event / names of the clubs / purpose of clubs; when are they going to be started; targeted classes; invitation for registration and deadline; contact …
     - Board 2025 · 1/5/3 · Q3(A): Content: Suggested value points: purpose of notice; new books – such as title, when, for whom etc.; details - borrowing and returning books; contact information; (inputs given in the question to be …
     - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/5/2 · Q3(A): Your school is planning to open clubs for different extracurricular activities. As the Head of the organising committee, write a notice to inform the students about the clubs and invite registrations. Include all necessary details. Put …
     - Board 2025 · 1/5/3 · Q3(A): Your school library has acquired a number of new library books. As the librarian of the school, write a notice informing the students about the arrival of new books along with details of borrowing and returning these books. Include other …
-    - … and 27 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/3/3 · Q3(A) [4]: Many houses in your colony are under construction. As President, Resident Welfare Association, Mayagram, write a notice informing builders to strictly follow the construction timings. Include necessary details. You are Ashleen/Ashok. Put your notice in a box.
     - Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested value points: target group; problems faced by the residents; instructions- specific timings to be followed; contact information; (inputs given in the question to be included) **[2]** *((any other relevant point))*
@@ -184,10 +184,10 @@
     - Board 2026 · 1/3/3 · Q4(B): Content: Suggested value points: express thanks, acknowledge the invitation with name of the event, date, time and venue; decline/refusal with a reason; convey best wishes for the event; formal and …
     - Board 2026 · 1/4/3 · Q4(B): Content: Suggested value points: express thanks/acknowledge the invitation with event name, time and venue; decline with reason; convey best wishes; formal and cordial tone
     - **Format line of the scheme:** Format: Formal Letter of Reply; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing.
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/3/3 · Q4(B): You are Sonali/Sonu Kumar, Student Counsellor. You have been invited by the Principal, Green Bells Public School, Amartown to give a lecture on the topic ‘Strategies to Improve Focus and Concentration’ for the students of Class X and XII. …
     - Board 2026 · 1/4/3 · Q4(B): You are Siya/Saurabh Grover, a renowned environmentalist. You are invited by Saraswati Public School, Orangetown, to be the chief guest for the Earth Day Celebrations to be held in their school. Write a letter of reply expressing your …
-    - … and 22 more in the Bank.
+    - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/2/2 · Q4(B) [4]: You are Arvind Narayan, a renowned singer. You have been invited by the Principal of Green Valley International School, Dehradun, to deliver a guest lecture on ‘Owning the Stage’. Write a formal reply declining the invitation, due to a prior commitment.
     - its scheme lines stand in the Bank.
 6. **Traps:** The reason is a value point though the task asks only for inability, regret or a refusal (2025, papers 121 and 152; 2023, papers 111, 121 and 122), and so are best wishes (2026, papers 122, 133 and 151) or congratulations (2023 compartment, paper 1C1) the task never asks for; a refusal to a friend is marked as a formal letter when the task says formal (2025 compartment, paper 1S1).
@@ -201,7 +201,7 @@
     - Board 2026 · 1/3/2 · Q3(B): Content: Suggested value points: name of the event; date, time, venue; invite contributions; (inputs given in the question to be included)
     - Board 2024 · 1/2/2 · Q3(A): Content: Suggested value points:- invite articles, poems, short stories etc.; mention date of submission; (inputs given in the question to be included)
     - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/3/2 · Q3(B): You are Amita/Akshay. The Horticulture Club of your colony, Kailash Colony, Oldtown, is hosting the annual flower show. As President of the club, draft a notice to be put up on the Resident Welfare Association notice board, inviting …
     - Board 2024 · 1/2/2 · Q3(A): You are Nidhi/Nihal, student editor of your school magazine 'Jyoti.' Write a notice for the school notice board inviting short stories, poems, articles, etc. from students of all classes for the school magazine. Invent all necessary …
 5. **Model question** · Board 2026 · 1/1/2 · Q3(B) [4]: You are Radhika Behl / Rahul Arora President of the School Community Service Club. To bridge the resource gap and provide free access to educational materials, draft a notice asking students to donate their used text books after the Annual Examination. Include all other necessary details. Put your notice in a box.

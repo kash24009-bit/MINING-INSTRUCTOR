@@ -42,14 +42,14 @@
 | 2026 | 18 | 18 | 2 | 11 | 1 |
 
 - **New sample paper 2026-27:** Q10(iv).
-- **Kept for her papers and mocks:** 5 of the 44 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** peddler (18), rattrap (10), money (9), captain (7), kronors (7), returns (7), away (6), compassionate (6), home (6), kind (6), world (6), crofter's (5), father (5), house (5).
+- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
+- **Words that came back in the scheme answers:** peddler (18), rattrap (10), money (9), captain (7), kronors (7), returns (7), away (6), compassionate (6), home (6), kind (6), world (6), crofter's (5), father (5), house (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 6 extracts in 3 of 4 years, each 6 marks; 4 are free.
-2. **What they were** (in short, newest first):
+1. **Weight:** 6 extracts in 3 of 4 years, each 6 marks.
+2. **Some of them** (in short, newest first):
     - Board 2025 · 1/1/1 · Q9(A): Extract from The Rattrap: the morning after the crofter's hospitality the peddler leaves with him, returns half an hour later, smashes a pane and steals the thirty Kronor from the leather pouch, which he hangs back in its place; …
     - Board 2025 · 1/4/1 · Q9(A): Extract from The Rattrap: the peddler, thinking of the thirty kronor, wants only to sleep in the forge and sneak away; the ironmaster, assuming he is ashamed of his clothing, tells him Elizabeth is dead and his boys abroad and …
     - Board 2023 · 1/2/1 · Q9(B): Extract from The Rattrap: Edla speaks for the stranger, who walks the whole year long, is welcome nowhere, is chased away and is always afraid of arrest and questioning. She would like him to enjoy one day of peace with them in …
@@ -84,7 +84,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/6/1 · Q12(A): both have positive impact on the transformation of the characters · The Rattrap: Edla shows unconditional compassion / corrects his mistakes / catalyst for redemption / rekindles his faith in humanity / brings out his essential goodness /peddler is transformed · The Last Lesson: M. Hamel's last lesson transforms Franz / regrets …
     - Board 2024 · 1/4/3 · Q12(A): The Last Lesson: Franz realizes that the books that seemed a nuisance were old friends. · The Last Lesson: comprehends his grammar lessons easily · The Last Lesson: holds M. Hamel in high esteem · The Last Lesson: elderly – all attend the last lesson · The Last Lesson: M.Hamel regrets the procrastination · The Last Lesson: …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2025 · 1/6/1 · Q12(A): M. Hamel in 'The Last Lesson' and Edla in 'The Rattrap' are the guiding lights of self-realization to Franz and the peddler respectively. Comment. *(with The Last Lesson)*
     - Board 2024 · 1/4/3 · Q12(A): Franz from 'The Last Lesson' and the peddler from 'The Rattrap' demonstrate the importance of learning from one's mistakes and rising up to evolve as a better person. Write an article based on the two texts on how a man evolves after learning from his mistakes. *(with The Last Lesson)*
 5. **Model question** · Board 2025 · 1/2/3 · Q12(B) [5]: Franz from the 'Last Lesson' and the peddler from the 'Rattrap' learn from their mistakes. Discuss with reference to the above texts, the human tendency to make mistakes and learn from them.
@@ -112,7 +112,7 @@
 2. **The board's words:** "How do ... compare", "Compare and contrast ...".
 3. **Value points** (content lines of the schemes):
     - Compartment 2025 · 1/S/1 · Q12(B): Approaches to Challenges: Peddler: self-centered and opportunistic · Approaches to Challenges: Peddler: poverty and desperation lead him to steal · Approaches to Challenges: Peddler: robs the crofter · Approaches to Challenges: Rajkumar: faces his struggles with determination and perseverance · Approaches to Challenges: …
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Compartment 2025 · 1/S/1 · Q12(B): In the stories 'The Rattrap' by Selma Lagerlöf and 'Indigo' by Louis Fischer, both the rattrap peddler and Rajkumar Shukla face significant struggles. Compare and contrast their approaches to handling these challenges. How do their differing circumstances and decisions reflect their character and the broader social context ? *(with Indigo)*
 5. **Model question** · Board 2025 · 1/1/1 · Q12(A) [5]: How do the peddler from 'The Rattrap' and 'the office boy' from 'Poets and Pancakes' compare in terms of their frustration, status, and grudges against others.
     - Peddlar: a poor, homeless vagabond who was treated badly by the society and lived hand to mouth
@@ -129,21 +129,7 @@
 ## 4 · Theft for money and the fear and regret it brings · long answer (5)
 
 1. **Weight:** asked 2 times in 2 of 5 years (2025, 2026), 10 marks, 4 of 93 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2026 · 1/3/1 · Q12(A) [5]: The peddler’s temptation for money and Sophie’s unrealistic dreams were the root cause for the sufferings of both the characters. Analyse the lessons ‘The Rattrap’ and ‘Going Places’ in the light of the above statement.
-    - Peddler: temptation/greed for money urged him to steal thirty kronors
-    - Peddler: act caused him fear, guilt, forcing him to evade public road, ended up trapped/ stuck in forest
-    - Peddler: greed to earn a little more, deceived iron master
-    - Peddler: ended up in their house, almost handed over to sheriff
-    - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
-    - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
-    - In both the cases dissatisfaction with life led to their sufferings
-    - Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each text (2026, paper 131).
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
 ## 5 · Edla's kindness that changes the peddler · long answer (5)
 
@@ -151,7 +137,7 @@
 2. **The board's words:** "Discuss with reference to".
 3. **Value points** (content lines of the schemes):
     - Board 2022 Term 2 · 1/5/1 · Q6(i): compassion shown by Edla gave confidence and the peddler accompanied her to the manor house · Edla assures the peddler that he can leave as freely as he had come · pleads for the peddler- says that they should not chase him away and let him have Christmas cheers (any three)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/5/1 · Q6(i): In Edla's dealing with the peddler, she was compassionate and generous. Discuss with reference to the story 'The Rattrap'.
 5. **Model question** · Board 2024 · 1/5/1 · Q12(B) [5]: She gave a little cry of joy. She found a small rattrap, ... (The Rattrap) Saheb-e-Alam received a pair of discarded shoes with a hole in one of them. In spite of this he was very happy. (Lost Spring) Compare the joy that both Edla and Saheb experience after receiving their respective gifts.
     - EDLA: Edla was happy because the Rattrap signifies the reformation of the Peddler
@@ -176,7 +162,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2023 · 1/5/1 · Q10(c): Content: moralistic stand (any one)
     - Board 2022 Term 2 · 1/2/1 · Q5(i): CONTENT: was sent by her father to bring his 'friend' to their home (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2023 · 1/5/1 · Q10(c): Why did the iron master compare Edla to a parson ?
     - Board 2022 Term 2 · 1/2/1 · Q5(i): Why did Edla invite the peddler ?
 5. **Model question** · Board 2026 · 1/1/2 · Q10(vi) [2]: Edla insisted on letting the stranger stay for Christmas despite knowing he could be a thief. Comment. (The Rattrap)
@@ -193,7 +179,7 @@
     - Board 2026 · 1/5/3 · Q10(iii): Content: her kind assurance that he would be allowed to leave just as freely as he came
     - Board 2023 · 1/1/1 · Q10(d): Content: ½: who – Ironmaster's daughter · Content: ½: why – to bring father's old comrade home / to persuade captain to come home / father sent her to bring his friend home
     - Board 2022 Term 2 · 1/1/3 · Q5(i): CONTENT: friendly, kind and compassionate in tone and manner (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/5/3 · Q10(iii): How did Edla Willmansson win the confidence of the peddler ? (The Rattrap)
     - Board 2023 · 1/1/1 · Q10(d): Who was Edla Williamson (sic) ? Why did she visit the forge at night ?
     - Board 2022 Term 2 · 1/1/3 · Q5(i): What made the Peddler accept Edla's invitation ?
@@ -211,7 +197,7 @@
     - Board 2024 · 1/2/1 · Q10(iii): Content: ½: Entertaining – humour- calls himself a rat (any one) · Content: ½: Philosophical- calls the entire world a rattrap (any one)
     - Compartment 2024 · 1/S/1 · Q10(iii): Content: life is like a rattrap (any one)
     - Board 2023 · 1/2/1 · Q10(e): Content: world is like a rattrap (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/2/1 · Q10(iii): The lesson 'The Rattrap' is both entertaining and philosophical. Do you agree with the statement ? Give reasons. (The Rattrap)
     - Compartment 2024 · 1/S/1 · Q10(iii): What is the significance of the title ‘The Rattrap’ ? (The Rattrap)
     - Board 2023 · 1/2/1 · Q10(e): Explain the metaphor of the rattrap.
@@ -228,7 +214,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2022 Term 2 · 1/3/1 · Q5(i): CONTENT: ½: present – a small rattrap (3 ten kronor notes in it) and a letter addressed to Edla · CONTENT: ½: significance – no longer caught in the rattrap of life (any one)
     - Compartment 2022 Term 2 · 1/6/2 · Q5(i): CONTENT: honoured, respected, treated like a captain by Edla (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/3/1 · Q5(i): What Christmas present did the peddler give Edla ? Explain its significance.
     - Compartment 2022 Term 2 · 1/6/2 · Q5(i): Why did the peddler sign himself as Captain Von Stahle ?
 5. **Model question** · Board 2026 · 1/5/1 · Q10(iii) [2]: Why do you think that Edla’s kindness had a stronger effect on the peddler than the ironmaster’s hospitality in ‘The Rattrap’ ?
@@ -244,7 +230,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/2/3 · Q10(ii): Content: No, betrayed his trust by robbing the thirty kronors from his home
     - Compartment 2026 · 1/7/2 · Q10(i): Content: peddler looked doubtful about the crofter's earnings from his cow / wanted to convince the peddler that he had earned that amount of money.
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2026 · 1/2/3 · Q10(ii): Did the peddler respect the confidence reposed in him by the crofter ? Explain. (The Rattrap)
     - Compartment 2026 · 1/7/2 · Q10(i): Why did the crofter show the thirty kronor to the peddler ? (The Rattrap)
 5. **Model question** · Board 2026 · 1/2/2 · Q10(ii) [2]: Why was the crofter happy to welcome the stranger into the house ? (The Rattrap)
@@ -260,7 +246,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2024 · 1/1/1 · Q10(iii): Content: made no attempt to hide / cheat (any one)
     - Board 2022 Term 2 · 1/5/1 · Q5(i): Content: had not pretended to be anything else but a poor trader (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2024 · 1/1/1 · Q10(iii): What did the peddler say in his defence when it was clear that he was not the person the ironmaster thought him to be ? (The Rattrap)
     - Board 2022 Term 2 · 1/5/1 · Q5(i): The iron master accuses the peddler of not being quite honest. What does the peddler say to justify the situation ?
 5. **Model question** · Compartment 2026 · 1/7/3 · Q10(i) [2]: Why did the ironmaster speak kindly to the peddler and invite him home ? (The Rattrap)
@@ -276,7 +262,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2022 Term 2 · 1/4/2 · Q5(i): 1 mark for the value points: the world had not been kind to him – often faced sour faces / they chased him away / suspected him / it gave him joy to think ill of the people · +1
     - Compartment 2022 Term 2 · 1/6/1 · Q5(ii): CONTENT: business not profitable (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/4/2 · Q5(i): Why did the peddler derive pleasure from his idea of the world being a Rattrap ?
     - Compartment 2022 Term 2 · 1/6/1 · Q5(ii): What made the rattrap peddler resort to begging and petty thievery ?
 5. **Model question** · Board 2022 Term 2 · 1/3/2 · Q5(i) [2]: Why was the peddler surprised at the hospitality he received from the crofter ?
@@ -291,32 +277,31 @@
 2. **The board's words:** "Why was ... hesitant to", "What made ... think that".
 3. **Value points** (content lines of the schemes):
     - Board 2022 Term 2 · 1/1/1 · Q5(i): CONTENT: stole money from crofter, avoided taking highway, entered forest (any one)
-4. **Every other free asking** (newest first):
+4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/1/1 · Q5(i): What made the peddler think that he had fallen into a trap ? (The Rattrap)
 5. **Model question** · Board 2023 · 1/4/1 · Q10(b) [2]: Why was the peddler hesitant to accompany the ironmaster to the manor house ? (The Rattrap)
-    - its scheme lines stand in the Bank.
+    - Content: had the stolen money (any one) **[1]** *(Any 1 of the 4 points. Also paid: would be put into prison; was likely to be caught; was not the person Ironmaster thought him to be; (any other relevant point))*
+    - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 4 of 5 years.
 
 ## 14 · Edla set against her father, the ironmaster · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 5 years (2023), 5 marks, 3 of 93 papers.
-2. **The board's words:** "Explain".
-3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
-5. **Model question** · Board 2023 · 1/4/1 · Q12(B) [5]: Edla is a contrast to her father, the ironmaster. Explain. (The Rattrap)
-    - its scheme lines stand in the Bank.
-6. **Traps:** The three points of contrast need examples (2023, paper 141).
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 5 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
 
 ## 15 · The peddler's hard life and the world's unkindness to him · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 5 years (2022), 4 marks, 2 of 93 papers.
 2. **The board's words:** "Considering the above statement, discuss".
 3. **Value points:** see the model question.
-4. **Every other free asking:** none, the model question is the only one.
+4. **Other askings:** none quoted here.
 5. **Model question** · Board 2022 Term 2 · 1/4/1 · Q6(ii) [4]: In the lesson 'The Rattrap', the narrator takes an empathetic approach towards the rattrap seller. Considering the above statement, discuss the narrator's portrayal of the peddler.
-    - its scheme lines stand in the Bank.
+    - narrator justifies the rattrap seller's pessimistic / cynical outlook/ his reasons for begging / thievery
+    - describes his loneliness / the rude and disrespectful behavior of people towards him
+    - portrays him as a victim of his circumstances (any three) *(Any 3 of the 4 points. Also paid: shows that human beings are inherently good)*
+    - CONTENT: [(any three)] **[3]**
+    - EXPRESSION: 1 mark **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 5 years.
 
