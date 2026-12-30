@@ -1,5 +1,5 @@
-2026-12-30T09:38:54Z
-D20 done: English 2022 and 2023 in Packs, Banks, list and likely bank (266 questions, 26 new, each read against the kept ones); an answer taken from a twin set's scheme now says so; papers A, B and mocks 1 to 3 printed again; L-61 to L-63
+2026-12-30T09:47:51Z
+KEYs: about 60 remarks of the miner on how the page looks are gone from the Chemistry mocks, paper C, one Maths mock (rules in qrender, all 15,000 KEY lines compared); leftovers.py; two fixes written down for the Maths miner; L-64
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

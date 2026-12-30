@@ -363,7 +363,7 @@ def groups(t):
 WORDS = re.compile(r'\b(printed|drawn|pasted|legible|sic|this row|the paper|crop|image|picture|no equation|names? not|scheme)\b|\binferred split|\bof its own\b|\bis written\b|\bp\d+\b|\bmarks? (?:cell|column)', re.I)
 CLERK = re.compile(r'\bcell\b|\bof (?:its|their) own\b|^(?:hand-)?drawn$|^pasted pictures?$|\bpasted patch$|\bnames? not (?:printed|given)|^box\b|\bfoot of\b|\bthis row\b|\bp\d+\b|\bmarks? column'
                    r'|\bprinted (?:just |a little |about |level |two |once |one )?(?:beside|level|between|below|above|under|over|lines|in the marks|with no|on the|as one|to the|after|before|against|at the|here|twice|in brackets|in bold|separately)'
-                   r'|^(?:its|the|their|each|first|second|two|one|both) (?:\w+ )?(?:mark|half|halves|½|1/2|0\.5|1|0\.5s|marks)\b.*|^printed [\d½/. x×+,=&and]+\b.*|\binferred split|^no equation|^in a pasted picture|^pasted (?:NCERT )?picture|^equation a pasted|\bwatermark|^a white patch|^line marks kept|^use$|^table$'
+                   r'|^(?:its|the|their|each|first|second|two|one|both) (?:\w+ )?(?:mark|half|halves|½|1/2|0\.5|1|0\.5s|marks)\b.*|^printed [\d½/. x×+,=&and]+\b.*|\binferred split|^no equation|^in a pasted picture|^pasted (?:[\w-]+ ){0,3}(?:picture|patch|image|photo)|^low-res(?:olution)? (?:\w+ )?(?:picture|patch|image)|\bprint(?:s|ed) as a (?:dash|hyphen|dot|full stop|comma)\b|^the image does not decide|^equation a pasted|\bwatermark|^a white patch|^line marks kept|^use$|^table$'
                    r'|^printed as (?:a )?(?:two|three)-column|^printed (?:in one|with a) brace|^printed "|^printed with its mark|^printed label|^stray\b|^(?:four |five |two |three )?(?:structures?|reactions?|ring|rings) drawn$'
                    r'|^no key letter|^the OR side is|^the scheme labels|^the scheme prints a label|^identification; marks|^marks from|^loss \d+ of \d+$|^line \d+ of|^given in order', re.I)
 FORMULA = re.compile(r'[-−+*/\s\d.]*(?:p(?:\d|_\w+)[-−+*/\s\d.]*)*[-−+*/][-−+*/\s\d.]*(?:p(?:\d|_\w+)[-−+*/\s\d.]*)+')      # (p0 - p_s): pressures, not page numbers
@@ -381,12 +381,12 @@ SPOT = lines(r"""^(?:its|their|the|this|one|each|first|second|third|two|three|bo
     |^beside (?:the heading|the brace|no text|this|text)|^one (?:brace|bracket|mark|½|1½)\b|^(?:the three )?matrices labelled|^(?:printed |both )?with no mark of (?:its|their) own|^this set prints|^the line .* is printed with no mark|^the arrows over
     |^axis letter|^x; leftmost|^leftmost label|^one more label|^end of the label|^label blurred|^its raster|^read (?:as|in order|from)|\bread from the\b|\btext layer\b|^labelled \(\w+\) in the scheme|^(?:no )?step labels? printed|^the label \(\w\) is printed
     |^the scheme (?:prints the formula line|prints no \(|gives \(\w+\) no separate)|^equations? \(\d\) and|^takes the question's|^under this heading the scheme|^(?:two|three|four|five|six|\d) (?:½|1/2|0\.5s?) are printed|^the paper prints the split|^printed once\b|^printed (?:label|just|'|as upsilon)|^one minus sign$
-    |^(?:X|Cl|Br|OH|NH2|CH3|NO2) drawn (?:below|above|on)|^chains? drawn|^equations? pasted|^label printed|^degree sign printed|^no text layer|^faint marks|^scanned$|^pasted picture$|^printed$|^award one mark$|^the \w+ of \w+ overprinted|^every H drawn$|^nothing printed over
+    |^(?:X|Cl|Br|OH|NH2|CH3|NO2) drawn (?:below|above|on)|^chains? drawn|^(?:the )?equations? pasted|^printed on (?:this|the same|the) line|^printed in the (?:same|first|second|third) \w+, with the\b|^printed in the same (?:box|cell)|\bwith no text beside\b|^(?:a |the )?(?:caption|label|name|word)s?\b.*\b(?:cut off|unreadable|not legible)|^printed as a (?:\w+ )?(?:picture|photo)|^label printed|^degree sign printed|^no text layer|^faint marks|^scanned$|^pasted picture$|^printed$|^award one mark$|^the \w+ of \w+ overprinted|^every H drawn$|^nothing printed over
     |^no condition printed over|^the (?:drawing|figure|graph) is pasted|^drawn$|^continued$|^flowchart(?:, continued)?$|^\d+ dpi crop$|^scanned\b|^note printed once|^single arrow$|^identification$|^it answers \(|\bfiled under\b|^halves printed|^read at \d+ dpi|^the \d\d/\w+/\d+ scheme prints|^x ticks|^the scheme labels this|^the scheme prints no \(|^textbook extract printed as an image$|^triple bond, printed as|^the question has no part|^its upper end labelled|^its label is|^wording as printed$|^no reaction printed$|^hidden by|^ends? cut off
     |\braster\b|\bglyph\b|\bpasted (?:picture|box)|\bsuperscript (?:height|0)\b|\b400 dpi\b|\b(?:is|as) a picture\b|^printed with a (?:space|superscript)|\bserves both\b|^covers lines?\b|\bcarr(?:y|ies) (?:the )?[\d.]+\b|\bhas its own [\d.]+|\balready has its\b|^given to \(\w+\), as
     |^taken in order|^after the OR|^second bullet|^printed in the line|^y ticks|^the (?:X|P\(X\)) row of|^the 2 here$|^dot, no coord|^two empty boxes|^this column sits|^charges? printed|^the charge printed|^the subscript of|^the labels under|^S_N1 and S_N2 printed|^part \(\w\) carries""")
 # a drawing put into words, for the lines whose picture is there or not
-DRAWING = lines(r"""^(?:(?:hand-)?drawn\b|(?:figure|diagram|graph|picture|sign chart|number line|flowchart|table|rectangle figure|completed DNA strand|sketch|drawing)s?\b(?=[^;]*:|\s+(?:beside|on|marked|with|printed)\b|$)|with a number line marked|a? ?curved arrows?\b|arrows?\b|triangle ABC with|printed: (?:the|lines?|y =|a |circle|parabola|region)
+DRAWING = lines(r"""^(?:(?:hand-)?drawn\b|(?:[\w-]+ )?structures? drawn\b|(?:figure|diagram|graph|picture|sign chart|number line|flowchart|table|rectangle figure|completed DNA strand|sketch|drawing)s?\b(?=[^;]*:|\s+(?:beside|on|marked|with|printed)\b|$)|with a number line marked|a? ?curved arrows?\b|arrows?\b|triangle ABC with|printed: (?:the|lines?|y =|a |circle|parabola|region)
     |printed below it with no mark of its own: a|sign of f)""")
 # a remark of the miner on the scheme's content: worth a small note, never a part of the board's line
 REMARK = lines(r"""^inferred\b|\bnot a slip\b|^doubtful key|\bis not (?:written|mentioned|printed|used)\b|^the (?:page|figure|drawing|text|working|set-up|graph|paper|given list|question|axis|length|relation)\b.*\b(?:does not|do not|writes?|labels?|prints?|says?|integrates|marked|asks|shows?|is written)\b
@@ -436,6 +436,8 @@ def clean(t, pic=False):
     """(the board's words, [notes worth keeping]): the miner's notes leave the line. What only says where a mark stands is dropped, a drawing put into
     words becomes a note where the picture isn't there (pic), a remark on the content becomes a small note"""
     notes, out, i = [], [], 0
+    if re.match(r'(?:\(\w+\)\s*)*(?:the )?(?:1|2|½|1½|1/2|0\.5)?\s*printed at the (?:foot|top|head) of p\d+\b.*\bwith no text beside it', t):
+        return '(the board prints this mark with no words beside it)', []
     for c in CUT:
         t = c.sub('', t)
     t = listline(t)
@@ -450,17 +452,18 @@ def clean(t, pic=False):
             return None
         if re.match(r'pasted low-res (?:patch|picture)', x):
             return '', ''
-        arrow = re.search(r'above the arrow|below it|over the arrow|under the arrow|beside the (?:downward |upward )?arrow', x) and not re.search(r'\bpasted\b|legible|\bmark is\b|\bpaper asks\b', x)
+        arrow = re.search(r'above the arrow|below it|over the arrow|under the arrow|beside the (?:downward |upward )?arrow', x) and not re.search(r'\bpasted\b|legible|\bmark is\b|\bpaper asks\b|\bprinted at the\b|\bwith no mark of its own\b', x)
         if arrow or BOARDS.match(x) and not WORDS.search(x) or not (WORDS.search(x) or SPOT.search(x) or REMARK.search(x) or DRAWING.match(x) and re.search(r':|\bbeside\b|\bmarked\b|^sign|^curved|^a curved', x)):
             return None
         back, keep, boxed, slip = [], [], False, bool(re.match(r'sic\b', x)); parts = [x] if re.match(r'inferred\b|doubtful key', x, re.I) else re.split(r';\s+', x); drawn = False
         for k, p in enumerate(parts):
-            q = p.strip().rstrip('.'); q = re.sub(r'^sic,\s*', 'sic; ', q)
+            q = re.sub(r'(?<=\w),\s+(?:in a )?pasted (?:[\w-]+ ){0,2}pictures?$', '', p.strip().rstrip('.')); q = re.sub(r'^sic,\s*', 'sic; ', q)
             if slip:                                         # the board's own slip and what was meant: kept whole
                 q = VAULTID.sub('', re.sub(r',? see Q\d+[AB]?(?:-\w+)*', '', q)).strip(' ,;:')
                 if q and not re.search(r'\btext layer\b|^checked in Python|^read (?:at|from)\b|\bstruck\b', q):
                     keep.append('so printed' if q == 'sic' else 'meant: ' + q if k == 1 and len(q) < 25 and ':' not in q else re.sub(r'^sic;\s*', 'so printed; ', q))
                 continue
+            q = re.sub(r'^(\(?any (?:one|two|three|four|five|six)\)?)\s+printed (?:once |only )?(?:below|after|beside|under|above|at)\b.*$', r'\1', q, flags=re.I)
             if BOARDS.match(q):
                 back.append(q.strip('()') if q.count('(') == q.count(')') else q); continue
             q = re.sub(r'^printed: (?=award|deduct)', '', q)
@@ -468,11 +471,11 @@ def clean(t, pic=False):
             if boxed and not q.startswith('sic'):
                 continue                                     # how the box above the scheme splits the marks, to the end of the bracket
             if q in ('downward arrow', 'upward arrow') or not q.startswith('sic') and 'struck through' not in q and (CLERK.search(q) or SPOT.search(q)):
-                if re.match(r'printed: ', q) and DRAWING.match(q):
+                if re.match(r'printed: |printed below it with no mark of its own: a', q) and DRAWING.match(q):
                     pass
                 else:
                     continue
-            if DRAWING.match(q) or drawn and not REMARK.search(q):
+            if DRAWING.match(q) or drawn and not REMARK.search(q) and not q.startswith('sic'):
                 drawn = True                                 # the rest of a described drawing belongs to it
                 if not pic:
                     q = re.sub(r'^(?:(?:hand-)?drawn|printed below it with no mark of its own|printed|with a(?= number line)|number line printed(?=:)|(?:figure|diagram|graph|picture|drawing)s?(?: (?:printed )?beside)?(?: lines? [IVX, -]+)?)\s*[:,;]?\s*', '', q, flags=re.I)
