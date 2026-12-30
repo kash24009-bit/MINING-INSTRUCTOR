@@ -322,13 +322,17 @@ def pieces(path, mm):
     letters = [bool(CHOICE.match(x[2])) for x in X]; small = [re.match(r'[\[(|{]*([a-d])[)\]}]', x[2]) for x in X]; C = []
     for i in range(len(L) - 1):
         (x, y), (p, q) = (L[i], L[i + 1]), (X[i], X[i + 1]); gap = (y[0] - x[1]) * k
-        if gap < 1.3 or not one(x) or not one(y) or re.fullmatch(r'(?:OR|Or)', p[3].strip()):
+        if gap < 1.3 or not one(y) or re.fullmatch(r'(?:OR|Or)', p[3].strip()):
             continue
         listed = letters[i + 1] or small[i + 1] and small[i + 1].group(1) != 'a' and any(small[j] and small[j].group(1) == 'a' for j in range(max(0, i - 4), i + 1)) and any(m and m.group(1) == 'd' for m in small[i + 1:i + 6])
-        short = p[1] < right - .1 * (right - left)
-        C.append((0 if PART.match(q[2]) and not listed else 9 if listed else 1 if short else 2, (x[1] + y[0]) // 2))
+        short = p[1] < right - .1 * (right - left); part = bool(PART.match(q[2])) and not listed
+        if not one(x) and not (part and gap >= 2.5):          # below a drawing only where a new part or the word OR stands
+            continue
+        if not part and not listed and p[1] > right - .25 * (right - left) and not re.search(r'[.?!:;]\W*$', p[3]) and re.match(r'\W*[a-z]', q[3]):
+            continue                                          # the sentence goes on in the next line
+        C.append((0 if part else 9 if listed else 1 if short else 2, (x[1] + y[0]) // 2))
     cuts = []
-    for kind, most in ((0, 0), (1, MOST), (2, MOST + 25), (9, 235)):
+    for kind, most in ((0, 0), (1, MOST), (2, MOST + 25), (9, 235)):           # parts, paragraphs, sentences, options
         for z, c in C:
             E = sorted([0] + cuts + [im.height]); n = next(q for q, t in enumerate(E) if t > c); lo, hi = E[n - 1], E[n]
             if z == kind and (hi - lo) * k > most and min(c - lo, hi - c) * k >= (LEAST if kind < 2 else 24):
@@ -599,7 +603,7 @@ def unprinted(v, rows, said=None):
             src += [l] if l not in src else []
     a = 'The board has published no marking scheme for this question.'
     if src:
-        return f'<p class="small sans">{a} The lines are the board’s own for the same kind of question ({sheet.esc("; ".join(src[:3]))})' + ('; those with * are worked out.' if 'INFERRED' in P else '.') + '</p>'
+        return f'<p class="small sans">{a} The lines are the board’s own for the same kind of question ({sheet.esc("; ".join(src))})' + ('; those with * are worked out.' if 'INFERRED' in P else '.') + '</p>'
     return f'<p class="small sans">{a} The lines with * are worked out.</p>'
 
 
@@ -645,8 +649,32 @@ def drawings(v, r, pics, st):
     own_ = [p for p in pics.get(r['instance_id'], []) if p.get('ok')]
     if own_:
         return own_
-    u = [m.group(1) for s in st if s['step_kind'] in ('diagram', 'graph') for m in [CARRIED.match(s['provenance'])] if m]
-    return [p for x in dict.fromkeys(u) for p in pics.get(x, []) if p.get('ok')]
+    u = [(m.group(1), s['step_text']) for s in st if s['step_kind'] in ('diagram', 'graph') for m in [CARRIED.match(s['provenance'])] if m]
+    return [p for x in dict.fromkeys(a for a, _ in u) if fits(v, r['instance_id'], x, [t for a, t in u if a == x]) for p in pics.get(x, []) if p.get('ok')]
+
+
+def fits(v, uid, src, T):
+    """does the other scheme's drawing show what this question's lines describe? By eye where drawings-borrowed.csv says so, else by the words of both"""
+    import difflib
+    eye = _borrowed().get((uid, src))
+    if eye:
+        return eye == 'yes'
+    n = lambda t: re.sub(r'[^a-z0-9 ]+', ' ', t.lower()).split()
+    O = [s['step_text'] for s in v.scheme(v.by[src])[0] if s['step_kind'] in ('diagram', 'graph')] if src in v.by else []
+    return max([difflib.SequenceMatcher(None, n(a), n(b)).ratio() for a in T for b in O] or [0]) >= .6
+
+
+_EYE = None
+
+
+def _borrowed():
+    """instructor/predictions/2027/drawings-borrowed.csv: uid, from_uid, fits (yes or no), why"""
+    global _EYE
+    if _EYE is None:
+        import csv
+        f = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'drawings-borrowed.csv')
+        _EYE = {(x['uid'], x['from_uid']): x['fits'].strip().lower() for x in csv.DictReader(open(f, encoding='utf-8'))} if os.path.exists(f) else {}
+    return _EYE
 
 
 ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:method|solution|answer))\s*(?:\(\s*(?:printed\s*)?([^)]*)\))?\s*:?-?\s*(.*)', re.S | re.I)

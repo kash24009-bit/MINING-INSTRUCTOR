@@ -141,7 +141,7 @@ def keybody(sub, title, P, v, T, pics):
                 html.append('<div class="sd">' + (f'({"ab"["AB".index(k)]})' if named({x: [v.by[u] for u in us] for x, us in p['sides'].items()}) else ('The first side', 'The other side')["AB".index(k)]) + '</div>')
             html.append(qrender.key(v, rows, pics, parts=len(rows_), said=said))
         m = qrender.marks(p['marks'])
-        out.append(f'<div class="kq ans"><div class="kt">{p["no"]} <span>· {esc(src)} · Chapter {ch}: {"; ".join(tn)}</span> <span class="chip {p["level"]}">{p["level"]}</span> <span>· {m} mark{"" if m == "1" else "s"}</span></div>{"".join(html)}</div>')
+        out.append(f'<div class="kq ans"><div class="kt">{p["no"]} <span>· {esc(src)} · Chapter {ch}: {"; ".join(tn)}</span> <span class="chip {p["level"]}">{p["level"]}</span> <span style="white-space:nowrap">· {m} mark{"" if m == "1" else "s"}</span></div>{"".join(html)}</div>')
         tab.append(f'<tr><td class="n">{p["no"]}</td><td class="n">{ch}</td><td>{"; ".join(tn)}</td><td><span class="chip {p["level"]}">{p["level"]}</span></td><td class="n">{m}</td><td class="w"></td></tr>')
         for c, x in p['chapters'].items():
             chap[int(c)] = chap.get(int(c), 0) + float(x)

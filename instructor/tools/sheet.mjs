@@ -25,6 +25,23 @@ for (const d of job.docs) {
     const free = K.map(e => { const b = e.closest('p,div,td,th,li'); if (!b) return 0; const c = getComputedStyle(b); return b.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight); });
     const w = K.map(e => e.getBoundingClientRect().width); K.forEach((e, i) => { if (w[i] > Math.min(62 * 96 / 25.4, free[i])) e.style.whiteSpace = ''; });
   });
+  await page.evaluate(() => {                                   // a long formula goes on with "= ..." on the new line, as in the board's schemes, and is never torn inside a bracket that fits on a line
+    for (const h of document.querySelectorAll('.katex-html')) {
+      const B = [...h.children].filter(e => e.classList.contains('base')); if (B.length < 2) continue;
+      for (let i = 0; i < B.length - 1; i++) {
+        const K = [...B[i].children]; let j = K.length - 1; while (j >= 0 && K[j].classList.contains('mspace')) j--;
+        if (j < 1 || !K[j].classList.contains('mrel') || !K.slice(0, j).some(e => !e.matches('.strut,.mspace'))) continue;
+        const st = B[i + 1].querySelector(':scope>.strut'), ref = st ? st.nextSibling : B[i + 1].firstChild; for (const e of K.slice(j)) B[i + 1].insertBefore(e, ref);
+      }
+      const room = (h.closest('p,div,td,th,li') || h).clientWidth; let depth = 0, g = [];
+      const close = () => { if (g.length > 1 && g.reduce((w, e) => w + e.getBoundingClientRect().width, 0) < Math.min(room - 8, 110 * 96 / 25.4)) { const w = document.createElement('span'); w.style.whiteSpace = 'nowrap'; g[0].before(w); for (const e of g) w.append(e); } g = []; };
+      for (const b of B) {
+        g.push(b); for (const e of b.children) { const t = e.textContent; if (e.classList.contains('mopen') && /[(\[{]/.test(t)) depth++; else if (e.classList.contains('mclose') && /[)\]}]/.test(t)) depth = Math.max(0, depth - 1); }
+        if (!depth) close();
+      }
+      close();
+    }
+  });
   await page.evaluate(() => {                                   // the number and the marks of a question stand level with its first line, also when a matrix makes that line tall
     const line = e => { const i = document.createElement('span'); i.style.cssText = 'display:inline-block;width:0;height:0'; e.prepend(i); const y = i.getBoundingClientRect().bottom; i.remove(); return y; };
     for (const q of document.querySelectorAll('.q')) {
