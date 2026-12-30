@@ -87,12 +87,23 @@ NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
 )]
 
 
-TIMES = re.compile(r"(?<=[\d)\]|}])(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\)) x (?=(?:sqrt|pi|sin|cos|tan|sec|cosec|cot|log)\b|[\d(\[]|d[a-zA-Z]/d)"); CROSS = re.compile(r"(?<=[)^\w]) x (?=vec\()")
+_R = r" x (?=(?:sqrt|pi|sin|cos|tan|sec|cosec|cot|log)\b|[\d(\[]|d[a-zA-Z]/d)"
+TIMES = re.compile(r"(?:(?<=[\d)\]|}])(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\))|(?<=\d[a-wyz]))" + _R); CROSS = re.compile(r"(?<=[)^\w]) x (?=vec\()")
+AREA = re.compile(r"(?<![\w)\]] )(?<![\w)\]])([lb]) x ([bh])\b(?: x (h)\b)?")             # b x h, l x b x h
+CHAIN = re.compile(r"(?<=[)\]]) x (?=d\((?:[^()]|\([^()]*\))*\)/d)")                       # (…) x d(x^2)/dx
+INT_T = re.compile(r"\bint\b(?:(?!\bint\b|=).)*? d[tuvyz]\b"); _X = re.compile(r"(?<=[\d)\]}]) x (?!d[tuvyz]\b)(?=[\w(])")
+
+
+def times(l):
+    """the letter x where it is the board's times sign: b x h, (…) x d(…)/dx, an x alone between two values in an integral in t, and a line whose every x stands alone between two values"""
+    l = CHAIN.sub(' × ', AREA.sub(lambda m: ' × '.join(g for g in m.groups() if g), l))
+    l = INT_T.sub(lambda m: _X.sub(' × ', m[0]) if not re.search(r'(?<![A-Za-z])x(?![A-Za-z])', _X.sub(' ', m[0])) else m[0], l)
+    return TIMES.sub(' × ', l) if TIMES.search(l) and not re.search(r'(?<![A-Za-z])d?x(?![A-Za-z])', CROSS.sub(' ', TIMES.sub(' ', l))) else l
 
 
 def norm(s, sub):
-    if sub == 'MAT':                                          # a line whose every x stands alone between two values has only times signs
-        s = '\n'.join(TIMES.sub(' × ', l) if TIMES.search(l) and not re.search(r'(?<![A-Za-z])d?x(?![A-Za-z])', CROSS.sub(' ', TIMES.sub(' ', l))) else l for l in s.split('\n'))
+    if sub == 'MAT':
+        s = '\n'.join(times(l) for l in s.split('\n'))
     for u, a, b in NORM:
         if not u or u == sub:
             s = a.sub(b, s)

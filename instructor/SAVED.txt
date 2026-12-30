@@ -1,5 +1,5 @@
-2026-12-30T16:49:25Z
-Second look at Maths begins
+2026-12-30T16:53:05Z
+Times signs set as the letter x: found by code in five more mock KEYs and mended; the search is a tool now (timesigns.py)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
