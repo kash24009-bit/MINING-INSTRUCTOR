@@ -75,6 +75,12 @@ When two conflict, follow the higher one, write the conflict as one line in `ins
 - **No session wakes itself.** When a limit runs out, nothing goes on without her word (her standing rule for the mining runs).
 - **Her classes come before this job** on the account they run on. The first full paper is needed on 13 January, so nothing here is urgent.
 
+## 2f · Her decision of Wed 30 Dec 2026
+**D20 · One main session, ticked lanes, the new years added.** Her word, 2:14 pm: *"whatever lanes are completed, just tick them. Check on the new editions of 2023 and 2022 years in English, chemistry, and maths, and add them. And … carry on your work as you were doing so far. And just stop when I say pause and save everything you've done so far."* So:
+- **D19 stays:** one session, one job at a time, at most one helper. The one session is "⭐ MAIN · One desk"; every other lane is finished, merged here and carries a ✅ in its title. A ticked lane is never woken again.
+- **The new years are added** wherever they add something she can use: English 2022 and 2023 (vault B11, 30 December), Chemistry and Maths 2022 (vaults B07, 28 December; in the Packs and Banks since 29 December). The forecast for 2027 stays the program of D17 with its proven control numbers; it reads every year that the vaults hold by its own rule.
+- **It works until she says "pause"**, piece by piece and mindful of her usage: every step is saved and pushed as soon as it is done.
+
 ## 3 · Where INSTRUCTOR.md meets the repositories (settled)
 | INSTRUCTOR.md | What it means here |
 |---|---|
