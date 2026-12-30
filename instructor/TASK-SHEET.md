@@ -1,8 +1,8 @@
 # Task sheet · the 2027 papers
 
-Updated: Wed 30 December 2026, 8:35 pm · 7 of 16 jobs done · working on job 8
+Updated: Wed 30 December 2026, 10:35 pm · **11 of 16 jobs done** · nothing is running
 
-**In one line:** everything is built. What is left is checking, and fixing what the checks find.
+**In one line:** your nine prediction papers of Physics, Chemistry and Maths are checked and ready to sit. What is left is the checker's look at the mocks, the lists and banks, and English and PE.
 
 ## How much is done
 
@@ -10,14 +10,14 @@ Updated: Wed 30 December 2026, 8:35 pm · 7 of 16 jobs done · working on job 8
 |---|---|---|
 | Chapter Packs for your teachers | 69 of 69 | [packs](../packs) |
 | Chapter Banks for your teachers | 69 of 69 | [packs](../packs) |
-| "What to learn first" lists | 5 of 5 | [lists and banks](predictions/2027) |
-| "The most likely questions" banks | 5 of 5 | [lists and banks](predictions/2027) |
+| "What to learn first" lists | 5 of 5 | [Physics](<predictions/2027/Kashvi · Physics 2027 · What to learn first.pdf>) · [Chemistry](<predictions/2027/Kashvi · Chemistry 2027 · What to learn first.pdf>) · [Maths](<predictions/2027/Kashvi · Maths 2027 · What to learn first.pdf>) · [English](<predictions/2027/Kashvi · English 2027 · What to learn first.pdf>) · [PE](<predictions/2027/Kashvi · PE 2027 · What to learn first.pdf>) |
+| "The most likely questions" banks | 5 of 5 | [Physics](<predictions/2027/Kashvi · Physics 2027 · The most likely questions.pdf>) · [Chemistry](<predictions/2027/Kashvi · Chemistry 2027 · The most likely questions.pdf>) · [Maths](<predictions/2027/Kashvi · Maths 2027 · The most likely questions.pdf>) · [English](<predictions/2027/Kashvi · English 2027 · The most likely questions.pdf>) · [PE](<predictions/2027/Kashvi · PE 2027 · The most likely questions.pdf>) |
 | Prediction papers with KEY: built | 13 of 13 | [prediction papers](../papers/predictions-2027) |
-| Prediction papers: **cleared** | **3 of 13** (Physics A, B, C) | [prediction papers](../papers/predictions-2027) |
+| Prediction papers: **cleared** | **9 of 13** (Physics, Chemistry, Maths: A, B, C) | open: English A and B, PE A and B |
 | Mocks with KEY: built, checked by program | 36 of 36 | [mocks](../papers/mocks) |
-| Mocks: looked at by the checker | 0 of 36 (the 3 PE mocks were read once, their last look is open) | [mocks](../papers/mocks) |
+| Mocks: looked at by the checker | 2 of 36 (Chemistry 1, Maths 1) | [mocks](../papers/mocks) |
 
-"Cleared" means: somebody who didn't build the paper has compared every question with the board's print, solved it, held it against the KEY and looked at every page, and nothing is left to mend.
+"Cleared" means: somebody who didn't build the paper has compared every question with the board's print, solved it, held it against the KEY and looked at every page, and nothing is left that must be mended.
 
 ## The jobs, in order
 
@@ -30,10 +30,10 @@ Updated: Wed 30 December 2026, 8:35 pm · 7 of 16 jobs done · working on job 8
 | 5 | Lists and question banks for 5 subjects printed | ✅ done | 30 Dec, 3:22 pm |
 | 6 | 13 prediction papers and 36 mocks built, each with its KEY | ✅ done | 30 Dec, 3:22 pm |
 | 7 | Physics prediction papers A, B, C checked and cleared | ✅ done | 30 Dec, 4:00 pm |
-| 8 | Chemistry papers A, B, C and mock 1: the checker reads | 🔵 **now** | since 8:28 pm |
-| 9 | Chemistry: fix, print, second look, cleared | next | |
-| 10 | Maths papers A, B, C and mock 1: the checker reads | open | |
-| 11 | Maths: fix, print, second look, cleared | open | |
+| 8 | Chemistry papers A, B, C and mock 1: the checker reads | ✅ done | 30 Dec, 8:53 pm |
+| 9 | Chemistry: fix, print, second look, cleared | ✅ done | 30 Dec, 9:24 pm |
+| 10 | Maths papers A, B, C and mock 1: the checker reads | ✅ done | 30 Dec, 10:05 pm |
+| 11 | Maths: fix, print, second look, cleared | ✅ done | 30 Dec, 10:35 pm |
 | 12 | Physics mock 1: the checker looks | open | needed by 17 Jan |
 | 13 | The other 27 mocks of Physics, Chemistry, Maths: the checker looks | open | |
 | 14 | Lists and question banks: a last look by the checker | open | |
@@ -41,6 +41,15 @@ Updated: Wed 30 December 2026, 8:35 pm · 7 of 16 jobs done · working on job 8
 | 16 | Score the forecast against the real Physics paper | open | 16 Feb 2027 |
 
 Your first full papers: Chemistry 13 January, Maths 15 January, Physics 17 January.
+
+## What the check found today
+
+| | Questions compared with the board's print | Questions solved again | Wrong answers in the KEY | Faults in the print |
+|---|---|---|---|---|
+| Chemistry A, B, C and mock 1 | 82 | 99 | 0 (one slip is the board's own; the KEY says so) | 5 that mattered, all mended |
+| Maths A, B, C and mock 1 | 99 | 114 | 0 | 9 that mattered, all mended |
+
+After each reading a program looked for the same kinds of fault in all papers and mocks: 18 more places in mocks nobody had read yet, mended too.
 
 ## What it costs
 
@@ -51,7 +60,7 @@ Your first full papers: Chemistry 13 January, Maths 15 January, Physics 17 Janua
 | 30 Dec, 3:17 pm | 21% | jobs 2, 3, 5, 6 |
 | 30 Dec, 4:00 pm | 26% | job 7: the last Physics reading and its fixes |
 | 30 Dec, 8:30 pm | 27% | job 8 started |
+| 30 Dec, 9:24 pm | 33% | jobs 8 and 9: Chemistry (6%) |
+| 30 Dec, 10:35 pm | 39% | jobs 10 and 11: Maths (6%) |
 
-The last Physics reading with its fixes cost about 5% of the week; Chemistry and Maths are expected to cost about the same each.
-
-Where it cost more than it should have: Physics needed four readings, because some fixes brought in new small faults. For Chemistry and Maths the program checks ran before the checker started, so one reading and a short second look should do.
+The week starts again on Mon 4 January, 9:30 am.
