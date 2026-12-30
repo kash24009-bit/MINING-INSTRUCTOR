@@ -601,34 +601,35 @@ def name(sub, r):
     return ''.join(f'({sheet.esc(x)})' for x in p)
 
 
-@functools.lru_cache(None)
-def _ours():
-    """rows whose lines the vault took over from another question's scheme although that scheme treats another case (own-lines.csv): they are worked out, and say so"""
-    p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'own-lines.csv')
-    return {x['uid'] for x in csv.DictReader(open(p, encoding='utf-8'))} if os.path.exists(p) else set()
-
-
-def worked(r, s):
-    return s['provenance'] == 'INFERRED' or r['instance_id'] in _ours() and s['provenance'] != 'PRINTED'
+def worked(v, r, s):
+    """a line the board has not printed for this question: worked out (INFERRED), or taken over from the scheme of another question and fitted to this one"""
+    if not s['provenance'].startswith('TRANSFERRED:'):
+        return s['provenance'] == 'INFERRED'
+    aid = s['provenance'].split(':', 1)[1]; flat = lambda t: re.sub(r'\s+', '', t).lower().rstrip('.')
+    o = next((x for x in v.steps.get(re.sub(r'^SA-|-\d+$', '', aid), []) if x['award_id'] == aid), None)
+    return o is None or flat(o['step_text']) != flat(s['step_text'])
 
 
 def unprinted(v, rows, said=None):
     """what a KEY has to say where the board has published no scheme for a question (MI-02: never without saying so)"""
     from milib import label
-    P = ['INFERRED' if worked(r, s) else s['provenance'] for r in rows for s in v.scheme(r)[0] if s['provenance'] != 'PRINTED']
+    P = [(s['provenance'], worked(v, r, s)) for r in rows for s in v.scheme(r)[0] if s['provenance'] != 'PRINTED']
     if not P or said is not None and said & {'unprinted'}:
         return ''
     if said is not None:
         said.add('unprinted')
     src = []
-    for p in P:
+    for p, _ in P:
         m = re.match(r'TRANSFERRED:SA-(.+)-\d+$', p); u = m and m.group(1)
         if u in v.by:
             l = re.sub(r'\([^)]*\)$', '', label(dict(v.by[u], side='', part=''))).strip()
             src += [l] if l not in src else []
     a = 'The board has published no marking scheme for this question.'
     if src:
-        return f'<p class="small sans">{a} The lines are the board’s own for the same kind of question ({sheet.esc("; ".join(src))})' + ('; those with * are worked out.' if 'INFERRED' in P else '.') + '</p>'
+        src = sheet.esc('; '.join(src))
+        if all(w for _, w in P):
+            return f'<p class="small sans">{a} The lines with * are worked out, after the board’s scheme for the same kind of question ({src}).</p>'
+        return f'<p class="small sans">{a} The lines are the board’s own for the same kind of question ({src})' + ('; those with * are worked out.' if any(w for _, w in P) else '.') + '</p>'
     return f'<p class="small sans">{a} The lines with * are worked out.</p>'
 
 
@@ -766,7 +767,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             t, notes = clean(printed(r, s['step_text'], True), bool(mine)); a = printed(r, s['alt_accepted'], True)
             if L and (t and L[-1]['t'] == t or again(s['step_text'])):
                 L[-1]['m'].append(s['marks']); continue
-            L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=worked(r, s), draw=s['step_kind'] in ('diagram', 'graph')))
+            L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=worked(v, r, s), draw=s['step_kind'] in ('diagram', 'graph')))
         if L and r['instance_id'] in _said():
             L[-1]['n'].append(_said()[r['instance_id']])
         at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
@@ -804,7 +805,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
                 out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}</div>')
         for a in block:
             m = ALT.match(a)
-            t, n = clean(m.group(2) if m else a, bool(mine)); ours = all(worked(r, s) for s in st if printed(r, s['alt_accepted'], True) == a); head = ('Another way' if ours else 'Another way the board accepts') if m else 'Note' if ours else 'Note from the scheme'
+            t, n = clean(m.group(2) if m else a, bool(mine)); ours = all(worked(v, r, s) for s in st if printed(r, s['alt_accepted'], True) == a); head = ('Another way' if ours else 'Another way the board accepts') if m else 'Note' if ours else 'Note from the scheme'
             t = re.sub(r'^Note\s*:\s*', '', t); t = bare(t, r, False)[0] if m else t; flat = lambda z: re.sub(r'[^a-z0-9]', '', z.lower())
             if not m and flat(t) and flat(t) in flat(' '.join(y['t'] for y in L)):
                 continue                                      # the line above says it already

@@ -884,9 +884,13 @@ def _html(text):
     return esc(text), 2
 
 
+TWICE = re.compile(r'(?<![A-Za-z])(%s)(?= ?\(\1\))' % GN)                          # "alpha (alpha)": the board prints the word and then its sign
+ASWORD = re.compile(r'q(%s)q' % GN)
+
+
 def html(text):
     """the vault text of a stem, an option or a scheme line as HTML with <tex> runs"""
-    return _html(text or '')[0]
+    return ASWORD.sub(r'\1', _html(TWICE.sub(r'q\1q', text or ''))[0])
 
 
 def how(text):
