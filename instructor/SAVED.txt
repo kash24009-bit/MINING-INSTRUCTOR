@@ -1,5 +1,5 @@
-2026-12-30T07:34:08Z
-Desk 2: limits and exponents in readable letters, question number and marks level with the first line; Maths, Chemistry, mocks and banks printed again; the Physics papers wait for their reader
+2026-12-30T07:34:55Z
+Desk 2: the third reading of the Physics papers written down (places only): 5 to mend, 34 small, every number and mark right
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
