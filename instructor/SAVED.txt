@@ -1,5 +1,5 @@
-2026-12-30T10:28:16Z
-Physics KEYs: lines taken over from another question's scheme carry * and say which scheme they follow (qrender.worked, L-67); Chemistry: word and sign where the board prints both; bank and mocks 3, 8 printed again
+2026-12-30T10:29:29Z
+Physics prediction papers A, B, C cleared: last look PASS on all three, KEY lines held against the board's scheme pages by code (keypages.py)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

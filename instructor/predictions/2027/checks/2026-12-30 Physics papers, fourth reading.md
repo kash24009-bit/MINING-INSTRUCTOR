@@ -17,3 +17,8 @@ One fresh reader who built none of it: 67 typeset questions against the board's 
 - B paper page 7: about two fifths empty, because the next question isn't torn.
 - Subscripts in italics (A KEY Q17, Q28), "st" and "th" on the line, a short dash: look only.
 - A KEY Q32 first side (a) line 1 and C KEY Q20 (a) second way: judged harmless by the reader.
+
+## The end of it (30 December, 4:00 pm)
+- The same reader looked at every mended place again, at all 99 KEY heads and at the marks tables: **A: PASS, B: PASS, C: PASS**, nothing left to mend.
+- By code (`instructor/tools/keypages.py`): the words of every KEY line against the board's own scheme pages, text layer and OCR. It found what no reader had: lines taken over from another question's scheme and fitted to this one stood without a star (A KEY Q20, Q32; B KEY Q33; A KEY Q25 was known). They carry * now, and the head names the scheme they follow. All ten questions without a published scheme (A 12, 20, 25, 32; B 30, 33; C 7, 14, 28, 29) say so, every line of theirs starred.
+- **Cleared: Physics 2027, prediction papers A, B and C.**
