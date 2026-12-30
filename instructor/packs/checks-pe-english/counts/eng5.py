@@ -2,7 +2,7 @@
 are joined by the miner's own relations and by equal words, not by the builder's text likeness; every number of the Priorities tables is
 counted again, every labelled question of the Banks is held against the vault (words, scheme lines, marks), and every question of the vault
 must stand in its Bank or be like one that is kept for a paper or mock. Prints counts and free questions only.
-usage: python3 instructor/packs/checks-pe-english/counts/eng5.py [how many differences to show] [share of equal words from which two questions count as one]"""
+usage: python3 instructor/packs/checks-pe-english/counts/eng5.py [how many differences to show] [share of equal words from which two questions count as one]; JOIN=builder before it takes the builder's joins, so what still differs has another cause"""
 import sys, re, glob, json, collections, os; sys.path[:0] = ['instructor/tools', 'tools']
 import check_pe_eng as C, mi
 V = C.vault('ENG'); num = C.num; REG = {r['code']: r for r in mi.load_table('ENG', 'j/REGISTRY.csv')}; CL = {c['instance_id']: c['code'] for c in mi.load_table('ENG', 'j/CLASSIFY.csv')}; SHOW = int(sys.argv[1]) if len(sys.argv) > 1 else 12; NEAR = float(sys.argv[2]) if len(sys.argv) > 2 else .6
@@ -51,6 +51,11 @@ for L in by_s.values():
     for i, a in enumerate(L):
         for b in L[:i]:
             if f(a) != f(b) and len(T[a] & T[b]) >= NEAR * max(1, len(T[a] | T[b])): P[f(a)] = f(b)
+plain = lambda k: f'{k[0]}-Q{k[1]:02d}{k[2]}' + (f'-{k[3]}' if k[3] else ''); BYU = {plain(k): k for k in U}
+for a, b in re.findall(r"([^\s']+-Q\d\d[^\s']*)=([^\s']+-Q\d\d[^\s']*)", open('instructor/tools/eng_core.py').read()): P[f(BYU[a])] = f(BYU[b])      # pairs read by eye as one question: the only thing taken over from the builder, as a list
+if os.environ.get('JOIN') == 'builder':                      # only to see whether any difference has another cause than which questions count as one
+    import eng_core as E
+    P = {k: k for k in U}; [P.__setitem__(f(BYU[u.uid]), f(BYU[g[0].uid])) for q in E.MARKS for g in E.groups([u for u in E.US if u.q == q and u.exam != 'SQP']) for u in g]
 G = collections.defaultdict(list); [G[f(k)].append(k) for k in U if U[k][0]['exam'] != 'SQP']
 YRS = ('2022', '2023', '2024', '2025', '2026'); can22 = {c for k in U if k[0].startswith('T2') for c in chaps(k)}; half = lambda x: {.25: '¼', .5: '½', 1.5: '1½', 2.5: '2½'}.get(x, f'{x:g}')
 FORM = {10: 'short answer (2)', 11: 'short answer (2)', 12: 'long answer (5)', 13: 'long answer (5)', 3: 'notice (4)', 4: 'invitation or reply (4)', 5: 'letter (5)', 6: 'article or report (5)'}
@@ -105,4 +110,27 @@ for pf in sorted(glob.glob('packs/English *Chapter Pack.md')):
         if abs(pr - vm) > 1e-6: B['marks of the lines wrong'] += 1; D.append(('line marks', lab(k), pr, vm))
     for g in mine:
         if f(g[0]) not in shown: B['not in the Bank'] += 1; (B.update(['like a kept one']) if any(like_kept(k) for k in g) else lost.append((b[:16], lab(sorted(g)[0]))))
+# every line of a Pack that names its source: its words must stand in that source (question, options, passage, scheme)
+PAT = re.compile(r"(?:Board|Compartment) \d{4}(?: Term 2)? · [\w/]+ · Q\d+(?:\([ABivxa-f]+\))?|Sample paper 2026-27 · Q\d+(?:\([ABivxa-f]+\))?"); FIG = collections.defaultdict(str); [FIG.__setitem__(x['instance_id'], FIG[x['instance_id']] + ' ' + x['description']) for x in mi.load_table('ENG', 'l1/FIGURES.csv')]; VC = {}; Pq = collections.Counter(); badl = []
+LAY = set('whole also paid any mark marks board compartment sample term short long answer question questions bank its scheme line lines more with and in the of or from first asking times time years year watch medium high low kept every free full here extract poem prose texts two part parts one all his her last lesson lost spring deep water rattrap indigo poets pancakes interview going places mother sixty six keeping quiet thing beauty roadside stand aunt jennifer tigers third level tiger king journey end earth enemy face memories childhood notice invitation reply letter article report'.split())
+def vocab(k):
+    t = ' '.join(' '.join([r['stem'], r['options'], r['extra'] or '', FIG[r['instance_id']], V.case.get(r['case_id'], {}).get('context', ''), ' '.join(s['step_text'] + ' ' + s['alt_accepted'] for s in V.steps(r))]) for r in U[k]); return set(C.words(t)), re.sub(r'[^a-z0-9]', '', C.fold(t))
+for pf in sorted(glob.glob('packs/English *Chapter Pack.md')):
+    L = open(pf).read().split('\n')
+    for i, l in enumerate(L):
+        S_ = [x for x in dict.fromkeys(PAT.findall(l))]
+        if not S_ or l.startswith('|'): continue
+        Pq['lines with a source'] += 1; S_ = [y for x in S_ for y in ([x] if x in BYL else [z for z in BYL if re.fullmatch(re.escape(x) + r'\([A-Ba-f]\)', z)] or [x])]; un = [x for x in S_ if x not in BYL]
+        if un: Pq['source unknown'] += 1; badl.append(('source', un[:2])); continue
+        block = [l]
+        if 'Model question' in l:
+            j = i + 1
+            while j < len(L) and L[j].startswith('    '): block.append(L[j]); j += 1
+        body = ' '.join(block); W, B_ = set(), ''
+        for x in S_:
+            if x not in VC: VC[x] = vocab(BYL[x])
+            W |= VC[x][0]; B_ += VC[x][1]; body = body.replace(x, ' ').replace(re.sub(r'\([A-Ba-f]\)$', '', x), ' ')
+        fw = [y for y in C.words(re.sub(r'\*\*[^*]*\*\*|\*\([^)]*\)\*', ' ', body)) if len(y) > 2 and y not in LAY and not re.fullmatch(r'20\d\d', y) and not C.near_word(y, W, B_)]
+        if fw: Pq['with a word its source does not have'] += 1; badl.append((os.path.basename(pf)[8:30], S_[0], fw[:8], l.strip()[:120]))
+print('Pack quotes:', dict(Pq)); [print('  ', x) for x in badl[:SHOW]]
 print('Priorities tables:', tot['rows'], 'rows, numbers equal', ok, 'different', bad); print('Banks:', dict(B), '| neither in the Bank nor like a kept one:', len(lost)); [print('  ', d) for d in (D + lost)[:SHOW]]

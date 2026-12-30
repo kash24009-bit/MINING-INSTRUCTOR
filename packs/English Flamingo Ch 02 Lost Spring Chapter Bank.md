@@ -282,7 +282,7 @@ Explain why the bangle makers of Firozabad are unable to imagine an alternative 
 
 - The bangle makers of Firozabad remain trapped by poverty, caste stigma, and exploitative systems. Social conditioning, lack of education, and fear of breaking inherited occupations prevent them from imagining alternative futures, making suffering seem inevitable rather than changeable. **[2]**
 
-## Question 12 · Long answer, Flamingo (16)
+## Question 12 · Long answer, Flamingo (15)
 
 **Board 2025 · 1/1/1 · Q12(B) · 5 marks** · with Deep Water
 
@@ -313,27 +313,6 @@ In 'Indigo', Gandhi as the sole representative of peasants fought against the in
 - Champaran: was ready to go to jail for their sake
 - Champaran: made them aware of their rights – won the case for them/ taught them courage and self- reliance
 - Content: A leader is courageous, decisive and has a clear vision. Lack of effective leadership the bangle- makers to resolve their misery, while the sharecroppers emerged victorious in asserting themselves through effective leadership. (any three points and at least one from each text) **[3]**
-- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-
-**Board 2025 · 1/2/1 · Q12(A) · 5 marks** · with Deep Water
-
-'Where there is a will, there is a way.' The above saying aptly describes the character of Douglas from 'Deep Water' and Mukesh from 'Lost Spring'. Compare and contrast their characters in terms of their courage, determination, and the pursuit of their goals.
-
-- both Douglas and Mukesh displayed their will and courage to pursue their goals.
-- Douglas: determined to overcome his childhood aversion to water and fear after the California beach incident and misadventure in the Y.M.C.A pool
-- Douglas: strategically planned to hire instructor to revive his swimming skills
-- Douglas: patient in learning step-by-step
-- Douglas: tested himself alone to gain confidence in the pool and other water bodies, etc
-- Douglas: displayed perseverance and willpower
-- Douglas: Douglas had the resources, was not restricted and was educated
-- Mukesh: courageous to think differently
-- Mukesh: dared to change family legacy-become motor mechanic
-- Mukesh: not discouraged by obstacles
-- Mukesh: had the willpower to walk long distance to the garage to pursue his goal
-- Mukesh: realistic in his ambition-did not think of flying a plane
-- Mukesh: Mukesh belonged to a poor and illiterate community
-- Mukesh: Mukesh was hampered by lack of resources andthe legacy he had to carry
-- Content: (any three – at least one from each character) **[3]** *((any other relevant point))*
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/4/1 · Q12(B) · 5 marks** · with A Roadside Stand

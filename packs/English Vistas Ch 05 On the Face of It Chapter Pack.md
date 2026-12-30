@@ -21,12 +21,12 @@
 | Mr Lamb and Derry set side by side | long answer (5) | 9 | 2 questions in 2 of 5 years (2022, 2025) | **MEDIUM** · 5% of the marks here, 5 of 93 papers |
 | Reasons for what people do or feel in an extract | part of an extract (1) | 8 | 8 questions in 3 of 4 years (2023, 2024, 2026) | **MEDIUM** · 4% of the marks here, 18 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 7 | 7 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **MEDIUM** · 4% of the marks here, 18 of 75 papers |
-| Mr Lamb draws Derry out of self-pity | short answer (2) | 6 | 3 questions in 3 of 5 years (2022, 2024, 2026) | **MEDIUM** · 3% of the marks here, 5 of 93 papers |
+| Mr Lamb draws Derry out of self-pity | short answer (2) | 6 | 3 questions in 3 of 5 years (2022, 2024, 2026) | **LOW** · 3% of the marks here, 5 of 93 papers |
 | Derry's shame at his face and withdrawal from people | long answer (5) | 5 | 1 question in 1 of 5 years (2025) | **LOW** · 3% of the marks here, 1 of 93 papers |
 | Facts an extract states | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2023, 2024) | **LOW** · 3% of the marks here, 12 of 75 papers |
 | Appearances that deceive, the play's title | long answer (5) | 4 | 1 question in 1 of 5 years (2022) | **LOW** · 2% of the marks here, 1 of 93 papers |
-| The mother who forbids Derry to go back | short answer (2) | 4 | 2 questions in 2 of 5 years (2023, 2026) | **LOW** · 2% of the marks here, 4 of 93 papers |
 | Mr Lamb and Derry set side by side | short answer (2) | 2 | 1 question in 1 of 5 years (2023) | **LOW** · 1% of the marks here, 1 of 93 papers |
+| The mother who forbids Derry to go back | short answer (2) | 2 | 1 question in 2 of 5 years (2023, 2026) | **LOW** · 1% of the marks here, 4 of 93 papers |
 | Advice drawn from an extract | part of an extract (1) | 1 | 1 question in 1 of 4 years (2026) | **LOW** · 1% of the marks here, 3 of 75 papers |
 | The central idea of an extract | part of an extract (1) | 1 | 1 question in 1 of 4 years (2023) | **LOW** · 1% of the marks here, 3 of 75 papers |
 | The line of an extract that supports an idea | part of an extract (1) | 1 | 1 question in 1 of 4 years (2024) | **LOW** · 1% of the marks here, 3 of 75 papers |
@@ -38,28 +38,28 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2022 (Term 2) | 18 | 18 | – | 11 | 2 |
-| 2023 | 18 | 18 | 5 | 7 | 1 |
+| 2023 | 18 | 18 | 5 | 6 | 1 |
 | 2024 | 18 | 18 | 2 | 4 | 7 |
 | 2025 | 21 | 17 | 2 | 6 | 6 |
 | 2026 | 18 | 18 | 1 | 4 | 3 |
 
 - **New sample paper 2026-27:** Q13(A), Q8(A).
-- **Kept for her papers and mocks:** 6 of the 61 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** face (22), positive (17), garden (16), open (15), burnt (14), welcoming (11), mother (10), nature (10), disability (9), thoughts (8), world (8), afraid (7), attitude (7), gate (7).
+- **Kept for her papers and mocks:** 8 of the 60 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** face (21), positive (17), garden (15), open (15), burnt (13), mother (10), nature (10), welcoming (10), disability (9), world (8), afraid (7), attitude (7), gate (7), handicap (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 10 extracts in 4 of 4 years, each 4 marks; 9 are free.
 2. **What they were** (in short, newest first):
-    - Board 2025 · 1/2/1 · Q8b: Extract from On the Face of it: a dialogue in which Mr. Lamb says the kids who shout 'Lamey Lamb' still come into his garden, and Derry asks about his leg blown off in the war and how he will climb a ladder for the crab apples.
-    - Compartment 2025 · 1/S/1 · Q8a: Extract from On the Face of It: a three-speech dialogue in which Mr Lamb says he is not fond of curtains and likes the light, the darkness and open windows to hear the wind, Derry says he likes to hear rain on the roof, and Mr …
-    - Board 2024 · 1/1/1 · Q8a: Extract from On the Face of It: the play's opening dialogue, Derry stammering that he thought this was an empty place, Mr. Lamb reassuring him that the house is empty while he is out in the garden on a beautiful day, and Derry, …
-    - Board 2024 · 1/2/1 · Q8b: Extract from On the Face of It: a dialogue in which Derry says he had not come to steal anything, Mr. Lamb says the young lads scrump the apples and Derry is not so young, Derry says he is fourteen and has to go, Mr. Lamb tells …
-    - Board 2023 · 1/1/1 · Q8b: Extract from On the Face of It: Derry's speech on what people think when they see his face, that it is a terrible, ugly thing and he a poor boy. He says he is not poor, that anybody would be afraid, and that he is afraid of …
-    - Board 2023 · 1/2/1 · Q8b: Extract from On the Face of It, set as a dialogue with the speakers' names: Derry says that people look at his face and run and that Mr. Lamb could lose his other friends by having him, and Mr. Lamb answers that he has not moved. …
-    - Board 2023 · 1/3/1 · Q8b: Extract from On the Face of It, five speeches of dialogue: Mr. Lamb asks Derry what he sees, and Derry sees only grass and weeds. Mr. Lamb says that he grows weeds on purpose and that weed, flower and people are all life growing …
-    - Board 2023 · 1/4/1 · Q8b: Extract from On the Face of It, four speeches of dialogue with the speakers' names: Derry asks Mr. Lamb what he does all day, and Mr. Lamb says that he sits in the sun and reads, in a house full of books and other things. Derry …
+    - Board 2025 · 1/2/1 · Q8(B): Extract from On the Face of it: a dialogue in which Mr. Lamb says the kids who shout 'Lamey Lamb' still come into his garden, and Derry asks about his leg blown off in the war and how he will climb a ladder for the crab apples.
+    - Compartment 2025 · 1/S/1 · Q8(A): Extract from On the Face of It: a three-speech dialogue in which Mr Lamb says he is not fond of curtains and likes the light, the darkness and open windows to hear the wind, Derry says he likes to hear rain on the roof, and Mr …
+    - Board 2024 · 1/1/1 · Q8(A): Extract from On the Face of It: the play's opening dialogue, Derry stammering that he thought this was an empty place, Mr. Lamb reassuring him that the house is empty while he is out in the garden on a beautiful day, and Derry, …
+    - Board 2024 · 1/2/1 · Q8(B): Extract from On the Face of It: a dialogue in which Derry says he had not come to steal anything, Mr. Lamb says the young lads scrump the apples and Derry is not so young, Derry says he is fourteen and has to go, Mr. Lamb tells …
+    - Board 2023 · 1/1/1 · Q8(B): Extract from On the Face of It: Derry's speech on what people think when they see his face, that it is a terrible, ugly thing and he a poor boy. He says he is not poor, that anybody would be afraid, and that he is afraid of …
+    - Board 2023 · 1/2/1 · Q8(B): Extract from On the Face of It, set as a dialogue with the speakers' names: Derry says that people look at his face and run and that Mr. Lamb could lose his other friends by having him, and Mr. Lamb answers that he has not moved. …
+    - Board 2023 · 1/3/1 · Q8(B): Extract from On the Face of It, five speeches of dialogue: Mr. Lamb asks Derry what he sees, and Derry sees only grass and weeds. Mr. Lamb says that he grows weeds on purpose and that weed, flower and people are all life growing …
+    - Board 2023 · 1/4/1 · Q8(B): Extract from On the Face of It, four speeches of dialogue with the speakers' names: Derry asks Mr. Lamb what he does all day, and Mr. Lamb says that he sits in the sun and reads, in a house full of books and other things. Derry …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **The quality, feeling or attitude of people in an extract** (15): Complete the following suitably : 'Years. I take it steady'. The above line speaks of the speaker's ______. → patience/determination/will-power/courage/self-belief (any one) **[1]** *(Board 2025 · 1/2/1 · Q8(B) i)*
     - **Reasons for what people do or feel in an extract** (8): Complete the sentence appropriately. Derry insisted on going back because ______. → was taken by surprise when he saw Mr. Lamb / panicked after seeing Mr. Lamb / thought it was an empty house **[1]** *((any other relevant point))* *(Board 2024 · 1/1/1 · Q8(A) ii)*
@@ -124,23 +124,20 @@
 ## 4 · Derry's shame at his face and withdrawal from people · short answer (2)
 
 1. **Weight:** asked 8 times in 4 of 5 years (2022, 2023, 2024, 2025), 16 marks, 16 of 93 papers.
-2. **The board's words:** "Why does ... not like being with people", "Why was ... startled", "How did ... affect", "What made", "Why does he make this comment".
+2. **The board's words:** "Why does ... not like being with people", "How did ... affect", "What made", "Why does he make this comment".
 3. **Value points** (content lines of the schemes):
-    - Board 2023 · 1/4/3 · Q11(b): Content: thought the garden was empty (any one)
-    - Board 2022 Term 2 · 1/1/2 · Q5(v): CONTENT: ½: why – Derry enters out of curiosity · CONTENT: ½: reaction – Lamb initially surprised but welcomes him
     - Board 2022 Term 2 · 1/2/1 · Q5(v): CONTENT: became defiant/withdrawn/bitter/resentful (any one)
     - Board 2022 Term 2 · 1/3/1 · Q5(v): CONTENT: his scarred face (half burnt face) which he considers ugly (any one)
+    - Board 2022 Term 2 · 1/3/2 · Q5(v): CONTENT: his scarred face (half burnt face) which he considers ugly (any one)
 4. **Every other free asking** (newest first):
-    - Board 2023 · 1/4/3 · Q11(b): Why was Derry startled as soon as he entered the garden ? (On The Face Of It)
-    - Board 2022 Term 2 · 1/1/2 · Q5(v): Why does Derry steal into Mr. Lamb's garden ? What is Mr. Lamb's reaction ?
     - Board 2022 Term 2 · 1/2/1 · Q5(v): How did Derry's handicap affect his life ?
     - Board 2022 Term 2 · 1/3/1 · Q5(v): What made Derry extremely self-conscious ?
-    - … and 1 more in the Bank.
+    - Board 2022 Term 2 · 1/3/2 · Q5(v): Derry says "I'm not afraid ... people are afraid of me." Why does he make this comment about himself ?
 5. **Model question** · Board 2024 · 1/3/1 · Q11(iii) [2]: Why does Derry not like being with people ? (On The Face Of It)
     - Content: Derry felt that people found his acid burned face repulsive (any one) **[1]** *(Any 1 of the 3 points. Also paid: he refused people as he himself felt rejected and unloved; was over sensitive about his appearance; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
     - COHERENCE OF IDEAS- ½ **[½]**
-6. **Traps:** Why Derry enters and how Mr Lamb reacts carry half the content mark each (2022, paper 112).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 5 years.
 
 ## 5 · Mr Lamb's positive, unusual way of seeing things · short answer (2)
@@ -239,15 +236,39 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 3 of 5 years.
 
-## 10 · The other kinds, one line each: their full scheme lines stand in the Bank
+## 10 · Mr Lamb's positive, unusual way of seeing things · long answer (5)
 
-- **Mr Lamb's positive, unusual way of seeing things** · long answer (5) · 2 times in 2 of 5 years (2023, 2025) · 2027 watch: MEDIUM. Board 2025 · 1/4/2 · Q13(B): 'Mr. Lamb is portrayed as a wise and experienced man with a positive attitude.' Analyse the character of Mr. Lamb with reference to the above statement. (On The Face Of It) → A man of wisdom, experience, liveliness, optimism/ warm and welcoming · accepts reality/ takes comments of children in his stride · sees the brighter side of all things …
-- **Mr Lamb and Derry set side by side** · long answer (5) · 2 times in 2 of 5 years (2022, 2025) · 2027 watch: MEDIUM. Board 2025 · 1/7/1 · Q13(A): Compare and contrast the characters of Mr Lamb and Derry in the play 'On The Face Of It'. → Comparison: both Mr. Lamb and Derry physically impaired · Comparison: lonely / had no friends · Contrast: Mr. Lamb mature and practical but Derry - teenager boy- …
-- **Mr Lamb draws Derry out of self-pity** · short answer (2) · 3 times in 3 of 5 years (2022, 2024, 2026) · 2027 watch: MEDIUM. Compartment 2024 · 1/S/2 · Q11(ii): Why does Mr. Lamb feel Derek (sic) should not detach himself from people ? (On The Face Of It) → Content: Mr. Lamb wants Derek to look at the world positively (any one)
+1. **Weight:** asked 2 times in 2 of 5 years (2023, 2025), 10 marks, 4 of 93 papers.
+2. **The board's words:** "Analyse the character of".
+3. **Value points** (content lines of the schemes):
+    - Board 2023 · 1/5/1 · Q13(A): disabled, has positive attitude towards life · is empathetic · always keeps gate open / no curtains / welcomes people
+4. **Every other free asking** (newest first):
+    - Board 2023 · 1/5/1 · Q13(A): Answer any ONE in about 120-150 words : Mr. Lamb stands as a symbol of optimism and hope. Support your answer with examples from the text.
+5. **Model question** · Board 2025 · 1/4/2 · Q13(B) [5]: 'Mr. Lamb is portrayed as a wise and experienced man with a positive attitude.' Analyse the character of Mr. Lamb with reference to the above statement. (On The Face Of It)
+    - its scheme lines stand in the Bank.
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
+
+## 11 · Mr Lamb and Derry set side by side · long answer (5)
+
+1. **Weight:** asked 2 times in 2 of 5 years (2022, 2025), 9 marks, 5 of 93 papers.
+2. **The board's words:** "Compare and contrast the characters of".
+3. **Value points** (content lines of the schemes):
+    - Board 2022 Term 2 · 1/2/1 · Q6(iii): both Derry and Mr. Lamb are lonely and alienated · Derry: has secluded himself- hates how people react to his burnt face · Derry: dislikes pretention of sympathy, becomes cynical · Derry: Derry's mother contributes to his isolation- refuses to let him return to Mr. Lamb's house - these isolation measures are meant to protect …
+4. **Every other free asking** (newest first):
+    - Board 2022 Term 2 · 1/2/1 · Q6(iii): Examine the characters of Derry and Mr. Lamb in the context of the themes of alienation and loneliness in the story 'On The Face Of It'.
+5. **Model question** · Board 2025 · 1/7/1 · Q13(A) [5]: Compare and contrast the characters of Mr Lamb and Derry in the play 'On The Face Of It'.
+    - its scheme lines stand in the Bank.
+6. **Traps:** The three points must include at least one of comparison and one of contrast (2025, paper 171); three points on each of the two characters are needed, 1.5 marks for each (2022, paper 121).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
+
+## 12 · The other kinds, one line each: their full scheme lines stand in the Bank
+
+- **Mr Lamb draws Derry out of self-pity** · short answer (2) · 3 times in 3 of 5 years (2022, 2024, 2026) · 2027 watch: LOW. Compartment 2024 · 1/S/2 · Q11(ii): Why does Mr. Lamb feel Derek (sic) should not detach himself from people ? (On The Face Of It) → Content: Mr. Lamb wants Derek to look at the world positively (any one)
 - **Derry's shame at his face and withdrawal from people** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: LOW. Board 2025 · 1/2/2 · Q13(A): Derry in 'On the Face of it' is a victim of self-pity. Analyse Derry's behaviour in the light of the above statement. → Derry: defiant and withdrawn · Derry: was over conscious of his scar/over-sensitive · Derry: he was afraid of looking at himself in the mirror (any three)
 - **Appearances that deceive, the play's title** · long answer (5) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/5/2 · Q6(iii): Justify the title of the lesson 'On The Face Of It'. → Theme –appearances are deceptive · we should see everything in totality (a whole face) and not to be judged merely by appearances · Derry's mother has been warned about …
-- **The mother who forbids Derry to go back** · short answer (2) · 2 times in 2 of 5 years (2023, 2026) · 2027 watch: LOW. Compartment 2026 · 1/7/1 · Q11(iii): Why does Derry’s mother forbid him from going back to Mr. Lamb ? (On The Face Of It) → Content: had heard many things about him/ wanted to protect Derry
 - **Mr Lamb and Derry set side by side** · short answer (2) · 1 time in 1 of 5 years (2023) · 2027 watch: LOW. Board 2023 · 1/5/3 · Q11(c): How does Mr. Lamb try and convince Derry that there is no essential difference between them ? → Content: both were disabled – burned face, tin leg (any one)
+- **The mother who forbids Derry to go back** · short answer (2) · 1 time in 2 of 5 years (2023, 2026) · 2027 watch: LOW. Compartment 2026 · 1/7/1 · Q11(iii): Why does Derry’s mother forbid him from going back to Mr. Lamb ? (On The Face Of It) → Content: had heard many things about him/ wanted to protect Derry
 
 ## Lines of the text the board has quoted in its questions
 

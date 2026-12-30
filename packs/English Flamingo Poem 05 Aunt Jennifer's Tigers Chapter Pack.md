@@ -8,19 +8,19 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| The inner lives of two women across two poems | long answer (5) | 35 | 7 questions in 3 of 5 years (2024, 2025, 2026) | **HIGH** · 21% of the marks here, 15 of 93 papers |
-| The tigers and the other symbols of the poem | short answer (2) | 24 | 12 questions in 5 of 5 years (2022, 2023, 2024, 2025, 2026) | **HIGH** · 15% of the marks here, 20 of 93 papers |
-| Oppression in marriage and how a woman answers it | short answer (2) | 16 | 8 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **HIGH** · 10% of the marks here, 11 of 93 papers |
+| The inner lives of two women across two poems | long answer (5) | 35 | 7 questions in 3 of 5 years (2024, 2025, 2026) | **HIGH** · 22% of the marks here, 15 of 93 papers |
+| The tigers and the other symbols of the poem | short answer (2) | 20 | 10 questions in 5 of 5 years (2022, 2023, 2024, 2025, 2026) | **HIGH** · 13% of the marks here, 20 of 93 papers |
+| Oppression in marriage and how a woman answers it | short answer (2) | 14 | 7 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **HIGH** · 9% of the marks here, 11 of 93 papers |
 | What an image or other named device shows in an extract | part of an extract (1) | 13 | 13 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 8% of the marks here, 21 of 75 papers |
 | Art that outlives and comforts the one who suffers | long answer (5) | 10 | 2 questions in 2 of 5 years (2023, 2025) | **HIGH** · 6% of the marks here, 6 of 93 papers |
-| Oppression in marriage and how a woman answers it | long answer (5) | 10 | 2 questions in 2 of 5 years (2024, 2026) | **MEDIUM** · 6% of the marks here, 4 of 93 papers |
+| Oppression in marriage and how a woman answers it | long answer (5) | 10 | 2 questions in 2 of 5 years (2024, 2026) | **HIGH** · 6% of the marks here, 4 of 93 papers |
 | Women held down and the call to stand up for their rights | long answer (5) | 10 | 2 questions in 1 of 5 years (2024) | **MEDIUM** · 6% of the marks here, 4 of 93 papers |
 | Art that outlives and comforts the one who suffers | short answer (2) | 6 | 3 questions in 2 of 5 years (2022, 2024) | **MEDIUM** · 4% of the marks here, 9 of 93 papers |
 | Fear overcome and the freedom it brings | long answer (5) | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 93 papers |
-| Facts an extract states | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2023, 2024) | **MEDIUM** · 2% of the marks here, 12 of 75 papers |
-| The tigers and the other symbols of the poem | long answer (5) | 4 | 1 question in 1 of 5 years (2022) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
-| What a line or scene shows about life in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2024, 2025, 2026) | **MEDIUM** · 2% of the marks here, 9 of 75 papers |
-| What quoted words mean in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2024, 2026) | **LOW** · 2% of the marks here, 9 of 75 papers |
+| Facts an extract states | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2023, 2024) | **MEDIUM** · 3% of the marks here, 12 of 75 papers |
+| The tigers and the other symbols of the poem | long answer (5) | 4 | 1 question in 1 of 5 years (2022) | **MEDIUM** · 3% of the marks here, 3 of 93 papers |
+| What a line or scene shows about life in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2024, 2025, 2026) | **MEDIUM** · 3% of the marks here, 9 of 75 papers |
+| What quoted words mean in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2024, 2026) | **LOW** · 3% of the marks here, 9 of 75 papers |
 | The name of a poetic device in an extract | part of an extract (1) | 3 | 3 questions in 2 of 4 years (2023, 2024) | **LOW** · 2% of the marks here, 9 of 75 papers |
 | The rhyme and form of the lines in an extract | part of an extract (1) | 3 | 3 questions in 1 of 4 years (2024) | **LOW** · 2% of the marks here, 9 of 75 papers |
 | Assertion and reason on an extract | part of an extract (1) | 2 | 2 questions in 2 of 4 years (2025, 2026) | **LOW** · 1% of the marks here, 6 of 75 papers |
@@ -37,47 +37,45 @@
 
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
-| 2022 (Term 2) | 18 | 18 | – | 11 | 1 |
+| 2022 (Term 2) | 18 | 18 | – | 8 | 1 |
 | 2023 | 18 | 15 | 1 | 3 | 1 |
 | 2024 | 18 | 18 | 3 | 5 | 6 |
 | 2025 | 21 | 15 | 1 | 1 | 4 |
 | 2026 | 18 | 18 | 2 | 3 | 3 |
 
 - **New sample paper 2026-27:** Q10(vi).
-- **Kept for her papers and mocks:** 6 of the 45 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** tigers (17), freedom (15), married (11), oppression (10), constraints (9), fear (9), male (9), marriage (9), chivalric (8), confidence (8), death (8), dominated (8), fearless (8), husband (8).
+- **Kept for her papers and mocks:** 8 of the 42 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** tigers (16), freedom (13), fear (9), married (9), marriage (9), oppression (9), constraints (8), fearless (8), band (7), chivalric (7), confidence (7), death (7), husband (7), male (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 7 extracts in 4 of 4 years, each 6 marks; 4 are free.
+1. **Weight:** 7 extracts in 4 of 4 years, each 6 marks; 3 are free.
 2. **What they were** (in short, newest first):
-    - Board 2025 · 1/4/1 · Q7a: Extract from Aunt Jennifer's Tigers: the poem's last eight lines, Aunt Jennifer's fingers fluttering through her wool under the massive weight of Uncle's wedding band, her terrified hands still ringed with ordeals after death, …
-    - Board 2024 · 1/2/1 · Q7a: Extract from Aunt Jennifer's Tigers: the poem's second stanza, Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, and the massive weight of Uncle's wedding band sits heavily upon her hand.
-    - Board 2024 · 1/4/1 · Q7b: Extract from Aunt Jennifer's Tigers: eight lines in which Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, the massive weight of Uncle's wedding band sits heavily upon her hand, when …
-    - Board 2023 · 1/5/1 · Q7b: Extract from Aunt Jennifer's Tigers: the poem's first two stanzas, the bright, unafraid tigers that she embroiders on a screen. Her own fingers flutter at the wool and find the needle hard to pull under the weight of her …
+    - Board 2024 · 1/2/1 · Q7(A): Extract from Aunt Jennifer's Tigers: the poem's second stanza, Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, and the massive weight of Uncle's wedding band sits heavily upon her hand.
+    - Board 2024 · 1/4/1 · Q7(B): Extract from Aunt Jennifer's Tigers: eight lines in which Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, the massive weight of Uncle's wedding band sits heavily upon her hand, when …
+    - Board 2023 · 1/5/1 · Q7(B): Extract from Aunt Jennifer's Tigers: the poem's first two stanzas, the bright, unafraid tigers that she embroiders on a screen. Her own fingers flutter at the wool and find the needle hard to pull under the weight of her …
 3. **What the parts ask, with one real part each and the line that was paid:**
-    - **What an image or other named device shows in an extract** (13): Complete the following suitably : The massive weight of 'wedding band' symbolises ______. → -constraints of married life/ domestic burden/ family responsibilities/ male dominance (any one) **[1]** *(Board 2025 · 1/4/1 · Q7(A) i)*
+    - **What an image or other named device shows in an extract** (13): Complete the following sentence appropriately : The fingers fluttering through her wool symbolize ______. → her nervousness / anxiety / trauma due to patriarchy / dominance of her husband **[1]** *(Board 2024 · 1/2/1 · Q7(A) iii)*
     - **Facts an extract states** (4): State whether the following statement is True or False, with reference to the extract. Aunt Jennifer is nervous and traumatized because of the constraints of her marriage. → True **[1]** *(Board 2024 · 1/2/1 · Q7(A) ii)*
-    - **What a line or scene shows about life in an extract** (4): Complete the following suitably : 'The tigers in the panel will go on prancing ............' The above line refers to the ______ of art. → immortality/ permanence/ everlasting nature (any one) **[1]** *(Board 2025 · 1/4/1 · Q7(A) iv)*
+    - **What a line or scene shows about life in an extract** (4): The heavy wedding ring is a source of : A) joy. · B) freedom. · C) dignity. · D) burden. → (D) burden. **[1]** *(Board 2024 · 1/2/1 · Q7(A) vi)*
     - **What quoted words mean in an extract** (4): 'Sits heavily upon Aunt Jennifer's hand.' Through the above expression the poet indicates : A) Aunt Jennifer is happily married. · B) Aunt Jennifer loves the tigers in the panel. · C) Aunt Jennifer's unhappy married life. · D) Aunt Jennifer's rich and luxurious life. → (C) Aunt Jennifer's unhappy married life **[1]** *(Board 2024 · 1/4/1 · Q7(B) i)*
     - **The name of a poetic device in an extract** (3): Select the option that has the same literary device as used in 'Still ringed with ordeals'. A) Leopards cannot hide in the jungle as they are spotted. · B) Sun smiled happily on us. · C) Her lovely voice was music to his ears. · D) Life is like a box of chocolates. → (A) Leopards cannot hide in the jungle as they are spotted. **[1]** *(Board 2024 · 1/4/1 · Q7(B) ii)*
     - **The rhyme and form of the lines in an extract** (3): Based on the rhyme scheme in lines 3 and 4, which word would rhyme with 'band' and 'hand' ? A) stand · B) wind · C) bent · D) tent → (A) stand **[1]** *(Board 2024 · 1/2/1 · Q7(A) v)*
-    - **Assertion and reason on an extract** (2): Read the assertion and the reason below, with reference to the given extract. Assertion : Aunt Jennifer lives a life full of agony and pain. Reason : She is a victim of the male dominant society. → (A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. **[1]** *(Board 2025 · 1/4/1 · Q7(A) iii)*
-    - **The quality, feeling or attitude of people in an extract** (2): By the phrase 'fingers fluttering', the poet portrays Aunt Jennifer in a constant state of ______. (nervousness/happiness) A) nervousness · B) happiness → nervousness **[1]** *(Board 2025 · 1/4/1 · Q7(A) ii)*
-4. **Model:** every part of Board 2025 · 1/4/1 · Q7(A) with its scheme line (*Extract from Aunt Jennifer's Tigers: the poem's last eight lines, Aunt Jennifer's fingers fluttering through her wool under the massive weight of Uncle's wedding band, her terrified hands still ringed with ordeals after death, and the tigers in her panel …*)
-    - (i) Complete the following suitably : The massive weight of 'wedding band' symbolises ______.
-        - -constraints of married life/ domestic burden/ family responsibilities/ male dominance (any one) **[1]**
-    - (ii) By the phrase 'fingers fluttering', the poet portrays Aunt Jennifer in a constant state of ______. (nervousness/happiness) A) nervousness · B) happiness
-        - nervousness **[1]**
-    - (iii) Read the assertion and the reason below, with reference to the given extract. Assertion : Aunt Jennifer lives a life full of agony and pain. Reason : She is a victim of the male dominant society.
-        - (A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. **[1]**
-    - (iv) Complete the following suitably : 'The tigers in the panel will go on prancing ............' The above line refers to the ______ of art.
-        - immortality/ permanence/ everlasting nature (any one) **[1]**
-    - (v) The expressions 'terrified hands' and 'ordeals' used in the above extract highlight the ______ of women in marriage.
-        - pain/ agony/misery/oppression/suppression/ difficulties (any one) **[1]**
-    - (vi) Choose the correct option : 'Tigers in the panel' symbolise A) Aunt Jennifer's interest in wildlife. · B) Tigers in the green forest. · C) Aunt Jennifer's deep desire for freedom. · D) Tigers that are yellow in colour.
-        - (C) Aunt Jennifer's deep desire for freedom. **[1]**
+    - **The quality, feeling or attitude of people in an extract** (2): What quality of uncle can be inferred through these lines ? A) compassionate nature · B) courageous · C) confident · D) dominating → (D) dominating **[1]** *(Board 2023 · 1/5/1 · Q7(B) iv)*
+4. **Model:** every part of Board 2024 · 1/2/1 · Q7(A) with its scheme line (*Extract from Aunt Jennifer's Tigers: the poem's second stanza, Aunt Jennifer's fingers fluttering through her wool find even the ivory needle hard to pull, and the massive weight of Uncle's wedding band sits heavily upon her hand.*)
+    - (i) Which of the following themes is best represented in the given extract ? A) The maturity of adulthood · B) The glory of feminity (sic) · C) Victim of male domination · D) The superficial beauty
+        - (C) Victim of male domination **[1]**
+    - (ii) State whether the following statement is True or False, with reference to the extract. Aunt Jennifer is nervous and traumatized because of the constraints of her marriage.
+        - True **[1]**
+    - (iii) Complete the following sentence appropriately : The fingers fluttering through her wool symbolize ______.
+        - her nervousness / anxiety / trauma due to patriarchy / dominance of her husband **[1]**
+    - (iv) The use of the words "massive weight" creates a powerful image of ______.
+        - suppression / constraints of married life / male domination **[1]**
+    - (v) Based on the rhyme scheme in lines 3 and 4, which word would rhyme with 'band' and 'hand' ? A) stand · B) wind · C) bent · D) tent
+        - (A) stand **[1]**
+    - (vi) The heavy wedding ring is a source of : A) joy. · B) freedom. · C) dignity. · D) burden.
+        - (D) burden. **[1]**
 
 ## 2 · The inner lives of two women across two poems · long answer (5)
 
@@ -109,7 +107,7 @@
 
 ## 3 · The tigers and the other symbols of the poem · short answer (2)
 
-1. **Weight:** asked 12 times in 5 of 5 years (2022, 2023, 2024, 2025, 2026), 24 marks, 20 of 93 papers.
+1. **Weight:** asked 10 times in 5 of 5 years (2022, 2023, 2024, 2025, 2026), 20 marks, 20 of 93 papers.
 2. **The board's words:** "Describe", "What do ... symbolise", "Discuss any two symbols from", "How do ... add to our understanding of", "Why do ... not fear", "Why did ... create ... so different from".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/1/3 · Q10(v): Content: tigers symbolize fearlessness/ confidence/freedom/aunt's aspirations
@@ -124,9 +122,7 @@
     - Board 2023 · 1/3/1 · Q10(d): Why did Aunt Jennifer create tigers so different from her own character ?
     - Board 2022 Term 2 · 1/2/1 · Q5(iii): Why does Adrienne Rich describe the tigers as 'chivalric' in the poem 'Aunt Jennifer's Tigers' ?
     - Board 2022 Term 2 · 1/3/1 · Q5(iii): Explain the significance of the 'denizens pacing in sleek certainty' in the poem 'Aunt Jennifer's Tigers'.
-    - Board 2022 Term 2 · 1/3/3 · Q5(iii): Why do you think Aunt Jennifer created animals that are so different from her own character ?
     - Board 2022 Term 2 · 1/4/3 · Q5(iii): Describe the contrast between the tigers and Aunt Jennifer.
-    - Compartment 2022 Term 2 · 1/6/1 · Q5(iv): Describe the appearance of Aunt Jennifer's 'Tigers'.
     - Compartment 2022 Term 2 · 1/6/2 · Q5(iii): What qualities of the tigers are contrasted to Aunt Jennifer's nervousness and timidity ?
 5. **Model question** · Board 2026 · 1/1/2 · Q10(v) [2]: Describe the tigers embroidered by aunt Jennifer on the panel. (Aunt Jennifer's Tigers)
     - Content: bright, topaz coloured and denizens of the world of green /fearless, proud and unafraid/ chivalric, prancing, bold and magnificent **[1]** *((any other relevant point))*
@@ -136,7 +132,7 @@
 
 ## 4 · Oppression in marriage and how a woman answers it · short answer (2)
 
-1. **Weight:** asked 8 times in 4 of 5 years (2022, 2023, 2024, 2026), 16 marks, 11 of 93 papers.
+1. **Weight:** asked 7 times in 4 of 5 years (2022, 2023, 2024, 2026), 14 marks, 11 of 93 papers.
 2. **The board's words:** "What are the ordeals ... is surrounded by", "What is suggested by the image", "Why were", "What does ... symbolize in", "What was ... terrified of", "Elaborate".
 3. **Value points** (content lines of the schemes):
     - Compartment 2024 · 1/S/3 · Q10(iv): Content: constraints of married life a woman experiences (any one)
@@ -149,7 +145,6 @@
     - Board 2022 Term 2 · 1/1/1 · Q5(iii): What does Aunt Jennifer symbolize in the poem 'Aunt Jennifer's Tigers' ?
     - Board 2022 Term 2 · 1/1/2 · Q5(iii): What was Aunt Jennifer terrified of ?
     - Board 2022 Term 2 · 1/1/3 · Q5(iii): Aunt Jennifer deserves our sympathy ? (sic) Elaborate.
-    - Compartment 2022 Term 2 · 1/6/3 · Q5(iii): What difficulties did Aunt Jennifer face in her life ?
 5. **Model question** · Compartment 2024 · 1/S/1 · Q10(iv) [2]: What are the ordeals Aunt Jennifer is surrounded by ? (Aunt Jennifer’s Tigers)
     - Content: constraints of married life (any one) **[1]** *(Any 1 of the 4 points. Also paid: suffocated, terrified, oppressed; in fear of her husband; anxious and uncertain; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
@@ -188,7 +183,7 @@
     - Content **[3]**
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The scheme asks for three points of contrast between the two characters, so each point sets the two texts against each other (2026, paper 151); Aunt Jennifer's Tigers is not named by its title, only by Aunt Jennifer (2024, paper 122); the answer is asked as a letter to Pablo Neruda in her voice (2024, paper 122).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
+7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
 
 ## 7 · Women held down and the call to stand up for their rights · long answer (5)
 
@@ -212,15 +207,12 @@
 ## 8 · Art that outlives and comforts the one who suffers · short answer (2)
 
 1. **Weight:** asked 3 times in 2 of 5 years (2022, 2024), 6 marks, 9 of 93 papers.
-2. **The board's words:** "Explain how", "Explain the irony at the end of".
-3. **Value points** (content lines of the schemes):
-    - Board 2022 Term 2 · 1/5/1 · Q5(iii): Content: Aunt Jennifer was suppressed by her husband whereas the Tigers are chivalric (any one)
-4. **Every other free asking** (newest first):
-    - Board 2022 Term 2 · 1/5/1 · Q5(iii): Explain the irony at the end of the poem, 'Aunt Jennifer's Tigers'.
-5. **Model question** · Board 2024 · 1/3/1 · Q10(v) [2]: Explain how 'The tigers in the panel .... Will go on prancing, proud and unafraid." (Aunt Jennifer's Tigers)
-    - Content: this is a reflection of the male dominated society (any one) **[1]** *(Any 1 of the 4 points. Also paid: Tigers as a symbol of fearlessness; Aunt Jennifer will survive after her death through her artwork; social environment will remain unchanged / unaffected / arrogant / ferocious; (any other relevant point))*
-    - SPELLING AND GRAMMAR- ½ **[½]**
-    - COHERENCE OF IDEAS- ½ **[½]**
+2. **The board's words:** "Explain the irony at the end of".
+3. **Value points:** see the model question.
+4. **Every other free asking:** none, the model question is the only one.
+5. **Model question** · Board 2022 Term 2 · 1/5/1 · Q5(iii) [2]: Explain the irony at the end of the poem, 'Aunt Jennifer's Tigers'.
+    - Content: Aunt Jennifer was suppressed by her husband whereas the Tigers are chivalric (any one) **[1]** *(Any 1 of the 5 points. Also paid: even after her death, she carries the scars of her sufferings; the tigers she created will remain proud and unafraid; an antithesis to their creator; creator dies and the tigers (her creation) are immortalized on the screen)*
+    - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
 
@@ -255,10 +247,7 @@
 
 ## Lines of the text the board has quoted in its questions
 
-- “The tigers in the panel will go on prancing ............” *(Board 2025 · 1/4/1 · Q7(A))*
-- “Tigers in the panel” *(Board 2025 · 1/4/1 · Q7(A))*
 - “s understanding of the characters” *(Board 2025 · 1/7/1 · Q12(B))*
-- “The tigers in the panel .... Will go on prancing, proud and unafraid.” *(Board 2024 · 1/3/1 · Q10(v))*
 - “Sits heavily upon Aunt Jennifer's hand.” *(Board 2024 · 1/4/1 · Q7(B))*
 - “Still ringed with ordeals” *(Board 2024 · 1/4/1 · Q7(B))*
 - “Find even the ivory needle hard to pull.” *(Board 2024 · 1/4/1 · Q7(B))*

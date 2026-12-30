@@ -72,7 +72,7 @@
 - (vi) Based on the above extract choose the statement that is true for the ironmaster. A) He is a good judge of character. · B) He prefers spending Christmas with this (sic) family. · C) He is soft spoken and compassionate. · D) He is firm and decisive.
     - (C) He is soft spoken and compassionate. **[1]**
 
-## Question 10 · Short answers, Flamingo (27)
+## Question 10 · Short answers, Flamingo (26)
 
 **Board 2026 · 1/1/2 · Q10(vi) · 2 marks**
 
@@ -175,13 +175,6 @@ Who was Edla Williamson (sic) ? Why did she visit the forge at night ?
 Explain the metaphor of the rattrap.
 
 - Content: world is like a rattrap (any one) **[1]** *(Any 1 of the 3 points. Also paid: material things act as baits; human beings feel tempted and get trapped; (any other relevant point))*
-- EXPRESSION **[1]**
-
-**Board 2023 · 1/3/1 · Q10(b) · 2 marks**
-
-What made the ironmaster invite the peddler to his house ?
-
-- Content: mistaken identity – mistook him to be his old regimental comrade, Niels Olof (any one) **[1]** *(Any 1 of the 3 points. Also paid: fallen upon difficult times; Christmas time; (any other relevant point))*
 - EXPRESSION **[1]**
 
 **Board 2023 · 1/4/1 · Q10(b) · 2 marks**

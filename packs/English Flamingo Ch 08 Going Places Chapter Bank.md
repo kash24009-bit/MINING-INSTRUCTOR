@@ -55,7 +55,7 @@
 - (vi) Which central conflict is most likely highlighted through the interaction among Sophie, Geoff, and their father? A) Tension between imagination and realism · B) Emotional distance within working-class families · C) Generational disagreement over attitudes and beliefs · D) Contrast between admiration and sceptical realism
     - A. Tension between imagination and realism [The interaction contrasts Sophie's imaginative claim of meeting Danny Casey with her father's sceptical and dismissive reaction. Geoff's hesitant support further highlights the divide between youthful fantasy and practical realism. The scene foregrounds the conflict between aspiration-driven imagination and grounded, everyday reality.] **[1]**
 
-## Question 10 · Short answers, Flamingo (17)
+## Question 10 · Short answers, Flamingo (16)
 
 **Compartment 2026 · 1/7/1 · Q10(iii) · 2 marks**
 
@@ -167,13 +167,6 @@ Why did Sophie wish to delve more deeply in 'her brother's affections' ?
 
 - Content: fascinated with her brother's world (any one) **[1]** *(Any 1 of the 4 points. Also paid: hadn't seen it and was out of her reach; thought it had exotic and interesting people; curious to know his secrets)*
 - EXPRESSION **[1]**
-
-**Board 2023 · 1/4/1 · Q10(f) · 2 marks**
-
-Why did Sophie long for her brother's affection ? (Going Places)
-
-- Content: intrigued by his silence and her imagination of his life (any one) **[1]** *(Any 1 of the 3 points. Also paid: holds a special place in her life; the only one who believes her; (any other relevant point))*
-- Expression **[1]**
 
 **Compartment 2023 · 1/C/1 · Q10(e) · 2 marks**
 

@@ -11,11 +11,11 @@
 | Mistakes seen and lives changed, Franz and the peddler | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 5 of 75 papers |
 | Schooling and freedom, Franz set beside Saheb | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 7 of 75 papers |
 | Franz late, unprepared and tempted on the way to school | short answer (2) | 12 | 6 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 8% of the marks here, 10 of 75 papers |
-| French banned by the order from Berlin and how people take it | short answer (2) | 12 | 6 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 8% of the marks here, 12 of 75 papers |
 | A loss or a fear, Franz's people set beside Douglas | long answer (5) | 10 | 2 questions in 1 of 4 years (2026) | **HIGH** · 7% of the marks here, 6 of 75 papers |
+| French banned by the order from Berlin and how people take it | short answer (2) | 10 | 5 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 7% of the marks here, 10 of 75 papers |
 | M. Hamel and Gandhi as models of education and service | long answer (5) | 10 | 2 questions in 1 of 4 years (2024) | **HIGH** · 7% of the marks here, 2 of 75 papers |
-| Neglect of French, with the blame and the regret it brings | short answer (2) | 10 | 5 questions in 2 of 4 years (2025, 2026) | **HIGH** · 7% of the marks here, 7 of 75 papers |
-| Respect and farewell for M. Hamel on his last day | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 5% of the marks here, 8 of 75 papers |
+| Neglect of French, with the blame and the regret it brings | short answer (2) | 8 | 4 questions in 2 of 4 years (2025, 2026) | **HIGH** · 6% of the marks here, 7 of 75 papers |
+| Respect and farewell for M. Hamel on his last day | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 6% of the marks here, 8 of 75 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2024, 2025) | **MEDIUM** · 5% of the marks here, 9 of 75 papers |
 | Mother tongue as identity and the key to freedom | short answer (2) | 6 | 3 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 5 of 75 papers |
 | Duty to language and nation in M. Hamel's words | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 2 of 75 papers |
@@ -37,23 +37,23 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2022 | 18 | could not ask it (Term 2) | – | – | – |
-| 2023 | 18 | 15 | 0 | 4 | 1 |
+| 2023 | 18 | 15 | 0 | 3 | 1 |
 | 2024 | 18 | 18 | 3 | 5 | 5 |
-| 2025 | 21 | 21 | 1 | 6 | 6 |
+| 2025 | 21 | 21 | 1 | 5 | 6 |
 | 2026 | 18 | 18 | 0 | 9 | 3 |
 
 - **New sample paper 2026-27:** does not ask it.
-- **Kept for her papers and mocks:** 5 of the 43 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** language (18), learning (13), school (9), importance (8), mother (8), tongue (8), books (7), regret (7), participles (6), children (5), hold (5), conquer (4), education (4), fear (4).
+- **Kept for her papers and mocks:** 5 of the 41 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** language (18), learning (12), school (9), importance (8), mother (8), tongue (8), books (7), regret (7), participles (6), hold (5), children (4), conquer (4), education (4), fear (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 4 extracts in 2 of 4 years, each 6 marks; 3 are free.
 2. **What they were** (in short, newest first):
-    - Board 2025 · 1/2/1 · Q9b: Extract from The Last Lesson: two paragraphs of Franz's regret on hearing it is his last French lesson, his books turned old friends, and the old men of the village sitting at the back to thank M. Hamel for his forty years of …
-    - Board 2024 · 1/4/1 · Q9a: Extract from The Last Lesson: M. Hamel tells little Franz he will not scold him, he must feel bad enough; every day they have said they have plenty of time and will learn it tomorrow, the great trouble with Alsace, which puts off …
-    - Compartment 2024 · 1/S/1 · Q9a: Extract from The Last Lesson, two paragraphs with no opening quotation mark and a closing double quote: called to recite, Franz gets mixed up on the first words of the rule for the participle and stands holding his desk, his …
+    - Board 2025 · 1/2/1 · Q9(B): Extract from The Last Lesson: two paragraphs of Franz's regret on hearing it is his last French lesson, his books turned old friends, and the old men of the village sitting at the back to thank M. Hamel for his forty years of …
+    - Board 2024 · 1/4/1 · Q9(A): Extract from The Last Lesson: M. Hamel tells little Franz he will not scold him, he must feel bad enough; every day they have said they have plenty of time and will learn it tomorrow, the great trouble with Alsace, which puts off …
+    - Compartment 2024 · 1/S/1 · Q9(A): Extract from The Last Lesson, two paragraphs with no opening quotation mark and a closing double quote: called to recite, Franz gets mixed up on the first words of the rule for the participle and stands holding his desk, his …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **Reasons for what people do in an extract** (7): Select the correct option from those given in brackets to fill in the blank : "It was because they were sorry too...." They were sorry for ______ (not following the government order / not learning their language) A) not following the government order · B) not learning their language → not learning their language **[1]** *(Board 2025 · 1/2/1 · Q9(B) iv)*
     - **What quoted words mean in an extract** (5): Choose the correct option : The speaker refers to 'seeking birds' egg' and 'sliding on the Saar' as A) part of his routine · B) his daily routine · C) source of distraction from learning · D) fun time with friends → (C) source of distraction from learning **[1]** *(Board 2025 · 1/2/1 · Q9(B) ii)*
@@ -149,27 +149,7 @@
 6. **Traps:** Where the question asks what he felt and why, each half carries half the content mark (2023, paper 111); Each half of the question carries half the content mark: what tempted him, and whether he gave in (2024, paper 122).
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 4 years.
 
-## 5 · French banned by the order from Berlin and how people take it · short answer (2)
-
-1. **Weight:** asked 6 times in 3 of 4 years (2023, 2024, 2026), 12 marks, 12 of 75 papers.
-2. **The board's words:** "Why does this happen", "What was the ... the narrator received", "When do ... realise".
-3. **Value points** (content lines of the schemes):
-    - Board 2024 · 1/1/1 · Q10(ii): Content: everyone looked sad and regretful about not learning French (any one)
-    - Board 2024 · 1/2/1 · Q10(i): Content: order from Berlin to teach German (any one)
-    - Board 2024 · 1/5/1 · Q10(i): Content: extreme fear of enslaved people of Alsace / Franz's perception of war (any one)
-    - Board 2023 · 1/2/1 · Q10(a): Content: when orders came from Berlin to teach only German (any one)
-4. **Every other free asking** (newest first):
-    - Board 2024 · 1/1/1 · Q10(ii): We miss a thing when we are in fear of losing it. Substantiate this statement with two examples from 'The Last Lesson', how the people in the story suddenly realised how precious their language was to them.
-    - Board 2024 · 1/2/1 · Q10(i): What was the 'thunderclap' the narrator received as M. Hamel began the lesson ? (The Last Lesson)
-    - Board 2024 · 1/5/1 · Q10(i): Explain the inference that can be drawn from the line : "Will they make them sing in German, even the pigeons ?" (The Last Lesson)
-    - Board 2023 · 1/2/1 · Q10(a): When do the residents of Alsace realise how precious their language is to them ?
-5. **Model question** · Board 2026 · 1/3/2 · Q10(i) [2]: The people in the story ‘The Last Lesson’ suddenly realise how precious their language is to them. Why does this happen ?
-    - Content: because French would no longer be taught to them/ it's their last lesson, people realise its importance suddenly/ realise the value of their language because it is forcibly taken away by Prussians. **[1]**
-    - Expression **[1]**
-6. **Traps:** The question asks for two examples though the scheme prints any one (2024, paper 111).
-7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
-
-## 6 · A loss or a fear, Franz's people set beside Douglas · long answer (5)
+## 5 · A loss or a fear, Franz's people set beside Douglas · long answer (5)
 
 1. **Weight:** asked 2 times in 1 of 4 years (2026), 10 marks, 6 of 75 papers.
 2. **The board's words:** no command word.
@@ -188,6 +168,24 @@
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 6. **Traps:** The three content points must include at least one from each text (2026 compartment, paper 171).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
+
+## 6 · French banned by the order from Berlin and how people take it · short answer (2)
+
+1. **Weight:** asked 5 times in 3 of 4 years (2023, 2024, 2026), 10 marks, 10 of 75 papers.
+2. **The board's words:** "Why does this happen", "What was the ... the narrator received".
+3. **Value points** (content lines of the schemes):
+    - Board 2024 · 1/1/1 · Q10(ii): Content: everyone looked sad and regretful about not learning French (any one)
+    - Board 2024 · 1/2/1 · Q10(i): Content: order from Berlin to teach German (any one)
+    - Board 2024 · 1/5/1 · Q10(i): Content: extreme fear of enslaved people of Alsace / Franz's perception of war (any one)
+4. **Every other free asking** (newest first):
+    - Board 2024 · 1/1/1 · Q10(ii): We miss a thing when we are in fear of losing it. Substantiate this statement with two examples from 'The Last Lesson', how the people in the story suddenly realised how precious their language was to them.
+    - Board 2024 · 1/2/1 · Q10(i): What was the 'thunderclap' the narrator received as M. Hamel began the lesson ? (The Last Lesson)
+    - Board 2024 · 1/5/1 · Q10(i): Explain the inference that can be drawn from the line : "Will they make them sing in German, even the pigeons ?" (The Last Lesson)
+5. **Model question** · Board 2026 · 1/3/2 · Q10(i) [2]: The people in the story ‘The Last Lesson’ suddenly realise how precious their language is to them. Why does this happen ?
+    - Content: because French would no longer be taught to them/ it's their last lesson, people realise its importance suddenly/ realise the value of their language because it is forcibly taken away by Prussians. **[1]**
+    - Expression **[1]**
+6. **Traps:** The question asks for two examples though the scheme prints any one (2024, paper 111).
+7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
 ## 7 · M. Hamel and Gandhi as models of education and service · long answer (5)
 
@@ -216,18 +214,16 @@
 
 ## 8 · Neglect of French, with the blame and the regret it brings · short answer (2)
 
-1. **Weight:** asked 5 times in 2 of 4 years (2025, 2026), 10 marks, 7 of 75 papers.
-2. **The board's words:** "Whom does ... blame for this", "What does ... reveal about", "What does ... mean to convey", "Who did ... blame for".
+1. **Weight:** asked 4 times in 2 of 4 years (2025, 2026), 8 marks, 7 of 75 papers.
+2. **The board's words:** "Whom does ... blame for this", "What does ... reveal about", "What does ... mean to convey".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/3/3 · Q10(i): Content: the people of Alsace- parents, children, and M. Hamel himself
     - Board 2026 · 1/5/1 · Q10(i): Content: blames everyone for taking the language for granted / neglecting the French language and education (any one)
     - Board 2025 · 1/1/1 · Q10(iii): Content: he is full of regret and remorse for taking their language and freedom for granted (any one)
-    - Compartment 2025 · 1/S/2 · Q10(i): Content: M. Hamel blamed: the people of Alsace for putting of learning (any 1)
 4. **Every other free asking** (newest first):
     - Board 2026 · 1/3/3 · Q10(i): Franz didn’t learn enough French. Whom does M. Hamel blame for this ? (The Last Lesson)
     - Board 2026 · 1/5/1 · Q10(i): ‘We’ve all a great deal to reproach ourselves with.’ What does M. Hamel’s statement reveal about his emotional turmoil following the ban on French, in ‘The Last Lesson’ ?
     - Board 2025 · 1/1/1 · Q10(iii): "I've plenty of time. I'll learn it tomorrow. And now you see where we've come out." (The Last Lesson) What does M. Hamel mean to convey through these lines ?
-    - Compartment 2025 · 1/S/2 · Q10(i): Who did M. Hamel blame for the neglect of learning on the part of boys like Franz ? (The Last Lesson)
 5. **Model question** · Board 2026 · 1/3/1 · Q10(i) [2]: “I won’t scold you, little Franz; you must feel bad enough.” What was it that Franz must be feeling bad about ? (The Last Lesson)
     - Content: not preparing the lesson on participles/ not giving enough importance to his language/ about his casual attitude towards learning his language/his tendency to postpone learning **[1]**
     - Expression **[1]**

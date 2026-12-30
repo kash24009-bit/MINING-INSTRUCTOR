@@ -9,18 +9,18 @@
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
 | Mistakes seen and lives changed, Franz and the peddler | long answer (5) | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 10% of the marks here, 5 of 93 papers |
-| The quality, feeling or wish of people in an extract | part of an extract (1) | 11 | 11 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 18 of 75 papers |
+| The quality, feeling or wish of people in an extract | part of an extract (1) | 11 | 11 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 8% of the marks here, 18 of 75 papers |
 | The peddler's hard life and bitterness set beside another man's | long answer (5) | 10 | 2 questions in 1 of 5 years (2025) | **HIGH** · 7% of the marks here, 4 of 93 papers |
 | Theft for money and the fear and regret it brings | long answer (5) | 10 | 2 questions in 2 of 5 years (2025, 2026) | **HIGH** · 7% of the marks here, 4 of 93 papers |
 | What quoted words mean in an extract | part of an extract (1) | 10 | 10 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 18 of 75 papers |
 | Edla's kindness that changes the peddler | long answer (5) | 9 | 2 questions in 2 of 5 years (2022, 2024) | **HIGH** · 6% of the marks here, 4 of 93 papers |
-| Edla's plea for the stranger at Christmas | short answer (2) | 8 | 4 questions in 3 of 5 years (2022, 2023, 2026) | **HIGH** · 5% of the marks here, 7 of 93 papers |
-| Edla's visit to the forge and the trust she wins | short answer (2) | 8 | 4 questions in 3 of 5 years (2022, 2023, 2026) | **HIGH** · 5% of the marks here, 6 of 93 papers |
-| The ironmaster's mistake about the peddler and its discovery | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **HIGH** · 5% of the marks here, 11 of 93 papers |
-| The world as a rattrap of temptation | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **MEDIUM** · 5% of the marks here, 10 of 93 papers |
+| Edla's plea for the stranger at Christmas | short answer (2) | 8 | 4 questions in 3 of 5 years (2022, 2023, 2026) | **HIGH** · 6% of the marks here, 7 of 93 papers |
+| Edla's visit to the forge and the trust she wins | short answer (2) | 8 | 4 questions in 3 of 5 years (2022, 2023, 2026) | **HIGH** · 6% of the marks here, 6 of 93 papers |
+| The world as a rattrap of temptation | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **HIGH** · 6% of the marks here, 10 of 93 papers |
 | Edla's kindness that changes the peddler | short answer (2) | 6 | 3 questions in 2 of 5 years (2022, 2026) | **MEDIUM** · 4% of the marks here, 4 of 93 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 6 | 6 questions in 2 of 4 years (2023, 2026) | **MEDIUM** · 4% of the marks here, 12 of 75 papers |
 | The crofter's welcome and trust, and how the peddler repays it | short answer (2) | 6 | 3 questions in 3 of 5 years (2022, 2024, 2026) | **MEDIUM** · 4% of the marks here, 5 of 93 papers |
+| The ironmaster's mistake about the peddler and its discovery | short answer (2) | 6 | 3 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **MEDIUM** · 4% of the marks here, 9 of 93 papers |
 | The peddler's hard life and the world's unkindness to him | short answer (2) | 6 | 3 questions in 1 of 5 years (2022) | **MEDIUM** · 4% of the marks here, 3 of 93 papers |
 | Theft for money and the fear and regret it brings | short answer (2) | 6 | 3 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **MEDIUM** · 4% of the marks here, 6 of 93 papers |
 | Edla set against her father, the ironmaster | long answer (5) | 5 | 1 question in 1 of 5 years (2023) | **LOW** · 3% of the marks here, 3 of 93 papers |
@@ -36,13 +36,13 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2022 (Term 2) | 18 | 17 | – | 9 | 2 |
-| 2023 | 18 | 18 | 2 | 5 | 1 |
+| 2023 | 18 | 18 | 2 | 4 | 1 |
 | 2024 | 18 | 11 | 0 | 3 | 2 |
 | 2025 | 21 | 13 | 2 | 0 | 5 |
 | 2026 | 18 | 18 | 2 | 11 | 1 |
 
 - **New sample paper 2026-27:** Q10(iv).
-- **Kept for her papers and mocks:** 5 of the 45 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Kept for her papers and mocks:** 5 of the 44 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
 - **Words that came back in the scheme answers of its free questions:** peddler (18), rattrap (10), money (9), captain (7), kronors (7), returns (7), away (6), compassionate (6), home (6), kind (6), world (6), crofter's (5), father (5), house (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
@@ -50,10 +50,10 @@
 
 1. **Weight:** 6 extracts in 3 of 4 years, each 6 marks; 4 are free.
 2. **What they were** (in short, newest first):
-    - Board 2025 · 1/1/1 · Q9a: Extract from The Rattrap: the morning after the crofter's hospitality the peddler leaves with him, returns half an hour later, smashes a pane and steals the thirty Kronor from the leather pouch, which he hangs back in its place; …
-    - Board 2025 · 1/4/1 · Q9a: Extract from The Rattrap: the peddler, thinking of the thirty kronor, wants only to sleep in the forge and sneak away; the ironmaster, assuming he is ashamed of his clothing, tells him Elizabeth is dead and his boys abroad and …
-    - Board 2023 · 1/2/1 · Q9b: Extract from The Rattrap: Edla speaks for the stranger, who walks the whole year long, is welcome nowhere, is chased away and is always afraid of arrest and questioning. She would like him to enjoy one day of peace with them in …
-    - Compartment 2023 · 1/C/1 · Q9b: Extract from The Rattrap: the ironmaster, who takes the stranger's refusal for embarrassment at his miserable clothing, says that Elizabeth is dead, his boys abroad and only his oldest daughter at home, and invites him to share …
+    - Board 2025 · 1/1/1 · Q9(A): Extract from The Rattrap: the morning after the crofter's hospitality the peddler leaves with him, returns half an hour later, smashes a pane and steals the thirty Kronor from the leather pouch, which he hangs back in its place; …
+    - Board 2025 · 1/4/1 · Q9(A): Extract from The Rattrap: the peddler, thinking of the thirty kronor, wants only to sleep in the forge and sneak away; the ironmaster, assuming he is ashamed of his clothing, tells him Elizabeth is dead and his boys abroad and …
+    - Board 2023 · 1/2/1 · Q9(B): Extract from The Rattrap: Edla speaks for the stranger, who walks the whole year long, is welcome nowhere, is chased away and is always afraid of arrest and questioning. She would like him to enjoy one day of peace with them in …
+    - Compartment 2023 · 1/C/1 · Q9(B): Extract from The Rattrap: the ironmaster, who takes the stranger's refusal for embarrassment at his miserable clothing, says that Elizabeth is dead, his boys abroad and only his oldest daughter at home, and invites him to share …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **The quality, feeling or wish of people in an extract** (11): Select the correct option from those given in brackets, to fill in the blank. The behaviour of the peddler as described in the above extract is an act of ______. (deceit / obedience) A) deceit · B) obedience → Deceit **[1]** *(Board 2025 · 1/1/1 · Q9(A) i)*
     - **What quoted words mean in an extract** (10): "Both men got up in good season". The author uses the expression 'good season' to denote that A) They slept for a long time. · B) They got up in a good mood. · C) They got up early and timely. · D) They got up hurriedly. → (C) They got up early and timely. **[1]** *(Board 2025 · 1/1/1 · Q9(A) ii)*
@@ -203,25 +203,7 @@
 6. **Traps:** Who she was and why she came carry half the content mark each (2023, paper 111).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 5 years.
 
-## 8 · The ironmaster's mistake about the peddler and its discovery · short answer (2)
-
-1. **Weight:** asked 4 times in 4 of 5 years (2022, 2023, 2024, 2026), 8 marks, 11 of 93 papers.
-2. **The board's words:** "What did ... say in his defence", "What made ... invite", "What does ... say to justify".
-3. **Value points** (content lines of the schemes):
-    - Board 2024 · 1/1/1 · Q10(iii): Content: made no attempt to hide / cheat (any one)
-    - Board 2023 · 1/3/1 · Q10(b): Content: mistaken identity – mistook him to be his old regimental comrade, Niels Olof (any one)
-    - Board 2022 Term 2 · 1/5/1 · Q5(i): Content: had not pretended to be anything else but a poor trader (any one)
-4. **Every other free asking** (newest first):
-    - Board 2024 · 1/1/1 · Q10(iii): What did the peddler say in his defence when it was clear that he was not the person the ironmaster thought him to be ? (The Rattrap)
-    - Board 2023 · 1/3/1 · Q10(b): What made the ironmaster invite the peddler to his house ?
-    - Board 2022 Term 2 · 1/5/1 · Q5(i): The iron master accuses the peddler of not being quite honest. What does the peddler say to justify the situation ?
-5. **Model question** · Compartment 2026 · 1/7/3 · Q10(i) [2]: Why did the ironmaster speak kindly to the peddler and invite him home ? (The Rattrap)
-    - Content: he mistook the peddler for his old acquaintance/regimental comrade/Captain von Stahle **[1]**
-    - Expression **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: HIGH** · asked in 4 of 5 years.
-
-## 9 · The world as a rattrap of temptation · short answer (2)
+## 8 · The world as a rattrap of temptation · short answer (2)
 
 1. **Weight:** asked 4 times in 4 of 5 years (2022, 2023, 2024, 2026), 8 marks, 10 of 93 papers.
 2. **The board's words:** "What does ... symbolise in", "What is the significance of the title", "Explain the metaphor of".
@@ -237,9 +219,9 @@
     - Content: rattrap symbolises temptations of the world that he had overcome (any one) **[1]** *(Any 1 of the 2 points. Also paid: The peddler's redemption and transformation)*
     - Expression **[1]**
 6. **Traps:** The world as a rattrap and the baits that trap the tempted carry half the content mark each (2022, paper 141); The entertaining side and the philosophical side carry half a mark each, so one side alone earns half the content (2024, paper 121).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 4 of 5 years.
+7. **2027 watch inside this chapter: HIGH** · asked in 4 of 5 years.
 
-## 10 · Edla's kindness that changes the peddler · short answer (2)
+## 9 · Edla's kindness that changes the peddler · short answer (2)
 
 1. **Weight:** asked 3 times in 2 of 5 years (2022, 2026), 6 marks, 4 of 93 papers.
 2. **The board's words:** "Why did ... sign himself as".
@@ -255,7 +237,7 @@
 6. **Traps:** What the gift was and what it signifies carry half the content mark each (2022, papers 131 and 133).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
 
-## 11 · The crofter's welcome and trust, and how the peddler repays it · short answer (2)
+## 10 · The crofter's welcome and trust, and how the peddler repays it · short answer (2)
 
 1. **Weight:** asked 3 times in 3 of 5 years (2022, 2024, 2026), 6 marks, 5 of 93 papers.
 2. **The board's words:** "Why was ... happy to welcome", "Did ... respect ... Explain", "Why did ... show ... to".
@@ -270,6 +252,22 @@
     - Expression **[1]**
 6. **Traps:** One paper asks why he respected the confidence, and its scheme also accepts that he did not (2024 compartment, paper 1S2).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 3 of 5 years.
+
+## 11 · The ironmaster's mistake about the peddler and its discovery · short answer (2)
+
+1. **Weight:** asked 3 times in 4 of 5 years (2022, 2023, 2024, 2026), 6 marks, 9 of 93 papers.
+2. **The board's words:** "What did ... say in his defence", "What does ... say to justify".
+3. **Value points** (content lines of the schemes):
+    - Board 2024 · 1/1/1 · Q10(iii): Content: made no attempt to hide / cheat (any one)
+    - Board 2022 Term 2 · 1/5/1 · Q5(i): Content: had not pretended to be anything else but a poor trader (any one)
+4. **Every other free asking** (newest first):
+    - Board 2024 · 1/1/1 · Q10(iii): What did the peddler say in his defence when it was clear that he was not the person the ironmaster thought him to be ? (The Rattrap)
+    - Board 2022 Term 2 · 1/5/1 · Q5(i): The iron master accuses the peddler of not being quite honest. What does the peddler say to justify the situation ?
+5. **Model question** · Compartment 2026 · 1/7/3 · Q10(i) [2]: Why did the ironmaster speak kindly to the peddler and invite him home ? (The Rattrap)
+    - Content: he mistook the peddler for his old acquaintance/regimental comrade/Captain von Stahle **[1]**
+    - Expression **[1]**
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 4 of 5 years.
 
 ## 12 · The peddler's hard life and the world's unkindness to him · short answer (2)
 

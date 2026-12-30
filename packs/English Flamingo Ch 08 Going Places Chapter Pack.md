@@ -10,10 +10,10 @@
 |---|---|---|---|---|
 | Sophie's world of fantasy against reality | long answer (5) | 15 | 3 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 14% of the marks here, 5 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 15 | 15 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 14% of the marks here, 12 of 75 papers |
-| Practical Jansie beside dreamy Sophie | short answer (2) | 10 | 5 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 9% of the marks here, 13 of 75 papers |
-| Women held down and the call to stand up for their rights | long answer (5) | 10 | 2 questions in 1 of 4 years (2024) | **HIGH** · 9% of the marks here, 4 of 75 papers |
-| Sophie and Geoff, trust and care | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 8% of the marks here, 10 of 75 papers |
+| Practical Jansie beside dreamy Sophie | short answer (2) | 10 | 5 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 10% of the marks here, 13 of 75 papers |
+| Women held down and the call to stand up for their rights | long answer (5) | 10 | 2 questions in 1 of 4 years (2024) | **HIGH** · 10% of the marks here, 4 of 75 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2023, 2026) | **HIGH** · 7% of the marks here, 12 of 75 papers |
+| Sophie and Geoff, trust and care | short answer (2) | 6 | 3 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 6% of the marks here, 8 of 75 papers |
 | Sophie and her strict, disbelieving father | short answer (2) | 6 | 3 questions in 2 of 4 years (2024, 2025) | **MEDIUM** · 6% of the marks here, 6 of 75 papers |
 | Sophie's hopes of a boutique and a better life | short answer (2) | 6 | 3 questions in 1 of 4 years (2025) | **MEDIUM** · 6% of the marks here, 9 of 75 papers |
 | Sophie's world of fantasy against reality | short answer (2) | 6 | 3 questions in 3 of 4 years (2024, 2025, 2026) | **MEDIUM** · 6% of the marks here, 7 of 75 papers |
@@ -30,13 +30,13 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2022 | 18 | could not ask it (Term 2) | – | – | – |
-| 2023 | 18 | 15 | 1 | 3 | 1 |
+| 2023 | 18 | 15 | 1 | 2 | 1 |
 | 2024 | 18 | 18 | 0 | 6 | 4 |
 | 2025 | 21 | 21 | 1 | 6 | 1 |
 | 2026 | 18 | 18 | 3 | 3 | 2 |
 
 - **New sample paper 2026-27:** Q12(A), Q9(A).
-- **Kept for her papers and mocks:** 5 of the 31 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Kept for her papers and mocks:** 5 of the 30 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
 - **Words that came back in the scheme answers of its free questions:** dreams (7), family (6), practical (6), world (5), actress (4), disappointment (4), knows (4), manager (4), money (4), unrealistic (4), boutique (3), designer (3), dreamer (3), fashion (3).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
@@ -44,8 +44,8 @@
 
 1. **Weight:** 5 extracts in 3 of 4 years, each 6 marks; 2 are free.
 2. **What they were** (in short, newest first):
-    - Board 2025 · 1/4/1 · Q9b: Extract from Going Places: Sophie says she will be like Mary Quant with the most amazing shop, while Jansie, knowing both are earmarked for the biscuit factory, grows melancholy and tells her to be sensible as shop work pays …
-    - Board 2023 · 1/5/1 · Q9b: Extract from Going Places: Sophie speaks to Jansie of becoming an actress or a fashion designer and owning a boutique, then goes in and leaves Jansie in the rain. At home her talk of coming into money is mocked, first with the …
+    - Board 2025 · 1/4/1 · Q9(B): Extract from Going Places: Sophie says she will be like Mary Quant with the most amazing shop, while Jansie, knowing both are earmarked for the biscuit factory, grows melancholy and tells her to be sensible as shop work pays …
+    - Board 2023 · 1/5/1 · Q9(B): Extract from Going Places: Sophie speaks to Jansie of becoming an actress or a fashion designer and owning a boutique, then goes in and leaves Jansie in the rain. At home her talk of coming into money is mocked, first with the …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **The quality, feeling or attitude of people in an extract** (15): Choose the correct option : What trait of the speaker is reflected in the first line of the extract ? A) optimistic · B) pessimistic · C) realistic · D) fatalistic → (C) realistic **[1]** *(Board 2025 · 1/4/1 · Q9(B) i)*
     - **Reasons for what people do in an extract** (7): Sophie wants to become an actress to A) become famous · B) to earn money · C) to support her father · D) to compete with Jansie → (B) to earn money **[1]** *(Board 2023 · 1/5/1 · Q9(B) i)*
@@ -134,16 +134,14 @@
 
 ## 5 · Sophie and Geoff, trust and care · short answer (2)
 
-1. **Weight:** asked 4 times in 3 of 4 years (2023, 2025, 2026), 8 marks, 10 of 75 papers.
-2. **The board's words:** "What image do you form", "Why did ... wish to", "Why did ... long for".
+1. **Weight:** asked 3 times in 3 of 4 years (2023, 2025, 2026), 6 marks, 8 of 75 papers.
+2. **The board's words:** "What image do you form", "Why did ... wish to".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/1/1 · Q10(vi): Content: he is caring/ protective about his sister (any one)
     - Board 2023 · 1/1/1 · Q10(e): Content: fascinated with her brother's world (any one)
-    - Board 2023 · 1/4/1 · Q10(f): Content: intrigued by his silence and her imagination of his life (any one)
 4. **Every other free asking** (newest first):
     - Board 2025 · 1/1/1 · Q10(vi): "Christ, Sophie, you're still at school. (Going Places) What image do you form of Geoff as a brother from the above context ?
     - Board 2023 · 1/1/1 · Q10(e): Why did Sophie wish to delve more deeply in 'her brother's affections' ?
-    - Board 2023 · 1/4/1 · Q10(f): Why did Sophie long for her brother's affection ? (Going Places)
 5. **Model question** · Compartment 2026 · 1/7/3 · Q10(iii) [2]: “Sophie felt a tightening in her throat. She went to look for her brother Geoff.” In the light of this quote, discuss the relationship Sophie shared with Geoff. (Going Places)
     - Content: Sophie liked/ trusted Geoff most in her family / imagined him to have a glamorous, mysterious life and wanted to be a part of it **[1]**
     - Expression **[1]**

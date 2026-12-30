@@ -11,22 +11,22 @@
 | Gandhi as the leader who gives the poor courage and justice | long answer (5) | 19 | 4 questions in 3 of 5 years (2022, 2024, 2025) | **HIGH** · 9% of the marks here, 4 of 93 papers |
 | Gandhi's work to better life in the Champaran villages | long answer (5) | 16 | 4 questions in 1 of 5 years (2022) | **HIGH** · 7% of the marks here, 6 of 93 papers |
 | Rajkumar Shukla's resolve against injustice | long answer (5) | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 7% of the marks here, 3 of 93 papers |
-| Freedom from fear and the courage it brings | long answer (5) | 14 | 3 questions in 3 of 5 years (2022, 2024, 2025) | **HIGH** · 6% of the marks here, 4 of 93 papers |
-| The first triumph of civil disobedience, at Champaran | long answer (5) | 14 | 3 questions in 2 of 5 years (2022, 2023) | **HIGH** · 6% of the marks here, 10 of 93 papers |
-| Freedom from fear and the courage it brings | short answer (2) | 12 | 6 questions in 3 of 5 years (2022, 2024, 2026) | **HIGH** · 5% of the marks here, 8 of 93 papers |
+| Freedom from fear and the courage it brings | long answer (5) | 14 | 3 questions in 3 of 5 years (2022, 2024, 2025) | **HIGH** · 7% of the marks here, 4 of 93 papers |
+| The first triumph of civil disobedience, at Champaran | long answer (5) | 14 | 3 questions in 2 of 5 years (2022, 2023) | **HIGH** · 7% of the marks here, 10 of 93 papers |
 | What quoted words mean in an extract | part of an extract (1) | 11 | 11 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 5% of the marks here, 18 of 75 papers |
 | Facts an extract states | part of an extract (1) | 10 | 10 questions in 2 of 4 years (2023, 2024) | **HIGH** · 5% of the marks here, 12 of 75 papers |
+| Freedom from fear and the courage it brings | short answer (2) | 10 | 5 questions in 3 of 5 years (2022, 2024, 2026) | **HIGH** · 5% of the marks here, 8 of 93 papers |
 | M. Hamel and Gandhi as models of education and service | long answer (5) | 10 | 2 questions in 1 of 5 years (2024) | **HIGH** · 5% of the marks here, 2 of 93 papers |
 | Poverty and exploitation by the powerful across two texts | long answer (5) | 10 | 2 questions in 2 of 5 years (2023, 2024) | **HIGH** · 5% of the marks here, 4 of 93 papers |
-| How Gandhi was received on his way to Champaran | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2024, 2025, 2026) | **HIGH** · 4% of the marks here, 7 of 93 papers |
+| How Gandhi was received on his way to Champaran | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2024, 2025, 2026) | **MEDIUM** · 4% of the marks here, 7 of 93 papers |
 | The refund that cost the landlords their prestige | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2023, 2025, 2026) | **MEDIUM** · 4% of the marks here, 12 of 93 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2024, 2026) | **MEDIUM** · 3% of the marks here, 12 of 75 papers |
-| Conscience against authority | short answer (2) | 6 | 3 questions in 3 of 5 years (2022, 2023, 2026) | **MEDIUM** · 3% of the marks here, 5 of 93 papers |
 | Self-reliance taught by refusing outside help | short answer (2) | 6 | 3 questions in 3 of 5 years (2022, 2025, 2026) | **MEDIUM** · 3% of the marks here, 5 of 93 papers |
 | Fear overcome and the freedom it brings | long answer (5) | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
 | Oppression in marriage and how a woman answers it | long answer (5) | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
 | Peace, not war, as the way to settle issues | long answer (5) | 5 | 1 question in 1 of 5 years (2024) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
 | The peddler's hard life and bitterness set beside another man's | long answer (5) | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
+| Conscience against authority | short answer (2) | 4 | 2 questions in 3 of 5 years (2022, 2023, 2026) | **MEDIUM** · 2% of the marks here, 5 of 93 papers |
 | Gandhi's work to better life in the Champaran villages | short answer (2) | 4 | 2 questions in 2 of 5 years (2022, 2026) | **MEDIUM** · 2% of the marks here, 2 of 93 papers |
 | Rajkumar Shukla's resolve against injustice | short answer (2) | 4 | 2 questions in 3 of 5 years (2023, 2025, 2026) | **LOW** · 2% of the marks here, 7 of 93 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2024, 2026) | **LOW** · 2% of the marks here, 12 of 75 papers |
@@ -43,25 +43,25 @@
 
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
-| 2022 (Term 2) | 18 | 18 | – | 11 | 8 |
+| 2022 (Term 2) | 18 | 18 | – | 9 | 8 |
 | 2023 | 18 | 18 | 1 | 1 | 3 |
 | 2024 | 18 | 17 | 3 | 3 | 8 |
 | 2025 | 21 | 19 | 0 | 3 | 6 |
 | 2026 | 18 | 18 | 2 | 12 | 1 |
 
 - **New sample paper 2026-27:** Q12(B).
-- **Kept for her papers and mocks:** 5 of the 62 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** peasants (26), fear (17), landlords (17), rights (15), courage (13), lawyers (11), taught (11), court (9), defenders (9), became (8), learned (8), learnt (8), money (8), self (8).
+- **Kept for her papers and mocks:** 5 of the 60 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** peasants (25), fear (17), landlords (16), rights (14), courage (13), lawyers (11), taught (11), became (8), court (8), defenders (8), learned (8), self (8), cleanliness (7), community (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 6 extracts in 3 of 4 years, each 6 marks; 4 are free.
 2. **What they were** (in short, newest first):
-    - Board 2024 · 1/1/1 · Q9b: Extract from Indigo: the spontaneous demonstration in thousands around the courthouse begins the peasants' liberation from fear of the British; the officials, powerless without Gandhi's cooperation, accept his help in regulating …
-    - Board 2024 · 1/2/1 · Q9b: Extract from Indigo: the commission adopts the settlement unanimously; Gandhi explains that the amount of the refund matters less than the landlords' being obliged to surrender part of the money and with it part of their …
-    - Board 2024 · 1/4/1 · Q9b: Extract from Indigo: the planters thought Gandhi would demand repayment in full of the money they had illegally and deceitfully extorted from the sharecroppers, but he asked only 50 percent. Reverend J.Z. Hodge, a British …
-    - Compartment 2023 · 1/C/1 · Q9a: Extract from Indigo: the December 1916 annual convention of the Indian National Congress party in Lucknow, with 2,301 delegates and many visitors. Gandhi recounts how a peasant, poor and emaciated, came up to him, said that he …
+    - Board 2024 · 1/1/1 · Q9(B): Extract from Indigo: the spontaneous demonstration in thousands around the courthouse begins the peasants' liberation from fear of the British; the officials, powerless without Gandhi's cooperation, accept his help in regulating …
+    - Board 2024 · 1/2/1 · Q9(B): Extract from Indigo: the commission adopts the settlement unanimously; Gandhi explains that the amount of the refund matters less than the landlords' being obliged to surrender part of the money and with it part of their …
+    - Board 2024 · 1/4/1 · Q9(B): Extract from Indigo: the planters thought Gandhi would demand repayment in full of the money they had illegally and deceitfully extorted from the sharecroppers, but he asked only 50 percent. Reverend J.Z. Hodge, a British …
+    - Compartment 2023 · 1/C/1 · Q9(A): Extract from Indigo: the December 1916 annual convention of the Indian National Congress party in Lucknow, with 2,301 delegates and many visitors. Gandhi recounts how a peasant, poor and emaciated, came up to him, said that he …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **What quoted words mean in an extract** (11): With reference to the extract, the word 'baffled' most nearly means : A) strengthened. · B) disgusted. · C) frightened. · D) confused. → (D) confused. **[1]** *(Board 2024 · 1/1/1 · Q9(B) v)*
     - **Facts an extract states** (10): The result of the demonstration was that ______. → government was baffled / official felt powerless / concrete proof of Indian might **[1]** *(Board 2024 · 1/1/1 · Q9(B) i)*
@@ -199,8 +199,8 @@
 
 ## 7 · Freedom from fear and the courage it brings · short answer (2)
 
-1. **Weight:** asked 6 times in 3 of 5 years (2022, 2024, 2026), 12 marks, 8 of 93 papers.
-2. **The board's words:** "How did ... change" (2), "Explain", "What does this statement reveal about", "Why did ... say", "How did ... bring about a change".
+1. **Weight:** asked 5 times in 3 of 5 years (2022, 2024, 2026), 10 marks, 8 of 93 papers.
+2. **The board's words:** "How did ... change" (2), "Explain", "What does this statement reveal about", "Why did ... say".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/4/3 · Q10(ii): Content: peasants were no longer scared of consequences and they learnt courage
     - Board 2024 · 1/3/1 · Q10(ii): Content: encouraged them to be self reliant to overcome the fear of oppression (any one)
@@ -210,7 +210,7 @@
     - Board 2026 · 1/4/3 · Q10(ii): The Champaran incident marked the beginning of their liberation from fear of the British. What does this statement reveal about the change in the attitude of the peasants ? (Indigo)
     - Board 2024 · 1/3/1 · Q10(ii): Why did Gandhi say : "Freedom from fear is more important than legal justice for the poor" ? (Indigo)
     - Compartment 2024 · 1/S/1 · Q10(i): How did the Champaran episode change the plight of the peasants ? (Indigo)
-    - … and 2 more in the Bank.
+    - … and 1 more in the Bank.
 5. **Model question** · Board 2026 · 1/3/3 · Q10(vi) [2]: The peasants were themselves the most crucial agents in the success of the Champaran Civil Disobedience Movement. Explain. (Indigo)
     - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
@@ -244,14 +244,14 @@
 
 ## 10 · The other kinds, one line each: their full scheme lines stand in the Bank
 
-- **How Gandhi was received on his way to Champaran** · short answer (2) · 4 times in 4 of 5 years (2022, 2024, 2025, 2026) · 2027 watch: HIGH. Board 2026 · 1/3/1 · Q10(vi): The servants of Rajendra Prasad thought Gandhi was another peasant. How did they treat Gandhi ? (Indigo) → Content: Gandhi not allowed to draw water as he was believed to be an untouchable/ felt Gandhi may pollute the water
+- **How Gandhi was received on his way to Champaran** · short answer (2) · 4 times in 4 of 5 years (2022, 2024, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/3/1 · Q10(vi): The servants of Rajendra Prasad thought Gandhi was another peasant. How did they treat Gandhi ? (Indigo) → Content: Gandhi not allowed to draw water as he was believed to be an untouchable/ felt Gandhi may pollute the water
 - **The refund that cost the landlords their prestige** · short answer (2) · 4 times in 4 of 5 years (2022, 2023, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/4/2 · Q10(ii): Gandhi felt that the surrender of part of the money to the peasants by the landlords was significant. Explain. (Indigo) → Content: the landlords had to surrender their prestige/ showed they were not above law (any one)
-- **Conscience against authority** · short answer (2) · 3 times in 3 of 5 years (2022, 2023, 2026) · 2027 watch: MEDIUM. Board 2023 · 1/5/1 · Q10(a): What does Gandhi refer to as 'conflict of duties' ? → Content: not to set a bad example as a lawbreaker, on the other hand to render humanitarian and national service (any one)
 - **Self-reliance taught by refusing outside help** · short answer (2) · 3 times in 3 of 5 years (2022, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/1/2 · Q10(ii): Gandhi opposed C.F. Andrews' help in the Champaran episode. What were his reasons ? (Indigo) → Content: rely on themselves / believed in self-reliance/ seeking help from Andrews showed the weakness of their hearts
 - **Fear overcome and the freedom it brings** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Board 2025 · 1/2/3 · Q12(A): 'Deep Water' and 'Indigo' bring out the importance of overcoming fear. Discuss the two texts with reference to the above statement. → Indigo: sharecroppers-feared landlords · Indigo: crushed and fear-stricken/maltreated · Indigo: forced to grow indigo · Indigo: could not raise their voice in courts · …
 - **Oppression in marriage and how a woman answers it** · long answer (5) · 1 time in 1 of 5 years (2026) · 2027 watch: MEDIUM. Board 2026 · 1/5/1 · Q12(B): Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gandhi from ‘Indigo’ struggle against oppression to fight for freedom, even though the contexts are different. Discuss. → Aunt Jennifer: oppressed by husband/ patriarchal society while Gandhi was fighting for peasants oppressed by British landlords · Aunt was alone in her struggle and …
 - **Peace, not war, as the way to settle issues** · long answer (5) · 1 time in 1 of 5 years (2024) · 2027 watch: MEDIUM. Board 2024 · 1/4/2 · Q12(A): Wars with gas, wars with fire, Victory with no survivors. (Keeping Quiet) Pablo Neruda in the above lines, highlights the futility of war. Gandhi also brought about the change in the plight of the Champaran … → wars do not resolve issues, conflicts · dialogue ensures peace · peace paves way for: growth and development (any three)
 - **The peddler's hard life and bitterness set beside another man's** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Compartment 2025 · 1/S/1 · Q12(B): In the stories 'The Rattrap' by Selma Lagerlöf and 'Indigo' by Louis Fischer, both the rattrap peddler and Rajkumar Shukla face significant struggles. Compare and contrast their approaches to handling these … → Approaches to Challenges: Peddler: self-centered and opportunistic · Approaches to Challenges: Peddler: poverty and desperation lead him to steal · Approaches to …
+- **Conscience against authority** · short answer (2) · 2 times in 3 of 5 years (2022, 2023, 2026) · 2027 watch: MEDIUM. Kept for her papers.
 - **Gandhi's work to better life in the Champaran villages** · short answer (2) · 2 times in 2 of 5 years (2022, 2026) · 2027 watch: MEDIUM. Compartment 2026 · 1/7/2 · Q10(vi): What role did Kasturbai play in the Champaran Movement ? (Indigo) → Content: taught about personal cleanliness and community sanitation
 - **Rajkumar Shukla's resolve against injustice** · short answer (2) · 2 times in 3 of 5 years (2023, 2025, 2026) · 2027 watch: LOW. Compartment 2026 · 1/7/1 · Q10(vi): Describe the role of Rajkumar Shukla in Indigo. (Indigo) → Content: took the initiative to convince Gandhi to come to Champaran / his determination and persistence convinced Gandhi to come to Champaran for the sharecroppers/ …
 - **The support that won the battle of Champaran** · long answer (5) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/3/2 · Q6(iii): How was Gandhi able to influence the lawyers ? Give instances. → chided/scolded the lawyers for charging big fee from the peasants · made the lawyers realize their duty towards the peasants · makes them feel guilty of shameful …

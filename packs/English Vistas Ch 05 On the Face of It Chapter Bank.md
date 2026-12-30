@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 5 · On the Face of It · Chapter Bank
 
-*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 8 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (10)
 
@@ -134,7 +134,7 @@
 - (iv) What can be inferred about Derry's emotional state from his statement, 'I like it here'?
     - Derry feels a sense of comfort and acceptance in Mr Lamb's presence. For the first time, he experiences emotional ease and belonging, indicating a shift from fear and isolation to tentative trust. **[1]**
 
-## Question 11 · Short answers, Vistas (28)
+## Question 11 · Short answers, Vistas (25)
 
 **Board 2026 · 1/5/1 · Q11(iii) · 2 marks**
 
@@ -232,20 +232,6 @@ How does Mr. Lamb react when children call him Lamey-Lamb ? (On the Face of It)
 - Content: Mr. Lamb is very sporting (any one) **[1]** *(Any 1 of the 3 points. Also paid: he is unaffected / realistic about his disability; says "it fits" – shows that he has accepted his disability; (any other relevant point))*
 - EXPRESSION **[1]**
 
-**Board 2023 · 1/3/3 · Q11(b) · 2 marks**
-
-What were the apprehensions of Derry's mother about his visit to Mr. Lamb ?
-
-- Content: people had warned about Mr. Lamb (any one) **[1]** *(Any 1 of the 2 points. Also paid: she feared that his visit might make him feel bad later on; (any other relevant point))*
-- EXPRESSION **[1]**
-
-**Board 2023 · 1/4/3 · Q11(b) · 2 marks**
-
-Why was Derry startled as soon as he entered the garden ? (On The Face Of It)
-
-- Content: thought the garden was empty (any one) **[1]** *(Any 1 of the 3 points. Also paid: no one was there; was surprised to find Mr. Lamb; (any other relevant point))*
-- Expression **[1]**
-
 **Board 2023 · 1/5/2 · Q11(a) · 2 marks**
 
 What gave Derry the courage to go back to Mr. Lamb's house despite his mother's refusal ?
@@ -259,14 +245,6 @@ How does Mr. Lamb try and convince Derry that there is no essential difference b
 
 - Content: both were disabled – burned face, tin leg (any one) **[1]** *(Any 1 of the 4 points. Also paid: only difference- Derry young, Mr Lamb old; what is important was the inside not the outside; both were mocked at; (any other relevant point))*
 - EXPRESSION **[1]**
-
-**Board 2022 Term 2 · 1/1/2 · Q5(v) · 2 marks**
-
-Why does Derry steal into Mr. Lamb's garden ? What is Mr. Lamb's reaction ?
-
-- CONTENT: ½: why – Derry enters out of curiosity **[½]** *(The other 3 of the 4 points on why he enters: thought it was empty; thought could spend time without being watched; escape from taunts of society)*
-- CONTENT: ½: reaction – Lamb initially surprised but welcomes him **[½]** *(The other 2 of the 3 points on Mr. Lamb's reaction: ignores his burnt face; kind to him, starts talking to him like a friend/mentor)*
-- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 
 **Board 2022 Term 2 · 1/1/3 · Q5(v) · 2 marks**
 

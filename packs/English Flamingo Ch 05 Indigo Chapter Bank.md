@@ -72,7 +72,7 @@
 - (vi) Answer in one word. Gandhi met Shukla in ______.
     - Lucknow **[1]**
 
-## Question 10 · Short answers, Flamingo (28)
+## Question 10 · Short answers, Flamingo (26)
 
 **Board 2026 · 1/1/2 · Q10(ii) · 2 marks**
 
@@ -190,13 +190,6 @@ Why did Gandhiji visit Muzaffarpur on his way to Champaran ? Who received him th
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-**Board 2023 · 1/5/1 · Q10(a) · 2 marks**
-
-What does Gandhi refer to as 'conflict of duties' ?
-
-- Content: not to set a bad example as a lawbreaker, on the other hand to render humanitarian and national service (any one) **[1]** *(Any 1 of the 2 points. Also paid: listen to the voice of conscience)*
-- EXPRESSION **[1]**
-
 **Board 2022 Term 2 · 1/1/1 · Q5(ii) · 2 marks**
 
 What would be the impact of synthetic indigo on the prices of natural indigo ?
@@ -224,13 +217,6 @@ Gandhi felt that Indians should not seek a prop in Mr. Andrews, the Englishman. 
 What conflict of duty was Gandhi involved in ?
 
 - CONTENT: Not to set a bad example as a lawbreaker and to render humanitarian and national service for which he had come to Champaran (any one) **[1]** *(Any 1 of the 2 points. Also paid: between his voice of conscience and duty as a lawful citizen)*
-- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
-
-**Board 2022 Term 2 · 1/3/2 · Q5(ii) · 2 marks**
-
-How did the Champaran incident bring about a change in the plight of the peasants ?
-
-- CONTENT: learnt self-reliance (any one) **[1]** *(Any 1 of the 7 points. Also paid: learnt they had rights and defenders; Indigo share cropping disappeared; got 25% compensation; saved from spending time and money on court cases; British planters/ landlords gave up control of their estates – reverted to peasants; improvement in health, hygiene, sanitation and education)*
 - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 
 **Board 2022 Term 2 · 1/3/3 · Q5(ii) · 2 marks**

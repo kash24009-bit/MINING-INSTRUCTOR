@@ -73,6 +73,12 @@ def _content(u):
     t = re.sub(r'25 ?%|twenty[- ]five per ?cent', ' quarter ', re.sub(r'\bfarmers\b', 'peasants', t, flags=re.I), flags=re.I)
     for c in u.ch: x = re.escape(CH[c]).replace("'", "['’]"); t = re.sub(rf"(?i)['‘’“”\"]+\b{x}['‘’“”\"]+|\b(poem|story|lesson|chapter|play|in|from) {x}\b", ' ', t)         # the lesson's own name says nothing about the demand
     return {re.sub(r'(ing|ed|es|s)$', '', w) if len(w) > 5 else w for w in re.findall(r'[a-z]{2,}', t.lower().replace("’", "'").replace("'s", ''))} - _FEW
+# the same demand in other words: 100 look-alike pairs of literature questions read one by one on 30 Dec 2026, these are the same question
+IN_OTHER_WORDS = [x.split('=') for x in '''T2-2022C-161-Q05-iv=2026-112-Q10-v T2-2022-132-Q05-ii=2024C-1S1-Q10-i T2-2022-133-Q05-iii=2023-131-Q10-d 2025-143-Q11-i=2025-113-Q11-i 2024-143-Q11-iii=2024-141-Q11-ii
+2024-152-Q11-ii=2024-151-Q11-ii 2023-131-Q11-c=2024-111-Q11-iii 2023C-1C1-Q11-c=2025-112-Q11-ii 2023-123-Q11-a=2026-131-Q11-iii 2023C-1C3-Q11-b=2024C-1S2-Q11-i T2-2022-113-Q06-i=T2-2022-111-Q06-i
+2026C-171-Q10-v=2026-131-Q10-ii 2025-151-Q10-i=2026C-171-Q10-iv 2025C-1S2-Q10-i=2026-133-Q10-i 2023-121-Q10-a=2026-132-Q10-i 2023-131-Q10-b=2026C-173-Q10-i 2023-141-Q10-f=2023-111-Q10-e 2023-151-Q10-f=2025-111-Q10-iv
+T2-2022-131-Q05-ii=2023-151-Q10-a T2-2022-113-Q05-iv=2024-151-Q10-v T2-2022C-163-Q05-iii=2024C-1S1-Q10-iv 2024-131-Q11-ii=2023-152-Q11-c 2023-111-Q11-c=2025-152-Q11-i 2023-133-Q11-b=2026C-171-Q11-iii
+2023C-1C2-Q11-c=2023-133-Q11-c 2025-121-Q12A=2025-111-Q12B 2025-121-Q13A=2026C-171-Q13A 2023-151-Q13B=2025-121-Q13A 2025-122-Q13B=2026-131-Q13B'''.split()]
 def _twins():
     """units of one question number that read nearly the same (numbers blanked, letter groups of 3 to 5, similarity 0.72)"""
     tw = {}
@@ -87,6 +93,7 @@ def _twins():
             for i, u in enumerate(L):
                 for j in range(i):
                     if len(W[i] & W[j]) >= .6 * max(1, len(W[i] | W[j])): tw[u.uid].add(L[j].uid); tw[L[j].uid].add(u.uid)
+    for a, b in IN_OTHER_WORDS: assert BY[a].q == BY[b].q; tw[a].add(b); tw[b].add(a)
     return tw
 TW = _twins(); near = lambda u, S: any(x.uid in TW[u.uid] for x in S)
 def groups(L):

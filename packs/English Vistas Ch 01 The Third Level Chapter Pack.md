@@ -8,21 +8,21 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Sam the psychiatrist goes to Galesburg himself | short answer (2) | 20 | 10 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 16% of the marks here, 13 of 75 papers |
+| Sam the psychiatrist goes to Galesburg himself | short answer (2) | 18 | 9 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 15% of the marks here, 13 of 75 papers |
 | Reasons for what people do or for how things are in an extract | part of an extract (1) | 12 | 12 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 10% of the marks here, 24 of 75 papers |
 | The peaceful, leisurely Galesburg of 1894 | short answer (2) | 10 | 5 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 8% of the marks here, 5 of 75 papers |
 | Old-style money needed for the world of 1894 | short answer (2) | 8 | 4 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 7% of the marks here, 8 of 75 papers |
 | The third level as Charley's escape from the modern world | short answer (2) | 8 | 4 questions in 2 of 4 years (2023, 2025) | **HIGH** · 7% of the marks here, 5 of 75 papers |
 | Facts an extract states | part of an extract (1) | 6 | 6 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 5% of the marks here, 12 of 75 papers |
-| Louisa's care for Charley | short answer (2) | 6 | 3 questions in 2 of 4 years (2023, 2024) | **HIGH** · 5% of the marks here, 3 of 75 papers |
 | Louisa's care for Charley | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **HIGH** · 4% of the marks here, 3 of 75 papers |
-| Reality and fantasy woven together | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
+| Reality and fantasy woven together | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **HIGH** · 4% of the marks here, 3 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 5 | 5 questions in 3 of 4 years (2023, 2024, 2026) | **MEDIUM** · 4% of the marks here, 12 of 75 papers |
 | The third level as Charley's escape from the modern world | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
 | The third level as a station of the late nineteenth century | long answer (5) | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2023, 2026) | **MEDIUM** · 4% of the marks here, 15 of 75 papers |
 | Grand Central as a maze that keeps growing | short answer (2) | 4 | 2 questions in 1 of 4 years (2025) | **MEDIUM** · 3% of the marks here, 2 of 75 papers |
-| The old newspaper that proves the year is 1894 | short answer (2) | 4 | 2 questions in 2 of 4 years (2025, 2026) | **LOW** · 3% of the marks here, 4 of 75 papers |
+| Louisa's care for Charley | short answer (2) | 4 | 2 questions in 2 of 4 years (2023, 2024) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| The old newspaper that proves the year is 1894 | short answer (2) | 4 | 2 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 3% of the marks here, 4 of 75 papers |
 | A hobby as a refuge from reality | short answer (2) | 2 | 1 question in 1 of 4 years (2024) | **LOW** · 2% of the marks here, 1 of 75 papers |
 | Charley as an ordinary man | short answer (2) | 2 | 1 question in 1 of 4 years (2025) | **LOW** · 2% of the marks here, 1 of 75 papers |
 | The third level as a station of the late nineteenth century | short answer (2) | 2 | 1 question in 1 of 4 years (2023) | **LOW** · 2% of the marks here, 1 of 75 papers |
@@ -39,26 +39,26 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2022 | 18 | could not ask it (Term 2) | – | – | – |
-| 2023 | 18 | 18 | 4 | 7 | 1 |
-| 2024 | 18 | 14 | 2 | 5 | 2 |
+| 2023 | 18 | 18 | 4 | 6 | 1 |
+| 2024 | 18 | 14 | 2 | 4 | 2 |
 | 2025 | 21 | 20 | 0 | 18 | 1 |
 | 2026 | 18 | 18 | 3 | 3 | 0 |
 
 - **New sample paper 2026-27:** Q11(i).
-- **Kept for her papers and mocks:** 6 of the 46 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** level (17), world (11), looking (9), peaceful (9), found (8), currency (7), escape (7), fear (7), modern (7), psychiatrist (7), time (6), worry (6), insecurity (5), long (5).
+- **Kept for her papers and mocks:** 6 of the 44 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** level (16), world (11), peaceful (9), looking (8), currency (7), escape (7), fear (7), found (7), modern (7), psychiatrist (6), time (6), worry (6), insecurity (5), long (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 9 extracts in 3 of 4 years, each 4 marks; 6 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/5/1 · Q8a: Extract from The Third Level: the narrator's walk down the angling corridor to the third level at Grand Central Station, with its smaller room, fewer ticket windows and train gates, the wooden information booth and the man in the …
-    - Board 2024 · 1/3/1 · Q8a: Extract from The Third Level, two paragraphs: to make sure, the narrator glances at a newsboy's stack of papers, The World, which hasn't been published for years, its lead story about President Cleveland, a front page he has …
-    - Board 2023 · 1/2/1 · Q8a: Extract from The Third Level: Charley, the narrator, has enough money for two coach tickets, one way, but the clerk stares at him and says that it is not money. The clerk warns him not to try to cheat and glances at the cash …
-    - Board 2023 · 1/4/1 · Q8a: Extract from The Third Level: Sam's letter to Charley, dated July 18, 1894 from 941 Willard Street, Galesburg, Illinois, saying that he has found the third level and has been there for two weeks. He describes a neighbour's piano …
-    - Board 2023 · 1/5/1 · Q8a: He turns to the ticket windows, sure that from this third level at Grand Central he can take Louisa to Galesburg, Illinois, in 1894.
-    - Compartment 2023 · 1/C/1 · Q8a: Extract from The Third Level: to make sure of where he is, the narrator walks over to a newsboy and glances at a copy of The World, a paper not published for years, with a lead story about President Cleveland.
+    - Board 2026 · 1/5/1 · Q8(A): Extract from The Third Level: the narrator's walk down the angling corridor to the third level at Grand Central Station, with its smaller room, fewer ticket windows and train gates, the wooden information booth and the man in the …
+    - Board 2024 · 1/3/1 · Q8(A): Extract from The Third Level, two paragraphs: to make sure, the narrator glances at a newsboy's stack of papers, The World, which hasn't been published for years, its lead story about President Cleveland, a front page he has …
+    - Board 2023 · 1/2/1 · Q8(A): Extract from The Third Level: Charley, the narrator, has enough money for two coach tickets, one way, but the clerk stares at him and says that it is not money. The clerk warns him not to try to cheat and glances at the cash …
+    - Board 2023 · 1/4/1 · Q8(A): Extract from The Third Level: Sam's letter to Charley, dated July 18, 1894 from 941 Willard Street, Galesburg, Illinois, saying that he has found the third level and has been there for two weeks. He describes a neighbour's piano …
+    - Board 2023 · 1/5/1 · Q8(A): He turns to the ticket windows, sure that from this third level at Grand Central he can take Louisa to Galesburg, Illinois, in 1894.
+    - Compartment 2023 · 1/C/1 · Q8(A): Extract from The Third Level: to make sure of where he is, the narrator walks over to a newsboy and glances at a copy of The World, a paper not published for years, with a lead story about President Cleveland.
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **Reasons for what people do or for how things are in an extract** (12): What initially made the narrator uncertain about the corridor he was walking through ? A) The corridor changed direction unexpectedly. · B) Dim lights and strange signs. · C) The walls echoed with unfamiliar voices. · D) The floor felt uneven and unstable underfoot. → (A) The corridor changed direction unexpectedly. **[1]** *(Board 2026 · 1/5/1 · Q8(A) i)*
     - **Facts an extract states** (6): The newspaper that covered the lead story about President Cleveland was A) The Pioneer · B) The New York Times · C) The World · D) The Times → (C) The World **[1]** *(Board 2023 · 1/5/1 · Q8(A) i)*
@@ -79,7 +79,7 @@
 
 ## 2 · Sam the psychiatrist goes to Galesburg himself · short answer (2)
 
-1. **Weight:** asked 10 times in 3 of 4 years (2023, 2025, 2026), 20 marks, 13 of 75 papers.
+1. **Weight:** asked 9 times in 3 of 4 years (2023, 2025, 2026), 18 marks, 13 of 75 papers.
 2. **The board's words:** "Why does ... urge ... to", "What is so ironical about", "Why does ... say", "What was the most shocking discovery made by", "What did ... learn about", "What did ... reveal".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/2/1 · Q11(i): Content: Sam despite being the psychiatrist reached the third level (any one)
@@ -93,7 +93,6 @@
     - Board 2025 · 1/6/2 · Q11(ii): What did Charley learn about Sam from the stamp and coin store ? (The Third Level)
     - Board 2025 · 1/6/3 · Q11(ii): What did the note inside the first day cover reveal ? (The Third Level)
     - Compartment 2025 · 1/S/2 · Q11(i): How is the ending of the story 'The Third Level' ironic ?
-    - Board 2023 · 1/1/1 · Q11(c): What did Charley find in his collection of first day covers ?
     - Board 2023 · 1/5/3 · Q11(a): What role does Sam's letter play in the story ?
     - Compartment 2023 · 1/C/2 · Q11(a): Where did Charlie (sic) go after reading Sam's note and what information did he get ?
 5. **Model question** · Compartment 2026 · 1/7/1 · Q11(i) [2]: Why does Sam urge Charley and Louisa to keep looking for the Third Level ? (The Third Level)
@@ -158,34 +157,17 @@
 6. **Traps:** Two papers open with the same statement and then ask different parts, evidence from the story in one, the aspects of the modern world in the other (2025, papers 111 and 112); both print the name as Charlie, where the story has Charley (2025, papers 111 and 112); asked whether the third level was an escape, Yes and No are both accepted, each with its reason (2023, paper 113).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 6 · Louisa's care for Charley · short answer (2)
-
-1. **Weight:** asked 3 times in 2 of 4 years (2023, 2024), 6 marks, 3 of 75 papers.
-2. **The board's words:** "Give evidence from ... in support of", "Give evidences from ... in support of", "Why was ... worried about".
-3. **Value points** (content lines of the schemes):
-    - Board 2024 · 1/4/3 · Q11(iii): Content: upset, offended when psychiatrist friend Sam remarks – Charlie was 'unhappy' (any one)
-    - Compartment 2023 · 1/C/1 · Q11(a): Content: his insistence on the existence of third level (any one)
-4. **Every other free asking** (newest first):
-    - Board 2024 · 1/4/3 · Q11(iii): Jack Finney portrays Louisa as a perfect wife. Give evidences from Charlie's (sic) life in support of the above statement. (The Third Level)
-    - Compartment 2023 · 1/C/1 · Q11(a): Why was Louisa worried about Charley ?
-5. **Model question** · Board 2024 · 1/4/1 · Q11(ii) [2]: Louisa behaves like a perfect wife. Give evidence from The Third Level in support of the above statement.
-    - Content: upset, offended when psychiatrist friend Sam remarks – Charlie was 'unhappy' (any one) **[1]** *(Any 1 of the 3 points. Also paid: worried when Charlie searches Third Level; later accompanies Charlie in looking for Third Level; (any other relevant point))*
-    - SPELLING AND GRAMMAR- ½ **[½]**
-    - COHERENCE OF IDEAS- ½ **[½]**
-6. **Traps:** The paper prints the name as Charlie, where the story has Charley (2024, paper 143).
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
-
-## 7 · Louisa's care for Charley · long answer (5)
+## 6 · Louisa's care for Charley · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
 2. Every question on it is kept for her papers. **2027 watch inside this chapter: HIGH.**
 
-## 8 · Reality and fantasy woven together · long answer (5)
+## 7 · Reality and fantasy woven together · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
-2. Every question on it is kept for her papers. **2027 watch inside this chapter: MEDIUM.**
+2. Every question on it is kept for her papers. **2027 watch inside this chapter: HIGH.**
 
-## 9 · The third level as Charley's escape from the modern world · long answer (5)
+## 8 · The third level as Charley's escape from the modern world · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Do your think ... ? Justify".
@@ -200,7 +182,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 10 · The third level as a station of the late nineteenth century · long answer (5)
+## 9 · The third level as a station of the late nineteenth century · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
 2. **The board's words:** "Describe briefly".
@@ -221,7 +203,7 @@
 6. **Traps:** At least one of the three points has to be on the second level (2023, paper 131).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 11 · Grand Central as a maze that keeps growing · short answer (2)
+## 10 · Grand Central as a maze that keeps growing · short answer (2)
 
 1. **Weight:** asked 2 times in 1 of 4 years (2025), 4 marks, 2 of 75 papers.
 2. **The board's words:** "What shows that", "To what did ... compare ... and why".
@@ -235,6 +217,21 @@
 6. **Traps:** The scheme prints both the thing compared and the reason under the one content mark, with no any one beside them (2025 compartment, paper 1S3).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
+## 11 · Louisa's care for Charley · short answer (2)
+
+1. **Weight:** asked 2 times in 2 of 4 years (2023, 2024), 4 marks, 3 of 75 papers.
+2. **The board's words:** "Give evidence from ... in support of", "Why was ... worried about".
+3. **Value points** (content lines of the schemes):
+    - Compartment 2023 · 1/C/1 · Q11(a): Content: his insistence on the existence of third level (any one)
+4. **Every other free asking** (newest first):
+    - Compartment 2023 · 1/C/1 · Q11(a): Why was Louisa worried about Charley ?
+5. **Model question** · Board 2024 · 1/4/1 · Q11(ii) [2]: Louisa behaves like a perfect wife. Give evidence from The Third Level in support of the above statement.
+    - Content: upset, offended when psychiatrist friend Sam remarks – Charlie was 'unhappy' (any one) **[1]** *(Any 1 of the 3 points. Also paid: worried when Charlie searches Third Level; later accompanies Charlie in looking for Third Level; (any other relevant point))*
+    - SPELLING AND GRAMMAR- ½ **[½]**
+    - COHERENCE OF IDEAS- ½ **[½]**
+6. **Traps:** The paper prints the name as Charlie, where the story has Charley (2024, paper 143).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
+
 ## 12 · The old newspaper that proves the year is 1894 · short answer (2)
 
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 4 marks, 4 of 75 papers.
@@ -245,7 +242,7 @@
     - Content: had reached third level/ had travelled back in time (any one) **[1]**
     - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: LOW** · asked in 2 of 4 years.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
 ## 13 · A hobby as a refuge from reality · short answer (2)
 

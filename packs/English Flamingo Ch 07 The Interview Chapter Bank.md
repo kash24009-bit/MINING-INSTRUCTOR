@@ -157,7 +157,7 @@
 - (vi) In the given extract, the writer indicates that most people ______ interviews. A) celebrated · B) read · C) gave · D) despised
     - (D) despised **[1]**
 
-## Question 10 · Short answers, Flamingo (24)
+## Question 10 · Short answers, Flamingo (23)
 
 **Board 2026 · 1/1/2 · Q10(i) · 2 marks**
 
@@ -235,13 +235,6 @@ What type of style did Umberto Eco use for his writing ? (The Interview)
 What sort of a novel is Umberto Eco’s ‘The Name of the Rose’ ? (The Interview)
 
 - Content: serious / detective novel that deals with metaphysics, theology and medieval history **[1]**
-- Expression **[1]**
-
-**Compartment 2026 · 1/7/1 · Q10(v) · 2 marks**
-
-What does Umberto Eco mean by the concept of ‘Interstices’ in our lives ? (The Interview)
-
-- Content: a lot of empty spaces in our lives that can be used to do more work / achieve much more. **[1]**
 - Expression **[1]**
 
 **Compartment 2026 · 1/7/2 · Q10(v) · 2 marks**

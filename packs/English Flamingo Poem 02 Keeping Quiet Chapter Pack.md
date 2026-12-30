@@ -13,7 +13,7 @@
 | What nature gives and teaches man across two poems | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 9% of the marks here, 3 of 75 papers |
 | Facts an extract states | part of an extract (1) | 11 | 11 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 7% of the marks here, 21 of 75 papers |
 | Stillness as life and renewal, learnt from nature | long answer (5) | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 6% of the marks here, 4 of 75 papers |
-| Stillness as life and renewal, learnt from nature | short answer (2) | 10 | 5 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 6% of the marks here, 13 of 75 papers |
+| Stillness as life and renewal, learnt from nature | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 5% of the marks here, 11 of 75 papers |
 | Assertion and reason on an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2025, 2026) | **HIGH** · 4% of the marks here, 21 of 75 papers |
 | The name of a poetic device in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2023, 2025) | **HIGH** · 4% of the marks here, 21 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 7 | 7 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 4% of the marks here, 15 of 75 papers |
@@ -24,8 +24,8 @@
 | Peace, not war, as the way to settle issues | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
 | Quiet introspection across two poems | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
 | What a line or scene shows about life in an extract | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2023, 2025) | **MEDIUM** · 3% of the marks here, 12 of 75 papers |
-| Advice or a use for today drawn from an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2025, 2026) | **LOW** · 2% of the marks here, 12 of 75 papers |
-| The line of an extract that supports an idea | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **LOW** · 2% of the marks here, 12 of 75 papers |
+| Advice or a use for today drawn from an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2025, 2026) | **LOW** · 3% of the marks here, 12 of 75 papers |
+| The line of an extract that supports an idea | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **LOW** · 3% of the marks here, 12 of 75 papers |
 | Reasons for what people do or feel in an extract | part of an extract (1) | 3 | 3 questions in 3 of 4 years (2024, 2025, 2026) | **LOW** · 2% of the marks here, 9 of 75 papers |
 | Silence and pause that lead to introspection and understanding | short answer (2) | 2 | 1 question in 1 of 4 years (2025) | **LOW** · 1% of the marks here, 3 of 75 papers |
 | The harm human beings do to nature | short answer (2) | 2 | 1 question in 1 of 4 years (2024) | **LOW** · 1% of the marks here, 3 of 75 papers |
@@ -40,13 +40,13 @@
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
 | 2022 | 18 | could not ask it (Term 2) | – | – | – |
-| 2023 | 18 | 15 | 3 | 2 | 0 |
+| 2023 | 18 | 15 | 3 | 1 | 0 |
 | 2024 | 18 | 13 | 1 | 1 | 7 |
 | 2025 | 21 | 19 | 6 | 3 | 4 |
 | 2026 | 18 | 18 | 3 | 2 | 2 |
 
 - **New sample paper 2026-27:** Q12(A).
-- **Kept for her papers and mocks:** 6 of the 34 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Kept for her papers and mocks:** 6 of the 33 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
 - **Words that came back in the scheme answers of its free questions:** true (10), introspection (8), peace (8), reason (8), silence (8), understanding (8), assertion (7), death (7), introspect (7), nature (7), brotherhood (6), correct (6), explanation (6), break (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
@@ -54,14 +54,14 @@
 
 1. **Weight:** 13 extracts in 4 of 4 years, each 6 marks; 11 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/3/1 · Q7a: Extract from Keeping Quiet: the poem's first six lines, the poet asking that we count to twelve, keep still, not speak in any language for once on the face of the Earth, stop for one second and not move our arms so much.
-    - Compartment 2026 · 1/7/1 · Q7b: It ends with a huge silence that might interrupt the sadness of never understanding ourselves.
-    - Board 2025 · 1/1/1 · Q7a: Extract from Keeping Quiet: eight lines from the middle of the poem imagining 'an exotic moment' without rush or engines, when fishermen would not harm whales and the man gathering salt would look back at his hurt hands.
-    - Board 2025 · 1/2/1 · Q7b: Extract from Keeping Quiet: the poem's last eleven lines, from 'If we were not so single-minded' to the close, on a huge silence interrupting the sadness of never understanding ourselves, the Earth as a teacher, and the poet's …
-    - Board 2025 · 1/5/1 · Q7a: Extract from Keeping Quiet: seven short printed lines on those who prepare green wars, wars with gas and fire, and victory with no survivors, who would put on clean clothes and walk about with their brothers in the shade, doing …
-    - Board 2025 · 1/6/1 · Q7a: Extract from Keeping Quiet: seven short printed lines in which the poet says that what he wants should not be confused with total inactivity, that life is what it is about and he wants no truck with death, ending at 'If we were …
-    - Board 2025 · 1/7/1 · Q7a: Extract from Keeping Quiet: eight short printed lines in which the poet says that if we were not so single-minded about keeping our lives moving and for once could do nothing, perhaps a huge silence might interrupt this sadness …
-    - Board 2024 · 1/3/1 · Q7b: Extract from Keeping Quiet: eleven lines in which the poet says that what he wants should not be confused with total inactivity, life is what it is about and he wants no truck with death, and if we were not so single-minded about …
+    - Board 2026 · 1/3/1 · Q7(A): Extract from Keeping Quiet: the poem's first six lines, the poet asking that we count to twelve, keep still, not speak in any language for once on the face of the Earth, stop for one second and not move our arms so much.
+    - Compartment 2026 · 1/7/1 · Q7(B): It ends with a huge silence that might interrupt the sadness of never understanding ourselves.
+    - Board 2025 · 1/1/1 · Q7(A): Extract from Keeping Quiet: eight lines from the middle of the poem imagining 'an exotic moment' without rush or engines, when fishermen would not harm whales and the man gathering salt would look back at his hurt hands.
+    - Board 2025 · 1/2/1 · Q7(B): Extract from Keeping Quiet: the poem's last eleven lines, from 'If we were not so single-minded' to the close, on a huge silence interrupting the sadness of never understanding ourselves, the Earth as a teacher, and the poet's …
+    - Board 2025 · 1/5/1 · Q7(A): Extract from Keeping Quiet: seven short printed lines on those who prepare green wars, wars with gas and fire, and victory with no survivors, who would put on clean clothes and walk about with their brothers in the shade, doing …
+    - Board 2025 · 1/6/1 · Q7(A): Extract from Keeping Quiet: seven short printed lines in which the poet says that what he wants should not be confused with total inactivity, that life is what it is about and he wants no truck with death, ending at 'If we were …
+    - Board 2025 · 1/7/1 · Q7(A): Extract from Keeping Quiet: eight short printed lines in which the poet says that if we were not so single-minded about keeping our lives moving and for once could do nothing, perhaps a huge silence might interrupt this sadness …
+    - Board 2024 · 1/3/1 · Q7(B): Extract from Keeping Quiet: eleven lines in which the poet says that what he wants should not be confused with total inactivity, life is what it is about and he wants no truck with death, and if we were not so single-minded about …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **What quoted words mean in an extract** (19): The expression ‘we will all keep still’ reflects : A) the poet’s willingness to keep quiet. · B) the significance of stillness. · C) the poet’s appeal for collective engagement. · D) the purpose of counting up to twelve. → (C)The poet's appeal for collective engagement. **[1]** *(Board 2026 · 1/3/1 · Q7(A) i)*
     - **Facts an extract states** (11): Select the correct option from those given in brackets to fill in the blank. The poet clarifies that what he wants should not be misunderstood as ______. (procrastination/death) A) procrastination · B) death → death **[1]** *(Compartment 2026 · 1/7/1 · Q7(B) iii)*
@@ -161,16 +161,14 @@
 
 ## 5 · Stillness as life and renewal, learnt from nature · short answer (2)
 
-1. **Weight:** asked 5 times in 3 of 4 years (2023, 2025, 2026), 10 marks, 13 of 75 papers.
+1. **Weight:** asked 4 times in 3 of 4 years (2023, 2025, 2026), 8 marks, 11 of 75 papers.
 2. **The board's words:** "How can", "What clarification does ... give", "Explain".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/2/1 · Q10(v): Content: keeping quiet does not imply death or idleness/ inactivity but means living a meaningful life with introspection (any one)
     - Board 2023 · 1/2/1 · Q10(d): Content: life is an ongoing process (any one)
-    - Board 2023 · 1/5/1 · Q10(f): Content: life under apparent stillness (any one)
 4. **Every other free asking** (newest first):
     - Board 2025 · 1/2/1 · Q10(v): 'What I want should not be confused'. What clarification does Pablo Neruda give to his readers ? (Keeping Quiet)
     - Board 2023 · 1/2/1 · Q10(d): 'There can be life under apparent stillness'. Explain. (Keeping Quiet)
-    - Board 2023 · 1/5/1 · Q10(f): What according to Pablo Neruda in the poem 'Keeping Quiet' is the lesson that we should learn from mother earth ?
 5. **Model question** · Board 2025 · 1/1/1 · Q10(iv) [2]: How can Earth play the role of a teacher according to Pablo Neruda ? (Keeping Quiet)
     - Content: Earth teaches us the power of gathering strength from within (any one) **[1]** *(Any 1 of the 5 points (under 'Earth teaches us'). Also paid: taking a break is not the end, it is to come back with new strength; to inculcate self- restraint and patience; need for regeneration and rejuvenation of ideas.; the importance of period of stillness and silence for a better/ improved, transformed life)*
     - Expression **[1]**

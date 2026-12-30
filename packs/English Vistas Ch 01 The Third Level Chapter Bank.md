@@ -82,7 +82,7 @@
 - (iv) Identify the textual clue that allows the reader to infer that the author had reached the third level. (Clue : a line)
     - …it was printed June 11, 1894 / …The World hasn't been published for years **[1]**
 
-## Question 11 · Short answers, Vistas (33)
+## Question 11 · Short answers, Vistas (31)
 
 **Board 2026 · 1/3/1 · Q11(i) · 2 marks**
 
@@ -240,14 +240,6 @@ Louisa behaves like a perfect wife. Give evidence from The Third Level in suppor
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-**Board 2024 · 1/4/3 · Q11(iii) · 2 marks**
-
-Jack Finney portrays Louisa as a perfect wife. Give evidences from Charlie's (sic) life in support of the above statement. (The Third Level)
-
-- Content: upset, offended when psychiatrist friend Sam remarks – Charlie was 'unhappy' (any one) **[1]** *(Any 1 of the 3 points. Also paid: worried when Charlie begins searching for Third Level; later accompanies Charlie in looking for Third Level; (any other relevant point))*
-- SPELLING AND GRAMMAR- ½ **[½]**
-- COHERENCE OF IDEAS- ½ **[½]**
-
 **Board 2024 · 1/5/1 · Q11(i) · 2 marks**
 
 Why was Charlie (sic) fascinated with Galesburg ? (The Third Level)
@@ -263,13 +255,6 @@ My stamp collecting, for example, that's a temporary refuge from reality. (The T
 - Content: diverts mind (any one) **[1]** *(Any 1 of the 5 points. Also paid: gives relaxation; refreshes mind; breaks monotony; gives vent to creativity and emotions; (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
-
-**Board 2023 · 1/1/1 · Q11(c) · 2 marks**
-
-What did Charley find in his collection of first day covers ?
-
-- Content: found one first day cover that shouldn't have been there (any one) **[1]** *(Any 1 of the 3 points. Also paid: a letter inside instead of blank paper; mailed to his grandfather; contained note from Sam to Charley)*
-- EXPRESSION **[1]**
 
 **Board 2023 · 1/1/3 · Q11(b) · 2 marks**
 

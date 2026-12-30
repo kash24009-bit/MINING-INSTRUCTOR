@@ -140,7 +140,7 @@
 - (vi) Which idea is most strongly conveyed through the extract? A) Rural dependence on city charity · B) Rural-urban economic imbalance · C) Traffic as modern progress · D) Urban indifference to nature
     - B. Rural-urban economic imbalance [The extract exposes the unequal relationship between prosperous cities and impoverished rural communities, where rural labour sustains urban wealth without fair returns.] **[1]**
 
-## Question 10 · Short answers, Flamingo (13)
+## Question 10 · Short answers, Flamingo (12)
 
 **Board 2026 · 1/5/1 · Q10(vi) · 2 marks**
 
@@ -189,13 +189,6 @@ How do the expressions 'polished traffic' and a stand that 'pathetically pled' d
 What is Robert Frost's complaint in 'A Roadside Stand' ?
 
 - Content: Robert Frost complains about the indifferent attitude of people in power (any one) **[1]** *(Any 1 of the 4 points. Also paid: apathy of the city people towards the rural people; selfish and mean attitude of passers by- do not stop and buy their products; false promises by greedy- good -doers and beneficent- beasts of prey)*
-- Expression **[1]**
-
-**Board 2025 · 1/5/1 · Q10(i) · 2 marks**
-
-Comment on the contrast brought out in the poem 'A Roadside Stand'.
-
-- Content: Contrast shown in: lifestyle – luxurious/ secure vs. deprived /insecure/ challenging life (any one) **[1]** *(Any 1 of the 2 points. Also paid: attitude – exploiting/manipulative/indifferent vs. believing/gullible/trusting; (any other relevant answer))*
 - Expression **[1]**
 
 **Board 2025 · 1/6/1 · Q10(i) · 2 marks**

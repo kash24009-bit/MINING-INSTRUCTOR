@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 4 · The Enemy · Chapter Bank
 
-*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (5)
 
@@ -69,7 +69,7 @@
 - (iv) Complete the analogy correctly with a word from the extract. asleep : awake : : rejuvenated : ______
     - exhausted **[1]**
 
-## Question 11 · Short answers, Vistas (23)
+## Question 11 · Short answers, Vistas (20)
 
 **Board 2026 · 1/5/1 · Q11(ii) · 2 marks**
 
@@ -158,14 +158,6 @@ What was the servants' reaction to Sadao's decision of treating the American sol
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-**Board 2024 · 1/5/2 · Q11(ii) · 2 marks**
-
-'I must get rid of this man for your sake'. How did Dr. Sadao act like a perfect husband ? (The Enemy)
-
-- Content: caring (any one) **[1]** *(Any 1 of the 4 points. Also paid: responsible / protective; seeing his wife trembling in fear after seeing the messenger; ready to take action to save his family; (any other relevant point))*
-- SPELLING AND GRAMMAR- ½ **[½]**
-- COHERENCE OF IDEAS- ½ **[½]**
-
 **Board 2024 · 1/5/3 · Q11(ii) · 2 marks**
 
 "I will have nothing to do with it," Yumi said, "I am a poor person and it is not my business." (The Enemy) What inference can be drawn about the character of the speaker from the above expression ?
@@ -218,20 +210,6 @@ Why was Dr. Sadao not sent abroad with the troops ?
 - Content: General was old and sick might need an operation for a medical condition (any one) **[1]** *(Any 1 of the 3 points. Also paid: perfecting a discovery which would render wounds entirely clean; Trusted Dr. Sadao but not the German doctors)*
 - EXPRESSION **[1]**
 
-**Compartment 2023 · 1/C/1 · Q11(c) · 2 marks**
-
-Why did the servants decide to leave Dr. Sadao's house ?
-
-- Content: not happy with Dr. Sadao's decision (any one) **[1]** *(Any 1 of the 3 points. Also paid: not to become a part of the crime; too poor to defend themselves; (any other suitable point))*
-- EXPRESSION **[1]**
-
-**Compartment 2023 · 1/C/2 · Q11(c) · 2 marks**
-
-What dilemma did Dr. Sadao have about the white man ?
-
-- Content: to save him or to put him back into the sea (any one) **[1]** *(Any 1 of the 3 points. Also paid: to fulfill his duties as a doctor or as a patriot; to hand him over to authorities or not; (any other suitable point))*
-- EXPRESSION **[1]**
-
 **Compartment 2023 · 1/C/3 · Q11(c) · 2 marks**
 
 What did Dr. Sadao and Hana see come out of the mist ? How did they react ?
@@ -240,7 +218,7 @@ What did Dr. Sadao and Hana see come out of the mist ? How did they react ?
 - Content: ½: How – ran quickly towards in that direction **[½]** *((any other suitable point))*
 - EXPRESSION **[1]**
 
-## Question 13 · Long answer, Vistas (14)
+## Question 13 · Long answer, Vistas (11)
 
 **Compartment 2026 · 1/7/1 · Q13(A) · 5 marks**
 
@@ -262,16 +240,6 @@ Why did Dr. Sadao treat the American soldier, even though it was an unpatriotic 
 - Content **[3]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
-**Board 2025 · 1/1/2 · Q13(A) · 5 marks**
-
-Dr. Sadao's basic human values and the education he received gave him the ability to rise above prejudices. Analyse the theme of 'The Enemy' in the light of the above statement.
-
-- education helps one to widen/broaden one's horizon
-- gives one have a broader outlook and helps to rise above narrow prejudices
-- Dr. Sadao studied in America/ was taught by American professors – this helped him to see beyond caste or creed (any three points) *(Any 3 of the 7 points. Also paid: his professional ethics urged him to save the soldier – risked his career and family – respected humanity; he opted to treat the prisoner of war as a patient rather than as an enemy; was true to his conscience and profession as he tended to the young man's wound; the values of his profession were so deeply ingrained in him that he consciously never thought of the consequences; (any other relevant point))*
-- Content **[3]**
-- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-
 **Board 2025 · 1/1/3 · Q13(B) · 5 marks**
 
 'It is only war that makes people enemies.' Analyse the theme of the lesson 'The Enemy' in the light of the above statement.
@@ -281,16 +249,6 @@ Dr. Sadao's basic human values and the education he received gave him the abilit
 - though Sadao studied to be a doctor in America, yet developed an aversion for all Americans (any three) *(Any 3 of the 5 points. Also paid: Dr. Sadao faced the dilemma whether to treat American soldier or not due to the ongoing war; the servants exhibited the dark side of war making them inhuman- when they asked the soldier to be thrown back into the sea/not to be given medical care; (any other relevant point))*
 - Content **[3]**
 - Expression: and Accuracy – 2 [EXPRESSION- grammar, spelling and punctuation, organisation of ideas and coherence of ideas] **[2]**
-
-**Board 2025 · 1/2/1 · Q13(A) · 5 marks**
-
-The element of dilemma, between humanity and Patriotism elevates the character of Dr. Sadao in 'The Enemy'. Support your answer with evidence from the text.
-
-- was a responsible doctor as well as loyal citizen
-- displayed his compassion to treat American soldier
-- rose above prejudices (any three) *(Any 3 of the 12 points. Also paid: faced opposition/disobedience of servants; handled Hana's hesitation/fears/anxiety; risked his career and family to save the soldier; helped the American soldier escape on humanitarian grounds; had planned to inform the authorities through a letter; kept the General informed about his presence; agreed to his plan to send private assassins; informed General about the soldier's escape to show his loyalty; his concern, humanity, compassion superseded patriotism.; (any other relevant point))*
-- Content **[3]**
-- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/5/1 · Q13(B) · 5 marks**
 
@@ -377,17 +335,6 @@ After seeing off the enemy soldier, Dr. Sadao must have felt relieved. He was ab
 - dilemma whether to treat or hand over
 - training as a doctor compelled to treat POW *(Any 3 of the 9 points. Also paid: against everyone's wishes decided to operate; decided to report to the General as a true patriot; was relieved when the General took over the responsibility; waited anxiously for three days; resolved the situation by planning an escape route for POW; relieved of the burden)*
 - CONTENT: [] (a line in brackets stands above the points: '(Should be in first person)') **[3]**
-- EXPRESSION: fluency – 1 **[1]**
-- EXPRESSION: 1 **[1]**
-
-**Board 2023 · 1/5/1 · Q13(B) · 5 marks**
-
-Dr. Sadao emerges as a saviour of humanity. Substantiate your answer with evidence from the text.
-
-- war time- Japan and America enemies
-- wounded American soldier washed ashore
-- conflict of duty as a doctor and a patriot *(Any 3 of the 6 points. Also paid: risks his career and family- treats the soldier; clears his conscience by informing the General; helps Tom to escape safely / rises above narrow prejudices)*
-- CONTENT: [] **[3]**
 - EXPRESSION: fluency – 1 **[1]**
 - EXPRESSION: 1 **[1]**
 

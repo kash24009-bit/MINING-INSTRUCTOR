@@ -11,13 +11,21 @@ TODAY = '2026-12-30'; YS = ('2022', '2023', '2024', '2025', '2026'); PLAN = json
 SECRET = [E.BY[x] for p in PLAN['papers'].values() for v in p.values() for x in v] + [u for u in E.US if u.pid in PLAN['mocks'].values()]
 def runs(r, n=5):
     w = re.findall(r'[a-z0-9]{2,}', re.sub(r"(attempt|answer) any (one )?of the (two|following)[^.:]*[.:]|choose the correct option|select the (correct|most appropriate)? ?option[^.:]*[.:]?|complete the (following )?(sentence|statement)[^.:]*[.:]|read the assertion.*?(?=assertion\s*:)", ' ', (r['stem'] + ' ' + (r['options'] or '')).lower().replace("’", "'"))); return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
-KEPT = collections.defaultdict(list)                        # by chapter: what the kept questions print
+def answer(u, i, n=5):
+    """runs of five words of the scheme's content lines for part i; nothing when the answer is short (a letter, a word)"""
+    w = re.findall(r'[a-z0-9]{2,}', ' '.join(ST.strip(s['step_text']) for s in u.steps[i] if s['step_kind'] not in ('accuracy', 'organisation', 'format')).lower().replace("’", "'").replace("'", '')); return {tuple(w[j:j + n]) for j in range(len(w) - n + 1)} if len(w) > 12 else set()
+KEPT = collections.defaultdict(list); KEPT_A = collections.defaultdict(list)      # by chapter: what the kept questions print, and what their schemes pay for
 for u in SECRET:
-    for r in u.rows: KEPT[r['chapter']].append(runs(r))
+    for i, r in enumerate(u.rows): KEPT[r['chapter']].append(runs(r)); KEPT_A[r['chapter']].append(answer(u, i))
+def alike(a, b):
+    """share of equal content words of two literature questions of one chapter and one family"""
+    if not set(a.ch) & set(b.ch) or E.code(a.rows[0]).get('family') != E.code(b.rows[0]).get('family'): return 0
+    x, y = E._content(a), E._content(b); return len(x & y) / max(1, len(x | y))
 def copied(u):
-    """a part or question that reads like one of a kept question of the same chapter: three fifths of its runs of five words"""
+    """a part or question that reads like one of a kept question of the same chapter: three fifths of its runs of five words; an extract also when its answer does"""
+    if u.exam != 'SQP' and u.q in (7, 8, 9) and any(len(a & b) >= max(6, .6 * min(len(a), len(b))) for i, r in enumerate(u.rows) for a in [answer(u, i)] for b in KEPT_A[r['chapter']]): return True
     return u.exam != 'SQP' and u.q > 2 and any(len(a & b) >= .6 * min(len(a), len(b)) for r in u.rows for a in [runs(r)] for b in KEPT[r['chapter']])
-HID = set().union(*(E.TW[u.uid] for u in SECRET)) | {u.uid for u in SECRET} | {u.uid for u in E.US if copied(u)}; NP = {y: len({u.pid for u in E.US if u.year == y and u.exam != 'SQP'}) for y in YS}; ALL = sum(NP.values()); T2CH = sorted(c for c in E._CHS['2022'] if c in E.CH and int(c) > 6); NAMES = [E.CH[c] for c in T2CH]
+HID = set().union(*(E.TW[u.uid] for u in SECRET)) | {u.uid for u in SECRET} | {u.uid for u in E.US if copied(u)} | {u.uid for u in E.US if u.exam != 'SQP' and u.q >= 10 and any(alike(u, k) >= .42 for k in SECRET if k.q == u.q)}; NP = {y: len({u.pid for u in E.US if u.year == y and u.exam != 'SQP'}) for y in YS}; ALL = sum(NP.values()); T2CH = sorted(c for c in E._CHS['2022'] if c in E.CH and int(c) > 6); NAMES = [E.CH[c] for c in T2CH]
 nyears = lambda n, m: f'{n} of {m} years'
 one = lambda t: re.sub(r'\s+', ' ', t or '').strip(); fam = lambda r: re.sub(r'^FAM-\S+\s*', '', E.code(r).get('family', '')) or 'Other questions'; half = E.half
 FORM = {7: 'poem extract', 8: 'extract', 9: 'extract', 10: 'short answer (2)', 11: 'short answer (2)', 12: 'long answer (5)', 13: 'long answer (5)', 1: 'part of the passage', 2: 'part of the passage', 3: 'notice (4)', 4: 'invitation or reply (4)', 5: 'letter (5)', 6: 'article or report (5)'}
@@ -94,7 +102,7 @@ def build(key, full=99, asks=14, tail=0, cut=1.):
         n += 1; w(f"## {n} · {'The passages' if key == 'reading' else 'The extracts'}\n"); fr = [free(g)[0] for g in exq if free(g)]
         w(f"1. **Weight:** {len(exq)} {'passages' if key == 'reading' else 'extracts'} in {nyears(len({g[0].year for g in exq}), sum(E.could(y, 'reading' if key == 'reading' else 'extract', chs) for y in YS))}, each {'12 marks (question 1) or 10 marks (question 2) today; 2023 paid 10 and 10, 2022 paid 8 and 6' if key == 'reading' else f'{exq[0][0].marks} marks'}; {len(fr)} are free.")
         w('2. **What they were** (in short, newest first):')
-        for u in fr[:8]: used.append(u); w(f"    - {u.src.rsplit(' · ', 1)[0]} · Q{u.q}{u.side.lower()}: {short(one(ST.context(u.context)), 230)}")
+        for u in fr[:8]: used.append(u); w(f"    - {u.src}: {short(one(ST.context(u.context)), 230)}")
         w('3. **What the parts ask, with one real part each and the line that was paid:**')
         for k in [k for k in order if 'part' in k[1]][:12]:
             c = [(u, r) for u, r, _ in ideas[k] if u.uid not in HID]; c = sorted(c, key=lambda x: ('[' in x[1]['stem'], len(x[1]['options']) > 260, -int(x[0].year)))

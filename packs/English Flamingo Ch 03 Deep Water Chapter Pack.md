@@ -8,16 +8,16 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| A loss or a fear, Franz's people set beside Douglas | long answer (5) | 10 | 2 questions in 1 of 4 years (2026) | **HIGH** · 9% of the marks here, 6 of 75 papers |
-| Fear overcome and the freedom it brings | long answer (5) | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 9% of the marks here, 4 of 75 papers |
-| Rajkumar Shukla's resolve against injustice | long answer (5) | 10 | 2 questions in 2 of 4 years (2024, 2025) | **HIGH** · 9% of the marks here, 2 of 75 papers |
-| Will and perseverance that carry Douglas to his goal | long answer (5) | 10 | 2 questions in 1 of 4 years (2025) | **HIGH** · 9% of the marks here, 2 of 75 papers |
+| A loss or a fear, Franz's people set beside Douglas | long answer (5) | 10 | 2 questions in 1 of 4 years (2026) | **HIGH** · 10% of the marks here, 6 of 75 papers |
+| Fear overcome and the freedom it brings | long answer (5) | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 10% of the marks here, 4 of 75 papers |
+| Rajkumar Shukla's resolve against injustice | long answer (5) | 10 | 2 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 2 of 75 papers |
 | How the fear of water took root in Douglas | short answer (2) | 6 | 3 questions in 2 of 4 years (2024, 2026) | **HIGH** · 6% of the marks here, 3 of 75 papers |
 | Fear itself, not death, is what Douglas learns to face | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **HIGH** · 5% of the marks here, 3 of 75 papers |
 | Freedom from fear and the courage it brings | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
 | Gandhi as the leader who gives the poor courage and justice | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
 | Many-sided talent, Eco set beside another man | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
-| Sophie's world of fantasy against reality | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 5% of the marks here, 1 of 75 papers |
+| Sophie's world of fantasy against reality | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **HIGH** · 5% of the marks here, 1 of 75 papers |
+| Will and perseverance that carry Douglas to his goal | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 2 of 75 papers |
 | Fear itself, not death, is what Douglas learns to face | short answer (2) | 4 | 2 questions in 1 of 4 years (2026) | **MEDIUM** · 4% of the marks here, 2 of 75 papers |
 | Fear overcome and the freedom it brings | short answer (2) | 4 | 2 questions in 2 of 4 years (2023, 2025) | **MEDIUM** · 4% of the marks here, 6 of 75 papers |
 | What the fear of water took from Douglas's life | short answer (2) | 4 | 2 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 4 of 75 papers |
@@ -40,20 +40,20 @@
 | 2022 | 18 | could not ask it (Term 2) | – | – | – |
 | 2023 | 18 | 12 | 1 | 3 | 0 |
 | 2024 | 18 | 13 | 1 | 4 | 2 |
-| 2025 | 21 | 13 | 0 | 2 | 7 |
+| 2025 | 21 | 13 | 0 | 2 | 6 |
 | 2026 | 18 | 18 | 0 | 6 | 4 |
 
 - **New sample paper 2026-27:** Q10(iii).
-- **Kept for her papers and mocks:** 5 of the 30 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** fear (19), water (13), pool (11), swimming (10), overcome (9), learn (8), instructor (7), bodies (6), determined (6), tested (6), enjoy (5), goal (5), training (5), alone (4).
+- **Kept for her papers and mocks:** 5 of the 29 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** fear (18), water (12), pool (10), swimming (9), overcome (8), learn (7), instructor (6), bodies (5), determined (5), enjoy (5), tested (5), training (5), conquering (4), court (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 2 extracts in 2 of 4 years, each 6 marks; 2 are free.
 2. **What they were** (in short, newest first):
-    - Board 2024 · 1/3/1 · Q9b: Extract from Deep Water: the narrator's introduction to the Y.M.C.A. swimming pool revives unpleasant memories and stirs childish fears, but in a little while he gathers confidence, paddling with his new water wings, watching the …
-    - Board 2023 · 1/4/1 · Q9b: Extract from Deep Water: Douglas comes round beside the pool, vomiting, while the one who threw him in says that he was only fooling and someone says that he nearly died. He walks home weak and trembling, cannot eat, and for days …
+    - Board 2024 · 1/3/1 · Q9(B): Extract from Deep Water: the narrator's introduction to the Y.M.C.A. swimming pool revives unpleasant memories and stirs childish fears, but in a little while he gathers confidence, paddling with his new water wings, watching the …
+    - Board 2023 · 1/4/1 · Q9(B): Extract from Deep Water: Douglas comes round beside the pool, vomiting, while the one who threw him in says that he was only fooling and someone says that he nearly died. He walks home weak and trembling, cannot eat, and for days …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **Facts an extract states** (3): How does the writer try to learn it ? Mention any two ways. → paddled with his new water wings; watching and aping the other boys **[1]** *(Board 2024 · 1/3/1 · Q9(B) ii)*
     - **Reasons for what people do in an extract** (3): Why did Douglas ape the other boys ? → trying to learn to swim **[1]** *(Board 2024 · 1/3/1 · Q9(B) v)*
@@ -131,28 +131,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, paper 141); an answer on two texts must refer to both texts (2024, paper 123).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 5 · Will and perseverance that carry Douglas to his goal · long answer (5)
-
-1. **Weight:** asked 2 times in 1 of 4 years (2025), 10 marks, 2 of 75 papers.
-2. **The board's words:** "Analyse the characters", "Compare and contrast".
-3. **Value points** (content lines of the schemes):
-    - Board 2025 · 1/2/1 · Q12(A): both Douglas and Mukesh displayed their will and courage to pursue their goals. · Douglas: determined to overcome his childhood aversion to water and fear after the California beach incident and misadventure in the Y.M.C.A pool · Douglas: strategically planned to hire instructor to revive his swimming skills · Douglas: patient …
-4. **Every other free asking** (newest first):
-    - Board 2025 · 1/2/1 · Q12(A): 'Where there is a will, there is a way.' The above saying aptly describes the character of Douglas from 'Deep Water' and Mukesh from 'Lost Spring'. Compare and contrast their characters in terms of their courage, determination, and the pursuit of their goals. *(with Lost Spring)*
-5. **Model question** · Board 2025 · 1/1/1 · Q12(B) [5]: Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Lost Spring' in terms of their determination and will power in pursing (sic) their goals.
-    - Douglas: displayed a resolute spirit by taking up training in swimming
-    - Douglas: tested himself in real water bodies: streams/ lakes, rivers, etc.
-    - Douglas: faced fear with courage and ultimately overcame the fear/ phobia of water
-    - Mukesh: despite belonging to a deprived section of society, he aspired to achieve beyond his reach
-    - Mukesh: born in a family of bangle- makers, he dared to think of becoming a motor- mechanic
-    - Mukesh: had the courage of conviction to defy the family norms and displayed firmness of purpose in spite of conventional approach of his family
-    - Mukesh: ready to walk long distance to the garage / ready to face obstacles and break the shackles of tradition
-    - Content: Both Douglas and Mukesh display determination and courage in pursuing their goals. However, by virtue of his background and education has a well- planned and systematic approach to dealing with his fears and challenges, whereas Mukesh's ability to fulfill his dreams is uncertain due to lack of resources. (any three with at least one from each character) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each character (2025, papers 111 and 121).
-7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
-
-## 6 · How the fear of water took root in Douglas · short answer (2)
+## 5 · How the fear of water took root in Douglas · short answer (2)
 
 1. **Weight:** asked 3 times in 2 of 4 years (2024, 2026), 6 marks, 3 of 75 papers.
 2. **The board's words:** "Why did ... have an initial aversion to".
@@ -167,7 +146,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 7 · Fear itself, not death, is what Douglas learns to face · long answer (5)
+## 6 · Fear itself, not death, is what Douglas learns to face · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. **The board's words:** "... Discuss".
@@ -182,7 +161,7 @@
 6. **Traps:** The three content points must include at least one from each text (2026, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 8 · Freedom from fear and the courage it brings · long answer (5)
+## 7 · Freedom from fear and the courage it brings · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
@@ -210,7 +189,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, paper 122).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 9 · Gandhi as the leader who gives the poor courage and justice · long answer (5)
+## 8 · Gandhi as the leader who gives the poor courage and justice · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Compare how".
@@ -230,7 +209,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, paper 142).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 10 · Many-sided talent, Eco set beside another man · long answer (5)
+## 9 · Many-sided talent, Eco set beside another man · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Elaborate with reference to the texts".
@@ -251,7 +230,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, paper 113).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 11 · Sophie's world of fantasy against reality · long answer (5)
+## 10 · Sophie's world of fantasy against reality · long answer (5)
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Write an article on how".
@@ -266,7 +245,26 @@
     - SPELLING – ½ **[½]**
     - GRAMMAR- ½ **[½]**
 6. **Traps:** The answer is asked as an article, with its opening words printed in the question (2024, paper 153).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
+
+## 11 · Will and perseverance that carry Douglas to his goal · long answer (5)
+
+1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 2 of 75 papers.
+2. **The board's words:** "Analyse the characters".
+3. **Value points:** see the model question.
+4. **Every other free asking:** none, the model question is the only one.
+5. **Model question** · Board 2025 · 1/1/1 · Q12(B) [5]: Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Lost Spring' in terms of their determination and will power in pursing (sic) their goals.
+    - Douglas: displayed a resolute spirit by taking up training in swimming
+    - Douglas: tested himself in real water bodies: streams/ lakes, rivers, etc.
+    - Douglas: faced fear with courage and ultimately overcame the fear/ phobia of water
+    - Mukesh: despite belonging to a deprived section of society, he aspired to achieve beyond his reach
+    - Mukesh: born in a family of bangle- makers, he dared to think of becoming a motor- mechanic
+    - Mukesh: had the courage of conviction to defy the family norms and displayed firmness of purpose in spite of conventional approach of his family
+    - Mukesh: ready to walk long distance to the garage / ready to face obstacles and break the shackles of tradition
+    - Content: Both Douglas and Mukesh display determination and courage in pursuing their goals. However, by virtue of his background and education has a well- planned and systematic approach to dealing with his fears and challenges, whereas Mukesh's ability to fulfill his dreams is uncertain due to lack of resources. (any three with at least one from each character) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+6. **Traps:** The three content points must include at least one from each character (2025, papers 111 and 121).
+7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
 ## 12 · Fear itself, not death, is what Douglas learns to face · short answer (2)
 
@@ -289,7 +287,8 @@
 4. **Every other free asking** (newest first):
     - Board 2023 · 1/5/1 · Q10(e): What handicap did Doughlas (sic) suffer from ? How did he overcome that ?
 5. **Model question** · Compartment 2025 · 1/S/1 · Q10(vi) [2]: How does the experience at Warm Lake contrast with the earlier incident at the YMCA pool, and what does this contrast suggest about the narrator's growth ? (Deep Water)
-    - its scheme lines stand in the Bank.
+    - Content: YMCA – nearly drowned in the pool/ severely traumatized/ deep-seated terror of being in water. Warm lake – swam across to the shore and back without a trace of fear/ had overcome his fear of water. **[1]**
+    - Expression **[1]**
 6. **Traps:** The scheme sets a point for the pool and a point for the lake under one content mark (2025 compartment, paper 1S1); Each half of the question carries half the content mark: what the handicap was, and how he overcame it (2023, paper 151).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
@@ -300,7 +299,8 @@
 3. **Value points:** see the model question.
 4. **Every other free asking:** none, the model question is the only one.
 5. **Model question** · Board 2026 · 1/2/3 · Q10(iii) [2]: The misadventure at the YMCA pool by Douglas had far reaching consequences. Explain. (Deep Water)
-    - its scheme lines stand in the Bank.
+    - Content: developed deep fear of water - could not enjoy swimming, canoeing, boating, fishing, etc./ icy horror grabbed his heart/ began trembling and legs got paralysed when near water **[1]**
+    - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
@@ -311,7 +311,9 @@
 3. **Value points:** see the model question.
 4. **Every other free asking:** none, the model question is the only one.
 5. **Model question** · Board 2026 · 1/2/2 · Q10(iii) [2]: What qualities made Douglas overcome his fear of water ? (Deep Water)
-    - its scheme lines stand in the Bank.
+    - Content: hard work (any two points) **[½]**
+    - Content: persistence (any two points) **[½]** *(Any 2 of the 7 points. Also paid: consistent practice/ determination/ perseverance/ strong will power / systematic and thorough approach)*
+    - Expression **[1]**
 6. **Traps:** Two qualities are needed for the full content mark when the question asks what made him overcome his fear (2026, paper 122).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
@@ -362,7 +364,6 @@
 ## Lines of the text the board has quoted in its questions
 
 - “Because I had experienced both the sensation of dying and the terror of fear ..........., the will to live grew in intensity.” *(Board 2026 · 1/1/2 · Q10(iii))*
-- “Where there is a will, there is a way.” *(Board 2025 · 1/2/1 · Q12(A))*
 - “and William Douglas from” *(Board 2025 · 1/4/1 · Q12(A))*
 - “I consider myself a University professor who writes novels on Sundays” *(Board 2025 · 1/1/3 · Q12(A))*
 - “and William Douglas in” *(Board 2025 · 1/1/3 · Q12(A))*
@@ -374,5 +375,5 @@
 - “Father laughed, but there was terror in my heart.” *(Board 2024 · 1/5/1 · Q10(ii))*
 - “Well I'll be a manager then – yes, of course – to begin with.” *(Board 2024 · 1/5/3 · Q12(A))*
 
-**Its partners in the long answer** (question 12 almost always joins two texts): Indigo 5, The Last Lesson 2, Lost Spring 2, Aunt Jennifer's Tigers 1, Keeping Quiet 1, The Interview 1, Going Places 1. Learn it beside them.
+**Its partners in the long answer** (question 12 almost always joins two texts): Indigo 5, The Last Lesson 2, Aunt Jennifer's Tigers 1, Keeping Quiet 1, Lost Spring 1, The Interview 1, Going Places 1. Learn it beside them.
 

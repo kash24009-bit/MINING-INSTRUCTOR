@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 3 · Journey to the End of the Earth · Chapter Bank
 
-*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (8)
 
@@ -108,7 +108,7 @@
 - (iv) What is the reaction of human beings when they come to Antarctica ?
     - wonder (any one) **[1]** *(Any 1 of the 2 points. Also paid: amazement; (any other relevant point))*
 
-## Question 11 · Short answers, Vistas (24)
+## Question 11 · Short answers, Vistas (21)
 
 **Board 2025 · 1/1/1 · Q11(ii) · 2 marks**
 
@@ -143,13 +143,6 @@ How was the 'Students on Ice' programme significant in giving an awakening call 
 How did the 'Students on Ice' programme provide a unique educational opportunity ? (Journey to the end of the Earth)
 
 - Content: gave opportunity for students to face reality and understand that global warming is real (any one) **[1]** *(Any 1 of the 5 points. Also paid: urged them to act with responsibility and make policies to save earth; proved to be a life changing experience at an age when they were ready to absorb, learn and act; foster new understanding and respect for the planet; made them realise the gravity of the situation- glaciers retreating and ice shelves collapsing)*
-- Expression **[1]**
-
-**Board 2025 · 1/4/3 · Q11(i) · 2 marks**
-
-What was the aim of the 'Students on Ice' programme ? (Journey to end of the Earth)
-
-- Content: to provide students with inspiring educational opportunity (any one) **[1]** *(Any 1 of the 5 points. Also paid: foster a new understanding and respect for our planet; make them face reality and understand that global warming is real; urged them to act with responsibility and make policies to save earth; offered a life changing experience at an age when they were ready to absorb, learn and act)*
 - Expression **[1]**
 
 **Board 2025 · 1/5/1 · Q11(ii) · 2 marks**
@@ -202,14 +195,6 @@ Tishani Doshi considered the programme 'Students on Ice' a success. Do you agree
 What are Geoff Green's reasons for including high school students in the 'Students on Ice' expedition ? (Journey to the End of the Earth)
 
 - Content: to provide them with inspiring thought process which would help them foster a fresh understanding of the planet (any one) **[1]** *(Any 1 of the 4 points. Also paid: develop a sense of respect towards the immediate environment; young minds absorb, learn and act; future generation of policy makers; (any other relevant point))*
-- SPELLING AND GRAMMAR- ½ **[½]**
-- COHERENCE OF IDEAS- ½ **[½]**
-
-**Board 2024 · 1/4/1 · Q11(i) · 2 marks**
-
-How can you say 'Students on Ice Programme' was a step towards the future ? (Journey to the End of the Earth)
-
-- Content: students today- policy makers of tomorrow (any one) **[1]** *(Any 1 of the 3 points. Also paid: provides first hand experience of the changing world environment; helps foster a new understanding and respect for planet; (any other relevant point))*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
@@ -274,20 +259,13 @@ What are the significant features of 'Students on Ice Programme' ?
 - Content: providing students with inspiring educational opportunities (any one) **[1]** *(Any 1 of the 3 points. Also paid: help them foster a new understanding and respect for our planet; offer future generations of policy makers a life changing experience at an age when they are ready to absorb, learn and act; (any other relevant point))*
 - EXPRESSION **[1]**
 
-**Board 2023 · 1/5/2 · Q11(c) · 2 marks**
-
-Why did Geoff Green include young students in his programme ?
-
-- Content: he was tired of carting celebrities and retired rich (any one) **[1]** *(Any 1 of the 3 points. Also paid: young students were the future generation of policy makers; life changing experience at an age when they are ready to absorb, learn, and act; (any other relevant point))*
-- EXPRESSION **[1]**
-
 **Sample paper 2026-27 · Q11(iii) · 2 marks**
 
 Describe the idea that emerges from the author's portrayal of Antarctica as a warning rather than a destination. (Journey to the End of the Earth)
 
 - Antarctica is portrayed as a warning about environmental destruction rather than a tourist destination. The continent highlights the fragile balance of nature and the consequences of human interference, urging reflection on ecological responsibility before irreversible damage occurs. **[2]**
 
-## Question 13 · Long answer, Vistas (9)
+## Question 13 · Long answer, Vistas (8)
 
 **Board 2026 · 1/3/1 · Q13(B) · 5 marks**
 
@@ -306,16 +284,6 @@ How did Tishani Doshi's visit to Antartica (sic) as part of the Students on Ice 
 - Visit to Antarctica: makes her realise intensity of ecological deterioration/destruction/climate change
 - Visit to Antarctica: helps her understand the past, present and future of the Earth
 - Visit to Antarctica: helps her to understand the reasons for environmental damage (any three) *(Any 3 of the 7 points. Also paid: helps her to evaluate the impact of humans on the Earth - population, urbanisation, burning of fossil fuels, etc.; recognises that the threat of global warming is real; understands that 'little changes in environment have big repercussions'; 'take care of the small things and the big things fall into place'; (any other relevant point))*
-- Content **[3]**
-- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-
-**Board 2025 · 1/2/2 · Q13(B) · 5 marks**
-
-"....how little changes in the environment can have big repercussions" Tishani Doshi in 'Journey to End (sic) of the Earth' gives an awakening call for man. Analyse the theme of the lesson in the light of the above statement.
-
-- depletion of ozone layer will affect activities of microscopic phytoplankton-in turn affecting all marine animals
-- glaciers retreating and ice shelves collapsing-leading to global warming
-- affects global carbon cycle (any three) *(Any 3 of the 7 points. Also paid: man's dominance over Nature-led to climate change; urbanization, human population leading to limited resources; unmitigated burning of fossil fuels creates a blanket of carbon-dioxide; everything does indeed connect; (any other relevant point))*
 - Content **[3]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 

@@ -131,7 +131,7 @@ What does William Douglas's experience in Deep Water suggest about the nature of
 
 - William Douglas' experience shows that fear is intensified by anticipation rather than the actual event. His terror arose from imagined consequences, not drowning itself. Systematic training helped him confront this anticipation, proving that fear can be controlled through rational practice. **[2]**
 
-## Question 12 · Long answer, Flamingo (12)
+## Question 12 · Long answer, Flamingo (11)
 
 **Board 2026 · 1/3/1 · Q12(B) · 5 marks** · with Aunt Jennifer's Tigers
 
@@ -196,27 +196,6 @@ Umberto Eco : "I consider myself a University professor who writes novels on Sun
 - Douglas: advisor to Roosevelt
 - Douglas: a childhood incident left him crippled mentally, displayed a resolute spirit by taking up swimming to overcome his fear of water.
 - Content: Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text) **[3]**
-- Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-
-**Board 2025 · 1/2/1 · Q12(A) · 5 marks** · with Lost Spring
-
-'Where there is a will, there is a way.' The above saying aptly describes the character of Douglas from 'Deep Water' and Mukesh from 'Lost Spring'. Compare and contrast their characters in terms of their courage, determination, and the pursuit of their goals.
-
-- both Douglas and Mukesh displayed their will and courage to pursue their goals.
-- Douglas: determined to overcome his childhood aversion to water and fear after the California beach incident and misadventure in the Y.M.C.A pool
-- Douglas: strategically planned to hire instructor to revive his swimming skills
-- Douglas: patient in learning step-by-step
-- Douglas: tested himself alone to gain confidence in the pool and other water bodies, etc
-- Douglas: displayed perseverance and willpower
-- Douglas: Douglas had the resources, was not restricted and was educated
-- Mukesh: courageous to think differently
-- Mukesh: dared to change family legacy-become motor mechanic
-- Mukesh: not discouraged by obstacles
-- Mukesh: had the willpower to walk long distance to the garage to pursue his goal
-- Mukesh: realistic in his ambition-did not think of flying a plane
-- Mukesh: Mukesh belonged to a poor and illiterate community
-- Mukesh: Mukesh was hampered by lack of resources andthe legacy he had to carry
-- Content: (any three – at least one from each character) **[3]** *((any other relevant point))*
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
 **Board 2025 · 1/2/2 · Q12(A) · 5 marks** · with Indigo

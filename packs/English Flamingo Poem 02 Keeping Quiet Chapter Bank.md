@@ -191,7 +191,7 @@
 - (vi) Fill in the blank with one word with reference to the context. The moment when everyone keeps silent will be ______.
     - exotic **[1]** *((any other suitable answer))*
 
-## Question 10 · Short answers, Flamingo (6)
+## Question 10 · Short answers, Flamingo (5)
 
 **Board 2026 · 1/4/2 · Q10(i) · 2 marks**
 
@@ -226,13 +226,6 @@ How would humanity benefit if people maintained silence ? (Keeping Quiet)
 'There can be life under apparent stillness'. Explain. (Keeping Quiet)
 
 - Content: life is an ongoing process (any one) **[1]** *(Any 1 of the 4 points. Also paid: things may appear still on the surface but underneath life is pulsating; preservation of life; example of earth; (any other relevant point))*
-- EXPRESSION **[1]**
-
-**Board 2023 · 1/5/1 · Q10(f) · 2 marks**
-
-What according to Pablo Neruda in the poem 'Keeping Quiet' is the lesson that we should learn from mother earth ?
-
-- Content: life under apparent stillness (any one) **[1]** *(Any 1 of the 4 points. Also paid: to preserve life; hibernation; rejuvenation / regeneration; (any other relevant point))*
 - EXPRESSION **[1]**
 
 ## Question 12 · Long answer, Flamingo (12)

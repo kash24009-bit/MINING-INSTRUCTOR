@@ -55,7 +55,7 @@
 - (vi) M. Hamel says, ‘We’ve all a great deal to reproach ourselves with’ as : A) he was reproachful because he made them do his personal work, and went fishing when he felt like. · B) he was dissatisfied with their lack of interest in studies. · C) he was unhappy with their lack of attendance. · D) he was unhappy with their lackadaisical attitude.
     - (D) he was unhappy with their lackadaisical attitude. **[1]**
 
-## Question 10 · Short answers, Flamingo (23)
+## Question 10 · Short answers, Flamingo (21)
 
 **Board 2026 · 1/1/2 · Q10(iv) · 2 marks**
 
@@ -141,13 +141,6 @@ Why does M. Hamel refer to language as a key to freedom from slavery ? (The Last
 - Content: It was the last French lesson/M.Hamel was sad but calm/ M.Hamel had to leave the school after 40 years. **[1]**
 - Expression **[1]**
 
-**Compartment 2025 · 1/S/2 · Q10(i) · 2 marks**
-
-Who did M. Hamel blame for the neglect of learning on the part of boys like Franz ? (The Last Lesson)
-
-- Content: M. Hamel blamed: the people of Alsace for putting of learning (any 1) **[1]** *(Any 1 of the 3 points. Also paid: the parents who sent their children to work; himself for giving students a day off when he wanted to go fishing/ sent them to water his flowers)*
-- Expression **[1]**
-
 **Compartment 2025 · 1/S/3 · Q10(i) · 2 marks**
 
 What did M. Hamel tell the class about the French language ? What did he ask them to do and why ? (The Last Lesson)
@@ -202,13 +195,6 @@ What were Franz's feelings as he set out for school and why ?
 
 - Content: ½: what – scared/petrified/afraid to go to school **[½]**
 - Content: ½: why – was late for class / hadn't learnt his lesson on participles / was scared of a scolding **[½]** *((any other relevant point))*
-- EXPRESSION **[1]**
-
-**Board 2023 · 1/2/1 · Q10(a) · 2 marks**
-
-When do the residents of Alsace realise how precious their language is to them ?
-
-- Content: when orders came from Berlin to teach only German (any one) **[1]** *(Any 1 of the 2 points. Also paid: M Hamel announced that it was the last French lesson)*
 - EXPRESSION **[1]**
 
 **Board 2023 · 1/4/1 · Q10(d) · 2 marks**

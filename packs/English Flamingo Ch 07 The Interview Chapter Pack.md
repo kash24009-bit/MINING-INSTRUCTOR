@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | Facts an extract states | part of an extract (1) | 16 | 16 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 12% of the marks here, 24 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 15 | 15 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 11% of the marks here, 24 of 75 papers |
-| Interstices, the empty spaces that give time and size | short answer (2) | 12 | 6 questions in 2 of 4 years (2024, 2026) | **HIGH** · 9% of the marks here, 8 of 75 papers |
+| Interstices, the empty spaces that give time and size | short answer (2) | 10 | 5 questions in 2 of 4 years (2024, 2026) | **HIGH** · 7% of the marks here, 8 of 75 papers |
 | Many-sided talent, Eco set beside another man | long answer (5) | 10 | 2 questions in 1 of 4 years (2025) | **HIGH** · 7% of the marks here, 2 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 9 | 9 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 18 of 75 papers |
 | Eco the professor who came to novels late | short answer (2) | 8 | 4 questions in 3 of 4 years (2024, 2025, 2026) | **HIGH** · 6% of the marks here, 9 of 75 papers |
@@ -39,25 +39,25 @@
 | 2023 | 18 | 9 | 3 | 0 | 0 |
 | 2024 | 18 | 15 | 0 | 7 | 2 |
 | 2025 | 21 | 18 | 4 | 3 | 2 |
-| 2026 | 18 | 18 | 2 | 19 | 1 |
+| 2026 | 18 | 18 | 2 | 18 | 1 |
 
 - **New sample paper 2026-27:** Q10(i).
-- **Kept for her papers and mocks:** 7 of the 43 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** novels (9), empty (7), interviews (7), time (7), writing (7), interstices (6), spaces (6), academic (5), calls (5), assault (4), experiences (4), professor (4), same (4), source (4).
+- **Kept for her papers and mocks:** 7 of the 42 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** novels (9), interviews (7), time (7), writing (7), empty (6), interstices (6), academic (5), calls (5), spaces (5), assault (4), experiences (4), professor (4), same (4), source (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 9 extracts in 3 of 4 years, each 6 marks; 9 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/5/1 · Q9b: Extract from The Interview: Mukund's exchange with Umberto Eco on David Lodge's remark, Eco's same ethical and philosophical interests across his academic work, novels and children's books, and his 'interstices', the empty spaces …
-    - Compartment 2026 · 1/7/1 · Q9b: Extract from The Interview: Rudyard Kipling's condemnation of interviews, his wife Caroline's diary entry of 14th October 1892 that their day was 'wrecked by two reporters from Boston', and Kipling calling an interview immoral, a …
-    - Board 2025 · 1/5/1 · Q9b: Extract from The Interview: Umberto Eco says he pursues his philosophical interests through his academic work and novels, that even his books for children are about non-violence and peace, and that eliminating the empty spaces of …
-    - Board 2025 · 1/6/1 · Q9b: Extract from The Interview: Umberto Eco says he pursues his philosophical interests through his academic work and his novels, even his books for children being about non-violence and peace, and shares a secret, that eliminating …
-    - Board 2025 · 1/7/1 · Q9b: Extract from The Interview: opinions of the interview, of its functions, methods and merits, vary considerably; some make extravagant claims for it as, in its highest form, a source of truth and, in its practice, an art, while …
-    - Compartment 2025 · 1/S/1 · Q9b: Extract from The Interview: two paragraphs in which the speaker recalls a Professor's remark on his first Doctoral dissertation in Italy, that he told the story of his research with its trials and errors, his realisation at 22 …
-    - Board 2023 · 1/1/1 · Q9b: Extract from The Interview: Umberto Eco explains that our lives have empty spaces, which he calls interstices, and that he works in them. While a visitor's elevator comes up from the first to the third floor and he waits, he has …
-    - Board 2023 · 1/3/1 · Q9a: Extract from The Interview: Rudyard Kipling's hostility to interviewers, shown by his wife's diary entry for 14 October, 1892 about two reporters from Boston and by his own words calling an interview immoral, a crime and an …
+    - Board 2026 · 1/5/1 · Q9(B): Extract from The Interview: Mukund's exchange with Umberto Eco on David Lodge's remark, Eco's same ethical and philosophical interests across his academic work, novels and children's books, and his 'interstices', the empty spaces …
+    - Compartment 2026 · 1/7/1 · Q9(B): Extract from The Interview: Rudyard Kipling's condemnation of interviews, his wife Caroline's diary entry of 14th October 1892 that their day was 'wrecked by two reporters from Boston', and Kipling calling an interview immoral, a …
+    - Board 2025 · 1/5/1 · Q9(B): Extract from The Interview: Umberto Eco says he pursues his philosophical interests through his academic work and novels, that even his books for children are about non-violence and peace, and that eliminating the empty spaces of …
+    - Board 2025 · 1/6/1 · Q9(B): Extract from The Interview: Umberto Eco says he pursues his philosophical interests through his academic work and his novels, even his books for children being about non-violence and peace, and shares a secret, that eliminating …
+    - Board 2025 · 1/7/1 · Q9(B): Extract from The Interview: opinions of the interview, of its functions, methods and merits, vary considerably; some make extravagant claims for it as, in its highest form, a source of truth and, in its practice, an art, while …
+    - Compartment 2025 · 1/S/1 · Q9(B): Extract from The Interview: two paragraphs in which the speaker recalls a Professor's remark on his first Doctoral dissertation in Italy, that he told the story of his research with its trials and errors, his realisation at 22 …
+    - Board 2023 · 1/1/1 · Q9(B): Extract from The Interview: Umberto Eco explains that our lives have empty spaces, which he calls interstices, and that he works in them. While a visitor's elevator comes up from the first to the third floor and he waits, he has …
+    - Board 2023 · 1/3/1 · Q9(A): Extract from The Interview: Rudyard Kipling's hostility to interviewers, shown by his wife's diary entry for 14 October, 1892 about two reporters from Boston and by his own words calling an interview immoral, a crime and an …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **Facts an extract states** (16): Select the correct option from those given in brackets to fill in the blank. Eco’s secret to being productive, as implied in the passage is ______ (delegating tasks/managing time). A) delegating tasks · B) managing time → managing time **[1]** *(Board 2026 · 1/5/1 · Q9(B) iii)*
     - **What quoted words mean in an extract** (15): What does Umberto Eco mean when he says, “Maybe I give the impression of doing many things” ? A) work appears diverse but has the same core interests · B) multitasks constantly to prove his worth · C) hides his real work behind his many hobbies · D) doesn’t enjoy working on too many things → (A) work appears diverse but has same core interests **[1]** *(Board 2026 · 1/5/1 · Q9(B) i)*
@@ -83,16 +83,14 @@
 
 ## 2 · Interstices, the empty spaces that give time and size · short answer (2)
 
-1. **Weight:** asked 6 times in 2 of 4 years (2024, 2026), 12 marks, 8 of 75 papers.
-2. **The board's words:** "What does ... refer to as", "Explain", "What does ... mean by the concept of", "What, according to ..., will happen if".
+1. **Weight:** asked 5 times in 2 of 4 years (2024, 2026), 10 marks, 8 of 75 papers.
+2. **The board's words:** "What does ... refer to as", "Explain", "What, according to ..., will happen if".
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/3/3 · Q10(iv): Content: uses interstices / empty spaces to write an article eg. in the short interval of waiting for an elevator.
-    - Compartment 2026 · 1/7/1 · Q10(v): Content: a lot of empty spaces in our lives that can be used to do more work / achieve much more.
     - Compartment 2026 · 1/7/2 · Q10(v): Content: the universe will shrink to the size of a fist
     - Board 2024 · 1/3/1 · Q10(iv): Content: What do you understand by "interstices"?: interstices means a crevice / creek / a gap / empty space; How does Umberto Eco utilize his interstices ?: Umberto Eco uses the word as a space, interval between two different pieces of work / to write (any one)
 4. **Every other free asking** (newest first):
     - Board 2026 · 1/3/3 · Q10(iv): Umberto Eco uses passive waiting periods and turns them into essentially active writing time. Explain. (The Interview)
-    - Compartment 2026 · 1/7/1 · Q10(v): What does Umberto Eco mean by the concept of ‘Interstices’ in our lives ? (The Interview)
     - Compartment 2026 · 1/7/2 · Q10(v): What, according to Umberto Eco, will happen if all the empty spaces are eliminated from the universe ? (The Interview)
     - Board 2024 · 1/3/1 · Q10(iv): What do you understand by "interstices" ? How does Umberto Eco utilize his interstices ? (The Interview)
 5. **Model question** · Board 2026 · 1/3/1 · Q10(ii) [2]: What does Umberto Eco refer to as ‘interstices’ in ‘The Interview’ ?

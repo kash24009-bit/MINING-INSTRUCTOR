@@ -8,12 +8,12 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Beauty as a lasting joy that heals and strengthens | long answer (5) | 32 | 8 questions in 1 of 5 years (2022) | **HIGH** · 15% of the marks here, 13 of 93 papers |
+| Beauty as a lasting joy that heals and strengthens | long answer (5) | 28 | 7 questions in 1 of 5 years (2022) | **HIGH** · 14% of the marks here, 13 of 93 papers |
 | Beauty as a lasting joy that heals and strengthens | short answer (2) | 18 | 9 questions in 4 of 5 years (2022, 2023, 2025, 2026) | **HIGH** · 9% of the marks here, 19 of 93 papers |
 | What quoted words mean in an extract | part of an extract (1) | 17 | 17 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 8% of the marks here, 24 of 75 papers |
 | The solace of beauty beside the sorrow of the roadside villagers | long answer (5) | 15 | 3 questions in 1 of 5 years (2024) | **HIGH** · 7% of the marks here, 3 of 93 papers |
 | What nature gives and teaches man across two poems | long answer (5) | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 7% of the marks here, 3 of 93 papers |
-| The mighty dead whose noble deeds inspire | short answer (2) | 14 | 7 questions in 4 of 5 years (2022, 2023, 2024, 2025) | **HIGH** · 7% of the marks here, 18 of 93 papers |
+| The mighty dead whose noble deeds inspire | short answer (2) | 12 | 6 questions in 4 of 5 years (2022, 2023, 2024, 2025) | **HIGH** · 6% of the marks here, 18 of 93 papers |
 | Facts an extract states | part of an extract (1) | 11 | 11 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 5% of the marks here, 18 of 75 papers |
 | Art that outlives and comforts the one who suffers | long answer (5) | 10 | 2 questions in 2 of 5 years (2023, 2025) | **HIGH** · 5% of the marks here, 6 of 93 papers |
 | Stillness as life and renewal, learnt from nature | long answer (5) | 10 | 2 questions in 2 of 5 years (2025, 2026) | **MEDIUM** · 5% of the marks here, 4 of 93 papers |
@@ -40,29 +40,28 @@
 
 | Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |
 |---|---|---|---|---|---|
-| 2022 (Term 2) | 18 | 14 | – | 10 | 8 |
+| 2022 (Term 2) | 18 | 14 | – | 9 | 7 |
 | 2023 | 18 | 12 | 1 | 3 | 1 |
 | 2024 | 18 | 17 | 3 | 2 | 5 |
 | 2025 | 21 | 21 | 4 | 5 | 5 |
 | 2026 | 18 | 18 | 3 | 3 | 2 |
 
 - **New sample paper 2026-27:** Q7(A).
-- **Kept for her papers and mocks:** 7 of the 55 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** nature (20), happiness (12), inspiring (12), sleep (12), despondence (11), inspiration (11), source (11), deeds (10), beautiful (9), dead (9), dreams (9), good (9), mighty (9), never (9).
+- **Kept for her papers and mocks:** 8 of the 53 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** nature (19), despondence (11), inspiring (11), happiness (10), inspiration (10), sleep (10), beautiful (9), dead (9), deeds (9), mighty (9), never (9), source (9), clear (8), good (8).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
-1. **Weight:** 11 extracts in 4 of 4 years, each 6 marks; 8 are free.
+1. **Weight:** 11 extracts in 4 of 4 years, each 6 marks; 7 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/5/1 · Q7b: Extract from A Thing of Beauty: eight lines from the poem's first part, the flowery band that binds us to the earth in spite of despondence, gloomy days and dark ways, with some shape of beauty moving away the pall from our dark …
-    - Compartment 2026 · 1/7/1 · Q7a: Extract from A Thing of Beauty: twelve lines naming the sun, the moon, trees old and young, daffodils, clear rills, the mid forest brake with musk-rose blooms, the grandeur of the dooms imagined for the mighty dead and all lovely …
-    - Board 2025 · 1/1/1 · Q7b: Extract from A Thing of Beauty: the poem's first seven lines, a thing of beauty as a joy forever whose loveliness increases and keeps a bower quiet for us, and the flowery band that binds us to the earth.
-    - Board 2025 · 1/7/1 · Q7b: Extract from A Thing of Beauty: ten lines naming things of beauty, simple sheep, daffodils with the green world they live in, clear rills that make a cooling covert 'gainst the hot season, the mid forest brake rich with musk-rose …
-    - Board 2024 · 1/1/1 · Q7a: Extract from A Thing of Beauty: the poem's opening five lines, a thing of beauty a joy 'forever' whose loveliness increases and will never pass into nothingness, keeping a bower quiet for us and a sleep full of sweet dreams, …
-    - Board 2024 · 1/2/1 · Q7b: Extract from A Thing of Beauty: six lines in which, every morrow, we wreathe a flowery band to bind us to the earth in spite of despondence, the inhuman dearth of noble natures, the gloomy days and all the unhealthy and …
-    - Compartment 2024 · 1/S/1 · Q7a: Extract from A Thing of Beauty: five lines opening with a double quote that is not closed, in which on every morrow we are wreathing a flowery band to bind us to the earth, spite of despondence, of the inhuman dearth of noble …
-    - Board 2023 · 1/5/1 · Q7a: Extract from A Thing of Beauty: the poem's opening lines, on a beautiful thing as a lasting joy that gives a quiet shelter, sleep, sweet dreams and health. Each day people weave a band of flowers that ties them to the earth, in …
+    - Board 2026 · 1/5/1 · Q7(B): Extract from A Thing of Beauty: eight lines from the poem's first part, the flowery band that binds us to the earth in spite of despondence, gloomy days and dark ways, with some shape of beauty moving away the pall from our dark …
+    - Compartment 2026 · 1/7/1 · Q7(A): Extract from A Thing of Beauty: twelve lines naming the sun, the moon, trees old and young, daffodils, clear rills, the mid forest brake with musk-rose blooms, the grandeur of the dooms imagined for the mighty dead and all lovely …
+    - Board 2025 · 1/7/1 · Q7(B): Extract from A Thing of Beauty: ten lines naming things of beauty, simple sheep, daffodils with the green world they live in, clear rills that make a cooling covert 'gainst the hot season, the mid forest brake rich with musk-rose …
+    - Board 2024 · 1/1/1 · Q7(A): Extract from A Thing of Beauty: the poem's opening five lines, a thing of beauty a joy 'forever' whose loveliness increases and will never pass into nothingness, keeping a bower quiet for us and a sleep full of sweet dreams, …
+    - Board 2024 · 1/2/1 · Q7(B): Extract from A Thing of Beauty: six lines in which, every morrow, we wreathe a flowery band to bind us to the earth in spite of despondence, the inhuman dearth of noble natures, the gloomy days and all the unhealthy and …
+    - Compartment 2024 · 1/S/1 · Q7(A): Extract from A Thing of Beauty: five lines opening with a double quote that is not closed, in which on every morrow we are wreathing a flowery band to bind us to the earth, spite of despondence, of the inhuman dearth of noble …
+    - Board 2023 · 1/5/1 · Q7(A): Extract from A Thing of Beauty: the poem's opening lines, on a beautiful thing as a lasting joy that gives a quiet shelter, sleep, sweet dreams and health. Each day people weave a band of flowers that ties them to the earth, in …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **What quoted words mean in an extract** (17): Complete the following suitable (sic) : In the line, ‘of the inhuman dearth of noble natures’, the phrase ‘dearth of’ refers to ______. → lack of / scarcity of / shortage of / less of **[1]** *(Board 2026 · 1/5/1 · Q7(B) ii)*
     - **Facts an extract states** (11): Select the correct option from those given in the brackets, to fill in the blank. According to the poet, the trees, the sun, the moon, the flowers are things of ______ (beauty/disdain). A) beauty · B) disdain → beauty **[1]** *(Compartment 2026 · 1/7/1 · Q7(A) iii)*
@@ -92,20 +91,20 @@
 
 ## 2 · Beauty as a lasting joy that heals and strengthens · long answer (5)
 
-1. **Weight:** asked 8 times in 1 of 5 years (2022), 32 marks, 13 of 93 papers.
-2. **The board's words:** "In what way do ... leave", "Explain with reference to the poem", "How do ... have a lasting impact", "Justify", "What according to Keats are", "Discuss with reference to".
+1. **Weight:** asked 7 times in 1 of 5 years (2022), 28 marks, 13 of 93 papers.
+2. **The board's words:** "In what way do ... leave", "Explain with reference to the poem", "Justify", "What according to Keats are", "Discuss with reference to", "Explain".
 3. **Value points** (content lines of the schemes):
     - Board 2022 Term 2 · 1/1/2 · Q6(i): a thing of beauty has the power to uplift the human spirit · its impact / influence / beauty increases with time / everlasting / eternal · examples from the poem to elaborate (any three)
-    - Board 2022 Term 2 · 1/1/3 · Q6(i): beauty grows on us / increases many times · removes dark cover / pall from our dull spirits · pours endless joy (any three)
     - Board 2022 Term 2 · 1/2/1 · Q6(ii): joy for ever/ never fades or devalues/ loveliness increases with time · Theme and title justification – poet enlists all beautiful things- sun/ moon/ tree/ grazing sheep / daffodils/clear rills/mid forest brakes/tales read or heard/grandeur of the dooms · gives respite in sad moments / uplifts the human spirit (any three …
     - Board 2022 Term 2 · 1/3/1 · Q6(i): Countless objects from nature such as sun, moon, old and young trees, daffodils, clear rill etc · blooming musk rose in the forest · lovely tales of the mighty dead · beautiful experiences (any two) · significance – source of never ending happiness · significance – peaceful sleep · significance – drive away the despondence and …
+    - Board 2022 Term 2 · 1/3/2 · Q6(i): Gloom – caused by scarcity of good natured people and man deviating from the path of goodness · Beautiful things of nature such as sun, moon, old and young trees, daffodils, clear rill etc / inspiring deeds and stories of mighty dead · drive away the despondence and gloom (any three) · CONTENT: [(any three)] (nine dashed …
 4. **Every other free asking** (newest first):
     - Board 2022 Term 2 · 1/1/2 · Q6(i): 'A thing of beauty is a joy forever." (sic) Explain with reference to the poem.
-    - Board 2022 Term 2 · 1/1/3 · Q6(i): How do things of beauty have a lasting impact on us ? (A Thing of Beauty)
     - Board 2022 Term 2 · 1/2/1 · Q6(ii): Justify the title of the poem 'A Thing of Beauty'.
     - Board 2022 Term 2 · 1/3/1 · Q6(i): What according to Keats are things of beauty ? What is their significance in our lives ?
     - Board 2022 Term 2 · 1/3/2 · Q6(i): The objects of beauty remove the gloom from our lives. Discuss with reference to the poem 'A Thing of Beauty'.
-    - … and 2 more in the Bank.
+    - Board 2022 Term 2 · 1/3/3 · Q6(i): Keat's (sic) things of beauty "move away the pall from our darkened spirits". Explain.
+    - … and 1 more in the Bank.
 5. **Model question** · Board 2022 Term 2 · 1/1/1 · Q6(i) [4]: In what way do the things of beauty leave a lasting impression on us ?
     - beauty grows on us / increases many times
     - removes dark cover / pall from our dull spirits
@@ -187,8 +186,8 @@
 
 ## 6 · The mighty dead whose noble deeds inspire · short answer (2)
 
-1. **Weight:** asked 7 times in 4 of 5 years (2022, 2023, 2024, 2025), 14 marks, 18 of 93 papers.
-2. **The board's words:** "How can ... be", "How is ... seen", "How and why does Keats relate ... to", "how is ... connected with", "How can ... be described as", "Why are ... called".
+1. **Weight:** asked 6 times in 4 of 5 years (2022, 2023, 2024, 2025), 12 marks, 18 of 93 papers.
+2. **The board's words:** "How can ... be", "How is ... seen", "How and why does Keats relate ... to", "how is ... connected with", "Why are ... called".
 3. **Value points** (content lines of the schemes):
     - Board 2025 · 1/5/1 · Q10(vi): Content: inspiring/courageous/unselfish acts of the great people showcased in their stories / legacies/ monuments creating a lasting impression (any one)
     - Board 2024 · 1/4/1 · Q10(iv): Content: Legendary heroes: sacrificed to mitigate others' sufferings (any one)
@@ -199,8 +198,7 @@
     - Board 2024 · 1/4/1 · Q10(iv): 'And such too is the grandeur of the dooms ; we have imagined for the mighty dead.' Explain the inference you can draw from the phrase 'mighty dead'. (A Thing of Beauty)
     - Board 2024 · 1/5/1 · Q10(v): How and why does Keats relate 'mighty dead' to the 'Thing of Beauty' ? (A Thing of Beauty)
     - Board 2023 · 1/4/1 · Q10(c): In the poem "A Thing of Beauty", how is grandeur connected with the mighty dead ?
-    - Board 2022 Term 2 · 1/1/3 · Q5(iv): How can the 'mighty dead' be described as 'a thing of beauty' ? Explain.
-    - … and 1 more in the Bank.
+    - Board 2022 Term 2 · 1/4/2 · Q5(iii): Why are the 'lovely tales' called an 'endless fountain' in the poem 'A Thing of Beauty' ?
 5. **Model question** · Board 2025 · 1/1/1 · Q10(v) [2]: 'And such too is the grandeur of dooms'. How can 'grandeur of dooms' be impressive and inspiring according to Keats ? (A Thing of Beauty)
     - Content: to the deeds and achievements of our noble ancestors are magnificent and awe- inspiring. (any one) **[1]** *(Any 1 of the 2 points. Also paid: the death/ sacrifice/ accomplishments of the great personalities are a source of inspiration.)*
     - Expression **[1]**
@@ -280,7 +278,6 @@
 - “of the inhuman dearth of noble natures” *(Board 2026 · 1/5/1 · Q7(B))*
 - “grandeur of the dooms” *(Compartment 2026 · 1/7/1 · Q7(A))*
 - “never pass into nothingness” *(Board 2026 · 1/3/2 · Q10(iii))*
-- “a sleep full of sweet dreams” *(Board 2025 · 1/1/1 · Q7(B))*
 - “And such too is the grandeur of dooms” *(Board 2025 · 1/1/1 · Q10(v))*
 - “A thing of beauty is a joy forever.” *(Board 2025 · 1/2/1 · Q10(ii))*
 - “An endless fountain of immortal drink, Pouring unto us from the heaven's brink” *(Board 2025 · 1/7/1 · Q7(B))*
@@ -291,6 +288,7 @@
 - “? Pen down your advice in a letter to Frost on how to deal with sadness. You may begin this way : Dear Robert, I have recently read your poem” *(Board 2024 · 1/1/1 · Q12(A))*
 - “And such too is the grandeur of the dooms ; we have imagined for the mighty dead.” *(Board 2024 · 1/4/1 · Q10(iv))*
 - “Sweet memories bind us to this earth” *(Compartment 2024 · 1/S/1 · Q7(A))*
+- “Wreathing a flowery band…” *(Compartment 2024 · 1/S/1 · Q7(A))*
 
 **Its partners in the long answer** (question 12 almost always joins two texts): Keeping Quiet 7, A Roadside Stand 3, Aunt Jennifer's Tigers 2, My Mother at Sixty-Six 1. Learn it beside them.
 

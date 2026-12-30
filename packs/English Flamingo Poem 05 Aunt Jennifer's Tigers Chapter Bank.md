@@ -1,25 +1,8 @@
 # English Core (301) · Flamingo · Poem 5 · Aunt Jennifer's Tigers · Chapter Bank
 
-*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 8 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 7 · Poem extract (4)
-
-**Board 2025 · 1/4/1 · Q7(A) · 6 marks**
-
-*In short: Extract from Aunt Jennifer's Tigers: the poem's last eight lines, Aunt Jennifer's fingers fluttering through her wool under the massive weight of Uncle's wedding band, her terrified hands still ringed with ordeals after death, and the tigers in her panel prancing proud and unafraid.*
-
-- (i) Complete the following suitably : The massive weight of 'wedding band' symbolises ______.
-    - -constraints of married life/ domestic burden/ family responsibilities/ male dominance (any one) **[1]**
-- (ii) By the phrase 'fingers fluttering', the poet portrays Aunt Jennifer in a constant state of ______. (nervousness/happiness) A) nervousness · B) happiness
-    - nervousness **[1]**
-- (iii) Read the assertion and the reason below, with reference to the given extract. Assertion : Aunt Jennifer lives a life full of agony and pain. Reason : She is a victim of the male dominant society.
-    - (A) Both the assertion and the reason are true and the reason is the correct explanation of the assertion. **[1]**
-- (iv) Complete the following suitably : 'The tigers in the panel will go on prancing ............' The above line refers to the ______ of art.
-    - immortality/ permanence/ everlasting nature (any one) **[1]**
-- (v) The expressions 'terrified hands' and 'ordeals' used in the above extract highlight the ______ of women in marriage.
-    - pain/ agony/misery/oppression/suppression/ difficulties (any one) **[1]**
-- (vi) Choose the correct option : 'Tigers in the panel' symbolise A) Aunt Jennifer's interest in wildlife. · B) Tigers in the green forest. · C) Aunt Jennifer's deep desire for freedom. · D) Tigers that are yellow in colour.
-    - (C) Aunt Jennifer's deep desire for freedom. **[1]**
+## Question 7 · Poem extract (3)
 
 **Board 2024 · 1/2/1 · Q7(A) · 6 marks**
 
@@ -72,7 +55,7 @@
 - (vi) Aunt Jennifer's tigers prance across (1) the screen; (2) the fields; (3) the embroidered tunic; (4) the cage. Which of the following is the most appropriate choice ? A) (1) and (2) · B) (2) and (4) · C) (1), (2) and (3) · D) (1) and (3)
     - (D) (1) and (3) **[1]**
 
-## Question 10 · Short answers, Flamingo (22)
+## Question 10 · Short answers, Flamingo (18)
 
 **Board 2026 · 1/1/2 · Q10(v) · 2 marks**
 
@@ -94,14 +77,6 @@ Discuss any two symbols from the poem 'Aunt Jennifer's Tigers'.
 
 - Content: Symbols in Aunt Jennifer's Tigers: Aunt Jennifer – represents women who are victims of male oppression; Tigers – freedom, fearlessness (any 2) **[1]** *(Any 2 of the 5 symbols. Also paid: Wedding band – suppression; Uncle – oppressor; Embroidered panel / art – creative expression)*
 - Expression **[1]**
-
-**Board 2024 · 1/3/1 · Q10(v) · 2 marks**
-
-Explain how 'The tigers in the panel .... Will go on prancing, proud and unafraid." (Aunt Jennifer's Tigers)
-
-- Content: this is a reflection of the male dominated society (any one) **[1]** *(Any 1 of the 4 points. Also paid: Tigers as a symbol of fearlessness; Aunt Jennifer will survive after her death through her artwork; social environment will remain unchanged / unaffected / arrogant / ferocious; (any other relevant point))*
-- SPELLING AND GRAMMAR- ½ **[½]**
-- COHERENCE OF IDEAS- ½ **[½]**
 
 **Compartment 2024 · 1/S/1 · Q10(iv) · 2 marks**
 
@@ -184,13 +159,6 @@ Explain the significance of the 'denizens pacing in sleek certainty' in the poem
 - CONTENT: Proud inhabitants of the forest walking with confidence and grace (any one) **[1]** *(Any 1 of the 3 points. Also paid: symbol of power, strength and certainty; stark contrast to Aunt Jennifer, depicting her inner longing to be fearless and confident)*
 - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 
-**Board 2022 Term 2 · 1/3/3 · Q5(iii) · 2 marks**
-
-Why do you think Aunt Jennifer created animals that are so different from her own character ?
-
-- CONTENT: of her own inner desire to be free from suppressed emotions (any one) **[1]** *(Any 1 of the 3 points. Also paid: aspired for freedom and confidence that reflected in her creation; manifestation of her own sub-conscious desire)*
-- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
-
 **Board 2022 Term 2 · 1/4/3 · Q5(iii) · 2 marks**
 
 Describe the contrast between the tigers and Aunt Jennifer.
@@ -205,27 +173,12 @@ Explain the irony at the end of the poem, 'Aunt Jennifer's Tigers'.
 - Content: Aunt Jennifer was suppressed by her husband whereas the Tigers are chivalric (any one) **[1]** *(Any 1 of the 5 points. Also paid: even after her death, she carries the scars of her sufferings; the tigers she created will remain proud and unafraid; an antithesis to their creator; creator dies and the tigers (her creation) are immortalized on the screen)*
 - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 
-**Compartment 2022 Term 2 · 1/6/1 · Q5(iv) · 2 marks**
-
-Describe the appearance of Aunt Jennifer's 'Tigers'.
-
-- CONTENT: like bright yellow topaz (any one) (no slash stands between 'sleek' at the end of one line and 'chivalric certainty' on the next: one entry) **[1]** *(Any 1 of the 7 points. Also paid: majestic; courageous; proud; unafraid; sleek chivalric certainty; elegant; (any other relevant point))*
-- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
-
 **Compartment 2022 Term 2 · 1/6/2 · Q5(iii) · 2 marks**
 
 What qualities of the tigers are contrasted to Aunt Jennifer's nervousness and timidity ?
 
 - CONTENT: ½: spirit of freedom **[½]**
 - CONTENT: ½: fearless (any two) **[½]** *(Any 2 of the 6 points. Also paid: brave; majestic; sleek chivalric certainty; proud and unafraid; (any other relevant point))*
-- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
-
-**Compartment 2022 Term 2 · 1/6/3 · Q5(iii) · 2 marks**
-
-What difficulties did Aunt Jennifer face in her life ?
-
-- CONTENT: ½: Suppressed woman - dominated by husband **[½]**
-- CONTENT: ½: terrified (any two) **[½]** *(Any 2 of the 9 points. Also paid: naïve; fearful; timid; nervous; ringed with ordeals of married life; unhappy; weak; (any other relevant point))*
 - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 
 **Sample paper 2026-27 · Q10(vi) · 2 marks**

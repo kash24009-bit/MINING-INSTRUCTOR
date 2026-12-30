@@ -82,7 +82,7 @@
 - (iv) List any one way how Annan's advice, "Work hard and learn," contributes to his characterisation in this extract.
     - It portrays Annan as a visionary and compassionate guide who believes in education as a means of empowerment and social equality. **[1]**
 
-## Question 11 · Short answers, Vistas (21)
+## Question 11 · Short answers, Vistas (18)
 
 **Board 2026 · 1/3/1 · Q11(iii) · 2 marks**
 
@@ -200,20 +200,6 @@ What did Judewin tell the narrator ? What was the effect ?
 - Content: ½: effects: Zitkala decided not to submit (give in) but to oppose (any one) **[½]** *(Any 1 of the 4 points. Also paid: hid herself in a room; crawled under a bed; huddled herself in a dark corner)*
 - EXPRESSION **[1]**
 
-**Board 2023 · 1/2/3 · Q11(a) · 2 marks**
-
-How did Zitkala-Sa try to save her long hair ?
-
-- Content: decided to resist and struggle first (any one) **[1]** *(Any 1 of the 5 points. Also paid: disappeared quietly / unnoticed; crawled under the bed to hide; kicked, screamed and scratched wildly when caught; shook her head till she felt the blades of the scissor; (any other relevant point))*
-- EXPRESSION **[1]**
-
-**Board 2023 · 1/3/1 · Q11(c) · 2 marks**
-
-What does Zitkala-Sa mean by "eating by formula" ?
-
-- Content: eating in accordance with the ringing of bell / as per rules/ in a regimental manner (any one) **[1]** *(Any 1 of the 2 points. Also paid: first bell – pulling out the chair from under the table, second bell – to sit on the chair, third bell – started eating; (any other relevant point))*
-- EXPRESSION **[1]**
-
 **Board 2023 · 1/3/3 · Q11(a) · 2 marks**
 
 What warning did Judewin give to Zitkala-Sa ?
@@ -233,13 +219,6 @@ How was Zitkala different from Judewin ?
 Zitkala-Sa had heard from her mother that only unskilled warriors who were captured, had their hair shingled by the enemy. Why ?
 
 - Content: cutting of hair not accepted in their culture (any one) **[1]** *(Any 1 of the 4 points. Also paid: symbolizes embarrassment / shame; so that she does not cut her hair; so that she knows about her culture; (any other suitable point))*
-- EXPRESSION **[1]**
-
-**Compartment 2023 · 1/C/3 · Q11(b) · 2 marks**
-
-Why did Zitkala-Sa resist the shingling of her hair ?
-
-- Content: heard from her mother that in their culture unskilled warriors / cowards had their hair cut or shingled (any one) **[1]** *(Any 1 of the 2 points. Also paid: she did not want to submit without protesting / struggling first; (any other suitable point))*
 - EXPRESSION **[1]**
 
 ## Question 13 · Long answer, Vistas (11)

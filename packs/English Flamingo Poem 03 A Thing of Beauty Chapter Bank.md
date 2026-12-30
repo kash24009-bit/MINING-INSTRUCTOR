@@ -1,8 +1,8 @@
 # English Core (301) · Flamingo · Poem 3 · A Thing of Beauty · Chapter Bank
 
-*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 8 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 7 · Poem extract (9)
+## Question 7 · Poem extract (8)
 
 **Board 2026 · 1/5/1 · Q7(B) · 6 marks**
 
@@ -37,23 +37,6 @@
     - happiness / joy / hope / inspiration **[1]** *((any other relevant answer))*
 - (vi) Complete the sentence suitably : Keats paints a picture of an endless fountain of nectar that pours of (sic) ______.
     - heaven / heaven's edge / heaven's brink / abundance / things of beauty / immortal drink **[1]**
-
-**Board 2025 · 1/1/1 · Q7(B) · 6 marks**
-
-*In short: Extract from A Thing of Beauty: the poem's first seven lines, a thing of beauty as a joy forever whose loveliness increases and keeps a bower quiet for us, and the flowery band that binds us to the earth.*
-
-- (i) By the phrase 'joy forever' the poet refers to things A) that make people extremely happy. · B) that are a feast to eyes. · C) that are a constant source of happiness. · D) that are beautiful but transient.
-    - (C) that are a constant source of happiness. **[1]**
-- (ii) Choose the correct option : By using the expression 'never pass into nothingness' the poet states that nature's beauty will create a ______ (lasting/temporary) impression on man's mind. A) lasting · B) temporary
-    - Lasting **[1]**
-- (iii) How does Keats make it evident that there is a link between man's wellness and nature's beauty ?
-    - by highlighting the impact/ effect of nature on man's physical, emotional and mental well- being (any one) **[1]** *(Any 1 of the 2 points. Also paid: by mentioning that man finds solace in nature under the shade of trees which leads to sound sleep, sweet dreams indicative of state of good health)*
-- (iv) Read the Assertion and the Reason below, with reference to the given extract : Assertion : Keats states that man derives strength and inspiration from the beauty of nature. Reason : Nature gives physical, emotional and mental solace to man. Choose the correct option regarding their relationship.
-    - (A) Both the Assertion and Reason are true, and the Reason is the correct explanation of the Assertion. **[1]**
-- (v) Select one phrase from the extract which implies that man wants to continue his life on this earth despite innumerable problems.
-    - 'A flowery band to bind us to the earth'/ 'on every morrow are we wreathing a flowery band' **[1]**
-- (vi) Complete the following sentence : 'a sleep full of sweet dreams' implies ______.
-    - peaceful/ calm life/ sound/ deep sleep/ no stress/ good health **[1]**
 
 **Board 2025 · 1/7/1 · Q7(B) · 6 marks**
 
@@ -157,7 +140,7 @@
 - (vi) What contrast does the poet imply between 'beauty' and 'nothingness'?
     - The poet contrasts beauty, which endures and nurtures the human spirit, with nothingness, which suggests emptiness and absence. While beauty offers continuity and comfort, nothingness represents loss and negation. **[1]**
 
-## Question 10 · Short answers, Flamingo (23)
+## Question 10 · Short answers, Flamingo (22)
 
 **Board 2026 · 1/3/1 · Q10(iv) · 2 marks**
 
@@ -267,13 +250,6 @@ According to the poet, Keats, nature offers a vast array of beautiful things aro
 - CONTENT: sun, moon (any two) **[1]** *(Any 2 of the 12 things in one list. Also paid: trees; rivulets; daffodils; musk rose; nature around; sheep grazing; green pastures; tombs; legends; inspiring stories of mighty dead)*
 - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 
-**Board 2022 Term 2 · 1/1/3 · Q5(iv) · 2 marks**
-
-How can the 'mighty dead' be described as 'a thing of beauty' ? Explain.
-
-- CONTENT: warriors laid down their lives for their country (any one) **[1]** *(Any 1 of the 4 points. Also paid: great / brave deeds of noble ancestors; stories of their bravery serve as a source of inspiration for the living; serve as eternal nectar from heaven's brink)*
-- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
-
 **Board 2022 Term 2 · 1/2/1 · Q5(ii) · 2 marks**
 
 What, according to Keats, causes a pall over our spirits ?
@@ -324,7 +300,7 @@ What are the things of beauty that the poet mentions in the poem 'A Thing of Bea
 - CONTENT: ½: sleep full of sweet dreams (any two) **[½]** *(Any 2 of the 15 points. Also paid: good health; quiet breathing; shady boon; simple sheep; sun; moon; trees old & young; daffodils; clear rills; musk rose; green surroundings; noble deeds of our ancestors; tales of past glory; (any other relevant point))*
 - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 
-## Question 12 · Long answer, Flamingo (17)
+## Question 12 · Long answer, Flamingo (16)
 
 **Board 2025 · 1/1/2 · Q12(B) · 5 marks** · with Keeping Quiet
 
@@ -483,16 +459,6 @@ In what way do the things of beauty leave a lasting impression on us ?
 - a thing of beauty has the power to uplift the human spirit
 - its impact / influence / beauty increases with time / everlasting / eternal
 - examples from the poem to elaborate (any three) *(Any 3 of the 5 points. Also paid: the different elements of nature (sun / moon, grazing sheep, daffodils, musk rose etc.); the tombs and legends/ inspiring stories of the 'mighty dead')*
-- CONTENT: [(any three)] **[3]**
-- EXPRESSION: 1 mark **[1]**
-
-**Board 2022 Term 2 · 1/1/3 · Q6(i) · 4 marks**
-
-How do things of beauty have a lasting impact on us ? (A Thing of Beauty)
-
-- beauty grows on us / increases many times
-- removes dark cover / pall from our dull spirits
-- pours endless joy (any three) *(Any 3 of the 8 points. Also paid: gives protection, shade, comfort, solace; peaceful sleep with sweet dreams; soothes and reduces pain and suffering; enriches soul and gives happiness; inspires us, serves as an immortal drink)*
 - CONTENT: [(any three)] **[3]**
 - EXPRESSION: 1 mark **[1]**
 

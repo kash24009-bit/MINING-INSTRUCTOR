@@ -11,12 +11,12 @@
 | The solace of beauty beside the sorrow of the roadside villagers | long answer (5) | 15 | 3 questions in 1 of 4 years (2024) | **HIGH** · 12% of the marks here, 3 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 12 | 12 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 10% of the marks here, 21 of 75 papers |
 | Poverty and exploitation by the powerful across two texts | long answer (5) | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 8% of the marks here, 4 of 75 papers |
-| The rich city world against the poor country world | short answer (2) | 10 | 5 questions in 2 of 4 years (2025, 2026) | **HIGH** · 8% of the marks here, 9 of 75 papers |
-| Neglect and false promises that the villagers suffer | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 6% of the marks here, 10 of 75 papers |
-| What quoted words mean in an extract | part of an extract (1) | 8 | 8 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 6% of the marks here, 18 of 75 papers |
+| Neglect and false promises that the villagers suffer | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 10 of 75 papers |
+| The rich city world against the poor country world | short answer (2) | 8 | 4 questions in 2 of 4 years (2025, 2026) | **HIGH** · 7% of the marks here, 7 of 75 papers |
+| What quoted words mean in an extract | part of an extract (1) | 8 | 8 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 18 of 75 papers |
 | Assertion and reason on an extract | part of an extract (1) | 6 | 6 questions in 2 of 4 years (2025, 2026) | **HIGH** · 5% of the marks here, 15 of 75 papers |
 | Facts an extract states | part of an extract (1) | 6 | 6 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 5% of the marks here, 15 of 75 papers |
-| The selfish indifference of city people | short answer (2) | 6 | 3 questions in 3 of 4 years (2023, 2025, 2026) | **MEDIUM** · 5% of the marks here, 10 of 75 papers |
+| The selfish indifference of city people | short answer (2) | 6 | 3 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 5% of the marks here, 10 of 75 papers |
 | Help for the have-nots across two poems | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
 | Silence and pause that lead to introspection and understanding | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
 | The rich city world against the poor country world | long answer (5) | 5 | 1 question in 2 of 4 years (2023, 2024) | **MEDIUM** · 4% of the marks here, 4 of 75 papers |
@@ -40,25 +40,25 @@
 | 2022 | 18 | could not ask it (Term 2) | – | – | – |
 | 2023 | 18 | 15 | 2 | 3 | 0 |
 | 2024 | 18 | 12 | 2 | 0 | 6 |
-| 2025 | 21 | 18 | 2 | 5 | 1 |
+| 2025 | 21 | 18 | 2 | 4 | 1 |
 | 2026 | 18 | 18 | 3 | 6 | 1 |
 
 - **New sample paper 2026-27:** Q7(B).
-- **Kept for her papers and mocks:** 4 of the 31 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
-- **Words that came back in the scheme answers of its free questions:** city (11), stand (9), folk (7), poor (7), rural (7), contrast (6), exploit (6), greedy (6), indifferent (6), business (5), false (5), money (5), plight (5), rich (5).
+- **Kept for her papers and mocks:** 4 of the 30 questions, extracts counted whole. They are counted in every number and never quoted, so she meets them unseen.
+- **Words that came back in the scheme answers of its free questions:** city (11), stand (9), folk (7), poor (7), rural (7), greedy (6), business (5), contrast (5), exploit (5), false (5), indifferent (5), money (5), plight (5), rich (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
 
 1. **Weight:** 9 extracts in 4 of 4 years, each 6 marks; 7 are free.
 2. **What they were** (in short, newest first):
-    - Board 2026 · 1/3/1 · Q7b: Extract from A Roadside Stand: the poem's opening six lines, the little old house with a new shed at the edge of the road where the traffic sped, a stand that pathetically pled not for a dole of bread but for the cash that keeps …
-    - Board 2025 · 1/2/1 · Q7a: Extract from A Roadside Stand: nine lines from the middle of the poem in which the news says the pitiful kin are to be bought out and gathered into villages, where greedy good-doers swarm over their lives enforcing benefits that …
-    - Compartment 2025 · 1/S/1 · Q7b: Extract from A Roadside Stand: five lines in which the voice of the country complains that country money has never brought the requisite lift of spirit, and the poet owns the great relief it would be to put these people at one …
-    - Board 2024 · 1/4/1 · Q7a: Extract from A Roadside Stand: six lines in which the little old house is out with a little new shed in front at the edge of the road where the traffic sped, a road side stand that too pathetically pled, not for a dole of bread …
-    - Board 2024 · 1/5/1 · Q7a: Extract from A Roadside Stand: ten lines in which the poet can hardly bear the thought of so much childish longing in vain, the sadness that lurks near the open window and waits all day in almost open prayer for the squeal of …
-    - Board 2023 · 1/2/1 · Q7b: Extract from A Roadside Stand: the poet can hardly bear the thought of the childish longing in vain of those who keep the stand, and the sadness that waits all day near the open window. They pray for the sound of one car …
-    - Board 2023 · 1/4/1 · Q7a: Extract from A Roadside Stand, nine lines near the poem's opening: a stand at the edge of a busy road pleads, not for charity, but for some of the money that keeps the cities alive. The traffic passes with its mind ahead, or is …
+    - Board 2026 · 1/3/1 · Q7(B): Extract from A Roadside Stand: the poem's opening six lines, the little old house with a new shed at the edge of the road where the traffic sped, a stand that pathetically pled not for a dole of bread but for the cash that keeps …
+    - Board 2025 · 1/2/1 · Q7(A): Extract from A Roadside Stand: nine lines from the middle of the poem in which the news says the pitiful kin are to be bought out and gathered into villages, where greedy good-doers swarm over their lives enforcing benefits that …
+    - Compartment 2025 · 1/S/1 · Q7(B): Extract from A Roadside Stand: five lines in which the voice of the country complains that country money has never brought the requisite lift of spirit, and the poet owns the great relief it would be to put these people at one …
+    - Board 2024 · 1/4/1 · Q7(A): Extract from A Roadside Stand: six lines in which the little old house is out with a little new shed in front at the edge of the road where the traffic sped, a road side stand that too pathetically pled, not for a dole of bread …
+    - Board 2024 · 1/5/1 · Q7(A): Extract from A Roadside Stand: ten lines in which the poet can hardly bear the thought of so much childish longing in vain, the sadness that lurks near the open window and waits all day in almost open prayer for the squeal of …
+    - Board 2023 · 1/2/1 · Q7(B): Extract from A Roadside Stand: the poet can hardly bear the thought of the childish longing in vain of those who keep the stand, and the sadness that waits all day near the open window. They pray for the sound of one car …
+    - Board 2023 · 1/4/1 · Q7(A): Extract from A Roadside Stand, nine lines near the poem's opening: a stand at the edge of a busy road pleads, not for charity, but for some of the money that keeps the cities alive. The traffic passes with its mind ahead, or is …
 3. **What the parts ask, with one real part each and the line that was paid:**
     - **The quality, feeling or attitude of people in an extract** (12): Complete the following sentence suitably : Rural people put up their roadside stands in the hope of ______. → earn extra money / city people will buy or support their business/ succeeding in their business/ improving their financial condition. **[1]** *(Board 2026 · 1/3/1 · Q7(B) iii)*
     - **What quoted words mean in an extract** (8): The first two lines of the extract refer to the : A) description of the flourishing city. · B) flowing of traffic. · C) description of the roadside stand. · D) expectation of the rural people. → (C) Description of the roadside stand **[1]** *(Board 2026 · 1/3/1 · Q7(B) i)*
@@ -121,27 +121,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 4 · The rich city world against the poor country world · short answer (2)
-
-1. **Weight:** asked 5 times in 2 of 4 years (2025, 2026), 10 marks, 9 of 75 papers.
-2. **The board's words:** "Comment on the contrast between", "Explain", "How do the expressions ... depict", "Comment on the contrast brought out".
-3. **Value points** (content lines of the schemes):
-    - Compartment 2026 · 1/7/1 · Q10(iv): Content: city people are rich / prosperous whereas country folk are poor/ simple (any one)
-    - Compartment 2026 · 1/7/2 · Q10(iv): Content: roadside stand represents desire to have a better life versus moving cars that are indifferent to it (any one contrast)
-    - Board 2025 · 1/2/1 · Q10(iv): Content: 'Polished traffic' - sophisticated people of the city in their cars/rich urban people (any one)
-    - Board 2025 · 1/5/1 · Q10(i): Content: Contrast shown in: lifestyle – luxurious/ secure vs. deprived /insecure/ challenging life (any one)
-4. **Every other free asking** (newest first):
-    - Compartment 2026 · 1/7/1 · Q10(iv): Comment on the contrast between the city people and the country folk as brought out in the poem ‘A Roadside Stand’.
-    - Compartment 2026 · 1/7/2 · Q10(iv): The roadside stand and the moving cars are a contrast around which the entire poem revolves. Explain. (A Roadside Stand)
-    - Board 2025 · 1/2/1 · Q10(iv): How do the expressions 'polished traffic' and a stand that 'pathetically pled' depict the contrasting worlds that co-exist in the poem 'A Roadside Stand' ?
-    - Board 2025 · 1/5/1 · Q10(i): Comment on the contrast brought out in the poem 'A Roadside Stand'.
-5. **Model question** · Board 2026 · 1/5/1 · Q10(vi) [2]: How does the poet use the phrase ‘polished traffic’ to highlight the contrast between urban and rural life in the poem ‘A Roadside Stand’ ?
-    - Content: urban prosperity - rural poverty (any one point of contrast) **[1]** *(Any 1 of the 4 points. Also paid: wealthy / materialistic urban dwellers - needy and poor rural folk; money being used to maintain the flower of cities - injustice and neglect faced by the rural people; apathy for the village folk - aspiration of village folk to have a better life)*
-    - Expression **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
-
-## 5 · Neglect and false promises that the villagers suffer · short answer (2)
+## 4 · Neglect and false promises that the villagers suffer · short answer (2)
 
 1. **Weight:** asked 4 times in 3 of 4 years (2023, 2025, 2026), 8 marks, 10 of 75 papers.
 2. **The board's words:** "Explain the statement with reference to", "What is ... complaint", "What is the complaint of", "Who does the poet accuse of".
@@ -159,6 +139,24 @@
 6. **Traps:** The question asks who is accused, so the answer must name them, not only say what is wrong (2023, paper 141).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
+## 5 · The rich city world against the poor country world · short answer (2)
+
+1. **Weight:** asked 4 times in 2 of 4 years (2025, 2026), 8 marks, 7 of 75 papers.
+2. **The board's words:** "Comment on the contrast between", "Explain", "How do the expressions ... depict".
+3. **Value points** (content lines of the schemes):
+    - Compartment 2026 · 1/7/1 · Q10(iv): Content: city people are rich / prosperous whereas country folk are poor/ simple (any one)
+    - Compartment 2026 · 1/7/2 · Q10(iv): Content: roadside stand represents desire to have a better life versus moving cars that are indifferent to it (any one contrast)
+    - Board 2025 · 1/2/1 · Q10(iv): Content: 'Polished traffic' - sophisticated people of the city in their cars/rich urban people (any one)
+4. **Every other free asking** (newest first):
+    - Compartment 2026 · 1/7/1 · Q10(iv): Comment on the contrast between the city people and the country folk as brought out in the poem ‘A Roadside Stand’.
+    - Compartment 2026 · 1/7/2 · Q10(iv): The roadside stand and the moving cars are a contrast around which the entire poem revolves. Explain. (A Roadside Stand)
+    - Board 2025 · 1/2/1 · Q10(iv): How do the expressions 'polished traffic' and a stand that 'pathetically pled' depict the contrasting worlds that co-exist in the poem 'A Roadside Stand' ?
+5. **Model question** · Board 2026 · 1/5/1 · Q10(vi) [2]: How does the poet use the phrase ‘polished traffic’ to highlight the contrast between urban and rural life in the poem ‘A Roadside Stand’ ?
+    - Content: urban prosperity - rural poverty (any one point of contrast) **[1]** *(Any 1 of the 4 points. Also paid: wealthy / materialistic urban dwellers - needy and poor rural folk; money being used to maintain the flower of cities - injustice and neglect faced by the rural people; apathy for the village folk - aspiration of village folk to have a better life)*
+    - Expression **[1]**
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
+
 ## 6 · The selfish indifference of city people · short answer (2)
 
 1. **Weight:** asked 3 times in 3 of 4 years (2023, 2025, 2026), 6 marks, 10 of 75 papers.
@@ -173,7 +171,7 @@
     - Content: affluence / indifferent to the plight of the villagers / self-centred **[1]**
     - Expression **[1]**
 6. **Traps:** What the expression refers to and what it reveals carry half the content mark each (2023, papers 151 and 152).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 3 of 4 years.
+7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
 ## 7 · Help for the have-nots across two poems · long answer (5)
 
