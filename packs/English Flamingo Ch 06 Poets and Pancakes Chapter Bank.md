@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 6 · Poets and Pancakes · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 9 · Flamingo prose extract (9)
 
@@ -314,14 +314,14 @@ How do the characters of Umberto Eco from 'The Interview' and Subbu from 'Poets 
 - Content: (any three with at least one from each character) **[3]**
 - Expression: Grammar, spelling, punctuation, organization and coherence of ideas **[2]**
 
-**Board 2023 · 1/1/2 · Q12(B) · 5 marks**
+**Board 2023 · 1/1/1 · Q13(B) · 5 marks**
 
 In the chapter 'Poets and Pancakes', the author has used gentle humour to point out human foibles. Pick out instances of this to show how it served to make the extract engaging.
 
 - highlights work of the makeup department, any decent looking person turned into hideous crimson hued monster
 - incongruency of the situation – English speaking poets addressing Tamil speaking audience
 - forty years old man called an office boy *(Any 3 of the 6 points. Also paid: office boy's anger directed towards Subbu; lawyer losing his job by the virtue of being in story department when poets were asked to go home; description of people (any suitable example))*
-- Total 5 [] **[5]**
+- The whole answer: any three relevant value points **[5]**
 
 **Compartment 2023 · 1/C/1 · Q12(B) · 5 marks**
 
@@ -342,16 +342,5 @@ Indigo and Poets and Pancakes present power operating in very different contexts
 - In Indigo, authority is exercised by the British planters who compel the Champaran peasants to grow indigo on part of their land and surrender the produce at unfair prices. This exploitation is challenged when Gandhi refuses to obey the official order to leave Champaran, choosing instead to face arrest. His calm defiance, the spontaneous gathering of peasants in support, and the eventual official inquiry expose the injustice of colonial authority and lead to meaningful reform for the peasants.
 - In Poets and Pancakes, authority within Gemini Studios operates through hierarchy, status, and insecurity rather than force. Figures like the Legal Adviser, whose influence far exceeds his actual contribution, reflect hollow authority sustained by fear and pretence. The author's ironic tone exposes these power structures by subtly mocking their self-importance.
 - Together, the texts reveal that authority can be challenged either through ethical resistance or by exposing its emptiness, depending on the context.
-- Total 5 **[5]**
-
-## Question 13 · Long answer, Vistas (1)
-
-**Board 2023 · 1/1/1 · Q13(B) · 5 marks**
-
-In the chapter 'Poets and Pancakes', the author has used gentle humour to point out human foibles. Pick out instances of this to show how it served to make the extract engaging.
-
-- highlights work of the makeup department, any decent looking person turned into hideous crimson hued monster
-- incongruency of the situation – English speaking poets addressing Tamil speaking audience
-- forty years old man called an office boy *(Any 3 of the 6 points. Also paid: office boy's anger directed towards Subbu; lawyer losing his job by the virtue of being in story department when poets were asked to go home; description of people (any suitable example))*
-- Total 5 [] **[5]**
+- The whole answer **[5]**
 

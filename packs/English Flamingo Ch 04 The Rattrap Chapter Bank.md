@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 4 · The Rattrap · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 9 · Flamingo prose extract (4)
 
@@ -72,7 +72,7 @@
 - (vi) Based on the above extract choose the statement that is true for the ironmaster. A) He is a good judge of character. · B) He prefers spending Christmas with this (sic) family. · C) He is soft spoken and compassionate. · D) He is firm and decisive.
     - (C) He is soft spoken and compassionate. **[1]**
 
-## Question 10 · Short answers, Flamingo (18)
+## Question 10 · Short answers, Flamingo (27)
 
 **Board 2026 · 1/1/2 · Q10(vi) · 2 marks**
 
@@ -198,13 +198,77 @@ Why did the iron master compare Edla to a parson ?
 - Content: moralistic stand (any one) **[1]** *(Any 1 of the 4 points. Also paid: her persuasive / convincing skills; compassionate nature; goodness of heart)*
 - EXPRESSION **[1]**
 
+**Board 2022 Term 2 · 1/1/1 · Q5(i) · 2 marks**
+
+What made the peddler think that he had fallen into a trap ? (The Rattrap)
+
+- CONTENT: stole money from crofter, avoided taking highway, entered forest (any one) **[1]** *(Any 1 of the 4 points. Also paid: got lost in the forest – felt the trees and branches were closing in on him like the bars of rat trap; similar thoughts of entrapment when going to the manor house; regretted succumbing to the temptation of thirty kronors / felt would not be able to come out of his trap and his end was near)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q5(i) · 2 marks**
+
+What made the Peddler accept Edla's invitation ?
+
+- CONTENT: friendly, kind and compassionate in tone and manner (any one) **[1]** *(Any 1 of the 4 points. Also paid: gave him confidence; he never expected her to come personally; her reassurance that he was free to leave whenever he wanted)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/2/1 · Q5(i) · 2 marks**
+
+Why did Edla invite the peddler ?
+
+- CONTENT: was sent by her father to bring his 'friend' to their home (any one) **[1]** *(Any 1 of the 5 points. Also paid: was Christmas time and so wanted to spread Christmas spirit; was kind and compassionate; wanted company on Christmas; wanted to give peddler a day of peace)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q5(i) · 2 marks**
+
+What Christmas present did the peddler give Edla ? Explain its significance.
+
+- CONTENT: ½: present – a small rattrap (3 ten kronor notes in it) and a letter addressed to Edla **[½]**
+- CONTENT: ½: significance – no longer caught in the rattrap of life (any one) **[½]** *(Any 1 of the 8 points under 'significance'. Also paid: returned the bait that had trapped him; Edla's kind behaviour aroused the essential goodness in the peddler; his change of heart; love and kindness are powerful reformers; expresses his gratitude to Edla; decides to give up thievery and lead a meaningful and honest life; he acted like a real captain)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q5(i) · 2 marks**
+
+Why was the peddler surprised at the hospitality he received from the crofter ?
+
+- CONTENT: usually met with sour faces and people refusing to give him shelter (any one) **[1]** *(Any 1 of the 2 points. Also paid: the world had never been kind to him)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/4/2 · Q5(i) · 2 marks**
+
+Why did the peddler derive pleasure from his idea of the world being a Rattrap ?
+
+- 1 mark for the value points: the world had not been kind to him – often faced sour faces / they chased him away / suspected him / it gave him joy to think ill of the people **[1]**
+- +1 **[1]**
+
+**Board 2022 Term 2 · 1/5/1 · Q5(i) · 2 marks**
+
+The iron master accuses the peddler of not being quite honest. What does the peddler say to justify the situation ?
+
+- Content: had not pretended to be anything else but a poor trader (any one) **[1]** *(Any 1 of the 3 points. Also paid: had pleaded and begged to be allowed to stay in the forge; he could put on rags again and go away)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q5(ii) · 2 marks**
+
+What made the rattrap peddler resort to begging and petty thievery ?
+
+- CONTENT: business not profitable (any one) **[1]** *(Any 1 of the 2 points. Also paid: to keep body and soul together; (any other relevant point))*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Compartment 2022 Term 2 · 1/6/2 · Q5(i) · 2 marks**
+
+Why did the peddler sign himself as Captain Von Stahle ?
+
+- CONTENT: honoured, respected, treated like a captain by Edla (any one) **[1]** *(Any 1 of the 3 points. Also paid: acts of kindness / hospitality by Edla brought in a change in peddler; wanted to assure Edla that he was a changed man for good; (any other relevant point))*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
 **Sample paper 2026-27 · Q10(iv) · 2 marks**
 
 How does the Christmas episode influence the peddler's perception of human relationships? (The Rattrap)
 
 - The Christmas episode transforms the peddler's cynical view of relationships as traps. Edla's kindness and trust awaken his conscience, making him realise that compassion can inspire moral responsibility and change, even in someone hardened by suspicion and loneliness. **[2]**
 
-## Question 12 · Long answer, Flamingo (8)
+## Question 12 · Long answer, Flamingo (10)
 
 **Board 2026 · 1/3/1 · Q12(A) · 5 marks** · with Going Places
 
@@ -330,4 +394,24 @@ Edla is a contrast to her father, the ironmaster. Explain. (The Rattrap)
 - CONTENT: [(any three with examples)] **[3]** *((any other relevant point))*
 - EXPRESSION: fluency – 1 **[1]**
 - EXPRESSION: 1 **[1]**
+
+**Board 2022 Term 2 · 1/4/1 · Q6(ii) · 4 marks**
+
+In the lesson 'The Rattrap', the narrator takes an empathetic approach towards the rattrap seller. Considering the above statement, discuss the narrator's portrayal of the peddler.
+
+- narrator justifies the rattrap seller's pessimistic / cynical outlook/ his reasons for begging / thievery
+- describes his loneliness / the rude and disrespectful behavior of people towards him
+- portrays him as a victim of his circumstances (any three) *(Any 3 of the 4 points. Also paid: shows that human beings are inherently good)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/5/1 · Q6(i) · 4 marks**
+
+In Edla's dealing with the peddler, she was compassionate and generous. Discuss with reference to the story 'The Rattrap'.
+
+- compassion shown by Edla gave confidence and the peddler accompanied her to the manor house
+- Edla assures the peddler that he can leave as freely as he had come
+- pleads for the peddler- says that they should not chase him away and let him have Christmas cheers (any three) *(Any 3 of the 6 points. Also paid: gifts him her father's suit as a Christmas gift; treated him with good food; invites him for Christmas in the coming year as well)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION **[1]**
 

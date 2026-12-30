@@ -1,18 +1,29 @@
 """eng_core.py - English Core (301) for the 2027 list, bank and prediction papers (MI-00 D17 2e, 3a, 4d). A unit is what a candidate
 answers as one piece: Q1 and Q2 whole, one side of Q3 to Q9, Q12 and Q13, one part of Q10 and Q11. Its question is the board's own
 print (crops_eng.py), its answer the scheme's lines. Chapters are never ranked. Units that read nearly the same (sets 2 and 3
-reprint set 1) are one question: `twins`."""
+reprint set 1) are one question: `twins`.
+2022 and 2023 (vault B11, MI-00 D20): 2023 had today's 13 questions, with other marks in 1, 3 and 4. 2022 was the Term 2 paper: its six
+questions stand here under the number they have today (`now`), with the marks their own paper paid; its label keeps the printed number.
+It could ask only five of today's chapters and no notice, article, letter to an editor or extract: `could` says so, and a year counts only
+where it could ask (L-58). Questions for the visually impaired and on deleted chapters are left out."""
 import collections, json, math, os, re, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, '..', '..')); sys.path.insert(0, HERE)
 import vaults_pe_eng, mi, scheme_text, sheet  # noqa: E402,F401
 from milib import Vault  # noqa: E402
 from sheet import esc  # noqa: E402
-V = Vault('ENG'); V.I = [r for r in V.I if r['year'] != '2022']   # 2022 (Term 2) had another paper, and only 53 of its 268 questions have a scheme so far: out until it is complete
-CROPS = os.path.join(ROOT, 'work', 'crops', 'ENG'); C = json.load(open(os.path.join(CROPS, 'crops.json')))
+V = Vault('ENG'); V.I = [r for r in V.I if r['vi_alt'] != 'y' and r['syllabus_status'] != 'DELETED']
+CROPS = os.path.join(ROOT, 'work', 'crops', 'ENG'); _c = os.path.join(CROPS, 'crops.json'); C = json.load(open(_c)) if os.path.exists(_c) else {}   # the pictures are only needed for the bank and the papers
 REG = {r['code']: r for r in mi.load_table('ENG', 'j/REGISTRY.csv')}; CL = {c['instance_id']: c['code'] for c in mi.load_table('ENG', 'j/CLASSIFY.csv')}
 MARKS = {1: 12, 2: 10, 3: 4, 4: 4, 5: 5, 6: 5, 7: 6, 8: 4, 9: 6, 10: 2, 11: 2, 12: 5, 13: 5}
+PAID = {'2023': {1: 10, 3: 5, 4: 5}, '2022': {1: 8, 2: 6, 4: 3, 12: 4, 13: 4}}      # where an older paper paid something else than today's
 CH = {r['chapter']: r['chapter_name'] for r in V.syl.values() if r['status'] == 'IN'}; PROSE = [f'{i:02d}' for i in range(7, 15)]; POEM = [f'{i:02d}' for i in range(15, 20)]; VISTAS = [f'{i:02d}' for i in range(20, 26)]
+def now(r):
+    """the number a question has in today's paper"""
+    q = int(r['q_no'])
+    if r['year'] == '2023' and q > 11: return 13 if r['chapter'] in VISTAS else 12      # two sets of 2023 print Flamingo under 13 and Vistas under 12
+    if r['year'] != '2022' or q < 3: return q
+    return {3: 4, 4: 5 if r['q_type'] == 'JOB' else 6, 5: 11 if r['chapter'] in VISTAS else 10, 6: 13 if r['chapter'] in VISTAS else 12}[q]
 def code(r): return REG.get(CL.get(r['instance_id']) or CL.get(r['rel_to']) or '', {})
 def skill(r): return (re.search(r'skill=([\w -]+)', code(r).get('note', '')) or [0, '?'])[1].strip()
 half = lambda x: {.25: '¼', .5: '½', 1.5: '1½', 2.5: '2½'}.get(x, f'{x:g}')
@@ -20,11 +31,12 @@ num = lambda x: float(x) if re.match(r'^[\d.]+$', x or '') else 0.
 SK = {'character': 'a character: traits, feelings, change', 'theme': 'the theme or message', 'incident': 'an incident: what happens and why', 'device': 'an image, symbol, irony or other device', 'comparison': 'a comparison', 'application': 'apply it to a new situation', 'evaluation': 'judge or evaluate'}
 
 class U:
-    def __init__(s, pid, q, side, part, rows):
-        s.pid, s.q, s.side, s.part, s.rows = pid, q, side, part, rows; r = rows[0]; s.uid = f'{pid}-Q{q:02d}{side}' + (f'-{part}' if part else ''); s.year = r['year']; s.exam = r['exam']; s.marks = MARKS[q]; s.crop = C.get(s.uid)
+    def __init__(s, pid, no, side, part, rows):
+        r = rows[0]; s.pid, s.no, s.side, s.part, s.rows, s.year, s.term2 = pid, no, side, part, rows, r['year'], r['year'] == '2022'; q = s.q = now(r); s.uid = f'{pid}-Q{no:02d}{side}' + (f'-{part}' if part else '')   # no: the printed number, q: today's
+        s.exam = ('COMPT' if pid.startswith('T2-2022C') else 'MAIN') if s.term2 else r['exam']; s.marks = PAID.get(s.year, {}).get(q, MARKS[q]); s.crop = C.get(s.uid)
         ch = [r['chapter']]; [ch.append(c) for x in rows for c in re.findall(r'\d\d', (re.search(r'also_chapter=([^;]*)', x['extra'] or '') or [0, ''])[1]) if c not in ch]; s.ch = ch
         s.context = V.cases.get(r['case_id'], {}).get('context', ''); s.text = s.context + ' ' + ' '.join(re.sub(r'(Attempt|Answer) any (one )?of the (two|following)[^.:]*[.:]', '', x['stem'], flags=re.I) + ' ' + x['options'] for x in rows)
-        s.kind = s._kind(); s.src = 'Sample paper 2026-27' if s.exam == 'SQP' else f"{'Compartment' if s.exam == 'COMPT' else 'Board'} {s.year} · {r['paper_code']}"; s.src += f' · Q{q}' + (f'({side})' if side else '') + (f'({part})' if part else '')
+        s.kind = s._kind(); s.src = 'Sample paper 2026-27' if s.exam == 'SQP' else f"{'Compartment' if s.exam == 'COMPT' else 'Board'} {s.year}{' Term 2' if s.term2 else ''} · {r['paper_code']}"; s.src += f' · Q{no}' + (f'({side})' if side else '') + (f'({part})' if part else '')
         s.steps = [V.scheme(x)[0] for x in rows]; s.ok = all(s.steps) and abs(s.total() - s.marks) < 1e-6
     def total(s): return sum(num(t['marks']) for st in s.steps for t in st)
     def _kind(s):
@@ -41,9 +53,16 @@ class U:
 
 def units():
     g = collections.OrderedDict()
-    for r in V.I: g.setdefault((r['paper_id'], int(r['q_no']), r['side'], r['part'].lower() if int(r['q_no']) in (10, 11) else ''), []).append(r)
+    for r in V.I: g.setdefault((r['paper_id'], int(r['q_no']), r['side'], r['part'].lower() if now(r) in (10, 11) or r['year'] == '2022' and int(r['q_no']) == 6 else ''), []).append(r)
     return [U(*k, rs) for k, rs in g.items()]
 US = units(); BY = {u.uid: u for u in US}
+def slot(u): return u.kind.split(':')[0] if u.q in (3, 4, 5, 6) else 'reading' if u.q < 3 else 'extract' if u.q < 10 else 'answer'      # what a paper has to hold to be able to ask it: 'reply', 'report', 'extract' ...
+_SLOT = collections.defaultdict(set); _CHS = collections.defaultdict(set)
+for u in US:
+    if u.exam != 'SQP': _SLOT[u.year].add(slot(u)); _CHS[u.year].update(u.ch)
+def could(y, sl=None, chs=None):
+    """could the papers of this year ask it? Only 2022 couldn't ask everything (Term 2)"""
+    return y != '2022' or (sl is None or sl in _SLOT[y]) and (not chs or any(c in _CHS[y] for c in chs))
 
 def grams(t):
     t = ' ' + re.sub(r'\d+', '#', re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]+', ' ', t.lower()))).strip() + ' '; return collections.Counter(t[i:i + n] for n in (3, 4, 5) for i in range(len(t) - n + 1))
@@ -51,6 +70,8 @@ SAME = .72
 _FEW = set('the a an of and or to in is are was were be been being for its it as by on with that this from at he she his her they their them him who which what how why not no into but any two three one given following words answer question questions context poem story chapter lesson explain describe discuss comment does did do has have had will would can could'.split())
 def _content(u):
     t = re.sub(r'(Attempt|Answer) any (one )?of the (two|following)[^.:]*[.:]|\([^()]*\)', ' ', ' '.join(r['stem'] for r in u.rows), flags=re.I)
+    t = re.sub(r'25 ?%|twenty[- ]five per ?cent', ' quarter ', re.sub(r'\bfarmers\b', 'peasants', t, flags=re.I), flags=re.I)
+    for c in u.ch: x = re.escape(CH[c]).replace("'", "['’]"); t = re.sub(rf"(?i)['‘’“”\"]+\b{x}['‘’“”\"]+|\b(poem|story|lesson|chapter|play|in|from) {x}\b", ' ', t)         # the lesson's own name says nothing about the demand
     return {re.sub(r'(ing|ed|es|s)$', '', w) if len(w) > 5 else w for w in re.findall(r'[a-z]{2,}', t.lower().replace("’", "'").replace("'s", ''))} - _FEW
 def _twins():
     """units of one question number that read nearly the same (numbers blanked, letter groups of 3 to 5, similarity 0.72)"""

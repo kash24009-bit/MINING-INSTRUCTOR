@@ -1,6 +1,6 @@
 # English Core (301) · Writing · notice, invitation and reply, letter, article and report (questions 3 to 6) · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 41 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 41 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 3 · Notice (121)
 
@@ -701,7 +701,7 @@ You are Ganpat/Geetanjali Rao, Secretary of Platinum Housing Society. Draft a no
 - Expression: Grammar & Spelling – ½ **[½]**
 - Coherence of Ideas- ½ **[½]**
 
-**Board 2023 · 1/1/1 · Q3(A) · 4 marks**
+**Board 2023 · 1/1/1 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : A sea storm is expected to hit the states on the East Coast of the country within 72 hours. As Rohit/Reema, Director General, Coast Guard, Odisha, write a notice in 50 words to warn fishermen, tourists and general public to take all safety precautions and not venture into the sea. Mention relevant details.
 
@@ -709,7 +709,7 @@ Attempt any one from (A) and (B) given below : A sea storm is expected to hit th
 - Content: Suggested value points: warning fishermen, tourists and general public; expected dates; safety precautions; (inputs given in the question to be included)] [the two closing lines in brackets stand at the top of p8 **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/1/1 · Q3(B) · 4 marks**
+**Board 2023 · 1/1/1 · Q3(B) · 5 marks**
 
 You are the (sic) Anuj/Anu, Secretary of Saket Kunj, Saket, Navi Mumbai, Resident Welfare Association. Write a notice in 50 words to be circulated to all the residents informing them that there will be no water supply in your colony for two days due to necessary repair and maintenance work. Mention dates, and the timings that tankers will be available in the R.W.A. premises.
 
@@ -717,7 +717,7 @@ You are the (sic) Anuj/Anu, Secretary of Saket Kunj, Saket, Navi Mumbai, Residen
 - Content: Suggested value points: inform about no water supply; expected dates / timings; reason - necessary repair work; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/1/2 · Q3(A) · 4 marks**
+**Board 2023 · 1/1/2 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Many residents of Ajay Complex, Bhopal have undertaken the responsibility of feeding the street dogs in the Complex. As Raina/Rahul, President of R.W.A., draft a notice in 50 words to fix feeding spots and timings to avoid inconvenience to other residents.
 
@@ -725,7 +725,7 @@ Attempt any one from (A) and (B) given below : Many residents of Ajay Complex, B
 - Content: Suggested value points: fix feeding spots for street dogs; fix timings to avoid inconvenience; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/1/2 · Q3(B) · 4 marks**
+**Board 2023 · 1/1/2 · Q3(B) · 5 marks**
 
 Your school is introducing a five-week certified module on Graphic Design during the summer vacation. Draft a notice in 50 words asking interested students to register for the same latest by 20th April. Mention relevant details like fee, timing and course coverage. You are Nishi/Nishant, Academic Incharge.
 
@@ -733,7 +733,7 @@ Your school is introducing a five-week certified module on Graphic Design during
 - Content: Suggested value points: mention course name; period, timings; registration and fee; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/1/3 · Q3(A) · 4 marks**
+**Board 2023 · 1/1/3 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : An orange alert has been sounded in your city because of extreme temperature due to the cold wave. Schools have been shut for a week. As Principal, Derry Public School, draft a notice in 50 words informing parents of the same. Mention day, date and duration. You are Dr. Sen.
 
@@ -741,7 +741,7 @@ Attempt any one from (A) and (B) given below : An orange alert has been sounded 
 - Content: Suggested value points: extreme weather conditions / cold wave; informing parents about school closure; dates of closure / period / duration; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/1/3 · Q3(B) · 4 marks**
+**Board 2023 · 1/1/3 · Q3(B) · 5 marks**
 
 You are the (sic) Shila/Samir, Secretary of Saket Kunj, Saket, Navi Mumbai, Resident Welfare Association. Write a notice in 50 words to be circulated to all the residents informing them that there will be no electricity in your colony for one day due to repair of tranformer (sic) and relaying of cables. Mention date and time.
 
@@ -749,7 +749,7 @@ You are the (sic) Shila/Samir, Secretary of Saket Kunj, Saket, Navi Mumbai, Resi
 - Content: Suggested value points: inform residents about problem; give reasons; date and timings; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/1 · Q3(A) · 4 marks**
+**Board 2023 · 1/2/1 · Q3(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : In collaboration with the Municipal Health Department your school is organizing a Health Camp with an emphasis on fit living and healthy eating for the benefit of students between the ages of 12 years to 17 years. Draft a notice in 50 words informing students of the event. Also state the day, date, time and venue. You are Amit/Amita – Secretary, Student council.
 
@@ -757,7 +757,7 @@ Attempt any ONE from (a) and (b) given below : In collaboration with the Municip
 - Content: Suggested value points: what, where, when; target group; informing the purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/1 · Q3(B) · 4 marks**
+**Board 2023 · 1/2/1 · Q3(B) · 5 marks**
 
 Members of the Resident Welfare Association have decided to visit the senior residents of the society as a gesture of affection and sensitivity. Draft a notice in 50 words inviting residents to volunteer for these visits. Mention relevant details. You are Ritika/Rahul, Secretary, R.W.A.
 
@@ -765,7 +765,7 @@ Members of the Resident Welfare Association have decided to visit the senior res
 - Content: Suggested value points: mention the purpose – visit the senior residents; asking residents to volunteer; date, time and allocation of area; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/2 · Q3(A) · 4 marks**
+**Board 2023 · 1/2/2 · Q3(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : You are Neelam/Nitesh, Secretary of the school Library Club. The club is organizing an inter school "Let's Read a Book" week to help develop and encourage the habit of reading among children. Draft a notice in about 50 words, for the school notice board inviting club members from classes X-XII to be student volunteers for the event. Mention day, date, time and venue.
 
@@ -773,7 +773,7 @@ Attempt any ONE from (a) and (b) given below : You are Neelam/Nitesh, Secretary 
 - Content: Suggested value points: what, where, when; purpose; inviting club members to volunteer; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/2 · Q3(B) · 4 marks**
+**Board 2023 · 1/2/2 · Q3(B) · 5 marks**
 
 Draft a notice in about 50 words, urging students of classes IX and XI to be volunteer teachers for a three-week literacy camp to be held in your school from Monday 15th May to Friday 2nd June as part of the community service internship. Children from the neighborhood slums would be taught basic reading, writing, listening, speaking, and numerical skills. Mention the timings and the venue of the camp. You are Rita/Kailash Teacher – in – charge of community service.
 
@@ -781,7 +781,7 @@ Draft a notice in about 50 words, urging students of classes IX and XI to be vol
 - Content: Suggested value points: what, when, where; purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/3 · Q3(A) · 4 marks**
+**Board 2023 · 1/2/3 · Q3(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : The Literary Society of Glory Public School is setting up a Creative Writing Club to encourage and develop the habit of creative writing. Draft a notice in not more than 50 words for the school notice board, inviting students from classes VI-X to join the Writer's Society. The members would be expected to stay back after school for 2 hours once a week. Mention day, date, time and venue. You are Ragini/Rakesh, President of the Society.
 
@@ -789,7 +789,7 @@ Attempt any ONE from (a) and (b) given below : The Literary Society of Glory Pub
 - Content: Suggested value points: what, where, when; purpose; inviting club members to volunteer; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/3 · Q3(B) · 4 marks**
+**Board 2023 · 1/2/3 · Q3(B) · 5 marks**
 
 Draft a notice in about 50 words, urging students of classes IX and XI to participate in a three-week leadership camp to be held in your school. Mention date, day, time and venue of the camp. You are Rita/Kailash, President, Student Council.
 
@@ -797,7 +797,7 @@ Draft a notice in about 50 words, urging students of classes IX and XI to partic
 - Content: Suggested value points: what, when, where; purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/1 · Q3(A) · 4 marks**
+**Board 2023 · 1/3/1 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : The local branch of the British Council has agreed to hold a workshop in your school on 'Writing Skills in English Language'. Draft a notice in 50 words inviting students to give their names for participation. Mention relevant details of day, date, time and venue. You are Sohail/Suhina, President of the Literary Society of Rise Public School.
 
@@ -805,7 +805,7 @@ Attempt any one from (A) and (B) given below : The local branch of the British C
 - Content: Suggested value points: refer to the event; day, date, time, venue; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/1 · Q3(B) · 4 marks**
+**Board 2023 · 1/3/1 · Q3(B) · 5 marks**
 
 You are Rehan/Reshma, President of the Cultural Society of your school which is organizing a lecture cum demonstration on Kathak dance by the renowned dancer – Jaya Sharma. Draft a notice in 50 words informing students of the same. The event will be followed by an interaction with the artist. Mention day, date, time and venue.
 
@@ -813,7 +813,7 @@ You are Rehan/Reshma, President of the Cultural Society of your school which is 
 - Content: [Suggested value points: refer to the event; day, date, time, venue; (inputs given in the question to be included)] (the two points are word for word those of side (A)) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/2 · Q3(A) · 4 marks**
+**Board 2023 · 1/3/2 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Under the mission "Each One Teach One", your school has been requested to send volunteers to participate in this programme. Draft a notice in 50 words for the senior class students to offer themselves as volunteers. State the details of the task expected to be undertaken by the volunteers. Mention relevant details of day, date, time and venue. You are Rashi/Rishi, President, Social Service Club.
 
@@ -821,7 +821,7 @@ Attempt any one from (A) and (B) given below : Under the mission "Each One Teach
 - Content: Suggested value points: refer to the event; day, date, time, venue; invite names; details of task; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/2 · Q3(B) · 4 marks**
+**Board 2023 · 1/3/2 · Q3(B) · 5 marks**
 
 Your school was celebrating its Annual Day function on Saturday, 4th March. Due to heavy rains, schools have been closed for a week. Draft a notice in 50 words about the postponement of the function, giving the next likely date and apologizing for the inconvenience caused due to the cancellation. You are Dr. Shetty, Principal.
 
@@ -829,7 +829,7 @@ Your school was celebrating its Annual Day function on Saturday, 4th March. Due 
 - Content: Suggested value points: refer to the event; reason for postponement; next day, date, time and venue; apologize; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/3 · Q3(A) · 4 marks**
+**Board 2023 · 1/3/3 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : The Literary Society of your school is setting up a Writer's Guild to encourage and develop the habit of creative writing. Draft a notice in 50 words for the school notice-board, inviting students from classes VI – X to join the Writer's Guild. You are Ragini/Rakesh, President of the Society. Mention relevant details of day, date, time and venue.
 
@@ -837,7 +837,7 @@ Attempt any one from (A) and (B) given below : The Literary Society of your scho
 - Content: Suggested value points: refer to the event; day, date, time, venue; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/3 · Q3(B) · 4 marks**
+**Board 2023 · 1/3/3 · Q3(B) · 5 marks**
 
 The Traffic Police of your district has agreed to hold a one-day programme on road safety in your school. Draft a notice in about 50 words to be put up on the school notice-board, informing students of classes 8 – 12 to assemble at the appointed place. You are Shaili/Suneet, Sports Incharge. Mention day, date, time and venue.
 
@@ -845,7 +845,7 @@ The Traffic Police of your district has agreed to hold a one-day programme on ro
 - Content: [Suggested value points: refer to the event; day, date, time, venue; (inputs given in the question to be included)] (the two points are word for word those of side (A)) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/1 · Q3(A) · 4 marks**
+**Board 2023 · 1/4/1 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : As the Secretary of Sahar Group Housing Society, draft a notice in 50 words calling for the Annual General Meeting to discuss issues of security and maintenance of public spaces. Specify the day, date, time and venue. Request the members to attend the meeting and give the benefit of their valuable suggestions on the issues in the given agenda. You are Razia/Rashid.
 
@@ -853,7 +853,7 @@ Attempt any one from (A) and (B) given below : As the Secretary of Sahar Group H
 - Content: Suggested value points: day, date, time and venue; purpose; request to attend the meeting; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/1 · Q3(B) · 4 marks**
+**Board 2023 · 1/4/1 · Q3(B) · 5 marks**
 
 The Literary Society of your school is setting up an Editorial Board for the forthcoming academic session. Draft a notice in 50 words to be put up on the school notice-board, inviting students from classes IX – XI to join the Board. The members would be expected to stay back after school for 2 hours once a week to work on the school magazine. You are Shiela/Sameer, Secretary of the Literary Society.
 
@@ -861,7 +861,7 @@ The Literary Society of your school is setting up an Editorial Board for the for
 - Content: Suggested value points: what, who; purpose; inviting students to join the Board; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/2 · Q3(A) · 4 marks**
+**Board 2023 · 1/4/2 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Draft a notice in 50 words, urging students of classes IX and XI to be volunteer teachers for a three-week literacy camp to be held in your school for children of the neighbourhood slums as part of the community service internship. Mention the dates, timings and the venue of the camp. You are Rita/Kailash, teacher-in-charge of community service.
 
@@ -869,7 +869,7 @@ Attempt any one from (A) and (B) given below : Draft a notice in 50 words, urgin
 - Content: Suggested value points: day, date, time and venue; purpose- inviting volunteers; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/3 · Q3(A) · 4 marks**
+**Board 2023 · 1/4/3 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : On your daily walks you have observed how the parks are littered with plastic wrappers and bottles. Since it is vacation time, you would like to involve the colony children to help clean up these parks. You are Rajni/Raghav, Secretary, Social Service Club of your colony. Draft a notice in about 50 words to be put up on the colony office notice-board requesting residents to send their children for two hours on Sunday mornings to join in this service project. Give details of day, date, time and venue.
 
@@ -877,7 +877,7 @@ Attempt any one from (A) and (B) given below : On your daily walks you have obse
 - Content: Suggested value points: day, date, time and venue; purpose- request to send children for the project; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/3 · Q3(B) · 4 marks**
+**Board 2023 · 1/4/3 · Q3(B) · 5 marks**
 
 It has been observed that students are missing assembly and feeding stray dogs and a litter of stray puppies that have made a home on the school campus. The school is trying to relocate the animals. As Secretary, Student Council, draft a notice in about 50 words cautioning students not to feed the dogs themselves as there could be cases of dog bites and other problems. You are Jessica/Javed.
 
@@ -885,7 +885,7 @@ It has been observed that students are missing assembly and feeding stray dogs a
 - Content: Suggested value points: day, date, time and venue; purpose – requesting students not to feed; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/5/1 · Q3(A) · 4 marks**
+**Board 2023 · 1/5/1 · Q3(A) · 5 marks**
 
 You are Vijay/Veena. (sic) Head Boy/Girl of Minerva Public School, Bhopal. Your school is planning to organise a Career Counselling Workshop for the students of classes 9-12. Draft a notice in about 50 words informing students about the workshop mentioning day, date, time and venue.
 
@@ -893,7 +893,7 @@ You are Vijay/Veena. (sic) Head Boy/Girl of Minerva Public School, Bhopal. Your 
 - Content: Suggested value points: mention day, date, time and venue; purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/5/1 · Q3(B) · 4 marks**
+**Board 2023 · 1/5/1 · Q3(B) · 5 marks**
 
 Your school is planning to organise a Water Conservation Awareness Programme for the students. As school captain of SLV Public School, Lucknow, draft a notice in about 50 words informing the students about the programme mentioning day, date, time and venue. You are Sanjay / Sanjana.
 
@@ -901,7 +901,7 @@ Your school is planning to organise a Water Conservation Awareness Programme for
 - Content: Suggested value points: mention day, date, time and venue; purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/5/2 · Q3(A) · 4 marks**
+**Board 2023 · 1/5/2 · Q3(A) · 5 marks**
 
 You are Sunil/Sunila, Head Boy / Girl of Lotus Valley Public School, Ahmedabad. Your school is planning to organise a theatre workshop for students. Draft a notice in about 50 words informing the students about the workshop mentioning day, date, time and venue.
 
@@ -909,7 +909,7 @@ You are Sunil/Sunila, Head Boy / Girl of Lotus Valley Public School, Ahmedabad. 
 - Content: Suggested value points: mention day, date, time and venue; purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/5/2 · Q3(B) · 4 marks**
+**Board 2023 · 1/5/2 · Q3(B) · 5 marks**
 
 You are Gaurav / Geeta, Sports Captain of A.J. Bhopal. (sic) Your school is planning to start football coaching for middle school students. As Sports Captain, draft a notice in about 50 words informing students about the details of the football coaching. Mention date, time and venue.
 
@@ -917,7 +917,7 @@ You are Gaurav / Geeta, Sports Captain of A.J. Bhopal. (sic) Your school is plan
 - Content: [Suggested value points: mention day, date, time and venue; purpose; (inputs given in the question to be included)] (the task asks for date, time and venue, with no day) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/5/3 · Q3(A) · 4 marks**
+**Board 2023 · 1/5/3 · Q3(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : The Debating Society of your school is organising an inter-school debate. The last date for submitting names for audition is Friday 17th March. There will be on the spot trials. Draft a notice in about 50 words informing students about the team selection time, date and venue. You are Sarita / Sarit, President, Debating Society, Flora International School.
 
@@ -925,7 +925,7 @@ Attempt any ONE from (a) and (b) given below : The Debating Society of your scho
 - Content: [Suggested value points: mention day, date, time and venue; purpose; (inputs given in the question to be included)] (the task asks for time, date and venue, with no day) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/5/3 · Q3(B) · 4 marks**
+**Board 2023 · 1/5/3 · Q3(B) · 5 marks**
 
 There has been an increase in the number of cyberbullying cases in your school. This has led to parents and students getting very anxious. As the school counsellor, you are organising a talk during morning assembly by Mr. Kakkar, Director, Cybercrime Department inviting both students and parents. Draft a notice in about 50 words informing students of the same mentioning day, date, time and venue.
 
@@ -933,7 +933,7 @@ There has been an increase in the number of cyberbullying cases in your school. 
 - Content: Suggested value points: mention day, date, time and venue; purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/1 · Q3(A) · 4 marks**
+**Compartment 2023 · 1/C/1 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Your school is planning to organise an educational trip to Shimla. As the school captain of Rosewood Public School, Guwahati, draft a notice in about 50 words informing the students about the details of the trip. You are Manoj/Mira. Mention the day, date, time and venue.
 
@@ -941,7 +941,7 @@ Attempt any one from (A) and (B) given below : Your school is planning to organi
 - Content: Suggested value points: mention day, date, time and venue; purpose; facilities and cost; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/1 · Q3(B) · 4 marks**
+**Compartment 2023 · 1/C/1 · Q3(B) · 5 marks**
 
 You are Aman/Archana, President of the Drama Club of Oxford Public School, Bengaluru. On the occasion of Children's Day, your club is planning to conduct an inter-house one-act play competition. Draft a notice in about 50 words giving relevant details about the competition. Mention the day, date, time and venue.
 
@@ -949,7 +949,7 @@ You are Aman/Archana, President of the Drama Club of Oxford Public School, Benga
 - Content: Suggested value points: mention day, date, time and venue; event; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/2 · Q3(A) · 4 marks**
+**Compartment 2023 · 1/C/2 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : You are Saheb/Saheba, the President of the RWA of Subhash Nagar, Indore. The association in collaboration with Sara Hospital is organizing a free health check-up camp. Write a notice in about 50 words informing the residents about the camp in which sugar, BP and general check-ups will be done. Mention the day, date, time and venue.
 
@@ -957,7 +957,7 @@ Attempt any one from (A) and (B) given below : You are Saheb/Saheba, the Preside
 - Content: Suggested value points: mention day, date, time and venue; purpose; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/2 · Q3(B) · 4 marks**
+**Compartment 2023 · 1/C/2 · Q3(B) · 5 marks**
 
 You are Rakesh/Renu, School Captain of A.J. International School, Mysore. Your school is planning to start martial arts classes for students of classes 6th – 8th. Draft a notice in about 50 words informing the students about the details of the classes.
 
@@ -965,7 +965,7 @@ You are Rakesh/Renu, School Captain of A.J. International School, Mysore. Your s
 - Content: Suggested value points: mention day, date, time and venue; purpose; participants; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/3 · Q3(A) · 4 marks**
+**Compartment 2023 · 1/C/3 · Q3(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Your school is planning to organise an educational trip to the Natural History Museum for Class 6. As President of the History Society of Rosewood Public School, draft a notice in about 50 words informing students about the details of the trip. Mention the day, date, time and venue. You are Manoj/Mira.
 
@@ -973,7 +973,7 @@ Attempt any one from (A) and (B) given below : Your school is planning to organi
 - Content: Suggested value points: mention day, date, time and venue; purpose; target class; cost (optional); (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/3 · Q3(B) · 4 marks**
+**Compartment 2023 · 1/C/3 · Q3(B) · 5 marks**
 
 You are Aman/Archana, President of the Drama Club of Oxford Public School, Bengaluru. On the occasion of Children's Day, your club is planning to visit and (sic) old-age home. Draft a notice in about 50 words informing the members of the visit and asking them to bring some food items to share with the residents. Mention the day, date, time and venue.
 
@@ -997,7 +997,7 @@ You are Vijesh Kumar, the Secretary of Shantiniketan Residents' Welfare Associat
 - Content **[2]**
 - Accuracy: of Spelling and Grammar -1 **[1]**
 
-## Question 4 · Invitation or reply (120)
+## Question 4 · Invitation or reply (136)
 
 **Board 2026 · 1/1/2 · Q4(A) · 4 marks**
 
@@ -1699,7 +1699,7 @@ You are Neelam/Nitin, a chess champion. The city’s Chamber of Commerce has inv
 - Expression: Grammar & Spelling – ½ **[½]**
 - Coherence of Ideas- ½ **[½]**
 
-**Board 2023 · 1/1/1 · Q4(A) · 4 marks**
+**Board 2023 · 1/1/1 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : You are the Secretary, Student Council, Holy Mother Convent School, Barakhamba Road, New Delhi. Your school is organizing a Diwali Mela. Draft a formal invitation letter in about 50 words to be sent to the Chairman of your school, inviting him to inaugurate the Mela. You are Amita/Amit. Mention day, date, time and venue.
 
@@ -1707,7 +1707,7 @@ Attempt any one from (A) and (B) given below : You are the Secretary, Student Co
 - Content: Suggested value points: formal invitation to Chairman; purpose - inauguration of Diwali Mela; mention date, time and venue; (inputs given in the question to be included) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/1/1 · Q4(B) · 4 marks**
+**Board 2023 · 1/1/1 · Q4(B) · 5 marks**
 
 You are Vineeta/Vinay Sharma. Draft a formal letter of reply in about 50 words, declining the invitation to a dinner on 28th February at Army Parade Grounds being hosted by Major J.P. Gautam. Mention day, date, time and venue.
 
@@ -1715,7 +1715,7 @@ You are Vineeta/Vinay Sharma. Draft a formal letter of reply in about 50 words, 
 - Content: Suggested value points: acknowledge the invitation; express thanks; decline invitation; give reasons for declining; mention date, time and venue; (inputs given in the question to be included) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/1/2 · Q4(A) · 4 marks**
+**Board 2023 · 1/1/2 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : You are Kavita/Karan Sharma. Draft a formal letter of reply in 50 words, accepting the invitation to be the Guest of Honour on 28th February at the Inter-School Debate Competition being organised by Priti Public School. Mention day, date, time and venue.
 
@@ -1723,7 +1723,7 @@ Attempt any one from (A) and (B) given below : You are Kavita/Karan Sharma. Draf
 - Content: Suggested value points: acknowledge the invitation; express thanks; accept invitation; mention date, time and venue; (inputs given in the question to be included) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/1/2 · Q4(B) · 4 marks**
+**Board 2023 · 1/1/2 · Q4(B) · 5 marks**
 
 As the (sic) Naina/Niraj Gupta, Principal of Harmony Public School, draft a formal invitation to parents in 50 words, inviting them to attend an orientation workshop on Effective Parenting by Dr. S.K. Hridhay. Mention day, date, time and venue.
 
@@ -1731,7 +1731,7 @@ As the (sic) Naina/Niraj Gupta, Principal of Harmony Public School, draft a form
 - Content: Suggested value points: name of host/hosts; event; day, date, time, venue; name of resource person; RSVP; (inputs given in the question to be included) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/1/3 · Q4(A) · 4 marks**
+**Board 2023 · 1/1/3 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : As Dr. Sinha, Secretary of Army Wives Welfare Association, draft a formal letter of invitation in 50 words for the members to attend a lecture on 'Yoga and its Benefits' to be delivered by an eminent Yoga guru. Metion (sic) day, date, time and veune (sic).
 
@@ -1739,7 +1739,7 @@ Attempt any one from (A) and (B) given below : As Dr. Sinha, Secretary of Army W
 - Content: Suggested value points: mention event details; day, date, time, venue; resource person; (inputs given in the question to be included) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/1/3 · Q4(B) · 4 marks**
+**Board 2023 · 1/1/3 · Q4(B) · 5 marks**
 
 You are Shanti/Shivam Deshpande. You have been invited to be the Master of Ceremonies at an award function, 'Puraskar' for budding journalists. Write a reply in 50 words declining the invitation, expressing your inability to attend due to a personal commitment. Metion (sic) day, date, time and venue.
 
@@ -1747,7 +1747,7 @@ You are Shanti/Shivam Deshpande. You have been invited to be the Master of Cerem
 - Content: Suggested value points: acknowledge the invitation; express thanks; decline invitation; give reasons for declining; mention date, time and venue; (inputs given in the question to be included) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/2/1 · Q4(A) · 4 marks**
+**Board 2023 · 1/2/1 · Q4(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : Your school has invited a group of foreign students to attend your Annual Day function. Draft an invitation in 50 words to the guests and parents of the students. Also state the day, date and time of the function. You are Dr. Ahluwalia, Principal, Rohtak Public School.
 
@@ -1755,7 +1755,7 @@ Attempt any ONE from (a) and (b) given below : Your school has invited a group o
 - Content: Suggested value points: day, date, time and venue; purpose of invitation; RSVP; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/1 · Q4(B) · 4 marks**
+**Board 2023 · 1/2/1 · Q4(B) · 5 marks**
 
 You are Dr. Mehra, an eminent educationist who has been invited to address the students of Sunshine Public School on 'The Benefits of Reading' and release a book written by one of the students. Draft a formal letter in 50 words expressing your inability to attend the function. Mention day, date, time and venue.
 
@@ -1763,7 +1763,7 @@ You are Dr. Mehra, an eminent educationist who has been invited to address the s
 - Content: Suggested value points: acknowledge the invitation; mention date, time and venue; decline invitation with reason; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/2 · Q4(A) · 4 marks**
+**Board 2023 · 1/2/2 · Q4(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : You are Sarla Dutta, proprietor of Child's Planet, a showroom of children's educational toys. Draft a formal printed invitation in 50 words to be sent to your patrons, friends and relatives inviting them to the opening of the new showroom. Give details such as day, date, time and venue.
 
@@ -1771,7 +1771,7 @@ Attempt any ONE from (a) and (b) given below : You are Sarla Dutta, proprietor o
 - Content: Suggested value points: day, date, time and venue; purpose of invitation; RSVP; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/2 · Q4(B) · 4 marks**
+**Board 2023 · 1/2/2 · Q4(B) · 5 marks**
 
 You have received an invitation to attend the prize giving ceremony for the Inter-School Science Exhibit Competition. Write a formal letter in 50 words to the Principal of Rose Public School, Simla informing him/her about your inability to attend the ceremony. You are Dr. Suri. Mention day, date, time and venue.
 
@@ -1779,7 +1779,7 @@ You have received an invitation to attend the prize giving ceremony for the Inte
 - Content: Suggested value points: acknowledge the invitation; decline invitation - reason; mention date, time and venue; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/3 · Q4(A) · 4 marks**
+**Board 2023 · 1/2/3 · Q4(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : Send a formal letter of invitation in 50 words to Dr. Mehra, noted novelist and educationist, to speak on 'The Importance of Books'. You are Lena/Sanjay, Secretary Literary Club, S.S. Public School. Mention day, date, time and venue.
 
@@ -1787,7 +1787,7 @@ Attempt any ONE from (a) and (b) given below : Send a formal letter of invitatio
 - Content: Suggested value points: mention the event; day, date, time and venue; extend the invitation; ask for confirmation; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/2/3 · Q4(B) · 4 marks**
+**Board 2023 · 1/2/3 · Q4(B) · 5 marks**
 
 You are invited by a friend of yours to spend some days at his/her village near Manali during the summer vacation. Respond to his/her invitation. (50 words) Mention day, date, time and venue.
 
@@ -1795,7 +1795,7 @@ You are invited by a friend of yours to spend some days at his/her village near 
 - Content: Suggested value points: day, date, time, venue; acknowledge the invite; either accept or decline; if decline, give reasons; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/1 · Q4(A) · 4 marks**
+**Board 2023 · 1/3/1 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Your school has scheduled the inauguration of the newly constructed Science Block. As teacher incharge of the Science Club, draft an invitation in 50 words inviting parents and other guests to attend the ceremony. Mention day, date, time and venue. You are Rahul/Rohini.
 
@@ -1803,7 +1803,7 @@ Attempt any one from (A) and (B) given below : Your school has scheduled the ina
 - Content: Suggested value points: name of host / hosts; day, date, time, venue; name of special guest (optional); RSVP - contact details / number; (inputs given in the question to be included)] [every point after the first stands at the top of p9 **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/3/1 · Q4(B) · 4 marks**
+**Board 2023 · 1/3/1 · Q4(B) · 5 marks**
 
 You have been invited by the Economics Society of Flora Public School for a panel discussion on 'Changing Economic Trends'. Due to sudden illness, you are unable to attend the event. Write a letter in 50 words expressing your inability to attend the programme. Mention day, date, time and venue. You are Dr. Rao.
 
@@ -1811,7 +1811,7 @@ You have been invited by the Economics Society of Flora Public School for a pane
 - Content: Suggested value points: acknowledge the invitation; express thanks; decline invitation; give reasons for declining; mention date, time and venue; (inputs given in the question to be included) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/3/2 · Q4(A) · 4 marks**
+**Board 2023 · 1/3/2 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : You are a (sic) Dr. Shah. The Health Department has invited you to deliver a lecture on 'Prevention of Malaria and Dengue'. Due to an illness in the family, you are unable to attend the programme. Draft a letter in 50 words, stating your inability to attend the event. Mention day, date, time and venue.
 
@@ -1819,7 +1819,7 @@ Attempt any one from (A) and (B) given below : You are a (sic) Dr. Shah. The Hea
 - Content: Suggested value points: acknowledge the invitation; express thanks; decline invitation; give reasons for declining; mention date, time and venue; (inputs given in the question to be included)] [every point stands at the top of p9 **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/2 · Q4(B) · 4 marks**
+**Board 2023 · 1/3/2 · Q4(B) · 5 marks**
 
 You are Dr. Das, a renowned environmentalist and scholar. You have been invited by the Nature India Book Society, to launch a new series of books — Flora and Fauna of India. Write a formal letter in 50 words accepting the invitation. Mention day, date, time and venue.
 
@@ -1827,7 +1827,7 @@ You are Dr. Das, a renowned environmentalist and scholar. You have been invited 
 - Content: Suggested value points: acknowledge the invitation; express thanks; accept invitation; mention date, time and venue; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/3 · Q4(A) · 4 marks**
+**Board 2023 · 1/3/3 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : The outgoing batch of Class XII is going on a picnic to the Garden of Five Senses. Send an informal invitation letter in 50 words to your classmates. You are Rita/Ram, the Head Girl/Head Boy of Lotus Public School. Mention day, date, time and venue.
 
@@ -1835,7 +1835,7 @@ Attempt any one from (A) and (B) given below : The outgoing batch of Class XII i
 - Content: Suggested value points: name of the event; day, date, time, venue; (inputs given in the question to be included)] [every point after the first stands at the top of p9 **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/3/3 · Q4(B) · 4 marks**
+**Board 2023 · 1/3/3 · Q4(B) · 5 marks**
 
 You were invited by your friend Shahid to the marriage of his sister, but due to some unavoidable circumstances, you cannot leave station. Write an informal letter of reply in 50 words expressing your inability to attend the function. You are Hamid/Henna of Aliganj, Nashik. Mention day, date, time and venue.
 
@@ -1843,7 +1843,7 @@ You were invited by your friend Shahid to the marriage of his sister, but due to
 - Content: Suggested value points: acknowledge the invitation; express thanks; decline invitation; give reasons for declining; mention date, time and venue; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/1 · Q4(A) · 4 marks**
+**Board 2023 · 1/4/1 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Your family is celebrating the 50th wedding anniversary of your grandparents. Draft an informal invitation in 50 words inviting your close friends and relatives to grace the occasion. Mention day, date, time and venue. You are Roy/Rosie.
 
@@ -1851,7 +1851,7 @@ Attempt any one from (A) and (B) given below : Your family is celebrating the 50
 - Content: Suggested value points: salutation; day, date, time and venue; purpose of the invitation; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/1 · Q4(B) · 4 marks**
+**Board 2023 · 1/4/1 · Q4(B) · 5 marks**
 
 Your friend is hosting a class reunion at his newly built resort. He has invited you to join this celebration on Saturday, 22nd March. Write an informal letter of reply in 50 words, expressing your inability to attend due to a family function. Mention day, date, time and venue. You are Sehaj/Sahil.
 
@@ -1859,7 +1859,7 @@ Your friend is hosting a class reunion at his newly built resort. He has invited
 - Content: Suggested value points: salutation; day, date, time and venue; regret expressing inability to accept the invitation; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/2 · Q4(A) · 4 marks**
+**Board 2023 · 1/4/2 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : On behalf of Mr. and Mrs. Shah, draft a printed formal invitation card in 50 words for the marriage of their daughter Rama with Rajat, son of Mr. and Mrs. L.K. Das. Provide the relevant details like day, date, time and venue.
 
@@ -1867,7 +1867,7 @@ Attempt any one from (A) and (B) given below : On behalf of Mr. and Mrs. Shah, d
 - Content: Suggested value points: day, date, time and venue; purpose of the invitation; RSVP **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/4/2 · Q4(B) · 4 marks**
+**Board 2023 · 1/4/2 · Q4(B) · 5 marks**
 
 You are Dr. Sen and have been invited by the Director, Health Services, Uttar Pradesh, to be the keynote speaker at a workshop on Child Care in Civil Hospital, Agra. Draft a formal letter of acceptance in 50 words. Mention day, date, time and venue.
 
@@ -1875,7 +1875,7 @@ You are Dr. Sen and have been invited by the Director, Health Services, Uttar Pr
 - Content: Suggested value points: salutation; day, date, time and venue; acceptance of invitation **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Board 2023 · 1/5/1 · Q4(A) · 4 marks**
+**Board 2023 · 1/5/1 · Q4(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below : You have bought a new house in Meerut. Write an informal letter of invitation inviting your friends and relatives to the house warming ceremony. Mention day, date, time and venue. As Rajesh Sharma, draft an invitation in about 50 words.
 
@@ -1883,7 +1883,7 @@ Attempt any ONE from (a) and (b) given below : You have bought a new house in Me
 - Content: [Suggested value points: salutation; mention day, date, time and venue; purpose of the invitation; complimentary close] (no closing line about the inputs or other points) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/5/1 · Q4(B) · 4 marks**
+**Board 2023 · 1/5/1 · Q4(B) · 5 marks**
 
 You are Manoj / Meena. You have received an invitation from your friend Vijay to a party to celebrate his admission in a prestigious Management Institute. Write an informal letter in about 50 words accepting the invitation. Mention day, date, time and venue.
 
@@ -1891,7 +1891,7 @@ You are Manoj / Meena. You have received an invitation from your friend Vijay to
 - Content: [Suggested value points: salutation; mention day, date, time and venue; acceptance of invitation; complimentary close] (no closing line about the inputs or other points) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/5/2 · Q4(A) · 4 marks**
+**Board 2023 · 1/5/2 · Q4(A) · 5 marks**
 
 Attempt any ONE from the following in about 50 words : You are Amit / Amita. You are planning a weekend trek to Kalghat. Write an informal letter of invitation to your friend inviting him / her to join you. Mention day, date, time and any other relevant information. (Word limit about 50 words)
 
@@ -1899,7 +1899,7 @@ Attempt any ONE from the following in about 50 words : You are Amit / Amita. You
 - Content: [Suggested value points: salutation; mention day, date, time and venue; purpose of the invitation; complimentary close] (no closing line about the inputs or other points; the task asks for day, date, time and any other relevant information, and names no venue) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/5/2 · Q4(B) · 4 marks**
+**Board 2023 · 1/5/2 · Q4(B) · 5 marks**
 
 You are Prof. R.K. Chadha, eminent environmentalist. You have been invited to chair a panel discussion on 'Solar Power – The Alternate Liftstyle' (sic). Write a formal letter accepting the invitation in about 50 words. Mention day, date, time and venue.
 
@@ -1907,7 +1907,7 @@ You are Prof. R.K. Chadha, eminent environmentalist. You have been invited to ch
 - Content: Suggested value points: mention day, date, time and venue; acceptance of invitation **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/5/3 · Q4(A) · 4 marks**
+**Board 2023 · 1/5/3 · Q4(A) · 5 marks**
 
 Attempt any ONE from (a) and (b) given below in about 50 words : Amit is planning to invite his friends and relatives for the celebration of the 80th birthday of his grandmother. Draft an invitation letter in about 50 words on his behalf. Mention day, date, time and venue.
 
@@ -1915,7 +1915,7 @@ Attempt any ONE from (a) and (b) given below in about 50 words : Amit is plannin
 - Content: [Suggested value points: salutation; mention day, date, time and venue; purpose of the invitation; complimentary close] (no closing line about the inputs or other points) **[3]**
 - Expression **[1]**
 
-**Board 2023 · 1/5/3 · Q4(B) · 4 marks**
+**Board 2023 · 1/5/3 · Q4(B) · 5 marks**
 
 You have been invited to inaugurate the art and craft exhibition at Rashida Public School on the occasion of the school's Annual Day on 20th March, 2023 in the school auditorium. Write a formal letter of regret in about 50 words expressing your inability to attend due to a prior engagement. You are Salil/Reena.
 
@@ -1923,7 +1923,7 @@ You have been invited to inaugurate the art and craft exhibition at Rashida Publ
 - Content: [Suggested value points: mention day, date, time and venue; regret expressing inability to accept the invitation; (inputs given in the question to be included)] (the task gives the date and the venue, no day or time) **[3]**
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/1 · Q4(A) · 4 marks**
+**Compartment 2023 · 1/C/1 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : Your school is planning to celebrate its Annual Sports Day. On behalf of the Principal, draft an invitation card in about 50 words to be sent out to the parents and the guests. Mention the day, date, time and venue.
 
@@ -1931,7 +1931,7 @@ Attempt any one from (A) and (B) given below : Your school is planning to celebr
 - Content: [Suggested value points: Organizer / host; Mention event, day, date, time and venue; Chief Guest; R.S.V.P.] (no closing line about the inputs or other points) **[3]**
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/1 · Q4(B) · 4 marks**
+**Compartment 2023 · 1/C/1 · Q4(B) · 5 marks**
 
 You are Mr. Kulkarni. You have recently received an invitation to the wedding of your friend, Mr Sharma's son, Suraj. Write a reply in about 50 words expressing your inability to attend the wedding due to a prior family function.
 
@@ -1939,7 +1939,7 @@ You are Mr. Kulkarni. You have recently received an invitation to the wedding of
 - Content: [Suggested value points: acknowledge the invitation and congratulate; mention event, day, date, time / venue; refusal of invitation with reason- prior family function] (no closing line about the inputs or other points) **[3]**
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/2 · Q4(A) · 4 marks**
+**Compartment 2023 · 1/C/2 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : You have recently been invited as Chief Guest at the award giving ceremony of S.K. International School, Ahmedabad to address the students and parent community. Write a reply in about 50 words expressing your inability to accept the invitation due to a medical problem.
 
@@ -1947,7 +1947,7 @@ Attempt any one from (A) and (B) given below : You have recently been invited as
 - Content: Suggested value points: acknowledging the invitation; mention event, day, date, time / venue; refusal to invitation stating medical problem; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/2 · Q4(B) · 4 marks**
+**Compartment 2023 · 1/C/2 · Q4(B) · 5 marks**
 
 S.K. International School, Surat is hosting a 2-day workshop on 'Student Journalism'. Write a formal letter of invitation in about 50 words inviting Mr. Khanna, a leading journalist, to conduct a session on 'Honest Reporting'. You are Sarita/Sarit, President of the School Literary Club. Mention the day, date, time and venue.
 
@@ -1955,7 +1955,7 @@ S.K. International School, Surat is hosting a 2-day workshop on 'Student Journal
 - Content: Suggested value points: purpose of the invitation; mention day, date, time and venue; confirmation; (inputs given in the question to be included) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/3 · Q4(A) · 4 marks**
+**Compartment 2023 · 1/C/3 · Q4(A) · 5 marks**
 
 Attempt any one from (A) and (B) given below : You are planning to celebrate your parents (sic) 25th wedding anniversary. Draft an invitation card in about 50 words that is to be sent to friends and relatives. Mention the day, date, time and venue. You are Salma/Zubair.
 
@@ -1963,13 +1963,141 @@ Attempt any one from (A) and (B) given below : You are planning to celebrate you
 - Content: [Suggested value points: Organizer / host; Mention event, day, date, time and venue; R.S.V.P.] (no closing line about the inputs or other points) **[3]**
 - Expression **[1]**
 
-**Compartment 2023 · 1/C/3 · Q4(B) · 4 marks**
+**Compartment 2023 · 1/C/3 · Q4(B) · 5 marks**
 
 You have received an invitation to a party hosted by your friend on the occasion of his promotion as director in his job. Write an informal reply in about 50 words accepting the invitation. You are Vandita/Viraj.
 
 - Format: informal letter of acceptance (Sender's address, Salutation, Complimentary close, Name) **[1]**
 - Content: [Suggested value points: acknowledge the invitation and congratulate; mention event, day, date, time / venue; acceptance of invitation] (no closing line about the inputs or other points) **[3]**
 - Expression **[1]**
+
+**Board 2022 Term 2 · 1/1/1 · Q3 · 3 marks**
+
+You are Avantika, residing in Jamshedpur. Your friend, from the same city is hosting her parents' 50th marriage anniversary and has extended an invite to you. Draft a letter of reply of acceptance in not more than 50 words mentioning date, venue and time.
+
+- FORMAT: /2 mark (format for informal letter) **[½]**
+- CONTENT: [Suggested Value Points: reference to the invitation; mention date, venue, time; acceptance; (input given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/1/2 · Q3 · 3 marks**
+
+You are Akshat/Ankita, living in Palghat. Your cousin from the same city has purchased a new house and he has invited you for a house warming party. Draft a letter of acceptance mentioning date, time, venue. Word limit 50 words.
+
+- FORMAT: /2 mark (format for informal letter) **[½]**
+- CONTENT: [Suggested Value Points: reference to the invitation; mention date, venue, time; acceptance; (input given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/1/3 · Q3 · 3 marks**
+
+You are Narendra, living in Bharatpur. Your cousin, from the same city has opened a beautiful Resort 'Serenity'. He has extended an invite to you to spend a weekend there. Draft a letter of acceptance in not more than 50 words mentioning the date of arrival, duration of stay and meal preference.
+
+- FORMAT: /2 mark (format for informal letter) **[½]**
+- CONTENT: [Suggested Value Points: reference to the invitation; mention date, venue, time; acceptance; (input given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/2/1 · Q3 · 3 marks**
+
+M/s Aggarwal and Sons are opening a new general store 'Super Saver Mart', in Geeta Enclave, ABC Nagar, Delhi. The inauguration ceremony is fixed for Sunday, the 19th June, 2022 at 11:00 a.m. The store will be inaugurated by Mr. Roshan Seth, councillor of the area. Draft an invitation card for the residents in not more than 50 words. Mention day, date, time and other details.
+
+- FORMAT: /2 mark **[½]**
+- CONTENT: [Value Points: Name of host; Occasion / Event; date, time, venue; Chief Guest; Note: All the input in the question to be included] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/2/2 · Q3 · 3 marks**
+
+Sita has cleared the National Eligibility cum Entrance Test (NEET). Her parents, Seema and Rahul Pandey, are hosting a dinner party to celebrate her success. Draft a formal invitation card giving details of date, time and venue in about 50 words.
+
+- FORMAT: /2 mark **[½]**
+- CONTENT: [Value Points: Name of host; Occasion / Event; date, time, venue; Chief Guest; Note: All the input in the question to be included] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/2/3 · Q3 · 3 marks**
+
+You are Priyanka/Piyush. Mr. and Mrs. Kapoor invited you to the marriage ceremony of their daughter, Sania, on 20th June, 2022 at 7:00 p.m. at their residence, Press Nagar, Indore. Draft a reply in about 50 words accepting the invitation. Mention date, time and venue.
+
+- FORMAT: /2 mark **[½]** *(Note: No marks to be deducted if the two styles of format are mixed. Accept Informal and Formal reply in letter format.)*
+- CONTENT: [Suggested Value Points: reference to the invitation; mention date, venue, time; acceptance; (inputs given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/3/1 · Q3 · 3 marks**
+
+You are a student of Chandrayan Public School, Mirzapur. The school is holding its Annual Function on September 8th, 2022. The Education Minister of State Mr. Chetak Singh has consented to be the Chief Guest. Design an invitation card to be sent to parents and other invitees. Mention necessary details of date, time & venue. Do not exceed 50 words.
+
+- FORMAT: /2 mark (Card Layout) **[½]**
+- CONTENT: [Name of host; Occasion / Event; Date, time, venue; Chief Guest; (all the input in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/3/2 · Q3 · 3 marks**
+
+Mr. and Mrs. Dhanraj of Appletree Orchard, Nainital, are hosting a party on the occasion of the 21st birthday of their son, Vineet. Draft an invitation card giving details of the date, time and venue. (Word limit : 50)
+
+- FORMAT: /2 mark (Card Layout) **[½]**
+- CONTENT: [Name of host; Occasion / Event; Date, time, venue; Contact details / RSVP; (all the input in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/3/3 · Q3 · 3 marks**
+
+Vikrant Public School, Patiala is celebrating its Annual Prize Distribution Function on 14th August. Dr. Akhil Raj, renowned author is the Chief Guest for the occasion. Draft an invitation card in not more than 50 words to be sent to the parents and guests mentioning date, time & venue.
+
+- FORMAT: /2 mark (Card Layout) **[½]**
+- CONTENT: [Name of host; Occasion / Event; Date, time, venue; Chief Guest; (all the input in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/4/1 · Q3 · 3 marks**
+
+You are Rajneesh/Rajee Mehta, an eminent educationist. You have been invited to Nav Nirmaan School, Sucheta Vihar, Kolkata to attend and speak at a workshop on the topic 'The Importance of Time Management' on June 5, 2022 at 10:00 a.m. Draft a letter of acceptance to the Cultural In-Charge, Piyush, in about 50 words.
+
+- FORMAT: /2 mark (format for formal letter) **[½]** *(Note: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Suggested Value Points: reference to the invitation; mention date, venue, time; acceptance; (inputs given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/4/2 · Q3 · 3 marks**
+
+You are Michelle/Michael D'Souza, an eminent educationist. Nav Vihar School, Bengaluru has completed 25 years of commendable service to society. You have received an invitation from the Principal of the school, Nandini Tyagi to attend its Silver Jubilee Celebrations on Sunday, 22nd May 2022, at 10:00 a.m. Draft a letter of acceptance in about 50 words, accepting the invitation.
+
+- FORMAT: /2 mark (format for formal letter) **[½]** *(Note: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Suggested Value Points: reference to the invitation; mention date, venue, time; acceptance; (inputs given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/4/3 · Q3 · 3 marks**
+
+You are the Secretary of the Civil Medical Doctors' Association, Doctors Lane, Shimla. You have organised a seminar on COVID-19. Draft a letter of invitation for Dr. Hamid, a medical specialist to be the guest speaker in not more than 50 words. Invent necessary details.
+
+- FORMAT: /2 mark (format for formal letter) **[½]** *(Note: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Suggested Value Points: mention event; invitation to be the guest speaker; mention date, venue, time; (inputs given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/5/1 · Q3 · 3 marks**
+
+St. Joseph School, Dehradun is celebrating 'World Disability Day' on December 3rd, 2022. The Minister of Social Welfare, Dr. Sudha Menon has consented to be the Chief Guest. Draft an invitation for the event to be sent to parents and other guests in about 50 words.
+
+- FORMAT: /2 mark **[½]**
+- CONTENT: [Value Points: Name of Host-St. Joseph School, Dehradun; Formal phrase of invitation; Occasion / Event-World Disability Day; Date, Venue, Time; Chief Guest-The Minister of Social Welfare, Dr. Sudha Menon; RSVP; (input given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Board 2022 Term 2 · 1/5/2 · Q3 · 3 marks**
+
+Mr. and Mrs. Agarwal of Pushp Farms, Kolkata, are hosting a party on the occasion of the twenty-first birthday of their daughter, Vinita. Write a letter of invitation to Sonakshi, their niece, giving details of the date, time and venue in about 50 words.
+
+- Format: ½ mark **[½]** *(Note: No marks to be deducted if the two styles of format are mixed. Note: Accept informal/formal reply in letter format (the task asks for a letter of invitation, not a reply))*
+- Content: Value Points: invite Sonakshi, their niece; purpose of invitation; date, venue, time; (inputs given in the question to be included) **[2]**
+- Expression: ½ mark **[½]**
+
+**Board 2022 Term 2 · 1/5/3 · Q3 · 3 marks**
+
+You are Muskaan/Mohit. Mrs. and Mr. Vaz have invited you to the engagement ceremony of their daughter Jane, on Sunday, February 14th at 6:30 p.m. at their residence, Tulsi Apartments, Evershine Nagar, Mumbai. Draft a letter of reply in about 50 words, accepting the invitation.
+
+- FORMAT: /2 mark **[½]** *(Note: No marks to be deducted if the two styles of format are mixed; Accept informal/formal reply in letter format)*
+- CONTENT: [Value Points: Refer to the invitation; Date, Venue, Time; Acceptance; (inputs given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q3 · 3 marks**
+
+You are Dr. B.L. Kapoor from Pratibha Kapoor Hospital, Patiala. You have been invited to speak on Health — a dietary journey, for Senior Secondary School students. Draft a reply accepting the invitation in not more than 50 words. Request for the time, date and venue where the meeting has been organised.
+
+- FORMAT: /2 mark (format for letter) **[½]**
+- CONTENT: [Suggested Value Points: reference to the invitation; express thanks in 3rd person; mention date, venue, time; confirm acceptance; (inputs given in the question to be included)] **[2]**
+- EXPRESSION: /2 mark **[½]**
 
 **Sample paper 2026-27 · Q4(A) · 4 marks**
 
@@ -1987,7 +2115,7 @@ You are Dr. Sameer, an environmental scientist living in Bengaluru. You have rec
 - Content **[2]**
 - Accuracy: of spelling and grammar - 1 **[1]**
 
-## Question 5 · Letter (137)
+## Question 5 · Letter (149)
 
 **Board 2026 · 1/1/2 · Q5(A) · 5 marks**
 
@@ -3099,6 +3227,102 @@ Though the number of children who are educated is increasing, they have poor com
 - Content: Suggested value points: expressing concern about poor communication skills; excessive use of mobile phone and technology; lack of reading habit; suggestions – controlled use of mobile, awareness programs; ideas taken from the given input; (any three) **[3]** *((any other relevant point))*
 - Expression **[1]**
 
+**Board 2022 Term 2 · 1/1/1 · Q4(A) · 5 marks**
+
+Attempt any one from A and B given below : You are Samera/Sameer. Write a letter of application for the above mentioned post in 120-150 words. Include a detailed bio-data.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to the advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the input in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/1/2 · Q4(A) · 5 marks**
+
+Attempt any one from A and B given below : You are Arun/Arti of Model Town, Kolkata. Write an application with detailed bio-data for the above post in 120-150 words. Invent necessary details.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to the advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the input in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q4(A) · 5 marks**
+
+Attempt any one from A and B given below : You are Vasundhara / Vansh. Write a letter of application to the Principal along with a detailed bio-data for the above mentioned post in 120-150 words. Invent necessary details.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to the advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the input in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/2/1 · Q4(A) · 5 marks**
+
+Attempt any one from A and B given below. You are Pawan/Preeti Gupta residing at Uttam Vihar, New Delhi. You read the following advertisement in 'The Delhi Today'. Write a letter to the Principal in about 120 – 150 words applying for the advertised post.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Cover Letter: Introduction; Reference to the advertisement given; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; Value Points: Covering letter-response to advertisement; Suitability for the Job; Educational and Professional qualification- Post Graduate in Psychology; Work experience-minimum5 years; Computer literate] **[3]** *(NOTE: No marks to be deducted if the Resume is in the letter or under a separate heading.)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/2/2 · Q4(A) · 5 marks**
+
+Attempt any one from A and B given below. You are Arvind/Aarti Sinha residing at Marine Vihar, Mumbai. You come across the following advertisement in 'The Times Today' for the position of School Counsellor for 'New Dawn Public School', Mumbai. Write a letter of application with detailed resume for the post in 120 – 150 words.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Cover Letter: Introduction; Reference to the advertisement given; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; Value Points: Covering letter-response to advertisement; Suitability for the Job; Educational and Professional qualification- Post Graduate in Psychology; Work experience- minimum 5 years; computer literate] **[3]** *(NOTE: No marks to be deducted if the Resume is in the letter or under a separate heading.)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q4(A) · 5 marks**
+
+Attempt any one from (A) and (B) given below : India Public School, Mumbai, has given an advertisement in The Times of India for recruitment of a Dance teacher. Write a letter of application along with a detailed bio-data for the above post in 120-150 words. Invent necessary details. You are Ankit/Amrita, Dilkhush Road, Sakinaka, Mumbai.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to the advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the input in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q4(A) · 5 marks**
+
+Attempt any one from (A) and (B) given below : You are Samanvay/Sanvi. You came across the following advertisement in a national daily. Write an application in response to the advertisement. (in 120 to 150 words)
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to the advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the input in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/3/3 · Q4(A) · 5 marks**
+
+Attempt any one from (A) and (B) given below : Nav Vihar Public School, Lucknow has advertised in 'The Morning Star' for the post of a Physical Education teacher. Apply for the same giving detailed bio-data. Invent necessary details. You are Varun/Vibha of 12 Mall Road, Lucknow.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to the advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the input in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/4/1 · Q4(A) · 5 marks**
+
+Attempt any one from A and B given below. You are Prakriti/Prabhat, a resident of College Road, Bhopal. You see the following advertisement, in the newspaper, for the job of a 'Marketing Officer' in Chaitanya Enterprises, Mumbai. Write an application with detailed bio-data in about 120 – 150 words to the Public Relations Officer of the firm.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the inputs in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/5/1 · Q4(A) · 5 marks**
+
+Attempt ANY ONE from A and B given below : You are Prem/Prabha of College Road, Bhopal. You read the following advertisement in the local daily. Write a letter of application in 120-150 words for the post.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of the format are mixed)*
+- CONTENT: [Cover Letter: Introduction; Reference to the advertisement given; Bio-Data / Resume / CV: Personal Profile; Qualifications: Educational and Professional qualifications-M.P. Ed, specialization in any one sport; Experience-5 years; Skills; References] **[3]** *(NOTE: No marks to be deducted if the Resume is in the letter or under a separate heading)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/5/2 · Q4(A) · 5 marks**
+
+Attempt ANY ONE from A and B given below : You are Chitra/Chetan Deshpande, residing at Akash Nagar, Agra. You come across the following classified advertisement in the newspaper. Write a letter, in about 120-150 words, applying for the position of a computer teacher at Sunrise Global School, Agra.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed.)*
+- CONTENT: [Cover Letter: Introduction; Reference to the advertisement given; Bio-Data / Resume / CV: Personal Profile; Qualifications-Post Graduate in Computer Science; Experience-Minimum 3 years; Skills and Interests; References] **[3]** *(NOTE: No marks to be deducted if the Resume is in the letter or under a separate heading.)*
+- EXPRESSION **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q4(A) · 5 marks**
+
+Attempt any one from A and B given below. In response to the undermentioned classified advertisement in a reputed newspaper, write a letter in about 120 – 150 words for the post with the detailed curriculum vitae. Mention personal details, academic qualifications.
+
+- FORMAT: (sender's address, date, receiver's address, subject, salutation, closing) **[1]** *(NOTE: No marks to be deducted if the two styles of format are mixed)*
+- CONTENT: [Covering Letter: reference to the advertisement; suitability for post; offer candidature; Bio-Data / Resume / CV: Personal Profile; Qualifications; Experience; Skills; References; (all the inputs in the question to be included)] **[3]** *(NOTE: No marks to be deducted if the Resume/CV/Bio-data is included in the covering letter)*
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q5(A) · 5 marks**
 
 Instances of food wastage at weddings, parties, and large social gatherings have been steadily increasing in your city. As Kavya, a student volunteer residing at 45, Lake View Road, Jaipur, write a letter to the Editor of a local newspaper proposing a 'Community Food Redistribution Initiative' to address this issue. You may use the following cues to draft your letter: (i) Extent of food wastage at social events; (ii) Social and environmental consequences; (iii) Collaboration with NGOs / food banks; (iv) Mobilising volunteers for collection and distribution; (v) Promoting responsible consumption
@@ -3117,7 +3341,7 @@ You are Ranjay Thakur, a resident of 12, Mall Road, Shimla. You recently saw the
 - Content **[2]**
 - Accuracy: of Spelling and Grammar - 1 **[1]**
 
-## Question 6 · Article or report (117)
+## Question 6 · Article or report (130)
 
 **Board 2026 · 1/3/1 · Q6(A) · 5 marks**
 
@@ -4070,6 +4294,110 @@ You are the student reporter of SSB School, Guwahati. Your school recently organ
 - Format: Title and By line; Title- Science Exhibition / (any other suitable title) **[1]**
 - Content: Suggested value points: what, where, when, how; inauguration; theme and kinds of exhibits; ideas taken from the given input; (any three) **[3]** *((any other relevant point))*
 - Expression **[1]**
+
+**Board 2022 Term 2 · 1/1/1 · Q4(B) · 5 marks**
+
+You are Akshita/Akshay, staff correspondent for the 'BRIGHT STAR' newspaper. A day long seminar was organized by Nirmaan Public School on the "Benefits of Yoga – A Healthy Heart". Students from 20 schools participated in the event. Renowned yoga exponent Guru Shivang addressed the students on the benefits of yoga. Students of the Yoga Club demonstrated basic 'asanas' and breathing exercises. Write a report on it for the newspaper in about 120-150 words mentioning date, venue, Chief Guest, activities and response of the participants.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the input given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/1/2 · Q4(B) · 5 marks**
+
+Roma Public School, Preet Vihar organized 'Library Day' to promote the habit of reading among students. Renowned author Anita Desai was the Chief Guest. The activities included bookmark making, short story writing, and book cover designing. Write report (sic) in 120-150 words for the school magazine mentioning date, duration, activities and response of participants. You are Venkat/Varsha, student editor.
+
+- FORMAT: (title/heading; byline) **[1]** *(Note: No marks to be deducted if the byline is written at the bottom of the report.)*
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the input given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q4(B) · 5 marks**
+
+The Art and Craft Department of Shalimar School organized an exhibition cum sale of the items prepared by students from classes sixth to tenth. Mr. Shaumik Das, famous artist, inaugurated the exhibition. Items from the department of Art, Sculpture, Paper Technology and Pottery were on display. Mention details of the items on display and the views of the visitors. Write a report in 150-200 words for the local newspaper. You are Naveen/Nita, President – Art and Craft Club.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the input given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/2/1 · Q4(B) · 5 marks**
+
+A Health Mela was organised by the Ministry of Health and Family Welfare. The theme of the Mela was 'Child Obesity – a Growing Concern'. The day long activities consisted of a free BMI check-up, poster making and a talk on healthy eating habits. The Mela was inaugurated by the local MLA Mr. Lal. You are Sandhya/Sohan Ahuja, Staff Correspondent of 'The Star'. Write a report in about 120 – 150 words. Mention date, time, venue, events and response of participants.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the inputs given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/2/3 · Q4(B) · 5 marks**
+
+In an initiative to sensitize the public to adopt abandoned and stray pets, an 'Adopt-A-Thon – Barks and Purrs' was organised by an NGO 'Paws Rescue'. Abandoned and homeless animals were up for adoption at the event. As a staff reporter of 'The News Nation', write a report in about 120 – 150 words giving details such as number of animals adopted, date, training of new pet parents, incentives, and response of participants.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the inputs given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q4(B) · 5 marks**
+
+Some students of the senior wing of Nav Vihar Public School, Coimbatore have collectively authored a book 'Life in a Boarding School'. The book was released by Smita Das, a renowned writer. This was followed by book reading, a question and answer session and a short play adaptation. You are Ankit/Ankita, a student editor for the school magazine, 'Perspectives'. Write a report in 120-150 words on the event mentioning date, participants, activities and response of participants.
+
+- FORMAT: (title/heading; byline) **[1]** *(Note: No marks to be deducted if the byline is written at the bottom of the report.)*
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the input given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q4(B) · 5 marks**
+
+You are Akshat/Akshita working as a news correspondent for the 'The Morning Star' at Mumbai. You are invited by the organizer to cover the much-awaited programme on the legendary singer – Lata Mangeshkar. Playback singers from Bollywood sang many of her memorable songs. Smt. Kala Choudhary, Secretary, Ministry of Information & Broadcasting was the Chief Guest for the occasion. Write a report for the newspaper in 120-150 words mentioning date, time, venue, participants and audience response.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the input given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/3/3 · Q4(B) · 5 marks**
+
+You are Parvi/Parinay, special correspondent for The Times of India. You attended a programme organized by the Rotary Club of your district on 'Increasing need for Retirement Homes'. Mr. Rajesh Kher, The Chairman of Twilight Homes was the Chief Guest on the occasion. The programme included a question and answer session followed by poster making, group discussions and a short play written and directed by students. Write a newspaper report on the programme in 120-150 words mentioning date, time, venue activities (sic) and response of participants.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the input given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/4/1 · Q4(B) · 5 marks**
+
+The Ministry of Transport, New Delhi organised a one day 'Auto-Mela' at the Institute of Driving, Saket to motivate women drivers to take up commercial driving. The day long event was inaugurated by the Commissioner of Police, Mr. S.P. Mehra. The event started with an introduction to commercial driving — its rules and regulations. This was followed by a basic training session in self-defence, a run through of the licensing procedures and a sale of second-hand cars. You are Anita/Anil, Staff Reporter of 'The Daily News'. Write a report in 120 – 150 words mentioning date, main features, purpose and response of participants.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the inputs given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/4/3 · Q4(B) · 5 marks**
+
+You are Akhili/Akhil Keno, student reporter for 'Panorama', the school magazine of R.L.M. Public School. The school organised a 'Blood Donation Camp' in collaboration with the Red Cross Society of India. Renowned physician, Dr. Sushil Seth inaugurated the camp. The refreshments were sponsored by the Parent Teacher Association of the school. There was a special counter for thalassemia check. The students had decorated the hall with posters on Blood Donation. Write a report in about 120 – 150 words mentioning date, time, venue, number of donors, refreshments, special features and response of donors.
+
+- FORMAT: (title/heading; byline) **[1]** *(Note: No marks to be deducted if the byline is written at the bottom of the report.)*
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the input given in the question] **[3]**
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/5/1 · Q4(B) · 5 marks**
+
+You are Sunil/Megha, School Leader of Sudheer Public School, Chennai. On the completion of 25 years of meritorious service to the cause of education, your school celebrated its Silver Jubilee with great pomp and show. The celebrations lasted three days and in the true tradition of the school, each day was devoted to a noble cause of service. Special attention was paid to Children With Special Needs, Old Age Homes and Orphanages. Students shared experiences of voluntary service and the Theatre Club put up short skits highlighting social concerns. Write a report in 120-150 words about the event to be published in your school magazine.
+
+- FORMAT: (Title / Heading; Name) **[1]** *(Note: No marks to be deducted if the byline is written at the bottom of the report.)*
+- CONTENT: [Value Points: SILVER JUBILEE CELEBRATION: What-Silver Jubilee Celebration of Sudheer Public School; When-three days; Where-in the school premises; Theme of the event; Activities-sharing experiences, short skits; mention of events for Children With Special Need, Old Age Home and Orphanages.] **[3]** *(Any other relevant points / details)*
+- EXPRESSION **[1]**
+
+**Board 2022 Term 2 · 1/5/3 · Q4(B) · 5 marks**
+
+Interact, the student wing of the Rotary Club organised a 3 day 'He For She' conclave (a campaign for gender equality) in Nav Nirman International School, Nashik. The initiative was appreciated by the chief guest, the US Ambassador Mr. Mark Shaw in his address to the students. You are Shiv/Shivika, staff reporter for The Hindustan Daily. Write a report for the newspaper in 120-150 words including details of activities such as the commendable work by the interns in organising the conclave, workshops and panel discussions, cultural programme, dignitaries present etc.
+
+- FORMAT: (Title / Heading; Name, Staff Reporter; Date & Place) **[1]**
+- CONTENT: [Value Points: 'He For She' conclave: What-'He for She' conclave / campaign for gender equality; Who-Interact student wing of the Rotary Club; When-Three day conclave; Where-Nav Nirman International School, Nashik; Chief Guest- the US Ambassador Mr. Mark Shaw; other dignitaries present; details of the work done by the interns (inputs given in the question)] **[3]** *(Any other relevant points/details)*
+- EXPRESSION **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q4(B) · 5 marks**
+
+You are Radha/Rajesh, the Sports Captain of your school P.B. Bose Public School. The Annual Sports Day was conducted last Monday. As a sports reporter, write a report in about 120 – 150 words covering all the details such as day, date, time, venue, Chief Guest, march past, field events, award ceremony, etc.
+
+- FORMAT: (title/heading; byline) **[1]**
+- CONTENT: [Suggested Value Points: event, date, time, venue including all the inputs given in the question] **[3]**
+- EXPRESSION **[1]**
 
 **Sample paper 2026-27 · Q6(A) · 5 marks**
 

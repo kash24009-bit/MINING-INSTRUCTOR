@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 5 · Indigo · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 9 · Flamingo prose extract (4)
 
@@ -72,7 +72,7 @@
 - (vi) Answer in one word. Gandhi met Shukla in ______.
     - Lucknow **[1]**
 
-## Question 10 · Short answers, Flamingo (18)
+## Question 10 · Short answers, Flamingo (28)
 
 **Board 2026 · 1/1/2 · Q10(ii) · 2 marks**
 
@@ -190,13 +190,6 @@ Why did Gandhiji visit Muzaffarpur on his way to Champaran ? Who received him th
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 
-**Board 2023 · 1/3/1 · Q10(a) · 2 marks**
-
-Why did Gandhi agree to a settlement of twenty-five percent refund to the peasants ? (Indigo)
-
-- Content: money was not important (any one) **[1]** *(Any 1 of the 3 points. Also paid: the British were surrendering their prestige; to break the deadlock; (any other relevant point))*
-- EXPRESSION **[1]**
-
 **Board 2023 · 1/5/1 · Q10(a) · 2 marks**
 
 What does Gandhi refer to as 'conflict of duties' ?
@@ -204,7 +197,86 @@ What does Gandhi refer to as 'conflict of duties' ?
 - Content: not to set a bad example as a lawbreaker, on the other hand to render humanitarian and national service (any one) **[1]** *(Any 1 of the 2 points. Also paid: listen to the voice of conscience)*
 - EXPRESSION **[1]**
 
-## Question 12 · Long answer, Flamingo (18)
+**Board 2022 Term 2 · 1/1/1 · Q5(ii) · 2 marks**
+
+What would be the impact of synthetic indigo on the prices of natural indigo ?
+
+- CONTENT: synthetic Indigo cheaper than natural Indigo (any one) **[1]** *(Any 1 of the 2 points. Also paid: no market / lesser demand for natural Indigo)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q5(ii) · 2 marks**
+
+How did the settlement of 25% refund to the farmers change the plight of the peasants ? (Indigo)
+
+- CONTENT: peasants realized they have rights (any one) **[1]** *(Any 1 of the 5 points. Also paid: liberated from oppression and fear of landlords; became confident and self-reliant; land restored to them; share cropping ended)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/2/3 · Q5(i) · 2 marks**
+
+Gandhi felt that Indians should not seek a prop in Mr. Andrews, the Englishman. Who was Andrews and why did Gandhi say this ?
+
+- CONTENT: /2: Who: C.F. Andrews was an English pacifist, devoted follower of Gandhi **[½]**
+- CONTENT: /2: Why: Cause was just/ would show weakness of their heart/ must rely on themselves / taught them a lesson in Self Reliance **[½]**
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q5(ii) · 2 marks**
+
+What conflict of duty was Gandhi involved in ?
+
+- CONTENT: Not to set a bad example as a lawbreaker and to render humanitarian and national service for which he had come to Champaran (any one) **[1]** *(Any 1 of the 2 points. Also paid: between his voice of conscience and duty as a lawful citizen)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q5(ii) · 2 marks**
+
+How did the Champaran incident bring about a change in the plight of the peasants ?
+
+- CONTENT: learnt self-reliance (any one) **[1]** *(Any 1 of the 7 points. Also paid: learnt they had rights and defenders; Indigo share cropping disappeared; got 25% compensation; saved from spending time and money on court cases; British planters/ landlords gave up control of their estates – reverted to peasants; improvement in health, hygiene, sanitation and education)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/3 · Q5(ii) · 2 marks**
+
+Why did Gandhi chide the lawyers ?
+
+- CONTENT: chided/scolded the lawyers for charging big fee from the peasants (any one) **[1]** *(Any 1 of the 2 points. Also paid: made the lawyers realize their duty towards the peasants)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/4/1 · Q5(ii) · 2 marks**
+
+In the Motihari court, what caused the delay in the trial ?
+
+- CONTENT: Gandhi pleaded guilty / refused to furnish bail / judges and officials intimidated by the large number of peasants supporting Gandhi / court officials decided to seek help from higher ups **[1]**
+- EXPRESSION: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/5/1 · Q5(ii) · 2 marks**
+
+Gandhi effectively managed to redress the problems of the indigo sharecroppers with the Lieutenant Governor. What did he achieve ?
+
+- Content: Gandhi was able to get the Lieutenant-Governor to appoint an official commission of inquiry into the share croppers situation (any one) **[1]** *(Any 1 of the 5 points. Also paid: assembled a crushing amount of evidence; to get the planters to agree to make 25% refund to the peasants; made the peasants realize that they had rights and defenders; peasants learned courage / self-reliance)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/5/3 · Q5(ii) · 2 marks**
+
+'The settlement given to the sharecroppers was symbolic.' Justify why Gandhi thought so.
+
+- CONTENT: Gandhi said amount of refund was less important than the fact that landlords had to surrender part of their money and their prestige. (any one) **[1]** *(Any 1 of the 4 points. Also paid: proved that landlords were not above the law; peasants realized that they have rights and defenders; they learned courage)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q5(i) · 2 marks**
+
+How did Gandhi try to improve the cultural and social backwardness of people living in Champaran villages ?
+
+- CONTENT: ½: Kasturbai taught the ashram rules on personal cleanliness & sanitation **[½]**
+- CONTENT: ½: 6 primary schools were opened- teachers volunteered for work (any two) **[½]** *(Any 2 of the 3 points. Also paid: a doctor was called for 6 months – three medicines were made available; (any other relevant point))*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Compartment 2022 Term 2 · 1/6/3 · Q5(ii) · 2 marks**
+
+Why did Gandhi tell Prof. Malkani, a teacher in a government school, 'It was an extraordinary thing in those days for a government professor to harbour a man like me' ?
+
+- CONTENT: Indians afraid to show sympathy for advocates of home rule (any one) **[1]** *(Any 1 of the 3 points. Also paid: government servant, could not go against British rule; professor Malkani risking his own job; (any other relevant point))*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+## Question 12 · Long answer, Flamingo (26)
 
 **Board 2026 · 1/5/1 · Q12(B) · 5 marks** · with Aunt Jennifer's Tigers
 
@@ -305,7 +377,7 @@ Compare how Gandhi's courage and his determination in 'Indigo' helped him get ju
 - William Douglas: suffered from fear of water -two misadventure but did not give up
 - William Douglas: made strategies to overcome fear - tried learning alone in YMCA pool/ appointed instructor / spent months in training/
 - William Douglas: challenged himself –not satisfied with learning - tested himself in different water bodies
-- Total 5 [(any three with at least one from each text)] **[5]** *((any other relevant points))*
+- The whole answer: any three with at least one from each text **[5]** *((any other relevant points))*
 
 **Compartment 2025 · 1/S/1 · Q12(B) · 5 marks** · with The Rattrap
 
@@ -439,7 +511,7 @@ Where the peasants are so crushed and fear-stricken, law courts are useless. The
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
 
-**Board 2023 · 1/1/2 · Q12(A) · 5 marks**
+**Board 2023 · 1/1/1 · Q13(A) · 5 marks**
 
 "Civil disobedience had triumphed for the first time in modern India." When and how did it happen ?
 
@@ -453,7 +525,7 @@ Where the peasants are so crushed and fear-stricken, law courts are useless. The
 - How: lawyers made to realize their prime duty to help peasants
 - How: ready to follow Gandhi to prison
 - How: case was dropped
-- Total 5 [] **[5]**
+- The whole answer: any two relevant value points from 'How' **[5]**
 
 **Board 2023 · 1/2/1 · Q12(A) · 5 marks** · with Lost Spring
 
@@ -484,6 +556,86 @@ Why is the Champaran episode considered as the beginning of the Indian struggle 
 - EXPRESSION: fluency – 1 **[1]**
 - EXPRESSION: 1 **[1]**
 
+**Board 2022 Term 2 · 1/1/1 · Q6(iii) · 4 marks**
+
+What changes occurred in the lives of farmers after Gandhi's visit to Champaran ?
+
+- redressed economic problems
+- land reverted to peasants / farmers
+- Indigo share cropping disappeared (any three) *(Any 3 of the 11 points. Also paid: 25% of money extorted by landlords was refunded; farmers realized their rights and that the Britishers were not above the law; learned courage, self-reliance; freed from fear and became confident; Gandhi made efforts to remove social backwardness and improve living conditions; primary schools opened; taught how to maintain personal cleanliness, hygiene and community sanitation; improved health condition with help of doctors, volunteers)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/1/2 · Q6(iii) · 4 marks**
+
+How does the lesson 'Indigo' depict Gandhi's humanitarian approach ?
+
+- true humanitarian – listens to his conscience
+- selfless approach
+- worked to secure justice for poor peasants of Champaran (any three) *(Any 3 of the 16 points. Also paid: visited Champaran just on the request of a peasant; did not leave till found solutions; also visited a peasant, who had been maltreated; chided lawyers for charging enormous fees; supported peasants by collecting evidence and documents to fight case; he was ready to go to jail; stood up against the Britishers' exploitation and succeeded in breaking the deadlock; restored peasants' self worth, confidence; made them self-reliant and fearless; helped them realize their rights; after solving the Indigo problem stayed back to improve their lot; set up schools, taught them personal hygiene and community cleanliness; worked towards improvement of health conditions)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q6(iii) · 4 marks**
+
+What were Gandhi's concerns regarding the upliftment of the people of Champaran ? How did he address them ?
+
+- made the peasants independent and self-reliant
+- freed them from fear of British oppression
+- set to uplift the life of poor peasants (any three) *(Any 3 of the 11 points. Also paid: alleviated the distress of large number of poor peasants; gave them the courage to challenge British authority; identified the cultural and social backwardness in the Champaran villages; got teachers/son/wife to educate the people; taught personal cleanliness and community sanitation; his wife Kasturbai addressed women on maintaining hygiene; got doctors to work on health conditions; doctor to volunteer his services for six months)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q6(iii) · 4 marks**
+
+Gandhi worked for the social backwardness (sic) in the Champaran villages. Elaborate.
+
+- saw the social backwardness in Champaran villages and wanted to do something about it
+- worked towards the improvement in conditions of health, hygiene, sanitation and education
+- appealed for teachers / volunteers (any three) *(Any 3 of the 6 points. Also paid: opened primary schools in six villages; Got doctors to volunteer services for 6 months; Kasturba taught ashram rules on personal cleanliness and sanitation)*
+- CONTENT: [(any three)] **[3]** *(Any other relevant point)*
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q6(iii) · 4 marks**
+
+How was Gandhi able to influence the lawyers ? Give instances.
+
+- chided/scolded the lawyers for charging big fee from the peasants
+- made the lawyers realize their duty towards the peasants
+- makes them feel guilty of shameful desertion of their own fellowmen if he (Gandhi) should be arrested
+- CONTENT **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/3/3 · Q6(iii) · 4 marks**
+
+Why do you think Gandhi considered the Champaran episode a turning point in his life ?
+
+- Indians learnt that British could not order them in their own country
+- learnt self-reliance
+- civil disobedience successful (any three) *(Any 3 of the 7 points. Also paid: instilled confidence in the people of India; United the people of India; Gandhi emerged as a leader; British understood the might of a common man)*
+- CONTENT: [(any three)] **[3]** *(Any other relevant point)*
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/5/1 · Q6(ii) · 4 marks**
+
+Gandhi not only alleviated the economic conditions of the Champaran people but also their social and cultural background. Justify.
+
+- the peasants became self reliant
+- were saved from spending money on court cases
+- land reverted to peasants (any three) *(Any 3 of the 9 points. Also paid: Indigo sharecropping disappeared; primary schools opened; disciples / family / volunteers to teach; Kasturbai taught the ashram rules on personal cleanliness and community sanitation; A doctor volunteered his services; helped them stand on their own feet and thus make India free)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q6(iii) · 4 marks**
+
+Gandhi came to the conclusion that the peasants should stop going to law courts. Explain.
+
+- Gandhi chided the lawyers for collecting big fees
+- taking cases to law courts was useless
+- peasants crushed and fear stricken therefore no courts (any three) *(Any 3 of the 4 points. Also paid: real relief - free from fear)*
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- EXPRESSION: 1 mark **[1]**
+
 **Sample paper 2026-27 · Q12(B) · 5 marks** · with Poets and Pancakes
 
 Indigo and Poets and Pancakes present power operating in very different contexts. Gandhi's actions in Champaran and the ironic portrayal of Gemini Studios bring out ways in which authority is questioned in these texts. Discuss.
@@ -492,23 +644,5 @@ Indigo and Poets and Pancakes present power operating in very different contexts
 - In Indigo, authority is exercised by the British planters who compel the Champaran peasants to grow indigo on part of their land and surrender the produce at unfair prices. This exploitation is challenged when Gandhi refuses to obey the official order to leave Champaran, choosing instead to face arrest. His calm defiance, the spontaneous gathering of peasants in support, and the eventual official inquiry expose the injustice of colonial authority and lead to meaningful reform for the peasants.
 - In Poets and Pancakes, authority within Gemini Studios operates through hierarchy, status, and insecurity rather than force. Figures like the Legal Adviser, whose influence far exceeds his actual contribution, reflect hollow authority sustained by fear and pretence. The author's ironic tone exposes these power structures by subtly mocking their self-importance.
 - Together, the texts reveal that authority can be challenged either through ethical resistance or by exposing its emptiness, depending on the context.
-- Total 5 **[5]**
-
-## Question 13 · Long answer, Vistas (1)
-
-**Board 2023 · 1/1/1 · Q13(A) · 5 marks**
-
-"Civil disobedience had triumphed for the first time in modern India." When and how did it happen ?
-
-- When: Gandhi summoned to court for defying order to leave Motihari
-- How: spontaneous demonstration by peasants to support Gandhi
-- How: liberated from fear of British
-- How: officials felt powerless without Gandhi's cooperation
-- How: government baffled
-- How: Gandhi's refusal to furnish bail
-- How: judgment postponed
-- How: lawyers made to realize their prime duty to help peasants
-- How: ready to follow Gandhi to prison
-- How: case was dropped
-- Total 5 [] **[5]**
+- The whole answer **[5]**
 

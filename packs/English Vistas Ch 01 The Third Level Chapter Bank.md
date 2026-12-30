@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 1 · The Third Level · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (6)
 
@@ -82,7 +82,7 @@
 - (iv) Identify the textual clue that allows the reader to infer that the author had reached the third level. (Clue : a line)
     - …it was printed June 11, 1894 / …The World hasn't been published for years **[1]**
 
-## Question 11 · Short answers, Vistas (34)
+## Question 11 · Short answers, Vistas (33)
 
 **Board 2026 · 1/3/1 · Q11(i) · 2 marks**
 
@@ -269,13 +269,6 @@ My stamp collecting, for example, that's a temporary refuge from reality. (The T
 What did Charley find in his collection of first day covers ?
 
 - Content: found one first day cover that shouldn't have been there (any one) **[1]** *(Any 1 of the 3 points. Also paid: a letter inside instead of blank paper; mailed to his grandfather; contained note from Sam to Charley)*
-- EXPRESSION **[1]**
-
-**Board 2023 · 1/1/2 · Q11(b) · 2 marks**
-
-Why did Charley buy old-style currency ?
-
-- Content: could not purchase tickets for Galesburg with modern currency / wanted to go to Galesburg with his wife in the pre war days **[1]**
 - EXPRESSION **[1]**
 
 **Board 2023 · 1/1/3 · Q11(b) · 2 marks**

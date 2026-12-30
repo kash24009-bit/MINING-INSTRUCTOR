@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 3 · Journey to the End of the Earth · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (8)
 
@@ -287,19 +287,6 @@ Describe the idea that emerges from the author's portrayal of Antarctica as a wa
 
 - Antarctica is portrayed as a warning about environmental destruction rather than a tourist destination. The continent highlights the fragile balance of nature and the consequences of human interference, urging reflection on ecological responsibility before irreversible damage occurs. **[2]**
 
-## Question 12 · Long answer, Flamingo (1)
-
-**Board 2023 · 1/1/1 · Q12(B) · 5 marks**
-
-How has human civilization impacted our environment ? Comment with reference to the lesson "Journey to the End of the Earth".
-
-- managed to create ruckus
-- etching our dominance over nature
-- rapid increasing population *(Any 3 of the 9 points. Also paid: battling with limited resources; increasing global temperature, global warming; polar ice-caps melting; impacted small and bigger organisms; increasing pollution; climate change)*
-- CONTENT: [] **[3]**
-- EXPRESSION: fluency – 1 **[1]**
-- EXPRESSION: 1 **[1]**
-
 ## Question 13 · Long answer, Vistas (9)
 
 **Board 2026 · 1/3/1 · Q13(B) · 5 marks**
@@ -362,7 +349,7 @@ Tishani Doshi, after her transformative experience in Antarctica, understands th
 - Content **[3]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
 
-**Board 2023 · 1/1/2 · Q13(A) · 5 marks**
+**Board 2023 · 1/1/1 · Q12(B) · 5 marks**
 
 How has human civilization impacted our environment ? Comment with reference to the lesson "Journey to the End of the Earth".
 

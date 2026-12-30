@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 8 · Going Places · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 9 · Flamingo prose extract (3)
 
@@ -295,5 +295,5 @@ How do Keeping Quiet by Pablo Neruda and Going Places by A. R. Barton present di
 - In Keeping Quiet, Neruda advocates purposeful silence as a means of self-reflection. By pausing our restless activity and withdrawing from constant action, individuals are encouraged to confront their inner conflicts honestly. This moment of stillness fosters self-awareness, empathy, and emotional healing, suggesting that silence can lead to personal and collective growth.
 - In contrast, Going Places portrays imagination as an escape from reality. Sophie's fantasies reflect her dissatisfaction with her present life, but her imagined future lacks practical grounding. Instead of resolving her inner conflict, imagination deepens her frustration and isolation, preventing meaningful growth.
 - Together, the poems reveal that silence, when used consciously, promotes maturity and understanding, whereas unchecked imagination, divorced from reality, may hinder genuine human growth.
-- Total 5 **[5]**
+- The whole answer **[5]**
 

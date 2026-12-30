@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 5 · On the Face of It · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 6 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (10)
 
@@ -134,7 +134,7 @@
 - (iv) What can be inferred about Derry's emotional state from his statement, 'I like it here'?
     - Derry feels a sense of comfort and acceptance in Mr Lamb's presence. For the first time, he experiences emotional ease and belonging, indicating a shift from fear and isolation to tentative trust. **[1]**
 
-## Question 11 · Short answers, Vistas (17)
+## Question 11 · Short answers, Vistas (28)
 
 **Board 2026 · 1/5/1 · Q11(iii) · 2 marks**
 
@@ -260,7 +260,87 @@ How does Mr. Lamb try and convince Derry that there is no essential difference b
 - Content: both were disabled – burned face, tin leg (any one) **[1]** *(Any 1 of the 4 points. Also paid: only difference- Derry young, Mr Lamb old; what is important was the inside not the outside; both were mocked at; (any other relevant point))*
 - EXPRESSION **[1]**
 
-## Question 13 · Long answer, Vistas (17)
+**Board 2022 Term 2 · 1/1/2 · Q5(v) · 2 marks**
+
+Why does Derry steal into Mr. Lamb's garden ? What is Mr. Lamb's reaction ?
+
+- CONTENT: ½: why – Derry enters out of curiosity **[½]** *(The other 3 of the 4 points on why he enters: thought it was empty; thought could spend time without being watched; escape from taunts of society)*
+- CONTENT: ½: reaction – Lamb initially surprised but welcomes him **[½]** *(The other 2 of the 3 points on Mr. Lamb's reaction: ignores his burnt face; kind to him, starts talking to him like a friend/mentor)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q5(v) · 2 marks**
+
+How does Mr. Lamb overcome his feelings of loneliness ?
+
+- CONTENT: Lamb leaves the garden gate open for visitors and children to walk in (any one) **[1]** *(Any 1 of the 6 points. Also paid: he welcomes visitors and children; likes talking to them; makes toffees and jellies for them; watching / thinking / listening - nature; reads books)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/2/1 · Q5(v) · 2 marks**
+
+How did Derry's handicap affect his life ?
+
+- CONTENT: became defiant/withdrawn/bitter/resentful (any one) **[1]** *(Any 1 of the 6 points. Also paid: avoided people/did not feel like going out/ went into isolation and rejection; had an inferiority complex; wallowed in self pity; developed negative outlook; created distance from everyone including his mother)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q5(v) · 2 marks**
+
+What made Derry extremely self-conscious ?
+
+- CONTENT: his scarred face (half burnt face) which he considers ugly (any one) **[1]** *(Any 1 of the 6 points. Also paid: people staring at him and afraid of him; reacting to him adversely – such as the women at the bus stop saying that this is a face only a mother could love; suffers inferiority complex; pessimistic outlook; not able to accept his physical deformities)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q5(v) · 2 marks**
+
+Derry says "I'm not afraid ... people are afraid of me." Why does he make this comment about himself ?
+
+- CONTENT: his scarred face (half burnt face) which he considers ugly (any one) **[1]** *(Any 1 of the 4 points. Also paid: people staring at him and afraid of him; reacting to him adversely – such as the women at the bus stop saying that this is a face only a mother could love; scared of looking at himself in the mirror)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/3 · Q5(v) · 2 marks**
+
+Why was Mr. Lamb's gate always open ? (On the Face of It).
+
+- CONTENT: loved company and welcomed everyone in his garden (any one) **[1]** *(Any 1 of the 2 points. Also paid: an escape from his loneliness)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/4/1 · Q5(v) · 2 marks**
+
+When Mr. Lamb tells Derry that, while some describe the sound that the bees make as 'buzzing', to him it seems they are singing. (sic) What character trait of Mr. Lamb is brought to light ? Why ?
+
+- CONTENT: /2: Mr. Lamb is optimistic / positive attitude / appreciative of nature **[½]**
+- CONTENT: /2: because he saw the brighter side of life / things **[½]**
+- EXPRESSION: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/4/2 · Q5(v) · 2 marks**
+
+How did Derry's chance meeting with Mr. Lamb prove meaningful for them ?
+
+- 1/2 mark for the value points: Derry was positively influenced (any one) **[½]** *(Any 1 of the 4 points. Also paid: his outlook towards his scarred face and the world changed; became confident; found a friend in Mr. Lamb)*
+- 1/2 mark for the value points: Mr. Lamb found someone to share his loneliness / feelings / ideas **[½]**
+- +1 **[1]**
+
+**Board 2022 Term 2 · 1/5/1 · Q5(v) · 2 marks**
+
+How did Mr. Lamb's conversation and company change Derry's desire to isolate himself from the world ?
+
+- Content: Derry no longer care about his burnt / scarred face / his disability is no longer important (any one) **[1]** *(Any 1 of the 5 points. Also paid: In the end Derry tells his mother that he doesn't care about what people say about his face anymore.; wanted to go back to Lamb's garden and feels if he did not go back, he would never go anywhere into the world again / ready to face the world; clearly shows that Lamb influenced him; became expressive/ confident / positive)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Compartment 2022 Term 2 · 1/6/2 · Q5(v) · 2 marks**
+
+Why does Mr. Lamb not react when Derry climbs over the garden wall and enters his garden ?
+
+- CONTENT: was welcoming (any one) **[1]** *(Any 1 of the 5 points. Also paid: did not mind anyone coming in; was lonely; wanted someone to talk to; was positive about life; (any other relevant point))*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Compartment 2022 Term 2 · 1/6/3 · Q5(v) · 2 marks**
+
+What surprised Derry about Mr. Lamb ?
+
+- CONTENT: his positive attitude (any one) **[1]** *(Any 1 of the 5 points. Also paid: not taking notice of Derry's burnt face; did not give importance to his physical impairment; his peculiar habits; welcomes Derry in his garden; (any other relevant point))*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+## Question 13 · Long answer, Vistas (19)
 
 **Board 2026 · 1/3/1 · Q13(A) · 5 marks**
 
@@ -451,6 +531,36 @@ Answer any ONE in about 120-150 words : Mr. Lamb stands as a symbol of optimism 
 - EXPRESSION: fluency – 1 **[1]**
 - EXPRESSION: 1 **[1]**
 
+**Board 2022 Term 2 · 1/2/1 · Q6(iii) · 4 marks**
+
+Examine the characters of Derry and Mr. Lamb in the context of the themes of alienation and loneliness in the story 'On The Face Of It'.
+
+- both Derry and Mr. Lamb are lonely and alienated
+- Derry: has secluded himself- hates how people react to his burnt face
+- Derry: dislikes pretention of sympathy, becomes cynical
+- Derry: Derry's mother contributes to his isolation- refuses to let him return to Mr. Lamb's house - these isolation measures are meant to protect Derry from pain but leave him lonely leading to bitterness and anger
+- Derry: develops negative perception of life (any three)
+- Mr. Lamb: lives alone but never closes the gate of his garden for anyone / no curtains
+- Mr. Lamb: learns to overcome challenges with positive attitude
+- Mr. Lamb: admits that neighborhood children mock him and call him lamey Lamb but he is unaffected by it.
+- Mr. Lamb: is lonely, alienated and resigned to his fate
+- Mr. Lamb: lives in the company of books
+- Mr. Lamb: offers jellies and toffees to people in his garden
+- Mr. Lamb: accepts the fact that no one returns to his garden (any three)
+- Derry: 1.5 marks for the value points [(any three)] **[1½]**
+- Mr. Lamb: 1.5 marks for the value points [(any three)] **[1½]**
+- +1 **[1]**
+
+**Board 2022 Term 2 · 1/5/2 · Q6(iii) · 4 marks**
+
+Justify the title of the lesson 'On The Face Of It'.
+
+- Theme –appearances are deceptive
+- we should see everything in totality (a whole face) and not to be judged merely by appearances
+- Derry's mother has been warned about Mr. Lamb (any three) *(Any 3 of the 11 points. Also paid: Mr. Lamb, on the contrary, is a kind and generous man; Derry desires love and acceptance; On the surface, both Mr. Lamb and Derry are similar as they are both differently abled.; Mr. Lamb has a positive attitude and loves meeting people whereas Derry is bitter, negative and hates being in the company of people.; Mr. Lamb illustrates that impairment does not change the person.; On the face of it, Mr. Lamb appears to be happy, but he is a lonely man; It appears that Derry will not go out into the world but he ventures out; Title and theme woven through interaction of the two characters.)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION **[1]**
+
 **Sample paper 2026-27 · Q13(A) · 5 marks**
 
 The meeting between Derry and Mr Lamb marks a turning point in Derry's life. Discuss how Mr Lamb's outlook challenges Derry's fear-driven self-image and shapes his understanding of self-worth beyond physical limitations.
@@ -458,5 +568,5 @@ The meeting between Derry and Mr Lamb marks a turning point in Derry's life. Dis
 - The meeting between Derry and Mr Lamb becomes a crucial turning point in Derry's life as it challenges the fear and self-pity that dominate his self-image. Derry views himself as ugly and unwanted because of his burnt face, believing that people see only his physical deformity. This fear has isolated him emotionally and socially.
 - Mr Lamb, however, offers a radically different outlook. Despite having an artificial leg, he refuses to see himself as disabled or incomplete. Through his open gate, beehive, and garden, he symbolises acceptance and freedom. His statement that 'there are plenty of things to stare at' urges Derry to focus on life's possibilities rather than limitations. By treating Derry with respect and warmth, Mr Lamb helps him realise that self-worth comes from attitude, not appearance.
 - This interaction empowers Derry to move beyond fear and begin redefining himself with confidence and hope.
-- Total 5 printed (bold) beside answer A **[5]**
+- The whole answer **[5]**
 

@@ -1,6 +1,6 @@
 # English Core (301) · Vistas · Chapter 4 · The Enemy · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 8 · Vistas extract (5)
 
@@ -240,24 +240,6 @@ What did Dr. Sadao and Hana see come out of the mist ? How did they react ?
 - Content: ½: How – ran quickly towards in that direction **[½]** *((any other suitable point))*
 - EXPRESSION **[1]**
 
-## Question 12 · Long answer, Flamingo (1)
-
-**Board 2023 · 1/1/1 · Q12(A) · 5 marks**
-
-Dr. Sadao is torn between his duty as a doctor and his responsibility as a patriotic citizen. Elaborate.
-
-- As a doctor: finds white man washed ashore
-- As a doctor: wounded, profusely bleeding
-- As a doctor: dilemma whether to save him
-- As a doctor: could be arrested as a traitor
-- As a doctor: decides to give treatment and care with impersonal attitude
-- As a patriot: realizes his duty towards country
-- As a patriot: tries to inform General through letter, informs personally
-- As a patriot: waits for promised action from him
-- CONTENT: [] **[3]**
-- EXPRESSION: fluency – 1 **[1]**
-- EXPRESSION: 1 **[1]**
-
 ## Question 13 · Long answer, Vistas (14)
 
 **Compartment 2026 · 1/7/1 · Q13(A) · 5 marks**
@@ -371,7 +353,7 @@ After having escaped from Japan with the help of Dr. Sadao, Tom (the prisoner of
 - SPELLING – ½ **[½]**
 - GRAMMAR- ½ **[½]**
 
-**Board 2023 · 1/1/2 · Q13(B) · 5 marks**
+**Board 2023 · 1/1/1 · Q12(A) · 5 marks**
 
 Dr. Sadao is torn between his duty as a doctor and his responsibility as a patriotic citizen. Elaborate.
 
@@ -416,5 +398,5 @@ Dr Sadao's decision to shelter an enemy soldier places him in a moral dilemma. A
 - Dr Sadao's decision to shelter and treat an enemy soldier places him at the centre of a profound moral dilemma, where professional ethics conflict with national loyalty. As a Japanese citizen during wartime, Sadao is expected to report the American prisoner, fully aware that harbouring him could lead to severe punishment. His fear of social disgrace and the possibility of execution underline the gravity of his choice.
 - However, Sadao's actions reflect moral courage rather than betrayal. Guided by his identity as a doctor, he prioritises the universal value of human life over political allegiance. His statement that a doctor's duty is to save lives regardless of nationality reinforces this ethical stance. Though conflicted, he shelters the soldier, performs surgery, and later helps him escape.
 - Sadao's decision demonstrates that true courage lies in upholding humanitarian principles even when they oppose dominant national expectations.
-- Total 5 printed (bold) beside answer B **[5]**
+- The whole answer **[5]**
 

@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Chapter 3 · Deep Water · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 5 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 9 · Flamingo prose extract (2)
 
@@ -291,7 +291,7 @@ Compare how Gandhi's courage and his determination in 'Indigo' helped him get ju
 - William Douglas: suffered from fear of water -two misadventure but did not give up
 - William Douglas: made strategies to overcome fear - tried learning alone in YMCA pool/ appointed instructor / spent months in training/
 - William Douglas: challenged himself –not satisfied with learning - tested himself in different water bodies
-- Total 5 [(any three with at least one from each text)] **[5]** *((any other relevant points))*
+- The whole answer: any three with at least one from each text **[5]** *((any other relevant points))*
 
 **Board 2024 · 1/2/3 · Q12(B) · 5 marks** · with Indigo
 

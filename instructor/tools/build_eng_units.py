@@ -2,11 +2,12 @@
 """build_eng_units.py - a Chapter Pack and a Chapter Bank for every English Core (301) chapter, one for reading, one for writing
 (MI-00 D18 · 6, MI-07), by code. Ideas are the verified pattern families of the English vault. In front stands "Priorities": the levels
 go to the kinds of question inside the chapter, never to the chapter. What stands in her prediction papers or mocks, or reads nearly
-the same, is counted and never quoted. usage: python3 instructor/tools/build_eng_units.py [07 08 ... reading writing]"""
+the same, is counted and never quoted. Years 2022 to 2026; a year counts only where its papers could ask (2022 was the Term 2 paper,
+MI-00 D20, L-58). usage: python3 instructor/tools/build_eng_units.py [07 08 ... reading writing]"""
 import collections, csv, json, os, re, sys
 import eng_core as E, scheme_text as ST
 import priority_eng as PE_                                   # examples and "words that earn" use the same reading of the schemes
-TODAY = '2026-12-29'; YS = ('2024', '2025', '2026'); PLAN = json.load(open(os.path.join(E.ROOT, 'instructor/predictions/2027/eng-plan.json')))
+TODAY = '2026-12-30'; YS = ('2022', '2023', '2024', '2025', '2026'); PLAN = json.load(open(os.path.join(E.ROOT, 'instructor/predictions/2027/eng-plan.json')))
 SECRET = [E.BY[x] for p in PLAN['papers'].values() for v in p.values() for x in v] + [u for u in E.US if u.pid in PLAN['mocks'].values()]
 def runs(r, n=5):
     w = re.findall(r'[a-z0-9]{2,}', re.sub(r"(attempt|answer) any (one )?of the (two|following)[^.:]*[.:]|choose the correct option|select the (correct|most appropriate)? ?option[^.:]*[.:]?|complete the (following )?(sentence|statement)[^.:]*[.:]|read the assertion.*?(?=assertion\s*:)", ' ', (r['stem'] + ' ' + (r['options'] or '')).lower().replace("’", "'"))); return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)} or {tuple(w)}
@@ -16,7 +17,8 @@ for u in SECRET:
 def copied(u):
     """a part or question that reads like one of a kept question of the same chapter: three fifths of its runs of five words"""
     return u.exam != 'SQP' and u.q > 2 and any(len(a & b) >= .6 * min(len(a), len(b)) for r in u.rows for a in [runs(r)] for b in KEPT[r['chapter']])
-HID = set().union(*(E.TW[u.uid] for u in SECRET)) | {u.uid for u in SECRET} | {u.uid for u in E.US if copied(u)}; NP = {y: len({u.pid for u in E.US if u.year == y and u.exam != 'SQP'}) for y in YS}; ALL = sum(NP.values())
+HID = set().union(*(E.TW[u.uid] for u in SECRET)) | {u.uid for u in SECRET} | {u.uid for u in E.US if copied(u)}; NP = {y: len({u.pid for u in E.US if u.year == y and u.exam != 'SQP'}) for y in YS}; ALL = sum(NP.values()); T2CH = sorted(c for c in E._CHS['2022'] if c in E.CH and int(c) > 6); NAMES = [E.CH[c] for c in T2CH]
+nyears = lambda n, m: f'{n} of {m} years'
 one = lambda t: re.sub(r'\s+', ' ', t or '').strip(); fam = lambda r: re.sub(r'^FAM-\S+\s*', '', E.code(r).get('family', '')) or 'Other questions'; half = E.half
 FORM = {7: 'poem extract', 8: 'extract', 9: 'extract', 10: 'short answer (2)', 11: 'short answer (2)', 12: 'long answer (5)', 13: 'long answer (5)', 1: 'part of the passage', 2: 'part of the passage', 3: 'notice (4)', 4: 'invitation or reply (4)', 5: 'letter (5)', 6: 'article or report (5)'}
 cap = lambda t: t[:1].upper() + t[1:]
@@ -35,12 +37,21 @@ def md(r, steps): return [f"{t}{f' **[{half(n)}]**' if n else ''}{f' *({a})*' if
 def short(t, n): return t if len(t) <= n else t[:n].rsplit(' ', 1)[0] + ' …'
 def refs_ok(clause, us):
     """a note on a pattern may tell about one paper: kept only when that paper's question is free"""
-    m = re.findall(r'(20\d\d)[^;()]*?papers? ([\dS]{3}(?:(?:, | and )[\dS]{3})*)', clause); free = {(u.year, u.pid.split('-')[1]) for u in us}
+    m = re.findall(r'(20\d\d)[^;()]*?papers? ([\dS]{3}(?:(?:, | and )[\dS]{3})*)', clause); free = {(u.year, u.pid.split('-')[-1]) for u in us}
     return bool(m) and all((y, p) in free for y, ps in m for p in re.findall(r'[\dS]{3}', ps))
 
+NOTE = re.compile(r'printed (?:p\d|once|beside|after|at the|in FL)|TRANSFERRED|FL-\w+|\bon p\d+\b|kind accuracy|never asked|letter and words|question cell|\(sic\)')
+def once(tr):
+    """the same trap told of several papers is one line, the papers behind it in one bracket"""
+    d = collections.OrderedDict()
+    for x in tr:
+        m = re.match(r'^(.*\S)\s*\(([^()]*\d[^()]*)\)$', x, re.S); a, b = (m[1], m[2]) if m else (x, ''); L = d.setdefault(a[:1].lower() + a[1:], [a, []]); L[1] += [b] if b and b not in L[1] else []
+    return [a + (f" ({'; '.join(b)})" if b else '') for a, b in d.values()]
+
 def group_units(chs, qs): return [u for u in E.US if u.q in qs and (not chs or any(c in chs for c in u.ch))]
-def build(key, full=99, asks=14):
-    """full: how many ideas get their model answer in the Pack (the others point to the Bank); asks: how many askings are listed"""
+def build(key, full=99, asks=14, tail=0, cut=1.):
+    """full: how many ideas get their model answer in the Pack (the others point to the Bank); asks: how many askings are listed;
+    tail: how many of the least-asked ideas get one line instead of a section; cut: how long value points and traps may be"""
     if key == 'reading': title, qs, chs, fname = 'Reading · the two unseen passages (questions 1 and 2)', (1, 2), None, 'English Reading Unseen Passages'
     elif key == 'writing': title, qs, chs, fname = 'Writing · notice, invitation and reply, letter, article and report (questions 3 to 6)', (3, 4, 5, 6), None, 'English Writing Creative Writing Skills'
     else:
@@ -57,19 +68,22 @@ def build(key, full=99, asks=14):
                     if o in seen: continue
                     seen.add(o); k = (cap(PE_.SK.get(E.skill(r), E.skill(r))) if u.q < 3 else cap(fam(r)), 'part of an extract (1)' if u.q > 2 else f'question {u.q}: part (1 or 2)'); ideas.setdefault(k, []).append((x, r, sum(E.num(t['marks']) for t in E.V.scheme(r)[0]) or 1))
         else: ideas.setdefault((cap(fam(u.rows[0])) if u.q > 6 else cap(u.kind), FORM[u.q]), []).append((u, None, u.marks))
+    base = {k: [y for y in YS if any(E.could(y, E.slot(u), chs) for u, _, _ in v)] for k, v in ideas.items()}; npap = {k: sum(NP[y] for y in b) for k, b in base.items()}
     tot = {k: sum(m for _, _, m in v) for k, v in ideas.items()}; order = sorted(ideas, key=lambda k: (-tot[k], k)); S = sum(tot.values()); lev = {}; cum = 0
     for k in order: lev[k] = 'HIGH' if cum < .6 * S else 'MEDIUM' if cum < .85 * S else 'LOW'; cum += tot[k]
     yr = lambda v: sorted({y for u, r, _ in v for y in ({E.BY[x].year for x in E.TW[u.uid] if E.BY[x].exam != 'SQP'} if r is None else {u.year})}); pap = lambda v: len({x for u, _, _ in v for x in E.TW[u.uid] for x in [E.BY[x].pid] if E.BY[[y for y in E.TW[u.uid] if E.BY[y].pid == x][0]].exam != 'SQP'})
+    t2note = '2022 was the Term 2 paper, half the syllabus: ' + (('it could ask this chapter, but no extract' if E.could('2022', 'answer', chs) else 'it left this chapter out') if chs else 'its two passages paid 8 and 6 marks, not 12 and 10' if key == 'reading' else 'no notice, no letter to an editor and no article') + '.'
     w(f'# English Core (301) · {title} · Chapter Pack\n')
-    w(f"*Built by the Mining Instructor on {TODAY}; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: {ALL} board papers of 2024, 2025 and 2026 (main and compartment sets) and the 2026-27 sample paper. 2023 is mined and its free questions stand in the Bank; it is not sorted into kinds yet, so no count here holds it. 2022 (Term 2) is still being mined. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. {'Extracts and passages' if key != 'writing' else 'Advertisements in letter tasks'} are kept only in short: read them in the {'book' if chs else 'paper'}.*\n")
-    w('## Priorities\n'); w(('*Every kind of question this chapter has brought, the most marks first. HIGH, MEDIUM and LOW rank the kinds inside the chapter only' if chs else '*Every kind of question, the most marks first. HIGH, MEDIUM and LOW rank the kinds against each other') + ': HIGH down to 60% of the marks carried, MEDIUM down to 85%, LOW the rest.' + (' The chapter itself is never ranked: which chapter stands in which question can\'t be told, so every chapter must be ready.*\n' if chs else ' This is where to start, not what to leave out.*\n'))
+    w(f"*Built by the Mining Instructor on {TODAY}; every number computed by `instructor/tools/build_eng_units.py` from the English vault with its corrections: {ALL} board papers of 2022 to 2026 (main and compartment sets) and the 2026-27 sample paper. {t2note} A year counts only where its papers could ask. A question that stands in several sets counts once. Questions and scheme lines are the board's words; the mine's notes are left out. {'Extracts and passages' if key != 'writing' else 'Advertisements in letter tasks'} are kept only in short: read them in the {'book' if chs else 'paper'}.*\n")
+    w('## Priorities\n'); w(('*Every kind of question this chapter has brought, the most marks first. HIGH, MEDIUM and LOW rank the kinds inside the chapter only' if chs else '*Every kind of question, the most marks first. HIGH, MEDIUM and LOW rank the kinds against each other') + ': HIGH down to 60% of the marks carried, MEDIUM down to 85%, LOW the rest: probabilities, never promises.' + (' The chapter itself is never ranked: which chapter stands in which question can\'t be told, so every chapter must be ready.*\n' if chs else ' This is where to start, not what to leave out.*\n'))
     w('| Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this ' + ('chapter' if chs else 'part') + ' |'); w('|---|---|---|---|---|')
-    for k in order: v = ideas[k]; w(f"| {k[0]} | {k[1]} | {half(tot[k])} | {len(v)} question{'s' if len(v) > 1 else ''} in {len(yr(v))} of 3 years ({', '.join(yr(v))}) | **{lev[k]}** · {100 * tot[k] / S:.0f}% of the marks here, {pap(v)} of {ALL} papers |")
+    for k in order: v = ideas[k]; w(f"| {k[0]} | {k[1]} | {half(tot[k])} | {len(v)} question{'s' if len(v) > 1 else ''} in {nyears(len(yr(v)), len(base[k]))} ({', '.join(yr(v))}) | **{lev[k]}** · {100 * tot[k] / S:.0f}% of the marks here, {pap(v)} of {npap[k]} papers |")
     w(''); w('## At a glance\n')
     if chs:
         w('| Year | Papers | Papers that ask it | Extracts | Short answers | Long answers |'); w('|---|---|---|---|---|---|')
         for y in YS:
-            gy = [g for g in G if g[0].year == y]; w(f"| {y} | {NP[y]} | {len({u.pid for u in L if u.year == y and u.exam != 'SQP'})} | {sum(g[0].q in (7, 8, 9) for g in gy)} | {sum(g[0].q in (10, 11) for g in gy)} | {sum(g[0].q in (12, 13) for g in gy)} |")
+            if not E.could(y, None, chs): w(f'| {y} | {NP[y]} | could not ask it (Term 2) | – | – | – |'); continue
+            gy = [g for g in G if g[0].year == y]; w(f"| {y}{' (Term 2)' if y == '2022' else ''} | {NP[y]} | {len({u.pid for u in L if u.year == y and u.exam != 'SQP'})} | {sum(g[0].q in (7, 8, 9) for g in gy) if E.could(y, 'extract') else '–'} | {sum(g[0].q in (10, 11) for g in gy)} | {sum(g[0].q in (12, 13) for g in gy)} |")
         w('')
     w('- **New sample paper 2026-27:** ' + (', '.join(sorted({f'Q{u.q}' + (f'({u.side})' if u.side else '') + (f'({u.part})' if u.part else '') for u in sq})) or 'does not ask it') + '.')
     ng = [g for g in G if not free(g)]; w(f"- **Kept for her papers and mocks:** {len(ng)} of the {len(G)} {'questions, extracts counted whole' if chs else 'tasks'}. They are counted in every number and never quoted, so she meets them unseen.")
@@ -78,7 +92,7 @@ def build(key, full=99, asks=14):
     exq = [g for g in G if g[0].q in (1, 2, 7, 8, 9)]; n = 0
     if exq:
         n += 1; w(f"## {n} · {'The passages' if key == 'reading' else 'The extracts'}\n"); fr = [free(g)[0] for g in exq if free(g)]
-        w(f"1. **Weight:** {len(exq)} {'passages' if key == 'reading' else 'extracts'} in {len({g[0].year for g in exq})} of 3 years, each {'12 marks (question 1) or 10 marks (question 2)' if key == 'reading' else f'{exq[0][0].marks} marks'}; {len(fr)} are free.")
+        w(f"1. **Weight:** {len(exq)} {'passages' if key == 'reading' else 'extracts'} in {nyears(len({g[0].year for g in exq}), sum(E.could(y, 'reading' if key == 'reading' else 'extract', chs) for y in YS))}, each {'12 marks (question 1) or 10 marks (question 2) today; 2023 paid 10 and 10, 2022 paid 8 and 6' if key == 'reading' else f'{exq[0][0].marks} marks'}; {len(fr)} are free.")
         w('2. **What they were** (in short, newest first):')
         for u in fr[:8]: used.append(u); w(f"    - {u.src.rsplit(' · ', 1)[0]} · Q{u.q}{u.side.lower()}: {short(one(ST.context(u.context)), 230)}")
         w('3. **What the parts ask, with one real part each and the line that was paid:**')
@@ -89,22 +103,30 @@ def build(key, full=99, asks=14):
             u = max(fr[:4], key=lambda u: (int(u.year), u.exam != 'COMPT')); w(f"4. **Model:** every part of {u.src} with its scheme line (*{short(one(ST.context(u.context)), 260)}*)")
             for r, st in zip(u.rows, u.steps): w(f"    - ({r['part'].lower()}) {short(stem(r), 300)}"); [w(f'        - {x}') for x in md(r, st)]
         w('')
-    for no_, k in enumerate([k for k in order if 'part' not in k[1]]):
+    WH = [k for k in order if 'part' not in k[1]]; pt = lambda u: ' · '.join(t for kd, t, _, _ in lines(u.rows[0], u.steps[0]) if kd not in ('accuracy', 'organisation', 'format') and not re.fullmatch(r'(content|CONTENT)?[\s:\[\]–-]*(\(any [^()]*\))?[\s\].]*', t, re.I))
+    for no_, k in enumerate(WH[:len(WH) - tail]):
         v = ideas[k]; n += 1; us = [u for u, _, _ in v]; fr = sorted([min(free(g), key=lambda u: (-int(u.year), u.exam == 'COMPT', u.pid)) for g in E.groups(us) if free(g)] , key=lambda u: (-int(u.year), u.exam == 'COMPT', u.uid)); w(f'## {n} · {k[0]} · {k[1]}\n')
-        w(f"1. **Weight:** asked {len(v)} time{'s' if len(v) > 1 else ''} in {len(yr(v))} of 3 years ({', '.join(yr(v))}), {half(tot[k])} marks, {pap(v)} of {ALL} papers.")
+        w(f"1. **Weight:** asked {len(v)} time{'s' if len(v) > 1 else ''} in {nyears(len(yr(v)), len(base[k]))} ({', '.join(yr(v))}), {half(tot[k])} marks, {pap(v)} of {npap[k]} papers.")
         if not fr: w(f'2. Every question on it is kept for her papers. **2027 watch inside this {"chapter" if chs else "part"}: {lev[k]}.**\n'); continue
         cv = collections.Counter(one(re.split(';', u.rows[0]['command_verb'])[0]) for u in fr if u.rows[0]['command_verb'] and len(u.rows[0]['command_verb']) < 45); w('2. **The board\'s words:** ' + (', '.join(f'"{x}"' + (f' ({c})' if c > 1 else '') for x, c in cv.most_common(6)) or 'no command word') + '.')
         m = fr[0]; used.append(m); w('3. **Value points** (content lines of the schemes):' if len(fr) > 1 else '3. **Value points:** see the model question.')
-        for u in fr[1:3 if key == 'writing' else 5]: used.append(u); w(f"    - {u.src}: " + short(' · '.join(t for kd, t, _, _ in lines(u.rows[0], u.steps[0]) if kd not in ('accuracy', 'organisation', 'format') and not re.fullmatch(r'(content|CONTENT)?[\s:\[\]–-]*(\(any [^()]*\))?[\s\].]*', t, re.I)), 330))
-        if key == 'writing': fm = [t for u in fr for kd, t, _, _ in lines(u.rows[0], u.steps[0]) if kd == 'format']; w('    - **Format line of the scheme:** ' + max(fm[:8], key=len)[:420])
-        w('4. **Every free asking** (newest first):' if len(fr) > 1 else '4. **Every free asking:** the model question is the only one.')
-        for u in fr[:asks] if len(fr) > 1 else []: used.append(u); two = [E.CH[c] for c in u.ch if chs and c not in chs]; w(f"    - {u.src}: {short(stem(u.rows[0]), 240 if u.q < 12 else 330)}" + (f' *(with {", ".join(two)})*' if two else ''))
-        if len(fr) > asks: w(f'    - … and {len(fr) - asks} more in the Bank.')
+        for u in fr[1:3 if key == 'writing' else 5]: used.append(u); w(f"    - {u.src}: " + short(pt(u), int(330 * cut)))
+        if key == 'writing': fm = [t for u in fr for kd, t, _, _ in lines(u.rows[0], u.steps[0]) if kd == 'format']; w('    - **Format line of the scheme:** ' + short(max(fm[:8], key=len), int(420 * cut)))
+        w('4. **Every other free asking** (newest first):' if len(fr) > 1 else '4. **Every other free asking:** none, the model question is the only one.')
+        for u in fr[1:asks + 1]: used.append(u); two = [E.CH[c] for c in u.ch if chs and c not in chs]; w(f"    - {u.src}: {short(stem(u.rows[0]), 240 if u.q < 12 else 330)}" + (f' *(with {", ".join(two)})*' if two else ''))
+        if len(fr) > asks + 1: w(f'    - … and {len(fr) - asks - 1} more in the Bank.')
         w(f"5. **Model question** · {m.src} [{m.marks}]: {stem(m.rows[0])}"); [w(f'    - {x}') for x in md(m.rows[0], m.steps[0])] if no_ < full else w('    - its scheme lines stand in the Bank.')
         codes = collections.Counter(E.code(u.rows[0]).get('code') for u in fr); tr = []
-        for c, _ in codes.most_common(3): tr += [x.strip() for x in re.split(r';\s*(?![^()]*\))', E.REG.get(c, {}).get('traps', '')) if x.strip() and refs_ok(x, [u for u in E.US if u.uid not in HID])]
-        w('6. **Traps:** ' + (cap('; '.join(dict.fromkeys(tr))[:700].rsplit(';', 1)[0] if len('; '.join(dict.fromkeys(tr))) > 700 else '; '.join(dict.fromkeys(tr))) + '.' if tr else 'half of a short answer is language; a long answer on two texts needs a point from each.' if m.q > 9 else 'a missing format item costs half the format mark.'))
-        w(f"7. **2027 watch inside this {'chapter' if chs else 'part'}: {lev[k]}** · asked in {len(yr(v))} of 3 years. A probability, never a promise.\n")
+        for c, _ in codes.most_common(3): tr += [x.strip().rstrip('.') for x in re.split(r';\s*(?![^()]*\))', E.REG.get(c, {}).get('traps', '')) if x.strip() and not NOTE.search(x) and refs_ok(x, [u for u in E.US if u.uid not in HID])]
+        tr = once(tr)
+        while len(tr) > 1 and len('; '.join(tr)) > 700 * cut: tr.pop()
+        w('6. **Traps:** ' + (cap('; '.join(tr)) + '.' if tr else 'half of a short answer is language; a long answer on two texts needs a point from each.' if m.q > 9 else 'a missing format item costs half the format mark.'))
+        w(f"7. **2027 watch inside this {'chapter' if chs else 'part'}: {lev[k]}** · asked in {nyears(len(yr(v)), len(base[k]))}.\n")
+    if tail:
+        n += 1; w(f'## {n} · The other kinds, one line each: their full scheme lines stand in the Bank\n')
+        for k in WH[len(WH) - tail:]:
+            v = ideas[k]; fr = sorted([u for u, _, _ in v if u.uid not in HID], key=lambda u: (-int(u.year), u.exam == 'COMPT', u.uid)); w(f"- **{k[0]}** · {k[1]} · {len(v)} time{'s' if len(v) > 1 else ''} in {nyears(len(yr(v)), len(base[k]))} ({', '.join(yr(v))}) · 2027 watch: {lev[k]}." + (f" {fr[0].src}: {short(stem(fr[0].rows[0]), 210)} → {short(pt(fr[0]), 170)}" if fr else ' Kept for her papers.')); used += fr[:1]
+        w('')
     if chs:
         qt = collections.OrderedDict()
         for g in G:
@@ -117,13 +139,13 @@ def build(key, full=99, asks=14):
         lo = collections.Counter(E.CH[c] for g in G if g[0].q in (12,) for c in g[0].ch if c not in chs)
         if lo: w('\n**Its partners in the long answer** (question 12 almost always joins two texts): ' + ', '.join(f'{a} {b}' for a, b in lo.most_common()) + '. Learn it beside them.')
         w('')
-    B = [f'# English Core (301) · {title} · Chapter Bank\n', f"*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built {TODAY} by `instructor/tools/build_eng_units.py`. {len(ng)} more are kept for her papers and mocks and stand nowhere here.*\n"]
+    B = [f'# English Core (301) · {title} · Chapter Bank\n', f"*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built {TODAY} by `instructor/tools/build_eng_units.py`. {len(ng)} more are kept for her papers and mocks and stand nowhere here.*\n"]
     for q in qs:
         gs = [free(g) for g in E.groups([u for u in L if u.q == q])]; gs = sorted([g for g in gs if g], key=lambda g: (g[0].exam == 'SQP', -int(g[0].year), g[0].exam == 'COMPT', g[0].uid))
         if not gs: continue
         B.append(f"## Question {q} · {PE_.ASK[q][0]} ({len(gs)})\n")
         for g in gs:
-            u = g[0]; used.append(u); two = [E.CH[c] for c in u.ch if chs and c not in chs]; B.append(f"**{u.src} · {u.marks} marks**{' · with ' + ', '.join(two) if two else ''}\n")
+            u = g[0]; used.append(u); two = [E.CH[c] for c in u.ch if chs and c not in chs]; B.append(f"**{u.src} · {u.marks} marks{f' (any {u.marks} of its {len(u.rows)} parts)' if u.term2 and u.q < 3 and len(u.rows) > u.marks and u.total() == len(u.rows) else ''}**{' · with ' + ', '.join(two) if two else ''}\n")
             if len(u.rows) > 1:
                 B.append(f'*In short: {one(ST.context(u.context))}*\n')
                 for r, st in zip(u.rows, u.steps): B.append(f"- ({r['part'].lower()}) {stem(r)}"); B += [f'    - {x}' for x in md(r, st)]
@@ -131,24 +153,28 @@ def build(key, full=99, asks=14):
             B.append('')
     return fname, '\n'.join(P) + '\n', '\n'.join(B) + '\n', list({u.uid: u for u in used}.values()), len(G)
 
+def size(pk):
+    """KB of a Pack without its front page "Priorities" (the rule of MI-07)"""
+    return len(re.sub(r'(?ms)^## Priorities\n.*?(?=^## )', '', pk).encode()) / 1024
 def gate(pk, bk, used):
     f = []; t = pk + bk; lab = {u.src for u in E.US if u.uid in HID}
     if any(u.uid in HID for u in used): f.append('a kept question is quoted')
     hit = [l for l in lab if re.search(re.escape(l) + r'(?![\w(])', t)]
     if hit: f.append(f'{len(hit)} labels of kept questions')
-    m = re.search(r'.{0,50}(?:printed (?:p\d|once|beside|after|at the|in FL)|TRANSFERRED|FL-\w+|\bon p\d+\b|kind accuracy|never asked|letter and words|question cell).{0,40}', t)
+    m = re.search(r'.{0,50}(?:printed (?:p\d|once|beside|after|at the|in FL)|TRANSFERRED|FL-\w+|\bon p\d+\b|kind accuracy|never asked|letter and words|question cell).{0,40}', t); f += [f'{x[:60]} twice in a row' for x in re.findall(r'\n    - (.{60,})\n(?:.*\n)?.*\1', pk)][:2]
     if m: f.append('note: ' + m[0])
-    if len(pk.encode()) > 34 * 1024: f.append(f'{len(pk.encode()) / 1024:.0f} KB')
+    if size(pk) > 34: f.append(f'{size(pk):.0f} KB')
     return f
 
 if __name__ == '__main__':
     keys = sys.argv[1:] or E.PROSE + E.POEM + E.VISTAS + ['reading', 'writing']; LED = os.path.join(E.ROOT, 'instructor/ledgers/incoming/pe-english-pack_used.csv'); old = [r for r in list(csv.reader(open(LED)))[1:] if not r[1].startswith('English')] if os.path.exists(LED) else []; new = []
     for k in keys:
-        n, pk, bk, used, tot = build(k)
-        for full, asks in ((99, 5), (99, 4), (99, 3), (99, 2), (8, 2), (7, 2), (6, 2)) if k == 'writing' else ((14, 10), (11, 8), (9, 7), (7, 6), (5, 5), (3, 4), (2, 3), (1, 2), (0, 2), (0, 1)):      # over 32 KB: the least-asked ideas send her to the Bank for their model answer
-            if len(pk.encode()) <= 32 * 1024: break
-            n, pk, bk, used, tot = build(k, full, asks)
-        f = gate(pk, bk, used); print('PASS' if not f else 'FAIL', n, f'Pack {len(pk.encode()) / 1024:.1f} KB, Bank {len(bk.encode()) / 1024:.1f} KB, {len(used)} quoted, {tot} in all', f)
+        n, pk, bk, used, tot = build(k); big = size(pk) > 32
+        # over 32 KB: the least-asked ideas send her to the Bank for their model answer, then they shrink to a line each
+        for a in ((99, 5), (99, 4), (99, 3), (99, 3, 0, .8), (99, 2, 0, .7), (9, 2, 0, .7), (8, 2, 0, .7), (8, 2, 0, .6), (7, 2, 0, .6)) if k == 'writing' else ((14, 10), (11, 8), (9, 7), (8, 5), (8, 5, 3), (8, 4, 5), (8, 4, 7), (8, 4, 8), (8, 4, 9, .9), (8, 4, 10, .85), (7, 3, 11, .85), (7, 3, 12, .85), (6, 3, 13, .8), (5, 3, 14, .8), (4, 3, 15, .7), (4, 3, 16, .7), (4, 2, 17, .7), (4, 2, 18, .6)):
+            if size(pk) <= 32: break
+            n, pk, bk, used, tot = build(k, *a)
+        f = gate(pk, bk, used); print('PASS' if not f else 'FAIL', n, a if big else 'whole', f'Pack {size(pk):.1f} KB + Priorities, Bank {len(bk.encode()) / 1024:.1f} KB, {len(used)} quoted, {tot} in all', f)
         for x, s in ((pk, 'Pack'), (bk, 'Bank')): open(os.path.join(E.ROOT, 'packs', f'{n} Chapter {s}.md'), 'w').write(x)
         new += [[TODAY, n, r['instance_id']] for u in used for r in u.rows]
     if len(sys.argv) == 1:

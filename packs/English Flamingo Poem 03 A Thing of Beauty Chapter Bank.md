@@ -1,6 +1,6 @@
 # English Core (301) · Flamingo · Poem 3 · A Thing of Beauty · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 7 more are kept for her papers and mocks and stand nowhere here.*
 
 ## Question 7 · Poem extract (9)
 
@@ -157,7 +157,7 @@
 - (vi) What contrast does the poet imply between 'beauty' and 'nothingness'?
     - The poet contrasts beauty, which endures and nurtures the human spirit, with nothingness, which suggests emptiness and absence. While beauty offers continuity and comfort, nothingness represents loss and negation. **[1]**
 
-## Question 10 · Short answers, Flamingo (13)
+## Question 10 · Short answers, Flamingo (23)
 
 **Board 2026 · 1/3/1 · Q10(iv) · 2 marks**
 
@@ -253,7 +253,78 @@ How does nature contribute to our good health ? (A Thing of Beauty)
 - Content: keeps bower quiet for us (any one) **[1]** *(Any 1 of the 3 points. Also paid: helps in sleep full of sweet dreams / sound sleep; de-stresses / provides solace / makes us calm; (any other suitable point))*
 - EXPRESSION **[1]**
 
-## Question 12 · Long answer, Flamingo (9)
+**Board 2022 Term 2 · 1/1/1 · Q5(iv) · 2 marks**
+
+Explain "On every morrow are we wreathing. (sic) A flowery band to bind us to the earth ...". (A Thing of Beauty)
+
+- CONTENT: everyday a fresh commitment to beauties of nature (any one) **[1]** *(Any 1 of the 3 points. Also paid: weaving a bond between man and beautiful things / experiences; forging a connection between man and everything beautiful that surrounds us)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/1/2 · Q5(iv) · 2 marks**
+
+According to the poet, Keats, nature offers a vast array of beautiful things around us which we fail to notice in our mundane life. List the beautiful things.
+
+- CONTENT: sun, moon (any two) **[1]** *(Any 2 of the 12 things in one list. Also paid: trees; rivulets; daffodils; musk rose; nature around; sheep grazing; green pastures; tombs; legends; inspiring stories of mighty dead)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q5(iv) · 2 marks**
+
+How can the 'mighty dead' be described as 'a thing of beauty' ? Explain.
+
+- CONTENT: warriors laid down their lives for their country (any one) **[1]** *(Any 1 of the 4 points. Also paid: great / brave deeds of noble ancestors; stories of their bravery serve as a source of inspiration for the living; serve as eternal nectar from heaven's brink)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/2/1 · Q5(ii) · 2 marks**
+
+What, according to Keats, causes a pall over our spirits ?
+
+- CONTENT: things that cause unhappiness like depression (any one) **[1]** *(Any 1 of the 7 entries, one '/' list after the lead words 'things that cause unhappiness like'. Also paid: evil ways; negativity; unhealthy and over darkened ways; gloomy days; lack of noble natures; loss of hope)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q5(iv) · 2 marks**
+
+What makes human beings love life in spite of troubles and sufferings ? (A Thing of Beauty)
+
+- CONTENT: A thing of beauty (any one) **[1]** *(Any 1 of the 8 points. Also paid: beautiful objects of nature; beauty, in any form or shape, drives away the despondence and gloom; gives never ending happiness; healing power; inspiring stories; noble deeds of mighty dead; beautiful experiences)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q5(iv) · 2 marks**
+
+What are the things that cause suffering and pain ? (A Thing of Beauty).
+
+- CONTENT: lack of noble nature (any one) **[1]** *(Any 1 of the 6 points. Also paid: despondence / disappointment; unhealthy / evil ways; gloomy days; man has become materialistic and deviated from the path of goodness; become corrupt)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/3/3 · Q5(iv) · 2 marks**
+
+What is the theme of the poem – 'A Thing of Beauty' ?
+
+- CONTENT: impact of beauty on human beings (any one) **[1]** *(Any 1 of the 2 points. Also paid: an object of beauty makes a lasting impression)*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/4/1 · Q5(iii) · 2 marks**
+
+How does a thing of beauty provide shelter and comfort ?
+
+- CONTENT: the shady trees provide cooling shelter / sleep full of sweet dreams / health, peaceful breathing / the clear rills creating a cooling covert / inspiring stories of heroes **[1]**
+- EXPRESSION: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+**Board 2022 Term 2 · 1/4/2 · Q5(iii) · 2 marks**
+
+Why are the 'lovely tales' called an 'endless fountain' in the poem 'A Thing of Beauty' ?
+
+- 1 mark for the value points: to show how the immortal tales of heroes continue to inspire /motivate generations **[1]**
+- +1 **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q5(iii) · 2 marks**
+
+What are the things of beauty that the poet mentions in the poem 'A Thing of Beauty' ?
+
+- CONTENT: ½: quiet bower **[½]**
+- CONTENT: ½: sleep full of sweet dreams (any two) **[½]** *(Any 2 of the 15 points. Also paid: good health; quiet breathing; shady boon; simple sheep; sun; moon; trees old & young; daffodils; clear rills; musk rose; green surroundings; noble deeds of our ancestors; tales of past glory; (any other relevant point))*
+- Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
+
+## Question 12 · Long answer, Flamingo (17)
 
 **Board 2025 · 1/1/2 · Q12(B) · 5 marks** · with Keeping Quiet
 
@@ -394,4 +465,93 @@ Contrast the theme of nature in the poems "A Thing of Beauty" and "A Roadside St
 - CONTENT: [] **[3]**
 - EXPRESSION: fluency – 1 **[1]**
 - EXPRESSION: 1 **[1]**
+
+**Board 2022 Term 2 · 1/1/1 · Q6(i) · 4 marks**
+
+In what way do the things of beauty leave a lasting impression on us ?
+
+- beauty grows on us / increases many times
+- removes dark cover / pall from our dull spirits
+- pours endless joy (any three) *(Any 3 of the 8 points. Also paid: gives protection, shade, comfort, solace; peaceful sleep with sweet dreams; soothes and reduces pain and suffering; enriches soul and gives happiness; inspires us, serves as an immortal drink)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/1/2 · Q6(i) · 4 marks**
+
+'A thing of beauty is a joy forever." (sic) Explain with reference to the poem.
+
+- a thing of beauty has the power to uplift the human spirit
+- its impact / influence / beauty increases with time / everlasting / eternal
+- examples from the poem to elaborate (any three) *(Any 3 of the 5 points. Also paid: the different elements of nature (sun / moon, grazing sheep, daffodils, musk rose etc.); the tombs and legends/ inspiring stories of the 'mighty dead')*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/1/3 · Q6(i) · 4 marks**
+
+How do things of beauty have a lasting impact on us ? (A Thing of Beauty)
+
+- beauty grows on us / increases many times
+- removes dark cover / pall from our dull spirits
+- pours endless joy (any three) *(Any 3 of the 8 points. Also paid: gives protection, shade, comfort, solace; peaceful sleep with sweet dreams; soothes and reduces pain and suffering; enriches soul and gives happiness; inspires us, serves as an immortal drink)*
+- CONTENT: [(any three)] **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/2/1 · Q6(ii) · 4 marks**
+
+Justify the title of the poem 'A Thing of Beauty'.
+
+- joy for ever/ never fades or devalues/ loveliness increases with time
+- Theme and title justification – poet enlists all beautiful things- sun/ moon/ tree/ grazing sheep / daffodils/clear rills/mid forest brakes/tales read or heard/grandeur of the dooms
+- gives respite in sad moments / uplifts the human spirit (any three Points) *(Any 3 of the 5 points. Also paid: compares them to an elixir that can rejuvenate; makes us love life in spite of despondence)*
+- 3 marks for the value points [(any three Points)] **[3]**
+- +1 **[1]**
+
+**Board 2022 Term 2 · 1/3/1 · Q6(i) · 4 marks**
+
+What according to Keats are things of beauty ? What is their significance in our lives ?
+
+- Countless objects from nature such as sun, moon, old and young trees, daffodils, clear rill etc
+- blooming musk rose in the forest
+- lovely tales of the mighty dead
+- beautiful experiences (any two)
+- significance – source of never ending happiness
+- significance – peaceful sleep
+- significance – drive away the despondence and gloom
+- significance – healing power
+- significance – help in overcoming the troubles
+- significance – add meaning to our life
+- significance – give joy and optimism (any two)
+- CONTENT: ½: things of beauty [(any two)] **[1½]**
+- CONTENT: ½: significance [(any two)] **[1½]** *(Any other relevant point)*
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/3/2 · Q6(i) · 4 marks**
+
+The objects of beauty remove the gloom from our lives. Discuss with reference to the poem 'A Thing of Beauty'.
+
+- Gloom – caused by scarcity of good natured people and man deviating from the path of goodness
+- Beautiful things of nature such as sun, moon, old and young trees, daffodils, clear rill etc / inspiring deeds and stories of mighty dead
+- drive away the despondence and gloom (any three) *(Any 3 of the 9 points. Also paid: give never ending happiness and a peaceful sleep; help in overcoming the troubles; add meaning to our life; give joy and optimism; rejuvenate and energize us; healing power)*
+- CONTENT: [(any three)] (nine dashed points, the second with two parted by a slash) **[3]**
+- EXPRESSION: 1 mark **[1]**
+
+**Board 2022 Term 2 · 1/3/3 · Q6(i) · 4 marks**
+
+Keat's (sic) things of beauty "move away the pall from our darkened spirits". Explain.
+
+- Gloom – caused by scarcity of good natured people and man deviating from the path of goodness
+- Beautiful things of nature such as sun, moon, old and young trees, daffodils, clear rill etc / inspiring deeds and stories of mighty dead
+- drive away the despondence and gloom (any three) *(Any 3 of the 9 points. Also paid: give never ending happiness and a peaceful sleep; help in overcoming the troubles; add meaning to our life; give joy and optimism; rejuvenate and energize us; healing power)*
+- CONTENT: [(any three)] **[3]** *(Any other relevant point)*
+- EXPRESSION: 1 mark **[1]**
+
+**Compartment 2022 Term 2 · 1/6/3 · Q6(i) · 4 marks**
+
+What is the message of the poem 'A Thing of Beauty' ?
+
+- source of joy and happiness
+- increases with passage of time
+- remains appealing and fascinating forever (any three) *(Any 3 of the 8 points. Also paid: brings relief and joy at the time of despondence and sufferings; everlasting impression on human life; gives eternal joy; great deeds of ancestors - a source of inspiration; grand monuments inspire human life)*
+- CONTENT: [(any three)] **[3]** *((any other relevant point))*
+- EXPRESSION: 1 mark **[1]**
 

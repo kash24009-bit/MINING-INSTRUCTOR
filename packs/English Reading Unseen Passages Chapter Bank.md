@@ -1,8 +1,8 @@
 # English Core (301) · Reading · the two unseen passages (questions 1 and 2) · Chapter Bank
 
-*Every free board question of 2023 to 2026 and of the 2026-27 sample paper, each once, with its scheme lines word for word; built 2026-12-29 by `instructor/tools/build_eng_units.py`. 10 more are kept for her papers and mocks and stand nowhere here.*
+*Every free board question of 2022 to 2026 and of the 2026-27 sample paper, each once, with the marks its own paper paid, with its scheme lines word for word; built 2026-12-30 by `instructor/tools/build_eng_units.py`. 10 more are kept for her papers and mocks and stand nowhere here.*
 
-## Question 1 · Unseen passage (20)
+## Question 1 · Unseen passage (23)
 
 **Board 2026 · 1/3/1 · Q1 · 12 marks**
 
@@ -354,7 +354,7 @@
 - (ix) Read the headlines A – E given below : Identify the option that displays the headline that does not correspond with occurrences in the passage. A) NEWSPAPERS – FREEDOM OF SPEECH · B) INTERNET – THE NEWS ENTERTAINER · C) ONLINE NEWS – A LIMITED PERCEPTION · D) NEWSPAPER VS ONLINE NEWS APPS · E) NEWS – A BIASED PERSPECTIVE
     - (E) NEWS-A BIASED PERSPECTIVE **[1]**
 
-**Board 2023 · 1/1/1 · Q1 · 12 marks**
+**Board 2023 · 1/1/1 · Q1 · 10 marks**
 
 *In short: A narrative passage in four numbered paragraphs about Jonathan Livingston Seagull, a gull who cares for flight where the others care for food: his parents are dismayed, he tries for a few days to live like the flock, and goes back alone to the sea to learn about speed.*
 
@@ -380,7 +380,7 @@
 - (x) Was it fair to fly like a falcon when he was just a seagull ? Why does he say so ?
     - Accept yes or no with correct justification. (No marks will be deducted if Yes/No is not mentioned): realized his limit of flying due to size of wings **[1]** *((accept any according to valid viewpoint); to fly like falcon needed to have short wings; realized he could fold wings to fly high)*
 
-**Board 2023 · 1/2/1 · Q1 · 12 marks**
+**Board 2023 · 1/2/1 · Q1 · 10 marks**
 
 *In short: A reflective passage in three numbered paragraphs on cricket and games: a match adds nothing to human knowledge, yet people attach deep emotions to it, and games, like a morality play, let us test conduct and feel the thrill of war without its dangers, a safe outlet for aggressiveness.*
 
@@ -406,7 +406,7 @@
 - (x) Select the most suitable title for the above passage. A) Excellent Performance by Cricketers · B) The Benefits of Playing Cricket · C) Cricket – The King of Games · D) The True Spirit of Playing Games
     - (D) The True Spirit of Playing Games **[1]**
 
-**Board 2023 · 1/3/1 · Q1 · 12 marks**
+**Board 2023 · 1/3/1 · Q1 · 10 marks**
 
 *In short: A factual-descriptive passage in five numbered paragraphs on graffiti: once linked with rebellion, damage to property and work done in secret, it turned first into free advertising and then into wall art on open display.*
 
@@ -432,7 +432,7 @@
     - helps to preserve cultural history **[½]**
     - create social awareness / message conveyed in an animated colourful manner without being an imposition / reaches out to common man (any one) **[½]**
 
-**Board 2023 · 1/4/1 · Q1 · 12 marks**
+**Board 2023 · 1/4/1 · Q1 · 10 marks**
 
 *In short: A factual-persuasive passage in six numbered paragraphs on conserving nature, opening with World Conservation Day: the Earth's resources are limited, population growth, technology and luxurious lifestyles use them up fast, and examples such as saving wetlands and old buildings, lights and tap water show what can be done.*
 
@@ -459,7 +459,7 @@
 - (x) Select the most suitable title for the above passage A) Ways to Save the Environment · B) Save Nature Save Life · C) Nature – A Pharmacy · D) Nature – A Food Factory
     - (B) Save Nature Save Life **[1]**
 
-**Board 2023 · 1/5/1 · Q1 · 12 marks**
+**Board 2023 · 1/5/1 · Q1 · 10 marks**
 
 *In short: A light expository passage in six numbered paragraphs on coffee, written against instant coffee: the plant made caffeine to keep pests away but drew human beings, the bland green bean gains its taste and aroma when heat turns its fats and carbohydrates into essential oils, and beans are ground evenly in a burr grinder for equal extraction.*
 
@@ -484,7 +484,7 @@
 - (x) Select the most suitable title of the above passage. A) The Art of Coffee Making · B) Benefits of Consuming Coffee · C) Green Coffee – The perfect antioxidant · D) The Coffee Addict
     - (A) The Art of Coffee Making **[1]**
 
-**Compartment 2023 · 1/C/1 · Q1 · 12 marks**
+**Compartment 2023 · 1/C/1 · Q1 · 10 marks**
 
 *In short: An expository passage in ten numbered paragraphs on the art of conversation, a skill of elegance, nuance and creative execution that anyone can develop and master by listening attentively, asking fitting questions, showing interest and keeping eye contact.*
 
@@ -509,6 +509,78 @@
     - (B) practical **[1]**
 - (x) Select the most suitable title for the above passage. A) Conversation – A Challenging Pursuit · B) Conversation vs Communication · C) Effective Listening · D) Mastering the Art of Conversation
     - (D) Mastering the Art of Conversation **[1]**
+
+**Board 2022 Term 2 · 1/1/1 · Q1 · 8 marks (any 8 of its 9 parts)**
+
+*In short: A discursive passage in four numbered paragraphs on parents who cannot say no: children who are given too much too soon answer greedily to advertisements, grow up unable to cope with disappointment and open to anxiety and depression, and wear their parents down by asking (nine times, by one survey of teenagers).*
+
+- (1) What is challenging for today's parents ?
+    - They can't say no to the children./struggle to set limits / find it difficult to satisfy their ever growing greed/ difficult to teach children values such as hard work, contentment and passion **[1]**
+- (2) What will be the consequence of over indulging children ?
+    - vulnerable to future anxiety and depression / difficult to cope with life's disappointments/distorted sense of entitlement in work space and relationships **[1]**
+- (3) Why do parents get caught in the buying blitz ?
+    - there is so much more to want / today's children want much more/keep pestering parents for something new/ parents have to give into children's demands/ what were considered luxury items earlier have become essential utilities today (MP3 players / TV) **[1]**
+- (4) How do children learn critical life lessons ?
+    - from waiting, saving and working hard to achieve goals / setting limits on their behavior **[1]**
+- (5) What is the impact of advertisements on children ?
+    - children are tempted / they become greedy/ want more **[1]**
+- (6) Why do children need limits on their behaviour ?
+    - They feel better and more secure when they live within a secured structure. **[1]**
+- (7) How do older children learn self-control ?
+    - by observing and watching how others especially parents act **[1]**
+- (8) Find a word in the passage which means 'research'. (Paragraph 2)
+    - survey **[1]**
+- (9) Find a word in the passage which means 'wealthy'. (Paragraph 3)
+    - affluent **[1]**
+
+**Board 2022 Term 2 · 1/2/1 · Q1 · 8 marks (any 8 of its 9 parts)**
+
+*In short: A discursive passage in four numbered paragraphs on what each person can do for the environment instead of putting off the first step: a second use for things and less waste of paper, cloth napkins in place of paper ones, proper garbage disposal, and winning over people who do not care by simple alternatives and groups on social media.*
+
+- (i) Why don't we take the first step towards a good cause ?
+    - because we say to ourselves that the task is too big to be done alone **[1]**
+- (ii) What is a two-uses-attitude ?
+    - using an article again/ a second use of any article **[1]**
+- (iii) What can we do to avoid the abuse of paper ? (Any two points)
+    - use clean side of envelopes **[½]**
+    - avoid the use of paper plates **[½]** *(Any 2 of the 3 points. Also paid: avoid paper napkins)*
+- (iv) What is the result of an effective way of garbage disposal ?
+    - neighborhoods look clean and beautiful **[1]**
+- (v) How can the Internet be a powerful tool in spreading environmental awareness ?
+    - formation of group of like-minded people on social media to spread awareness/ share environmental stories and issues/ can pool in solutions and alternatives to educate each other **[1]**
+- (vi) How can the making of garden manure be done as a community project ?
+    - digging a large pit in colony and putting kitchen waste into it / taking help of all members **[1]**
+- (vii) How long does it take to make good garden manure ?
+    - three months/ six months/ three to six months / three or six months **[1]**
+- (viii) Select a suitable word from the passage which means — something in a bad and undesirable way. (Para 2)
+    - abuse (paragraph 2 of the passage, 'One of the worst things we do is the abuse of paper' (Q-287)) **[1]**
+- (ix) Pick out the word from the passage which means — completely necessary. (Para 3)
+    - imperative **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q1 · 8 marks (any 8 of its 9 parts)**
+
+*In short: A factual passage in six numbered paragraphs, four of them with run-in headings ('What it means ?', 'Why is it done ?', 'The Plan in Assam:', 'The Challenges:', 'Is it worth it ?'), on the first radio-collaring of a wild elephant in Assam's Sonitpur district by the State Forest Department and WWF India: GPS collars of roughly 8 kg with an accelerometer, fitted after darting with a sedative, to study the herd's movements and to warn people.*
+
+- (i) Show evidence from the passage that radio collaring of elephants is a challenging task.
+    - Challenges: runs the risk of low success (any one) **[1]** *(Any 1 of the 5 points. Also paid: identifying a suitable candidate – a matriarch/ adult elephant; darting with a sedative and fitting the collar around its neck before it is revived; collaring extremely time consuming/ needs stalking; collar may become tight/ weight of the belt and elephants brushing against trees, collar falls)*
+- (ii) What purpose is served by radio collaring of elephants ?
+    - GPS enabled collars minimize human-elephant conflict **[1]**
+- (iii) Which device in the collar gives information about the elephant's activities ?
+    - accelerometer **[1]**
+- (iv) What are the twin objectives of collaring the elephants ?
+    - to track and study the movement pattern / if habitat is sufficient, needs protection **[½]**
+    - to act as early warning system to people **[½]**
+- (v) What two conditions are prescribed by the concerned Ministry for collaring elephants ?
+    - minimum trauma **[½]**
+    - submission of periodic reports **[½]**
+- (vi) Why is collaring a time consuming exercise ?
+    - identification - stalking for days (any one) **[1]** *(Any 1 of the 2 points. Also paid: tranquilisation)*
+- (vii) Why is it not advisable to put a collar on a young elephant ?
+    - elephants grow - collar may become tight **[1]**
+- (viii) Why does the collar fall off from the elephant's neck ?
+    - weight of the belt/ elephants brushing against trees **[1]**
+- (ix) Find the word in the passage which means "to make a person or animal unconscious". (Para 5)
+    - tranquilise (any one) **[1]** *(Any 1 of the 3 points. Also paid: tranquilisation; tranquilising)*
 
 **Sample paper 2026-27 · Q1 · 12 marks**
 
@@ -535,7 +607,7 @@
 - (x) Complete the following with the most suitable option. The main idea of the passage is the ______. A) technical process of how asteroids shed cosmic debris · B) impact of light pollution on modern scientific learning · C) historical evolution of astronomy since the nineteenth century · D) scientific explanation and practical observation of Geminids
     - D. scientific explanation and practical observation of Geminids [The passage combines a scientific explanation of the origin and nature of the Geminids with practical guidance on when, where, and how to observe the meteor shower, making option D the most comprehensive representation of the main idea.] **[1]**
 
-## Question 2 · Factual passage with data (20)
+## Question 2 · Factual passage with data (23)
 
 **Board 2026 · 1/3/1 · Q2 · 10 marks**
 
@@ -854,8 +926,6 @@
     - it was supported by consumption led growth and value expansion from higher product prices. **[1]**
 - (v) From the given pie chart, which segment of FMCG accounts for the maximum percentage of the sector ?
     - household and personal care **[1]**
-- (v) Select the option that identifies the categories of food and beverages from the given table. A) 1, 3, 5, 7, 9 · B) 1, 2, 4, 6, 8 · C) 1, 2, 3, 4, 5 · D) 1, 6, 7, 8, 9
-    - (C) 1, 2, 3, 4, 5 **[1]**
 - (vi) Complete the given sentence by selecting the most appropriate option : The combination of increasing income and higher aspiration levels in the rural areas has led to ______. A) the Government taking a direct interest · B) the demand for branded products · C) price increases across product categories · D) the fall of supply in urban areas
     - (B) the demand for branded products **[1]**
 - (vii) How is the Government trying to help Indian brands of food products in the international markets ?
@@ -892,8 +962,6 @@
     - Note: Marks to be awarded if student has picked any answer from the passage. **[1]**
 - (x) Look at the graph. It shows that between 2016 and 2021, whereas air flights have come down, the bird-hits have gone up. This implies that the incidence of bird hits has ______. A) decreased · B) increased · C) remained constant · D) been alarming
     - (B) increased / (D) been alarming **[1]**
-- (x) In order to save the lives of the passengers the pilots should A) be instructed not to cruise at high altitudes. · B) should (sic) not rotate engines. · C) not permit the passengers to open windows. · D) vigilance should be beefed up. (sic)
-    - (A) be instructed not to cruise at high altitudes. (paragraph 4 calls the hits at higher altitudes more dangerous than the low-altitude ones) **[1]**
 
 **Board 2023 · 1/3/1 · Q2 · 10 marks**
 
@@ -918,8 +986,6 @@
 - (ix) Based on the graph, state the items which have the highest percentage of technology used by students of grades 9 – 12 and by students of grades 3 – 5.
     - 9-12 create presentations (agrees with the graph: the tallest Grade 9 – 12 bar stands over 'Create Presentation') **[½]**
     - 3-5 educational games (agrees with the graph: the tallest Grade 3 – 5 bar stands over 'Educational Games') **[½]**
-- (ix) Complete the sentence approximately in two-three words. With the help of technology, students enjoy ______.
-    - interactive learning experience / through games **[1]**
 - (x) Based on the reading of the passage, state a point to challenge the given statement : India's EdTech market size is expected to double in the next five years.
     - India's EdTech market size is expected to increase 3.7 times in the next five years. **[1]**
 
@@ -938,8 +1004,6 @@
     - work environment (agrees with paragraph 3 and the graph) **[½]**
 - (v) Based on the bar graph, complete the following statement : The 18 – 30 age group is shown to be more affected than the 45 – 60 age group in most factors. We can say this because ______.
     - they are more affected in 6 out of 10 factors surveyed (any one) **[1]** *(Any 1 of the 3 points. Also paid: they are scoring higher in most factors; they are scoring higher in the following factors -chance for personal development, relaxed work environment, promotion aspects, job security, monetary benefits (any two to be mentioned))*
-- (v) How does salary increase impact employees ?
-    - motivated to stay longer / more productivity / perform better **[1]**
 - (vi) Complete the given sentence by selecting the most appropriate option : Loyalty as an attribute is there in employees who are A) senior · B) healthy · C) motivated · D) happy
     - (D) happy **[1]**
 - (vii) The 45 – 60 age group workers are motivated by ______.
@@ -976,8 +1040,6 @@
     - (A) spending less time / (B) waste of time **[1]**
 - (x) As per Fig. 1, the percentage of people above 50 yrs is ______ the percentage of teenagers using social media. A) greater than · B) less than · C) equal to · D) negligible to
     - (B) less than **[1]**
-- (x) The decline in reading print media was especially steep. What does 'steep' mean in the above sentence ? A) slow · B) sharp · C) steady · D) gradual
-    - (B) sharp **[1]**
 
 **Compartment 2023 · 1/C/1 · Q2 · 10 marks**
 
@@ -1003,6 +1065,65 @@
     - above 50 (the table's 'Above 50' row has the lowest figure of the Education column, 10) **[1]**
 - (x) Based on the reading of the text, state a point to challenge the given statement. People feel they can travel whenever they want, at any time in their lives.
     - NOW travellers feel: they might drop dead the day before they retire (any one) ('NOW travellers feel' stands on a line of its own above the points) **[1]** *(Any 1 of the 3 points. Also paid: too old and unfit to travel; unfit to take on physical challenges)*
+
+**Board 2022 Term 2 · 1/1/1 · Q2 · 6 marks (any 6 of its 7 parts)**
+
+*In short: A case-based factual passage in nine numbered paragraphs on 'The Ratan Model', the business model of Ratan, a global dairy brand: a three-tiered structure (a direct link between milk producers and consumers, farmers in control of procurement, processing and marketing, professional management), a mass market served at low prices, and a target audience divided customer-wise and industry-wise.*
+
+- (i) What does 'The Ratan Model' aim at ?
+    - provide value for money to the customers and protect the interest of farmers simultaneously **[1]**
+- (ii) In dairy production how many tiers are there ?
+    - three tier structure **[1]**
+- (iii) 'Ratan acts as a direct link ...........'. Explain.
+    - There are no middlemen. / Ratan acts as a direct link between milk producers and consumers. **[1]**
+- (iv) 'Ratan Target audience' is described as a diversified market. Explain with reference to the given table.
+    - diversified market comprises of kids/youth and health conscious people who consume chocolate, milk, cheese, pizza, Ratan Shakti etc. **[1]**
+- (v) Name the two basis (sic) on which Ratan divides the target audience.
+    - industries such as ice cream manufacturers, restaurants, coffee shops and many similar industries (any one) **[1]** *(Any 1 of the 3 points. Also paid: butter, cheese, ghee for bakeries snack retailers, confectioneries and many more; on the basis of customer/industry)*
+- (vi) In which two spheres does Ratan have a strong presence ?
+    - Business to Business; Business to Customer **[1]**
+- (vii) Which is the most loved ad icon of Ratan ?
+    - hand drawn cartoon of a young girl (any one) **[1]** *(Any 1 of the 2 points. Also paid: Ratan Girl)*
+
+**Board 2022 Term 2 · 1/2/1 · Q2 · 6 marks (any 6 of its 7 parts)**
+
+*In short: A case-based factual passage in six numbered paragraphs on plastics in India: the industry's beginning in 1957, the market seeded in 1979, plastic bottles an annoyance by 1994 and the first calls for a ban on plastic bags, then the causes of the growing plastic waste, India's place in the UNEP Report of 2018 among countries with total or partial bans, and its vow on World Environment Day 2018 to phase out single-use plastics by 2022.*
+
+- (i) What does the writer mean by 'visible source of annoyance' ?
+    - something that is an eye sore/something that hurts the eye / overuse of plastic bottles for soft drinks seen everywhere **[1]**
+- (ii) Why did people demand a ban on plastics ?
+    - because it became a visible source of annoyance / concerned about public sanitation **[1]**
+- (iii) What created a demand for plastics in India ?
+    - rapid urbanization / spread of retail chains / plastic packaging **[1]**
+- (iv) What does the line, 'oceans turn, irreversibly into a thin soup of plastic', suggest ?
+    - that the ocean will get filled with plastic waste **[1]**
+- (v) What step can be taken to combat the challenges of plastic waste management ? What will be its impact ?
+    - Step- formulation of robust and inclusive National Action Plans **[½]**
+    - Impact- establishes greater transparency / makes it more sustainable and holistic **[½]**
+- (vi) With reference to the graph, write one conclusion that can be drawn about the production of plastics in 2019 (approximately).
+    - graph slightly flattened / not a steep rise in annual production of plastics observed/annual global production of plastics was more than 400 million tons **[1]**
+- (vii) What does the upward trend of the graph indicate ?
+    - indicates upward trajectory/ a huge increase in global plastic production/ global plastic production is expected to continue to rise **[1]**
+
+**Compartment 2022 Term 2 · 1/6/1 · Q2 · 6 marks (any 6 of its 7 parts)**
+
+*In short: A case-based factual passage in three numbered paragraphs and an unnumbered closing one on brown fat: a team of scientists found that the stress of third degree burns may turn normal white fat cells into brown fat, which burns calories faster, a possible way to weight loss drugs for obese patients.*
+
+- (i) What has the team of scientists uncovered ?
+    - way to stimulate the development of healthy fat in humans / third degree burns may induce the human body to convert normal fat cells into brown fat **[1]**
+- (ii) What kind of implications will the team's findings have ?
+    - development of weight loss medication / develop drugs to induce rapid fat burning in obese patients **[1]**
+- (iii) Does the information in the graph support the author's statements regarding brown fat percentages in humans ?
+    - Yes / newborn humans have a high proportion of brown fat **[1]**
+- (iv) Based on the data in the graph, state at what age does the greatest percent change occur in body fat type.
+    - 20/ at the age of 20 **[1]**
+- (v) What accounts for most of the fat in the bodies of mammals ?
+    - white adipose tissue – normal, white fat **[1]**
+- (vi) What does the passage state about small mammals and newborn humans ?
+    - have a high proportion of brown fat **[1]**
+- (vii) What does brown fat contain ? What is it responsible for ?
+    - excess of mitochondria **[½]**
+    - more calories to generate heat / produce more energy **[½]**
 
 **Sample paper 2026-27 · Q2 · 10 marks**
 
