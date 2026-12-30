@@ -81,6 +81,16 @@ When two conflict, follow the higher one, write the conflict as one line in `ins
 - **The new years are added** wherever they add something she can use: English 2022 and 2023 (vault B11, 30 December), Chemistry and Maths 2022 (vaults B07, 28 December; in the Packs and Banks since 29 December). The forecast for 2027 stays the program of D17 with its proven control numbers; it reads every year that the vaults hold by its own rule.
 - **It works until she says "pause"**, piece by piece and mindful of her usage: every step is saved and pushed as soon as it is done.
 
+## 2g · Her decision of Wed 30 Dec 2026, late evening
+**D21 · The mocks are on pause; her new plan comes first.** Her word, about 10:42 pm: *"The mocks are on pause. There would be no mocks because there is a change in plan. … I was thinking of not doing the mocks of all the chapters, which we will do, but in later February. But right now, there will be only mocks of the chapters I've completed and chapter wise mocks. So we have to wait for your next strategy, you know, mind map or prompt. We have to wait for it. … There is going to be massive update, that's what I'm saying, so we have to stop."* So:
+- **No mock is built, checked or served** until her new plan (strategy, mind map or prompt) is here. Jobs 12 to 16 of `instructor/TASK-SHEET.md` wait for it too. A fresh session that hears "Go" or "Resume" asks for the new plan first, in one line, and starts nothing from the old lists (37b, ONE DESK).
+- **What she has in mind:** now, mocks of the chapters she has completed and chapter-wise mocks; mocks of the whole syllabus later, in February. How they are built is for the new plan to say.
+- **The dates of the first full papers** (Chemistry 13, Maths 15, Physics 17 January) wait for the new plan.
+- **To weigh when the plan is made** (she was told on 30 Dec): Physics is on Tue 16 Feb and PE on Thu 18 Feb, so whole-syllabus papers of these two have to be sat before then; Chemistry is on Sat 27 Feb, English on Fri 5 Mar, Maths on Tue 9 Mar. Her morning message "Today's schedule" still says that from 11 January Block 1 is a mock.
+- **What is built stays:** the 36 mocks, the 13 prediction papers (nine cleared), lists, banks, Packs. Nothing is thrown away.
+- **The 18 lanes are archived** at her word (30 Dec): out of her list, their work is in `main`; any of them can be brought back. The session "⭐ MAIN · One desk" ends here; the next one starts fresh.
+- D19 stays: one session, one job at a time, no session wakes itself.
+
 ## 3 · Where INSTRUCTOR.md meets the repositories (settled)
 | INSTRUCTOR.md | What it means here |
 |---|---|

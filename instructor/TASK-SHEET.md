@@ -1,8 +1,8 @@
 # Task sheet · the 2027 papers
 
-Updated: Wed 30 December 2026, 10:35 pm · **11 of 16 jobs done** · nothing is running
+Updated: Wed 30 December 2026, 10:50 pm · **11 of 16 jobs done** · **stopped at your word: the mocks are on pause until your new plan** (MI-00, D21)
 
-**In one line:** your nine prediction papers of Physics, Chemistry and Maths are checked and ready to sit. What is left is the checker's look at the mocks, the lists and banks, and English and PE.
+**In one line:** your nine prediction papers of Physics, Chemistry and Maths are checked and ready to sit. Everything else waits for your new plan; nothing that is built is thrown away.
 
 ## How much is done
 
@@ -34,13 +34,13 @@ Updated: Wed 30 December 2026, 10:35 pm · **11 of 16 jobs done** · nothing is 
 | 9 | Chemistry: fix, print, second look, cleared | ✅ done | 30 Dec, 9:24 pm |
 | 10 | Maths papers A, B, C and mock 1: the checker reads | ✅ done | 30 Dec, 10:05 pm |
 | 11 | Maths: fix, print, second look, cleared | ✅ done | 30 Dec, 10:35 pm |
-| 12 | Physics mock 1: the checker looks | open | needed by 17 Jan |
-| 13 | The other 27 mocks of Physics, Chemistry, Maths: the checker looks | open | |
-| 14 | Lists and question banks: a last look by the checker | open | |
-| 15 | English and PE papers and mocks: last look | open | needed by 1 March |
+| 12 | Physics mock 1: the checker looks | ⏸ on pause | your new plan decides |
+| 13 | The other 27 mocks of Physics, Chemistry, Maths: the checker looks | ⏸ on pause | your new plan decides |
+| 14 | Lists and question banks: a last look by the checker | waits for the new plan | |
+| 15 | English and PE papers and mocks: last look | waits for the new plan | PE before 18 Feb (your PE paper), English by 1 March |
 | 16 | Score the forecast against the real Physics paper | open | 16 Feb 2027 |
 
-Your first full papers: Chemistry 13 January, Maths 15 January, Physics 17 January.
+The old dates for the first full papers (13, 15 and 17 January) wait for your new plan. Your board papers: Physics Tue 16 Feb · PE Thu 18 Feb · Chemistry Sat 27 Feb · English Fri 5 Mar · Maths Tue 9 Mar.
 
 ## What the check found today
 
