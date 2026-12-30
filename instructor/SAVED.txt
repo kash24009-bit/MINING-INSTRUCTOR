@@ -1,5 +1,5 @@
-2026-12-30T09:52:30Z
-Banks: a question shown with some of its parts says which ones (15 items), a single part's label opens its own line, a product of two matrices stands in their letters; Maths paper A and the three banks printed again; all 2,110 questions and 15,000 KEY lines compared
+2026-12-30T09:53:40Z
+Desk 2 and 3: reader.py lays out everything a fresh reader needs (pictures, side by side, the order); how to go on stands in PROGRESS
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
