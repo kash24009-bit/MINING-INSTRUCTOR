@@ -25,6 +25,22 @@ def ar_codes(sub):
     return '<div class="codes">' + ''.join(f'<div><b>({c})</b> {esc(t)}</div>' for c, t in zip('ABCD', AR[1:] + (AR_D[sub],))) + '</div>'
 
 
+
+def shown(v, uids):
+    """" (a), (b)(i)" when a question is shown with some of its parts only: the label says which"""
+    x = v.by[uids[0]]; whole = [u for u, r in v.by.items() if (r['paper_id'], r['q_no'], r['side']) == (x['paper_id'], x['q_no'], x['side'])]
+    if len(uids) < 2 or set(whole) <= set(uids):
+        return ''
+    out = []
+    for u in uids:
+        p = qrender.path(v.by[u])
+        for k in range(1, len(p) + 1):                        # (i) in place of (i)(I), (i)(II), (i)(III) when all of them are here
+            if {w for w in whole if qrender.path(v.by[w])[:k] == p[:k]} <= set(uids):
+                p = p[:k]; break
+        t = ''.join(f'({y})' for y in p); out += [t] if t and t not in out else []
+    return ' ' + ', '.join(out)
+
+
 def pictures(sub):
     """{uid: [the board's drawings of its scheme]}, from schemecrop.py"""
     p = os.path.join(ROOT, 'work', 'schemes', 'log.csv'); out = collections.defaultdict(list)
@@ -79,13 +95,14 @@ def build(s):
                 stat['typeset'] += 1
                 if rows[0]['stem'].startswith('Assertion (A)'):
                     body += ar_codes(sub)
+            lab = r['label'] + shown(v, r['uids'].split())
             star = f' · <span class="star">★ asked in the same words in {years(r["star_years"].replace(",", " ").split())}</span>' if r['star_years'] else ''
             star = (' · the slip in the wording is the board’s' if r['display'] == 'text' and qrender.misprint(rows) else '') + star
-            src = f'{esc(r["label"])} · {esc(priority.kname(r["kind"]))} · asked in {r["kind_years_asked"]} of {r["of_years"]} years{star} · <a href="#a{no}">answer</a>'
+            src = f'{esc(lab)} · {esc(priority.kname(r["kind"]))} · asked in {r["kind_years_asked"]} of {r["of_years"]} years{star} · <a href="#a{no}">answer</a>'
             qs.append(f'<div class="q{" long" if "crop tall" in body else ""}" id="q{no}"><span class="qn">{no}{"<i>★</i>" if r["star_years"] else ""}</span><span class="m">{qrender.marks(r["marks"])}</span>{body}<div class="src">{src}</div></div>')
             slip = f'<div class="slip"><b>Often lost:</b> {qrender.tx(sub, r["half_mark"])}</div>' if r['half_mark'] else ''
             m = qrender.marks(r['marks'])
-            an.append(f'<div class="ans{" keep" if len(srows) < 3 else ""}" id="a{no}"><div class="kt">{no} <span>· {esc(r["label"])} · {m} mark{"" if m in ("1", "½") else "s"} · <a href="#q{no}">question</a></span></div>{qrender.slipnote(sub, rows)}{qrender.key(v, srows, pics)}{slip}</div>')
+            an.append(f'<div class="ans{" keep" if len(srows) < 3 else ""}" id="a{no}"><div class="kt">{no} <span>· {esc(lab)} · {m} mark{"" if m in ("1", "½") else "s"} · <a href="#q{no}">question</a></span></div>{qrender.slipnote(sub, rows)}{qrender.key(v, srows, pics)}{slip}</div>')
             stat['questions'] += 1; stat['stars'] += bool(r['star_years'])
     if bad:
         raise SystemExit(f'{s}: {len(bad)} questions have no picture yet, e.g. ' + ', '.join(b[1] for b in bad[:6]))

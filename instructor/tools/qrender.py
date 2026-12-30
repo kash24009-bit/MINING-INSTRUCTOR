@@ -123,6 +123,14 @@ def opened(ps):
     return out
 
 
+def alone(p, inner):
+    """a part shown without its neighbours keeps its label at the head of a line: "(b) The rate … : (i) How …" """
+    t = p.split(); q = next((k for k in range(1, len(t) - 1) if t[k] in inner and not all(isl(x) for x in t[:k])), 0)
+    if q and (re.fullmatch('[a-z]+,?', t[q - 1]) or any(isl(x) and ltype(x[1:-1]) == ltype(t[q][1:-1]) for x in t[q + 1:])):
+        return [p]                                            # "the products of (i) lactose, (ii) maltose": a list inside the sentence
+    return [' '.join(t[:q]), ' '.join(t[q:])] if q else [p]
+
+
 def para(sub, p, deep=0):
     m = LEAD.match(p)
     if m and m.group(2):
@@ -212,7 +220,7 @@ def question(v, rows, side=''):
     ps = together(st)
     if ps is None:
         return None
-    ps, end = closing(st, opened([q for p in ps for q in series(p)])); body = ''.join(para(sub, q, d) for q, d in zip(ps, levels(ps))) + (f'<p>{tx(sub, end)}</p>' if end else ''); ops = [options(sub, o) for o in op]
+    ps, end = closing(st, opened([q for p in ps for q in series(p)])); inner = {f'({path(r)[-1]})' for r in rows if len(path(r)) > 1}; ps = [q for p in ps for q in alone(p, inner)]; body = ''.join(para(sub, q, d) for q, d in zip(ps, levels(ps))) + (f'<p>{tx(sub, end)}</p>' if end else ''); ops = [options(sub, o) for o in op]
     if any(o is None for o in ops) or (any(ops) and len(rows) > 1):
         return None
     return body + ''.join(ops)

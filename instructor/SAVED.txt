@@ -1,5 +1,5 @@
-2026-12-30T09:47:51Z
-KEYs: about 60 remarks of the miner on how the page looks are gone from the Chemistry mocks, paper C, one Maths mock (rules in qrender, all 15,000 KEY lines compared); leftovers.py; two fixes written down for the Maths miner; L-64
+2026-12-30T09:52:30Z
+Banks: a question shown with some of its parts says which ones (15 items), a single part's label opens its own line, a product of two matrices stands in their letters; Maths paper A and the three banks printed again; all 2,110 questions and 15,000 KEY lines compared
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

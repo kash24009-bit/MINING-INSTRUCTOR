@@ -1186,7 +1186,11 @@ CALL = re.compile(r"(?<![A-Za-z\\{])([PfgFh](?:\^\{[-\w]+\}|')*)\s*\\left(?=[(\[
 
 
 def html(text, sub='MAT'):
-    return Conv(text or '', sub).run().strip()
+    h = Conv(text or '', sub).run().strip(); own = set(re.findall(r'\b([A-Z]) ?= ?(?:-?[\d/]+ ?|\([\d/]+\) ?)?\[\[', text or ''))
+    if len(own) < 2:
+        return h
+    word = re.compile(rf"\([{''.join(own)}]{{2,3}}\)|\b[{''.join(own)}]{{2,3}}\b")      # "find (QP)" beside P = [[…]], Q = [[…]]: a product of the two matrices, in their letters
+    return ''.join(x if x.startswith('<tex') else word.sub(lambda m: f'<tex>{m[0]}</tex>', x) for x in re.split(r'(<tex.*?</tex>)', h, flags=re.S))
 
 
 # -------------------------------------------------------------------------------------------- nothing lost
