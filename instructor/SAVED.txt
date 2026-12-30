@@ -1,5 +1,5 @@
-2026-12-30T09:08:22Z
-D20: the English list 'What to learn first' now counts 2022 to 2026 (664 numbers counted again, all equal); Packs say that a Flamingo long answer joins two texts since 2024
+2026-12-30T09:23:49Z
+English: cutter reads 2022 and 2023 and the 18 papers without a text layer (93 papers, every question as a picture); prediction papers A, B and mocks 1 to 3 printed again with the last mends, OR never alone at a page's foot, code check passed; bank being filled from 2022 to 2026
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
