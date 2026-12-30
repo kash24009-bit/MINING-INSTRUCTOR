@@ -49,6 +49,12 @@ ROMAN = re.compile(r'^(?:i{1,3}|iv|v|vi{1,3}|ix|x|I{1,3}|IV|V|VI{1,3}|IX|X)$')
 _M = r"(?=\(|\[|\d|d?(?:vec|bar)\(|(?!(?:an?|in|is|of|at|to|on|it|or|as|by|we|be) )(?:d|del|delta |Delta )?[A-Za-z]{1,2}(?:_\w+|\^\d|\')?(?:[] *.(=;,]|$)|[A-Za-z]_)"          # something that can be integrated comes next
 _S = r"(?:(?<=^)|(?<=[(\[,:;=] )|(?<=[(\[])|(?<= and )|(?<= of )|(?<= is )|(?<= to )|(?<= or )|(?<= are )|(?<= by )|(?<= from )|(?<=charge )|(?<=charges )|(?<= C\) )|(?<= B\) )|(?<= D\) )|(?<=^A\) )|(?<=\) = ))"
 NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
+    ('MAT', r"(?<=[)\]|]) x (?=adj\b)|(?<=\)) x (?=\d)|(?<=\))(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\)) x (?=d ?(?:theta|phi|alpha|[turha])/d|d[vwxyzV]/dt)", ' × '),        # (1/|A|) x adj A, (…) x 1/2, (…) x d theta/dx: the sign, not the letter
+    ('MAT', r"(?<=\()((?:sqrt\(\w+\)|\d+) × \d+)/(\d+)(?=\))", r"(\1)/\2"),                        # (sqrt(3) x 10/2): the product stands over the 2
+    ('MAT', r"(?<=\))(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\)) x (?=(?:sin|cos|tan|sec|cosec|cot)(?:\^\S+)?(?: \([^()]*\)| \w+) (?:x|×) \d)", ' × '),
+    ('MAT', r"(?<![A-Za-z])d(\^\d)?([a-z]?)/d (theta|phi|alpha|beta)\b", r"d\1\2/d\3"), ('MAT', r"(?<![A-Za-z])d (theta|phi|alpha|beta)/d(?=[a-z]\b)", r"d\1/d"),
+    ('MAT', r"(?<![A-Za-z])xi\^(?= ?[+\-,;)]| ?$)", 'x i^'),                                   # "xi^ + yj^ + zk^": x along i, never a Greek xi
+    ('MAT', r"(?<![\w.)])(P\([^()]*\)\.P\([^()]*\))(?=/\()", r"(\1)"),                          # P(A).P(E|A)/(…): the whole product stands on the line
     ('', r"\s*(?:-{2,}|_{3,})\s*(?=\((?:\d{1,2}|[ivx]{1,4}|[a-dA-D])\)(?:\W|$))", ' …'),                  # the dashes that lead to an equation's number
     ('', r"(?<=[A-Za-z]) ?-{3,} ?(?=[A-Za-z])", ' - '),
     ('', _S + r"- (?=\d)", '-'),                                                               # charges of 8 uC and - 4 uC
@@ -81,7 +87,12 @@ NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
 )]
 
 
+TIMES = re.compile(r"(?<=[\d)\]|}])(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\)) x (?=(?:sqrt|pi|sin|cos|tan|sec|cosec|cot|log)\b|[\d(\[]|d[a-zA-Z]/d)"); CROSS = re.compile(r"(?<=[)^\w]) x (?=vec\()")
+
+
 def norm(s, sub):
+    if sub == 'MAT':                                          # a line whose every x stands alone between two values has only times signs
+        s = '\n'.join(TIMES.sub(' × ', l) if TIMES.search(l) and not re.search(r'(?<![A-Za-z])d?x(?![A-Za-z])', CROSS.sub(' ', TIMES.sub(' ', l))) else l for l in s.split('\n'))
     for u, a, b in NORM:
         if not u or u == sub:
             s = a.sub(b, s)
@@ -570,7 +581,8 @@ class Conv:
         if t.sp or t.k == 'end':
             return None, i
         if t.v in ('(', '{') and t.m > 0:
-            x = self.maths(i + 1, t.m)
+            at = self.tok(i + 1).v == 'at' and self.tok(i + 2).sp and self.maths(i + 2, t.m)       # (dy/dx)_(at theta = pi/3)
+            x = '\\text{at }' + at if at else self.maths(i + 1, t.m)
             if x is None:
                 x = '\\text{%s}' % self.s[t.pos + 1:self.tok(t.m).pos].replace('_', '\\_').replace('^', '\\^{}')
             return slashed(x.replace('\\dfrac', '\\frac')), t.m + 1

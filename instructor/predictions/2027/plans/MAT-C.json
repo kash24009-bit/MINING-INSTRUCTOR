@@ -684,7 +684,7 @@
    "codes": [
     "MA-01-011"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },

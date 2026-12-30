@@ -183,7 +183,7 @@ def own(t):
 
 def misprint(rows):
     """does the board's print of this question hold a slip the miner marked?"""
-    return any(re.search(r'\(sic\b', r['stem'] + (r['options'] or '')) for r in rows)
+    _fixes(); return any(re.search(r'\(sic\b', r['stem'] + (r['options'] or '')) or r['instance_id'] in _SLIPS for r in rows)
 
 
 def sidelabel(rows):
@@ -192,11 +192,17 @@ def sidelabel(rows):
     return m.group(1) if m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1) else ''
 
 
+_SLIPS = set()
+
+
 @functools.lru_cache(None)
 def _fixes():
     p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'print-fixes.csv'); out = collections.defaultdict(list)
     for x in csv.DictReader(open(p, encoding='utf-8')) if os.path.exists(p) else ():
-        out[x['uid']].append((x['find'], x['put'], x['why'].startswith('KEY')))
+        if x['find']:
+            out[x['uid']].append((x['find'], x['put'], x['why'].startswith('KEY')))
+        else:
+            _SLIPS.add(x['uid'])                              # no words to change: the board's own slip in this question's wording, seen by a reader
     return out
 
 
@@ -342,6 +348,13 @@ def pieces(path, mm):
             continue                                          # the sentence goes on in the next line
         if part and re.match(r'[\[(|{]*(?:i|l|1|I|a|A)[)\]}]', q[2]) and any(PART.match(X[j][2]) for j in range(max(0, i - 1), i + 1)):
             continue                                          # "(b) (i) Give reasons:" is never left without its first part
+        if part and '/MAT/' in path and re.match(r'[\[(|{]*(?:i|l|1|I|a|A)[)\]}]', q[2]) and re.search(r':\W*$', p[3]):
+            j = i                                             # "Based on the above, answer the following:" goes with part (i): the cut comes before that sentence
+            while j > 0 and i - j < 3 and X[j - 1][1] >= right - .1 * (right - left) and not re.search(r'[.?!:]\W*$', X[j - 1][3]):
+                j -= 1
+            if j > 0 and (L[j][0] - L[j - 1][1]) * k >= 1.3:
+                C.append((0, (L[j - 1][1] + L[j][0]) // 2))
+            continue
         C.append((-1 if re.fullmatch(r'\W*(?:OR|Or)\W*', q[3]) else 0 if part else 9 if listed else 3 if on else 1 if short else 2, (x[1] + y[0]) // 2))        # 3: the next line begins with a formula or a name, but the sentence goes on
     cuts = []
     for kind, most in ((-1, 0), (0, 0), (1, MOST), (2, MOST + 25), (3, MOST + 25), (9, 235)):           # before the word OR first, then parts, paragraphs, sentences, options
@@ -448,6 +461,7 @@ PRODOT = re.compile(r'(?<![A-Za-z]{3})(?<=[\w)\]^]) \. (?=[(\[]|(?:log|ln|sin|co
 LOOKS = re.compile(r'\bprinted (?:as|with) (?:a )?r\w+ dot\b|^(?!so printed).*\bprinted as (?:a|the) (?:l\w+ o|c\w+ p\w+)$|^(?!so printed)[^;]*\bcarries a \w+ printed as an e\w+ b\w+$|^this line opens page|^no [^;:]{2,60} drawn$|^printed as ten to the power\b|\bprinted double-\w+$|^printed with the \w+ s\w+$|^sic: a \w+ \w+ as printed$|^(?!drawing)[^;:]{3,40}(?<! is) drawn$|^ring drawn\b|\bover the (?:arrow|first|second|third)\b[^;:]*\bunder it$')
 # where on the scheme's page something stands: of no use in a KEY, and never the board's words
 PLACE = [(re.compile(x), y) for x, y in (
+    (r'^Note \(printed (?:below|once|under|above)[^()]*(?:\([^()]*\)[^()]*)*\): ', 'Note: '), (r'^As the Note printed below [^:]*: with', 'With'),
     (r';\s*the scheme(?:\'s)? \w+ (?:\w+\)(?:, | and )?)+ answer the paper\'s (?:\(\w+\)(?:, | and )?)+', ''),
     (r'\s*\(the scheme(?:\'s)? \w+ (?:\w+\)(?:, | and )?)+ answer the paper\'s (?:\(\w+\)(?:, | and )?)+\)', ''), (r'\s*\(the \(\w+\) side prints no \(\w+\) label\)', ''),
     (r'^((?:\(\w+\)\s*)*\(\w{1,4})\s+\)', r'\1)'), (r'^\s*,\s+(?=[a-z])', ''), (r'\(\s+(?=[a-z])', '('),
@@ -733,6 +747,9 @@ ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:m
 FIG = re.compile(r'(?:^|(?<=[;:.] )|(?<=\) ))(?:(?:labelled |neat |ray |circuit |phasor |vector |energy level |energy band |schematic |block |free body )*(?:figure|graph|diagram|sketch)|circuit)(?: [^:;=]{0,40})?:\s[^;]*(?:;\s*|$)', re.I)
 
 
+PT = r'([A-Z]?\s*\([^()]*(?:\([^()]*\)[^()]*)*\))'; CORNER = re.compile(r'(.*?)(?:(?:[Ff]or (?:correct )?)?[Tt]able:?,? ?(?:of )?)?\s*([Cc]orner [Pp]oints?) (?:and|with) (?:the )?((?:[Vv]alues? of )?[A-Z] = [^:;]+):\s*(' + PT[1:-1] + r'.*)$', re.S)
+
+
 def cells(sub, t, table=False):
     """a comparison that the scheme prints as a table and the vault writes with bars, as two columns: "Table: A | B: a1 | b1; a2 | b2",
     "1. A: a | B: b", "1. a | 1. b"; None for a cell of electrochemistry, a modulus, a flow chart or anything it can't read for certain"""
@@ -742,6 +759,12 @@ def cells(sub, t, table=False):
         if all(R):
             return (f'<div>{tx(sub, k.group(1).strip())}</div>' if k.group(1).strip() else '') + '<div style="display:grid;grid-template-columns:max-content max-content;column-gap:9mm;row-gap:.4mm">' \
                 + f'<b>{tx(sub, k.group(2))}</b><b>{tx(sub, k.group(3))}</b>' + ''.join(f'<span>{tx(sub, x.group(1))}</span><span>{tx(sub, x.group(2))}</span>' for x in R) + '</div>'
+    k = CORNER.match(t)
+    if k:                                                     # "corner points and Z = 3x - 4y: A(0, 8) -> -32; B(2, 1) -> 2; …"
+        X = [x.strip() for x in k.group(4).split(';') if x.strip()]; R = [re.match(PT + r'\s*(?:->|=|:)?\s*(\S.*)$', x) for x in X]; n = next((i for i, x in enumerate(R) if not x), len(R))
+        if n >= 2:
+            return (f'<div>{tx(sub, k.group(1).strip())}</div>' if k.group(1).strip() else '') + '<div style="display:grid;grid-template-columns:max-content max-content;column-gap:9mm;row-gap:.4mm">' + f'<b>Corner point</b><b>{tx(sub, k.group(3).strip())}</b>' \
+                + ''.join(f'<span>{tx(sub, x.group(1))}</span><span>{tx(sub, x.group(2))}</span>' for x in R[:n]) + '</div>' + (f'<div>{tx(sub, "; ".join(X[n:]))}</div>' if X[n:] else '')
     if ' | ' not in t or re.search(r'\|\||\|\S[^|]*\S\||\((?:aq|s|g|l)\)|\bM\)|log\s*\||->|=>', t):
         return None
     if table and t.count(' | ') == 1 and ':' not in t:       # one more row of the table that the line before began
@@ -797,6 +820,11 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=worked(v, r, s), draw=s['step_kind'] in ('diagram', 'graph')))
         if L and r['instance_id'] in _said():
             L[-1]['n'].append(_said()[r['instance_id']])
+        for x, y in zip(L, L[1:]):                            # one cell taken into two lines: its last sentence isn't said twice
+            if len(y['t']) > 40 and x['t'].endswith(y['t']) and len(x['t']) > len(y['t']) + 15:
+                x['t'] = x['t'][:-len(y['t'])].rstrip()
+        if l and path(r) and L and sub == 'MAT':                               # "Let E be … . (i) P(E) = …": the part's name stands beside the line already
+            L[0]['t'] = re.sub(rf'(?<=[.;]) \(({re.escape(path(r)[-1])})\) (?=[A-Z])', ' ', L[0]['t'], count=1)
         at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
         grid = ''
         for i, x in enumerate(L):

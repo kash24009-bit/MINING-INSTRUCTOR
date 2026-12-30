@@ -1094,6 +1094,7 @@ def vault(sub):
 
 # cuts set by hand where a reader found the finding too tight: page and box in pixels at 200 dpi
 BY_HAND = {
+    'QN-2025-6511-Q11': [(7, 240, 1224, 1455, 1549)],                      # without the full stop of the question's number
     'QN-2025-6511-Q24': [(13, 255, 1384, 1453, 1492)],                     # the raised figures of its first line
     'QN-2025-6511-Q38': [(23, 253, 280, 1528, 1657)],                      # the upper half of the picture beside the passage
 }
