@@ -121,6 +121,16 @@ def paper_uids(sub):
     return list(dict.fromkeys(out))
 
 
+def lenders(sub, uids):
+    """the rows whose drawing a key shows for another row: the scheme a drawing's line was taken from (TRANSFERRED), and drawings-lent.csv"""
+    v = vault(sub); fn = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'drawings-lent.csv'); lent = {r['uid']: r['from_uid'] for r in read_csv(fn)} if os.path.exists(fn) else {}; out = []
+    for u in uids:
+        if u in v.by:
+            out += [m.group(1) for s in v.scheme(v.by[u])[0] if s['step_kind'] in ('diagram', 'graph') for m in [re.match(r'TRANSFERRED:SA-(.+)-\d+$', s['provenance'])] if m]
+            out += [lent[u]] if u in lent else []
+    return [u for u in dict.fromkeys(out) if u in v.by]
+
+
 def shown(sub, u):
     """(uid of the row whose scheme lines are shown for u, its lines)"""
     v = vault(sub)
@@ -1465,7 +1475,7 @@ def main(a):
     sub = a[0]
     which = [x for x in a[1:] if x in UIDS] or ['bank', 'papers']
     named = [x for x in a[1:] if x in vault(sub).by]
-    us = named or [u for w in which for u in UIDS[w](sub)]
+    us = named or [u for w in which for u in UIDS[w](sub)]; us = list(dict.fromkeys(us + lenders(sub, us)))
     if cmd == 'need':
         for w in which:
             all_ = UIDS[w](sub)

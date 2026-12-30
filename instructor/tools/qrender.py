@@ -184,9 +184,24 @@ def sidelabel(rows):
     return bool(m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1))
 
 
+@functools.lru_cache(None)
+def _fixes():
+    p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'print-fixes.csv'); out = collections.defaultdict(list)
+    for x in csv.DictReader(open(p, encoding='utf-8')) if os.path.exists(p) else ():
+        out[x['uid']].append((x['find'], x['put']))
+    return out
+
+
+def printed(r, t):
+    """the words as the board prints them, where the vault's notation can't tell: "1 x 10^-10" and "10^-10" are both 1e-10 there (print-fixes.csv)"""
+    for a, b in _fixes().get(r['instance_id'], ()):
+        t = t.replace(a, b)
+    return t
+
+
 def question(v, rows, side=''):
     """HTML of the question's words and answers, or None"""
-    sub = v.sub; st = [own(r['stem']) for r in rows]; op = [own(r['options'] or '') for r in rows]
+    sub = v.sub; st = [own(printed(r, r['stem'])) for r in rows]; op = [own(printed(r, r['options'] or '')) for r in rows]
     if None in st + op or any('...' in s for s in st) or any(r.get('case_id') for r in rows):
         return None
     if sidelabel(rows):                                       # "(a) …" and "(b) …" only name the two sides of a choice
@@ -590,6 +605,28 @@ def slipnote(sub, rows):
 CARRIED = re.compile(r'TRANSFERRED:SA-(.+)-\d+$')
 
 
+@functools.lru_cache(None)
+def _said():
+    """a word of ours beside an answer (key-notes.csv): how the board reads its own question, where a second reading is possible"""
+    p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'key-notes.csv')
+    return {x['uid']: x['note'] for x in csv.DictReader(open(p, encoding='utf-8'))} if os.path.exists(p) else {}
+
+
+@functools.lru_cache(None)
+def _lent():
+    p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'drawings-lent.csv')
+    return {x['uid']: x['from_uid'] for x in csv.DictReader(open(p, encoding='utf-8'))} if os.path.exists(p) else {}
+
+
+def lent(v, r, pics):
+    """(drawings the board made for the same thing in another scheme, that question's name): for a line of our own that only describes one"""
+    u = _lent().get(r['instance_id'])
+    if u not in v.by:
+        return [], ''
+    from milib import label
+    return [p for p in pics.get(u, []) if p.get('ok')], re.sub(r'\([^)]*\)$', '', label(dict(v.by[u], side='', part='')))
+
+
 def drawings(v, r, pics, st):
     """the board's drawings for a row: its own, else those of the scheme its drawing's line was taken from"""
     own_ = [p for p in pics.get(r['instance_id'], []) if p.get('ok')]
@@ -649,7 +686,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
     def row(l, body, mk, near=''):
         out.append(f'<div class="step{" lab" if lab else ""}{near}">' + (f'<div class="lb">{l}</div>' if lab else '') + f'<div class="t">{body}</div><div class="mk">{mk}</div></div>')
     for r in rows:
-        st, src = v.scheme(r); mine = drawings(v, r, pics, st)
+        st, src = v.scheme(r); mine = drawings(v, r, pics, st); loan, whose = ([], '') if mine else lent(v, r, pics)
         nm = name(sub, r); l = nm if nm != last else ''; last = nm
         if not st:
             row(l, '<span class="note">The board prints no scheme for this one.</span>', ''); continue
@@ -660,6 +697,8 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             if L and (t and L[-1]['t'] == t or again(s['step_text'])):
                 L[-1]['m'].append(s['marks']); continue
             L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=s['provenance'] == 'INFERRED', draw=s['step_kind'] in ('diagram', 'graph')))
+        if L and r['instance_id'] in _said():
+            L[-1]['n'].append(_said()[r['instance_id']])
         at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
         for i, x in enumerate(L):
             mk = ' + '.join(marks(m) for m in x['m'] if re.fullmatch(r'[\d.]+', m)) or '–'
@@ -682,7 +721,9 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
                 al, an = clean(x['a'], bool(mine)); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
             if x['n']:
                 body += ''.join(f' <span class="note small{" long" if len(n) > 60 else ""}">[{tx(sub, n)}]</span>' for n in x['n'])
-            row(l, body, mk + ('*' if x['inf'] else ''), ' near' if mine and i == at else ''); l = ''
+            row(l, body, mk + ('*' if x['inf'] else ''), ' near' if (mine or loan) and i == at else ''); l = ''
+            for p in loan if i == at else ():
+                out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}<p class="small sans">The board’s own drawing of it: {sheet.esc(whose)}</p></div>')
             for p in mine if i == at else ():
                 if p['path'] in shown or p.get('same_as') in shown:
                     continue

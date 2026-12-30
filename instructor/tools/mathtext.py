@@ -56,6 +56,7 @@ NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
     ('PHY', r"(?<=[\w)\]^]) ~ (?=[\w(\[-])(?!1e|10\^)", ' ~= '),                                # "~" between two values is the board's "approximately equal";
     ('PHY', r"(?<=\()~ ?(?=\d)(?!1e|10\^)", '~= '),                                             # "~ 10^-7" stays: of the order of
     ('PHY', r" proportional to (?=\d|\(|[A-Z]\b|[a-z]_|[A-Z]_|sqrt|eps|[a-z]\^)(?<=(?:[^A-Za-z][A-Z]| [a-z]|_[a-zA-Z0-9]) proportional to )", ' propto '),    # C proportional to 1/d: the board's sign
+    ('', r"\(([A-Za-z])-([A-Za-z])\)(?= (?:curve|graph|plot|characteristics?|diagram)\b)", r"(\1–\2)"),       # the (I-t) curve: a dash, not a difference
     ('PHY', r"\bvaries proportional to ", 'varies propto '),
     ('PHY', r"\bd\((vec\([A-Za-z]+\))\)", r"d \1"),                                             # d(vec(l)): the bracket is the notation's
     ('', r"\b([A-Z])-bar\b", r"bar(\1)"),
@@ -1131,6 +1132,8 @@ class Conv:
             self.tok(i + 1).k = 'no'; return '<sup>%s</sup>' % self.tok(i + 1).v      # (amplitude)^2
         if t.v == '-' and t.k == 'ch' and not self.tok(i + 1).sp and (i == 0 or t.sp or self.tok(i - 1).v in ('(', '[', '=', ',')) and (self.tok(i + 1).v == '(' or self.tok(i + 1).k == 'num'):
             return '−'                                            # -(8 nT) k^
+        if t.v == '-' and t.k == 'ch' and t.sp and self.tok(i + 1).sp and self.tok(i - 1).v in (')', ']') and (self.tok(i + 1).k == 'num' or self.tok(i + 1).k == 'id' and not self.word(i + 1)):
+            return '−'                                            # x_4(bright) - x_2(dark)
         if t.k == 'arrow':
             return {'->': '→', '=>': '⇒', '<=': '≤', '>=': '≥', '!=': '≠', '+/-': '±', '+-': '±', '~=': '≈', '==': '≡', '<=>': '⇔'}.get(t.v, _h.escape(t.v, quote=False))
         if t.v in UOUT and t.v in ('ohm', 'Angstrom', 'kohm', 'Mohm') or t.k == 'id' and re.fullmatch('micro[A-Z]', t.v):
