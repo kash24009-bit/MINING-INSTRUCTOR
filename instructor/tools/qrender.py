@@ -337,11 +337,14 @@ def pieces(path, mm):
         short = p[1] < right - .1 * (right - left); part = bool(PART.match(q[2])) and not listed
         if not one(x) and not (part and gap >= 2.5):          # below a drawing only where a new part or the word OR stands
             continue
-        if not part and not listed and p[1] > right - .25 * (right - left) and not re.search(r'[.?!:;]\W*$', p[3]) and re.match(r'\W*[a-z]', q[3]):
+        on = not part and not listed and p[1] > right - .25 * (right - left) and not re.search(r'[.?!:;]\W*$', p[3])
+        if on and re.match(r'\W*[a-z]', q[3]):
             continue                                          # the sentence goes on in the next line
-        C.append((0 if part else 9 if listed else 1 if short else 2, (x[1] + y[0]) // 2))
+        if part and re.match(r'[\[(|{]*(?:i|l|1|I|a|A)[)\]}]', q[2]) and any(PART.match(X[j][2]) for j in range(max(0, i - 1), i + 1)):
+            continue                                          # "(b) (i) Give reasons:" is never left without its first part
+        C.append((0 if part else 9 if listed else 3 if on else 1 if short else 2, (x[1] + y[0]) // 2))        # 3: the next line begins with a formula or a name, but the sentence goes on
     cuts = []
-    for kind, most in ((0, 0), (1, MOST), (2, MOST + 25), (9, 235)):           # parts, paragraphs, sentences, options
+    for kind, most in ((0, 0), (1, MOST), (2, MOST + 25), (3, MOST + 25), (9, 235)):           # parts, paragraphs, sentences, options
         for z, c in C:
             E = sorted([0] + cuts + [im.height]); n = next(q for q, t in enumerate(E) if t > c); lo, hi = E[n - 1], E[n]
             if z == kind and (hi - lo) * k > most and min(c - lo, hi - c) * k >= (LEAST if kind < 2 else 24):

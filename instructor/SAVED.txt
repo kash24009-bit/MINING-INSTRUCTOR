@@ -1,5 +1,5 @@
-2026-12-30T15:38:08Z
-Chemistry reading written down; clerkwords.py looks for the clerk's words in every KEY; L-68
+2026-12-30T15:46:06Z
+A lead-in is never left without its first part where the board's print is split over pages; Chemistry papers A and C, 15 mocks and the Chemistry bank printed again
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
