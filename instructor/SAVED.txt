@@ -1,5 +1,5 @@
-2026-12-30T16:47:29Z
-Maths papers, mocks and bank printed again: numbers and marks level with the first line, the board's slips named
+2026-12-30T16:49:25Z
+Second look at Maths begins
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
