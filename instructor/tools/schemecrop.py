@@ -6,8 +6,9 @@ structure, reaction scheme) the vault only describes the drawing. This tool cuts
 
   python3 -I instructor/tools/schemecrop.py index                   find every PDF (also inside the zips), match it to the
                                                                     vault's FILES.csv by sha256 -> work/schemes/index.json
-  python3 -I instructor/tools/schemecrop.py need <SUB> [bank|papers]        how many uids need a picture
-  python3 -I instructor/tools/schemecrop.py cut <SUB> [bank|papers] [--redo] [uid ...]   cut what is not cut yet
+  python3 -I instructor/tools/schemecrop.py need <SUB> [bank|papers|mocks]  how many uids need a picture
+  python3 -I instructor/tools/schemecrop.py cut <SUB> [bank|papers|mocks] [--redo] [uid ...]   cut what is not cut yet
+                                                                    (everything from nothing: cut <SUB> bank papers mocks --redo)
   python3 -I instructor/tools/schemecrop.py sheets <SUB> [bank|papers]      contact sheets to look at, work/schemes/sheets/
   python3 -I instructor/tools/schemecrop.py report                  counts from the log
   from schemecrop import scheme_pictures
@@ -15,6 +16,7 @@ structure, reaction scheme) the vault only describes the drawing. This tool cuts
 
 bank   = column scheme_uids of instructor/predictions/2027/bank-<subject>.csv
 papers = the `sides` of work/predict/<SUB>-<A|B|C>.json; after a new draw run `cut <SUB> papers` again: only what is new is cut
+mocks  = the parts of the mock papers as mocks.py plans them
 
 Look at every new picture beside its page. What the finding gets wrong is set by hand in the table BY_HAND (uid: page and box in mm) and cut again with
 `cut <SUB> --redo <uid>`; NOTHING names the lines for which the board drew nothing.
@@ -1084,6 +1086,16 @@ def light(g, ids, ws, box):
 # finding goes wrong: most scanned pages (the Physics schemes of 2026), a neighbour's drawing, a caption cut through, a value table beside a graph.
 # The box may end anywhere in the white round the drawing (it is drawn in to the ink); what lies in a `white` (x0, y0, x1, y1) is left out.
 BY_HAND = {
+    '2023-5511-Q30A': [(11, 36.5, 46.5, 161, 110.5)],
+    '2023-5521-Q24': [(6, 30.5, 12.8, 155, 76)],
+    '2023-5521-Q31A-iii': [(10, 44, 222, 95, 269)],
+    '2023-5521-Q33B-i-d1': [(14, 25.2, 34.6, 168.8, 105.9, (26, 42.4, 31.6, 47.6))],
+    '2023-5551-Q22-b': [(6, 46.5, 33, 117, 64.5)],
+    '2024-5511-Q33A-i-d1': [(22, 32.6, 47.6, 147, 132.3, (48, 96, 54, 102))],
+    '2024-5512-Q28-b': [(35, 31.4, 32.9, 145.4, 89.6)],
+    '2024-5531-Q31B-i-ii': [(11, 38.7, 11.7, 115.2, 52.7)],
+    '2024-5551-Q17A': [(3, 28, 185, 91.5, 253.9)],
+    '2024-5552-Q24-ii': [(24, 32.4, 118.8, 156, 179.4, (32, 120.4, 38.6, 126), (98.5, 117, 109, 120.6))],
     '2024-5611-Q25-a': [(5, 32.5, 108.5, 78, 124.5)],
     '2024-5611-Q30A-c': [(6, 30.5, 128.3, 112.5, 144.5, (57, 128, 63, 130.7))],
     '2024-5621-Q32B-v': [(7, 39, 224.5, 84.5, 233.6)],
@@ -1100,12 +1112,22 @@ BY_HAND = {
     '2024-6511-Q38A-iii': [(18, 54, 15.4, 91, 61.5)],
     '2024-6531-Q30': [(13, 37, 18.8, 140, 112.2)],
     '2024-6531-Q35B': [(16, 37, 218, 122.5, 249.5)],
+    '2024-6541-Q30': [(11, 40, 9.9, 171.6, 81.6)],
+    '2024-6541-Q32B': [(13, 40, 93.6, 137, 165.4)],
     '2025-5511-Q28-a': [(12, 30, 170.5, 115, 218.7, (53, 211.3, 59, 214)), (13, 30, 27, 115, 75.5, (49, 69.2, 58, 70.7))],
+    '2025-5521-Q26-b': [(10, 41.4, 201.6, 176.4, 245.6, (41, 201, 47.4, 206.7))],
     '2025-5521-Q33B-ii-1': [(19, 67, 153.5, 149, 195.5)],
+    '2025-5541-Q32B-ii-I': [(17, 52, 100.9, 125, 153.6), (17, 52, 167.4, 125, 220.6)],
     '2025-5551-Q22-a-d1': [(5, 45, 165, 160, 192.7), (5, 42, 202.5, 176.5, 238)],
     '2025-5551-Q25-d1': [(7, 41, 99, 172, 174, (40, 97, 173, 99.4), (40, 97, 106.5, 122.5), (75, 121, 84, 125.3))],
+    '2025-5551-Q25-d2': [(7, 41, 178.2, 146, 220.3, (93.6, 218.4, 101, 221))],
     '2025-5551-Q31A-ii': [(11, 62, 178.5, 107, 215, (60, 177, 84.2, 180.4))],
+    '2025-5551-Q32A-ii-I': [(13, 77.4, 139.2, 139.6, 188.2), (13, 41.5, 247.4, 137, 253.6)],
     '2025-5551-Q32A-ii-II': [(13, 41.5, 204.5, 140, 253.1)],
+    '2025-5561-Q20': [(5, 34.7, 113.6, 147.6, 177.6)],
+    '2025-5561-Q26': [(9, 34.8, 46.8, 172.3, 99, (99.6, 42, 112, 94.2))],
+    '2025-5561-Q32A-i': [(14, 43.8, 76.9, 146, 140)],
+    '2025-5571-Q33A-i': [(15, 40.5, 220.9, 151.8, 267)],
     '2025-5611-Q21-a': [(4, 31.5, 13.3, 100, 45)],
     '2025-5611-Q26B-c': [(5, 24.5, 189.5, 106.5, 209.3)],
     '2025-5621-Q30-a': [(6, 29, 102.5, 94, 137.3)],
@@ -1120,6 +1142,7 @@ BY_HAND = {
     '2025-6521-Q21B': [(8, 30, 240.8, 102, 256.3)],
     '2025-6521-Q28': [(13, 28.2, 25.4, 151, 132)],
     '2025-6541-Q36-i': [(18, 34, 230, 182, 285.5)],
+    '2025-6571-Q24': [(10, 33, 54, 184, 111)],
     '2025-6571-Q30': [(14, 30.3, 27.2, 103.5, 110.7)],
     '2026-5511-Q21': [(6, 73, 169.5, 121, 204.4)],
     '2026-5511-Q22A-a': [(7, 75, 70, 128, 113.5)],
@@ -1131,13 +1154,13 @@ BY_HAND = {
     '2026-5511-Q32A-b': [(16, 69, 26.5, 133, 53), (16, 78, 168.5, 141, 202)],
     '2026-5511-Q32B-a': [(17, 68, 43, 129, 79)],
     '2026-5511-Q33B-a': [(19, 71, 14, 132, 48), (19, 71, 53, 128, 80)],
-    '2026-5521-Q25B': [(9, 50, 183, 156, 214.5, (106, 182, 118, 186)), (10, 119, 79, 153, 110)],
+    '2026-5521-Q25B': [(9, 45.4, 183, 156, 218.3, (106, 182, 118, 186)), (10, 119, 79, 153, 110)],
     '2026-5521-Q31A-a-d2': [(13, 58, 107.5, 149, 135.5)],
     '2026-5521-Q32A-a': [(15, 59, 46, 134, 90)],
     '2026-5521-Q33A-a': [(17, 62, 52, 134, 111)],
     '2026-5521-Q33B-i': [(18, 58, 59, 130, 125)],
     '2026-5531-Q25-a': [(8, 58, 18.5, 120, 40)],
-    '2026-5531-Q28': [(9, 44, 59, 96, 87.7), (9, 44, 103, 93, 135.5)],
+    '2026-5531-Q28': [(9, 44, 54.6, 96, 87.7), (9, 44, 98.3, 93, 135.5)],
     '2026-5531-Q32B-i': [(13, 54, 22, 122, 53)],
     '2026-5531-Q33B-i': [(14, 51, 132, 117, 160)],
     '2026-5541-Q18B-i': [(5, 48, 29, 157, 98, (47, 27, 53, 33))],
@@ -1148,7 +1171,7 @@ BY_HAND = {
     '2026-5541-Q31A-ii': [(13, 60, 153, 133, 196)],
     '2026-5541-Q31A-iii': [(14, 69, 98, 140, 168), (15, 57, 29, 122, 82.5)],
     '2026-5541-Q31B-i': [(15, 73.5, 156.5, 136, 182)],
-    '2026-5541-Q32B-i': [(18, 48, 34, 163, 70.2, (46, 31, 54, 37))],
+    '2026-5541-Q32B-i': [(18, 47.4, 34, 163, 74.5, (46, 31, 54, 37))],
     '2026-5551-Q18-a': [(6, 80, 36.5, 152, 67.2), (6, 85, 109, 159, 143)],
     '2026-5551-Q18-b': [(6, 79.5, 67.2, 152, 97), (6, 84, 148, 159, 180)],
     '2026-5551-Q20': [(7, 52.5, 120.3, 141, 153)],
@@ -1412,6 +1435,14 @@ def sheets(sub, uids, name, per=12):
 
 # ------------------------------------------------------------------ command line
 
+def mock_uids(sub):
+    import mocks
+    return list(dict.fromkeys(u for papers in mocks.Mocks(sub).plans.values() for p in papers for us in p['sides'].values() for u in us))
+
+
+UIDS = {'bank': bank_uids, 'papers': paper_uids, 'mocks': mock_uids}
+
+
 def main(a):
     if not a:
         print(__doc__)
@@ -1424,7 +1455,7 @@ def main(a):
         rows = read_log()
         for sub in SUBS:
             rs = [r for r in rows if r['sub'] == sub]
-            for nm, fn in (('bank', bank_uids), ('papers', paper_uids)):
+            for nm, fn in UIDS.items():
                 us = {shown(sub, u)[0] for u in needs(sub, fn(sub))}
                 mine = [r for r in rs if r['uid'] in us]
                 bad = sorted({r['uid'] for r in mine if r['ok'] != 'y'})
@@ -1432,12 +1463,12 @@ def main(a):
                       f"{sum(r['ok'] != 'y' for r in mine)} not" + (': ' + ' '.join(bad) if bad else ''))
         return
     sub = a[0]
-    which = [x for x in a[1:] if x in ('bank', 'papers')] or ['bank', 'papers']
+    which = [x for x in a[1:] if x in UIDS] or ['bank', 'papers']
     named = [x for x in a[1:] if x in vault(sub).by]
-    us = named or [u for w in which for u in (bank_uids if w == 'bank' else paper_uids)(sub)]
+    us = named or [u for w in which for u in UIDS[w](sub)]
     if cmd == 'need':
         for w in which:
-            all_ = (bank_uids if w == 'bank' else paper_uids)(sub)
+            all_ = UIDS[w](sub)
             print(f'{sub} {w}: {len(all_)} uids, {len(needs(sub, all_))} need a picture')
     elif cmd == 'cut':
         got = scheme_pictures(sub, us, redo='--redo' in a)

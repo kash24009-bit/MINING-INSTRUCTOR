@@ -400,7 +400,7 @@ def in_mocks(sub):
 
 def mend(subs):
     """places a second helper found unfit (the board's own faulty question, the same thing asked twice in one paper) drawn again by the
-    same odds and rules, while every other place stays as it is. Prints counts only"""
+    same odds and rules, while every other place stays as it is; from the reserve only (--free-too: free questions as well). Prints counts only"""
     todo = [r for r in read_csv(LEFT) if r['subject'] in subs]
     for sub in subs:
         mine = [r for r in todo if r['subject'] == sub]; files = {x: os.path.join(OUT, f'{sub}-{x}.json') for x in SEEDS}
@@ -420,7 +420,9 @@ def mend(subs):
             raise SystemExit(f'{sub}: {len(lost)} places of the papers are not in the pool any more: {lost}')
         out = {v.family(v.by[r['uid']]) for r in mine} | {v.family(v.by[u]) for u in in_mocks(sub)}
         never = {i for i, u in enumerate(S.U) if u['f'] & out or any(SLIP.search(s['step_text'] + ' ' + (s['alt_accepted'] or '')) for r in u['rows'] for s in v.scheme(r)[0])}
-        never |= set().union(*(S.same[i] for i in range(len(S.U)) if S.U[i]['f'] & out), set()); S.beside = 0
+        never |= set().union(*(S.same[i] for i in range(len(S.U)) if S.U[i]['f'] & out), set()); S.beside = 0; barred = len(never)
+        if '--free-too' not in sys.argv:               # the Packs are with her teachers: a place drawn again takes only what every Pack calls "Reserved for mocks: don't use"
+            never |= {i for i, u in enumerate(S.U) if u['tier'] > 0}
         for x in SEEDS:
             ns = [k for k, q in enumerate(P[x]['places']) if (x, q['no']) in again]
             if not ns:
@@ -467,7 +469,7 @@ def mend(subs):
         for x, f in files.items():
             json.dump(P[x], open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         H = [r for r in read_csv(HELD) if r['subject'] != sub or r['why'] != WHY] + held(sub, list(P.values()), v); write_csv(HELD, ['subject', 'uid', 'why'], sorted(H, key=lambda r: (r['subject'], r['uid'])))
-        print(f'{sub}: {len(never)} of {len(S.U)} questions of the pool barred (the board\'s own faulty ones, those that went, those of the mocks), {time.time() - t0:.0f} s')
+        print(f'{sub}: {barred} of {len(S.U)} questions of the pool barred (the board\'s own faulty ones, those that went, those of the mocks); reserved questions only: {"--free-too" not in sys.argv}, {time.time() - t0:.0f} s')
 
 
 def held(sub, plans, v):
