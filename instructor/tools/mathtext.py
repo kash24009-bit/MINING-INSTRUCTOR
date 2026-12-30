@@ -205,7 +205,7 @@ class Conv:
         """[1/2] or [1] behind a finished statement of a scheme: its mark, not a factor"""
         for i, t in enumerate(self.t):
             p, j = self.tok(i - 1), t.m
-            if t.v != '[' or t.k != 'ch' or j < 0 or not t.sp or i == 0 or p.k in ('arrow', 'dots') or p.v in ('=', '+', '-', '*', '/', ',', '[', '(', '{', '<', '>', 'x', 'class', 'of', 'is', 'at', 'for', 'and', 'or', 'in', 'to', ']') and not (p.v == ']' and self.tok(j + 1).v == ';'):
+            if t.v != '[' or t.k != 'ch' or j < 0 or not t.sp or i == 0 or p.k in ('arrow', 'dots') or p.v in ('=', '+', '-', '*', '/', ',', '[', '(', '{', '<', '>', 'x', 'class', 'of', 'is', 'at', 'for', 'and', 'or', 'in', 'to', 'determine', 'Determine', 'find', 'Find', 'write', 'Write', 'by', 'are', 'set', 'element', 'elements', ']') and not (p.v == ']' and self.tok(j + 1).v == ';'):
                 continue
             v = ''.join(q.sp + q.v for q in self.t[i + 1:j]).strip(); n = self.tok(j + 1)
             if re.fullmatch(r'(?:\d ?)?(?:1/2|½)|[123]|1/2 \+ 1/2|½ \+ ½', v) and (n.k == 'end' or n.v in (';', '.', ',') or n.k == 'id' and n.sp and n.v[0].isupper() and len(n.v) > 2):
@@ -566,7 +566,7 @@ class Conv:
             x = self.maths(i + 1, t.m)
             if x is None:
                 x = '\\text{%s}' % self.s[t.pos + 1:self.tok(t.m).pos].replace('_', '\\_').replace('^', '\\^{}')
-            return x.replace('\\dfrac', '\\frac'), t.m + 1
+            return slashed(x.replace('\\dfrac', '\\frac')), t.m + 1
         if t.k == 'ch' and t.v in ('+', '-', '*')[:3 if up else 2] and not self.tok(i + 1).sp and self.tok(i + 1).k in ('num', 'id'):
             x, k = self.script(i + 1, up); return (t.v + x if x else None), k
         if t.k == 'ch' and t.v in ('*', '+', '-') and (up or t.v != '*'):
@@ -1158,6 +1158,15 @@ class Conv:
 
 
 TEN = re.compile(r'(?<![\d.\\A-Za-z])((?:\d[\d.]*\s*)?\\pi\s*|\d[\d.]*\s*)(\\times(?:\{\})?\s*10\^\{[^{}]*\})')                # 3 x 10^8 is never torn over two lines
+
+
+ONE = re.compile(r'(-? ?)\\frac\{((?:\d*\.?\d*(?:\\,)? ?(?:\\(?:pi|theta|alpha|beta|lambda|phi|omega) ?|[a-zA-Z])?))\}\{(\d+|[a-zA-Z]|\\(?:pi|theta|alpha|beta|lambda|phi|omega) ?)\}')
+
+
+def slashed(x):
+    """a limit or an exponent that is one plain fraction: pi/12, 3/2 in readable letters, not stacked in tiny ones"""
+    m = ONE.fullmatch(x.strip())
+    return x if not m or not m.group(2) else '%s%s/%s' % (m.group(1).strip(), m.group(2).replace('\\,', '').strip(), m.group(3).strip())
 
 
 CALL = re.compile(r"(?<![A-Za-z\\{])([PfgFh](?:\^\{[-\w]+\}|')*)\s*\\left(?=[(\[])")                      # f(pi/3): no gap between a function and its bracket
