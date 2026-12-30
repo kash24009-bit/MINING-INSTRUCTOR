@@ -57,6 +57,10 @@ NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
     ('PHY', r"(?<=\()~ ?(?=\d)(?!1e|10\^)", '~= '),                                             # "~ 10^-7" stays: of the order of
     ('PHY', r" proportional to (?=\d|\(|[A-Z]\b|[a-z]_|[A-Z]_|sqrt|eps|[a-z]\^)(?<=(?:[^A-Za-z][A-Z]| [a-z]|_[a-zA-Z0-9]) proportional to )", ' propto '),    # C proportional to 1/d: the board's sign
     ('', r"\(([A-Za-z])-([A-Za-z])\)(?= (?:curve|graph|plot|characteristics?|diagram)\b)", r"(\1–\2)"),       # the (I-t) curve: a dash, not a difference
+    ('PHY', r"(?<=\d)(T|N|A|V|m)(?= ?[ijk]\^)", r" \1"),                               # 4e-2T j^
+    ('PHY', r"(?<=\bP = )([-+]?\d+(?:\.\d+)?)D(?=\s*(?:[;,.)]|$))", r"\1 D"),        # P = -5D: dioptre
+    ('PHY', r"^(?=.*=)(.*[\w)\]])(?<! x)(?<!\band)(?<!\bor)(?<!\bin)(?<!\bby)(?<!\bof)(?<!\beq)(?<!\bto)(?<!\bwith)(?<!\bfrom)(?<!\bpart)(?<!\bcase)(?<!\bfor)(?<!\bas)(?<!\bat)(?<!\bon)(?<!\busing) \((i{1,3}|iv|v|vi|[1-9])\)$", r"\1 …(\2)"),              # the number of an equation at the end of a line
+    ('MAT', r"^(?=.*=)(.*[\w)\]])(?<! x)(?<!\band)(?<!\bor)(?<!\bin)(?<!\bby)(?<!\bof)(?<!\beq)(?<!\bto)(?<!\bwith)(?<!\bfrom)(?<!\bpart)(?<!\bcase)(?<!\bfor)(?<!\bas)(?<!\bat)(?<!\bon)(?<!\busing) \((i{1,3}|iv|v|vi)\)$", r"\1 …(\2)"),
     ('MAT', r"(?:(?<=\))|(?<=[ (][a-z])|(?<=\d)) not in (?=[A-Z](?![a-z]))", ' notin '),
     ('', r"(?<=\d) x ?(?=-?\d)(?! ?\d+ ?\))|(?<=\d) x(?=\d)", r" × "),                   # (2 x -2 - 5x3), (3 x3 - 2 x 4)
     ('PHY', r"\bvaries proportional to ", 'varies propto '),
@@ -301,7 +305,7 @@ class Conv:
             return True                                           # d.r.'s
         if t.v in ('a', 's') and n.v == '/' and not n.sp and self.tok(i + 2).v in ('an', 'he'):
             return True                                           # a/an, s/he
-        if t.v not in ('a', 'A', 'I') or t.v == 'a' and p.v in ('the', 'an', 'versus', 'vs'):
+        if t.v not in ('a', 'A', 'I') or t.v == 'a' and p.v in ('the', 'an', 'versus', 'vs') or t.v == 'a' and i == 0 and n.v in ('falls', 'rises', 'increases', 'decreases', 'is', 'varies', 'remains', 'becomes', 'does'):
             return False                                          # the a axis
         if t.v == 'I' and p.k == 'id' and p.v.lower() in ('box', 'bag', 'urn', 'type', 'machine', 'case', 'group', 'plant', 'unit', 'section', 'quadrant', 'part', 'company', 'factory', 'shop', 'method', 'category', 'coin', 'step', 'class', 'player'):
             return True                                           # box I, box II
@@ -327,6 +331,8 @@ class Conv:
         v = self.tok(i + 1).v; p = self.tok(i - 1)
         if not (len(v) == 1 and v.isalpha() or ROMAN.match(v) or v.isdigit() and len(v) == 1):
             return False
+        if self.tok(i).sp and (p.k == 'poss' or p.v == '/' and p.sp and self.tok(j + 1).sp and self.tok(j + 1).k == 'id' and self.word(j + 1)):
+            return True                                       # the paper's (a); (a) flux leakage / (b) resistance
         if i and not self.tok(i).sp:
             return p.k == 'dots' or p.k == 'id' and len(p.v) > 2 and self.word(i - 1) or p.v == ')' and p.m >= 0 and self.label(p.m)
         if p.k in ('arrow',) or p.v in ('=', '+', '-', '*', '/', '.', '^', '_', '<', '>') and i and not (p.v == '.' and self.tok(i).sp and not p.sp):
@@ -1083,6 +1089,8 @@ class Conv:
                 out.append(self.gap(t.sp) + ''.join(self.tok(q).v for q in range(i, m))); i = m; continue
             out.append(self.gap(t.sp) + self.plain(t, i)); i += 1
         s = ''.join(out)                                          # a full stop or a bracket never slips to another line
+        s = re.sub(r'(10\^\{-?\d+\}\}|\d)(?:\\,)?([TNAVm])(?:\\,)?(?=\\hat\{[ijk]\})', r'\1\\ \\text{\2}\\,', s) if self.sub == 'PHY' else s   # 4e-2 T j^
+        s = re.sub(r'(=</tex> [a-z][a-z ]{2,40}) - (?=<tex>)', '\\1 − ', s)                                      # L = separation - f_o: a minus
         s = re.sub(r'</tex>([.,;:?!)\]"%’]+)(?=\s|$)', lambda m: '\\text{%s}</tex>' % m.group(1).replace('%', '\\%'), s)
         return re.sub(r'(^|\s)([(\[‘]+)<tex>', lambda m: m.group(1) + '<tex>\\text{%s}' % m.group(2), s)
 
@@ -1091,6 +1099,8 @@ class Conv:
         t, p = self.tok(i), self.tok(i - 1); r = self.units_at(i); q = self.tok(i - 2)
         if r is not None and (p.v == 'in' and (q.v == '(' and self.tok(r[1]).v == ')' or q.v in ('is', 'are', 'measured', 'expressed', 'given', 'taken') and self.ends(r[1])) or r[0][0][0] == 'degC' and p.k == 'id' and self.word(i - 1)):
             return True                                           # energy (in J), where x is in m, per deg C
+        if r is not None and self.ends(r[1]) and re.search(r"\b[Uu]nits? (?:is|are|being)\s*$", self.s[max(0, t.pos - 24):t.pos]):
+            return True                                           # its unit is s
         if r is None or not self.ends(r[1]) or p.k == 'num' or not (p.k == 'end' or p.v == '(' or p.k == 'id' and self.word(i - 1)):
             return False
         u = r[0]

@@ -533,6 +533,8 @@ def chain(t):
 def bare(t, r, first=True, others=()):
     """(a scheme line without the labels that already stand beside or above it, '' or the other label the scheme gives this part).
     others: the row's other lines; a label whose next one also opens a line there belongs to a list inside the part and stays"""
+    if any(re.match(rf'\s*\({x}\)\s', t) and all(re.search(rf'\s\({y}\)\s', t) for y in z) for x, z in (('i', ('ii', 'iii')), ('a', ('b', 'c')))):
+        return t, ''                                          # a whole list (i) … (ii) … (iii) … inside this part: its first label stays
     mine = path(r); side = {r['side'], r['side'].lower()} - {''}; ls, cut = chain(t); wrong = ''
     if not ls:
         return (re.sub(r'^\s*(?:OR|Or)\b\s*:?\s+(?=\S)', '', t) if first and 'B' in side else t), ''
@@ -728,7 +730,11 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
         out.append(f'<div class="step{" lab" if lab else ""}{near}">' + (f'<div class="lb">{l}</div>' if lab else '') + f'<div class="t">{body}</div><div class="mk">{mk}</div></div>')
     for r in rows:
         st, src = v.scheme(r); mine = drawings(v, r, pics, st); loan, whose = ([], '') if mine else lent(v, r, pics)
-        nm = name(sub, r); l = nm if nm != last else ''; last = nm
+        nm = name(sub, r); l = nm if nm != last else ''; last = nm; bars = re.split(r'\s*\|\s*(?=\([A-D]\))', r['options'] or '')
+        named_ = len(bars) == 4 and all(re.fullmatch(r'\([A-D]\)\s*[A-Z]\.?', o.strip()) for o in bars); pair = bool(re.search(r'\bReason ?\(R\)', r['stem'] or ''))
+
+        def up(h):                                            # options that are the letters of a drawing, A and R of an assertion: words, not quantities
+            return re.sub(r'<tex>([A-Z])((?:\\text\{[.,;:)]+\})?)</tex>', lambda m: m.group(1) + re.sub(r'\\text\{(.*)\}', r'\1', m.group(2)) if named_ or pair and m.group(1) in 'AR' else m.group(0), h)
         if not st:
             row(l, '<span class="note">The board prints no scheme for this one.</span>', ''); continue
         cnt = collections.Counter(s['alt_accepted'] for s in st if s['alt_accepted']); block = [a for a in cnt if cnt[a] > 1 or ALT.match(a)]
@@ -755,29 +761,32 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
                 x['n'] = ['drawing: ' + re.sub(r'^[^:]*:\s*', '', m.strip(' ;')) for m in FIG.findall(t)] + x['n']; t = bare(FIG.sub('', t).strip(' ;:'), r, i == 0, [y['t'] for y in L if y is not x])[0]
             m = i == 0 and picks(r) and re.match(r'\(?([A-Da-d])\)?(?=\s|\.?$)\.?\s*', t); c = chosen(sub, r, t) if m else ''
             if m:                                             # an answer letter, always as our papers print the options: (A) to (D)
-                rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {tx(sub, rest)}' if rest else '') + (f' <span class="note">&nbsp;{c}</span>' if c else '')
+                rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {up(tx(sub, rest))}' if rest else '') + (f' <span class="note">&nbsp;{up(c)}</span>' if c else '')
             else:
                 body = (cells(sub, t) or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
             if x['a']:
                 al, an = clean(x['a'], bool(mine)); al = re.sub(r'^(?:or|OR|Or)\s+(?=\S)', '', al[1:-1].strip() if al[:1] == '(' and groups(al)[:1] == [(0, len(al))] else al); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
             if x['n']:
-                body += ''.join(f' <span class="note small{" long" if len(n) > 60 else ""}">[{tx(sub, n)}]</span>' for n in x['n'])
+                body += ''.join(f' <span class="note small{" long" if len(n) > 60 else ""}">[{up(tx(sub, n))}]</span>' for n in x['n'])
             row(l, body, mk + ('*' if x['inf'] else ''), ' near' if (mine or loan) and i == at else ''); l = ''
             for p in loan if i == at else ():
                 out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}<p class="small sans">The board’s own drawing of it: {sheet.esc(whose)}</p></div>')
             for p in mine if i == at else ():
                 if p['path'] in shown or p.get('same_as') in shown:
                     continue
-                if p is not mine[0] and re.search(r'\bOR\b(?! are\b)', ' '.join(s['step_text'] for s in st if s['step_kind'] in ('diagram', 'graph'))):
+                if p is not mine[0] and (re.search(r'\bOR\b(?! are\b)', ' '.join(s['step_text'] for s in st if s['step_kind'] in ('diagram', 'graph')))
+                                         or any(re.search(r'\b(?:graph|figure|diagram|curve|plot)\b', s['alt_accepted'][:60], re.I) for s in st if s['step_kind'] in ('diagram', 'graph'))):
                     out.append('<div class="or">OR</div>')      # two drawings, either of them
                 shown |= {p['path'], p.get('same_as') or p['path']}
                 out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}</div>')
         for a in block:
             m = ALT.match(a)
             t, n = clean(m.group(2) if m else a, bool(mine)); ours = all(s['provenance'] == 'INFERRED' for s in st if s['alt_accepted'] == a); head = ('Another way' if ours else 'Another way the board accepts') if m else 'Note' if ours else 'Note from the scheme'
-            t = re.sub(r'^Note\s*:\s*', '', t); t = bare(t, r, False)[0] if m else t
+            t = re.sub(r'^Note\s*:\s*', '', t); t = bare(t, r, False)[0] if m else t; flat = lambda z: re.sub(r'[^a-z0-9]', '', z.lower())
+            if not m and flat(t) and flat(t) in flat(' '.join(y['t'] for y in L)):
+                continue                                      # the line above says it already
             sp = m and m.group(1) and re.sub(r'(?:^|[,;]\s*)(?:printed\b\s*)?(?:(?:on )?p\d+(?:\s*-\s*p?\d+)?)?(?=\s*(?:$|[,;]))|^printed\s+', '', m.group(1)).strip(' ,;:')
-            sp = sp and ' · marks as printed: ' + sheet.esc(sp.replace('1/2', '½').replace('0.5', '½')) if sp and re.match(r'[\d(]', sp) else f' ({sheet.esc(sp)})' if sp else ''
+            sp = sp and ' · marks as printed: ' + sheet.esc(sp.replace('1/2', '½').replace('0.5', '½')) if sp and re.match(r'[\d(]', sp) else f' ({tx(sub, sp)})' if sp else ''
             out.append(f'<div class="alt"><b>{head}</b>{sp}: {tx(sub, t)}'
                        + ''.join(f' <span class="note small">[{tx(sub, x)}]</span>' for x in n) + '</div>')
     return ''.join(out)
