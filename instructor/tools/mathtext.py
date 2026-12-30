@@ -57,6 +57,8 @@ NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
     ('PHY', r"(?<=\()~ ?(?=\d)(?!1e|10\^)", '~= '),                                             # "~ 10^-7" stays: of the order of
     ('PHY', r" proportional to (?=\d|\(|[A-Z]\b|[a-z]_|[A-Z]_|sqrt|eps|[a-z]\^)(?<=(?:[^A-Za-z][A-Z]| [a-z]|_[a-zA-Z0-9]) proportional to )", ' propto '),    # C proportional to 1/d: the board's sign
     ('', r"\(([A-Za-z])-([A-Za-z])\)(?= (?:curve|graph|plot|characteristics?|diagram)\b)", r"(\1–\2)"),       # the (I-t) curve: a dash, not a difference
+    ('MAT', r"(?:(?<=\))|(?<=[ (][a-z])|(?<=\d)) not in (?=[A-Z](?![a-z]))", ' notin '),
+    ('', r"(?<=\d) x ?(?=-?\d)(?! ?\d+ ?\))|(?<=\d) x(?=\d)", r" × "),                   # (2 x -2 - 5x3), (3 x3 - 2 x 4)
     ('PHY', r"\bvaries proportional to ", 'varies propto '),
     ('PHY', r"\bd\((vec\([A-Za-z]+\))\)", r"d \1"),                                             # d(vec(l)): the bracket is the notation's
     ('', r"\b([A-Z])-bar\b", r"bar(\1)"),
@@ -220,7 +222,7 @@ class Conv:
         t = self.tok(i); v = t.v
         if t.k != 'id':
             return t.k in ('ve', 'mk')
-        if v in GTEX or v in FN or v in ('vec', 'sqrt', 'cbrt', 'int', 'oint', 'lim', 'inf', 'eps', 'propto') or re.fullmatch(r'd?(?:%s)' % GR, v) or re.fullmatch(r'(?:Delta|delta)[A-Za-z]', v):
+        if v in GTEX or v in FN or v in ('vec', 'sqrt', 'cbrt', 'int', 'oint', 'lim', 'inf', 'eps', 'propto', 'perp', 'notin') or re.fullmatch(r'd?(?:%s)' % GR, v) or re.fullmatch(r'(?:Delta|delta)[A-Za-z]', v):
             return v in ('max', 'min', 'Max', 'Min', 'det', 'exp', 'int', 'lim', 'inf', 'adj', 'tr') and not self.operand_near(i) and v not in ('inf', 'adj', 'int') or False
         if v == 'sum' or v == 'bar' or v == 'hat':
             n = self.tok(i + 1); return not (n.v in ('_',) and not n.sp or (v != 'sum' and n.v == '(' and not n.sp))
@@ -289,7 +291,7 @@ class Conv:
     def member(self, i):
         """"in" as the sign of membership: x in R, (a, b) in R, a in [7, inf)"""
         p, n = self.tok(i - 1), self.tok(i + 1)
-        left = p.k == 'id' and len(p.v) == 1 and not self.article(i - 1) or p.v in (')', '}') and p.m >= 0 or p.k == 'num'
+        left = p.k == 'id' and (len(p.v) == 1 or p.v in GTEX) and not self.article(i - 1) or p.v in (')', '}') and p.m >= 0 or p.k == 'num'
         right = n.k == 'id' and n.v in 'R N Z Q W A B S I X Y C D L P T'.split() and not (self.tok(i + 2).k == 'id' and self.tok(i + 2).sp and len(self.tok(i + 2).v) > 3 and self.sub == 'PHY') or n.v in ('[', '{') or n.v == '(' and self.mathgroup(i + 1) and self.sub == 'MAT'
         return bool(self.sub == 'MAT' and left and right)
 
@@ -301,7 +303,9 @@ class Conv:
             return True                                           # a/an, s/he
         if t.v not in ('a', 'A', 'I') or t.v == 'a' and p.v in ('the', 'an', 'versus', 'vs'):
             return False                                          # the a axis
-        if t.v == 'I' or self.setsign(i + 1):
+        if t.v == 'I' and p.k == 'id' and p.v.lower() in ('box', 'bag', 'urn', 'type', 'machine', 'case', 'group', 'plant', 'unit', 'section', 'quadrant', 'part', 'company', 'factory', 'shop', 'method', 'category', 'coin', 'step', 'class', 'player'):
+            return True                                           # box I, box II
+        if t.v == 'I' or self.setsign(i + 1) or n.v in ('perp', 'notin'):
             return False
         if n.k == 'id' and n.sp and len(n.v) > 1 and n.v not in VAR_AFTER and n.v not in FN and n.v not in GTEX and n.v not in ('vec', 'sqrt', 'dx', 'dy', 'dt', 'int'):
             return not (t.v == 'A' and p.k == 'id' and p.sp is not None and p.v.lower() in ('matrix', 'point', 'event', 'set', 'points', 'station', 'end', 'box', 'machine', 'student', 'if', 'and', 'of', 'to', 'coin', 'die', 'bag', 'plate', 'coil', 'loop', 'wire', 'x', 'person', 'school', 'section', 'item', 'type', 'medium', 'lens', 'food', 'team', 'place', 'town', 'city'))
@@ -386,6 +390,8 @@ class Conv:
                 n = N('\\infty ')
             elif v == 'propto':
                 n = N('\\propto ')
+            elif v in ('perp', 'notin'):
+                n = N('\\%s ' % v, k='r')
             elif v == 'det' and nx.v == '[' and self.tok(k + 1).v == '[':
                 return self.matrix(k, 'vmatrix', t.sp)
             elif v in FN:
@@ -686,12 +692,18 @@ class Conv:
             return None
         if self.times(i, prev):
             return N('\\times ', k='o', sp=t.sp), i + 1
+        p = self.tok(i - 1); n = self.tok(i + 1)
+        if not inside and self.sub == 'MAT' and prev is not None and t.sp and p.v == ')' and p.k == 'ch' and p.m >= 0 and (t.k == 'num' or v == '-' and not n.sp and n.k == 'num') \
+                and any(self.tok(q).v == ',' for q in range(p.m + 1, i - 1)):
+            return None                                           # (3, 4) -21: a corner point and the value there
         if t.k == 'arrow' or t.k == 'ch' and v in REL:
             if v == '<' and self.angle(i):
                 return self.atom(i)
             return N(REL.get(v) or OPS[v], k='r' if v in REL else 'o', sp=t.sp), i + 1
         if t.k == 'id' and v == 'propto':
             return N('\\propto ', k='r', sp=t.sp), i + 1
+        if t.k == 'id' and v in ('perp', 'notin') and prev is not None:
+            return N('\\%s ' % v, k='r', sp=t.sp), i + 1             # l perp m, (a, b) not in R
         if t.k == 'dots':
             if not inside and self.eqno(i + 1):
                 return None                                       # = u/f …(2): the number of an equation
@@ -702,7 +714,7 @@ class Conv:
             n = self.tok(i + 1); a, b = prev is not None and prev.num, n.k == 'num'
             if n.k == 'id' and self.word(i + 1) or prev is None:
                 return None
-            b = b or n.v == '-' and not n.sp and self.tok(i + 2).k == 'num'
+            b = b or n.v == '-' and (not n.sp or not self.tok(i + 2).sp) and self.tok(i + 2).k == 'num'
             return N('\\times{}' if b else '\\,', k='*', sp=t.sp), i + 1            # m_1*9.8, sqrt(2)*3: a number behind a letter keeps the sign
         if v == '/' and t.k == 'ch':
             if prev is not None and (prev.num or numeric(prev.x)) and self.tok(i + 1).v == 'deg' and self.tok(i + 2).v == 'C' and self.tok(i + 2).sp:
@@ -799,7 +811,7 @@ class Conv:
         t = self.tok(i); n = self.tok(i + 1)
         if n.v in ('_', '^') and not n.sp:                       # ... |_0^4
             nd = N('\\Big|', sp=t.sp); k = self.scripts(nd, i + 1, T('ch', '|', '', 0)); return nd, k
-        d = 0
+        d = 0; inner = False
         for j in range(i + 1, hi):                               # |...| as an absolute value, a modulus or a determinant
             u = self.tok(j)
             if u.k == 'ch' and u.v in OPEN and u.m > 0:
@@ -808,6 +820,8 @@ class Conv:
                 d -= 1
                 if d < 0:
                     break
+            elif u.v == '|' and d == 0 and j > i + 1 and (inner or self.tok(j - 1).k == 'ch' and self.tok(j - 1).v in ('/', '*', '+', '-', '=')):
+                inner = not inner                                # |a . b/|c||: bars inside the bars
             elif u.v == '|' and d == 0 and j > i + 1:
                 x = self.maths(i + 1, j)
                 if x is None or prev is not None and prev.k == 'f' and t.sp and n.sp:
@@ -1060,7 +1074,7 @@ class Conv:
                         out.append(self.gap(t.sp) + ''.join(n.x.replace('\\%', '%') for n in ns)); i = k; continue
                     if len(ns) == 2 and ns[0].num and re.fullmatch(r'[\d.]+', ns[0].x) and ns[1].k == 'u':   # 5 cm: words, never torn apart
                         u = self.unit(i + 1); out.append(self.gap(t.sp) + ns[0].x + ('\u00a0' if self.tok(i + 1).sp and u[0][0] != '°' else '') + u[0]); i = k; continue
-                    x = TEN.sub(r'{\1\2}', self.tex(ns, False).strip())
+                    x = CALL.sub(r'\1\\mathopen{}\\left', TEN.sub(r'{\1\2}', self.tex(ns, False).strip()))
                     out.append(self.gap(t.sp) + '<tex>' + _h.escape(x, quote=False) + '</tex>'); i = k; continue
             if t.v == '(' and t.k == 'ch' and self.label(i):
                 out.append(self.gap(t.sp) + '(' + self.tok(i + 1).v + ')'); i += 3; continue
@@ -1146,6 +1160,9 @@ class Conv:
 TEN = re.compile(r'(?<![\d.\\A-Za-z])((?:\d[\d.]*\s*)?\\pi\s*|\d[\d.]*\s*)(\\times(?:\{\})?\s*10\^\{[^{}]*\})')                # 3 x 10^8 is never torn over two lines
 
 
+CALL = re.compile(r"(?<![A-Za-z\\{])([PfgFh](?:\^\{[-\w]+\}|')*)\s*\\left(?=[(\[])")                      # f(pi/3): no gap between a function and its bracket
+
+
 def html(text, sub='MAT'):
     return Conv(text or '', sub).run().strip()
 
@@ -1166,7 +1183,7 @@ def bag(s, vault):
         s = re.sub(r'\\rule(?:\[[^]]*\])?\{0pt\}\{[^}]*\}|\\hspace\{[^}]*\}|\\(?:limits|mathrm|mathopen)|\\(?:Big|bigg)(?=\])', ' ', s)
         s = re.sub(r'\\begin\{[bv]matrix\}', '⊞', s); s = re.sub(r'\\begin\{cases\}|\\end\{\w+\}|\[2pt\]|\\\\', ' ', s); s = s.replace('\\sqrt[3]', '3√').replace('\\sqrt', '√').replace('\\overrightarrow', '⃗').replace('\\vec', '⃗').replace('\\hat', '^').replace('\\overline', '¯')
         s = s.replace('\\times{}', ' '); s = re.sub(r'\\text\{([^{}]*)\}', r'\1', s)
-        for a, b in (('\\Leftrightarrow', '<=>'), ('\\Rightarrow', '=>'), ('\\to ', '->'), ('\\neq', '!='), ('\\le ', '<='), ('\\ge ', '>='), ('\\approx', '~='), ('\\equiv', '≡'), ('\\pm', '+/-'), ('\\times', 'x'), ('\\cdot', '.'), ('\\div', '÷'), ('\\ldots', '...'), ('\\infty', 'inf'), ('\\in ', 'in'), ('\\cup', 'U'), ('\\cap', 'n'), ('\\bmod', 'mod'),
+        for a, b in (('\\notin', 'notin'), ('\\perp', 'perp'), ('\\Leftrightarrow', '<=>'), ('\\Rightarrow', '=>'), ('\\to ', '->'), ('\\neq', '!='), ('\\le ', '<='), ('\\ge ', '>='), ('\\approx', '~='), ('\\equiv', '≡'), ('\\pm', '+/-'), ('\\times', 'x'), ('\\cdot', '.'), ('\\div', '÷'), ('\\ldots', '...'), ('\\infty', 'inf'), ('\\in ', 'in'), ('\\cup', 'U'), ('\\cap', 'n'), ('\\bmod', 'mod'),
                      ('\\langle', '<'), ('\\rangle', '>'), ('\\mid', '|'), ('\\Big|', '|'), ('\\varnothing', '∅'), ('\\circ', '°'), ('\\int', 'int'), ('\\oint', 'oint'), ('\\lim', 'lim'), ('\\sum', 'sum'), ('\\varepsilon', 'epsilon')):
             s = s.replace(a, b)
         s = re.sub(r'\\(?:left|right|dfrac|tfrac|frac|text|operatorname)|\\[,;! ]', ' ', s); s = re.sub(r'\\([A-Za-z]+)', r'\1', s).replace('\\%', '%')
@@ -1178,7 +1195,7 @@ def bag(s, vault):
 
 def check(text, sub='MAT'):
     import collections
-    a = collections.Counter(bag(norm(text, sub), True).replace('⊞', '')); b = collections.Counter(bag(html(text, sub), False).replace('⊞', ''))
+    a = collections.Counter(bag(norm(text, sub).replace('×', 'x'), True).replace('⊞', '')); b = collections.Counter(bag(html(text, sub), False).replace('⊞', ''))
     return [(c, n) for c, n in sorted((a - b).items())] + [(c, -n) for c, n in sorted((b - a).items())]
 
 

@@ -38,11 +38,12 @@ ORB = re.compile(r'(?:n|\d)?[spdf](?:%s)?(?:[spdf](?:%s)?)*' % (EXPO, EXPO))
 KNOWN = re.compile(r'(E|K|T|w|W|M|k|x|y|Q)(cell|sp|a|b|c|f|w|p|H|C|A|B|1|2)(?![A-Za-z0-9_^])')
 KSET = set('Ea Ecell Ka Kb Kc Kf KH KC Kw Ksp Kp Tb Tf T1 T2 wA wB MA MB WA WB k1 k2 x1 x2 y1 y2 Qc'.split())
 PROD = re.compile(r'(?:RT|nF|nRT|i?CRT|nFE|PV|RA|kt)(?![A-Za-z0-9_^°])'); GLUE = re.compile(r'(?:nF|n|i|A)(?=E0|E_|E°|K_[bf]|Kb|Kf|CRT|e\^\()')
-OPS = {'+': '+', '-': '-', '=': '=', '<': '<', '>': '>', '<=': '\\le ', '>=': '\\ge ', '!=': '\\ne ', '=>': '\\Rightarrow ', '+-': '\\pm ', '/': '/', '*': '*', '~': '\\sim '}
+OPS = {'·': '\\cdot ', '+': '+', '-': '-', '=': '=', '<': '<', '>': '>', '<=': '\\le ', '>=': '\\ge ', '!=': '\\ne ', '=>': '\\Rightarrow ', '+-': '\\pm ', '/': '/', '*': '*', '~': '\\sim '}
 REL = {'=', '<', '>', '<=', '>=', '!=', '=>', '~'}
 # single letters that are words, not symbols: w.r.t, i.e, d-d, o/p directing, "o and p-…", OR, the paper's, "for a d^4 ion"
 LETTERS = re.compile(r"(?<![\w.])(?:[a-z]\.){1,4}[a-z](?![A-Za-z\d^_])|(?<![\w^)-])(?:[spdf]-[spdf]|[omp]/[omp])(?![A-Za-z\d^_(/-])|(?<!\w)[omp](?= (?:and|or) [omp]-)"
-                     r"|(?<![\w=-])OR(?![\w(^])|(?<=[A-Za-z]')[a-z](?![A-Za-z\d^_])|(?<=[a-z] )a(?= [^\s=+*/<>x),;:.-])")
+                     r"|(?<![\w=-])OR(?![\w(^])|(?<=[A-Za-z]')[a-z](?![A-Za-z\d^_])|(?<=[a-z] )a(?= [^\s=+*/<>x),;:.-])"
+                     r"|(?<![\w/])[A-Z](?:/[A-Z]){2,}(?![\w/^])|(?:(?<=[Vv]itamin )|(?<=[Vv]itamin\. )|(?<=[Vv]itamins ))[A-Z]\d{0,2}(?:/[A-Z]\d{0,2})+(?![\w/^])")        # vitamin A/D/E/K
 HYB = re.compile(r'(?:(d)\^?([23]?)(sp)\^?([23])|(sp)\^?([23])(d)\^?([23]?))(?![\w^(])')               # d2sp3, dsp2, sp3d2 without the raising sign
 NAMED = re.compile(r'([CB])_(\d{1,2})(?: ?- ?C_(\d{1,2}))?(?![\w^])(?! ?(?:=|x |V))|C_sp([23])(?![\w^])(?: ?- ?([A-Z][a-z]?)(?![\w^]))?')     # carbon 1 of a ring, C1-C4, vitamin B12, an sp2 carbon: names, not quantities
 LT = r'(?:[A-EMQXYZ]\d?)'; GEN = re.compile(r'((?=[A-Z\d]*[2-9])%s*A[2-9]?%s*|[ADE][2-9]?(?=\s?\((?:s|l|g|aq)\)))(?![\w^\'"*])' % (LT, LT))      # a molecule of letters: A2, A2B3, A(g)
@@ -152,6 +153,9 @@ def _dash(left, right):
 def species(s, i, first=True):
     """(end, TeX, kind, strong) of the chemical formula at s[i], with its locants, coefficient and state; kind 'conc' is a bare [X]"""
     k, pre, lead = i, '', ''
+    m = re.compile(r'([ADEGJLMQRTXZ])(\^\d?\+/\1|\^\d?[+-])(?![\w(\[^])').match(s, k)           # a metal or salt that has no name: AB -> A^+ + B^-, E(A^2+/A)
+    if m:
+        return m.end(), '\\ce{%s}' % re.sub(r'\^(\d?[+-])', r'^{\1}', m.group()).replace('/', '}/\\ce{'), 'spe', True
     m = re.compile(r'\^([+-])(?=[A-Z])').match(s, k)
     if m:
         pre = '{}^{%s}' % m.group(1); k = m.end()
@@ -384,7 +388,7 @@ def lex(s):
         elif c == '_' and re.compile(r'_{2,}').match(s, j):
             t = T('pun', re.compile(r'_+').match(s, j).group(), sp)
         elif free:
-            after = after or c in 'VJK' and re.search(r'\([-+\d.\sxX*/()]*\d[-+\d.\sxX*/()]*\)$', s[:j]) is not None               # (0.34 + 0.76)V
+            after = after or c in 'VJKk' and re.search(r'\([-−+\d.\sxX*/()]*\d[-−+\d.\sxX*/()]*\) ?$', s[:j]) is not None             # (0.34 + 0.76)V, 0.40 - (-0.76) V
             u = units(s, j, after and not word) if c.isalpha() and not word else None
             r = None if u else symbol(s, j) if re.compile(r'S_?N[12]|\d?[spdf]\^|\d+e\^?-(?!\d)|3d\d|d_|[EGHSTpP]0|K_|P_|C_|V_|W_|B_|H_|S_|I_|[KTWMkxywQE](?:a|b|c|f|cell)(?![A-Za-z0-9])').match(s, j) and not word else None
             q = None if u or r else species(s, j) if re.compile(r"[A-Z(\[\-=>^\d]|(?:[ompn]|cis|trans|tert|sec|iso)-[A-Z(\[]").match(s, j) else None
@@ -534,7 +538,7 @@ class Conv:
         if not t.sp:
             return p.k not in ('spe',) and t.v != '|' and not (p.k == 'unit' and t.k not in ('pun',))
         if t.k == 'unit':
-            return p.k in ('num', 'pow')
+            return p.k in ('num', 'pow') or p.k == 'grp' and bool(re.search(r'\d', p.x)) and not re.search(r'(?<!\\)[A-Za-z]{1}(?![A-Za-z]*\b\{)', re.sub(r'\\[A-Za-z]+', '', p.x))      # (0.80 + 0.76) V
         if p.k in ('unit', 'spe', 'el') or t.k == 'num' or t.v == '|':
             return False
         if t.k in ('spe', 'conc'):
@@ -590,7 +594,7 @@ class Conv:
             return None
         items = [cs]; ops = []; j = cs[-1].j
         while j < hi:
-            t = self.tok(j); op = '×' if self.is_x(j) and t.v == 'x' else 'X' if self.is_x(j) else t.v if t.k == 'op' and t.v in '*/' and not self.either(j) else None
+            t = self.tok(j); op = '×' if self.is_x(j) and t.v == 'x' else 'X' if self.is_x(j) else t.v if t.k == 'op' and t.v in '*/·' and not self.either(j) else None
             c = self.chain(j + 1, hi) if op else None
             if not c or op == '/' and self.tok(j + 1).k == 'op':
                 break
@@ -612,7 +616,7 @@ class Conv:
             x += y; o = ops[k - 1] if k - 1 < len(ops) and k <= len(ops) else ''
             if k < len(items):
                 w = o.strip(); nxt = items[k][0].k in ('num', 'pow')
-                x += '\\times ' if w == '×' else '\\mathbin{\\mathrm{X}}' if w == 'X' else ('\\;/\\;' if o.endswith(' ') else '/') if w == '/' else ('\\times ' if nxt else '\\,')
+                x += '\\times ' if w == '×' else '\\mathbin{\\mathrm{X}}' if w == 'X' else ('\\;/\\;' if o.endswith(' ') else '/') if w == '/' else '\\cdot ' if w == '·' else ('\\times ' if nxt else '\\,')
         out.x, out.f, out.nf = x, single, nf
         if len(items) == 1 and len(cs) == 1:
             out.k = cs[0].k; out.f = cs[0].f and cs[0].g is not None and not self.flat; out.nf = cs[0].nf
@@ -649,7 +653,7 @@ class Conv:
         R = N(x + q.x, q.j, q.k, q.s, f=q.f and not x, nf=q.nf, let=q.let, chem=q.chem, rel=int(bool(x) and t.v in REL)); many = 1
         while R.j < hi:
             t = self.tok(R.j)
-            if t.k != 'op' or t.v in '*/':
+            if t.k != 'op' or t.v in '*/·':
                 break
             j = R.j + 1; s = self.tok(j); y = t.x
             if s.k == 'op' and s.v in ('+', '-') and t.v != s.v:
@@ -710,11 +714,23 @@ class Conv:
         return res
 
 
+SLIPS = [(re.compile(r'(?<=\d) ?x(?=\d)'), ' x '), (re.compile(r'(?<=[\w)\]]) \. (?=[(\[]|(?:log|ln|Delta)\b|e\^|[A-Za-z]_|[A-Z]\d?\b(?! [a-z])|\d[\d.]* ?(?:[x/*=]|$))'), ' · '), (re.compile(r'(?<=[\])])\.(?=\^)'), ''), (re.compile(r'(?<=[\d)\]]) X (?=[-−\d(\[])'), ' x '), (re.compile(r'(?<=[A-Za-z\d\]])M_g(?=Br|Cl|I\b)'), 'Mg')]     # [H+].^2, 96500 X 2, CH3M_gBr
+LEADER = re.compile(r'\s?-{2,}\s?(?=\((?:\d|[ivx]+)\))')                    # "--(1)": the dots that lead to an equation's number
+
+
+def slips(s):
+    for a, b in SLIPS:
+        s = a.sub(b, s)
+    return s
+
+
 def ready(s):
     """the vault's shorthand made plain before it is read: Pi and Pt of a gas reaction are pressures with an index (Pi of a solution, with RT, is the
     Greek letter); the way an arrow runs on the page isn't told"""
     if re.search(r'(?<![A-Za-z_])Pi(?: ?[-,/)]| atm)', s) and not re.search(r'R ?T(?!\w)', s):
         s = re.sub(r'(?<![A-Za-z_^\[])P([it])(?![\w^(])', r'P_\1', s)
+    s = re.sub(r'(\b(?:is|are|be|to|of|by|or|and) |[(,;] |\()([-–+]) ?(?=\d[\d.]* ?(?:m?V|°C|K|k?J|eV)\b)', lambda m: m.group(1) + m.group(2).replace('–', '-'), s)      # "and - 0.50 V": a sign, not a dash
+    s = slips(LEADER.sub(' …', s))
     return re.sub(r' ?\(arrow (?:down|up|to the (?:left|right))\)', '', s)
 
 
@@ -883,6 +899,7 @@ SIGN = {'−': '-', '–': '-', '≡': '#', '′': "'", '·': '.', '×': 'x'}   
 
 def _vault(s):
     """the vault's text as one line: ° for a nought or deg, Greek letters, × for a times sign, → with what stands above and then below it"""
+    s = slips(LEADER.sub(' …', s))
     def cond(m_open, m_close, sign):
         nonlocal s
         i = 0

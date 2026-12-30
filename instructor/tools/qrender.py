@@ -357,11 +357,12 @@ def groups(t):
 
 
 WORDS = re.compile(r'\b(printed|drawn|pasted|legible|sic|this row|the paper|crop|image|picture|no equation|names? not|scheme)\b|\binferred split|\bof its own\b|\bis written\b|\bp\d+\b|\bmarks? (?:cell|column)', re.I)
-CLERK = re.compile(r'\bcell\b|\bof (?:its|their) own\b|^(?:hand-)?drawn$|^pasted pictures?$|\bnames? not (?:printed|given)|^box\b|\bfoot of\b|\bthis row\b|\bp\d+\b|\bmarks? column'
+CLERK = re.compile(r'\bcell\b|\bof (?:its|their) own\b|^(?:hand-)?drawn$|^pasted pictures?$|\bpasted patch$|\bnames? not (?:printed|given)|^box\b|\bfoot of\b|\bthis row\b|\bp\d+\b|\bmarks? column'
                    r'|\bprinted (?:just |a little |about |level |two |once |one )?(?:beside|level|between|below|above|under|over|lines|in the marks|with no|on the|as one|to the|after|before|against|at the|here|twice|in brackets|in bold|separately)'
                    r'|^(?:its|the|their|each|first|second|two|one|both) (?:\w+ )?(?:mark|half|halves|½|1/2|0\.5|1|0\.5s|marks)\b.*|^printed [\d½/. x×+,=&and]+\b.*|\binferred split|^no equation|^in a pasted picture|^pasted (?:NCERT )?picture|^equation a pasted|\bwatermark|^a white patch|^line marks kept|^use$|^table$'
                    r'|^printed as (?:a )?(?:two|three)-column|^printed (?:in one|with a) brace|^printed "|^printed with its mark|^printed label|^stray\b|^(?:four |five |two |three )?(?:structures?|reactions?|ring|rings) drawn$'
                    r'|^no key letter|^the OR side is|^the scheme labels|^the scheme prints a label|^identification; marks|^marks from|^loss \d+ of \d+$|^line \d+ of|^given in order', re.I)
+FORMULA = re.compile(r'[-−+*/\s\d.]*(?:p(?:\d|_\w+)[-−+*/\s\d.]*)*[-−+*/][-−+*/\s\d.]*(?:p(?:\d|_\w+)[-−+*/\s\d.]*)+')      # (p0 - p_s): pressures, not page numbers
 SEEN = collections.Counter()
 
 
@@ -397,7 +398,8 @@ ORDINAL = re.compile(rf'^((?:\(\w+\)\s*)*)(first|second|third|fourth|fifth) (?:o
 SAME = re.compile(r'\bsame (?:lists?|table|difference|cell|pair)\b|\blisted\)|\b(?:list|described) in the line above\b', re.I)
 _IN = r"[^()]*(?:\([^()]*(?:\([^()]*\)[^()]*)*\)[^()]*)*"                             # what stands in a bracket, brackets of its own included
 LEFT = [re.compile(rf"\s*\((?!{_IN}\b(?:for any|for every|figure|graph)\b)(?:(?:the|a|one) )?(?:(?:first|second|last|one|two|three|both) )?(?:1|1\.5|2|0\.5|1/2|½|half|halves|marks?|cell|column)\b(?={_IN}\b(?:printed|stands?|sits)\b){_IN}\)"),    # where a mark stands, when kept() didn't know it
-        re.compile(rf"\s*\((?!{_IN}\b(?:for any|for every|figure|graph)\b)printed (?:0\.5|1/2|1) ?\+ ?(?:0\.5|1/2|1)\b{_IN}\)")]
+        re.compile(rf"\s*\((?!{_IN}\b(?:for any|for every|figure|graph)\b)printed (?:0\.5|1/2|1) ?\+ ?(?:0\.5|1/2|1)\b{_IN}\)"),
+        re.compile(r"(?<=[A-H]=)\s*drawn:")]
 CUT = [re.compile(r"(?:;\s*|(?<=\))\s+)printed [\d/½ +x()]+(?: in one cell)?$"), re.compile(r"(?<=\)) printed below the table"), re.compile(r"the two halves stand beside the working printed after 'Alternatively'\s*(?:\([^()]*\))?:\s*"),
        re.compile(r";\s*marks as printed beside the lines\b.*$", re.S), re.compile(r"\s*[;(][^;()]*\bQ-QUEUE\b[^;()]*\)?$"), re.compile(rf";\s*first [a-z]+ {SPLIT}$"),
        re.compile(r"^second half of the same cell:\s*")]
@@ -423,6 +425,9 @@ def listline(t):
 ASIDE = re.compile(r"\s*\[((?:the scheme|scheme|the OR|figure printed|figure beside|sign chart|sign of f|graph printed|number line|textbook extract|flowchart|completed DNA|triple bond, printed)[^\[\]]*(?:\[[^\]]*\][^\[\]]*)*)\]")
 
 
+PRODOT = re.compile(r'(?<![A-Za-z]{3})(?<=[\w)\]^]) \. (?=[(\[]|(?:log|ln|sin|cos|tan|sec|cot|cosec|vec|sqrt|Delta)\b|[A-Za-z](?:_|\b|\^)|d[a-z]\b|-?\d|e\^)')      # K_f . (W_B/M_B), V . I: a product, no full stop
+
+
 def clean(t, pic=False):
     """(the board's words, [notes worth keeping]): the miner's notes leave the line. What only says where a mark stands is dropped, a drawing put into
     words becomes a note where the picture isn't there (pic), a remark on the content becomes a small note"""
@@ -431,8 +436,16 @@ def clean(t, pic=False):
         t = c.sub('', t)
     t = listline(t)
 
+    m = re.match(r'(\([A-H]\)\s*)?\(?([a-h])\)\s*(.*?)\s*\(printed label \(\2\) for ([A-H])\)', t)
+    if m:                                                    # the scheme's (b), (c) for the compounds B and C of its first line
+        t = f'{m[4]} = {m[3]}{t[m.end():]}'
+
     def kept(x):
         """None when the bracket is the board's own, else (words that go back into the line, what is worth keeping of the note)"""
+        if FORMULA.fullmatch(x):
+            return None
+        if re.match(r'pasted low-res (?:patch|picture)', x):
+            return '', ''
         arrow = re.search(r'above the arrow|below it|over the arrow|under the arrow|beside the (?:downward |upward )?arrow', x) and not re.search(r'\bpasted\b|legible|\bmark is\b|\bpaper asks\b', x)
         if arrow or BOARDS.match(x) and not WORDS.search(x) or not (WORDS.search(x) or SPOT.search(x) or REMARK.search(x) or DRAWING.match(x) and re.search(r':|\bbeside\b|\bmarked\b|^sign|^curved|^a curved', x)):
             return None
@@ -474,7 +487,7 @@ def clean(t, pic=False):
         return ''
     t = ASIDE.sub(aside, t)
     for a, b in groups(t):
-        k = kept(t[a + 1:b - 1].strip())
+        k = None if (t[b:b + 1] in ('/', '^', '_') or t[a - 1:a] == '/') and not re.search(r'[A-Za-z]{3}|^p\d+$', t[a + 1:b - 1]) else kept(t[a + 1:b - 1].strip())        # (p1 V1)/(p2 V2): a formula
         if k is None:
             continue
         out.append(t[i:a].rstrip() + (f' ({k[0]})' if k[0] else '')); i = b
@@ -485,7 +498,7 @@ def clean(t, pic=False):
     t = plainly(''.join(out) + t[i:])
     for c in LEFT:
         t = c.sub('', t)
-    return re.sub(r'\s+([.,;:])', r'\1', ' '.join(t.split())).strip(' ;'), [plainly(n) for n in notes if not re.match(r'this line opens page', n)]
+    return re.sub(r'\s+(?=[.,;:])', '', PRODOT.sub('\x00', ' '.join(t.split()))).replace('\x00', ' . ').strip(' ;'), [plainly(n) for n in notes if not re.match(r'this line opens page', n)]
 
 
 def path(r):
@@ -707,18 +720,18 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
                 x['n'].append(f'the scheme calls this part ({wrong})')
             seen = bool(mine) and (x['draw'] or bool(FIG.search(t)))
             if mine:
-                t = '' if x['draw'] else FIG.sub('', t).strip(' ;:')
+                t = '' if x['draw'] else bare(FIG.sub('', t).strip(' ;:'), r, i == 0, [y['t'] for y in L if y is not x])[0]
             elif x['inf'] and (x['draw'] or FIG.search(t)):    # our own line: what the drawing has to show, in full
                 t = re.sub(r'^((?:\(\w+\)\s*)*)(?:(?:the )?(?:figure|drawing)\s*:\s*)?', r'\1Drawing: ', t, count=1)
             elif FIG.search(t):                               # a drawing put into words, and no picture of it
-                x['n'] = ['drawing: ' + re.sub(r'^[^:]*:\s*', '', m.strip(' ;')) for m in FIG.findall(t)] + x['n']; t = FIG.sub('', t).strip(' ;:')
+                x['n'] = ['drawing: ' + re.sub(r'^[^:]*:\s*', '', m.strip(' ;')) for m in FIG.findall(t)] + x['n']; t = bare(FIG.sub('', t).strip(' ;:'), r, i == 0, [y['t'] for y in L if y is not x])[0]
             m = i == 0 and picks(r) and re.match(r'\(?([A-Da-d])\)?(?=\s|\.?$)\.?\s*', t); c = chosen(sub, r, t) if m else ''
             if m:                                             # an answer letter, always as our papers print the options: (A) to (D)
                 rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {tx(sub, rest)}' if rest else '') + (f' <span class="note">&nbsp;{c}</span>' if c else '')
             else:
                 body = (cells(sub, t) or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
             if x['a']:
-                al, an = clean(x['a'], bool(mine)); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
+                al, an = clean(x['a'], bool(mine)); al = re.sub(r'^(?:or|OR|Or)\s+(?=\S)', '', al[1:-1].strip() if al[:1] == '(' and groups(al)[:1] == [(0, len(al))] else al); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
             if x['n']:
                 body += ''.join(f' <span class="note small{" long" if len(n) > 60 else ""}">[{tx(sub, n)}]</span>' for n in x['n'])
             row(l, body, mk + ('*' if x['inf'] else ''), ' near' if (mine or loan) and i == at else ''); l = ''
@@ -745,7 +758,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
 CSS = """<style>
 .pt{padding-left:9mm;text-indent:-9mm;margin:0 0 1.4mm} .pt>b{display:inline-block;min-width:9mm;padding-right:1.4mm;text-indent:0;font-weight:normal} .pt .katex{text-indent:0}
 .opts.two{grid-template-columns:1fr 1fr} .crop{margin:0} .q .crop img{margin:.3mm 0 0}
-.step.lab .lb{flex:none;min-width:13mm;margin-right:-2mm;font-weight:bold} .alt{font-size:9.6pt;color:#333;border-left:.5mm solid #cfcfcf;padding:.3mm 0 .3mm 2.6mm;margin:1mm 0} .note.small{font-size:8.6pt;color:#666} .note.long{display:block;margin-top:.9mm}
+.step{align-items:baseline} .step.lab .lb{flex:none;min-width:13mm;margin-right:-2mm;font-weight:bold} .alt{font-size:9.6pt;color:#333;border-left:.5mm solid #cfcfcf;padding:.3mm 0 .3mm 2.6mm;margin:1mm 0} .note.small{font-size:8.6pt;color:#666} .note.long{display:block;margin-top:.9mm}
 .pt,.q p,.opts,.opts div{break-inside:avoid} .opts{break-before:avoid} .fig img{max-width:150mm} .step.near{break-after:avoid} .pt.in1{margin-left:9mm} .pt.in2{margin-left:18mm} .pt>b.two{min-width:18mm}
 </style>"""
 

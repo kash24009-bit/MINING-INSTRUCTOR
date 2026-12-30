@@ -1,5 +1,5 @@
-2026-12-30T07:12:14Z
-Desk 2: all 34 causes of the Physics check mended in the shared code; nine papers, thirty mocks and three banks printed again, code checks pass; the papers now go to a fresh reader
+2026-12-30T07:29:08Z
+Desk 2: Chemistry and Maths printing mended before their reader comes (formulas cut by a cleaning rule, units after brackets, product dots, signs for perpendicular and 'not in', marks level with their lines); papers, mocks, banks printed again; Physics papers wait for their reader
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
