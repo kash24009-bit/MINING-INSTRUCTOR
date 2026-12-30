@@ -149,9 +149,10 @@ def options(sub, s):
         return ''
     if len(o) != 4 or not all(o):
         return None
+    say = sheet.esc if all(re.fullmatch('[IVX]+', x.group(2).strip()) for x in o) else lambda x: tx(sub, x)       # I, II, III, IV are numerals
     size = max(len(re.sub(r'<[^>]*>|[\\{}^_]', '', x.group(2))) for x in o); frac = any('/' in x.group(2) for x in o)
     cls = ('four' if size <= 12 else 'two' if size <= 46 else 'one') + (' tall' if frac else '')
-    return f'<div class="opts {cls}">' + ''.join(f'<div><b>({x.group(1)})</b>{tx(sub, x.group(2))}</div>' for x in o) + '</div>'
+    return f'<div class="opts {cls}">' + ''.join(f'<div><b>({x.group(1)})</b>{say(x.group(2))}</div>' for x in o) + '</div>'
 
 
 DESCRIBED = re.compile(r'\b(?:printed|drawn|pasted|legible|crop|blurred|picture|image|shaded in)\b', re.I)
@@ -267,37 +268,61 @@ def crop(sub, fid, scale=.88):
     return f'<div class="crop{" tall" if len(P) > 1 else ""}">{"".join(sheet.img(p, f"{w:.1f}mm") for p in P)}</div>'
 
 
-TALL, LEAST = 105, 16                                       # mm on our page: a print higher than TALL may go over a page, in pieces of LEAST or more
+TALL, LEAST, MOST = 105, 13, 85                             # mm on our page: a print higher than TALL may go over a page, in pieces of LEAST or more; one higher than MOST is cut again
+PART = re.compile(r"^[\[(|{G@]*[ivxl1I|]{0,4}[)\]}](?=\W|$|[A-Z])|^[\[(|{]*(?:[ivxl1]{1,4}|[IVX]{1,4}|[a-e]|Q|\d)[)\]}](?=\W|$|[A-Z])|^(?:OR|Or)$")
+CHOICE = re.compile(r"^[\[(|{]*[A-D][)\]}]")
+
+
+def _words(path):
+    """the words of a picture with their places in pixels, read once and kept beside it"""
+    fn = path[:-4] + '.words.json'
+    if not os.path.exists(fn) or os.path.getmtime(fn) < os.path.getmtime(path):
+        import crops
+        with open(path, 'rb') as f:
+            ws = [[round(x * 400 / 72) for x in w[:4]] + [w[4]] for w in crops.ocr_words(f.read(), dpi=400)]
+        with open(fn, 'w', encoding='utf-8') as f:
+            json.dump(ws, f)
+    return json.load(open(fn, encoding='utf-8'))
 
 
 def pieces(path, mm):
-    """a print higher than TALL in pieces, so that a page ends between two printed lines, never in one: cut in the middle of a wide blank row whose
-    neighbours above and below are single lines of print (never beside or inside a drawing, a table or a tall formula)"""
+    """a print higher than TALL in pieces, so that a page ends between two parts or paragraphs of the question: never inside a sentence, never between the
+    four options, never behind the word OR. Cut in the middle of a blank row whose neighbours are single lines of print (never beside or inside a drawing,
+    a table or a tall formula)"""
     import numpy as np
     from PIL import Image
     im = Image.open(path); k = mm / im.width
     if im.height * k <= TALL:
         return [path]
-    ink = (np.asarray(im.convert('L')) < 150).any(1); e = np.flatnonzero(np.diff(np.r_[False, ink, False].astype(int))); B = [list(b) for b in zip(e[::2], e[1::2])]; L = []
-    for b in B:                                              # dots, bars and accents belong to their line
+    a = np.asarray(im.convert('L')) < 150; ink = a.any(1); e = np.flatnonzero(np.diff(np.r_[False, ink, False].astype(int))); L = []
+    for b in zip(e[::2], e[1::2]):                           # dots, bars and accents belong to their line
         if L and (b[0] - L[-1][1]) * k < .75:
             L[-1][1] = b[1]
         else:
-            L.append(b)
-    out, a = [], 0
-    for least_gap in (2.3, 1.5):
-        cuts, a = [], 0
-        for x, y in zip(L, L[1:]):
-            c = (x[1] + y[0]) // 2
-            if (y[0] - x[1]) * k >= least_gap and max(x[1] - x[0], y[1] - y[0]) * k <= 8 and (c - a) * k >= LEAST and (im.height - c) * k >= LEAST:
-                cuts.append(c); a = c
-        P = list(zip([0] + cuts, cuts + [im.height]))
-        if max(b - a for a, b in P) * k <= 235:
-            break
-    for i, (a, b) in enumerate(P):
-        p = f'{path[:-4]}.{i + 1}of{len(P)}.png'
+            L.append(list(b))
+    W = _words(path); X = []
+    for y0, y1 in L:
+        c = np.flatnonzero(a[y0:y1].any(0)); w = sorted(x for x in W if y0 <= (x[1] + x[3]) / 2 <= y1); X.append((c[0], c[-1], w[0][4] if w else '', ' '.join(x[4] for x in w)))
+    right = np.percentile([x[1] for x in X], 90); left = min(x[0] for x in X); one = lambda b: (b[1] - b[0]) * k <= 8
+    letters = [bool(CHOICE.match(x[2])) for x in X]; small = [re.match(r'[\[(|{]*([a-d])[)\]}]', x[2]) for x in X]; C = []
+    for i in range(len(L) - 1):
+        (x, y), (p, q) = (L[i], L[i + 1]), (X[i], X[i + 1]); gap = (y[0] - x[1]) * k
+        if gap < 1.3 or not one(x) or not one(y) or re.fullmatch(r'(?:OR|Or)', p[3].strip()):
+            continue
+        listed = letters[i + 1] or small[i + 1] and small[i + 1].group(1) != 'a' and any(small[j] and small[j].group(1) == 'a' for j in range(max(0, i - 4), i + 1)) and any(m and m.group(1) == 'd' for m in small[i + 1:i + 6])
+        short = p[1] < right - .1 * (right - left)
+        C.append((0 if PART.match(q[2]) and not listed else 9 if listed else 1 if short else 2, (x[1] + y[0]) // 2))
+    cuts = []
+    for kind, most in ((0, 0), (1, MOST), (2, MOST + 25), (9, 235)):
+        for z, c in C:
+            E = sorted([0] + cuts + [im.height]); n = next(q for q, t in enumerate(E) if t > c); lo, hi = E[n - 1], E[n]
+            if z == kind and (hi - lo) * k > most and min(c - lo, hi - c) * k >= (LEAST if kind < 2 else 24):
+                cuts.append(c)
+    cuts.sort(); P = list(zip([0] + cuts, cuts + [im.height])); out = []
+    for i, (a0, b0) in enumerate(P):
+        p = f'{path[:-4]}.{i + 1}of{len(P)}-{a0}-{b0}.png'
         if not os.path.exists(p) or os.path.getmtime(p) < os.path.getmtime(path):
-            im.crop((0, a, im.width, b)).save(p, optimize=True)
+            im.crop((0, a0, im.width, b0)).save(p, optimize=True)
         out.append(p)
     return out
 
@@ -350,10 +375,36 @@ BOARDS = re.compile(r"^\(?(?:answer |or |differences? \()?any (?:one|two|three|f
 VAULTID = re.compile(r"(?:\s*[;,:])?\s*(?:\b(?:see|as in|as|in|and)\s+)*\b(?:SA|EQ|Q)-\d[\w-]*(?:\s+(?:to|and)\s+-?\d+)?")
 
 
-# the vault's way to write one table or one "any two" list over two marks
-FIRST = re.compile(r"^first (?:mark|property|point|difference|reason|use)\b(?: of the difference between [^:]*?:)?\s*", re.I)
-AGAIN = re.compile(r"^(?:second|third) (?:mark|property|point|difference|reason|use)\b.*(?:\bsame\b|\blisted\b)", re.I | re.S)
-CUT = [re.compile(r";?\s*printed [\d/½ +x]+$"), re.compile(r"(?<=\)) printed below the table"), re.compile(r"the two halves stand beside the working printed after 'Alternatively':\s*")]
+# the vault's way to write one table or one "any two" list over two marks: "first reason (any two of: (1) …; (2) …)", "second reason from the same list"
+LISTED = r'(?:mark|propert(?:y|ies)|point|difference|reason|use|factor|advantage|disadvantage|example|convention|application|characteristic|conclusion|feature|limitation|cause|similarity|condition|way|observation|assumption|drawback|merit|demerit|function|effect|instance|evidence|precaution|equation|diagram)s?'
+SPLIT = r'\((?:printed|cell)\b[^()]*(?:\([^()]*\)[^()]*)*\)'                    # "(printed 1/2 + 1/2 in one cell)"
+ORDINAL = re.compile(rf'^((?:\(\w+\)\s*)*)(first|second|third|fourth|fifth) (?:of any (?:two|three|four|five) )?{LISTED}\b(.*)$', re.S)      # "First feature …" with a capital is the board's own
+SAME = re.compile(r'\bsame (?:lists?|table|difference|cell|pair)\b|\blisted\)|\b(?:list|described) in the line above\b', re.I)
+_IN = r"[^()]*(?:\([^()]*(?:\([^()]*\)[^()]*)*\)[^()]*)*"                             # what stands in a bracket, brackets of its own included
+LEFT = [re.compile(rf"\s*\((?!{_IN}\b(?:for any|for every|figure|graph)\b)(?:(?:the|a|one) )?(?:(?:first|second|last|one|two|three|both) )?(?:1|1\.5|2|0\.5|1/2|½|half|halves|marks?|cell|column)\b(?={_IN}\b(?:printed|stands?|sits)\b){_IN}\)"),    # where a mark stands, when kept() didn't know it
+        re.compile(rf"\s*\((?!{_IN}\b(?:for any|for every|figure|graph)\b)printed (?:0\.5|1/2|1) ?\+ ?(?:0\.5|1/2|1)\b{_IN}\)")]
+CUT = [re.compile(r"(?:;\s*|(?<=\))\s+)printed [\d/½ +x()]+(?: in one cell)?$"), re.compile(r"(?<=\)) printed below the table"), re.compile(r"the two halves stand beside the working printed after 'Alternatively'\s*(?:\([^()]*\))?:\s*"),
+       re.compile(r";\s*marks as printed beside the lines\b.*$", re.S), re.compile(r"\s*[;(][^;()]*\bQ-QUEUE\b[^;()]*\)?$"), re.compile(rf";\s*first [a-z]+ {SPLIT}$"),
+       re.compile(r"^second half of the same cell:\s*")]
+
+
+def again(t):
+    """does this line only say that the list or table of the line before carries one more mark?"""
+    m = ORDINAL.match(t.strip()); return bool(m and m.group(2).lower() != 'first' and SAME.search(re.split(r':\s', m.group(3), maxsplit=1)[0]))
+
+
+def listline(t):
+    """a line of a list without the miner's count in front: the board's list as it stands, or this line's own point"""
+    m = ORDINAL.match(t.strip())
+    if not m:
+        return t
+    many = re.search(r'\bany (two|three|four|five)\b', ' '.join(re.findall(SPLIT, m.group(3))), re.I); x = re.sub(rf'^\s*{SPLIT}', '', m.group(3)).strip(); x = re.sub(rf'\s*{SPLIT}(?=:|$)', '', x).strip()
+    a = re.match(r'\((any \w+ of): (.*)\)$', x, re.S | re.I); b = re.match(r'\(((?:[^()]|\([^()]*\))*?\(any \w+\)\s*:.*)\)$', x, re.S | re.I); c = re.match(r'(?:of|for|in|between|with|from)\b[^:]{0,120}:\s+(.*)$|,?[^:,(]{0,60}?,? any \w+[^:(]{0,60}:\s+(.*)$', x, re.S | re.I)
+    x = f'{a.group(1)[0].upper()}{a.group(1)[1:]}: {a.group(2)}' if a else b.group(1) if b else (c.group(1) or c.group(2)) if c else x.lstrip(':,. ')
+    x = re.sub(rf'^{SPLIT}\s*', '', x).strip(); x += f' (any {many.group(1).lower()})' if many and x and not re.search(r'\bany (?:two|three|four|five)\b', x, re.I) else ''
+    return m.group(1) + x if x else t
+
+
 ASIDE = re.compile(r"\s*\[((?:the scheme|scheme|the OR|figure printed|figure beside|sign chart|sign of f|graph printed|number line|textbook extract|flowchart|completed DNA|triple bond, printed)[^\[\]]*(?:\[[^\]]*\][^\[\]]*)*)\]")
 
 
@@ -361,9 +412,9 @@ def clean(t, pic=False):
     """(the board's words, [notes worth keeping]): the miner's notes leave the line. What only says where a mark stands is dropped, a drawing put into
     words becomes a note where the picture isn't there (pic), a remark on the content becomes a small note"""
     notes, out, i = [], [], 0
-    t = FIRST.sub('', t)
     for c in CUT:
         t = c.sub('', t)
+    t = listline(t)
 
     def kept(x):
         """None when the bracket is the board's own, else (words that go back into the line, what is worth keeping of the note)"""
@@ -414,8 +465,12 @@ def clean(t, pic=False):
         out.append(t[i:a].rstrip() + (f' ({k[0]})' if k[0] else '')); i = b
         if k[1]:
             notes.append(k[1]); SEEN[re.sub(r'[\d.]+', '#', ' '.join(k[1].split()[:5]))] += 1
-    t = ''.join(out) + t[i:]
-    return re.sub(r'\s+([.,;:])', r'\1', ' '.join(t.split())).strip(' ;'), notes
+    say = lambda m: '(meant: ' + m.group(1) + ')' if len(m.group(1)) < 32 and ':' not in m.group(1) else '(so printed; ' + m.group(1) + ')'
+    plainly = lambda x: re.sub(r'\(sic[;,]\s*', '(so printed; ', re.sub(r'\(sic[;,]\s*([^()]*)\)', say, re.sub(r'^\(\(sic\)\s*(?=\()|\s*[(\[]sic[)\]]', '', x)))       # no "sic" is left standing in a KEY
+    t = plainly(''.join(out) + t[i:])
+    for c in LEFT:
+        t = c.sub('', t)
+    return re.sub(r'\s+([.,;:])', r'\1', ' '.join(t.split())).strip(' ;'), [plainly(n) for n in notes if not re.match(r'this line opens page', n)]
 
 
 def path(r):
@@ -477,7 +532,7 @@ def chosen(sub, r, t):
     if r['q_type'] == 'AR' or r['stem'].startswith('Assertion'):
         return dict(A='both true, and R explains A', B='both true, but R does not explain A', C='A is true, R is false', D='both are false' if sub == 'PHY' else 'A is false, R is true')[k]
     o = dict(re.findall(r'([A-D])\)\s*(.*?)(?=\s*\|\s*[A-D]\)|$)', r['options'] or '', re.S)); x = own(o.get(k, '')) or ''
-    return '' if len(o) != 4 or not x or re.search(r'\b(?:figure|drawn|graph|structure|curve|picture|circuit|diagram)\b', x) else tx(sub, x)
+    return '' if len(o) != 4 or not x or re.search(r'\b(?:figure|drawn|graph|structure|curve|picture|circuit|diagram)\b', x) else sheet.esc(x) if all(re.fullmatch('[IVX]+', y.strip()) for y in o.values()) else tx(sub, x)
 
 
 @functools.lru_cache(None)
@@ -532,10 +587,22 @@ def slipnote(sub, rows):
     return '<p class="small sans">The slip in the question’s wording is the board’s own' + (': ' + '; '.join(tx(sub, n) for n in N) if N else '') + '.</p>'
 
 
+CARRIED = re.compile(r'TRANSFERRED:SA-(.+)-\d+$')
+
+
+def drawings(v, r, pics, st):
+    """the board's drawings for a row: its own, else those of the scheme its drawing's line was taken from"""
+    own_ = [p for p in pics.get(r['instance_id'], []) if p.get('ok')]
+    if own_:
+        return own_
+    u = [m.group(1) for s in st if s['step_kind'] in ('diagram', 'graph') for m in [CARRIED.match(s['provenance'])] if m]
+    return [p for x in dict.fromkeys(u) for p in pics.get(x, []) if p.get('ok')]
+
+
 ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:method|solution|answer))\s*(?:\(\s*(?:printed\s*)?([^)]*)\))?\s*:?-?\s*(.*)', re.S | re.I)
 
 
-FIG = re.compile(r'(?:^|(?<=[;:.] )|(?<=\) ))(?:figure|graph|diagram|circuit diagram|ray diagram|circuit)(?: [^:;=]{0,40})?:\s[^;]*(?:;\s*|$)', re.I)
+FIG = re.compile(r'(?:^|(?<=[;:.] )|(?<=\) ))(?:(?:labelled |neat |ray |circuit |phasor |vector |energy level |energy band |schematic |block |free body )*(?:figure|graph|diagram|sketch)|circuit)(?: [^:;=]{0,40})?:\s[^;]*(?:;\s*|$)', re.I)
 
 
 def cells(sub, t):
@@ -582,7 +649,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
     def row(l, body, mk, near=''):
         out.append(f'<div class="step{" lab" if lab else ""}{near}">' + (f'<div class="lb">{l}</div>' if lab else '') + f'<div class="t">{body}</div><div class="mk">{mk}</div></div>')
     for r in rows:
-        st, src = v.scheme(r); mine = [p for p in pics.get(r['instance_id'], []) if p.get('ok')]
+        st, src = v.scheme(r); mine = drawings(v, r, pics, st)
         nm = name(sub, r); l = nm if nm != last else ''; last = nm
         if not st:
             row(l, '<span class="note">The board prints no scheme for this one.</span>', ''); continue
@@ -590,7 +657,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
         L = []
         for s in st:
             t, notes = clean(s['step_text'], bool(mine)); a = s['alt_accepted']
-            if L and (t and L[-1]['t'] == t or AGAIN.match(s['step_text'])):
+            if L and (t and L[-1]['t'] == t or again(s['step_text'])):
                 L[-1]['m'].append(s['marks']); continue
             L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=s['provenance'] == 'INFERRED', draw=s['step_kind'] in ('diagram', 'graph')))
         at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
@@ -602,6 +669,8 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             seen = bool(mine) and (x['draw'] or bool(FIG.search(t)))
             if mine:
                 t = '' if x['draw'] else FIG.sub('', t).strip(' ;:')
+            elif x['inf'] and (x['draw'] or FIG.search(t)):    # our own line: what the drawing has to show, in full
+                t = re.sub(r'^((?:\(\w+\)\s*)*)(?:(?:the )?(?:figure|drawing)\s*:\s*)?', r'\1Drawing: ', t, count=1)
             elif FIG.search(t):                               # a drawing put into words, and no picture of it
                 x['n'] = ['drawing: ' + re.sub(r'^[^:]*:\s*', '', m.strip(' ;')) for m in FIG.findall(t)] + x['n']; t = FIG.sub('', t).strip(' ;:')
             m = i == 0 and picks(r) and re.match(r'\(?([A-Da-d])\)?(?=\s|\.?$)\.?\s*', t); c = chosen(sub, r, t) if m else ''
@@ -617,14 +686,17 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             for p in mine if i == at else ():
                 if p['path'] in shown or p.get('same_as') in shown:
                     continue
+                if p is not mine[0] and re.search(r'\bOR\b(?! are\b)', ' '.join(s['step_text'] for s in st if s['step_kind'] in ('diagram', 'graph'))):
+                    out.append('<div class="or">OR</div>')      # two drawings, either of them
                 shown |= {p['path'], p.get('same_as') or p['path']}
                 out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}</div>')
         for a in block:
             m = ALT.match(a)
-            t, n = clean(m.group(2) if m else a, bool(mine)); head = 'Another way the board accepts' if m else 'Note from the scheme'
+            t, n = clean(m.group(2) if m else a, bool(mine)); ours = all(s['provenance'] == 'INFERRED' for s in st if s['alt_accepted'] == a); head = ('Another way' if ours else 'Another way the board accepts') if m else 'Note' if ours else 'Note from the scheme'
             t = re.sub(r'^Note\s*:\s*', '', t); t = bare(t, r, False)[0] if m else t
-            sp = m and m.group(1) and re.sub(r'^printed\s*', '', m.group(1)).strip()
-            out.append(f'<div class="alt"><b>{head}</b>{" · marks as printed: " + sheet.esc(sp.replace("1/2", "½").replace("0.5", "½")) if sp else ""}: {tx(sub, t)}'
+            sp = m and m.group(1) and re.sub(r'(?:^|[,;]\s*)(?:printed\b\s*)?(?:(?:on )?p\d+(?:\s*-\s*p?\d+)?)?(?=\s*(?:$|[,;]))|^printed\s+', '', m.group(1)).strip(' ,;:')
+            sp = sp and ' · marks as printed: ' + sheet.esc(sp.replace('1/2', '½').replace('0.5', '½')) if sp and re.match(r'[\d(]', sp) else f' ({sheet.esc(sp)})' if sp else ''
+            out.append(f'<div class="alt"><b>{head}</b>{sp}: {tx(sub, t)}'
                        + ''.join(f' <span class="note small">[{tx(sub, x)}]</span>' for x in n) + '</div>')
     return ''.join(out)
 
@@ -633,7 +705,7 @@ CSS = """<style>
 .pt{padding-left:9mm;text-indent:-9mm;margin:0 0 1.4mm} .pt>b{display:inline-block;min-width:9mm;padding-right:1.4mm;text-indent:0;font-weight:normal} .pt .katex{text-indent:0}
 .opts.two{grid-template-columns:1fr 1fr} .crop{margin:0} .q .crop img{margin:.3mm 0 0}
 .step.lab .lb{flex:none;min-width:13mm;margin-right:-2mm;font-weight:bold} .alt{font-size:9.6pt;color:#333;border-left:.5mm solid #cfcfcf;padding:.3mm 0 .3mm 2.6mm;margin:1mm 0} .note.small{font-size:8.6pt;color:#666} .note.long{display:block;margin-top:.9mm}
-.fig img{max-width:150mm} .step.near{break-after:avoid} .pt.in1{margin-left:9mm} .pt.in2{margin-left:18mm} .pt>b.two{min-width:18mm}
+.pt,.q p,.opts,.opts div{break-inside:avoid} .opts{break-before:avoid} .fig img{max-width:150mm} .step.near{break-after:avoid} .pt.in1{margin-left:9mm} .pt.in2{margin-left:18mm} .pt>b.two{min-width:18mm}
 </style>"""
 
 

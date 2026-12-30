@@ -31,7 +31,8 @@ MAT_UNITS = set('m cm mm km s kg g h min units unit'.split())
 UOUT = {'ohm': 'Ω', 'kohm': 'kΩ', 'Mohm': 'MΩ', 'Angstrom': 'Å', 'Ang': 'Å', 'um': 'μm', 'uA': 'μA', 'uF': 'μF', 'us': 'μs', 'degC': '°C'}
 FACTORS = set('area length breadth depth height width base speed velocity time distance force displacement rate cost price mass charge voltage current power resistance density volume pressure perimeter work torque field slope intercept number energy defect momentum path total frequency wavelength period acceleration weight magnification'.split())
 COUNTED = set('sec rad rev turn turns mol mole atom atoms nucleon nucleons person day year month minute minutes second seconds hour hours litre l metre meter kelvin newton coulomb unit units deg'.split())   # units only beside a slash: 40 rev/s
-PRODUCT = set('N m|J s|eV s|A m|ohm m|ohm cm|C m|T m|V m|V s|A s|A h|kW h|W h|W s|kg m|N s|eV nm|keV nm|MeV fm|J m|Wb m'.split('|'))   # units multiplied without a power below zero
+PRODUCT = set('A m^2|N m^2|T m^2|kg m^2|N m|J s|eV s|A m|ohm m|ohm cm|C m|T m|V m|V s|A s|A h|kW h|W h|W s|kg m|N s|eV nm|keV nm|MeV fm|J m|Wb m'.split('|'))   # units multiplied without a power below zero
+CAPWORDS = set('It If As No In Is On At Of To We So By An Or Up Do He Be My'.split())   # a sentence's first word, never a product of two letters
 ELEMENTS = {e: z for z, e in enumerate('n H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm'.split())}
 LEX = re.compile(r"""(?P<sp>\s*)(?:(?P<ve>[+-]ve(?![A-Za-z]))|(?P<num>\d+(?:\.\d+)?(?:e[+-]?\d+)?|\.\d+)|(?P<arrow>=>|<=>|->|=/=|!=|<=|>=|\+/-|\+-|~=|==)|(?P<dots>\.\.\.+|…)|(?P<abbr>(?:[A-Za-z]\.){2,}(?:[A-Za-z](?![A-Za-z]))?|[BKP]\.E(?![A-Za-z]))|(?P<poss>[A-Za-z]{2,}'(?:s|t|re|ll|ve)(?![A-Za-z]))|(?P<id>[A-Za-z]+)|(?P<ch>.))""", re.S)
 GLUED = set('Vm Nm Am NC Js JC Tm Wm nWm Cm AmN kWh'.split())       # units a board prints without a space: 5 x 10^4 Nm^2 C^-1
@@ -46,7 +47,17 @@ ROMAN = re.compile(r'^(?:i{1,3}|iv|v|vi{1,3}|ix|x|I{1,3}|IV|V|VI{1,3}|IX|X)$')
 
 # what the vault writes in words where the board prints a sign; read the same way by html() and by check()
 _M = r"(?=\(|\[|\d|d?(?:vec|bar)\(|(?!(?:an?|in|is|of|at|to|on|it|or|as|by|we|be) )(?:d|del|delta |Delta )?[A-Za-z]{1,2}(?:_\w+|\^\d|\')?(?:[] *.(=;,]|$)|[A-Za-z]_)"          # something that can be integrated comes next
-NORM = [(sub, re.compile(a), b) for sub, a, b in (
+_S = r"(?:(?<=^)|(?<=[(\[,:;=] )|(?<=[(\[])|(?<= and )|(?<= of )|(?<= is )|(?<= to )|(?<= or )|(?<= are )|(?<= by )|(?<= from )|(?<=charge )|(?<=charges )|(?<= C\) )|(?<= B\) )|(?<= D\) )|(?<=^A\) )|(?<=\) = ))"
+NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
+    ('', r"\s*(?:-{2,}|_{3,})\s*(?=\((?:\d{1,2}|[ivx]{1,4}|[a-dA-D])\)(?:\W|$))", ' …'),                  # the dashes that lead to an equation's number
+    ('', r"(?<=[A-Za-z]) ?-{3,} ?(?=[A-Za-z])", ' - '),
+    ('', _S + r"- (?=\d)", '-'),                                                               # charges of 8 uC and - 4 uC
+    ('PHY', _S + r"- (?=(?:\d*[qQVeE]|sigma|lambda|2q|2Q)\b)", '-'),
+    ('PHY', r"(?<=[\w)\]^]) ~ (?=[\w(\[-])(?!1e|10\^)", ' ~= '),                                # "~" between two values is the board's "approximately equal";
+    ('PHY', r"(?<=\()~ ?(?=\d)(?!1e|10\^)", '~= '),                                             # "~ 10^-7" stays: of the order of
+    ('PHY', r" proportional to (?=\d|\(|[A-Z]\b|[a-z]_|[A-Z]_|sqrt|eps|[a-z]\^)(?<=(?:[^A-Za-z][A-Z]| [a-z]|_[a-zA-Z0-9]) proportional to )", ' propto '),    # C proportional to 1/d: the board's sign
+    ('PHY', r"\bvaries proportional to ", 'varies propto '),
+    ('PHY', r"\bd\((vec\([A-Za-z]+\))\)", r"d \1"),                                             # d(vec(l)): the bracket is the notation's
     ('', r"\b([A-Z])-bar\b", r"bar(\1)"),
     ('', r"(?:(?<=[/(\[_^*+\-])|(?<=[=<>/,+\-*] )|(?<=<= )|(?<=-> ))infinity\b", 'inf'),
     ('', r"(?<![A-Za-z])(sin|cos|tan|cot|sec|cosec|log|adj)([xyABC])(?![A-Za-z])", r"\1 \2"),
@@ -212,6 +223,8 @@ class Conv:
             return v in ('max', 'min', 'Max', 'Min', 'det', 'exp', 'int', 'lim', 'inf', 'adj', 'tr') and not self.operand_near(i) and v not in ('inf', 'adj', 'int') or False
         if v == 'sum' or v == 'bar' or v == 'hat':
             n = self.tok(i + 1); return not (n.v in ('_',) and not n.sp or (v != 'sum' and n.v == '(' and not n.sp))
+        if v in CAPWORDS and self.tok(i + 1).sp and not self.sign(i + 1) and self.tok(i + 1).k != 'end':
+            return True
         if len(v) == 1:
             return self.article(i) or i == 0 and self.tok(1).v == ')' and self.tok(1).m < 0 and not self.tok(1).sp
         if v == 'in':
@@ -285,8 +298,8 @@ class Conv:
             return True                                           # d.r.'s
         if t.v in ('a', 's') and n.v == '/' and not n.sp and self.tok(i + 2).v in ('an', 'he'):
             return True                                           # a/an, s/he
-        if t.v not in ('a', 'A', 'I'):
-            return False
+        if t.v not in ('a', 'A', 'I') or t.v == 'a' and p.v in ('the', 'an', 'versus', 'vs'):
+            return False                                          # the a axis
         if t.v == 'I' or self.setsign(i + 1):
             return False
         if n.k == 'id' and n.sp and len(n.v) > 1 and n.v not in VAR_AFTER and n.v not in FN and n.v not in GTEX and n.v not in ('vec', 'sqrt', 'dx', 'dy', 'dt', 'int'):
@@ -676,6 +689,8 @@ class Conv:
             if v == '<' and self.angle(i):
                 return self.atom(i)
             return N(REL.get(v) or OPS[v], k='r' if v in REL else 'o', sp=t.sp), i + 1
+        if t.k == 'id' and v == 'propto':
+            return N('\\propto ', k='r', sp=t.sp), i + 1
         if t.k == 'dots':
             if not inside and self.eqno(i + 1):
                 return None                                       # = u/f …(2): the number of an equation
@@ -686,10 +701,14 @@ class Conv:
             n = self.tok(i + 1); a, b = prev is not None and prev.num, n.k == 'num'
             if n.k == 'id' and self.word(i + 1) or prev is None:
                 return None
-            return N('\\times{}' if a and b else '\\,', k='*', sp=t.sp), i + 1
+            b = b or n.v == '-' and not n.sp and self.tok(i + 2).k == 'num'
+            return N('\\times{}' if b else '\\,', k='*', sp=t.sp), i + 1            # m_1*9.8, sqrt(2)*3: a number behind a letter keeps the sign
         if v == '/' and t.k == 'ch':
             if prev is not None and (prev.num or numeric(prev.x)) and self.tok(i + 1).v == 'deg' and self.tok(i + 2).v == 'C' and self.tok(i + 2).sp:
                 return N('/\\text{°C}', k='u', sp=t.sp), i + 3   # 5 x 10^-4/deg C
+            u = self.units_at(i + 1) if self.sub == 'PHY' and prev is not None and prev.num and t.sp and not self.tok(i + 1).sp else None
+            if u and self.ends(u[1]):
+                return N('/' + self.utex(u[0]), k='u', sp=t.sp), u[1]            # 5 x 10^22 /m^3
             return N('/', k='s', sp=t.sp), i + 1
         if v == '.' and prev is not None and prev.k == 'f' and not prev.num:
             n = self.tok(i + 1)
@@ -975,6 +994,8 @@ class Conv:
         if r is None:
             return None
         (u, q), n = r, self.tok(r[1]); one = len(u) == 1 and len(t.v) == 1 and not u[0][1]; end = self.ends(q)
+        if one and re.search(r'\(0 ?- ?%s\b' % t.v, self.s):
+            return None                                           # a voltmeter of range (0 - V), then (0 - 2 V)
         if n.v in ('_', '^', "'", '(') and not n.sp or len(u) > 1 and u[0][0] == 'eV' and u[1][:3:2] == ('m', '/') and not t.sp:
             return None
         if self.sub == 'MAT':
@@ -991,7 +1012,7 @@ class Conv:
                 return None
         elif not ((t.sp or number and len(t.v) > 1) and end and (n.v != '/' or self.tok(q + 1).k == 'num') and self.plausible(u)):
             return None
-        elif not (number or any(re.search(r'\d', o.x) for o in before) and (p.x.startswith('\\hat') or len(t.v) > 1 or len(before) > 1 and before[-2].fn and p.grp is not None)):
+        elif not (number or any(re.search(r'\d', o.x) for o in before) and (p.x.startswith('\\hat') or t.v == 'T' and one and p.x == '\\mu_{0}' or len(t.v) > 1 or len(before) > 1 and before[-2].fn and p.grp is not None)):
             return None
         return self.utex(u), q
 
@@ -1038,7 +1059,7 @@ class Conv:
                         out.append(self.gap(t.sp) + ''.join(n.x.replace('\\%', '%') for n in ns)); i = k; continue
                     if len(ns) == 2 and ns[0].num and re.fullmatch(r'[\d.]+', ns[0].x) and ns[1].k == 'u':   # 5 cm: words, never torn apart
                         u = self.unit(i + 1); out.append(self.gap(t.sp) + ns[0].x + ('\u00a0' if self.tok(i + 1).sp and u[0][0] != '°' else '') + u[0]); i = k; continue
-                    x = self.tex(ns, False).strip()
+                    x = TEN.sub(r'{\1\2}', self.tex(ns, False).strip())
                     out.append(self.gap(t.sp) + '<tex>' + _h.escape(x, quote=False) + '</tex>'); i = k; continue
             if t.v == '(' and t.k == 'ch' and self.label(i):
                 out.append(self.gap(t.sp) + '(' + self.tok(i + 1).v + ')'); i += 3; continue
@@ -1052,11 +1073,13 @@ class Conv:
 
     def alone(self, i):
         """a compound unit without a value: its unit is J/C, in kg m^2/s"""
-        t, p = self.tok(i), self.tok(i - 1); r = self.units_at(i)
+        t, p = self.tok(i), self.tok(i - 1); r = self.units_at(i); q = self.tok(i - 2)
+        if r is not None and (p.v == 'in' and (q.v == '(' and self.tok(r[1]).v == ')' or q.v in ('is', 'are', 'measured', 'expressed', 'given', 'taken') and self.ends(r[1])) or r[0][0][0] == 'degC' and p.k == 'id' and self.word(i - 1)):
+            return True                                           # energy (in J), where x is in m, per deg C
         if r is None or not self.ends(r[1]) or p.k == 'num' or not (p.k == 'end' or p.v == '(' or p.k == 'id' and self.word(i - 1)):
             return False
         u = r[0]
-        return self.plausible(u) and (len(u) > 1 or u[0][1] != '') and (len(t.v) > 1 or p.k == 'id' and p.v in ('is', 'unit', 'units', 'in', 'of', 'Unit', 'or', 'and') and bool(re.search(r'\b[Uu]nits?\b|dimension', self.s[max(0, t.pos - 40):t.pos])))
+        return self.plausible(u) and (len(u) > 1 or u[0][1] != '') and (len(t.v) > 1 or p.k == 'id' and (u[0][0] in ('m', 'cm', 's') and u[0][1][:1] == '-' or bool(re.search(r'(?<!per )\b[Uu]nits?\b|dimension|\bS\. ?I\.|\bSI\b', self.s[max(0, t.pos - 60):t.pos]))))
 
     def hyphen(self, i):
         """p-n, n-p-n, I-V, U-tube: letters joined by hyphens are words, not a difference"""
@@ -1106,8 +1129,10 @@ class Conv:
             return ' &times; ' if not t.sp else '&times;'
         if t.v == '^' and t.k == 'ch' and not t.sp and i > 0 and self.tok(i + 1).k == 'num' and not self.tok(i + 1).sp and self.tok(i + 1).v.isdigit():
             self.tok(i + 1).k = 'no'; return '<sup>%s</sup>' % self.tok(i + 1).v      # (amplitude)^2
+        if t.v == '-' and t.k == 'ch' and not self.tok(i + 1).sp and (i == 0 or t.sp or self.tok(i - 1).v in ('(', '[', '=', ',')) and (self.tok(i + 1).v == '(' or self.tok(i + 1).k == 'num'):
+            return '−'                                            # -(8 nT) k^
         if t.k == 'arrow':
-            return {'->': '→', '=>': '⇒', '<=': '≤', '>=': '≥', '!=': '≠', '+/-': '±', '+-': '±'}.get(t.v, _h.escape(t.v, quote=False))
+            return {'->': '→', '=>': '⇒', '<=': '≤', '>=': '≥', '!=': '≠', '+/-': '±', '+-': '±', '~=': '≈', '==': '≡', '<=>': '⇔'}.get(t.v, _h.escape(t.v, quote=False))
         if t.v in UOUT and t.v in ('ohm', 'Angstrom', 'kohm', 'Mohm') or t.k == 'id' and re.fullmatch('micro[A-Z]', t.v):
             return self.uname(t.v)
         if t.k == 'id' and t.v == 'deg':
@@ -1115,12 +1140,15 @@ class Conv:
         return _h.escape(t.v, quote=False)
 
 
+TEN = re.compile(r'(?<![\d.\\A-Za-z])((?:\d[\d.]*\s*)?\\pi\s*|\d[\d.]*\s*)(\\times(?:\{\})?\s*10\^\{[^{}]*\})')                # 3 x 10^8 is never torn over two lines
+
+
 def html(text, sub='MAT'):
     return Conv(text or '', sub).run().strip()
 
 
 # -------------------------------------------------------------------------------------------- nothing lost
-_G = {'Ω': 'ohm', 'Å': 'angstrom', '°': 'deg', 'μ': 'micro', '→': '->', '⇒': '=>', '≤': '<=', '≥': '>=', '≠': '!=', '±': '+/-', '−': '-'}
+_G = {'…': '...', '≈': '~=', '⇔': '<=>', 'Ω': 'ohm', 'Å': 'angstrom', '°': 'deg', 'μ': 'micro', '→': '->', '⇒': '=>', '≤': '<=', '≥': '>=', '≠': '!=', '±': '+/-', '−': '-'}
 
 
 def bag(s, vault):

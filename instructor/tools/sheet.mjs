@@ -20,6 +20,11 @@ for (const d of job.docs) {
   const m = d.margin, W = Math.round((210 - m.left - m.right) * 96 / 25.4);
   const page = await browser.newPage({ viewport: { width: W, height: 1000 } });
   await page.emulateMedia({ media: 'print' }); await page.goto('file://' + f, { waitUntil: 'load' }); await page.evaluate(() => document.fonts.ready);
+  await page.evaluate(() => {                                   // a short formula never breaks over two lines: up to 62 mm, and never wider than its own box
+    const K = [...document.querySelectorAll('.katex')].filter(e => !e.closest('.katex-display')); for (const e of K) e.style.whiteSpace = 'nowrap';
+    const free = K.map(e => { const b = e.closest('p,div,td,th,li'); if (!b) return 0; const c = getComputedStyle(b); return b.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight); });
+    const w = K.map(e => e.getBoundingClientRect().width); K.forEach((e, i) => { if (w[i] > Math.min(62 * 96 / 25.4, free[i])) e.style.whiteSpace = ''; });
+  });
   const H = Math.floor((297 - m.top - m.bottom) * 96 / 25.4);
   const chk = await page.evaluate(([W, H]) => {
     const wide = [], bad = [], tall = []; let n = 0;
