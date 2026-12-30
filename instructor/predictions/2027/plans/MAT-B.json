@@ -648,7 +648,7 @@
    "codes": [
     "MA-01-009"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },
@@ -761,7 +761,7 @@
     "MA-10-004",
     "MA-10-039"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },
@@ -1065,7 +1065,7 @@
     "MA-05-011",
     "MA-05-028"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },
@@ -1186,7 +1186,7 @@
     "MA-04-030",
     "MA-04-039"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },

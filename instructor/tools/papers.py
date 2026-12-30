@@ -40,7 +40,7 @@ def spans(ns):
 CSS = qrender.CSS + """<style>
 .ins{font-family:Inter,sans-serif;font-size:8.9pt;line-height:1.5;margin:0 0 4mm;padding:0 0 0 5.5mm} .ins li{margin:0 0 .8mm;padding-left:1mm}
 .dir{font-size:9.6pt;margin:1mm 0 4mm;break-inside:avoid;break-after:avoid} .dir .codes div{padding-left:7.5mm;text-indent:-7.5mm;margin:.3mm 0}
-.side{position:relative;padding-left:9mm} .side>b.l{position:absolute;left:0;top:0;font-weight:normal} .or{margin:1.4mm 0;font-size:10pt}
+.side{position:relative;padding-left:9mm} .side p:first-of-type:not(:last-of-type){break-after:avoid} .side b.l{display:inline-block;width:9mm;margin-left:-9mm;text-indent:0;font-weight:normal} .or{margin:1.4mm 0;font-size:10pt}
 .kq{margin:0 0 4.4mm} .kt{font-family:Inter,sans-serif;font-size:8.8pt;font-weight:600;margin:0 0 .6mm;break-after:avoid;break-inside:avoid} .kt span{font-weight:400;color:#555} .kt .chip{font-weight:600;margin-left:1mm} .kt .chip.HIGH{color:#fff} .kt .chip.MEDIUM{color:#0e3d7e}
 .kq p{break-after:avoid;break-inside:avoid} .sd{font-weight:bold;margin:1.4mm 0 .3mm;break-after:avoid} .kq .or{font-size:8.8pt;margin:1mm 0;break-after:avoid} .ans{font-size:9.9pt} table.list td.w{width:22mm;border-left:.18mm solid #d9d9d9}
 .yours{margin-top:9mm} .yours h1{break-after:avoid} .yours tr{break-inside:avoid} .yours tbody tr:nth-child(-n+5){break-after:avoid} .end{text-align:center;font-weight:bold;font-size:10pt;margin:3mm 0 0} .slipped{font-size:8.6pt;color:#666;margin:.8mm 0 0}
@@ -49,14 +49,16 @@ TIGHT = '<style>.q{margin-bottom:3.3mm} .sec{margin:4.2mm 0 2.2mm} .q p{margin-b
 
 
 def named(sides):
-    """does the board name the two sides "(a) … OR (b) …"? In some papers only the word OR stands between them"""
-    return all(qrender.sidelabel(sides[k]) for k in 'AB')
+    """the names the board gives the two sides, "ab" of "(a) … OR (b) …" or "AB" of "(A) … OR (B) …"; nothing where only the word OR stands between them"""
+    x = ''.join(qrender.sidelabel(sides[k]) for k in 'AB')
+    return x if len(x) == 2 else ''
 
 
 def choice(sides, html):
     """the two sides of a choice, as the board names them"""
     lab = named(sides)
-    return '<div class="or">OR</div>'.join(f'<div class="side"><b class="l">({x})</b>{html[k]}</div>' if lab else f'<div>{html[k]}</div>' for x, k in zip('ab', 'AB'))
+    first = lambda x, h: re.sub(r'^(\s*<(?:p|div)[^>]*>)', rf'\1<b class="l">({x})</b>', h, count=1) if re.match(r'\s*<(?:p|div)', h) else f'<b class="l">({x})</b>{h}'
+    return '<div class="or">OR</div>'.join(f'<div class="side">{first(x, html[k])}</div>' if lab else f'<div>{html[k]}</div>' for x, k in zip(lab or 'ab', 'AB'))
 
 
 def qhtml(v, q):
@@ -94,7 +96,7 @@ def body(sub, title, P, v, draw=qhtml):
             out.append(f'<div class="sec">Section {now}<small>questions {g[0]["no"]} to {g[-1]["no"]} · {m} mark{"s" if m > 1 else ""} each</small></div>')
         if p['no'] == first_ar:
             out.append(f'<div class="dir">Questions {spans([x["no"] for x in P if x["type"] == "AR"])}: {esc(bank.AR[0][0].lower() + bank.AR[0][1:])}{bank.ar_codes(sub)}</div>')
-        h, how = draw(v, p); stat[how] += 1; slip = '<p class="slipped">The slip in the wording is the board’s.</p>' if qrender.misprint([v.by[u] for us in p['sides'].values() for u in us]) else ''
+        h, how = draw(v, p); stat[how] += 1; R_ = [v.by[u] for us in p['sides'].values() for u in us]; slip = f'<p class="slipped">The slip in the {qrender.slipword(R_)} is the board’s.</p>' if qrender.misprint(R_) else ''
         out.append(f'<div class="q{" long" if "crop tall" in h else ""}"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}{slip}{"<p class=end>End of the paper</p>" if p is P[-1] else ""}</div>')
     return ''.join(out), stat
 
@@ -138,9 +140,9 @@ def keybody(sub, title, P, v, T, pics):
             if k == 'B' and i and seg[i - 1][0] == 'A':
                 html.append('<div class="or">OR</div>')
             if set(p['sides']) == {'A', 'B'}:
-                html.append('<div class="sd">' + (f'({"ab"["AB".index(k)]})' if named({x: [v.by[u] for u in us] for x, us in p['sides'].items()}) else ('The first side', 'The other side')["AB".index(k)]) + '</div>')
+                lab = named({x: [v.by[u] for u in us] for x, us in p['sides'].items()}); html.append('<div class="sd">' + (f'({lab["AB".index(k)]})' if lab else ('The first side', 'The other side')["AB".index(k)]) + '</div>')
             html.append(qrender.key(v, rows, pics, parts=len(rows_), said=said))
-        m = qrender.marks(p['marks']); words = ('; '.join(tn) or '–').split(' ')
+        m = qrender.marks(p['marks']); words = re.findall(r'(?:<tex.*?</tex>|[^ ])+', '; '.join(tn) or '–', re.S)
         out.append(f'<div class="kq ans"><div class="kt">{p["no"]} <span>· {m} mark{"" if m == "1" else "s"} · {esc(src)} · Chapter {ch}: {" ".join(words[:-1])} <span style="white-space:nowrap">{words[-1]} <span class="chip {p["level"]}">{p["level"]}</span></span></span></div>{"".join(html)}</div>')
         tab.append(f'<tr><td class="n">{p["no"]}</td><td class="n">{ch}</td><td>{"; ".join(tn)}</td><td><span class="chip {p["level"]}">{p["level"]}</span></td><td class="n">{m}</td><td class="w"></td></tr>')
         for c, x in p['chapters'].items():

@@ -49,6 +49,12 @@ ROMAN = re.compile(r'^(?:i{1,3}|iv|v|vi{1,3}|ix|x|I{1,3}|IV|V|VI{1,3}|IX|X)$')
 _M = r"(?=\(|\[|\d|d?(?:vec|bar)\(|(?!(?:an?|in|is|of|at|to|on|it|or|as|by|we|be) )(?:d|del|delta |Delta )?[A-Za-z]{1,2}(?:_\w+|\^\d|\')?(?:[] *.(=;,]|$)|[A-Za-z]_)"          # something that can be integrated comes next
 _S = r"(?:(?<=^)|(?<=[(\[,:;=] )|(?<=[(\[])|(?<= and )|(?<= of )|(?<= is )|(?<= to )|(?<= or )|(?<= are )|(?<= by )|(?<= from )|(?<=charge )|(?<=charges )|(?<= C\) )|(?<= B\) )|(?<= D\) )|(?<=^A\) )|(?<=\) = ))"
 NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
+    ('MAT', r"(?<=[)\]|]) x (?=adj\b)|(?<=\)) x (?=\d)|(?<=\))(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\)) x (?=d ?(?:theta|phi|alpha|[turha])/d|d[vwxyzV]/dt)", ' × '),        # (1/|A|) x adj A, (…) x 1/2, (…) x d theta/dx: the sign, not the letter
+    ('MAT', r"(?<=\()((?:sqrt\(\w+\)|\d+) × \d+)/(\d+)(?=\))", r"(\1)/\2"),                        # (sqrt(3) x 10/2): the product stands over the 2
+    ('MAT', r"(?<=\))(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\)) x (?=(?:sin|cos|tan|sec|cosec|cot)(?:\^\S+)?(?: \([^()]*\)| \w+) (?:x|×) \d)", ' × '),
+    ('MAT', r"(?<![A-Za-z])d(\^\d)?([a-z]?)/d (theta|phi|alpha|beta)\b", r"d\1\2/d\3"), ('MAT', r"(?<![A-Za-z])d (theta|phi|alpha|beta)/d(?=[a-z]\b)", r"d\1/d"),
+    ('MAT', r"(?<![A-Za-z])xi\^(?= ?[+\-,;)]| ?$)", 'x i^'),                                   # "xi^ + yj^ + zk^": x along i, never a Greek xi
+    ('MAT', r"(?<![\w.)])(P\([^()]*\)\.P\([^()]*\))(?=/\()", r"(\1)"),                          # P(A).P(E|A)/(…): the whole product stands on the line
     ('', r"\s*(?:-{2,}|_{3,})\s*(?=\((?:\d{1,2}|[ivx]{1,4}|[a-dA-D])\)(?:\W|$))", ' …'),                  # the dashes that lead to an equation's number
     ('', r"(?<=[A-Za-z]) ?-{3,} ?(?=[A-Za-z])", ' - '),
     ('', _S + r"- (?=\d)", '-'),                                                               # charges of 8 uC and - 4 uC
@@ -81,7 +87,23 @@ NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
 )]
 
 
+_R = r" x (?=(?:sqrt|pi|sin|cos|tan|sec|cosec|cot|log)\b|[\d(\[]|d[a-zA-Z]/d)"
+TIMES = re.compile(r"(?:(?<=[\d)\]|}])(?<!\([a-zA-Z]\))(?<!\([ivx]{2}\))(?<!\([ivx]{3}\))|(?<=\d[a-wyz]))" + _R); CROSS = re.compile(r"(?<=[)^\w]) x (?=vec\()")
+AREA = re.compile(r"(?<![\w)\]] )(?<![\w)\]])([lb]) x ([bh])\b(?: x (h)\b)?")             # b x h, l x b x h
+CHAIN = re.compile(r"(?<=[)\]]) x (?=d\((?:[^()]|\([^()]*\))*\)/d)")                       # (…) x d(x^2)/dx
+INT_T = re.compile(r"\bint\b(?:(?!\bint\b|=).)*? d[tuvyz]\b"); _X = re.compile(r"(?<=[\d)\]}]) x (?!d[tuvyz]\b)(?=[\w(])")
+
+
+def times(l):
+    """the letter x where it is the board's times sign: b x h, (…) x d(…)/dx, an x alone between two values in an integral in t, and a line whose every x stands alone between two values"""
+    l = CHAIN.sub(' × ', AREA.sub(lambda m: ' × '.join(g for g in m.groups() if g), l))
+    l = INT_T.sub(lambda m: _X.sub(' × ', m[0]) if not re.search(r'(?<![A-Za-z])x(?![A-Za-z])', _X.sub(' ', m[0])) else m[0], l)
+    return TIMES.sub(' × ', l) if TIMES.search(l) and not re.search(r'(?<![A-Za-z])d?x(?![A-Za-z])', CROSS.sub(' ', TIMES.sub(' ', l))) else l
+
+
 def norm(s, sub):
+    if sub == 'MAT':
+        s = '\n'.join(times(l) for l in s.split('\n'))
     for u, a, b in NORM:
         if not u or u == sub:
             s = a.sub(b, s)
@@ -570,7 +592,8 @@ class Conv:
         if t.sp or t.k == 'end':
             return None, i
         if t.v in ('(', '{') and t.m > 0:
-            x = self.maths(i + 1, t.m)
+            at = self.tok(i + 1).v == 'at' and self.tok(i + 2).sp and self.maths(i + 2, t.m)       # (dy/dx)_(at theta = pi/3)
+            x = '\\text{at }' + at if at else self.maths(i + 1, t.m)
             if x is None:
                 x = '\\text{%s}' % self.s[t.pos + 1:self.tok(t.m).pos].replace('_', '\\_').replace('^', '\\^{}')
             return slashed(x.replace('\\dfrac', '\\frac')), t.m + 1

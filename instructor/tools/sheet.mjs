@@ -45,7 +45,7 @@ for (const d of job.docs) {
   await page.evaluate(() => {                                   // the number and the marks of a question stand level with its first line, also when a matrix makes that line tall
     const line = e => { const i = document.createElement('span'); i.style.cssText = 'display:inline-block;width:0;height:0'; e.prepend(i); const y = i.getBoundingClientRect().bottom; i.remove(); return y; };
     for (const q of document.querySelectorAll('.q')) {
-      const f = [...q.children].find(e => !e.matches('.qn,.m')); if (!f || !f.matches('p,.pt') || f.querySelector('img')) continue;
+      let f = [...q.children].find(e => !e.matches('.qn,.m')); if (f && f.matches('.side,div:not([class])')) f = [...f.children].find(e => e.matches('p,.pt,img')); if (!f || !f.matches('p,.pt') || f.querySelector('img')) continue;
       const y = line(f); for (const e of q.querySelectorAll(':scope>.qn,:scope>.m')) { const d = y - line(e); if (d > 2) e.style.top = d + 'px'; }
     }
   });

@@ -183,20 +183,31 @@ def own(t):
 
 def misprint(rows):
     """does the board's print of this question hold a slip the miner marked?"""
-    return any(re.search(r'\(sic\b', r['stem'] + (r['options'] or '')) for r in rows)
+    _fixes(); return any(re.search(r'\(sic\b', r['stem'] + (r['options'] or '')) or r['instance_id'] in _SLIPS for r in rows)
+
+
+def slipword(rows):
+    """where the board's slip stands: in the wording, or where print-fixes.csv says"""
+    _fixes(); return next((_SLIPS[r['instance_id']] for r in rows if r['instance_id'] in _SLIPS), 'wording')
 
 
 def sidelabel(rows):
-    """does the stem of this side open with the side's own name, "(a) …" or "(b) …" (not with the label of a part (a))?"""
-    r = rows[0]; m = re.match(r'\(([a-zA-Z])\)', (r['stem'] or '').strip())
-    return bool(m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1))
+    """the side's own name where its stem opens with it, "a" of "(a) …" or "A" of "(A) …" (not the label of a part (a)), else nothing"""
+    r = rows[0]; m = re.match(r'\(([a-zA-Z])\)', printed(r, r['stem'] or '').strip())
+    return m.group(1) if m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1) else ''
+
+
+_SLIPS = {}
 
 
 @functools.lru_cache(None)
 def _fixes():
     p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'print-fixes.csv'); out = collections.defaultdict(list)
     for x in csv.DictReader(open(p, encoding='utf-8')) if os.path.exists(p) else ():
-        out[x['uid']].append((x['find'], x['put'], x['why'].startswith('KEY')))
+        if x['find']:
+            out[x['uid']].append((x['find'], x['put'], x['why'].startswith('KEY')))
+        else:
+            _SLIPS[x['uid']] = x['put'] or 'wording'          # no words to change: the board's own slip in this question's wording, seen by a reader
     return out
 
 
@@ -247,6 +258,24 @@ def cut_png(sub, fid):
     raise FileNotFoundError(fid)
 
 
+@functools.lru_cache(None)
+def _often(doc):
+    """the images of a paper that stand on more than two of its pages: watermarks and logos, no pictures of a question"""
+    import pymupdf
+    c = collections.Counter(x for g in pymupdf.open(doc) for x in {i[0] for i in g.get_images()}); return {x for x, n in c.items() if n > 2}
+
+
+def photos(doc, page, box):
+    """the pictures set on the page inside this box (points): their pale tones belong to them. Not the scan of a page, not a watermark"""
+    import pymupdf
+    A = page.rect.get_area(); out = []
+    for i in page.get_image_info(xrefs=True):
+        b = pymupdf.Rect(i['bbox']); c = b & box
+        if i['xref'] not in _often(doc) and b.get_area() < .35 * A and not c.is_empty and c.get_area() > 100:
+            out.append(c)
+    return out
+
+
 def sharp(sub, fid, up=2):
     """the crop again at 400 dpi: same boxes, and ink only where the cleaned 200 dpi crop has ink"""
     out = os.path.join(ROOT, 'work', 'crops', 'sharp', sub, fid + '.png'); low_p = cut_png(sub, fid)
@@ -262,18 +291,21 @@ def sharp(sub, fid, up=2):
         Image.fromarray(low).resize((low.shape[1] * up, low.shape[0] * up), Image.LANCZOS).save(out, optimize=True); return out
     if not r or not doc:
         return plain()
-    d = pymupdf.open(doc); rows = [np.full((6 * up, low.shape[1] * up), 255, np.uint8)]; k = 72 / 200
+    d = pymupdf.open(doc); rows = [np.full((6 * up, low.shape[1] * up), 255, np.uint8)]; k = 72 / 200; keep = []
     boxes = [tuple(map(int, b)) for b in re.findall(r'p(\d+):\((\d+),(\d+),(\d+),(\d+)\)', r['crop box'])]
     for i, (p, x0, y0, x1, y1) in enumerate(boxes):
         if i:
             rows.append(np.full((int(4 * 200 / 72) * up, low.shape[1] * up), 255, np.uint8))
         pm = d[p - 1].get_pixmap(dpi=200 * up, colorspace=pymupdf.csGRAY, clip=pymupdf.Rect(x0 * k, y0 * k, x1 * k, y1 * k))
         a = np.frombuffer(pm.samples, np.uint8).reshape(pm.height, pm.stride)[:, :pm.width]; w = np.full(((y1 - y0) * up, low.shape[1] * up), 255, np.uint8)
-        h, b = min(a.shape[0], w.shape[0]), min(a.shape[1], w.shape[1]); w[:h, :b] = a[:h, :b]; rows.append(w)
+        h, b = min(a.shape[0], w.shape[0]), min(a.shape[1], w.shape[1]); w[:h, :b] = a[:h, :b]
+        for c in photos(doc, d[p - 1], pymupdf.Rect(x0 * k, y0 * k, x1 * k, y1 * k)):
+            z = 200 * up / 72; t = sum(x.shape[0] for x in rows); keep.append((t + int((c.y0 - y0 * k) * z), t + int((c.y1 - y0 * k) * z), int((c.x0 - x0 * k) * z), int((c.x1 - x0 * k) * z)))
+        rows.append(w)
     hi = np.vstack(rows + [np.full((6 * up, low.shape[1] * up), 255, np.uint8)])
     if hi.shape != (low.shape[0] * up, low.shape[1] * up):
         return plain()
-    hi = hi.copy(); hi[hi >= 205] = 255
+    raw = hi; hi = hi.copy(); hi[hi >= 205] = 255
     ink = ndimage.binary_dilation(low < 250, iterations=2); hi[~np.kron(ink, np.ones((up, up), bool))] = 255
     small = hi.reshape(low.shape[0], up, low.shape[1], up).mean((1, 3)); lost = ndimage.binary_opening((low < 150) & (small > 235), iterations=1)
     if lost.any():                                            # a printed label that crops.py had set in: take it from the crop
@@ -281,7 +313,10 @@ def sharp(sub, fid, up=2):
         hi[m] = np.minimum(hi, big)[m]; small = hi.reshape(low.shape[0], up, low.shape[1], up).mean((1, 3))
     if np.abs(small - low.astype(float)).mean() > 9:
         return plain()
-    lv = 15; q = Image.fromarray(np.round(hi / 255 * lv).astype(np.uint8), 'P'); q.putpalette([int(round(i / lv * 255)) for i in range(lv + 1) for _ in range(3)]); q.save(out, optimize=True, bits=4)
+    pale = False
+    for y0, y1, x0, x1 in keep:                               # a picture keeps its own pale tones
+        z = raw[y0:y1, x0:x1]; pale |= bool(((z >= 205) & (z < 250)).mean() > .01); hi[y0:y1, x0:x1] = np.where(z >= 250, 255, z)
+    lv = 31 if pale else 15; q = Image.fromarray(np.round(hi / 255 * lv).astype(np.uint8), 'P'); q.putpalette([int(round(i / lv * 255)) for i in range(lv + 1) for _ in range(3)]); q.save(out, optimize=True, bits=8 if pale else 4)
     return out
 
 
@@ -337,11 +372,21 @@ def pieces(path, mm):
         short = p[1] < right - .1 * (right - left); part = bool(PART.match(q[2])) and not listed
         if not one(x) and not (part and gap >= 2.5):          # below a drawing only where a new part or the word OR stands
             continue
-        if not part and not listed and p[1] > right - .25 * (right - left) and not re.search(r'[.?!:;]\W*$', p[3]) and re.match(r'\W*[a-z]', q[3]):
+        on = not part and not listed and p[1] > right - .25 * (right - left) and not re.search(r'[.?!:;]\W*$', p[3])
+        if on and re.match(r'\W*[a-z]', q[3]):
             continue                                          # the sentence goes on in the next line
-        C.append((0 if part else 9 if listed else 1 if short else 2, (x[1] + y[0]) // 2))
+        if part and re.match(r'[\[(|{]*(?:i|l|1|I|a|A)[)\]}]', q[2]) and any(PART.match(X[j][2]) for j in range(max(0, i - 1), i + 1)):
+            continue                                          # "(b) (i) Give reasons:" is never left without its first part
+        if part and '/MAT/' in path and re.match(r'[\[(|{]*(?:i|l|1|I|a|A)[)\]}]', q[2]) and re.search(r':\W*$', p[3]):
+            j = i                                             # "Based on the above, answer the following:" goes with part (i): the cut comes before that sentence
+            while j > 0 and i - j < 3 and X[j - 1][1] >= right - .1 * (right - left) and not re.search(r'[.?!:]\W*$', X[j - 1][3]):
+                j -= 1
+            if j > 0 and (L[j][0] - L[j - 1][1]) * k >= 1.3:
+                C.append((0, (L[j - 1][1] + L[j][0]) // 2))
+            continue
+        C.append((-1 if re.fullmatch(r'\W*(?:OR|Or)\W*', q[3]) else 0 if part else 9 if listed else 3 if on else 1 if short else 2, (x[1] + y[0]) // 2))        # 3: the next line begins with a formula or a name, but the sentence goes on
     cuts = []
-    for kind, most in ((0, 0), (1, MOST), (2, MOST + 25), (9, 235)):           # parts, paragraphs, sentences, options
+    for kind, most in ((-1, 0), (0, 0), (1, MOST), (2, MOST + 25), (3, MOST + 25), (9, 235)):           # before the word OR first, then parts, paragraphs, sentences, options
         for z, c in C:
             E = sorted([0] + cuts + [im.height]); n = next(q for q, t in enumerate(E) if t > c); lo, hi = E[n - 1], E[n]
             if z == kind and (hi - lo) * k > most and min(c - lo, hi - c) * k >= (LEAST if kind < 2 else 24):
@@ -441,6 +486,24 @@ ASIDE = re.compile(r"\s*\[((?:the scheme|scheme|the OR|figure printed|figure bes
 PRODOT = re.compile(r'(?<![A-Za-z]{3})(?<=[\w)\]^]) \. (?=[(\[]|(?:log|ln|sin|cos|tan|sec|cot|cosec|vec|sqrt|Delta)\b|[A-Za-z](?:_|\b|\^)|d[a-z]\b|-?\d|e\^)')      # K_f . (W_B/M_B), V . I: a product, no full stop
 
 
+# notes that only tell how the scheme's page looks
+LOOKS = re.compile(r'\bprinted (?:as|with) (?:a )?r\w+ dot\b|^(?!so printed).*\bprinted as (?:a|the) (?:l\w+ o|c\w+ p\w+)$|^(?!so printed)[^;]*\bcarries a \w+ printed as an e\w+ b\w+$|^this line opens page|^no [^;:]{2,60} drawn$|^printed as ten to the power\b|\bprinted double-\w+$|^printed with the \w+ s\w+$|^sic: a \w+ \w+ as printed$|^(?!drawing)[^;:]{3,40}(?<! is) drawn$|^ring drawn\b|\bover the (?:arrow|first|second|third)\b[^;:]*\bunder it$')
+# where on the scheme's page something stands: of no use in a KEY, and never the board's words
+PLACE = [(re.compile(x), y) for x, y in (
+    (r'^Note \(printed (?:below|once|under|above)[^()]*(?:\([^()]*\)[^()]*)*\): ', 'Note: '), (r'^As the Note printed below [^:]*: with', 'With'),
+    (r';\s*the scheme(?:\'s)? \w+ (?:\w+\)(?:, | and )?)+ answer the paper\'s (?:\(\w+\)(?:, | and )?)+', ''),
+    (r'\s*\(the scheme(?:\'s)? \w+ (?:\w+\)(?:, | and )?)+ answer the paper\'s (?:\(\w+\)(?:, | and )?)+\)', ''), (r'\s*\(the \(\w+\) side prints no \(\w+\) label\)', ''),
+    (r'^((?:\(\w+\)\s*)*\(\w{1,4})\s+\)', r'\1)'), (r'^\s*,\s+(?=[a-z])', ''), (r'\(\s+(?=[a-z])', '('),
+    (r'\s*\(sic: labelled \(?\w+\)? for the paper\'s \(\w+\)\)', ''), (r'\s*[(\[]sic[;:,]\s*the paper\'s part is (?:\(\w+\)\s*)+[)\]]', ''), (r',\s+,\s*', ', '),
+    (r'\s*\(no [^()]*\bprinted (?:over|above|below) the arrow[^()]*(?:\([^()]*\)[^()]*)*\)', ''),
+    (r'\(Note printed below \([ivx]+\), for the whole question: ', '(Note for the whole question: '),
+    (r'; printed below it with no mark of its own: ', '; '),
+    (r'; the cell is printed beside the .*? line and the \([ivx]+\) line has no mark(?: of its own)?', ''),
+    (r'; stray letters? [^;]*printed beside the [^;]*$', ''),
+    (r'\s*\(the line [^;]*? is printed with no mark; the [\d½/]+ is printed beside [^;]*\)$', ''),
+    (r'\s*[(\[][^()\[\]]*\bdrawn on p(?:age )?\s?\d+[^()\[\]]*[)\]]', ''))]
+
+
 def clean(t, pic=False):
     """(the board's words, [notes worth keeping]): the miner's notes leave the line. What only says where a mark stands is dropped, a drawing put into
     words becomes a note where the picture isn't there (pic), a remark on the content becomes a small note"""
@@ -449,6 +512,8 @@ def clean(t, pic=False):
         return '(the board prints this mark with no words beside it)', []
     for c in CUT:
         t = c.sub('', t)
+    for c, p in PLACE:
+        t = c.sub(p, t)
     t = listline(t)
 
     m = re.match(r'(\([A-H]\)\s*)?\(?([a-h])\)\s*(.*?)\s*\(printed label \(\2\) for ([A-H])\)', t)
@@ -514,7 +579,7 @@ def clean(t, pic=False):
     t = plainly(''.join(out) + t[i:])
     for c in LEFT:
         t = c.sub('', t)
-    return re.sub(r'\s+(?=[.,;:])', '', PRODOT.sub('\x00', ' '.join(t.split()))).replace('\x00', ' . ').strip(' ;'), [plainly(n) for n in notes if not re.match(r'this line opens page', n)]
+    return re.sub(r'\s+(?=[.,;:])', '', PRODOT.sub('\x00', ' '.join(t.split()))).replace('\x00', ' . ').strip(' ;'), [plainly(n) for n in notes if not LOOKS.search(n)]
 
 
 def path(r):
@@ -552,6 +617,8 @@ def bare(t, r, first=True, others=()):
         return (re.sub(r'^\s*(?:OR|Or)\b\s*:?\s+(?=\S)', '', t) if first and 'B' in side else t), ''
     if picks(r) and re.fullmatch('[A-Da-d]', ls[-1][0]) and not t[ls[-1][1]:].startswith('('):
         ls = ls[:-1]                                          # the last one is the answer itself
+    if len(ls) > 1 and t[ls[-1][1]:].startswith('/'):
+        ls = ls[:-1]                                          # "(b) (b)/…": the second one is what the question asks for
     heads = {x for o in others for x, _ in chain(o)[0][:2]}; cut = cut if first and 'B' in side else 0
 
     def listed(n):
@@ -709,7 +776,10 @@ ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:m
 FIG = re.compile(r'(?:^|(?<=[;:.] )|(?<=\) ))(?:(?:labelled |neat |ray |circuit |phasor |vector |energy level |energy band |schematic |block |free body )*(?:figure|graph|diagram|sketch)|circuit)(?: [^:;=]{0,40})?:\s[^;]*(?:;\s*|$)', re.I)
 
 
-def cells(sub, t):
+PT = r'([A-Z]?\s*\([^()]*(?:\([^()]*\)[^()]*)*\))'; CORNER = re.compile(r'(.*?)(?:(?:[Ff]or (?:correct )?)?[Tt]able:?,? ?(?:of )?)?\s*([Cc]orner [Pp]oints?) (?:and|with) (?:the )?((?:[Vv]alues? of )?[A-Z] = [^:;]+):\s*(' + PT[1:-1] + r'.*)$', re.S)
+
+
+def cells(sub, t, table=False):
     """a comparison that the scheme prints as a table and the vault writes with bars, as two columns: "Table: A | B: a1 | b1; a2 | b2",
     "1. A: a | B: b", "1. a | 1. b"; None for a cell of electrochemistry, a modulus, a flow chart or anything it can't read for certain"""
     k = re.match(r'(.*?)\b(Corner [Pp]oints?) \| ([^:|]+): ((?:[A-Z]?\s*\([^()]*(?:\([^()]*\)[^()]*)*\)\s+[^;]+(?:;\s*|$)){2,})$', t)
@@ -718,8 +788,17 @@ def cells(sub, t):
         if all(R):
             return (f'<div>{tx(sub, k.group(1).strip())}</div>' if k.group(1).strip() else '') + '<div style="display:grid;grid-template-columns:max-content max-content;column-gap:9mm;row-gap:.4mm">' \
                 + f'<b>{tx(sub, k.group(2))}</b><b>{tx(sub, k.group(3))}</b>' + ''.join(f'<span>{tx(sub, x.group(1))}</span><span>{tx(sub, x.group(2))}</span>' for x in R) + '</div>'
+    k = CORNER.match(t)
+    if k:                                                     # "corner points and Z = 3x - 4y: A(0, 8) -> -32; B(2, 1) -> 2; …"
+        X = [x.strip() for x in k.group(4).split(';') if x.strip()]; R = [re.match(PT + r'\s*(?:->|=|:)?\s*(\S.*)$', x) for x in X]; n = next((i for i, x in enumerate(R) if not x), len(R))
+        if n >= 2:
+            return (f'<div>{tx(sub, k.group(1).strip())}</div>' if k.group(1).strip() else '') + '<div style="display:grid;grid-template-columns:max-content max-content;column-gap:9mm;row-gap:.4mm">' + f'<b>Corner point</b><b>{tx(sub, k.group(3).strip())}</b>' \
+                + ''.join(f'<span>{tx(sub, x.group(1))}</span><span>{tx(sub, x.group(2))}</span>' for x in R[:n]) + '</div>' + (f'<div>{tx(sub, "; ".join(X[n:]))}</div>' if X[n:] else '')
     if ' | ' not in t or re.search(r'\|\||\|\S[^|]*\S\||\((?:aq|s|g|l)\)|\bM\)|log\s*\||->|=>', t):
         return None
+    if table and t.count(' | ') == 1 and ':' not in t:       # one more row of the table that the line before began
+        return '<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:5mm">' + ''.join(f'<div>{tx(sub, x.strip(" ;"))}</div>' for x in t.split(' | ')) + '</div>'
+    t = re.sub(r'^((?:\(\w+\)\s*)?)[Tt]able:\s+(?=[A-Z][^:|]{2,45}:[^|]+ \| [A-Z][^:|]{2,45}:)', r'\1', t)
     m = re.match(r'(.*?)\b[Tt]able:?\s+([^|:]{2,60}?) \| ([^|:;]{2,60}?)(?:, row \d+)?:\s+(.+)$', t)
     q = None if m else re.match(r'([a-z][^:|]{5,60}):\s+(?=[A-Z])(.+)$', t)
     pre, head, body = (m.group(1).strip(), (m.group(2), m.group(3)), m.group(4)) if m else (q.group(1) + ':', None, q.group(2)) if q else ('', None, re.sub(r'^row \d+:\s+', '', t))
@@ -770,7 +849,13 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=worked(v, r, s), draw=s['step_kind'] in ('diagram', 'graph')))
         if L and r['instance_id'] in _said():
             L[-1]['n'].append(_said()[r['instance_id']])
+        for x, y in zip(L, L[1:]):                            # one cell taken into two lines: its last sentence isn't said twice
+            if len(y['t']) > 40 and x['t'].endswith(y['t']) and len(x['t']) > len(y['t']) + 15:
+                x['t'] = x['t'][:-len(y['t'])].rstrip()
+        if l and path(r) and L and sub == 'MAT':                               # "Let E be … . (i) P(E) = …": the part's name stands beside the line already
+            L[0]['t'] = re.sub(rf'(?<=[.;]) \(({re.escape(path(r)[-1])})\) (?=[A-Z])', ' ', L[0]['t'], count=1)
         at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
+        grid = ''
         for i, x in enumerate(L):
             mk = ' + '.join(marks(m) for m in x['m'] if re.fullmatch(r'[\d.]+', m)) or '–'
             t, wrong = bare(x['t'], r, i == 0, [y['t'] for y in L if y is not x])
@@ -787,7 +872,9 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             if m:                                             # an answer letter, always as our papers print the options: (A) to (D)
                 rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {up(tx(sub, rest))}' if rest else '') + (f' <span class="note">&nbsp;{up(c)}</span>' if c else '')
             else:
-                body = (cells(sub, t) or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
+                grid = cells(sub, t, grid) if t else ''; body = (grid or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
+            if sub == 'CHE' and re.search(r'\bdrawn\b', t) and '<span class="note">' not in body:      # the board drew it; the words are the miner's
+                body = f'<span class="note">drawn, in words:</span> {body}'
             if x['a']:
                 al, an = clean(x['a'], bool(mine)); al = re.sub(r'^(?:or|OR|Or)\s+(?=\S)', '', al[1:-1].strip() if al[:1] == '(' and groups(al)[:1] == [(0, len(al))] else al); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
             if x['n']:
