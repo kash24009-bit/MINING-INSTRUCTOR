@@ -47,9 +47,11 @@ Your first full papers: Chemistry 13 January, Maths 15 January, Physics 17 Janua
 | When | Week's usage | What it went into |
 |---|---|---|
 | 30 Dec, 11:30 am | 4% | start of the day |
-| 30 Dec, 1:15 pm | 12% | jobs 1 and 4, all papers and mocks printed again, two Physics readings |
+| 30 Dec, 2:15 pm | 16% | job 1, the lanes merged, all papers and mocks printed again, two Physics readings with their fixes |
 | 30 Dec, 3:17 pm | 21% | jobs 2, 3, 5, 6 |
 | 30 Dec, 4:00 pm | 26% | job 7: the last Physics reading and its fixes |
 | 30 Dec, 8:30 pm | 27% | job 8 started |
 
-A reading with its fixes costs about 5% of the week for one subject.
+The last Physics reading with its fixes cost about 5% of the week; Chemistry and Maths are expected to cost about the same each.
+
+Where it cost more than it should have: Physics needed four readings, because some fixes brought in new small faults. For Chemistry and Maths the program checks ran before the checker started, so one reading and a short second look should do.
