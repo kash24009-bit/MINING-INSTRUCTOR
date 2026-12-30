@@ -22,8 +22,8 @@ SERIES = ['abcdefgh', 'ABCDEFGH', ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii'], ['
 
 
 def tx(sub, s):
-    s = ' '.join(s.split())
-    return chemtext.html(s) if sub == 'CHE' else mathtext.html(s, sub)
+    s = ' '.join(s.split()); h = chemtext.html(s) if sub == 'CHE' else mathtext.html(s, sub)
+    return ''.join(x if x.startswith('<tex') else re.sub(r'(?:(?<=\S)|^) (?=[:?!;](?:[\s<]|$))', '\u00a0', x) for x in re.split(r'(<tex.*?</tex>)', h, flags=re.S))      # "equal to :" the board puts a space there; the sign never starts a line
 
 
 def marks(x):
@@ -538,6 +538,41 @@ ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:m
 FIG = re.compile(r'(?:^|(?<=[;:.] )|(?<=\) ))(?:figure|graph|diagram|circuit diagram|ray diagram|circuit)(?: [^:;=]{0,40})?:\s[^;]*(?:;\s*|$)', re.I)
 
 
+def cells(sub, t):
+    """a comparison that the scheme prints as a table and the vault writes with bars, as two columns: "Table: A | B: a1 | b1; a2 | b2",
+    "1. A: a | B: b", "1. a | 1. b"; None for a cell of electrochemistry, a modulus, a flow chart or anything it can't read for certain"""
+    k = re.match(r'(.*?)\b(Corner [Pp]oints?) \| ([^:|]+): ((?:[A-Z]?\s*\([^()]*(?:\([^()]*\)[^()]*)*\)\s+[^;]+(?:;\s*|$)){2,})$', t)
+    if k:                                                 # linear programming: "Corner Point | z = 3x + 8y: A(0, 11/2) 44; B(2, 1/2) 10"
+        R = [re.match(r'([A-Z]?\s*\([^()]*(?:\([^()]*\)[^()]*)*\))\s+(.+)$', x.strip()) for x in k.group(4).split(';') if x.strip()]
+        if all(R):
+            return (f'<div>{tx(sub, k.group(1).strip())}</div>' if k.group(1).strip() else '') + '<div style="display:grid;grid-template-columns:max-content max-content;column-gap:9mm;row-gap:.4mm">' \
+                + f'<b>{tx(sub, k.group(2))}</b><b>{tx(sub, k.group(3))}</b>' + ''.join(f'<span>{tx(sub, x.group(1))}</span><span>{tx(sub, x.group(2))}</span>' for x in R) + '</div>'
+    if ' | ' not in t or re.search(r'\|\||\|\S[^|]*\S\||\((?:aq|s|g|l)\)|\bM\)|log\s*\||->|=>', t):
+        return None
+    m = re.match(r'(.*?)\b[Tt]able:?\s+([^|:]{2,60}?) \| ([^|:;]{2,60}?)(?:, row \d+)?:\s+(.+)$', t)
+    q = None if m else re.match(r'([a-z][^:|]{5,60}):\s+(?=[A-Z])(.+)$', t)
+    pre, head, body = (m.group(1).strip(), (m.group(2), m.group(3)), m.group(4)) if m else (q.group(1) + ':', None, q.group(2)) if q else ('', None, re.sub(r'^row \d+:\s+', '', t))
+    P = body.split(' | '); R = [P[0]]
+    for x in P[1:-1]:                                     # "b1; a2": the row ends at the only semicolon, or at the one after a full stop
+        c = [y.start() for y in re.finditer(r';\s+', x)]; f = [y for y in c if x[y - 1] == '.']; c = c if len(c) == 1 else f
+        if len(c) != 1:
+            return None
+        R += [x[:c[0]], x[c[0] + 1:].strip()]
+    R.append(P[-1])
+    if any(not re.search(r'[a-z]{3,}|\w\s*[<>=]\s*\w', x) for x in R):
+        return None
+    lead = r'((?:\(?\w{1,4}[.)]\s+)*)([A-Z][^:|]{2,45}): (.+)$'
+    if not head and not t.startswith('row ') and not (all(re.match(lead, x, re.S) for x in R) or len(R) == 2 and re.match(r'\(?\w{1,3}[.)] ', R[1]) and R[0].split(' ' + R[1].split()[0])[0] != R[0]
+                                                      or len(R) == 2 and R[0].split()[0] == R[1].split()[0]):
+        return None                                      # without a heading both sides must be built alike
+
+    def cell(x):
+        n = None if head else re.match(lead, x, re.S)
+        return f'{sheet.esc(n.group(1))}<b>{tx(sub, n.group(2))}:</b> {tx(sub, n.group(3))}' if n else tx(sub, x.strip(' ;'))
+    return (f'<div>{tx(sub, pre)}</div>' if pre else '') + '<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:5mm;row-gap:.8mm">' \
+        + ''.join(f'<div><b>{tx(sub, h)}</b></div>' for h in head or ()) + ''.join(f'<div>{cell(x)}</div>' for x in R) + '</div>'
+
+
 def key(v, rows, pics=None, heads=True, parts=0, said=None):
     """the printed scheme of these rows; pics: {uid: [dict(path, width_mm)]}; parts: how many parts the whole question has, when these rows are only
     some of them; said: a set that remembers what this question's KEY has already said"""
@@ -558,6 +593,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             if L and (t and L[-1]['t'] == t or AGAIN.match(s['step_text'])):
                 L[-1]['m'].append(s['marks']); continue
             L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=s['provenance'] == 'INFERRED', draw=s['step_kind'] in ('diagram', 'graph')))
+        at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
         for i, x in enumerate(L):
             mk = ' + '.join(marks(m) for m in x['m'] if re.fullmatch(r'[\d.]+', m)) or '–'
             t, wrong = bare(x['t'], r, i == 0, [y['t'] for y in L if y is not x])
@@ -572,17 +608,17 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             if m:                                             # an answer letter, always as our papers print the options: (A) to (D)
                 rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {tx(sub, rest)}' if rest else '') + (f' <span class="note">&nbsp;{c}</span>' if c else '')
             else:
-                body = tx(sub, t) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
+                body = (cells(sub, t) or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
             if x['a']:
                 al, an = clean(x['a'], bool(mine)); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
             if x['n']:
                 body += ''.join(f' <span class="note small{" long" if len(n) > 60 else ""}">[{tx(sub, n)}]</span>' for n in x['n'])
-            row(l, body, mk + ('*' if x['inf'] else ''), ' near' if mine and i == len(L) - 1 else ''); l = ''
-        for p in mine:
-            if p['path'] in shown or p.get('same_as') in shown:
-                continue
-            shown |= {p['path'], p.get('same_as') or p['path']}
-            out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}</div>')
+            row(l, body, mk + ('*' if x['inf'] else ''), ' near' if mine and i == at else ''); l = ''
+            for p in mine if i == at else ():
+                if p['path'] in shown or p.get('same_as') in shown:
+                    continue
+                shown |= {p['path'], p.get('same_as') or p['path']}
+                out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}</div>')
         for a in block:
             m = ALT.match(a)
             t, n = clean(m.group(2) if m else a, bool(mine)); head = 'Another way the board accepts' if m else 'Note from the scheme'

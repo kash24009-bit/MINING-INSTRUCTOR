@@ -1077,35 +1077,36 @@
    "type": "3",
    "choice": true,
    "inside": false,
-   "paper_id": "2023-6541",
-   "q_no": 28,
+   "paper_id": "2023-6522",
+   "q_no": 30,
    "sides": {
     "A": [
-     "2023-6541-Q28A"
+     "2023-6522-Q30A"
     ],
     "B": [
-     "2023-6541-Q28B"
+     "2023-6522-Q30B"
     ]
    },
-   "label": "Board 2023 · 65/4/1 · Q28",
+   "label": "Board 2023 · 65/2/2 · Q30",
    "from": "free",
-   "quoted": false,
+   "quoted": true,
    "repeats": 0.0,
    "topics": {
-    "T-07-05": 1.5,
-    "T-07-02": 1.5
+    "T-07-07": 1.5,
+    "T-07-04": 1.5
    },
    "chapter": "07",
    "chapters": {
     "07": 3.0
    },
-   "level": "MEDIUM",
+   "level": "HIGH",
    "levels": {
-    "MEDIUM": 3.0
+    "HIGH": 1.5,
+    "MEDIUM": 1.5
    },
    "codes": [
-    "MA-07-002",
-    "MA-07-007"
+    "MA-07-027",
+    "MA-07-028"
    ],
    "crop": false,
    "crop_ok": "",
@@ -1434,5 +1435,8 @@
    "crop_ok": "?",
    "scheme": "own"
   }
+ ],
+ "mended": [
+  30
  ]
 }
