@@ -1,0 +1,979 @@
+topic_rank,topic_id,rank_in_topic,pattern_code,kind,type,marks_expected,chance_on_one_paper,years_asked,of_years
+1,T-08-04,1,CH-08-056,Draw a carbonyl isomer of a given formula that fits stated tests,structure,0.35,12%,3,4
+1,T-08-04,2,CH-08-006,Write aldol and cross aldol condensation products,conversion,0.31,20%,4,4
+1,T-08-04,3,CH-08-007,Write the Cannizzaro reaction and predict its products,reaction (complete / write),0.26,19%,4,4
+1,T-08-04,4,CH-08-053,Write the product of a carbonyl compound with an ammonia derivative,reaction (complete / write),0.24,29%,4,4
+1,T-08-04,5,CH-08-078,Distinguish compounds by the iodoform test,distinguish by a test,0.22,16%,4,4
+1,T-08-04,6,CH-08-039,Explain why alpha hydrogens of aldehydes and ketones are acidic,conceptual (explain / give reason),0.21,19%,3,4
+1,T-08-04,7,CH-08-058,Identify a methyl ketone from its test results and its oxidation,structure,0.21,7%,2,4
+1,T-08-04,8,CH-08-057,"Identify an aromatic aldehyde that gives phthalic acid, with its reactions",named reaction,0.20,10%,2,4
+1,T-08-04,9,CH-08-015,Write the Wolff-Kishner reduction of a carbonyl group,named reaction,0.19,12%,3,4
+1,T-08-04,10,CH-08-005,Arrange carbonyl compounds by reactivity towards nucleophiles,arrange in order,0.19,20%,3,4
+1,T-08-04,11,CH-08-008,Write the Clemmensen reduction of a carbonyl group to methylene,reaction (complete / write),0.18,10%,4,4
+1,T-08-04,12,CH-08-029,Identify the compounds formed in a given sequence of reagents,structure,0.18,4%,1,4
+1,T-08-04,13,CH-08-004,Explain why aldehydes are more reactive than ketones in nucleophilic addition,conceptual (explain / give reason),0.18,12%,4,4
+1,T-08-04,14,CH-08-009,Distinguish an aldehyde from a ketone or phenol by Tollens test,distinguish by a test,0.18,20%,4,4
+1,T-08-04,15,CH-08-038,Convert a methyl ketone to a carboxylic acid by the haloform reaction,structure,0.11,8%,2,4
+1,T-08-04,16,CH-08-040,Pick the compounds that undergo aldol or Cannizzaro reaction,conceptual (explain / give reason),0.11,5%,1,4
+1,T-08-04,17,CH-08-045,Explain why sodium hydrogen sulphite is used to purify aldehydes,conceptual (explain / give reason),0.10,5%,1,4
+1,T-08-04,18,CH-08-042,Carbonyl compound with or without alpha hydrogen in aldol or Cannizzaro (MCQ),MCQ,0.10,7%,2,4
+1,T-08-04,19,CH-08-033,Reduce a ketone to a secondary alcohol,conversion,0.09,2%,0,4
+1,T-08-04,20,CH-08-049,Explain why aldehydes are oxidised more easily than ketones,conceptual (explain / give reason),0.09,7%,1,4
+1,T-08-04,21,CH-08-037,Add a Grignard reagent to an aldehyde to make an alcohol,reaction (complete / write),0.08,8%,2,4
+1,T-08-04,22,CH-08-090,Identify an ester from the alcohols it gives on reduction,structure,0.08,5%,1,4
+1,T-08-04,23,CH-08-086,Compound that gives the iodoform test (MCQ),MCQ,0.08,3%,1,4
+1,T-08-04,24,CH-08-027,Identify the alkene that gives stated carbonyl compounds on ozonolysis,structure,0.07,7%,2,4
+1,T-08-04,25,CH-08-043,Explain the pH used when ammonia derivatives add to carbonyl compounds,conceptual (explain / give reason),0.07,5%,1,4
+1,T-08-04,26,CH-08-046,Explain why only one amino group of semicarbazide forms semicarbazones,conceptual (explain / give reason),0.07,7%,2,4
+1,T-08-04,27,CH-08-052,Write the hemiacetal or acetal formed from a carbonyl and an alcohol,reaction (complete / write),0.06,9%,3,4
+1,T-08-04,28,CH-08-054,Write the cyanohydrin formed when hydrogen cyanide adds to a carbonyl,reaction (complete / write),0.06,7%,2,4
+1,T-08-04,29,CH-08-055,Write the product of Tollens reagent with a keto aldehyde,reaction (complete / write),0.05,9%,3,4
+1,T-08-04,30,CH-08-041,Explain why an aldehyde without alpha hydrogen gives no aldol,conceptual (explain / give reason),0.05,2%,0,4
+1,T-08-04,31,CH-08-044,Explain why dry hydrogen chloride is used when alcohols add to carbonyls,conceptual (explain / give reason),0.05,2%,0,4
+1,T-08-04,32,CH-08-051,Arrange aldehydes in order of ease of oxidation,arrange in order,0.05,2%,0,4
+1,T-08-04,33,CH-08-047,Compare benzaldehyde with an aliphatic aldehyde in nucleophilic addition,conceptual (explain / give reason),0.04,4%,1,4
+1,T-08-04,34,CH-08-085,Carbonyl compound most reactive towards nucleophilic addition (MCQ),MCQ,0.04,4%,1,4
+1,T-08-04,35,CH-08-079,Distinguish a carboxylic acid from another compound with sodium bicarbonate,distinguish by a test,0.04,7%,1,4
+1,T-08-04,36,CH-08-034,Convert a ketone to an alkene by reduction and dehydration,conversion,0.04,5%,1,4
+1,T-08-04,37,CH-08-035,Write the product of borohydride reduction of a keto ester,reaction (complete / write),0.04,7%,2,4
+1,T-08-04,38,CH-08-032,Fehling test given by aliphatic aldehydes (A-R),assertion-reason,0.03,5%,1,4
+1,T-08-04,39,CH-08-050,Reaction that reduces a ketone to a hydrocarbon (MCQ),MCQ,0.03,5%,1,4
+1,T-08-04,40,CH-08-084,Products of the Cannizzaro reaction (MCQ),MCQ,0.03,5%,1,4
+1,T-08-04,41,CH-08-088,Write the mechanism of nucleophilic addition to a carbonyl group,mechanism,0.03,5%,1,4
+1,T-08-04,42,CH-08-111,Reagent used in the Clemmensen reduction (MCQ),MCQ,0.02,2%,0,4
+1,T-08-04,43,CH-08-089,Convert an aldehyde to a ketone by Grignard addition and oxidation,conversion,0.02,5%,1,4
+1,T-08-04,44,CH-08-036,Product of borohydride reduction of a keto ester (MCQ),MCQ,0.02,4%,2,4
+1,T-08-04,45,CH-08-048,Explain why a base is added for the addition of hydrogen cyanide,conceptual (explain / give reason),0.02,2%,0,4
+1,T-08-04,46,CH-08-024,Convert benzene to m-nitroacetophenone by acylation then nitration,conversion,0.01,5%,1,4
+1,T-08-04,47,CH-08-020,Make a ketone from an acyl chloride and a dialkylcadmium,reaction (complete / write),0.01,2%,0,4
+1,T-08-04,48,CH-08-091,Write the meta product of ring substitution in an aromatic carbonyl compound,reaction (complete / write),0.01,2%,0,4
+1,T-08-04,49,CH-08-011,Write the Hell-Volhard-Zelinsky reaction of a carboxylic acid,named reaction,0.01,4%,1,4
+1,T-08-04,50,CH-08-023,Make an aromatic ketone by Friedel-Crafts acylation,conversion,0.01,4%,1,4
+1,T-08-04,51,CH-08-082,Type of reaction in cyanohydrin formation (MCQ),MCQ,0.01,3%,1,4
+1,T-08-04,52,CH-08-083,Product of Tollens reagent with a keto aldehyde (MCQ),MCQ,0.01,3%,1,4
+1,T-08-04,53,CH-08-102,Conjugated final product of aldol condensation (A-R),assertion-reason,0.01,3%,1,4
+1,T-08-04,54,CH-08-103,Product of a carbonyl compound with an ammonia derivative (MCQ),MCQ,0.01,3%,1,4
+1,T-08-04,55,CH-08-105,Identify a carbonyl compound of given formula from its tests (MCQ),MCQ,0.01,3%,1,4
+1,T-08-04,56,CH-08-106,Name the cross aldol condensation from its equation (MCQ),MCQ,0.01,3%,1,4
+1,T-08-04,57,CH-08-107,Recognise an acetal among given structures (MCQ),MCQ,0.01,3%,1,4
+2,T-09-04,1,CH-09-044,Write the carbylamine reaction of a primary amine,named reaction,0.18,12%,2,4
+2,T-09-04,2,CH-09-048,Strongest or weakest base among given amines (MCQ),MCQ,0.16,11%,3,4
+2,T-09-04,3,CH-09-008,Explain why aniline is acetylated before electrophilic substitution,conceptual (explain / give reason),0.14,7%,2,4
+2,T-09-04,4,CH-09-034,Effect of acetylation on the amino group (A-R),assertion-reason,0.14,11%,4,4
+2,T-09-04,5,CH-09-062,Identify the benzoyl amide of an amine and judge its Hoffmann reaction,structure,0.14,2%,0,4
+2,T-09-04,6,CH-09-005,Explain why aniline is a weaker base than aliphatic amines,conceptual (explain / give reason),0.13,9%,2,4
+2,T-09-04,7,CH-09-036,Explain why aniline does not undergo Friedel-Crafts reaction,conceptual (explain / give reason),0.13,7%,2,4
+2,T-09-04,8,CH-09-037,Explain the basic strength of methylamines in water,conceptual (explain / give reason),0.12,10%,2,4
+2,T-09-04,9,CH-09-035,Explain why nitration of aniline gives a meta product,conceptual (explain / give reason),0.11,9%,2,4
+2,T-09-04,10,CH-09-049,Order of basic strength or pKb of amines (MCQ),MCQ,0.10,9%,2,4
+2,T-09-04,11,CH-09-042,Convert aniline to tribromoaniline with bromine water,reaction (complete / write),0.10,6%,3,4
+2,T-09-04,12,CH-09-006,"Distinguish primary, secondary and tertiary amines",distinguish by a test,0.10,5%,1,4
+2,T-09-04,13,CH-09-054,Reaction of primary aliphatic amines with nitrous acid (MCQ),MCQ,0.09,4%,2,4
+2,T-09-04,14,CH-09-033,Nitration of aniline and its meta product (A-R),assertion-reason,0.09,2%,0,4
+2,T-09-04,15,CH-09-046,Interpret boiling point and pKb data of isomeric amines (MCQ),MCQ,0.09,2%,0,4
+2,T-09-04,16,CH-09-004,Arrange amines by basic strength or pKb in water,arrange in order,0.08,13%,2,4
+2,T-09-04,17,CH-09-091,"Identify the amine, name its sulphonamide and write the Hinsberg reaction",structure,0.08,5%,1,4
+2,T-09-04,18,CH-09-058,Arrange substituted anilines by basic strength or pKb,arrange in order,0.08,5%,1,4
+2,T-09-04,19,CH-09-090,"Identify an amide and its Hoffmann, diazonium and carbylamine products with equations",reaction (complete / write),0.07,5%,1,4
+2,T-09-04,20,CH-09-043,Convert aniline to a para derivative by protecting the amino group,conversion,0.06,11%,4,4
+2,T-09-04,21,CH-09-089,Order of basic strength of amines in the gas phase (MCQ),MCQ,0.06,2%,0,4
+2,T-09-04,22,CH-09-053,Carbylamine reaction product and the amines that give it (MCQ),MCQ,0.05,7%,4,4
+2,T-09-04,23,CH-09-007,Write the acetylation of aniline to acetanilide,reaction (complete / write),0.05,4%,2,4
+2,T-09-04,24,CH-09-055,Amine class from the alkali solubility of its Hinsberg product (MCQ),MCQ,0.04,6%,2,4
+2,T-09-04,25,CH-09-057,Arrange amines by basic strength in the gas phase,arrange in order,0.04,5%,1,4
+2,T-09-04,26,CH-09-082,Aniline and the Friedel-Crafts reaction (A-R),assertion-reason,0.04,5%,2,4
+2,T-09-04,27,CH-09-052,Formula of Hinsberg reagent (MCQ),MCQ,0.03,5%,2,4
+2,T-09-04,28,CH-09-041,Convert aniline to sulphanilic acid by sulphonation,conversion,0.03,6%,2,4
+2,T-09-04,29,CH-09-047,Product distribution of direct nitration of aniline (MCQ),MCQ,0.03,5%,1,4
+2,T-09-04,30,CH-09-051,Reagent that distinguishes classes of amines (MCQ),MCQ,0.03,5%,1,4
+2,T-09-04,31,CH-09-080,Basic strength of aniline against ammonia or alkyl amines (A-R),assertion-reason,0.03,5%,1,4
+2,T-09-04,32,CH-09-084,Explain why aniline readily gives tribromoaniline with bromine water,conceptual (explain / give reason),0.03,5%,1,4
+2,T-09-04,33,CH-09-060,Identify an amine of given formula from its Hinsberg test,structure,0.02,7%,2,4
+2,T-09-04,34,CH-09-040,State what Hinsberg reagent is and its use,definition or statement,0.02,2%,0,4
+2,T-09-04,35,CH-09-059,Write the benzoylation of an amine with benzoyl chloride,reaction (complete / write),0.02,2%,0,4
+2,T-09-04,36,CH-09-102,Write the product of aniline with concentrated nitric acid,reaction (complete / write),0.02,2%,0,4
+2,T-09-04,37,CH-09-083,Explain why the Hinsberg product of a secondary amine is alkali insoluble,conceptual (explain / give reason),0.02,5%,1,4
+2,T-09-04,38,CH-09-086,Distinguish aliphatic and aromatic primary amines by the azo dye test,distinguish by a test,0.02,5%,1,4
+2,T-09-04,39,CH-09-045,Convert a nitroalkane to an isocyanide by reduction and carbylamine,conversion,0.02,4%,1,4
+2,T-09-04,40,CH-09-081,Basic strength of substituted anilines (A-R),assertion-reason,0.02,4%,1,4
+2,T-09-04,41,CH-09-038,Explain why amides are less basic than amines,conceptual (explain / give reason),0.01,3%,1,4
+2,T-09-04,42,CH-09-061,"Identify the nitrile, amine and isocyanide made from an alkyl halide",structure,0.01,3%,1,4
+2,T-09-04,43,CH-09-085,Name Hinsberg reagent,definition or statement,0.01,5%,1,4
+2,T-09-04,44,CH-09-103,Draw the zwitter ion structure of sulphanilic acid,structure,0.01,5%,1,4
+2,T-09-04,45,CH-09-099,Explain why pyridine is used in the acylation of amines,conceptual (explain / give reason),0.01,2%,0,4
+2,T-09-04,46,CH-09-100,Explain how a substituent changes the basic strength of aniline,conceptual (explain / give reason),0.01,2%,0,4
+2,T-09-04,47,CH-09-050,Product of acylation of an amine (MCQ),MCQ,0.01,3%,1,4
+2,T-09-04,48,CH-09-088,Product of aniline with bromine water (MCQ),MCQ,0.01,3%,1,4
+2,T-09-04,49,CH-09-098,Basic strength of alkyl amines in water (A-R),assertion-reason,0.01,3%,1,4
+2,T-09-04,50,CH-09-101,Identify products of reducing nitrobenzene and brominating the aniline formed,reaction (complete / write),0.01,3%,1,4
+2,T-09-04,51,CH-09-039,Explain why methylamine precipitates hydrated ferric oxide from ferric chloride,conceptual (explain / give reason),0.01,3%,1,4
+2,T-09-04,52,CH-09-056,Product of heating anilinium hydrogen sulphate (MCQ),MCQ,0.01,3%,1,4
+3,T-04-02,1,CH-04-028,Explain the oxidising or reducing power of 3d ions from their configurations,conceptual (explain / give reason),0.46,35%,4,4
+3,T-04-02,2,CH-04-037,Oxidation states shown by 3d metals (MCQ),MCQ,0.31,11%,4,4
+3,T-04-02,3,CH-04-023,Compare melting points or atomisation enthalpies of metals from unpaired electrons,conceptual (explain / give reason),0.27,23%,4,4
+3,T-04-02,4,CH-04-031,Explain the stability of copper's oxidation states in water,conceptual (explain / give reason),0.14,15%,3,4
+3,T-04-02,5,CH-04-029,"Oxidising, reducing or stable 3d ion from its configuration (MCQ)",MCQ,0.13,4%,2,4
+3,T-04-02,6,CH-04-034,Explain why transition metals form complex compounds,conceptual (explain / give reason),0.12,5%,1,4
+3,T-04-02,7,CH-04-030,Identify the 3d element with the most or fewest oxidation states,conceptual (explain / give reason),0.11,6%,1,4
+3,T-04-02,8,CH-04-022,Explain the high melting points and atomisation enthalpies of transition metals,conceptual (explain / give reason),0.11,11%,2,4
+3,T-04-02,9,CH-04-003,Explain why transition metals show variable oxidation states,conceptual (explain / give reason),0.09,7%,2,4
+3,T-04-02,10,CH-04-025,Explain why copper has a positive electrode potential,conceptual (explain / give reason),0.08,11%,4,4
+3,T-04-02,11,CH-04-002,Explain an ionisation enthalpy anomaly from stable configurations,conceptual (explain / give reason),0.07,12%,3,4
+3,T-04-02,12,CH-04-026,Explain the very negative electrode potentials of manganese and zinc,conceptual (explain / give reason),0.05,11%,3,4
+3,T-04-02,13,CH-04-018,Electrode potentials of copper and manganese (A-R),assertion-reason,0.05,7%,3,4
+3,T-04-02,14,CH-04-036,Melting points and atomisation enthalpies of 3d metals (MCQ),MCQ,0.05,7%,4,4
+3,T-04-02,15,CH-04-024,Explain why atomic radii change little across a transition series,conceptual (explain / give reason),0.05,2%,0,4
+3,T-04-02,16,CH-04-080,Instability of cupric iodide from oxidation of iodide (A-R),assertion-reason,0.05,2%,0,4
+3,T-04-02,17,CH-04-076,Name the 3d metal that shows the plus one oxidation state,conceptual (explain / give reason),0.05,2%,0,4
+3,T-04-02,18,CH-04-032,Explain why oxygen stabilises the highest oxidation states,conceptual (explain / give reason),0.04,5%,2,4
+3,T-04-02,19,CH-04-020,Melting points of transition metals (A-R),assertion-reason,0.04,4%,2,4
+3,T-04-02,20,CH-04-004,Explain the irregular trend of electrode potentials across the 3d series,conceptual (explain / give reason),0.04,10%,2,4
+3,T-04-02,21,CH-04-019,Highest and variable oxidation states of 3d metals (A-R),assertion-reason,0.04,5%,2,4
+3,T-04-02,22,CH-04-045,Property that makes transition metals catalysts (MCQ),MCQ,0.04,5%,1,4
+3,T-04-02,23,CH-04-027,Contrast copper's positive electrode potential with manganese or zinc,conceptual (explain / give reason),0.03,4%,1,4
+3,T-04-02,24,CH-04-093,Reducing power of a 3d ion from a stable configuration (A-R),assertion-reason,0.03,3%,1,4
+3,T-04-02,25,CH-04-083,Effect of interstitial compounds on the metal (MCQ),MCQ,0.03,5%,1,4
+3,T-04-02,26,CH-04-033,State characteristic properties of transition elements,conceptual (explain / give reason),0.02,2%,0,4
+3,T-04-02,27,CH-04-038,Complete the reaction of copper ions with iodide,reaction (complete / write),0.02,2%,0,4
+3,T-04-02,28,CH-04-046,Explain high melting points and colour of transition metals together,conceptual (explain / give reason),0.02,2%,0,4
+3,T-04-02,29,CH-04-035,Explain why transition metals form interstitial compounds,conceptual (explain / give reason),0.02,4%,1,4
+3,T-04-02,30,CH-04-016,Oxygen and the highest oxidation states (A-R),assertion-reason,0.02,4%,2,4
+3,T-04-02,31,CH-04-077,Explain why oxides and fluorides show the highest oxidation states,conceptual (explain / give reason),0.02,2%,0,4
+3,T-04-02,32,CH-04-052,Identify a chromium oxoanion from its medium or oxidation state,conceptual (explain / give reason),0.01,5%,1,4
+3,T-04-02,33,CH-04-075,Contrast how oxidation states vary in transition and non-transition elements,compare / distinguish,0.01,5%,1,4
+3,T-04-02,34,CH-04-094,Explain why transition metals form alloys,conceptual (explain / give reason),0.01,5%,1,4
+3,T-04-02,35,CH-04-048,Explain acidic or basic oxides of manganese from oxidation state,conceptual (explain / give reason),0.01,2%,0,4
+3,T-04-02,36,CH-04-017,Electrode potential of scandium ions and their stability (A-R),assertion-reason,0.01,3%,1,4
+3,T-04-02,37,CH-04-081,Element with an unusually high ionisation enthalpy (MCQ),MCQ,0.01,3%,1,4
+3,T-04-02,38,CH-04-082,Order of oxidising power of 3d oxoions (MCQ),MCQ,0.01,3%,1,4
+3,T-04-02,39,CH-04-095,Predict the likely oxidation states of a 3d element from its configuration,conceptual (explain / give reason),0.01,3%,1,4
+3,T-04-02,40,CH-04-096,Copper halide in the plus two state that is not known (MCQ),MCQ,0.01,3%,1,4
+3,T-04-02,41,CH-04-021,Ionisation enthalpies of chromium and zinc (A-R),assertion-reason,0.01,3%,1,4
+4,T-03-03,1,CH-03-003,Find order and rate law from initial rate data,numerical,0.40,12%,3,4
+4,T-03-03,2,CH-03-020,Predict how the rate changes when concentrations change,predict the change,0.32,11%,3,4
+4,T-03-03,3,CH-03-023,Recognise zero order reactions whose rate does not depend on concentration,predict the change,0.18,2%,0,4
+4,T-03-03,4,CH-03-026,Order from how the rate changes with concentration (MCQ),MCQ,0.16,8%,2,4
+4,T-03-03,5,CH-03-002,Distinguish order from molecularity of a reaction,compare / distinguish,0.12,4%,2,4
+4,T-03-03,6,CH-03-028,Units of the rate constant for a given order (MCQ),MCQ,0.12,4%,2,4
+4,T-03-03,7,CH-03-015,Molecularity of an elementary reaction (A-R),assertion-reason,0.12,9%,4,4
+4,T-03-03,8,CH-03-016,Order of elementary and complex reactions (A-R),assertion-reason,0.10,11%,3,4
+4,T-03-03,9,CH-03-019,Give orders and molecularity from a proposed mechanism,conceptual (explain / give reason),0.08,7%,2,4
+4,T-03-03,10,CH-03-034,Explain why molecularity applies only to elementary reactions,compare / distinguish,0.07,5%,1,4
+4,T-03-03,11,CH-03-004,Find units of the rate constant for a given order,definition or statement,0.07,6%,2,4
+4,T-03-03,12,CH-03-047,Find the order when one reactant is in large excess,conceptual (explain / give reason),0.06,2%,0,4
+4,T-03-03,13,CH-03-066,Units of the rate constant and the rate (A-R),assertion-reason,0.06,5%,2,4
+4,T-03-03,14,CH-03-027,Meaning and properties of molecularity (MCQ),MCQ,0.06,8%,3,4
+4,T-03-03,15,CH-03-078,Factor by which the rate changes with concentration (MCQ),MCQ,0.06,3%,1,4
+4,T-03-03,16,CH-03-032,Define a complex reaction,definition or statement,0.05,5%,2,4
+4,T-03-03,17,CH-03-017,Find overall order from a rate law and judge if elementary,conceptual (explain / give reason),0.05,5%,1,4
+4,T-03-03,18,CH-03-021,Predict rate change when the vessel volume changes,predict the change,0.05,5%,1,4
+4,T-03-03,19,CH-03-018,Write the rate law from the slow step of a mechanism,conceptual (explain / give reason),0.05,7%,2,4
+4,T-03-03,20,CH-03-079,Molecularity of each step of a mechanism (MCQ),MCQ,0.05,2%,0,4
+4,T-03-03,21,CH-03-070,Find the overall order from a given rate law,numerical,0.04,5%,1,4
+4,T-03-03,22,CH-03-029,Define the order of a reaction,definition or statement,0.04,5%,2,4
+4,T-03-03,23,CH-03-033,Define the rate determining step,conceptual (explain / give reason),0.03,4%,1,4
+4,T-03-03,24,CH-03-031,Write the rate law expression for a given order,definition or statement,0.03,3%,1,4
+4,T-03-03,25,CH-03-024,Overall order from a given rate law (MCQ),MCQ,0.03,5%,1,4
+4,T-03-03,26,CH-03-025,Rate constant from rate and concentration (MCQ),MCQ,0.03,5%,1,4
+4,T-03-03,27,CH-03-083,Order of a known zero order reaction (MCQ),MCQ,0.03,5%,1,4
+4,T-03-03,28,CH-03-022,Predict how an added reactant changes rate and rate constant,conceptual (explain / give reason),0.02,4%,1,4
+4,T-03-03,29,CH-03-067,Define the molecularity of a reaction,definition or statement,0.02,4%,1,4
+4,T-03-03,30,CH-03-030,Define rate law and rate constant,definition or statement,0.01,3%,1,4
+4,T-03-03,31,CH-03-035,Explain why order cannot come from the balanced equation,conceptual (explain / give reason),0.01,4%,1,4
+4,T-03-03,32,CH-03-068,Order from the slow step of a mechanism (MCQ),MCQ,0.01,3%,1,4
+4,T-03-03,33,CH-03-069,Order cannot be predicted from the balanced equation (MCQ),MCQ,0.01,3%,1,4
+4,T-03-03,34,CH-03-036,Name the reactions whose order equals their molecularity,conceptual (explain / give reason),0.01,3%,1,4
+5,T-07-06,1,CH-07-008,Write bromination or nitration products of phenol under given conditions,reaction (complete / write),0.32,28%,4,4
+5,T-07-06,2,CH-07-065,Write the Reimer Tiemann reaction of phenol,named reaction,0.30,22%,4,4
+5,T-07-06,3,CH-07-066,Write Kolbe's reaction of phenol,named reaction,0.20,13%,3,4
+5,T-07-06,4,CH-07-041,Effect of substituents on the acidity of phenol (A-R),assertion-reason,0.17,10%,2,4
+5,T-07-06,5,CH-07-005,Explain why phenol is more acidic than an alcohol,conceptual (explain / give reason),0.14,6%,1,4
+5,T-07-06,6,CH-07-043,Compare the acidity of substituted phenols with a reason,conceptual (explain / give reason),0.12,10%,3,4
+5,T-07-06,7,CH-07-077,Most or least acidic substituted phenol or alcohol (MCQ),MCQ,0.11,6%,1,4
+5,T-07-06,8,CH-07-049,Products of nitration or bromination of phenol (MCQ),MCQ,0.10,7%,3,4
+5,T-07-06,9,CH-07-047,Acidity of substituted phenols from pKa data (MCQ),MCQ,0.09,2%,0,4
+5,T-07-06,10,CH-07-040,Directing and activating effect of the hydroxyl group in phenol (A-R),assertion-reason,0.08,5%,2,4
+5,T-07-06,11,CH-07-055,Write the product of distilling phenol with zinc dust,conversion,0.08,3%,1,4
+5,T-07-06,12,CH-07-004,Arrange substituted phenols in order of acid strength,arrange in order,0.05,3%,1,4
+5,T-07-06,13,CH-07-050,"Order of acid strength of phenol, water and alcohols (MCQ)",MCQ,0.05,7%,2,4
+5,T-07-06,14,CH-07-048,Acetylation of salicylic acid to aspirin (MCQ),MCQ,0.04,5%,3,4
+5,T-07-06,15,CH-07-051,Named reaction that turns phenol into salicylic acid (MCQ),MCQ,0.03,5%,2,4
+5,T-07-06,16,CH-07-085,Distinguish phenol from an alcohol by a test,distinguish by a test,0.03,5%,1,4
+5,T-07-06,17,CH-07-042,Phenol more acidic than alcohol (A-R),assertion-reason,0.02,4%,2,4
+5,T-07-06,18,CH-07-052,Name the reaction that forms aspirin from salicylic acid,named reaction,0.02,2%,0,4
+5,T-07-06,19,CH-07-045,Explain why phenol is not readily protonated,conceptual (explain / give reason),0.02,4%,1,4
+5,T-07-06,20,CH-07-090,Write the acetylation of salicylic acid to aspirin,reaction (complete / write),0.02,4%,1,4
+5,T-07-06,21,CH-07-056,Predict the major dinitration product of a substituted phenol,structure,0.01,5%,1,4
+5,T-07-06,22,CH-07-084,Write the oxidation of phenol to benzoquinone,reaction (complete / write),0.01,5%,1,4
+5,T-07-06,23,CH-07-024,Explain the steam volatility and separation of nitrophenols,conceptual (explain / give reason),0.01,2%,0,4
+5,T-07-06,24,CH-07-044,Explain why phenol undergoes electrophilic substitution easily,conceptual (explain / give reason),0.01,2%,0,4
+5,T-07-06,25,CH-07-053,Explain acetylation with its reagents,named reaction,0.01,2%,0,4
+5,T-07-06,26,CH-07-046,Explain why phenols resist cleavage of the carbon oxygen bond,conceptual (explain / give reason),0.01,4%,1,4
+5,T-07-06,27,CH-07-054,"Arrange phenol, water and ethanol in order of acid strength",arrange in order,0.01,4%,1,4
+5,T-07-06,28,CH-07-075,Acidic nature of phenol from its reaction with alkali (A-R),assertion-reason,0.01,3%,1,4
+5,T-07-06,29,CH-07-076,Reason phenol resists nucleophilic substitution of its hydroxyl (MCQ),MCQ,0.01,3%,1,4
+5,T-07-06,30,CH-07-034,Acidic nature shown by reaction with sodium or alkali (MCQ),MCQ,0.01,3%,1,4
+6,T-06-05,1,CH-06-032,Explain SN1 reactivity by the stability of the carbocation,conceptual (explain / give reason),0.28,17%,3,4
+6,T-06-05,2,CH-06-040,Write the alkene formed by dehydrohalogenation with alcoholic KOH,reaction (complete / write),0.22,16%,4,4
+6,T-06-05,3,CH-06-006,Pick or arrange halides by SN1 or SN2 reactivity,arrange in order,0.18,19%,3,4
+6,T-06-05,4,CH-06-042,Explain why KCN gives cyanides and AgCN gives isocyanides,conceptual (explain / give reason),0.18,8%,3,4
+6,T-06-05,5,CH-06-036,State differences between SN1 and SN2 reactions,compare / distinguish,0.14,4%,1,4
+6,T-06-05,6,CH-06-007,Write the substitution product of a haloalkane with a nucleophile,reaction (complete / write),0.12,5%,2,4
+6,T-06-05,7,CH-06-050,Deduce haloalkane structures from formula and reaction clues,structure,0.12,7%,2,4
+6,T-06-05,8,CH-06-035,Halide most reactive by SN1 or SN2 (MCQ),MCQ,0.10,9%,2,4
+6,T-06-05,9,CH-06-048,Write A and B in a two step haloalkane sequence,structure,0.09,9%,2,4
+6,T-06-05,10,CH-06-033,Pick or explain SN2 reactivity by steric hindrance,conceptual (explain / give reason),0.09,8%,3,4
+6,T-06-05,11,CH-06-025,"Write the product of a Wurtz, Fittig or Wurtz Fittig reaction",reaction (complete / write),0.08,5%,1,4
+6,T-06-05,12,CH-06-034,Pick or explain the faster halide by the leaving group,arrange in order,0.07,8%,3,4
+6,T-06-05,13,CH-06-049,Identify A to F in a reaction scheme from one haloalkane,structure,0.07,2%,0,4
+6,T-06-05,14,CH-06-078,Arrange halides by SN1 or SN2 reactivity and justify the order,arrange in order,0.07,2%,0,4
+6,T-06-05,15,CH-06-043,Define an ambident nucleophile,definition or statement,0.05,5%,1,4
+6,T-06-05,16,CH-06-088,Major product of a haloalkane with alcoholic potassium hydroxide (MCQ),MCQ,0.05,5%,1,4
+6,T-06-05,17,CH-06-012,Write a halogen exchange reaction such as Finkelstein or Swarts,reaction (complete / write),0.05,2%,0,4
+6,T-06-05,18,CH-06-041,Explain why aqueous and alcoholic KOH give different products,conceptual (explain / give reason),0.04,5%,1,4
+6,T-06-05,19,CH-06-086,Leaving group and ease of nucleophilic substitution (A-R),assertion-reason,0.04,5%,1,4
+6,T-06-05,20,CH-06-039,Type of reaction of a haloalkane with aqueous alkali (MCQ),MCQ,0.03,3%,1,4
+6,T-06-05,21,CH-06-046,Explain why Grignard reagents need anhydrous conditions,conceptual (explain / give reason),0.03,6%,3,4
+6,T-06-05,22,CH-06-038,Deduce two isomeric halides from rate law and optical activity,structure,0.03,5%,1,4
+6,T-06-05,23,CH-06-073,Inversion of configuration in SN2 reactions (A-R),assertion-reason,0.03,5%,1,4
+6,T-06-05,24,CH-06-026,Coupling of halides with sodium in dry ether (MCQ),MCQ,0.02,2%,0,4
+6,T-06-05,25,CH-06-044,Products of KCN and AgCN with haloalkanes (A-R),assertion-reason,0.02,2%,0,4
+6,T-06-05,26,CH-06-045,Product of a haloalkane with silver nitrite (MCQ),MCQ,0.02,4%,1,4
+6,T-06-05,27,CH-06-008,Apply Saytzeff's rule to choose the major elimination product,reaction (complete / write),0.01,3%,1,4
+6,T-06-05,28,CH-06-037,Kinetics and stereochemistry of SN1 and SN2 (MCQ),MCQ,0.01,3%,1,4
+6,T-06-05,29,CH-06-054,Aryl halide against other halides in nucleophilic substitution (MCQ),MCQ,0.01,3%,1,4
+6,T-06-05,30,CH-06-076,Haloalkane and cyanide that give a stated nitrile (MCQ),MCQ,0.01,3%,1,4
+7,T-01-08,1,CH-01-011,Use the van 't Hoff factor for dissociation or association,numerical,0.70,22%,4,4
+7,T-01-08,2,CH-01-050,Find boiling or freezing point of a fully dissociated electrolyte,numerical,0.59,12%,4,4
+7,T-01-08,3,CH-01-056,Value of the van 't Hoff factor (MCQ),MCQ,0.18,8%,2,4
+7,T-01-08,4,CH-01-052,Find vapour pressure of a solution using the van 't Hoff factor,numerical,0.16,7%,2,4
+7,T-01-08,5,CH-01-051,Find osmotic pressure of a fully dissociated electrolyte,numerical,0.07,7%,2,4
+7,T-01-08,6,CH-01-053,Compare osmotic pressure of electrolyte and non-electrolyte solutions,conceptual (explain / give reason),0.06,10%,3,4
+7,T-01-08,7,CH-01-055,Boiling or freezing point of a fully dissociated salt (MCQ),MCQ,0.05,7%,2,4
+7,T-01-08,8,CH-01-085,Find the van 't Hoff factor for complete dissociation or association,numerical,0.05,2%,0,4
+7,T-01-08,9,CH-01-054,Compare colligative effects of equimolar solutions by van 't Hoff factor (MCQ),MCQ,0.04,6%,2,4
+7,T-01-08,10,CH-01-077,Predict whether the van 't Hoff factor is below or above one,conceptual (explain / give reason),0.03,7%,2,4
+7,T-01-08,11,CH-01-057,Abnormal molar mass on association (MCQ),MCQ,0.02,4%,1,4
+7,T-01-08,12,CH-01-075,Degree of association from the van 't Hoff factor (MCQ),MCQ,0.01,3%,1,4
+8,T-03-04,1,CH-03-005,Use the first order integrated rate equation to find time or amount,numerical,0.57,16%,4,4
+8,T-03-04,2,CH-03-040,Compare times for two extents of a first order reaction,derivation,0.36,9%,2,4
+8,T-03-04,3,CH-03-045,Find a first order rate constant from total pressure data,numerical,0.23,9%,3,4
+8,T-03-04,4,CH-03-008,Identify reaction order from a concentration-time graph,graph,0.10,5%,2,4
+8,T-03-04,5,CH-03-044,Rate constant from the half-life of a first order reaction (MCQ),MCQ,0.10,7%,3,4
+8,T-03-04,6,CH-03-041,Order or slope from an integrated rate plot (MCQ),MCQ,0.09,11%,3,4
+8,T-03-04,7,CH-03-042,Time for a fraction to react from the half-life (MCQ),MCQ,0.09,2%,0,4
+8,T-03-04,8,CH-03-023,Recognise zero order reactions whose rate does not depend on concentration,predict the change,0.06,7%,2,4
+8,T-03-04,9,CH-03-037,Half-life of a first order reaction and initial concentration (A-R),assertion-reason,0.05,5%,2,4
+8,T-03-04,10,CH-03-043,Order from how half-life depends on initial concentration (MCQ),MCQ,0.05,7%,3,4
+8,T-03-04,11,CH-03-039,Define the half-life of a reaction,definition or statement,0.03,4%,2,4
+8,T-03-04,12,CH-03-082,Write the relation between rate constant and half-life,definition or statement,0.03,2%,0,4
+8,T-03-04,13,CH-03-073,Half-life of a zero order reaction (MCQ),MCQ,0.03,5%,2,4
+8,T-03-04,14,CH-03-006,Calculate half-life of a first or zero order reaction,numerical,0.02,2%,0,4
+8,T-03-04,15,CH-03-027,Meaning and properties of molecularity (MCQ),MCQ,0.02,4%,1,4
+8,T-03-04,16,CH-03-038,Find order and rate law from concentration-time data,conceptual (explain / give reason),0.02,4%,1,4
+8,T-03-04,17,CH-03-046,Use the zero order integrated equation to find time,numerical,0.02,4%,1,4
+8,T-03-04,18,CH-03-004,Find units of the rate constant for a given order,definition or statement,0.01,5%,1,4
+8,T-03-04,19,CH-03-071,Read the order from a graph and give the unit of k,graph,0.01,3%,1,4
+8,T-03-04,20,CH-03-072,Meaning of a zero order reaction (MCQ),MCQ,0.01,3%,1,4
+8,T-03-04,21,CH-03-080,Integrated rate equation of a zero order reaction (MCQ),MCQ,0.01,3%,1,4
+9,T-02-06,1,CH-02-007,Apply Kohlrausch's law to find degree of dissociation,numerical,0.32,15%,4,4
+9,T-02-06,2,CH-02-051,Find degree of dissociation from molar conductivity,numerical,0.27,12%,3,4
+9,T-02-06,3,CH-02-052,State Kohlrausch's law of independent migration of ions,definition or statement,0.18,13%,4,4
+9,T-02-06,4,CH-02-049,Find limiting molar conductivity from the square-root relation,numerical,0.14,2%,0,4
+9,T-02-06,5,CH-02-045,Explain why conductivity decreases on dilution,conceptual (explain / give reason),0.11,11%,2,4
+9,T-02-06,6,CH-02-050,Find a weak electrolyte's limiting molar conductivity from strong electrolytes,numerical,0.10,5%,1,4
+9,T-02-06,7,CH-02-043,Explain with a curve why weak electrolytes resist extrapolation,graph,0.08,7%,2,4
+9,T-02-06,8,CH-02-006,Identify the strong electrolyte from dilution data with a graph,graph,0.08,4%,1,4
+9,T-02-06,9,CH-02-044,Identify a strong or weak electrolyte from dilution data,conceptual (explain / give reason),0.08,2%,0,4
+9,T-02-06,10,CH-02-046,Explain opposite trends of conductivity and molar conductivity,conceptual (explain / give reason),0.08,5%,2,4
+9,T-02-06,11,CH-02-048,Molar conductivity at infinite dilution (MCQ),MCQ,0.06,5%,2,4
+9,T-02-06,12,CH-02-108,Explain with a graph molar conductivity changes for strong and weak electrolytes,graph,0.05,2%,0,4
+9,T-02-06,13,CH-02-110,Strong or weak electrolyte from dilution data (MCQ),MCQ,0.05,2%,0,4
+9,T-02-06,14,CH-02-047,Change of conductivity on dilution (MCQ),MCQ,0.04,5%,2,4
+9,T-02-06,15,CH-02-053,Define limiting molar conductivity,definition or statement,0.03,4%,2,4
+9,T-02-06,16,CH-02-093,Limiting molar conductivity from ionic conductivities (MCQ),MCQ,0.03,5%,1,4
+9,T-02-06,17,CH-02-105,Change of molar conductivity with dilution (A-R),assertion-reason,0.03,5%,1,4
+9,T-02-06,18,CH-02-106,Compare dilution behaviour of a weak and a strong electrolyte,compare / distinguish,0.03,5%,1,4
+9,T-02-06,19,CH-02-111,Predict molar conductivity of an acid against a salt from ion mobility,predict the change,0.03,5%,1,4
+9,T-02-06,20,CH-02-103,Decrease of conductivity on dilution (A-R),assertion-reason,0.02,4%,1,4
+9,T-02-06,21,CH-02-109,Concentration with the highest molar conductivity (MCQ),MCQ,0.02,4%,1,4
+9,T-02-06,22,CH-02-033,Calculate molar conductivity from conductivity and concentration,numerical,0.02,2%,0,4
+9,T-02-06,23,CH-02-107,Write the Kohlrausch expression for a weak acid's limiting molar conductivity,conceptual (explain / give reason),0.01,5%,1,4
+9,T-02-06,24,CH-02-054,Write applications of Kohlrausch's law,conceptual (explain / give reason),0.01,4%,1,4
+9,T-02-06,25,CH-02-104,Finding limiting molar conductivity of strong and weak electrolytes (A-R),assertion-reason,0.01,3%,1,4
+10,T-10-01,1,CH-10-013,Write the reaction of glucose with a given reagent,reaction (complete / write),0.57,20%,4,4
+10,T-10-01,2,CH-10-002,Write reactions of glucose that show its open chain structure,reaction (complete / write),0.38,22%,4,4
+10,T-10-01,3,CH-10-015,Reactions of glucose and what its structure explains (MCQ),MCQ,0.14,9%,3,4
+10,T-10-01,4,CH-10-016,Ring formation and anomeric carbon of glucose or fructose (MCQ),MCQ,0.12,12%,4,4
+10,T-10-01,5,CH-10-003,Explain facts the open chain structure of glucose cannot explain,conceptual (explain / give reason),0.10,8%,2,4
+10,T-10-01,6,CH-10-023,Classify a carbohydrate as reducing or a polysaccharide (MCQ),MCQ,0.09,2%,0,4
+10,T-10-01,7,CH-10-040,Define a reducing sugar,definition or statement,0.08,8%,2,4
+10,T-10-01,8,CH-10-046,Define anomers,definition or statement,0.08,11%,4,4
+10,T-10-01,9,CH-10-014,Open chain and cyclic structure evidence of glucose (A-R),assertion-reason,0.06,6%,1,4
+10,T-10-01,10,CH-10-041,Define a monosaccharide,definition or statement,0.06,3%,1,4
+10,T-10-01,11,CH-10-059,Reducing nature of fructose (A-R),assertion-reason,0.04,5%,1,4
+10,T-10-01,12,CH-10-017,Draw the ring structure of an anomer of glucose,structure,0.02,7%,2,4
+10,T-10-01,13,CH-10-057,State the structural feature that makes a sugar reducing,conceptual (explain / give reason),0.01,5%,1,4
+10,T-10-01,14,CH-10-044,Sort given sugars into monosaccharides and disaccharides,conceptual (explain / give reason),0.01,2%,0,4
+11,T-03-06,1,CH-03-010,Use the Arrhenius equation to find activation energy,numerical,0.72,15%,4,4
+11,T-03-06,2,CH-03-059,Find activation energy from the slope of a log k plot,numerical,0.14,2%,0,4
+11,T-03-06,3,CH-03-060,Find activation energy from half-lives at two temperatures,numerical,0.12,6%,2,4
+11,T-03-06,4,CH-03-053,Explain how a catalyst changes activation energy and rate,conceptual (explain / give reason),0.09,2%,0,4
+11,T-03-06,5,CH-03-051,Temperature and the number of effective collisions (A-R),assertion-reason,0.09,4%,1,4
+11,T-03-06,6,CH-03-011,Explain how temperature changes the rate of a reaction,predict the change,0.08,4%,1,4
+11,T-03-06,7,CH-03-057,What a catalyst changes in a reaction (MCQ),MCQ,0.06,8%,3,4
+11,T-03-06,8,CH-03-084,Predict how k and activation energy change with temperature,predict the change,0.05,5%,1,4
+11,T-03-06,9,CH-03-085,Find activation energy from a given log k equation,numerical,0.05,5%,1,4
+11,T-03-06,10,CH-03-056,Plot whose slope gives the activation energy (MCQ),MCQ,0.04,6%,3,4
+11,T-03-06,11,CH-03-055,Fraction of molecules with at least the activation energy (MCQ),MCQ,0.04,6%,3,4
+11,T-03-06,12,CH-03-054,Define activation energy,definition or statement,0.02,4%,2,4
+11,T-03-06,13,CH-03-074,What changes the rate constant of a reaction (MCQ),MCQ,0.02,4%,1,4
+11,T-03-06,14,CH-03-081,Write the Arrhenius equation,definition or statement,0.02,2%,0,4
+11,T-03-06,15,CH-03-075,Mathematical form of the Arrhenius equation (MCQ),MCQ,0.01,3%,1,4
+11,T-03-06,16,CH-03-052,State the effect of temperature with the Arrhenius expression,conceptual (explain / give reason),0.01,3%,1,4
+11,T-03-06,17,CH-03-058,Meaning of the factor A in the Arrhenius equation (MCQ),MCQ,0.01,3%,1,4
+12,T-09-02,1,CH-09-019,"Amine formed by reducing a nitro compound, nitrile or amide (MCQ)",MCQ,0.19,11%,3,4
+12,T-09-02,2,CH-09-020,"Substrate, reagents or products of Hoffmann bromamide degradation (MCQ)",MCQ,0.19,11%,3,4
+12,T-09-02,3,CH-09-003,Write the Hoffmann bromamide degradation of an amide,named reaction,0.15,2%,0,4
+12,T-09-02,4,CH-09-002,"Prepare amines by reducing nitro compounds, nitriles or amides",conversion,0.11,12%,4,4
+12,T-09-02,5,CH-09-014,Explain why Gabriel synthesis or ammonolysis cannot make aromatic amines,conceptual (explain / give reason),0.10,3%,1,4
+12,T-09-02,6,CH-09-021,Reaction giving a primary amine shown by the carbylamine test (MCQ),MCQ,0.09,2%,0,4
+12,T-09-02,7,CH-09-024,Convert a carboxylic acid to an amine through the amide and reduction,conversion,0.09,2%,0,4
+12,T-09-02,8,CH-09-013,Gabriel synthesis and aromatic primary amines (A-R),assertion-reason,0.08,10%,3,4
+12,T-09-02,9,CH-09-075,Write the Gabriel phthalimide synthesis of a primary amine,named reaction,0.08,12%,2,4
+12,T-09-02,10,CH-09-015,Class of amines made by Gabriel phthalimide synthesis (MCQ),MCQ,0.07,2%,0,4
+12,T-09-02,11,CH-09-016,Ammonolysis of alkyl halides and pure primary amines (A-R),assertion-reason,0.06,4%,2,4
+12,T-09-02,12,CH-09-023,Convert an acid or ammonium salt to a lower amine by Hoffmann,conversion,0.06,10%,3,4
+12,T-09-02,13,CH-09-078,"Identify products of cyanide, reduction and nitrous acid on a halide",structure,0.06,7%,2,4
+12,T-09-02,14,CH-09-022,Make an amine one carbon longer from a halide through the nitrile,conversion,0.06,7%,2,4
+12,T-09-02,15,CH-09-018,Product of ammonolysis with excess ammonia or alkyl halide (MCQ),MCQ,0.05,4%,2,4
+12,T-09-02,16,CH-09-077,"Identify products of cyanide, partial hydrolysis and Hoffmann on a halide",structure,0.04,5%,1,4
+12,T-09-02,17,CH-09-026,Identify the amine from Hoffmann degradation and its benzoyl product,structure,0.03,5%,1,4
+12,T-09-02,18,CH-09-096,"Identify the aromatic acid, its amide and the Hoffmann amine",structure,0.03,5%,1,4
+12,T-09-02,19,CH-09-017,Explain why ammonolysis of alkyl halides gives no pure amine,conceptual (explain / give reason),0.02,7%,2,4
+12,T-09-02,20,CH-09-074,Preferred reagent for reducing nitrobenzene to aniline (MCQ),MCQ,0.02,2%,0,4
+12,T-09-02,21,CH-09-076,Explain ammonolysis of alkyl halides with its equation,named reaction,0.02,2%,0,4
+12,T-09-02,22,CH-09-027,Identify the nitro compound and amide that both give aniline,structure,0.02,4%,1,4
+12,T-09-02,23,CH-09-095,Explain why iron scrap and acid is preferred for reducing nitro compounds,conceptual (explain / give reason),0.01,2%,0,4
+12,T-09-02,24,CH-09-025,Convert chlorobenzene to a chloroaniline by nitration then reduction,conversion,0.01,3%,1,4
+13,T-10-02,1,CH-10-018,"Distinguish amylose, amylopectin, starch, cellulose and glycogen",compare / distinguish,0.27,11%,4,4
+13,T-10-02,2,CH-10-025,Identify a carbohydrate from test observations and justify,experiment,0.18,2%,0,4
+13,T-10-02,3,CH-10-024,Hydrolysis units and sources of di and polysaccharides (MCQ),MCQ,0.16,9%,3,4
+13,T-10-02,4,CH-10-054,Give the hydrolysis products of a disaccharide,reaction (complete / write),0.16,9%,3,4
+13,T-10-02,5,CH-10-053,Define or name the glycosidic linkage,definition or statement,0.15,7%,4,4
+13,T-10-02,6,CH-10-019,State functions of carbohydrates and how they store food,conceptual (explain / give reason),0.12,5%,1,4
+13,T-10-02,7,CH-10-044,Sort given sugars into monosaccharides and disaccharides,conceptual (explain / give reason),0.11,11%,2,4
+13,T-10-02,8,CH-10-021,Reducing and non reducing disaccharides (A-R),assertion-reason,0.10,3%,1,4
+13,T-10-02,9,CH-10-047,Define invert sugar,conceptual (explain / give reason),0.09,8%,3,4
+13,T-10-02,10,CH-10-023,Classify a carbohydrate as reducing or a polysaccharide (MCQ),MCQ,0.07,6%,2,4
+13,T-10-02,11,CH-10-022,D configuration and optical rotation of glucose (A-R),assertion-reason,0.04,5%,1,4
+13,T-10-02,12,CH-10-043,Define a polysaccharide,definition or statement,0.03,3%,1,4
+13,T-10-02,13,CH-10-067,Glycosidic linkage joining glucose units in starch (MCQ),MCQ,0.03,5%,1,4
+13,T-10-02,14,CH-10-042,Define an oligosaccharide,definition or statement,0.02,4%,2,4
+13,T-10-02,15,CH-10-020,"Distinguish glycosidic, peptide and phosphodiester linkages",compare / distinguish,0.02,2%,0,4
+13,T-10-02,16,CH-10-069,Number of monosaccharide units an oligosaccharide gives (MCQ),MCQ,0.02,2%,0,4
+13,T-10-02,17,CH-10-048,State what D and the plus sign mean in D glucose,definition or statement,0.01,5%,1,4
+13,T-10-02,18,CH-10-055,Name the sugar found in a given source,conceptual (explain / give reason),0.01,3%,1,4
+13,T-10-02,19,CH-10-058,Define a disaccharide,definition or statement,0.01,3%,1,4
+13,T-10-02,20,CH-10-068,Name of the hydrolysis of sucrose (MCQ),MCQ,0.01,3%,1,4
+13,T-10-02,21,CH-10-045,Say whether a given sugar is a reducing sugar,conceptual (explain / give reason),0.00,3%,1,4
+14,T-05-06,1,CH-05-045,Write the crystal field configuration of a d ion,conceptual (explain / give reason),0.45,24%,4,4
+14,T-05-06,2,CH-05-007,Explain colour of complexes using crystal field theory,conceptual (explain / give reason),0.35,13%,4,4
+14,T-05-06,3,CH-05-049,Define crystal field splitting energy,definition or statement,0.19,8%,2,4
+14,T-05-06,4,CH-05-043,Diamagnetism of a complex with a strong field ligand (A-R),assertion-reason,0.09,2%,0,4
+14,T-05-06,5,CH-05-008,Arrange ligands or complexes using the spectrochemical series,arrange in order,0.09,5%,1,4
+14,T-05-06,6,CH-05-051,State the relation between tetrahedral and octahedral splitting,conceptual (explain / give reason),0.08,5%,1,4
+14,T-05-06,7,CH-05-046,Explain why low spin tetrahedral complexes are rare,conceptual (explain / give reason),0.08,12%,3,4
+14,T-05-06,8,CH-05-050,Say what the spectrochemical series is,definition or statement,0.06,3%,1,4
+14,T-05-06,9,CH-05-047,"Identify the d orbitals raised in an octahedral field, with reason",conceptual (explain / give reason),0.05,5%,1,4
+14,T-05-06,10,CH-05-044,Distinguish strong field and weak field ligands,compare / distinguish,0.05,7%,1,4
+14,T-05-06,11,CH-05-078,Highest or lowest excitation energy from ligand strength (MCQ),MCQ,0.05,2%,0,4
+14,T-05-06,12,CH-05-048,d orbitals facing more repulsion in a crystal field (MCQ),MCQ,0.03,5%,1,4
+14,T-05-06,13,CH-05-076,Pick the more stable complex of a pair,conceptual (explain / give reason),0.02,5%,1,4
+14,T-05-06,14,CH-05-088,Low spin tetrahedral complexes (A-R),assertion-reason,0.02,4%,1,4
+14,T-05-06,15,CH-05-041,Diamagnetic or paramagnetic complex (MCQ),MCQ,0.01,3%,1,4
+14,T-05-06,16,CH-05-089,Relation between tetrahedral and octahedral splitting (MCQ),MCQ,0.01,3%,1,4
+14,T-05-06,17,CH-05-052,Explain why cobalt(II) is easily oxidised with strong ligands,conceptual (explain / give reason),0.00,3%,1,4
+14,T-05-06,18,CH-05-077,Identify the high spin complex of a pair,conceptual (explain / give reason),0.00,2%,0,4
+15,T-08-07,1,CH-08-067,Explain how a substituent changes the strength of a carboxylic acid,conceptual (explain / give reason),0.20,13%,4,4
+15,T-08-07,2,CH-08-011,Write the Hell-Volhard-Zelinsky reaction of a carboxylic acid,named reaction,0.17,13%,4,4
+15,T-08-07,3,CH-08-079,Distinguish a carboxylic acid from another compound with sodium bicarbonate,distinguish by a test,0.17,15%,4,4
+15,T-08-07,4,CH-08-077,Write the decarboxylation of a carboxylic acid salt with soda lime,named reaction,0.12,12%,4,4
+15,T-08-07,5,CH-08-010,Arrange carboxylic acids in order of acid strength,arrange in order,0.11,12%,3,4
+15,T-08-07,6,CH-08-070,"Devise a flowchart that identifies an alcohol, an aldehyde and an acid",distinguish by a test,0.09,2%,0,4
+15,T-08-07,7,CH-08-014,Explain why carboxylic acids boil higher than comparable alcohols,conceptual (explain / give reason),0.09,10%,2,4
+15,T-08-07,8,CH-08-068,Explain why carboxylic acids are stronger acids than phenols and alcohols,conceptual (explain / give reason),0.08,8%,2,4
+15,T-08-07,9,CH-08-065,Friedel-Crafts reaction of aromatic carboxylic acids (A-R),assertion-reason,0.07,5%,1,4
+15,T-08-07,10,CH-08-069,Explain why carboxylic acids do not show carbonyl group reactions,conceptual (explain / give reason),0.07,9%,2,4
+15,T-08-07,11,CH-08-074,Write the imide formed from phthalic acid with ammonia and heat,reaction (complete / write),0.05,9%,2,4
+15,T-08-07,12,CH-08-072,Arrange acid derivatives by reactivity in nucleophilic acyl substitution,arrange in order,0.05,2%,0,4
+15,T-08-07,13,CH-08-066,Explain why benzoic acid does not undergo Friedel-Crafts reaction,conceptual (explain / give reason),0.04,7%,2,4
+15,T-08-07,14,CH-08-097,Strongest of given carboxylic acids (MCQ),MCQ,0.04,5%,2,4
+15,T-08-07,15,CH-08-092,Meta substitution in benzoic acid (A-R),assertion-reason,0.03,3%,1,4
+15,T-08-07,16,CH-08-064,Identify an ester from its hydrolysis products and their reactions,structure,0.03,5%,1,4
+15,T-08-07,17,CH-08-093,Electron withdrawing groups and carboxylic acid strength (A-R),assertion-reason,0.03,5%,1,4
+15,T-08-07,18,CH-08-073,Write the anhydride formed by dehydrating a carboxylic acid,reaction (complete / write),0.02,7%,2,4
+15,T-08-07,19,CH-08-025,Convert a carboxylic acid to an aldehyde through its acyl chloride,conversion,0.02,2%,0,4
+15,T-08-07,20,CH-08-071,Test that distinguishes an aldehyde from a carboxylic acid (MCQ),MCQ,0.02,4%,1,4
+15,T-08-07,21,CH-08-076,Identify a carboxylic acid and its products with ammonia and phosphorus pentachloride,structure,0.02,3%,1,4
+15,T-08-07,22,CH-08-029,Identify the compounds formed in a given sequence of reagents,structure,0.02,4%,1,4
+15,T-08-07,23,CH-08-091,Write the meta product of ring substitution in an aromatic carbonyl compound,reaction (complete / write),0.01,5%,1,4
+15,T-08-07,24,CH-08-109,Explain why the carboxyl group is meta directing,conceptual (explain / give reason),0.01,5%,1,4
+15,T-08-07,25,CH-08-075,Write the acyl chloride formed from a carboxylic acid and thionyl chloride,reaction (complete / write),0.01,4%,1,4
+15,T-08-07,26,CH-08-095,Product of a carboxylic acid with phosphorus pentachloride (MCQ),MCQ,0.01,3%,1,4
+15,T-08-07,27,CH-08-096,Product of decarboxylation with soda lime (MCQ),MCQ,0.01,3%,1,4
+15,T-08-07,28,CH-08-098,Compound with the highest boiling point (MCQ),MCQ,0.01,3%,1,4
+15,T-08-07,29,CH-08-108,Alpha hydrogen needed for the Hell-Volhard-Zelinsky reaction (A-R),assertion-reason,0.01,3%,1,4
+16,T-04-04,1,CH-04-008,Write reactions showing oxidising action of dichromate or permanganate,reaction (complete / write),0.56,38%,4,4
+16,T-04-04,2,CH-04-057,Write the preparation of potassium manganate or permanganate from pyrolusite,reaction (complete / write),0.23,12%,3,4
+16,T-04-04,3,CH-04-058,Write the steps of preparing dichromate from chromite ore,reaction (complete / write),0.17,15%,3,4
+16,T-04-04,4,CH-04-047,Structure and bonding of permanganate and manganate (A-R),assertion-reason,0.09,2%,0,4
+16,T-04-04,5,CH-04-054,Write the products of heating potassium permanganate,reaction (complete / write),0.09,15%,4,4
+16,T-04-04,6,CH-04-055,Describe the disproportionation of manganate in acid,reaction (complete / write),0.06,9%,4,4
+16,T-04-04,7,CH-04-053,Product of an oxidation by permanganate (MCQ),MCQ,0.05,7%,3,4
+16,T-04-04,8,CH-04-059,Identify the manganese compounds in the preparation of permanganate,structure,0.05,7%,2,4
+16,T-04-04,9,CH-04-051,Chromate and dichromate interconversion with pH (MCQ),MCQ,0.05,7%,3,4
+16,T-04-04,10,CH-04-040,Compare paramagnetism of species by counting unpaired electrons,conceptual (explain / give reason),0.03,7%,2,4
+16,T-04-04,11,CH-04-060,Identify the chromium compounds in the preparation of dichromate,structure,0.03,3%,1,4
+16,T-04-04,12,CH-04-052,Identify a chromium oxoanion from its medium or oxidation state,conceptual (explain / give reason),0.03,7%,2,4
+16,T-04-04,13,CH-04-084,Explain why permanganate titrations are not done in hydrochloric acid,conceptual (explain / give reason),0.03,5%,2,4
+16,T-04-04,14,CH-04-056,Describe the slow decomposition of acidified permanganate,reaction (complete / write),0.03,5%,1,4
+16,T-04-04,15,CH-04-050,Explain the colour change of dichromate with alkali,predict the change,0.02,7%,2,4
+16,T-04-04,16,CH-04-090,Explain why lower transition metal oxides are basic and higher ones acidic,conceptual (explain / give reason),0.02,5%,1,4
+16,T-04-04,17,CH-04-048,Explain acidic or basic oxides of manganese from oxidation state,conceptual (explain / give reason),0.01,5%,1,4
+16,T-04-04,18,CH-04-098,Write the conversion of dichromate into chromate by alkali,reaction (complete / write),0.01,5%,1,4
+16,T-04-04,19,CH-04-041,Magnetic moment from unpaired electrons (MCQ),MCQ,0.01,3%,1,4
+16,T-04-04,20,CH-04-049,Acidic or basic character of manganese oxides (MCQ),MCQ,0.01,3%,1,4
+16,T-04-04,21,CH-04-085,Product of fusing pyrolusite with potassium hydroxide in air (MCQ),MCQ,0.01,3%,1,4
+16,T-04-04,22,CH-04-097,Bond lengths in the dichromate ion (MCQ),MCQ,0.01,3%,1,4
+17,T-02-03,1,CH-02-003,Calculate cell EMF using the Nernst equation,numerical,1.30,41%,4,4
+17,T-02-03,2,CH-02-022,Calculate a single electrode potential with the Nernst equation,numerical,0.19,17%,4,4
+17,T-02-03,3,CH-02-024,Effect of concentration changes on cell EMF (MCQ),MCQ,0.05,7%,2,4
+17,T-02-03,4,CH-02-023,Explain how concentrations change cell potential,conceptual (explain / give reason),0.05,2%,0,4
+17,T-02-03,5,CH-02-090,Write the Nernst equation for a given cell,definition or statement,0.01,2%,0,4
+18,T-01-06,1,CH-01-007,Find elevation of boiling point or depression of freezing point,numerical,0.18,5%,1,4
+18,T-01-06,2,CH-01-010,Find molar mass or mass of solute from boiling or freezing point,numerical,0.15,5%,1,4
+18,T-01-06,3,CH-01-046,Find vapour pressure of a solution of a non-volatile solute,numerical,0.10,4%,2,4
+18,T-01-06,4,CH-01-035,Explain boiling point change by volatile and non-volatile solutes,conceptual (explain / give reason),0.10,5%,1,4
+18,T-01-06,5,CH-01-008,Calculate osmotic pressure of a solution,numerical,0.10,6%,2,4
+18,T-01-06,6,CH-01-043,Vapour pressure lowering and boiling point elevation (A-R),assertion-reason,0.07,5%,1,4
+18,T-01-06,7,CH-01-037,Explain why osmotic pressure is a colligative property,conceptual (explain / give reason),0.07,4%,1,4
+18,T-01-06,8,CH-01-045,Find vapour pressure lowering from freezing point depression,numerical,0.07,4%,1,4
+18,T-01-06,9,CH-01-061,Name a use or a membrane of reverse osmosis,conceptual (explain / give reason),0.06,9%,2,4
+18,T-01-06,10,CH-01-039,Define osmotic pressure,definition or statement,0.05,3%,1,4
+18,T-01-06,11,CH-01-033,"Explain osmosis in cells, raisins and fruit",predict the change,0.05,12%,3,4
+18,T-01-06,12,CH-01-036,Explain clearing snow with salt by freezing point depression,conceptual (explain / give reason),0.05,8%,3,4
+18,T-01-06,13,CH-01-041,Match colligative properties with their expressions (MCQ),MCQ,0.05,2%,0,4
+18,T-01-06,14,CH-01-034,Osmosis in fruit kept in salt solution (MCQ),MCQ,0.05,4%,1,4
+18,T-01-06,15,CH-01-060,Define reverse osmosis,definition or statement,0.04,7%,2,4
+18,T-01-06,16,CH-01-066,Freezing or boiling point change on adding a solute (A-R),assertion-reason,0.04,5%,2,4
+18,T-01-06,17,CH-01-072,Property shared by isotonic solutions (MCQ),MCQ,0.04,5%,2,4
+18,T-01-06,18,CH-01-047,Find molar mass from relative lowering of vapour pressure,numerical,0.03,5%,1,4
+18,T-01-06,19,CH-01-071,Solute mole fraction from relative lowering of vapour pressure (MCQ),MCQ,0.03,5%,1,4
+18,T-01-06,20,CH-01-069,Explain elevation of boiling point by a non-volatile solute,conceptual (explain / give reason),0.02,2%,0,4
+18,T-01-06,21,CH-01-083,Change that increases the osmotic pressure of a solution (MCQ),MCQ,0.02,2%,0,4
+18,T-01-06,22,CH-01-042,Compare colligative effects of equal mass-percent solutions (MCQ),MCQ,0.02,4%,1,4
+18,T-01-06,23,CH-01-044,Find freezing point from boiling point of the same solution,numerical,0.02,3%,1,4
+18,T-01-06,24,CH-01-054,Compare colligative effects of equimolar solutions by van 't Hoff factor (MCQ),MCQ,0.02,4%,1,4
+18,T-01-06,25,CH-01-067,Define the molal depression constant,definition or statement,0.01,5%,1,4
+18,T-01-06,26,CH-01-068,Relate the molal depression constant to enthalpy of fusion,conceptual (explain / give reason),0.01,5%,1,4
+18,T-01-06,27,CH-01-070,Define a colligative property,definition or statement,0.01,5%,1,4
+18,T-01-06,28,CH-01-040,Expression for the cryoscopic constant (MCQ),MCQ,0.01,3%,1,4
+18,T-01-06,29,CH-01-081,Osmotic pressure as a colligative property (A-R),assertion-reason,0.01,3%,1,4
+18,T-01-06,30,CH-01-082,Effect of changing molality on the molal elevation constant (MCQ),MCQ,0.01,3%,1,4
+18,T-01-06,31,CH-01-038,Explain lowering of vapour pressure by a non-volatile solute,conceptual (explain / give reason),0.01,3%,1,4
+19,T-01-05,1,CH-01-005,Explain positive and negative deviations from Raoult's law,conceptual (explain / give reason),0.74,23%,4,4
+19,T-01-05,2,CH-01-025,Explain why an azeotrope cannot be separated by distillation,conceptual (explain / give reason),0.16,3%,1,4
+19,T-01-05,3,CH-01-059,Name the azeotrope type from the deviation or the liquid pair,conceptual (explain / give reason),0.10,13%,4,4
+19,T-01-05,4,CH-01-027,Azeotrope type from its boiling point (MCQ),MCQ,0.09,9%,3,4
+19,T-01-05,5,CH-01-032,Volume and forces in ideal solutions (A-R),assertion-reason,0.08,5%,2,4
+19,T-01-05,6,CH-01-030,Write characteristics of an ideal solution,definition or statement,0.07,7%,2,4
+19,T-01-05,7,CH-01-028,Deviation shown by a given pair of liquids (MCQ),MCQ,0.05,7%,3,4
+19,T-01-05,8,CH-01-058,Define an azeotrope,definition or statement,0.05,7%,2,4
+19,T-01-05,9,CH-01-031,Distinguish ideal from non-ideal solutions,compare / distinguish,0.04,6%,2,4
+19,T-01-05,10,CH-01-026,Azeotropes and fractional distillation (A-R),assertion-reason,0.03,5%,1,4
+19,T-01-05,11,CH-01-065,Deviation from Raoult's law and intermolecular forces (A-R),assertion-reason,0.02,2%,0,4
+19,T-01-05,12,CH-01-080,Name of a solution that obeys Raoult's law (MCQ),MCQ,0.02,2%,0,4
+19,T-01-05,13,CH-01-029,Ideal or non-ideal from vapour pressure data (MCQ),MCQ,0.02,4%,2,4
+20,T-05-05,1,CH-05-037,"State the hybridisation, shape or magnetic nature of a complex",conceptual (explain / give reason),0.59,27%,4,4
+20,T-05-05,2,CH-05-038,Explain the different magnetic nature of two complexes from ligand strength,conceptual (explain / give reason),0.26,17%,4,4
+20,T-05-05,3,CH-05-039,Explain inner or outer orbital type or shape from pairing,conceptual (explain / give reason),0.22,16%,4,4
+20,T-05-05,4,CH-05-005,"Explain hybridisation, shape and magnetic nature using valence bond theory",conceptual (explain / give reason),0.15,9%,3,4
+20,T-05-05,5,CH-05-040,Shape of a complex from its hybridisation (MCQ),MCQ,0.14,2%,0,4
+20,T-05-05,6,CH-05-042,"From the silver chloride test write formula, name, hybridisation and magnetism",structure,0.04,5%,1,4
+20,T-05-05,7,CH-05-087,Spin-only magnetic moment of a complex (MCQ),MCQ,0.03,5%,1,4
+20,T-05-05,8,CH-05-041,Diamagnetic or paramagnetic complex (MCQ),MCQ,0.02,4%,1,4
+20,T-05-05,9,CH-05-075,Hybridisation of a low spin complex (MCQ),MCQ,0.01,3%,1,4
+21,T-07-08,1,CH-07-064,Write electrophilic substitution products of anisole,conversion,0.24,17%,4,4
+21,T-07-08,2,CH-07-063,Write Williamson synthesis with an equation,named reaction,0.19,10%,3,4
+21,T-07-08,3,CH-07-012,Write the products of cleaving an ether with a hydrogen halide,reaction (complete / write),0.17,14%,3,4
+21,T-07-08,4,CH-07-061,Products of cleavage of an ether by hydrogen iodide (MCQ),MCQ,0.16,9%,3,4
+21,T-07-08,5,CH-07-057,Miscibility of ethers with water (A-R),assertion-reason,0.09,2%,0,4
+21,T-07-08,6,CH-07-067,Explain why a tertiary halide with an alkoxide gives an alkene,conceptual (explain / give reason),0.06,5%,1,4
+21,T-07-08,7,CH-07-062,Type of reaction in Williamson synthesis (MCQ),MCQ,0.06,4%,2,4
+21,T-07-08,8,CH-07-058,Cleavage of ethers by hydrogen iodide (A-R),assertion-reason,0.06,3%,1,4
+21,T-07-08,9,CH-07-035,Write the mechanism of ether formation from ethanol at 413 K,mechanism,0.05,7%,1,4
+21,T-07-08,10,CH-07-011,Judge which halide and alkoxide give an ether by Williamson synthesis,conceptual (explain / give reason),0.04,4%,1,4
+21,T-07-08,11,CH-07-086,Feasible halide and alkoxide pair for Williamson synthesis (MCQ),MCQ,0.03,5%,1,4
+21,T-07-08,12,CH-07-060,Explain why ethers boil close to alkanes of similar mass,conceptual (explain / give reason),0.02,2%,0,4
+21,T-07-08,13,CH-07-093,Choose the reactant pair for an aryl alkyl ether with reason,conceptual (explain / give reason),0.02,3%,1,4
+21,T-07-08,14,CH-07-059,Explain why anisole gives phenol and methyl iodide with HI,conceptual (explain / give reason),0.01,5%,1,4
+21,T-07-08,15,CH-07-068,Name the halide and alkoxide that make a given ether,reaction (complete / write),0.01,5%,1,4
+21,T-07-08,16,CH-07-022,Boiling points of alcohols against ethers (A-R),assertion-reason,0.01,3%,1,4
+21,T-07-08,17,CH-07-078,Name of the reaction of an alkyl halide with an alkoxide (MCQ),MCQ,0.01,3%,1,4
+21,T-07-08,18,CH-07-079,Product of ethanol with sulphuric acid at a temperature (MCQ),MCQ,0.01,3%,1,4
+21,T-07-08,19,CH-07-037,Write the product of ethanol with sulphuric acid at a temperature,reaction (complete / write),0.01,2%,0,4
+22,T-02-07,1,CH-02-065,Faradays needed to reduce or oxidise one mole (MCQ),MCQ,0.28,9%,3,4
+22,T-02-07,2,CH-02-060,Products at the electrodes in electrolysis (MCQ),MCQ,0.12,11%,4,4
+22,T-02-07,3,CH-02-064,Find the charge needed to reduce or oxidise one mole,numerical,0.12,22%,4,4
+22,T-02-07,4,CH-02-062,State Faraday's first law of electrolysis,definition or statement,0.10,14%,3,4
+22,T-02-07,5,CH-02-009,Predict the products of electrolysis of a solution,reaction (complete / write),0.10,5%,1,4
+22,T-02-07,6,CH-02-061,Write electrode reactions for electrolysis of a molten salt,reaction (complete / write),0.09,2%,0,4
+22,T-02-07,7,CH-02-008,Use Faraday's laws to find the mass deposited or time needed,numerical,0.07,2%,0,4
+22,T-02-07,8,CH-02-017,Predict what happens when external potential exceeds cell potential,predict the change,0.06,5%,1,4
+22,T-02-07,9,CH-02-063,State Faraday's second law of electrolysis,definition or statement,0.06,10%,3,4
+22,T-02-07,10,CH-02-059,Products of electrolysis of aqueous sodium chloride (A-R),assertion-reason,0.04,6%,2,4
+22,T-02-07,11,CH-02-055,"Explain why chlorine, not oxygen, forms at the anode",conceptual (explain / give reason),0.04,7%,2,4
+22,T-02-07,12,CH-02-056,Explain the products of electrolysis of aqueous sodium chloride,conceptual (explain / give reason),0.03,4%,1,4
+22,T-02-07,13,CH-02-058,Explain how electrode material changes the products of electrolysis,conceptual (explain / give reason),0.03,5%,1,4
+22,T-02-07,14,CH-02-057,Explain the rise in pH on electrolysing aqueous sodium chloride,predict the change,0.02,4%,1,4
+23,T-06-07,1,CH-06-055,Explain how nitro groups raise haloarene reactivity towards nucleophiles,conceptual (explain / give reason),0.31,9%,2,4
+23,T-06-07,2,CH-06-010,Explain why haloarenes resist nucleophilic substitution,conceptual (explain / give reason),0.22,15%,4,4
+23,T-06-07,3,CH-06-056,Write the product of nucleophilic substitution of a nitro chlorobenzene,reaction (complete / write),0.11,5%,3,4
+23,T-06-07,4,CH-06-025,"Write the product of a Wurtz, Fittig or Wurtz Fittig reaction",reaction (complete / write),0.09,11%,3,4
+23,T-06-07,5,CH-06-011,Write electrophilic substitution products of chlorobenzene,reaction (complete / write),0.08,6%,2,4
+23,T-06-07,6,CH-06-059,Explain why chlorine is ortho and para directing,conceptual (explain / give reason),0.08,11%,2,4
+23,T-06-07,7,CH-06-047,Write the Grignard reagent formed with magnesium in dry ether,reaction (complete / write),0.05,5%,1,4
+23,T-06-07,8,CH-06-057,Effect of nitro group position on haloarene reactivity (A-R),assertion-reason,0.05,2%,0,4
+23,T-06-07,9,CH-06-053,Low reactivity of haloarenes towards nucleophiles (A-R),assertion-reason,0.04,4%,1,4
+23,T-06-07,10,CH-06-026,Coupling of halides with sodium in dry ether (MCQ),MCQ,0.04,3%,1,4
+23,T-06-07,11,CH-06-058,Nitro groups and ease of nucleophilic substitution of haloarenes (MCQ),MCQ,0.02,4%,1,4
+23,T-06-07,12,CH-06-054,Aryl halide against other halides in nucleophilic substitution (MCQ),MCQ,0.01,3%,1,4
+24,T-10-03,1,CH-10-049,Define or tell apart essential and non essential amino acids,definition or statement,0.27,19%,4,4
+24,T-10-03,2,CH-10-006,"Explain amino acids, zwitterions and peptide bonds",conceptual (explain / give reason),0.23,14%,3,4
+24,T-10-03,3,CH-10-051,Define or name the peptide linkage,definition or statement,0.19,16%,3,4
+24,T-10-03,4,CH-10-029,"Functional groups, type and linkage of amino acids (MCQ)",MCQ,0.18,6%,3,4
+24,T-10-03,5,CH-10-020,"Distinguish glycosidic, peptide and phosphodiester linkages",compare / distinguish,0.08,9%,3,4
+24,T-10-03,6,CH-10-050,Define or tell apart acidic and basic amino acids,compare / distinguish,0.06,3%,1,4
+24,T-10-03,7,CH-10-052,Name the building units of proteins and nucleic acids,conceptual (explain / give reason),0.03,5%,1,4
+24,T-10-03,8,CH-10-026,Optical activity and configuration of amino acids (A-R),assertion-reason,0.02,4%,1,4
+24,T-10-03,9,CH-10-070,Peptide bonds joining amino acids in proteins and peptides (A-R),assertion-reason,0.01,3%,1,4
+25,T-07-05,1,CH-07-010,Name the oxidising agent that converts an alcohol to a product,reaction (complete / write),0.20,5%,2,4
+25,T-07-05,2,CH-07-006,Write the mechanism of acid dehydration of ethanol to ethene,mechanism,0.16,12%,4,4
+25,T-07-05,3,CH-07-031,Reactivity of alcohols with Lucas reagent (MCQ),MCQ,0.14,6%,2,4
+25,T-07-05,4,CH-07-038,Identify compounds A to E in a reaction sequence from ethanol,structure,0.11,7%,2,4
+25,T-07-05,5,CH-07-007,"Distinguish primary, secondary and tertiary alcohols by a test",distinguish by a test,0.05,6%,1,4
+25,T-07-05,6,CH-07-033,Product of oxidising an alcohol with chromic anhydride (MCQ),MCQ,0.05,5%,2,4
+25,T-07-05,7,CH-07-074,Write the product of heating an alcohol over copper,reaction (complete / write),0.04,5%,1,4
+25,T-07-05,8,CH-07-030,Ease of dehydration of alcohols (MCQ),MCQ,0.04,4%,2,4
+25,T-07-05,9,CH-07-029,Steps of the acid dehydration of alcohols (MCQ),MCQ,0.04,6%,2,4
+25,T-07-05,10,CH-07-028,Explain why tertiary alcohols resist oxidation,conceptual (explain / give reason),0.03,7%,1,4
+25,T-07-05,11,CH-07-073,Match reactions of alcohols and phenols with their reagents (MCQ),MCQ,0.03,5%,1,4
+25,T-07-05,12,CH-07-087,Alcohol that does not undergo oxidation (MCQ),MCQ,0.03,5%,1,4
+25,T-07-05,13,CH-07-039,Write the alkoxide formed when an alcohol reacts with aluminium,structure,0.02,4%,1,4
+25,T-07-05,14,CH-07-027,Alcohols as Bronsted acids and bases (A-R),assertion-reason,0.02,4%,1,4
+25,T-07-05,15,CH-07-032,Product of heating a tertiary alcohol with copper (MCQ),MCQ,0.02,4%,2,4
+25,T-07-05,16,CH-07-035,Write the mechanism of ether formation from ethanol at 413 K,mechanism,0.01,3%,1,4
+25,T-07-05,17,CH-07-089,Name the reagent that dehydrates an alcohol to an alkene,reaction (complete / write),0.01,2%,0,4
+25,T-07-05,18,CH-07-036,Show an alcohol acting as a nucleophile towards a carbocation,mechanism,0.01,4%,1,4
+25,T-07-05,19,CH-07-072,Alcohol identified from the formula of its oxidation product (MCQ),MCQ,0.01,3%,1,4
+25,T-07-05,20,CH-07-034,Acidic nature shown by reaction with sodium or alkali (MCQ),MCQ,0.01,3%,1,4
+25,T-07-05,21,CH-07-037,Write the product of ethanol with sulphuric acid at a temperature,reaction (complete / write),0.01,2%,0,4
+26,T-05-02,1,CH-05-021,Chelating ligands and the chelate effect (MCQ),MCQ,0.17,7%,3,4
+26,T-05-02,2,CH-05-019,Explain the chelate effect and the stability of chelate complexes,definition or statement,0.10,10%,3,4
+26,T-05-02,3,CH-05-024,Oxidation number of the central metal in a complex (MCQ),MCQ,0.09,6%,2,4
+26,T-05-02,4,CH-05-054,Define an ambidentate ligand,definition or statement,0.09,7%,2,4
+26,T-05-02,5,CH-05-056,Define or distinguish didentate and ambidentate ligands,compare / distinguish,0.08,7%,2,4
+26,T-05-02,6,CH-05-062,Find the coordination number of the central metal,definition or statement,0.05,5%,1,4
+26,T-05-02,7,CH-05-025,Coordination number of the central metal (MCQ),MCQ,0.05,4%,3,4
+26,T-05-02,8,CH-05-069,Define a chelate ligand,definition or statement,0.05,5%,1,4
+26,T-05-02,9,CH-05-020,Stability of chelate complexes (A-R),assertion-reason,0.05,2%,0,4
+26,T-05-02,10,CH-05-071,Ambidentate ligand (MCQ),MCQ,0.04,4%,2,4
+26,T-05-02,11,CH-05-023,Homoleptic or heteroleptic complex (MCQ),MCQ,0.03,5%,1,4
+26,T-05-02,12,CH-05-072,Find both the oxidation state and coordination number of the metal,structure,0.03,5%,1,4
+26,T-05-02,13,CH-05-080,"Identify a species that cannot act as a ligand, with reason",conceptual (explain / give reason),0.03,5%,1,4
+26,T-05-02,14,CH-05-022,Homoleptic complexes (A-R),assertion-reason,0.02,4%,1,4
+26,T-05-02,15,CH-05-066,Identify the heteroleptic complex and give the reason,conceptual (explain / give reason),0.02,5%,1,4
+26,T-05-02,16,CH-05-055,Define a didentate ligand,definition or statement,0.02,4%,2,4
+26,T-05-02,17,CH-05-058,Define coordination number,definition or statement,0.02,4%,1,4
+26,T-05-02,18,CH-05-070,Denticity of a ligand (MCQ),MCQ,0.02,4%,2,4
+26,T-05-02,19,CH-05-082,Define a heteroleptic complex,definition or statement,0.01,5%,1,4
+26,T-05-02,20,CH-05-068,Define a homoleptic complex,definition or statement,0.01,2%,0,4
+26,T-05-02,21,CH-05-012,Distinguish a double salt from a complex,compare / distinguish,0.01,4%,1,4
+26,T-05-02,22,CH-05-057,Define a polydentate ligand,definition or statement,0.01,3%,1,4
+26,T-05-02,23,CH-05-060,Distinguish homoleptic and heteroleptic complexes,compare / distinguish,0.01,3%,1,4
+26,T-05-02,24,CH-05-067,Define a unidentate ligand,definition or statement,0.01,3%,1,4
+26,T-05-02,25,CH-05-079,Denticity of a ligand (A-R),assertion-reason,0.01,3%,1,4
+26,T-05-02,26,CH-05-081,Species that cannot act as a ligand (MCQ),MCQ,0.01,3%,1,4
+26,T-05-02,27,CH-05-026,Name and draw a hexadentate ligand,structure,0.01,3%,1,4
+26,T-05-02,28,CH-05-061,Find the oxidation number of the central metal,conceptual (explain / give reason),0.00,3%,1,4
+27,T-08-02,1,CH-08-003,Write the Rosenmund reduction of an acyl chloride to an aldehyde,named reaction,0.17,11%,3,4
+27,T-08-02,2,CH-08-029,Identify the compounds formed in a given sequence of reagents,structure,0.15,7%,2,4
+27,T-08-02,3,CH-08-028,Identify a nitrile and its carbonyl product from reagents and tests,structure,0.15,7%,2,4
+27,T-08-02,4,CH-08-016,Write the Etard reaction of toluene with chromyl chloride,conversion,0.14,9%,2,4
+27,T-08-02,5,CH-08-019,Make a ketone from a nitrile and a Grignard reagent,conversion,0.05,7%,2,4
+27,T-08-02,6,CH-08-081,Catalyst used in the Rosenmund reduction (MCQ),MCQ,0.05,5%,1,4
+27,T-08-02,7,CH-08-020,Make a ketone from an acyl chloride and a dialkylcadmium,reaction (complete / write),0.04,10%,3,4
+27,T-08-02,8,CH-08-021,Oxidise an alcohol to an aldehyde or ketone with a chromium reagent,reaction (complete / write),0.04,9%,2,4
+27,T-08-02,9,CH-08-017,Oxidise a methylbenzene to benzaldehyde with chromic oxide in acetic anhydride,conversion,0.04,5%,1,4
+27,T-08-02,10,CH-08-025,Convert a carboxylic acid to an aldehyde through its acyl chloride,conversion,0.03,7%,2,4
+27,T-08-02,11,CH-08-018,Name the reagent that reduces a nitrile to an aldehyde,reaction (complete / write),0.03,7%,2,4
+27,T-08-02,12,CH-08-022,Reagent that oxidises ethanol to ethanal (MCQ),MCQ,0.02,4%,1,4
+27,T-08-02,13,CH-08-024,Convert benzene to m-nitroacetophenone by acylation then nitration,conversion,0.02,5%,1,4
+27,T-08-02,14,CH-08-101,Write the Stephen reaction of a nitrile to an aldehyde,named reaction,0.02,2%,0,4
+27,T-08-02,15,CH-08-112,Convert an acyl chloride to a primary alcohol through the aldehyde,conversion,0.01,2%,0,4
+27,T-08-02,16,CH-08-023,Make an aromatic ketone by Friedel-Crafts acylation,conversion,0.01,4%,1,4
+27,T-08-02,17,CH-08-026,Give the reagents that turn an alkene into an aldehyde by hydroboration,reaction (complete / write),0.01,4%,1,4
+27,T-08-02,18,CH-08-027,Identify the alkene that gives stated carbonyl compounds on ozonolysis,structure,0.01,4%,1,4
+27,T-08-02,19,CH-08-099,Reagent that turns an acyl chloride into a ketone (MCQ),MCQ,0.01,3%,1,4
+27,T-08-02,20,CH-08-100,Name the Etard reaction from its equation (MCQ),MCQ,0.01,3%,1,4
+27,T-08-02,21,CH-08-113,Convert a carboxylic acid to a ketone through its acyl chloride,conversion,0.01,3%,1,4
+28,T-10-07,1,CH-10-010,Distinguish DNA and RNA in structure and function,conceptual (explain / give reason),0.25,11%,4,4
+28,T-10-07,2,CH-10-011,Identify nucleosides and nucleotides and their parts,compare / distinguish,0.17,14%,4,4
+28,T-10-07,3,CH-10-037,Name hydrolysis products and components of nucleic acids,conceptual (explain / give reason),0.15,10%,3,4
+28,T-10-07,4,CH-10-039,Composition and linkages of nucleic acids (MCQ),MCQ,0.12,9%,3,4
+28,T-10-07,5,CH-10-038,Explain complementary DNA strands and complete a base sequence,conceptual (explain / give reason),0.12,6%,2,4
+28,T-10-07,6,CH-10-066,Define nucleic acids,definition or statement,0.05,3%,1,4
+28,T-10-07,7,CH-10-064,Give a similarity and a difference between DNA and RNA,compare / distinguish,0.03,2%,0,4
+28,T-10-07,8,CH-10-065,Name the bonds that hold the DNA double helix,conceptual (explain / give reason),0.03,5%,1,4
+28,T-10-07,9,CH-10-063,Bases and self replication of DNA and RNA (A-R),assertion-reason,0.02,4%,1,4
+28,T-10-07,10,CH-10-056,Name the linkage that joins nucleotides,definition or statement,0.01,4%,1,4
+28,T-10-07,11,CH-10-020,"Distinguish glycosidic, peptide and phosphodiester linkages",compare / distinguish,0.01,3%,1,4
+28,T-10-07,12,CH-10-036,Complementary strands and base pairing in DNA (A-R),assertion-reason,0.01,3%,1,4
+28,T-10-07,13,CH-10-071,Backbone of nucleic acids and nucleosides against nucleotides (A-R),assertion-reason,0.01,3%,1,4
+29,T-05-04,1,CH-05-029,Name the type of isomerism a complex shows,structure,0.24,18%,4,4
+29,T-05-04,2,CH-05-004,Identify and draw isomers of a coordination compound,structure,0.19,16%,3,4
+29,T-05-04,3,CH-05-035,Structural isomerism of complexes (MCQ),MCQ,0.14,12%,3,4
+29,T-05-04,4,CH-05-031,Explain which complex is optically active from its symmetry,conceptual (explain / give reason),0.10,4%,1,4
+29,T-05-04,5,CH-05-034,Geometrical and optical isomerism of complexes (MCQ),MCQ,0.08,7%,4,4
+29,T-05-04,6,CH-05-091,Draw geometrical isomers and explain which is optically inactive,structure,0.05,5%,1,4
+29,T-05-04,7,CH-05-036,Name the linkage isomer of a complex,structure,0.04,7%,2,4
+29,T-05-04,8,CH-05-032,Explain why tetrahedral complexes show no geometrical isomerism,conceptual (explain / give reason),0.03,5%,1,4
+29,T-05-04,9,CH-05-086,Name the ionisation isomer of a complex,structure,0.03,5%,1,4
+29,T-05-04,10,CH-05-073,Linkage isomerism and ambidentate ligands (A-R),assertion-reason,0.02,2%,0,4
+29,T-05-04,11,CH-05-074,Ions a complex gives and its silver nitrate test (A-R),assertion-reason,0.02,2%,0,4
+29,T-05-04,12,CH-05-085,Number of hydrate isomers of a complex (MCQ),MCQ,0.02,2%,0,4
+29,T-05-04,13,CH-05-030,Count the geometrical isomers of a complex,structure,0.01,5%,1,4
+29,T-05-04,14,CH-05-033,Give a chemical test to tell ionisation isomers apart,distinguish by a test,0.01,5%,1,4
+29,T-05-04,15,CH-05-084,Optical isomerism of octahedral complexes (A-R),assertion-reason,0.01,3%,1,4
+30,T-04-03,1,CH-04-007,Explain why transition metals and their compounds act as catalysts,conceptual (explain / give reason),0.29,22%,4,4
+30,T-04-03,2,CH-04-042,Decide whether a given ion is coloured from its d electrons,conceptual (explain / give reason),0.23,17%,4,4
+30,T-04-03,3,CH-04-040,Compare paramagnetism of species by counting unpaired electrons,conceptual (explain / give reason),0.10,5%,1,4
+30,T-04-03,4,CH-04-035,Explain why transition metals form interstitial compounds,conceptual (explain / give reason),0.10,3%,1,4
+30,T-04-03,5,CH-04-041,Magnetic moment from unpaired electrons (MCQ),MCQ,0.08,5%,1,4
+30,T-04-03,6,CH-04-005,Calculate spin-only magnetic moment of a transition metal ion,numerical,0.05,2%,0,4
+30,T-04-03,7,CH-04-006,Explain why transition metal compounds are coloured,conceptual (explain / give reason),0.04,8%,3,4
+30,T-04-03,8,CH-04-043,Coloured or colourless 3d ions (MCQ),MCQ,0.04,6%,1,4
+30,T-04-03,9,CH-04-045,Property that makes transition metals catalysts (MCQ),MCQ,0.03,3%,1,4
+30,T-04-03,10,CH-04-039,Magnetic nature of cuprous salts (A-R),assertion-reason,0.02,4%,1,4
+30,T-04-03,11,CH-04-044,Property that lets transition metals form alloys (MCQ),MCQ,0.02,4%,2,4
+30,T-04-03,12,CH-04-083,Effect of interstitial compounds on the metal (MCQ),MCQ,0.01,3%,1,4
+31,T-09-05,1,CH-09-009,Write replacement reactions of benzenediazonium chloride,reaction (complete / write),0.19,14%,3,4
+31,T-09-05,2,CH-09-010,Convert aniline or nitrobenzene to a benzene derivative through diazonium salt,conversion,0.18,10%,3,4
+31,T-09-05,3,CH-09-070,"Identify products of reducing, diazotising and replacing a nitroarene",structure,0.09,9%,3,4
+31,T-09-05,4,CH-09-069,Reagent or product of a diazonium replacement reaction (MCQ),MCQ,0.08,7%,3,4
+31,T-09-05,5,CH-09-063,Stability of arenediazonium against alkyldiazonium salts (A-R),assertion-reason,0.07,6%,2,4
+31,T-09-05,6,CH-09-064,Explain why arenediazonium salts are more stable than alkyl ones,conceptual (explain / give reason),0.07,3%,1,4
+31,T-09-05,7,CH-09-067,Write the coupling of benzenediazonium chloride with phenol or aniline,structure,0.06,8%,2,4
+31,T-09-05,8,CH-09-087,Test that tells an aliphatic from an aromatic primary amine (MCQ),MCQ,0.05,2%,0,4
+31,T-09-05,9,CH-09-065,Convert nitrobenzene to benzenediazonium chloride by reduction and diazotisation,structure,0.04,5%,1,4
+31,T-09-05,10,CH-09-093,"Identify products of reducing, diazotising and coupling a nitroarene",structure,0.04,5%,1,4
+31,T-09-05,11,CH-09-068,Product of coupling of benzenediazonium chloride (MCQ),MCQ,0.03,5%,2,4
+31,T-09-05,12,CH-09-092,Name of a diazonium replacement reaction (MCQ),MCQ,0.03,5%,1,4
+31,T-09-05,13,CH-09-066,Write the diazotisation reaction of aniline,named reaction,0.02,2%,0,4
+31,T-09-05,14,CH-09-097,"Identify products of ammonia, Hoffmann degradation and diazotisation on an acid",structure,0.02,5%,1,4
+31,T-09-05,15,CH-09-104,"Identify products of cyanation, hydrolysis and ammonia on a diazonium salt",structure,0.02,5%,1,4
+31,T-09-05,16,CH-09-071,"Identify products of brominating, diazotising and deaminating aniline",structure,0.01,3%,1,4
+31,T-09-05,17,CH-09-072,"Identify products of cyanation, partial hydrolysis and Hoffmann degradation",structure,0.01,3%,1,4
+32,T-05-03,1,CH-05-001,Write the IUPAC name or formula of a coordination compound,structure,0.83,42%,4,4
+32,T-05-03,2,CH-05-027,IUPAC name of a complex (MCQ),MCQ,0.12,9%,3,4
+32,T-05-03,3,CH-05-028,Deduce and name a complex that gives no silver chloride,structure,0.04,4%,1,4
+33,T-02-05,1,CH-02-031,Find conductivity and molar conductivity of a column of solution,numerical,0.28,8%,3,4
+33,T-02-05,2,CH-02-005,Find conductivity and molar conductivity from resistance data,numerical,0.22,10%,2,4
+33,T-02-05,3,CH-02-086,Define both conductivity and molar conductivity,definition or statement,0.09,2%,0,4
+33,T-02-05,4,CH-02-040,Solution with the highest conductivity (MCQ),MCQ,0.09,2%,0,4
+33,T-02-05,5,CH-02-034,Explain why direct current is not used for ionic resistance,conceptual (explain / give reason),0.05,9%,3,4
+33,T-02-05,6,CH-02-039,Relate the two units of molar conductivity,derivation,0.05,2%,0,4
+33,T-02-05,7,CH-02-041,Electrodes of a conductivity cell (MCQ),MCQ,0.04,3%,1,4
+33,T-02-05,8,CH-02-032,Find the cell constant from resistance and conductivity,numerical,0.02,4%,1,4
+33,T-02-05,9,CH-02-036,Alternating current for measuring ionic resistance (A-R),assertion-reason,0.02,4%,1,4
+33,T-02-05,10,CH-02-085,Define molar conductivity,definition or statement,0.02,3%,1,4
+33,T-02-05,11,CH-02-084,Define conductivity,definition or statement,0.02,3%,1,4
+33,T-02-05,12,CH-02-038,Define ionic conductance,definition or statement,0.01,2%,0,4
+33,T-02-05,13,CH-02-042,Predict the effect of temperature on metallic conductance,predict the change,0.01,4%,1,4
+33,T-02-05,14,CH-02-092,Unit of cell constant (MCQ),MCQ,0.01,3%,1,4
+33,T-02-05,15,CH-02-101,"Relations among resistance, conductance and conductivity (MCQ)",MCQ,0.01,3%,1,4
+33,T-02-05,16,CH-02-102,Unit of molar conductivity (MCQ),MCQ,0.01,3%,1,4
+33,T-02-05,17,CH-02-035,Reason direct current is not used for ionic resistance (MCQ),MCQ,0.01,3%,1,4
+33,T-02-05,18,CH-02-052,State Kohlrausch's law of independent migration of ions,definition or statement,0.01,3%,1,4
+34,T-01-07,1,CH-01-047,Find molar mass from relative lowering of vapour pressure,numerical,0.49,5%,2,4
+34,T-01-07,2,CH-01-010,Find molar mass or mass of solute from boiling or freezing point,numerical,0.22,6%,2,4
+34,T-01-07,3,CH-01-008,Calculate osmotic pressure of a solution,numerical,0.08,5%,1,4
+34,T-01-07,4,CH-01-049,Colligative property preferred for macromolecule molar mass (MCQ),MCQ,0.07,5%,1,4
+34,T-01-07,5,CH-01-048,Explain why osmotic pressure suits molar masses of macromolecules,conceptual (explain / give reason),0.03,6%,3,4
+34,T-01-07,6,CH-01-073,Molar mass from isotonic solutions (MCQ),MCQ,0.03,5%,1,4
+34,T-01-07,7,CH-01-084,Find the molecular formula of an element from freezing point depression,numerical,0.03,5%,1,4
+34,T-01-07,8,CH-01-074,Name the colligative property preferred for macromolecules,conceptual (explain / give reason),0.01,5%,1,4
+35,T-02-04,1,CH-02-004,Find Gibbs energy change and equilibrium constant from cell EMF,numerical,0.42,11%,3,4
+35,T-02-04,2,CH-02-026,Calculate standard Gibbs energy from cell potential,numerical,0.13,7%,2,4
+35,T-02-04,3,CH-02-025,Combine the Nernst equation with the Gibbs energy relation,numerical,0.13,5%,1,4
+35,T-02-04,4,CH-02-030,Relation and signs of Gibbs energy and cell potential (MCQ),MCQ,0.09,4%,1,4
+35,T-02-04,5,CH-02-091,Predict spontaneity from the sign of standard cell potential,predict the change,0.04,5%,1,4
+35,T-02-04,6,CH-02-027,Find standard cell potential from the equilibrium constant,numerical,0.03,5%,1,4
+35,T-02-04,7,CH-02-028,Explain why the equilibrium constant depends on standard cell potential,conceptual (explain / give reason),0.03,7%,1,4
+35,T-02-04,8,CH-02-029,Standard Gibbs energy from electrode potentials (MCQ),MCQ,0.03,5%,1,4
+35,T-02-04,9,CH-02-100,State how standard Gibbs energy relates to the equilibrium constant,definition or statement,0.02,2%,0,4
+36,T-02-08,1,CH-02-010,Write the electrode reactions of a lead storage battery,reaction (complete / write),0.25,17%,3,4
+36,T-02-08,2,CH-02-069,Explain why a mercury cell gives a constant voltage,conceptual (explain / give reason),0.15,17%,4,4
+36,T-02-08,3,CH-02-068,Distinguish primary and secondary batteries,compare / distinguish,0.06,7%,2,4
+36,T-02-08,4,CH-02-066,Write the electrode reactions of a dry cell,reaction (complete / write),0.06,5%,1,4
+36,T-02-08,5,CH-02-075,Identify a cell from its use or working (MCQ),MCQ,0.05,7%,2,4
+36,T-02-08,6,CH-02-074,Name the cell used for a given purpose,conceptual (explain / give reason),0.05,5%,2,4
+36,T-02-08,7,CH-02-070,Cell with a constant voltage throughout its life (MCQ),MCQ,0.05,2%,0,4
+36,T-02-08,8,CH-02-076,Predict electrolyte density changes in a lead storage battery,predict the change,0.05,2%,0,4
+36,T-02-08,9,CH-02-071,"Describe the type, advantage and overall reaction of a mercury cell",conceptual (explain / give reason),0.04,5%,1,4
+36,T-02-08,10,CH-02-094,Identify a secondary cell (MCQ),MCQ,0.03,3%,1,4
+36,T-02-08,11,CH-02-067,Write the electrode reactions of a mercury cell,reaction (complete / write),0.03,2%,0,4
+36,T-02-08,12,CH-02-072,State whether a battery is primary or secondary,definition or statement,0.03,4%,1,4
+36,T-02-08,13,CH-02-095,Define primary and secondary batteries with an example each,definition or statement,0.02,2%,0,4
+36,T-02-08,14,CH-02-112,Explain why a battery is regarded as a secondary cell,conceptual (explain / give reason),0.02,2%,0,4
+36,T-02-08,15,CH-02-113,Electrode reactions of a lead storage battery (MCQ),MCQ,0.01,3%,1,4
+36,T-02-08,16,CH-02-073,Name the electrolyte of a dry cell or fuel cell,conceptual (explain / give reason),0.01,5%,1,4
+37,T-06-06,1,CH-06-005,Explain why SN1 reactions of optically active halides give racemisation,conceptual (explain / give reason),0.17,11%,4,4
+37,T-06-06,2,CH-06-062,Define a racemic mixture,conceptual (explain / give reason),0.16,13%,4,4
+37,T-06-06,3,CH-06-037,Kinetics and stereochemistry of SN1 and SN2 (MCQ),MCQ,0.14,7%,2,4
+37,T-06-06,4,CH-06-051,Identify the chiral molecule (MCQ),MCQ,0.12,13%,4,4
+37,T-06-06,5,CH-06-066,Define enantiomers,definition or statement,0.09,4%,1,4
+37,T-06-06,6,CH-06-052,Properties of enantiomers (MCQ),MCQ,0.04,5%,2,4
+37,T-06-06,7,CH-06-004,Identify which halide reacts with inversion of configuration and why,conceptual (explain / give reason),0.03,5%,2,4
+37,T-06-06,8,CH-06-065,Define racemisation,definition or statement,0.03,3%,1,4
+37,T-06-06,9,CH-06-064,State a difference between chiral and achiral molecules,compare / distinguish,0.02,2%,0,4
+37,T-06-06,10,CH-06-073,Inversion of configuration in SN2 reactions (A-R),assertion-reason,0.02,2%,0,4
+37,T-06-06,11,CH-06-079,Define a chiral carbon,definition or statement,0.02,2%,0,4
+37,T-06-06,12,CH-06-090,Pick the optically active halide and give the chiral carbon reason,conceptual (explain / give reason),0.02,2%,0,4
+37,T-06-06,13,CH-06-063,Define chirality,definition or statement,0.01,3%,1,4
+38,T-07-03,1,CH-07-016,Grignard reagent and carbonyl compound for an alcohol (MCQ),MCQ,0.21,7%,2,4
+38,T-07-03,2,CH-07-002,Write the alcohol formed from a Grignard reagent and a carbonyl compound,structure,0.15,11%,3,4
+38,T-07-03,3,CH-07-017,Give hydroboration oxidation of an alkene to a primary alcohol,conversion,0.13,20%,4,4
+38,T-07-03,4,CH-07-019,Write the mechanism of acid catalysed hydration of an alkene,mechanism,0.08,7%,3,4
+38,T-07-03,5,CH-07-070,Write the alcohol formed by acid catalysed hydration of an alkene,conversion,0.07,5%,2,4
+38,T-07-03,6,CH-07-013,Convert one compound into another in two or more steps,conversion,0.04,7%,2,4
+38,T-07-03,7,CH-07-071,Alkene that gives a stated alcohol on acid hydration (MCQ),MCQ,0.04,5%,2,4
+38,T-07-03,8,CH-07-020,Write the preparation of phenol from cumene,reaction (complete / write),0.03,4%,2,4
+38,T-07-03,9,CH-07-018,Name the reagent that reduces a ketone to an alcohol,conversion,0.03,5%,1,4
+38,T-07-03,10,CH-07-069,Write the preparation of phenol from chlorobenzene,conversion,0.02,5%,1,4
+38,T-07-03,11,CH-07-091,Reagents for hydroboration oxidation of an alkene (MCQ),MCQ,0.01,3%,1,4
+38,T-07-03,12,CH-07-021,By product of phenol manufacture from cumene (MCQ),MCQ,0.01,3%,1,4
+39,T-04-05,1,CH-04-009,Explain the consequences of lanthanoid contraction,conceptual (explain / give reason),0.22,11%,3,4
+39,T-04-05,2,CH-04-062,Define lanthanoid contraction,definition or statement,0.15,15%,3,4
+39,T-04-05,3,CH-04-065,Oxidation states of lanthanoids (MCQ),MCQ,0.14,5%,1,4
+39,T-04-05,4,CH-04-061,Lanthanoid contraction and zirconium-hafnium similarity (A-R),assertion-reason,0.07,9%,3,4
+39,T-04-05,5,CH-04-063,Explain why tetravalent cerium is a good oxidising agent,conceptual (explain / give reason),0.07,10%,3,4
+39,T-04-05,6,CH-04-064,Name a lanthanoid showing an unusual oxidation state,conceptual (explain / give reason),0.04,11%,2,4
+39,T-04-05,7,CH-04-086,Explain the cause of lanthanoid contraction,conceptual (explain / give reason),0.03,5%,1,4
+39,T-04-05,8,CH-04-067,Say what misch metal is and give a use,definition or statement,0.02,7%,2,4
+39,T-04-05,9,CH-04-066,Statements on lanthanoids and lanthanoid contraction (MCQ),MCQ,0.02,4%,1,4
+39,T-04-05,10,CH-04-087,Explain why cerium in the plus three state is easily oxidised,conceptual (explain / give reason),0.02,5%,1,4
+39,T-04-05,11,CH-04-088,Write the general electronic configuration of f-block elements,definition or statement,0.01,5%,1,4
+39,T-04-05,12,CH-04-100,Cause of lanthanoid contraction (MCQ),MCQ,0.01,3%,1,4
+40,T-10-04,1,CH-10-007,Describe protein structures and explain denaturation,conceptual (explain / give reason),0.28,18%,4,4
+40,T-10-04,2,CH-10-032,Levels of protein structure and their stabilising bonds (MCQ),MCQ,0.17,14%,4,4
+40,T-10-04,3,CH-10-031,Describe levels of protein structure and the bonds holding them,conceptual (explain / give reason),0.14,9%,4,4
+40,T-10-04,4,CH-10-030,Distinguish fibrous and globular proteins,conceptual (explain / give reason),0.14,13%,3,4
+40,T-10-04,5,CH-10-033,Examples of protein denaturation (MCQ),MCQ,0.02,4%,1,4
+41,T-06-03,1,CH-06-018,Write the product of allylic or benzylic bromination with heat,structure,0.16,15%,3,4
+41,T-06-03,2,CH-06-024,Halogen exchange by the Finkelstein and Swarts reactions (MCQ),MCQ,0.15,7%,3,4
+41,T-06-03,3,CH-06-019,Write the product of adding a hydrogen halide by Markovnikov's rule,structure,0.09,8%,3,4
+41,T-06-03,4,CH-06-012,Write a halogen exchange reaction such as Finkelstein or Swarts,reaction (complete / write),0.05,6%,1,4
+41,T-06-03,5,CH-06-022,Choice of reagent for alkyl halides from alcohols (A-R),assertion-reason,0.05,2%,0,4
+41,T-06-03,6,CH-06-002,Write the halide formed from an alcohol,reaction (complete / write),0.04,6%,2,4
+41,T-06-03,7,CH-06-081,Order of reactivity of alcohols with a halogen acid (MCQ),MCQ,0.03,5%,1,4
+41,T-06-03,8,CH-06-014,Convert one compound into another in two steps through a halide,reaction (complete / write),0.02,7%,2,4
+41,T-06-03,9,CH-06-048,Write A and B in a two step haloalkane sequence,structure,0.02,5%,2,4
+41,T-06-03,10,CH-06-023,Preferred reagent for an alkyl halide from an alcohol (MCQ),MCQ,0.02,2%,0,4
+41,T-06-03,11,CH-06-080,Explain why sulphuric acid is not used with alcohols and potassium iodide,conceptual (explain / give reason),0.02,2%,0,4
+41,T-06-03,12,CH-06-083,Identify the hydrocarbon isomer that gives a single monochloro product,structure,0.02,5%,1,4
+41,T-06-03,13,CH-06-021,Explain why aryl halides cannot be made from phenols,conceptual (explain / give reason),0.01,3%,1,4
+41,T-06-03,14,CH-06-069,Explain why thionyl chloride is preferred for making alkyl halides,conceptual (explain / give reason),0.01,3%,1,4
+41,T-06-03,15,CH-06-070,Major product of free radical bromination of an alkane (MCQ),MCQ,0.01,3%,1,4
+41,T-06-03,16,CH-06-071,Product of thionyl chloride with alcoholic and phenolic groups (MCQ),MCQ,0.01,3%,1,4
+41,T-06-03,17,CH-06-082,Electrophile in the chlorination of benzene (MCQ),MCQ,0.01,3%,1,4
+41,T-06-03,18,CH-06-020,Write the product of adding hydrogen bromide with peroxide,reaction (complete / write),0.01,3%,1,4
+42,T-10-06,1,CH-10-009,Classify vitamins and name deficiency diseases,conceptual (explain / give reason),0.33,21%,4,4
+42,T-10-06,2,CH-10-035,Vitamin solubility and deficiency diseases (MCQ),MCQ,0.18,15%,4,4
+42,T-10-06,3,CH-10-034,Solubility and storage of vitamins in the body (A-R),assertion-reason,0.08,7%,3,4
+42,T-10-06,4,CH-10-061,Chemical name of a vitamin (MCQ),MCQ,0.05,5%,1,4
+42,T-10-06,5,CH-10-060,Give the chemical name of a vitamin,definition or statement,0.03,5%,1,4
+42,T-10-06,6,CH-10-062,Name food sources of a vitamin,definition or statement,0.01,5%,1,4
+43,T-05-01,1,CH-05-013,Find the primary and secondary valency of the metal in a compound,conceptual (explain / give reason),0.12,8%,3,4
+43,T-05-01,2,CH-05-018,Write a complex's structural formula from its silver chloride test,structure,0.09,10%,3,4
+43,T-05-01,3,CH-05-014,Primary or secondary valency of the metal in a complex (MCQ),MCQ,0.09,6%,3,4
+43,T-05-01,4,CH-05-017,Compare conductivities of complexes from the ions they give,arrange in order,0.08,7%,2,4
+43,T-05-01,5,CH-05-015,Properties of Werner's primary and secondary valencies (MCQ),MCQ,0.08,5%,2,4
+43,T-05-01,6,CH-05-063,Secondary valency of the metal from the silver chloride test (MCQ),MCQ,0.04,4%,1,4
+43,T-05-01,7,CH-05-003,State differences between Werner's primary and secondary valencies,compare / distinguish,0.03,4%,1,4
+43,T-05-01,8,CH-05-012,Distinguish a double salt from a complex,compare / distinguish,0.03,5%,2,4
+43,T-05-01,9,CH-05-092,Write formula and secondary valency from the silver chloride test,structure,0.03,5%,1,4
+43,T-05-01,10,CH-05-064,Count the ions a complex gives in solution,conceptual (explain / give reason),0.02,2%,0,4
+43,T-05-01,11,CH-05-016,Moles of silver chloride precipitated by a complex (MCQ),MCQ,0.02,4%,1,4
+43,T-05-01,12,CH-05-059,Define a double salt,definition or statement,0.01,5%,1,4
+43,T-05-01,13,CH-05-065,Non-ionisable complex (MCQ),MCQ,0.01,3%,1,4
+43,T-05-01,14,CH-05-074,Ions a complex gives and its silver nitrate test (A-R),assertion-reason,0.01,3%,1,4
+43,T-05-01,15,CH-05-083,Number of ions a complex gives in solution (MCQ),MCQ,0.01,3%,1,4
+44,T-02-09,1,CH-02-077,Write advantages of fuel cells,conceptual (explain / give reason),0.17,18%,4,4
+44,T-02-09,2,CH-02-079,Define a fuel cell and give its advantages,definition or statement,0.11,7%,1,4
+44,T-02-09,3,CH-02-011,Describe a hydrogen-oxygen fuel cell and its advantages,reaction (complete / write),0.09,2%,0,4
+44,T-02-09,4,CH-02-078,Define a fuel cell,definition or statement,0.08,7%,2,4
+44,T-02-09,5,CH-02-075,Identify a cell from its use or working (MCQ),MCQ,0.07,6%,3,4
+44,T-02-09,6,CH-02-080,Name fuels other than hydrogen used in fuel cells,conceptual (explain / give reason),0.02,3%,1,4
+44,T-02-09,7,CH-02-096,Define a fuel cell and name fuels used in it,definition or statement,0.02,2%,0,4
+44,T-02-09,8,CH-02-114,Write the electrode reactions of a hydrogen-oxygen fuel cell,reaction (complete / write),0.02,2%,0,4
+44,T-02-09,9,CH-02-074,Name the cell used for a given purpose,conceptual (explain / give reason),0.02,5%,2,4
+44,T-02-09,10,CH-02-073,Name the electrolyte of a dry cell or fuel cell,conceptual (explain / give reason),0.01,5%,1,4
+45,T-01-03,1,CH-01-019,Pressure and gas solubility at equilibrium (MCQ),MCQ,0.09,4%,1,4
+45,T-01-03,2,CH-01-015,State Henry's law,definition or statement,0.08,10%,4,4
+45,T-01-03,3,CH-01-018,Henry's constant and order of gas solubility (MCQ),MCQ,0.07,4%,1,4
+45,T-01-03,4,CH-01-017,Temperature and gas solubility or Henry's constant (MCQ),MCQ,0.06,4%,1,4
+45,T-01-03,5,CH-01-002,Use Henry's law to find the solubility of a gas,numerical,0.06,6%,2,4
+45,T-01-03,6,CH-01-063,Write applications of Henry's law,conceptual (explain / give reason),0.05,6%,2,4
+45,T-01-03,7,CH-01-014,Explain why aquatic life prefers cold water,conceptual (explain / give reason),0.05,7%,3,4
+45,T-01-03,8,CH-01-016,Temperature and gas solubility or Henry's constant (A-R),assertion-reason,0.03,5%,1,4
+45,T-01-03,9,CH-01-003,Explain everyday effects of gas solubility and pressure,conceptual (explain / give reason),0.03,5%,1,4
+45,T-01-03,10,CH-01-064,Relate Henry's law constant to the solubility of gases,conceptual (explain / give reason),0.01,5%,1,4
+45,T-01-03,11,CH-01-079,Conditions for faster dissolving of a solid salt (MCQ),MCQ,0.01,3%,1,4
+46,T-03-05,1,CH-03-009,Explain a pseudo first order reaction with an example,definition or statement,0.25,18%,4,4
+46,T-03-05,2,CH-03-048,Order when one reactant is in large excess (MCQ),MCQ,0.12,3%,1,4
+46,T-03-05,3,CH-03-050,Pseudo first order hydrolysis of an ester (A-R),assertion-reason,0.05,3%,1,4
+46,T-03-05,4,CH-03-077,Give the molecularity and order of a pseudo first order hydrolysis,conceptual (explain / give reason),0.05,2%,0,4
+46,T-03-05,5,CH-03-047,Find the order when one reactant is in large excess,conceptual (explain / give reason),0.03,5%,1,4
+46,T-03-05,6,CH-03-049,What a pseudo first order rate constant depends on (MCQ),MCQ,0.01,3%,1,4
+47,T-04-01,1,CH-04-012,"Zinc, cadmium and mercury as non-transition elements (A-R)",assertion-reason,0.15,7%,2,4
+47,T-04-01,2,CH-04-011,"Explain why zinc, cadmium and mercury are not transition elements",conceptual (explain / give reason),0.13,11%,3,4
+47,T-04-01,3,CH-04-015,Irregular configuration of chromium or copper (MCQ),MCQ,0.05,7%,2,4
+47,T-04-01,4,CH-04-014,Element that is not a transition metal (MCQ),MCQ,0.04,4%,2,4
+47,T-04-01,5,CH-04-079,Ion with a given 3d electronic configuration (MCQ),MCQ,0.03,3%,1,4
+47,T-04-01,6,CH-04-078,General electronic configuration of d-block elements (MCQ),MCQ,0.03,5%,1,4
+47,T-04-01,7,CH-04-001,Name the 3d elements with irregular electronic configurations,conceptual (explain / give reason),0.03,5%,1,4
+47,T-04-01,8,CH-04-013,Define a transition element,definition or statement,0.02,2%,0,4
+47,T-04-01,9,CH-04-041,Magnetic moment from unpaired electrons (MCQ),MCQ,0.01,3%,1,4
+47,T-04-01,10,CH-04-091,Copper as a transition element despite its filled d orbitals (A-R),assertion-reason,0.01,3%,1,4
+47,T-04-01,11,CH-04-092,Count the unpaired electrons in a 3d ion,conceptual (explain / give reason),0.01,3%,1,4
+48,T-04-06,1,CH-04-071,Explain why actinoid contraction exceeds lanthanoid contraction,conceptual (explain / give reason),0.11,10%,3,4
+48,T-04-06,2,CH-04-072,Explain why actinoid chemistry is more complicated than lanthanoid chemistry,conceptual (explain / give reason),0.08,6%,2,4
+48,T-04-06,3,CH-04-068,Wide range of oxidation states of actinoids (A-R),assertion-reason,0.07,4%,2,4
+48,T-04-06,4,CH-04-073,Explain why actinoids show a wide range of oxidation states,conceptual (explain / give reason),0.06,8%,2,4
+48,T-04-06,5,CH-04-069,Irregular electronic configurations of actinoids (A-R),assertion-reason,0.03,5%,2,4
+48,T-04-06,6,CH-04-074,Reason for the many oxidation states of actinoids (MCQ),MCQ,0.03,5%,1,4
+48,T-04-06,7,CH-04-101,Give a similarity and a difference between lanthanoids and actinoids,compare / distinguish,0.03,5%,1,4
+48,T-04-06,8,CH-04-010,Compare lanthanoids and actinoids,compare / distinguish,0.02,2%,0,4
+48,T-04-06,9,CH-04-089,State a similarity between lanthanoids and actinoids,conceptual (explain / give reason),0.02,2%,0,4
+48,T-04-06,10,CH-04-070,Actinoid contraction against lanthanoid contraction (A-R),assertion-reason,0.01,3%,1,4
+49,T-06-04,1,CH-06-027,Arrange haloalkanes in order of boiling point,arrange in order,0.11,7%,1,4
+49,T-06-04,2,CH-06-029,Boiling points of alkyl halides (A-R),assertion-reason,0.07,9%,1,4
+49,T-06-04,3,CH-06-031,Explain the low solubility of haloalkanes in water,conceptual (explain / give reason),0.06,3%,1,4
+49,T-06-04,4,CH-06-072,Explain why branched alkyl halides boil lower than straight chain isomers,conceptual (explain / give reason),0.05,2%,0,4
+49,T-06-04,5,CH-06-030,Explain why para dichlorobenzene melts higher than its isomers,conceptual (explain / give reason),0.05,7%,3,4
+49,T-06-04,6,CH-06-028,Order of boiling points of isomeric haloalkanes (MCQ),MCQ,0.02,4%,1,4
+49,T-06-04,7,CH-06-084,Explain boiling and melting points of ortho and para dichlorobenzene,conceptual (explain / give reason),0.02,3%,1,4
+49,T-06-04,8,CH-06-003,Explain the trend in boiling points of alkyl halides,conceptual (explain / give reason),0.01,3%,1,4
+49,T-06-04,9,CH-06-085,Dichlorobenzene isomer with the highest melting point (MCQ),MCQ,0.01,3%,1,4
+50,T-09-03,1,CH-09-029,Explain the water solubility of amines against alcohols or aniline,conceptual (explain / give reason),0.09,5%,1,4
+50,T-09-03,2,CH-09-011,Explain why primary amines boil higher than tertiary amines,conceptual (explain / give reason),0.08,7%,2,4
+50,T-09-03,3,CH-09-031,Arrange amines and alcohols in order of boiling point,arrange in order,0.05,8%,2,4
+50,T-09-03,4,CH-09-030,Isomeric amine with the highest boiling point (MCQ),MCQ,0.05,2%,0,4
+50,T-09-03,5,CH-09-028,Boiling points of isomeric amines and hydrogen bonding (A-R),assertion-reason,0.05,4%,1,4
+50,T-09-03,6,CH-09-032,Arrange amines in order of solubility in water,arrange in order,0.05,4%,1,4
+50,T-09-03,7,CH-09-079,Boiling points of alcohols against amines (A-R),assertion-reason,0.01,3%,1,4
+51,T-08-06,1,CH-08-059,Oxidise an alkylbenzene side chain to benzoic acid,conversion,0.14,20%,4,4
+51,T-08-06,2,CH-08-064,Identify an ester from its hydrolysis products and their reactions,structure,0.06,4%,1,4
+51,T-08-06,3,CH-08-060,Make benzoic acid from bromobenzene through a Grignard reagent,conversion,0.05,8%,3,4
+51,T-08-06,4,CH-08-038,Convert a methyl ketone to a carboxylic acid by the haloform reaction,structure,0.03,5%,1,4
+51,T-08-06,5,CH-08-061,Acid formed from a Grignard reagent and carbon dioxide (MCQ),MCQ,0.03,5%,2,4
+51,T-08-06,6,CH-08-062,Make a carboxylic acid from a halide through the nitrile,conversion,0.02,2%,0,4
+51,T-08-06,7,CH-08-063,Write the products of hydrolysing an ester or an acid anhydride,reaction (complete / write),0.02,2%,0,4
+52,T-02-02,1,CH-02-021,Standard cell potential from two electrode potentials (MCQ),MCQ,0.14,8%,2,4
+52,T-02-02,2,CH-02-002,Predict feasibility of a reaction from standard electrode potentials,numerical,0.08,12%,3,4
+52,T-02-02,3,CH-02-019,Order of reducing power from standard electrode potentials (MCQ),MCQ,0.07,2%,0,4
+52,T-02-02,4,CH-02-020,Species oxidised or reduced from electrode potentials (MCQ),MCQ,0.06,2%,0,4
+53,T-01-04,1,CH-01-004,Find vapour pressure of a solution using Raoult's law,numerical,0.15,7%,2,4
+53,T-01-04,2,CH-01-020,State Raoult's law for a solution of volatile liquids,definition or statement,0.05,5%,1,4
+53,T-01-04,3,CH-01-046,Find vapour pressure of a solution of a non-volatile solute,numerical,0.04,5%,1,4
+53,T-01-04,4,CH-01-024,Sudden pressure drop on a liquid-vapour equilibrium (MCQ),MCQ,0.03,5%,1,4
+53,T-01-04,5,CH-01-062,Find vapour phase composition of an ideal solution,numerical,0.03,5%,1,4
+53,T-01-04,6,CH-01-021,Show Raoult's law as a special case of Henry's law,conceptual (explain / give reason),0.02,4%,1,4
+53,T-01-04,7,CH-01-023,Pressure cooker and boiling point (A-R),assertion-reason,0.01,3%,1,4
+53,T-01-04,8,CH-01-022,Explain faster cooking in a pressure cooker,conceptual (explain / give reason),0.01,4%,1,4
+54,T-02-01,1,CH-02-016,Condition for a galvanic cell to act as electrolytic (MCQ),MCQ,0.10,3%,1,4
+54,T-02-01,2,CH-02-013,Explain why a salt bridge is needed in a galvanic cell,conceptual (explain / give reason),0.04,7%,2,4
+54,T-02-01,3,CH-02-001,Represent a galvanic cell in cell notation,reaction (complete / write),0.03,4%,1,4
+54,T-02-01,4,CH-02-087,Galvanic cell against a larger external opposing potential (A-R),assertion-reason,0.03,5%,1,4
+54,T-02-01,5,CH-02-015,Define a galvanic cell,definition or statement,0.02,2%,0,4
+54,T-02-01,6,CH-02-099,Write an electrode half reaction from a cell notation,reaction (complete / write),0.02,2%,0,4
+54,T-02-01,7,CH-02-098,Cell notation for a given reaction (MCQ),MCQ,0.02,4%,1,4
+54,T-02-01,8,CH-02-018,Predict the direction of current flow in a galvanic cell,predict the change,0.01,5%,1,4
+54,T-02-01,9,CH-02-017,Predict what happens when external potential exceeds cell potential,predict the change,0.01,2%,0,4
+54,T-02-01,10,CH-02-088,Name the carriers of current in a galvanic cell,conceptual (explain / give reason),0.01,2%,0,4
+54,T-02-01,11,CH-02-089,Define a redox reaction,definition or statement,0.01,2%,0,4
+54,T-02-01,12,CH-02-097,Identify the negatively charged electrode of a galvanic cell,conceptual (explain / give reason),0.01,2%,0,4
+54,T-02-01,13,CH-02-014,Define cell potential,definition or statement,0.01,4%,1,4
+55,T-06-01,1,CH-06-001,Write the IUPAC name or structure of a halogen compound,structure,0.18,7%,2,4
+55,T-06-01,2,CH-06-015,IUPAC name of a halogen compound (MCQ),MCQ,0.07,4%,1,4
+55,T-06-01,3,CH-06-017,Classify a halide by the carbon bearing the halogen (MCQ),MCQ,0.04,6%,3,4
+55,T-06-01,4,CH-06-016,Identify the type of halide present in a compound,structure,0.04,7%,2,4
+56,T-07-04,1,CH-07-024,Explain the steam volatility and separation of nitrophenols,conceptual (explain / give reason),0.08,5%,2,4
+56,T-07-04,2,CH-07-022,Boiling points of alcohols against ethers (A-R),assertion-reason,0.06,6%,2,4
+56,T-07-04,3,CH-07-003,Explain the solubility of alcohols in water by hydrogen bonding,conceptual (explain / give reason),0.05,2%,0,4
+56,T-07-04,4,CH-07-026,Order of boiling points of alcohols (MCQ),MCQ,0.03,5%,1,4
+56,T-07-04,5,CH-07-081,Explain why ethanol is less polar than water,conceptual (explain / give reason),0.03,5%,1,4
+56,T-07-04,6,CH-07-025,Arrange alcohols in order of boiling points,arrange in order,0.02,2%,0,4
+56,T-07-04,7,CH-07-083,Explain why an alcohol boils higher than a hydrocarbon of similar mass,conceptual (explain / give reason),0.02,2%,0,4
+56,T-07-04,8,CH-07-023,Steam volatility of ortho nitrophenol (A-R),assertion-reason,0.02,4%,1,4
+56,T-07-04,9,CH-07-092,Arrange compounds of different classes in order of boiling point,arrange in order,0.01,5%,1,4
+56,T-07-04,10,CH-07-082,Explain why branching lowers the boiling point of alcohols,conceptual (explain / give reason),0.01,4%,1,4
+57,T-02-10,1,CH-02-081,Explain sacrificial protection of iron by a more reactive metal,conceptual (explain / give reason),0.14,5%,2,4
+57,T-02-10,2,CH-02-082,Choose a coating metal from electrode potentials,conceptual (explain / give reason),0.10,5%,2,4
+57,T-02-10,3,CH-02-083,Define corrosion,definition or statement,0.03,3%,1,4
+57,T-02-10,4,CH-02-115,Nature of corrosion of iron (MCQ),MCQ,0.01,3%,1,4
+58,T-06-08,1,CH-06-013,Explain why chloroform is stored in closed dark bottles,conceptual (explain / give reason),0.10,9%,3,4
+58,T-06-08,2,CH-06-061,Nature of polyhalogen compounds such as DDT and freons (MCQ),MCQ,0.07,4%,1,4
+58,T-06-08,3,CH-06-060,Oxidation of chloroform to phosgene (MCQ),MCQ,0.07,6%,3,4
+58,T-06-08,4,CH-06-089,Write the equation for the oxidation of chloroform by air and light,reaction (complete / write),0.01,3%,1,4
+59,T-03-01,1,CH-03-013,Express the rate of reaction through one species (MCQ),MCQ,0.11,8%,3,4
+59,T-03-01,2,CH-03-001,Relate rates of formation and use of different species,numerical,0.07,8%,2,4
+59,T-03-01,3,CH-03-065,Define the rate of a reaction,definition or statement,0.04,5%,1,4
+60,T-01-02,1,CH-01-013,Express a concentration in parts per million,numerical,0.09,2%,0,4
+60,T-01-02,2,CH-01-001,"Calculate molarity, molality or mole fraction of a solution",numerical,0.07,2%,0,4
+60,T-01-02,3,CH-01-012,Convert molality into mole fraction (MCQ),MCQ,0.03,5%,1,4
+60,T-01-02,4,CH-01-078,Temperature dependence of molarity (A-R),assertion-reason,0.02,2%,0,4
+61,T-03-07,1,CH-03-063,Define collision frequency,definition or statement,0.02,3%,1,4
+61,T-03-07,2,CH-03-057,What a catalyst changes in a reaction (MCQ),MCQ,0.02,2%,0,4
+61,T-03-07,3,CH-03-061,Effective collisions and product formation (A-R),assertion-reason,0.02,2%,0,4
+61,T-03-07,4,CH-03-064,Define an effective collision,definition or statement,0.02,4%,2,4
+61,T-03-07,5,CH-03-062,Explain a slow reaction at room temperature by high activation energy,conceptual (explain / give reason),0.01,2%,0,4
+61,T-03-07,6,CH-03-076,Conditions for an effective collision (MCQ),MCQ,0.01,3%,1,4
+62,T-06-02,1,CH-06-068,Explain why chlorobenzene has a lower dipole moment than cyclohexyl chloride,conceptual (explain / give reason),0.06,3%,1,4
+62,T-06-02,2,CH-06-017,Classify a halide by the carbon bearing the halogen (MCQ),MCQ,0.05,2%,0,4
+63,T-05-08,1,CH-05-010,"State uses of coordination compounds in analysis, extraction and biology",conceptual (explain / give reason),0.05,7%,1,4
+63,T-05-08,2,CH-05-053,Uses of coordination compounds in medicine and biology (MCQ),MCQ,0.03,3%,1,4
+63,T-05-08,3,CH-05-090,Uses of coordination compounds (A-R),assertion-reason,0.01,3%,1,4
+64,T-08-03,1,CH-08-031,Arrange compounds in order of boiling points,arrange in order,0.04,7%,2,4
+64,T-08-03,2,CH-08-030,Solubility of aldehydes and ketones in water (A-R),assertion-reason,0.02,4%,1,4
+64,T-08-03,3,CH-08-014,Explain why carboxylic acids boil higher than comparable alcohols,conceptual (explain / give reason),0.01,5%,1,4
+65,T-09-01,1,CH-09-073,Pick the amine of a given class (MCQ),MCQ,0.03,5%,1,4
+65,T-09-01,2,CH-09-012,IUPAC name of an amine (MCQ),MCQ,0.02,4%,1,4
+65,T-09-01,3,CH-09-001,"Classify amines as primary, secondary or tertiary",structure,0.01,5%,1,4
+65,T-09-01,4,CH-09-094,Write the IUPAC name of a given amine,structure,0.01,3%,1,4
+66,T-03-02,1,CH-03-014,Name factors that affect the rate of a reaction,conceptual (explain / give reason),0.05,5%,1,4
+67,T-07-02,1,CH-07-015,Explain why the bond angle in ethers exceeds the tetrahedral angle,conceptual (explain / give reason),0.03,5%,1,4
+67,T-07-02,2,CH-07-046,Explain why phenols resist cleavage of the carbon oxygen bond,conceptual (explain / give reason),0.01,5%,1,4
+67,T-07-02,3,CH-07-014,Bond angle in ethers (A-R),assertion-reason,0.01,3%,1,4
+68,T-09-06,1,CH-09-063,Stability of arenediazonium against alkyldiazonium salts (A-R),assertion-reason,0.05,2%,0,4
+69,T-07-01,1,CH-07-088,Compound known by a common name such as picric acid (MCQ),MCQ,0.02,2%,0,4
+69,T-07-01,2,CH-07-001,"Write IUPAC names of alcohols, phenols and ethers",structure,0.02,4%,1,4
+70,T-05-07,1,CH-05-037,"State the hybridisation, shape or magnetic nature of a complex",conceptual (explain / give reason),0.01,2%,0,4
+70,T-05-07,2,CH-05-009,Explain bonding in metal carbonyls,conceptual (explain / give reason),0.01,4%,1,4
+70,T-05-07,3,CH-05-024,Oxidation number of the central metal in a complex (MCQ),MCQ,0.01,3%,1,4
+71,T-10-08,1,CH-10-012,State functions of hormones with examples,definition or statement,0.02,2%,0,4
+72,T-08-01,1,CH-08-001,Write IUPAC names of carbonyl compounds and acids,structure,0.01,4%,1,4
+72,T-08-01,2,CH-08-080,IUPAC name of a carbonyl compound (MCQ),MCQ,0.01,3%,1,4
+73,T-10-05,1,CH-10-008,Describe enzymes and how they act,definition or statement,0.02,2%,0,4

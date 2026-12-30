@@ -1,0 +1,53 @@
+rank,level,chapter,chapter_name,topic_id,topic,marks_expected,chance_on_one_paper,years_asked,of_years
+1,HIGH,01,Management of Sporting Events,T-01-03,"Fixtures and their procedures: knock-out (bye and seeding), league (staircase, cyclic and tabular method) and combination tournaments",5.02,90%,4,4
+2,HIGH,10,Training in Sports,T-10-03,"Types of and methods to develop strength, endurance and speed",4.00,90%,4,4
+3,HIGH,04,Physical Education and Sports for CWSN (Children With Special Needs - Divyang),T-04-01,"Organisations promoting disability sports (Special Olympics, Paralympics, Deaflympics)",3.92,90%,4,4
+4,HIGH,02,Children and Women in Sports,T-02-02,"Common postural deformities (knock knee, bow legs, flat foot, round shoulders, lordosis, kyphosis, scoliosis) and their corrective measures",3.26,90%,4,4
+5,HIGH,05,Sports and Nutrition,T-05-02,Macro and micro nutrients: food sources and functions,2.67,69%,3,4
+6,HIGH,06,Test and Measurement in Sports,T-06-01,"Fitness test: SAI Khelo India fitness test in school (age 5-8 / classes 1-3 and age 9-18 / classes 4-12 test items, BMI included)",2.49,90%,4,4
+7,HIGH,07,Physiology and Injuries in Sport,T-07-04,"Sports injuries: classification (soft tissue injuries: abrasion, contusion, laceration, incision, sprain and strain; bone and joint injuries: dislocation, fractures: green stick, comminuted, transverse, oblique and impacted)",2.45,90%,4,4
+8,HIGH,08,Biomechanics and Sports,T-08-04,Projectile in sports,2.22,69%,3,4
+9,HIGH,08,Biomechanics and Sports,T-08-03,Friction and sports,2.15,69%,3,4
+10,HIGH,06,Test and Measurement in Sports,T-06-04,"Rikli and Jones senior citizen fitness test (chair stand, arm curl, chair sit and reach, back scratch, eight-foot up and go, six-minute walk)",2.11,69%,3,4
+11,HIGH,03,Yoga as Preventive Measure for Lifestyle Disease,T-03-04,"Hypertension: procedure, benefits and contraindications of its asanas and pranayama (asana list as the syllabus prints it)",1.71,69%,3,4
+12,HIGH,08,Biomechanics and Sports,T-08-02,"Equilibrium (dynamic and static) and centre of gravity, and their application in sports",1.61,90%,4,4
+13,HIGH,09,Psychology and Sports,T-09-03,"Psychological attributes in sports: self-esteem, mental imagery, self-talk, goal setting",1.57,48%,2,4
+14,HIGH,09,Psychology and Sports,T-09-04,Motivation: its types and techniques,1.41,48%,2,4
+15,HIGH,09,Psychology and Sports,T-09-01,Personality: definition and types (Jung's classification and the Big Five theory),1.29,90%,4,4
+16,HIGH,05,Sports and Nutrition,T-05-04,"Eating for weight control: a healthy weight, the pitfalls of dieting, food intolerance and food myths",1.26,69%,3,4
+17,HIGH,09,Psychology and Sports,T-09-02,"Meaning, concept and types of aggression in sports",1.26,69%,3,4
+18,HIGH,07,Physiology and Injuries in Sport,T-07-01,Physiological factors determining the components of physical fitness,1.25,69%,3,4
+19,HIGH,07,Physiology and Injuries in Sport,T-07-03,Effect of exercise on the cardio-respiratory system,1.23,48%,2,4
+20,MEDIUM,04,Physical Education and Sports for CWSN (Children With Special Needs - Divyang),T-04-03,Strategies to make physical activities accessible for children with special needs,1.22,69%,3,4
+21,MEDIUM,04,Physical Education and Sports for CWSN (Children With Special Needs - Divyang),T-04-05,Concept of inclusion in sports: its need and implementation,1.19,48%,2,4
+22,MEDIUM,02,Children and Women in Sports,T-02-05,"Female athlete triad (osteoporosis, amenorrhoea, eating disorders)",1.12,48%,2,4
+23,MEDIUM,08,Biomechanics and Sports,T-08-01,Newton's laws of motion and their application in sports,1.11,69%,3,4
+24,MEDIUM,10,Training in Sports,T-10-04,Types of and methods to develop flexibility and coordinative ability,1.09,48%,2,4
+25,MEDIUM,03,Yoga as Preventive Measure for Lifestyle Disease,T-03-01,"Obesity: procedure, benefits and contraindications of its asanas and pranayama (asana list as the syllabus prints it)",1.08,69%,3,4
+26,MEDIUM,03,Yoga as Preventive Measure for Lifestyle Disease,U-03,other questions of this unit,1.04,69%,3,4
+27,MEDIUM,05,Sports and Nutrition,T-05-05,"Importance of diet in sports: pre, during and post competition requirements",1.02,48%,2,4
+28,MEDIUM,01,Management of Sporting Events,T-01-02,"Various committees and their responsibilities (pre, during and post event)",1.02,48%,2,4
+29,MEDIUM,07,Physiology and Injuries in Sport,T-07-06,Physiological changes due to ageing,1.01,48%,2,4
+30,MEDIUM,07,Physiology and Injuries in Sport,T-07-02,Effect of exercise on the muscular system,0.98,48%,2,4
+31,MEDIUM,04,Physical Education and Sports for CWSN (Children With Special Needs - Divyang),T-04-02,Advantages of physical activities for children with special needs,0.96,69%,3,4
+32,MEDIUM,06,Test and Measurement in Sports,T-06-02,Measurement of cardio-vascular fitness: Harvard step test (printed: 'Duration of the Exercise in Seconds x100/5.5 X Pulse count of 1-1.5 Min after Exercise'),0.96,48%,2,4
+33,MEDIUM,03,Yoga as Preventive Measure for Lifestyle Disease,T-03-02,"Diabetes: procedure, benefits and contraindications of its asanas and kriya (asana list as the syllabus prints it)",0.94,28%,1,4
+34,MEDIUM,10,Training in Sports,T-10-02,"Introduction to the sports training cycle: micro, meso and macro cycle",0.94,28%,1,4
+35,MEDIUM,01,Management of Sporting Events,T-01-01,"Functions of sports events management (planning, organising, staffing, directing and controlling)",0.92,69%,3,4
+36,MEDIUM,05,Sports and Nutrition,T-05-03,Nutritive and non-nutritive components of diet,0.86,48%,2,4
+37,LOW,10,Training in Sports,T-10-01,Concept of talent identification and talent development in sports,0.83,48%,2,4
+38,LOW,01,Management of Sporting Events,T-01-04,"Intramural and extramural tournaments: meaning, objectives and significance",0.80,69%,3,4
+39,LOW,06,Test and Measurement in Sports,T-06-05,Johnson-Metheny test of motor educability (test items as the syllabus prints them),0.75,28%,1,4
+40,LOW,07,Physiology and Injuries in Sport,T-07-05,First aid: aims and objectives (PRICE),0.73,7%,0,4
+41,LOW,02,Children and Women in Sports,T-02-04,Special consideration: menarche and menstrual dysfunction,0.71,48%,2,4
+42,LOW,03,Yoga as Preventive Measure for Lifestyle Disease,T-03-03,"Asthma: procedure, benefits and contraindications of its asanas and pranayama (asana list as the syllabus prints it)",0.70,69%,3,4
+43,LOW,01,Management of Sporting Events,T-01-05,"Community sports programmes (Sports Day, Health Run, Run for Fun, Run for Specific Cause and Run for Unity)",0.67,48%,2,4
+44,LOW,08,Biomechanics and Sports,T-08-05,Types of levers and their application in sports,0.66,69%,3,4
+45,LOW,02,Children and Women in Sports,T-02-01,Exercise guidelines of WHO for different age groups,0.64,48%,2,4
+46,LOW,10,Training in Sports,T-10-05,Circuit training: introduction and its importance,0.62,28%,1,4
+47,LOW,03,Yoga as Preventive Measure for Lifestyle Disease,T-03-05,"Back pain and arthritis: procedure, benefits and contraindications of its asanas and pranayama (asana list as the syllabus prints it)",0.62,28%,1,4
+48,LOW,02,Children and Women in Sports,T-02-03,"Women's participation in sports: physical, psychological and social benefits",0.53,28%,1,4
+49,LOW,04,Physical Education and Sports for CWSN (Children With Special Needs - Divyang),T-04-04,Concept of classification and divisioning in sports,0.45,28%,1,4
+50,LOW,09,Psychology and Sports,T-09-05,"Exercise adherence: reasons, benefits and strategies for enhancing it",0.44,48%,2,4
+51,LOW,06,Test and Measurement in Sports,T-06-03,Computing basal metabolic rate (BMR),0.33,48%,2,4
+52,LOW,05,Sports and Nutrition,T-05-01,Concept of balanced diet and nutrition,0.18,28%,1,4

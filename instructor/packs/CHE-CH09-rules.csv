@@ -1,22 +1,27 @@
 topic_id,keywords,idea
-*,code:CH-09-036|CH-09-082,Why aniline does not undergo Friedel-Crafts reaction
+*,code:CH-09-001|CH-09-012|CH-09-073|CH-09-094,Classify and name amines
+*,code:CH-09-002|CH-09-019|CH-09-022|CH-09-024|CH-09-025|CH-09-074|CH-09-095,"Amines by reduction: nitro compounds, nitriles and amides"
+*,code:CH-09-016|CH-09-017|CH-09-018|CH-09-076,Ammonolysis of alkyl halides
+*,code:CH-09-013|CH-09-014|CH-09-015|CH-09-075,Gabriel phthalimide synthesis and its limit
+*,code:CH-09-003|CH-09-020|CH-09-023|CH-09-026,Hoffmann bromamide degradation
+*,code:CH-09-011|CH-09-028|CH-09-029|CH-09-030|CH-09-031|CH-09-032|CH-09-079,Boiling points and solubility of amines
+*,code:CH-09-034 less basic|more basic|basic (?:strength|character|nature),"Why aniline is a weaker base, and how a substituent changes it"
+*,code:CH-09-004|CH-09-037|CH-09-039|CH-09-046|CH-09-048|CH-09-049|CH-09-057|CH-09-089|CH-09-098|CH-09-110,"Basic strength of amines: arranging them, in water and in the gas phase"
+*,code:CH-09-005|CH-09-038|CH-09-058|CH-09-080|CH-09-081|CH-09-100|CH-09-116,"Why aniline is a weaker base, and how a substituent changes it"
+*,code:CH-09-007|CH-09-050|CH-09-062|CH-09-099|CH-09-109,"Acylation of amines, and why amines act as nucleophiles"
+*,code:CH-09-021|CH-09-044|CH-09-045|CH-09-053,Carbylamine reaction
 *,code:CH-09-054,Primary aliphatic amines with nitrous acid
-*,code:CH-09-083|CH-09-091,Hinsberg test and telling amines apart
-*,code:CH-09-090,Hoffmann bromamide degradation
-*,code:CH-09-062,Ring substitution of aniline and protecting –NH2 by acetylation
-*,code:CH-09-039,Basic strength of amines (aqueous and gas phase)
+*,code:CH-09-006|CH-09-040|CH-09-051|CH-09-052|CH-09-055|CH-09-060|CH-09-083|CH-09-085|CH-09-086|CH-09-087|CH-09-091|CH-09-111,Hinsberg test and telling amines apart
+*,code:CH-09-033|CH-09-035|CH-09-041|CH-09-042|CH-09-047|CH-09-056|CH-09-084|CH-09-088|CH-09-102|CH-09-103,"Ring substitution of aniline: bromination, nitration, sulphonation"
+*,code:CH-09-008|CH-09-034|CH-09-043,Protecting –NH2 by acetylation to get para products
+*,code:CH-09-036|CH-09-082,Why aniline does not undergo Friedel-Crafts reaction
+*,code:CH-09-063|CH-09-064|CH-09-065|CH-09-066|CH-09-115,Making diazonium salts and their stability
+*,code:CH-09-009|CH-09-010|CH-09-069|CH-09-092,"Replacing the diazo group: Sandmeyer, Gattermann, and conversions through it"
+*,code:CH-09-067|CH-09-068,Coupling reactions: azo dyes
+*,code:CH-09-027|CH-09-061|CH-09-070|CH-09-071|CH-09-072|CH-09-077|CH-09-078|CH-09-090|CH-09-093|CH-09-096|CH-09-097|CH-09-101|CH-09-104|CH-09-105|CH-09-106|CH-09-107|CH-09-108|CH-09-112|CH-09-113|CH-09-114|CH-09-117,"Several steps: find A, B and C in a sequence"
 T-09-01,.,Classify and name amines
-T-09-02,Gabriel,Gabriel phthalimide synthesis and its limit
-T-09-02,Hoffmann|Hofmann|NaOBr|Br2 and aqueous|Br2 and aq,Hoffmann bromamide degradation
-T-09-02,Fe \+ HCl|Fe and HCl|nitro|Nitro,Reduction of nitro compounds
-T-09-02,ammonia|Ammonolysis|alkyl halide|Iodomethane|ethyl chloride,Ammonolysis of alkyl halides
-T-09-02,.,"Reduction of nitriles and amides, and other preparations"
+T-09-02,.,Other preparations of amines
 T-09-03,.,Boiling points and solubility of amines
-T-09-04,base|basic|pK_b|K_b,Basic strength of amines (aqueous and gas phase)
-T-09-04,Hinsberg|distinguish,Hinsberg test and telling amines apart
-T-09-04,carbylamine|Carbylamine|isocyanide|CHCl3,Carbylamine reaction
-T-09-04,nitration|Nitration|acetylat|bromin|Br2|Sulphanilic|Tribromo|Acetanilide|COCl|\(CH3CO\)2O,Ring substitution of aniline and protecting –NH2 by acetylation
 T-09-04,.,Other reactions of amines
-T-09-05,stable|Diazotisation|Nitrobenzene to Benzenediazonium,Making diazonium salts and their stability
-T-09-05,phenol|OH|NH2 ->|-NH2|coupling,Coupling reactions: azo dyes
-T-09-05,.,"Replacing the diazo group: Sandmeyer, Gattermann and others"
+T-09-05,.,Other reactions of diazonium salts
+T-09-06,.,Making diazonium salts and their stability

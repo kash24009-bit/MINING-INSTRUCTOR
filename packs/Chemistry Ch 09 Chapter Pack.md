@@ -1,8 +1,40 @@
 # Chemistry · Chapter 9 Amines · Chapter Pack
 
-*Built by the Mining Instructor on 2026-12-15; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 3 mined board years (2024, 2025, 2026), 57 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words. Point 9 (NCERT star lines) comes when the NCERT PDF is in a repository; ideas with fewer than 4 forms list them all, others list 3 here and the rest in the Bank.*
+## Priorities
 
-**How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items.
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 5 mined board years (2022–2026) and 93 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+
+*2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
+
+| # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
+|---|---|---|---|---|---|---|---|
+| 1 | Several steps: find A, B and C in a sequence (§9.10) | 47.5 | 26× in 41 papers | 2022–2026 | 23 structure (1.5 m), 3 reaction (5 m) | **HIGH** | topic 12 of 73: 1.7 marks expected, on 79% of papers; this idea 0.4, in 5 of 5 years |
+| 2 | Basic strength of amines: arranging them, in water and in the gas phase (§9.6) | 36 | 35× in 63 papers | 2022–2026 | 17 MCQ (1 m), 13 put in order (1 m), 4 explain (1 m), 1 in other forms | **HIGH** | topic 2 of 73: 2.9 marks expected, on 86% of papers; this idea 0.6, in 5 of 5 years |
+| 3 | Hinsberg test and telling amines apart (§9.6) | 25 | 23× in 42 papers | 2022, 2024–2026 | 11 MCQ (1 m), 5 distinguish (1 m), 3 define or state (1 m), 4 in other forms | **HIGH** | topic 2 of 73: 2.9 marks expected, on 86% of papers; this idea 0.4, in 4 of 5 years |
+| 4 | Replacing the diazo group: Sandmeyer, Gattermann, and conversions through it (§9.9) | 24 | 24× in 28 papers | 2023–2026 | 11 convert (1 m), 7 MCQ (1 m), 5 reaction (1 m), 1 in other forms | **MEDIUM** | topic 31 of 73: 1.0 marks expected, on 72% of papers; this idea 0.5, in 4 of 5 years |
+| 5 | Why aniline is a weaker base, and how a substituent changes it (§9.6) | 22 | 21× in 36 papers | 2022–2026 | 9 A-R (1 m), 8 explain (1 m), 2 MCQ (1 m), 2 in other forms | **HIGH** | topic 2 of 73: 2.9 marks expected, on 86% of papers; this idea 0.4, in 5 of 5 years |
+| 6 | Boiling points and solubility of amines (§9.5) | 21 | 21× in 33 papers | 2022–2026 | 9 explain (1 m), 7 put in order (1 m), 4 A-R (1 m), 1 in other forms | **LOW** | topic 50 of 73: 0.4 marks expected, on 30% of papers; this idea 0.4, in 5 of 5 years |
+| 7 | Ring substitution of aniline: bromination, nitration, sulphonation (§9.6) | 21 | 21× in 37 papers | 2022–2026 | 9 explain (1 m), 5 convert (1 m), 3 MCQ (1 m), 4 in other forms | **HIGH** | topic 2 of 73: 2.9 marks expected, on 86% of papers; this idea 0.3, in 5 of 5 years |
+| 8 | Hoffmann bromamide degradation (§9.4) | 21 | 20× in 40 papers | 2022–2026 | 8 MCQ (1 m), 5 convert (1 m), 3 structure (1 m), 4 in other forms | **HIGH** | topic 12 of 73: 1.7 marks expected, on 79% of papers; this idea 0.4, in 5 of 5 years |
+| 9 | Amines by reduction: nitro compounds, nitriles and amides (§9.4) | 20 | 19× in 29 papers | 2022–2026 | 8 convert (1 m), 6 MCQ (1 m), 3 reaction (1 m), 2 in other forms | **HIGH** | topic 12 of 73: 1.7 marks expected, on 79% of papers; this idea 0.4, in 5 of 5 years |
+| 10 | Gabriel phthalimide synthesis and its limit (§9.4) | 17 | 17× in 38 papers | 2022–2026 | 6 A-R (1 m), 6 named reaction (1 m), 5 explain (1 m) | **MEDIUM** | topic 12 of 73 is HIGH (1.7 marks expected, on 79% of papers), this idea only 0.3, in 5 of 5 years |
+| 11 | Acylation of amines, and why amines act as nucleophiles (§9.6) | 14 | 10× in 16 papers | 2022, 2023, 2025, 2026 | 3 explain (1 m), 2 convert (1 m), 2 reaction (1 m), 3 in other forms | **MEDIUM** | topic 2 of 73 is HIGH (2.9 marks expected, on 86% of papers), this idea only 0.2, in 4 of 5 years |
+| 12 | Carbylamine reaction (§9.6) | 13 | 13× in 27 papers | 2022–2026 | 6 named reaction (1 m), 4 MCQ (1 m), 2 convert (1 m), 1 in other forms | **MEDIUM** | topic 2 of 73 is HIGH (2.9 marks expected, on 86% of papers), this idea only 0.2, in 5 of 5 years |
+| 13 | Protecting –NH2 by acetylation to get para products (§9.6) | 12.5 | 12× in 28 papers | 2022–2026 | 5 convert (1 m), 3 A-R (1 m), 3 explain (1 m), 1 in other forms | **MEDIUM** | topic 2 of 73 is HIGH (2.9 marks expected, on 86% of papers), this idea only 0.3, in 5 of 5 years |
+| 14 | Making diazonium salts and their stability (§9.7) | 12 | 12× in 19 papers | 2023–2026 | 6 A-R (1 m), 3 explain (1 m), 2 convert (1 m), 1 in other forms | **LOW** | topic 31 of 73 is MEDIUM (1.0 marks expected, on 72% of papers), this idea only 0.2, in 4 of 5 years |
+| 15 | Why aniline does not undergo Friedel-Crafts reaction (§9.6) | 11 | 11× in 23 papers | 2022–2024 | 7 explain (1 m), 4 A-R (1 m) | **MEDIUM** | topic 2 of 73 is HIGH (2.9 marks expected, on 86% of papers), this idea only 0.2, in 3 of 5 years |
+| 16 | Classify and name amines (§9.1) | 10 | 11× in 16 papers | 2022–2026 | 7 structure (1 m), 4 MCQ (1 m) | **LOW** | topic 65 of 73: 0.1 marks expected, on 20% of papers; this idea under 0.1, in 5 of 5 years |
+| 17 | Ammonolysis of alkyl halides (§9.4) | 8 | 8× in 14 papers | 2022–2025 | 3 explain (1 m), 3 MCQ (1 m), 2 A-R (1 m) | **MEDIUM** | topic 12 of 73 is HIGH (1.7 marks expected, on 79% of papers), this idea only 0.1, in 4 of 5 years |
+| 18 | Coupling reactions: azo dyes (§9.9) | 6 | 6× in 7 papers | 2023, 2026 | 3 MCQ (1 m), 2 reaction (1 m), 1 convert (1 m) | **LOW** | topic 31 of 73 is MEDIUM (1.0 marks expected, on 72% of papers), this idea under 0.1, in 2 of 5 years |
+| 19 | Primary aliphatic amines with nitrous acid (§9.6) | 3 | 3× in 3 papers | 2023, 2025 | 3 MCQ (1 m) | **LOW** | topic 2 of 73 is HIGH (2.9 marks expected, on 86% of papers), this idea under 0.1, in 2 of 5 years |
+
+## How this Pack was built
+
+*Built by the Mining Instructor on 2026-12-30, every number by code from the Chemistry vault; based on 5 mined board years (2022–2026), 93 board papers, main and compartment, and the sample papers. Question text and scheme lines are the vault's, word for word, its maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). *[note: …]* is the miner's reading note, not the board's words.*
+
+**The counts.** A question counts once, however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted syllabus is left out. Questions kept for mocks count in every number; their words and keys are never shown.
+
+**An idea's points.** 1 weight · 2 the board's words · 3 what the schemes mark, for the kinds that carry the most marks, and, after *Also asked*, the other kinds by name, their answers in the Bank · 4 every form asked (sample papers counted in), simplest first, with a real example · 5 traps and accepted alternatives · 6 mined years without it · 7 the model question; where no scheme lines stand under it, they are in the Bank · 8 the 2027 watch, its evidence on the page Priorities · 10 case passages · 11 the same kind in other sets and years. Point 9, the NCERT star lines, waits for the NCERT PDF (MI-00 D12). A point that isn't there has nothing to show.
 
 ## The chapter at a glance
 
@@ -10,370 +42,408 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
-| 2024 | 15 | 5.0 | 1.4 | 1.4 |
+| 2022 | 15 | 2.4 | 3.0 | 3.0 |
+| 2023 | 15 | 3.7 | 2.4 | 2.4 |
+| 2024 | 15 | 4.6 | 1.4 | 1.4 |
 | 2025 | 18 | 4.7 | 1.2 | 1.2 |
 | 2026 | 15 | 5.6 | 0.4 | 0.4 |
 
-**In all:** asked 197 times in 3 of 3 mined years (2024, 2025, 2026), in 57 of 57 papers, 213 marks in all (each question counted once). Visually-impaired papers only: 43 more.
+*The 2022 papers were Term 2: half the syllabus, 35 marks in place of 70, so that line can't be set beside the others.*
 
-**Most-asked question types:** MCQ 55, conversion 32, assertion-reason 29, explain or give reason 24, structure 23, arrange in order 14.
+**In all:** asked 313 times in 5 of 5 mined years (2022–2026), in 93 of 93 papers, 344 marks in all (each question counted once). Visually-impaired papers only: 72 more.
 
-**Most-asked ideas:** Basic strength of amines (aqueous and gas phase) (37); Ring substitution of aniline and protecting –NH2 by acetylation (24); Hinsberg test and telling amines apart (20); Replacing the diazo group: Sandmeyer, Gattermann and others (18); Coupling reactions: azo dyes (17); Boiling points and solubility of amines (13).
+**Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
-**Not asked in the mined years:** Physical Propeties (sic) (diazonium salts) (T-09-06).
-
-**NCERT star lines and case-passage sources:** the NCERT PDF is not in a repository yet, so points 9 and 10 below list only what the board papers themselves show (MI-00 D12).
-
-**Value points:** point 3 gives each idea's value-point skeletons from the mining registry (the pattern phase's VERIFIED codes: what the schemes mark, mark by mark); point 7 prints a model question's scheme lines word for word for the most-asked ideas; the Bank holds every scheme line.
-
-**Reserved for mocks: don't use:** 195 questions of this chapter in 2024 56/1, 2024 56/2, 2024 56/3, 2024 56/4, 2025 56/1, 2025 56/2, 2025 56/4, 2025 56/5, 2025 56/6, 2025 56/7 (every set of those series); the Bank lists each by uid.
+**Reserved for mocks: don't use:** 105 questions of this chapter (printed 195 times across the sets) in 2024 56/1, 2024 56/2, 2024 56/3, 2024 56/4, 2025 56/1, 2025 56/2, 2025 56/4, 2025 56/5, 2025 56/6, 2025 56/7 (every set of those series), and any single question held back for her papers; the Bank lists the reserved ones by uid.
 
 
 ## §9.1 Structure (9.1), Classification (9.2) and Nomenclature (9.3) of Amines
 
 ### 1. Classify and name amines
 
-1. **Weight:** asked 6 times in 3 of 3 mined years (2024, 2025, 2026), in 9 of 57 papers, 5 marks in all.
-2. **The board's words:** "classify the following amines as primary, secondary or ..." (2), "identify the tertiary amine from the following :" (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Pick the amine of a given class (MCQ): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - structure (2): Board 2026 · 56/2/1 · Q30A(c-i)
+1. **Weight:** 11× in 16 of 93 papers, 5 of 5 years (2022–2026), 10 marks.
+2. **The board's words:** "classify the following amines as primary, secondary or ..." (2), "write the IUPAC name for the following organic compounds :" (1).
+3. **Value points:** Classify amines as primary, secondary or tertiary: class of each amine (1/2 each); or the amine of the class asked (1).
+    - *Also asked:* Write the IUPAC name of a given amine.
+4. **Twists:**
+    - structure (7): Board 2026 · 56/2/1 · Q30A(c-i)
     - MCQ (4): all reserved for mocks
-5. **Traps:** none in the schemes yet.
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
+5. **Traps:** 2023 56/1/3 Q24(a): N-ethyl-N-methylaniline and N-ethyl-N-methylbenzenamine both accepted.
+7. **Model question:** Compartment 2022 · 56/6/1 · Q8(a) [1]: (a) Choose the primary amine from the following compounds : (C2H5)2CHNH2, (C2H5)2NH, (CH3)3N
+8. **2027 watch:** LOW.
 10. **Case passages on it:** Board 2026 · 56/2/1 · Q30A(c-i); Board 2026 · 56/2/1 · Q30A(c-ii).
+11. **Twin lineup:** Board 2026 · 56/2/1 · Q30A(c-i): C10H7-N(CH3)2 (drawn) | the model question
 
 
 ## §9.4 Preparation of Amines
 
-### 2. Reduction of nitriles and amides, and other preparations
+### 2. Amines by reduction: nitro compounds, nitriles and amides
 
-1. **Weight:** asked 11 times in 3 of 3 mined years (2024, 2025, 2026), in 20 of 57 papers, 12 marks in all; VI papers only: 2; sample papers: 1.
-2. **The board's words:** "how can you convert the following ?" (2), "write the structures of a and b in the following reaction :" (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Convert an acid or ammonium salt to a lower amine by Hoffmann: acid with NH3 and heat (or the ammonium salt heated) to the amide, then Br2 and NaOH or KOH to the amine (1)
-4. **Twists** (each form, simplest first, one real example):
-    - structure (4): all reserved for mocks
-    - MCQ (2): Board 2026 · 56/2/1 · Q9
-    - conversion (5): SQP 2026-27 · Q26(I-b)
-    - reaction / product (1): Board 2026 · 56/2/1 · Q30(a-i)
-5. **Traps:** (sic) a doubled slash printed in Br2//KOH (2025-5663-Q22-a) · any other method accepted (2025-5671-Q30-a-ii); ....
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/2/1 · Q9 [1]: Identify the compound produced by the reduction of Ethanenitrile with Lithium aluminium hydride : (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 56/7/1 · Q30(a-i); Board 2025 · 56/7/1 · Q30(a-ii); Board 2026 · 56/2/1 · Q30(a-i).
-11. **Twin lineup:** Board 2026 · 56/2/1 · Q9 (the model question) | Board 2026 · 56/5/3 · Q19(b): chlorobenzene -> p-chloroaniline
+1. **Weight:** 19× in 29 of 93 papers, 5 of 5 years (2022–2026), 20 marks; VI papers only 4; sample papers 1.
+2. **The board's words:** "how will you convert the following :" (2), "complete the following equations :" (2).
+3. **Value points:** Prepare amines by reducing nitro compounds, nitriles or amides: equation or product of the reduction with its reagent (1).
+    - *Also asked:* Make an amine one carbon longer from a halide through the nitrile; Convert a carboxylic acid to an amine through the amide and reduction; Explain why iron scrap and acid is preferred for reducing nitro compounds; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - convert (9): SQP 2026-27 · Q26(I-b)
+    - MCQ (6): Board 2026 · 56/2/1 · Q9
+    - explain (1): Compartment 2023 · 56/C/1 · Q29(a)
+    - 2 more forms in the Bank: structure (1), reaction (3)
+5. **Traps:** Na(Hg)/C2H5OH or LiAlH4 accepted beside H2/Ni (2025 56/B Q20A(i)) · H2 and Ni, LiAlH4, or Na(Hg) and ethanol all accepted for the reduction (2023 56/5/1 Q24B(ii)).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(ii-II) [1]: (a) (ii) How will you convert the following : (II) Iodomethane to Ethanamine ?
+8. **2027 watch:** HIGH.
+10. **Case passages on it:** Board 2026 · 56/2/1 · Q30(a-i); Board 2026 · 56/2/1 · Q30(a-ii).
+11. **Twin lineup:** the model question | Board 2023 · 56/5/1 · Q24B(ii): bromoethane
 
-### 3. Hoffmann bromamide degradation
+### 3. Ammonolysis of alkyl halides
 
-1. **Weight:** asked 8 times in 3 of 3 mined years (2024, 2025, 2026), in 16 of 57 papers, 12 marks in all; VI papers only: 6.
-2. **The board's words:** "hoffmann bromamide degradation reaction is given by :" (3), "identify ... and write the sequence of chemical equations." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Substrate, reagents or products of Hoffmann bromamide degradation (MCQ): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - reaction / product (2): Compartment 2026 · 56/7/1 · Q33B(i-III)
-    - MCQ (5): Board 2026 · 56/4/1 · Q12
-    - structure (1): Board 2026 · 56/1/1 · Q29(a-ii)
-5. **Traps:** the amine named in words or the equation accepted (2026C-56B7-Q28-b, 2025-56B-Q20B-ii).
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/1 · Q29(a-ii) [1]: Answer the following questions : (a) (ii) Write structural formulae of the compound A and B : CH3CONH2 -[NaOBr]-> A ... (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 56/1/1 · Q29(a-ii).
-11. **Twin lineup:** Board 2026 · 56/1/1 · Q29(a-ii) (the model question) | Board 2026 · 56/4/1 · Q12: amide + NaOBr
+1. **Weight:** 8× in 14 of 93 papers, 4 of 5 years (2022–2025), 8 marks; VI papers only 4.
+2. **The board's words:** "give reasons :" (1), "the reaction of ammonia with a large excess of methyl ..." (1).
+3. **Value points:** Explain why ammonolysis of alkyl halides gives no pure amine: reason: a mixture of primary, secondary and tertiary amines and a quaternary ammonium salt forms (1).
+    - *Also asked:* Explain ammonolysis of alkyl halides with its equation; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - A-R (2): Board 2023 · 56/1/3 · Q15
+    - explain (3): the model question
+    - MCQ (3): Board 2023 · 56/3/3 · Q6
+5. **Traps:** either the explanation or the equation accepted (2024 56/B Q27(c)).
+6. **Not asked in:** 2026.
+7. **Model question:** Board 2022 (Term 2) · 56/3/1 · Q10(i) [1]: Give reasons : (i) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines.
+8. **2027 watch:** MEDIUM.
+11. **Twin lineup:** Board 2023 · 56/1/3 · Q15: ammonolysis of alkyl halides | Board 2023 · 56/3/3 · Q6: ammonia + large excess of methyl chloride
 
 ### 4. Gabriel phthalimide synthesis and its limit
 
-1. **Weight:** asked 10 times in 3 of 3 mined years (2024, 2025, 2026), in 19 of 57 papers, 10 marks in all; VI papers only: 3.
-2. **The board's words:** "write the chemical reaction involved in gabriel phthalimide ..." (1), "give plausible explanation for each of the following : ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Gabriel synthesis and aromatic primary amines (A-R): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - named reaction (1): all reserved for mocks
-    - assertion-reason (6): Board 2026 · 56/2/1 · Q15
-    - explain or give reason (3): Compartment 2026 · 56/7/1 · Q33B(ii-II)
-5. **Traps:** none in the schemes yet.
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/2/1 · Q15 [1]: Assertion (A): Aromatic primary amines can be prepared by Gabriel Phthalimide synthesis. Reason (R): Aryl halides do ... (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-11. **Twin lineup:** Board 2026 · 56/2/1 · Q15 (the model question) | Board 2026 · 56/3/1 · Q15: Assertion (A): Aromatic primary amines cannot be ...
+1. **Weight:** 17× in 38 of 93 papers, 5 of 5 years (2022–2026), 17 marks; VI papers only 5.
+2. **The board's words:** "explain briefly :" (1), "write the chemical equation involved in the following ..." (1).
+3. **Value points:** Explain why Gabriel synthesis or ammonolysis cannot make aromatic amines: reason: aryl halides do not undergo nucleophilic substitution, the C-X bond having partial double bond character (1).
+    - *Also asked:* Write the Gabriel phthalimide synthesis of a primary amine; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - named reaction (6): Board 2023 · 56/1/1 · Q24(b)
+    - A-R (6): Board 2026 · 56/2/1 · Q15
+    - explain (5): the model question
+5. **Traps:** either accepted: haloarenes resist nucleophilic substitution, or aryl halides do not react with the anion of phthalimide (2026 compartment 56/7/1 Q33B(ii-II)).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33B(ii-II) [1]: (ii) (II) Why can aromatic primary amines not be prepared by the Gabriel phthalimide synthesis ?
+8. **2027 watch:** MEDIUM.
+11. **Twin lineup:** the model question | Compartment 2025 · 56/S/1 · Q20(b): chlorobenzene; ammonolysis; normal conditions
 
-### 5. Ammonolysis of alkyl halides
+### 5. Hoffmann bromamide degradation
 
-1. **Weight:** asked 6 times in 3 of 3 mined years (2024, 2025, 2026), in 11 of 57 papers, 6 marks in all; VI papers only: 3.
-2. **The board's words:** "why ammonolysis of alkyl halides is not a good method to ..." (1), "when alkyl iodide is treated with large excess of ammonia, ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Product of ammonolysis with excess ammonia or alkyl halide (MCQ): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - assertion-reason (1): all reserved for mocks
-    - explain or give reason (2): Compartment 2025 · 56/S/1 · Q20(b)
-    - MCQ (2): all reserved for mocks
-    - conversion (1): Compartment 2026 · 56/7/1 · Q33A(ii-II)
-5. **Traps:** either the explanation or the equation accepted (2024-56B-Q27-c).
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(ii-II) [1]: (a) (ii) How will you convert the following : (II) Iodomethane to Ethanamine ? (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 56/2/1 · Q30B(c-ii).
-11. **Twin lineup:** Compartment 2026 · 56/7/1 · Q33A(ii-II) (the model question) | Compartment 2025 · 56/S/1 · Q20(b): chlorobenzene; ammonolysis; normal conditions
-
-### 6. Reduction of nitro compounds
-
-1. **Weight:** asked 4 times in 3 of 3 mined years (2024, 2025, 2026), in 12 of 57 papers, 5 marks in all; VI papers only: 3; sample papers: 1.
-2. **The board's words:** "carry out the following conversions :" (1), "identify a and b in the following reactions :" (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Amine formed by reducing a nitro compound, nitrile or amide (MCQ): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - conversion (1): Board 2024 · 56/5/1 · Q19A(i)
-    - reaction / product (1): Board 2026 · 56/2/1 · Q30(a-ii)
-    - MCQ (2): SQP 2026-27 · Q4
-    - structure (1): all reserved for mocks
-5. **Traps:** any other method accepted (2025-5671-Q30-a-ii); Na(Hg)/C2H5OH or LiAlH4 accepted beside H2/Ni (2025-56B-Q20A-i).
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Compartment 2026 · 56/7/1 · Q1 [1]: Which of the following reactions is used for the preparation of Aniline ? (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 56/2/1 · Q30(a-ii).
-11. **Twin lineup:** Compartment 2026 · 56/7/1 · Q1 (the model question) | Board 2024 · 56/5/1 · Q19A(i): nitrobenzene
+1. **Weight:** 20× in 40 of 93 papers, 5 of 5 years (2022–2026), 21 marks; VI papers only 11.
+2. **The board's words:** "how will you convert the following :" (2), "write structural formulae of the compound A and B :" (1).
+3. **Value points:** Write the Hoffmann bromamide degradation of an amide: equation amide with Br2 and NaOH (or NaOBr) to the amine with one carbon fewer, or the amine named (1).
+    - *Also asked:* Convert an acid or ammonium salt to a lower amine by Hoffmann; Identify the amine from Hoffmann degradation and its acyl product; 1 kind of MCQ or assertion-reason.
+4. **Twists:**
+    - MCQ (8): Board 2026 · 56/4/1 · Q12
+    - convert (5): the model question
+    - structure (3): Board 2026 · 56/1/1 · Q29(a-ii)
+    - 2 more forms in the Bank: reaction (2), named reaction (2)
+5. **Traps:** the amine named in words or the equation accepted (2026 compartment 56/B/7 Q28(b), 2025 56/B Q20B(ii)); (sic) equation printed with one KOH, four are needed (2022 Term 2 56/B/5 Q7A(i)).
+7. **Model question:** Board 2023 · 56/3/1 · Q27B(ii) [1]: (b) How will you convert the following : (ii) Ethanoic acid to methanamine
+8. **2027 watch:** HIGH.
+10. **Case passages on it:** Board 2022 (Term 2) · 56/2/1 · Q12A(iv-II); Board 2022 (Term 2) · 56/2/1 · Q12B(iv-I); Board 2026 · 56/1/1 · Q29(a-ii).
+11. **Twin lineup:** the model question | Board 2022 (Term 2) · 56/2/1 · Q12B(iv-I): benzoic acid -> aniline
 
 
 ## §9.5 Physical Properties (amines)
 
-### 7. Boiling points and solubility of amines
+### 6. Boiling points and solubility of amines
 
-1. **Weight:** asked 13 times in 3 of 3 mined years (2024, 2025, 2026), in 18 of 57 papers, 13 marks in all; VI papers only: 4.
-2. **The board's words:** "arrange the following compounds as asked :" (4), "give reasons for the following :" (1), "arrange the following compounds in increasing order of ..." (1), "which of the following amines has the highest boiling point ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Boiling points of isomeric amines and hydrogen bonding (A-R): correct option (1)
-    - Explain the water solubility of amines against alcohols or aniline: the more soluble compound, or the reason through hydrogen bonding with water (1)
-4. **Twists** (each form, simplest first, one real example):
-    - assertion-reason (4): all reserved for mocks
-    - explain or give reason (3): Board 2026 · 56/2/1 · Q30(b) [1]: (b) Why primary amines have higher boiling points than tertiary ...
-    - arrange in order (5): all reserved for mocks
-    - MCQ (1): Compartment 2025 · 56/S/1 · Q11 [1]: Which of the following amines has the highest boiling point ?
-5. **Traps:** (sic) 'Give reactions' printed for the question; the scheme notes a misprint in its English version (2025-56B-Q24).
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/2/1 · Q30(b) [1]: (b) Why primary amines have higher boiling points than tertiary amines ?
-    - (b) Because primary amines are associated due to hydrogen bonding and there is no hydrogen bonding in tertiary amines. **[1]**
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
+1. **Weight:** 21× in 33 of 93 papers, 5 of 5 years (2022–2026), 21 marks; VI papers only 6.
+2. **The board's words:** "give reasons for the following :" (4), "why primary amines have higher boiling points than tertiary ..." (1).
+3. **Value points:** Explain the water solubility of amines against alcohols or aniline: the more soluble compound, or the reason through hydrogen bonding with water (1).
+    - *Also asked:* Explain why primary amines boil higher than tertiary amines; Arrange amines in order of solubility in water; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - put in order (7): Board 2022 (Term 2) · 56/1/1 · Q2(ii)
+    - explain (9): Board 2026 · 56/2/1 · Q30(b)
+    - A-R (4): all reserved for mocks
+    - MCQ (1): Compartment 2025 · 56/S/1 · Q11
+5. **Traps:** (sic) 'Give reactions' printed for the question; the scheme notes a misprint in its English version (2025 56/B Q24).
+7. **Model question:** Compartment 2023 · 56/C/1 · Q29(b) [1]: Answer any three of the following questions : Give reasons for the following : (b) Lower aliphatic amines are soluble ...
+8. **2027 watch:** LOW.
 10. **Case passages on it:** Board 2026 · 56/2/1 · Q30(b); Board 2026 · 56/2/1 · Q30B(c).
-11. **Twin lineup:** Board 2026 · 56/2/1 · Q30(b) (the model question) | Compartment 2025 · 56/S/1 · Q11: Which of the following amines has the highest boiling point ?
+11. **Twin lineup:** Board 2026 · 56/2/1 · Q30B(c): butan-1-amine; butan-1-ol | the model question
 
 
 ## §9.6 Chemical Reactions (amines)
 
-### 8. Basic strength of amines (aqueous and gas phase)
+### 7. Why aniline is a weaker base, and how a substituent changes it
 
-1. **Weight:** asked 37 times in 3 of 3 mined years (2024, 2025, 2026), in 44 of 57 papers, 38 marks in all; VI papers only: 7; sample papers: 1.
-2. **The board's words:** "arrange the following in the increasing order of their ..." (2), "arrange the following compounds as asked :" (2), "the order of increasing basicities of ... in aqueous media ..." (1), "arrange the following compounds in the increasing order of ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Strongest or weakest base among given amines (MCQ): correct option (1)
-    - Order of basic strength or pKb of amines (MCQ): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - assertion-reason (9): Compartment 2024 · 56/S/1 · Q14 [1]: Assertion (A): Acetanilide ([C6H5-NHCOCH3 drawn, F-2024C-56S1-01]) is ... *(figure in the paper: ask the instructor)*
-    - MCQ (13): SQP 2026-27 · Q1 [1]: The boiling points and K_b values of isomeric amines are given in ...
-    - arrange in order (9): Compartment 2026 · 56/7/1 · Q33A(i-II) [1]: (a) (i) (II) Arrange the following compounds in decreasing order of ...
-    - explain or give reason (7): Board 2026 · 56/1/1 · Q29(a-i) [1]: Answer the following questions : (a) (i) Why CH3-NH2 is a stronger ...
-5. **Traps:** full marks if attempted, for a printing error (2025-5621-Q30-a) · (sic) 'Give reactions' printed for the question; the scheme notes a misprint in its English version (2025-56B-Q24).
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/1 · Q29(a-i) [1]: Answer the following questions : (a) (i) Why CH3-NH2 is a stronger base than (CH3)3N in aqueous solution ?
-    - (a) (i) Due to combined effect of the inductive effect, solvation effect and steric hinderance of the alkyl group. **[1]**
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 56/2/1 · Q30(a); Board 2025 · 56/2/1 · Q30(b); Board 2025 · 56/2/1 · Q30A(c-i); Board 2025 · 56/7/1 · Q30(b).
-11. **Twin lineup:** Board 2026 · 56/1/1 · Q29(a-i) (the model question) | Board 2026 · 56/3/3 · Q6: C2H5NH2, (C2H5)2NH, (C2H5)3N in aqueous solution | Board 2026 · 56/4/1 · Q6: C2H5NH2, (C2H5)2NH, (C2H5)3N; aqueous solution
+1. **Weight:** 21× in 36 of 93 papers, 5 of 5 years (2022–2026), 22 marks; VI papers only 5.
+2. **The board's words:** "give reasons for the following :" (1), "explain why." (1), "account for the following :" (1), "why ?" (1).
+3. **Value points:**
+    - Explain why aniline is a weaker base than aliphatic amines: reason: the lone pair on nitrogen is delocalised by resonance and less available for protonation (1); or, where the stronger base is asked, methylamine (1/2) and the electron releasing effect of its methyl group (1/2).
+    - Arrange substituted anilines by basic strength or pKb: order written correctly (1).
+    - *Also asked:* Explain how a substituent changes the basic strength of aniline; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - MCQ (2): Board 2023 · 56/2/3 · Q3 [1]: Among the following, which has the highest value of pK_b ? [options ... *(figure in the paper: ask the instructor)*
+    - explain (8): the model question
+    - A-R (9): Compartment 2024 · 56/S/1 · Q14 [1]: Assertion (A): Acetanilide ([C6H5-NHCOCH3 drawn, F-2024C-56S1-01]) is ... *(figure in the paper: ask the instructor)*
+    - put in order (2): all reserved for mocks
+5. **Traps:** the electron releasing effect of the alkyl group accepted beside resonance in aniline (2022 Term 2 56/5/1 Q9A(i), 2022 compartment Term 2 56/6/1 Q11(b)).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(i-I) [1]: (a) (i) (I) The pK_b value of aniline is higher than that of methylamine. Explain why.
+    - (a) (i)(I) In aniline lone pair on N atom is delocalised due to resonance thus electron density decreases thus making it less available for protonation. Hence it is a weak base. In CH3NH2, +I effect of -CH3 increases electron density on N-atom. **[1]**
+8. **2027 watch:** HIGH.
+11. **Twin lineup:** the model question | Board 2022 (Term 2) · 56/5/1 · Q9A(i): pK_b of aniline and of methylamine | Compartment 2022 · 56/6/1 · Q11(b): aniline; alkyl amines; basic strength
 
-### 9. Ring substitution of aniline and protecting –NH2 by acetylation
+### 8. Basic strength of amines: arranging them, in water and in the gas phase
 
-1. **Weight:** asked 24 times in 3 of 3 mined years (2024, 2025, 2026), in 28 of 57 papers, 28.5 marks in all; VI papers only: 1; sample papers: 2.
-2. **The board's words:** "how will you obtain the following from aniline ? write the ..." (3), "convert aniline to :" (2), "how will you obtain the following from aniline ? give ..." (2), "complete the following equations :" (2).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Convert aniline to a para derivative by protecting the amino group: acetylation with acetic anhydride and pyridine, para substitution, hydrolysis with acid or alkali (1)
-    - Convert aniline to tribromoaniline with bromine water: equation aniline with bromine water to 2,4,6-tribromoaniline (1)
-4. **Twists** (each form, simplest first, one real example):
-    - conversion (10): Board 2026 · 56/3/3 · Q25(a) [1]: How will you obtain the following from aniline ? Write the chemical ...
-    - MCQ (4): Board 2026 · 56/1/1 · Q10 [1]: Aniline on direct nitration yields
-    - explain or give reason (5): SQP 2026-27 · Q26(II) [1]: Aniline undergoes electrophilic substitution reactions readily. ...
-    - assertion-reason (2): SQP 2026-27 · Q13 [1]: Assertion (A): Nitration of aniline gives significant amount of meta ...
-    - reaction / product (2): Compartment 2026 · 56/7/1 · Q33B(i-I) [1]: (b) (i) Complete the following equations : (I) CH3NH2 + C6H5COCl ->
-    - structure (3): Board 2026 · 56/4/1 · Q22(a) [1.5]: Write the structures of A, B and C in the following reactions : (a) ... *(figure in the paper: ask the instructor)*
-5. **Traps:** either reason accepted: controlled nitration to the para product, or preventing the anilinium ion (2026-5611-Q29-c).
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/1 · Q10 [1]: Aniline on direct nitration yields — A) 51%-ortho, 47%-para, 2%-meta derivatives | B) 51%-meta, 47%-ortho, 2%-para derivatives | C) 51%-para, 47%-meta, 2%-ortho derivatives | D) 51%-ortho, 47%-meta, 2%-para derivatives
-    - (C) **[1]**
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 56/1/1 · Q29(c).
-11. **Twin lineup:** Board 2026 · 56/1/1 · Q10 (the model question) | Board 2026 · 56/1/3 · Q10: CH3-NH2; (CH3CO)2O | Board 2026 · 56/3/3 · Q15: Assertion (A): Monobromination of aniline can be conveniently done by ...
+1. **Weight:** 35× in 63 of 93 papers, 5 of 5 years (2022–2026), 36 marks; VI papers only 6; sample papers 1.
+2. **The board's words:** "among the following, which is the strongest base ?" (3), "arrange the following in the increasing order of their pK_b ..." (2), "arrange the following compounds as directed : ... In ..." (2), "explain, why (CH3)2NH is more basic than (CH3)3N in aqueous ..." (1).
+3. **Value points:**
+    - Arrange amines by basic strength or pKb in water: order written correctly (1).
+    - Explain the basic strength of methylamines in water: reason: combined inductive, solvation (hydration) and steric effects (1).
+    - *Also asked:* Arrange amines by basic strength in the gas phase; Write the salt formation of aniline with hydrochloric acid; 5 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - MCQ (18): SQP 2026-27 · Q1 [1]: The boiling points and K_b values of isomeric amines are given in ...
+    - A-R (1): Board 2023 · 56/1/2 · Q15 [1]: Assertion (A): (C2H5)2NH is more basic than (C2H5)3N in aqueous ...
+    - explain (4): Board 2026 · 56/1/1 · Q29(a-i) [1]: Answer the following questions : (a) (i) Why CH3-NH2 is a stronger ...
+    - put in order (13): the model question
+5. **Traps:** where no medium is given, the aqueous and the gas phase order are both accepted (2022 Term 2 56/2/1 Q12(ii)).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(i-II) [1]: (a) (i) (II) Arrange the following compounds in decreasing order of their basic strength in the gaseous phase : NH3, (C2H5)2NH, (C2H5)3N, C2H5NH2
+    - (II) (C2H5)3N > (C2H5)2NH > C2H5NH2 > NH3 *[note: the 1 is printed a little below this line]* **[1]**
+8. **2027 watch:** HIGH.
+10. **Case passages on it:** Board 2022 (Term 2) · 56/2/1 · Q12(ii); Board 2023 · 56/4/1 · Q32(i); Board 2026 · 56/1/1 · Q29(a-i).
+11. **Twin lineup:** the model question | Board 2026 · 56/1/1 · Q29(a-i): as in the passage (basicity of amines) | Board 2026 · 56/3/3 · Q6: C2H5NH2, (C2H5)2NH, (C2H5)3N in aqueous solution
 
-### 10. Hinsberg test and telling amines apart
+### 9. Acylation of amines, and why amines act as nucleophiles
 
-1. **Weight:** asked 20 times in 3 of 3 mined years (2024, 2025, 2026), in 33 of 57 papers, 22 marks in all; VI papers only: 2.
-2. **The board's words:** "which of the following compounds on treatment with benzene ..." (2), "the amine 'x' is :" (2), "name the reaction which can be used to distinguish ..." (2), "n,n-diethyl-benzenesulphonamide is insoluble in alkali. ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Amine class from the alkali solubility of its Hinsberg product (MCQ): correct option (1)
-    - Distinguish primary, secondary and tertiary amines: test named with the result for each compound (1)
-4. **Twists** (each form, simplest first, one real example):
-    - explain or give reason (1): all reserved for mocks
-    - distinguishing test (4): Compartment 2025 · 56/S/1 · Q20(a) [1]: (a) Name the reaction which can be used to distinguish chemically ...
-    - MCQ (10): Board 2026 · 56/3/1 · Q5 [1]: Which of the following reagent is used to distinguish between ...
-    - define or state (2): Compartment 2026 · 56/7/1 · Q33A(i-III) [1]: (a) (i) (III) What is Hinsberg's reagent ? Mention its one use.
+1. **Weight:** 10× in 16 of 93 papers, 4 of 5 years (2022, 2023, 2025, 2026), 14 marks; VI papers only 3.
+2. **The board's words:** "give reasons for the following :" (1), "give the structure and IUPAC name of 'X'. Can 'X' undergo ..." (1).
+3. **Value points:** Write the acylation of an amine with an acid chloride or anhydride: equation amine with the acid chloride or anhydride, with pyridine or another base, to the N-substituted amide (1).
+    - *Also asked:* Identify the benzoyl amide of an amine and judge its Hoffmann reaction; Explain why pyridine is used in the acylation of amines; Explain why amines behave as nucleophiles; 1 kind of MCQ or assertion-reason.
+4. **Twists:**
+    - explain (3): Compartment 2023 · 56/C/1 · Q29(c)
+    - convert (2): the model question
+    - MCQ (1): Board 2026 · 56/1/3 · Q10
+    - 2 more forms in the Bank: reaction (2), structure (2)
+5. **Traps:** acetyl chloride or acetic anhydride accepted for aniline; the product named or the equation accepted (2023 56/B Q31B(iii-2), 2023 compartment 56/B Q30(c)).
+6. **Not asked in:** 2024.
+7. **Model question:** Board 2026 · 56/3/3 · Q25(c) [1]: How will you obtain the following from aniline ? Write the chemical equations involved : (c) Acetanilide
+8. **2027 watch:** MEDIUM.
+11. **Twin lineup:** the model question | Compartment 2026 · 56/7/1 · Q33B(i-I): CH3NH2 + C6H5COCl; nothing printed over the arrow
+
+### 10. Carbylamine reaction
+
+1. **Weight:** 13× in 27 of 93 papers, 5 of 5 years (2022–2026), 13 marks; VI papers only 6; sample papers 1.
+2. **The board's words:** "explain briefly :" (1), "write the chemical equation involved in the following ..." (1).
+3. **Value points:** Write the carbylamine reaction of a primary amine: equation amine with CHCl3 and alcoholic KOH, heat, to the isocyanide (1).
+    - *Also asked:* Convert a nitroalkane to an isocyanide by reduction and carbylamine; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - named reaction (6): the model question
+    - MCQ (5): SQP 2026-27 · Q4
+    - convert (2): Board 2026 · 56/5/1 · Q19(b)
+    - reaction (1): Board 2022 (Term 2) · 56/4/1 · Q9A(iii)
+5. **Traps:** the reaction in words or its equation accepted (2023 56/1/1 Q24(a), 2023 56/B Q31B(iii-1), 2024 56/B Q27(a)); (sic) equations printed unbalanced (2022 Term 2 56/B/5 Q7A(iii)).
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33B(ii-I) [1]: (ii) (I) Explain the carbylamine reaction.
+8. **2027 watch:** MEDIUM.
+11. **Twin lineup:** the model question | Board 2023 · 56/1/1 · Q24(a): Explain briefly : (a) Carbylamine reaction
+
+### 11. Primary aliphatic amines with nitrous acid
+
+1. **Weight:** 3× in 3 of 93 papers, 2 of 5 years (2023, 2025), 3 marks; VI papers only 3.
+2. **The board's words:** "the action of nitrous acid on ethylamine gives mainly :" (1).
+3. **Value points:** Reaction of primary aliphatic amines with nitrous acid (MCQ): correct option (1).
+4. **Twists:**
+    - MCQ (3): the model question
+6. **Not asked in:** 2022, 2024, 2026.
+7. **Model question:** Board 2023 · 56/4/2 · Q8 [1]: The action of nitrous acid on ethylamine gives mainly :
+8. **2027 watch:** LOW.
+
+### 12. Hinsberg test and telling amines apart
+
+1. **Weight:** 23× in 42 of 93 papers, 4 of 5 years (2022, 2024–2026), 25 marks; VI papers only 3.
+2. **The board's words:** "name the reaction which can be used to distinguish ..." (2), "identify 'X' and give the IUPAC name of the product. Write ..." (1), "identify 'X'." (1), "what is Hinsberg's reagent ? Mention its one use." (1).
+3. **Value points:**
+    - Distinguish primary, secondary and tertiary amines: test named with the result for each compound (1); or only the reaction named, where that is asked (1).
+    - Describe the Hinsberg test for telling classes of amines apart: primary amine gives a product soluble in alkali (1); secondary amine gives a product insoluble in alkali (1); tertiary amine does not react (1); or, for two given amines, the reagent added and the result for each (1).
+    - *Also asked:* Identify the amine, name its sulphonamide and write the Hinsberg reaction; State what Hinsberg reagent is and its use; Identify an amine of given formula from its Hinsberg test; Name Hinsberg reagent; 3 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - explain (1): all reserved for mocks
+    - distinguish (5): Compartment 2025 · 56/S/1 · Q20(a) [1]: (a) Name the reaction which can be used to distinguish chemically ...
+    - MCQ (11): Board 2026 · 56/3/1 · Q5 [1]: Which of the following reagent is used to distinguish between ...
+    - define or state (3): the model question
     - structure (3): Board 2026 · 56/1/1 · Q29A(b) [1]: Answer the following questions : (b) A compound 'X' with molecular ...
-5. **Traps:** any other suitable chemical test accepted (2024-5611-Q32-c) · name or formula accepted (2024-5641-Q33B-i-1) · any other suitable chemical test accepted (2025-56B-Q20B-i, 2025C-56BS-Q29-c) · formula or name of the amine ....
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/1 · Q29A(b) [1]: Answer the following questions : (b) A compound 'X' with molecular formula C3H9N reacts with Hinsberg reagent to give a product insoluble in alkali. Identify 'X'.
-    - (b) CH3-CH2-NH-CH3 / N-Methylethanamine **[1]**
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2026 · 56/1/1 · Q29A(b).
-11. **Twin lineup:** Board 2026 · 56/1/1 · Q29A(b) (the model question) | Board 2026 · 56/3/1 · Q5: (C2H5)2NH; (C2H5)3N | Board 2026 · 56/3/2 · Q7: C2H5NH2; (C2H5)2NH
+5. **Traps:** any other suitable chemical test accepted (2025 56/B Q20B(i)) · statements accepted in place of the equations; (sic) a methyl group printed on the ring of the secondary amine's product (2022 compartment Term 2 56/B/6 Q10B) · any other use accepted (2026 compartment 56/7/1 Q33A(i-III)).
+6. **Not asked in:** 2023.
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(i-III) [1]: (a) (i) (III) What is Hinsberg's reagent ? Mention its one use.
+    - (III) C6H5SO2Cl / Benzene sulphonyl chloride **[0.5]**
+    - It is used for distinction of primary, secondary and tertiary amines. (or any other) **[0.5]**
+8. **2027 watch:** HIGH.
+10. **Case passages on it:** Board 2022 (Term 2) · 56/2/1 · Q12(iii); Board 2026 · 56/1/1 · Q29A(b).
+11. **Twin lineup:** the model question | Board 2026 · 56/1/1 · Q29A(b): C3H9N; Hinsberg product insoluble in alkali | Board 2026 · 56/3/1 · Q5: (C2H5)2NH; (C2H5)3N
 
-### 11. Carbylamine reaction
+### 13. Ring substitution of aniline: bromination, nitration, sulphonation
 
-1. **Weight:** asked 8 times in 3 of 3 mined years (2024, 2025, 2026), in 13 of 57 papers, 8.5 marks in all; VI papers only: 2.
-2. **The board's words:** "which of the following amines gives carbylamine reaction ?" (1), "write the chemical equation involved." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Write the carbylamine reaction of a primary amine: equation amine with CHCl3 and alcoholic KOH, heat, to the isocyanide (1)
-4. **Twists** (each form, simplest first, one real example):
-    - MCQ (3): Board 2026 · 56/5/1 · Q3
-    - named reaction (2): Compartment 2026 · 56/7/1 · Q33B(ii-I)
-    - conversion (2): Board 2026 · 56/5/1 · Q19(b)
-    - structure (1): Board 2026 · 56/4/2 · Q23(b)
-5. **Traps:** none in the schemes yet.
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/4/2 · Q23(b) [1.5]: Give the structures of A, B and C in the following reactions : (b) CH3 - Cl -[KCN]-> A -[LiAlH4]-> B -[CHCl3 + alc. KOH ... (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-11. **Twin lineup:** Board 2026 · 56/4/2 · Q23(b) (the model question) | Board 2026 · 56/5/1 · Q3: carbylamine reaction
+1. **Weight:** 21× in 37 of 93 papers, 5 of 5 years (2022–2026), 21 marks; VI papers only 4; sample papers 1.
+2. **The board's words:** "give reasons for the following :" (2), "how will you obtain the following from aniline ? Write the ..." (2).
+3. **Value points:** Convert aniline to tribromoaniline with bromine water: equation aniline with bromine water to 2,4,6-tribromoaniline (1).
+    - *Also asked:* Explain why nitration of aniline gives a meta product; Convert aniline to sulphanilic acid by sulphonation; Explain why the amino group strongly activates the ring of aniline; Write the product of aniline with concentrated nitric acid; Draw the zwitter ion structure of sulphanilic acid; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - explain (9): Compartment 2024 · 56/S/1 · Q27(c)
+    - reaction (3): Compartment 2026 · 56/7/1 · Q33B(i-II)
+    - structure (1): Board 2023 · 56/5/1 · Q24A(i)
+    - 3 more forms in the Bank: MCQ (3), convert (5), A-R (1)
+5. **Traps:** the product named accepted beside the equation (2023 compartment 56/B Q30(a), 2026 compartment 56/B/7 Q28(a)); (sic) equation printed with one Br2, three are needed (2022 Term 2 56/B/5 Q1(ii)).
+7. **Model question:** Board 2026 · 56/3/3 · Q25(b) [1]: How will you obtain the following from aniline ? Write the chemical equations involved : (b) 2,4,6-Tribromoaniline
+8. **2027 watch:** HIGH.
+10. **Case passages on it:** Board 2023 · 56/4/1 · Q32(ii); Board 2023 · 56/4/1 · Q32B(iii-1).
+11. **Twin lineup:** the model question | Compartment 2026 · 56/7/1 · Q33B(i-II): aniline (drawn) + 3 Br2; H2O over the arrow
 
-### 12. Why aniline does not undergo Friedel-Crafts reaction
+### 14. Protecting –NH2 by acetylation to get para products
 
-1. **Weight:** asked 5 times in 1 of 3 mined years (2024), in 9 of 57 papers, 5 marks in all; VI papers only: 2.
-2. **The board's words:** "aniline does not undergo friedel-crafts reaction. why ?" (1), "give plausible explanation for the following :" (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Explain why aniline does not undergo Friedel-Crafts reaction: reason: salt formation with the Lewis acid AlCl3 (1)
-4. **Twists** (each form, simplest first, one real example):
-    - explain or give reason (2): Compartment 2024 · 56/S/1 · Q27(b)
-    - assertion-reason (3): all reserved for mocks
-5. **Traps:** (sic) 'Give reactions' printed for the question; the scheme notes a misprint in its English version (2025-56B-Q24).
+1. **Weight:** 12× in 28 of 93 papers, 5 of 5 years (2022–2026), 12.5 marks; sample papers 1.
+2. **The board's words:** "how will you convert the following :" (2), "how can the activating effect of -NH2 group in aniline be ..." (1).
+3. **Value points:** Explain why aniline is acetylated before electrophilic substitution: reason: the amino group is strongly activating and gives trisubstitution (1/2); acetylation lowers the activation by resonance with the carbonyl, giving the para product (1/2); or only the method, where that is asked: protecting the amino group by acetylation (1).
+    - *Also asked:* Convert aniline to a para derivative by protecting the amino group; 1 kind of MCQ or assertion-reason.
+4. **Twists:**
+    - A-R (3): Board 2026 · 56/3/3 · Q15
+    - convert (5): the model question
+    - explain (4): SQP 2026-27 · Q26(II)
+    - structure (1): Board 2026 · 56/4/1 · Q22(a)
+5. **Traps:** either reason accepted: controlled nitration to the para product, or preventing the anilinium ion (2026 56/1/1 Q29(c)).
+7. **Model question:** Board 2023 · 56/3/1 · Q27B(i) [1]: (b) How will you convert the following : (i) Aniline to p-bromoaniline
+8. **2027 watch:** MEDIUM.
+10. **Case passages on it:** Board 2022 (Term 2) · 56/2/1 · Q12B(iv-II); Board 2026 · 56/1/1 · Q29(c).
+11. **Twin lineup:** Board 2026 · 56/4/1 · Q22(a): aniline (drawn) -[(CH3CO)2O]-> A -[Br2 over the arrow, ... | the model question
+
+### 15. Why aniline does not undergo Friedel-Crafts reaction
+
+1. **Weight:** 11× in 23 of 93 papers, 3 of 5 years (2022–2024), 11 marks; VI papers only 3.
+2. **The board's words:** "give reasons for the following :" (1), "give plausible explanation for the following :" (1).
+3. **Value points:** Explain why aniline does not undergo Friedel-Crafts reaction: reason: salt formation with the Lewis acid AlCl3 (1).
+    - *Also asked:* Aniline and the Friedel-Crafts reaction (A-R).
+4. **Twists:**
+    - A-R (4): Board 2023 · 56/1/1 · Q15
+    - explain (7): the model question
+5. **Traps:** salt formation with AlCl3, or the positive charge on nitrogen that deactivates the ring, accepted (2022 Term 2 56/2/1 Q12(i), 2022 Term 2 56/3/1 Q10(ii), 2022 Term 2 56/5/1 Q9A(ii)); (sic) 'Give reactions' printed for the question; the scheme notes a misprint in its English version (2025 56/B Q24).
 6. **Not asked in:** 2025, 2026.
-7. **Model question:** Compartment 2024 · 56/S/1 · Q27(b) [1]: Give plausible explanation for the following : (b) Aniline does not undergo Friedel-Crafts reaction. (scheme lines in the Bank)
-8. **2027 watch:** low (asked 5 times, only in 2024).
-
-### 13. Primary aliphatic amines with nitrous acid
-
-1. **Weight:** asked 2 times in 1 of 3 mined years (2025), in 2 of 57 papers, 2 marks in all; VI papers only: 2.
-2. **The board's words:** "which one of the following amines gives an alcohol on ..." (1), "the gas evolved when methylamine reacts with hno2 is :" (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Reaction of primary aliphatic amines with nitrous acid (MCQ): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - MCQ (2): all reserved for mocks
-5. **Traps:** none in the schemes yet.
-6. **Not asked in:** 2024, 2026.
-7. **Model question:** none usable yet (every board question on it is reserved, figure-bound or has no scheme).
-8. **2027 watch:** medium (asked in 1 of 3 years, 2 questions).
+7. **Model question:** Compartment 2024 · 56/S/1 · Q27(b) [1]: Give plausible explanation for the following : (b) Aniline does not undergo Friedel-Crafts reaction.
+8. **2027 watch:** MEDIUM.
+10. **Case passages on it:** Board 2022 (Term 2) · 56/2/1 · Q12(i).
+11. **Twin lineup:** the model question | Compartment 2023 · 56/C/2 · Q29(c): aniline; Friedel-Crafts reaction
 
 
-## §9.7 Diazonium Salts: Preparation (9.7), Chemical Reactions (9.9), Importance in Synthesis (9.10)
-
-### 14. Replacing the diazo group: Sandmeyer, Gattermann and others
-
-1. **Weight:** asked 18 times in 3 of 3 mined years (2024, 2025, 2026), in 25 of 57 papers, 18 marks in all; VI papers only: 2; sample papers: 1.
-2. **The board's words:** "how will you obtain the following from benzenediazonium ..." (3), "the correct name of the given reaction is" (2), "how will you obtain the following from benzene diazonium ..." (2), "complete the following reaction :" (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Write replacement reactions of benzenediazonium chloride: equation diazonium salt with the replacing reagent to the product (1)
-    - Convert aniline or nitrobenzene to a benzene derivative through diazonium salt: diazotisation with NaNO2 and HCl at 0-5 deg C, then the replacing reagent, to the product (1)
-4. **Twists** (each form, simplest first, one real example):
-    - reaction / product (3): Board 2024 · 56/5/1 · Q19B(ii) [1]: (b) (ii) Write the product formed when benzene diazonium chloride is ...
-    - MCQ (4): Board 2024 · 56/5/1 · Q2 [1]: The correct name of the given reaction is Ar - N2^+ X^- -[Cu ...
-    - structure (2): all reserved for mocks
-    - conversion (10): SQP 2026-27 · Q26(I-a) [1]: Convert the following; a) Nitrobenzene to flourobenzene (sic)
-5. **Traps:** H3PO2 and water or ethanol both accepted for benzene (2026-5631-Q27-b); product name or equation accepted (2026C-56B7-Q28-c) · conversions written as statements accepted (2025C-56BS-Q27-b) · Sn and HCl or Fe and HCl ....
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/1 · Q29B(b) [1]: Answer the following questions : (b) How can you convert aniline to benzonitrile ?
-    - (b) C6H5NH2 -[NaNO2 + HCl, 0-5 deg C]-> C6H5N2^+Cl^- -[CuCN]-> C6H5CN **[1]**
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-10. **Case passages on it:** Board 2025 · 56/7/1 · Q30B(c-ii); Board 2026 · 56/1/1 · Q29B(b).
-11. **Twin lineup:** Board 2026 · 56/1/1 · Q29B(b) (the model question) | Board 2026 · 56/3/1 · Q27(a): benzenediazonium chloride to chlorobenzene | Board 2026 · 56/3/2 · Q23(b): benzene diazonium chloride to iodobenzene
-
-### 15. Coupling reactions: azo dyes
-
-1. **Weight:** asked 17 times in 3 of 3 mined years (2024, 2025, 2026), in 24 of 57 papers, 20 marks in all; VI papers only: 2.
-2. **The board's words:** "write the structures of a, b and c in the following ..." (2), "give the structures of a, b and c in the following ..." (2), "benzene diazonium chloride on reaction with phenol in ..." (2), "gives (sic) the structures of a, b and c in the following ..." (2).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Convert aniline or nitrobenzene to a benzene derivative through diazonium salt: diazotisation with NaNO2 and HCl at 0-5 deg C, then the replacing reagent, to the product (1)
-    - Reagent or product of a diazonium replacement reaction (MCQ): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - conversion (4): Board 2026 · 56/3/2 · Q23(a) [1]: How will you obtain the following from benzene diazonium chloride ? ...
-    - MCQ (5): Board 2026 · 56/1/2 · Q12 [1]: Benzene diazonium chloride on reaction with phenol in weakly basic ...
-    - reaction / product (2): Board 2026 · 56/5/1 · Q19(a) [1]: (a) Complete the following equation : [benzene ring]-N2^+Cl^- + ... *(figure in the paper: ask the instructor)*
-    - structure (6): Board 2026 · 56/4/1 · Q22(b) [1.5]: Write the structures of A, B and C in the following reactions : (b) ... *(figure in the paper: ask the instructor)*
-5. **Traps:** conversions written as statements accepted (2025C-56BS-Q27-b) · H3PO2 and water or ethanol both accepted for benzene (2026-5631-Q27-b); product name or equation accepted (2026C-56B7-Q28-c).
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/1/2 · Q12 [1]: Benzene diazonium chloride on reaction with phenol in weakly basic medium gives — A) Azobenzene | B) Benzene | C) Chlorobenzene | D) p-hydroxyazobenzene
-    - (D) **[1]**
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-11. **Twin lineup:** Board 2026 · 56/1/2 · Q12 (the model question) | Board 2026 · 56/3/2 · Q23(a): benzene diazonium chloride to phenol | Board 2026 · 56/4/2 · Q11: benzene diazonium chloride to benzene
+## §9.7 Method of Preparation of Diazonium Salts (9.7) and Physical Properties (9.8)
 
 ### 16. Making diazonium salts and their stability
 
-1. **Weight:** asked 8 times in 3 of 3 mined years (2024, 2025, 2026), in 12 of 57 papers, 8 marks in all; VI papers only: 2.
-2. **The board's words:** "give plausible explanation for the following :" (1), "account for the following : diazonium salts of aromatic ..." (1).
-3. **Value points** (what the scheme marks, from the mining registry's skeletons):
-    - Stability of arenediazonium against alkyldiazonium salts (A-R): correct option (1)
-4. **Twists** (each form, simplest first, one real example):
-    - assertion-reason (5): Board 2026 · 56/4/1 · Q14
-    - explain or give reason (2): Compartment 2024 · 56/S/1 · Q27(a)
-    - conversion (1): Compartment 2026 · 56/7/1 · Q33A(ii-I)
-5. **Traps:** the 2026 scheme prints no NaCl and water, so its equation does not balance (sic) (2026-56B-Q27-c) · Sn and HCl or Fe ....
-6. **Not asked in:** asked in every mined year.
-7. **Model question:** Board 2026 · 56/4/1 · Q14 [1]: Assertion (A): Diazonium salts of aromatic amines are more stable than those of aliphatic amines. Reason (R): Diazonium ... (scheme lines in the Bank)
-8. **2027 watch:** high (asked in 3 of 3 years, including 2025, 2026).
-11. **Twin lineup:** Board 2026 · 56/4/1 · Q14 (the model question) | Board 2026 · 56/4/2 · Q14: Assertion (A): Diazonium salts of aromatic amines are ...
+1. **Weight:** 12× in 19 of 93 papers, 4 of 5 years (2023–2026), 12 marks; VI papers only 2.
+2. **The board's words:** "give reasons for the following :" (1), "give plausible explanation for the following :" (1).
+3. **Value points:** Explain why arenediazonium salts are more stable than alkyl ones: reason: resonance stabilisation (1).
+    - *Also asked:* Convert nitrobenzene to benzenediazonium chloride by reduction and diazotisation; Write the diazotisation reaction of aniline; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - A-R (6): Board 2026 · 56/4/1 · Q14
+    - explain (3): Compartment 2024 · 56/S/1 · Q27(a)
+    - convert (2): the model question
+    - structure (1): all reserved for mocks
+5. **Traps:** the 2026 scheme prints no NaCl and water, so its equation does not balance (sic) (2026 56/B Q27(c)).
+6. **Not asked in:** 2022.
+7. **Model question:** Compartment 2026 · 56/7/1 · Q33A(ii-I) [1]: (a) (ii) How will you convert the following : (I) Nitrobenzene to Benzenediazonium chloride ?
+8. **2027 watch:** LOW.
+11. **Twin lineup:** the model question | Board 2026 · 56/4/1 · Q14: Assertion (A): Diazonium salts of aromatic amines are ...
+
+
+## §9.9 Chemical Reactions (diazonium salts)
+
+### 17. Replacing the diazo group: Sandmeyer, Gattermann, and conversions through it
+
+1. **Weight:** 24× in 28 of 93 papers, 4 of 5 years (2023–2026), 24 marks; VI papers only 5; sample papers 1.
+2. **The board's words:** "how will you obtain the following from benzenediazonium ..." (3), "how will you obtain the following from benzene diazonium ..." (2).
+3. **Value points:** Write replacement reactions of benzenediazonium chloride: equation diazonium salt with the replacing reagent to the product (1).
+    - *Also asked:* Convert aniline or nitrobenzene to a benzene derivative through diazonium salt; 2 kinds of MCQ or assertion-reason.
+4. **Twists:**
+    - MCQ (7): Board 2026 · 56/4/2 · Q11
+    - reaction (5): Compartment 2024 · 56/S/2 · Q22(c)
+    - named reaction (1): Board 2023 · 56/5/1 · Q28(a)
+    - convert (12): SQP 2026-27 · Q26(I-a)
+5. **Traps:** H3PO2 and water or ethanol both accepted for benzene (2026 56/3/1 Q27(b)); product name or equation accepted (2026 compartment 56/B/7 Q28(c)).
+6. **Not asked in:** 2022.
+7. **Model question:** Board 2026 · 56/3/1 · Q27(a) [1]: How will you obtain the following from benzenediazonium chloride ? Give chemical equations involved : (a) Chlorobenzene
+8. **2027 watch:** MEDIUM.
+10. **Case passages on it:** Board 2023 · 56/4/1 · Q32B(iii-2); Board 2026 · 56/1/1 · Q29B(b).
+11. **Twin lineup:** the model question | Board 2026 · 56/3/2 · Q23(a): benzene diazonium chloride to phenol
+
+### 18. Coupling reactions: azo dyes
+
+1. **Weight:** 6× in 7 of 93 papers, 2 of 5 years (2023, 2026), 6 marks.
+2. **The board's words:** "benzene diazonium chloride on reaction with phenol in ..." (2), "how will you obtain the following from benzene diazonium ..." (1).
+3. **Value points:** Write the coupling of benzenediazonium chloride with phenol or aniline: equation or structure of the para azo product (1).
+    - *Also asked:* Product of coupling of benzenediazonium chloride (MCQ).
+4. **Twists:**
+    - MCQ (3): Board 2026 · 56/1/2 · Q12
+    - convert (1): the model question
+    - reaction (2): Board 2026 · 56/5/1 · Q19(a)
+6. **Not asked in:** 2022, 2024, 2025.
+7. **Model question:** Board 2026 · 56/3/2 · Q23(c) [1]: How will you obtain the following from benzene diazonium chloride ? Write chemical equations involved : (c) ...
+8. **2027 watch:** LOW.
+11. **Twin lineup:** the model question | Board 2026 · 56/5/1 · Q19(a): C6H5-N2^+Cl^- (drawn) + H-C6H4-OH (phenol, drawn); ...
+
+
+## §9.10 Importance of Diazonium Salts in Synthesis of Aromatic Compounds
+
+### 19. Several steps: find A, B and C in a sequence
+
+1. **Weight:** 26× in 41 of 93 papers, 5 of 5 years (2022–2026), 47.5 marks; VI papers only 2.
+2. **The board's words:** "write the structures of A, B and C in the following ..." (5), "complete the following :" (2), "give the structures of A, B and C in the following ..." (2), "gives (sic) the structures of A, B and C in the following ..." (2).
+3. **Value points:**
+    - Identify the aromatic acid, its amide and the Hoffmann amine: structure of the acid (1); structure of the amide (1/2); structure of the amine (1/2); equations of the two steps where asked (1/2 each).
+    - Identify products of reducing, diazotising and replacing a nitroarene: structure of A (1/2); structure of B (1/2); structure of C (1/2).
+    - *Also asked:* Identify products of cyanide, reduction and nitrous acid on a halide; Identify a nitroarene, its amine and the isocyanide, with equations; Identify a primary amine, its alkylated amine and their Hinsberg product; Identify products of reducing nitrobenzene and brominating the aniline formed; Identify products of reducing nitrobenzene and acetylating the aniline formed; Identify an amide and its Hoffmann, carbylamine and Hinsberg products; 7 more of this sort.
+4. **Twists:**
+    - reaction (3): Board 2023 · 56/1/3 · Q24(b) [1]: (b) Complete the following : C6H5NO2 -[Sn / HCl]-> A -[Br2 / H2O]-> B
+    - structure (23): Board 2022 (Term 2) · 56/2/1 · Q12A(iv-I) [1]: (iv) (a) Write the structures of A and B in the following reactions : ... *(figure in the paper: ask the instructor)*
+5. **Traps:** formula or name of each compound accepted (2022 Term 2 56/5/3 Q10A).
+7. **Model question:** Board 2026 · 56/4/2 · Q23(b) [1.5]: Give the structures of A, B and C in the following reactions : (b) CH3 - Cl -[KCN]-> A -[LiAlH4]-> B -[CHCl3 + alc. KOH / Delta]-> C
+    - (b) A : CH3CN, B : CH3CH2NH2, C : CH3CH2NC *[note: printed 0.5 x 3 in one cell beside the B line]* **[0.5 + 0.5 + 0.5]**
+8. **2027 watch:** HIGH.
+10. **Case passages on it:** Board 2022 (Term 2) · 56/2/1 · Q12A(iv-I); Board 2023 · 56/4/1 · Q32A(iii).
+11. **Twin lineup:** the model question | Board 2023 · 56/3/1 · Q27A(ii): CH3CH2Br -[KCN]-> A -[LiAlH4]-> B -[HNO2 over the arrow, 0 deg C ... | Board 2023 · 56/1/3 · Q24(b): C6H5NO2 -[Sn/HCl]-> A -[Br2/H2O]-> B
 
 
 ## Practice sets by section
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
-- **§9.1** no unreserved figure-free board question yet.
-- **§9.4** assertion-reason: Board 2026 · 56/2/1 · Q15; conversion: Board 2026 · 56/5/3 · Q19(b); explain or give reason: Compartment 2026 · 56/7/1 · Q33B(ii-II); MCQ: Board 2026 · 56/2/1 · Q9; reaction / product: Board 2026 · 56/2/1 · Q30(a-i); structure: Board 2026 · 56/1/1 · Q29(a-ii).
-- **§9.5** explain or give reason: Board 2026 · 56/2/1 · Q30(b); MCQ: Compartment 2025 · 56/S/1 · Q11.
-- **§9.6** assertion-reason: Board 2026 · 56/3/3 · Q15; conversion: Board 2026 · 56/3/3 · Q25(a); explain or give reason: Board 2026 · 56/1/1 · Q29(a-i); define or state: Compartment 2026 · 56/7/1 · Q33A(i-III); distinguishing test: Compartment 2025 · 56/S/1 · Q20(a); MCQ: Board 2026 · 56/3/3 · Q6; named reaction: Compartment 2026 · 56/7/1 · Q33B(ii-I); arrange in order: Compartment 2026 · 56/7/1 · Q33A(i-II); reaction / product: Compartment 2026 · 56/7/1 · Q33B(i-I); structure: Board 2026 · 56/1/1 · Q29A(b).
-- **§9.7** assertion-reason: Board 2026 · 56/4/1 · Q14; conversion: Board 2026 · 56/1/1 · Q29B(b); explain or give reason: Compartment 2024 · 56/S/1 · Q27(a); MCQ: Board 2026 · 56/1/2 · Q12; reaction / product: Board 2024 · 56/5/1 · Q19B(ii).
+- **§9.1** structure: Board 2022 (Term 2) · 56/4/1 · Q9B(i).
+- **§9.4** assertion-reason: Board 2026 · 56/2/1 · Q15; conversion: Compartment 2026 · 56/7/1 · Q33A(ii-II); explain or give reason: Compartment 2026 · 56/7/1 · Q33B(ii-II); MCQ: Board 2026 · 56/2/1 · Q9; named reaction: Board 2023 · 56/1/1 · Q24(b); reaction / product: Board 2026 · 56/2/1 · Q30(a-i); structure: Board 2026 · 56/1/1 · Q29(a-ii).
+- **§9.5** explain or give reason: Board 2026 · 56/2/1 · Q30(b); MCQ: Compartment 2025 · 56/S/1 · Q11; arrange in order: Board 2022 (Term 2) · 56/1/1 · Q2(ii).
+- **§9.6** assertion-reason: Board 2026 · 56/3/3 · Q15; conversion: Board 2026 · 56/3/3 · Q25(c); explain or give reason: Compartment 2026 · 56/7/1 · Q33A(i-I); define or state: Compartment 2026 · 56/7/1 · Q33A(i-III); distinguishing test: Compartment 2025 · 56/S/1 · Q20(a); MCQ: Board 2026 · 56/3/3 · Q6; named reaction: Compartment 2026 · 56/7/1 · Q33B(ii-I); arrange in order: Compartment 2026 · 56/7/1 · Q33A(i-II); reaction / product: Compartment 2026 · 56/7/1 · Q33B(i-I); structure: Board 2026 · 56/1/1 · Q29A(b).
+- **§9.7** assertion-reason: Board 2026 · 56/4/1 · Q14; conversion: Compartment 2026 · 56/7/1 · Q33A(ii-I); explain or give reason: Compartment 2024 · 56/S/1 · Q27(a).
+- **§9.9** conversion: Board 2026 · 56/1/1 · Q29B(b); MCQ: Board 2026 · 56/4/2 · Q11; named reaction: Board 2023 · 56/5/1 · Q28(a); reaction / product: Compartment 2024 · 56/S/2 · Q22(c).
+- **§9.10** reaction / product: Board 2023 · 56/1/3 · Q24(b); structure: Board 2026 · 56/4/2 · Q23(b).
 
-## The lock list (ranked by how often the board asked it)
+## The lock list (ranked by how often the board asked it; questions kept for mocks aren't counted here)
 
-- Coupling reactions: azo dyes · structure · 6×
-- Reduction of nitriles and amides, and other preparations · structure · 4×
-- Replacing the diazo group: Sandmeyer, Gattermann and others · reaction / product · 3×
-- Hinsberg test and telling amines apart · structure · 3×
-- Ring substitution of aniline and protecting –NH2 by acetylation · structure · 3×
-- Hoffmann bromamide degradation · reaction / product · 2×
-- Hinsberg test and telling amines apart · define or state · 2×
-- Replacing the diazo group: Sandmeyer, Gattermann and others · structure · 2×
-- Carbylamine reaction · named reaction · 2×
-- Classify and name amines · structure · 2×
-- Coupling reactions: azo dyes · reaction / product · 2×
-- Ring substitution of aniline and protecting –NH2 by acetylation · reaction / product · 2×
-- Gabriel phthalimide synthesis and its limit · named reaction · 1×
-- Reduction of nitro compounds · structure · 1×
-- Hoffmann bromamide degradation · structure · 1×
+- Several steps: find A, B and C in a sequence · structure 15×, reaction / product 2×
+- Classify and name amines · structure 7×
+- Hoffmann bromamide degradation · structure 2×, reaction / product 2×, named reaction 2×
+- Carbylamine reaction · named reaction 4×, reaction / product 1×
+- Gabriel phthalimide synthesis and its limit · named reaction 4×
+- Ring substitution of aniline: bromination, nitration, sulphonation · reaction / product 3×, structure 1×
+- Replacing the diazo group: Sandmeyer, Gattermann, and conversions through it · reaction / product 3×, named reaction 1×
+- Hinsberg test and telling amines apart · structure 2×, define or state 2×
+- Acylation of amines, and why amines act as nucleophiles · structure 2×, reaction / product 2×
+- Amines by reduction: nitro compounds, nitriles and amides · reaction / product 3×
+- Protecting –NH2 by acetylation to get para products · structure 1×
+- Coupling reactions: azo dyes · reaction / product 1×
 
 ## MCQ and assertion-reason patterns
 
-- MCQs asked: 55; assertion-reason: 29 with keys (A) 9, (B) 3, (C) 7, (D) 10.
+- MCQs asked: 73; assertion-reason: 35, keys of those not kept for mocks: (A) 3, (B) 2, (C) 5, (D) 5.
 
-## Derivations and their syllabus limits
+## Derivations and their syllabus limits (questions kept for mocks aren't counted here)
 
-- No derivation asked in the mined board years, and the syllabus sets no limit on this chapter's topics.
+- No derivation among the questions she may see, and the syllabus sets no limit on this chapter's topics.
 
 ## Question types and their marks
 
 | Type | Asked | By marks |
 |---|---|---|
-| MCQ | 55 | 1 m × 55 |
-| conversion | 32 | 1 m × 32 |
-| assertion-reason | 29 | 1 m × 29 |
-| explain or give reason | 24 | 1 m × 24 |
-| structure | 23 | 0.5 m × 2, 1 m × 7, 1.5 m × 10, 2 m × 1, 3 m × 3 |
-| arrange in order | 14 | 1 m × 13, 2 m × 1 |
-| reaction / product | 11 | 1 m × 10, 5 m × 1 |
-| distinguishing test | 4 | 1 m × 4 |
-| named reaction | 3 | 1 m × 3 |
-| define or state | 2 | 1 m × 2 |
+| MCQ | 73 | 1 m × 73 |
+| explain or give reason | 56 | 1 m × 55, 2 m × 1 |
+| structure | 42 | 0.5 m × 2, 1 m × 15, 1.5 m × 16, 2 m × 3, 3 m × 6 |
+| conversion | 41 | 1 m × 41 |
+| assertion-reason | 35 | 1 m × 35 |
+| arrange in order | 22 | 1 m × 21, 2 m × 1 |
+| reaction / product | 21 | 1 m × 17, 2 m × 3, 5 m × 1 |
+| named reaction | 15 | 1 m × 15 |
+| distinguishing test | 5 | 1 m × 5 |
+| define or state | 3 | 1 m × 3 |

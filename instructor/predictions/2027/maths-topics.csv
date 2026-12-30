@@ -1,0 +1,55 @@
+rank,level,chapter,chapter_name,topic_id,topic,marks_expected,chance_on_one_paper,years_asked,of_years
+1,HIGH,08,Application of the Integrals,T-08-01,"Applications in finding the area under simple curves, especially lines, circles/parabolas/ellipses",5.31,90%,4,4
+2,HIGH,12,Linear Programming,T-12-02,"Graphical method of solution for problems in two variables, feasible and infeasible regions (bounded or unbounded), feasible and infeasible solutions, optimal feasible solutions",4.95,90%,4,4
+3,HIGH,11,Three-dimensional Geometry,T-11-02,Cartesian equation and vector equation of a line,3.71,87%,4,4
+4,HIGH,04,Determinants,T-04-05,"Consistency, inconsistency and number of solutions of system of linear equations by examples, solving system of linear equations in two or three variables using inverse of a matrix",3.17,88%,4,4
+5,HIGH,07,Integrals,T-07-07,Basic properties of definite integrals and evaluation of definite integrals,3.14,81%,4,4
+6,HIGH,06,Applications of Derivatives,T-06-03,Maxima and minima,2.96,66%,4,4
+7,HIGH,01,Relations and Functions,T-01-01,"Types of relations: reflexive, symmetric, transitive and equivalence relations",2.70,80%,4,4
+8,HIGH,02,Inverse Trigonometric Functions,T-02-01,"Definition, range, domain, principal value branch",2.60,90%,4,4
+9,HIGH,01,Relations and Functions,T-01-02,One to one and onto functions,2.60,90%,4,4
+10,HIGH,06,Applications of Derivatives,T-06-01,Rate of change of quantities,2.28,77%,4,4
+11,HIGH,11,Three-dimensional Geometry,T-11-04,"Skew lines, shortest distance between two lines",2.21,62%,4,4
+12,HIGH,10,Vectors,T-10-04,"Definition, Geometrical Interpretation, properties and application of vector (cross) product of vectors",2.21,74%,4,4
+13,HIGH,10,Vectors,T-10-03,"Definition, Geometrical Interpretation, properties and application of scalar (dot) product of vectors",1.99,72%,4,4
+14,HIGH,06,Applications of Derivatives,T-06-02,Increasing/decreasing functions,1.98,83%,4,4
+15,HIGH,03,Matrices,T-03-02,"Operations on matrices: Addition and multiplication and multiplication with a scalar. Simple properties of addition, multiplication and scalar multiplication",1.92,72%,4,4
+16,HIGH,13,Probability,T-13-03,Independent events,1.82,69%,4,4
+17,HIGH,13,Probability,T-13-05,Bayes' theorem,1.75,82%,4,4
+18,HIGH,09,Differential Equations,T-09-04,"Solutions of linear differential equation of the type: dy/dx + py = q, where p and q are functions of x or constants; dx/dy + px = q, where p and q are functions of y or constants",1.68,78%,4,4
+19,MEDIUM,09,Differential Equations,T-09-03,Solutions of homogeneous differential equations of first order and first degree,1.61,70%,4,4
+20,MEDIUM,06,Applications of Derivatives,T-06-04,Simple problems,1.54,40%,3,4
+21,MEDIUM,13,Probability,T-13-01,Conditional probability,1.51,73%,4,4
+22,MEDIUM,07,Integrals,T-07-03,Integration of a variety of functions by partial fractions,1.47,70%,4,4
+23,MEDIUM,04,Determinants,T-04-04,Adjoint and inverse of a square matrix,1.43,62%,4,4
+24,MEDIUM,05,Continuity and Differentiability,T-05-09,Second order derivatives,1.34,48%,4,4
+25,MEDIUM,13,Probability,T-13-04,Total probability,1.32,57%,4,4
+26,MEDIUM,10,Vectors,T-10-02,"Position vector of a point, negative of a vector, components of a vector, addition of vectors, multiplication of a vector by a scalar, position vector of a point dividing a line segment in a given ratio",1.32,75%,4,4
+27,MEDIUM,11,Three-dimensional Geometry,T-11-03,Angle between two lines,1.31,46%,4,4
+28,MEDIUM,07,Integrals,T-07-04,Integration of a variety of functions by parts,1.29,70%,4,4
+29,MEDIUM,07,Integrals,T-07-02,Integration of a variety of functions by substitution,1.22,53%,4,4
+30,MEDIUM,07,Integrals,T-07-05,"Evaluation of simple integrals of the following types and problems based on them: int (dx)/(x^2 +/- a^2), int (dx)/sqrt(x^2 +/- a^2), int (dx)/sqrt(a^2 - x^2), int (dx)/(ax^2 + bx + c), int (dx)/sqrt(ax^2 + bx + c), int (px + q)/(ax^2 + bx + c) dx, int (px + q)/sqrt(ax^2 + bx + c) dx, int sqrt(a^2 +/- x^2) dx, int sqrt(x^2 - a^2) dx, int sqrt(ax^2 + bx + c) dx",1.15,50%,4,4
+31,MEDIUM,03,Matrices,T-03-03,"Transpose of a matrix, symmetric and skew symmetric matrices",1.09,69%,4,4
+32,MEDIUM,09,Differential Equations,T-09-02,Solution of differential equations by method of separation of variables,1.09,60%,4,4
+33,MEDIUM,04,Determinants,T-04-01,Determinant of a square matrix,1.08,53%,4,4
+34,LOW,05,Continuity and Differentiability,T-05-07,Logarithmic differentiation,1.06,49%,4,4
+35,LOW,05,Continuity and Differentiability,T-05-02,Differentiability,1.05,66%,4,4
+36,LOW,05,Continuity and Differentiability,T-05-01,Continuity,1.03,71%,4,4
+37,LOW,05,Continuity and Differentiability,T-05-05,Derivative of implicit functions,0.96,61%,4,4
+38,LOW,11,Three-dimensional Geometry,T-11-01,Direction cosines and direction ratios of a line joining two points,0.85,56%,4,4
+39,LOW,09,Differential Equations,T-09-01,"Definition, order and degree, general and particular solutions of a differential equation",0.80,67%,4,4
+40,LOW,05,Continuity and Differentiability,T-05-04,"Derivatives of inverse trigonometric functions like sin^-1 x, cos^-1 x and tan^-1 x",0.75,36%,4,4
+41,LOW,10,Vectors,T-10-01,"Vectors and scalars, magnitude and direction of a vector. Direction cosines and direction ratios of a vector. Types of vectors (equal, unit, zero, parallel and collinear vectors)",0.70,47%,3,4
+42,LOW,05,Continuity and Differentiability,T-05-03,Chain rule; derivative of composite functions,0.68,50%,4,4
+43,LOW,03,Matrices,T-03-01,"Concept, notation, order, equality, types of matrices, zero and identity matrix",0.63,41%,3,4
+44,LOW,07,Integrals,T-07-01,Integration as inverse process of differentiation,0.45,41%,3,4
+45,LOW,03,Matrices,T-03-05,"Invertible matrices and proof of the uniqueness of inverse, if it exists",0.39,30%,4,4
+46,LOW,05,Continuity and Differentiability,T-05-08,Derivative of functions expressed in parametric forms,0.33,25%,3,4
+47,LOW,07,Integrals,T-07-06,Fundamental theorem of calculus,0.30,32%,3,4
+48,LOW,04,Determinants,T-04-02,Applications of determinants in finding the area of a triangle,0.26,25%,2,4
+49,LOW,05,Continuity and Differentiability,T-05-06,Concept of exponential and logarithmic functions. Derivatives of logarithmic and exponential functions,0.22,27%,2,4
+50,LOW,02,Inverse Trigonometric Functions,T-02-02,Graphs of inverse trigonometric functions,0.22,35%,4,4
+51,LOW,13,Probability,T-13-02,Multiplication theorem on probability,0.16,19%,2,4
+52,LOW,12,Linear Programming,T-12-01,"Introduction, related terminology such as constraints, objective function, optimization",0.16,31%,3,4
+53,LOW,03,Matrices,T-03-04,Non-commutativity of multiplication of matrices and existence of non-zero matrices whose product is the zero matrix,0.16,24%,4,4
+54,LOW,04,Determinants,T-04-03,"Minors, co-factors",0.09,10%,1,4

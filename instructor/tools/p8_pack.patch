@@ -1,0 +1,62 @@
+--- a/instructor/tools/pack.py
++++ b/instructor/tools/pack.py
+@@ -255,32 +255,36 @@
+         if not os.path.exists(name + '-topics.csv'):
+             return {}
+         v, topics = self.v, {r['topic_id']: r for r in read_csv(name + '-topics.csv')}
+-        kinds = {(r['topic_id'], r['pattern_code']): float(r['marks_expected']) for r in read_csv(name + '-kinds.csv')}
+-        years, pair = self.years_mined(), lambda f: (v.by[f]['topic_id'], v.code_of(v.by[f]))
+-        total = collections.Counter()
+-        for f in self.asked(self.fams):
+-            total[pair(f)] += self.worth(f)
+-        main, own = {}, {}
++        # kinds.csv puts a kind's marks under one topic even when its questions stand in two (Ch 13: binding energies under mass defect AND
++        # under binding energy per nucleon), so the marks of a kind are spread over all its questions, each under its own topic
++        kinds, code = collections.Counter(), lambda f: v.code_of(v.by[f])
++        for r in read_csv(name + '-kinds.csv'):
++            kinds[r['pattern_code']] += float(r['marks_expected'])
++        years, total = self.years_mined(), collections.Counter()
++        for f in self.asked(sorted({v.family(r) for r in v.I if r.get('vi_alt') != 'y'})):
++            total[code(f)] += self.worth(f)
++        brings = lambda f: kinds[code(f)] * self.worth(f) / total[code(f)] if code(f) and total[code(f)] else 0
++        main, own, here = {}, {}, {}                                 # here: what the idea brings inside its main topic, for its place there
+         for k, fs in ideas.items():
+-            carried, share = collections.Counter(), collections.Counter()
++            carried = collections.Counter()
+             for f in self.asked(fs):
+                 carried[v.by[f]['topic_id']] += self.worth(f)
+-                share[pair(f)] += self.worth(f)
+             for f in fs if not carried else []:                       # asked in sample or VI papers only: its topic, no marks
+                 carried[v.by[f]['topic_id']] += 1
+             best = [t for t, _ in sorted(carried.items(), key=lambda x: (-x[1], x[0])) if t in topics]
+             if best:
+                 main[k] = best[0]
+-                own[k] = sum(kinds.get(p, 0) * m / total[p] for p, m in share.items() if total[p])   # a kind two ideas share is split by marks
++                own[k] = sum(brings(f) for f in self.asked(fs))
++                here[k] = sum(brings(f) for f in self.asked(fs) if v.by[f]['topic_id'] == best[0])
+         out, order = {}, ['HIGH', 'MEDIUM', 'LOW']
+         for t in set(main.values()):
+-            ks = sorted((k for k in main if main[k] == t), key=lambda k: (-own[k], k))
+-            whole, before, top = sum(own[k] for k in ks), 0.0, topics[t]
++            ks = sorted((k for k in main if main[k] == t), key=lambda k: (-here[k], k))
++            whole, before, top = sum(here[k] for k in ks), 0.0, topics[t]
+             for k in ks:
+                 ys = {c['year'] for f in self.asked(ideas[k]) for c in self.regular(f)}
+                 i = order.index(top['level'])
+                 low = whole and before >= 0.6 * whole - 1e-9
+-                before += own[k]
++                before += here[k]
+                 if low or i == 0 and (len(ys) <= 1 or len(self.asked(ideas[k])) <= 1):
+                     i = min(i + 1, 2)
+                 if own[k] < 0.1 or not ys:
+@@ -539,7 +543,9 @@
+         cand = [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and v.scheme(C.show(f))[1] == 'own']
+         cand += [f for f in reg if usable(f) and C.show(f)['has_figure'] != 'y' and f not in cand and v.scheme(C.show(f))[1] != 'none']
+         # a written answer shows how marks are won; an option letter does not: MCQ and A-R only when nothing else is usable (L-41)
+-        cand.sort(key=lambda f: (C.show(f)['q_type'] in ('MCQ', 'AR'), C.show(f)['stem'].lstrip().startswith('...'), -int(C.show(f)['year']), -(v.marks(C.show(f)) or 0)))
++        # and a half-mark part is no model of it: fuller parts first (Ch 13 nuclear radius, Ch 14 doping; 25 Dec 2026)
++        cand.sort(key=lambda f: (C.show(f)['q_type'] in ('MCQ', 'AR'), C.show(f)['stem'].lstrip().startswith('...'), (v.marks(C.show(f)) or 0) < 1,
++                                 -int(C.show(f)['year']), -(v.marks(C.show(f)) or 0)))
+         if cand and k in rich:
+             L.append("7. **Model question:** " + quote(cand[0]))
+             sl, _ = scheme_lines(cand[0])
