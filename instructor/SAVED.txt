@@ -1,5 +1,5 @@
-2026-12-30T15:36:39Z
-Chemistry mocks 5, 6, 8, 9: clerk's remarks out of the KEYs, printed again; Maths papers laid out for the fresh reader
+2026-12-30T15:38:08Z
+Chemistry reading written down; clerkwords.py looks for the clerk's words in every KEY; L-68
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d

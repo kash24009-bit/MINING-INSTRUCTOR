@@ -445,6 +445,7 @@ PRODOT = re.compile(r'(?<![A-Za-z]{3})(?<=[\w)\]^]) \. (?=[(\[]|(?:log|ln|sin|co
 LOOKS = re.compile(r'^this line opens page|^no [^;:]{2,60} drawn$|^printed as ten to the power\b|\bprinted double-\w+$|^printed with the \w+ s\w+$|^sic: a \w+ \w+ as printed$|^(?!drawing)[^;:]{3,40}(?<! is) drawn$|^ring drawn\b|\bover the (?:arrow|first|second|third)\b[^;:]*\bunder it$')
 # where on the scheme's page something stands: of no use in a KEY, and never the board's words
 PLACE = [(re.compile(x), y) for x, y in (
+    (r';\s*the scheme(?:\'s)? \w+ (?:\w+\)(?:, | and )?)+ answer the paper\'s (?:\(\w+\)(?:, | and )?)+', ''),
     (r'\s*\(the scheme(?:\'s)? \w+ (?:\w+\)(?:, | and )?)+ answer the paper\'s (?:\(\w+\)(?:, | and )?)+\)', ''), (r'\s*\(the \(\w+\) side prints no \(\w+\) label\)', ''),
     (r'^((?:\(\w+\)\s*)*\(\w{1,4})\s+\)', r'\1)'), (r'^\s*,\s+(?=[a-z])', ''), (r'\(\s+(?=[a-z])', '('),
     (r'\s*\(sic: labelled \(?\w+\)? for the paper\'s \(\w+\)\)', ''), (r'\s*[(\[]sic[;:,]\s*the paper\'s part is (?:\(\w+\)\s*)+[)\]]', ''), (r',\s+,\s*', ', '),
