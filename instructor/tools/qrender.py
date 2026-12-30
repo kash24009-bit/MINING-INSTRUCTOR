@@ -186,13 +186,18 @@ def misprint(rows):
     _fixes(); return any(re.search(r'\(sic\b', r['stem'] + (r['options'] or '')) or r['instance_id'] in _SLIPS for r in rows)
 
 
+def slipword(rows):
+    """where the board's slip stands: in the wording, or where print-fixes.csv says"""
+    _fixes(); return next((_SLIPS[r['instance_id']] for r in rows if r['instance_id'] in _SLIPS), 'wording')
+
+
 def sidelabel(rows):
     """the side's own name where its stem opens with it, "a" of "(a) …" or "A" of "(A) …" (not the label of a part (a)), else nothing"""
     r = rows[0]; m = re.match(r'\(([a-zA-Z])\)', printed(r, r['stem'] or '').strip())
     return m.group(1) if m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1) else ''
 
 
-_SLIPS = set()
+_SLIPS = {}
 
 
 @functools.lru_cache(None)
@@ -202,7 +207,7 @@ def _fixes():
         if x['find']:
             out[x['uid']].append((x['find'], x['put'], x['why'].startswith('KEY')))
         else:
-            _SLIPS.add(x['uid'])                              # no words to change: the board's own slip in this question's wording, seen by a reader
+            _SLIPS[x['uid']] = x['put'] or 'wording'          # no words to change: the board's own slip in this question's wording, seen by a reader
     return out
 
 

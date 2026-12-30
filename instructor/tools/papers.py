@@ -96,7 +96,7 @@ def body(sub, title, P, v, draw=qhtml):
             out.append(f'<div class="sec">Section {now}<small>questions {g[0]["no"]} to {g[-1]["no"]} · {m} mark{"s" if m > 1 else ""} each</small></div>')
         if p['no'] == first_ar:
             out.append(f'<div class="dir">Questions {spans([x["no"] for x in P if x["type"] == "AR"])}: {esc(bank.AR[0][0].lower() + bank.AR[0][1:])}{bank.ar_codes(sub)}</div>')
-        h, how = draw(v, p); stat[how] += 1; slip = '<p class="slipped">The slip in the wording is the board’s.</p>' if qrender.misprint([v.by[u] for us in p['sides'].values() for u in us]) else ''
+        h, how = draw(v, p); stat[how] += 1; R_ = [v.by[u] for us in p['sides'].values() for u in us]; slip = f'<p class="slipped">The slip in the {qrender.slipword(R_)} is the board’s.</p>' if qrender.misprint(R_) else ''
         out.append(f'<div class="q{" long" if "crop tall" in h else ""}"><span class="qn">{p["no"]}.</span><span class="m">{qrender.marks(p["marks"])}</span>{h}{slip}{"<p class=end>End of the paper</p>" if p is P[-1] else ""}</div>')
     return ''.join(out), stat
 
