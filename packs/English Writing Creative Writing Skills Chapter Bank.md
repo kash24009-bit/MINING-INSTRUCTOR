@@ -1412,7 +1412,7 @@ An invitation has been issued by Dr. Jacob, HR head of your company inviting you
 The Camera Enthusiasts Club is organising a Photography Exhibition, 'Echoes of Light Series', presenting the works of upcoming artists. It will be held at the National Art Gallery and will be inaugurated by the renowned artist, Shri Neelesh Gautam. Draft an invitation card for the exhibition.
 
 - Format: FORMAL INVITATION(CARD) **[1]**
-- Content: points printed under 'FORMAL INVITATION(CARD)': Single sentence presentation, centrally aligned; to be written in third person; name of organizer/host / event, when, where, time; name/s of special invitees (if any); RSVP, contact detail / number; (inputs given in the question to be included) **[2]**
+- Content: Single sentence presentation, centrally aligned; to be written in third person; name of organizer/host / event, when, where, time; name/s of special invitees (if any); RSVP, contact detail / number; (inputs given in the question to be included) **[2]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[1]**
 
 **Compartment 2025 · 1/S/1 · Q4(B) · 4 marks**
@@ -1420,7 +1420,7 @@ The Camera Enthusiasts Club is organising a Photography Exhibition, 'Echoes of L
 You are Shreya/Shailesh of D-159, Moti Vihar, Aarambagh. You have received an invitation to attend the inauguration ceremony of the newly opened furniture showroom of your friend, Karan. Write a formal letter of refusal, regretting your inability to attend the ceremony.
 
 - Format: FORMAL REPLY(REFUSAL) **[1]**
-- Content: points printed under 'FORMAL REPLY(REFUSAL)': Sender's address; Date; Salutation; Greetings and Thanks; Event, date, time, venue; Regret and reason; Complimentary close; (inputs given in the question to be included) **[2]**
+- Content: Sender's address; Date; Salutation; Greetings and Thanks; Event, date, time, venue; Regret and reason; Complimentary close; (inputs given in the question to be included) **[2]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[1]**
 
 **Compartment 2025 · 1/S/2 · Q4(B) · 4 marks**
@@ -1428,7 +1428,7 @@ You are Shreya/Shailesh of D-159, Moti Vihar, Aarambagh. You have received an in
 The Residents' Welfare Society of your colony is organising a carnival on Children's Day. There will be food stalls, games and rides, along with many attractive prizes. Extend an invitation to the residents to participate in the same. Provide the necessary details.
 
 - Format: FORMAL INVITATION(CARD) **[1]**
-- Content: points printed under 'FORMAL INVITATION(CARD)': Single sentence presentation, centrally aligned; to be written in third person; name of organizer/host / event, when, where, time; name/s of special invitees (if any); RSVP, contact detail / number; (inputs given in the question to be included) **[2]**
+- Content: Single sentence presentation, centrally aligned; to be written in third person; name of organizer/host / event, when, where, time; name/s of special invitees (if any); RSVP, contact detail / number; (inputs given in the question to be included) **[2]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[1]**
 
 **Compartment 2025 · 1/S/3 · Q4(A) · 4 marks**
@@ -1436,7 +1436,7 @@ The Residents' Welfare Society of your colony is organising a carnival on Childr
 Moon School, Roshnibagh is organising a webinar for school teachers of the district to create awareness on 'Identifying Mental Health Issues in Children'. Draft an invitation for eminent mental health expert, Ms. Charu Verma to be the guest speaker. Provide all necessary details.
 
 - Format: FORMAL INVITATION LETTER **[1]**
-- Content: points printed under 'FORMAL INVITATION LETTER': Line of Invitation mentioning hosts; Event - date - time - venue; Line of request for confirmation; (inputs given in the question to be included) **[2]**
+- Content: Line of Invitation mentioning hosts; Event - date - time - venue; Line of request for confirmation; (inputs given in the question to be included) **[2]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[1]**
 
 **Compartment 2025 · 1/S/3 · Q4(B) · 4 marks**
@@ -1444,7 +1444,7 @@ Moon School, Roshnibagh is organising a webinar for school teachers of the distr
 You are Aarti/Arvind Nair, an eminent journalist and author. You have received an invitation to inaugurate the new library block of Swami Vivekananda College. Draft a formal reply accepting the invitation. Provide necessary details.
 
 - Format: FORMAL REPLY(Acceptance) **[1]**
-- Content: points printed under 'FORMAL REPLY(Acceptance)': Formal line of thanks; Event - date - time - venue; Acceptance; (inputs given in the question to be included) **[2]**
+- Content: Formal line of thanks; Event - date - time - venue; Acceptance; (inputs given in the question to be included) **[2]**
 - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[1]**
 
 **Board 2024 · 1/1/1 · Q4(A) · 4 marks**
@@ -4403,7 +4403,7 @@ You are Radha/Rajesh, the Sports Captain of your school P.B. Bose Public School.
 
 As a teenager, you observe that an increasing number of your peers are affected by excessive social media use, particularly the habit of doom-scrolling*. Algorithm-driven content exposure is beginning to influence students' mental well-being, attention span, and academic focus. Write an article for your school magazine highlighting why Digital Wellness should be integrated into the school curriculum. You are Smitha Jinan, Class 12 student reporter of SVA Public School, Thrissur. You may organise your ideas around the following cues. (i) Prevalence of doom-scrolling among adolescents; (ii) Impact of algorithm-driven content on teenage minds; (iii) Effects on emotional health, concentration, and learning; (iv) Role of schools in promoting responsible digital habits; (v) Encouraging mindful, purposeful use of technology. *doomscrolling: the action of constantly scrolling through, especially on a phone
 
-- Format: layout; -By line; Paragraph 1 - Introduction: Relevant topic sentence with supporting points; Paragraph(s) 2 (& 3) - Body - Content: Various aspects of the topic- pros & cons / cause and effect; Supporting points/strong evidences; Paragraph 4 - Conclusion: Writer's opinion, comments, recommendations/solutions/suggestions; hope/warning/call for action **[1]**
+- Format: layout: Title; -By line; Paragraph 1 - Introduction: Relevant topic sentence with supporting points; Paragraph(s) 2 (& 3) - Body - Content: Various aspects of the topic- pros & cons / cause and effect; Supporting points/strong evidences; Paragraph 4 - Conclusion: Writer's opinion, comments, recommendations/solutions/suggestions; hope/warning/call for action **[1]**
 - Content **[2]**
 - Organisation: of ideas -1 mark **[1]**
 - Accuracy: of Spelling and Grammar -1 mark **[1]**
@@ -4412,7 +4412,7 @@ As a teenager, you observe that an increasing number of your peers are affected 
 
 You are Prem Kumar, Secretary of the Health Club at Sarvodaya Vidyalaya, New Delhi. Your school recently participated in the launch of the 'Tobacco Free Youth Campaign'. Write a report in 120-150 words for your school magazine, detailing the event and the various activities planned under this national campaign. (i) Organisation, launch date, and ties to national tobacco-free goals; (ii) Rally route, slogans, pledges, and awareness activities; (iii) Student participation in marches and interactions; (iv) Outcomes, health pledges, and future campaigns
 
-- Format: layout printed under 'B. Report:' as a table with no marks of its own, pp 4-5: HEADLINES: Short and catchy phrase; BY-LINE: Name and designation of the reporter; PLACE & DATE: Mention the place of event and the date of issue of the newspaper; PARA 1: What - happened; Why - it happened; Who - were involved; When - day, date and time; Where - it happened [convey the essential facts concisely]; PARA 2: How - it happened [convey the essential facts concisely] [Can be written in two paragraphs also]; PARA 3: steps taken/will be taken **[1]**
+- Format: layout: HEADLINES: Short and catchy phrase; BY-LINE: Name and designation of the reporter; PLACE & DATE: Mention the place of event and the date of issue of the newspaper; PARA 1: What - happened; Why - it happened; Who - were involved; When - day, date and time; Where - it happened [convey the essential facts concisely]; PARA 2: How - it happened [convey the essential facts concisely] [Can be written in two paragraphs also]; PARA 3: steps taken/will be taken **[1]**
 - Content **[2]**
 - Organisation: of ideas -1 mark **[1]**
 - Accuracy: of Spelling and Grammar -1 mark **[1]**

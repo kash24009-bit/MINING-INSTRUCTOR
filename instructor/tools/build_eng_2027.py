@@ -5,7 +5,7 @@ usage: python3 instructor/tools/build_eng_2027.py bank|papers|ledger"""
 import collections, csv, json, os, re, sys
 import eng_core as E, scheme_text as ST, sheet
 from sheet import esc
-PF = os.path.join(E.ROOT, 'instructor/predictions/2027/eng-plan.json'); PLAN = json.load(open(PF)) if os.path.exists(PF) else {}; BY = E.BY; TODAY = '2026-12-25'
+PF = os.path.join(E.ROOT, 'instructor/predictions/2027/eng-plan.json'); PLAN = json.load(open(PF)) if os.path.exists(PF) else {}; BY = E.BY; TODAY = '2026-12-25'; LATER = '2026-12-30'   # LATER: the questions that came into the bank with 2022, 2023 and the papers without a text layer (D20)
 CSS = '<style>.or{break-after:avoid;break-inside:avoid}.sec{break-inside:avoid}.q .crop{margin:0 -13mm 1.2mm 0}.q>.qn:has(+.crop){top:-.8mm}.q .crop img.cut{margin:0;break-inside:avoid}.q .crop img{max-width:none}.ans{margin:0 0 3.6mm}.ans .hd{break-after:avoid;font-family:Inter,sans-serif;font-size:9.6pt;margin-bottom:.6mm}.ans .hd .src{display:inline;margin-left:2mm}.part{font-weight:bold}.acc{font-size:9.6pt;color:#333;margin:.4mm 0 .6mm}.ans .note{break-before:avoid}.lead2{font-weight:bold;margin:0 0 2mm;break-after:avoid;position:relative;padding:0 13mm 0 9.5mm}.lead2 .qn{position:absolute;left:0}.lead2 .m{position:absolute;right:0}.kd{break-after:avoid}</style>'
 LEAD = {3: 'Attempt any one of the two, (A) or (B), in about 50 words.', 4: 'Attempt any one of the two, (A) or (B), in about 50 words.', 5: 'Attempt any one of the two, (A) or (B), in 120 – 150 words.', 6: 'Attempt any one of the two, (A) or (B), in 120 – 150 words.',
         7: 'Read the following extracts and answer the questions for any one of the two, (A) or (B).', 8: 'Read the following extracts and answer the questions for any one of the two, (A) or (B).', 9: 'Read the following extracts and answer the questions for any one of the two, (A) or (B).',
@@ -32,6 +32,7 @@ def answer(u):
             if not t and not mk: continue
             out.append(f'<div class="step"><div class="t">{lab}{esc(t)}</div><div class="mk">{E.half(mk) if mk else ""}</div></div>'); lab = ''; a = ST.also(s['alt_accepted']) if s['alt_accepted'].strip() else ''
             if a and a.strip('() ').lower() not in t.lower(): out.append(f'<div class="acc">{esc(a)}</div>')
+            if ST.lent(s): out.append(f'<div class="acc">({esc(ST.lent(s))})</div>')
     return ''.join(out)
 def names(u): return ' and '.join(E.CH[c] for c in u.ch) if u.q > 6 else ''
 def block(u, no, m=None):
@@ -63,12 +64,13 @@ QN = {1: 'Unseen passage', 2: 'Factual passage with data', 3: 'Notice', 4: 'Invi
 def bank():
     title = 'English 2027 · The most likely questions'; L = [BY[x] for x in PLAN['bank']]; oth = lambda u: 'judge it, or apply it to a new situation' if u.kind in ('evaluation', 'application') and u.q < 13 else E.SK.get(u.kind, u.kind); star = {}
     for u in L: star[u.uid] = len({BY[x].year for x in E.TW[u.uid]}) >= 3
-    kinds = list(dict.fromkeys((u.q, oth(u)) for u in L)); n = 0; lastq = None; last = None; stars = sum(star.values())
-    b = [f'<h1>Kashvi · {title}</h1><p class="lead">{len(L)} real questions: ten for every kind the 13 questions have brought, spread over all chapters. Nothing here is promised to come. The form of each question is certain, the chapter is not, so no chapter stands before another. The answers are the second half, from page … on.</p>',
-         f'<p class="note">Every question is the board\'s own print, cut from its papers of 2024 to 2026. Where a kind has fewer than ten, the board has not asked more that are free: the rest is kept for your papers and mocks.' + (f' <span class="star">★</span> marks a wording asked in three different years ({stars} here).' if stars else ' No wording has come back in three different years, so no question carries a star.') + '</p>']; a = ['<h1 class="newpage">The answers</h1><p class="note">Every line of the board\'s marking scheme with its marks.</p>']
+    kinds = sorted(dict.fromkeys((u.q, oth(u)) for u in L), key=lambda k: k[0]); n = 0; lastq = None; last = None; stars = sum(star.values())
+    b = [f'<h1>Kashvi · {title}</h1><p class="lead">{len(L)} real questions: up to ten for every kind the 13 questions have brought, spread over all chapters. Nothing here is promised to come. The form of each question is certain, the chapter is not, so no chapter stands before another. The answers are the second half, from page … on.</p>',
+         f'<p class="note">Every question is the board\'s own print, cut from its 93 papers of 2022 to 2026. Some kinds have fewer than ten: the board asks them less often, or its other questions of that kind ask the same as one that stands here, or are left for your papers and mocks. Which of these it is, stands nowhere.' + (f' <span class="star">★</span> marks a wording asked in three different years ({stars} here).' if stars else ' No wording has come back in three different years, so no question carries a star.') + '</p>']; a = ['<h1 class="newpage">The answers</h1><p class="note">Every line of the board\'s marking scheme with its marks.</p>']
     for u in sorted(L, key=lambda u: (kinds.index((u.q, oth(u))), u.ch if u.q > 6 else [], -int(u.year))):
         k = (u.q, oth(u))
         if u.q != lastq: b.append(f'<h2 class="{"newpage" if lastq else ""}" style="font-size:15pt">Question {u.q} · {QN[u.q]}</h2>'); a.append(f'<h2>Question {u.q} · {QN[u.q]}</h2>')
+        if u.q != lastq and u.q == 12: b.append('<p class="note">Since 2024 every long answer from Flamingo joins two texts, so only those stand here. The board\'s questions of 2022 and 2023 on one text alone are in the chapter Banks: good practice for one half of the answer.</p>')
         if k != last and sum(x[0] == u.q for x in kinds) > 1: h = f'<div class="topic kd"><b>{esc(k[1][0].upper() + k[1][1:])}</b><div class="meta">{sum((x.q, oth(x)) == k for x in L)} question{"s" if sum((x.q, oth(x)) == k for x in L) > 1 else ""}</div></div>'; b.append(h)
         lastq, last = u.q, k; n += 1; yrs = len({BY[x].year for x in E.TW[u.uid]})
         b.append(f'<div class="q{" long" if u.q in (1, 2, 7, 8, 9) else ""}" data-id="{n}"><span class="qn">{n}.</span>{pic(u)}<div class="src">{"<span class=star>★ asked in " + str(yrs) + " years</span> · " if star[u.uid] else ""}{esc(u.src)} · {u.marks} marks{" · " + esc(names(u)) if names(u) else ""}</div></div>'); a.append(block(u, n))
@@ -80,11 +82,11 @@ def bank():
 def ledger():
     D = os.path.join(E.ROOT, 'instructor/ledgers/incoming'); L = [('bank 2027 English', x) for x in PLAN['bank']] + [(f'Prediction paper English {p}', x) for p, g in PLAN['papers'].items() for v in g.values() for x in v]
     f = os.path.join(D, 'pe-english-served.csv'); old = [r for r in list(csv.reader(open(f)))[1:] if 'English' not in r[1]] if os.path.exists(f) else []
-    with open(f, 'w', newline='') as h: w = csv.writer(h); w.writerow('date,paper,uid,label,marks,her result'.split(',')); w.writerows(old); w.writerows([TODAY, p, r['instance_id'], BY[x].src, E.num(r['marks_part']) or (BY[x].marks if len(BY[x].rows) == 1 else ''), ''] for p, x in L for r in BY[x].rows)
+    with open(f, 'w', newline='') as h: w = csv.writer(h); w.writerow('date,paper,uid,label,marks,her result'.split(',')); w.writerows(old); w.writerows([LATER if x in PLAN.get('bank_added', []) else TODAY, p, r['instance_id'], BY[x].src, E.num(r['marks_part']) or (BY[x].marks if len(BY[x].rows) == 1 else ''), ''] for p, x in L for r in BY[x].rows)
     g = os.path.join(D, 'pe-english-figures.csv'); old = [r for r in list(csv.reader(open(g)))[1:] if not r[0].startswith('ENG-')] if os.path.exists(g) else []
     with open(g, 'w', newline='') as h:
         w = csv.writer(h); w.writerow('figure_id,file sha256,page,crop box,date'.split(',')); w.writerows(old)
-        for _, x in L: c = BY[x].crop; w.writerow([f'ENG-{x}', c['sha256'], c['boxes'][0][0], ' + '.join('p%d:(%s)' % (y[0], ','.join(map(str, y[1:]))) for y in c['boxes']) + ' pt', TODAY])
+        for _, x in L: c = BY[x].crop; w.writerow([f'ENG-{x}', c['sha256'], c['boxes'][0][0], ' + '.join('p%d:(%s)' % (y[0], ','.join(map(str, y[1:]))) for y in c['boxes']) + ' pt', LATER if x in PLAN.get('bank_added', []) else TODAY])
     print('ledger lines for', len(L), 'questions')
 
 if __name__ == '__main__': {'bank': bank, 'papers': papers, 'ledger': ledger}[sys.argv[1]]()

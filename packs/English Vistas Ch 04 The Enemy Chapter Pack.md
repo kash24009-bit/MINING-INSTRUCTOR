@@ -52,7 +52,7 @@
     - Board 2024 · 1/3/1 · Q8(B): Extract from The Enemy, an ellipsis: the door opens and Hana looks out, a dark-blue woollen haori over her kimono; he had met Hana in America but waited to fall in love with her until he was sure she was Japanese, for his father …
     - Board 2023 · 1/3/1 · Q8(A): Extract from The Enemy: a messenger calls Dr. Sadao to the palace because the old General is in pain again, and Hana, relieved, lets slip a careless question and apologises. When Sadao comes to say goodbye she is sitting in the …
 3. **What the parts ask, with one real part each and the line that was paid:**
-    - **The quality, feeling or attitude of people in an extract** (8): According to the above extract, Hana was drained and weakened due to ______. A) sadness · B) frustration · C) anger · D) fear → (D) fear **[1]** *(Board 2026 · 1/3/1 · Q8(A) iii)*
+    - **The quality, feeling or attitude of people in an extract** (8): According to the above extract, Hana was drained and weakened due to ______. A) sadness · B) frustration · C) anger · D) fear → (D) fear **[1]** *(the scheme of this set prints no answer here; this is the board's own from its scheme of 1/3/2, the same question)* *(Board 2026 · 1/3/1 · Q8(A) iii)*
     - **Reasons for what people do or for how things are in an extract** (7): “Oh,” Hana breathed. “Is that all ?” What is the reason for Hana’s tone of relief in the above expression ? → she feared the messenger had come to arrest her husband but actually had come to call/ to see/ to attend to the General as he was in pain **[1]** *(Board 2026 · 1/3/1 · Q8(A) i)*
     - **Facts an extract states** (3): Complete the sentence appropriately. The dilemma faced by the couple was ______. → whether to save the wounded prisoner / enemy or not **[1]** *(Board 2024 · 1/2/1 · Q8(A) i)*
     - **What quoted words mean in an extract** (3): Complete the following analogy by choosing one word from the extract : pain : pleasure :: courage : ______ → fright **[1]** *(Board 2026 · 1/3/1 · Q8(A) ii)*
@@ -64,7 +64,7 @@
     - (ii) Complete the following analogy by choosing one word from the extract : pain : pleasure :: courage : ______
         - fright **[1]**
     - (iii) According to the above extract, Hana was drained and weakened due to ______. A) sadness · B) frustration · C) anger · D) fear
-        - (D) fear **[1]**
+        - (D) fear **[1]** *(the scheme of this set prints no answer here; this is the board's own from its scheme of 1/3/2, the same question)*
     - (iv) Complete the following sentence suitably. Dr. Sadao was asked to come to the palace to ______.
         - to treat/ to come to see the General as he was in pain. **[1]**
 

@@ -44,7 +44,7 @@
 - **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q10(i).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
-- **Words that came back in the scheme answers:** novels (9), interviews (7), time (7), writing (7), empty (6), interstices (6), academic (5), calls (5), spaces (5), assault (4), experiences (4), professor (4), same (4), source (4).
+- **Words that came back in the scheme answers:** novels (9), time (7), writing (7), empty (6), interstices (6), interviews (6), academic (5), spaces (5), assault (4), calls (4), experiences (4), professor (4), source (4), truth (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -132,7 +132,7 @@
 4. **Other askings** (newest first):
     - Board 2024 · 1/2/1 · Q10(vi): Did Umberto Eco like to be identified as a novelist ? Give reasons in support of your answer. (The Interview)
 5. **Model question** · Board 2024 · 1/1/3 · Q10(v) [2]: Umberto Eco has a formidable reputation as a novelist after the success of 'The Name of the Rose'. Why does he still have apprehensions of being called a novelist ? (The Interview)
-    - Content: considered himself a university professor who writes novels on Sundays (any one) (borrowed on her word of 2026-12-24 from the 1/2/1 scheme's answer to 2024-121-Q10-vi, 'Did Umberto Eco like to be identified as a novelist ? Give reasons in support of your answer. (The Interview)', '2' beside it; that scheme's first point, 'Umberto Eco was bothered by being called a novelist', is left out because it repeats what this question already says and gives no reason; the Q 10 distribution is the same in both schemes: 'CONTENT – 1' 'SPELLING AND GRAMMAR- ½ COHERENCE OF IDEAS- ½') **[1]** *(Any 1 of the 3 points. Also paid: participated in academic conferences instead of meetings of pen clubs and writers; identified with the academic community; (any other relevant point); busy with academically oriented activities/ conferences, etc.; identifies with the academic community / not with 'Pen Clubs and Writers'.; it wasn't a pre-planned career path/ began writing novels 'by accident' around the age of fifty)*
+    - Content: considered himself a university professor who writes novels on Sundays (any one) **[1]** *(Any 1 of the 3 points. Also paid: participated in academic conferences instead of meetings of pen clubs and writers; identified with the academic community; (any other relevant point); busy with academically oriented activities/ conferences, etc.; identifies with the academic community / not with 'Pen Clubs and Writers'.; it wasn't a pre-planned career path/ began writing novels 'by accident' around the age of fifty; the scheme of this set prints no answer here; this is the board's own from its scheme of 1/2/1, Q10(vi), which asks nearly the same)*
     - SPELLING AND GRAMMAR- ½ **[½]**
     - COHERENCE OF IDEAS- ½ **[½]**
 6. **Traps:** One scheme prints under this question the value points of another question, so no answer is printed for it (2024, paper 113).

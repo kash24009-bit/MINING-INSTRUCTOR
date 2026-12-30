@@ -34,7 +34,7 @@ def stem(r): return one(re.sub(r'(Attempt|Answer) any (one )?of the (two|followi
 def lines(r, steps, notes=False):
     out = []
     for s in steps:
-        t = one(ST.strip(s['step_text'])); t = re.sub(r'^Step\s*-?\d+\s*[:,]\s*', '', t); t = re.sub(r'\s*[\[(][^\[\]()]*\bon p\d+\b[^\[\]()]*[\])]?', '', t); n = E.num(s['marks']); a = ST.also(s['alt_accepted']) if s['alt_accepted'].strip() else ''
+        t = one(ST.strip(s['step_text'])); t = re.sub(r'^Step\s*-?\d+\s*[:,]\s*', '', t); t = re.sub(r'\s*[\[(][^\[\]()]*\bon p\d+\b[^\[\]()]*[\])]?', '', t); n = E.num(s['marks']); a = ST.also(s['alt_accepted']) if s['alt_accepted'].strip() else ''; a = '; '.join(x for x in (a, ST.lent(s)) if x)
         t = re.sub(r'^(Format|Content|Expression|Organisation|Accuracy)\b[\s–-]*\d?(\.5)?\s*(marks?)?[\s:–-]*', lambda m: m[1] + ': ', t, flags=re.I); t = re.sub(r'^(Format|Content|Expression): (?:(?:FORMAT|EXPRESSION|Format|Expression|Content)\b[\s:–-]*(?:1[\s–-]+)?)+', r'\1: ', t)
         m = re.match(r'^(Format|Content|Expression|Organisation|Accuracy): \[\s*(.*?)\s*\]?$', t, re.S)
         if m and m[2].count('[') == m[2].count(']'): t = f'{m[1]}: {m[2]}'       # the scheme's square brackets around a whole line

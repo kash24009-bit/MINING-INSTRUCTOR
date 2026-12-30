@@ -498,7 +498,7 @@ The objects of beauty remove the gloom from our lives. Discuss with reference to
 - Gloom – caused by scarcity of good natured people and man deviating from the path of goodness
 - Beautiful things of nature such as sun, moon, old and young trees, daffodils, clear rill etc / inspiring deeds and stories of mighty dead
 - drive away the despondence and gloom (any three) *(Any 3 of the 9 points. Also paid: give never ending happiness and a peaceful sleep; help in overcoming the troubles; add meaning to our life; give joy and optimism; rejuvenate and energize us; healing power)*
-- CONTENT: [(any three)] (nine dashed points, the second with two parted by a slash) **[3]**
+- CONTENT: [(any three)] **[3]**
 - EXPRESSION: 1 mark **[1]**
 
 **Board 2022 Term 2 · 1/3/3 · Q6(i) · 4 marks**

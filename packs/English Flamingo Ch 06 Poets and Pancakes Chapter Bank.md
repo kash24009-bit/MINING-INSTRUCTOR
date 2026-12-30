@@ -82,7 +82,7 @@
 - (ii) Select the correct option from those given in brackets to fill in the blank. The term 'crimson hued monster' refers to the make-up applied to actors to make them look ugly so that they look ______ (beautiful/terrified) on screen. A) beautiful · B) terrified
     - beautiful **[1]**
 - (iii) Complete the following sentence appropriately. The make-up team's ability to transform actors reveals two things about their skills : First, their ______ and second, their use of ______.
-    - First blank: skills to apply make-up / creativity / skills to turn any decent-looking person into a hideous crimson hued monster; second blank: lot of make-up / excessive make-up / truck-loads of pancake / locally made potions and lotions (one '1' beside both dashed answers) **[1]**
+    - First blank: skills to apply make-up / creativity / skills to turn any decent-looking person into a hideous crimson hued monster; second blank: lot of make-up / excessive make-up / truck-loads of pancake / locally made potions and lotions **[1]**
 - (iv) Give textual evidence to prove that the make-up team reflected national integration.
     - The make-up department was first headed by a Bengali who became too big for a studio and left. He was succeeded by a Maharashtrian who was assisted by a Dharwar Kannadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese and the usual local Tamils / artists from different parts of India. **[1]**
 - (v) Explain the phrase 'fiery misery' with reference to the given extract.

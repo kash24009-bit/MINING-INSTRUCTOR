@@ -17,7 +17,7 @@
 - (iv) Complete the following suitably : "Your dad would never allow it ....." The image of Sophie's father as we infer from the above statement is that he ______.
     - is strict /concerned /practical/ realistic/ knows his daughter well (any one) **[1]**
 - (v) What does the following line from the extract showcase about Jansie's emotions ? "Soaf, you really should be sensible." A) indifference · B) concern · C) regret · D) envy
-    - (ii) concern on the row); numeral and word agree with the paper's option (ii), the row's option B) **[1]**
+    - (ii) concern **[1]**
 - (vi) "They were both 'earmarked' for the biscuit factory." What does the word 'earmarked' convey ?
     - chosen to do/ destined for/ labelled for/ bound to do/ fixed for (any one) **[1]** *((any other relevant point))*
 
@@ -28,7 +28,7 @@
 - (i) Sophie wants to become an actress to A) become famous · B) to earn money · C) to support her father · D) to compete with Jansie
     - (B) to earn money **[1]**
 - (ii) Jansie wanted Sophie to spend her money on A) her marriage · B) her career · C) to open a boutique · D) buying a house
-    - Note: If the child has attempted the question, marks should be awarded. **[1]**
+    - Note: If the child has attempted the question, marks should be awarded. (the extract gives no such wish of Jansie's, who is only left standing in the rain **[1]**
 - (iii) Sophie is daydreaming about ______.
     - becoming an actress (any one) **[1]** *(Any 1 of the 4 points. Also paid: opening a boutique; becoming a manager in boutique; becoming a fashion designer)*
 - (iv) The phrase 'money grows on trees' indicates that Sophie ______.

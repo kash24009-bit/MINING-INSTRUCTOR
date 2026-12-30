@@ -61,7 +61,7 @@
     - (iv) Complete the following suitably : "Your dad would never allow it ....." The image of Sophie's father as we infer from the above statement is that he ______.
         - is strict /concerned /practical/ realistic/ knows his daughter well (any one) **[1]**
     - (v) What does the following line from the extract showcase about Jansie's emotions ? "Soaf, you really should be sensible." A) indifference · B) concern · C) regret · D) envy
-        - (ii) concern on the row); numeral and word agree with the paper's option (ii), the row's option B) **[1]**
+        - (ii) concern **[1]**
     - (vi) "They were both 'earmarked' for the biscuit factory." What does the word 'earmarked' convey ?
         - chosen to do/ destined for/ labelled for/ bound to do/ fixed for (any one) **[1]** *((any other relevant point))*
 

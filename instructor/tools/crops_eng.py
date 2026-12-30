@@ -34,7 +34,9 @@ def lay(d):
     out = []
     for i, p in enumerate(d):
         L = CP.lines(words(d, i + 1)); H = p.rect.height
+        top = qr(p) if id(d) in OCR else 0                   # tesseract reads words into the QR code
         for l in L:
+            if l['m'] < top: continue
             if isfoot(l, H): break
             if re.fullmatch(r'6{2,}', l['t']): continue      # the little wave at the page's head is '666' in a symbol font
             out.append(dict(l, p=i + 1))
@@ -62,8 +64,8 @@ def units(L, t2=False, ocr=False):
     return U
 
 def qr(page):
-    """bottom of the QR code at the page's head, in points"""
-    return max([b['bbox'][3] for b in page.get_image_info() if b['bbox'][3] < 95 and b['bbox'][2] - b['bbox'][0] < 60] or [0])
+    """bottom of the QR code at the page's head, in points (lower in the papers without a text layer)"""
+    return max([b['bbox'][3] for b in page.get_image_info() if b['bbox'][3] < (140 if id(page.parent) in OCR else 95) and b['bbox'][2] - b['bbox'][0] < 60] or [0])
 
 def cut(d, L, U, j):
     q, side, part, i0, xl = U[j]; i1 = U[j + 1][3] if j + 1 < len(U) else len(L); body = []
@@ -101,6 +103,7 @@ def cut(d, L, U, j):
         if c_ is not None: a[max(0, c_ - 3):] = 255           # the paper's last question ends at its closing rule
         a = tidy(a, [(l['m'] - top) * kk for l in g if re.search(r'\w', l['t'])], (min([l['x'] for l in (g[1:] if first else g) if re.search(r'\w', l['t'])] or [xl + 8]) - x0) * kk, kk); im = Image.fromarray(a); bb = CP.trim(im)
         if bb: pics.append((im.crop((0, bb[1], im.width, bb[3])), x0, bb)); boxes.append([p, round(x0, 1), round(top, 1), round(W, 1), round(end, 1)]); text += [w[4] for l in g for w in l['w'] if w[0] >= x0 - 1]
+        if c_ is not None: break                             # nothing of the question stands after it (the next page's head has a QR code)
     k = DPI / 72; L0 = min(x + b[0] / k for _, x, b in pics); R = max(x + b[2] / k for _, x, b in pics); sep = 26
     pic = Image.new('L', (int((R - L0) * k) + 10, sum(a.height for a, _, _ in pics) + sep * (len(pics) - 1)), 255); y = 0
     for a, x, b in pics: pic.paste(a.crop((max(0, int((L0 - x) * k)), 0, min(a.width, int((R - x) * k) + 8), a.height)), (max(0, int((x - L0) * k)), y)); y += a.height + sep

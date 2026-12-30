@@ -35,7 +35,7 @@ class Vault:
         return []
     def rows(s, uid):
         """PE: 2026-75-Q07 · English: 2026-111-Q07A, 2026-111-Q10-iii"""
-        p, q, side, part = re.fullmatch(r'(.+)-Q(\d\d)([AB]?)(?:-([ivx]+))?', uid).groups()
+        p, q, side, part = re.fullmatch(r'(.+)-Q(\d\d)([AB]?)(?:-([ivx]+|[a-f]))?', uid).groups()
         return [r for r in s.I if r['paper_id'] == p and int(r['q_no']) == int(q) and r['vi_alt'] != 'y' and (s.sub == 'PHE' or r['side'] == side and (not part or r['part'].lower() == part))]
 _V = {}
 def vault(sub): return _V.setdefault(sub, None) or _V.update({sub: Vault(sub)}) or _V[sub]
@@ -179,8 +179,8 @@ def compare(sub, V, places, d, k, bad, log, M, seen_before=None):
     return add, np_
 
 def label(r, u):
-    pc = r['paper_code']; q = re.search(r'-Q(\d\d)([AB]?)(?:-([ivx]+))?', u); n = f'Q{int(q[1])}' + (f'({q[2]})' if q[2] else '') + (f'({q[3]})' if q[3] else '')
-    return f'Sample paper 2026-27 · {n}' if r['exam'] == 'SQP' else f"{'Compartment' if r['exam'] == 'COMPT' else 'Board'} {r['year']} · {pc} · {n}"
+    pc = r['paper_code']; q = re.search(r'-Q(\d\d)([AB]?)(?:-([ivx]+|[a-f]))?', u); n = f'Q{int(q[1])}' + (f'({q[2]})' if q[2] else '') + (f'({q[3]})' if q[3] else '')
+    return f'Sample paper 2026-27 · {n}' if r['exam'] == 'SQP' else f"{'Compartment' if r['exam'] == 'COMPT' else 'Board'} {r['year']}{' Term 2' if r['paper_id'].startswith('T2') else ''} · {pc} · {n}"
 
 def key_lines(d):
     out = []

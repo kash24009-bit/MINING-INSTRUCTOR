@@ -81,7 +81,7 @@
 - (ii) Select the correct option from those given in the brackets to fill in the blank. The phrase 'hardly surprising' indicates that the writer is ______ (taken aback/unsurprised) at the varied opinions of the interview. A) taken aback · B) unsurprised
     - unsurprised **[1]**
 - (iii) Complete the following sentence suitably. The people have diverse opinions about an interview. Some consider it ______, while others ______.
-    - First blank: source of truth in its highest form / a form of art; second blank: feel it as an unwarranted intrusion into their lives / diminishes them (one '1' beside both dashed answers) **[1]**
+    - First blank: source of truth in its highest form / a form of art; second blank: feel it as an unwarranted intrusion into their lives / diminishes them **[1]**
 - (iv) What does the phrase 'unwarranted intrusion' illustrate about an interview ? '... might despise the interview as an unwarranted intrusion into their lives.' A) celebration · B) confession · C) invitation · D) interference
     - (D) interference **[1]**
 - (v) Select the textual option that is closest to indicating a feeling of deep dislike : A) celebrities see themselves as victims · B) extravagant claims · C) despise the interview · D) vary considerably
@@ -102,7 +102,7 @@
 - (iv) The word 'dissertation' as used in the extract does not mean : A) thesis · B) discourse · C) treatise · D) synopsis
     - (D) synopsis **[1]**
 - (v) Choose the correct option to answer the following question : What realisation did Umberto Eco come to at the age of 22 ? A) Scholars should avoid false hypotheses. · B) Scholars could be successful as novelists. · C) Scholars should have a narrative aspect in their work. · D) Scholars could never be successful as novelists.
-    - (iii) Scholars should have a narrative aspect in their work. in the row **[1]**
+    - (iii) Scholars should have a narrative aspect in their work. **[1]**
 - (vi) What prepared Umberto Eco to become a novelist so late in life ?
     - He had written all his research papers and essays in a narrative style. **[1]**
 
@@ -277,7 +277,7 @@ What according to Umberto Eco is the belief that most journalists and publishers
 
 Umberto Eco has a formidable reputation as a novelist after the success of 'The Name of the Rose'. Why does he still have apprehensions of being called a novelist ? (The Interview)
 
-- Content: considered himself a university professor who writes novels on Sundays (any one) (borrowed on her word of 2026-12-24 from the 1/2/1 scheme's answer to 2024-121-Q10-vi, 'Did Umberto Eco like to be identified as a novelist ? Give reasons in support of your answer. (The Interview)', '2' beside it; that scheme's first point, 'Umberto Eco was bothered by being called a novelist', is left out because it repeats what this question already says and gives no reason; the Q 10 distribution is the same in both schemes: 'CONTENT – 1' 'SPELLING AND GRAMMAR- ½ COHERENCE OF IDEAS- ½') **[1]** *(Any 1 of the 3 points. Also paid: participated in academic conferences instead of meetings of pen clubs and writers; identified with the academic community; (any other relevant point); busy with academically oriented activities/ conferences, etc.; identifies with the academic community / not with 'Pen Clubs and Writers'.; it wasn't a pre-planned career path/ began writing novels 'by accident' around the age of fifty)*
+- Content: considered himself a university professor who writes novels on Sundays (any one) **[1]** *(Any 1 of the 3 points. Also paid: participated in academic conferences instead of meetings of pen clubs and writers; identified with the academic community; (any other relevant point); busy with academically oriented activities/ conferences, etc.; identifies with the academic community / not with 'Pen Clubs and Writers'.; it wasn't a pre-planned career path/ began writing novels 'by accident' around the age of fifty; the scheme of this set prints no answer here; this is the board's own from its scheme of 1/2/1, Q10(vi), which asks nearly the same)*
 - SPELLING AND GRAMMAR- ½ **[½]**
 - COHERENCE OF IDEAS- ½ **[½]**
 

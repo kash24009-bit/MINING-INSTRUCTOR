@@ -1,20 +1,32 @@
 """scheme_text.py - the board's scheme lines without the mine's own reading notes (L-33), for print. The notes stand in brackets,
 sometimes brackets in brackets; the board's own brackets, such as "(any three)", stay."""
 import re
-NOTE = re.compile(r"extract \([ab]\) closes|print|paper's|question cell|kind (accuracy|organisation|content)|\bsic\b|the scheme|\bcell\b|\bdpi\b|headed '|\bp\d+\b|CONVENTIONS|question on p|question total|written here|captioned|OR side|rounded|miners?'|the paper|letter and words|marks? beside|text layer|value point|marks column|mark in the", re.I)
+NOTE = re.compile(r"borrowed on her word|one '[\d½]+' beside|extract \([ab]\) closes|print|paper's|question cell|kind (accuracy|organisation|content)|\bsic\b|the scheme|\bcell\b|\bdpi\b|headed '|\bp\d+\b|CONVENTIONS|question on p|question total|written here|captioned|OR side|rounded|miners?'|the paper|letter and words|marks? beside|text layer|value point|marks column|mark in the", re.I)
 
 def MINE(t):
     """the mine's own remarks that stand without brackets: an answer carried over from another set's scheme, where a line is printed"""
-    t = re.sub(r'TRANSFERRED:\S+\s*(?:p\d+(?:-p?\d+)?)?\s*:?\s*', '', t); t = re.sub(r"[;,.]\s*(?:no (?:answer|Ans\.?|key|Step|mark|format line)\b[^;]*(?:print|this part)|the scheme(?:'s)? (?:reprint|print|restat|answers|gives)|no Ans)[^\]]*$", '', t)
+    t = re.sub(r'TRANSFERRED:\S+\s*(?:p\d+(?:-p?\d+)?)?\s*:?\s*', '', t); t = re.sub(r"\bpoints printed under '[^']*'\s*:\s*", '', t)
     t = re.sub(r"no FORMAT list printed for Q ?\d+; the answer is headed '([^']+)'[^\]]*", r'\1', t); t = re.sub(r'\[printed after the four components[^\]]*\]?', '', t); t = re.sub(r'of the (\d+) borrowed points of SA-\S+', r'of the \1 points', t); t = re.sub(r';\s*the same idea in the \d+ scheme[^;]*', '', t); t = t.replace("' printed]", "']")
     return re.sub(r",?\s*printed (?:after|at|on|beside|below|above|under|as a bullet)\b[^;\])]*?(?:\bp\d+|cell|points|box|answer [AB])[^;\])]*", '', t)
+
+def RAW(t):
+    """remarks whose brackets don't close where they should, taken out before the brackets are read"""
+    if t.startswith('UNK'): return "The board's scheme prints no answer to this question (it answers another one here)."
+    t = re.sub(r"\b(model answer|layout|opening line) printed (?:under|above|after|below)(?: '[^']*')?[^:\]]*:", r'\1:', t); t = re.sub(r"\s*\(the scheme reprints the options numbered[^;]*; written A\)-D\) on the row\); numeral and word agree.*$", '', t)
+    t = re.sub(r"\s*\(printed '\([ivx]+\)', the paper's \w+ option, written [A-D]\) in the row;.*$", '', t); t = re.sub(r"\s*\[every point stands on p\d+[^\]]*\]", '', t); t = re.sub(r"\s*\(paragraph \d+ of the passage supports options.*$", '', t); t = re.sub(r", printed under the two dashed answers[^)]*$", '', t); t = re.sub(r"(\)), printed after the last point(?=\])", r'\1', t); t = re.sub(r"[;,.]\s*(?:no (?:answer|Ans\.?|key|Step|mark|format line)\b[^;]*(?:print|this part)|the scheme(?:'s)? (?:reprint|print|restat|answers|gives)|no Ans)[^\]]*$", '', t); return t
+
+def lent(s):
+    """a scheme that leaves the answer of a question out: the line is the board's own from another set's scheme, and it says so (MI-02)"""
+    m = re.match(r'TRANSFERRED:(?:SA-)?\d{4}C?-(\w)(\w)(\w)(?:-Q(\d+)([AB]?)(?:-([ivx]+|[a-f]))?-\d+)?$', s.get('provenance') or '')
+    if not m or s['step_kind'] in ('accuracy', 'organisation', 'format'): return ''
+    return f"the scheme of this set prints no answer here; this is the board's own from its scheme of {m[1]}/{m[2]}/{m[3]}" + (f', Q{int(m[4])}' + (f'({m[5]})' if m[5] else '') + (f'({m[6]})' if m[6] else '') + ', which asks nearly the same' if m[4] else ', the same question')
 
 def context(t):
     """a passage or extract in short, without remarks on how it is printed"""
     t = strip(t).replace('printed titled', 'titled'); t = re.sub(r",?\s*(?:all )?printed (?:in|as|with|after|before|beside)\b[^,;:.)]*", '', t); return ' '.join(x for x in re.split(r'(?<=[.])\s+', t) if not re.search(r'\bprint(ed|s)\b|elision|ellips', x)) or t
 
 def strip(t):
-    m = re.match(r'^Total \d+\b', t)                         # the mark stands beside the whole answer: say so, with the board's own bracket ("any two relevant value points")
+    t = RAW(t); m = re.match(r'^Total \d+\b', t)                         # the mark stands beside the whole answer: say so, with the board's own bracket ("any two relevant value points")
     if m: p = re.search(r'\[\(([^()]+)\)', t); return 'The whole answer' + (': ' + p[1] if p else '')
     out, d, st = [], 0, 0; t = re.sub(r"""(?<=[\s'‘"])([a-h]|[ivx]+)\)|(?<=['‘"])([A-H])\)""", lambda m: (m[1] or m[2]) + '\u2060\u203a', ' ' + t)[1:]   # "a) ..." is a label, not a closing bracket
     for i, c in enumerate(t):

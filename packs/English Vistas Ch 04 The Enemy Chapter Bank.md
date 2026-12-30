@@ -13,7 +13,7 @@
 - (ii) Complete the following analogy by choosing one word from the extract : pain : pleasure :: courage : ______
     - fright **[1]**
 - (iii) According to the above extract, Hana was drained and weakened due to ______. A) sadness · B) frustration · C) anger · D) fear
-    - (D) fear **[1]**
+    - (D) fear **[1]** *(the scheme of this set prints no answer here; this is the board's own from its scheme of 1/3/2, the same question)*
 - (iv) Complete the following sentence suitably. Dr. Sadao was asked to come to the palace to ______.
     - to treat/ to come to see the General as he was in pain. **[1]**
 

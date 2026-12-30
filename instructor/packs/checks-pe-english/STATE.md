@@ -1,11 +1,11 @@
 # Second look at PE and English (lane PE, round two) · where it stands
 
-**Paused at Kashvi's word, 26 December, 12:15 pm.** First open item when she says resume: number 1 below.
+**Taken over by ONE DESK (30 December).** First open item: number 2 below.
 
 Files here that begin with SECRET say what is in the prediction papers and mocks. Kashvi: don't open them before you have sat the papers. The next session: never print them in the chat.
 
 ## Open, in this order
-1. English: print again with the last mends (`build_eng_2027.py papers`, `build_eng_2027.py bank`, `build_pe_eng_mocks.py english`): doubled words out of the writing KEYs, whole advertisement boxes (one mock, four bank pictures). Then `check_pe_eng.py paper ...` and `bank ENG`.
+1. ~~English: print again with the last mends~~ Done 30 December, 3:15 pm: papers A, B and mocks 1 to 3 (code check passed, OR never alone at a page's foot), bank 266 questions. The pictures come from `crops_eng.py`, which now reads all 93 papers.
 2. English papers A and B and mocks 1 to 3: the fresh reader was cut off at 7:44 after part 1 (questions 1 to 6; its findings are in SECRET-findings-English.csv). Still to do: part 2 (19 swapped questions), part 3 (6 doubts, into SECRET-notes-English.csv), part 4 (34 sheets of pages, after number 1). Its texts lie in the .tgz here (spoilers inside, like a KEY); `counts/engtext.py` makes them again. Then mend, print, check again. KEY notes for English are not wired into build_eng_2027.py yet.
 3. PE papers A and B and mocks 1 to 3: a fresh look at the 77 pages printed after the last mends (KEY layout, scheme pictures, shortest layout). The 36 swapped questions are worked (36 right), 20 notes stand in the KEYs.
 4. Tell lane ONE: papers, lists, banks, mocks of both subjects checked and saved. Then the last look at the English Packs for reading and writing.

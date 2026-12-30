@@ -54,7 +54,7 @@
 - (iii) Select the suitable option to complete the following : Gondwana, separating into countries, contributes to the reader's understanding of the ______ . A) complexity of geological processes · B) simplicity of continental formation · C) speed of geological changes · D) stability of ancient landmasses
     - (A) complexity of geological processes **[1]**
 - (iv) What difference does the author draw between then and now ?
-    - Then – humans hadn't arrived; Now – age of mammals (any one from each) (one '1' beside both bulleted lists) **[1]** *(Any one from each. Also paid: Then – giant amalgamated southern super continent / climate was warmer / dinosaur present; Now – landmass separated into countries / dinosaurs wiped out)*
+    - Then – humans hadn't arrived; Now – age of mammals (any one from each) **[1]** *(Any one from each. Also paid: Then – giant amalgamated southern super continent / climate was warmer / dinosaur present; Now – landmass separated into countries / dinosaurs wiped out)*
 
 **Board 2025 · 1/7/1 · Q8(A) · 4 marks**
 

@@ -45,11 +45,11 @@ Vault read: `CHE-VAULT-B07-20261228-1407-25952r.json` on branch `claude/project-
 - Rows that need a figure: 476. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 <!-- INVENTORY END -->
 
-## WHERE IT STANDS (Sat 26 Dec 2026, after the lanes were closed)
-- **Packs and Banks:** all 37 chapters of Physics, Chemistry and Maths, ten PE units, 19 English chapters with reading and writing. In `packs/`. English built again on 29 December: its Banks hold 2023, its Packs still count 2024 to 2026 (`instructor/orders/2026-12-28 PACKS, 2022 is in.md`). What is said further down about "six built on 11 Dec" is history.
+## WHERE IT STANDS (Wed 30 Dec 2026)
+- **Packs and Banks:** all 37 chapters of Physics, Chemistry and Maths, ten PE units, 19 English chapters with reading and writing. In `packs/`. English built again on 30 December with 2022 and 2023: 93 board papers of five years (vault `ENG-VAULT-B11-20261230-0843-20962r`), 21 Packs, 21 Banks and the list "What to learn first"; every number counted again by separate code (`instructor/packs/checks-pe-english/counts/eng5.py`, `list5.py`). What is said further down about "six built on 11 Dec" is history.
 - **Checked again 29 Dec 2026, at her order:** Physics 3 and 4, Maths 9 and 10, Chemistry 1, 2 and 10, against the newest vaults (B13, B07, B07). Same as a fresh build but for the date, gate 11 of 11 on all seven, and every question of the vault is in the Bank or has its reason. No 2022 board question exists for Physics 3 and 4 or Chemistry 1 and 10 (Term 2 left them out).
 - **Open:** four jobs, `instructor/orders/2026-12-26 ONE DESK, what is left.md`. No prediction paper of Physics, Chemistry or Maths is cleared yet.
-- **Sessions:** one at a time, no wake-ups (MI-00 D19).
+- **Sessions:** one at a time, no wake-ups (MI-00 D19). The 18 lanes are finished, merged and ticked; none is woken again (D20).
 
 ## THE 2027 PREDICTION AND THE MOCKS (25 and 26 Dec 2026, MI-00 D17 and D18)
 - **What to learn first** (one list a subject, every topic by rank and again in NCERT order, with its proof on page 1) and **The most likely questions** (one bank a subject, the answers in the second half): `instructor/predictions/2027/`. Tables behind them: `<subject>-topics.csv`, `<subject>-kinds-in-topic.csv`, `bank-<subject>.csv`, `proof.json`. Built by `priority.py`, `bankpick.py` and `bank.py`.
