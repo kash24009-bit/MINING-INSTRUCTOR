@@ -1,1 +1,2 @@
 Ledger lines from the second session (PE and English), with the ledgers' own columns. Session one enters them in the ledgers and empties the files (MI-00 D18).
+- `pe-english-served.csv` → served.csv · `pe-english-figures.csv` → figures.csv · `pe-english-pack_used.csv` → pack_used.csv · `pe-english-mocks.csv` (date, paper, source paper, uid): what stands in the three PE and three English mocks, for reserve.csv and mocks.csv.

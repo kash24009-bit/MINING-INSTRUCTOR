@@ -1,5 +1,7 @@
 # Lanes: who builds what, side by side
 
+> **CLOSED on 26 December 2026.** All lanes are merged and stopped. What is left, and how one single session goes on: `2026-12-26 ONE DESK, what is left.md`. Kept only as a record; the wake-ups named below must not run.
+
 Kashvi's word of 25 December 2026, 11:00 am: *"Divide it more. Don't, just only make yourself do it. Run as many as you can, the parallel tasks. Okay? We have to spend the usage as much as we can in 2 hours, 10 minutes. So go on max, run as many tasks as you can, do your best, use your most expensive tools, eat my usage, all of it."*
 
 It replaces "at most four helpers" (files 37a, 37b and D18). Everything else in her two orders stays: `2026-12-25 37a The 2027 prediction (as pasted).md` and `2026-12-25 37b The long list (as pasted).md`, in this folder.

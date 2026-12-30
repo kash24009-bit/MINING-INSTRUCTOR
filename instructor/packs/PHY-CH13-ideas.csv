@@ -1,0 +1,18 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,13.2,Atomic Masses and Composition of Nucleus,Atomic mass unit,Atomic mass unit,T-13-01,PH-13-033 PH-13-034,2
+2,13.2,Atomic Masses and Composition of Nucleus,"Isotopes, isobars and isotones","Isotopes, isobars and isotones",T-13-01,PH-13-014 PH-13-015,8
+3,13.2,Atomic Masses and Composition of Nucleus,Composition and basic properties of the nucleus,Composition and basic properties of the nucleus,T-13-01,PH-13-015 PH-13-016,5
+4,13.2.1,Discovery of Neutron,Discovery of the neutron,Discovery of the neutron,T-13-01,PH-13-017 PH-13-018,2
+5,13.3,Size of the Nucleus,Nuclear radius,Nuclear radius,T-13-01,PH-13-001 PH-13-011 PH-13-013,10
+6,13.3,Size of the Nucleus,Nuclear density,Nuclear density,T-13-01,PH-13-008 PH-13-009 PH-13-010 PH-13-012,18
+7,13.4.1,Mass-Energy,Mass-energy relation,Mass-energy relation,T-13-03,PH-13-031 PH-13-032,4
+8,13.4.2,Nuclear Binding Energy,Mass defect and binding energy,Mass defect and binding energy,T-13-03 T-13-04,PH-13-004 PH-13-025 PH-13-026 PH-13-027 PH-13-028 PH-13-029 PH-13-030,23
+9,13.4.2,Nuclear Binding Energy,Binding energy per nucleon curve and nuclear stability,Binding energy per nucleon curve and nuclear stability,T-13-01 T-13-04,PH-13-005 PH-13-035 PH-13-036 PH-13-037 PH-13-038,17
+10,13.5,Nuclear Force,Properties of the nuclear force,Properties of the nuclear force,T-13-02,PH-13-002 PH-13-022 PH-13-024,8
+11,13.5,Nuclear Force,Potential energy of a pair of nucleons,Potential energy of a pair of nucleons,T-13-02,PH-13-003 PH-13-021 PH-13-023,21
+12,13.7,Nuclear Energy,Energy released in a nuclear reaction,Energy released in a nuclear reaction,T-13-03 T-13-06,PH-13-006 PH-13-043,14
+13,13.7,Nuclear Energy,Why fission and fusion release energy,Why fission and fusion release energy,T-13-04 T-13-05 T-13-06,PH-13-039,9
+14,13.7,Nuclear Energy,Balancing a nuclear reaction,Balancing a nuclear reaction,T-13-01 T-13-05,PH-13-019 PH-13-020,3
+15,13.7,Nuclear Energy,Fission and fusion compared,Fission and fusion compared,T-13-05,PH-13-007,7
+16,13.7.1,Fission,Nuclear fission,Nuclear fission,T-13-05,PH-13-007 PH-13-044 PH-13-045,6
+17,13.7.2,Nuclear Fusion: Energy Generation in Stars,Nuclear fusion and energy generation in stars,Nuclear fusion and energy generation in stars,T-13-04 T-13-06,PH-13-007 PH-13-040 PH-13-041 PH-13-042 PH-13-046,10

@@ -1,6 +1,6 @@
 # Chemistry · Chapter 9 Amines · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Classify and name amines (§9.1)
@@ -11,6 +11,14 @@
     - (ii) Primary amine **[0.5]**
 - **Board 2023 · 56/1/3 · Q24(a) [1]: (a) Write the IUPAC name for the following organic compounds : CH3 - N - CH2CH3 with a benzene ring on N [structure drawn, F-2023-5613-04] *(figure in the paper: ask the instructor)***
     - (a) N-Ethyl-N-methylaniline / N-Ethyl-N-Methylbenzenamine **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q9B(i) [1]: (b) (i) Write the IUPAC name for the following organic compound : (CH3CH2)2NCH3** (also in 2 other sets)
+    - (b) (i) N-Ethyl-N-methylethanamine **[1]**
+- **Compartment 2022 · 56/6/1 · Q8(a) [1]: (a) Choose the primary amine from the following compounds : (C2H5)2CHNH2, (C2H5)2NH, (CH3)3N**
+    - (a) (C2H5)2CHNH2 *[note: pasted picture]* **[1]**
+- **Compartment 2022 · 56/6/2 · Q8(a) [1]: (a) Which of the following is a secondary amine ? CH3CH2CH2NH2, CH3CH2NHCH2CH3, CH3-N(CH3)-C2H5**
+    - (a) CH3CH2NHCH2CH3 **[1]**
+- **Compartment 2022 · 56/6/3 · Q8(a) [1]: (a) Choose the tertiary amine from the following compounds : CH3NH-CH(CH3)-CH3, CH3CH2CH2CH2NH2, CH3-N(CH3)-C2H5**
+    - (a) CH3-N(CH3)-C2H5 *[note: pasted picture, the second CH3 drawn below the N]* **[1]**
 
 ## 2. Reduction of nitriles and amides, and other preparations (§9.4)
 
@@ -36,6 +44,42 @@
     - (B) **[1]**
 - **Board 2023 · 56/5/1 · Q24B(ii) [1]: (b) (ii) Convert Bromoethane to Propanamine.** (also in 2 other sets)
     - (ii) CH3CH2Br -[KCN]-> CH3CH2CN -[H2/Ni *[note: above the arrow]*; or LiAlH4 or Na (Hg) /C2H5OH *[note: below it]*]-> CH3CH2CH2NH2 *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q7B(i) [1.5]: (b) Write the structures of A, B and C in the following reactions : (i) CH3CH2Cl -[KCN]-> A -[LiAlH4]-> B -[HNO2 / 0 deg C]-> C** (also in 2 other sets)
+    - (b) (i) A = CH3CH2CN *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - B = CH3CH2CH2NH2 *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - C = CH3CH2CH2OH *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/1 · Q7B(ii) [1.5]: (b) Write the structures of A, B and C in the following reactions : (ii) CH3COOH -[NH3 / Delta]-> A -[(a) LiAlH4 / (b) H2O]-> B -[C6H5SO2Cl]-> C** (also in 2 other sets)
+    - (ii) A = CH3CONH2 *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - B = CH3CH2NH2 *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - C = CH3CH2NH-SO2-C6H5 *[note: drawn: S with two S=O bonds, to NH and to a benzene ring]* *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q12A(iv-I) [1]: (iv) (a) Write the structures of A and B in the following reactions : (I) C6H5-NO2 [drawn, F-T2-2022-5621-05] -[Sn + HCl]-> A -[Br2 water]-> B *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (iv) (a) (I) (A) C6H5-NH2 *[note: drawn; name not printed; pasted picture]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - (B) 2,4,6-Br3-C6H2-NH2 *[note: drawn: Br on both carbons next to C-NH2 and on the carbon opposite it; name not printed; pasted picture]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q12A(iv-II) [1]: (iv) (a) Write the structures of A and B in the following reactions : (II) CH3CH2CONH2 -[Br2 / alc. KOH]-> A -[CH3COCl / Pyridine]-> B** (also in 2 other sets)
+    - (II) (A) CH3CH2NH2 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - (B) CH3CH2NHCOCH3 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q12B(iv-I) [1]: (iv) (b) How will you convert the following : (I) Benzoic acid to aniline** (also in 2 other sets)
+    - (b) (I) C6H5-COOH -[NH3 over the arrow, Delta under it]-> C6H5-CONH2 -[NaOBr]-> C6H5-NH2 *[note: drawn; names not printed]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q4B(ii) [1]: (b) How will you carry out the following conversions : (ii) Ethanamide to Methanamine** (also in 2 other sets)
+    - (ii) CH3CONH2 -[Br2/KOH]-> CH3NH2 *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q4B(iii) [1]: (b) How will you carry out the following conversions : (iii) Ethanenitrile to Ethanamine** (also in 2 other sets)
+    - (iii) CH3CN -[LiAlH4]-> CH3CH2NH2 **[1]**
+- **Compartment 2022 · 56/6/1 · Q8(b) [2]: (b) Complete the following : CH3Br -[KCN]-> A -[LiAlH4]-> B**
+    - (b) A = CH3CN **[1]**
+    - B = CH3CH2NH2 **[1]**
+- **Compartment 2022 · 56/6/2 · Q8(b) [2]: (b) Complete the following : C6H5-NO2 [drawn, F-T2-2022C-5662-01] -[Sn/HCl]-> A -[(CH3CO)2O over the arrow, Pyridine under it]-> B *(figure in the paper: ask the instructor)***
+    - (b) A = C6H5NH2 **[1]**
+    - B = C6H5NHCOCH3 **[1]**
+- **Compartment 2022 · 56/6/3 · Q8(b) [2]: (b) Complete the following : CH3COOH -[NH3 over the arrow, Delta under it]-> A -[NaOH + Br2]-> B**
+    - (b) A = CH3CONH2 *[note: printed 1,1 in one cell beside "A = CH3CONH2 , B = CH3NH2"]* **[1]**
+    - B = CH3NH2 *[note: printed 1,1 in one cell beside "A = CH3CONH2 , B = CH3NH2"]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q7B(i) [1.5]: (b) Write the structures of A, B and C in the following : (i) CH3COOH -[NH3 / Delta]-> A -[LiAlH4 / H2O]-> B -[HNO2 / 0 deg C]-> C**
+    - (b) (i) CH3CONH2 (A) *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - CH3CH2NH2 (B) *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - CH3CH2OH (C) *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+- **Compartment 2022 · 56/B/6 · Q10A(iii) (VI paper) [1]: (a) (iii) Write the structures of A and B in the following : C6H5-CONH2 [drawn, F-T2-2022C-56B6-01] -[Br2 + KOH (aq.)]-> A -[(CH3CO)2O over the arrow, Pyridine under it]-> B *(figure in the paper: ask the instructor)***
+    - (iii) A = C6H5-NH2 *[note: drawn: benzene ring with NH2; name not printed]* *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
+    - B = C6H5-NH-C(=O)-CH3 *[note: drawn: benzene ring on N of H-N-C(=O)-CH3; name not printed]* *[note: printed 0.5 , 0.5 in one cell]* **[0.5]**
 
 ## 3. Hoffmann bromamide degradation (§9.4)
 
@@ -71,6 +115,12 @@
     - (a) R-CO-NH2 *[note: drawn, O double-bonded above the C]* + Br2 + 4NaOH -> R-NH2 + Na2CO3 + 2NaBr + 2H2O *[note: pasted picture; the 1 is printed at the height of the (b) label, below this equation]* **[1]**
 - **Compartment 2023 · 56/C/1 · Q11 [1]: Hoffmann Bromamide Degradation reaction is given by : [options (a) and (b) drawn, F-2023C-56C1-03] — A) nitrobenzene (drawn, F-2023C-56C1-03) | B) phthalimide (drawn, F-2023C-56C1-03) | C) CH3 - C#N (triple bond) | D) CH3 - CH2 - C(=O) - NH2 *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (D) **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q7A(iii) [1]: (a) Illustrate the following reactions giving suitable example in each case : (iii) Hoffmann bromamide degradation reaction.** (also in 2 other sets)
+    - (iii) R-CONH2 + Br2 + 4KOH *[note: alc./aq. printed under KOH]* -> R-NH2 + K2CO3 + 2KBr + 2H2O *[note: pasted picture]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q9B(ii-II) [1]: (b) (ii) Write the equations for the following : (II) Hoffmann bromamide degradation** (also in 2 other sets)
+    - (II) CH3-C(=O)-NH2 + Br2 + 4NaOH -> CH3NH2 + Na2CO3 + 2NaBr + 2H2O **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q7A(i) [1]: (a) Write the reactions involved in the following : (i) Hoffmann bromamide degradation reaction**
+    - (a) (i) RCONH2 + Br2 + KOH *[note: aq. printed under KOH]* -> RNH2 + 2KBr + K2CO3 + 2H2O *[note: sic; balanced: RCONH2 + Br2 + 4KOH -> RNH2 + 2KBr + K2CO3 + 2H2O]* **[1]**
 
 ## 4. Gabriel phthalimide synthesis and its limit (§9.4)
 
@@ -96,6 +146,14 @@
     - (b) C6H4(CO)2N-H *[note: Phthalimide, drawn and named]* -[KOH]-> C6H4(CO)2N^- K^+ *[note: drawn]* -[R-X]-> C6H4(CO)2N-R *[note: drawn]* -[NaOH(aq) *[note: beside the downward arrow]*]-> R-NH2 (1 deg amine) + C6H4(COO^- Na^+)2 *[note: drawn]* *[note: pasted picture]* **[1]**
 - **Board 2023 · 56/B · Q10 (VI paper) [1]: The Gabriel phthalimide synthesis is used for the preparation of : — A) primary aromatic amines | B) primary aliphatic amines | C) secondary amines | D) tertiary amines**
     - (B) **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q7A(i) [1]: (a) Illustrate the following reactions giving suitable example in each case : (i) Gabriel phthalimide synthesis.** (also in 2 other sets)
+    - (a) (i) C6H4(CO)2N-H *[note: drawn]* -[aq. KOH]-> C6H4(CO)2N^- K^+ *[note: drawn]* -[R-X over the arrow, -KX under it]-> C6H4(CO)2N-R *[note: drawn]* -[aq. NaOH]-> R-NH2 + C6H4(COONa)2 *[note: drawn, the two COONa on adjacent ring carbons]*; names not printed *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q9B(ii-I) [1]: (b) (ii) Write the equations for the following : (I) Gabriel phthalimide synthesis** (also in 2 other sets)
+    - (ii) (I) C6H4(CO)2NH *[note: drawn]* -[KOH]-> C6H4(CO)2N^- K^+ *[note: drawn]* -[R-X]-> C6H4(CO)2N-R *[note: drawn]* -[NaOH]-> R-NH2 + C6H4(COO^- Na^+)2 *[note: drawn, the two COO^- Na^+ on adjacent ring carbons]* *[note: pasted picture]*; names not printed **[1]**
+- **Compartment 2022 · 56/6/1 · Q11(a) [1]: (a) Aromatic primary amines cannot be prepared by Gabriel Phthalimide synthesis. Why ?** (also in 2 other sets)
+    - (a) Aryl halides do not undergo nucleophilic substitution with the anion formed by phthalimide. **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q7A(ii) [1]: (a) Write the reactions involved in the following : (ii) Gabriel phthalimide synthesis**
+    - (ii) C6H4(CO)2NH *[note: drawn]* -[aq. KOH]-> C6H4(CO)2N^- K^+ *[note: drawn]* -[CH3-X]-> C6H4(CO)2N-CH3 *[note: drawn]* -[NaOH]-> CH3NH2 + C6H4(COONa)2 *[note: drawn, the two COONa on adjacent ring carbons]*; names not printed **[1]**
 
 ## 5. Ammonolysis of alkyl halides (§9.4)
 
@@ -115,6 +173,14 @@
     - (C) **[1]**
 - **Compartment 2023 · 56/B · Q15 (VI paper) [1]: Assertion (A): Ammonolysis of alkyl halides is not a suitable method for the preparation of pure primary amines. Reason (R): Ammonolysis of alkyl halides yields mainly tertiary amines.**
     - (C) **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q10(i) [1]: Give reasons : (i) Ammonolysis of alkyl halides is not a good method to prepare pure primary amines.** (also in 2 other sets)
+    - (i) Because it gives a mixture of amines which is difficult to separate. *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/5/3 · Q10A [3]: (a) An aromatic compound 'A' (C7H6O2) on reaction with aqueous ammonia and heating forms compound 'B'. 'B' on heating with Br2 and alcoholic potash forms a compound 'C' of molecular formula C6H7N. Write the reactions involved and identify 'A', 'B', 'C'.**
+    - (a) A = C6H5COOH / Benzoic acid *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[1]**
+    - B = C6H5CONH2 / Benzamide *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[0.5]**
+    - C = C6H5NH2 / Aniline / Benzenamine *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[0.5]**
+    - C6H5COOH -[NH3, Delta]-> C6H5CONH2 *[note: pasted picture; printed 0.5 + 0.5 in one cell beside the second reaction, one for each of the two reactions; no by-product printed]* **[0.5]**
+    - C6H5CONH2 -[Br2/alc. KOH]-> C6H5NH2 *[note: pasted picture; printed 0.5 + 0.5 in one cell beside the second reaction, one for each of the two reactions; no by-product printed]* **[0.5]**
 
 ## 6. Reduction of nitro compounds (§9.4)
 
@@ -136,6 +202,8 @@
     - (A) **[1]**
 - **Compartment 2023 · 56/C/1 · Q29(a) [1]: Answer any three of the following questions : Give reasons for the following : (a) Reduction with iron scrap and HCl is preferred for the preparation of amines from nitro compounds.**
     - (a) FeCl2 formed gets hydrolysed to release HCl during the reaction. Thus, a small amount of HCl is needed to initiate the reaction. *[note: printed 1 x 3 in one cell beside (d), with (any three) printed below (d)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q4B(i) [1]: (b) How will you carry out the following conversions : (i) Nitrobenzene to Aniline** (also in 2 other sets)
+    - (b) (i) C6H5-NO2 *[note: drawn]* -[Fe/HCl]-> C6H5-NH2 *[note: drawn]*; names not printed *[note: pasted picture]* **[1]**
 
 ## 7. Boiling points and solubility of amines (§9.5)
 
@@ -163,6 +231,14 @@
     - (d) Due to the presence of intermolecular hydrogen bonding in primary amines which is absent in tertiary amines. *[note: printed 1 x 3 in one cell beside (c), with (any three) printed below (d)]* **[1]**
 - **Compartment 2023 · 56/C/3 · Q29(b) [1]: Answer any three of the following questions : Give reasons for the following : (b) Amines are less soluble in water as compared to alcohols.**
     - (b) Because N-H bond is less polar than O-H bond which results in weak hydrogen bonding with water in amines. *[note: printed 1 x 3 in one cell beside (d), with (any three) printed below (d)]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q2(ii) [1]: Arrange the following compounds as directed : (any Two) (ii) In increasing order of solubility in water : (C2H5)2NH, C2H5NH2, C6H5NH2** (also in 2 other sets)
+    - (ii) C6H5NH2 < (C2H5)2NH < C2H5NH2 *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q4A(i) [1]: (a) Write reasons for the following : (i) Ethylamine is soluble in water whereas aniline is insoluble.** (also in 2 other sets)
+    - (a) (i) Ethylamine forms strong hydrogen bonds with water molecules whereas in aniline due to the large hydrocarbon part, the extent of H-bonding decreases. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q9A(iii) [1]: (a) Account for the following : (iii) Primary amines have higher boiling points than tertiary amines.** (also in 2 other sets)
+    - (iii) Presence of intermolecular hydrogen bonding in primary amines which is absent in tertiary amines. **[1]**
+- **Compartment 2022 · 56/B/6 · Q1(iii) (VI paper) [1]: Arrange the following compounds in the increasing order of their property indicated : (Any two) (iii) C2H5NH2, (C2H5)2NH, C6H5NH2 (Solubility in water)**
+    - (iii) C6H5NH2 < (C2H5)2NH < C2H5NH2 *[note: printed 1 x 2 in one cell just below (Any two), beside (iii); any two of the three parts are paid]* **[1]**
 
 ## 8. Basic strength of amines (aqueous and gas phase) (§9.6)
 
@@ -235,6 +311,26 @@
     - (C) **[1]**
 - **Compartment 2023 · 56/C/3 · Q29(c) [1]: Answer any three of the following questions : Give reasons for the following : (c) How is the basic strength of aromatic amines affected by the presence of an electron releasing group ?**
     - (c) Basic strength increases due to increase in electron density on nitrogen ,which makes easy availability of lone pair of electrons. *[note: printed 1 x 3 in one cell beside (d), with (any three) printed below (d)]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q2(i) [1]: Arrange the following compounds as directed : (any Two) (i) In decreasing order of basic strength in aqueous solution : C2H5NH2, (C2H5)2NH, (C2H5)3N** (also in 2 other sets)
+    - (i) (C2H5)2NH > (C2H5)3N > C2H5NH2 *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q2(iii) [1]: Arrange the following compounds as directed : (any Two) (iii) In decreasing order of their pKb values : C6H5NH2, C2H5NH2, NH3** (also in 2 other sets)
+    - (iii) C6H5NH2 > NH3 > C2H5NH2 *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q12(ii) [1]: (ii) Arrange the following in the increasing order of their pK_b values : C6H5NH2, NH3, C2H5NH2, (CH3)3N** (also in 2 other sets)
+    - (ii) (CH3)3N < C2H5NH2 < NH3 < C6H5NH2 / C2H5NH2 < (CH3)3N < NH3 < C6H5NH2 (As no medium (aqueous /gaseous) or phase is given both answers to be considered). **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q9A(i) [1]: (a) Account for the following : (i) pk_b (sic) of aniline is more than that of methylamine.** (also in 2 other sets)
+    - (a) (i) lone pair of electrons are delocalised over benzene ring due to resonance, electron density decreases and hence less available for protonation / Due to electron withdrawing nature of the aryl group in aniline while electron donating nature of methyl group in methyl amine / Aniline is a weaker base than methylamine. *[note: the answer runs on to p5; its 1 is printed on p4]* **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q9B(i) [1]: (b) (i) Arrange the following compounds in the increasing order of their basic strength in aqueous solution : CH3NH2, (CH3)3N, (CH3)2NH** (also in 2 other sets)
+    - (b) (i) (CH3)3N < CH3NH2 < (CH3)2NH **[1]**
+- **Compartment 2022 · 56/6/1 · Q11(b) [1]: (b) Aniline is a weaker base than alkyl amines. Why ?** (also in 2 other sets)
+    - (b) In aniline, due to resonance lone pair of electrons on N is less available while it is easily available in alkyl amines due to electron donating nature (+I effect) of alkyl group / Due to electron withdrawing nature of the aryl group in aniline while electron donating nature of alkyl group in alkyl amine. **[1]**
+- **Compartment 2022 · 56/6/1 · Q11(c) [1]: (c) Arrange the following in the increasing order of basic strength in aqueous solution : (CH3CH2)2NH, (C2H5)3N, C2H5NH2** (also in 2 other sets)
+    - (c) C2H5NH2 < (C2H5)3N < (C2H5)2NH *[note: the paper's (CH3CH2)2NH]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q1(iii) [1]: Write the chemical equations involved when aniline is treated with the following reagents : (Any two) (iii) HCl**
+    - (iii) C6H5-NH2 *[note: drawn]* + HCl -> C6H5-NH3^+ Cl^- *[note: drawn; name not printed]* *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q1(i) (VI paper) [1]: Arrange the following compounds in the increasing order of their property indicated : (Any two) (i) Aniline, CH3-NH2, p-nitroaniline (Basic strength)**
+    - (i) p-Nitroaniline < Aniline < CH3-NH2 *[note: printed 1 x 2 in one cell just below (Any two), beside (iii); any two of the three parts are paid]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q1(ii) (VI paper) [1]: Arrange the following compounds in the increasing order of their property indicated : (Any two) (ii) C6H5NH2, C6H5NHCH3, C6H5CH2NH2 (Basic strength)**
+    - (ii) C6H5NH2 < C6H5NHCH3 < C6H5CH2NH2 *[note: printed 1 x 2 in one cell just below (Any two), beside (iii); any two of the three parts are paid]* **[1]**
 
 ## 9. Ring substitution of aniline and protecting –NH2 by acetylation (§9.6)
 
@@ -298,6 +394,8 @@
     - (2) On adding CH3COCl-pyridine or (CH3CO)2O, aniline gets acetylated to acetanilide / Chemical reaction. *[note: its 1 printed at the top of p6, beside the end of (1)]* **[1]**
 - **Compartment 2023 · 56/B · Q30(a) (VI paper) [1]: What happens when aniline is treated with (a) Br2 water ?**
     - (a) C6H5-NH2 *[note: drawn, labelled Aniline]* + 3Br2 -[Br2/H2O]-> 2,4,6-Br3C6H2-NH2 *[note: drawn, Br at both ortho positions and para]* *[note: pasted picture]* / 2,4,6-Tribromoaniline is formed. (the name in bold) **[1]**
+- **Compartment 2023 · 56/B · Q30(b) (VI paper) [1]: What happens when aniline is treated with (b) Conc. HNO3 ?**
+    - (b) p-Benzoquinone / award full mark, if attempted. **[1]**
 - **Compartment 2023 · 56/B · Q30(c) (VI paper) [1]: What happens when aniline is treated with (c) CH3COCl/Pyridine ?**
     - (c) C6H5-NH2 *[note: drawn]* -[(CH3CO)2O; Pyridine]-> C6H5-NHCOCH3 *[note: drawn]* *[note: pasted picture]* / Acetanilide is formed (bold) *[note: sic; the paper asks for CH3COCl/Pyridine, the scheme prints (CH3CO)2O over the arrow; the product acetanilide is the same]* **[1]**
 - **Compartment 2023 · 56/C/1 · Q29(d) [1]: Answer any three of the following questions : Give reasons for the following : (d) Although amino group is o- and p-directing in aromatic electrophilic substitution reactions, aniline on nitration gives a substantial amount of m-nitroaniline.**
@@ -306,6 +404,24 @@
     - (a) Due to resonance electron density on nitrogen gets reduce and is less available for donation. *[note: printed 1 x 3 in one cell beside (c), with (any three) printed below (d)]* **[1]**
 - **Compartment 2023 · 56/C/3 · Q29(d) [1]: Answer any three of the following questions : Give reasons for the following : (d) Why does amino group in aniline act as a powerful activator and ortho and para directing towards electrophilic substitution ?**
     - (d) Due to resonance electron density increases at ortho and para positions. *[note: printed 1 x 3 in one cell beside (d), with (any three) printed below (d)]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q12B(iv-II) [1]: (iv) (b) How will you convert the following : (II) Aniline to p-bromoaniline** (also in 2 other sets)
+    - (II) C6H5-NH2 -[CH3COCl/Py]-> C6H5-NHCOCH3 -[Br2 over the arrow, FeBr3 under it]-> 4-Br-C6H4-NHCOCH3 -[H2O]-> 4-Br-C6H4-NH2 *[note: drawn: Br opposite the N on the last two rings; names not printed]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q10(iii) [1]: Give reasons : (iii) Although -NH2 group is o/p directing in electrophilic substitution reactions, yet aniline on nitration gives good yield of m-nitroaniline.** (also in 2 other sets)
+    - (iii) Because of protonation of aniline / formation of anilinium ion which deactivates the ring. *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q4A(ii) [1]: (a) Write reasons for the following : (ii) Amino group is o- and p-directing in aromatic electrophilic substitution reactions, but aniline on nitration gives a substantial amount of m-nitroaniline.** (also in 2 other sets)
+    - (ii) Because of protonation of aniline / formation of anilinium ion which deactivates the ring. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q9A(i) [1]: (a) Write equations involved in the following reactions : (i) Ethanamine reacts with acetyl chloride.** (also in 2 other sets)
+    - (a) (i) C2H5NH2 + CH3COCl -[Base]-> C2H5NHCOCH3 + HCl *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q9A(ii) [1]: (a) Write equations involved in the following reactions : (ii) Aniline reacts with bromine water at room temperature.** (also in 2 other sets)
+    - (ii) C6H5-NH2 *[note: drawn]* -[Br2/H2O]-> 2,4,6-Br3C6H2-NH2 *[note: drawn: NH2 on the top carbon, Br on both carbons next to it and on the carbon opposite]* + 3HBr *[note: pasted picture]*; names not printed **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q1(i) [1]: Write the chemical equations involved when aniline is treated with the following reagents : (Any two) (i) CH3COCl/Pyridine**
+    - (i) C6H5-NH2 *[note: drawn]* + CH3-C(=O)-Cl -[Pyridine]-> C6H5-NH-C(=O)-CH3 *[note: drawn; name not printed]* *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q1(ii) [1]: Write the chemical equations involved when aniline is treated with the following reagents : (Any two) (ii) Br2 water**
+    - (ii) C6H5-NH2 *[note: drawn]* + Br2 -[Water]-> 2,4,6-Br3C6H2-NH2 *[note: drawn: NH2 on the top carbon, Br on both carbons next to it and on the carbon opposite; name not printed]* *[note: sic; not balanced: C6H5NH2 + 3Br2 -> C6H2Br3NH2 + 3HBr]* *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q7B(ii) [1.5]: (b) Write the structures of A, B and C in the following : (ii) C6H5NO2 -[Fe + HCl]-> A -[H2SO4]-> B -[453 - 473 K]-> C**
+    - (ii) C6H5NH2 (A) *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - C6H5-NH3^+ HSO4^- (B) *[note: the + printed above the N]* *[note: printed 0.5 x 3 in one cell]* **[0.5]**
+    - 4-H2N-C6H4-SO3H (C) *[note: drawn: NH2 on the top carbon, SO3H on the carbon opposite it; name not printed]* *[note: printed 0.5 x 3 in one cell]* **[0.5]**
 
 ## 10. Hinsberg test and telling amines apart (§9.6)
 
@@ -334,6 +450,20 @@
     - X= H-N(CH3)-C2H5 *[note: drawn: H-N-CH3 with C2H5 below N; name not printed]* **[1]**
     - IUPAC name of the product- N-Ethyl-N-methylbenzene sulphonamide **[1]**
     - C6H5-SO2-Cl + H-N(CH3)(C2H5) -> C6H5-SO2-N(CH3)(C2H5) + HCl *[note: drawn: benzene ring, S with two =O; its 1 is printed at the foot of the cell, below the equation]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q12(iii) [1]: (iii) How can you distinguish between CH3CH2NH2 and (CH3CH2)2NH by Hinsberg test ?** (also in 2 other sets)
+    - (iii) Add Hinsberg reagent (benzene sulphonyl chloride) to both the compounds. CH3CH2NH2 gives ppt. that is soluble in alkali while the ppt. formed by (CH3CH2)2NH is insoluble in alkali. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q9B(ii) [1]: (b) (ii) What is Hinsberg's reagent ?** (also in 2 other sets)
+    - (ii) C6H5SO2Cl / Benzenesulphonyl chloride **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q10 [3]: A primary amine 'A' C2H7N reacts with alkyl halide (C2H5I) to give secondary amine 'B'. 'B' reacts with C6H5SO2Cl to give a solid 'C' which is insoluble in alkali. Identify 'A', 'B', 'C' and write all the chemical reactions involved.**
+    - A = CH3CH2NH2 / Ethanamine *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[1]**
+    - B = (C2H5)2NH / N-Ethyl ethanamine *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[0.5]**
+    - C = C6H5SO2N(C2H5)2 / N, N-Diethylbenzenesulphonamide *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[0.5]**
+    - CH3CH2NH2 -[C2H5I]-> (C2H5)2NH *[note: printed 0.5 + 0.5 in one cell beside the two reactions; no by-product printed]* **[0.5]**
+    - (C2H5)2NH -[C6H5SO2Cl]-> C6H5SO2N(C2H5)2 *[note: printed 0.5 + 0.5 in one cell beside the two reactions; no by-product printed]* **[0.5]**
+- **Compartment 2022 · 56/B/6 · Q10B (VI paper) [3]: (b) Describe Hinsberg method for the identification of primary, secondary and tertiary amines.**
+    - C6H5-SO2-Cl *[note: drawn]* + C2H5-NH2 *[note: drawn as H-N(H)-C2H5]* -> C6H5-SO2-NH-C2H5 *[note: drawn]* + HCl *[note: pasted picture]*; under the product: (soluble in alkali) **[1]**
+    - C6H5-SO2-Cl *[note: drawn]* + (C2H5)2NH *[note: drawn as H-N(C2H5)-C2H5]* -> H3C-C6H4-SO2-N(C2H5)2 *[note: drawn: H3C on the ring carbon opposite S]* + HCl *[note: pasted picture]* *[note: sic; the reagent has no CH3 on its ring: the product is C6H5-SO2-N(C2H5)2]*; under the product: (Insoluble in alkali) **[1]**
+    - Tertiary amines do not show any reaction with Hinsberg's reagent. **[1]**
 
 ## 11. Carbylamine reaction (§9.6)
 
@@ -359,6 +489,25 @@
     - OR (iii) (1) On adding CHCl3 and alc. KOH in primary amine, foul smelling isocyanide is formed / Chemical reaction. *[note: text runs over to p6; its 1 printed at the foot of p5]* **[1]**
 - **Compartment 2023 · 56/B · Q25(b) (VI paper) [1]: Write the reaction involved in : (b) Carbylamine reaction**
     - (b) R-NH2 + CHCl3 + 3KOH -[Heat]-> R-NC + 3KCl + 3H2O *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q7A(ii) [1]: (a) Illustrate the following reactions giving suitable example in each case : (ii) Carbylamine reaction.** (also in 2 other sets)
+    - (ii) R-NH2 + CHCl3 + 3KOH *[note: alc. printed under KOH]* -[Delta]-> RNC + 3KCl + 2H2O *[note: sic]* *[note: pasted picture]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q3 [2]: An Organic compound (A) with molecular formula C3H7NO on heating with Br2 and KOH forms a compound (B). Compound (B) on heating with CHCl3 and alcoholic KOH produces a foul smelling compound (C) and on reacting with C6H5SO2Cl forms a compound (D) which is soluble in alkali. Write the structures of (A), (B), (C) and (D).** (also in 2 other sets)
+    - (A) CH3CH2CONH2 *[note: printed 0.5 x 4 = 2 in one cell beside (D)]* **[0.5]**
+    - (B) CH3CH2NH2 *[note: pasted picture]* *[note: printed 0.5 x 4 = 2 in one cell beside (D)]* **[0.5]**
+    - (C) CH3CH2NC *[note: printed 0.5 x 4 = 2 in one cell beside (D)]* **[0.5]**
+    - (D) CH3CH2NH-SO2-C6H5 *[note: drawn: S with two S=O bonds, to NH and to a benzene ring; names not printed]* *[note: printed 0.5 x 4 = 2 in one cell beside (D)]* **[0.5]**
+- **Board 2022 (Term 2) · 56/4/1 · Q9A(iii) [1]: (a) Write equations involved in the following reactions : (iii) Aniline reacts with chloroform and ethanolic potassium hydroxide.** (also in 2 other sets)
+    - (iii) C6H5-NH2 *[note: drawn]* + CHCl3 + 3KOH -[heat]-> C6H5-NC *[note: drawn]* + 3H2O + 3KCl *[note: pasted picture]*; names not printed **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q10 [3]: A compound 'A' on reduction with iron scrap and hydrochloric acid gives compound 'B' with molecular formula C6H7N. Compound 'B' on reaction with CHCl3 and alcoholic KOH produces an obnoxious smell of carbylamine due to the formation of 'C'. Identify 'A', 'B' and 'C' and write the chemical reactions involved.** (also in 1 other set)
+    - A = C6H5-NO2 *[note: drawn]* / Nitrobenzene *[note: pasted picture]* *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[1]**
+    - B = C6H5-NH2 *[note: drawn]* / Aniline *[note: pasted picture]* *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[0.5]**
+    - C = C6H5-NC *[note: drawn]* / Phenylisocyanide *[note: pasted picture]* *[note: printed 1 + 0.5 + 0.5 in one cell beside A, B and C, taken in printed order]* **[0.5]**
+    - C6H5-NO2 *[note: drawn]* -[Fe/HCl]-> C6H5-NH2 *[note: drawn]* *[note: pasted picture]* **[0.5]**
+    - C6H5-NH2 *[note: drawn]* -[CHCl3 over the arrow, KOH (alc.) under it]-> C6H5-NC *[note: drawn]* *[note: pasted picture]* **[0.5]**
+- **Board 2022 (Term 2) · 56/B/5 · Q7A(iii) [1]: (a) Write the reactions involved in the following : (iii) Carbylamine reaction**
+    - (iii) R-NH2 + CHCl3 + 3KOH(alc) -> R-NC + 3KCl + H2O *[note: sic; balanced: R-NH2 + CHCl3 + 3KOH -> R-NC + 3KCl + 3H2O]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q10A(ii) (VI paper) [1]: (a) (ii) Write the equation involved in carbylamine reaction.**
+    - (ii) R-NH2 + CHCl3 + 3KOH -[Heat]-> R-NC + 3KCl + 3H2O *[note: pasted picture]* **[1]**
 
 ## 12. Why aniline does not undergo Friedel-Crafts reaction (§9.6)
 
@@ -372,6 +521,14 @@
     - (B) **[1]**
 - **Compartment 2023 · 56/C/2 · Q29(c) [1]: Answer any three of the following questions : Give reasons for the following : (c) Aniline does not undergo Friedel-Crafts reaction.**
     - (c) Due to the salt formation with Lewis acid anhydrous AlCl3. *[note: printed 1 x 3 in one cell beside (c), with (any three) printed below (d)]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q12(i) [1]: (i) Why does aniline not give Friedel-Crafts reaction ?** (also in 2 other sets)
+    - (i) Aniline is a Lewis base and it reacts with AlCl3 to form a salt / N of aniline acquires positive charge with AlCl3 and hence is a deactivating group. **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q10(ii) [1]: Give reasons : (ii) Aniline does not give Friedel-Crafts reaction.** (also in 2 other sets)
+    - (ii) Aniline is a Lewis base and it reacts with AlCl3 to form a salt / N of aniline acquires positive charge with AlCl3 and hence is a deactivating group. *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q9A(ii) [1]: (a) Account for the following : (ii) Aniline does not undergo Friedel-Crafts reaction.** (also in 2 other sets)
+    - (ii) Aniline is a Lewis base and it reacts with AlCl3 to form a salt / N of aniline acquires positive charge with AlCl3 and hence is a deactivating group. **[1]**
+- **Compartment 2022 · 56/B/6 · Q10A(i) (VI paper) [1]: (a) (i) Why does aniline not give Friedel-Crafts reaction ?**
+    - (i) Because aniline forms salt with the Lewis acid anhydrous AlCl3. **[1]**
 
 ## 13. Primary aliphatic amines with nitrous acid (§9.6)
 
@@ -384,12 +541,14 @@
 - **Board 2023 · 56/B · Q11 (VI paper) [1]: The action of nitrous acid on ethylamine gives mainly : — A) ethyl nitrite | B) ethane | C) nitroethane | D) ethyl alcohol**
     - (D) **[1]**
 
-## 14. Other reactions of amines (§9.6)
+## 14. Acylation of amines, and why amines act as nucleophiles (§9.6)
 
-- **Compartment 2023 · 56/B · Q30(b) (VI paper) [1]: What happens when aniline is treated with (b) Conc. HNO3 ?**
-    - (b) p-Benzoquinone / award full mark, if attempted. **[1]**
 - **Compartment 2023 · 56/C/1 · Q29(c) [1]: Answer any three of the following questions : Give reasons for the following : (c) Pyridine is used in the acylation reaction of amines.**
     - (c) Pyridine removes HCl and shifts the equilibrium in the forward direction. *[note: printed 1 x 3 in one cell beside (d), with (any three) printed below (d)]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q4A(iii) [1]: (a) Write reasons for the following : (iii) Amines behave as nucleophiles.** (also in 2 other sets)
+    - (iii) Amines behaves as nucleophiles due to the presence of a lone pair of electrons on the nitrogen atom. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q9B(iii) [1]: (b) (iii) What is the role of pyridine in the acylation reaction of amines?** (also in 2 other sets)
+    - (iii) Pyridine is used to remove HCl from the reaction mixture. **[1]**
 
 ## 15. Coupling reactions: azo dyes (§9.7)
 

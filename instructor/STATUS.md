@@ -9,7 +9,7 @@ Branch she reads from: the newest session's branch (15 Dec 2026: `claude/pe-048-
 ## What the vaults hold (computed)
 <!-- INVENTORY START (computed by instructor/tools/status.py) -->
 ### Physics
-Vault read: `PHY-VAULT-B13-20261212-0639-34845r.json` on branch `claude/duet-physics` of `kash24009-bit/pyq-physics-minning-instructions-updated` (loaded 2026-12-22T18:29:16Z). 6978 question rows, 7559 scheme lines.
+Vault read: `PHY-VAULT-B13-20261212-0639-34845r.json` on branch `claude/duet-physics` of `kash24009-bit/pyq-physics-minning-instructions-updated` (loaded 2026-12-28T18:01:32Z). 6978 question rows, 7559 scheme lines.
 - **2022:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/6/1, 55/6/2, 55/6/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B/5, 55/B/6); scheme lines on 2 of 2; the sample paper for 2021-22 (with its marking scheme)
 - **2023:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/C/1, 55/C/2, 55/C/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B, 55/B); scheme lines on 2 of 2
 - **2024:** main: 5 series, 15 papers (55/1/1, 55/1/2, 55/1/3, 55/2/1, 55/2/2, 55/2/3, 55/3/1, 55/3/2, 55/3/3, 55/4/1, 55/4/2, 55/4/3, 55/5/1, 55/5/2, 55/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (55/S/1, 55/S/2, 55/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (55/B, 55/B/S); scheme lines on 2 of 2; the sample paper for 2023-24 (with its marking scheme)
@@ -21,27 +21,34 @@ Vault read: `PHY-VAULT-B13-20261212-0639-34845r.json` on branch `claude/duet-phy
 - Rows that need a figure: 750. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 
 ### Maths
-Vault read: `MAT-VAULT-B06-20261221-1315-26732r.json` on branch `claude/project-thread-b13whm` of `kash24009-bit/MATHS-MINING-INSTRUCTIONS` (loaded 2026-12-22T18:29:18Z). 4460 question rows, 5483 scheme lines.
+Vault read: `MAT-VAULT-B07-20261228-1504-29997r.json` on branch `claude/maths-2022-r54m2q` of `kash24009-bit/MATHS-MINING-INSTRUCTIONS` (loaded 2026-12-28T18:01:33Z). 4846 question rows, 6300 scheme lines.
+- **2022:** main: 5 series, 15 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/3/1, 65/3/2, 65/3/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (65/6/1, 65/6/2, 65/6/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B/5, 65/B/6); scheme lines on 2 of 2
 - **2023:** main: 5 series, 15 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/3/1, 65/3/2, 65/3/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (65/C/1, 65/C/2, 65/C/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/C); scheme lines on 2 of 2
 - **2024:** main: 5 series, 15 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/3/1, 65/3/2, 65/3/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (65/S/1, 65/S/2, 65/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 1 papers (65/B); scheme lines on 1 of 1
 - **2025:** main: 6 series, 18 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3, 65/6/1, 65/6/2, 65/6/3, 65/7/1, 65/7/2, 65/7/3); scheme lines on 18 of 18; compartment: 1 series, 3 papers (65/S/1, 65/S/2, 65/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/S); scheme lines on 2 of 2
 - **2026:** main: 5 series, 15 papers (65/1/1, 65/1/2, 65/1/3, 65/2/1, 65/2/2, 65/2/3, 65/3/1, 65/3/2, 65/3/3, 65/4/1, 65/4/2, 65/4/3, 65/5/1, 65/5/2, 65/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (65/7/1, 65/7/2, 65/7/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (65/B, 65/B/7); scheme lines on 2 of 2
 - **2027:** the sample paper for 2026-27 (with its marking scheme)
-- Board years held (main or compartment): 4 (2023, 2024, 2025, 2026). Years closed by the miner's year-end check: 2023.
-- Pattern codes (VERIFIED) on 4459 of 4460 rows. Rows missing a field: none
-- Rows that need a figure: 652. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
+- Board years held (main or compartment): 5 (2022, 2023, 2024, 2025, 2026). Years closed by the miner's year-end check: 2022, 2023, 2025, 2026.
+- Pattern codes (VERIFIED) on 4845 of 4846 rows. Rows missing a field: none
+- Rows that need a figure: 688. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 
 ### Chemistry
-Vault read: `CHE-VAULT-B06-20261221-1120-22542r.json` on branch `claude/project-thread-qr7m93` of `kash24009-bit/CHEMISTRY-MINING-INSTRUCTIONS` (loaded 2026-12-22T18:29:19Z). 6478 question rows, 4886 scheme lines.
+Vault read: `CHE-VAULT-B07-20261228-1407-25952r.json` on branch `claude/project-thread-fn9es4` of `kash24009-bit/CHEMISTRY-MINING-INSTRUCTIONS` (loaded 2026-12-28T18:01:34Z). 7344 question rows, 5546 scheme lines.
+- **2022:** main: 5 series, 15 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/3/1, 56/3/2, 56/3/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (56/6/1, 56/6/2, 56/6/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B/5, 56/B/6); scheme lines on 2 of 2
 - **2023:** main: 5 series, 15 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/3/1, 56/3/2, 56/3/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (56/C/1, 56/C/2, 56/C/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B); scheme lines on 2 of 2
 - **2024:** main: 5 series, 15 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/3/1, 56/3/2, 56/3/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (56/S/1, 56/S/2, 56/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/S); scheme lines on 2 of 2
 - **2025:** main: 6 series, 18 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3, 56/6/1, 56/6/2, 56/6/3, 56/7/1, 56/7/2, 56/7/3); scheme lines on 18 of 18; compartment: 1 series, 3 papers (56/S/1, 56/S/2, 56/S/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/S); scheme lines on 2 of 2
 - **2026:** main: 5 series, 15 papers (56/1/1, 56/1/2, 56/1/3, 56/2/1, 56/2/2, 56/2/3, 56/3/1, 56/3/2, 56/3/3, 56/4/1, 56/4/2, 56/4/3, 56/5/1, 56/5/2, 56/5/3); scheme lines on 15 of 15; compartment: 1 series, 3 papers (56/7/1, 56/7/2, 56/7/3); scheme lines on 3 of 3; visually-impaired: 1 series, 2 papers (56/B, 56/B/7); scheme lines on 2 of 2
 - **2027:** the sample paper for 2026-27 (with its marking scheme)
-- Board years held (main or compartment): 4 (2023, 2024, 2025, 2026). Years closed by the miner's year-end check: 2023.
-- Pattern codes (VERIFIED) on 6470 of 6478 rows. Rows missing a field: none
-- Rows that need a figure: 378. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
+- Board years held (main or compartment): 5 (2022, 2023, 2024, 2025, 2026). Years closed by the miner's year-end check: 2022, 2023, 2024, 2025, 2026.
+- Pattern codes (VERIFIED) on 7336 of 7344 rows. Rows missing a field: none
+- Rows that need a figure: 476. Figure crops held here: 0 (the paper PDFs are not in this repository; MI-02 §5).
 <!-- INVENTORY END -->
+
+## WHERE IT STANDS (Sat 26 Dec 2026, after the lanes were closed)
+- **Packs and Banks:** all 37 chapters of Physics, Chemistry and Maths, ten PE units, 19 English chapters with reading and writing. In `packs/`. English built again on 29 December: its Banks hold 2023, its Packs still count 2024 to 2026 (`instructor/orders/2026-12-28 PACKS, 2022 is in.md`). What is said further down about "six built on 11 Dec" is history.
+- **Open:** four jobs, `instructor/orders/2026-12-26 ONE DESK, what is left.md`. No prediction paper of Physics, Chemistry or Maths is cleared yet.
+- **Sessions:** one at a time, no wake-ups (MI-00 D19).
 
 ## THE 2027 PREDICTION AND THE MOCKS (25 and 26 Dec 2026, MI-00 D17 and D18)
 - **What to learn first** (one list a subject, every topic by rank and again in NCERT order, with its proof on page 1) and **The most likely questions** (one bank a subject, the answers in the second half): `instructor/predictions/2027/`. Tables behind them: `<subject>-topics.csv`, `<subject>-kinds-in-topic.csv`, `bank-<subject>.csv`, `proof.json`. Built by `priority.py`, `bankpick.py` and `bank.py`.

@@ -1,0 +1,11 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,2.2,Basic Concepts,"Domain and principal value branch of each inverse function, and its other branches","Domain and principal value branch of each inverse function, and its other branches",T-02-01,MA-02-003 MA-02-005 MA-02-014 MA-02-015,9
+2,2.2,Basic Concepts,Draw the graph of an inverse function on its principal branch,Draw the graph of an inverse function on its principal branch,T-02-02,MA-02-004,4
+3,2.2,Basic Concepts,Recognise an inverse function from its graph,Recognise an inverse function from its graph,T-02-02,MA-02-007 MA-02-016,11
+4,2.2,Basic Concepts,Principal value: add the standard values,Principal value: add the standard values,T-02-01,MA-02-001 MA-02-006 MA-02-017,18
+5,2.2,Basic Concepts,Domain of a composite inverse function such as sin⁻¹(x² − 4),Domain of a composite inverse function such as sin⁻¹(x² − 4),T-02-01,MA-02-003 MA-02-005 MA-02-013,21
+6,2.2,Basic Concepts,Range of an expression such as 2 sin⁻¹ x + 3π/2,Range of an expression such as 2 sin⁻¹ x + 3π/2,T-02-01,MA-02-003 MA-02-005 MA-02-015,11
+7,2.3,Properties of Inverse Trigonometric Functions,sin⁻¹(sin x) and its kind: bring the angle back into the principal branch,sin⁻¹(sin x) and its kind: bring the angle back into the principal branch,T-02-01,MA-02-002 MA-02-008 MA-02-018,18
+8,2.3,Properties of Inverse Trigonometric Functions,"Write in the simplest form, or prove an identity","Write in the simplest form, or prove an identity",T-02-01,MA-02-009 MA-02-012,9
+9,2.3,Properties of Inverse Trigonometric Functions,"Work from the inside out, as in tan⁻¹[2 cos(2 sin⁻¹ ½)]","Work from the inside out, as in tan⁻¹[2 cos(2 sin⁻¹ ½)]",T-02-01,MA-02-001 MA-02-006,10
+10,2.3,Properties of Inverse Trigonometric Functions,"Trigonometric value of a non-standard inverse, as in sec²(tan⁻¹ ½)","Trigonometric value of a non-standard inverse, as in sec²(tan⁻¹ ½)",T-02-01,MA-02-010 MA-02-011,5

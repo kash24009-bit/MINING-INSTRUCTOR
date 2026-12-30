@@ -1,6 +1,6 @@
 # Maths · Chapter 6 Application of Derivatives · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-26; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Rate of change dy/dx of a given formula: dV/dr, velocity dS/dt (§6.2)
@@ -175,6 +175,10 @@
 
 ## 8. Sign of f′(x): show that f is increasing or decreasing (§6.3)
 
+- **Board 2026 · 65/5/1 · Q23 [2]: Determine the values of x for which f(x) = (x - 3)/(x + 1), x != -1 is an increasing function.**
+    - f'(x) = ((x + 1).1 - (x - 3).1)/(x + 1)^2 **[1]**
+    - = 4/(x + 1)^2 > 0 **[0.5]**
+    - Therefore f(x) is an increasing function for all x in R - {-1} **[0.5]**
 - **Board 2026 · 65/B · Q19 (VI paper) [1]: Assertion (A): f(x) = e^-x is a decreasing function, where x in R. Reason (R): If f'(x) < 0, then f(x) is a decreasing function.**
     - (A) **[1]**
 - **Board 2023 · 65/1/1 · Q25 [2]: Show that the function f(x) = (16 sin x)/(4 + cos x) - x, is strictly decreasing in (pi/2, pi).**
@@ -187,10 +191,6 @@
     - f'(x) = a(sec^2 x + cosec^2 x) **[1]**
     - As a > 0 and sec^2 x, cosec^2 x are squares, f'(x) > 0 **[0.5]**
     - therefore f(x) is an increasing function in its domain. **[0.5]**
-- **Board 2023 · 65/3/1 · Q37B(iii) [2]: (iii) (b) Check whether the cost function C(x) expressed in terms of x is increasing or not, where x > 0. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i); x > 0]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - Or: (iii)(b) dC/dx = (-160000 (250)^2)/x^4 + 10000x (sic; dC/dx = (-160000 (250)^2)/x^5 + 10000x, as printed in (ii)) **[0.5]**
-    - dC/dx = 0 gives x = 10; dC/dx > 0 in (10, inf) and dC/dx < 0 in (0, 10). *[note: the second line is printed with no mark of its own]* **[1]**
-    - Hence, cost function is neither increasing nor decreasing for x > 0 **[0.5]**
 
 ## 9. Intervals of increase and decrease: polynomials (§6.3)
 
@@ -221,7 +221,7 @@
     - For critical points f'(x) = 0 => 6x^3 - 12x^2 - 90x = 0 => 6x(x^2 - 2x - 15) = 0 => 6x(x - 5)(x + 3) = 0 => x = -3, 0, 5 *[note: number line printed below, with no mark of its own: -inf, -3, 0, 5, inf marked, signs -, +, -, + on the intervals]* **[1]**
     - f(x) is strictly increasing in (-3, 0) and (5, inf) **[1]**
 - **Compartment 2025 · 65/B/S · Q26(b) (VI paper) [part marks not printed]: Find the intervals in which the function f(x) = (3/2)x^4 - 4x^3 - 45x^2 + 51 is : (b) strictly decreasing.**
-    - (f(x) is strictly decreasing in (-inf, -3) and (0, 5) *[note: opening bracket as printed; printed with no mark of its own: the one 1 stands beside the increasing line, SA-2025C-65BS-Q26-a-03]* **[0]**
+    - (f(x) is strictly decreasing in (-inf, -3) and (0, 5) **[0]**
 - **Compartment 2025 · 65/S/1 · Q33B(i) [4]: (b) Find the intervals in which the function given by f(x) = (3/10)x^4 - (4/5)x^3 - 3x^2 + (36/5)x + 11 is : (i) strictly increasing.** (also in 2 other sets)
     - f(x) = (3/10)x^4 - (4/5)x^3 - 3x^2 + (36/5)x + 11 => f'(x) = (6/5)x^3 - (12/5)x^2 - 6x + 36/5 = (6/5)(x^3 - 2x^2 - 5x + 6) **[2]**
     - = (6/5)(x - 1)(x + 2)(x - 3) *[note: sign chart printed beside: number line with -2, 1, 3 marked and signs -, +, -, + on the intervals]* **[1]**
@@ -243,6 +243,10 @@
     - f'(x) < 0 for x > -3/2, f is strictly decreasing in (-3/2, inf) **[0.5]**
 - **Compartment 2024 · 65/S/3 · Q8 [1]: The function f given by f(x) = x^3 - 3x^2 + 3x, x in R is increasing on : — A) [1, inf) | B) (1, inf) | C) (-inf, inf) | D) (-inf, 1)**
     - (C) **[1]**
+- **Board 2023 · 65/3/1 · Q37B(iii) [2]: (iii) (b) Check whether the cost function C(x) expressed in terms of x is increasing or not, where x > 0. *[note: given above this part in the paper: tank with a square base of side x m and depth h m, capacity 250 m^3; land Rs 5,000 per square metre; digging the whole tank Rs 40,000 h^2 (illustration); C as in (i); x > 0]* *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - Or: (iii)(b) dC/dx = (-160000 (250)^2)/x^4 + 10000x (sic; dC/dx = (-160000 (250)^2)/x^5 + 10000x, as printed in (ii)) **[0.5]**
+    - dC/dx = 0 gives x = 10; dC/dx > 0 in (10, inf) and dC/dx < 0 in (0, 10). *[note: the second line is printed with no mark of its own]* **[1]**
+    - Hence, cost function is neither increasing nor decreasing for x > 0 **[0.5]**
 - **Board 2023 · 65/4/2 · Q21 [2]: Find the interval in which the function f(x) = 2x^3 - 3x is strictly increasing.**
     - Here, f(x) = 2x^3 - 3x; f'(x) = 6x^2 - 3 = 3(2x^2 - 1) *[note: the first line is printed with no mark of its own]* **[0.5]**
     - Now, f'(x) = 0 => x = +/- 1/sqrt(2) **[1]**
@@ -300,10 +304,6 @@
     - f'(x) = 1/3 - 3/x^2 = (x^2 - 9)/(3x^2) **[1]**
     - For increasing function, f'(x) = 0 => x^2 - 9 = 0 *[note: sic; f'(x) = 0 gives only the critical points; f is increasing where f'(x) = (x^2 - 9)/(3x^2) > 0, i.e. |x| > 3]* **[0.5]**
     - => x = -3, 3; Therefore f(x) is increasing on x in (-inf, -3) U (3, inf). **[0.5]**
-- **Board 2026 · 65/5/1 · Q23 [2]: Determine the values of x for which f(x) = (x - 3)/(x + 1), x != -1 is an increasing function.**
-    - f'(x) = ((x + 1).1 - (x - 3).1)/(x + 1)^2 **[1]**
-    - = 4/(x + 1)^2 > 0 **[0.5]**
-    - Therefore f(x) is an increasing function for all x in R - {-1} **[0.5]**
 - **Board 2026 · 65/5/2 · Q23 [2]: Determine the interval(s) in which f(x) = 5x^(3/2) - 3x^(5/2), x > 0 is increasing.**
     - f'(x) = 15x^(1/2)/2 - 15x^(3/2)/2 **[1]**
     - f'(x) = 0 gives x = 1 as x > 0 **[0.5]**

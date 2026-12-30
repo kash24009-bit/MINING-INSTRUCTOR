@@ -1,0 +1,45 @@
+topic_id,keywords,idea
+*,code:CH-02-016|CH-02-017|CH-02-087,A galvanic cell against a larger external potential
+*,code:CH-02-001|CH-02-013|CH-02-015|CH-02-018|CH-02-088|CH-02-089|CH-02-097|CH-02-098|CH-02-099,"Galvanic cells: electrodes, salt bridge and cell notation"
+*,code:CH-02-014|CH-02-021,Standard cell potential from the two electrode potentials
+*,code:CH-02-002|CH-02-019|CH-02-020,Standard electrode potentials: oxidising and reducing power
+*,code:CH-02-003|CH-02-090,Nernst equation: potential of a cell
+*,code:CH-02-022,Nernst equation: potential of a single electrode
+*,code:CH-02-023|CH-02-024,How concentration changes the cell potential
+*,code:CH-02-027|CH-02-028,Equilibrium constant from the standard cell potential
+*,code:CH-02-004 (?s)^(?!.*(?:Delta|work|Gibbs)).*K_c,Equilibrium constant from the standard cell potential
+*,code:CH-02-004|CH-02-025|CH-02-026|CH-02-029|CH-02-030|CH-02-091|CH-02-100,Gibbs energy of the cell reaction
+*,code:CH-02-038|CH-02-039|CH-02-040|CH-02-042|CH-02-084|CH-02-085|CH-02-086|CH-02-101|CH-02-102,Conductivity and molar conductivity: meaning and units
+*,code:CH-02-034|CH-02-035|CH-02-036|CH-02-041,Measuring conductivity: the conductivity cell and alternating current
+*,code:CH-02-005|CH-02-031|CH-02-032|CH-02-033|CH-02-092,"Resistance, cell constant and conductivity: numericals"
+*,code:CH-02-045|CH-02-046|CH-02-047|CH-02-103|CH-02-105|CH-02-109,Conductivity and molar conductivity on dilution
+*,code:CH-02-006|CH-02-043|CH-02-044|CH-02-049|CH-02-104|CH-02-106|CH-02-108|CH-02-110,Strong and weak electrolytes: the graph of molar conductivity
+*,code:CH-02-052|CH-02-054,Kohlrausch's law and its applications
+*,code:CH-02-048|CH-02-053,Limiting molar conductivity
+*,code:CH-02-050|CH-02-093|CH-02-107|CH-02-111,Limiting molar conductivity from ionic conductivities
+*,code:CH-02-007|CH-02-051,Degree of dissociation of a weak electrolyte
+*,code:CH-02-062|CH-02-063,Faraday's laws of electrolysis
+*,code:CH-02-008|CH-02-064|CH-02-065,"Faraday's laws in numericals: charge, mass and time"
+*,code:CH-02-009|CH-02-055|CH-02-056|CH-02-057|CH-02-058|CH-02-059|CH-02-060|CH-02-061,Products of electrolysis
+*,code:CH-02-068|CH-02-072|CH-02-094|CH-02-095|CH-02-112,Primary and secondary batteries
+*,code:CH-02-066,Dry cell (Leclanche cell)
+*,code:CH-02-073 dry,Dry cell (Leclanche cell)
+*,code:CH-02-067|CH-02-069|CH-02-070|CH-02-071,Mercury cell and its constant potential
+*,code:CH-02-010|CH-02-076|CH-02-113,Lead storage battery
+*,code:CH-02-074|CH-02-075 apollo|space,Fuel cells and their advantages
+*,code:CH-02-074|CH-02-075 hearing|watch,Mercury cell and its constant potential
+*,code:CH-02-074|CH-02-075 inverter|automobile|vehicle,Lead storage battery
+*,code:CH-02-074|CH-02-075 transistor|clock|steady,Dry cell (Leclanche cell)
+*,code:CH-02-011|CH-02-073|CH-02-077|CH-02-078|CH-02-079|CH-02-080|CH-02-096|CH-02-114,Fuel cells and their advantages
+*,code:CH-02-083|CH-02-115,Corrosion (rusting) of iron
+*,code:CH-02-081|CH-02-082,Protecting iron with a more reactive metal
+T-02-01,.,"Galvanic cells: electrodes, salt bridge and cell notation"
+T-02-02,.,Standard electrode potentials: oxidising and reducing power
+T-02-03,.,Nernst equation: potential of a cell
+T-02-04,.,Gibbs energy of the cell reaction
+T-02-05,.,Conductivity and molar conductivity: meaning and units
+T-02-06,.,Conductivity and molar conductivity on dilution
+T-02-07,.,Products of electrolysis
+T-02-08,.,Primary and secondary batteries
+T-02-09,.,Fuel cells and their advantages
+T-02-10,.,Corrosion (rusting) of iron

@@ -1,0 +1,22 @@
+idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
+1,9.2,Reflection of Light by Spherical Mirrors,Mirrors,FAM-09-01 Mirrors,T-09-01 T-09-04,PH-09-001 PH-09-002 PH-09-020 PH-09-022 PH-09-023 PH-09-024 PH-09-025 PH-09-027,32
+2,9.2,Reflection of Light by Spherical Mirrors,Real and virtual images,FAM-09-06 Real and virtual images,T-09-01 T-09-05,PH-09-018 PH-09-019 PH-09-021 PH-09-059 PH-09-060,9
+3,9.3,Refraction,Snell's law at plane surfaces,FAM-09-09 Snell's law at plane surfaces,T-09-02 T-09-03,PH-09-031 PH-09-033 PH-09-037 PH-09-041 PH-09-044 PH-09-045,8
+4,9.3,Refraction,Speed and wavelength of light in a medium,FAM-09-07 Speed and wavelength of light in a medium,T-09-02,PH-09-028 PH-09-029 PH-09-032 PH-09-034 PH-09-040 PH-09-043,22
+5,9.3,Refraction,Real and apparent depth,FAM-09-08 Real and apparent depth,T-09-02,PH-09-030 PH-09-035 PH-09-038 PH-09-039 PH-09-042,13
+6,9.4,Total Internal Reflection,Total internal reflection and optical fibres,FAM-09-10 Total internal reflection and optical fibres,T-09-03,PH-09-003 PH-09-046 PH-09-047 PH-09-048 PH-09-050,32
+7,9.4,Total Internal Reflection,Refraction and total internal reflection,FAM-09-02 Refraction and total internal reflection,T-09-03,PH-09-004 PH-09-016 PH-09-049 PH-09-051 PH-09-052,29
+8,9.4,Total Internal Reflection,Ray paths through prisms and blocks,FAM-09-12 Ray paths through prisms and blocks,T-09-02 T-09-03 T-09-08,PH-09-015 PH-09-036 PH-09-054 PH-09-092 PH-09-093,24
+9,9.4,Total Internal Reflection,Light escaping from a source under a liquid,FAM-09-11 Light escaping from a source under a liquid,T-09-03,PH-09-053 PH-09-055,13
+10,9.5.1,Refraction at a Spherical Surface,Refraction at a spherical surface,FAM-09-13 Refraction at a spherical surface,T-09-04,PH-09-005 PH-09-056 PH-09-057 PH-09-058,23
+11,9.5.2,Refraction by a Lens,Lens maker's formula,FAM-09-16 Lens maker's formula,T-09-06 T-09-07,PH-09-006 PH-09-017 PH-09-070 PH-09-071 PH-09-072 PH-09-073 PH-09-081 PH-09-082,39
+12,9.5.2,Refraction by a Lens,Lenses and mirrors in another medium,FAM-09-17 Lenses and mirrors in another medium,T-09-01 T-09-05 T-09-06,PH-09-008 PH-09-026 PH-09-069 PH-09-075,27
+13,9.5.2,Refraction by a Lens,Lenses,FAM-09-03 Lenses,T-09-05 T-09-09,PH-09-007 PH-09-061 PH-09-063 PH-09-064 PH-09-066,24
+14,9.5.2,Refraction by a Lens,Displacement method and least object-image distance,FAM-09-15 Displacement method and least object-image distance,T-09-05,PH-09-062 PH-09-065,6
+15,9.5.2,Refraction by a Lens,Combinations of separated lenses and mirrors,FAM-09-14 Combinations of separated lenses and mirrors,T-09-05 T-09-06 T-09-07 T-09-10,PH-09-067 PH-09-068 PH-09-083,13
+16,9.5.4,Combination of Thin Lenses in Contact,Power of a lens and thin lenses in contact,FAM-09-18 Power of a lens and thin lenses in contact,T-09-07,PH-09-009 PH-09-074 PH-09-076 PH-09-077 PH-09-078 PH-09-079 PH-09-080,28
+17,9.6,Refraction through a Prism,Prism,FAM-09-04 Prism,T-09-08,PH-09-010 PH-09-011 PH-09-084 PH-09-085 PH-09-086 PH-09-087 PH-09-088 PH-09-089 PH-09-090 PH-09-091,55
+18,9.7.1,The Microscope,Compound and simple microscopes,FAM-09-19 Compound and simple microscopes,T-09-09,PH-09-012 PH-09-014 PH-09-094 PH-09-095 PH-09-096 PH-09-097 PH-09-100 PH-09-101 PH-09-102 PH-09-103,48
+19,9.7.1,The Microscope,Optical instruments,FAM-09-05 Optical instruments,T-09-09 T-09-10,PH-09-098 PH-09-099 PH-09-107 PH-09-108,5
+20,9.7.2,Telescope,Refracting telescopes,FAM-09-20 Refracting telescopes,T-09-10,PH-09-013 PH-09-106 PH-09-109 PH-09-111 PH-09-112 PH-09-113 PH-09-114 PH-09-115 PH-09-116,48
+21,9.7.2,Telescope,Reflecting telescopes,FAM-09-21 Reflecting telescopes,T-09-10,PH-09-104 PH-09-105 PH-09-110,13

@@ -2,22 +2,22 @@
 
 ## Priorities
 
-*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark.*
+*Every idea of the chapter, the most marks first. A question is counted once, however many sets printed it; the base is 4 mined board years (2023–2026) and 75 board papers, main and compartment. "4 MCQ (1 m)" means asked four times as an MCQ, usually for 1 mark. The papers of 2022 were Term 2, half the syllabus, and left this chapter out, so they aren't counted here.*
 
 *2027: an idea has the level of its topic in the tested forecast ("What to learn first"). Inside a topic the ideas that hold the first 60% of its expected marks keep that level and the others stand one lower; asked once or in one year only is never HIGH; under 0.1 expected marks a paper is LOW.*
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | Find where a case's quantity is greatest or least, and its value (§6.4) | 45 | 22× in 48 papers | 2023–2026 | 20 apply (2 m), 2 prove (2 m) | **HIGH** | topic 6 of 54: 3.0 marks expected, on 66% of papers; this idea 1.1, in 4 of 4 years |
+| 1 | Find where a case's quantity is greatest or least, and its value (§6.4) | 43 | 21× in 45 papers | 2023–2026 | 20 apply (2 m), 1 prove (2 m) | **HIGH** | topic 6 of 54: 3.0 marks expected, on 66% of papers; this idea 1.1, in 4 of 4 years |
 | 2 | Related rates: a length, area, volume or slope changing with time (§6.2) | 36 | 19× in 26 papers | 2023–2026 | 12 apply (2 m), 7 MCQ (1 m) | **HIGH** | topic 10 of 54: 2.3 marks expected, on 77% of papers; this idea 0.8, in 4 of 4 years |
 | 3 | Word problems of maxima and minima, worked from start to end (§6.4) | 36 | 9× in 13 papers | 2023–2026 | 8 apply (5 m), 1 prove (3 m) | **HIGH** | topic 6 of 54: 3.0 marks expected, on 66% of papers; this idea 0.4, in 4 of 4 years |
-| 4 | Intervals of increase and decrease: log, eˣ, quotients, roots (§6.3) | 32 | 16× in 17 papers | 2023–2026 | 16 numerical (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.5, in 4 of 4 years |
+| 4 | Sign of f′(x): show that f is increasing or decreasing (§6.3) | 29 | 16× in 23 papers | 2023–2026 | 7 prove (2 m), 4 MCQ (1 m), 3 numerical (2 m), 2 in other forms | **MEDIUM** | topic 14 of 54 is HIGH (2.0 marks expected, on 83% of papers), this idea only 0.4, in 4 of 4 years |
 | 5 | Set up the function of a max-min case, differentiate it, put values in (§6.4) | 27 | 22× in 39 papers | 2023–2026 | 22 apply (1 m) | **MEDIUM** | topic 20 of 54: 1.5 marks expected, on 40% of papers; this idea 1.1, in 4 of 4 years |
-| 6 | Maxima and minima of a given function: derivative tests and inflexion (§6.4) | 25 | 16× in 28 papers | 2023–2026 | 7 MCQ (1 m), 6 numerical (2 m), 2 apply (2 m), 1 in other forms | **HIGH** | topic 6 of 54: 3.0 marks expected, on 66% of papers; this idea 0.6, in 4 of 4 years |
-| 7 | Sign of f′(x): show that f is increasing or decreasing (§6.3) | 25 | 14× in 22 papers | 2023–2025 | 7 prove (2 m), 4 MCQ (1 m), 3 explain (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.4, in 3 of 4 years |
-| 8 | Absolute maximum and minimum on a closed interval (§6.4.1) | 23 | 11× in 18 papers | 2024–2026 | 6 numerical (3 m), 5 MCQ (1 m) | **MEDIUM** | topic 6 of 54 is HIGH (3.0 marks expected, on 66% of papers), this idea only 0.4, in 3 of 4 years |
-| 9 | Intervals of increase and decrease: polynomials (§6.3) | 22 | 13× in 17 papers | 2023–2026 | 8 numerical (2 m), 4 MCQ (1 m), 1 apply (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.5, in 4 of 4 years |
-| 10 | Intervals of increase and decrease: functions with sin, cos, tan (§6.3) | 22 | 6× in 8 papers | 2025, 2026 | 5 numerical (5 m), 1 apply (2 m) | **MEDIUM** | topic 14 of 54 is HIGH (2.0 marks expected, on 83% of papers), this idea only 0.3, in 2 of 4 years |
+| 6 | Maxima and minima of a given function: derivative tests and inflexion (§6.4) | 27 | 17× in 29 papers | 2023–2026 | 7 MCQ (1 m), 6 numerical (2 m), 2 apply (2 m), 2 in other forms | **HIGH** | topic 6 of 54: 3.0 marks expected, on 66% of papers; this idea 0.6, in 4 of 4 years |
+| 7 | Intervals of increase and decrease: log, eˣ, quotients, roots (§6.3) | 26 | 13× in 14 papers | 2023–2026 | 13 numerical (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.4, in 4 of 4 years |
+| 8 | Intervals of increase and decrease: polynomials (§6.3) | 24 | 14× in 20 papers | 2023–2026 | 8 numerical (2 m), 4 MCQ (1 m), 1 apply (2 m), 1 in other forms | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.5, in 4 of 4 years |
+| 9 | Absolute maximum and minimum on a closed interval (§6.4.1) | 23 | 11× in 18 papers | 2024–2026 | 6 numerical (3 m), 5 MCQ (1 m) | **MEDIUM** | topic 6 of 54 is HIGH (3.0 marks expected, on 66% of papers), this idea only 0.4, in 3 of 4 years |
+| 10 | Intervals of increase and decrease: functions with sin, cos, tan (§6.3) | 22 | 6× in 8 papers | 2025, 2026 | 5 numerical (5 m), 1 apply (2 m) | **HIGH** | topic 14 of 54: 2.0 marks expected, on 83% of papers; this idea 0.4, in 2 of 4 years |
 | 11 | Find a constant that makes f increasing or decreasing (§6.3) | 16 | 9× in 16 papers | 2023–2025 | 5 numerical (2 m), 3 MCQ (1 m), 1 explain (2 m) | **MEDIUM** | topic 14 of 54 is HIGH (2.0 marks expected, on 83% of papers), this idea only 0.2, in 3 of 4 years |
 | 12 | Show how one rate varies when another rate is constant (§6.2) | 16 | 6× in 8 papers | 2023, 2025, 2026 | 5 apply (3 m), 1 prove (2 m) | **MEDIUM** | topic 10 of 54 is HIGH (2.3 marks expected, on 77% of papers), this idea only 0.1, in 3 of 4 years |
 | 13 | Cones filling or emptying: write V in one variable, then differentiate (§6.2) | 14 | 8× in 8 papers | 2023, 2024, 2026 | 8 apply (2 m) | **HIGH** | topic 10 of 54: 2.3 marks expected, on 77% of papers; this idea 0.3, in 3 of 4 years |
@@ -30,7 +30,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-26; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Maths vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -42,16 +42,19 @@
 
 | Year | Papers | Compulsory | OR side A | OR side B |
 |---|---|---|---|---|
+| 2022 | 15 | 0.0 | 0.0 | 0.0 |
 | 2023 | 15 | 5.2 | 2.2 | 2.2 |
 | 2024 | 15 | 5.8 | 2.4 | 2.4 |
 | 2025 | 18 | 7.6 | 1.3 | 1.3 |
 | 2026 | 15 | 4.7 | 2.6 | 2.6 |
 
+*The 2022 papers were Term 2: half the syllabus, and this chapter wasn't in it.*
+
 **In all:** asked 206 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 75 of 75 papers, 396 marks in all (each question counted once). Visually-impaired papers only: 53 more.
 
 **Most-asked question types:** application 99, numerical 51, MCQ 39, proof 12, explain or give reason 5.
 
-**Most-asked ideas:** Set up the function of a max-min case, differentiate it, put values in (22); Find where a case's quantity is greatest or least, and its value (22); Related rates: a length, area, volume or slope changing with time (19); Intervals of increase and decrease: log, eˣ, quotients, roots (16); Maxima and minima of a given function: derivative tests and inflexion (16); Sign of f′(x): show that f is increasing or decreasing (14).
+**Most-asked ideas:** Set up the function of a max-min case, differentiate it, put values in (22); Find where a case's quantity is greatest or least, and its value (21); Related rates: a length, area, volume or slope changing with time (19); Maxima and minima of a given function: derivative tests and inflexion (17); Sign of f′(x): show that f is increasing or decreasing (16); Intervals of increase and decrease: polynomials (14).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -111,9 +114,7 @@
 4. **Twists:**
     - MCQ (4): Board 2026 · 65/4/1 · Q6
     - application (4): the model question
-7. **Model question:** Board 2023 · 65/2/1 · Q22 [2]: A particle moves along the curve 3y = ax^3 + 1 such that at a point with x-coordinate 1, y-coordinate is changing twice as fast at (sic) x-coordinate. Find the value of a.
-    - Differentiating equation 3y = ax^3 + 1 with respect to 'x', 3 dy/dx = 3ax^2 **[1]**
-    - Taking x = 1, dy/dx = 2, 3(2) = 3a(1)^2 => a = 2 **[1]**
+7. **Model question:** Board 2023 · 65/2/1 · Q22 [2]: A particle moves along the curve 3y = ax^3 + 1 such that at a point with x-coordinate 1, y-coordinate is changing twice ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 10 is HIGH, this idea 0.2 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2023 · 65/3/3 · Q24: curve 6y = x^3 + 2; ordinate changing 8 times as fast ...
 
@@ -152,16 +153,13 @@
 
 1. **Weight:** asked 6 times in 3 of 4 mined years (2023, 2025, 2026), in 8 of 75 papers, 16 marks in all.
 2. **The board's words:** "show that" (3), "if ..., prove that" (2).
-3. **Value points:** Show how a rate varies when another rate is constant: given rate written with a constant of proportionality (1/2 to 1); volume or area differentiated with respect to time and equated to it (1); required rate found in terms of the radius or edge and the conclusion stated (1/2 to 1).
+3. **Value points:** Show how one rate behaves when another follows a given law: given rate written as a constant, or as a constant times the surface area (inside the next line, or 1); the quantity's formula differentiated with respect to time and equated to it (1 to 1 1/2); where another quantity's rate is asked, its formula differentiated and the rate of the radius or edge put in (1, or inside the last line); required rate in terms of the radius or edge, or as a constant, and the conclusion stated (1/2 to 1).
 4. **Twists:**
     - application (5): Board 2023 · 65/2/2 · Q25
     - proof (1): Board 2026 · 65/2/1 · Q23B
 5. **Traps:** Board 2026 · 65/2/1 · Q23B: as printed it is false, because S = 3πr²; what the scheme proves is that the rate of change of the surface area varies inversely as the radius *(instructor's note)*.
 6. **Not asked in:** 2024.
-7. **Model question:** Board 2026 · 65/5/1 · Q26 [3]: A spherical balloon loses its volume due to escape of air from it in such a way that decrease of volume at any instant is proportional to its surface area. Show that the radius is decreasing at a constant rate.
-    - Let r be the radius, V = (4/3) pi r^3 be the volume; dV/dt = -k(4 pi r^2) where k > 0 **[1]**
-    - 4 pi r^2 dr/dt = -4k pi r^2 **[1]**
-    - Therefore dr/dt = -k which is a constant. Thus, radius is decreasing at a constant rate **[1]**
+7. **Model question:** Board 2026 · 65/5/1 · Q26 [3]: A spherical balloon loses its volume due to escape of air from it in such a way that decrease of volume at any instant ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 10 is HIGH, this idea 0.1 marks, in 3 of 4 years).
 11. **Twin lineup:** Board 2026 · 65/2/1 · Q23B: solid hemisphere; volume increases at a uniform rate | the model question
 
@@ -170,38 +168,39 @@
 
 ### 8. Sign of f′(x): show that f is increasing or decreasing
 
-1. **Weight:** asked 14 times in 3 of 4 mined years (2023, 2024, 2025), in 22 of 75 papers, 25 marks in all; VI papers only: 1.
-2. **The board's words:** "show that the function ... is strictly decreasing in" (1), "prove that ... is an increasing function" (1), "if ... then find whether ... is increasing or decreasing ..." (1), "check whether ... is increasing or not, where" (1).
-3. **Value points:** Show a function is increasing or decreasing on an interval: derivative of the function (1 of 2; 1 1/2 of 3); sign of the derivative on the given interval shown with its reason (1/2 of 2; 1 of 3); conclusion that the function is increasing there (1/2).
+1. **Weight:** asked 16 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 23 of 75 papers, 29 marks in all; VI papers only: 1.
+2. **The board's words:** "show that the function ... is strictly decreasing in" (1), "prove that ... is an increasing function" (1).
+3. **Value points:** Show a function is increasing or decreasing throughout an interval or domain: derivative of the function, simplified (1 to 1 1/2); sign of the derivative on the given interval, or on the whole domain, shown with its reason (1/2 to 1, or inside a neighbouring line); conclusion that the function is increasing, or decreasing, there (1/2 to 1); all in one line (2) in a case sub-part.
 4. **Twists:**
     - MCQ (4): all reserved for mocks
-    - proof (7): the model question
-    - explain or give reason (3): Board 2023 · 65/3/1 · Q23 [2]: If f(x) = a(tan x - cot x), where a > 0, then find whether f(x) is ...
-6. **Not asked in:** 2026.
-7. **Model question:** Board 2023 · 65/1/1 · Q25 [2]: Show that the function f(x) = (16 sin x)/(4 + cos x) - x, is strictly decreasing in (pi/2, pi).
-    - f'(x) = (16[4 + cos x] cos x + 16 sin^2 x)/(4 + cos x)^2 - 1 **[1]**
-    - = cos x (56 - cos x)/(4 + cos x)^2 **[0.5]**
-    - in (pi/2, pi), cos x < 0 => f'(x) < 0; therefore f(x) in *[note: sic; is]* strictly decreasing in (pi/2, pi) *[note: the conclusion is printed below with no mark of its own]* **[0.5]**
-8. **2027 watch:** HIGH (topic 14, this idea 0.4 marks, in 3 of 4 years).
-10. **Case passages on it:** Board 2023 · 65/2/1 · Q38(ii); Board 2023 · 65/3/1 · Q37B(iii).
-11. **Twin lineup:** the model question | Board 2023 · 65/2/1 · Q38(ii): V(t) = (1/5) t^3 - (5/2) t^2 + 25t - 2 (electric vehicles in use; ... | Board 2023 · 65/3/1 · Q23: f(x) = a(tan x - cot x), a > 0
+    - proof (7): Board 2023 · 65/1/1 · Q25
+    - explain or give reason (2): Board 2023 · 65/3/1 · Q23
+    - numerical (3): the model question
+7. **Model question:** Board 2026 · 65/5/1 · Q23 [2]: Determine the values of x for which f(x) = (x - 3)/(x + 1), x != -1 is an increasing function.
+    - f'(x) = ((x + 1).1 - (x - 3).1)/(x + 1)^2 **[1]**
+    - = 4/(x + 1)^2 > 0 **[0.5]**
+    - Therefore f(x) is an increasing function for all x in R - {-1} **[0.5]**
+8. **2027 watch:** MEDIUM (topic 14 is HIGH, this idea 0.4 marks, in 4 of 4 years).
+10. **Case passages on it:** Board 2023 · 65/2/1 · Q38(ii).
+11. **Twin lineup:** the model question | Board 2023 · 65/1/1 · Q25: f(x) = 16 sin x/(4 + cos x) - x; interval (pi/2, pi)
 
 ### 9. Intervals of increase and decrease: polynomials
 
-1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 17 of 75 papers, 22 marks in all; VI papers only: 8.
-2. **The board's words:** "find the intervals in which the function given by ... is : ..." (2), "find the intervals in which the function f given by ... is ..." (2).
-3. **Value points:** Find intervals where a function is increasing or decreasing: derivative of the function (1 of 2; 2 of 5); critical points from the derivative equated to zero (1/2 of 2; 1 of 5); sign of the derivative in each sub-interval and the intervals of increase and of decrease stated (1/2 of 2; 1 each of 5).
+1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 20 of 75 papers, 24 marks in all; VI papers only: 8.
+2. **The board's words:** "find the intervals in which the function given by ... is : ..." (2), "find the intervals in which the function f given by ... is ..." (2), "check whether ... is increasing or not, where" (1), "find the interval in which ... is strictly increasing" (1).
+3. **Value points:** Find intervals where a function is increasing or decreasing: derivative of the function (1 of 2; 1/2 to 1 of 3; 2 of 5); critical points from the derivative equated to zero (1/2 of 2; 1/2 to 1 of 3; 1 of 5); sign of the derivative in each sub-interval and the intervals of increase and of decrease, or the verdict, stated (1/2 of 2; 1 to 2 of 3; 1 each of 5).
 4. **Twists:**
-    - numerical (8): Compartment 2025 · 65/S/3 · Q26(ii)
-    - MCQ (4): Compartment 2024 · 65/S/3 · Q8
-    - application (1): Board 2026 · 65/1/1 · Q36B(iii)
+    - numerical (8): Compartment 2025 · 65/S/3 · Q26(ii) [0.5]: Find the intervals in which the function f given by f(x) = -2x^3 - ...
+    - MCQ (4): Compartment 2024 · 65/S/3 · Q8 [1]: The function f given by f(x) = x^3 - 3x^2 + 3x, x in R is increasing ...
+    - explain or give reason (1): Board 2023 · 65/3/1 · Q37B(iii) [2]: (iii) (b) Check whether the cost function C(x) expressed in terms of ... *(figure in the paper: ask the instructor)*
+    - application (1): Board 2026 · 65/1/1 · Q36B(iii) [2]: (b) Find the sub-intervals of (0, 5000) in which R(x) is increasing ... *(figure in the paper: ask the instructor)*
 7. **Model question:** Board 2023 · 65/4/2 · Q21 [2]: Find the interval in which the function f(x) = 2x^3 - 3x is strictly increasing.
     - Here, f(x) = 2x^3 - 3x; f'(x) = 6x^2 - 3 = 3(2x^2 - 1) *[note: the first line is printed with no mark of its own]* **[0.5]**
     - Now, f'(x) = 0 => x = +/- 1/sqrt(2) **[1]**
     - f(x) is strictly increasing in (-inf, -1/sqrt(2)) U (1/sqrt(2), inf) **[0.5]**
 8. **2027 watch:** HIGH (topic 14, this idea 0.5 marks, in 4 of 4 years).
-10. **Case passages on it:** Board 2026 · 65/1/1 · Q36B(iii).
-11. **Twin lineup:** Board 2026 · 65/1/1 · Q36B(iii): 5000 subscribers; annual fee Rs 300 per subscriber; ... | Compartment 2025 · 65/S/1 · Q33B(i): f(x) = (3/10)x^4 - (4/5)x^3 - 3x^2 + (36/5)x + 11
+10. **Case passages on it:** Board 2023 · 65/3/1 · Q37B(iii); Board 2026 · 65/1/1 · Q36B(iii).
+11. **Twin lineup:** Board 2026 · 65/1/1 · Q36B(iii): 5000 subscribers; annual fee Rs 300 per subscriber; for every Rs 1 ... | Compartment 2025 · 65/S/1 · Q33B(i): f(x) = (3/10)x^4 - (4/5)x^3 - 3x^2 + (36/5)x + 11 | Compartment 2025 · 65/S/3 · Q26(i): f(x) = -2x^3 - 9x^2 - 12x + 1
 
 ### 10. Intervals of increase and decrease: functions with sin, cos, tan
 
@@ -218,21 +217,21 @@
     - For critical points of f(x), put f'(x) = 0 => sin x = cos x => x = pi/4 **[1]**
     - *[note: sign chart on 0, pi/4, pi: - on the left of pi/4, + on the right]* f'(x) > 0 when x in (pi/4, pi) => f(x) is increasing in (pi/4, pi). **[1]**
     - f'(x) < 0 when x in (0, pi/4) => f(x) is decreasing in (0, pi/4). **[1]**
-8. **2027 watch:** MEDIUM (topic 14 is HIGH, this idea 0.3 marks, in 2 of 4 years).
+8. **2027 watch:** HIGH (topic 14, this idea 0.4 marks, in 2 of 4 years).
 11. **Twin lineup:** the model question | Board 2026 · 65/2/3 · Q32A: f(x) = log(sin x + cos x); x in (0, pi/2)
 
 ### 11. Intervals of increase and decrease: log, eˣ, quotients, roots
 
-1. **Weight:** asked 16 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 17 of 75 papers, 32 marks in all; VI papers only: 1.
+1. **Weight:** asked 13 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 14 of 75 papers, 26 marks in all; VI papers only: 1.
 2. **The board's words:** "find the sub-interval of ... in which ... is increasing" (2), "determine the interval(s) in which ... is increasing" (2), "find the sub-intervals in which ... is increasing or ..." (1), "find the interval in which the function ... is decreasing" (1).
 3. **Value points:** Find intervals where a function is increasing or decreasing: as under idea 9.
 4. **Twists:**
-    - numerical (16): the model question
+    - numerical (13): the model question
 7. **Model question:** Board 2026 · 65/3/2 · Q25 [2]: Find the sub-interval of (0, inf) in which f(x) = x^2 e^-x is increasing.
     - f(x) = x^2 e^-x => f'(x) = x (2 - x) e^-x **[1]**
     - Put f'(x) = 0 => x = 0, 2 **[0.5]**
     - *[note: sign chart on 0, 2: + between 0 and 2, - on the right of 2]* Hence, f(x) is increasing in (0, 2). **[0.5]**
-8. **2027 watch:** HIGH (topic 14, this idea 0.5 marks, in 4 of 4 years).
+8. **2027 watch:** HIGH (topic 14, this idea 0.4 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2026 · 65/3/3 · Q23: f(x) = x log x on (0, inf) | Board 2026 · 65/4/1 · Q23: f(x) = x^x, x > 0
 
 ### 12. Find a constant that makes f increasing or decreasing
@@ -270,16 +269,16 @@
 
 ### 14. Maxima and minima of a given function: derivative tests and inflexion
 
-1. **Weight:** asked 16 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 28 of 75 papers, 25 marks in all; VI papers only: 1; sample papers: 1.
+1. **Weight:** asked 17 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 29 of 75 papers, 27 marks in all; VI papers only: 1; sample papers: 1.
 2. **The board's words:** "find the maximum and minimum values of the function given by" (1), "using second derivative test, find the minimum value of" (1), "given that ..., find the point of local maximum of" (1), "find the maximum value ... using the second derivative test" (1).
 3. **Value points:**
-    - Find local extrema using the second derivative test: second derivative found and its sign at the stationary point, so a maximum there by the second derivative test (1/2); maximum value by substituting the stationary point into the function, stated in context (1/2).
+    - Find local extrema using the second derivative test: second derivative found and its sign at the stationary point known from an earlier part, so a maximum or a minimum there by the second derivative test (1/2 to 2); maximum or minimum value by substituting the stationary point into the function, where asked (1/2 to 1).
     - Find local extreme values of a given function by its second derivative: derivative equated to zero and the critical points found (1/2 to 1); second derivative and its sign at each critical point, so a local maximum or minimum (1/2 to 1); local maximum or minimum value, or the point, stated (1/2).
 4. **Twists:**
     - application (3): SQP 2026-27 · Q37(ii) [1]: (ii) Find the maximum value of the WQI using the second derivative ... *(figure in the paper: ask the instructor)*
     - MCQ (7): Board 2026 · 65/2/1 · Q8 [1]: For f(x) = x + 1/x (x != 0)
     - numerical (6): the model question
-    - proof (1): all reserved for mocks
+    - proof (2): all reserved for mocks
 7. **Model question:** Compartment 2024 · 65/S/1 · Q23 [2]: Given that f(x) = (log x)/x, find the point of local maximum of f(x).
     - f'(x) = (1 - log x)/x^2, therefore f'(x) = 0 => log x = 1 => x = e **[1]**
     - f''(x) = (2x log x - 3x)/x^4 => f''(e) = -1/e^3 < 0 i.e. x = e is a point of local maximum. **[1]**
@@ -314,14 +313,14 @@
 
 ### 17. Find where a case's quantity is greatest or least, and its value
 
-1. **Weight:** asked 22 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 48 of 75 papers, 45 marks in all; VI papers only: 10; sample papers: 2.
+1. **Weight:** asked 21 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 45 of 75 papers, 43 marks in all; VI papers only: 10; sample papers: 2.
 2. **The board's words:** "find the radius of ... when its volume is maximum" (1), "state true or false and justify" (1), "find the value of ... for which cost ... is minimum" (1), "determine the maximum value of" (1).
 3. **Value points:**
-    - Find or show where a case's function is greatest or least: derivative of the function (1/2); derivative equated to zero and the critical value found (1/2 to 1); second derivative sign there, or the change of sign of the first derivative, so a maximum or minimum (1/2 to 1); value of the variable, extreme value or relation stated (1/2 to 1).
-    - Evaluate a model at a given input and compare with its maximum: value of the model at the given input by substitution (1); value compared with the maximum: the shortfall found by subtraction, or the value judged below the optimum, so the returns are diminishing (1).
+    - Find or show where a case's function is greatest or least: function written from expressions the case or an earlier part gives, where not ready (1/2); derivative of the function (1/2 to 1, or inside the next line); derivative equated to zero and the critical value found (1/2 to 1 1/2); second derivative sign there, or the change of sign of the first derivative, so a maximum or minimum (1/2 to 1); value of the variable, extreme value or relation stated (1/2 to 1).
+    - Evaluate a model at an input and compare with a reference value: value of the model at the given or found input by substitution (1); value compared with a reference, the maximum or the present price: the difference found by subtraction, or the value judged below the optimum, so the returns are diminishing (1).
 4. **Twists:**
     - application (22): SQP 2026-27 · Q37A(iii) [2]: (a) If the investment is Rs 35 crores, find by how much the WQI is ... *(figure in the paper: ask the instructor)*
-    - proof (2): all reserved for mocks
+    - proof (1): all reserved for mocks
 7. **Model question:** Compartment 2025 · 65/S/1 · Q36A(iii) [2]: (iii) (a) Find the dimensions of the rectangle that will allow maximum light through the window. (use expression obtained in (ii)) *[note: given above this part in the paper: window: rectangle of length x and breadth y metres surmounted by an equilateral triangle on its length, perimeter 12 m, as in the passage; area A(x) from (ii)]*
     - (iii)(a) dA/dx = 6 - 3x + (sqrt(3)/2) x **[0.5]**
     - For maximum light, dA/dx = 0 => 6 - 3x + (sqrt(3)/2) x = 0 => x = 12/(6 - sqrt(3)) m **[0.5]**
@@ -363,11 +362,7 @@
     - MCQ (5): Board 2026 · 65/1/1 · Q7
     - numerical (6): Board 2026 · 65/2/1 · Q23A
 6. **Not asked in:** 2023.
-7. **Model question:** Compartment 2026 · 65/7/2 · Q28 [3]: Find the sum of maximum and minimum values of f(x) = sin x (1 + cos x) in the interval [0, pi].
-    - f'(x) = sin x(-sin x) + (1 + cos x) cos x = cos^2 x - sin^2 x + cos x **[1]**
-    - So, f'(x) = 2 cos^2 x + cos x - 1 = (cos x + 1)(2 cos x - 1) = 0 **[0.5]**
-    - Thus, critical points are x = pi, pi/3 in [0, pi] **[0.5]**
-    - Now, f(0) = 0, f(pi/3) = 3 sqrt(3)/4 and f(pi) = 0. Therefore, Sum of Maximum and minimum value of f(pi/3) = 3 sqrt(3)/4 *[note: wording as printed; maximum f(pi/3) = 3 sqrt(3)/4 plus minimum f(0) = f(pi) = 0 gives the sum 3 sqrt(3)/4, so the value is right]* **[1]**
+7. **Model question:** Compartment 2026 · 65/7/2 · Q28 [3]: Find the sum of maximum and minimum values of f(x) = sin x (1 + cos x) in the interval [0, pi]. (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 6 is HIGH, this idea 0.4 marks, in 3 of 4 years).
 11. **Twin lineup:** Board 2026 · 65/2/1 · Q23A: f(x) = cos x + sin^2 x; x in [0, pi] | the model question
 
