@@ -441,6 +441,17 @@ ASIDE = re.compile(r"\s*\[((?:the scheme|scheme|the OR|figure printed|figure bes
 PRODOT = re.compile(r'(?<![A-Za-z]{3})(?<=[\w)\]^]) \. (?=[(\[]|(?:log|ln|sin|cos|tan|sec|cot|cosec|vec|sqrt|Delta)\b|[A-Za-z](?:_|\b|\^)|d[a-z]\b|-?\d|e\^)')      # K_f . (W_B/M_B), V . I: a product, no full stop
 
 
+# where on the scheme's page something stands: of no use in a KEY, and never the board's words
+PLACE = [(re.compile(x), y) for x, y in (
+    (r'\s*\(no [^()]*\bprinted (?:over|above|below) the arrow[^()]*(?:\([^()]*\)[^()]*)*\)', ''),
+    (r'\(Note printed below \([ivx]+\), for the whole question: ', '(Note for the whole question: '),
+    (r'; printed below it with no mark of its own: ', '; '),
+    (r'; the cell is printed beside the .*? line and the \([ivx]+\) line has no mark(?: of its own)?', ''),
+    (r'; stray letters? [^;]*printed beside the [^;]*$', ''),
+    (r'\s*\(the line [^;]*? is printed with no mark; the [\d½/]+ is printed beside [^;]*\)$', ''),
+    (r'\s*[(\[][^()\[\]]*\bdrawn on p(?:age )?\s?\d+[^()\[\]]*[)\]]', ''))]
+
+
 def clean(t, pic=False):
     """(the board's words, [notes worth keeping]): the miner's notes leave the line. What only says where a mark stands is dropped, a drawing put into
     words becomes a note where the picture isn't there (pic), a remark on the content becomes a small note"""
@@ -449,6 +460,8 @@ def clean(t, pic=False):
         return '(the board prints this mark with no words beside it)', []
     for c in CUT:
         t = c.sub('', t)
+    for c, p in PLACE:
+        t = c.sub(p, t)
     t = listline(t)
 
     m = re.match(r'(\([A-H]\)\s*)?\(?([a-h])\)\s*(.*?)\s*\(printed label \(\2\) for ([A-H])\)', t)
@@ -788,6 +801,8 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
                 rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {up(tx(sub, rest))}' if rest else '') + (f' <span class="note">&nbsp;{up(c)}</span>' if c else '')
             else:
                 body = (cells(sub, t) or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
+            if sub == 'CHE' and re.search(r'\bdrawn\b', t) and '<span class="note">' not in body:      # the board drew it; the words are the miner's
+                body = f'<span class="note">drawn, in words:</span> {body}'
             if x['a']:
                 al, an = clean(x['a'], bool(mine)); al = re.sub(r'^(?:or|OR|Or)\s+(?=\S)', '', al[1:-1].strip() if al[:1] == '(' and groups(al)[:1] == [(0, len(al))] else al); body += f' <span class="note">(also accepted: {tx(sub, al)})</span>'; x['n'] += an
             if x['n']:

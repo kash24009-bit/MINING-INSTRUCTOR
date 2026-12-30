@@ -1,5 +1,5 @@
-2026-12-30T15:01:54Z
-Task sheet: usage rows put right
+2026-12-30T15:10:06Z
+KEYs: the last remarks on where something stands on the scheme's page are gone, a drawing told in words says so; keypages.py reads the mocks too (30 mocks: 3,964 KEY lines held against the board's pages)
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
