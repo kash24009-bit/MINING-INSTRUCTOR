@@ -1,5 +1,5 @@
-2026-12-30T15:33:00Z
-Desk 2 Chemistry: the fresh reading (82 questions beside the board's print, 99 answers worked, 67 pages); all its faults mended at their cause; three papers and ten mocks printed again
+2026-12-30T15:36:39Z
+Chemistry mocks 5, 6, 8, 9: clerk's remarks out of the KEYs, printed again; Maths papers laid out for the fresh reader
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0182X2XxWfW7DUgah8j4859d
