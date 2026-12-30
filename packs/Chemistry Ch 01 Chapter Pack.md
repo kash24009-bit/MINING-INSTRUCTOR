@@ -23,12 +23,12 @@
 | 13 | Raoult's law for two volatile liquids (§1.4.1) | 11 | 6× in 16 papers | 2023–2025 | 4 numerical (2 m), 2 define or state (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea 0.2, in 3 of 4 years |
 | 14 | Comparing colligative properties by the number of particles (§1.7) | 9 | 9× in 15 papers | 2023–2026 | 5 MCQ (1 m), 4 explain (1 m) | **MEDIUM** | topic 7 of 73 is HIGH (1.9 marks expected, on 75% of papers), this idea only 0.1, in 4 of 4 years |
 | 15 | Effect of temperature on the solubility of a gas (§1.3.2) | 8 | 8× in 12 papers | 2023–2025 | 4 explain (1 m), 2 A-R (1 m), 2 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea 0.1, in 3 of 4 years |
-| 16 | Colligative properties and their expressions (§1.6) | 6 | 6× in 12 papers | 2024–2026 | 4 MCQ (1 m), 1 explain (1 m), 1 define or state (1 m) | **LOW** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea under 0.1, in 3 of 4 years |
-| 17 | Osmotic pressure for the molar mass of proteins and polymers (§1.6.4) | 6 | 6× in 10 papers | 2023–2026 | 4 explain (1 m), 2 MCQ (1 m) | **MEDIUM** | topic 34 of 73: 1.0 marks expected, on 37% of papers; this idea 0.1, in 4 of 4 years |
-| 18 | Applications of Henry's law: soft drinks, scuba divers, high altitudes (§1.3.2) | 5 | 5× in 9 papers | 2023, 2024, 2026 | 4 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea 0.2, in 3 of 4 years |
+| 16 | Osmotic pressure for the molar mass of proteins and polymers (§1.6.4) | 6 | 6× in 10 papers | 2023–2026 | 4 explain (1 m), 2 MCQ (1 m) | **MEDIUM** | topic 34 of 73: 1.0 marks expected, on 37% of papers; this idea 0.1, in 4 of 4 years |
+| 17 | Applications of Henry's law: soft drinks, scuba divers, high altitudes (§1.3.2) | 5 | 5× in 9 papers | 2023, 2024, 2026 | 4 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea 0.2, in 3 of 4 years |
+| 18 | Colligative properties and their expressions (§1.6) | 5 | 5× in 9 papers | 2024–2026 | 4 MCQ (1 m), 1 define or state (1 m) | **LOW** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea under 0.1, in 3 of 4 years |
 | 19 | Osmosis in cells, raisins and fruit (§1.6.4) | 5 | 5× in 15 papers | 2024–2026 | 3 predict (1 m), 1 explain (1 m), 1 MCQ (1 m) | **MEDIUM** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea only 0.1, in 3 of 4 years |
-| 20 | Vapour pressure and boiling point: the pressure cooker (§1.4) | 4 | 4× in 8 papers | 2025, 2026 | 2 A-R (1 m), 1 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea under 0.1, in 2 of 4 years |
-| 21 | Reverse osmosis and water purification (§1.6.5) | 4 | 4× in 12 papers | 2024–2026 | 2 explain (1 m), 2 define or state (1 m) | **MEDIUM** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea only 0.1, in 3 of 4 years |
+| 20 | Reverse osmosis and water purification (§1.6.5) | 5 | 5× in 12 papers | 2024–2026 | 3 explain (1 m), 2 define or state (1 m) | **MEDIUM** | topic 18 of 73 is HIGH (1.5 marks expected, on 75% of papers), this idea only 0.1, in 3 of 4 years |
+| 21 | Vapour pressure and boiling point: the pressure cooker (§1.4) | 4 | 4× in 8 papers | 2025, 2026 | 2 A-R (1 m), 1 explain (1 m), 1 MCQ (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea under 0.1, in 2 of 4 years |
 | 22 | Concentration terms: mole fraction, molarity, molality and ppm (§1.2) | 1 | 1× in 3 papers | 2026 | 1 MCQ (1 m) | **LOW** | topic 60 of 73: 0.2 marks expected, on 11% of papers; this idea under 0.1, in 1 of 4 years |
 | 23 | Solubility of a solid in a liquid (§1.3.1) | 1 | 1× in 1 paper | 2023 | 1 MCQ (1 m) | **LOW** | topic 45 of 73: 0.6 marks expected, on 48% of papers; this idea under 0.1, in 1 of 4 years |
 | 24 | Raoult's law as a special case of Henry's law (§1.4.2) | 1 | 1× in 3 papers | 2025 | 1 explain (1 m) | **LOW** | topic 53 of 73: 0.3 marks expected, on 37% of papers; this idea under 0.1, in 1 of 4 years |
@@ -36,7 +36,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -242,9 +242,9 @@
 
 ### 14. Colligative properties and their expressions
 
-1. **Weight:** asked 6 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 6 marks in all.
+1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 9 of 75 papers, 5 marks in all.
 3. **Value points:** Match colligative properties with their expressions (MCQ): key (1).
-4. **Forms asked:** MCQ (4), e.g. Compartment 2026 · 56/7/1 · Q6; define or state (1), all reserved for mocks; explain or give reason (1), all reserved for mocks.
+4. **Forms asked:** MCQ (4), e.g. Compartment 2026 · 56/7/1 · Q6; define or state (1), all reserved for mocks.
 8. **2027 watch:** LOW (topic 18 is HIGH, this idea under 0.1 marks, in 3 of 4 years).
 
 
@@ -354,9 +354,9 @@
 
 ### 21. Reverse osmosis and water purification
 
-1. **Weight:** asked 4 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 4 marks in all.
+1. **Weight:** asked 5 times in 3 of 4 mined years (2024, 2025, 2026), in 12 of 75 papers, 5 marks in all.
 3. **Value points:** Name a use of reverse osmosis or the phenomenon behind desalination: use or phenomenon: desalination of sea water, or reverse osmosis (1).
-4. **Forms asked:** define or state (2), all reserved for mocks; explain or give reason (2), e.g. Board 2026 · 56/2/1 · Q29(c).
+4. **Forms asked:** explain or give reason (3), e.g. Board 2026 · 56/2/1 · Q29(c); define or state (2), all reserved for mocks.
 8. **2027 watch:** MEDIUM (topic 18 is HIGH, this idea 0.1 marks, in 3 of 4 years).
 
 

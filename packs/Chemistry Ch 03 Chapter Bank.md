@@ -1,6 +1,6 @@
 # Chemistry · Chapter 3 Chemical Kinetics · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Average and instantaneous rate of a reaction (§3.1)
@@ -280,6 +280,10 @@
     - (iii) (1) rate is independent of the concentration of reactant(s) / rate remains constant / rate = k *[note: printed 1+1 in one cell beside (2)]* **[1]**
 - **Board 2023 · 56/4/3 · Q2 [1]: For a zero order reaction of the type A -> products, the rate equation may be expressed as : — A) k = ([A]_0 - [A])/t | B) k = ([A] - [A]_0)/t | C) k = ([A]_0 - [A])/(2t) | D) k = (([A]_0 - [A])/2)*t**
     - (A) **[1]**
+- **Compartment 2023 · 56/C/1 · Q24(a) [1]: (a) Write the mathematical relation between rate constant and half-life period of a zero order reaction.**
+    - (a) t_1/2 = [R]_0/(2k) *[note: pasted picture with a faint grey watermark behind it]* **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q1(c) [1]: Answer the following questions (Do any two) : (c) Write the expression of integrated rate equation for zero order reaction.** (also in 2 other sets)
+    - (c) k = ([R]_0 - [R])/t *[note: pasted picture]* *[note: printed 1 x 2 in one cell below (c), just above (Any two); any two of the three parts are paid]* **[1]**
 
 ## 12. First order reactions: the integrated rate equation (§3.3.2)
 
@@ -320,8 +324,6 @@
     - k = (2.303/t) log ([R]_o/[R]) **[0.5]**
     - 0.693/60 = (2.303/t) log (100/10) **[0.5]**
     - t = (2.303 x 60/0.693) min *[note: printed with no mark of its own]*; t = 199.3 min *[note: rounded in the scheme, not a slip; exact: 199.39 min with 2.303 and 0.693; 60 x log 10/log 2 = 199.3 min with log 2 = 0.3010]* **[0.5]**
-- **Compartment 2023 · 56/C/1 · Q24(a) [1]: (a) Write the mathematical relation between rate constant and half-life period of a zero order reaction.**
-    - (a) t_1/2 = [R]_0/(2k) *[note: pasted picture with a faint grey watermark behind it]* **[1]**
 - **Board 2022 (Term 2) · 56/1/1 · Q6 [3]: A first order reaction is 50% complete in 40 minutes. Calculate the time required for the completion of 90% of reaction. [Given : log 2 = 0.3010, log 10 = 1]** (also in 2 other sets)
     - t_1/2 = 0.693/k **[0.5]**
     - k = 0.693/t_1/2 = 0.693/40 min^-1 **[0.5]**
@@ -352,10 +354,6 @@
     - t = (2.303/(1e-3)) log(5/3) **[0.5]**
     - t = 2.303e3 [0.699 - 0.4771] **[0.5]**
     - t = 511 s. *[note: rounded in the scheme, not a slip; exact with these logs: 511.04 s]* **[0.5]**
-- **Board 2022 (Term 2) · 56/5/1 · Q1(c) [1]: Answer the following questions (Do any two) : (c) Write the expression of integrated rate equation for zero order reaction.** (also in 2 other sets)
-    - (c) k = ([R]_0 - [R])/t *[note: pasted picture]* *[note: printed 1 x 2 in one cell below (c), just above (Any two); any two of the three parts are paid]* **[1]**
-- **Compartment 2022 · 56/6/1 · Q2(a) [1]: (a) For a reaction R -> P, half life (t_1/2) is independent of the initial concentration of reactants. What is the order of the reaction ?** (also in 2 other sets)
-    - (a) First order. **[1]**
 - **Compartment 2022 · 56/6/1 · Q4B [3]: (b) A first order reaction takes 24 minutes for 50% decomposition. Calculate the time required for 25% decomposition. (Given : log 4 = 0.6021, log 3 = 0.4771)** (also in 2 other sets)
     - k = 0.693/24 = 0.0288 min^-1 *[note: cut short in the scheme, not a slip; 0.693/24 = 0.028875]* **[0.5]**
     - t = (2.303/k)*log(a/(a - x)) **[0.5]**
@@ -462,6 +460,8 @@
     - (B) **[1]**
 - **Board 2023 · 56/5/2 · Q16 [1]: Assertion (A): The half life of a reaction is the time in which the concentration of the reactant is reduced to one half of its initial concentration. Reason (R): In first order kinetics when concentration of reactant is doubled, its half life is doubled.**
     - (C) **[1]**
+- **Compartment 2022 · 56/6/1 · Q2(a) [1]: (a) For a reaction R -> P, half life (t_1/2) is independent of the initial concentration of reactants. What is the order of the reaction ?** (also in 2 other sets)
+    - (a) First order. **[1]**
 
 ## 18. Pseudo first order reactions: one reactant in large excess (§3.3.3)
 

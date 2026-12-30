@@ -12,9 +12,9 @@ idea_no,section_no,section_name,idea,family,topic_ids,codes,questions
 11,10.2.1,Amino Acids,Peptide linkage (and how it differs from other linkages),Peptide linkage (and how it differs from other linkages),T-10-02 T-10-03 T-10-07,CH-10-020 CH-10-029 CH-10-051 CH-10-070,21
 12,10.2.1,Amino Acids,"Amino acids: zwitterion, amphoteric nature and structure","Amino acids: zwitterion, amphoteric nature and structure",T-10-03,CH-10-006 CH-10-026 CH-10-029,20
 13,10.2.2,Classification of Amino Acids,"Essential and non-essential, acidic and basic amino acids","Essential and non-essential, acidic and basic amino acids",T-10-03,CH-10-049 CH-10-050,22
-14,10.2.3,Structure of Proteins,"Primary, secondary, tertiary and quaternary structure","Primary, secondary, tertiary and quaternary structure",T-10-04,CH-10-031 CH-10-032,19
+14,10.2.3,Structure of Proteins,"Primary, secondary, tertiary and quaternary structure","Primary, secondary, tertiary and quaternary structure",T-10-04,CH-10-031 CH-10-032 CH-10-072,21
 15,10.2.3,Structure of Proteins,Fibrous and globular proteins,Fibrous and globular proteins,T-10-04,CH-10-030,10
-16,10.2.4,Denaturation of Proteins,Denaturation of proteins,Denaturation of proteins,T-10-04,CH-10-007 CH-10-033 CH-10-072,23
+16,10.2.4,Denaturation of Proteins,Denaturation of proteins,Denaturation of proteins,T-10-04,CH-10-007 CH-10-033,21
 17,10.3,Enzymes,Enzymes and how they act,Enzymes and how they act,T-10-05,CH-10-008,1
 18,10.4,Vitamins,"Vitamins: deficiency diseases, chemical names and sources","Vitamins: deficiency diseases, chemical names and sources",T-10-06,CH-10-009 CH-10-035 CH-10-060 CH-10-061 CH-10-062,31
 19,10.4,Vitamins,Fat-soluble and water-soluble vitamins; storage in the body,Fat-soluble and water-soluble vitamins; storage in the body,T-10-06,CH-10-009 CH-10-034 CH-10-035,19

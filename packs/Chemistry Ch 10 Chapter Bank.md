@@ -1,6 +1,6 @@
 # Chemistry · Chapter 10 Biomolecules · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Classify carbohydrates: mono-, di-, oligo- and polysaccharides (§10.1.1)
@@ -395,6 +395,8 @@
     - (c) Hydrogen and disulphide bonds. *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
 - **Compartment 2025 · 56/B/S · Q8 (VI paper) [1]: The alpha-helix structure of proteins is stabilized by : — A) van der Waals forces | B) Hydrogen bonds | C) Disulphide bonds | D) Peptide bonds**
     - (B) **[1]**
+- **Compartment 2025 · 56/S/1 · Q17(b) [1]: Give one point of difference between the following : (b) Primary and Secondary structure of protein** (also in 1 other set)
+    - (b) Amino acids linked with each other in a specific sequence is a primary structure while secondary structure refers to the shape in which a long polypeptide chain can exist. *[note: the 1 is printed beside the line (Or any other one suitable difference) below it]* **[1]**
 - **Compartment 2025 · 56/S/2 · Q21(a) [1]: Give one point of difference between the following : (a) alpha-helix and beta-pleated sheet structure of proteins**
     - (a) alpha-helix has an intramolecular H-bond, while beta-pleated intermolecular H-bond **[1]**
 - **Board 2023 · 56/1/3 · Q30(c) [1]: (c) Write one difference between alpha-helix and beta-pleated structure of protein.**
@@ -436,8 +438,6 @@
     - The hydrogen bonds are disturbed. Due to this, globules unfold and helix get uncoiled and protein loses its biological activity./ Secondary and tertiary structures get destroyed and primary remains intact. **[1]**
 - **Compartment 2025 · 56/B/S · Q21(b) (VI paper) [1]: Define the following terms as related to proteins : (b) Denaturation**
     - (ii) Loss of biological activity when protein is subjected to either physical or chemical change or a change in pH, temperature, etc. *[note: the scheme labels the paper's (b) as (ii)]* **[1]**
-- **Compartment 2025 · 56/S/1 · Q17(b) [1]: Give one point of difference between the following : (b) Primary and Secondary structure of protein** (also in 1 other set)
-    - (b) Amino acids linked with each other in a specific sequence is a primary structure while secondary structure refers to the shape in which a long polypeptide chain can exist. *[note: the 1 is printed beside the line (Or any other one suitable difference) below it]* **[1]**
 - **Board 2023 · 56/1/2 · Q25 (part 1) [1]: Define denaturation of protein. What is the effect of denaturation on the structure of protein ?**
     - When a protein is subjected to a change in temperature or chemical change then it loses its biological activity. **[1]**
 - **Board 2023 · 56/1/2 · Q25 (part 2) [1]: Define denaturation of protein. What is the effect of denaturation on the structure of protein ?**

@@ -11,18 +11,18 @@
 | 1 | Circular and helical paths in a magnetic field (§4.3) | 45 | 39× in 46 papers | 2023–2026 | 15 MCQ (1 m), 9 explain (1 m), 6 numerical (1 m), 9 in other forms | **HIGH** | topic 3 of 108: 1.9 marks expected, on 78% of papers; this idea 0.9, in 4 of 4 years |
 | 2 | Torque on a current loop (§4.9) | 40 | 25× in 43 papers | 2023–2026 | 11 numerical (1.5 m), 7 derive or show (3 m), 4 MCQ (1 m), 3 in other forms | **MEDIUM** | topic 53 of 108: 0.6 marks expected, on 53% of papers; this idea 0.7, in 4 of 4 years |
 | 3 | Converting a galvanometer into an ammeter or voltmeter (§4.10) | 35 | 28× in 48 papers | 2023–2026 | 15 MCQ (1 m), 8 numerical (2 m), 5 explain (1 m) | **HIGH** | topic 29 of 108: 0.8 marks expected, on 60% of papers; this idea 0.8, in 4 of 4 years |
-| 4 | Current loops as dipoles (§4.9) | 34 | 25× in 37 papers | 2023–2026 | 7 derive or show (2 m), 6 MCQ (1 m), 6 numerical (1.5 m), 6 in other forms | **MEDIUM** | topic 60 of 108: 0.6 marks expected, on 46% of papers; this idea 0.6, in 4 of 4 years |
+| 4 | Magnetic moment of a current loop and of an orbiting electron (§4.9) | 34 | 25× in 37 papers | 2023–2026 | 7 derive or show (2 m), 6 MCQ (1 m), 6 numerical (1.5 m), 6 in other forms | **MEDIUM** | topic 60 of 108: 0.6 marks expected, on 46% of papers; this idea 0.6, in 4 of 4 years |
 | 5 | Force between parallel currents (§4.8) | 32.5 | 23× in 39 papers | 2023–2026 | 8 MCQ (1 m), 6 numerical (2 m), 5 derive or show (2.5 m), 4 in other forms | **MEDIUM** | topic 40 of 108: 0.7 marks expected, on 50% of papers; this idea 0.7, in 4 of 4 years |
 | 6 | Field at the centre of loops and coils (§4.5) | 24 | 14× in 19 papers | 2023–2026 | 7 numerical (2 m), 6 MCQ (1 m), 1 derive or show (2 m) | **HIGH** | topic 21 of 108: 1.0 marks expected, on 50% of papers; this idea 0.6, in 4 of 4 years |
 | 7 | Force on moving charges (§4.2) | 23.5 | 18× in 17 papers | 2023–2026 | 8 numerical (2 m), 5 explain (0.5 m), 3 MCQ (1 m), 2 in other forms | **HIGH** | topic 3 of 108: 1.9 marks expected, on 78% of papers; this idea 0.4, in 4 of 4 years |
 | 8 | Moving coil galvanometer and its sensitivity (§4.10) | 22 | 21× in 30 papers | 2023–2026 | 8 explain (1 m), 4 MCQ (1 m), 3 A-R (1 m), 6 in other forms | **MEDIUM** | topic 62 of 108: 0.6 marks expected, on 42% of papers; this idea 0.5, in 4 of 4 years |
 | 9 | Field of long straight wires (§4.6) | 21.5 | 14× in 23 papers | 2023–2026 | 7 MCQ (1 m), 7 numerical (2 m) | **MEDIUM** | topic 59 of 108: 0.6 marks expected, on 49% of papers; this idea 0.4, in 4 of 4 years |
-| 10 | Force on conductors (§4.2) | 17 | 14× in 24 papers | 2023–2026 | 6 MCQ (1 m), 3 derive or show (2.5 m), 2 explain (0.5 m), 3 in other forms | **LOW** | topic 67 of 108: 0.5 marks expected, on 37% of papers; this idea 0.4, in 4 of 4 years |
-| 11 | Biot-Savart applications (§4.5) | 15 | 5× in 9 papers | 2023–2026 | 3 derive or show (3 m), 2 numerical (3 m) | **MEDIUM** | topic 21 of 108 is HIGH (1.0 marks expected, on 50% of papers), this idea only 0.2, in 4 of 4 years |
+| 10 | Force on a current-carrying conductor (§4.2) | 17 | 14× in 24 papers | 2023–2026 | 6 MCQ (1 m), 3 derive or show (2.5 m), 2 explain (0.5 m), 3 in other forms | **LOW** | topic 67 of 108: 0.5 marks expected, on 37% of papers; this idea 0.4, in 4 of 4 years |
+| 11 | Field on the axis of a circular loop (§4.5) | 15 | 5× in 9 papers | 2023–2026 | 3 derive or show (3 m), 2 numerical (3 m) | **MEDIUM** | topic 21 of 108 is HIGH (1.0 marks expected, on 50% of papers), this idea only 0.2, in 4 of 4 years |
 | 12 | Field of a current element (§4.4) | 12 | 10× in 19 papers | 2023–2026 | 4 define or state (1 m), 4 MCQ (1 m), 2 numerical (2 m) | **HIGH** | topic 21 of 108: 1.0 marks expected, on 50% of papers; this idea 0.2, in 4 of 4 years |
 | 13 | Energy of a charge in a magnetic field (§4.3) | 9 | 9× in 17 papers | 2023–2026 | 3 MCQ (1 m), 2 derive or show (1 m), 2 numerical (1 m), 2 in other forms | **MEDIUM** | topic 3 of 108 is HIGH (1.9 marks expected, on 78% of papers), this idea only 0.2, in 4 of 4 years |
 | 14 | Crossed fields and balanced forces (§4.3) | 9 | 8× in 12 papers | 2023–2026 | 3 numerical (1 m), 2 explain (1 m), 2 MCQ (1 m), 1 in other forms | **MEDIUM** | topic 3 of 108 is HIGH (1.9 marks expected, on 78% of papers), this idea only 0.1, in 4 of 4 years |
-| 15 | Ampere's law applications (§4.6) | 9 | 8× in 15 papers | 2023–2026 | 4 MCQ (1 m), 2 define or state (1 m), 1 explain (1 m), 1 in other forms | **LOW** | topic 59 of 108 is MEDIUM (0.6 marks expected, on 49% of papers), this idea only 0.1, in 4 of 4 years |
+| 15 | Ampere's circuital law: its statement, the long wire and the thick wire (§4.6) | 9 | 8× in 15 papers | 2023–2026 | 4 MCQ (1 m), 2 define or state (1 m), 1 explain (1 m), 1 in other forms | **LOW** | topic 59 of 108 is MEDIUM (0.6 marks expected, on 49% of papers), this idea only 0.1, in 4 of 4 years |
 | 16 | Charge in a uniform electric field (§4.3) | 9 | 7× in 7 papers | 2025, 2026 | 6 MCQ (1 m), 1 numerical (3 m) | **MEDIUM** | topic 3 of 108 is HIGH (1.9 marks expected, on 78% of papers), this idea only 0.2, in 2 of 4 years |
 | 17 | Field of a solenoid (§4.7) | 7 | 6× in 9 papers | 2023, 2025, 2026 | 2 explain (2 m), 2 predict (0.5 m), 1 A-R (1 m), 1 in other forms | **LOW** | topic 95 of 108: 0.1 marks expected, on 16% of papers; this idea under 0.1, in 3 of 4 years |
 | 18 | Forces on a current loop in a uniform field (§4.2) | 6 | 6× in 10 papers | 2023–2025 | 2 explain (1 m), 2 MCQ (1 m), 1 A-R (1 m), 1 in other forms | **LOW** | topic 67 of 108: 0.5 marks expected, on 37% of papers; this idea under 0.1, in 3 of 4 years |
@@ -30,7 +30,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -54,7 +54,7 @@
 
 **Most-asked question types:** MCQ 95, numerical 72, explain or give reason 41, derivation / show that 32, define or state 14, assertion-reason 14.
 
-**Most-asked ideas:** Circular and helical paths in a magnetic field (39); Converting a galvanometer into an ammeter or voltmeter (28); Current loops as dipoles (25); Torque on a current loop (25); Force between parallel currents (23); Moving coil galvanometer and its sensitivity (21).
+**Most-asked ideas:** Circular and helical paths in a magnetic field (39); Converting a galvanometer into an ammeter or voltmeter (28); Magnetic moment of a current loop and of an orbiting electron (25); Torque on a current loop (25); Force between parallel currents (23); Moving coil galvanometer and its sensitivity (21).
 
 **Not asked in the mined years:** Concept of magnetic field; Oersted's experiment (T-04-01).
 
@@ -63,7 +63,22 @@
 
 ## §4.2 Magnetic Force
 
-### 1. Force on moving charges
+### 1. Force on a current-carrying conductor
+
+1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 17 marks in all; VI papers only: 3.
+2. **The board's words:** "derive an expression for" (1), "state the rule" (1).
+3. **Value points:** Derive the force on a current-carrying conductor in a magnetic field: number density n, total charge q = n*A*L*e (1/2); force on q moving with v_d: vec(F) = q(vec(v_d) x vec(B)) (1/2); vec(F) = n*(A*L)*e*(vec(v_d) x vec(B)) (1); n*e*v_d*A is the current, so vec(F) = I(vec(L) x vec(B)) (1/2).
+4. **Twists:**
+    - define or state (1): Board 2023 · 55/1/1 · Q32B(i-d2)
+    - explain or give reason (2): Board 2024 · 55/5/1 · Q18 (part 2)
+    - MCQ (6): Board 2024 · 55/1/1 · Q5
+    - 2 more forms in the Bank: numerical (2), derivation / show that (3)
+5. **Traps:** the right hand thumb rule is printed as an accepted alternative (2023 55/1/1 Q32(b)(i)) · full marks for any choice of answer (2025 compartment 55/B/S Q29(iii)).
+7. **Model question:** Board 2024 · 55/5/1 · Q18 (part 1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an ... (scheme lines in the Bank)
+8. **2027 watch:** LOW (topic 67, this idea 0.4 marks, in 4 of 4 years).
+11. **Twin lineup:** the model question | Board 2023 · 55/1/1 · Q32B(i-d1): current carrying straight conductor in a magnetic field
+
+### 2. Force on moving charges
 
 1. **Weight:** asked 18 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 17 of 75 papers, 23.5 marks in all; VI papers only: 7; sample papers: 4.
 2. **The board's words:** "calculate the acceleration of the particle in the region" (1), "give the condition under which this force is (1) maximum" (1), "give the condition under which this force is ... (2) minimum" (1), "write the expression for" (1).
@@ -84,21 +99,6 @@
     - Direction of the force on alpha particle is away from the wire. **[0.5]**
 8. **2027 watch:** HIGH (topic 3, this idea 0.4 marks, in 4 of 4 years).
 11. **Twin lineup:** Compartment 2026 · 55/7/2 · Q26(a): long straight wire, current I along +y; charge +Q with vec(v) = v_0 ... | Board 2024 · 55/4/3 · Q26: infinite straight conductor along the X'X axis carrying current I ... | the model question
-
-### 2. Force on conductors
-
-1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 17 marks in all; VI papers only: 3.
-2. **The board's words:** "derive an expression for" (1), "state the rule" (1).
-3. **Value points:** Derive the force on a current-carrying conductor in a magnetic field: number density n, total charge q = n*A*L*e (1/2); force on q moving with v_d: vec(F) = q(vec(v_d) x vec(B)) (1/2); vec(F) = n*(A*L)*e*(vec(v_d) x vec(B)) (1); n*e*v_d*A is the current, so vec(F) = I(vec(L) x vec(B)) (1/2).
-4. **Twists:**
-    - define or state (1): Board 2023 · 55/1/1 · Q32B(i-d2)
-    - explain or give reason (2): Board 2024 · 55/5/1 · Q18 (part 2)
-    - MCQ (6): Board 2024 · 55/1/1 · Q5
-    - 2 more forms in the Bank: numerical (2), derivation / show that (3)
-5. **Traps:** the right hand thumb rule is printed as an accepted alternative (2023 55/1/1 Q32(b)(i)) · full marks for any choice of answer (2025 compartment 55/B/S Q29(iii)).
-7. **Model question:** Board 2024 · 55/5/1 · Q18 (part 1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an ... (scheme lines in the Bank)
-8. **2027 watch:** LOW (topic 67, this idea 0.4 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Board 2023 · 55/1/1 · Q32B(i-d1): current carrying straight conductor in a magnetic field
 
 ### 3. Forces on a current loop in a uniform field
 
@@ -180,7 +180,20 @@
 
 ## §4.5 Magnetic Field on the Axis of a Circular Current Loop
 
-### 10. Field at the centre of loops and coils
+### 10. Field on the axis of a circular loop
+
+1. **Weight:** asked 5 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 9 of 75 papers, 15 marks in all; VI papers only: 1.
+2. **The board's words:** "derive an expression for magnetic field on the axis of" (1), "find the net magnetic field at the centre of loop A" (1).
+3. **Value points:** Find the net field of two coaxial loops on their axis: each loop's axial field mu0*N*I*R^2/(2*(R^2 + x^2)^(3/2)), or mu0*I/(2r) at its own centre (1/2 to 1 each); net field as the sum or difference (1/2 to 1); direction along the axis (1).
+4. **Twists:**
+    - derivation / show that (3): Board 2023 · 55/3/1 · Q32B(i)
+    - numerical (2): the model question
+5. **Traps:** the direction of the net field carries 1 mark (2024 compartment 55/S/2 Q27).
+7. **Model question:** Compartment 2024 · 55/S/2 · Q27 [3]: Two circular coils of radius R each and having equal number of turns N, carry equal currents I in the same direction. ... (scheme lines in the Bank)
+8. **2027 watch:** MEDIUM (topic 21 is HIGH, this idea 0.2 marks, in 4 of 4 years).
+11. **Twin lineup:** the model question | Board 2023 · 55/4/1 · Q26: coaxial circular loops A and B, each of radius 3 m, 4 ...
+
+### 11. Field at the centre of loops and coils
 
 1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 19 of 75 papers, 24 marks in all; VI papers only: 6; sample papers: 1.
 2. **The board's words:** "find the magnitude and direction of the net magnetic field ..." (2), "use this law to obtain an expression for" (1), "find the ratio of the magnetic fields at the centres of ..." (1), "find the magnitude and direction of net magnetic field at ..." (1).
@@ -200,23 +213,17 @@
 8. **2027 watch:** HIGH (topic 21, this idea 0.6 marks, in 4 of 4 years).
 11. **Twin lineup:** the model question | Board 2025 · 55/7/1 · Q23A(ii): identical circular coils A and B, radius R each; currents I (A) and ... | Board 2023 · 55/5/3 · Q23A: two identical circular loops P and Q, each of radius R, carrying ...
 
-### 11. Biot-Savart applications
-
-1. **Weight:** asked 5 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 9 of 75 papers, 15 marks in all; VI papers only: 1.
-2. **The board's words:** "derive an expression for magnetic field on the axis of" (1), "find the net magnetic field at the centre of loop A" (1).
-3. **Value points:** Find the net field of two coaxial loops on their axis: each loop's axial field mu0*N*I*R^2/(2*(R^2 + x^2)^(3/2)), or mu0*I/(2r) at its own centre (1/2 to 1 each); net field as the sum or difference (1/2 to 1); direction along the axis (1).
-4. **Twists:**
-    - derivation / show that (3): Board 2023 · 55/3/1 · Q32B(i)
-    - numerical (2): the model question
-5. **Traps:** the direction of the net field carries 1 mark (2024 compartment 55/S/2 Q27).
-7. **Model question:** Compartment 2024 · 55/S/2 · Q27 [3]: Two circular coils of radius R each and having equal number of turns N, carry equal currents I in the same direction. ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 21 is HIGH, this idea 0.2 marks, in 4 of 4 years).
-11. **Twin lineup:** the model question | Board 2023 · 55/4/1 · Q26: coaxial circular loops A and B, each of radius 3 m, 4 ...
-
 
 ## §4.6 Ampere's Circuital Law
 
-### 12. Field of long straight wires
+### 12. Ampere's circuital law: its statement, the long wire and the thick wire
+
+1. **Weight:** asked 8 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 9 marks in all; sample papers: 2.
+3. **Value points:** State Ampere's circuital law and explain its terms: closed integral B.dl = mu0*I_e: the line integral of B round a closed loop equals mu0 times the current through it (1/2 to 1); terms: I_e the current through the surface, B the field, dl a small element (1/2).
+4. **Forms asked:** MCQ (5), e.g. SQP 2024-25 · Q3; define or state (2), e.g. Board 2025 · 55/7/1 · Q32B(i-I); derivation / show that (1), all reserved for mocks; explain or give reason (1), all reserved for mocks; numerical (1), e.g. SQP 2023-24 · Q26.
+8. **2027 watch:** LOW (topic 59 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
+
+### 13. Field of long straight wires
 
 1. **Weight:** asked 14 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 23 of 75 papers, 21.5 marks in all; VI papers only: 9.
 2. **The board's words:** "find : ... the net magnetic field at a point midway between ..." (1), "find the magnitude and direction of the net magnetic fields ..." (1).
@@ -228,13 +235,6 @@
 7. **Model question:** Board 2024 · 55/5/1 · Q24B(ii) [2]: (b) (ii) Two long straight parallel wires separated by 20 cm, carry 5 A and 10 A current respectively, in the same ... (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 59, this idea 0.4 marks, in 4 of 4 years).
 11. **Twin lineup:** Board 2024 · 55/4/2 · Q25: two long insulated straight wires in the XY plane ... | the model question
-
-### 13. Ampere's law applications
-
-1. **Weight:** asked 8 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 15 of 75 papers, 9 marks in all; sample papers: 2.
-3. **Value points:** State Ampere's circuital law and explain its terms: closed integral B.dl = mu0*I_e: the line integral of B round a closed loop equals mu0 times the current through it (1/2 to 1); terms: I_e the current through the surface, B the field, dl a small element (1/2).
-4. **Forms asked:** MCQ (5), e.g. SQP 2024-25 · Q3; define or state (2), e.g. Board 2025 · 55/7/1 · Q32B(i-I); derivation / show that (1), all reserved for mocks; explain or give reason (1), all reserved for mocks; numerical (1), e.g. SQP 2023-24 · Q26.
-8. **2027 watch:** LOW (topic 59 is MEDIUM, this idea 0.1 marks, in 4 of 4 years).
 
 
 ## §4.7 The Solenoid
@@ -266,7 +266,7 @@
 
 ## §4.9 Torque on Current Loop, Magnetic Dipole
 
-### 16. Current loops as dipoles
+### 16. Magnetic moment of a current loop and of an orbiting electron
 
 1. **Weight:** asked 25 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 37 of 75 papers, 34 marks in all; VI papers only: 3; sample papers: 4.
 2. **The board's words:** "calculate : (a) the magnetic moment vec(m) of the loop" (3), "draw the magnetic field lines ... indicating the direction ..." (1).
@@ -340,7 +340,7 @@
 ## Practice sets by section
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
-- **§4.2** assertion-reason: Compartment 2023 · 55/C/1 · Q17; explain or give reason: Board 2024 · 55/5/1 · Q18 (part 2); define or state: Board 2023 · 55/5/1 · Q23A (part 1); derivation / show that: Board 2024 · 55/5/1 · Q18 (part 1); MCQ: Board 2024 · 55/1/1 · Q5; numerical: Board 2024 · 55/1/1 · Q24(b).
+- **§4.2** assertion-reason: Compartment 2023 · 55/C/1 · Q17; explain or give reason: Board 2024 · 55/5/1 · Q18 (part 2); define or state: Board 2023 · 55/1/1 · Q32B(i-d2); derivation / show that: Board 2024 · 55/5/1 · Q18 (part 1); MCQ: Board 2024 · 55/1/1 · Q5; numerical: Board 2024 · 55/1/3 · Q24(c).
 - **§4.3** assertion-reason: Board 2025 · 55/7/1 · Q13; explain or give reason: Compartment 2026 · 55/7/1 · Q26(b); draw a diagram: Board 2024 · 55/5/3 · Q27(b); derivation / show that: Board 2023 · 55/5/1 · Q23A (part 3); MCQ: Board 2024 · 55/1/3 · Q4; numerical: Compartment 2025 · 55/S/1 · Q25B(i).
 - **§4.4** define or state: Board 2025 · 55/7/1 · Q23A(i).
 - **§4.5** derivation / show that: Board 2023 · 55/1/1 · Q32A(i-d2); MCQ: Board 2024 · 55/1/2 · Q4; numerical: Compartment 2026 · 55/7/1 · Q19.

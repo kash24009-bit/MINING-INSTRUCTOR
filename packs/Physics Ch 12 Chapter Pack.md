@@ -14,19 +14,19 @@
 | 4 | Hydrogen spectral series (§12.5) | 26.5 | 21× in 33 papers | 2022–2026 | 5 MCQ (1 m), 5 numerical (2 m), 4 explain (1 m), 7 in other forms | **HIGH** | topic 28 of 108: 0.8 marks expected, on 51% of papers; this idea 0.6, in 5 of 5 years |
 | 5 | Alpha-scattering observations and conclusions (§12.2) | 24 | 16× in 22 papers | 2022–2026 | 7 graph (1 m), 4 explain (1 m), 3 experiment (3 m), 2 in other forms | **HIGH** | topic 20 of 108: 1.0 marks expected, on 48% of papers; this idea 0.4, in 5 of 5 years |
 | 6 | Photon energy and wavelength of hydrogen transitions (§12.5) | 23.5 | 17× in 18 papers | 2022–2026 | 8 MCQ (1 m), 8 numerical (2 m), 1 derive or show (2 m) | **MEDIUM** | topic 28 of 108 is HIGH (0.8 marks expected, on 51% of papers), this idea only 0.3, in 5 of 5 years |
-| 7 | Speed and period of revolution (§12.4) | 15 | 11× in 18 papers | 2024–2026 | 4 MCQ (1 m), 3 derive or show (2 m), 2 A-R (1 m), 2 in other forms | **HIGH** | topic 22 of 108: 1.0 marks expected, on 62% of papers; this idea 0.2, in 3 of 5 years |
-| 8 | Bohr's postulates (§12.4) | 14 | 12× in 17 papers | 2022–2026 | 10 define or state (1.5 m), 2 explain (1 m) | **HIGH** | topic 22 of 108: 1.0 marks expected, on 62% of papers; this idea 0.3, in 5 of 5 years |
+| 7 | Bohr's postulates (§12.4) | 15 | 13× in 19 papers | 2022–2026 | 10 define or state (1.5 m), 3 explain (1 m) | **HIGH** | topic 22 of 108: 1.0 marks expected, on 62% of papers; this idea 0.3, in 5 of 5 years |
+| 8 | Speed and period of revolution (§12.4) | 15 | 11× in 18 papers | 2024–2026 | 4 MCQ (1 m), 3 derive or show (2 m), 2 A-R (1 m), 2 in other forms | **HIGH** | topic 22 of 108: 1.0 marks expected, on 62% of papers; this idea 0.2, in 3 of 5 years |
 | 9 | Quantisation of angular momentum (§12.4) | 11.5 | 9× in 10 papers | 2022–2026 | 5 numerical (2 m), 3 MCQ (1 m), 1 explain (1 m) | **MEDIUM** | topic 22 of 108 is HIGH (1.0 marks expected, on 62% of papers), this idea only 0.1, in 5 of 5 years |
 | 10 | Impact parameter and scattering angle (§12.2) | 5 | 7× in 13 papers | 2022–2024 | 2 explain (0.5 m), 2 MCQ (1 m), 2 predict (0.5 m), 1 in other forms | **MEDIUM** | topic 20 of 108 is HIGH (1.0 marks expected, on 48% of papers), this idea only 0.1, in 3 of 5 years |
-| 11 | Limitations of Rutherford's model (§12.2) | 4 | 4× in 4 papers | 2022–2024 | 4 explain (1 m) | **LOW** | topic 93 of 108: 0.1 marks expected, on 17% of papers; this idea under 0.1, in 3 of 5 years |
-| 12 | Level spacing for high orbits (§12.4) | 4 | 3× in 5 papers | 2024, 2026 | 2 derive or show (1.5 m), 1 MCQ (1 m) | **LOW** | topic 36 of 108 is HIGH (0.8 marks expected, on 51% of papers), this idea under 0.1, in 2 of 5 years |
+| 11 | Level spacing for high orbits (§12.4) | 4 | 3× in 5 papers | 2024, 2026 | 2 derive or show (1.5 m), 1 MCQ (1 m) | **LOW** | topic 36 of 108 is HIGH (0.8 marks expected, on 51% of papers), this idea under 0.1, in 2 of 5 years |
+| 12 | Limitations of Rutherford's model (§12.2) | 3 | 3× in 4 papers | 2022–2024 | 3 explain (1 m) | **LOW** | topic 93 of 108: 0.1 marks expected, on 17% of papers; this idea under 0.1, in 3 of 5 years |
 | 13 | De Broglie's explanation of Bohr's second postulate (§12.6) | 2 | 1× in 3 papers | 2022 | 1 explain (2 m) | **MEDIUM** | topic 22 of 108 is HIGH (1.0 marks expected, on 62% of papers), this idea only 0.1, in 1 of 5 years |
 | 14 | Sizes of the nucleus and the atom (§12.2) | 1 | 1× in 1 paper | 2022 | 1 numerical (1 m) | **LOW** | topic 93 of 108: 0.1 marks expected, on 17% of papers; this idea under 0.1, in 1 of 5 years |
 | 15 | Counting spectral lines (§12.5) | 1 | 1× in 1 paper | 2022 | 1 numerical (1 m) | **LOW** | topic 28 of 108 is HIGH (0.8 marks expected, on 51% of papers), this idea under 0.1, in 1 of 5 years |
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -88,9 +88,7 @@
     - numerical (1): the model question
     - MCQ (1): SQP 2026-27 · Q11
 6. **Not asked in:** 2023, 2024, 2025, 2026.
-7. **Model question:** Board 2022 (Term 2) · 55/3/3 · Q11(b) [1]: (b) The electron in a hydrogen atom is typically found at a distance of about 5.3e-11 m from the nucleus which has a diameter of about 1.0e-15 m. Assuming the hydrogen atom to be a sphere of radius 5.3e-11 m, what fraction of its volume is occupied by the nucleus ?
-    - Fraction of volume occupied by the nucleus = (4/3 pi r^3 nucleus)/(4/3 pi r^3 atom) **[0.5]**
-    - = (r_nucleus/r_atom)^3 = (0.5e-15/5.3e-11)^3 *[note: printed with no mark of their own]* = 8.3e-16 *[note: truncated in the scheme, not a slip; exact: (0.5e-15/5.3e-11)^3 = 8.396e-16, which rounds to 8.4e-16]* **[0.5]**
+7. **Model question:** Board 2022 (Term 2) · 55/3/3 · Q11(b) [1]: (b) The electron in a hydrogen atom is typically found at a distance of about 5.3e-11 m from the nucleus which has a ... (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 93, this idea under 0.1 marks, in 1 of 5 years).
 
 ### 3. Impact parameter and scattering angle
@@ -135,12 +133,11 @@
 
 ### 5. Limitations of Rutherford's model
 
-1. **Weight:** asked 4 times in 3 of 5 mined years (2022, 2023, 2024), in 4 of 93 papers, 4 marks in all.
+1. **Weight:** asked 3 times in 3 of 5 mined years (2022, 2023, 2024), in 4 of 93 papers, 3 marks in all.
 2. **The board's words:** "write the drawbacks" (1), "mention two limitations" (1).
 3. **Value points:** State the limitations of Rutherford's model: cannot explain the stability of the atom (1/2); cannot explain the line spectrum (1/2).
 4. **Twists:**
-    - explain or give reason (4): the model question
-5. **Traps:** Accepted alternative: any one of Bohr's three postulates (2024 55/1/1 Q27).
+    - explain or give reason (3): the model question
 6. **Not asked in:** 2025, 2026.
 7. **Model question:** Board 2024 · 55/1/1 · Q27 (part 1) [1]: Write the drawbacks of Rutherford's atomic model. (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 93, this idea under 0.1 marks, in 3 of 5 years).
@@ -151,11 +148,11 @@
 
 ### 6. Bohr's postulates
 
-1. **Weight:** asked 12 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 17 of 93 papers, 14 marks in all; VI papers only: 6; sample papers: 1.
+1. **Weight:** asked 13 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 19 of 93 papers, 15 marks in all; VI papers only: 6; sample papers: 1.
 2. **The board's words:** "state" (2), "explain" (1).
 3. **Value points:** State the postulates of Bohr's model: (i) stable orbits without emission of radiation (1/2); (ii) angular momentum a whole multiple of h/(2 pi) (1/2); (iii) a jump to a lower orbit emits a photon of energy equal to the level difference (1/2).
 4. **Twists:**
-    - explain or give reason (2): Board 2023 · 55/4/2 · Q28(b)
+    - explain or give reason (3): Board 2024 · 55/1/1 · Q27 (part 2)
     - define or state (11): Board 2024 · 55/3/3 · Q26 (part 1)
 5. **Traps:** Accepted alternatives: the mathematical forms E_n = -13.6/n^2 eV, L = n h/(2 pi) and h nu equal to the level difference (2025 55/7/1 Q27) · 'in some' printed for 'is some' (sic) (2024 55/3/3 Q26).
 7. **Model question:** Board 2025 · 55/7/1 · Q27 (part 1) [1.5]: Write the mathematical forms of three postulates of Bohr's theory of the hydrogen atom.
@@ -252,7 +249,9 @@
     - derivation / show that (4): SQP 2021-22 · Q4 (part 2)
     - MCQ (1): Board 2024 · 55/4/1 · Q12
 6. **Not asked in:** 2022, 2023, 2025.
-7. **Model question:** Board 2024 · 55/1/3 · Q27 (part 2) [1.5]: A hydrogen atom de-excites from level n to level (n - 1). Show that, according to Bohr's theory, the frequency of ... (scheme lines in the Bank)
+7. **Model question:** Board 2024 · 55/1/3 · Q27 (part 2) [1.5]: A hydrogen atom de-excites from level n to level (n - 1). Show that, according to Bohr's theory, the frequency of radiation emitted nu ~= alpha/n^3, for large values of n, where alpha is a constant. This result exactly agrees with that obtained from classical physics - one of the successes of Bohr's theory.
+    - h*nu = E_i - E_f ---(i); E_n proportional to 1/n^2 **[0.5]**
+    - E_n - E_(n-1) = k*[1/(n-1)^2 - 1/n^2] = k*(n^2 - [n^2 + 1 - 2n])/(n^4 - 2n^3 + n^2) = k*(2n - 1)/(n^4 - 2n^3 + n^2); for large n, 2n - 1 ~= 2n and n^2*[n^2 - 2n + 1] ~= n^4; E_n - E_(n-1) ~= k*2n/n^4 ~= 2k/n^3 ---(ii); from equation (i) and (ii), nu ~= alpha/n^3 **[1]**
 8. **2027 watch:** LOW (topic 36 is HIGH, this idea under 0.1 marks, in 2 of 5 years).
 
 
@@ -330,7 +329,7 @@
 *Board twins per question type, unreserved, simplest first; NCERT exercises come when the NCERT PDF is in a repository.*
 
 - **§12.2** assertion-reason: Board 2024 · 55/5/1 · Q16; compare: Board 2023 · 55/4/2 · Q28(a-d1); explain or give reason: Board 2023 · 55/4/2 · Q28(a-i); define or state: Board 2025 · 55/7/3 · Q19 (part 1); derivation / show that: Board 2024 · 55/4/1 · Q24 (part 3); experiment or observation: Board 2023 · 55/4/1 · Q30 (part 1); graph: Board 2024 · 55/4/1 · Q24 (part 1); MCQ: Compartment 2025 · 55/S/1 · Q2; numerical: Board 2023 · 55/5/1 · Q30A(ii); predict a change: Board 2022 (Term 2) · 55/2/1 · Q2A(ii-I).
-- **§12.4** explain or give reason: Board 2023 · 55/4/2 · Q28(b); define or state: Board 2024 · 55/3/3 · Q26 (part 1); derivation / show that: Board 2025 · 55/7/1 · Q27(d2-b); MCQ: Compartment 2026 · 55/7/1 · Q8; numerical: Board 2024 · 55/2/1 · Q26 (part 2); predict a change: Board 2022 (Term 2) · 55/5/2 · Q9(b).
+- **§12.4** explain or give reason: Board 2024 · 55/1/1 · Q27 (part 2); define or state: Board 2024 · 55/3/3 · Q26 (part 1); derivation / show that: Board 2025 · 55/7/1 · Q27(d2-b); MCQ: Compartment 2026 · 55/7/1 · Q8; numerical: Board 2024 · 55/2/1 · Q26 (part 2); predict a change: Board 2022 (Term 2) · 55/5/2 · Q9(b).
 - **§12.5** explain or give reason: Board 2024 · 55/5/1 · Q20(b); define or state: Board 2022 (Term 2) · 55/4/1 · Q2A (part 1); draw a diagram: Board 2022 (Term 2) · 55/1/2 · Q9(a); MCQ: Board 2024 · 55/1/1 · Q9; numerical: Compartment 2026 · 55/7/3 · Q19(i).
 - **§12.6** explain or give reason: Compartment 2022 · 55/6/1 · Q8(a).
 

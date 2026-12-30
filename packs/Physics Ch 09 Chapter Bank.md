@@ -1,9 +1,9 @@
 # Physics · Chapter 9 Ray Optics and Optical Instruments · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
-## 1. Mirrors (§9.2)
+## 1. Spherical mirrors: the mirror formula, images and magnification (§9.2)
 
 - **Compartment 2026 · 55/7/2 · Q24(a) [1.5]: (a) The distance of an object from a concave mirror is increased from 12 cm to 15 cm. It is observed that the new image becomes (2/5)^th the size of the initial image. Calculate the focal length of the mirror.**
     - (a) concave mirror, u negative, f negative; m = -v/u with 1/v + 1/u = 1/f gives m = f/(f - u) **[0.5]**
@@ -74,8 +74,6 @@
     - (ii) u = -30 cm; f = + 12 cm; 1/f = 1/v + 1/u; 1/v = 1/f - 1/u; 1/v = 1/12 + 1/30 = 7/60 *[note: its 1 is printed level with the foot of this last line]* *[note: box: (ii) Finding the position of image 1.5, Finding the nature of image 0.5; the lines of (ii) print 1 + 0.5 = 1.5 against the box's 2, so the A side adds up to 4.5 against its total 5]* **[1]**
     - v = 60/7 cm **[0.5]**
     - Since v is positive image is virtual and erect. *[note: printed with no mark of its own; the box gives the nature of the image 0.5]* **[0]**
-- **Board 2022 (Term 2) · 55/3/1 · Q8B(b) [1]: (b) A point object is placed at O in front of a glass sphere as shown in figure. Show the formation of image by the sphere. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (b) ray diagram: point object O on the axis with the label 3r between O and the sphere, radius r labelled; one ray along the axis passes undeviated; an oblique ray from O bends towards the dashed normal at the near surface, crosses the sphere, bends away from the dashed normal at the far surface and crosses the axis at the image I just beyond the sphere; a dashed extension of the ray inside the sphere meets the axis further right; no refractive index printed **[1]**
 
 ## 2. Real and virtual images (§9.2)
 
@@ -244,7 +242,7 @@
     - (ii) Two conditions: Light should travel from a denser medium to rarer medium **[0.5]**
     - Angle of incidence should be more than the critical angle. **[0.5]**
 
-## 7. Refraction and total internal reflection (§9.4)
+## 7. Critical angle and refractive index (§9.4)
 
 - **SQP 2026-27 · Q25(I) [2]: A diamond has a refractive index of 2.42. (I) A ray of light inside the diamond strikes the surface at an angle of incidence of 30 deg. State whether it will undergo refraction or total internal reflection.**
     - for diamond, refractive index mu = 2.42; critical angle theta_c = sin^-1(1/2.42), or theta_c < 30 deg *[note: computed: 24.4 deg; 30 printed with a raised 0 for the degree sign, text layer "300"]* **[1]**
@@ -322,7 +320,45 @@
     - c = c_o sinC where c_o - speed of light in vacuum (3e8 m/s) *[note: printed with no mark of its own]*; = 3e8 m/s x 1/sqrt(2) = 3/sqrt(2) x 1e8 m/s *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
     - second half of the same cell: = 3/sqrt(2) x 1e8 m/s *[note: printed 1/2 + 1/2 in one cell]* **[0.5]**
 
-## 8. Ray paths through prisms and blocks (§9.4)
+## 8. Light escaping from a source under a liquid (§9.4)
+
+- **Compartment 2026 · 55/7/1 · Q33A(a) [3]: (a) A small bulb is placed at the bottom of a tank containing water to a depth of 1.00 m. Find the area of the surface of water through which light from the bulb can emerge from. The refractive index of water is (4/3).** (also in 2 other sets)
+    - (a) figure: bulb at the bottom, cone of rays reaching the surface at the critical angle C, circle of radius r on the surface, depth h = 1.00 m; sin C = 1/mu **[0.5]**
+    - sin C = 3/4 **[0.5]**
+    - sin C = r/sqrt(r^2 + h^2) **[0.5]**
+    - 3/4 = r/sqrt(r^2 + 1) **[0.5]**
+    - r = 3/sqrt(7) m = 1.13 m **[0.5]**
+    - area = pi*r^2 = 9*pi/7 m^2 = 4.04 m^2 **[0.5]**
+- **Board 2025 · 55/7/1 · Q30(i) [1]: (i) A small bulb is placed at the bottom of a tank containing a transparent liquid (refractive index n) to a depth H. The radius of the circular area of the surface of liquid, through which light from the bulb can emerge out, is R. Then (R/H) is : — A) 1/sqrt(n^2 - 1) | B) sqrt(n^2 - 1) | C) 1/sqrt(n^2 + 1) | D) sqrt(n^2 + 1)** (also in 2 other sets)
+    - (A) **[1]**
+- **Board 2024 · 55/B · Q29B(ii) (VI paper) [1]: (ii) (b) A point source of light is kept at the bottom of a tank filled with a transparent liquid up to a height H. If the radius of the circular patch on the surface from which light can come out is H/sqrt(3), the refractive index of the liquid is close to : — A) 1.3 | B) 1.5 | C) 1.7 | D) 2.0**
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/1 · Q19(b) [1]: A point light source rests on the bottom of a bucket filled with a liquid of refractive index mu = 1.25 up to height of 10 cm. Calculate : ... (b) radius of circular light patch formed on the surface by light emerging from the source.** (also in 2 other sets)
+    - (b) figure *[note: no mark of its own; hand-drawn, scanned]*: liquid surface and bucket bottom as two horizontal lines, h = 10cm between them; ray from the source on the bottom to the surface at distance r from the vertical through the source, angle i_c to the vertical at the source and to the normal at the surface, slant length sqrt(r^2 + h^2), emergent ray along the surface; sin i_c = r/sqrt(r^2 + h^2) **[0.5]**
+    - r^2/(r^2 + h^2) = (4/5)^2; 25r^2 = 16r^2 + 16h^2; 9r^2 = 1600; r = 40/3 cm **[0.5]**
+- **Compartment 2023 · 55/C/2 · Q19 [2]: A bright point source is placed at the bottom of a tank containing a transparent liquid (refractive index mu) to a height H. Let r be the radius of the circular area of the liquid surface through which light can emerge out. Find the ratio (r/H).**
+    - Sin i_c = 1/mu *[note: box: Relation between critical angle and refractive index 0.5, Calculation of cosine of i_c 0.5, Calculation of r/H 1]* **[0.5]**
+    - cos i_c = sqrt(1 - sin^2 i) = sqrt(mu^2 - 1)/mu **[0.5]**
+    - tan i_c = 1/sqrt(mu^2 - 1) **[0.5]**
+    - r/H = 1/sqrt(mu^2 - 1) **[0.5]**
+- **SQP 2021-22 · Q12(b) [1]: (b) A diver at a depth 12 m inside water (a_(mu_omega) = 4/3) sees the sky in a cone of semi- vertical angle (i) sin^-1(4/3) (ii) tan^-1(4/3) (iii) sin^-1(3/4) (iv) 90 deg — A) sin^-1(4/3) | B) tan^-1(4/3) | C) sin^-1(3/4) | D) 90 deg**
+    - (C) **[1]**
+- **Board 2022 (Term 2) · 55/2/2 · Q10(b) [2]: (b) A small bulb is placed at the bottom of a tank containing water to a depth of 70 cm. Find the area of the surface of water through which light from the bulb can emerge out. Given refractive index of water is 4/3.**
+    - b) diagram: bulb at the bottom, depth h (dotted vertical) below the surface, Water below and Air above; two rays from the bulb at theta_c to the vertical reach the surface at distance r on either side and leave along the surface (90 deg marked), arrows outwards **[0.5]**
+    - mu sin(theta_c) = 1 => sin(theta_c) = 1/mu = 3/4 **[0.5]**
+    - tan(theta_c) = r/h = (1/mu) x 1/sqrt(1 - 1/mu^2) = 1/sqrt(mu^2 - 1) *[note: printed with no mark of its own]*; Area A = pi r^2 = pi (h tan(theta_c))^2 **[0.5]**
+    - A = pi h^2/(mu^2 - 1) *[note: printed with no mark of its own]*; A = (pi x 70 x 70)/((4/3)^2 - 1) = 19800 cm^2 *[note: rounded in the scheme, not a slip; exact: 6300 pi = 19792 cm^2; 19800 with pi = 22/7]* **[0.5]**
+- **Board 2022 (Term 2) · 55/4/3 · Q11 [3]: A diver looking up through water (mu = 4/3) sees the outside world contained in a circular area on the surface of water. If the diver's eyes are sqrt(7) m below the surface of water, then calculate the area of the circle.**
+    - figure *[note: printed with no mark of its own]*: circle on the water surface with radius R (label blurred), right triangle with vertical side sqrt(7) below the centre and angle c at the eye; Sin C = 1/mu **[0.5]**
+    - Sin C = 3/4 **[0.5]**
+    - Sin C = R/sqrt(R^2 + 7) **[0.5]**
+    - 3/4 = R/sqrt(R^2 + 7) **[0.5]**
+    - R = 3m **[0.5]**
+    - Area = pi R^2 = 3.14 x (3)^2 = 28.26 m^2 *[note: pi taken as 3.14 in the scheme, not a slip; with pi exact: 28.27 m^2]* **[0.5]**
+- **Board 2022 (Term 2) · 55/5/1 · Q12(ii) [1]: (ii) A point source of light is placed at the bottom of a tank filled with water, of refractive index mu, to a depth d. The area of the surface of water through which light from the source can emerge, is : — A) pi*d^2/(2*(mu^2 - 1)) | B) pi*d^2/(mu^2 - 1) | C) pi*d^2/(sqrt(2)*sqrt(mu^2 - 1)) | D) 2*pi*d^2/(mu^2 - 1)** (also in 2 other sets)
+    - (B) **[1]**
+
+## 9. Ray paths through prisms and blocks (§9.4)
 
 - **SQP 2025-26 · Q5 [1]: A glass prism has internal angles of 45 deg, 45 deg and 90 deg. The glass has a critical angle of 45 deg. Which of the following ray diagrams depicts the possible path the (sic) of light through the prism? — A) ray diagram (see figure F-02) | B) ray diagram (see figure F-03) | C) ray diagram (see figure F-04) | D) ray diagram (see figure F-05) *(figure in the paper: ask the instructor)***
     - (A) **[1]**
@@ -377,44 +413,6 @@
 - **Board 2022 (Term 2) · 55/5/1 · Q12(i) [1]: (i) A ray of light travels from a medium into water at an angle of incidence of 18 deg. The refractive index of the medium is more than that of water and the critical angle for the interface between the two media is 20 deg. Which one of the following figures best represents the correct path of the ray of light ? — A) ray diagram (see figure F-T2-2022-5551-07) | B) ray diagram (see figure F-T2-2022-5551-08) | C) ray diagram (see figure F-T2-2022-5551-09) | D) ray diagram (see figure F-T2-2022-5551-10) *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (A) **[1]**
 
-## 9. Light escaping from a source under a liquid (§9.4)
-
-- **Compartment 2026 · 55/7/1 · Q33A(a) [3]: (a) A small bulb is placed at the bottom of a tank containing water to a depth of 1.00 m. Find the area of the surface of water through which light from the bulb can emerge from. The refractive index of water is (4/3).** (also in 2 other sets)
-    - (a) figure: bulb at the bottom, cone of rays reaching the surface at the critical angle C, circle of radius r on the surface, depth h = 1.00 m; sin C = 1/mu **[0.5]**
-    - sin C = 3/4 **[0.5]**
-    - sin C = r/sqrt(r^2 + h^2) **[0.5]**
-    - 3/4 = r/sqrt(r^2 + 1) **[0.5]**
-    - r = 3/sqrt(7) m = 1.13 m **[0.5]**
-    - area = pi*r^2 = 9*pi/7 m^2 = 4.04 m^2 **[0.5]**
-- **Board 2025 · 55/7/1 · Q30(i) [1]: (i) A small bulb is placed at the bottom of a tank containing a transparent liquid (refractive index n) to a depth H. The radius of the circular area of the surface of liquid, through which light from the bulb can emerge out, is R. Then (R/H) is : — A) 1/sqrt(n^2 - 1) | B) sqrt(n^2 - 1) | C) 1/sqrt(n^2 + 1) | D) sqrt(n^2 + 1)** (also in 2 other sets)
-    - (A) **[1]**
-- **Board 2024 · 55/B · Q29B(ii) (VI paper) [1]: (ii) (b) A point source of light is kept at the bottom of a tank filled with a transparent liquid up to a height H. If the radius of the circular patch on the surface from which light can come out is H/sqrt(3), the refractive index of the liquid is close to : — A) 1.3 | B) 1.5 | C) 1.7 | D) 2.0**
-    - (D) **[1]**
-- **Compartment 2024 · 55/S/1 · Q19(b) [1]: A point light source rests on the bottom of a bucket filled with a liquid of refractive index mu = 1.25 up to height of 10 cm. Calculate : ... (b) radius of circular light patch formed on the surface by light emerging from the source.** (also in 2 other sets)
-    - (b) figure *[note: no mark of its own; hand-drawn, scanned]*: liquid surface and bucket bottom as two horizontal lines, h = 10cm between them; ray from the source on the bottom to the surface at distance r from the vertical through the source, angle i_c to the vertical at the source and to the normal at the surface, slant length sqrt(r^2 + h^2), emergent ray along the surface; sin i_c = r/sqrt(r^2 + h^2) **[0.5]**
-    - r^2/(r^2 + h^2) = (4/5)^2; 25r^2 = 16r^2 + 16h^2; 9r^2 = 1600; r = 40/3 cm **[0.5]**
-- **Compartment 2023 · 55/C/2 · Q19 [2]: A bright point source is placed at the bottom of a tank containing a transparent liquid (refractive index mu) to a height H. Let r be the radius of the circular area of the liquid surface through which light can emerge out. Find the ratio (r/H).**
-    - Sin i_c = 1/mu *[note: box: Relation between critical angle and refractive index 0.5, Calculation of cosine of i_c 0.5, Calculation of r/H 1]* **[0.5]**
-    - cos i_c = sqrt(1 - sin^2 i) = sqrt(mu^2 - 1)/mu **[0.5]**
-    - tan i_c = 1/sqrt(mu^2 - 1) **[0.5]**
-    - r/H = 1/sqrt(mu^2 - 1) **[0.5]**
-- **SQP 2021-22 · Q12(b) [1]: (b) A diver at a depth 12 m inside water (a_(mu_omega) = 4/3) sees the sky in a cone of semi- vertical angle (i) sin^-1(4/3) (ii) tan^-1(4/3) (iii) sin^-1(3/4) (iv) 90 deg — A) sin^-1(4/3) | B) tan^-1(4/3) | C) sin^-1(3/4) | D) 90 deg**
-    - (C) **[1]**
-- **Board 2022 (Term 2) · 55/2/2 · Q10(b) [2]: (b) A small bulb is placed at the bottom of a tank containing water to a depth of 70 cm. Find the area of the surface of water through which light from the bulb can emerge out. Given refractive index of water is 4/3.**
-    - b) diagram: bulb at the bottom, depth h (dotted vertical) below the surface, Water below and Air above; two rays from the bulb at theta_c to the vertical reach the surface at distance r on either side and leave along the surface (90 deg marked), arrows outwards **[0.5]**
-    - mu sin(theta_c) = 1 => sin(theta_c) = 1/mu = 3/4 **[0.5]**
-    - tan(theta_c) = r/h = (1/mu) x 1/sqrt(1 - 1/mu^2) = 1/sqrt(mu^2 - 1) *[note: printed with no mark of its own]*; Area A = pi r^2 = pi (h tan(theta_c))^2 **[0.5]**
-    - A = pi h^2/(mu^2 - 1) *[note: printed with no mark of its own]*; A = (pi x 70 x 70)/((4/3)^2 - 1) = 19800 cm^2 *[note: rounded in the scheme, not a slip; exact: 6300 pi = 19792 cm^2; 19800 with pi = 22/7]* **[0.5]**
-- **Board 2022 (Term 2) · 55/4/3 · Q11 [3]: A diver looking up through water (mu = 4/3) sees the outside world contained in a circular area on the surface of water. If the diver's eyes are sqrt(7) m below the surface of water, then calculate the area of the circle.**
-    - figure *[note: printed with no mark of its own]*: circle on the water surface with radius R (label blurred), right triangle with vertical side sqrt(7) below the centre and angle c at the eye; Sin C = 1/mu **[0.5]**
-    - Sin C = 3/4 **[0.5]**
-    - Sin C = R/sqrt(R^2 + 7) **[0.5]**
-    - 3/4 = R/sqrt(R^2 + 7) **[0.5]**
-    - R = 3m **[0.5]**
-    - Area = pi R^2 = 3.14 x (3)^2 = 28.26 m^2 *[note: pi taken as 3.14 in the scheme, not a slip; with pi exact: 28.27 m^2]* **[0.5]**
-- **Board 2022 (Term 2) · 55/5/1 · Q12(ii) [1]: (ii) A point source of light is placed at the bottom of a tank filled with water, of refractive index mu, to a depth d. The area of the surface of water through which light from the source can emerge, is : — A) pi*d^2/(2*(mu^2 - 1)) | B) pi*d^2/(mu^2 - 1) | C) pi*d^2/(sqrt(2)*sqrt(mu^2 - 1)) | D) 2*pi*d^2/(mu^2 - 1)** (also in 2 other sets)
-    - (B) **[1]**
-
 ## 10. Refraction at a spherical surface (§9.5.1)
 
 - **Compartment 2026 · 55/7/1 · Q10 [1]: A point source in air is placed in front of convex spherical glass surface (n = 1.5 and R = 10 cm). Its real image is formed at the same distance as the surface from the source. The distance of the source from the surface is : — A) 25 cm | B) 50 cm | C) 75 cm | D) 100 cm**
@@ -455,6 +453,8 @@
     - 1/(-(-24)) + 1.5/v = (1.5 - 1)/(-60); therefore v = -30 cm *[note: the v line is printed below with no mark of its own]* **[0.5]**
     - Distance of image from point source = -24 - (-30) = 6 cm **[0.5]**
     - Nature of image = Virtual image **[1]**
+- **Board 2022 (Term 2) · 55/3/1 · Q8B(b) [1]: (b) A point object is placed at O in front of a glass sphere as shown in figure. Show the formation of image by the sphere. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (b) ray diagram: point object O on the axis with the label 3r between O and the sphere, radius r labelled; one ray along the axis passes undeviated; an oblique ray from O bends towards the dashed normal at the near surface, crosses the sphere, bends away from the dashed normal at the far surface and crosses the axis at the image I just beyond the sphere; a dashed extension of the ray inside the sphere meets the axis further right; no refractive index printed **[1]**
 - **Board 2022 (Term 2) · 55/4/1 · Q12(a) [1]: (a) An object is placed at the point B as shown in the figure. The object distance (u) and the image distance (v) are related as — A) 1/v - 1/u = ((n_2 - n_1)/n_1)*(1/R) | B) 1/v - 1/u = ((n_1 - n_2)/n_2)*(1/R) | C) n_2/v - n_1/u = (n_2 - n_1)/R | D) n_1/v - n_2/u = (n_1 - n_2)/R *(figure in the paper: ask the instructor)*** (also in 2 other sets)
     - (D) **[1]**
 - **Board 2022 (Term 2) · 55/4/1 · Q12(b) [1]: (b) A point object is placed in air at a distance 'R' in front of a convex spherical refracting surface of radius of curvature R. If the medium on the other side of the surface is glass, then the image is : — A) real and formed in glass. | B) real and formed in air. | C) virtual and formed in glass. | D) virtual and formed in air.** (also in 2 other sets)
@@ -574,11 +574,11 @@
     - 1/f_liguid = (1.5/1.25 - 1)*(1/R_1 - 1/R_2); 1/f_liguid = 0.2*(1/R_1 - 1/R_2) **[0.5]**
     - f_l/f_air = 5/2 **[0.5]**
     - f_l = (5/2) x f_air = (5/2) x 20 = 50 cm **[0.5]**
+- **SQP 2023-24 · Q30(ii) [1]: A spherical air bubble is embedded in a piece of glass. For a ray of light passing through the bubble, it behaves like a — A) converging lens | B) diverging lens | C) mirror | D) thin plane sheet of glass**
+    - (B) **[1]**
 - **SQP 2023-24 · Q31A(ii) [2]: ii A converging lens has a focal length of 10 cm in air. It is made of a material of refractive index 1.6. If it is immersed in a liquid of refractive index 1.3, find its new focal length.**
     - (ii) 1/f_a = (1.6 - 1)(1/R_1 - 1/R_2) ...(1) **[1]**
     - 1/f_l = [1.6/1.3 - 1](1/R_1 - 1/R_2) ....(2); from equation (1) and (2) f_l/f_a = [0.6/0.3 x 1.3] => f_l = 2.6 x 10 cm => f_l = 26 cm *[note: the result line has no mark of its own]* **[1]**
-- **SQP 2023-24 · Q30(ii) [1]: A spherical air bubble is embedded in a piece of glass. For a ray of light passing through the bubble, it behaves like a — A) converging lens | B) diverging lens | C) mirror | D) thin plane sheet of glass**
-    - (B) **[1]**
 - **Board 2024 · 55/2/1 · Q19 [2]: A convex lens (n = 1.52) has a focal length of 15.0 cm in air. Find its focal length when it is immersed in liquid of refractive index 1.65. What will be the nature of the lens ?** (also in 2 other sets)
     - for convex lens in air: 1/f_a = (n_g/n_a - 1)(1/R_1 - 1/R_2) *[note: printed on p4 with no mark of its own]*; for convex lens in liquid: 1/f_l = (n_g/n_l - 1)(1/R_1 - 1/R_2) **[0.5]**
     - f_l/f_a = ((1.52 - 1)/1)/((1.52 - 1.65)/1.65) = -6.6 **[0.5]**
@@ -637,7 +637,7 @@
 - **Compartment 2022 · 55/6/1 · Q12(c) [1]: (c) The focal length of a concave lens (mu_g = 1.5) in air is 20 cm. What should be the refractive index of the surrounding medium so that the lens behaves as a converging lens of focal length 60 cm ? — A) 1.4 | B) 1.8 | C) 1.7 | D) 1.2** (also in 2 other sets)
     - (B) **[1]**
 
-## 13. Lenses (§9.5.2)
+## 13. Thin lens formula and magnification (§9.5.2)
 
 - **SQP 2026-27 · Q32A(I) [2]: A compound microscope consists of an objective lens of focal length 2 cm and an eyepiece lens of focal length 5 cm. The object is placed 2.2 cm from the objective lens. (I) Calculate the position of the image formed by the objective lens.**
     - I. position of the image formed by the objective lens: lens formula 1/f_o = 1/v_o - 1/u_o; 1/2 = 1/v_o - (1/(-2.2)); 1/v_o = 1/2 - 1/2.2; 1/v_o = (2.2 - 2)/4.4 = 0.2/4.4; v_o = 22 cm; the image formed by the objective lens is at 22 cm from it (32(A) prints only the box 2+2+1, no line marks: (I) takes 2) **[2]**
@@ -822,7 +822,7 @@
     - (a) Power of a lens is defined as the tangent of the angle by which it converges and diverges a beam of light falling at unit distance from the optical centre. **[0.5]**
     - S.I unit is dioptre or m^-1. **[0.5]**
 
-## 17. Prism (§9.6)
+## 17. Prism: the path of the ray, minimum deviation and the prism formula (§9.6)
 
 - **SQP 2025-26 · Q32B(A) [1]: (A) Define angle of deviation in a prism?**
     - angle of deviation: the angle by which a light ray is deviated after passing through a prism **[1]**
@@ -832,8 +832,6 @@
     - delta = (i + e) - A; i + e = A + delta *[note: the relation at minimum deviation, also asked, is not printed]* **[1]**
 - **SQP 2025-26 · Q32B(C) [1]: (C) Write the condition for minimum deviation.**
     - at delta_m: i = e and r_1 = r_2 = r; at minimum deviation refracted ray become parallel to incident ray *[note: sic; the ray inside the prism is parallel to the base]* **[1]**
-- **Compartment 2026 · 55/7/1 · Q9 [1]: A ray of light is incident at an angle of 60 deg on face AB of prism ABC with angle A = 30 deg. The ray emerging out of the prism makes an angle of 30 deg with the incident ray. The angle of emergence (angle e) is equal to : — A) 0 deg | B) 30 deg | C) 60 deg | D) 90 deg**
-    - (A) (inferred: delta = i + e - A: 30 = 60 + e - 30, e = 0 deg) **[1]**
 - **Compartment 2026 · 55/7/1 · Q24 (part 1) [2]: Derive an expression for refractive index of an equilateral prism in terms of the angle of minimum deviation and the angle of the prism.**
     - ray diagram: prism ABC, incident ray PQ, refracted ray QR, emergent ray RS; normals meeting at N, deviation delta at M; angles i, r_1, r_2, e **[0.5]**
     - in the quadrilateral AQNR the angles at Q and R are right angles: angle A + angle QNR = 180 deg; from triangle QNR r_1 + r_2 + angle QNR = 180 deg; comparing r_1 + r_2 = A (i) **[0.5]**
@@ -841,6 +839,61 @@
     - from (i) and (ii) r = A/2, i = (A + delta_m)/2; mu = sin((A + delta_m)/2)/sin(A/2); for the equilateral prism A = 60 deg: mu = sin((60 deg + delta_m)/2)/sin(30 deg) = 2*sin((60 deg + delta_m)/2) **[0.5]**
 - **Compartment 2026 · 55/7/1 · Q24 (part 2) [1]: Plot a graph to show the variation of the angle of deviation as a function of angle of incidence.**
     - graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum delta_m marked where i = e, dashed lines from the minimum to both axes **[1]**
+- **Compartment 2025 · 55/B/S · Q33A(i-d2) (VI paper) [1]: (a) (i) ... How will this value be affected when the prism is immersed in water ?**
+    - as n < n/n_w, value of D_m decreases in water *[note: sic; n_w > 1 gives n/n_w < n: the relative index in water is smaller, so D_m decreases]* **[1]**
+- **Compartment 2025 · 55/S/1 · Q33A (part 1) [4]: (a) A ray of light is incident on one face of a triangular glass prism of refractive index n and is refracted out from the opposite face. Deduce the expression for refractive index of glass prism in terms of the angle of minimum deviation and angle of the prism.** (also in 2 other sets)
+    - figure: ray PQ incident at i on face AB of prism ABC, refracted at r_1 along QR, meeting face AC at r_2 and emerging along RS at e; the normals meet at N, the deviation delta marked at M **[1]**
+    - A + delta = i + e **[0.5]**
+    - and A = r_1 + r_2 **[0.5]**
+    - at angle of minimum deviation, delta = D_m: i = e, r_1 = r_2 = r **[0.5]**
+    - A + D_m = 2i; i = (A + D_m)/2; A = 2r => r = A/2 **[0.5]**
+    - from Snell's law n = sin(i)/sin(r) **[0.5]**
+    - n = sin((A + D_m)/2)/sin(A/2) **[0.5]**
+- **Board 2024 · 55/1/1 · Q33A(i-d1) [1]: (a) (i) A ray of light passes through a triangular prism. Show graphically, how the angle of deviation varies with the angle of incidence ?** (also in 2 other sets)
+    - (i) graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum delta_m where i = e'; a horizontal dotted line meets the curve at two angles of incidence i and e' **[1]**
+- **Board 2024 · 55/1/1 · Q33A(i-d2) [1]: (a) (i) Hence define the angle of minimum deviation.** (also in 2 other sets)
+    - minimum deviation angle is defined as the angle at which angle of incidence is equal to the angle of emergence **[1]**
+- **Board 2024 · 55/3/1 · Q33A(i-d1) [2]: (a) (i) Trace the path of a ray of light showing refraction through a triangular prism and hence obtain an expression for angle of deviation (delta) in terms of A, i and e, where symbols have their usual meanings.** (also in 2 other sets)
+    - (a) (i) figure: ray PQ incident on face AB of prism ABC at Q, refracted along QR and emerging along RS from face AC; normals at Q and R meeting at N; incident and emergent rays produced meeting at M; angles i, r_1, r_2, e and delta marked **[0.5]**
+    - for quadrilateral AQNR: angle A + angle QNR = 180 deg ...(i) **[0.5]**
+    - for triangle QNR: r_1 + r_2 + angle QNR = 180 deg ...(ii); comparing equation (i) and (ii): r_1 + r_2 = A ...(iii) **[0.5]**
+    - the angle of deviation delta = (i - r_1) + (e - r_2) ...(iv); from equation (iii) and (iv): delta = i + e - A **[0.5]**
+- **Board 2024 · 55/3/1 · Q33A(i-d2) [1]: (a) (i) ... Draw a graph showing the variation of angle of deviation with the angle of incidence.** (also in 2 other sets)
+    - graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum marked i = e and dashed lines from the minimum to both axes **[1]**
+- **Board 2023 · 55/2/3 · Q26 [3]: A ray of light is refracted by a glass prism. Obtain an expression for the refractive index of the glass in terms of the angle of prism A and the angle of minimum deviation delta m.**
+    - diagram: refraction through a prism ABC (apex A, base BC): incident ray PQ, refracted ray QR, emergent ray RS; angles i at Q, r_1, r_2, e at R; normals meeting at N; incident and emergent rays produced meet at M, angle delta **[0.5]**
+    - At minimum deviation, a ray of light passes through a prism symmetrically i.e. angle i = angle e, angle r_1 = angle r_2 = angle r **[0.5]**
+    - We know that i + e = A + delta and r_1 + r_2 = A **[0.5]**
+    - therefore i + i = A + delta m; i = (A + delta m)/2; And also r + r = A => r = A/2 **[0.5]**
+    - Using Snell's law mu = sin i/sin r **[0.5]**
+    - mu = sin((A + delta m)/2)/sin(A/2) **[0.5]**
+- **Board 2023 · 55/4/1 · Q32B(ii-d2) [1]: (ii) A ray of light is incident at an angle of 60 deg on one face of a prism with the prism angle A = 60 deg. The ray passes symmetrically through the prism. Find the angle of minimum deviation (delta_m) and refractive index of the material of the prism. If the prism is immersed in water, how will delta_m be affected ? Justify your answer.** (also in 2 other sets)
+    - If the prism is immersed in water mu decreases and consequently angle of minimum deviation decreases. Since delta_m depends on mu through equation given above. **[1]**
+- **Compartment 2023 · 55/C/1 · Q31B(i) [3]: (b) (i) Draw a ray diagram showing refraction of light through a prism of angle A and obtain the relation between mu, A and the angle of minimum deviation delta_m.**
+    - (i) ray diagram: refraction through a triangular prism ABC, incident ray PQ, ray QR inside the prism, emergent ray RS, the normals at Q and R meeting at N *[note: box: (i) Ray diagram 1, Obtaining the relation between mu, A and delta m 2; (ii) Finding the focal length of plano-convex lens 2]* **[1]**
+    - From the figure angle A + angle QNR = 180 deg; From triangle QNR r_1 + r_2 + angle QNR = 180 deg; comparing the above equations r_1 + r_2 = A ---(1) **[0.5]**
+    - delta = (i - r_1) + (e - r_2); delta = i + e - A ---(2) **[0.5]**
+    - At the minimum derivation *[note: sic; deviation]* D_m: delta = D_m, i = e and r_1 = r_2; From equation (1) 2r = A, r = A/2 *[note: the half is printed level with 'From equation (1)']* **[0.5]**
+    - From equation (2) D_m = 2i - A, i = (A + D_m)/2; The refractive index of the prism is n_21 = sin i/sin r = sin[(A + D_m)/2]/sin[A/2] **[0.5]**
+- **Compartment 2023 · 55/C/1 · Q35(a) [1]: (a) Show in a figure the variation of angle delta with angle of incidence i.** (also in 2 other sets)
+    - (a) graph: angle of deviation (delta) against angle of incidence (i), a curve falling to a minimum (dotted lines drop to both axes there) and rising again *[note: box: (a) Variation of delta with i 1, (b) Derivation of equation for small angle prism 1, (c) Calculation of mu in terms of A 2; OR Calculation of angle of incident (sic) (i) 2]* **[1]**
+- **Compartment 2023 · 55/C/1 · Q35(b) [1]: (b) Show that for a prism of small angle A, the refractive index mu of its material can be written as mu = 1 + delta_m/A.** (also in 2 other sets)
+    - (b) mu = sin((A + delta_m)/2)/sin A/2 **[0.5]**
+    - For small angle mu = ((A + delta_m)/2)/(A/2); mu = (A + delta_m)/A; mu = 1 + delta_m/A (its half sits below this line, at the top edge of '(c) i + e = A', between the parts; the box gives (b) 1) **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q11B(i) [2.5]: (b) (i) Trace the path of a ray of light PQ which is incident at an angle i on one face of a glass prism of angle A. It then emerges out from the other face at an angle e. Use the ray diagram to prove that the angle through which the ray is deviated is given by angle delta = angle i + angle e - angle A.** (also in 2 other sets)
+    - i) Diagram: ray PQ incident at angle i on face AB of prism ABC, refracted along QR (angles r_1, r_2), emerging along RS at angle e; normals at Q and R meeting at O; incident and emergent rays produced meeting at M, angle of deviation delta **[1]**
+    - delta = (i - r_1) + (e - r_2); delta = (i + e) - (r_1 + r_2) *[note: the 1/2 is printed between these two lines]* **[0.5]**
+    - In Quadrilateral AQOR angle Q = angle R = 90 deg therefore angle A + angle O = 180 deg ---(1) **[0.5]**
+    - In triangle QOR O + r_1 + r_2 = 180 deg ---(2); Comparing (1) and (2) therefore A = r_1 + r_2; therefore delta = (i + e) - A **[0.5]**
+- **Board 2022 (Term 2) · 55/1/1 · Q11B(ii) [0.5]: (b) ... (ii) What will be the minimum value of delta if the ray passes symmetrically through the prism ?** (also in 2 other sets)
+    - ii) If a ray passes symmetrically through a prism (parallel to base of prism), the value of angle of deviation is minimum. At this angle angle i = angle e and angle r_1 = angle r_2 **[0.5]**
+- **Board 2022 (Term 2) · 55/1/3 · Q11 (part 2) [1]: For a glass prism of refractive index sqrt(3), the value of angle of minimum deviation delta is equal to the angle of prism A. Find the angle of prism A. How will the angle delta be affected if the prism were immersed in water ?**
+    - With increase in refractive index of surrounding medium, angle of deviation (delta_m) will decrease **[1]**
+
+## 18. Prism numericals: refractive index, angles and deviation (§9.6)
+
+- **Compartment 2026 · 55/7/1 · Q9 [1]: A ray of light is incident at an angle of 60 deg on face AB of prism ABC with angle A = 30 deg. The ray emerging out of the prism makes an angle of 30 deg with the incident ray. The angle of emergence (angle e) is equal to : — A) 0 deg | B) 30 deg | C) 60 deg | D) 90 deg**
+    - (A) (inferred: delta = i + e - A: 30 = 60 + e - 30, e = 0 deg) **[1]**
 - **Board 2025 · 55/7/1 · Q30A(ii) [1]: (ii) (a) A parallel beam of light is incident on a face of a prism with refracting angle 60 deg. The angle of minimum deviation is found to be 30 deg. The refractive index of the material of the prism is close to : — A) 1.3 | B) 1.4 | C) 1.5 | D) 1.6** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2025 · 55/7/1 · Q30B(ii) [1]: (ii) (b) The angle of minimum deviation for a ray of light incident on a thin prism, made of crown glass (n = 1.52) is D_m. If the prism was made of dense flint glass (n = 1.62) instead of crown glass, the angle of minimum deviation will : — A) decrease by 4% | B) increase by 4% | C) decrease by 19% | D) increase by 19%** (also in 2 other sets)
@@ -856,23 +909,9 @@
     - sqrt(2) = sin((D_m + 60 deg)/2)/sin(60 deg/2) **[0.5]**
     - sin((D_m + 60 deg)/2) = 1/sqrt(2); sin(D_m/2 + 30 deg) = 45 deg *[note: sic; D_m/2 + 30 deg = 45 deg]* **[0.5]**
     - D_m = 30 deg **[0.5]**
-- **Compartment 2025 · 55/B/S · Q33A(i-d2) (VI paper) [1]: (a) (i) ... How will this value be affected when the prism is immersed in water ?**
-    - as n < n/n_w, value of D_m decreases in water *[note: sic; n_w > 1 gives n/n_w < n: the relative index in water is smaller, so D_m decreases]* **[1]**
-- **Compartment 2025 · 55/S/1 · Q33A (part 1) [4]: (a) A ray of light is incident on one face of a triangular glass prism of refractive index n and is refracted out from the opposite face. Deduce the expression for refractive index of glass prism in terms of the angle of minimum deviation and angle of the prism.** (also in 2 other sets)
-    - figure: ray PQ incident at i on face AB of prism ABC, refracted at r_1 along QR, meeting face AC at r_2 and emerging along RS at e; the normals meet at N, the deviation delta marked at M **[1]**
-    - A + delta = i + e **[0.5]**
-    - and A = r_1 + r_2 **[0.5]**
-    - at angle of minimum deviation, delta = D_m: i = e, r_1 = r_2 = r **[0.5]**
-    - A + D_m = 2i; i = (A + D_m)/2; A = 2r => r = A/2 **[0.5]**
-    - from Snell's law n = sin(i)/sin(r) **[0.5]**
-    - n = sin((A + D_m)/2)/sin(A/2) **[0.5]**
 - **SQP 2023-24 · Q19 [2]: A ray of monochromatic light passes through an equilateral glass prism in such a way that the angle of incidence is equal to the angle of emergence and each of these angles is 3/4 times the angle of the prism. Determine the angle of deviation and the refractive index of the glass prism.**
     - Here angle of prism A = 60 deg, angle of incidence i = angle of emergence e and under this condition angle of deviation is minimum; i = e = (3/4)A = (3/4) x 60 deg = 45 deg and i + e = A + D, hence D_m = 2i - A = 2 x 45 deg - 60 deg = 30 deg **[1]**
     - Refractive index of glass prism n = sin((A + D_m)/2)/sin(A/2) = sin((60 deg + 30 deg)/2)/sin(60 deg/2) = sin 45 deg/sin 30 deg = (1/sqrt(2))/(1/2) = sqrt(2) **[1]**
-- **Board 2024 · 55/1/1 · Q33A(i-d1) [1]: (a) (i) A ray of light passes through a triangular prism. Show graphically, how the angle of deviation varies with the angle of incidence ?** (also in 2 other sets)
-    - (i) graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum delta_m where i = e'; a horizontal dotted line meets the curve at two angles of incidence i and e' **[1]**
-- **Board 2024 · 55/1/1 · Q33A(i-d2) [1]: (a) (i) Hence define the angle of minimum deviation.** (also in 2 other sets)
-    - minimum deviation angle is defined as the angle at which angle of incidence is equal to the angle of emergence **[1]**
 - **Board 2024 · 55/1/1 · Q33A(ii) [1]: (a) (ii) A ray of light is incident normally on a refracting face of a prism of prism angle A and suffers a deviation of angle delta. Prove that the refractive index n of the material of the prism is given by n = sin(A + delta)/sin(A).** (also in 2 other sets)
     - (ii) figure *[note: no mark of its own]*: prism XYZ with angle A at X; the ray enters face XY normally at M and meets face XZ at N at angle of incidence i (90 - i marked to the face), leaving at angle r to the normal with deviation delta; at the face XZ: mu*sin(i) = 1 x sin(r) (1); r = i + delta [from diagram] (2); in triangle XMN: A + (90 - i) + 90 = 180 => A = i (3) **[0.5]**
     - putting eq. (3) and (2) in eq. (1): mu*sin(A) = sin(A + delta); mu = sin(A + delta)/sin(A) **[0.5]**
@@ -882,63 +921,27 @@
 - **Board 2024 · 55/1/1 · Q33A(iii-2) [1]: (a) (iii) The refractive index of the material of a prism is sqrt(2). If the refracting angle of the prism is 60 deg, find the ... (2) Angle of incidence.** (also in 2 other sets)
     - (2) i = (A + delta_m)/2 **[0.5]**
     - => i = (60 + 30)/2; i = 45 deg **[0.5]**
-- **Board 2024 · 55/3/1 · Q33A(i-d1) [2]: (a) (i) Trace the path of a ray of light showing refraction through a triangular prism and hence obtain an expression for angle of deviation (delta) in terms of A, i and e, where symbols have their usual meanings.** (also in 2 other sets)
-    - (a) (i) figure: ray PQ incident on face AB of prism ABC at Q, refracted along QR and emerging along RS from face AC; normals at Q and R meeting at N; incident and emergent rays produced meeting at M; angles i, r_1, r_2, e and delta marked **[0.5]**
-    - for quadrilateral AQNR: angle A + angle QNR = 180 deg ...(i) **[0.5]**
-    - for triangle QNR: r_1 + r_2 + angle QNR = 180 deg ...(ii); comparing equation (i) and (ii): r_1 + r_2 = A ...(iii) **[0.5]**
-    - the angle of deviation delta = (i - r_1) + (e - r_2) ...(iv); from equation (iii) and (iv): delta = i + e - A **[0.5]**
-- **Board 2024 · 55/3/1 · Q33A(i-d2) [1]: (a) (i) ... Draw a graph showing the variation of angle of deviation with the angle of incidence.** (also in 2 other sets)
-    - graph: angle of deviation (delta) against angle of incidence (i), a U-shaped curve with its minimum marked i = e and dashed lines from the minimum to both axes **[1]**
 - **Board 2024 · 55/5/1 · Q30B(iii) [1]: (iii) (b) Three beams of red, yellow and violet colours are passed through a prism, one by one under the same condition. When the prism is in the position of minimum deviation, the angles of refraction from the second surface are r_R, r_Y and r_V respectively. Then — A) r_V < r_Y < r_R | B) r_Y < r_R < r_V | C) r_R < r_Y < r_V | D) r_R = r_Y = r_V** (also in 2 other sets)
     - (C) **[1]**
 - **Compartment 2024 · 55/S/1 · Q33A(ii-1) [1]: (a) (ii) A ray of light is incident at an angle of 45 deg at one face of an equilateral triangular prism and passes symmetrically through the prism. Calculate : (1) the angle of deviation produced by the prism** (also in 2 other sets)
     - (ii) i + e = D + A; at D = D_m, i = e; 2i = D_m + A; 2 x 45 = D_m + 60 deg; D_m = 30 deg **[1]**
 - **Compartment 2024 · 55/S/1 · Q33A(ii-2) [1]: (a) (ii) A ray of light is incident at an angle of 45 deg at one face of an equilateral triangular prism and passes symmetrically through the prism. Calculate : ... (2) the refractive index of the material of the prism** (also in 2 other sets)
     - mu = sin((A + D_m)/2)/sin(A/2); mu = sin((60 deg + 30 deg)/2)/sin(60 deg/2) = sqrt(2) **[1]**
-- **Board 2023 · 55/2/3 · Q26 [3]: A ray of light is refracted by a glass prism. Obtain an expression for the refractive index of the glass in terms of the angle of prism A and the angle of minimum deviation delta m.**
-    - diagram: refraction through a prism ABC (apex A, base BC): incident ray PQ, refracted ray QR, emergent ray RS; angles i at Q, r_1, r_2, e at R; normals meeting at N; incident and emergent rays produced meet at M, angle delta **[0.5]**
-    - At minimum deviation, a ray of light passes through a prism symmetrically i.e. angle i = angle e, angle r_1 = angle r_2 = angle r **[0.5]**
-    - We know that i + e = A + delta and r_1 + r_2 = A **[0.5]**
-    - therefore i + i = A + delta m; i = (A + delta m)/2; And also r + r = A => r = A/2 **[0.5]**
-    - Using Snell's law mu = sin i/sin r **[0.5]**
-    - mu = sin((A + delta m)/2)/sin(A/2) **[0.5]**
 - **Board 2023 · 55/4/1 · Q32B(ii-d1) [2]: (ii) A ray of light is incident at an angle of 60 deg on one face of a prism with the prism angle A = 60 deg. The ray passes symmetrically through the prism. Find the angle of minimum deviation (delta_m) and refractive index of the material of the prism. If the prism is immersed in water, how will delta_m be affected ? Justify your answer.** (also in 2 other sets)
     - (ii) delta_m = i + e - A **[0.5]**
     - delta_m = 2i - A; delta_m = 60 deg **[0.5]**
     - Refractive Index mu = sin((A + delta_m)/2)/sin(A/2) **[0.5]**
     - mu = sin(120 deg/2)/sin(60 deg/2); mu = sin 60 deg/sin 30 deg = (sqrt(3)/2)/(1/2); mu = sqrt(3) **[0.5]**
-- **Board 2023 · 55/4/1 · Q32B(ii-d2) [1]: (ii) A ray of light is incident at an angle of 60 deg on one face of a prism with the prism angle A = 60 deg. The ray passes symmetrically through the prism. Find the angle of minimum deviation (delta_m) and refractive index of the material of the prism. If the prism is immersed in water, how will delta_m be affected ? Justify your answer.** (also in 2 other sets)
-    - If the prism is immersed in water mu decreases and consequently angle of minimum deviation decreases. Since delta_m depends on mu through equation given above. **[1]**
-- **Compartment 2023 · 55/C/1 · Q31B(i) [3]: (b) (i) Draw a ray diagram showing refraction of light through a prism of angle A and obtain the relation between mu, A and the angle of minimum deviation delta_m.**
-    - (i) ray diagram: refraction through a triangular prism ABC, incident ray PQ, ray QR inside the prism, emergent ray RS, the normals at Q and R meeting at N *[note: box: (i) Ray diagram 1, Obtaining the relation between mu, A and delta m 2; (ii) Finding the focal length of plano-convex lens 2]* **[1]**
-    - From the figure angle A + angle QNR = 180 deg; From triangle QNR r_1 + r_2 + angle QNR = 180 deg; comparing the above equations r_1 + r_2 = A ---(1) **[0.5]**
-    - delta = (i - r_1) + (e - r_2); delta = i + e - A ---(2) **[0.5]**
-    - At the minimum derivation *[note: sic; deviation]* D_m: delta = D_m, i = e and r_1 = r_2; From equation (1) 2r = A, r = A/2 *[note: the half is printed level with 'From equation (1)']* **[0.5]**
-    - From equation (2) D_m = 2i - A, i = (A + D_m)/2; The refractive index of the prism is n_21 = sin i/sin r = sin[(A + D_m)/2]/sin[A/2] **[0.5]**
-- **Compartment 2023 · 55/C/1 · Q35(a) [1]: (a) Show in a figure the variation of angle delta with angle of incidence i.** (also in 2 other sets)
-    - (a) graph: angle of deviation (delta) against angle of incidence (i), a curve falling to a minimum (dotted lines drop to both axes there) and rising again *[note: box: (a) Variation of delta with i 1, (b) Derivation of equation for small angle prism 1, (c) Calculation of mu in terms of A 2; OR Calculation of angle of incident (sic) (i) 2]* **[1]**
-- **Compartment 2023 · 55/C/1 · Q35(b) [1]: (b) Show that for a prism of small angle A, the refractive index mu of its material can be written as mu = 1 + delta_m/A.** (also in 2 other sets)
-    - (b) mu = sin((A + delta_m)/2)/sin A/2 **[0.5]**
-    - For small angle mu = ((A + delta_m)/2)/(A/2); mu = (A + delta_m)/A; mu = 1 + delta_m/A (its half sits below this line, at the top edge of '(c) i + e = A', between the parts; the box gives (b) 1) **[0.5]**
 - **Compartment 2023 · 55/C/1 · Q35A(c) [2]: (c) A ray of light passes through an equilateral prism such that both the angle of incidence and the angle of emergence are equal to the angle of prism A. Find the refractive index of the material of the prism, in terms of A.** (also in 2 other sets)
     - (c) i + e = A *[note: sic; i = e = A]*; r = A/2 **[0.5]**
     - mu = sin i/sin r **[0.5]**
     - mu = sin A/sin A/2 **[0.5]**
     - mu = 2 sin(A/2) cos(A/2)/sin(A/2) = 2 cos(A/2) **[0.5]**
-- **Board 2022 (Term 2) · 55/1/1 · Q11B(i) [2.5]: (b) (i) Trace the path of a ray of light PQ which is incident at an angle i on one face of a glass prism of angle A. It then emerges out from the other face at an angle e. Use the ray diagram to prove that the angle through which the ray is deviated is given by angle delta = angle i + angle e - angle A.** (also in 2 other sets)
-    - i) Diagram: ray PQ incident at angle i on face AB of prism ABC, refracted along QR (angles r_1, r_2), emerging along RS at angle e; normals at Q and R meeting at O; incident and emergent rays produced meeting at M, angle of deviation delta **[1]**
-    - delta = (i - r_1) + (e - r_2); delta = (i + e) - (r_1 + r_2) *[note: the 1/2 is printed between these two lines]* **[0.5]**
-    - In Quadrilateral AQOR angle Q = angle R = 90 deg therefore angle A + angle O = 180 deg ---(1) **[0.5]**
-    - In triangle QOR O + r_1 + r_2 = 180 deg ---(2); Comparing (1) and (2) therefore A = r_1 + r_2; therefore delta = (i + e) - A **[0.5]**
-- **Board 2022 (Term 2) · 55/1/1 · Q11B(ii) [0.5]: (b) ... (ii) What will be the minimum value of delta if the ray passes symmetrically through the prism ?** (also in 2 other sets)
-    - ii) If a ray passes symmetrically through a prism (parallel to base of prism), the value of angle of deviation is minimum. At this angle angle i = angle e and angle r_1 = angle r_2 **[0.5]**
 - **Board 2022 (Term 2) · 55/1/3 · Q11 (part 1) [2]: For a glass prism of refractive index sqrt(3), the value of angle of minimum deviation delta is equal to the angle of prism A. Find the angle of prism A. How will the angle delta be affected if the prism were immersed in water ?**
     - mu = sqrt(3), delta = A *[note: printed with no mark of its own]*; mu = sin((A + delta_m)/2)/sin(A/2) **[0.5]**
     - sqrt(3) = sin((A + A)/2)/sin(A/2) = sin A/sin(A/2) **[0.5]**
     - sqrt(3) = 2 sin(A/2) cos(A/2)/sin(A/2) = 2 cos(A/2); sqrt(3)/2 = cos(A/2) *[note: the 1/2 is printed between these two lines]* **[0.5]**
     - A/2 = 30 *[note: printed with no mark of its own]*; therefore A = 60 deg **[0.5]**
-- **Board 2022 (Term 2) · 55/1/3 · Q11 (part 2) [1]: For a glass prism of refractive index sqrt(3), the value of angle of minimum deviation delta is equal to the angle of prism A. Find the angle of prism A. How will the angle delta be affected if the prism were immersed in water ?**
-    - With increase in refractive index of surrounding medium, angle of deviation (delta_m) will decrease **[1]**
 - **Board 2022 (Term 2) · 55/2/2 · Q11(a) [2]: The refractive index of an equilateral triangular prism kept in air is sqrt(2). Calculate : (a) the angle of minimum deviation.**
     - a) mu = sin((delta_m + A)/2)/sin(A/2) **[0.5]**
     - sqrt(2) = sin((delta_m + 60 deg)/2)/sin 30 deg => sin((delta_m + 60 deg)/2) = sqrt(2) x 1/2 **[0.5]**
@@ -974,7 +977,17 @@
     - = sin((A + A)/2)/sin(A/2) = sin A/sin(A/2) **[0.5]**
     - mu = 2 sin(A/2) cos(A/2)/sin(A/2) = 2 cos(A/2) **[0.5]**
 
-## 18. Compound and simple microscopes (§9.7.1)
+## 19. Optical instruments: the reasons behind their design (§9.7)
+
+- **Board 2024 · 55/B · Q33B(i-1) (VI paper) [1]: (b) (i) Answer the following giving reasons : (1) In modern microscopes, multicomponent lenses are used for both the objective and the eyepiece.**
+    - (1) To improve image quality by minimizing various optical aberrations in lenses. **[1]**
+- **Board 2024 · 55/B · Q33B(i-3) (VI paper) [1]: (b) (i) Answer the following giving reasons : ... (3) When viewing through a compound microscope, our eyes should be positioned not on the eyepiece, but a short distance away from it for best viewing.**
+    - (3) Because of this position our eye will collect all the light refracted by the objective which results in relaxation of the eye. **[1]**
+- **Board 2023 · 55/B · Q33B(i-3) (VI paper) [1]: (b) (i) Answer the following giving reasons : (3) A microscope and a telescope play different roles with respect to resolution and magnification of the image.**
+    - 3. Microscope - magnifies *[note: the two halves are printed between the lines, each just below its item]* **[0.5]**
+    - Telescope - Resolves **[0.5]**
+
+## 20. Compound and simple microscopes (§9.7.1)
 
 - **SQP 2026-27 · Q32A(II) [2]: A compound microscope consists of an objective lens of focal length 2 cm and an eyepiece lens of focal length 5 cm. The object is placed 2.2 cm from the objective lens. (II) The eyepiece is so placed that the final image is formed at infinity. Find the magnifying power of the microscope.**
     - II. magnifying power of the microscope *[note: final image at infinity]*: M = (v_o/u_o)(D/f_e), where D = 25 cm (least distance of distinct vision); M = (22/2.2)(25/5) = 10 x 5 = 50 *[note: box 2+2+1: (II) takes 2; D is not printed in 32(A) of the paper, the scheme takes 25 cm]* **[2]**
@@ -1089,17 +1102,7 @@
     - 30 = L x (25)/(1.25 x 5) **[0.5]**
     - therefore L = 7.5 cm (L as in m = L D/(f_0 f_e), with D = 25 cm, which the question does not print; the lens separation would be L + f_0 + f_e = 13.75 cm) **[0.5]**
 
-## 19. Optical instruments (§9.7.1)
-
-- **Board 2024 · 55/B · Q33B(i-1) (VI paper) [1]: (b) (i) Answer the following giving reasons : (1) In modern microscopes, multicomponent lenses are used for both the objective and the eyepiece.**
-    - (1) To improve image quality by minimizing various optical aberrations in lenses. **[1]**
-- **Board 2024 · 55/B · Q33B(i-3) (VI paper) [1]: (b) (i) Answer the following giving reasons : ... (3) When viewing through a compound microscope, our eyes should be positioned not on the eyepiece, but a short distance away from it for best viewing.**
-    - (3) Because of this position our eye will collect all the light refracted by the objective which results in relaxation of the eye. **[1]**
-- **Board 2023 · 55/B · Q33B(i-3) (VI paper) [1]: (b) (i) Answer the following giving reasons : (3) A microscope and a telescope play different roles with respect to resolution and magnification of the image.**
-    - 3. Microscope - magnifies *[note: the two halves are printed between the lines, each just below its item]* **[0.5]**
-    - Telescope - Resolves **[0.5]**
-
-## 20. Refracting telescopes (§9.7.2)
+## 21. Refracting telescopes (§9.7.2)
 
 - **SQP 2026-27 · Q32B(I) [2]: An astronomical telescope uses an objective lens of focal length 100 cm and an eyepiece of focal length 5 cm. (I) Calculate the magnifying power of the telescope when the final image is formed at infinity.**
     - given f_o = 100 cm, f_e = 5 cm, D = 25 cm; I. final image at infinity (normal adjustment): M = f_o/f_e = 100/5 = 20 *[note: 32(B) prints its own box 2+2+1 and no line marks: (I) takes 2; the paper prints the split once, beside 32(A)]* **[2]**
@@ -1201,7 +1204,7 @@
     - (II) m = f_o/f_e **[0.5]**
     - 150/6 = 25 **[0.5]**
 
-## 21. Reflecting telescopes (§9.7.2)
+## 22. Reflecting telescopes (§9.7.2)
 
 - **Board 2026 · 55/B · Q33B(a) (VI paper) [3]: (a) Briefly explain the working of a reflecting type telescope. Write its two advantages over a refracting telescope.**
     - parallel rays from a distant object (star) enter the telescope parallel to the principal axis of the mirror and tend to collect at the focus of the concave mirror; these reflected rays encounter a secondary convex mirror before meeting at focus; the convex mirror reflects them to the eye piece; the final image is seen through the eye piece; the final image formed is inverted w.r.t the object **[2]**

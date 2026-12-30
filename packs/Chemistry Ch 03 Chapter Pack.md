@@ -8,7 +8,7 @@
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | First order reactions: the integrated rate equation (§3.3.2) | 48 | 22× in 42 papers | 2022–2026 | 17 numerical (2 m), 3 explain (2 m), 2 define or state (1 m) | **HIGH** | topic 8 of 73: 1.9 marks expected, on 81% of papers; this idea 0.6, in 5 of 5 years |
+| 1 | First order reactions: the integrated rate equation (§3.3.2) | 45 | 19× in 38 papers | 2022–2026 | 17 numerical (2 m), 2 explain (2 m) | **HIGH** | topic 8 of 73: 1.9 marks expected, on 81% of papers; this idea 0.6, in 5 of 5 years |
 | 2 | Activation energy from rate constants at two temperatures (§3.4) | 35 | 12× in 24 papers | 2023–2026 | 12 numerical (3 m) | **HIGH** | topic 11 of 73: 1.7 marks expected, on 70% of papers; this idea 0.8, in 4 of 5 years |
 | 3 | How the rate changes when a concentration or the volume changes (§3.2.3) | 29 | 26× in 36 papers | 2022–2026 | 15 predict (1 m), 8 MCQ (1 m), 2 explain (2 m), 1 in other forms | **HIGH** | topic 4 of 73: 2.5 marks expected, on 86% of papers; this idea 0.6, in 5 of 5 years |
 | 4 | Molecularity, and how order differs from it (§3.2.4) | 26.5 | 25× in 40 papers | 2022–2026 | 11 A-R (1 m), 4 compare (1 m), 4 explain (1 m), 6 in other forms | **HIGH** | topic 4 of 73: 2.5 marks expected, on 86% of papers; this idea 0.5, in 5 of 5 years |
@@ -20,11 +20,11 @@
 | 10 | Units of the rate constant (§3.2.3) | 15 | 20× in 25 papers | 2022–2026 | 14 define or state (0.5 m), 4 MCQ (1 m), 2 A-R (1 m) | **MEDIUM** | topic 4 of 73 is HIGH (2.5 marks expected, on 86% of papers), this idea only 0.3, in 5 of 5 years |
 | 11 | Complex reactions: the slowest step decides the rate (§3.2.4) | 15 | 15× in 18 papers | 2022–2026 | 5 explain (1 m), 5 define or state (1 m), 3 A-R (1 m), 2 in other forms | **MEDIUM** | topic 4 of 73 is HIGH (2.5 marks expected, on 86% of papers), this idea only 0.3, in 5 of 5 years |
 | 12 | Half-life of a first order reaction (§3.3.3) | 11 | 11× in 16 papers | 2022–2026 | 6 MCQ (1 m), 5 define or state (1 m) | **MEDIUM** | topic 8 of 73 is HIGH (1.9 marks expected, on 81% of papers), this idea only 0.2, in 5 of 5 years |
-| 13 | Order of a reaction: its meaning and finding it from the rate law (§3.2.3) | 10 | 9× in 23 papers | 2022–2026 | 3 numerical (1 m), 2 explain (2 m), 2 define or state (1 m), 2 in other forms | **MEDIUM** | topic 4 of 73 is HIGH (2.5 marks expected, on 86% of papers), this idea only 0.2, in 5 of 5 years |
-| 14 | First order reactions: comparing the times for two extents (§3.3.2) | 10 | 4× in 11 papers | 2023, 2024, 2026 | 3 derive or show (2 m), 1 numerical (3 m) | **HIGH** | topic 8 of 73: 1.9 marks expected, on 81% of papers; this idea 0.4, in 3 of 5 years |
-| 15 | Half-life and the initial concentration: zero order against first order (§3.3.3) | 9 | 9× in 13 papers | 2023–2026 | 7 MCQ (1 m), 2 A-R (1 m) | **MEDIUM** | topic 8 of 73 is HIGH (1.9 marks expected, on 81% of papers), this idea only 0.1, in 4 of 5 years |
-| 16 | First order gas reactions: the rate constant from total pressure (§3.3.2) | 9 | 3× in 9 papers | 2023, 2025, 2026 | 3 numerical (3 m) | **HIGH** | topic 8 of 73: 1.9 marks expected, on 81% of papers; this idea 0.2, in 3 of 5 years |
-| 17 | Zero order reactions (§3.3.1) | 7 | 6× in 11 papers | 2023–2026 | 3 MCQ (1 m), 1 explain (1 m), 1 numerical (2 m), 1 in other forms | **MEDIUM** | topic 8 of 73 is HIGH (1.9 marks expected, on 81% of papers), this idea only 0.1, in 4 of 5 years |
+| 13 | Half-life and the initial concentration: zero order against first order (§3.3.3) | 10 | 10× in 16 papers | 2022–2026 | 7 MCQ (1 m), 2 A-R (1 m), 1 explain (1 m) | **MEDIUM** | topic 8 of 73 is HIGH (1.9 marks expected, on 81% of papers), this idea only 0.1, in 5 of 5 years |
+| 14 | Order of a reaction: its meaning and finding it from the rate law (§3.2.3) | 10 | 9× in 23 papers | 2022–2026 | 3 numerical (1 m), 2 explain (2 m), 2 define or state (1 m), 2 in other forms | **MEDIUM** | topic 4 of 73 is HIGH (2.5 marks expected, on 86% of papers), this idea only 0.2, in 5 of 5 years |
+| 15 | First order reactions: comparing the times for two extents (§3.3.2) | 10 | 4× in 11 papers | 2023, 2024, 2026 | 3 derive or show (2 m), 1 numerical (3 m) | **HIGH** | topic 8 of 73: 1.9 marks expected, on 81% of papers; this idea 0.4, in 3 of 5 years |
+| 16 | Zero order reactions (§3.3.1) | 9 | 8× in 15 papers | 2022–2026 | 3 MCQ (1 m), 2 define or state (1 m), 1 explain (1 m), 2 in other forms | **MEDIUM** | topic 8 of 73 is HIGH (1.9 marks expected, on 81% of papers), this idea only 0.1, in 5 of 5 years |
+| 17 | First order gas reactions: the rate constant from total pressure (§3.3.2) | 9 | 3× in 9 papers | 2023, 2025, 2026 | 3 numerical (3 m) | **HIGH** | topic 8 of 73: 1.9 marks expected, on 81% of papers; this idea 0.2, in 3 of 5 years |
 | 18 | Effect of a catalyst (§3.4.1) | 5 | 5× in 10 papers | 2023–2025 | 3 MCQ (1 m), 2 predict (1 m) | **MEDIUM** | topic 11 of 73 is HIGH (1.7 marks expected, on 70% of papers), this idea only 0.1, in 3 of 5 years |
 | 19 | Collision theory: collision frequency and effective collisions (§3.5) | 5 | 5× in 5 papers | 2023, 2024, 2026 | 4 define or state (1 m), 1 MCQ (1 m) | **LOW** | topic 61 of 73: 0.1 marks expected, on 13% of papers; this idea under 0.1, in 3 of 5 years |
 | 20 | Activation energy from the graph of ln k against 1/T (§3.4) | 5 | 4× in 8 papers | 2023–2026 | 3 MCQ (1 m), 1 numerical (2 m) | **LOW** | topic 11 of 73 is HIGH (1.7 marks expected, on 70% of papers), this idea under 0.1, in 4 of 5 years |
@@ -35,7 +35,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -59,7 +59,7 @@
 
 **Most-asked question types:** MCQ 68, numerical 55, define or state 49, explain or give reason 30, predict a change 26, assertion-reason 22.
 
-**Most-asked ideas:** How the rate changes when a concentration or the volume changes (26); Molecularity, and how order differs from it (25); First order reactions: the integrated rate equation (22); Pseudo first order reactions: one reactant in large excess (21); Units of the rate constant (20); How temperature changes the rate: the Arrhenius equation (18).
+**Most-asked ideas:** How the rate changes when a concentration or the volume changes (26); Molecularity, and how order differs from it (25); Pseudo first order reactions: one reactant in large excess (21); Units of the rate constant (20); First order reactions: the integrated rate equation (19); How temperature changes the rate: the Arrhenius equation (18).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -190,34 +190,38 @@
 ### 10. Complex reactions: the slowest step decides the rate
 
 1. **Weight:** asked 15 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 18 of 93 papers, 15 marks in all; VI papers only: 3.
+2. **The board's words:** "what is meant by a complex reaction ?" (1), "what do you mean by complex reactions ?" (1).
 3. **Value points:** Define a complex reaction: definition: a sequence of elementary reactions, two or more steps, gives the products (1).
-4. **Forms asked:** define or state (5), e.g. Compartment 2026 · 56/7/1 · Q31B(ii-I); explain or give reason (5), all reserved for mocks; assertion-reason (3), e.g. Board 2026 · 56/4/1 · Q15; MCQ (2), e.g. Compartment 2023 · 56/C/1 · Q12.
+4. **Twists:**
+    - explain or give reason (5): all reserved for mocks
+    - MCQ (2): Compartment 2023 · 56/C/1 · Q12
+    - define or state (5): the model question
+    - assertion-reason (3): Board 2026 · 56/4/1 · Q15
+7. **Model question:** Compartment 2026 · 56/7/1 · Q31B(ii-I) [1]: (ii) (I) What is meant by a complex reaction ? (scheme lines in the Bank)
 8. **2027 watch:** MEDIUM (topic 4 is HIGH, this idea 0.3 marks, in 5 of 5 years).
+11. **Twin lineup:** the model question | Board 2022 (Term 2) · 56/1/3 · Q3 (part 1): complex reactions
 
 
 ## §3.3.1 Zero Order Reactions
 
 ### 11. Zero order reactions
 
-1. **Weight:** asked 6 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 11 of 93 papers, 7 marks in all; VI papers only: 1; sample papers: 1.
+1. **Weight:** asked 8 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 15 of 93 papers, 9 marks in all; VI papers only: 1; sample papers: 1.
 3. **Value points:** Recognise zero order reactions whose rate does not depend on concentration: zero order, rate independent of the concentration of reactants (1/2 to 1); example such as decomposition of ammonia on hot platinum, or the rate falling for other orders (1/2 to 1).
-4. **Forms asked:** MCQ (3), e.g. Board 2023 · 56/1/1 · Q6; explain or give reason (2), e.g. Board 2026 · 56/4/1 · Q17(a); predict a change (1), e.g. Board 2023 · 56/1/1 · Q31A(iii-1); numerical (1), all reserved for mocks.
-8. **2027 watch:** MEDIUM (topic 8 is HIGH, this idea 0.1 marks, in 4 of 5 years).
+4. **Forms asked:** MCQ (3), e.g. Board 2023 · 56/1/1 · Q6; define or state (2), e.g. Compartment 2023 · 56/C/1 · Q24(a); explain or give reason (2), e.g. Board 2026 · 56/4/1 · Q17(a); predict a change (1), e.g. Board 2023 · 56/1/1 · Q31A(iii-1); numerical (1), all reserved for mocks.
+8. **2027 watch:** MEDIUM (topic 8 is HIGH, this idea 0.1 marks, in 5 of 5 years).
 
 
 ## §3.3.2 First Order Reactions
 
 ### 12. First order reactions: the integrated rate equation
 
-1. **Weight:** asked 22 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 42 of 93 papers, 48 marks in all; VI papers only: 3.
-2. **The board's words:** "how long will it take to consume 90% of the reactant ?" (1), "write the mathematical relation between rate constant and ..." (1), "calculate rate constant." (1), "calculate how long it will take for three-fourths of the ..." (1).
-3. **Value points:**
-    - Use the first order integrated rate equation to find time or amount: integrated rate equation k = (2.303/t) log([R]0/[R]) (1/2 to 1); where a half-life or one extent is given, k from it (1/2 to 1); substitution (1/2 to 1); rate constant or time with unit (1/2 to 1); where the half-life is asked, t1/2 = 0.693/k (1/2) and its value with unit (1/2 to 1).
-    - Find the order when half-life does not depend on concentration: result: first order (1).
+1. **Weight:** asked 19 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 38 of 93 papers, 45 marks in all; VI papers only: 3.
+2. **The board's words:** "how long will it take to consume 90% of the reactant ?" (1), "calculate rate constant." (1), "calculate how long it will take for three-fourths of the ..." (1), "calculate rate constant of the reaction." (1).
+3. **Value points:** Use the first order integrated rate equation to find time or amount: integrated rate equation k = (2.303/t) log([R]0/[R]) (1/2 to 1); where a half-life or one extent is given, k from it (1/2 to 1); substitution (1/2 to 1); rate constant or time with unit (1/2 to 1); where the half-life is asked, t1/2 = 0.693/k (1/2) and its value with unit (1/2 to 1).
 4. **Twists:**
-    - define or state (2): Compartment 2023 · 56/C/1 · Q24(a) [1]: (a) Write the mathematical relation between rate constant and ...
-    - explain or give reason (3): Compartment 2022 · 56/6/1 · Q2(a) [1]: (a) For a reaction R -> P, half life (t_1/2) is independent of the ...
     - numerical (17): the model question
+    - explain or give reason (2): all reserved for mocks
 5. **Traps:** Deduct 1/2 for an incorrect or missing unit (2022 Term 2 56/1/1, 2022 Term 2 56/2/1, 2022 Term 2 56/3/1; 2022 compartment Term 2 56/6/1, 2022 compartment Term 2 56/B/6); accepted alternatives: any other correct method (2026 compartment 56/7/1; 2022 Term 2 56/1/1, 2022 Term 2 56/2/1); scheme slips, sic: log missing in the substitution line (2026 56/2/1 Q17B); brackets missing around log 5 - log 4 (2026 compartment 56/7/1); the given rate constant put in the place of time (2022 compartment Term 2 56/B/6).
 7. **Model question:** Board 2026 · 56/2/1 · Q17A [2]: The concentration of the reactant is reduced from 0.6 mol L^-1 to 0.2 mol L^-1 in 5 minutes in a first order reaction. Calculate rate constant of the reaction. (log 3 = 0.48)
     - k = (2.303/t) log([R]_0/[R]) **[0.5]**
@@ -276,10 +280,10 @@
 
 ### 17. Half-life and the initial concentration: zero order against first order
 
-1. **Weight:** asked 9 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 13 of 93 papers, 9 marks in all; VI papers only: 1.
-3. **Value points:** Order from how half-life depends on initial concentration (MCQ): key (1).
-4. **Forms asked:** MCQ (7), e.g. Board 2026 · 56/1/1 · Q1; assertion-reason (2), e.g. Board 2023 · 56/5/2 · Q16.
-8. **2027 watch:** MEDIUM (topic 8 is HIGH, this idea 0.1 marks, in 4 of 5 years).
+1. **Weight:** asked 10 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 16 of 93 papers, 10 marks in all; VI papers only: 1.
+3. **Value points:** Find the order when half-life does not depend on concentration: result: first order (1).
+4. **Forms asked:** MCQ (7), e.g. Board 2026 · 56/1/1 · Q1; assertion-reason (2), e.g. Board 2023 · 56/5/2 · Q16; explain or give reason (1), e.g. Compartment 2022 · 56/6/1 · Q2(a).
+8. **2027 watch:** MEDIUM (topic 8 is HIGH, this idea 0.1 marks, in 5 of 5 years).
 
 ### 18. Pseudo first order reactions: one reactant in large excess
 
@@ -293,8 +297,7 @@
     - 2 more forms in the Bank: assertion-reason (1), predict a change (2)
 5. **Traps:** Accepted alternatives: any other suitable example (2023 56/1/1, 2023 56/1/3, 2023 56/2/1).
 6. **Not asked in:** 2022.
-7. **Model question:** Board 2026 · 56/4/1 · Q17(b) [1]: (b) State the condition under which a bimolecular reaction may be kinetically a first order reaction.
-    - (b) When one of the reactants is in excess. *[note: the 1 is printed about half a line below this line]* **[1]**
+7. **Model question:** Board 2026 · 56/4/1 · Q17(b) [1]: (b) State the condition under which a bimolecular reaction may be kinetically a first order reaction. (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 46, this idea 0.6 marks, in 4 of 5 years).
 10. **Case passages on it:** Board 2023 · 56/1/1 · Q31B(iii-2).
 11. **Twin lineup:** the model question | Compartment 2026 · 56/7/1 · Q31B(ii-II): (ii) (II) Give an example of a pseudo first order ...
@@ -379,8 +382,8 @@
 - **§3.2.2** MCQ: Board 2026 · 56/4/1 · Q10.
 - **§3.2.3** assertion-reason: Board 2024 · 56/5/1 · Q14; explain or give reason: Board 2026 · 56/3/1 · Q18; define or state: Board 2026 · 56/2/1 · Q18(b-i); MCQ: Board 2026 · 56/2/1 · Q3; numerical: Board 2023 · 56/1/1 · Q31B(iii-1); predict a change: Board 2026 · 56/5/1 · Q23(b-i).
 - **§3.2.4** assertion-reason: Board 2026 · 56/2/1 · Q13; compare: Board 2022 (Term 2) · 56/3/1 · Q12(c); explain or give reason: Board 2022 (Term 2) · 56/1/3 · Q3 (part 2); define or state: Compartment 2026 · 56/7/1 · Q31B(ii-I); MCQ: Board 2026 · 56/2/1 · Q2.
-- **§3.3.1** explain or give reason: Board 2026 · 56/4/1 · Q17(a); MCQ: Board 2023 · 56/1/1 · Q6; predict a change: Board 2023 · 56/1/1 · Q31A(iii-1).
-- **§3.3.2** explain or give reason: Compartment 2022 · 56/6/1 · Q2(a); define or state: Compartment 2023 · 56/C/1 · Q24(a); derivation / show that: Board 2024 · 56/5/1 · Q20; MCQ: Board 2023 · 56/2/2 · Q4; numerical: Board 2026 · 56/2/1 · Q17A.
+- **§3.3.1** explain or give reason: Board 2026 · 56/4/1 · Q17(a); define or state: Compartment 2023 · 56/C/1 · Q24(a); MCQ: Board 2023 · 56/1/1 · Q6; predict a change: Board 2023 · 56/1/1 · Q31A(iii-1).
+- **§3.3.2** derivation / show that: Board 2024 · 56/5/1 · Q20; MCQ: Board 2023 · 56/2/2 · Q4; numerical: Board 2026 · 56/2/1 · Q17A.
 - **§3.3.3** assertion-reason: Board 2023 · 56/5/2 · Q16; explain or give reason: Board 2026 · 56/4/1 · Q17(b); define or state: Compartment 2024 · 56/S/1 · Q28(c); MCQ: Board 2026 · 56/5/1 · Q7; predict a change: Board 2026 · 56/5/1 · Q23(b-ii).
 - **§3.4** assertion-reason: Compartment 2024 · 56/S/1 · Q15; define or state: Board 2026 · 56/2/1 · Q18(a); MCQ: Board 2026 · 56/1/3 · Q11; numerical: Board 2023 · 56/4/1 · Q22; predict a change: Compartment 2025 · 56/S/1 · Q21(a).
 - **§3.4.1** MCQ: Board 2023 · 56/1/1 · Q5; predict a change: Compartment 2025 · 56/S/1 · Q21(b).
@@ -395,7 +398,7 @@
 - Half-life of a first order reaction · define or state · 3×
 - Collision theory: collision frequency and effective collisions · define or state · 3×
 - First order reactions: comparing the times for two extents · derivation / show that · 2×
-- First order reactions: the integrated rate equation · define or state · 2×
+- Zero order reactions · define or state · 2×
 - Complex reactions: the slowest step decides the rate · define or state · 2×
 - How temperature changes the rate: the Arrhenius equation · define or state · 1×
 - Activation energy · define or state · 1×

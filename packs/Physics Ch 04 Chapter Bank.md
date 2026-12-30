@@ -1,9 +1,43 @@
 # Physics · Chapter 4 Moving Charges and Magnetism · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 4 mined years, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
-## 1. Force on moving charges (§4.2)
+## 1. Force on a current-carrying conductor (§4.2)
+
+- **Board 2025 · 55/B · Q4 (VI paper) [1]: A 5.0 cm long wire carrying 1.0 A current is kept in a region in which a uniform magnetic field of 0.3 T is applied perpendicular to the length of the wire. The magnitude of the force acting on the wire is - — A) zero | B) 0.45 N | C) 0.03 N | D) 0.015 N**
+    - (D) **[1]**
+- **Compartment 2025 · 55/B/S · Q29(iii) (VI paper) [1]: (iii) If wire X carries a current I_1 = 10 A in east to west direction, r = 2 mm, and mass per unit length of wire Y is 5 g/cm, the wire Y will remain suspended in air (without any support) when : — A) I_2 = 10 A flows from west to east direction. | B) I_2 = 50 A flows from west to east direction. | C) I_2 = 25 A flows from east to west direction. | D) I_2 = 10 A flows from east to west direction.**
+    - (iii) Give full marks for any choice of answer. **[1]**
+- **Board 2024 · 55/1/1 · Q5 [1]: A 10 cm long wire lies along y-axis. It carries a current of 1.0 A in positive y-direction. A magnetic field vec(B) = (5 mT) j^ - (8 mT) k^ exists in the region. The force on the wire is : — A) (0.8 mN) i^ | B) -(0.8 mN) i^ | C) (80 mN) i^ | D) -(80 mN) i^** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2024 · 55/1/3 · Q24(c) [1]: A circular coil with cross-sectional area 0.2 cm^2 carries a current of 4 A. It is kept in a uniform magnetic field of magnitude 0.5 T normal to the plane of the coil. Calculate : ... (c) the average force on each electron in the coil due to the magnetic field. The free electron density in the material of the coil is 1e28 m^-3.**
+    - (c) f_avg = e*(vec(v_d) x vec(B)) **[0.5]**
+    - = e*v_d*B*sin 90 deg = e*v_d*B; therefore I = n*e*A*v_d; v_d = I/(n*e*A); f_avg = e x (I/(n*e*A))*B = I*B/(n*A) = (4 x 0.5)/(1e28 x 0.2 x 1e-4) = 1e-23 N **[0.5]**
+- **Board 2024 · 55/5/1 · Q18 (part 1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B).** (also in 2 other sets)
+    - total number of mobile charge carriers in a conductor of length L, cross-sectional area A and number density of charge carriers n: = nLA; force acting on the charge carriers in external magnetic field vec(B): vec(F) = (nAL) q vec(v_d) x vec(B) ---(1) **[0.5]**
+    - where vec(v_d) is the drift velocity of the charge carriers; current flowing I = v_d qnA **[0.5]**
+    - I vec(L) = vec(v_d) qnAL ---(2); on solving equation (1) and (2) vec(F) = I (vec(L) x vec(B)) **[0.5]**
+- **Board 2024 · 55/5/1 · Q18 (part 2) [0.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B). Is it valid when the conductor is in zig-zag form ? Justify.** (also in 2 other sets)
+    - Yes, because this force can be calculated by considering zig-zag conductor as a collection of linear strips (vec(dl)) and summing them vectorically **[0.5]**
+- **Compartment 2024 · 55/S/1 · Q7 [1]: A straight wire of length 1.0 m is placed along x-axis, in a region with magnetic field vec(B) = (3 i^ + 2 j^) T. A current of 2.0 A flows in the wire along +x direction. The magnetic force acting on the wire is : — A) 2.0 N, along z-axis | B) 2.0 N, along -z-axis | C) 4.0 N, along z-axis | D) 4.0 N, along -z-axis**
+    - (C) **[1]**
+- **Compartment 2024 · 55/S/3 · Q7 [1]: A current of 5 A is flowing in a wire of length 1.5 cm. A force of 7.5 mN acts on it when it is placed in a uniform magnetic field of 0.2 T. The angle between the magnetic field and the direction of current is : — A) 30 deg | B) 45 deg | C) 60 deg | D) 90 deg**
+    - (A) **[1]**
+- **Board 2023 · 55/1/1 · Q32B(i-d1) [2]: (b) (i) Derive an expression for the force acting on a current carrying straight conductor kept in a magnetic field. State the rule which is used to find the direction of this force. Give the condition under which this force is (1) maximum, and (2) minimum.** (also in 2 other sets)
+    - Consider a rod of uniform cross sectional area A and length l. Let the number density of mobile charge carriers in it be n. Thus the total number of mobile charge carriers in it is n l A. **[0.5]**
+    - For steady current I, drift velocity of electrons vec(v_d), in the presence of external magnetic field vec(B), the force on these carriers is vec(F) = n l A q (vec(v_d) x vec(B)) **[0.5]**
+    - = [vec(j) A l] x vec(B) **[0.5]**
+    - = I (vec(l) x vec(B)), where n q vec(v_d) is current density (vec(j)) and |vec(j) A| is current (I) **[0.5]**
+- **Board 2023 · 55/1/1 · Q32B(i-d2) [0.5]: (b) (i) Derive an expression for the force acting on a current carrying straight conductor kept in a magnetic field. State the rule which is used to find the direction of this force. Give the condition under which this force is (1) maximum, and (2) minimum.** (also in 2 other sets)
+    - Fleming's left hand rule: if forefinger, middle finger and thumb are stretched in mutually perpendicular directions, such that forefinger indicates the direction of magnetic field, middle finger indicates the direction of current in the conductor, then thumb indicates the direction of force on the conductor *[note: the 0.5 is printed beside the alternative]* **[0.5]**
+- **Compartment 2023 · 55/B · Q32B(i) (VI paper) [3]: (b) (i) Derive an expression for the force acting on a conductor carrying current I in a magnetic field vec(B).**
+    - (b) (i) Consider a wire of length l, area of cross-section A and having number density of free electrons n and carrying electric current I. Total number of charge carriers in the wire = nIA *[note: sic; n l A]*. If vec(v_d) is drift velocity of electrons, magnetic force experience by the electrons is **[0.5]**
+    - vec(F) = -(nIA) e vec(v_d) x vec(B) **[1]**
+    - As I vec(l) = -enIA vec(v_d) **[0.5]**
+    - vec(F) = I(vec(l) x vec(B)) **[1]**
+
+## 2. Force on moving charges (§4.2)
 
 - **SQP 2025-26 · Q8 [1]: A charged particle is projected along the axis of a current carrying loop. Which of the following statements is true? — A) The acceleration of the charged particle will depend on the velocity with which it is projected. | B) The acceleration of the charged particle will depend on the magnitude of the current passing through the coil. | C) The acceleration of the charged particle will depend on the radius of the coil. | D) The charged particle will move with constant velocity.**
     - (D) **[1]**
@@ -85,40 +119,6 @@
     - (B) **[1]**
 - **Compartment 2023 · 55/C/1 · Q2 [1]: An electron with velocity vec(v) = (v_x i^ + v_y j^) moves through a magnetic field vec(B) = (B_x i^ - B_y j^). The force vec(F) on the electron is : (e is the magnitude of its charge) — A) -e (v_x B_y - v_y B_x) k^ | B) e (v_x B_y - v_y B_x) k^ | C) -e (v_x B_y + v_y B_x) k^ | D) e (v_x B_y + v_y B_x) k^** (also in 1 other set)
     - (D) **[1]**
-
-## 2. Force on conductors (§4.2)
-
-- **Board 2025 · 55/B · Q4 (VI paper) [1]: A 5.0 cm long wire carrying 1.0 A current is kept in a region in which a uniform magnetic field of 0.3 T is applied perpendicular to the length of the wire. The magnitude of the force acting on the wire is - — A) zero | B) 0.45 N | C) 0.03 N | D) 0.015 N**
-    - (D) **[1]**
-- **Compartment 2025 · 55/B/S · Q29(iii) (VI paper) [1]: (iii) If wire X carries a current I_1 = 10 A in east to west direction, r = 2 mm, and mass per unit length of wire Y is 5 g/cm, the wire Y will remain suspended in air (without any support) when : — A) I_2 = 10 A flows from west to east direction. | B) I_2 = 50 A flows from west to east direction. | C) I_2 = 25 A flows from east to west direction. | D) I_2 = 10 A flows from east to west direction.**
-    - (iii) Give full marks for any choice of answer. **[1]**
-- **Board 2024 · 55/1/1 · Q5 [1]: A 10 cm long wire lies along y-axis. It carries a current of 1.0 A in positive y-direction. A magnetic field vec(B) = (5 mT) j^ - (8 mT) k^ exists in the region. The force on the wire is : — A) (0.8 mN) i^ | B) -(0.8 mN) i^ | C) (80 mN) i^ | D) -(80 mN) i^** (also in 2 other sets)
-    - (B) **[1]**
-- **Board 2024 · 55/1/3 · Q24(c) [1]: A circular coil with cross-sectional area 0.2 cm^2 carries a current of 4 A. It is kept in a uniform magnetic field of magnitude 0.5 T normal to the plane of the coil. Calculate : ... (c) the average force on each electron in the coil due to the magnetic field. The free electron density in the material of the coil is 1e28 m^-3.**
-    - (c) f_avg = e*(vec(v_d) x vec(B)) **[0.5]**
-    - = e*v_d*B*sin 90 deg = e*v_d*B; therefore I = n*e*A*v_d; v_d = I/(n*e*A); f_avg = e x (I/(n*e*A))*B = I*B/(n*A) = (4 x 0.5)/(1e28 x 0.2 x 1e-4) = 1e-23 N **[0.5]**
-- **Board 2024 · 55/5/1 · Q18 (part 1) [1.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B).** (also in 2 other sets)
-    - total number of mobile charge carriers in a conductor of length L, cross-sectional area A and number density of charge carriers n: = nLA; force acting on the charge carriers in external magnetic field vec(B): vec(F) = (nAL) q vec(v_d) x vec(B) ---(1) **[0.5]**
-    - where vec(v_d) is the drift velocity of the charge carriers; current flowing I = v_d qnA **[0.5]**
-    - I vec(L) = vec(v_d) qnAL ---(2); on solving equation (1) and (2) vec(F) = I (vec(L) x vec(B)) **[0.5]**
-- **Board 2024 · 55/5/1 · Q18 (part 2) [0.5]: Derive an expression for magnetic force vec(F) acting on a straight conductor of length L carrying current I in an external magnetic field vec(B). Is it valid when the conductor is in zig-zag form ? Justify.** (also in 2 other sets)
-    - Yes, because this force can be calculated by considering zig-zag conductor as a collection of linear strips (vec(dl)) and summing them vectorically **[0.5]**
-- **Compartment 2024 · 55/S/1 · Q7 [1]: A straight wire of length 1.0 m is placed along x-axis, in a region with magnetic field vec(B) = (3 i^ + 2 j^) T. A current of 2.0 A flows in the wire along +x direction. The magnetic force acting on the wire is : — A) 2.0 N, along z-axis | B) 2.0 N, along -z-axis | C) 4.0 N, along z-axis | D) 4.0 N, along -z-axis**
-    - (C) **[1]**
-- **Compartment 2024 · 55/S/3 · Q7 [1]: A current of 5 A is flowing in a wire of length 1.5 cm. A force of 7.5 mN acts on it when it is placed in a uniform magnetic field of 0.2 T. The angle between the magnetic field and the direction of current is : — A) 30 deg | B) 45 deg | C) 60 deg | D) 90 deg**
-    - (A) **[1]**
-- **Board 2023 · 55/1/1 · Q32B(i-d1) [2]: (b) (i) Derive an expression for the force acting on a current carrying straight conductor kept in a magnetic field. State the rule which is used to find the direction of this force. Give the condition under which this force is (1) maximum, and (2) minimum.** (also in 2 other sets)
-    - Consider a rod of uniform cross sectional area A and length l. Let the number density of mobile charge carriers in it be n. Thus the total number of mobile charge carriers in it is n l A. **[0.5]**
-    - For steady current I, drift velocity of electrons vec(v_d), in the presence of external magnetic field vec(B), the force on these carriers is vec(F) = n l A q (vec(v_d) x vec(B)) **[0.5]**
-    - = [vec(j) A l] x vec(B) **[0.5]**
-    - = I (vec(l) x vec(B)), where n q vec(v_d) is current density (vec(j)) and |vec(j) A| is current (I) **[0.5]**
-- **Board 2023 · 55/1/1 · Q32B(i-d2) [0.5]: (b) (i) Derive an expression for the force acting on a current carrying straight conductor kept in a magnetic field. State the rule which is used to find the direction of this force. Give the condition under which this force is (1) maximum, and (2) minimum.** (also in 2 other sets)
-    - Fleming's left hand rule: if forefinger, middle finger and thumb are stretched in mutually perpendicular directions, such that forefinger indicates the direction of magnetic field, middle finger indicates the direction of current in the conductor, then thumb indicates the direction of force on the conductor *[note: the 0.5 is printed beside the alternative]* **[0.5]**
-- **Compartment 2023 · 55/B · Q32B(i) (VI paper) [3]: (b) (i) Derive an expression for the force acting on a conductor carrying current I in a magnetic field vec(B).**
-    - (b) (i) Consider a wire of length l, area of cross-section A and having number density of free electrons n and carrying electric current I. Total number of charge carriers in the wire = nIA *[note: sic; n l A]*. If vec(v_d) is drift velocity of electrons, magnetic force experience by the electrons is **[0.5]**
-    - vec(F) = -(nIA) e vec(v_d) x vec(B) **[1]**
-    - As I vec(l) = -enIA vec(v_d) **[0.5]**
-    - vec(F) = I(vec(l) x vec(B)) **[1]**
 
 ## 3. Forces on a current loop in a uniform field (§4.2)
 
@@ -321,7 +321,29 @@
 - **Board 2023 · 55/1/1 · Q32A(i-d1) [1]: (a) (i) State Biot-Savart's law for the magnetic field due to a current carrying element. Use this law to obtain an expression for the magnetic field at the centre of a circular loop of radius 'a' and carrying a current 'I'. Draw the magnetic field lines for a current loop indicating the direction of magnetic field.** (also in 2 other sets)
     - (i) The magnetic field at a point due to a current carrying element is proportional to magnitude of current, element length and inversely proportional to the square of the distance from the element. vec(dB) = (mu0/(4*pi)) I (vec(dl) x vec(r))/r^3; |dB| = (mu0/(4*pi)) I dl sin(theta)/r^2 (diagram: current element I dl, r to point P, dB into the page at P) **[1]**
 
-## 10. Field at the centre of loops and coils (§4.5)
+## 10. Field on the axis of a circular loop (§4.5)
+
+- **Board 2024 · 55/B · Q3 (VI paper) [1]: The magnetic field due to a current carrying circular coil at a point far off on its axis at a distance 'r' from the centre of the coil is proportional to : — A) 1/r | B) 1/r^2 | C) 1/r^(3/2) | D) 1/r^3**
+    - (D) **[1]**
+- **Compartment 2024 · 55/S/2 · Q27 [3]: Two circular coils of radius R each and having equal number of turns N, carry equal currents I in the same direction. They are placed coaxially at a distance 2*sqrt(3) R. Find the magnitude and direction of the net magnetic field produced at the midpoint of the line joining their centres.**
+    - figure *[note: no mark of its own; hand-drawn, scanned, printed on p22]*: two coaxial circular coils of radius R each, 2*sqrt(3)R apart, midpoint P on the common axis, current I in each coil in the same sense; Magnetic field due to a circular coil having N number of turns at point on the axis of the coil B = N*mu0*I*R^2/(2(a^2 + R^2)^(3/2)) **[0.5]**
+    - Net field at mid point = B_1 + B_2 = N*mu0*I*R^2/(a^2 + R^2)^(3/2) **[0.5]**
+    - (As a = sqrt(3)R) Net magnetic field B = N*mu0*I*R^2/(3R^2 + R^2)^(3/2) **[0.5]**
+    - B = N*mu0*I/(8R) **[0.5]**
+    - Direction of the net field will be towards left or right along the axis depending on direction of current in the two loops. **[1]**
+- **Board 2023 · 55/3/1 · Q32B(i) [3]: (b) (i) Derive an expression for magnetic field on the axis of a current carrying circular loop.** (also in 2 other sets)
+    - diagram (i): circular loop of radius R, centre O, current I; point P on the axis (X) at distance x; element dl and r from dl to P; dB at P with components dB_x along X and dB_perp, angle theta **[0.5]**
+    - dB = (mu0/(4*pi)) I |dl x r|/r^3 **[0.5]**
+    - = mu0 i dl sin 90 deg/(4*pi (x^2 + R^2)); dB_perp cancels out. **[0.5]**
+    - Net B = integral dB_x = integral dB cos theta = (mu0/(4*pi)) integral (i dl/(x^2 + R^2)) x (R/(x^2 + R^2)^(1/2)) = (mu0 i R/(4*pi (x^2 + R^2)^(3/2))) integral dl **[0.5]**
+    - = (mu0 i R/(4*pi (x^2 + R^2)^(3/2))) (2*pi*R) **[0.5]**
+    - vec(B) = B_x i^ = mu0 I R^2/(2(x^2 + R^2)^(3/2)) i^ **[0.5]**
+- **Board 2023 · 55/4/1 · Q26 [3]: Two circular loops A and B, each of radius 3 m, are placed coaxially at a distance of 4 m. They carry currents of 3 A and 2 A in opposite directions respectively. Find the net magnetic field at the centre of loop A.**
+    - B_1 = mu0 I/(2r); B_1 = (4 pi x 1e-7 x 3)/(2 x 3) = 2 pi x 1e-7 T = 6.28e-7 T **[1]**
+    - B_2 = mu0 I R^2/(2(R^2 + x^2)^(3/2)) = (2 pi x 1e-7 x 2 x 9)/(3^2 + 4^2)^(3/2), opposite to B_1; B_2 = (36 pi x 1e-7/125) T = 0.9e-7 T *[note: rounded in the scheme, not a slip; exact: 9.05e-8 T]* **[1]**
+    - B_net = B_1 - B_2 = 6.28e-7 - 0.9e-7; B_net = 5.38e-7 T **[1]**
+
+## 11. Field at the centre of loops and coils (§4.5)
 
 - **SQP 2026-27 · Q12 [1]: A current of 5A is passing through a long wire which has semicircular loop of radius 10 cm as shown in the figure- The magnetic field produced at the center of the loop is- — A) 2*pi microT | B) 4*pi microT | C) 5*pi microT | D) 8*pi microT *(figure in the paper: ask the instructor)***
     - (C) **[1]**
@@ -389,29 +411,26 @@
 - **Board 2023 · 55/B · Q32A(ii-d2) (VI paper) [0.5]: (ii) A closely wound circular coil of radius 6.28 cm, having 50 turns carries a steady current of 4 A. Find the magnetic field at the centre of the coil. How will the magnitude of the magnetic field be affected if the radius of the coil is halved keeping other factors same ?**
     - When radius of the coil is halved i.e. a/2 then magnetic field becomes two times. B = 8e-3 T *[note: sic; 2 x 2.0e-3 T = 4.0e-3 T]* **[0.5]**
 
-## 11. Biot-Savart applications (§4.5)
+## 12. Ampere's circuital law: its statement, the long wire and the thick wire (§4.6)
 
-- **Board 2024 · 55/B · Q3 (VI paper) [1]: The magnetic field due to a current carrying circular coil at a point far off on its axis at a distance 'r' from the centre of the coil is proportional to : — A) 1/r | B) 1/r^2 | C) 1/r^(3/2) | D) 1/r^3**
-    - (D) **[1]**
-- **Compartment 2024 · 55/S/2 · Q27 [3]: Two circular coils of radius R each and having equal number of turns N, carry equal currents I in the same direction. They are placed coaxially at a distance 2*sqrt(3) R. Find the magnitude and direction of the net magnetic field produced at the midpoint of the line joining their centres.**
-    - figure *[note: no mark of its own; hand-drawn, scanned, printed on p22]*: two coaxial circular coils of radius R each, 2*sqrt(3)R apart, midpoint P on the common axis, current I in each coil in the same sense; Magnetic field due to a circular coil having N number of turns at point on the axis of the coil B = N*mu0*I*R^2/(2(a^2 + R^2)^(3/2)) **[0.5]**
-    - Net field at mid point = B_1 + B_2 = N*mu0*I*R^2/(a^2 + R^2)^(3/2) **[0.5]**
-    - (As a = sqrt(3)R) Net magnetic field B = N*mu0*I*R^2/(3R^2 + R^2)^(3/2) **[0.5]**
-    - B = N*mu0*I/(8R) **[0.5]**
-    - Direction of the net field will be towards left or right along the axis depending on direction of current in the two loops. **[1]**
-- **Board 2023 · 55/3/1 · Q32B(i) [3]: (b) (i) Derive an expression for magnetic field on the axis of a current carrying circular loop.** (also in 2 other sets)
-    - diagram (i): circular loop of radius R, centre O, current I; point P on the axis (X) at distance x; element dl and r from dl to P; dB at P with components dB_x along X and dB_perp, angle theta **[0.5]**
-    - dB = (mu0/(4*pi)) I |dl x r|/r^3 **[0.5]**
-    - = mu0 i dl sin 90 deg/(4*pi (x^2 + R^2)); dB_perp cancels out. **[0.5]**
-    - Net B = integral dB_x = integral dB cos theta = (mu0/(4*pi)) integral (i dl/(x^2 + R^2)) x (R/(x^2 + R^2)^(1/2)) = (mu0 i R/(4*pi (x^2 + R^2)^(3/2))) integral dl **[0.5]**
-    - = (mu0 i R/(4*pi (x^2 + R^2)^(3/2))) (2*pi*R) **[0.5]**
-    - vec(B) = B_x i^ = mu0 I R^2/(2(x^2 + R^2)^(3/2)) i^ **[0.5]**
-- **Board 2023 · 55/4/1 · Q26 [3]: Two circular loops A and B, each of radius 3 m, are placed coaxially at a distance of 4 m. They carry currents of 3 A and 2 A in opposite directions respectively. Find the net magnetic field at the centre of loop A.**
-    - B_1 = mu0 I/(2r); B_1 = (4 pi x 1e-7 x 3)/(2 x 3) = 2 pi x 1e-7 T = 6.28e-7 T **[1]**
-    - B_2 = mu0 I R^2/(2(R^2 + x^2)^(3/2)) = (2 pi x 1e-7 x 2 x 9)/(3^2 + 4^2)^(3/2), opposite to B_1; B_2 = (36 pi x 1e-7/125) T = 0.9e-7 T *[note: rounded in the scheme, not a slip; exact: 9.05e-8 T]* **[1]**
-    - B_net = B_1 - B_2 = 6.28e-7 - 0.9e-7; B_net = 5.38e-7 T **[1]**
+- **SQP 2024-25 · Q3 [1]: A long straight wire of circular cross section of radius 'a' carries a steady current I. The current is uniformly distributed across its cross section. The ratio of magnitudes of the magnetic field at a point a/2 above the surface of wire to that of a point a/2 below its surface is — A) 4:1 | B) 1:1 | C) 4:3 | D) 3:4**
+    - (C) **[1]**
+- **Board 2025 · 55/7/1 · Q32B(i-I) [1]: (b) (i) (I) Write Ampere's circuital law in mathematical form and explain the terms used.** (also in 2 other sets)
+    - (i) (I) closed integral vec(B).vec(dl) = mu0*I_e **[0.5]**
+    - I_e = total current through the surface; B = magnetic field; dl = length of small element **[0.5]**
+- **SQP 2023-24 · Q26 [3]: The given figure shows a long straight wire of a circular cross-section (radius a) carrying steady current I. The current I is uniformly distributed across this cross-section. Calculate the magnetic field in the region r < a and r > a. *(figure in the paper: ask the instructor)***
+    - (a) Consider the case r > a. The Amperian loop, labelled 2, is a circle concentric with the cross-section. For this loop, L = 2*pi*r. Using Ampere circuital Law, B(2*pi*r) = mu0*I, B = mu0*I/(2*pi*r), B proportional to 1/r (r > a) **[1.5]**
+    - (b) Consider the case r < a. The Amperian loop is a circle labelled 1; L = 2*pi*r; the current enclosed I_e = I(pi*r^2/(pi*a^2)) = I*r^2/a^2; using Ampere's law, B(2*pi*r) = mu0*I*r^2/a^2; B = (mu0*I/(2*pi*a^2))*r, B proportional to r (r < a) **[1.5]**
+- **Board 2024 · 55/5/1 · Q24B(i) [1]: (b) (i) State and explain Ampere's circuital law.** (also in 2 other sets)
+    - (b) (i) line integral of magnetic field over a closed loop in vacuum is equal to mu0 times the total current passing through the loop **[1]**
+- **Board 2023 · 55/2/1 · Q6 [1]: A long straight wire of radius 'a' carries a steady current 'I'. The current is uniformly distributed across its area of cross-section. The ratio of magnitude of magnetic field vec(B_1) at a/2 and vec(B_2) at distance 2a is — A) 1/2 | B) 1 | C) 2 | D) 4** (also in 2 other sets)
+    - (B) **[1]**
+- **Board 2023 · 55/3/1 · Q4 [1]: Which of the following graphs correctly represents the variation of the magnitude of the magnetic field outside a straight infinite current carrying wire of radius 'a', as a function of distance 'r' from the centre of the wire ? — A) straight line falling from the top of a dashed vertical line at r = a | B) straight line falling from a point on the B axis | C) curve falling from the top of a dashed vertical line at r = a, concave upward, levelling off | D) curve falling from a point on the B axis, concave upward, levelling off *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (C) **[1]**
+- **Compartment 2023 · 55/C/3 · Q2 [1]: The current I flowing through a conductor of radius r is uniformly distributed across its cross-section. Which of the following graphs represents the variation of magnitude of magnetic field vec(B) with distance x from the axis of the conductor ? — A) straight line rising from the origin to a peak at x = r, then a curve falling, concave upward | B) curve falling from a positive intercept on the B axis to zero at x = r, then a curve rising, concave downward | C) straight line falling from a positive intercept on the B axis to zero at x = r, then a straight line rising | D) curve rising from the origin, concave upward, to a peak at x = r, then a curve falling *(figure in the paper: ask the instructor)***
+    - (A) **[1]**
 
-## 12. Field of long straight wires (§4.6)
+## 13. Field of long straight wires (§4.6)
 
 - **Compartment 2026 · 55/7/1 · Q3 [1]: Two infinitely long straight conductors lie along x-axis and y-axis in the plane of the page. If they carry current I each along +x-axis and +y-axis respectively, the net magnetic field at a point with position vector vec(r) = (3 i^ + 4 j^) m will be : — A) mu0*I/(6*pi) k^ | B) -mu0*I/(12*pi) k^ | C) -mu0*I/(24*pi) k^ | D) mu0*I/(48*pi) k^** (also in 2 other sets)
     - (C) (inferred: wire on x-axis: mu0*I/(2*pi*4) along +k^; wire on y-axis: mu0*I/(2*pi*3) along -k^; net = (mu0*I/(2*pi))*(1/4 - 1/3) k^ = -mu0*I/(24*pi) k^) **[1]**
@@ -462,25 +481,6 @@
     - (ii) B = 2 mu0 I/(4 pi r) **[0.5]**
     - B = 2e-7 x 30/1 = 0.6e-5 T **[0.5]**
     - Magnetic field is directed towards SOUTH **[1]**
-
-## 13. Ampere's law applications (§4.6)
-
-- **SQP 2024-25 · Q3 [1]: A long straight wire of circular cross section of radius 'a' carries a steady current I. The current is uniformly distributed across its cross section. The ratio of magnitudes of the magnetic field at a point a/2 above the surface of wire to that of a point a/2 below its surface is — A) 4:1 | B) 1:1 | C) 4:3 | D) 3:4**
-    - (C) **[1]**
-- **Board 2025 · 55/7/1 · Q32B(i-I) [1]: (b) (i) (I) Write Ampere's circuital law in mathematical form and explain the terms used.** (also in 2 other sets)
-    - (i) (I) closed integral vec(B).vec(dl) = mu0*I_e **[0.5]**
-    - I_e = total current through the surface; B = magnetic field; dl = length of small element **[0.5]**
-- **SQP 2023-24 · Q26 [3]: The given figure shows a long straight wire of a circular cross-section (radius a) carrying steady current I. The current I is uniformly distributed across this cross-section. Calculate the magnetic field in the region r < a and r > a. *(figure in the paper: ask the instructor)***
-    - (a) Consider the case r > a. The Amperian loop, labelled 2, is a circle concentric with the cross-section. For this loop, L = 2*pi*r. Using Ampere circuital Law, B(2*pi*r) = mu0*I, B = mu0*I/(2*pi*r), B proportional to 1/r (r > a) **[1.5]**
-    - (b) Consider the case r < a. The Amperian loop is a circle labelled 1; L = 2*pi*r; the current enclosed I_e = I(pi*r^2/(pi*a^2)) = I*r^2/a^2; using Ampere's law, B(2*pi*r) = mu0*I*r^2/a^2; B = (mu0*I/(2*pi*a^2))*r, B proportional to r (r < a) **[1.5]**
-- **Board 2024 · 55/5/1 · Q24B(i) [1]: (b) (i) State and explain Ampere's circuital law.** (also in 2 other sets)
-    - (b) (i) line integral of magnetic field over a closed loop in vacuum is equal to mu0 times the total current passing through the loop **[1]**
-- **Board 2023 · 55/2/1 · Q6 [1]: A long straight wire of radius 'a' carries a steady current 'I'. The current is uniformly distributed across its area of cross-section. The ratio of magnitude of magnetic field vec(B_1) at a/2 and vec(B_2) at distance 2a is — A) 1/2 | B) 1 | C) 2 | D) 4** (also in 2 other sets)
-    - (B) **[1]**
-- **Board 2023 · 55/3/1 · Q4 [1]: Which of the following graphs correctly represents the variation of the magnitude of the magnetic field outside a straight infinite current carrying wire of radius 'a', as a function of distance 'r' from the centre of the wire ? — A) straight line falling from the top of a dashed vertical line at r = a | B) straight line falling from a point on the B axis | C) curve falling from the top of a dashed vertical line at r = a, concave upward, levelling off | D) curve falling from a point on the B axis, concave upward, levelling off *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (C) **[1]**
-- **Compartment 2023 · 55/C/3 · Q2 [1]: The current I flowing through a conductor of radius r is uniformly distributed across its cross-section. Which of the following graphs represents the variation of magnitude of magnetic field vec(B) with distance x from the axis of the conductor ? — A) straight line rising from the origin to a peak at x = r, then a curve falling, concave upward | B) curve falling from a positive intercept on the B axis to zero at x = r, then a curve rising, concave downward | C) straight line falling from a positive intercept on the B axis to zero at x = r, then a straight line rising | D) curve rising from the origin, concave upward, to a peak at x = r, then a curve falling *(figure in the paper: ask the instructor)***
-    - (A) **[1]**
 
 ## 14. Field of a solenoid (§4.7)
 
@@ -593,7 +593,7 @@
 - **SQP 2021-22 · Q39 [part marks not printed]: Three infinitely long parallel straight current carrying wires A, B and C are kept at equal distance from each other as shown in the figure. The wire C experiences net force F. The net force on wire C, when the current in wire A is reversed will be — A) Zero | B) F/2 | C) F | D) 2F *(figure in the paper: ask the instructor)***
     - (A) **[UNK]**
 
-## 16. Current loops as dipoles (§4.9)
+## 16. Magnetic moment of a current loop and of an orbiting electron (§4.9)
 
 - **SQP 2026-27 · Q27B(I) [1]: (I) A small current loop behaves like a tiny magnet when placed in a magnetic field. Using this idea, explain what physical quantity determines the strength and orientation of such a magnetic dipole. Also state the SI unit of this quantity.**
     - I. magnetic dipole moment **[0.5]**

@@ -8,31 +8,32 @@
 
 | # | Idea | Marks | Asked | Years | How it is asked | 2027 | Evidence |
 |---|---|---|---|---|---|---|---|
-| 1 | Prism (§9.6) | 66.5 | 44× in 50 papers | 2022–2026 | 20 numerical (1 m), 11 derive or show (2 m), 4 graph (1 m), 9 in other forms | **HIGH** | topic 14 of 108: 1.2 marks expected, on 64% of papers; this idea 0.9, in 5 of 5 years |
-| 2 | Compound and simple microscopes (§9.7.1) | 55 | 34× in 45 papers | 2022–2026 | 13 MCQ (1 m), 7 derive or show (3 m), 6 numerical (2 m), 8 in other forms | **HIGH** | topic 19 of 108: 1.1 marks expected, on 46% of papers; this idea 0.9, in 5 of 5 years |
-| 3 | Refracting telescopes (§9.7.2) | 54.5 | 36× in 47 papers | 2022–2026 | 10 draw (2 m), 9 numerical (2 m), 6 MCQ (1 m), 11 in other forms | **HIGH** | topic 18 of 108: 1.1 marks expected, on 62% of papers; this idea 0.9, in 5 of 5 years |
-| 4 | Mirrors (§9.2) | 49.5 | 26× in 44 papers | 2022–2026 | 12 numerical (2 m), 9 derive or show (3 m), 3 MCQ (1 m), 2 in other forms | **MEDIUM** | topic 48 of 108: 0.7 marks expected, on 62% of papers; this idea 0.6, in 5 of 5 years |
-| 5 | Lens maker's formula (§9.5.2) | 46 | 31× in 47 papers | 2022–2026 | 14 MCQ (1 m), 12 numerical (2 m), 3 derive or show (3 m), 2 in other forms | **HIGH** | topic 13 of 108: 1.2 marks expected, on 62% of papers; this idea 0.7, in 5 of 5 years |
-| 6 | Refraction at a spherical surface (§9.5.1) | 39 | 20× in 36 papers | 2022–2026 | 10 numerical (2 m), 7 MCQ (1 m), 3 derive or show (3 m) | **MEDIUM** | topic 64 of 108: 0.5 marks expected, on 39% of papers; this idea 0.5, in 5 of 5 years |
+| 1 | Compound and simple microscopes (§9.7.1) | 55 | 34× in 45 papers | 2022–2026 | 13 MCQ (1 m), 7 derive or show (3 m), 6 numerical (2 m), 8 in other forms | **HIGH** | topic 19 of 108: 1.1 marks expected, on 46% of papers; this idea 0.9, in 5 of 5 years |
+| 2 | Refracting telescopes (§9.7.2) | 54.5 | 36× in 47 papers | 2022–2026 | 10 draw (2 m), 9 numerical (2 m), 6 MCQ (1 m), 11 in other forms | **HIGH** | topic 18 of 108: 1.1 marks expected, on 62% of papers; this idea 0.9, in 5 of 5 years |
+| 3 | Spherical mirrors: the mirror formula, images and magnification (§9.2) | 48.5 | 25× in 41 papers | 2023–2026 | 12 numerical (2 m), 9 derive or show (3 m), 3 MCQ (1 m), 1 in other forms | **MEDIUM** | topic 48 of 108: 0.7 marks expected, on 62% of papers; this idea 0.5, in 4 of 5 years |
+| 4 | Lens maker's formula (§9.5.2) | 46 | 31× in 47 papers | 2022–2026 | 14 MCQ (1 m), 12 numerical (2 m), 3 derive or show (3 m), 2 in other forms | **HIGH** | topic 13 of 108: 1.2 marks expected, on 62% of papers; this idea 0.7, in 5 of 5 years |
+| 5 | Refraction at a spherical surface (§9.5.1) | 40 | 21× in 39 papers | 2022–2026 | 10 numerical (2 m), 7 MCQ (1 m), 3 derive or show (3 m), 1 in other forms | **MEDIUM** | topic 64 of 108: 0.5 marks expected, on 39% of papers; this idea 0.5, in 5 of 5 years |
+| 6 | Prism numericals: refractive index, angles and deviation (§9.6) | 36.5 | 26× in 35 papers | 2022–2026 | 20 numerical (1 m), 4 MCQ (1 m), 2 derive or show (2 m) | **HIGH** | topic 14 of 108: 1.2 marks expected, on 64% of papers; this idea 0.5, in 5 of 5 years |
 | 7 | Ray paths through prisms and blocks (§9.4) | 35.5 | 22× in 40 papers | 2022–2026 | 9 numerical (2 m), 8 draw (1 m), 3 MCQ (1 m), 2 in other forms | **MEDIUM** | topic 4 of 108 is HIGH (1.6 marks expected, on 62% of papers), this idea only 0.4, in 5 of 5 years |
 | 8 | Power of a lens and thin lenses in contact (§9.5.4) | 34.5 | 20× in 44 papers | 2022–2026 | 7 derive or show (2 m), 6 MCQ (1 m), 5 numerical (3 m), 2 in other forms | **MEDIUM** | topic 50 of 108: 0.7 marks expected, on 39% of papers; this idea 0.6, in 5 of 5 years |
-| 9 | Lenses and mirrors in another medium (§9.5.2) | 23.5 | 15× in 30 papers | 2022–2026 | 8 numerical (2 m), 3 A-R (1 m), 3 MCQ (1 m), 1 in other forms | **HIGH** | topic 13 of 108: 1.2 marks expected, on 62% of papers; this idea 0.6, in 5 of 5 years |
-| 10 | Lenses (§9.5.2) | 22 | 16× in 24 papers | 2022, 2023, 2025, 2026 | 9 numerical (2 m), 4 MCQ (1 m), 2 derive or show (1 m), 1 in other forms | **MEDIUM** | topic 41 of 108: 0.7 marks expected, on 48% of papers; this idea 0.4, in 4 of 5 years |
-| 11 | Combinations of separated lenses and mirrors (§9.5.2) | 21 | 13× in 25 papers | 2022–2026 | 9 numerical (2 m), 4 MCQ (1 m) | **MEDIUM** | topic 41 of 108: 0.7 marks expected, on 48% of papers; this idea 0.2, in 5 of 5 years |
-| 12 | Light escaping from a source under a liquid (§9.4) | 20 | 11× in 19 papers | 2022–2026 | 7 numerical (2 m), 3 MCQ (1 m), 1 derive or show (2 m) | **MEDIUM** | topic 4 of 108 is HIGH (1.6 marks expected, on 62% of papers), this idea only 0.3, in 5 of 5 years |
-| 13 | Speed and wavelength of light in a medium (§9.3) | 19 | 18× in 26 papers | 2022–2026 | 7 MCQ (1 m), 7 numerical (1 m), 3 explain (1 m), 1 in other forms | **MEDIUM** | topic 56 of 108: 0.6 marks expected, on 43% of papers; this idea 0.3, in 5 of 5 years |
-| 14 | Total internal reflection and optical fibres (§9.4) | 19 | 14× in 24 papers | 2022, 2023, 2025, 2026 | 6 define or state (2 m), 3 explain (2 m), 3 device (2 m), 2 in other forms | **HIGH** | topic 4 of 108: 1.6 marks expected, on 62% of papers; this idea 0.5, in 4 of 5 years |
-| 15 | Refraction and total internal reflection (§9.4) | 18 | 17× in 22 papers | 2022–2026 | 12 MCQ (1 m), 4 numerical (1 m), 1 derive or show (1 m) | **HIGH** | topic 4 of 108: 1.6 marks expected, on 62% of papers; this idea 0.6, in 5 of 5 years |
-| 16 | Reflecting telescopes (§9.7.2) | 12 | 9× in 19 papers | 2022, 2023, 2025, 2026 | 4 explain (1 m), 2 compare (1 m), 1 A-R (1 m), 2 in other forms | **MEDIUM** | topic 18 of 108 is HIGH (1.1 marks expected, on 62% of papers), this idea only 0.2, in 4 of 5 years |
-| 17 | Snell's law at plane surfaces (§9.3) | 12 | 6× in 11 papers | 2022, 2024–2026 | 2 derive or show (3 m), 2 numerical (3 m), 1 explain (1 m), 1 in other forms | **LOW** | topic 56 of 108 is MEDIUM (0.6 marks expected, on 43% of papers), this idea only 0.1, in 4 of 5 years |
-| 18 | Real and apparent depth (§9.3) | 9 | 8× in 8 papers | 2022, 2023, 2025, 2026 | 4 MCQ (1 m), 2 graph (1 m), 1 draw (1 m), 1 in other forms | **MEDIUM** | topic 56 of 108: 0.6 marks expected, on 43% of papers; this idea 0.2, in 4 of 5 years |
-| 19 | Real and virtual images (§9.2) | 8 | 8× in 17 papers | 2023–2026 | 5 explain (1 m), 2 A-R (1 m), 1 predict (1 m) | **LOW** | topic 48 of 108 is MEDIUM (0.7 marks expected, on 62% of papers), this idea only 0.1, in 4 of 5 years |
-| 20 | Displacement method and least object-image distance (§9.5.2) | 5 | 5× in 4 papers | 2023, 2026 | 5 MCQ (1 m) | **LOW** | topic 41 of 108 is MEDIUM (0.7 marks expected, on 48% of papers), this idea under 0.1, in 2 of 5 years |
-| 21 | Optical instruments (§9.7.1) | 1.5 | 2× in 4 papers | 2024, 2026 | 2 explain (1 m) | **LOW** | topic 19 of 108 is HIGH (1.1 marks expected, on 46% of papers), this idea under 0.1, in 2 of 5 years |
+| 9 | Prism: the path of the ray, minimum deviation and the prism formula (§9.6) | 30 | 18× in 26 papers | 2022–2026 | 9 derive or show (2 m), 4 graph (1 m), 2 define or state (1 m), 3 in other forms | **HIGH** | topic 14 of 108: 1.2 marks expected, on 64% of papers; this idea 0.4, in 5 of 5 years |
+| 10 | Lenses and mirrors in another medium (§9.5.2) | 23.5 | 15× in 30 papers | 2022–2026 | 8 numerical (2 m), 3 A-R (1 m), 3 MCQ (1 m), 1 in other forms | **HIGH** | topic 13 of 108: 1.2 marks expected, on 62% of papers; this idea 0.6, in 5 of 5 years |
+| 11 | Thin lens formula and magnification (§9.5.2) | 22 | 16× in 24 papers | 2022, 2023, 2025, 2026 | 9 numerical (2 m), 4 MCQ (1 m), 2 derive or show (1 m), 1 in other forms | **MEDIUM** | topic 41 of 108: 0.7 marks expected, on 48% of papers; this idea 0.4, in 4 of 5 years |
+| 12 | Combinations of separated lenses and mirrors (§9.5.2) | 21 | 13× in 25 papers | 2022–2026 | 9 numerical (2 m), 4 MCQ (1 m) | **MEDIUM** | topic 41 of 108: 0.7 marks expected, on 48% of papers; this idea 0.2, in 5 of 5 years |
+| 13 | Light escaping from a source under a liquid (§9.4) | 20 | 11× in 19 papers | 2022–2026 | 7 numerical (2 m), 3 MCQ (1 m), 1 derive or show (2 m) | **MEDIUM** | topic 4 of 108 is HIGH (1.6 marks expected, on 62% of papers), this idea only 0.3, in 5 of 5 years |
+| 14 | Speed and wavelength of light in a medium (§9.3) | 19 | 18× in 26 papers | 2022–2026 | 7 MCQ (1 m), 7 numerical (1 m), 3 explain (1 m), 1 in other forms | **MEDIUM** | topic 56 of 108: 0.6 marks expected, on 43% of papers; this idea 0.3, in 5 of 5 years |
+| 15 | Total internal reflection and optical fibres (§9.4) | 19 | 14× in 24 papers | 2022, 2023, 2025, 2026 | 6 define or state (2 m), 3 explain (2 m), 3 device (2 m), 2 in other forms | **HIGH** | topic 4 of 108: 1.6 marks expected, on 62% of papers; this idea 0.5, in 4 of 5 years |
+| 16 | Critical angle and refractive index (§9.4) | 18 | 17× in 22 papers | 2022–2026 | 12 MCQ (1 m), 4 numerical (1 m), 1 derive or show (1 m) | **HIGH** | topic 4 of 108: 1.6 marks expected, on 62% of papers; this idea 0.6, in 5 of 5 years |
+| 17 | Reflecting telescopes (§9.7.2) | 12 | 9× in 19 papers | 2022, 2023, 2025, 2026 | 4 explain (1 m), 2 compare (1 m), 1 A-R (1 m), 2 in other forms | **MEDIUM** | topic 18 of 108 is HIGH (1.1 marks expected, on 62% of papers), this idea only 0.2, in 4 of 5 years |
+| 18 | Snell's law at plane surfaces (§9.3) | 12 | 6× in 11 papers | 2022, 2024–2026 | 2 derive or show (3 m), 2 numerical (3 m), 1 explain (1 m), 1 in other forms | **LOW** | topic 56 of 108 is MEDIUM (0.6 marks expected, on 43% of papers), this idea only 0.1, in 4 of 5 years |
+| 19 | Real and apparent depth (§9.3) | 9 | 8× in 8 papers | 2022, 2023, 2025, 2026 | 4 MCQ (1 m), 2 graph (1 m), 1 draw (1 m), 1 in other forms | **MEDIUM** | topic 56 of 108: 0.6 marks expected, on 43% of papers; this idea 0.2, in 4 of 5 years |
+| 20 | Real and virtual images (§9.2) | 8 | 8× in 17 papers | 2023–2026 | 5 explain (1 m), 2 A-R (1 m), 1 predict (1 m) | **LOW** | topic 48 of 108 is MEDIUM (0.7 marks expected, on 62% of papers), this idea only 0.1, in 4 of 5 years |
+| 21 | Displacement method and least object-image distance (§9.5.2) | 5 | 5× in 4 papers | 2023, 2026 | 5 MCQ (1 m) | **LOW** | topic 41 of 108 is MEDIUM (0.7 marks expected, on 48% of papers), this idea under 0.1, in 2 of 5 years |
+| 22 | Optical instruments: the reasons behind their design (§9.7) | 1.5 | 2× in 4 papers | 2024, 2026 | 2 explain (1 m) | **LOW** | topic 19 of 108 is HIGH (1.1 marks expected, on 46% of papers), this idea under 0.1, in 2 of 5 years |
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30; every number computed by `instructor/tools/pack.py` from the Physics vault. Based on 5 mined board years (2022, 2023, 2024, 2025, 2026), 93 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -56,7 +57,7 @@
 
 **Most-asked question types:** numerical 130, MCQ 99, derivation / show that 52, explain or give reason 30, draw a diagram 26, define or state 11.
 
-**Most-asked ideas:** Prism (44); Refracting telescopes (36); Compound and simple microscopes (34); Lens maker's formula (31); Mirrors (26); Ray paths through prisms and blocks (22).
+**Most-asked ideas:** Refracting telescopes (36); Compound and simple microscopes (34); Lens maker's formula (31); Prism numericals: refractive index, angles and deviation (26); Spherical mirrors: the mirror formula, images and magnification (25); Ray paths through prisms and blocks (22).
 
 **Not asked in the mined years:** every syllabus topic of the chapter has been asked.
 
@@ -65,19 +66,20 @@
 
 ## §9.2 Reflection of Light by Spherical Mirrors
 
-### 1. Mirrors
+### 1. Spherical mirrors: the mirror formula, images and magnification
 
-1. **Weight:** asked 26 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 44 of 93 papers, 49.5 marks in all; VI papers only: 6.
+1. **Weight:** asked 25 times in 4 of 5 mined years (2023, 2024, 2025, 2026), in 41 of 93 papers, 48.5 marks in all; VI papers only: 6.
 2. **The board's words:** "draw a ray diagram for formation of ... Hence derive the ..." (1), "find the distance of the object from the mirror" (1).
 3. **Value points:** Find image position and magnification for a spherical mirror: sign of R or f, and m = -v/u where given (1/2); mirror formula 1/v + 1/u = 1/f (1/2); substitution (1/2); result with sign and unit (1/2).
 4. **Twists:**
     - MCQ (3): Board 2023 · 55/1/1 · Q9
     - numerical (12): Board 2024 · 55/1/1 · Q19(i)
-    - draw a diagram (2): Board 2022 (Term 2) · 55/3/1 · Q8B(b)
+    - draw a diagram (1): all reserved for mocks
     - derivation / show that (9): the model question
 5. **Traps:** Concave mirror: R and f taken negative · Half a mark is deducted from the diagram when the rays carry no arrows · Signs: u negative and f positive for a convex mirror.
+6. **Not asked in:** 2022.
 7. **Model question:** Board 2025 · 55/7/1 · Q18A [2]: (a) Using the mirror equation and the formula of magnification, deduce that "the virtual image produced by a convex ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 48, this idea 0.6 marks, in 5 of 5 years).
+8. **2027 watch:** MEDIUM (topic 48, this idea 0.5 marks, in 4 of 5 years).
 11. **Twin lineup:** the model question | Board 2024 · 55/5/1 · Q33B(ii): concave mirror; object placed between the pole and the ...
 
 ### 2. Real and virtual images
@@ -131,7 +133,7 @@
 10. **Case passages on it:** Board 2023 · 55/1/1 · Q35A(c); Board 2023 · 55/1/1 · Q35B(c).
 11. **Twin lineup:** Board 2023 · 55/1/1 · Q35B(c): total internal reflection of light | the model question
 
-### 7. Refraction and total internal reflection
+### 7. Critical angle and refractive index
 
 1. **Weight:** asked 17 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 22 of 93 papers, 18 marks in all; VI papers only: 6; sample papers: 6.
 2. **The board's words:** "obtain the relation between" (1), "what is the critical angle for their interface" (1).
@@ -147,39 +149,31 @@
 10. **Case passages on it:** Board 2022 (Term 2) · 55/5/1 · Q12(iii); Board 2022 (Term 2) · 55/5/1 · Q12(iv); Board 2022 (Term 2) · 55/5/1 · Q12(v); Board 2024 · 55/2/1 · Q30(i); 4 more in the Bank.
 11. **Twin lineup:** the model question | Board 2023 · 55/3/1 · Q22: refractive index of medium A = 2; of medium B = sqrt(2)
 
-### 8. Ray paths through prisms and blocks
-
-1. **Weight:** asked 22 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 40 of 93 papers, 35.5 marks in all; sample papers: 2.
-2. **The board's words:** "trace the path of the ray showing its passage through the ..." (1), "find the angle of incidence i" (1).
-3. **Value points:** Find refractive index or incidence for grazing emergence at a face: critical angle at the second face, sin i_c = 1/n (1/2); substitution and value (1/2 + 1/2); i_c + r = 90 deg gives r (1/2); Snell's law at the first face (1/2); angle or refractive index (1/2).
-4. **Twists:**
-    - numerical (9): Compartment 2026 · 55/7/2 · Q24(b)
-    - draw a diagram (9): SQP 2024-25 · Q27(II-b)
-    - MCQ (4): SQP 2025-26 · Q5
-    - 2 more forms in the Bank: explain or give reason (1), derivation / show that (1)
-5. **Traps:** Half a mark is deducted for rays without arrows · Letting light refract out where it meets the critical angle (SQP 2025-26 Q5).
-7. **Model question:** Board 2024 · 55/4/1 · Q19 [2]: A ray of light is incident normally on one face of an equilateral glass prism of refractive index mu. When the prism is ... (scheme lines in the Bank)
-8. **2027 watch:** MEDIUM (topic 4 is HIGH, this idea 0.4 marks, in 5 of 5 years).
-10. **Case passages on it:** Board 2022 (Term 2) · 55/5/1 · Q12(i); Board 2023 · 55/1/1 · Q35(a); Board 2024 · 55/2/1 · Q30(iv); Board 2024 · 55/5/1 · Q30(iv); 1 more in the Bank.
-11. **Twin lineup:** Compartment 2026 · 55/7/2 · Q24(b): ray at 45 deg with the horizontal upper face of a ... | Board 2024 · 55/3/1 · Q33A(ii): thin glass box ABCD containing a transparent liquid ...
-
-### 9. Light escaping from a source under a liquid
+### 8. Light escaping from a source under a liquid
 
 1. **Weight:** asked 11 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 19 of 93 papers, 20 marks in all; VI papers only: 1; sample papers: 1.
 3. **Value points:** Find the circle through which light from under a liquid escapes: cone of half-angle i_c with r = h tan i_c (1/2); sin i_c = 1/mu and its value (1/2); area pi r^2 or diameter 2r substituted (1/2); result with unit (1/2).
 4. **Forms asked:** numerical (7), e.g. Compartment 2024 · 55/S/1 · Q19(b); MCQ (4), e.g. Board 2025 · 55/7/1 · Q30(i); derivation / show that (1), all reserved for mocks.
 8. **2027 watch:** MEDIUM (topic 4 is HIGH, this idea 0.3 marks, in 5 of 5 years).
 
+### 9. Ray paths through prisms and blocks
+
+1. **Weight:** asked 22 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 40 of 93 papers, 35.5 marks in all; sample papers: 2.
+3. **Value points:** Find refractive index or incidence for grazing emergence at a face: critical angle at the second face, sin i_c = 1/n (1/2); substitution and value (1/2 + 1/2); i_c + r = 90 deg gives r (1/2); Snell's law at the first face (1/2); angle or refractive index (1/2).
+4. **Forms asked:** draw a diagram (9), e.g. SQP 2024-25 · Q27(II-b); numerical (9), e.g. Compartment 2026 · 55/7/2 · Q24(b); MCQ (4), e.g. SQP 2025-26 · Q5; derivation / show that (1), e.g. Board 2023 · 55/2/2 · Q27; explain or give reason (1), e.g. Compartment 2025 · 55/S/1 · Q33A (part 2).
+8. **2027 watch:** MEDIUM (topic 4 is HIGH, this idea 0.4 marks, in 5 of 5 years).
+
 
 ## §9.5.1 Refraction at a Spherical Surface
 
 ### 10. Refraction at a spherical surface
 
-1. **Weight:** asked 20 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 36 of 93 papers, 39 marks in all; VI papers only: 2; sample papers: 1.
+1. **Weight:** asked 21 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 39 of 93 papers, 40 marks in all; VI papers only: 2; sample papers: 1.
 2. **The board's words:** "derive a relation between u and v" (1), "find the apparent position of this bubble" (1).
 3. **Value points:** Find the image formed by refraction at a spherical surface: single-surface formula n_2/v - n_1/u = (n_2 - n_1)/R (1/2); u and R substituted with signs (1/2); v (1/2); nature of the image (1/2).
 4. **Twists:**
     - MCQ (8): Compartment 2026 · 55/7/1 · Q10
+    - draw a diagram (1): Board 2022 (Term 2) · 55/3/1 · Q8B(b)
     - numerical (10): Board 2023 · 55/1/1 · Q33B(ii)
     - derivation / show that (3): the model question
 5. **Traps:** Bubble inside a glass sphere: light goes from glass to air and R is negative · The small-aperture assumption is printed in a scored line (2023 55/1/1 Q33(b)(i)).
@@ -221,8 +215,8 @@
 3. **Value points:** Find a lens's focal length and nature in another medium: lens maker's formula in air and in the liquid with the relative refractive index (1/2); substitution, often as the ratio f_l/f_a (1/2); new focal length (1/2); nature of the lens from its sign (1/2).
 4. **Twists:**
     - assertion-reason (4): SQP 2026-27 · Q14
-    - explain or give reason (2): SQP 2021-22 · Q10 (part 2)
     - MCQ (4): Board 2024 · 55/4/1 · Q30(iii)
+    - explain or give reason (2): SQP 2021-22 · Q10 (part 2)
     - numerical (10): Board 2022 (Term 2) · 55/2/1 · Q7(b)
 5. **Traps:** 2024 compartment 55/B/S Q26 prints 1/f = -(5/6) m (sic) where the unit is m^-1, power -(5/6) D; 2023 compartment 55/C/1 Q31(a)(ii) writes 1/f_a (sic) for 1/f_w and Delta f = 80 - 60 = 20 cm (sic) for 80 - 20 = 60 cm.
 7. **Model question:** Board 2024 · 55/2/1 · Q19 [2]: A convex lens (n = 1.52) has a focal length of 15.0 cm in air. Find its focal length when it is immersed in liquid of ... (scheme lines in the Bank)
@@ -230,7 +224,7 @@
 10. **Case passages on it:** Board 2023 · 55/4/1 · Q35A(c); Board 2024 · 55/4/1 · Q30(iii); Compartment 2022 · 55/6/1 · Q12(c).
 11. **Twin lineup:** the model question | Board 2023 · 55/2/3 · Q23: power of the thin lens P = +5 D; in the liquid it ...
 
-### 13. Lenses
+### 13. Thin lens formula and magnification
 
 1. **Weight:** asked 16 times in 4 of 5 mined years (2022, 2023, 2025, 2026), in 24 of 93 papers, 22 marks in all; VI papers only: 5; sample papers: 3.
 3. **Value points:** Find image position, size or nature for a thin lens: lens formula 1/f = 1/v - 1/u, with f from the power or m = v/u where given (1/2); substitution with signs (1/2); v (1/2); nature or size of the image (1/2).
@@ -257,51 +251,64 @@
 ### 16. Power of a lens and thin lenses in contact
 
 1. **Weight:** asked 20 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 44 of 93 papers, 34.5 marks in all; VI papers only: 7; sample papers: 1.
-2. **The board's words:** "the power of the combination is" (2), "derive the expression for the focal length of the ..." (1).
 3. **Value points:** Find the power or focal length of lenses in contact: 1/f = 1/f1 + 1/f2 or P = P1 + P2 (1/2); substitution (1/2); focal length or power with its sign and the nature of the combination (1/2 each).
-4. **Twists:**
-    - explain or give reason (1): Board 2025 · 55/7/1 · Q18B (part 2)
-    - MCQ (7): Board 2024 · 55/4/1 · Q30(i)
-    - define or state (1): Board 2022 (Term 2) · 55/5/1 · Q8A(i)
-    - 2 more forms in the Bank: numerical (5), derivation / show that (7)
-5. **Traps:** 2024 55/5/3 Q19 accepts working out P = P1 + P2 as the reason the combination converges.
-7. **Model question:** Compartment 2026 · 55/7/3 · Q24 [3]: Two thin converging lenses of focal lengths f_1 and f_2 are placed coaxially in contact. Draw a ray diagram to show the ... (scheme lines in the Bank)
+4. **Forms asked:** derivation / show that (7), e.g. Compartment 2025 · 55/S/1 · Q18A; MCQ (7), e.g. Board 2024 · 55/4/1 · Q30(i); numerical (5), e.g. Board 2025 · 55/7/1 · Q18B (part 1); explain or give reason (1), e.g. Board 2025 · 55/7/1 · Q18B (part 2); define or state (1), e.g. Board 2022 (Term 2) · 55/5/1 · Q8A(i).
 8. **2027 watch:** MEDIUM (topic 50, this idea 0.6 marks, in 5 of 5 years).
-10. **Case passages on it:** Board 2022 (Term 2) · 55/4/1 · Q12(d); Board 2024 · 55/4/1 · Q30(i); Compartment 2022 · 55/6/1 · Q12(b).
-11. **Twin lineup:** the model question | Compartment 2024 · 55/S/3 · Q28(b): two lenses placed in contact co-axially
 
 
 ## §9.6 Refraction through a Prism
 
-### 17. Prism
+### 17. Prism: the path of the ray, minimum deviation and the prism formula
 
-1. **Weight:** asked 44 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 50 of 93 papers, 66.5 marks in all; VI papers only: 7; sample papers: 4.
-2. **The board's words:** "obtain an expression for" (1), "find the angle of minimum deviation (delta_m) and ..." (1), "if the prism is immersed in water, how will delta_m be ..." (1), "draw a ray diagram showing refraction of light through a ..." (1).
+1. **Weight:** asked 18 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 26 of 93 papers, 30 marks in all; VI papers only: 1; sample papers: 3.
+2. **The board's words:** "obtain an expression for" (1), "if the prism is immersed in water, how will delta_m be ..." (1).
+3. **Value points:** Derive the prism formula for minimum deviation: Ray diagram; r1 + r2 = A; deviation equation; minimum condition; result.
+4. **Twists:**
+    - define or state (4): Board 2022 (Term 2) · 55/1/1 · Q11B(ii)
+    - derivation / show that (10): Compartment 2023 · 55/C/1 · Q35(b)
+    - draw a diagram (1): all reserved for mocks
+    - 2 more forms in the Bank: predict a change (2), graph (4)
+5. **Traps:** Not stating i = e and r1 = r2 = A/2 at minimum deviation (SQP 2025-26 Q32(II)) · 2025 compartment 55/B/S Q33(a)(i) prints n < n/n_w (sic), where n/n_w < n.
+7. **Model question:** Compartment 2026 · 55/7/1 · Q24 (part 2) [1]: Plot a graph to show the variation of the angle of deviation as a function of angle of incidence. (scheme lines in the Bank)
+8. **2027 watch:** HIGH (topic 14, this idea 0.4 marks, in 5 of 5 years).
+10. **Case passages on it:** Compartment 2023 · 55/C/1 · Q35(a); Compartment 2023 · 55/C/1 · Q35(b).
+11. **Twin lineup:** the model question | Board 2024 · 55/1/1 · Q33A(i-d1): ray passing through a triangular prism
+
+### 18. Prism numericals: refractive index, angles and deviation
+
+1. **Weight:** asked 26 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 35 of 93 papers, 36.5 marks in all; VI papers only: 6; sample papers: 1.
+2. **The board's words:** "find the angle of minimum deviation (delta_m) and ..." (1), "find the refractive index of the material of the prism, in ..." (1), "prove that" (1), "find the (1) Angle of minimum deviation" (1).
 3. **Value points:**
     - Find refractive index, angles or deviation for a prism: prism formula mu = sin((A + delta_m)/2)/sin(A/2), with r = A/2 at minimum deviation (1/2); substitution (1/2 to 1); result (1/2).
-    - Derive the prism formula for minimum deviation: Ray diagram; r1 + r2 = A; deviation equation; minimum condition; result.
+    - Find a prism relation for a ray normal to one face: reason that the ray normal to one face has zero angle there (1/2); r1 + r2 = A so the inside angle at the other face equals A (1/2); Snell's law at the other face with substitution (1/2 to 1); relation between n and A (1/2).
 4. **Twists:**
-    - define or state (4): Board 2022 (Term 2) · 55/1/1 · Q11B(ii) [0.5]: (b) ... (ii) What will be the minimum value of delta if the ray ...
-    - derivation / show that (12): Board 2024 · 55/1/1 · Q33A(ii) [1]: (a) (ii) A ray of light is incident normally on a refracting face of ...
-    - draw a diagram (1): all reserved for mocks
     - numerical (21): Board 2024 · 55/1/1 · Q33A(iii-1) [1]: (a) (iii) The refractive index of the material of a prism is sqrt(2). ...
-    - predict a change (2): Board 2023 · 55/4/1 · Q32B(ii-d2) [1]: (ii) A ray of light is incident at an angle of 60 deg on one face of ...
-    - graph (4): Compartment 2026 · 55/7/1 · Q24 (part 2) [1]: Plot a graph to show the variation of the angle of deviation as a ...
+    - derivation / show that (2): Board 2024 · 55/1/1 · Q33A(ii) [1]: (a) (ii) A ray of light is incident normally on a refracting face of ...
     - MCQ (4): Compartment 2026 · 55/7/1 · Q9 [1]: A ray of light is incident at an angle of 60 deg on face AB of prism ...
-5. **Traps:** 2025 compartment 55/B/S Q33(a)(i) writes sin(D_m/2 + 30 deg) = 45 deg (sic) for D_m/2 + 30 deg = 45 deg; 2023 compartment 55/C/1 Q35(c) writes i + e = A (sic) for i = e = A · Not stating i = e and r1 = r2 = A/2 at minimum deviation (SQP 2025-26 Q32(II)).
-7. **Model question:** Compartment 2026 · 55/7/1 · Q24 (part 1) [2]: Derive an expression for refractive index of an equilateral prism in terms of the angle of minimum deviation and the angle of the prism.
-    - ray diagram: prism ABC, incident ray PQ, refracted ray QR, emergent ray RS; normals meeting at N, deviation delta at M; angles i, r_1, r_2, e **[0.5]**
-    - in the quadrilateral AQNR the angles at Q and R are right angles: angle A + angle QNR = 180 deg; from triangle QNR r_1 + r_2 + angle QNR = 180 deg; comparing r_1 + r_2 = A (i) **[0.5]**
-    - total deviation delta = i + e - A (ii); for delta = delta_m, i = e which implies r_1 = r_2 = r **[0.5]**
-    - from (i) and (ii) r = A/2, i = (A + delta_m)/2; mu = sin((A + delta_m)/2)/sin(A/2); for the equilateral prism A = 60 deg: mu = sin((60 deg + delta_m)/2)/sin(30 deg) = 2*sin((60 deg + delta_m)/2) **[0.5]**
-8. **2027 watch:** HIGH (topic 14, this idea 0.9 marks, in 5 of 5 years).
-10. **Case passages on it:** Board 2024 · 55/5/1 · Q30B(iii); Board 2025 · 55/7/1 · Q30A(ii); Board 2025 · 55/7/1 · Q30B(ii); Compartment 2023 · 55/C/1 · Q35(a); 2 more in the Bank.
-11. **Twin lineup:** the model question | Compartment 2025 · 55/S/1 · Q33A (part 1): triangular glass prism of refractive index n; ray refracted out ... | Board 2023 · 55/2/3 · Q26: ray refracted by a glass prism; angle of prism A; angle of minimum ...
+5. **Traps:** 2025 compartment 55/B/S Q33(a)(i) writes sin(D_m/2 + 30 deg) = 45 deg (sic) for D_m/2 + 30 deg = 45 deg; 2023 compartment 55/C/1 Q35(c) writes i + e = A (sic) for i = e = A.
+7. **Model question:** Board 2023 · 55/4/1 · Q32B(ii-d1) [2]: (ii) A ray of light is incident at an angle of 60 deg on one face of a prism with the prism angle A = 60 deg. The ray passes symmetrically through the prism. Find the angle of minimum deviation (delta_m) and refractive index of the material of the prism. If the prism is immersed in water, how will delta_m be affected ? Justify your answer.
+    - (ii) delta_m = i + e - A **[0.5]**
+    - delta_m = 2i - A; delta_m = 60 deg **[0.5]**
+    - Refractive Index mu = sin((A + delta_m)/2)/sin(A/2) **[0.5]**
+    - mu = sin(120 deg/2)/sin(60 deg/2); mu = sin 60 deg/sin 30 deg = (sqrt(3)/2)/(1/2); mu = sqrt(3) **[0.5]**
+8. **2027 watch:** HIGH (topic 14, this idea 0.5 marks, in 5 of 5 years).
+10. **Case passages on it:** Board 2024 · 55/5/1 · Q30B(iii); Board 2025 · 55/7/1 · Q30A(ii); Board 2025 · 55/7/1 · Q30B(ii); Compartment 2023 · 55/C/1 · Q35A(c).
+11. **Twin lineup:** Board 2024 · 55/1/1 · Q33A(iii-1): prism: n = sqrt(2); refracting angle A = 60 deg | Compartment 2024 · 55/S/1 · Q33A(ii-1): equilateral triangular prism; angle of incidence 45 deg at one face; ... | the model question
+
+
+## §9.7 Optical Instruments
+
+### 19. Optical instruments: the reasons behind their design
+
+1. **Weight:** asked 2 times in 2 of 5 mined years (2024, 2026), in 4 of 93 papers, 1.5 marks in all; VI papers only: 3.
+3. **Value points:** Explain why multi-component lenses are used in optical instruments: several components minimise the optical aberrations of lenses and improve the image quality (1).
+4. **Forms asked:** explain or give reason (2), all reserved for mocks.
+8. **2027 watch:** LOW (topic 19 is HIGH, this idea under 0.1 marks, in 2 of 5 years).
 
 
 ## §9.7.1 The Microscope
 
-### 18. Compound and simple microscopes
+### 20. Compound and simple microscopes
 
 1. **Weight:** asked 34 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 45 of 93 papers, 55 marks in all; VI papers only: 5; sample papers: 9.
 2. **The board's words:** "how far from the objective should an object be placed ... ..." (2), "draw a ray diagram to show the working of" (1), "obtain the expression for" (1), "find the magnifying power of the microscope." (1).
@@ -327,17 +334,10 @@
 10. **Case passages on it:** Board 2022 (Term 2) · 55/3/1 · Q12(I); Board 2022 (Term 2) · 55/3/1 · Q12(II); Board 2022 (Term 2) · 55/3/1 · Q12(III); Board 2022 (Term 2) · 55/3/1 · Q12(IV); 6 more in the Bank.
 11. **Twin lineup:** the model question | Board 2023 · 55/5/1 · Q33A(i-d2): compound microscope; final image at the near point | Compartment 2023 · 55/C/3 · Q33B(i): compound microscope; final image at the least distance of distinct ...
 
-### 19. Optical instruments
-
-1. **Weight:** asked 2 times in 2 of 5 mined years (2024, 2026), in 4 of 93 papers, 1.5 marks in all; VI papers only: 3.
-3. **Value points:** Explain why multi-component lenses are used in optical instruments: several components minimise the optical aberrations of lenses and improve the image quality (1).
-4. **Forms asked:** explain or give reason (2), all reserved for mocks.
-8. **2027 watch:** LOW (topic 19 is HIGH, this idea under 0.1 marks, in 2 of 5 years).
-
 
 ## §9.7.2 Telescope
 
-### 20. Refracting telescopes
+### 21. Refracting telescopes
 
 1. **Weight:** asked 36 times in 5 of 5 mined years (2022, 2023, 2024, 2025, 2026), in 47 of 93 papers, 54.5 marks in all; VI papers only: 3; sample papers: 9.
 2. **The board's words:** "calculate the magnifying power" (2), "draw a ray diagram to show how the final image is formed at ..." (1), "obtain an expression for its magnifying power" (1), "draw a ray diagram for the formation of image of an object ..." (1).
@@ -358,7 +358,7 @@
 8. **2027 watch:** HIGH (topic 18, this idea 0.9 marks, in 5 of 5 years).
 11. **Twin lineup:** the model question | Compartment 2026 · 55/7/3 · Q27(i): f_1 = 144 cm (L_1), f_2 = 6 cm (L_2); separation 147 cm; distant ... | Board 2025 · 55/7/1 · Q33A(i): astronomical telescope; final image at infinity
 
-### 21. Reflecting telescopes
+### 22. Reflecting telescopes
 
 1. **Weight:** asked 9 times in 4 of 5 mined years (2022, 2023, 2025, 2026), in 19 of 93 papers, 12 marks in all; VI papers only: 2; sample papers: 2.
 3. **Value points:** State the advantages of a reflecting telescope over a refracting one: two advantages, such as no chromatic aberration, less mechanical support, a brighter image, lower cost or no spherical aberration (1/2 each).
@@ -376,6 +376,7 @@
 - **§9.5.2** assertion-reason: Board 2024 · 55/3/1 · Q16; derivation / show that: Board 2022 (Term 2) · 55/3/1 · Q8B(a-i); MCQ: Board 2025 · 55/7/1 · Q30(iv); numerical: Compartment 2026 · 55/7/3 · Q27(ii); predict a change: Board 2023 · 55/4/1 · Q35(a).
 - **§9.5.4** explain or give reason: Board 2025 · 55/7/1 · Q18B (part 2); define or state: Board 2022 (Term 2) · 55/5/1 · Q8A(i); derivation / show that: Compartment 2024 · 55/S/3 · Q28(b); MCQ: Board 2024 · 55/4/1 · Q30(i); numerical: Board 2025 · 55/7/1 · Q18B (part 1).
 - **§9.6** define or state: Board 2022 (Term 2) · 55/1/1 · Q11B(ii); derivation / show that: Board 2024 · 55/1/1 · Q33A(ii); graph: Compartment 2026 · 55/7/1 · Q24 (part 2); MCQ: Compartment 2026 · 55/7/1 · Q9; numerical: Board 2024 · 55/1/1 · Q33A(iii-1); predict a change: Board 2023 · 55/4/1 · Q32B(ii-d2).
+- **§9.7** no unreserved figure-free board question yet.
 - **§9.7.1** assertion-reason: Board 2024 · 55/2/1 · Q16; explain or give reason: Board 2024 · 55/3/1 · Q19(a); draw a diagram: Board 2022 (Term 2) · 55/4/1 · Q8B(i); derivation / show that: Board 2023 · 55/5/1 · Q33A(i-d2); MCQ: Compartment 2025 · 55/S/1 · Q29(ii); numerical: Board 2025 · 55/7/1 · Q33A(ii).
 - **§9.7.2** compare: Board 2022 (Term 2) · 55/5/1 · Q11B (part 2); explain or give reason: Compartment 2026 · 55/7/1 · Q27(b); device (principle, working): Board 2022 (Term 2) · 55/5/1 · Q11B (part 1); draw a diagram: Compartment 2026 · 55/7/3 · Q27(i); derivation / show that: Board 2023 · 55/4/1 · Q32A(i-d2); numerical: Compartment 2026 · 55/7/3 · Q27(iii).
 

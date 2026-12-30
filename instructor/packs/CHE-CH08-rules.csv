@@ -1,33 +1,29 @@
 topic_id,keywords,idea
-T-08-02,Rosenmund|Stephen|nitrile|MgBr,"From acyl chlorides and nitriles: Rosenmund, (CH3)2Cd, Stephen, DIBAL-H, Grignard on a nitrile"
-T-08-02,Etard|CrO3|CrO2Cl2|Toluene|toluene,From toluene and side chains: Etard and chromium(VI) oxidation
-T-08-02,Benzene to|acylation|Friedel,Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta
-T-08-02,Cd\b|Pd|BaSO4|DIBAL|acetyl chloride|benzoyl chloride|COCl|C\(=O\)-Cl|C4H5N|acid to benzaldehyde,"From acyl chlorides and nitriles: Rosenmund, (CH3)2Cd, Stephen, DIBAL-H, Grignard on a nitrile"
-T-08-02,CS2|CrOHCl2|chromyl,From toluene and side chains: Etard and chromium(VI) oxidation
-T-08-02,.,Oxidation of alcohols and other preparations
-T-08-03,.,Boiling points of carbonyl compounds
-T-08-04,distinguish|test,"Chemical tests to tell carbonyl compounds apart (Tollens, Fehling, iodoform)"
-T-08-04,C\dH\d+O|molecular formula,Identify the compound from its reactions
-T-08-04,[Aa]ldol|Cannizzaro|conc\. NaOH|alpha|Alpha,α-hydrogen chemistry: aldol and Cannizzaro
-T-08-04,Clemmensen|Wolff|Zn\(Hg\)|NH2-NH2|NH2NH2|hydrocarbon|Ethane|Propene,Reduction to hydrocarbons: Clemmensen and Wolff-Kishner
-T-08-04,HCN|nucleophilic|electrophilic|bisulphite|sulphite|dry HCl|CH3OH|semicarbaz|DNP|dinitrophenyl|ammonia|NH3,"Nucleophilic addition and addition-elimination (HCN, NaHSO3, acetals, NH2-Z)"
-T-08-04,[Oo]xid,Oxidation of aldehydes versus ketones
-T-08-04,Haloform|iodoform,Haloform reaction
-T-08-04,dil\. NaOH|dilute NaOH|conc\. KOH|but-2-enal|hydroxybutanal|CH3CH\(OH\)CH2CHO|3-phenyl ?propanol,α-hydrogen chemistry: aldol and Cannizzaro
-T-08-04,amalgam|to propane\b,Reduction to hydrocarbons: Clemmensen and Wolff-Kishner
-T-08-04,H2NCONH|NH2CONH|oxime|NH2OH|hydrazone|hemiacetal|acetal|cyanohydrin|2-hydroxy|CH\(OH\)-?CN|MgBr|Grignard|phenylethanol,"Nucleophilic addition and addition-elimination (HCN, NaHSO3, acetals, NH2-Z)"
-T-08-04,NaBH4|LiAlH4|propan-2-ol,"Reduction to alcohols (NaBH4, LiAlH4, H2 with a catalyst)"
-T-08-04,NaOI|but-3-en-2-one,Haloform reaction
-T-08-04,nitroacetophenone|m-nitro|nitration|HNO3,Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta
-T-08-04,acetophenone to benzoic,"Preparing carboxylic acids (oxidation, Grignard with CO2, hydrolysis)"
-T-08-04,benzophenone,Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta
+*,code:CH-08-001|CH-08-080,IUPAC names and structures of carbonyl compounds
+*,code:CH-08-021|CH-08-022|CH-08-026|CH-08-027,"From alcohols and alkenes: oxidation, ozonolysis, hydroboration"
+*,code:CH-08-003|CH-08-018|CH-08-019|CH-08-020|CH-08-025|CH-08-081|CH-08-099|CH-08-101|CH-08-112|CH-08-113,"From acyl chlorides and nitriles: Rosenmund, (CH3)2Cd, Stephen, DIBAL-H, Grignard on a nitrile"
+*,code:CH-08-016|CH-08-017|CH-08-100,Benzaldehyde from toluene: the Etard reaction and chromic oxide
+*,code:CH-08-023|CH-08-024|CH-08-091,Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta
+*,code:CH-08-014|CH-08-030|CH-08-031|CH-08-098,"Boiling points and solubility: aldehydes, ketones, alcohols and acids compared"
+*,code:CH-08-004|CH-08-005|CH-08-047|CH-08-085|CH-08-088,Reactivity towards nucleophiles: why aldehydes react faster than ketones
+*,code:CH-08-037|CH-08-044|CH-08-045|CH-08-048|CH-08-052|CH-08-054|CH-08-082|CH-08-089|CH-08-107|CH-08-115,"Addition of HCN, NaHSO3, alcohols and Grignard reagents"
+*,code:CH-08-043|CH-08-046|CH-08-053|CH-08-103,"Ammonia derivatives: oximes, hydrazones and semicarbazones"
+*,code:CH-08-033|CH-08-034|CH-08-035|CH-08-036,"Reduction to alcohols (NaBH4, LiAlH4, H2 with a catalyst)"
+*,code:CH-08-008|CH-08-015|CH-08-050|CH-08-111,Reduction to hydrocarbons: Clemmensen and Wolff-Kishner
+*,code:CH-08-032|CH-08-038|CH-08-049|CH-08-051|CH-08-055|CH-08-083|CH-08-114,"Oxidation: aldehydes against ketones, Tollens' and Fehling's reagents, the haloform reaction"
+*,code:CH-08-009|CH-08-078|CH-08-086,"Chemical tests to tell carbonyl compounds apart (Tollens, Fehling, iodoform)"
+*,code:CH-08-006|CH-08-039|CH-08-041|CH-08-102|CH-08-106,"Acidity of the α-hydrogen, and the aldol condensation"
+*,code:CH-08-007|CH-08-040|CH-08-042|CH-08-084,"Cannizzaro reaction, and which compounds give it and which the aldol"
+*,code:CH-08-028|CH-08-029|CH-08-056|CH-08-057|CH-08-058|CH-08-064|CH-08-076|CH-08-090|CH-08-105,"Structures from clues, and several steps: find A, B, C and D"
+*,code:CH-08-059|CH-08-060|CH-08-061|CH-08-062|CH-08-063,"Preparing carboxylic acids: oxidation, Grignard reagent with CO2, hydrolysis"
+*,code:CH-08-010|CH-08-067|CH-08-068|CH-08-093|CH-08-097,Acid strength and the effect of substituents
+*,code:CH-08-070|CH-08-071|CH-08-079,Chemical tests for carboxylic acids
+*,code:CH-08-072|CH-08-073|CH-08-074|CH-08-075|CH-08-077|CH-08-095|CH-08-096|CH-08-116,"Reactions of the COOH group: anhydrides, acyl chlorides, amides, decarboxylation"
+*,code:CH-08-069,Why carboxylic acids do not react like aldehydes and ketones
+*,code:CH-08-011|CH-08-065|CH-08-066|CH-08-092|CH-08-108|CH-08-109,"Hell-Volhard-Zelinsky reaction, and ring substitution of aromatic acids"
+T-08-01,.,IUPAC names and structures of carbonyl compounds
+T-08-02,.,Other preparations of aldehydes and ketones
+T-08-03,.,"Boiling points and solubility: aldehydes, ketones, alcohols and acids compared"
 T-08-04,.,Other reactions of aldehydes and ketones
-T-08-06,.,"Preparing carboxylic acids (oxidation, Grignard with CO2, hydrolysis)"
-T-08-07,stronger|strongest acid|weakest acid|acid strength|acidic strength|acids than,Acid strength and the effect of substituents
-T-08-07,boiling,Boiling points of carboxylic acids
-T-08-07,Hell|HVZ|Friedel|Decarboxyl|Benzene|P2O5|NH3|bromination|meta-directing|nitration|HNO3,"Reactions of the COOH group and ring: HVZ, decarboxylation, anhydrides, amides"
-T-08-07,distinguish|test|NaHCO3,Chemical tests for carboxylic acids
-T-08-07,more acidic|acidity|acidic than,Acid strength and the effect of substituents
-T-08-07,red P|P4O10|SOCl2|COCl|CONH2|strong heating|to ethane|acyl substitution|soda lime,"Reactions of the COOH group and ring: HVZ, decarboxylation, anhydrides, amides"
+T-08-06,.,"Preparing carboxylic acids: oxidation, Grignard reagent with CO2, hydrolysis"
 T-08-07,.,Other properties and reactions of carboxylic acids
-T-08-01,IUPAC|name|structure,IUPAC names and structures of carbonyl compounds

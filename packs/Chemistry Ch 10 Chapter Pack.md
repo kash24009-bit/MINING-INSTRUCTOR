@@ -11,9 +11,9 @@
 | 1 | Reactions of glucose and its open chain structure (§10.1.2) | 77 | 73× in 58 papers | 2023–2026 | 48 reaction (1 m), 17 explain (1 m), 6 MCQ (1 m), 2 in other forms | **HIGH** | topic 10 of 73: 1.8 marks expected, on 81% of papers; this idea 1.1, in 4 of 4 years |
 | 2 | Vitamins: deficiency diseases, chemical names and sources (§10.4) | 27 | 28× in 33 papers | 2023–2026 | 13 MCQ (1 m), 8 define or state (1 m), 7 explain (1 m) | **LOW** | topic 42 of 73: 0.7 marks expected, on 64% of papers; this idea 0.4, in 4 of 4 years |
 | 3 | What the open chain structure cannot explain: cyclic glucose and anomers (§10.1.2) | 22 | 22× in 35 papers | 2023–2026 | 9 MCQ (1 m), 6 define or state (1 m), 3 explain (1 m), 4 in other forms | **MEDIUM** | topic 10 of 73 is HIGH (1.8 marks expected, on 81% of papers), this idea only 0.4, in 4 of 4 years |
-| 4 | Denaturation of proteins (§10.2.4) | 20 | 19× in 25 papers | 2023–2026 | 12 define or state (1 m), 3 explain (1 m), 2 compare (1 m), 2 in other forms | **LOW** | topic 40 of 73: 0.8 marks expected, on 65% of papers; this idea 0.3, in 4 of 4 years |
-| 5 | DNA and RNA: differences and functions (§10.5) | 19.5 | 15× in 16 papers | 2023–2026 | 9 compare (2 m), 4 explain (1 m), 2 define or state (1 m) | **MEDIUM** | topic 28 of 73: 1.0 marks expected, on 59% of papers; this idea 0.3, in 4 of 4 years |
-| 6 | Primary, secondary, tertiary and quaternary structure (§10.2.3) | 17 | 17× in 24 papers | 2023–2026 | 9 MCQ (1 m), 5 explain (1 m), 2 compare (1 m), 1 in other forms | **LOW** | topic 40 of 73: 0.8 marks expected, on 65% of papers; this idea 0.3, in 4 of 4 years |
+| 4 | DNA and RNA: differences and functions (§10.5) | 19.5 | 15× in 16 papers | 2023–2026 | 9 compare (2 m), 4 explain (1 m), 2 define or state (1 m) | **MEDIUM** | topic 28 of 73: 1.0 marks expected, on 59% of papers; this idea 0.3, in 4 of 4 years |
+| 5 | Primary, secondary, tertiary and quaternary structure (§10.2.3) | 19 | 19× in 27 papers | 2023–2026 | 9 MCQ (1 m), 5 explain (1 m), 3 compare (1 m), 2 in other forms | **LOW** | topic 40 of 73: 0.8 marks expected, on 65% of papers; this idea 0.3, in 4 of 4 years |
+| 6 | Denaturation of proteins (§10.2.4) | 18 | 17× in 22 papers | 2023–2026 | 11 define or state (1 m), 3 explain (1 m), 1 compare (1 m), 2 in other forms | **LOW** | topic 40 of 73: 0.8 marks expected, on 65% of papers; this idea 0.3, in 4 of 4 years |
 | 7 | Fat-soluble and water-soluble vitamins; storage in the body (§10.4) | 17 | 17× in 26 papers | 2023–2026 | 9 explain (1 m), 5 A-R (1 m), 2 MCQ (1 m), 1 in other forms | **LOW** | topic 42 of 73: 0.7 marks expected, on 64% of papers; this idea 0.3, in 4 of 4 years |
 | 8 | Composition and hydrolysis products of nucleic acids (§10.5) | 17 | 17× in 22 papers | 2023–2026 | 6 reaction (1 m), 5 explain (1 m), 4 MCQ (1 m), 2 in other forms | **MEDIUM** | topic 28 of 73: 1.0 marks expected, on 59% of papers; this idea 0.3, in 4 of 4 years |
 | 9 | Hydrolysis products of disaccharides and polysaccharides (§10.1.3) | 16.5 | 17× in 19 papers | 2023–2026 | 9 reaction (1 m), 8 MCQ (1 m) | **HIGH** | topic 13 of 73: 1.6 marks expected, on 63% of papers; this idea 0.3, in 4 of 4 years |
@@ -36,7 +36,7 @@
 
 ## How this Pack was built
 
-*Built by the Mining Instructor on 2026-12-28; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Built by the Mining Instructor on 2026-12-30; every number computed by `instructor/tools/pack.py` from the Chemistry vault. Based on 4 mined board years (2023, 2024, 2025, 2026), 75 board papers (main and compartment sets), plus the sample papers. Question text and scheme lines are the vault's, word for word; the vault writes maths in one line (x^2, sqrt(3), vec(E), 3e7 = 3 × 10^7). Text in *[note: …]* is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 **How to read the counts.** A question is counted once however many sets printed it; a visually-impaired paper's own questions are counted apart; deleted-syllabus questions are left out of the teaching items. Questions kept for mocks count in every weight and frequency; of them only the form (MCQ, proof, ...) is counted with the rest, their words and keys are never shown.
 
@@ -60,7 +60,7 @@
 
 **Most-asked question types:** explain or give reason 87, define or state 79, reaction / product 63, MCQ 62, compare 44, assertion-reason 22.
 
-**Most-asked ideas:** Reactions of glucose and its open chain structure (73); Vitamins: deficiency diseases, chemical names and sources (28); What the open chain structure cannot explain: cyclic glucose and anomers (22); Denaturation of proteins (19); Hydrolysis products of disaccharides and polysaccharides (17); Primary, secondary, tertiary and quaternary structure (17).
+**Most-asked ideas:** Reactions of glucose and its open chain structure (73); Vitamins: deficiency diseases, chemical names and sources (28); What the open chain structure cannot explain: cyclic glucose and anomers (22); Primary, secondary, tertiary and quaternary structure (19); Hydrolysis products of disaccharides and polysaccharides (17); Denaturation of proteins (17).
 
 **Not asked in the mined years:** Enzymes (T-10-05).
 
@@ -243,14 +243,14 @@
 
 ### 14. Primary, secondary, tertiary and quaternary structure
 
-1. **Weight:** asked 17 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 24 of 75 papers, 17 marks in all; VI papers only: 2.
-2. **The board's words:** "write one difference between alpha-helix and beta-pleated ..." (1), "give one point of difference between the following :" (1).
+1. **Weight:** asked 19 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 27 of 75 papers, 19 marks in all; VI papers only: 2.
+2. **The board's words:** "give one point of difference between the following :" (2), "write one difference between alpha-helix and beta-pleated ..." (1).
 3. **Value points:** Describe secondary structures of proteins and bonds holding protein chains: each secondary structure, bond or force named (1/2 each, or 1 together); or the structure described, or the two told apart, by the hydrogen bonds within one chain or between chains (1).
 4. **Twists:**
     - MCQ (9): Board 2026 · 56/4/3 · Q10
-    - compare (2): Compartment 2025 · 56/S/2 · Q21(a)
+    - compare (3): Compartment 2025 · 56/S/1 · Q17(b)
     - explain or give reason (5): the model question
-    - define or state (1): all reserved for mocks
+    - define or state (2): all reserved for mocks
 5. **Traps:** Accepted alternatives: any other one suitable difference (2025 compartment 56/S/2); the 2023 56/1/3 scheme prints beta-helix (sic) for the beta pleated sheet.
 7. **Model question:** Board 2026 · 56/4/3 · Q18 (part 2) [1]: What is the effect of denaturation on the structure of proteins ? What are the common types of secondary structures of proteins ?
     - alpha-helix and beta-pleated sheet structure *[note: printed 0.5 + 0.5 in one cell]* **[0.5 + 0.5]**
@@ -269,14 +269,14 @@
 
 ### 16. Denaturation of proteins
 
-1. **Weight:** asked 19 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 25 of 75 papers, 20 marks in all; VI papers only: 3; sample papers: 1.
+1. **Weight:** asked 17 times in 4 of 4 mined years (2023, 2024, 2025, 2026), in 22 of 75 papers, 18 marks in all; VI papers only: 3; sample papers: 1.
 2. **The board's words:** "what is the effect of denaturation on the structure of ..." (3), "define denaturation of protein." (1).
 3. **Value points:** Define a native protein and explain denaturation: definition: denaturation, native protein loses biological activity on a physical or chemical change (1/2 to 1), or native protein, unique three dimensional structure with biological activity (1); effect: secondary and tertiary structures destroyed, primary intact (1); example such as curdling of milk (1/2).
 4. **Twists:**
-    - define or state (12): the model question
+    - define or state (11): the model question
     - predict a change (2): SQP 2026-27 · Q19(II)
     - explain or give reason (3): Board 2026 · 56/2/3 · Q28B(c)
-    - 2 more forms in the Bank: compare (2), MCQ (1)
+    - 2 more forms in the Bank: compare (1), MCQ (1)
 5. **Traps:** Accepted alternatives: any other correct example (2026 compartment 56/7/3); any other one correct difference; destruction of secondary and tertiary structure as the definition.
 7. **Model question:** Board 2026 · 56/2/2 · Q28A(a-i) [1]: (A) (a) Define the following terms : (i) Denaturation as related to proteins (scheme lines in the Bank)
 8. **2027 watch:** LOW (topic 40, this idea 0.3 marks, in 4 of 4 years).
@@ -406,7 +406,7 @@
 - **§10.2.1** assertion-reason: Board 2023 · 56/5/1 · Q15; compare: Board 2026 · 56/1/1 · Q20(i); explain or give reason: Compartment 2026 · 56/7/2 · Q25(c); define or state: Board 2023 · 56/1/1 · Q25(b); MCQ: Board 2026 · 56/2/1 · Q11.
 - **§10.2.2** compare: Board 2026 · 56/1/1 · Q20(ii); define or state: Board 2026 · 56/5/1 · Q20(b).
 - **§10.2.3** compare: Board 2026 · 56/1/3 · Q20(i); explain or give reason: Board 2026 · 56/4/3 · Q18 (part 2); MCQ: Board 2026 · 56/4/3 · Q10.
-- **§10.2.4** compare: Compartment 2025 · 56/S/1 · Q17(b); explain or give reason: Board 2026 · 56/2/3 · Q28B(c); define or state: Board 2026 · 56/2/2 · Q28A(a-i); predict a change: Board 2023 · 56/1/2 · Q25 (part 2).
+- **§10.2.4** explain or give reason: Board 2026 · 56/2/3 · Q28B(c); define or state: Board 2026 · 56/2/2 · Q28A(a-i); predict a change: Board 2023 · 56/1/2 · Q25 (part 2).
 - **§10.3** no unreserved figure-free board question yet.
 - **§10.4** assertion-reason: Board 2023 · 56/5/2 · Q15; explain or give reason: Compartment 2023 · 56/C/1 · Q20A(ii-1); define or state: Compartment 2025 · 56/S/1 · Q30A(c-i); MCQ: Board 2026 · 56/1/1 · Q12.
 - **§10.5** assertion-reason: Board 2026 · 56/1/2 · Q16; compare: Compartment 2026 · 56/7/3 · Q25(a); explain or give reason: Compartment 2026 · 56/7/2 · Q25(a); define or state: Compartment 2024 · 56/S/1 · Q29A(c-i-d1); MCQ: Board 2026 · 56/2/1 · Q10; reaction / product: Board 2026 · 56/2/2 · Q28B(a).

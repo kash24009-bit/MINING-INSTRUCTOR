@@ -1,9 +1,9 @@
 # Physics · Chapter 11 Dual Nature of Radiation and Matter · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
-## 1. Photoelectric effect (§11.3)
+## 1. Work function, threshold frequency and the facts of emission (§11.3)
 
 - **SQP 2026-27 · Q30(I) [1]: (I) Define the term work function.**
     - the work function (phi_0) of a metal is the minimum energy required to remove an electron from the surface of the metal so that it just escapes with zero kinetic energy **[1]**
@@ -25,10 +25,10 @@
     - (C) **[1]**
 - **Board 2024 · 55/4/1 · Q3 [1]: The quantum nature of light explains the observations on photoelectric effect as - — A) there is a minimum frequency of incident radiation below which no electrons are emitted. | B) the maximum kinetic energy of photoelectrons depends only on the frequency of incident radiation. | C) when the metal surface is illuminated, electrons are ejected from the surface after sometime. | D) the photoelectric current is independent of the intensity of incident radiation.** (also in 2 other sets)
     - (A) **[1]**
-- **Board 2024 · 55/B · Q13 (VI paper) [1]: Assertion (A) : Work functions of different metals are different. Reason (R) : Metals differ in their conductivity.**
-    - (B) **[1]**
 - **Board 2024 · 55/B · Q8 (VI paper) [1]: In the photoelectric effect, electrons are emitted from a given metal surface when the incident radiation has a certain minimum value of : — A) frequency | B) intensity | C) wavelength | D) angle of incidence**
     - (A) **[1]**
+- **Board 2024 · 55/B · Q13 (VI paper) [1]: Assertion (A) : Work functions of different metals are different. Reason (R) : Metals differ in their conductivity.**
+    - (B) **[1]**
 - **Board 2023 · 55/1/1 · Q18 [1]: Assertion (A) : Photoelectric effect demonstrates the particle nature of light. Reason (R) : Photoelectric current is proportional to intensity of incident radiation for frequencies more than the threshold frequency.** (also in 2 other sets)
     - (B) **[1]**
 - **Board 2023 · 55/2/1 · Q10 [1]: Which one of the following metals does not exhibit emission of electrons from its surface when irradiated by visible light ? — A) Rubidium | B) Sodium | C) Cadmium | D) Caesium**
@@ -41,9 +41,6 @@
 - **Board 2022 (Term 2) · 55/5/3 · Q7(a) [1]: (a) Give an example each of a metal from which photoelectric emission takes place when irradiated by (i) UV light (ii) visible light.**
     - (a) (i) UV light --- Zinc, Magnesium, Cadmium **[0.5]**
     - (ii) Visible light --- Alkali metals like Sodium, Potassium, Lithium (Any one example of each) **[0.5]**
-- **Board 2022 (Term 2) · 55/B/5 · Q2B [2]: (b) Explain briefly any two features of photoelectric effect.**
-    - (b) Two features of photoelectric effect (Any two) *[note: printed 1+1 in one cell]*: The photoelectric current is directly proportional to the intensity of radiation incident on the photoelectric surface / for the radiation of particular frequency incident on the surfaces, photo electrons of different kinetic energies are emitted simultaneously / for a photosensitive surface there is a minimum frequency of the incident radiation below which the photoemission is not possible / there is no time lag between the incidence of radiations and the emission of the electron from the surface. **[1]**
-    - second feature from the same list *[note: printed 1+1 in one cell]* **[1]**
 
 ## 2. Photocurrent experiment (§11.4)
 
@@ -157,7 +154,13 @@
 - **Board 2022 (Term 2) · 55/4/1 · Q9(a) [1]: (a) Use Einstein's photoelectric equation to depict the variation of the maximum kinetic energy (E_k) of electrons emitted, with the frequency (nu) of the incident radiation.**
     - (a) graph: E_k *[note: vertical axis, arrow upward]* against frequency of incident radiation (nu) *[note: horizontal axis, arrow to the right]*; straight line rising from nu_0 on the frequency axis, its dashed extension meeting the E_k axis at -phi_0 **[1]**
 
-## 4. Explaining photoelectric observations (§11.6)
+## 4. Why the wave theory cannot explain the photoelectric effect (§11.5)
+
+- **Board 2022 (Term 2) · 55/B/5 · Q2B [2]: (b) Explain briefly any two features of photoelectric effect.**
+    - (b) Two features of photoelectric effect (Any two) *[note: printed 1+1 in one cell]*: The photoelectric current is directly proportional to the intensity of radiation incident on the photoelectric surface / for the radiation of particular frequency incident on the surfaces, photo electrons of different kinetic energies are emitted simultaneously / for a photosensitive surface there is a minimum frequency of the incident radiation below which the photoemission is not possible / there is no time lag between the incidence of radiations and the emission of the electron from the surface. **[1]**
+    - second feature from the same list *[note: printed 1+1 in one cell]* **[1]**
+
+## 5. Explaining photoelectric observations (§11.6)
 
 - **SQP 2026-27 · Q30(II) [1]: (II) Why the increase in the intensity of light does not increase the maximum kinetic energy of photoelectrons?**
     - increasing light intensity increases the number of photons, not the energy of each photon; photon energy depends only on frequency (E = h*nu), so the maximum kinetic energy of emitted electrons depends only on frequency, not intensity; higher intensity only increases the number of emitted electrons (photoelectric current) **[1]**
@@ -232,7 +235,7 @@
     - b) For photoelectric emission wavelength of radiation must be lesser than the threshold wavelength. **[0.5]**
     - Thus lights of wavelength 430 nm and 450 nm can cause photoelectric emission **[0.5]**
 
-## 5. Einstein's equation numericals (§11.6)
+## 6. Einstein's equation numericals (§11.6)
 
 - **SQP 2026-27 · Q30(III) [1]: (III) A metal surface has a work function of 2 eV. The light of frequency 1.2e15 Hz falls on it. Which statement is correct? — A) No electron is emitted because the intensity is low. | B) Electrons are emitted with maximum kinetic energy less than 2 eV. | C) Electrons are emitted with maximum kinetic energy greater than 0 eV. | D) Electron emission depends only on the intensity of light and not on the frequency.**
     - (C) **[1]**
@@ -391,7 +394,7 @@
     - = 2.49eV - 6.63e-34 x 3e8/(663e-9 x 1.6e-19) eV **[0.5]**
     - = 2.49 eV - 1.89 = 0.6 eV *[note: sic; hc/lambda_0 = 6.63e-34 x 3e8/(663e-9 x 1.6e-19) eV = 1.875 eV, not 1.89; K_max = 2.486 - 1.875 = 0.611 eV, so the printed 0.6 eV stands to one decimal]* **[0.5]**
 
-## 6. Photon energy and momentum (§11.7)
+## 7. Photon energy and momentum (§11.7)
 
 - **Compartment 2026 · 55/B/7 · Q7 (VI paper) [1]: The momentum of a photon of wavelength 663 nm is : — A) 1e-24 kg m/s | B) 1e-25 kg m/s | C) 1e-27 kg m/s | D) 1e-29 kg m/s**
     - (C) (inferred: p = h/lambda = 6.63e-34/663e-9 = 1e-27 kg m/s) **[1]**
@@ -445,7 +448,7 @@
     - (b) Momentum of H atom = momentum of the photon = 2e-27 kg m s^-1; p = mu *[note: the 1/2 is printed between these two lines]* **[0.5]**
     - u = p/m = 2e-27/(1.67e-27) m s^-1; u = 1.20 m s^-1 **[0.5]**
 
-## 7. Photons per second in a beam (§11.7)
+## 8. Photons per second in a beam (§11.7)
 
 - **Board 2025 · 55/B · Q30(iii) (VI paper) [1]: (iii) Monochromatic light of frequency 5.0e14 Hz is produced by a source. The power emitted is 3.315 mW. The number of photons emitted per second, on an average, by the source is - — A) 5.0e14 | B) 6.0e15 | C) 1.0e16 | D) 2.0e17**
     - (C) **[1]**
@@ -462,7 +465,7 @@
     - (2) n = P/E **[0.5]**
     - = 3.315e-3/3.315e-19 = 1e16 s^-1 **[0.5]**
 
-## 8. Matter waves (§11.8)
+## 9. de Broglie wavelength numericals (§11.8)
 
 - **Compartment 2026 · 55/7/1 · Q17 [2]: Calculate the kinetic energy of an electron which has the de Broglie wavelength of 600 nm associated with it.**
     - lambda = h/sqrt(2*m*K), so K = h^2/(2*m*lambda^2) **[0.5]**
@@ -511,7 +514,7 @@
     - = 6.63e-34/(6.4e-27 x 1e5) *[note: the 1/2 is printed level with the numerator]* **[0.5]**
     - lambda = 1e-12 m *[note: rounded in the scheme, not a slip; exact: 1.04e-12 m]* **[0.5]**
 
-## 9. Meaning of matter waves (§11.8)
+## 10. Meaning of matter waves (§11.8)
 
 - **SQP 2024-25 · Q16 [1]: Assertion (A): de Broglie's wavelength of a freely falling body keeps decreasing with time. Reason (R): The momentum of the freely falling body increases with time.**
     - (A) **[1]**
@@ -527,7 +530,7 @@
     - (a) (1) Matter waves are associated with every moving mass. | (1) EM waves can only be produced by accelerating charged particles. **[0.5]**
     - (2) Matter waves associated with moving particle cannot achieve a speed of 3e8 m/s. | (2) Speed of EM wave in free space is 3e8 m/s. *[note: the 1/2 is printed between differences (1) and (2); the box gives 1/2 + 1/2 for the two differences]* **[0.5]**
 
-## 10. de Broglie wavelength of accelerated particles (§11.8)
+## 11. de Broglie wavelength of accelerated particles (§11.8)
 
 - **SQP 2025-26 · Q21B [2]: Plot a graph showing variation of de-Broglie wavelength lambda versus 1/sqrt(V), where V is accelerating potential for a particle of mass m and charge q. Obtain the slope of this graph.**
     - graph: lambda against 1/sqrt(V), straight line through the origin **[1]**
@@ -557,7 +560,7 @@
 - **Compartment 2023 · 55/C/3 · Q23 (part 2) [part marks not printed]: A beam of high energy photons, each of energy of E is incident on a metal surface and electrons are ejected from the surface. Assuming that the work function of the metal, phi is negligible, find the relation between the de Broglie wavelength lambda associated with photoelectrons and the energy of photons E. Show in a figure, the variation of lambda as a function of E.**
     - *(no scheme lines in the vault: answer key not yet available)*
 
-## 11. Comparing de Broglie wavelengths (§11.8)
+## 12. Comparing de Broglie wavelengths (§11.8)
 
 - **Board 2026 · 55/B · Q6 (VI paper) [1]: An electron and a proton are accelerated through the same potential difference. Let lambda_e and lambda_p be the de Broglie wavelength associated with electron and proton respectively. Then lambda_e/lambda_p is — A) m_e/m_p | B) m_p/m_e | C) sqrt(m_e/m_p) | D) sqrt(m_p/m_e)**
     - (D) **[1]**
@@ -646,7 +649,7 @@
     - lambda_D/lambda_T = h/sqrt(2 m_D E) x sqrt(2 m_T E)/h **[1]**
     - lambda_D/lambda_T = sqrt(3/2) **[0.5]**
 
-## 12. Photon and particle wavelengths (§11.8)
+## 13. Photon and particle wavelengths (§11.8)
 
 - **SQP 2024-25 · Q17 [2]: A platinum surface having work function 5.63 eV is illuminated by a monochromatic source of 1.6e15 Hz. What will be the minimum wavelength associated with the ejected electron.**
     - K.E. = h*nu - phi_0 = hc/lambda (given phi_0 = 5.63 eV = 5.63 x 1.6e-19 J; nu = 1.6e15 Hz) **[0.5]**

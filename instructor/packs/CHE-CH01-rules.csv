@@ -27,7 +27,7 @@ topic_id,keywords,idea
 *,code:CH-01-036|CH-01-040|CH-01-044|CH-01-067|CH-01-068|CH-01-084,Depression of freezing point
 *,code:CH-01-007|CH-01-010|CH-01-043|CH-01-066 freez,Depression of freezing point
 *,code:CH-01-033|CH-01-034,"Osmosis in cells, raisins and fruit"
-*,"code:CH-01-008 \(i = |\bi = |dissociat|ionis|ioniz|CaCl2|K2SO4|NaCl|KCl|MgCl2",Colligative properties of electrolytes: numericals with the van't Hoff factor
+*,code:CH-01-008 \(i = |\bi = |dissociat|ionis|ioniz|CaCl2|K2SO4|NaCl|KCl|MgCl2,Colligative properties of electrolytes: numericals with the van't Hoff factor
 *,code:CH-01-008|CH-01-037|CH-01-039|CH-01-072|CH-01-073|CH-01-081|CH-01-083,Osmotic pressure and isotonic solutions
 *,code:CH-01-048|CH-01-049|CH-01-074,Osmotic pressure for the molar mass of proteins and polymers
 *,code:CH-01-060|CH-01-061,Reverse osmosis and water purification
@@ -35,6 +35,7 @@ topic_id,keywords,idea
 *,code:CH-01-053|CH-01-054,Comparing colligative properties by the number of particles
 *,code:CH-01-050|CH-01-051|CH-01-052|CH-01-055,Colligative properties of electrolytes: numericals with the van't Hoff factor
 *,code:CH-01-011|CH-01-075,Degree of dissociation or association from the van't Hoff factor
+*,code:CH-01-086,Reverse osmosis and water purification
 T-01-02,.,"Concentration terms: mole fraction, molarity, molality and ppm"
 T-01-03,.,Henry's law and the constant K_H
 T-01-04,.,Raoult's law for two volatile liquids

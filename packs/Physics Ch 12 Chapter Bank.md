@@ -1,6 +1,6 @@
 # Physics · Chapter 12 Atoms · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. Alpha-scattering observations and conclusions (§12.2)
@@ -163,8 +163,6 @@
 
 - **Board 2024 · 55/1/1 · Q27 (part 1) [1]: Write the drawbacks of Rutherford's atomic model.** (also in 1 other set)
     - drawbacks: i) according to classical electromagnetic theory, an accelerating charged particle emits radiation in the form of electromagnetic waves; the energy of an accelerating electron should therefore continuously decrease; the electron would spiral inward and eventually fall into the nucleus; thus such an atom cannot be stable; ii) as the electrons spiral inwards, their angular velocities and hence their frequencies would change continuously; thus they would emit a continuous spectrum, in contradiction to the line spectrum actually observed **[1]**
-- **Board 2024 · 55/1/1 · Q27 (part 2) [1]: Write the drawbacks of Rutherford's atomic model. How did Bohr remove them ?** (also in 1 other set)
-    - Bohr postulated stable orbits in which electrons do not radiate energy **[1]**
 - **Board 2022 (Term 2) · 55/5/1 · Q4 (part 3) [1]: Draw a graph showing the variation of number of particles scattered (N) with the scattering angle theta in Geiger-Marsden experiment. Why only a small fraction of the particles are scattered at theta > 90 deg ? Mention two limitations of Rutherford nuclear model of an atom.**
     - Limitations: Could not explain the stability of the atom **[0.5]**
     - Could not explain the existence of line spectra **[0.5]**
@@ -185,6 +183,8 @@
     - Bohr's postulates: (i) An electron in an atom could revolve in certain stable orbits without the emission of radiant energy. **[0.5]**
     - (ii) Electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2*pi). **[0.5]**
     - (iii) An electron might make a transition from one of its specified non-radiating orbits to another of lower energy. When it does so, a photon is emitted having energy equal to the energy difference between the initial and final states. The frequency of the emitted photon is then given by h*nu = E_i - E_f **[0.5]**
+- **Board 2024 · 55/1/1 · Q27 (part 2) [1]: Write the drawbacks of Rutherford's atomic model. How did Bohr remove them ?** (also in 1 other set)
+    - Bohr postulated stable orbits in which electrons do not radiate energy **[1]**
 - **Board 2024 · 55/1/3 · Q27 (part 1) [1.5]: State the three postulates of Bohr's theory of hydrogen atom.**
     - Bohr's postulates: (i) an electron in an atom could revolve in certain stable orbits without the emission of radiant energy *[note: printed 1/2 + 1/2 + 1/2 in one cell]* **[0.5]**
     - (ii) the electron revolves around the nucleus only in those orbits for which the angular momentum is some integral multiple of h/(2*pi) *[note: printed 1/2 + 1/2 + 1/2 in one cell]* **[0.5]**

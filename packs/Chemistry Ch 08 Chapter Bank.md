@@ -1,6 +1,6 @@
 # Chemistry · Chapter 8 Aldehydes, Ketones and Carboxylic Acids · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. IUPAC names and structures of carbonyl compounds (§8.1)
@@ -13,8 +13,23 @@
     - (b) Butanal / Butan-1-al **[1]**
 - **Compartment 2022 · 56/6/3 · Q1(b) [1]: (b) Write the IUPAC name of the given compound : [structure drawn: benzene ring with OH and CHO on adjacent carbons, F-T2-2022C-5663-01] *(figure in the paper: ask the instructor)***
     - (b) 2-Hydroxybenzaldehyde / 2-Hydroxybenzenecarbaldehyde **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q10B(ii) [1]: (b) An organic compound (A) with molecular formula C5H10O does not reduce Tollens' reagent, but forms an addition compound with NaHSO3 and gives positive iodoform test on heating with NaOH in the presence of I2. On vigorous oxidation, it gives ethanoic and propanoic acid. Write (ii) the IUPAC name of the compound.**
+    - (ii) Pentan-2-one **[1]**
 
-## 2. From acyl chlorides and nitriles: Rosenmund, (CH3)2Cd, Stephen, DIBAL-H, Grignard on a nitrile (§8.2)
+## 2. From alcohols and alkenes: oxidation, ozonolysis, hydroboration (§8.2)
+
+- **Board 2026 · 56/1/1 · Q31B(v) [1]: Answer the following questions : (v) Draw the structure of 'X' in the following reaction : [cyclohexanol drawn] -[CrO3]-> 'X' *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (v) X = cyclohexanone *[note: drawn: six-membered ring with C=O; name not printed]* **[1]**
+- **Board 2026 · 56/3/1 · Q32A(iii) [1]: (a) (iii) Write the name of the reagent to transform Allyl alcohol to Propenal.** (also in 2 other sets)
+    - (iii) PCC **[1]**
+- **Compartment 2022 · 56/6/1 · Q12(c) [1]: (c) Write the reagent required in the following reaction : CH2=CH-CH2OH -[?]-> CH2=CH-CHO** (also in 2 other sets)
+    - (c) PCC **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q12A(iv-I) [1]: (iv) (a) Write the major product in the following reactions : (I) C6H11-OH [drawn, F-T2-2022-56B5-01] -[CrO3]-> *(figure in the paper: ask the instructor)***
+    - (iv) (a) (I) C6H10=O *[note: drawn: six-membered ring with no double bond in it, C=O on the right carbon]* / Cyclohexanone *[note: printed 1 + 1 in one cell beside (II), one mark for each of (I) and (II)]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q12B(iv-II) [1]: (iv) (b) How will you bring about the following conversions ? (II) Propan-2-ol to Propanone**
+    - (II) CH3-CH(OH)-CH3 -[CrO3]-> CH3-C(=O)-CH3 *[note: drawn: OH and =O below the middle carbon; pasted picture; names not printed]* *[note: printed 1 + 1 in one cell beside (II), one mark for each of (I) and (II)]* **[1]**
+
+## 3. From acyl chlorides and nitriles: Rosenmund, (CH3)2Cd, Stephen, DIBAL-H, Grignard on a nitrile (§8.2)
 
 - **Board 2026 · 56/1/1 · Q31B(iv) [1]: Answer the following questions : (iv) Write the name of the reagent to convert Ethanenitrile to Ethanal.** (also in 2 other sets)
     - (iv) (i) DIBAL-H (ii) H3O^+ / (i) SnCl2 + HCl (ii) H3O^+ **[1]**
@@ -22,11 +37,6 @@
     - (a) C6H5COCl *[note: drawn]* -[H2, Pd-BaSO4]-> C6H5CHO *[note: drawn]* **[1]**
 - **Board 2026 · 56/2/1 · Q31A(a-ii) [1]: (A) (a) How will you convert the following : (ii) Benzoic acid to Benzaldehyde** (also in 2 other sets)
     - (ii) C6H5COOH *[note: drawn]* -[SOCl2]-> C6H5COCl *[note: drawn]* -[H2, Pd-BaSO4]-> C6H5CHO *[note: drawn]* **[1]**
-- **Board 2026 · 56/3/1 · Q28 [3]: An organic compound (A) with molecular formula C3H5N on reaction with C6H5MgBr followed by hydrolysis, gives a compound (B). Compound (B) forms an orange-red precipitate with 2,4-DNP reagent and does not give iodoform test. It neither reduces Tollens' or Fehling's reagent nor does it decolourise bromine water. On drastic oxidation with chromic acid it gives a carboxylic acid (C) having molecular formula C7H6O2. Identify the compounds (A), (B) and (C). Write the reactions of compound (A) with C6H5MgBr followed by hydrolysis to give compound (B).** (also in 2 other sets)
-    - A = CH3CH2CN **[1]**
-    - B = C6H5-CO-CH2-CH3 *[note: drawn: C6H5C(=O)-CH2-CH3]* *[note: the 0.5 is printed a little above this line]* **[0.5]**
-    - C = C6H5COOH **[0.5]**
-    - CH3-CH2-CN + C6H5MgBr -[H2O, H^+]-> CH3CH2-C(=O)-C6H5 *[note: drawn: benzene ring below the C=O carbon]* *[note: pasted picture; the 1 is printed beside the drawn product]* **[1]**
 - **Board 2026 · 56/4/1 · Q23(a) [1]: What happens when : (a) Propanenitrile is treated with phenyl magnesium bromide followed by hydrolysis ? Write chemical reactions in support of your answer.** (also in 2 other sets)
     - (a) CH3-CH2-CN *[note: drawn with the C-N triple bond]* + C6H5MgBr -[ether / H3O^+]-> C2H5-C(=O)-C6H5 *[note: drawn]* *[note: pasted picture]* **[1]**
 - **Board 2026 · 56/5/2 · Q23(b) [1]: How do you convert the following ? (b) Benzoyl chloride to Acetophenone**
@@ -43,26 +53,16 @@
     - (iii) C6H5-COCl *[note: drawn: benzene ring with C(=O)Cl]* -[H2 *[note: above the arrow]*; Pd - BaSO4 *[note: below it]*]-> C6H5-CHO *[note: drawn]* *[note: pasted picture]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
 - **Compartment 2024 · 56/B/S · Q33B(i-1) (VI paper) [1]: (b) (i) What happens when (1) CH3COCl is treated with (CH3)2 Cd,**
     - (b) (i) (1) CH3COCH3 / Acetone /Propanone is formed. **[1]**
-- **Compartment 2024 · 56/S/1 · Q33B(i) [2]: (b) (i) Identify the products A, B, C and D in the following sequence of reactions : CH3CHO -[[O]]-> A -[PCl5]-> B; B -[(CH3)2Cd]-> C (arrow down); C -[Zn - Hg over, Conc. HCl under]-> D (arrow to the left)** (also in 2 other sets)
-    - (b) (i) A = CH3COOH/ Ethanoic acid/ Acetic acid *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
-    - B = CH3COCl / Ethanoyl chloride / Acetyl chloride *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
-    - C = CH3COCH3/ Propanone / Acetone *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
-    - D = CH3 CH2CH3 / Propane *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
 - **Compartment 2024 · 56/S/1 · Q33B(ii-II) [1]: (b) (ii) How will you bring about the following conversions ? (II) Benzoic acid to Benzaldehyde** (also in 2 other sets)
     - (II) C6H5COOH *[note: drawn]* -[SOCl2]-> C6H5COCl *[note: drawn]* -[H2, Pd - BaSO4]-> C6H5CHO *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/1/1 · Q35B(iii) [2]: (b) (iii) Identify A to D. CH3COOH -[PCl5]-> A -[H2 / Pd-BaSO4]-> B -[(i) CH3 / MgBr; (ii) H3O^+]-> C; B -[LiAlH4]-> D [scheme printed, F-2023-5611-03] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (iii) A = CH3COCl *[note: printed 0.5 x 4 in one cell]* **[0.5]**
-    - B = CH3CHO *[note: printed 0.5 x 4 in one cell]* **[0.5]**
-    - C = (CH3)2CH(OH) *[note: printed 0.5 x 4 in one cell]* **[0.5]**
-    - D = CH3CH2OH *[note: printed 0.5 x 4 in one cell]* **[0.5]**
 - **Board 2023 · 56/1/3 · Q29B(iii) [1]: (b) Give chemical equation for the following reactions : (iii) Benzoyl chloride is hydrogenated in presence of Pd-BaSO4.**
     - (iii) C6H5-COCl *[note: drawn with C=O]* -[H2 over, Pd - BaSO4 under the arrow]-> C6H5-CHO *[note: drawn]* *[note: pasted picture; printed 1 x 3 in one cell beside (ii)]* **[1]**
+- **Board 2023 · 56/2/1 · Q24(a) [1]: Do the following conversions in not more than two steps : (a) CH3CN to CH3-C(=O)-CH3** (also in 1 other set)
+    - (a) CH3CN -[CH3MgBr *[note: above the arrow]*; Dry ether *[note: below it]*]-> CH3-C(=NMgBr)-CH3 -[H2O *[note: above the arrow]*; H^+ *[note: below it]*]-> CH3-C(=O)-CH3 *[note: pasted picture; CH3 drawn below the C]* **[1]**
 - **Board 2023 · 56/3/3 · Q5 [1]: Which of the following reagents would one choose to transform CH3COCl into acetone ? — A) (CH3)2Cd | B) CH3MgBr | C) CH3Cl | D) (CH3O)2Mg**
     - (A) **[1]**
 - **Board 2023 · 56/4/1 · Q35(c) [1]: (c) Write the chemical equation involved in Rosenmund's reduction.** (also in 2 other sets)
     - (c) C6H5-COCl *[note: drawn]* -[H2 *[note: above the arrow]*; Pd - BaSO4 *[note: below it]*]-> C6H5-CHO *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/4/2 · Q13 [1]: [toluene (drawn) -[1. CrO2Cl2/CS2 over the arrow, 2. H3O^+ under it]-> benzaldehyde (drawn), F-2023-5642-11] This reaction is known as : — A) Cannizzaro reaction | B) Etard reaction | C) Rosenmund reduction | D) Aldol condensation *(figure in the paper: ask the instructor)***
-    - (B) **[1]**
 - **Board 2023 · 56/B · Q9 (VI paper) [1]: Acetyl chloride is treated with H2 in the presence of Pd-BaSO4. The product formed is : — A) CH3CH2OH | B) CH3CHO | C) CH3COOH | D) CH3COCH3**
     - (B) **[1]**
 - **Compartment 2023 · 56/B · Q35B(i-2) (VI paper) [1]: (b) (i) How will you convert the following ? (2) Acetyl chloride to Ethanol**
@@ -83,56 +83,61 @@
     - (b) (i) CH3-C(=O)-CH3 *[note: drawn, C=O below the chain]* / Propanone *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
 - **Board 2022 (Term 2) · 56/5/1 · Q11B(i) [1]: (b) Convert the following : (i) Benzoic acid to Benzaldehyde** (also in 2 other sets)
     - (b) (i) C6H5-COOH *[note: drawn]* -[SOCl2]-> C6H5-COCl *[note: drawn]* -[H2 over the arrow, Pd-BaSO4 under it]-> C6H5-CHO *[note: drawn]*; names not printed *[note: pasted picture]* **[1]**
-- **Board 2022 (Term 2) · 56/5/1 · Q11A(i) [1]: (a) Complete the following : (i) CH3CN -[1. A1H(i-Bu)2 (sic) / 2. H2O]-> 'A' -[H2N-OH / H^+]-> 'B'** (also in 2 other sets)
-    - (a) (i) A = CH3CHO *[note: pasted picture; name not printed]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-    - B = CH3-CH=N-OH *[note: drawn: C bonded to CH3 and H, double bond to N, N-OH; pasted picture; name not printed]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 - **Board 2022 (Term 2) · 56/5/2 · Q2(b) [1]: Explain the following reactions : (b) Stephen reaction**
     - (b) RCN + SnCl2 + HCl -> RCH=NH -[H3O^+]-> RCHO *[note: pasted picture; the charge above the O of H3O shows only as a short dark mark, read as +]* **[1]**
 - **Board 2022 (Term 2) · 56/B/5 · Q12B(iv-I) [1]: (iv) (b) How will you bring about the following conversions ? (I) Benzoic acid to Benzaldehyde**
     - (b) (I) C6H5-COOH *[note: drawn]* -[PCl5]-> C6H5-COCl *[note: drawn]* -[H2,Pd over the arrow, BaSO4 under it]-> C6H5-CHO *[note: drawn]* *[note: pasted picture; names not printed]* *[note: printed 1 + 1 in one cell beside (II), one mark for each of (I) and (II)]* **[1]**
 - **Compartment 2022 · 56/B/6 · Q3(ii) (VI paper) [1]: Write the chemical equations involved in the following reactions : (ii) Rosenmund reduction**
     - (ii) C6H5-C(=O)-Cl *[note: drawn: benzene ring with C(=O)Cl; name not printed]* -[H2 over the arrow, Pd - BaSO4 under it]-> C6H5-CHO *[note: drawn; name not printed]* *[note: pasted picture]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q9B(iii) (VI paper) [1]: (b) How will you convert the following : (iii) CH3-CH=CH-CH2-CN to CH3-CH=CH-CH2-CHO**
+    - (iii) CH3-CH=CH-CH2-CN -[1. DIBAL-H over the arrow, 2. H2O under it]-> CH3-CH=CH-CH2-CHO *[note: pasted picture]* *[note: printed 1 x 3 in one cell just below this line, one mark for each of (i), (ii) and (iii)]* **[1]**
 
-## 3. From toluene and side chains: Etard and chromium(VI) oxidation (§8.2)
+## 4. Benzaldehyde from toluene: the Etard reaction and chromic oxide (§8.2)
 
 - **SQP 2026-27 · Q24(II) [1]: Identify each name reaction and complete the missing reactant/ product in the given reaction sequence. (II) [benzene ring bearing CH3] + __?__ CS2 -> [benzene ring bearing CH(OCrOHCl2)2] -[H3O+]-> [benzene ring bearing CHO] *(figure in the paper: ask the instructor)***
     - II. Etard Reaction, CrO2Cl2 *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
-- **Board 2026 · 56/1/1 · Q31B(v) [1]: Answer the following questions : (v) Draw the structure of 'X' in the following reaction : [cyclohexanol drawn] -[CrO3]-> 'X' *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (v) X = cyclohexanone *[note: drawn: six-membered ring with C=O; name not printed]* **[1]**
 - **Board 2026 · 56/3/1 · Q32B(iv) [1]: (b) (iv) Write the reaction involved in Etard reaction.** (also in 2 other sets)
     - (iv) C6H5-CH3 *[note: drawn]* -[CrO2Cl2]-> C6H5-CH(OCrOHCl2)2 *[note: drawn]* -[H2O, H+]-> C6H5-CHO *[note: drawn]* *[note: pasted picture]* **[1]**
 - **Board 2026 · 56/4/1 · Q23(b) [1]: What happens when : (b) p-fluorotoluene is treated with CrO3 in the presence of acetic anhydride followed by hydrolysis with aqueous acid. Write chemical reactions in support of your answer.** (also in 2 other sets)
     - (b) 4-F-C6H4-CH3 *[note: drawn: F para to CH3]* + CrO3 + (CH3CO)2O -[H3O^+]-> 4-F-C6H4-CHO *[note: drawn: F para to CHO]* *[note: pasted picture]* **[1]**
 - **Board 2026 · 56/5/2 · Q23(a) [1]: How do you convert the following ? (a) Toluene to Benzaldehyde**
     - (a) C6H5-CH3 *[note: drawn]* -[CrO3 / (CH3CO)2O]-> C6H5-CH(OCOCH3)2 *[note: drawn]* -[H2O]-> C6H5-CHO *[note: drawn]* *[note: CrO3 printed over the first arrow, (CH3CO)2O under it, H2O over the second; pasted picture; printed 1x3 in one cell beside (a)]* **[1]**
+- **Board 2023 · 56/4/2 · Q13 [1]: [toluene (drawn) -[1. CrO2Cl2/CS2 over the arrow, 2. H3O^+ under it]-> benzaldehyde (drawn), F-2023-5642-11] This reaction is known as : — A) Cannizzaro reaction | B) Etard reaction | C) Rosenmund reduction | D) Aldol condensation *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
 - **Compartment 2023 · 56/B · Q35B(i-1) (VI paper) [1]: (b) (i) How will you convert the following ? (1) Toluene to Benzaldehyde**
     - (b) (i) (1) C6H5-CH3 *[note: drawn]* -[(i) CrO2Cl2 / CS2; (ii) H3O^+]-> C6H5-CHO *[note: drawn]* *[note: pasted picture]* / By adding CrO2Cl2 /CS2 followed by hydrolysis (H3O^+). (the OR side repeats the number "35.") **[1]**
 - **Board 2022 (Term 2) · 56/2/1 · Q10A(ii) [1]: (a) Write the equation involved in the following reactions : (ii) Etard reaction**
     - (ii) C6H5-CH3 *[note: drawn]* + CrO2Cl2 -[CS2]-> C6H5-CH(OCrOHCl2)2 *[note: drawn]* -[H3O^+ over the arrow, Delta under it]-> C6H5-CHO *[note: drawn]*; names not printed *[note: pasted picture]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/B/5 · Q12A(iv-I) [1]: (iv) (a) Write the major product in the following reactions : (I) C6H11-OH [drawn, F-T2-2022-56B5-01] -[CrO3]-> *(figure in the paper: ask the instructor)***
-    - (iv) (a) (I) C6H10=O *[note: drawn: six-membered ring with no double bond in it, C=O on the right carbon]* / Cyclohexanone *[note: printed 1 + 1 in one cell beside (II), one mark for each of (I) and (II)]* **[1]**
 
-## 4. Oxidation of alcohols and other preparations (§8.2)
+## 5. Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta (§8.2)
 
-- **Board 2026 · 56/3/1 · Q32A(iii) [1]: (a) (iii) Write the name of the reagent to transform Allyl alcohol to Propenal.** (also in 2 other sets)
-    - (iii) PCC **[1]**
-- **Board 2023 · 56/2/1 · Q24(a) [1]: Do the following conversions in not more than two steps : (a) CH3CN to CH3-C(=O)-CH3** (also in 1 other set)
-    - (a) CH3CN -[CH3MgBr *[note: above the arrow]*; Dry ether *[note: below it]*]-> CH3-C(=NMgBr)-CH3 -[H2O *[note: above the arrow]*; H^+ *[note: below it]*]-> CH3-C(=O)-CH3 *[note: pasted picture; CH3 drawn below the C]* **[1]**
-- **Compartment 2022 · 56/6/1 · Q12(c) [1]: (c) Write the reagent required in the following reaction : CH2=CH-CH2OH -[?]-> CH2=CH-CHO** (also in 2 other sets)
-    - (c) PCC **[1]**
-- **Board 2022 (Term 2) · 56/B/5 · Q12B(iv-II) [1]: (iv) (b) How will you bring about the following conversions ? (II) Propan-2-ol to Propanone**
-    - (II) CH3-CH(OH)-CH3 -[CrO3]-> CH3-C(=O)-CH3 *[note: drawn: OH and =O below the middle carbon; pasted picture; names not printed]* *[note: printed 1 + 1 in one cell beside (II), one mark for each of (I) and (II)]* **[1]**
-- **Compartment 2022 · 56/B/6 · Q9B(iii) (VI paper) [1]: (b) How will you convert the following : (iii) CH3-CH=CH-CH2-CN to CH3-CH=CH-CH2-CHO**
-    - (iii) CH3-CH=CH-CH2-CN -[1. DIBAL-H over the arrow, 2. H2O under it]-> CH3-CH=CH-CH2-CHO *[note: pasted picture]* *[note: printed 1 x 3 in one cell just below this line, one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Board 2026 · 56/2/1 · Q31A(a-iii) [1]: (A) (a) How will you convert the following : (iii) Benzene to m-Nitroacetophenone** (also in 2 other sets)
+    - (iii) C6H6 *[note: drawn]* -[CH3COCl, Anhyd. AlCl3]-> C6H5COCH3 *[note: drawn]* -[Conc H2SO4 + Conc. HNO3]-> 3-O2N-C6H4-COCH3 *[note: drawn: NO2 meta to COCH3; names not printed]* **[1]**
+- **Board 2026 · 56/4/1 · Q32A(i-II) [1]: (a) (i) How will you bring about the following conversions : (II) Benzene to m-nitroacetophenone** (also in 2 other sets)
+    - (II) C6H6 *[note: drawn]* -[(CH3CO)2O / Anhyd. AlCl3]-> C6H5-COCH3 *[note: drawn]* -[Conc. HNO3 / Conc. H2SO4]-> 3-O2N-C6H4-COCH3 *[note: drawn: NO2 meta to COCH3]* *[note: pasted picture; the labels under the first two structures are cut off at the picture's lower edge, not legible]* **[1]**
+- **Board 2026 · 56/5/3 · Q27(a) [1]: How do you convert the following ? (a) Benzene to m-Nitroacetophenone**
+    - (a) C6H6 *[note: drawn]* -[CH3COCl / Anhyd. AlCl3]-> C6H5-COCH3 *[note: drawn]* -[Conc.HNO3+H2SO4]-> 3-O2N-C6H4-COCH3 *[note: drawn: NO2 meta to COCH3; name not printed]* *[note: CH3COCl printed over the first arrow, 'Anhyd. AlCl3' under it; Conc.HNO3+H2SO4 over the second; pasted picture; printed 1x3 in one cell beside (a)]* **[1]**
+- **Compartment 2024 · 56/B/S · Q33B(i-3) (VI paper) [1]: (b) (i) What happens when (3) benzaldehyde is treated with conc. (HNO3 + H2SO4) ?**
+    - (3) m-nitrobenzaldehdye *[note: sic; m-nitrobenzaldehyde]* is formed. **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q6A(i) [1]: (a) Write the major products in the following : (i) C6H5-CHO [drawn, F-T2-2022-5621-01] -[HNO3 + H2SO4 / 273 - 283 K]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (a) (i) 3-O2N-C6H4-CHO *[note: drawn: CHO on the top carbon, NO2 on the lower right carbon, meta to it]* / m-Nitrobenzaldehyde *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
 
-## 5. Boiling points of carbonyl compounds (§8.3)
+## 6. Boiling points and solubility: aldehydes, ketones, alcohols and acids compared (§8.3)
 
+- **Board 2026 · 56/1/1 · Q26(a) [1]: Give reasons for the following : (a) Carboxylic acids have higher boiling point than alcohols of comparable molecular masses.** (also in 2 other sets)
+    - (a) Due to extensive association of carboxylic acid molecules through intermolecular hydrogen bond./ Dimer formation takes place **[1]**
 - **Board 2026 · 56/2/1 · Q31B(b-ii) [1]: (B) (b) (ii) Arrange the following compounds in the increasing order of their boiling points : CH3OCH3, CH3CH2CH3, CH3CH2OH, CH3CHO** (also in 2 other sets)
     - (ii) CH3CH2CH3 < CH3OCH3 < CH3CHO < CH3CH2OH **[1]**
+- **Board 2026 · 56/4/1 · Q32B(ii-II) [1]: (b) (ii) Give reasons for the following : (II) Carboxylic acids have higher boiling point than alcohols of comparable molecular mass.** (also in 2 other sets)
+    - (II) Because of more extensive association of carboxylic acid molecules through intermolecular hydrogen bonding./ Dimer formation takes place. **[1]**
+- **Board 2026 · 56/B · Q31A(iv) (VI paper) [1]: (a) Give reasons for the following : (iv) Boiling points of carboxylic acids are higher than those of alcohols of comparable molecular masses.**
+    - (iv) Due to extensive association of carboxylic acid molecules through H-bond./ Due to strong hydrogen bonding, dimers are formed. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
 - **Board 2025 · 56/B · Q32A(b-i) (VI paper) [1]: (A) (b) Arrange the following in the increasing order of their property as indicated : (i) Ethanol, Ethanoic acid, Ethanal (boiling point).**
     - b)i)ethanal < ethanol < ethanoic acid *[note: the 1 is printed between the (i) and (ii) lines]* **[1]**
 - **Board 2024 · 56/5/1 · Q33B(ii-2) [1]: (b) (ii) Arrange the following in : (2) Increasing order of boiling point : Propane, Ethanol, Dimethylether, Propanal** (also in 2 other sets)
     - (2) Propane < dimethyl ether <propanal< ethanol **[1]**
+- **Compartment 2024 · 56/S/1 · Q20A(ii) [1]: (a) Account for the following : (ii) Carboxylic acids are higher boiling liquids than aldehydes and ketones.** (also in 2 other sets)
+    - (ii) Due to intermolecular hydrogen bonding in carboxylic acids / due to dimer formation. **[1]**
 - **Board 2022 (Term 2) · 56/3/1 · Q11A(ii) [1]: (a) (ii) Arrange the following compounds in increasing order of their boiling points : CH3CH2OH, CH3-CHO, CH3-COOH** (also in 2 other sets)
     - (ii) CH3CHO < CH3CH2OH < CH3COOH **[1]**
 - **Board 2022 (Term 2) · 56/4/1 · Q1(iii) [1]: Arrange the following compounds in the increasing order of their property indicated : (Any two) (iii) CH3CH2OH, CH3CHO, CH3COOH (Boiling point)**
@@ -144,150 +149,56 @@
 - **Compartment 2022 · 56/6/3 · Q1(a) [1]: (a) Arrange the following compounds in the increasing order of their boiling points : CH3COCH3, CH3CH2OH, CH3COOH**
     - (a) CH3COCH3 < CH3CH2OH < CH3COOH **[1]**
 
-## 6. Nucleophilic addition and addition-elimination (HCN, NaHSO3, acetals, NH2-Z) (§8.4)
+## 7. Reactivity towards nucleophiles: why aldehydes react faster than ketones (§8.4)
 
-- **SQP 2026-27 · Q31A(I-a) [1]: Account for the following a. The pH should be around 3.5 during the addition of ammonia derivative compounds to aldehyde/ ketone.**
-    - I. a) A highly acidic medium protonates the ammonia derivatives, reducing their nucleophilicity. In a basic medium, the carbonyl compound is not protonated. reducing its electrophilicity for nucleophilic attack. Hence, a mildly acidic pH of about 3.5 gives the best rate for derivative formation. **[1]**
-- **SQP 2026-27 · Q31A(I-b) [1]: Account for the following b. Alcohols are added to carbonyl compounds in the presence of dry HCl gas.**
-    - b) Dry hydrogen chloride protonates the oxygen of the carbonyl compounds and therefore, increases the electrophilicity of the carbonyl carbon facilitating the nucleophilic attack of alcohol. **[1]**
-- **SQP 2026-27 · Q31A(I-c) [1]: Account for the following c. The reaction of aldehydes with sodium hydrogen sulphite is commonly used for the separation and purification of aldehydes.**
-    - c) The hydrogen sulphite addition compound is water soluble and can be converted back to the original carbonyl compound by treating it with dilute mineral acid or alkali. Therefore, these are useful for separation and purification of aldehydes. **[1]**
 - **SQP 2026-27 · Q31B(I-c) [1]: Arrange the following according to the property indicated c) CH3CHO, CH3COCH3, CF3CHO (increasing order of electrophilicity of carbonyl carbon)**
     - c) CH3COCH3 < CH3CHO < CF3CHO **[1]**
-- **Board 2026 · 56/1/1 · Q26(c) [1]: Give reasons for the following : (c) Nucleophilic addition of ammonia and its derivatives does not occur with carbonyl group in strongly acidic medium.** (also in 2 other sets)
-    - (c) Protonation of nucleophile takes place in strongly acidic medium. **[1]**
-- **Board 2026 · 56/1/1 · Q31B(i) [1]: Answer the following questions : (i) Draw structure of the 2, 4-dinitrophenyl hyzdrazone (sic) derivative of benzaldehyde.** (also in 2 other sets)
-    - (i) C6H5-CH=N-NH-C6H3(NO2)2 *[note: drawn: NO2 at the 2- and 4-positions of the second ring; benzaldehyde 2,4-dinitrophenylhydrazone, name not printed]* **[1]**
 - **Board 2026 · 56/1/1 · Q31B(ii) [1]: Answer the following questions : (ii) Arrange the following in increasing order of their reactivity towards HCN : Di-tert. butyl ketone, Acetaldehyde, Acetone** (also in 2 other sets)
     - (ii) Di-tert-butyl ketone < Acetone < Acetaldehyde **[1]**
 - **Board 2026 · 56/2/1 · Q31A(b-i) [1]: (A) (b) (i) Arrange the following compounds in increasing order of their reactivity towards HCN : (CH3)2C=O, ((CH3)3C)2C=O, CH3(H)C=O** (also in 2 other sets)
     - (b) (i) ((CH3)3C)2C=O < (CH3)2C=O < CH3(H)C=O *[note: each drawn in a pasted box]* **[1]**
-- **Board 2026 · 56/3/1 · Q32A(i-I) [1]: (a) (i) Write the product(s) when : (I) One mol of ethanal is treated with 1 mol of CH3OH in the presence of dry HCl gas.** (also in 2 other sets)
-    - (a) (i) (I) CH3-CH(OCH3)(OH) *[note: drawn: CH3-CH with bonds to OCH3 and OH]* **[1]**
-- **Board 2026 · 56/3/1 · Q32B(i) [1]: (b) (i) Draw the structure of the semicarbazone of acetone.** (also in 2 other sets)
-    - (b) (i) CH3-C(CH3)=NNHCONH2 *[note: drawn: CH3-C=NNHCONH2 with the second CH3 below the C]* **[1]**
 - **Board 2026 · 56/3/1 · Q32B(iii) [1]: (b) (iii) Arrange the following compounds in increasing order of their reactivity towards HCN : CH3COCH3, CH3CHO, (CH3)3C-CO-CH3** (also in 2 other sets)
     - (iii) (CH3)3C-CO-CH3 *[note: drawn with the C=O]* < CH3COCH3 < CH3CHO **[1]**
-- **Board 2026 · 56/4/1 · Q32A(i-I) [1]: (a) (i) How will you bring about the following conversions : (I) Bromobenzene to 1-phenylethanol** (also in 2 other sets)
-    - (a) (i) (I) C6H5-Br *[note: drawn]* -[Mg/dry ether]-> C6H5-MgBr *[note: drawn]* -[CH3-CHO / H2O]-> C6H5-CH(OH)-CH3 *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Board 2026 · 56/4/1 · Q32B(i-I) [1]: (b) (i) Write the products formed when benzaldehyde reacts with the following reagents : (I) 2,4-Dinitrophenylhydrazine** (also in 2 other sets)
-    - (b) (i) (I) C6H5-CH=N-NH-C6H3(NO2)2 *[note: drawn: NO2 ortho and NO2 para to the NH on the second ring]* *[note: pasted picture]* **[1]**
 - **Board 2026 · 56/5/1 · Q28A(ii) [1]: (a) (ii) Why is CH3CHO more reactive than acetone towards reaction with HCN ?** (also in 2 other sets)
     - (ii) Due to steric hindrance and electronic effect / The presence of two methyl groups in acetone hinders the approach of nucleophile to carbonyl carbon than in ethanal having one methyl group. **[1]**
-- **Board 2026 · 56/5/3 · Q27(b) [1]: How do you convert the following ? (b) Bromobenzene to 1-Phenylethanol**
-    - (b) C6H5-Br *[note: drawn]* -[Mg / Dry Ether]-> C6H5-MgBr *[note: drawn]* -[CH3 CHO / H2O]-> C6H5-CH(OH)-CH3 *[note: drawn: CH3 over CH-OH on the ring carbon; name not printed]* *[note: Mg printed over the first arrow, Dry Ether under it; CH3 CHO over the second, H2O under it; pasted picture; its 1 is in the 1x3 cell printed beside (a)]* **[1]**
 - **Compartment 2026 · 56/7/1 · Q30A(b-i) [1]: (b) (i) Arrange the following compounds in increasing order of reactivity towards nucleophilic addition reactions : Butanone, Propanone, Propanal, Ethanal** (also in 2 other sets)
     - (b) (i)Butanone < Propanone < Propanal < Ethanal *[note: the 1 is printed a little below this line, above the OR]* **[1]**
-- **Compartment 2026 · 56/7/1 · Q30B(b-ii) [1]: (b) (ii) Draw the structure of the semicarbazone of cyclohexanone.** (also in 2 other sets)
-    - (b) (ii) cyclohexanone semicarbazone drawn: cyclohexane ring =N-NH-C(=O)-NH2 *[note: C6H10=N-NH-CO-NH2; pasted picture on p7, label on p6; name not printed]* **[1]**
-- **Board 2026 · 56/B · Q31A(ii) (VI paper) [1]: (a) Give reasons for the following : (ii) There are two -NH2 groups in semicarbazide. However, only one -NH2 groups (sic) is involved in the formation of semicarbazones.**
-    - (ii) Because - NH2 with CO group is involved in resonance and acquire the charge due to which it does not undergo nucleophilic reaction. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
 - **Board 2026 · 56/B · Q31A(v) (VI paper) [1]: (a) Give reasons for the following : (v) Aldehydes are more reactive towards nucleophilic addition reactions than ketones.**
     - (v) Because carbonyl carbon of aldehydes is more electrophilic than ketones. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
-- **Board 2026 · 56/B · Q31B(i-II) (VI paper) [1]: (b) (i) Write the names of the product(s) formed when : (II) Ethanal is treated with CH3MgBr, followed by hydrolysis.**
-    - (II) Propan - 2 - ol is formed. **[1]**
 - **Board 2025 · 56/B · Q32A(b-ii) (VI paper) [1]: (A) (b) Arrange the following in the increasing order of their property as indicated : (ii) Ethanal, Methanal, acetone (reactivity towards addition of HCN).**
     - ii)acetone < ethanal < methanal *[note: the 1 is printed just below this line]* **[1]**
-- **Compartment 2025 · 56/B/S · Q33A(i-I) (VI paper) [1]: (a) (i) What happens when ethanal reacts with : (I) Semicarbazide and weak acid ?**
-    - (a) (i) (I) CH3-CH=NNHCONH2 *[note: pasted picture]* / Ethanal semicarbazone is formed. *[note: the 1 is printed between the (I) and (II) lines]* **[1]**
-- **Compartment 2025 · 56/B/S · Q33A(i-III) (VI paper) [1]: (a) (i) What happens when ethanal reacts with : (III) Excess ethanol in presence of dry HCl gas ?**
-    - (III) CH3-CH(OC2H5)2 *[note: drawn: C bonded to CH3, H and two OC2H5]* / Ethanal acetal is formed. **[1]**
 - **Compartment 2025 · 56/B/S · Q33B(ii-II) (VI paper) [1]: (b) (ii) Arrange the following compounds in increasing order of their property as indicated : (II) Ethanal, Propanone, Methanal (Reactivity in nucleophilic addition reactions)**
     - (II) Propanone < Ethanal < Methanal *[note: pasted picture]* **[1]**
-- **Compartment 2025 · 56/S/1 · Q28(a) [1]: Give plausible explanation for each of the following : (a) Sodium hydrogen sulphite is used for separation and purification of aldehydes.** (also in 1 other set)
-    - (a) Because aldehydes form water soluble hydrogensulphite addition compounds which can be converted back to the aldehydes on treating it with dilute mineral acid or alkali. **[1]**
 - **Compartment 2025 · 56/S/1 · Q28(b) [1]: Give plausible explanation for each of the following : (b) 2,2,6-trimethylcyclohexanone does not form cyanohydrin.** (also in 1 other set)
     - (b) Due to steric hindrance created by three methyl groups / Due to steric hindrance. **[1]**
-- **Compartment 2025 · 56/S/1 · Q28(c) [1]: Give plausible explanation for each of the following : (c) Only one - NH2 group of semicarbazide is involved in the formation of semicarbazone.** (also in 1 other set)
-    - (c) The other -NH2 group is in resonance with the carbonyl group. **[1]**
 - **Compartment 2025 · 56/S/3 · Q27(a) [1]: Give plausible explanation for each of the following : (a) Propanal is more reactive towards addition of HCN than propanone.**
     - (a) Because of more electrophilic carbonyl carbon and less steric hindrance. **[1]**
-- **Compartment 2025 · 56/S/3 · Q27(c) [1]: Give plausible explanation for each of the following : (c) A base has to be added for an effective reaction of carbonyl compounds with HCN.**
-    - (c) Base generates cyanide ion, which being a stronger nucleophile, readily adds to the carbonyl compounds. *[note: the 1 is printed between the two lines]* **[1]**
-- **Board 2024 · 56/5/1 · Q24(a) [1]: Draw the structures of major product(s) in each of the following reactions : (a) [ring with C=O and CHO drawn, F-2024-5651-03] -[[Ag(NH3)2]^+ OH^-]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - a) cyclohexane ring with C(=O)-O^- on the top carbon and C=O on the carbon opposite *[note: drawn, name not printed; the charge printed as "O-"]* **[1]**
-- **Board 2024 · 56/5/1 · Q24(c) [1]: Draw the structures of major product(s) in each of the following reactions : (c) [benzene ring with CHO and COOH ortho, drawn, F-2024-5651-05] -[NaCN/HCl]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - c) benzene ring with CH(OH)-CN on one carbon and COOH on the adjacent carbon *[note: drawn, name not printed; its 1 is printed beside the ring]* **[1]**
 - **Board 2024 · 56/5/1 · Q33B(ii-1) [1]: (b) (ii) Arrange the following in : (1) Decreasing reactivity towards nucleophilic addition reaction propanal, acetone, benzaldehyde.** (also in 2 other sets)
     - (ii) (1) propanal> benzaldehyde > Acetone **[1]**
 - **Board 2024 · 56/B · Q12 (VI paper) [1]: Which of the following compounds is most reactive towards nucleophilic addition reactions ? [options (C) and (D) drawn, F-2024-56B-01] — A) CH3CHO | B) CH3 - CO - CH3 | C) C6H5-CHO (drawn: benzene ring with CHO) | D) C6H5-COCH3 (drawn: benzene ring with COCH3) *(figure in the paper: ask the instructor)***
     - (A) **[1]**
-- **Board 2024 · 56/B · Q30A(c-ii) (VI paper) [1]: (c) (ii) Why is addition of sodium hydrogen sulphite to aldehydes used for separation and purification of aldehydes ?**
-    - (ii)Because the addition compounds are water soluble and can be converted back to original carbonyl compounds by treating them with dilute mineral acid or alkali. **[1]**
-- **Board 2024 · 56/B · Q30B(c-ii) (VI paper) [1]: (c) What happens when : (ii) propanone is treated with HCN ?**
-    - (ii)Propanone cyanohydrin is formed / (CH3)2C=O *[note: drawn, delta+ on C and delta- on O, with curved arrows]* + :CN^- -[H^+]<=> (CH3)2C(CN)(OH) *[note: drawn; name printed: Cyanohydrin; pasted picture]* **[1]**
-- **Compartment 2024 · 56/B/S · Q20(a) (VI paper) [1]: Predict the products formed when propanone reacts with following reagents : (a) CH3MgBr and then H3O^+**
-    - (a) 2-Methylproan-2-ol *[note: sic; 2-methylpropan-2-ol]* **[1]**
-- **Compartment 2024 · 56/B/S · Q33B(i-2) (VI paper) [1]: (b) (i) What happens when (2) CH3CHO is treated with HCN, and**
-    - (2) CH3CH(OH)CN / Ethanal cyanohydrins is formed. **[1]**
 - **Compartment 2024 · 56/S/1 · Q20A(i) [1]: (a) Account for the following : (i) CH3CHO is more reactive than CH3COCH3 towards reaction with HCN.** (also in 2 other sets)
     - (a) (i) In CH3CHO carbonyl carbon is more electrophilic and has less steric hinderance than CH3COCH3. **[1]**
-- **Compartment 2024 · 56/S/1 · Q33A(i-I) [1]: (a) (i) Explain with the help of chemical reaction when : (I) Acetone is treated with semicarbazide.** (also in 2 other sets)
-    - (a) (i) (I) (CH3)2C=O *[note: drawn]* + H2N-NH-C(=O)-NH2 *[note: drawn]* -> (CH3)2C=N-NH-C(=O)-NH2 *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/1/1 · Q29A(ii) [1]: (a) Explain why : (ii) Sodium bisulphite is used for the purification of aldehydes and ketones.** (also in 2 other sets)
-    - (ii) Because aldehydes & ketones form addition compound with NaHSO3 which on hydrolysis forms pure aldehydes & ketones. *[note: printed 1 x 3 in one cell]* **[1]**
-- **Board 2023 · 56/1/1 · Q35B(ii) [1]: (b) (ii) Write the structure of oxime of acetone.** (also in 2 other sets)
-    - (ii) (CH3)2C=N-OH *[note: drawn: H3C-C(=N-OH)-CH3; name not printed]* **[1]**
 - **Board 2023 · 56/2/1 · Q10 [1]: Which of the following is most reactive in nucleophilic addition reactions ? — A) HCHO | B) CH3CHO | C) CH3COCH3 | D) CH3COC2H5**
     - (A) **[1]**
-- **Board 2023 · 56/2/1 · Q31(a) [1]: (a) Write the name of the product when an aldehyde reacts with excess alcohol in presence of dry HCl.** (also in 2 other sets)
-    - (a) Acetal **[1]**
 - **Board 2023 · 56/2/1 · Q31A(c-i) [1]: (c) (i) Arrange the following compounds in increasing order of their reactivity towards CH3MgBr : CH3CHO, (CH3)3C-C(=O)-CH3, CH3-C(=O)-CH3** (also in 2 other sets)
     - (c) (i) (CH3)3C-CO-CH3 *[note: drawn: three H3C on one C, then C=O, then CH3]* < CH3COCH3 < CH3CHO **[1]**
-- **Board 2023 · 56/2/1 · Q31B(c-i) [1]: (c) Write the main product in the following : (i) [cyclohexanone ring with CHO drawn] -[[Ag(NH3)2]^+]-> [structure printed, F-2023-5621-06] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (c) (i) 3-oxocyclohexane-1-carboxylate *[note: drawn: cyclohexanone ring with COO^- on the second carbon from C=O; name not printed]* *[note: printed 1 x 2 in one cell beside (ii)]* **[1]**
-- **Board 2023 · 56/2/1 · Q31B(c-ii) [1]: (c) Write the main product in the following : (ii) C6H5-CHO [drawn] -[H2NCONHNH2]-> [structure printed, F-2023-5621-07] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (ii) C6H5-CH=N-NHCONH2 *[note: drawn: benzene ring-C(H)=NNHCONH2; name not printed]* *[note: printed 1 x 2 in one cell beside (ii)]* **[1]**
-- **Board 2023 · 56/2/2 · Q11 [1]: Aldehydes and ketones react with hydroxylamine to form — A) hydrazones | B) cyanohydrins | C) semicarbazones | D) Oxime**
-    - (D) **[1]**
 - **Board 2023 · 56/3/1 · Q3 [1]: The reactivities of the carbonyl compounds HCHO (I), CH3CHO (II) and CH3COCH3 (III) towards nucleophilic addition reaction decreases in the order : — A) III > II > I | B) I > II > III | C) II > III > I | D) I > III > II**
     - (B) **[1]**
 - **Board 2023 · 56/3/1 · Q23(b) [1]: Give reasons for the following : (b) Propanal is more reactive than Propanone towards addition of HCN.** (also in 1 other set)
     - (b) Due to the steric effect and electronic reasons. **[1]**
 - **Board 2023 · 56/3/1 · Q34B(ii-2) [1]: (b) (ii) Arrange the following compounds in increasing order of their property as indicated : (2) Ethanal, Propanal, Butanone, Propanone (Reactivity in nucleophilic addition reactions)** (also in 2 other sets)
     - (2) Butanone < Propanone < Propanal < Ethanal **[1]**
-- **Board 2023 · 56/4/1 · Q24A(ii) [1]: (a) Write the products of the following reactions : (ii) cyclopentanone [drawn] + H2NNH - CO - NH2 -[H^+]-> [structure printed, F-2023-5641-03] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (ii) cyclopentylidene: five-membered ring =NNHCONH2 *[note: drawn; name not printed]* *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/4/1 · Q24B(ii) [1]: (b) Do the following conversions in not more than two steps : (ii) Benzaldehyde to 1-Phenylethanol** (also in 2 other sets)
-    - (ii) C6H5-CHO *[note: drawn with C=O and H]* -[(i) CH3MgBr *[note: above the arrow]*; (ii) H3O^+ *[note: below it]*]-> C6H5-CH(OH)-CH3 *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/4/3 · Q13 [1]: Which of the following is an 'Acetal' ? [options (b)-(d) drawn as branched formulas, F-2023-5643-11] — A) CH3CH2 - OCH3 | B) (H3C)2C< bonded to two O, O - CH2 - CH2 - O closing a ring (drawn) | C) CH3 - CH(OCH3)2 (drawn as two OCH3 branches) | D) CH3 - CH(OH)(OCH3) (drawn as OH and OCH3 branches) *(figure in the paper: ask the instructor)***
-    - (C) **[1]**
 - **Board 2023 · 56/B · Q33(b-ii) (VI paper) [1]: (b) Give reasons for the following : (ii) Propanone is less reactive towards nucleophilic addition reaction as compared to propanal.**
     - (ii) Because of steric hindrance and electronic reasons. **[1]**
-- **Compartment 2023 · 56/B · Q35A(i-2) (VI paper) [1]: (a) (i) Write the products formed when Methanal reacts with the following : (2) Semicarbazide/weak acid**
-    - (ii) HCH=NNHCONH2 / Methanal semicarbazone **[1]**
-- **Compartment 2023 · 56/B · Q35A(i-3) (VI paper) [1]: (a) (i) Write the products formed when Methanal reacts with the following : (3) CH3MgBr/H2O**
-    - (iii) CH3CH2OH / Ethanol **[1]**
 - **Board 2022 (Term 2) · 56/1/1 · Q12(a) [1]: (a) Arrange the following in the increasing order of their reactivity towards nucleophilic addition reaction. : CH3COCH3, CH3CHO, HCHO, C6H5COCH3** (also in 2 other sets)
     - (a) C6H5COCH3 < CH3COCH3 < CH3CHO < HCHO **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q6A(iii) [1]: (a) Write the major products in the following : (iii) CH3-C(H)=O [drawn, F-T2-2022-5621-03] -[NH2OH]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (iii) CH3-CH=N-OH *[note: drawn: H below the C]* / Ethanal oxime *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q6B(iii) [1]: (b) (iii) Draw the structure of the following derivative : 2,4-Dinitrophenylhydrazone of Propanone** (also in 2 other sets)
-    - (iii) (CH3)2C=N-NH-C6H3(NO2)2 *[note: drawn: CH3-C(CH3)=NNH- to the ring, NO2 on the next ring carbon and NO2 opposite the NNH carbon; name not printed]* **[1]**
-- **Board 2022 (Term 2) · 56/2/2 · Q1(i) [1]: Predict the products formed when CH3CH2CHO reacts with the following reagents : (Any two) (i) PhMgBr and then H3O^+**
-    - (i) CH3-CH2-CH(OH)-C6H5 *[note: drawn: OH above the CH, benzene ring on the same CH; pasted picture]* / 1-Phenylpropanol *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/2/2 · Q1(iii) [1]: Predict the products formed when CH3CH2CHO reacts with the following reagents : (Any two) (iii) HCN**
-    - (c) *[note: sic; the paper's part (iii)]* CH3-CH2-CH(OH)-CN *[note: drawn: CN above, OH below and H to the right of the last C; pasted picture]* / 2- Hydroxybutane nitrile *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/2/3 · Q1(i) [1]: Predict the products formed when CH3CHO reacts with the following reagents : (Any two) (i) CH3MgBr and then H3O^+**
-    - (i) CH3CH(OH)-CH3 *[note: drawn: CH3CHOH with CH3 below the middle C]* / Propan-2-ol *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/2/3 · Q1(iii) [1]: Predict the products formed when CH3CHO reacts with the following reagents : (Any two) (iii) Tollens' reagent**
-    - (iii) CH3COO^- / Acetate ion *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
 - **Board 2022 (Term 2) · 56/2/3 · Q4B(i) [1]: (b) Arrange the following compounds in increasing order of their property as indicated : (i) CH3CHO, CH3CH2CHO, CH3-C(=O)-CH2-CH3 [drawn, F-T2-2022-5623-02], CH3-C(=O)-CH3 [drawn, F-T2-2022-5623-02] (Reactivity towards HCN) *(figure in the paper: ask the instructor)***
     - (b) (i) CH3COCH2CH3 < CH3COCH3 < CH3CH2CHO < CH3CHO **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q9A(i) [1]: (a) What happens when (i) Propanone is treated with CH3MgBr and then hydrolysed ?** (also in 2 other sets)
-    - (a) (i) (CH3)3C-OH *[note: drawn: C bonded to three CH3 and to OH]* / 2-Methylpropan-2-ol *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q9A(ii) [1]: (a) What happens when (ii) Ethanal is treated with excess ethanol and acid ?** (also in 2 other sets)
-    - (ii) CH3-CH(OC2H5)2 *[note: drawn: C bonded to CH3, H and two OC2H5]* / Diethoxy ethane / Acetal of ethanal *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
 - **Board 2022 (Term 2) · 56/3/1 · Q11B(i) [1]: (b) (i) Which will undergo faster nucleophilic addition reaction ? Acetaldehyde or Propanone** (also in 2 other sets)
     - (b) (i) Acetaldehyde **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q11B(iii) [1]: (b) (iii) Draw structure of the semicarbazone of Ethanal.** (also in 2 other sets)
-    - (iii) CH3CH=NNHCONH2 *[note: name not printed]* **[1]**
 - **Board 2022 (Term 2) · 56/3/2 · Q1(i) [1]: Arrange the following compounds in increasing order of their property as indicated in bracket : (Any two) (i) CH3-CHO, CH3-C(=O)-CH3 [drawn, F-T2-2022-5632-01], CH3-C(=O)-C(CH3)3 [drawn, F-T2-2022-5632-01], (reactivity towards HCN) *(figure in the paper: ask the instructor)***
     - (i) CH3-C(=O)-C(CH3)3 < CH3-C(=O)-CH3 < CH3-CHO *[note: pasted picture: both C=O drawn below the chain, C(CH3)3 drawn with one CH3 above, one below and one to the right; names not printed]* *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/3/3 · Q2(ii) [1]: Write the products formed when benzaldehyde reacts with the following reagents (Any two) : (ii) H2N-OH in presence of weak acid**
-    - (ii) C6H5-CH=N-OH *[note: pasted picture]* / Benzaldehyde oxime *[note: printed 1 x 2 = 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/3/3 · Q2(iii) [1]: Write the products formed when benzaldehyde reacts with the following reagents (Any two) : (iii) Tollen's reagent**
-    - (iii) C6H5-COO^- *[note: pasted picture]* / Benzoate ion *[note: printed 1 x 2 = 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
 - **Board 2022 (Term 2) · 56/4/1 · Q1(i) [1]: Arrange the following compounds in the increasing order of their property indicated : (Any two) (i) Acetaldehyde, Benzaldehyde, Acetophenone, Acetone (Reactivity towards HCN)**
     - (i) Acetophenone < Benzaldehyde < Acetone < Acetaldehyde *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
 - **Board 2022 (Term 2) · 56/4/2 · Q3(i) [1]: Give reasons for the following statements : (Any two) (i) Benzaldehyde is less reactive than propanal in nucleophilic addition reactions.**
@@ -296,150 +207,241 @@
     - (i) Acetophenone < Benzaldehyde < Acetone < Acetaldehyde **[1]**
 - **Board 2022 (Term 2) · 56/5/1 · Q2(a) [1]: Arrange the following in the increasing order of their property indicated : (a) Ethanal, Propanone, Propanal, Butanone (reactivity towards nucleophilic addition)** (also in 1 other set)
     - (a) Butanone < Propanone < Propanal < Ethanal **[1]**
-- **Board 2022 (Term 2) · 56/B/5 · Q10A(i) [1]: (a) Give reasons for the following : (i) In semicarbazide, there are two -NH2 groups, but only one is involved in the formation of semicarbazones.**
-    - (a) (i) Because one NH2 is involved in resonance with -C(=O)- (carbonyl) due to which it acquires positive charge. **[1]**
 - **Board 2022 (Term 2) · 56/B/5 · Q12(ii) [1]: (ii) Arrange the following compounds in the increasing order of their reactivity towards nucleophilic addition reaction : Ethanal, Acetone, Propanal, Acetophenone**
     - (ii) Acetophenone < acetone < Propanal < Ethanal **[1]**
+- **Compartment 2022 · 56/B/6 · Q11(a) (VI paper) [1]: (a) Arrange the following compounds in increasing order of their reactivity in nucleophilic addition reactions : Ethanal, Propanal, Propanone, Butanone**
+    - (a) Butanone < Propanone < Propanal < Ethanal **[1]**
+
+## 8. Addition of HCN, NaHSO3, alcohols and Grignard reagents (§8.4)
+
+- **SQP 2026-27 · Q31A(I-b) [1]: Account for the following b. Alcohols are added to carbonyl compounds in the presence of dry HCl gas.**
+    - b) Dry hydrogen chloride protonates the oxygen of the carbonyl compounds and therefore, increases the electrophilicity of the carbonyl carbon facilitating the nucleophilic attack of alcohol. **[1]**
+- **SQP 2026-27 · Q31A(I-c) [1]: Account for the following c. The reaction of aldehydes with sodium hydrogen sulphite is commonly used for the separation and purification of aldehydes.**
+    - c) The hydrogen sulphite addition compound is water soluble and can be converted back to the original carbonyl compound by treating it with dilute mineral acid or alkali. Therefore, these are useful for separation and purification of aldehydes. **[1]**
+- **Board 2026 · 56/3/1 · Q32A(i-I) [1]: (a) (i) Write the product(s) when : (I) One mol of ethanal is treated with 1 mol of CH3OH in the presence of dry HCl gas.** (also in 2 other sets)
+    - (a) (i) (I) CH3-CH(OCH3)(OH) *[note: drawn: CH3-CH with bonds to OCH3 and OH]* **[1]**
+- **Board 2026 · 56/4/1 · Q32A(i-I) [1]: (a) (i) How will you bring about the following conversions : (I) Bromobenzene to 1-phenylethanol** (also in 2 other sets)
+    - (a) (i) (I) C6H5-Br *[note: drawn]* -[Mg/dry ether]-> C6H5-MgBr *[note: drawn]* -[CH3-CHO / H2O]-> C6H5-CH(OH)-CH3 *[note: drawn]* *[note: pasted picture]* **[1]**
+- **Board 2026 · 56/5/3 · Q27(b) [1]: How do you convert the following ? (b) Bromobenzene to 1-Phenylethanol**
+    - (b) C6H5-Br *[note: drawn]* -[Mg / Dry Ether]-> C6H5-MgBr *[note: drawn]* -[CH3 CHO / H2O]-> C6H5-CH(OH)-CH3 *[note: drawn: CH3 over CH-OH on the ring carbon; name not printed]* *[note: Mg printed over the first arrow, Dry Ether under it; CH3 CHO over the second, H2O under it; pasted picture; its 1 is in the 1x3 cell printed beside (a)]* **[1]**
+- **Board 2026 · 56/B · Q31B(i-II) (VI paper) [1]: (b) (i) Write the names of the product(s) formed when : (II) Ethanal is treated with CH3MgBr, followed by hydrolysis.**
+    - (II) Propan - 2 - ol is formed. **[1]**
+- **Compartment 2025 · 56/B/S · Q33A(i-III) (VI paper) [1]: (a) (i) What happens when ethanal reacts with : (III) Excess ethanol in presence of dry HCl gas ?**
+    - (III) CH3-CH(OC2H5)2 *[note: drawn: C bonded to CH3, H and two OC2H5]* / Ethanal acetal is formed. **[1]**
+- **Compartment 2025 · 56/S/1 · Q28(a) [1]: Give plausible explanation for each of the following : (a) Sodium hydrogen sulphite is used for separation and purification of aldehydes.** (also in 1 other set)
+    - (a) Because aldehydes form water soluble hydrogensulphite addition compounds which can be converted back to the aldehydes on treating it with dilute mineral acid or alkali. **[1]**
+- **Compartment 2025 · 56/S/3 · Q27(c) [1]: Give plausible explanation for each of the following : (c) A base has to be added for an effective reaction of carbonyl compounds with HCN.**
+    - (c) Base generates cyanide ion, which being a stronger nucleophile, readily adds to the carbonyl compounds. *[note: the 1 is printed between the two lines]* **[1]**
+- **Board 2024 · 56/5/1 · Q24(c) [1]: Draw the structures of major product(s) in each of the following reactions : (c) [benzene ring with CHO and COOH ortho, drawn, F-2024-5651-05] -[NaCN/HCl]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - c) benzene ring with CH(OH)-CN on one carbon and COOH on the adjacent carbon *[note: drawn, name not printed; its 1 is printed beside the ring]* **[1]**
+- **Board 2024 · 56/B · Q30A(c-ii) (VI paper) [1]: (c) (ii) Why is addition of sodium hydrogen sulphite to aldehydes used for separation and purification of aldehydes ?**
+    - (ii)Because the addition compounds are water soluble and can be converted back to original carbonyl compounds by treating them with dilute mineral acid or alkali. **[1]**
+- **Board 2024 · 56/B · Q30B(c-ii) (VI paper) [1]: (c) What happens when : (ii) propanone is treated with HCN ?**
+    - (ii)Propanone cyanohydrin is formed / (CH3)2C=O *[note: drawn, delta+ on C and delta- on O, with curved arrows]* + :CN^- -[H^+]<=> (CH3)2C(CN)(OH) *[note: drawn; name printed: Cyanohydrin; pasted picture]* **[1]**
+- **Compartment 2024 · 56/B/S · Q20(a) (VI paper) [1]: Predict the products formed when propanone reacts with following reagents : (a) CH3MgBr and then H3O^+**
+    - (a) 2-Methylproan-2-ol *[note: sic; 2-methylpropan-2-ol]* **[1]**
+- **Compartment 2024 · 56/B/S · Q33B(i-2) (VI paper) [1]: (b) (i) What happens when (2) CH3CHO is treated with HCN, and**
+    - (2) CH3CH(OH)CN / Ethanal cyanohydrins is formed. **[1]**
+- **Board 2023 · 56/1/1 · Q29A(ii) [1]: (a) Explain why : (ii) Sodium bisulphite is used for the purification of aldehydes and ketones.** (also in 2 other sets)
+    - (ii) Because aldehydes & ketones form addition compound with NaHSO3 which on hydrolysis forms pure aldehydes & ketones. *[note: printed 1 x 3 in one cell]* **[1]**
+- **Board 2023 · 56/2/1 · Q31(a) [1]: (a) Write the name of the product when an aldehyde reacts with excess alcohol in presence of dry HCl.** (also in 2 other sets)
+    - (a) Acetal **[1]**
+- **Board 2023 · 56/4/1 · Q24B(ii) [1]: (b) Do the following conversions in not more than two steps : (ii) Benzaldehyde to 1-Phenylethanol** (also in 2 other sets)
+    - (ii) C6H5-CHO *[note: drawn with C=O and H]* -[(i) CH3MgBr *[note: above the arrow]*; (ii) H3O^+ *[note: below it]*]-> C6H5-CH(OH)-CH3 *[note: drawn]* *[note: pasted picture]* **[1]**
+- **Board 2023 · 56/4/3 · Q13 [1]: Which of the following is an 'Acetal' ? [options (b)-(d) drawn as branched formulas, F-2023-5643-11] — A) CH3CH2 - OCH3 | B) (H3C)2C< bonded to two O, O - CH2 - CH2 - O closing a ring (drawn) | C) CH3 - CH(OCH3)2 (drawn as two OCH3 branches) | D) CH3 - CH(OH)(OCH3) (drawn as OH and OCH3 branches) *(figure in the paper: ask the instructor)***
+    - (C) **[1]**
+- **Compartment 2023 · 56/B · Q35A(i-3) (VI paper) [1]: (a) (i) Write the products formed when Methanal reacts with the following : (3) CH3MgBr/H2O**
+    - (iii) CH3CH2OH / Ethanol **[1]**
+- **Board 2022 (Term 2) · 56/2/2 · Q1(i) [1]: Predict the products formed when CH3CH2CHO reacts with the following reagents : (Any two) (i) PhMgBr and then H3O^+**
+    - (i) CH3-CH2-CH(OH)-C6H5 *[note: drawn: OH above the CH, benzene ring on the same CH; pasted picture]* / 1-Phenylpropanol *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/2/2 · Q1(iii) [1]: Predict the products formed when CH3CH2CHO reacts with the following reagents : (Any two) (iii) HCN**
+    - (c) *[note: sic; the paper's part (iii)]* CH3-CH2-CH(OH)-CN *[note: drawn: CN above, OH below and H to the right of the last C; pasted picture]* / 2- Hydroxybutane nitrile *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/2/3 · Q1(i) [1]: Predict the products formed when CH3CHO reacts with the following reagents : (Any two) (i) CH3MgBr and then H3O^+**
+    - (i) CH3CH(OH)-CH3 *[note: drawn: CH3CHOH with CH3 below the middle C]* / Propan-2-ol *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q9A(i) [1]: (a) What happens when (i) Propanone is treated with CH3MgBr and then hydrolysed ?** (also in 2 other sets)
+    - (a) (i) (CH3)3C-OH *[note: drawn: C bonded to three CH3 and to OH]* / 2-Methylpropan-2-ol *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q9A(ii) [1]: (a) What happens when (ii) Ethanal is treated with excess ethanol and acid ?** (also in 2 other sets)
+    - (ii) CH3-CH(OC2H5)2 *[note: drawn: C bonded to CH3, H and two OC2H5]* / Diethoxy ethane / Acetal of ethanal *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q10B(iii) [1]: (b) An organic compound (A) with molecular formula C5H10O does not reduce Tollens' reagent, but forms an addition compound with NaHSO3 and gives positive iodoform test on heating with NaOH in the presence of I2. On vigorous oxidation, it gives ethanoic and propanoic acid. Write (iii) the reaction of (A) with NaHSO3.**
+    - (iii) CH3-C(=O)-CH2CH2CH3 + Na^+ HSO3^- <=> CH3-C(OH)(SO3^- Na^+)-CH2CH2CH3 *[note: drawn: SO3^- Na^+ above and OH below the second carbon; pasted picture; name not printed]* **[1]**
 - **Board 2022 (Term 2) · 56/B/5 · Q12A(iv-II) [1]: (iv) (a) Write the major product in the following reactions : (II) C6H5-CHO [drawn, F-T2-2022-56B5-02] -[HCN]-> *(figure in the paper: ask the instructor)***
     - (II) C6H5-CH(OH)-CN *[note: drawn: OH to the right of the CH, CN below it]* / 2-Hydroxy-2-phenylethane nitrile *[note: printed 1 + 1 in one cell beside (II), one mark for each of (I) and (II)]* **[1]**
 - **Compartment 2022 · 56/B/6 · Q9A(iii) (VI paper) [1]: (a) Write the reactions of ethanal with (iii) HCN**
     - (iii) CH3CHO -[HCN]-> CH3CH(CN)OH *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
 - **Compartment 2022 · 56/B/6 · Q9B(ii) (VI paper) [1]: (b) How will you convert the following : (ii) Propanone to t-butyl alcohol**
     - (ii) CH3COCH3 -[(1) CH3MgBr over the arrow, (2) H2O under it *[note: printed at the top of p5]*]-> (CH3)3COH *[note: text on p4 but for (2) H2O; printed 1 x 3 in one cell on p5 below (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
-- **Compartment 2022 · 56/B/6 · Q11(a) (VI paper) [1]: (a) Arrange the following compounds in increasing order of their reactivity in nucleophilic addition reactions : Ethanal, Propanal, Propanone, Butanone**
-    - (a) Butanone < Propanone < Propanal < Ethanal **[1]**
 
-## 7. α-hydrogen chemistry: aldol and Cannizzaro (§8.4)
+## 9. Ammonia derivatives: oximes, hydrazones and semicarbazones (§8.4)
 
-- **SQP 2026-27 · Q24(I) [1]: Identify each name reaction and complete the missing reactant/ product in the given reaction sequence. (I) 2CH3CHO -[?]-> CH3CH(OH)CH2CHO**
-    - I. Aldol condensation, dil NaOH *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
-- **Board 2026 · 56/1/1 · Q26(b) [1]: Give reasons for the following : (b) Alpha (alpha) hydrogens of aldehydes and ketones are acidic in nature.** (also in 2 other sets)
-    - (b) Due to the strong electron withdrawing effect of the carbonyl group / resonance stabilisation of their conjugate base. **[1]**
-- **Board 2026 · 56/2/1 · Q27(b) [1]: Write the reaction involved in (b) Cannizzaro's reaction** (also in 2 other sets)
-    - (b) HCHO + HCHO *[note: both drawn as H2C=O]* + Conc. KOH -[Delta]-> H3COH + HCOOK **[1]**
-- **Board 2026 · 56/2/1 · Q31A(b-ii) [1]: (A) (b) (ii) Identify the compounds, which would undergo Aldol condensation : HCHO, C6H5CHO, CH3CHO, [cyclohexanone drawn, F-2026-5621-05] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (ii) CH3CHO, cyclohexanone *[note: drawn: six-membered ring with C=O; name not printed]* *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
-- **Board 2026 · 56/3/1 · Q32A(i-II) [1]: (a) (i) Write the product(s) when : (II) Benzaldehyde is treated with conc. NaOH.** (also in 2 other sets)
-    - (II) C6H5-COONa *[note: drawn]* + C6H5-CH2OH *[note: drawn]* *[note: pasted picture]* *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
-- **Board 2026 · 56/3/1 · Q32B(ii) [1]: (b) (ii) Why are alpha-hydrogen atoms of aldehydes and ketones acidic in nature ?** (also in 2 other sets)
-    - (ii) Because of electron withdrawing nature of carbonyl group / Because of resonance stabilisation of its conjugate base. **[1]**
-- **Board 2026 · 56/4/1 · Q32B(i-II) [1]: (b) (i) Write the products formed when benzaldehyde reacts with the following reagents : (II) Acetophenone in the presence of dilute NaOH followed by heating** (also in 2 other sets)
-    - (II) C6H5-CH=CH-CO-C6H5 *[note: drawn with the C=O]* *[note: pasted picture]* **[1]**
+- **SQP 2026-27 · Q31A(I-a) [1]: Account for the following a. The pH should be around 3.5 during the addition of ammonia derivative compounds to aldehyde/ ketone.**
+    - I. a) A highly acidic medium protonates the ammonia derivatives, reducing their nucleophilicity. In a basic medium, the carbonyl compound is not protonated. reducing its electrophilicity for nucleophilic attack. Hence, a mildly acidic pH of about 3.5 gives the best rate for derivative formation. **[1]**
+- **Board 2026 · 56/1/1 · Q26(c) [1]: Give reasons for the following : (c) Nucleophilic addition of ammonia and its derivatives does not occur with carbonyl group in strongly acidic medium.** (also in 2 other sets)
+    - (c) Protonation of nucleophile takes place in strongly acidic medium. **[1]**
+- **Board 2026 · 56/1/1 · Q31B(i) [1]: Answer the following questions : (i) Draw structure of the 2, 4-dinitrophenyl hyzdrazone (sic) derivative of benzaldehyde.** (also in 2 other sets)
+    - (i) C6H5-CH=N-NH-C6H3(NO2)2 *[note: drawn: NO2 at the 2- and 4-positions of the second ring; benzaldehyde 2,4-dinitrophenylhydrazone, name not printed]* **[1]**
+- **Board 2026 · 56/3/1 · Q32B(i) [1]: (b) (i) Draw the structure of the semicarbazone of acetone.** (also in 2 other sets)
+    - (b) (i) CH3-C(CH3)=NNHCONH2 *[note: drawn: CH3-C=NNHCONH2 with the second CH3 below the C]* **[1]**
+- **Board 2026 · 56/4/1 · Q32B(i-I) [1]: (b) (i) Write the products formed when benzaldehyde reacts with the following reagents : (I) 2,4-Dinitrophenylhydrazine** (also in 2 other sets)
+    - (b) (i) (I) C6H5-CH=N-NH-C6H3(NO2)2 *[note: drawn: NO2 ortho and NO2 para to the NH on the second ring]* *[note: pasted picture]* **[1]**
+- **Board 2026 · 56/5/1 · Q28A(iii) [1]: (a) (iii) Complete the equation : CH3(H)C=O + NH2-NH2 -[H^+]->** (also in 2 other sets)
+    - (iii) CH3(H)C=NNH2 + H2O *[note: drawn: CH3 and H on the carbon, C=N-NH2]* *[note: pasted picture]* **[1]**
+- **Compartment 2026 · 56/7/1 · Q30B(b-ii) [1]: (b) (ii) Draw the structure of the semicarbazone of cyclohexanone.** (also in 2 other sets)
+    - (b) (ii) cyclohexanone semicarbazone drawn: cyclohexane ring =N-NH-C(=O)-NH2 *[note: C6H10=N-NH-CO-NH2; pasted picture on p7, label on p6; name not printed]* **[1]**
+- **Board 2026 · 56/B · Q31A(ii) (VI paper) [1]: (a) Give reasons for the following : (ii) There are two -NH2 groups in semicarbazide. However, only one -NH2 groups (sic) is involved in the formation of semicarbazones.**
+    - (ii) Because - NH2 with CO group is involved in resonance and acquire the charge due to which it does not undergo nucleophilic reaction. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
+- **Compartment 2025 · 56/B/S · Q33A(i-I) (VI paper) [1]: (a) (i) What happens when ethanal reacts with : (I) Semicarbazide and weak acid ?**
+    - (a) (i) (I) CH3-CH=NNHCONH2 *[note: pasted picture]* / Ethanal semicarbazone is formed. *[note: the 1 is printed between the (I) and (II) lines]* **[1]**
+- **Compartment 2025 · 56/S/1 · Q28(c) [1]: Give plausible explanation for each of the following : (c) Only one - NH2 group of semicarbazide is involved in the formation of semicarbazone.** (also in 1 other set)
+    - (c) The other -NH2 group is in resonance with the carbonyl group. **[1]**
+- **Compartment 2024 · 56/S/1 · Q33A(i-I) [1]: (a) (i) Explain with the help of chemical reaction when : (I) Acetone is treated with semicarbazide.** (also in 2 other sets)
+    - (a) (i) (I) (CH3)2C=O *[note: drawn]* + H2N-NH-C(=O)-NH2 *[note: drawn]* -> (CH3)2C=N-NH-C(=O)-NH2 *[note: drawn]* *[note: pasted picture]* **[1]**
+- **Board 2023 · 56/1/1 · Q35B(ii) [1]: (b) (ii) Write the structure of oxime of acetone.** (also in 2 other sets)
+    - (ii) (CH3)2C=N-OH *[note: drawn: H3C-C(=N-OH)-CH3; name not printed]* **[1]**
+- **Board 2023 · 56/2/1 · Q31B(c-ii) [1]: (c) Write the main product in the following : (ii) C6H5-CHO [drawn] -[H2NCONHNH2]-> [structure printed, F-2023-5621-07] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) C6H5-CH=N-NHCONH2 *[note: drawn: benzene ring-C(H)=NNHCONH2; name not printed]* *[note: printed 1 x 2 in one cell beside (ii)]* **[1]**
+- **Board 2023 · 56/2/2 · Q11 [1]: Aldehydes and ketones react with hydroxylamine to form — A) hydrazones | B) cyanohydrins | C) semicarbazones | D) Oxime**
+    - (D) **[1]**
+- **Board 2023 · 56/4/1 · Q24A(ii) [1]: (a) Write the products of the following reactions : (ii) cyclopentanone [drawn] + H2NNH - CO - NH2 -[H^+]-> [structure printed, F-2023-5641-03] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) cyclopentylidene: five-membered ring =NNHCONH2 *[note: drawn; name not printed]* *[note: pasted picture]* **[1]**
+- **Compartment 2023 · 56/B · Q35A(i-2) (VI paper) [1]: (a) (i) Write the products formed when Methanal reacts with the following : (2) Semicarbazide/weak acid**
+    - (ii) HCH=NNHCONH2 / Methanal semicarbazone **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q9(ii) [1]: An organic compound 'X' with the molecular formula C5H10O forms 2,4-DNP derivative, does not reduce Tollens' reagent but gives positive iodoform test on heating with I2 in the presence of NaOH. Compound 'X' gives ethanoic acid and propanoic acid on vigorous oxidation. Write the (ii) Structure of the product obtained when compound 'X' reacts with 2,4-DNP reagent.** (also in 2 other sets)
+    - (ii) CH3-C(=O)-CH2-CH2-CH3 + H2N-NH-C6H3(NO2)2 *[note: drawn: ring with NH-NH2, NO2 on the next carbon and NO2 opposite]* -> CH3-C(=N-NH-C6H3(NO2)(NH2))-CH2CH2CH3 (Product) *[note: drawn: ring with NO2 next to the NNH carbon and NH2 opposite it]* (sic; the reagent drawn in the scheme has NO2 there, and it stays NO2: the 2,4-DNP derivative is CH3-C(=N-NH-C6H3(NO2)2)-CH2CH2CH3, NO2 at 2 and 4) **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q6A(iii) [1]: (a) Write the major products in the following : (iii) CH3-C(H)=O [drawn, F-T2-2022-5621-03] -[NH2OH]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (iii) CH3-CH=N-OH *[note: drawn: H below the C]* / Ethanal oxime *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q6B(iii) [1]: (b) (iii) Draw the structure of the following derivative : 2,4-Dinitrophenylhydrazone of Propanone** (also in 2 other sets)
+    - (iii) (CH3)2C=N-NH-C6H3(NO2)2 *[note: drawn: CH3-C(CH3)=NNH- to the ring, NO2 on the next ring carbon and NO2 opposite the NNH carbon; name not printed]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q11B(iii) [1]: (b) (iii) Draw structure of the semicarbazone of Ethanal.** (also in 2 other sets)
+    - (iii) CH3CH=NNHCONH2 *[note: name not printed]* **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q2(ii) [1]: Write the products formed when benzaldehyde reacts with the following reagents (Any two) : (ii) H2N-OH in presence of weak acid**
+    - (ii) C6H5-CH=N-OH *[note: pasted picture]* / Benzaldehyde oxime *[note: printed 1 x 2 = 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q10A(i) [1]: (a) Give reasons for the following : (i) In semicarbazide, there are two -NH2 groups, but only one is involved in the formation of semicarbazones.**
+    - (a) (i) Because one NH2 is involved in resonance with -C(=O)- (carbonyl) due to which it acquires positive charge. **[1]**
+
+## 10. Reduction to alcohols (NaBH4, LiAlH4, H2 with a catalyst) (§8.4)
+
+- **Board 2026 · 56/1/3 · Q12 [1]: Identify 'X' in the following reaction : CH3-C(=O)-CH2-C(=O)-O-CH3 -[NaBH4]-> 'X' 'X' is — A) CH3-CH(OH)-CH2-C(=O)-O-CH3 | B) CH3-C(=O)-CH2-CH2-OH | C) CH3-CH(OH)-CH2-CH2-OH | D) CH3-CH(OH)-CH2-COOH**
+    - (A) **[1]**
+- **Board 2026 · 56/2/1 · Q31A(a-i) [1]: (A) (a) How will you convert the following : (i) Propanone to Propene** (also in 2 other sets)
+    - (a) (i) CH3COCH3 + 4[H] -[LiAlH4, - H2O]-> CH3-CH(OH)-CH3 -[H2SO4 Conc., heat]-> CH3-CH=CH2 *[note: sic; by atom count CH3COCH3 + 2[H] -> CH3CH(OH)CH3, C3H6O + 2 H = C3H8O; with 4[H] and - H2O the first step gives C3H8, not the C3H8O drawn]* **[1]**
+- **Board 2026 · 56/B · Q28(a) (VI paper) [1]: How do you convert the following ? (a) Propanone to Propan-2-ol**
+    - (a) CH3-C(=O)-CH3 *[note: drawn]* -[LiAlH4]-> CH3-CH(OH)-CH3 *[note: drawn]* *[note: printed 1x3 in one cell beside the (a) line, for (a), (b) and (c)]* **[1]**
+- **Compartment 2025 · 56/B/S · Q27(c) (VI paper) [1]: How will you convert the following ? (c) Propanone to Propan-2-ol**
+    - (c) CH3-C(=O)-CH3 *[note: drawn]* -[LiAlH4]-> CH3-CH(OH)-CH3 *[note: drawn]* **[1]**
+- **Compartment 2024 · 56/B/S · Q19(b) (VI paper) [1]: Name the reagents used in the following reactions : (b) Conversion of Butan-2-one to Butan-2-ol**
+    - (b) LiAlH4 / NaBH4 / H2,Ni /Pt/Pd **[1]**
+- **Compartment 2024 · 56/S/1 · Q33B(ii-I) [1]: (b) (ii) How will you bring about the following conversions ? (I) Propanone to Propene** (also in 2 other sets)
+    - (ii) (I) CH3COCH3 -[LiAlH4]-> H3C-CH(OH)-CH3 -[H2SO4 (Conc.), Heat]-> H3C-CH=CH2 *[note: pasted picture]* **[1]**
+- **Board 2023 · 56/4/2 · Q7 [1]: The product formed in the reaction : [cyclohexane ring with C=O on one ring carbon and COOC2H5 on the carbon meta to it (drawn)] -[NaBH4]-> is [all four options drawn as structures, F-2023-5642-10] — A) ring (drawn) with HO and COOC2H5 on ring carbons 1 and 3 | B) ring (drawn) with C=O and CH2OH on ring carbons 1 and 3 | C) ring (drawn) with HO and CH2OH on ring carbons 1 and 3 | D) ring (drawn) with only COOC2H5 *(figure in the paper: ask the instructor)***
+    - (A) **[1]**
+- **Compartment 2023 · 56/B · Q24(b) (VI paper) [1]: How will you convert ethanal into : (b) Ethanol**
+    - (b) CH3CHO -[LiAlH4]-> CH3CH2OH *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/2/2 · Q1(ii) [1]: Predict the products formed when CH3CH2CHO reacts with the following reagents : (Any two) (ii) LiAlH4**
+    - (ii) CH3CH2CH2OH / Propanol *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q9A(i) (VI paper) [1]: (a) Write the reactions of ethanal with (i) LiAlH4**
+    - (i) CH3CHO -[LiAlH4]-> CH3CH2OH *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+
+## 11. Reduction to hydrocarbons: Clemmensen and Wolff-Kishner (§8.4)
+
+- **SQP 2026-27 · Q24(III) [1]: Identify each name reaction and complete the missing reactant/ product in the given reaction sequence. (III) >C=O -[NH2NH2, -H2O]-> __?__ -[KOH/ethylene glycol, Heat]-> >CH2 + N2**
+    - III. Wolf -kishner *[note: sic]* reduction, >C=N.NH2 *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
+- **Board 2026 · 56/3/1 · Q32B(v) [1]: (b) (v) Write the product when [cyclohexanecarbaldehyde drawn, F-2026-5631-03] reacts with Zn(Hg)/conc. HCl. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (v) C6H11-CH3 *[note: drawn: saturated six-membered ring with CH3; methylcyclohexane, name not printed]* **[1]**
 - **Board 2026 · 56/5/1 · Q1 [1]: Which of the reactions is used in the conversion of a ketone into hydrocarbon ? — A) Reimer-Tiemann reaction | B) Wolff-Kishner reduction | C) Aldol condensation | D) Stephen reaction** (also in 2 other sets)
     - (B) **[1]**
-- **Compartment 2026 · 56/7/1 · Q30(a) [2]: (a) From the compounds given below, identify which would undergo aldol condensation and which would undergo Cannizzaro reaction ? Cyclohexanone, Benzaldehyde, Methanal, 2-Methylpentanal** (also in 2 other sets)
-    - (a) Aldol condensation : Cyclohexanone **[0.5]**
-    - 2 - Methylpentanal **[0.5]**
-    - Cannizzaro reaction : Benzaldehyde **[0.5]**
-    - Methanal **[0.5]**
-- **Compartment 2026 · 56/7/1 · Q30(c) [1]: (c) Why is alpha-hydrogen of carbonyl group acidic in nature ?** (also in 2 other sets)
-    - (c) Due to resonance stabilisation of conjugate base. *[note: the 1 is printed a little below this line]* **[1]**
-- **Board 2026 · 56/B · Q31A(iii) (VI paper) [1]: (a) Give reasons for the following : (iii) HCHO does not undergo aldol condensation reaction.**
-    - (iii) Because of the absence of alpha- hydrogen atom. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
-- **Board 2026 · 56/B · Q31B(i-III) (VI paper) [1]: (b) (i) Write the names of the product(s) formed when : (III) Benzaldehyde undergoes Cannizzaro's reaction.**
-    - (III) Benzyl alcohol and Benzoate. *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
-- **Compartment 2026 · 56/B/7 · Q27(a) (VI paper) [1]: Explain the following : (a) Aldol condensation**
-    - 27. (a) When aldehydes or ketones having alpha-hydrogen atom react in the presence of dilute base, beta-hydroxyaldehydes or ketones are formed. **[1]**
-- **Compartment 2026 · 56/B/7 · Q32A(i-III) (VI paper) [1]: (a) (i) Give reasons for the following : (III) Benzaldehyde does not undergo Aldol condensation.**
-    - (III) Because of the absence of alpha-Hydrogen atom. **[1]**
-- **Compartment 2026 · 56/B/7 · Q32B(iii) (VI paper) [1]: (b) Explain the following : (iii) Cannizzaro reaction**
-    - (iii) Cannizzaro reaction : When aldehydes with no alpha-hydrogen atom is heated in presence of Conc. NaOH (base). Disproportionation occurs to give alcohol and carboxylate. *[note: the 1 is printed beside the first line]* **[1]**
-- **Board 2025 · 56/B · Q26(b) (VI paper) [1]: Explain the following reactions : (b) Cannizzaro's reaction**
-    - b)When aldehyde with no alpha-hydrogen atom is treated with conc.KOH, it undergoes disproportionation to form alcohol and carboxylate ion. OR HCHO + HCHO + Conc. KOH -[Delta]-> CH3OH + HCOOK *[note: drawn: H2C=O twice; H-C(H)(H)-OH and H-C(=O)-OK; pasted picture]* **[1]**
-- **Board 2025 · 56/B · Q32B(a-d1) (VI paper) [2]: (B) (a) Explain Aldol Condensation with an example.**
-    - B)a) Aldehydes and ketones having at least one alpha-hydrogen undergo a reaction in the presence of dilute alkali to form beta-hydroxy aldehydes (aldol) or beta-hydroxy ketones (ketol), respectively. **[1]**
-    - 2 CH3-CHO (Ethanal) <=[dil. NaOH]=> CH3-CH(OH)-CH2-CHO *[note: pasted picture]* **[1]**
-- **Board 2025 · 56/B · Q32B(a-d2) (VI paper) [1]: (B) (a) Why alpha (alpha) hydrogen of aldehydes and ketones are acidic in nature ?**
-    - Due to the strong electron withdrawing effect of the carbonyl group and resonance stabilisation of the conjugate base. **[1]**
-- **Compartment 2025 · 56/B/S · Q28(a) (VI paper) [1]: Explain the following reactions with a suitable example : (a) Cannizzaro's reaction**
-    - (a) Aldehydes which do not have an alpha-hydrogen atom, on heating with concentrated alkali, form alcohol and carboxylic acid salt. HCHO *[note: drawn]* + HCHO *[note: drawn]* + Conc. KOH -[Delta]-> H-C(H)(H)-OH *[note: drawn]* + H-C(=O)-OK *[note: drawn]* *[note: pasted picture; the 1 is printed beside the drawing]* **[1]**
-- **Compartment 2025 · 56/S/1 · Q33A(ii) [1]: (a) (ii) Give the structure(s) of the product(s) when benzaldehyde is heated in the presence of conc. KOH.** (also in 2 other sets)
-    - (ii) C6H5-COO^-K^+ *[note: drawn]* + C6H5-CH2OH *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Compartment 2025 · 56/S/3 · Q27(b) [1]: Give plausible explanation for each of the following : (b) Alpha (alpha)-hydrogens of aldehydes and ketones are acidic in nature.**
-    - (b) Because of resonance stabilised conjugate base. **[1]**
-- **Board 2024 · 56/5/1 · Q33B(i-1) [1]: (b) (i) Account for the following : (1) The alpha (alpha)-hydrogens of aldehydes and ketones are acidic in nature.** (also in 2 other sets)
-    - b) (i) (1) Electron withdrawing nature of carbonyl group/ Due to resonance stabilization of the conjugate base. *[note: OR is a row of its own and the B side repeats the number 33]* **[1]**
-- **Board 2024 · 56/B · Q30(a) (VI paper) [1]: (a) Why does methanal not undergo Aldol condensation ?**
-    - (a)Due to the absence of alpha - hydrogen atom. **[1]**
-- **Board 2024 · 56/B · Q30B(c-i) (VI paper) [1]: (c) What happens when : (i) ethanal is treated with dilute NaOH ?**
-    - (c)(i)3 - hydroxybutanal is formed / 2 CH3-CHO -[dil. NaOH]<=> CH3-CH(OH)-CH2-CHO *[note: names printed: Ethanal, 3-Hydroxybutanal; pasted picture with a watermark]* **[1]**
-- **Compartment 2024 · 56/B/S · Q33A(ii) (VI paper) [1]: (a) Write short notes on the following : (ii) Aldol Condensation**
-    - (ii) 2 CH3-CHO (Ethanal) -[dil. NaOH]<=> CH3-CH(OH)-CH2-CHO *[note: OH drawn below the second C]* *[note: pasted picture with a watermark, on p5]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
-- **Compartment 2024 · 56/B/S · Q33A(iv) (VI paper) [1]: (a) Write short notes on the following : (iv) Cannizzaro Reaction**
-    - (iv) HCHO + HCHO *[note: each drawn as H2C=O]* + Conc. KOH -[Delta]-> CH3OH *[note: drawn H-C(H)(H)-OH]* + HCOOK *[note: drawn H-C(=O)-OK]* *[note: pasted picture with a watermark]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
-- **Compartment 2024 · 56/S/1 · Q6 [1]: Which of the following does not undergo Aldol condensation ? — A) CH3CHO | B) CH3COCH3 | C) CH3CH2CHO | D) C6H5CHO** (also in 1 other set)
-    - (D) **[1]**
-- **Compartment 2024 · 56/S/1 · Q33A(i-II) [1]: (a) (i) Explain with the help of chemical reaction when : (II) Two molecules of benzaldehyde are treated with conc. NaOH.** (also in 2 other sets)
-    - (II) 2 C6H5-CHO *[note: drawn]* + Conc. NaOH -[Delta]-> C6H5-CH2OH *[note: drawn]* + C6H5-COONa *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Compartment 2024 · 56/S/1 · Q33B(ii-III) [1]: (b) (ii) How will you bring about the following conversions ? (III) Ethanal to But-2-enal** (also in 2 other sets)
-    - (III) 2 CH3-CHO -[dil. NaOH]<=> CH3-CH(OH)-CH2-CHO -[Delta, -H2O]-> CH3-CH=CH-CHO *[note: pasted picture]* **[1]**
-- **Compartment 2024 · 56/S/3 · Q4 [1]: Which of the following does not undergo Aldol condensation ? — A) HCHO | B) CH3CH2CHO | C) CH3COCH3 | D) CH3CHO**
-    - (A) **[1]**
-- **Board 2023 · 56/1/1 · Q35A(i-1) [1]: (a) (i) Carry out the following conversions : (1) Ethanal to But-2-en-1-al** (also in 2 other sets)
-    - (a) (i) (1) CH3CHO -[dil. NaOH]-> CH3CH(OH)-CH2-CHO -[Delta *[note: above the arrow]*; -H2O *[note: below it]*]-> CH3-CH=CH-CHO **[1]**
-- **Board 2023 · 56/1/3 · Q29B(i) [1]: (b) Give chemical equation for the following reactions : (i) Propanone is treated with dil. Ba(OH)2.**
-    - (b) (i) 2 CH3-CO-CH3 <=>[Ba(OH)2] CH3-C(OH)(CH3)-CH2-CO-CH3 *[note: drawn with C=O, OH above and CH3 below the second carbon]* *[note: pasted picture; printed 1 x 3 in one cell beside (ii)]* **[1]**
-- **Board 2023 · 56/2/1 · Q11 [1]: Which of the following does not give aldol condensation reaction ? [options (b) and (c) drawn as structures, F-2023-5621-02] — A) CH3-CHO | B) C6H11-CHO (drawn: cyclohexane ring with CHO) | C) C6H5-CHO (drawn: benzene ring with CHO) | D) CH3COCH3 *(figure in the paper: ask the instructor)***
+- **Board 2026 · 56/B · Q28(b) (VI paper) [1]: How do you convert the following ? (b) Ethanal to Ethane**
+    - (b) CH3-CHO -[Zn-Hg/Conc HCl]-> CH3-CH3 *[note: printed 1x3 in one cell beside the (a) line, for (a), (b) and (c)]* **[1]**
+- **Compartment 2026 · 56/B/7 · Q32B(v) (VI paper) [1]: (b) Explain the following : (v) Clemmensen reduction**
+    - (v) When aldehydes or ketones are treated with zinc amalgam and conc. HCl carboxyl group *[note: sic; carbonyl group: aldehydes and ketones carry C=O, which the line reduces to CH2]* is reduced to CH2 group forming Hydrocarbon. **[1]**
+- **Board 2025 · 56/B · Q32A(a-ii) (VI paper) [1]: (A) (a) 'A' and 'B' are two functional isomers of compound C4H8O. On heating with NaOH and I2, isomer 'B' forms yellow precipitate of iodoform whereas isomer 'A' does not form any precipitate. (ii) What happens when isomer 'A' is treated with Zn(Hg) in the presence of Conc. HCl ?**
+    - ii)n-Butane is formed / Chemical equation **[1]**
+- **Compartment 2025 · 56/B/S · Q33A(i-II) (VI paper) [1]: (a) (i) What happens when ethanal reacts with : (II) Zinc amalgam and conc. HCl ?**
+    - (II) Ethane / C2H6 is formed. **[1]**
+- **Compartment 2025 · 56/S/1 · Q33B(i-I) [1]: (b) (i) Carry out the following conversions : (I) Propanone to Propane** (also in 2 other sets)
+    - (b) (i) (I) CH3COCH3 -[Zn-Hg *[note: above the arrow]*; Conc. HCl *[note: below it]*]-> CH3CH2CH3 *[note: pasted picture]* **[1]**
+- **Compartment 2024 · 56/B/S · Q20(b) (VI paper) [1]: Predict the products formed when propanone reacts with following reagents : (b) Zinc amalgam and concentrated HCl**
+    - (b) Propane **[1]**
+- **Compartment 2024 · 56/B/S · Q33A(i) (VI paper) [1]: (a) Write short notes on the following : (i) Wolff-Kishner Reduction**
+    - (a) (i) >C=O -[NH2NH2 *[note: above the arrow]*; -H2O *[note: below it]*]-> >C=NNH2 -[KOH/ethylene glycol (above); heat (below)]-> >CH2 + N2 *[note: pasted picture, on p5]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
+- **Compartment 2024 · 56/S/1 · Q33A(i-III) [1]: (a) (i) Explain with the help of chemical reaction when : (III) Butan-2-one is treated with Zn/Hg and conc. HCl.** (also in 2 other sets)
+    - (III) CH3COCH2CH3 -[Zn-Hg, HCl]-> CH3CH2CH2CH3 *[note: pasted picture]* **[1]**
+- **Board 2023 · 56/1/3 · Q29B(ii) [1]: (b) Give chemical equation for the following reactions : (ii) Acetophenone is treated with Zn(Hg)/Conc. HCl.**
+    - (ii) C6H5-COCH3 *[note: drawn]* -[Zn (Hg) / Conc. HCl]-> C6H5-CH2CH3 *[note: drawn]* *[note: pasted picture; printed 1 x 3 in one cell beside (ii)]* **[1]**
+- **Board 2023 · 56/3/1 · Q34A(ii-1) [1]: (a) (ii) Write the reaction involved in the following : (1) Wolff-Kishner reduction** (also in 2 other sets)
+    - (ii) (1) >C=O -[NH2NH2 *[note: above the arrow]*; -H2O *[note: below it]*]-> >C=NNH2 -[KOH/ethylene glycol (above); heat (below)]-> >CH2 + N2 *[note: pasted picture]* **[1]**
+- **Compartment 2023 · 56/B · Q12 (VI paper) [1]: Clemmensen Reduction of aldelydes (sic) and ketonic carbonyl groups into methylene group is effected by the reagent : — A) H2, Pd | B) LiAlH4 | C) Zn-Hg, conc. HCl | D) NH2-NH2, KOH**
     - (C) **[1]**
-- **Board 2023 · 56/2/2 · Q9 [1]: Which of the following does not give Cannizaro reaction ? [option (c) drawn as a structure, F-2023-5622-08] — A) (CH3)3C-CHO | B) (CH3)2CH-CHO | C) C6H5-CHO (drawn: benzene ring with CHO) | D) HCHO *(figure in the paper: ask the instructor)***
-    - (B) **[1]**
-- **Board 2023 · 56/2/3 · Q11 [1]: Which of the following compounds will undergo self-condensation in the presence of dilute NaOH solution ? — A) C6H5CHO | B) CH3CH2CHO | C) (CH3)3C-CHO | D) H-CHO**
-    - (B) **[1]**
-- **Board 2023 · 56/3/3 · Q25(b) [1]: Give reasons : (b) Alpha (alpha)-Hydrogens of aldehydes and ketones are acidic.**
-    - (b) Because of the resonance stabilisation of conjugate base. **[1]**
-- **Board 2023 · 56/4/1 · Q13 [1]: C6H5CHO + CH3COCH3 -[OH^- / Delta]-> C6H5CH = CH - COCH3 This reaction is known as : — A) Aldol condensation | B) Cross-Aldol condensation | C) Cannizzaro's reaction | D) Friedel-Crafts reaction**
-    - (B) **[1]**
-- **Board 2023 · 56/4/1 · Q24A(i) [1]: (a) Write the products of the following reactions : (i) C6H5-CHO [drawn] -[Conc. NaOH / Delta]-> [structure printed, F-2023-5641-02] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (a) (i) C6H5-CH2OH *[note: drawn]* + C6H5-COONa *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/4/1 · Q35(d) [1]: (d) Why are alpha-hydrogen atoms of aldehydes and ketones acidic in nature ?** (also in 2 other sets)
-    - (d) Due to resonance stabilization of conjugate base enolate ion. **[1]**
-- **Board 2023 · 56/5/3 · Q17 [1]: Assertion (A): The final product in Aldol condensation is always alpha, beta-unsaturated carbonyl compound. Reason (R): alpha, beta-unsaturated carbonyl compounds are stabilised due to conjugation.**
-    - (A) **[1]**
-- **Compartment 2023 · 56/B · Q24(a) (VI paper) [1]: How will you convert ethanal into : (a) But-2-enal**
-    - (a) CH3CHO -[dil NaOH]-> CH3-CH(OH)-CH2-CHO *[note: drawn, OH above the CH]* -[Delta, -H2O]-> CH3-CH=CH-CHO *[note: pasted picture]* **[1]**
-- **Compartment 2023 · 56/B · Q35A(i-1) (VI paper) [1]: (a) (i) Write the products formed when Methanal reacts with the following : (1) Concentrated NaOH**
-    - (a) (i) HCOO^- Na^+ + CH3OH / Sodium formate + Methanol *[note: bold; the scheme labels the paper's (1), (2), (3) as (i), (ii), (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/1/1 · Q12A(d-i) [1]: (d) (i) Why alpha-hydrogen of aldehydes and ketones are acidic in nature ?** (also in 2 other sets)
-    - (d) (i) Due to strong electron withdrawing effect of the carbonyl group and resonance stabilization of the conjugate base. *[note: printed 1 + 1 in one cell beside (ii), one mark for each of (i) and (ii)]* **[1]**
-- **Board 2022 (Term 2) · 56/1/1 · Q12A(d-ii) [1]: (d) (ii) Write the products in the following : 2 C6H5-CHO [drawn, F-T2-2022-5611-01] -[Conc. NaOH]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (ii) C6H5-COO^- Na^+ *[note: drawn]* + C6H5-CH2OH *[note: drawn]*; names not printed *[note: printed 1 + 1 in one cell beside (ii), one mark for each of (i) and (ii)]* **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q1(ii) [1]: How will you carry out the following conversions : (Any two) (ii) Ethanal to But-2-enal**
-    - (ii) CH3CHO -[dil. NaOH]-> CH3CH(OH)-CH2-CHO *[note: OH drawn below its carbon]* -[Delta over the arrow, -H2O under it]-> CH3-CH=CH-CHO *[note: printed 1 x 2 in one cell beside the conversion note and (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/2/2 · Q7A(i) [1]: (a) Write the equations involved in the following reactions : (i) Cannizzaro reaction**
-    - (a) (i) 2 HCHO -[conc. OH^-]-> HCOO^- + CH3OH *[note: pasted picture]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/2/2 · Q7A(ii) [1]: (a) Write the equations involved in the following reactions : (ii) Aldol condensation**
-    - (ii) 2CH3CHO -[dil. NaOH]-> CH3-CH(OH)-CH2-CHO *[note: OH drawn below its carbon]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q1(ii) [1]: Predict the reagent for carrying out the following transformations : (Any two) (ii) Ethanal to 3-hydroxy butanal**
-    - (ii) Dil. NaOH *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q9A(iii) [1]: (a) What happens when (iii) Methanal undergoes Cannizzaro reaction ?** (also in 2 other sets)
-    - (iii) HCOO^- + CH3OH / Methanoate and Methanol *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/3/3 · Q2(i) [1]: Write the products formed when benzaldehyde reacts with the following reagents (Any two) : (i) CH3CHO in presence of dilute NaOH**
-    - (i) C6H5-CH(OH)-CH2-CHO *[note: pasted picture: benzene ring bonded to CH, OH drawn below that CH, then CH2 and CHO]* / 3-Hydroxy-3-phenylpropanal *[note: printed 1 x 2 = 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/4/3 · Q3(i) [1]: (i) (CH3)3C - CHO does not undergo aldol condensation. Why ?**
-    - (i) It does not have alpha-hydrogen. **[1]**
-- **Board 2022 (Term 2) · 56/5/1 · Q3(b) [1]: Explain the following reactions : (b) Cannizzaro reaction** (also in 1 other set)
-    - (b) 2HCHO -[conc. KOH]-> CH3OH + HCOO^- K^+ **[1]**
-- **Board 2022 (Term 2) · 56/5/1 · Q11B(iii) [1]: (b) Convert the following : (iii) Acetaldehyde to But-2-enal** (also in 2 other sets)
-    - (iii) CH3-C(=O)-H -[NaOH]-> CH3-CH(OH)-CH2-C(=O)-H *[note: OH drawn above its CH]* -[heat]-> CH3-CH=CH-C(=O)-H *[note: each C=O drawn above the chain; pasted picture]* **[1]**
-- **Compartment 2022 · 56/6/1 · Q12(a) [1]: (a) Which of the following compounds would undergo aldol condensation ? Methanal, Benzaldehyde, Ethanal** (also in 2 other sets)
-    - (a) Ethanal **[1]**
-- **Board 2022 (Term 2) · 56/B/5 · Q10A(iii) [1]: (a) Give reasons for the following : (iii) alpha-hydrogens of aldehydes and ketones are acidic in nature.**
-    - (iii) Because of the resonance stabilization of its conjugate base. **[1]**
-- **Compartment 2022 · 56/B/6 · Q9A(ii) (VI paper) [1]: (a) Write the reactions of ethanal with (ii) dil NaOH**
-    - (ii) CH3CHO -[Dil. NaOH]-> CH3-CH(OH)CH2CHO *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
-- **Compartment 2022 · 56/B/6 · Q11(b) (VI paper) [1]: (b) Why does Benzaldehyde not undergo aldol condensation ?**
-    - (b) Due to the absence of alpha-H atom. **[1]**
+- **Compartment 2023 · 56/C/2 · Q25(b) [1]: (b) Write the chemical equation for Wolff-Kishner reduction.**
+    - (b) >C=O -[NH2NH2; -H2O]-> >C=NNH2 -[KOH/ethylene glycol; heat]-> >CH2 + N2 *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q1(i) [1]: How will you carry out the following conversions : (Any two) (i) Propanal to Propane**
+    - (i) CH3CH2CHO -[Zn(Hg) over the arrow, conc. HCl under it]-> CH3CH2CH3 *[note: printed 1 x 2 in one cell beside the conversion note and (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/2/3 · Q1(ii) [1]: Predict the products formed when CH3CHO reacts with the following reagents : (Any two) (ii) Zn(Hg)/Conc. HCl**
+    - (ii) CH3-CH3 / Ethane *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q9B(ii) [1]: (b) Write the main product in the following reactions : (ii) CH3CH2CHO -[Zn(Hg)/Conc HCl]->** (also in 2 other sets)
+    - (ii) CH3CH2CH3 / Propane *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q3(a) [1]: Explain the following reactions : (a) Wolff Kishner reduction** (also in 1 other set)
+    - (a) (CH3)2C=O *[note: drawn]* + NH2NH2 -> (CH3)2C=NNH2 *[note: drawn]* -[KOH over the arrow; ethylene glycol, Delta under it]-> CH3-CH2-CH3 + N2 *[note: pasted picture; no by-product printed for the first step]* **[1]**
+- **Board 2022 (Term 2) · 56/5/2 · Q2(a) [1]: Explain the following reactions : (a) Clemmensen reduction**
+    - (a) >C=O *[note: drawn, the two bonds on C left open]* -[Zn-Hg over the arrow, HCl under it]-> >CH2 *[note: drawn, the two bonds on C left open]* + H2O *[note: pasted picture]* **[1]**
+- **Compartment 2022 · 56/6/1 · Q12B(d-I) [1]: (d) (ii) Write the chemical reactions for the following : (I) Clemmensen reduction** (also in 2 other sets)
+    - (d) (ii) (I) >C=O -[Zn-Hg over the arrow, HCl under it]-> >CH2 + H2O *[note: pasted picture; the two free bonds of the carbon carry no groups]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q3(i) (VI paper) [1]: Write the chemical equations involved in the following reactions : (i) Clemmensen reduction**
+    - (i) >C=O *[note: drawn, the two bonds on C left open]* -[Zn-Hg over the arrow, HCl under it]-> >CH2 *[note: drawn, the two bonds on C left open]* + H2O *[note: pasted picture]* **[1]**
 
-## 8. Chemical tests to tell carbonyl compounds apart (Tollens, Fehling, iodoform) (§8.4)
+## 12. Oxidation: aldehydes against ketones, Tollens' and Fehling's reagents, the haloform reaction (§8.4)
 
-- **SQP 2026-27 · Q31B(II) [2]: Write any two possible isomers of the compound having molecular formula C3H6O. Identify which of these isomer/s will give a positive Tollen's test and explain the reason.**
-    - II. The possible isomers of compound with molecular formula C3H6O are: Propan-1-al: CH3-CH2-CHO **[0.5]**
-    - Propanone: CH3-CO-CH3 (a ketone) **[0.5]**
-    - Propanal (CH3CH2CHO) gives a positive Tollens' test (silver mirror). Tollens' reagent oxidises aldehydes to carboxylates, reducing Ag^+ to metallic Ag. Ketones and alcohols do not give this test. *[note: printed ½ + ½ in one cell]* **[0.5 + 0.5]**
-- **Board 2026 · 56/1/1 · Q31A(i-I) [1]: (a) (i) An organic compound (X) has the molecular formula C5H10O. Draw structures for (X) if it : (I) does not give Tollen's test but gives a positive iodoform test.** (also in 2 other sets)
-    - (i) (I) CH3-CO-CH2-CH2-CH3 *[note: drawn; pentan-2-one, name not printed]* **[1]**
-- **Board 2026 · 56/1/1 · Q31A(i-II) [1]: (a) (i) An organic compound (X) has the molecular formula C5H10O. Draw structures for (X) if it : (II) does not give Tollen's test and iodoform test but undergoes Aldol condensation.** (also in 2 other sets)
-    - (II) CH3-CH2-CO-CH2-CH3 *[note: drawn; pentan-3-one, name not printed]* **[1]**
+- **SQP 2026-27 · Q31B(I-a) [1]: Arrange the following according to the property indicated a) CH3CHO, HCHO, C6H5CHO (decreasing order of the ease of oxidation)**
+    - I. a) HCHO > CH3CHO > C6H5CHO **[1]**
+- **Board 2026 · 56/1/1 · Q31A(ii-I) [1]: (ii) Show how each of the following compounds can be converted to benzoic acid : (I) Acetophenone** (also in 2 other sets)
+    - (ii) (I) C6H5COCH3 *[note: drawn]* -[NaOI, H^+]-> C6H5COOH *[note: drawn]* / C6H5COCH3 -[KMnO4-KOH, Heat]-> C6H5COOK -[H3O^+]-> C6H5COOH *[note: drawn]* **[1]**
+- **Board 2026 · 56/5/1 · Q16 [1]: Assertion (A): All aliphatic aldehydes give a positive Fehling's test. Reason (R): Aliphatic aldehydes are reduced by Fehling's reagent.** (also in 2 other sets)
+    - (C) **[1]**
+- **Board 2026 · 56/5/3 · Q27(c) [1]: How do you convert the following ? (c) But-3-en-2-one to Prop-2-en-1-oic acid**
+    - (c) CH2=CH-C(=O)-CH3 *[note: drawn: O double-bonded below the carbonyl C]* -[NaOI / H^+]-> CH2=CH-COOH *[note: NaOI printed over the arrow, H^+ under it; no CHI3 printed; pasted picture; its 1 is in the 1x3 cell printed beside (a)]* **[1]**
+- **Board 2026 · 56/B · Q31A(i) (VI paper) [1]: (a) Give reasons for the following : (i) Oxidation of propanal is easier than propanone.**
+    - (a)(i) Because C - H bond of propanal is weaker than C - C bond of propanone and hence cleaves easily during oxidation. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
+- **Compartment 2026 · 56/B/7 · Q27(c) (VI paper) [1]: Explain the following : (c) Haloform reaction**
+    - (c) When aldehydes or ketones having [CH3-CO-group] *[note: pasted picture: 'CH3-C-group' in square brackets with =O drawn below the C]* is heated with NaOH and X2 (Cl2, Br2, I2), it forms haloform (CHX3) *[note: the 1 is printed beside 'NaOH and X2']* **[1]**
+- **Compartment 2026 · 56/B/7 · Q32A(i-I) (VI paper) [1]: (a) (i) Give reasons for the following : (I) The oxidation of aldehydes is easier than that of ketones.**
+    - 32.(A) (i) (I) Because oxidation involves cleavage of C-H bond in aldehydes which is easier than cleavage of strong C-C bond of Ketones. **[1]**
+- **Board 2025 · 56/B · Q32A(a-iii) (VI paper) [1]: (A) (a) 'A' and 'B' are two functional isomers of compound C4H8O. On heating with NaOH and I2, isomer 'B' forms yellow precipitate of iodoform whereas isomer 'A' does not form any precipitate. (iii) Write the reaction of isomer 'B' with NaOH and I2.**
+    - iii) CH3-CO-CH2-CH2-CH3 -[NaOH / I2]-> CHI3 + CH3CH2CH2COONa *[note: pasted picture]* *[note: sic; B is CH3COCH2CH3, butan-2-one, C4H8O, as this scheme's own (i) says; the printed substrate is pentan-2-one, C5H10O; B with NaOH and I2 gives CHI3 + CH3CH2COONa]* **[1]**
+- **Compartment 2025 · 56/B/S · Q33B(i-III) (VI paper) [1]: (b) (i) How can you convert each of the following compounds to Benzoic acid ? (III) Acetophenone**
+    - (III) C6H5COCH3 *[note: drawn]* -[NaOH *[note: above the arrow]*; I2 *[note: below it]*]-> C6H5COONa *[note: drawn]* -[H^+]-> C6H5COOH *[note: drawn]* *[note: pasted picture]* **[1]**
+- **Compartment 2025 · 56/S/1 · Q33B(i-II) [1]: (b) (i) Carry out the following conversions : (II) Acetophenone to Benzoic acid** (also in 2 other sets)
+    - (II) C6H5COCH3 *[note: drawn]* -[Zn(Hg) *[note: above the arrow]*; Conc.HCl *[note: below it]*]-> C6H5CH2CH3 *[note: drawn]* -[(I) KMnO4, KOH *[note: above the arrow]*; (ii) H3O^+ *[note: below it]*]-> C6H5COOH *[note: drawn]* *[note: pasted picture; the first step of the second reagent printed (I) (sic) for (i)]* **[1]**
+- **Board 2024 · 56/5/1 · Q24(a) [1]: Draw the structures of major product(s) in each of the following reactions : (a) [ring with C=O and CHO drawn, F-2024-5651-03] -[[Ag(NH3)2]^+ OH^-]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - a) cyclohexane ring with C(=O)-O^- on the top carbon and C=O on the carbon opposite *[note: drawn, name not printed; the charge printed as "O-"]* **[1]**
+- **Board 2024 · 56/5/1 · Q24(b) [1]: Draw the structures of major product(s) in each of the following reactions : (b) CH3(H)C = C(CH3)-C(=O)-CH3 [drawn, F-2024-5651-04] -[NaOI]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - b) CH3CH=C(CH3)-C(=O)-ONa + CHI3 *[note: drawn: H and H3C on the left carbon, CH3 and C(=O)ONa on the right carbon of C=C; names not printed]* *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
+- **Board 2024 · 56/5/1 · Q33B(i-2) [1]: (b) (i) Account for the following : (2) Oxidation of aldehydes is easier than ketones.** (also in 2 other sets)
+    - (2) Due to cleavage of C-H bond in aldehydes is easier than C-C bond in ketones. **[1]**
+- **Board 2024 · 56/B · Q30A(c-i) (VI paper) [1]: (c) (i) Why are aldehydes easily oxidised as compared to ketones ?**
+    - (c)(i)Because oxidation of aldehydes involve cleavage of C-H bond which is easier than C-C bond. **[1]**
+- **Board 2023 · 56/2/1 · Q31B(c-i) [1]: (c) Write the main product in the following : (i) [cyclohexanone ring with CHO drawn] -[[Ag(NH3)2]^+]-> [structure printed, F-2023-5621-06] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (c) (i) 3-oxocyclohexane-1-carboxylate *[note: drawn: cyclohexanone ring with COO^- on the second carbon from C=O; name not printed]* *[note: printed 1 x 2 in one cell beside (ii)]* **[1]**
+- **Board 2023 · 56/3/1 · Q34B(i-1) [1]: (b) (i) How can you convert each of the following compounds to Benzoic acid ? (1) Acetophenone** (also in 2 other sets)
+    - (b) (i) (1) C6H5-COCH3 *[note: drawn]* -[KMnO4 - KOH *[note: above the arrow]*; Delta *[note: below it]*]-> C6H5-COOK *[note: drawn]* -[H3O^+]-> C6H5-COOH *[note: drawn]* *[note: pasted picture]* *[note: printed 1 x 3 in one cell beside (2)]* **[1]**
+- **Board 2023 · 56/B · Q25(a) (VI paper) [1]: Give reasons : (a) Oxidation of aldehydes is easier than that of ketones.**
+    - (a) Because oxidation of aldehydes involves cleavage of C-H bond which is easier than cleavage of C-C bond in ketones. **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q9(iii) [1]: An organic compound 'X' with the molecular formula C5H10O forms 2,4-DNP derivative, does not reduce Tollens' reagent but gives positive iodoform test on heating with I2 in the presence of NaOH. Compound 'X' gives ethanoic acid and propanoic acid on vigorous oxidation. Write the (iii) Structures of the products obtained when compound 'X' is heated with I2 in the presence of NaOH.** (also in 2 other sets)
+    - (iii) CH3-CH2CH2COONa *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - CHI3 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/2/1 · Q6B(i) [1]: (b) (i) Oxidation of propanal is easier than propanone. Why ?** (also in 2 other sets)
+    - (b) (i) Because of oxidation of propanal involves cleavage of C-H bond which is weaker than C-C bond of propanone. **[1]**
+- **Board 2022 (Term 2) · 56/2/3 · Q1(iii) [1]: Predict the products formed when CH3CHO reacts with the following reagents : (Any two) (iii) Tollens' reagent**
+    - (iii) CH3COO^- / Acetate ion *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q11B(ii) [1]: (b) (ii) What is the composition of Fehling's reagent ?** (also in 2 other sets)
+    - (ii) Aqueous copper sulphate solution and alkaline solution of sodium-potassium tartarate *[note: sic; tartrate]* (Rochelle's salt). **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q2(iii) [1]: Write the products formed when benzaldehyde reacts with the following reagents (Any two) : (iii) Tollen's reagent**
+    - (iii) C6H5-COO^- *[note: pasted picture]* / Benzoate ion *[note: printed 1 x 2 = 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q3(ii) [1]: Write reasons for the following statements : (ii) Oxidation of aldehydes is easier than that of ketones.** (also in 2 other sets)
+    - (ii) Because of oxidation of aldehyde involves cleavage of C-H bond which is weaker than C-C bond of ketone. **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q12(i) [1]: (i) Why is the oxidation of Aldehydes easier than Ketones ?**
+    - (i) Because oxidation of aldehydes involves cleavage of C-H bond which is easier and in ketones involve C-C bond which is difficult. **[1]**
+
+## 13. Chemical tests to tell carbonyl compounds apart (Tollens, Fehling, iodoform) (§8.4)
+
 - **Board 2026 · 56/2/1 · Q31B(a-i) [1]: (B) (a) Give chemical tests to distinguish between the following pairs of compounds : (i) Acetophenone and Benzophenone** (also in 2 other sets)
     - (a)(i) Acetophenone on heating with NaOH and I2, gives yellow precipitate of iodoform whereas benzophenone does not give iodoform test. **[1]**
 - **Board 2026 · 56/2/1 · Q31B(a-ii) [1]: (B) (a) Give chemical tests to distinguish between the following pairs of compounds : (ii) Propanal and Propanone** (also in 2 other sets)
@@ -450,8 +452,6 @@
     - (ii) On heating with NaOH + I2, ethanal gives yellow ppt. of CHI3 whereas propanal does not. **[1]**
 - **Board 2026 · 56/4/1 · Q32B(iii) [1]: (b) (iii) Write simple chemical test to distinguish between propanal and propanone.** (also in 2 other sets)
     - (iii) On warming with freshly prepared ammoniacal solution of AgNO3 (Tollens' reagent) propanal forms bright silver mirror whereas propanone does not. **[1]**
-- **Board 2026 · 56/5/1 · Q16 [1]: Assertion (A): All aliphatic aldehydes give a positive Fehling's test. Reason (R): Aliphatic aldehydes are reduced by Fehling's reagent.** (also in 2 other sets)
-    - (C) **[1]**
 - **Compartment 2026 · 56/7/1 · Q22A(i) [1]: (a) (i) Give a chemical test to distinguish between ethanal and propanal.**
     - (a) (i) Ethanal on heating with NaOH and I2 will give yellow precipitate of iodoform whereas propanal does not. **[1]**
 - **Compartment 2026 · 56/7/2 · Q22A(i) [1]: (a) (i) Give a chemical test to distinguish between benzaldehyde and ethanal.**
@@ -478,29 +478,14 @@
     - (b) (i) Add NaOH + I2 to both the compounds separately and heat. Propanone will form yellow precipitate of CHI3 whereas propanal will not. **[1]**
 - **Board 2023 · 56/1/1 · Q35B(i-1) [1]: (b) (i) Distinguish with a suitable chemical test : (1) CH3COCH2CH3 and CH3CH2CH2CHO** (also in 2 other sets)
     - (b) (i) (1) Add Iodine (I2), NaOH, and heat both the test tubes containing the given organic compounds. Butanone gives yellow precipitate (CHI3) while butanal will not give the positive iodoform test. **[1]**
-- **Board 2023 · 56/1/1 · Q35B(i-2) [1]: (b) (i) Distinguish with a suitable chemical test : (2) Ethanal and Ethanoic acid** (also in 2 other sets)
-    - (2) Add NaHCO3 in both the test tube containing the given organic compounds. Ethanoic acid will give brisk effervescence of CO2 and ethanal will not. **[1]**
 - **Board 2023 · 56/2/1 · Q31A(c-ii) [1]: (c) (ii) Write a chemical test to distinguish between propanal and propanone.** (also in 2 other sets)
     - (ii) (1) Add Iodine (I2), NaOH, and heat both the test tubes containing the given organic compounds. Propanone gives yellow precipitate (CHI3) while propanal will not give yellow precipitate. **[1]**
 - **Board 2023 · 56/2/3 · Q9 [1]: The reagent that can be used to distinguish acetophenone and benzophenone is — A) 2, 4-dinitrophenyl hydrazine | B) aqueous NaHSO3 | C) Fehling solution | D) I2 and NaOH**
     - (D) **[1]**
-- **Board 2023 · 56/3/1 · Q34A(i-1) [1]: (a) (i) An organic compound (X) having molecular formula C5H10O can show various properties depending on its structures. Draw each of the structures if it (1) gives positive iodoform test.** (also in 2 other sets)
-    - (a) (i) (1) CH3-CH2-CH2-C(=O)-CH3 *[note: =O drawn below the C]* **[1]**
-- **Board 2023 · 56/3/2 · Q3 [1]: A compound (A) with molecular formula C5H10O, forms a phenyl hydrazone and gives negative Tollens' and iodoform tests. The compound on reduction gives n-pentane. The compound (A) is : — A) Pentan-3-one | B) Pentanal | C) Pentanol | D) Pentan-2-one**
-    - (A) **[1]**
-- **Board 2023 · 56/4/1 · Q35(e) [1]: (e) Write a chemical test to distinguish between Benzaldehyde and Benzoic acid.** (also in 2 other sets)
-    - (e) On adding NaHCO3 solution, Benzoic acid gives effervescence of CO2 whereas Benzaldehyde does not. **[1]**
 - **Compartment 2023 · 56/B · Q35B(ii-1) (VI paper) [1]: (b) (ii) Write a simple chemical test to distinguish between the following pairs of compounds : (1) Pentan-2-one and Pentan-3-one**
     - (ii) (1) Add Iodine (I2) and NaOH to both the test tubes containing the given organic compounds and heat. Pentan-2-one gives a yellow precipitate (CHI3) while Pentan-3-one will not. *[note: the 1 is printed beside the second line]* **[1]**
 - **Compartment 2023 · 56/C/1 · Q10 [1]: Pentan-2-one and Pentan-3-one can be distinguished by : — A) Fehling's test | B) Sodium bicarbonate test | C) Tollens' test | D) Iodoform test** (also in 2 other sets)
     - (D) **[1]**
-- **Board 2022 (Term 2) · 56/1/1 · Q9(i) [1]: An organic compound 'X' with the molecular formula C5H10O forms 2,4-DNP derivative, does not reduce Tollens' reagent but gives positive iodoform test on heating with I2 in the presence of NaOH. Compound 'X' gives ethanoic acid and propanoic acid on vigorous oxidation. Write the (i) Structure of the compound 'X'.** (also in 2 other sets)
-    - (i) CH3-C(=O)-CH2-CH2-CH3 *[note: drawn, C=O below the chain; pentan-2-one, name not printed]* **[1]**
-- **Board 2022 (Term 2) · 56/1/1 · Q9(ii) [1]: An organic compound 'X' with the molecular formula C5H10O forms 2,4-DNP derivative, does not reduce Tollens' reagent but gives positive iodoform test on heating with I2 in the presence of NaOH. Compound 'X' gives ethanoic acid and propanoic acid on vigorous oxidation. Write the (ii) Structure of the product obtained when compound 'X' reacts with 2,4-DNP reagent.** (also in 2 other sets)
-    - (ii) CH3-C(=O)-CH2-CH2-CH3 + H2N-NH-C6H3(NO2)2 *[note: drawn: ring with NH-NH2, NO2 on the next carbon and NO2 opposite]* -> CH3-C(=N-NH-C6H3(NO2)(NH2))-CH2CH2CH3 (Product) *[note: drawn: ring with NO2 next to the NNH carbon and NH2 opposite it]* (sic; the reagent drawn in the scheme has NO2 there, and it stays NO2: the 2,4-DNP derivative is CH3-C(=N-NH-C6H3(NO2)2)-CH2CH2CH3, NO2 at 2 and 4) **[1]**
-- **Board 2022 (Term 2) · 56/1/1 · Q9(iii) [1]: An organic compound 'X' with the molecular formula C5H10O forms 2,4-DNP derivative, does not reduce Tollens' reagent but gives positive iodoform test on heating with I2 in the presence of NaOH. Compound 'X' gives ethanoic acid and propanoic acid on vigorous oxidation. Write the (iii) Structures of the products obtained when compound 'X' is heated with I2 in the presence of NaOH.** (also in 2 other sets)
-    - (iii) CH3-CH2CH2COONa *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-    - CHI3 *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 - **Board 2022 (Term 2) · 56/1/1 · Q12(b) [1]: (b) Give a simple chemical test to distinguish between Ethanal and Propanone.** (also in 2 other sets)
     - (b) On heating with Tollens' reagent, ethanal forms silver mirror whereas propanone does not. **[1]**
 - **Board 2022 (Term 2) · 56/2/1 · Q6B(ii) [1]: (b) (ii) How can you distinguish between Acetophenone and Benzophenone ?** (also in 2 other sets)
@@ -515,75 +500,150 @@
     - (ii) Add (NaOH + I2) and heat, acetophenone gives yellow precipitate of iodoform while benzophenone does not. **[1]**
 - **Compartment 2022 · 56/6/1 · Q12(b) [1]: (b) Write the chemical test to distinguish between propanal and propanone.** (also in 2 other sets)
     - (b) On heating with Tollens' reagent, propanal forms a silver mirror whereas propanone does not. **[1]**
-- **Compartment 2022 · 56/6/1 · Q12A(d) [2]: (d) (i) An alcohol 'A', (C3H8O) on oxidation gives compound 'B'. 'B' gives negative Tollens' test and reacts with hydrazine to give compound 'C'. 'B' reacts with NaOH and I2 to give yellow precipitate of 'D'. Identify 'A', 'B', 'C' and 'D'.** (also in 2 other sets)
-    - (d) (i) A = CH3-CH(OH)-CH3 *[note: pasted picture, drawn as a bond-line skeleton with OH on the middle carbon]* / Propan-2-ol *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
-    - B = CH3COCH3 / Propanone / Acetone *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
-    - C = CH3-C(CH3)=N-NH2 *[note: pasted picture, the second CH3 drawn below the C]* / Propanone hydrazone *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
-    - D = CHI3 / Iodoform *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
-- **Board 2022 (Term 2) · 56/B/5 · Q10B(i) [1]: (b) An organic compound (A) with molecular formula C5H10O does not reduce Tollens' reagent, but forms an addition compound with NaHSO3 and gives positive iodoform test on heating with NaOH in the presence of I2. On vigorous oxidation, it gives ethanoic and propanoic acid. Write (i) the possible structure of the compound.**
-    - (b) (i) CH3-C(=O)-CH2-CH2-CH3 **[1]**
-- **Board 2022 (Term 2) · 56/B/5 · Q10B(ii) [1]: (b) An organic compound (A) with molecular formula C5H10O does not reduce Tollens' reagent, but forms an addition compound with NaHSO3 and gives positive iodoform test on heating with NaOH in the presence of I2. On vigorous oxidation, it gives ethanoic and propanoic acid. Write (ii) the IUPAC name of the compound.**
-    - (ii) Pentan-2-one **[1]**
-- **Board 2022 (Term 2) · 56/B/5 · Q10B(iii) [1]: (b) An organic compound (A) with molecular formula C5H10O does not reduce Tollens' reagent, but forms an addition compound with NaHSO3 and gives positive iodoform test on heating with NaOH in the presence of I2. On vigorous oxidation, it gives ethanoic and propanoic acid. Write (iii) the reaction of (A) with NaHSO3.**
-    - (iii) CH3-C(=O)-CH2CH2CH3 + Na^+ HSO3^- <=> CH3-C(OH)(SO3^- Na^+)-CH2CH2CH3 *[note: drawn: SO3^- Na^+ above and OH below the second carbon; pasted picture; name not printed]* **[1]**
 - **Board 2022 (Term 2) · 56/B/5 · Q12(iii) [1]: (iii) Write a simple chemical test to distinguish between Acetone and Ethanal.**
     - (iii) On heating with Tollens' reagent, ethanal gives silver mirror while acetone does not. **[1]**
 - **Compartment 2022 · 56/B/6 · Q11(c) (VI paper) [1]: (c) Write a simple chemical test to distinguish between Pentan-2-one and Pentan-3-one.**
     - (c) Add iodine (I2), and NaOH in both the compounds and heat. Pentan-2-one gives yellow ppt. (CHI3) and Pentan-3-one will not. **[1]**
 
-## 9. Reduction to hydrocarbons: Clemmensen and Wolff-Kishner (§8.4)
+## 14. Acidity of the α-hydrogen, and the aldol condensation (§8.4)
 
-- **SQP 2026-27 · Q24(III) [1]: Identify each name reaction and complete the missing reactant/ product in the given reaction sequence. (III) >C=O -[NH2NH2, -H2O]-> __?__ -[KOH/ethylene glycol, Heat]-> >CH2 + N2**
-    - III. Wolf -kishner *[note: sic]* reduction, >C=N.NH2 *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
-- **Board 2026 · 56/2/1 · Q31A(a-i) [1]: (A) (a) How will you convert the following : (i) Propanone to Propene** (also in 2 other sets)
-    - (a) (i) CH3COCH3 + 4[H] -[LiAlH4, - H2O]-> CH3-CH(OH)-CH3 -[H2SO4 Conc., heat]-> CH3-CH=CH2 *[note: sic; by atom count CH3COCH3 + 2[H] -> CH3CH(OH)CH3, C3H6O + 2 H = C3H8O; with 4[H] and - H2O the first step gives C3H8, not the C3H8O drawn]* **[1]**
-- **Board 2026 · 56/3/1 · Q32B(v) [1]: (b) (v) Write the product when [cyclohexanecarbaldehyde drawn, F-2026-5631-03] reacts with Zn(Hg)/conc. HCl. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (v) C6H11-CH3 *[note: drawn: saturated six-membered ring with CH3; methylcyclohexane, name not printed]* **[1]**
-- **Board 2026 · 56/5/1 · Q28A(iii) [1]: (a) (iii) Complete the equation : CH3(H)C=O + NH2-NH2 -[H^+]->** (also in 2 other sets)
-    - (iii) CH3(H)C=NNH2 + H2O *[note: drawn: CH3 and H on the carbon, C=N-NH2]* *[note: pasted picture]* **[1]**
-- **Board 2026 · 56/B · Q28(b) (VI paper) [1]: How do you convert the following ? (b) Ethanal to Ethane**
-    - (b) CH3-CHO -[Zn-Hg/Conc HCl]-> CH3-CH3 *[note: printed 1x3 in one cell beside the (a) line, for (a), (b) and (c)]* **[1]**
-- **Compartment 2026 · 56/B/7 · Q32B(v) (VI paper) [1]: (b) Explain the following : (v) Clemmensen reduction**
-    - (v) When aldehydes or ketones are treated with zinc amalgam and conc. HCl carboxyl group *[note: sic; carbonyl group: aldehydes and ketones carry C=O, which the line reduces to CH2]* is reduced to CH2 group forming Hydrocarbon. **[1]**
-- **Compartment 2025 · 56/B/S · Q33A(i-II) (VI paper) [1]: (a) (i) What happens when ethanal reacts with : (II) Zinc amalgam and conc. HCl ?**
-    - (II) Ethane / C2H6 is formed. **[1]**
-- **Compartment 2025 · 56/S/1 · Q33B(i-I) [1]: (b) (i) Carry out the following conversions : (I) Propanone to Propane** (also in 2 other sets)
-    - (b) (i) (I) CH3COCH3 -[Zn-Hg *[note: above the arrow]*; Conc. HCl *[note: below it]*]-> CH3CH2CH3 *[note: pasted picture]* **[1]**
-- **Compartment 2024 · 56/B/S · Q20(b) (VI paper) [1]: Predict the products formed when propanone reacts with following reagents : (b) Zinc amalgam and concentrated HCl**
-    - (b) Propane **[1]**
-- **Compartment 2024 · 56/B/S · Q33A(i) (VI paper) [1]: (a) Write short notes on the following : (i) Wolff-Kishner Reduction**
-    - (a) (i) >C=O -[NH2NH2 *[note: above the arrow]*; -H2O *[note: below it]*]-> >C=NNH2 -[KOH/ethylene glycol (above); heat (below)]-> >CH2 + N2 *[note: pasted picture, on p5]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
-- **Compartment 2024 · 56/S/1 · Q33A(i-III) [1]: (a) (i) Explain with the help of chemical reaction when : (III) Butan-2-one is treated with Zn/Hg and conc. HCl.** (also in 2 other sets)
-    - (III) CH3COCH2CH3 -[Zn-Hg, HCl]-> CH3CH2CH2CH3 *[note: pasted picture]* **[1]**
-- **Compartment 2024 · 56/S/1 · Q33B(ii-I) [1]: (b) (ii) How will you bring about the following conversions ? (I) Propanone to Propene** (also in 2 other sets)
-    - (ii) (I) CH3COCH3 -[LiAlH4]-> H3C-CH(OH)-CH3 -[H2SO4 (Conc.), Heat]-> H3C-CH=CH2 *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/1/3 · Q29B(ii) [1]: (b) Give chemical equation for the following reactions : (ii) Acetophenone is treated with Zn(Hg)/Conc. HCl.**
-    - (ii) C6H5-COCH3 *[note: drawn]* -[Zn (Hg) / Conc. HCl]-> C6H5-CH2CH3 *[note: drawn]* *[note: pasted picture; printed 1 x 3 in one cell beside (ii)]* **[1]**
-- **Board 2023 · 56/3/1 · Q34A(ii-1) [1]: (a) (ii) Write the reaction involved in the following : (1) Wolff-Kishner reduction** (also in 2 other sets)
-    - (ii) (1) >C=O -[NH2NH2 *[note: above the arrow]*; -H2O *[note: below it]*]-> >C=NNH2 -[KOH/ethylene glycol (above); heat (below)]-> >CH2 + N2 *[note: pasted picture]* **[1]**
-- **Compartment 2023 · 56/B · Q12 (VI paper) [1]: Clemmensen Reduction of aldelydes (sic) and ketonic carbonyl groups into methylene group is effected by the reagent : — A) H2, Pd | B) LiAlH4 | C) Zn-Hg, conc. HCl | D) NH2-NH2, KOH**
+- **SQP 2026-27 · Q24(I) [1]: Identify each name reaction and complete the missing reactant/ product in the given reaction sequence. (I) 2CH3CHO -[?]-> CH3CH(OH)CH2CHO**
+    - I. Aldol condensation, dil NaOH *[note: printed 1/2 + 1/2 in one cell]* **[0.5 + 0.5]**
+- **Board 2026 · 56/1/1 · Q26(b) [1]: Give reasons for the following : (b) Alpha (alpha) hydrogens of aldehydes and ketones are acidic in nature.** (also in 2 other sets)
+    - (b) Due to the strong electron withdrawing effect of the carbonyl group / resonance stabilisation of their conjugate base. **[1]**
+- **Board 2026 · 56/3/1 · Q32B(ii) [1]: (b) (ii) Why are alpha-hydrogen atoms of aldehydes and ketones acidic in nature ?** (also in 2 other sets)
+    - (ii) Because of electron withdrawing nature of carbonyl group / Because of resonance stabilisation of its conjugate base. **[1]**
+- **Board 2026 · 56/4/1 · Q32B(i-II) [1]: (b) (i) Write the products formed when benzaldehyde reacts with the following reagents : (II) Acetophenone in the presence of dilute NaOH followed by heating** (also in 2 other sets)
+    - (II) C6H5-CH=CH-CO-C6H5 *[note: drawn with the C=O]* *[note: pasted picture]* **[1]**
+- **Compartment 2026 · 56/7/1 · Q30(c) [1]: (c) Why is alpha-hydrogen of carbonyl group acidic in nature ?** (also in 2 other sets)
+    - (c) Due to resonance stabilisation of conjugate base. *[note: the 1 is printed a little below this line]* **[1]**
+- **Board 2026 · 56/B · Q31A(iii) (VI paper) [1]: (a) Give reasons for the following : (iii) HCHO does not undergo aldol condensation reaction.**
+    - (iii) Because of the absence of alpha- hydrogen atom. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
+- **Compartment 2026 · 56/B/7 · Q27(a) (VI paper) [1]: Explain the following : (a) Aldol condensation**
+    - 27. (a) When aldehydes or ketones having alpha-hydrogen atom react in the presence of dilute base, beta-hydroxyaldehydes or ketones are formed. **[1]**
+- **Compartment 2026 · 56/B/7 · Q32A(i-III) (VI paper) [1]: (a) (i) Give reasons for the following : (III) Benzaldehyde does not undergo Aldol condensation.**
+    - (III) Because of the absence of alpha-Hydrogen atom. **[1]**
+- **Board 2025 · 56/B · Q32B(a-d1) (VI paper) [2]: (B) (a) Explain Aldol Condensation with an example.**
+    - B)a) Aldehydes and ketones having at least one alpha-hydrogen undergo a reaction in the presence of dilute alkali to form beta-hydroxy aldehydes (aldol) or beta-hydroxy ketones (ketol), respectively. **[1]**
+    - 2 CH3-CHO (Ethanal) <=[dil. NaOH]=> CH3-CH(OH)-CH2-CHO *[note: pasted picture]* **[1]**
+- **Board 2025 · 56/B · Q32B(a-d2) (VI paper) [1]: (B) (a) Why alpha (alpha) hydrogen of aldehydes and ketones are acidic in nature ?**
+    - Due to the strong electron withdrawing effect of the carbonyl group and resonance stabilisation of the conjugate base. **[1]**
+- **Compartment 2025 · 56/S/3 · Q27(b) [1]: Give plausible explanation for each of the following : (b) Alpha (alpha)-hydrogens of aldehydes and ketones are acidic in nature.**
+    - (b) Because of resonance stabilised conjugate base. **[1]**
+- **Board 2024 · 56/5/1 · Q33B(i-1) [1]: (b) (i) Account for the following : (1) The alpha (alpha)-hydrogens of aldehydes and ketones are acidic in nature.** (also in 2 other sets)
+    - b) (i) (1) Electron withdrawing nature of carbonyl group/ Due to resonance stabilization of the conjugate base. *[note: OR is a row of its own and the B side repeats the number 33]* **[1]**
+- **Board 2024 · 56/B · Q30(a) (VI paper) [1]: (a) Why does methanal not undergo Aldol condensation ?**
+    - (a)Due to the absence of alpha - hydrogen atom. **[1]**
+- **Board 2024 · 56/B · Q30B(c-i) (VI paper) [1]: (c) What happens when : (i) ethanal is treated with dilute NaOH ?**
+    - (c)(i)3 - hydroxybutanal is formed / 2 CH3-CHO -[dil. NaOH]<=> CH3-CH(OH)-CH2-CHO *[note: names printed: Ethanal, 3-Hydroxybutanal; pasted picture with a watermark]* **[1]**
+- **Compartment 2024 · 56/B/S · Q33A(ii) (VI paper) [1]: (a) Write short notes on the following : (ii) Aldol Condensation**
+    - (ii) 2 CH3-CHO (Ethanal) -[dil. NaOH]<=> CH3-CH(OH)-CH2-CHO *[note: OH drawn below the second C]* *[note: pasted picture with a watermark, on p5]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
+- **Compartment 2024 · 56/S/1 · Q33B(ii-III) [1]: (b) (ii) How will you bring about the following conversions ? (III) Ethanal to But-2-enal** (also in 2 other sets)
+    - (III) 2 CH3-CHO -[dil. NaOH]<=> CH3-CH(OH)-CH2-CHO -[Delta, -H2O]-> CH3-CH=CH-CHO *[note: pasted picture]* **[1]**
+- **Board 2023 · 56/1/1 · Q35A(i-1) [1]: (a) (i) Carry out the following conversions : (1) Ethanal to But-2-en-1-al** (also in 2 other sets)
+    - (a) (i) (1) CH3CHO -[dil. NaOH]-> CH3CH(OH)-CH2-CHO -[Delta *[note: above the arrow]*; -H2O *[note: below it]*]-> CH3-CH=CH-CHO **[1]**
+- **Board 2023 · 56/1/3 · Q29B(i) [1]: (b) Give chemical equation for the following reactions : (i) Propanone is treated with dil. Ba(OH)2.**
+    - (b) (i) 2 CH3-CO-CH3 <=>[Ba(OH)2] CH3-C(OH)(CH3)-CH2-CO-CH3 *[note: drawn with C=O, OH above and CH3 below the second carbon]* *[note: pasted picture; printed 1 x 3 in one cell beside (ii)]* **[1]**
+- **Board 2023 · 56/3/3 · Q25(b) [1]: Give reasons : (b) Alpha (alpha)-Hydrogens of aldehydes and ketones are acidic.**
+    - (b) Because of the resonance stabilisation of conjugate base. **[1]**
+- **Board 2023 · 56/4/1 · Q13 [1]: C6H5CHO + CH3COCH3 -[OH^- / Delta]-> C6H5CH = CH - COCH3 This reaction is known as : — A) Aldol condensation | B) Cross-Aldol condensation | C) Cannizzaro's reaction | D) Friedel-Crafts reaction**
+    - (B) **[1]**
+- **Board 2023 · 56/4/1 · Q35(d) [1]: (d) Why are alpha-hydrogen atoms of aldehydes and ketones acidic in nature ?** (also in 2 other sets)
+    - (d) Due to resonance stabilization of conjugate base enolate ion. **[1]**
+- **Board 2023 · 56/5/3 · Q17 [1]: Assertion (A): The final product in Aldol condensation is always alpha, beta-unsaturated carbonyl compound. Reason (R): alpha, beta-unsaturated carbonyl compounds are stabilised due to conjugation.**
+    - (A) **[1]**
+- **Compartment 2023 · 56/B · Q24(a) (VI paper) [1]: How will you convert ethanal into : (a) But-2-enal**
+    - (a) CH3CHO -[dil NaOH]-> CH3-CH(OH)-CH2-CHO *[note: drawn, OH above the CH]* -[Delta, -H2O]-> CH3-CH=CH-CHO *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q12A(d-i) [1]: (d) (i) Why alpha-hydrogen of aldehydes and ketones are acidic in nature ?** (also in 2 other sets)
+    - (d) (i) Due to strong electron withdrawing effect of the carbonyl group and resonance stabilization of the conjugate base. *[note: printed 1 + 1 in one cell beside (ii), one mark for each of (i) and (ii)]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q1(ii) [1]: How will you carry out the following conversions : (Any two) (ii) Ethanal to But-2-enal**
+    - (ii) CH3CHO -[dil. NaOH]-> CH3CH(OH)-CH2-CHO *[note: OH drawn below its carbon]* -[Delta over the arrow, -H2O under it]-> CH3-CH=CH-CHO *[note: printed 1 x 2 in one cell beside the conversion note and (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/2/2 · Q7A(ii) [1]: (a) Write the equations involved in the following reactions : (ii) Aldol condensation**
+    - (ii) 2CH3CHO -[dil. NaOH]-> CH3-CH(OH)-CH2-CHO *[note: OH drawn below its carbon]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q1(ii) [1]: Predict the reagent for carrying out the following transformations : (Any two) (ii) Ethanal to 3-hydroxy butanal**
+    - (ii) Dil. NaOH *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/3/3 · Q2(i) [1]: Write the products formed when benzaldehyde reacts with the following reagents (Any two) : (i) CH3CHO in presence of dilute NaOH**
+    - (i) C6H5-CH(OH)-CH2-CHO *[note: pasted picture: benzene ring bonded to CH, OH drawn below that CH, then CH2 and CHO]* / 3-Hydroxy-3-phenylpropanal *[note: printed 1 x 2 = 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/4/3 · Q3(i) [1]: (i) (CH3)3C - CHO does not undergo aldol condensation. Why ?**
+    - (i) It does not have alpha-hydrogen. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q11B(iii) [1]: (b) Convert the following : (iii) Acetaldehyde to But-2-enal** (also in 2 other sets)
+    - (iii) CH3-C(=O)-H -[NaOH]-> CH3-CH(OH)-CH2-C(=O)-H *[note: OH drawn above its CH]* -[heat]-> CH3-CH=CH-C(=O)-H *[note: each C=O drawn above the chain; pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/B/5 · Q10A(iii) [1]: (a) Give reasons for the following : (iii) alpha-hydrogens of aldehydes and ketones are acidic in nature.**
+    - (iii) Because of the resonance stabilization of its conjugate base. **[1]**
+- **Compartment 2022 · 56/B/6 · Q9A(ii) (VI paper) [1]: (a) Write the reactions of ethanal with (ii) dil NaOH**
+    - (ii) CH3CHO -[Dil. NaOH]-> CH3-CH(OH)CH2CHO *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q11(b) (VI paper) [1]: (b) Why does Benzaldehyde not undergo aldol condensation ?**
+    - (b) Due to the absence of alpha-H atom. **[1]**
+
+## 15. Cannizzaro reaction, and which compounds give it and which the aldol (§8.4)
+
+- **Board 2026 · 56/2/1 · Q27(b) [1]: Write the reaction involved in (b) Cannizzaro's reaction** (also in 2 other sets)
+    - (b) HCHO + HCHO *[note: both drawn as H2C=O]* + Conc. KOH -[Delta]-> H3COH + HCOOK **[1]**
+- **Board 2026 · 56/2/1 · Q31A(b-ii) [1]: (A) (b) (ii) Identify the compounds, which would undergo Aldol condensation : HCHO, C6H5CHO, CH3CHO, [cyclohexanone drawn, F-2026-5621-05] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) CH3CHO, cyclohexanone *[note: drawn: six-membered ring with C=O; name not printed]* *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
+- **Board 2026 · 56/3/1 · Q32A(i-II) [1]: (a) (i) Write the product(s) when : (II) Benzaldehyde is treated with conc. NaOH.** (also in 2 other sets)
+    - (II) C6H5-COONa *[note: drawn]* + C6H5-CH2OH *[note: drawn]* *[note: pasted picture]* *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
+- **Compartment 2026 · 56/7/1 · Q30(a) [2]: (a) From the compounds given below, identify which would undergo aldol condensation and which would undergo Cannizzaro reaction ? Cyclohexanone, Benzaldehyde, Methanal, 2-Methylpentanal** (also in 2 other sets)
+    - (a) Aldol condensation : Cyclohexanone **[0.5]**
+    - 2 - Methylpentanal **[0.5]**
+    - Cannizzaro reaction : Benzaldehyde **[0.5]**
+    - Methanal **[0.5]**
+- **Board 2026 · 56/B · Q31B(i-III) (VI paper) [1]: (b) (i) Write the names of the product(s) formed when : (III) Benzaldehyde undergoes Cannizzaro's reaction.**
+    - (III) Benzyl alcohol and Benzoate. *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
+- **Compartment 2026 · 56/B/7 · Q32B(iii) (VI paper) [1]: (b) Explain the following : (iii) Cannizzaro reaction**
+    - (iii) Cannizzaro reaction : When aldehydes with no alpha-hydrogen atom is heated in presence of Conc. NaOH (base). Disproportionation occurs to give alcohol and carboxylate. *[note: the 1 is printed beside the first line]* **[1]**
+- **Board 2025 · 56/B · Q26(b) (VI paper) [1]: Explain the following reactions : (b) Cannizzaro's reaction**
+    - b)When aldehyde with no alpha-hydrogen atom is treated with conc.KOH, it undergoes disproportionation to form alcohol and carboxylate ion. OR HCHO + HCHO + Conc. KOH -[Delta]-> CH3OH + HCOOK *[note: drawn: H2C=O twice; H-C(H)(H)-OH and H-C(=O)-OK; pasted picture]* **[1]**
+- **Compartment 2025 · 56/B/S · Q28(a) (VI paper) [1]: Explain the following reactions with a suitable example : (a) Cannizzaro's reaction**
+    - (a) Aldehydes which do not have an alpha-hydrogen atom, on heating with concentrated alkali, form alcohol and carboxylic acid salt. HCHO *[note: drawn]* + HCHO *[note: drawn]* + Conc. KOH -[Delta]-> H-C(H)(H)-OH *[note: drawn]* + H-C(=O)-OK *[note: drawn]* *[note: pasted picture; the 1 is printed beside the drawing]* **[1]**
+- **Compartment 2025 · 56/S/1 · Q33A(ii) [1]: (a) (ii) Give the structure(s) of the product(s) when benzaldehyde is heated in the presence of conc. KOH.** (also in 2 other sets)
+    - (ii) C6H5-COO^-K^+ *[note: drawn]* + C6H5-CH2OH *[note: drawn]* *[note: pasted picture]* **[1]**
+- **Compartment 2024 · 56/B/S · Q33A(iv) (VI paper) [1]: (a) Write short notes on the following : (iv) Cannizzaro Reaction**
+    - (iv) HCHO + HCHO *[note: each drawn as H2C=O]* + Conc. KOH -[Delta]-> CH3OH *[note: drawn H-C(H)(H)-OH]* + HCOOK *[note: drawn H-C(=O)-OK]* *[note: pasted picture with a watermark]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
+- **Compartment 2024 · 56/S/1 · Q6 [1]: Which of the following does not undergo Aldol condensation ? — A) CH3CHO | B) CH3COCH3 | C) CH3CH2CHO | D) C6H5CHO** (also in 1 other set)
+    - (D) **[1]**
+- **Compartment 2024 · 56/S/1 · Q33A(i-II) [1]: (a) (i) Explain with the help of chemical reaction when : (II) Two molecules of benzaldehyde are treated with conc. NaOH.** (also in 2 other sets)
+    - (II) 2 C6H5-CHO *[note: drawn]* + Conc. NaOH -[Delta]-> C6H5-CH2OH *[note: drawn]* + C6H5-COONa *[note: drawn]* *[note: pasted picture]* **[1]**
+- **Compartment 2024 · 56/S/3 · Q4 [1]: Which of the following does not undergo Aldol condensation ? — A) HCHO | B) CH3CH2CHO | C) CH3COCH3 | D) CH3CHO**
+    - (A) **[1]**
+- **Board 2023 · 56/2/1 · Q11 [1]: Which of the following does not give aldol condensation reaction ? [options (b) and (c) drawn as structures, F-2023-5621-02] — A) CH3-CHO | B) C6H11-CHO (drawn: cyclohexane ring with CHO) | C) C6H5-CHO (drawn: benzene ring with CHO) | D) CH3COCH3 *(figure in the paper: ask the instructor)***
     - (C) **[1]**
-- **Compartment 2023 · 56/C/2 · Q25(b) [1]: (b) Write the chemical equation for Wolff-Kishner reduction.**
-    - (b) >C=O -[NH2NH2; -H2O]-> >C=NNH2 -[KOH/ethylene glycol; heat]-> >CH2 + N2 *[note: pasted picture]* **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q1(i) [1]: How will you carry out the following conversions : (Any two) (i) Propanal to Propane**
-    - (i) CH3CH2CHO -[Zn(Hg) over the arrow, conc. HCl under it]-> CH3CH2CH3 *[note: printed 1 x 2 in one cell beside the conversion note and (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/2/3 · Q1(ii) [1]: Predict the products formed when CH3CHO reacts with the following reagents : (Any two) (ii) Zn(Hg)/Conc. HCl**
-    - (ii) CH3-CH3 / Ethane *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q9B(ii) [1]: (b) Write the main product in the following reactions : (ii) CH3CH2CHO -[Zn(Hg)/Conc HCl]->** (also in 2 other sets)
-    - (ii) CH3CH2CH3 / Propane *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/5/1 · Q3(a) [1]: Explain the following reactions : (a) Wolff Kishner reduction** (also in 1 other set)
-    - (a) (CH3)2C=O *[note: drawn]* + NH2NH2 -> (CH3)2C=NNH2 *[note: drawn]* -[KOH over the arrow; ethylene glycol, Delta under it]-> CH3-CH2-CH3 + N2 *[note: pasted picture; no by-product printed for the first step]* **[1]**
-- **Board 2022 (Term 2) · 56/5/2 · Q2(a) [1]: Explain the following reactions : (a) Clemmensen reduction**
-    - (a) >C=O *[note: drawn, the two bonds on C left open]* -[Zn-Hg over the arrow, HCl under it]-> >CH2 *[note: drawn, the two bonds on C left open]* + H2O *[note: pasted picture]* **[1]**
-- **Compartment 2022 · 56/6/1 · Q12B(d-I) [1]: (d) (ii) Write the chemical reactions for the following : (I) Clemmensen reduction** (also in 2 other sets)
-    - (d) (ii) (I) >C=O -[Zn-Hg over the arrow, HCl under it]-> >CH2 + H2O *[note: pasted picture; the two free bonds of the carbon carry no groups]* **[1]**
-- **Compartment 2022 · 56/B/6 · Q3(i) (VI paper) [1]: Write the chemical equations involved in the following reactions : (i) Clemmensen reduction**
-    - (i) >C=O *[note: drawn, the two bonds on C left open]* -[Zn-Hg over the arrow, HCl under it]-> >CH2 *[note: drawn, the two bonds on C left open]* + H2O *[note: pasted picture]* **[1]**
+- **Board 2023 · 56/2/2 · Q9 [1]: Which of the following does not give Cannizaro reaction ? [option (c) drawn as a structure, F-2023-5622-08] — A) (CH3)3C-CHO | B) (CH3)2CH-CHO | C) C6H5-CHO (drawn: benzene ring with CHO) | D) HCHO *(figure in the paper: ask the instructor)***
+    - (B) **[1]**
+- **Board 2023 · 56/2/3 · Q11 [1]: Which of the following compounds will undergo self-condensation in the presence of dilute NaOH solution ? — A) C6H5CHO | B) CH3CH2CHO | C) (CH3)3C-CHO | D) H-CHO**
+    - (B) **[1]**
+- **Board 2023 · 56/4/1 · Q24A(i) [1]: (a) Write the products of the following reactions : (i) C6H5-CHO [drawn] -[Conc. NaOH / Delta]-> [structure printed, F-2023-5641-02] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (a) (i) C6H5-CH2OH *[note: drawn]* + C6H5-COONa *[note: drawn]* *[note: pasted picture]* **[1]**
+- **Compartment 2023 · 56/B · Q35A(i-1) (VI paper) [1]: (a) (i) Write the products formed when Methanal reacts with the following : (1) Concentrated NaOH**
+    - (a) (i) HCOO^- Na^+ + CH3OH / Sodium formate + Methanol *[note: bold; the scheme labels the paper's (1), (2), (3) as (i), (ii), (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q12A(d-ii) [1]: (d) (ii) Write the products in the following : 2 C6H5-CHO [drawn, F-T2-2022-5611-01] -[Conc. NaOH]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) C6H5-COO^- Na^+ *[note: drawn]* + C6H5-CH2OH *[note: drawn]*; names not printed *[note: printed 1 + 1 in one cell beside (ii), one mark for each of (i) and (ii)]* **[1]**
+- **Board 2022 (Term 2) · 56/2/2 · Q7A(i) [1]: (a) Write the equations involved in the following reactions : (i) Cannizzaro reaction**
+    - (a) (i) 2 HCHO -[conc. OH^-]-> HCOO^- + CH3OH *[note: pasted picture]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q9A(iii) [1]: (a) What happens when (iii) Methanal undergoes Cannizzaro reaction ?** (also in 2 other sets)
+    - (iii) HCOO^- + CH3OH / Methanoate and Methanol *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q3(b) [1]: Explain the following reactions : (b) Cannizzaro reaction** (also in 1 other set)
+    - (b) 2HCHO -[conc. KOH]-> CH3OH + HCOO^- K^+ **[1]**
+- **Compartment 2022 · 56/6/1 · Q12(a) [1]: (a) Which of the following compounds would undergo aldol condensation ? Methanal, Benzaldehyde, Ethanal** (also in 2 other sets)
+    - (a) Ethanal **[1]**
 
-## 10. Identify the compound from its reactions (§8.4)
+## 16. Structures from clues, and several steps: find A, B, C and D (§8.4)
 
+- **SQP 2026-27 · Q31B(II) [2]: Write any two possible isomers of the compound having molecular formula C3H6O. Identify which of these isomer/s will give a positive Tollen's test and explain the reason.**
+    - II. The possible isomers of compound with molecular formula C3H6O are: Propan-1-al: CH3-CH2-CHO **[0.5]**
+    - Propanone: CH3-CO-CH3 (a ketone) **[0.5]**
+    - Propanal (CH3CH2CHO) gives a positive Tollens' test (silver mirror). Tollens' reagent oxidises aldehydes to carboxylates, reducing Ag^+ to metallic Ag. Ketones and alcohols do not give this test. *[note: printed ½ + ½ in one cell]* **[0.5 + 0.5]**
+- **Board 2026 · 56/1/1 · Q31A(i-I) [1]: (a) (i) An organic compound (X) has the molecular formula C5H10O. Draw structures for (X) if it : (I) does not give Tollen's test but gives a positive iodoform test.** (also in 2 other sets)
+    - (i) (I) CH3-CO-CH2-CH2-CH3 *[note: drawn; pentan-2-one, name not printed]* **[1]**
+- **Board 2026 · 56/1/1 · Q31A(i-II) [1]: (a) (i) An organic compound (X) has the molecular formula C5H10O. Draw structures for (X) if it : (II) does not give Tollen's test and iodoform test but undergoes Aldol condensation.** (also in 2 other sets)
+    - (II) CH3-CH2-CO-CH2-CH3 *[note: drawn; pentan-3-one, name not printed]* **[1]**
 - **Board 2026 · 56/1/1 · Q31A(i-III) [1]: (a) (i) An organic compound (X) has the molecular formula C5H10O. Draw structures for (X) if it : (III) undergoes Cannizzaro's reaction.** (also in 2 other sets)
     - (III) (CH3)3C-CHO *[note: drawn: C bearing three CH3 and CHO; 2,2-dimethylpropanal, name not printed]* **[1]**
+- **Board 2026 · 56/3/1 · Q28 [3]: An organic compound (A) with molecular formula C3H5N on reaction with C6H5MgBr followed by hydrolysis, gives a compound (B). Compound (B) forms an orange-red precipitate with 2,4-DNP reagent and does not give iodoform test. It neither reduces Tollens' or Fehling's reagent nor does it decolourise bromine water. On drastic oxidation with chromic acid it gives a carboxylic acid (C) having molecular formula C7H6O2. Identify the compounds (A), (B) and (C). Write the reactions of compound (A) with C6H5MgBr followed by hydrolysis to give compound (B).** (also in 2 other sets)
+    - A = CH3CH2CN **[1]**
+    - B = C6H5-CO-CH2-CH3 *[note: drawn: C6H5C(=O)-CH2-CH3]* *[note: the 0.5 is printed a little above this line]* **[0.5]**
+    - C = C6H5COOH **[0.5]**
+    - CH3-CH2-CN + C6H5MgBr -[H2O, H^+]-> CH3CH2-C(=O)-C6H5 *[note: drawn: benzene ring below the C=O carbon]* *[note: pasted picture; the 1 is printed beside the drawn product]* **[1]**
 - **Board 2026 · 56/4/1 · Q32A(ii) [2]: (a) (ii) An organic compound with the molecular formula C8H8O forms 2,4-DNP derivative, reduces Tollens' reagent and undergoes Cannizzaro reaction. On vigorous oxidation with acidic or alkaline KMnO4 it gives Benzene-1,2-dicarboxylic acid. Identify the compound and write the products when it undergoes Cannizzaro reaction.** (also in 2 other sets)
     - (ii) 2-CH3-C6H4-CHO *[note: drawn: CH3 and CHO on adjacent ring carbons; name not printed]* *[note: pasted picture]* **[1]**
     - 2-CH3-C6H4-CHO -[Conc.NaOH]-> 2-CH3-C6H4-COONa + 2-CH3-C6H4-CH2OH *[note: drawn]* *[note: pasted picture]* **[1]**
@@ -597,10 +657,6 @@
     - 2 C6H4(CHO)(CH2-CH3) *[note: drawn]* -[OH^-]-> C6H4(COO^-)(CH2CH3) *[note: drawn]* + C6H4(CH2OH)(CH2-CH3) *[note: drawn]*, groups adjacent on each ring *[note: pasted picture; the 1 is printed at the foot of the cell, level with the bottom of this reaction]* **[1]**
 - **Board 2025 · 56/B · Q32A(a-i) (VI paper) [1]: (A) (a) 'A' and 'B' are two functional isomers of compound C4H8O. On heating with NaOH and I2, isomer 'B' forms yellow precipitate of iodoform whereas isomer 'A' does not form any precipitate. (i) Identify 'A' and 'B'.**
     - A)a)i)A: CH3CH2CH2CHO , B: CH3COCH2CH3 *[note: printed 0.5 , 0.5 in one cell]* **[0.5 + 0.5]**
-- **Board 2025 · 56/B · Q32A(a-ii) (VI paper) [1]: (A) (a) 'A' and 'B' are two functional isomers of compound C4H8O. On heating with NaOH and I2, isomer 'B' forms yellow precipitate of iodoform whereas isomer 'A' does not form any precipitate. (ii) What happens when isomer 'A' is treated with Zn(Hg) in the presence of Conc. HCl ?**
-    - ii)n-Butane is formed / Chemical equation **[1]**
-- **Board 2025 · 56/B · Q32A(a-iii) (VI paper) [1]: (A) (a) 'A' and 'B' are two functional isomers of compound C4H8O. On heating with NaOH and I2, isomer 'B' forms yellow precipitate of iodoform whereas isomer 'A' does not form any precipitate. (iii) Write the reaction of isomer 'B' with NaOH and I2.**
-    - iii) CH3-CO-CH2-CH2-CH3 -[NaOH / I2]-> CHI3 + CH3CH2CH2COONa *[note: pasted picture]* *[note: sic; B is CH3COCH2CH3, butan-2-one, C4H8O, as this scheme's own (i) says; the printed substrate is pentan-2-one, C5H10O; B with NaOH and I2 gives CHI3 + CH3CH2COONa]* **[1]**
 - **Compartment 2025 · 56/S/1 · Q33A(i) [4]: (a) (i) An organic compound 'P' (C8H10O) on oxidation gave compound 'Q'. The compound 'Q' can also be obtained from a reaction of benzene with acetyl chloride in the presence of anhydrous AlCl3. 'Q' on treatment with I2 in aq. NaOH gave 'R' and a yellow compound 'S'. Identify 'P', 'Q', 'R' and 'S'.** (also in 2 other sets)
     - (a) (i) P = C6H5-CH(OH)-CH3 *[note: drawn, pasted picture; printed 1 x 4 in one cell beside P and R, for P to S]* **[1]**
     - Q = C6H5-COCH3 *[note: drawn, pasted picture; printed 1 x 4 in one cell beside P and R, for P to S]* **[1]**
@@ -617,17 +673,33 @@
 - **Board 2024 · 56/B · Q21 (VI paper) [2]: A and B are two functional isomers of compound C3H6O. On heating with NaOH and I2, isomer B forms a precipitate of iodoform whereas isomer A does not form any precipitate. Write the formulae of A and B.**
     - A = CH3CH2CHO *[note: printed 1,1 in one cell]* **[1]**
     - B =CH3COCH3 *[note: printed 1,1 in one cell]* **[1]**
+- **Compartment 2024 · 56/S/1 · Q33B(i) [2]: (b) (i) Identify the products A, B, C and D in the following sequence of reactions : CH3CHO -[[O]]-> A -[PCl5]-> B; B -[(CH3)2Cd]-> C (arrow down); C -[Zn - Hg over, Conc. HCl under]-> D (arrow to the left)** (also in 2 other sets)
+    - (b) (i) A = CH3COOH/ Ethanoic acid/ Acetic acid *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
+    - B = CH3COCl / Ethanoyl chloride / Acetyl chloride *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
+    - C = CH3COCH3/ Propanone / Acetone *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
+    - D = CH3 CH2CH3 / Propane *[note: printed 0.5 x 4 in one cell beside B]* **[0.5]**
 - **Board 2023 · 56/1/1 · Q29B [3]: (b) An organic compound 'A', having the molecular formula C3H8O on treatment with Cu at 573 K, gives 'B'. 'B' does not reduce Fehling's solution but gives a yellow precipitate of the compound 'C' with I2/NaOH. Deduce the structures of A, B and C.** (also in 1 other set)
     - (b) A = CH3-CH(OH)-CH3 *[note: drawn with OH below the middle carbon]* *[note: scheme printed: CH3-CH(OH)-CH3 (A) -[Cu, 573 K]-> CH3COCH3 (B) -[NaOH/I2, Heat]-> CHI3 (C); pasted picture; printed 1 x 3 in one cell]* **[1]**
     - B = CH3COCH3 *[note: scheme printed: CH3-CH(OH)-CH3 (A) -[Cu, 573 K]-> CH3COCH3 (B) -[NaOH/I2, Heat]-> CHI3 (C); pasted picture; printed 1 x 3 in one cell]* **[1]**
     - C = CHI3 *[note: scheme printed: CH3-CH(OH)-CH3 (A) -[Cu, 573 K]-> CH3COCH3 (B) -[NaOH/I2, Heat]-> CHI3 (C); pasted picture; printed 1 x 3 in one cell]* **[1]**
+- **Board 2023 · 56/1/1 · Q35B(iii) [2]: (b) (iii) Identify A to D. CH3COOH -[PCl5]-> A -[H2 / Pd-BaSO4]-> B -[(i) CH3 / MgBr; (ii) H3O^+]-> C; B -[LiAlH4]-> D [scheme printed, F-2023-5611-03] *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (iii) A = CH3COCl *[note: printed 0.5 x 4 in one cell]* **[0.5]**
+    - B = CH3CHO *[note: printed 0.5 x 4 in one cell]* **[0.5]**
+    - C = (CH3)2CH(OH) *[note: printed 0.5 x 4 in one cell]* **[0.5]**
+    - D = CH3CH2OH *[note: printed 0.5 x 4 in one cell]* **[0.5]**
+- **Board 2023 · 56/3/1 · Q34A(i-1) [1]: (a) (i) An organic compound (X) having molecular formula C5H10O can show various properties depending on its structures. Draw each of the structures if it (1) gives positive iodoform test.** (also in 2 other sets)
+    - (a) (i) (1) CH3-CH2-CH2-C(=O)-CH3 *[note: =O drawn below the C]* **[1]**
 - **Board 2023 · 56/3/1 · Q34A(i-2) [1]: (a) (i) An organic compound (X) having molecular formula C5H10O can show various properties depending on its structures. Draw each of the structures if it (2) shows Cannizzaro's reaction.** (also in 2 other sets)
     - (2) (CH3)3C-CHO **[1]**
 - **Board 2023 · 56/3/1 · Q34A(i-3) [1]: (a) (i) An organic compound (X) having molecular formula C5H10O can show various properties depending on its structures. Draw each of the structures if it (3) reduces Tollens' reagent and has a chiral carbon.** (also in 2 other sets)
     - (3) CH3-CH2-C(CH3)(H)-CHO *[note: CH3 drawn above and H below the C]* **[1]**
+- **Board 2023 · 56/3/2 · Q3 [1]: A compound (A) with molecular formula C5H10O, forms a phenyl hydrazone and gives negative Tollens' and iodoform tests. The compound on reduction gives n-pentane. The compound (A) is : — A) Pentan-3-one | B) Pentanal | C) Pentanol | D) Pentan-2-one**
+    - (A) **[1]**
 - **Board 2023 · 56/B · Q33(a) (VI paper) [2]: (a) 'A' and 'B' are two functional isomers of compound C3H6O. On heating with NaOH and I2, isomer 'B' forms yellow precipitate of iodoform whereas isomer 'A' does not form any precipitate. Identify 'A' and 'B'.**
     - (a) A = CH3CH2CHO / Propanal *[note: printed 1+1 in one cell]* **[1]**
     - B = CH3-CO-CH3 / Propanone *[note: printed 1+1 in one cell]* **[1]**
+- **Board 2022 (Term 2) · 56/1/1 · Q9(i) [1]: An organic compound 'X' with the molecular formula C5H10O forms 2,4-DNP derivative, does not reduce Tollens' reagent but gives positive iodoform test on heating with I2 in the presence of NaOH. Compound 'X' gives ethanoic acid and propanoic acid on vigorous oxidation. Write the (i) Structure of the compound 'X'.** (also in 2 other sets)
+    - (i) CH3-C(=O)-CH2-CH2-CH3 *[note: drawn, C=O below the chain; pentan-2-one, name not printed]* **[1]**
 - **Board 2022 (Term 2) · 56/4/1 · Q7 [3]: A compound 'A' (C2H4O) on oxidation gives 'B' (C2H4O2). 'A' undergoes Iodoform reaction to give yellow precipitate and reacts with HCN to form the compound 'C'. 'C' on hydrolysis gives 2-hydroxypropanoic acid. Identify the compounds 'A', 'B' and 'C'. Write down equations for the reactions involved.** (also in 1 other set)
     - A = Acetaldehyde / CH3CHO **[0.5]**
     - B = Ethanoic acid / CH3COOH **[0.5]**
@@ -635,78 +707,19 @@
     - Reactions *[note: pasted picture]*: (1) CH3CHO (A) -[[O]]-> CH3COOH (B); (2) CH3CHO (A) -[I2 NaOH]-> CHI3, Yellow ppt; (3) CH3CHO (A) -[HCN]-> CH3-CH(OH)-CN (C) *[note: drawn, CN below the CH]*; (4) CH3-CH(OH)-CN (C) *[note: drawn]* -[H2O/H^+]-> CH3-CH(OH)-COOH *[note: drawn, COOH below the CH]* *[note: the numbers (1)-(4) are not printed]* *[note: printed 0.5 x 3 in one cell beside the HCN reaction; (Any three correct reactions) printed below the four]*: the first reaction **[0.5]**
     - Reactions *[note: pasted picture]*: (1) CH3CHO (A) -[[O]]-> CH3COOH (B); (2) CH3CHO (A) -[I2 NaOH]-> CHI3, Yellow ppt; (3) CH3CHO (A) -[HCN]-> CH3-CH(OH)-CN (C) *[note: drawn, CN below the CH]*; (4) CH3-CH(OH)-CN (C) *[note: drawn]* -[H2O/H^+]-> CH3-CH(OH)-COOH *[note: drawn, COOH below the CH]* *[note: the numbers (1)-(4) are not printed]* *[note: printed 0.5 x 3 in one cell beside the HCN reaction; (Any three correct reactions) printed below the four]*: the second reaction **[0.5]**
     - Reactions *[note: pasted picture]*: (1) CH3CHO (A) -[[O]]-> CH3COOH (B); (2) CH3CHO (A) -[I2 NaOH]-> CHI3, Yellow ppt; (3) CH3CHO (A) -[HCN]-> CH3-CH(OH)-CN (C) *[note: drawn, CN below the CH]*; (4) CH3-CH(OH)-CN (C) *[note: drawn]* -[H2O/H^+]-> CH3-CH(OH)-COOH *[note: drawn, COOH below the CH]* *[note: the numbers (1)-(4) are not printed]* *[note: printed 0.5 x 3 in one cell beside the HCN reaction; (Any three correct reactions) printed below the four]*: the third reaction **[0.5]**
+- **Board 2022 (Term 2) · 56/5/1 · Q11A(i) [1]: (a) Complete the following : (i) CH3CN -[1. A1H(i-Bu)2 (sic) / 2. H2O]-> 'A' -[H2N-OH / H^+]-> 'B'** (also in 2 other sets)
+    - (a) (i) A = CH3CHO *[note: pasted picture; name not printed]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - B = CH3-CH=N-OH *[note: drawn: C bonded to CH3 and H, double bond to N, N-OH; pasted picture; name not printed]* *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Compartment 2022 · 56/6/1 · Q12A(d) [2]: (d) (i) An alcohol 'A', (C3H8O) on oxidation gives compound 'B'. 'B' gives negative Tollens' test and reacts with hydrazine to give compound 'C'. 'B' reacts with NaOH and I2 to give yellow precipitate of 'D'. Identify 'A', 'B', 'C' and 'D'.** (also in 2 other sets)
+    - (d) (i) A = CH3-CH(OH)-CH3 *[note: pasted picture, drawn as a bond-line skeleton with OH on the middle carbon]* / Propan-2-ol *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
+    - B = CH3COCH3 / Propanone / Acetone *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
+    - C = CH3-C(CH3)=N-NH2 *[note: pasted picture, the second CH3 drawn below the C]* / Propanone hydrazone *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
+    - D = CHI3 / Iodoform *[note: printed 0.5 x 4 in one cell, one half for each of A, B, C and D]* **[0.5]**
+- **Board 2022 (Term 2) · 56/B/5 · Q10B(i) [1]: (b) An organic compound (A) with molecular formula C5H10O does not reduce Tollens' reagent, but forms an addition compound with NaHSO3 and gives positive iodoform test on heating with NaOH in the presence of I2. On vigorous oxidation, it gives ethanoic and propanoic acid. Write (i) the possible structure of the compound.**
+    - (b) (i) CH3-C(=O)-CH2-CH2-CH3 **[1]**
 
-## 11. Reduction to alcohols (NaBH4, LiAlH4, H2 with a catalyst) (§8.4)
+## 17. Preparing carboxylic acids: oxidation, Grignard reagent with CO2, hydrolysis (§8.7)
 
-- **Board 2026 · 56/1/3 · Q12 [1]: Identify 'X' in the following reaction : CH3-C(=O)-CH2-C(=O)-O-CH3 -[NaBH4]-> 'X' 'X' is — A) CH3-CH(OH)-CH2-C(=O)-O-CH3 | B) CH3-C(=O)-CH2-CH2-OH | C) CH3-CH(OH)-CH2-CH2-OH | D) CH3-CH(OH)-CH2-COOH**
-    - (A) **[1]**
-- **Board 2026 · 56/B · Q28(a) (VI paper) [1]: How do you convert the following ? (a) Propanone to Propan-2-ol**
-    - (a) CH3-C(=O)-CH3 *[note: drawn]* -[LiAlH4]-> CH3-CH(OH)-CH3 *[note: drawn]* *[note: printed 1x3 in one cell beside the (a) line, for (a), (b) and (c)]* **[1]**
-- **Compartment 2025 · 56/B/S · Q27(c) (VI paper) [1]: How will you convert the following ? (c) Propanone to Propan-2-ol**
-    - (c) CH3-C(=O)-CH3 *[note: drawn]* -[LiAlH4]-> CH3-CH(OH)-CH3 *[note: drawn]* **[1]**
-- **Compartment 2024 · 56/B/S · Q19(b) (VI paper) [1]: Name the reagents used in the following reactions : (b) Conversion of Butan-2-one to Butan-2-ol**
-    - (b) LiAlH4 / NaBH4 / H2,Ni /Pt/Pd **[1]**
-- **Board 2023 · 56/4/2 · Q7 [1]: The product formed in the reaction : [cyclohexane ring with C=O on one ring carbon and COOC2H5 on the carbon meta to it (drawn)] -[NaBH4]-> is [all four options drawn as structures, F-2023-5642-10] — A) ring (drawn) with HO and COOC2H5 on ring carbons 1 and 3 | B) ring (drawn) with C=O and CH2OH on ring carbons 1 and 3 | C) ring (drawn) with HO and CH2OH on ring carbons 1 and 3 | D) ring (drawn) with only COOC2H5 *(figure in the paper: ask the instructor)***
-    - (A) **[1]**
-- **Compartment 2023 · 56/B · Q24(b) (VI paper) [1]: How will you convert ethanal into : (b) Ethanol**
-    - (b) CH3CHO -[LiAlH4]-> CH3CH2OH *[note: pasted picture]* **[1]**
-- **Board 2022 (Term 2) · 56/2/2 · Q1(ii) [1]: Predict the products formed when CH3CH2CHO reacts with the following reagents : (Any two) (ii) LiAlH4**
-    - (ii) CH3CH2CH2OH / Propanol *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Compartment 2022 · 56/B/6 · Q9A(i) (VI paper) [1]: (a) Write the reactions of ethanal with (i) LiAlH4**
-    - (i) CH3CHO -[LiAlH4]-> CH3CH2OH *[note: printed 1 x 3 in one cell beside (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
-
-## 12. Oxidation of aldehydes versus ketones (§8.4)
-
-- **SQP 2026-27 · Q31B(I-a) [1]: Arrange the following according to the property indicated a) CH3CHO, HCHO, C6H5CHO (decreasing order of the ease of oxidation)**
-    - I. a) HCHO > CH3CHO > C6H5CHO **[1]**
-- **Board 2026 · 56/B · Q31A(i) (VI paper) [1]: (a) Give reasons for the following : (i) Oxidation of propanal is easier than propanone.**
-    - (a)(i) Because C - H bond of propanal is weaker than C - C bond of propanone and hence cleaves easily during oxidation. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
-- **Compartment 2026 · 56/B/7 · Q32A(i-I) (VI paper) [1]: (a) (i) Give reasons for the following : (I) The oxidation of aldehydes is easier than that of ketones.**
-    - 32.(A) (i) (I) Because oxidation involves cleavage of C-H bond in aldehydes which is easier than cleavage of strong C-C bond of Ketones. **[1]**
-- **Board 2024 · 56/5/1 · Q33B(i-2) [1]: (b) (i) Account for the following : (2) Oxidation of aldehydes is easier than ketones.** (also in 2 other sets)
-    - (2) Due to cleavage of C-H bond in aldehydes is easier than C-C bond in ketones. **[1]**
-- **Board 2024 · 56/B · Q30A(c-i) (VI paper) [1]: (c) (i) Why are aldehydes easily oxidised as compared to ketones ?**
-    - (c)(i)Because oxidation of aldehydes involve cleavage of C-H bond which is easier than C-C bond. **[1]**
-- **Board 2023 · 56/B · Q25(a) (VI paper) [1]: Give reasons : (a) Oxidation of aldehydes is easier than that of ketones.**
-    - (a) Because oxidation of aldehydes involves cleavage of C-H bond which is easier than cleavage of C-C bond in ketones. **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q6B(i) [1]: (b) (i) Oxidation of propanal is easier than propanone. Why ?** (also in 2 other sets)
-    - (b) (i) Because of oxidation of propanal involves cleavage of C-H bond which is weaker than C-C bond of propanone. **[1]**
-- **Board 2022 (Term 2) · 56/4/1 · Q3(ii) [1]: Write reasons for the following statements : (ii) Oxidation of aldehydes is easier than that of ketones.** (also in 2 other sets)
-    - (ii) Because of oxidation of aldehyde involves cleavage of C-H bond which is weaker than C-C bond of ketone. **[1]**
-- **Board 2022 (Term 2) · 56/B/5 · Q12(i) [1]: (i) Why is the oxidation of Aldehydes easier than Ketones ?**
-    - (i) Because oxidation of aldehydes involves cleavage of C-H bond which is easier and in ketones involve C-C bond which is difficult. **[1]**
-
-## 13. Friedel-Crafts acylation to aryl ketones; the C=O group then directs meta (§8.4)
-
-- **Board 2026 · 56/2/1 · Q31A(a-iii) [1]: (A) (a) How will you convert the following : (iii) Benzene to m-Nitroacetophenone** (also in 2 other sets)
-    - (iii) C6H6 *[note: drawn]* -[CH3COCl, Anhyd. AlCl3]-> C6H5COCH3 *[note: drawn]* -[Conc H2SO4 + Conc. HNO3]-> 3-O2N-C6H4-COCH3 *[note: drawn: NO2 meta to COCH3; names not printed]* **[1]**
-- **Board 2026 · 56/4/1 · Q32A(i-II) [1]: (a) (i) How will you bring about the following conversions : (II) Benzene to m-nitroacetophenone** (also in 2 other sets)
-    - (II) C6H6 *[note: drawn]* -[(CH3CO)2O / Anhyd. AlCl3]-> C6H5-COCH3 *[note: drawn]* -[Conc. HNO3 / Conc. H2SO4]-> 3-O2N-C6H4-COCH3 *[note: drawn: NO2 meta to COCH3]* *[note: pasted picture; the labels under the first two structures are cut off at the picture's lower edge, not legible]* **[1]**
-- **Board 2026 · 56/5/3 · Q27(a) [1]: How do you convert the following ? (a) Benzene to m-Nitroacetophenone**
-    - (a) C6H6 *[note: drawn]* -[CH3COCl / Anhyd. AlCl3]-> C6H5-COCH3 *[note: drawn]* -[Conc.HNO3+H2SO4]-> 3-O2N-C6H4-COCH3 *[note: drawn: NO2 meta to COCH3; name not printed]* *[note: CH3COCl printed over the first arrow, 'Anhyd. AlCl3' under it; Conc.HNO3+H2SO4 over the second; pasted picture; printed 1x3 in one cell beside (a)]* **[1]**
-- **Compartment 2024 · 56/B/S · Q33B(i-3) (VI paper) [1]: (b) (i) What happens when (3) benzaldehyde is treated with conc. (HNO3 + H2SO4) ?**
-    - (3) m-nitrobenzaldehdye *[note: sic; m-nitrobenzaldehyde]* is formed. **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q6A(i) [1]: (a) Write the major products in the following : (i) C6H5-CHO [drawn, F-T2-2022-5621-01] -[HNO3 + H2SO4 / 273 - 283 K]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (a) (i) 3-O2N-C6H4-CHO *[note: drawn: CHO on the top carbon, NO2 on the lower right carbon, meta to it]* / m-Nitrobenzaldehyde *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
-
-## 14. Haloform reaction (§8.4)
-
-- **Board 2026 · 56/5/3 · Q27(c) [1]: How do you convert the following ? (c) But-3-en-2-one to Prop-2-en-1-oic acid**
-    - (c) CH2=CH-C(=O)-CH3 *[note: drawn: O double-bonded below the carbonyl C]* -[NaOI / H^+]-> CH2=CH-COOH *[note: NaOI printed over the arrow, H^+ under it; no CHI3 printed; pasted picture; its 1 is in the 1x3 cell printed beside (a)]* **[1]**
-- **Compartment 2026 · 56/B/7 · Q27(c) (VI paper) [1]: Explain the following : (c) Haloform reaction**
-    - (c) When aldehydes or ketones having [CH3-CO-group] *[note: pasted picture: 'CH3-C-group' in square brackets with =O drawn below the C]* is heated with NaOH and X2 (Cl2, Br2, I2), it forms haloform (CHX3) *[note: the 1 is printed beside 'NaOH and X2']* **[1]**
-- **Board 2024 · 56/5/1 · Q24(b) [1]: Draw the structures of major product(s) in each of the following reactions : (b) CH3(H)C = C(CH3)-C(=O)-CH3 [drawn, F-2024-5651-04] -[NaOI]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - b) CH3CH=C(CH3)-C(=O)-ONa + CHI3 *[note: drawn: H and H3C on the left carbon, CH3 and C(=O)ONa on the right carbon of C=C; names not printed]* *[note: printed 0.5+0.5 in one cell]* **[0.5 + 0.5]**
-
-## 15. Other reactions of aldehydes and ketones (§8.4)
-
-- **Board 2022 (Term 2) · 56/3/1 · Q11B(ii) [1]: (b) (ii) What is the composition of Fehling's reagent ?** (also in 2 other sets)
-    - (ii) Aqueous copper sulphate solution and alkaline solution of sodium-potassium tartarate *[note: sic; tartrate]* (Rochelle's salt). **[1]**
-
-## 16. Preparing carboxylic acids (oxidation, Grignard with CO2, hydrolysis) (§8.6)
-
-- **Board 2026 · 56/1/1 · Q31A(ii-I) [1]: (ii) Show how each of the following compounds can be converted to benzoic acid : (I) Acetophenone** (also in 2 other sets)
-    - (ii) (I) C6H5COCH3 *[note: drawn]* -[NaOI, H^+]-> C6H5COOH *[note: drawn]* / C6H5COCH3 -[KMnO4-KOH, Heat]-> C6H5COOK -[H3O^+]-> C6H5COOH *[note: drawn]* **[1]**
 - **Board 2026 · 56/1/1 · Q31A(ii-II) [1]: (ii) Show how each of the following compounds can be converted to benzoic acid : (II) Ethyl benzene** (also in 2 other sets)
     - (II) C6H5CH2CH3 *[note: drawn]* -[(i) KMnO4-KOH, (ii) H^+]-> C6H5COOH *[note: drawn]* **[1]**
 - **Board 2026 · 56/5/2 · Q23(c) [1]: How do you convert the following ? (c) Bromobenzene to Benzoic acid**
@@ -721,14 +734,8 @@
     - (b) (i) (I) C6H5Br *[note: drawn]* -[Mg]-> C6H5MgBr *[note: drawn]* -[CO2 *[note: above the arrow]*; H2O *[note: below it]*]-> C6H5COOH *[note: drawn]* *[note: pasted picture]* **[1]**
 - **Compartment 2025 · 56/B/S · Q33B(i-II) (VI paper) [1]: (b) (i) How can you convert each of the following compounds to Benzoic acid ? (II) Ethylbenzene**
     - (II) C6H5C2H5 *[note: drawn]* -[KMnO4 *[note: above the arrow]*; KOH *[note: below it]*]-> C6H5COOK^+ *[note: drawn, as printed]* -[H^+]-> C6H5COOH *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Compartment 2025 · 56/B/S · Q33B(i-III) (VI paper) [1]: (b) (i) How can you convert each of the following compounds to Benzoic acid ? (III) Acetophenone**
-    - (III) C6H5COCH3 *[note: drawn]* -[NaOH *[note: above the arrow]*; I2 *[note: below it]*]-> C6H5COONa *[note: drawn]* -[H^+]-> C6H5COOH *[note: drawn]* *[note: pasted picture]* **[1]**
 - **Compartment 2025 · 56/S/1 · Q33B(i-III) [1]: (b) (i) Carry out the following conversions : (III) Benzyl chloride to Phenylethanoic acid** (also in 2 other sets)
     - (III) C6H5CH2Cl *[note: drawn]* -[NaCN]-> C6H5CH2CN *[note: drawn]* -[H^+, H2O *[note: above the arrow]*; Delta *[note: below it]*]-> C6H5CH2COOH *[note: drawn]* *[note: pasted picture]* **[1]**
-- **Compartment 2025 · 56/S/1 · Q33B(i-II) [1]: (b) (i) Carry out the following conversions : (II) Acetophenone to Benzoic acid** (also in 2 other sets)
-    - (II) C6H5COCH3 *[note: drawn]* -[Zn(Hg) *[note: above the arrow]*; Conc.HCl *[note: below it]*]-> C6H5CH2CH3 *[note: drawn]* -[(I) KMnO4, KOH *[note: above the arrow]*; (ii) H3O^+ *[note: below it]*]-> C6H5COOH *[note: drawn]* *[note: pasted picture; the first step of the second reagent printed (I) (sic) for (i)]* **[1]**
-- **Board 2023 · 56/3/1 · Q34B(i-1) [1]: (b) (i) How can you convert each of the following compounds to Benzoic acid ? (1) Acetophenone** (also in 2 other sets)
-    - (b) (i) (1) C6H5-COCH3 *[note: drawn]* -[KMnO4 - KOH *[note: above the arrow]*; Delta *[note: below it]*]-> C6H5-COOK *[note: drawn]* -[H3O^+]-> C6H5-COOH *[note: drawn]* *[note: pasted picture]* *[note: printed 1 x 3 in one cell beside (2)]* **[1]**
 - **Board 2023 · 56/3/1 · Q34B(i-2) [1]: (b) (i) How can you convert each of the following compounds to Benzoic acid ? (2) Ethylbenzene** (also in 2 other sets)
     - (2) C6H5-CH2-CH3 *[note: drawn]* -[KMnO4 - KOH *[note: above the arrow]*; Delta *[note: below it]*]-> C6H5-COOK *[note: drawn]* -[H3O^+]-> C6H5-COOH *[note: drawn]* *[note: pasted picture]* *[note: printed 1 x 3 in one cell beside (2)]* **[1]**
 - **Board 2023 · 56/3/1 · Q34B(i-3) [1]: (b) (i) How can you convert each of the following compounds to Benzoic acid ? (3) Bromobenzene** (also in 2 other sets)
@@ -742,7 +749,7 @@
 - **Board 2022 (Term 2) · 56/2/3 · Q4A(iii) [1]: (a) Predict the products in the following reactions : (iii) C6H5-CONH2 [drawn, F-T2-2022-5623-01] -[H3O^+ / Delta]-> *(figure in the paper: ask the instructor)***
     - (iii) C6H5-COOH *[note: drawn: benzene ring with COOH on the upper right carbon]* / Benzoic acid *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
 
-## 17. Acid strength and the effect of substituents (§8.8)
+## 18. Acid strength and the effect of substituents (§8.9)
 
 - **Board 2026 · 56/2/1 · Q31B(b-i) [1]: (B) (b) (i) Which of the following acids is stronger and why ? CH2FCOOH, CH3COOH** (also in 2 other sets)
     - (b) (i) FCH2COOH is a stronger acid than CH3COOH. **[0.5]**
@@ -830,68 +837,7 @@
 - **Board 2022 (Term 2) · 56/B/5 · Q10A(ii) [1]: (a) Give reasons for the following : (ii) Carboxylic acid is a stronger acid than phenol.**
     - (ii) Because carboxylate ion is more resonance stabilized than phenoxide ion. **[1]**
 
-## 18. Reactions of the COOH group and ring: HVZ, decarboxylation, anhydrides, amides (§8.8)
-
-- **SQP 2026-27 · Q31B(I-b) [1]: Arrange the following according to the property indicated b) CH3COCl, CH3COOH, CH3CONH2, CH3COOCH3 (increasing order of nucleophilic acyl substitution)**
-    - b) CH3CONH2 < CH3COOH < CH3COOCH3 < CH3COCl **[1]**
-- **Board 2026 · 56/2/1 · Q27(c) [1]: Write the reaction involved in (c) Hell - Volhard - Zelinsky reaction** (also in 2 other sets)
-    - (c) CH3CH2COOH -[(i) Cl2/Red P, (ii) H2O]-> H3C-CH(Cl)-COOH *[note: drawn]* **[1]**
-- **Board 2026 · 56/3/1 · Q32A(i-III) [1]: (a) (i) Write the product(s) when : (III) Ethanoic acid is heated in the presence of P2O5.** (also in 2 other sets)
-    - (III) (CH3CO)2O **[1]**
-- **Board 2026 · 56/4/1 · Q23(c) [1]: What happens when : (c) Phthalic acid is treated with NH3 followed by heating ? Write chemical reactions in support of your answer.** (also in 2 other sets)
-    - (c) C6H4(COOH)2 *[note: drawn: COOH on adjacent ring carbons]* + NH3 <=> C6H4(COO^- NH4^+)2 *[note: drawn]* -[Delta / -2H2O]-> C6H4(CONH2)2 *[note: drawn: CONH2 on adjacent ring carbons; name not printed]* *[note: pasted picture]* *[note: sic; one NH3 is printed for the two COO^- NH4^+ groups drawn: C6H4(COOH)2 + 2NH3 -> C6H4(COONH4)2; the second step, C6H4(COONH4)2 -> C6H4(CONH2)2 + 2H2O, balances]* **[1]**
-- **Board 2026 · 56/4/1 · Q32B(ii-I) [1]: (b) (ii) Give reasons for the following : (I) Benzoic acid does not undergo Friedel-Crafts reaction.** (also in 2 other sets)
-    - (ii) (I) Because of the formation of salt where carboxyl group is deactivating and gets bonded with lewis acid (Anhydrous AlCl3). **[1]**
-- **Compartment 2026 · 56/7/1 · Q16 [1]: Assertion (A): Aromatic carboxylic acids do not undergo Friedel-Crafts reaction. Reason (R): Carboxyl group is deactivating and the catalyst aluminium chloride gets bonded to carboxyl group.** (also in 2 other sets)
-    - (A) **[1]**
-- **Board 2026 · 56/B · Q28(c) (VI paper) [1]: How do you convert the following ? (c) Sodium benzoate to Benzene**
-    - (c) C6H5-COONa *[note: drawn]* -[NaOH/CaO over the arrow, heat (triangle) under it]-> C6H6 *[note: drawn ring]* / C6H5COONa -[NaOH/CaO / sodalime over the arrow, heat (triangle) under it]-> C6H6 *[note: pasted picture]* *[note: printed 1x3 in one cell beside the (a) line, for (a), (b) and (c)]* **[1]**
-- **Compartment 2026 · 56/B/7 · Q32B(ii) (VI paper) [1]: (b) Explain the following : (ii) Decarboxylation**
-    - (ii) When Sodium salt of carboxylic acid is heated with soda lime alkane is formed with the loss of carboxyl group. **[1]**
-- **Compartment 2026 · 56/B/7 · Q32B(iv) (VI paper) [1]: (b) Explain the following : (iv) Hell-Volhard-Zelinsky reaction**
-    - (iv) When carboxylic acid is treated with X2/Red P. (Cl2, Br2), alpha-halo carboxylic acid is formed. *[note: no mark is printed at this line's height: the 1 printed level with the last line of (iii), 'alcohol and carboxylate.', about 5 mm above (iv), is read as this part's, since (iii) has its own 1 beside its first line and the paper prints 5x1]* **[1]**
-- **Board 2025 · 56/B · Q26(c) (VI paper) [1]: Explain the following reactions : (c) Hell-Volhard Zelinsky reaction**
-    - c)When carboxylic acids having an alpha-hydrogen are halogenated with Cl2/Br2 in presence of red phosphorous, alpha-hhalogen *[note: sic]* acids are formed. OR R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH, X = Cl, Br *[note: pasted picture; the 1 is printed beside the OR]* **[1]**
-- **Compartment 2025 · 56/B/S · Q28(c) (VI paper) [1]: Explain the following reactions with a suitable example : (c) Hell-Volhard-Zelinsky reaction**
-    - (c) Carboxylic acids having an alpha-hydrogen are halogenated at the alpha-position on treatment with chlorine or bromine in the presence of small amount of red phosphorus to give alpha-halocarboxylic acids. R-CH2-COOH -[(i) X2/Red phosphorus *[note: above the arrow]*; (ii) H2O *[note: below it]*]-> R-CH(X)-COOH; X = Cl, Br **[1]**
-- **Board 2024 · 56/B · Q14 (VI paper) [1]: Assertion (A): Bromination of benzoic acid gives m-bromobenzoic acid. Reason (R): Carboxyl group acts as a deactivating and meta-directing group.**
-    - (A) **[1]**
-- **Compartment 2024 · 56/B/S · Q33A(v) (VI paper) [1]: (a) Write short notes on the following : (v) Hell-Volhard-Zelinsky Reaction**
-    - (v) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH, X = Cl, Br *[note: pasted picture; X drawn below the CH]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
-- **Board 2023 · 56/1/1 · Q35A(i-2) [1]: (a) (i) Carry out the following conversions : (2) Propanoic acid to 2-chloropropanoic acid** (also in 2 other sets)
-    - (2) CH3CH2-COOH -[(i) Cl2 / Red P; (ii) H2O]-> CH3-CH(Cl)-COOH *[note: pasted picture; Cl drawn below the middle carbon]* **[1]**
-- **Board 2023 · 56/2/1 · Q24(b) [1]: Do the following conversions in not more than two steps : (b) C6H5-COOH to C6H6 [both drawn as structures, F-2023-5621-03] *(figure in the paper: ask the instructor)*** (also in 1 other set)
-    - (b) C6H5-COOH *[note: drawn]* -[NaOH]-> C6H5-COONa *[note: drawn]* -[NaOH + CaO; Delta *[note: beside the downward arrow]*]-> C6H6 *[note: drawn; names not printed]* *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/3/1 · Q34A(ii-2) [1]: (a) (ii) Write the reaction involved in the following : (2) Hell-Volhard-Zelinsky reaction** (also in 2 other sets)
-    - (2) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH *[note: X drawn below the CH]*, X = Cl, Br *[note: pasted picture]* **[1]**
-- **Board 2023 · 56/5/1 · Q17 [1]: Assertion (A): Acetic acid but not formic acid can be halogenated in presence of red P and Cl2. Reason (R): Acetic acid is a weaker acid than formic acid.**
-    - (B) **[1]**
-- **Board 2023 · 56/5/2 · Q17 [1]: Assertion (A): Bromination of benzoic acid gives m-bromobenzoic acid. Reason (R): Carboxyl group increases the electron density at the meta position.**
-    - (C) **[1]**
-- **Compartment 2023 · 56/B · Q35A(ii-1) (VI paper) [1]: (a) (ii) Write the reaction involved in (1) Hell-Volhard-Zelinsky reaction, and**
-    - (ii) (1) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH *[note: X drawn below the CH]*, X = Cl, Br *[note: pasted picture]* **[1]**
-- **Compartment 2023 · 56/B · Q35A(ii-2) (VI paper) [1]: (a) (ii) Write the reaction involved in (2) Decarboxylation reaction**
-    - (2) R-COONa -[NaOH & CaO; Heat]-> R-H + Na2CO3 *[note: pasted picture]* **[1]**
-- **Compartment 2023 · 56/C/1 · Q25(b) [1]: (b) Write the chemical equation for Hell-Volhard-Zelinsky reaction.**
-    - (b) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH *[note: X drawn below the alpha carbon]*; X = Cl, Br *[note: pasted picture]* **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q6A(ii) [1]: (a) Write the major products in the following : (ii) C6H11-COONa [drawn, F-T2-2022-5621-02] + NaOH -[CaO / Delta]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (ii) C6H12 *[note: drawn: six-membered ring with no double bonds]* / Cyclohexane *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/2/2 · Q7A(iii) [1]: (a) Write the equations involved in the following reactions : (iii) Hell-Volhard-Zelinsky reaction**
-    - (iii) CH3-COOH -[Cl2/P over the arrow, H2O under it]-> CH2(Cl)-COOH *[note: Cl drawn below its carbon]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q1(iii) [1]: Predict the reagent for carrying out the following transformations : (Any two) (iii) Ethanoic acid to 2-chloroethanoic acid**
-    - (iii) Cl2 / Red P *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q9B(iii) [1]: (b) Write the main product in the following reactions : (iii) C6H11-COONa [drawn, F-T2-2022-5631-01] + NaOH -[CaO / Delta]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (iii) C6H12 *[note: drawn: six-membered ring with no double bonds]* / Cyclohexane *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
-- **Board 2022 (Term 2) · 56/4/1 · Q3(i) [1]: Write reasons for the following statements : (i) Benzoic acid does not undergo Friedel-Crafts reaction.** (also in 2 other sets)
-    - (i) Benzoic acid do not undergo Friedel-Crafts reaction because the carboxyl group is deactivating and the catalyst aluminium chloride gets bonded to the carboxyl group. **[1]**
-- **Board 2022 (Term 2) · 56/5/1 · Q11B(ii) [1]: (b) Convert the following : (ii) Propan-1-ol to 2-Bromopropanoic acid** (also in 2 other sets)
-    - (ii) CH3CH2CH2OH -[1. Alk. KMnO4; 2. H3O^+]-> CH3CH2COOH -[(i) Br2/Red P; (ii) H2O]-> CH3-CH(Br)-COOH *[note: Br drawn below its CH]* **[1]**
-- **Compartment 2022 · 56/6/1 · Q12B(d-II) [1]: (d) (ii) Write the chemical reactions for the following : (II) HVZ reaction** (also in 2 other sets)
-    - (II) R-CH2-COOH -[(i) X2/Red phosphorus over the arrow, (ii) H2O under it]-> R-CH(X)-COOH *[note: X drawn below its CH]*, X = Cl, Br *[note: pasted picture]* **[1]**
-- **Compartment 2022 · 56/B/6 · Q9B(i) (VI paper) [1]: (b) How will you convert the following : (i) Ethanoic acid to 2-chloroethanoic acid**
-    - (i) CH3COOH -[(1) Cl2 / Red P over the arrow, (2) H2O under it]-> CH2(Cl)COOH *[note: text on p4; printed 1 x 3 in one cell on p5 below (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
-
-## 19. Chemical tests for carboxylic acids (§8.8)
+## 19. Chemical tests for carboxylic acids (§8.9)
 
 - **SQP 2026-27 · Q31A(II) [2]: A student has three colourless samples: methanol, acetaldehyde, and acetic acid. They have only NaHCO3, and 2,4-DNP reagent Devise a flowchart to identify each compound using only these two reagents.**
     - II. [flowchart] Methanol, Acetaldehyde and Acetic acid -> Add NaHCO3 -> Brisk effervescence of CO2, sample is acetic acid | No Brisk effervescence of CO2, sample is either methanol or acetaldehyde *[note: printed ½ + ½ in one cell]* **[0.5 + 0.5]**
@@ -908,6 +854,10 @@
     - (iii) Benzoic acid will give brisk effervescence on reacting with sodium bicarbonate whereas benzaldehyde does not. **[1]**
 - **Compartment 2024 · 56/S/1 · Q20B(ii) [1]: (b) Give chemical tests to distinguish between the following pair of compounds : (ii) Benzaldehyde and Benzoic acid** (also in 2 other sets)
     - (ii) Add NaHCO3 to both the compounds separately. Benzoic acid will give the brisk effervescence of CO2 while benzaldehyde does not. **[1]**
+- **Board 2023 · 56/1/1 · Q35B(i-2) [1]: (b) (i) Distinguish with a suitable chemical test : (2) Ethanal and Ethanoic acid** (also in 2 other sets)
+    - (2) Add NaHCO3 in both the test tube containing the given organic compounds. Ethanoic acid will give brisk effervescence of CO2 and ethanal will not. **[1]**
+- **Board 2023 · 56/4/1 · Q35(e) [1]: (e) Write a chemical test to distinguish between Benzaldehyde and Benzoic acid.** (also in 2 other sets)
+    - (e) On adding NaHCO3 solution, Benzoic acid gives effervescence of CO2 whereas Benzaldehyde does not. **[1]**
 - **Board 2023 · 56/5/2 · Q33B(i) [1]: (b) (i) Give a chemical test to distinguish between ethanal and ethanoic acid.**
     - (b) (i) Add NaHCO3 solution to both compounds, ethanoic acid will give the brisk effervescence of CO2 while ethanal does not. **[1]**
 - **Board 2023 · 56/B · Q33(c) (VI paper) [1]: (c) Write a simple chemical test to distinguish between benzoic acid and phenol.**
@@ -917,10 +867,31 @@
 - **Board 2022 (Term 2) · 56/5/1 · Q11A(iii) [1]: (a) Complete the following : (iii) Write chemical test to distinguish between the following compounds : Phenol and Benzoic acid** (also in 2 other sets)
     - (iii) Benzoic acid gives brisk effervescence liberating carbon dioxide on reaction with sodium hydrogen carbonate while phenol does not. / In terms of chemical reaction mentioning brisk effervescence. **[1]**
 
-## 20. Other properties and reactions of carboxylic acids (§8.8)
+## 20. Reactions of the COOH group: anhydrides, acyl chlorides, amides, decarboxylation (§8.9)
 
-- **Board 2023 · 56/1/1 · Q29A(i) [1]: (a) Explain why : (i) Carboxyl group in benzoic acid is meta directing.** (also in 2 other sets)
-    - (a) (i) Because it is an electron-withdrawing group / deactivating group / -R effect, electrophilic substitution takes place at the m-position. *[note: printed 1 x 3 in one cell]* **[1]**
+- **SQP 2026-27 · Q31B(I-b) [1]: Arrange the following according to the property indicated b) CH3COCl, CH3COOH, CH3CONH2, CH3COOCH3 (increasing order of nucleophilic acyl substitution)**
+    - b) CH3CONH2 < CH3COOH < CH3COOCH3 < CH3COCl **[1]**
+- **Board 2026 · 56/3/1 · Q32A(i-III) [1]: (a) (i) Write the product(s) when : (III) Ethanoic acid is heated in the presence of P2O5.** (also in 2 other sets)
+    - (III) (CH3CO)2O **[1]**
+- **Board 2026 · 56/4/1 · Q23(c) [1]: What happens when : (c) Phthalic acid is treated with NH3 followed by heating ? Write chemical reactions in support of your answer.** (also in 2 other sets)
+    - (c) C6H4(COOH)2 *[note: drawn: COOH on adjacent ring carbons]* + NH3 <=> C6H4(COO^- NH4^+)2 *[note: drawn]* -[Delta / -2H2O]-> C6H4(CONH2)2 *[note: drawn: CONH2 on adjacent ring carbons; name not printed]* *[note: pasted picture]* *[note: sic; one NH3 is printed for the two COO^- NH4^+ groups drawn: C6H4(COOH)2 + 2NH3 -> C6H4(COONH4)2; the second step, C6H4(COONH4)2 -> C6H4(CONH2)2 + 2H2O, balances]* **[1]**
+- **Board 2026 · 56/B · Q28(c) (VI paper) [1]: How do you convert the following ? (c) Sodium benzoate to Benzene**
+    - (c) C6H5-COONa *[note: drawn]* -[NaOH/CaO over the arrow, heat (triangle) under it]-> C6H6 *[note: drawn ring]* / C6H5COONa -[NaOH/CaO / sodalime over the arrow, heat (triangle) under it]-> C6H6 *[note: pasted picture]* *[note: printed 1x3 in one cell beside the (a) line, for (a), (b) and (c)]* **[1]**
+- **Compartment 2026 · 56/B/7 · Q32B(ii) (VI paper) [1]: (b) Explain the following : (ii) Decarboxylation**
+    - (ii) When Sodium salt of carboxylic acid is heated with soda lime alkane is formed with the loss of carboxyl group. **[1]**
+- **Board 2023 · 56/2/1 · Q24(b) [1]: Do the following conversions in not more than two steps : (b) C6H5-COOH to C6H6 [both drawn as structures, F-2023-5621-03] *(figure in the paper: ask the instructor)*** (also in 1 other set)
+    - (b) C6H5-COOH *[note: drawn]* -[NaOH]-> C6H5-COONa *[note: drawn]* -[NaOH + CaO; Delta *[note: beside the downward arrow]*]-> C6H6 *[note: drawn; names not printed]* *[note: pasted picture]* **[1]**
+- **Compartment 2023 · 56/B · Q35A(ii-2) (VI paper) [1]: (a) (ii) Write the reaction involved in (2) Decarboxylation reaction**
+    - (2) R-COONa -[NaOH & CaO; Heat]-> R-H + Na2CO3 *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q1(iii) [1]: How will you carry out the following conversions : (Any two) (iii) Ethanoic acid to ethanamide**
+    - (iii) CH3COOH -[NH3 over the arrow, Delta under it]-> CH3CONH2 *[note: printed 1 x 2 in one cell beside the conversion note and (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/2/1 · Q6A(ii) [1]: (a) Write the major products in the following : (ii) C6H11-COONa [drawn, F-T2-2022-5621-02] + NaOH -[CaO / Delta]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (ii) C6H12 *[note: drawn: six-membered ring with no double bonds]* / Cyclohexane *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q9B(iii) [1]: (b) Write the main product in the following reactions : (iii) C6H11-COONa [drawn, F-T2-2022-5631-01] + NaOH -[CaO / Delta]-> *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (iii) C6H12 *[note: drawn: six-membered ring with no double bonds]* / Cyclohexane *[note: printed 1 x 3 in one cell beside (iii)]* **[1]**
+
+## 21. Why carboxylic acids do not react like aldehydes and ketones (§8.9)
+
 - **Board 2023 · 56/1/1 · Q29A(iii) [1]: (a) Explain why : (iii) Carboxylic acids do not give characteristic reactions of carbonyl group.** (also in 2 other sets)
     - (iii) Due to resonance, carboxylic carbon becomes less electrophilic. *[note: printed 1 x 3 in one cell]* **[1]**
 - **Board 2023 · 56/3/1 · Q23(a) [1]: Give reasons for the following : (a) Carboxylic carbon is less electrophilic than Carbonyl carbon of aldehydes and ketones.** (also in 1 other set)
@@ -929,21 +900,53 @@
     - (b) (i) Because Carboxyl carbon is less electrophilic due to resonance with -OH. **[1]**
 - **Board 2022 (Term 2) · 56/1/1 · Q12(c) [1]: (c) Why carboxylic acid does not give nucleophilic addition reactions like aldehydes and ketones ?** (also in 2 other sets)
     - (c) Because of resonance by -OH of COOH which reduces the electrophilicity of carboxyl carbon / Because of resonance in COOH group due to which carbon loses its carbonyl nature. **[1]**
-- **Board 2022 (Term 2) · 56/2/1 · Q1(iii) [1]: How will you carry out the following conversions : (Any two) (iii) Ethanoic acid to ethanamide**
-    - (iii) CH3COOH -[NH3 over the arrow, Delta under it]-> CH3CONH2 *[note: printed 1 x 2 in one cell beside the conversion note and (Any two), below (iii); any two of the three parts are paid]* **[1]**
 - **Board 2022 (Term 2) · 56/4/2 · Q3(ii) [1]: Give reasons for the following statements : (Any two) (ii) Carboxylic acids do not give reactions of carbonyl group.**
     - (ii) Because of resonance by -OH of COOH which reduces the electrophilicity of carboxyl carbon / Because of resonance in COOH group due to which carbon loses its carbonyl nature. *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
 
-## 21. Boiling points of carboxylic acids (§8.8)
+## 22. Hell-Volhard-Zelinsky reaction, and ring substitution of aromatic acids (§8.9)
 
-- **Board 2026 · 56/1/1 · Q26(a) [1]: Give reasons for the following : (a) Carboxylic acids have higher boiling point than alcohols of comparable molecular masses.** (also in 2 other sets)
-    - (a) Due to extensive association of carboxylic acid molecules through intermolecular hydrogen bond./ Dimer formation takes place **[1]**
-- **Board 2026 · 56/4/1 · Q32B(ii-II) [1]: (b) (ii) Give reasons for the following : (II) Carboxylic acids have higher boiling point than alcohols of comparable molecular mass.** (also in 2 other sets)
-    - (II) Because of more extensive association of carboxylic acid molecules through intermolecular hydrogen bonding./ Dimer formation takes place. **[1]**
-- **Board 2026 · 56/B · Q31A(iv) (VI paper) [1]: (a) Give reasons for the following : (iv) Boiling points of carboxylic acids are higher than those of alcohols of comparable molecular masses.**
-    - (iv) Due to extensive association of carboxylic acid molecules through H-bond./ Due to strong hydrogen bonding, dimers are formed. *[note: printed 1x5 in one cell beside the (a)(i) line, for (i) to (v)]* **[1]**
-- **Compartment 2024 · 56/S/1 · Q20A(ii) [1]: (a) Account for the following : (ii) Carboxylic acids are higher boiling liquids than aldehydes and ketones.** (also in 2 other sets)
-    - (ii) Due to intermolecular hydrogen bonding in carboxylic acids / due to dimer formation. **[1]**
+- **Board 2026 · 56/2/1 · Q27(c) [1]: Write the reaction involved in (c) Hell - Volhard - Zelinsky reaction** (also in 2 other sets)
+    - (c) CH3CH2COOH -[(i) Cl2/Red P, (ii) H2O]-> H3C-CH(Cl)-COOH *[note: drawn]* **[1]**
+- **Board 2026 · 56/4/1 · Q32B(ii-I) [1]: (b) (ii) Give reasons for the following : (I) Benzoic acid does not undergo Friedel-Crafts reaction.** (also in 2 other sets)
+    - (ii) (I) Because of the formation of salt where carboxyl group is deactivating and gets bonded with lewis acid (Anhydrous AlCl3). **[1]**
+- **Compartment 2026 · 56/7/1 · Q16 [1]: Assertion (A): Aromatic carboxylic acids do not undergo Friedel-Crafts reaction. Reason (R): Carboxyl group is deactivating and the catalyst aluminium chloride gets bonded to carboxyl group.** (also in 2 other sets)
+    - (A) **[1]**
+- **Compartment 2026 · 56/B/7 · Q32B(iv) (VI paper) [1]: (b) Explain the following : (iv) Hell-Volhard-Zelinsky reaction**
+    - (iv) When carboxylic acid is treated with X2/Red P. (Cl2, Br2), alpha-halo carboxylic acid is formed. *[note: no mark is printed at this line's height: the 1 printed level with the last line of (iii), 'alcohol and carboxylate.', about 5 mm above (iv), is read as this part's, since (iii) has its own 1 beside its first line and the paper prints 5x1]* **[1]**
+- **Board 2025 · 56/B · Q26(c) (VI paper) [1]: Explain the following reactions : (c) Hell-Volhard Zelinsky reaction**
+    - c)When carboxylic acids having an alpha-hydrogen are halogenated with Cl2/Br2 in presence of red phosphorous, alpha-hhalogen *[note: sic]* acids are formed. OR R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH, X = Cl, Br *[note: pasted picture; the 1 is printed beside the OR]* **[1]**
+- **Compartment 2025 · 56/B/S · Q28(c) (VI paper) [1]: Explain the following reactions with a suitable example : (c) Hell-Volhard-Zelinsky reaction**
+    - (c) Carboxylic acids having an alpha-hydrogen are halogenated at the alpha-position on treatment with chlorine or bromine in the presence of small amount of red phosphorus to give alpha-halocarboxylic acids. R-CH2-COOH -[(i) X2/Red phosphorus *[note: above the arrow]*; (ii) H2O *[note: below it]*]-> R-CH(X)-COOH; X = Cl, Br **[1]**
+- **Board 2024 · 56/B · Q14 (VI paper) [1]: Assertion (A): Bromination of benzoic acid gives m-bromobenzoic acid. Reason (R): Carboxyl group acts as a deactivating and meta-directing group.**
+    - (A) **[1]**
+- **Compartment 2024 · 56/B/S · Q33A(v) (VI paper) [1]: (a) Write short notes on the following : (v) Hell-Volhard-Zelinsky Reaction**
+    - (v) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH, X = Cl, Br *[note: pasted picture; X drawn below the CH]* *[note: printed 1 x 5 in one cell on p6, beside (v)]* **[1]**
+- **Board 2023 · 56/1/1 · Q29A(i) [1]: (a) Explain why : (i) Carboxyl group in benzoic acid is meta directing.** (also in 2 other sets)
+    - (a) (i) Because it is an electron-withdrawing group / deactivating group / -R effect, electrophilic substitution takes place at the m-position. *[note: printed 1 x 3 in one cell]* **[1]**
+- **Board 2023 · 56/1/1 · Q35A(i-2) [1]: (a) (i) Carry out the following conversions : (2) Propanoic acid to 2-chloropropanoic acid** (also in 2 other sets)
+    - (2) CH3CH2-COOH -[(i) Cl2 / Red P; (ii) H2O]-> CH3-CH(Cl)-COOH *[note: pasted picture; Cl drawn below the middle carbon]* **[1]**
+- **Board 2023 · 56/3/1 · Q34A(ii-2) [1]: (a) (ii) Write the reaction involved in the following : (2) Hell-Volhard-Zelinsky reaction** (also in 2 other sets)
+    - (2) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH *[note: X drawn below the CH]*, X = Cl, Br *[note: pasted picture]* **[1]**
+- **Board 2023 · 56/5/1 · Q17 [1]: Assertion (A): Acetic acid but not formic acid can be halogenated in presence of red P and Cl2. Reason (R): Acetic acid is a weaker acid than formic acid.**
+    - (B) **[1]**
+- **Board 2023 · 56/5/2 · Q17 [1]: Assertion (A): Bromination of benzoic acid gives m-bromobenzoic acid. Reason (R): Carboxyl group increases the electron density at the meta position.**
+    - (C) **[1]**
+- **Compartment 2023 · 56/B · Q35A(ii-1) (VI paper) [1]: (a) (ii) Write the reaction involved in (1) Hell-Volhard-Zelinsky reaction, and**
+    - (ii) (1) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH *[note: X drawn below the CH]*, X = Cl, Br *[note: pasted picture]* **[1]**
+- **Compartment 2023 · 56/C/1 · Q25(b) [1]: (b) Write the chemical equation for Hell-Volhard-Zelinsky reaction.**
+    - (b) R-CH2-COOH -[(i) X2/Red phosphorus; (ii) H2O]-> R-CH(X)-COOH *[note: X drawn below the alpha carbon]*; X = Cl, Br *[note: pasted picture]* **[1]**
+- **Board 2022 (Term 2) · 56/2/2 · Q7A(iii) [1]: (a) Write the equations involved in the following reactions : (iii) Hell-Volhard-Zelinsky reaction**
+    - (iii) CH3-COOH -[Cl2/P over the arrow, H2O under it]-> CH2(Cl)-COOH *[note: Cl drawn below its carbon]* *[note: printed 1 x 3 in one cell below (iii)]* **[1]**
+- **Board 2022 (Term 2) · 56/3/1 · Q1(iii) [1]: Predict the reagent for carrying out the following transformations : (Any two) (iii) Ethanoic acid to 2-chloroethanoic acid**
+    - (iii) Cl2 / Red P *[note: printed 1 x 2 in one cell beside (Any two), below (iii); any two of the three parts are paid]* **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q3(i) [1]: Write reasons for the following statements : (i) Benzoic acid does not undergo Friedel-Crafts reaction.** (also in 2 other sets)
+    - (i) Benzoic acid do not undergo Friedel-Crafts reaction because the carboxyl group is deactivating and the catalyst aluminium chloride gets bonded to the carboxyl group. **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q11B(ii) [1]: (b) Convert the following : (ii) Propan-1-ol to 2-Bromopropanoic acid** (also in 2 other sets)
+    - (ii) CH3CH2CH2OH -[1. Alk. KMnO4; 2. H3O^+]-> CH3CH2COOH -[(i) Br2/Red P; (ii) H2O]-> CH3-CH(Br)-COOH *[note: Br drawn below its CH]* **[1]**
+- **Compartment 2022 · 56/6/1 · Q12B(d-II) [1]: (d) (ii) Write the chemical reactions for the following : (II) HVZ reaction** (also in 2 other sets)
+    - (II) R-CH2-COOH -[(i) X2/Red phosphorus over the arrow, (ii) H2O under it]-> R-CH(X)-COOH *[note: X drawn below its CH]*, X = Cl, Br *[note: pasted picture]* **[1]**
+- **Compartment 2022 · 56/B/6 · Q9B(i) (VI paper) [1]: (b) How will you convert the following : (i) Ethanoic acid to 2-chloroethanoic acid**
+    - (i) CH3COOH -[(1) Cl2 / Red P over the arrow, (2) H2O under it]-> CH2(Cl)COOH *[note: text on p4; printed 1 x 3 in one cell on p5 below (iii), one mark for each of (i), (ii) and (iii)]* **[1]**
 
 ## Reserved for mocks: don't use
 

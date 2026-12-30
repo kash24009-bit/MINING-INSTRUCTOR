@@ -1,6 +1,6 @@
 # Chemistry · Chapter 2 Electrochemistry · Chapter Bank
 
-*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-28; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
+*Every usable board question of the chapter, grouped by idea, with its scheme lines word for word (2026-12-30; based on 5 mined years, 2022, 2023, 2024, 2025, 2026). Reserved questions are listed by uid only, at the end; single questions held back for her own papers are left out. Text in *[note: …]* inside a scheme line is the miner's reading note (what the scheme drew, how its marks were printed), not the board's words.*
 
 
 ## 1. A galvanic cell against a larger external potential (§2.1)
@@ -209,6 +209,8 @@
     - (a)(i) E0_(cell) = (0.059/n) log K_c **[0.5]**
     - E0_(cell) = (0.059/2) log(1e15) *[note: the 0.5 is printed midway between the formula line and this line]* **[0.5]**
     - E0_(cell) = (0.059/2)(15 log 10) => E0_(cell) = (0.059V/2) x 15; E0_(cell) = 0.0295 x 15 = 0.4425 V *[note: the 1 is printed between these two lines, nearer the second]* **[1]**
+- **Board 2022 (Term 2) · 56/5/1 · Q12A(d-i) [1]: (d) (i) What will happen to the concentration of Zn^2+ and Ag^+ when E_cell = 0. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
+    - (d) (i) Concentration of Zn^2+ and Ag^+ ions will not change / Cell attains equilibrium. **[1]**
 
 ## 9. Gibbs energy of the cell reaction (§2.3.2)
 
@@ -293,8 +295,6 @@
     - log K_c = n E0_cell/0.059 **[0.5]**
     - = (2 x 1.05)/0.059 **[0.5]**
     - = 35.6 *[note: rounded in the scheme, not a slip; exact: 35.59]* **[0.5]**
-- **Board 2022 (Term 2) · 56/5/1 · Q12A(d-i) [1]: (d) (i) What will happen to the concentration of Zn^2+ and Ag^+ when E_cell = 0. *(figure in the paper: ask the instructor)*** (also in 2 other sets)
-    - (d) (i) Concentration of Zn^2+ and Ag^+ ions will not change / Cell attains equilibrium. **[1]**
 - **Compartment 2022 · 56/B/6 · Q12A(iv) (VI paper) [2]: (iv) (a) Calculate Delta_r G0 of the following reaction : Zn(s) + 2Ag^+(aq) -> Zn^2+(aq) + 2Ag(s) Given : E0_cell = 1.56 V, 1 F = 96500 C mol^-1**
     - (iv) (a) Delta_r G0 = -n F E0_cell *[note: the 0.5 is printed just below this line]* **[0.5]**
     - = -2 x 1.56 x 96500 *[note: the 1 is printed just below this line]* **[1]**
@@ -435,23 +435,10 @@
     - (a) Award full mark if the question is attempted (Error in question). **[1]**
 - **Compartment 2023 · 56/B · Q20B(ii) (VI paper) [1]: (b) (ii) Why does the conductivity of a solution decrease with dilution ?**
     - (ii) Due to the decrease in the number of ions per unit volume. **[1]**
-- **Board 2022 (Term 2) · 56/1/1 · Q11(b) [1]: (b) Calculate lambda0_m for MgCl2 if lambda0 values for Mg^2+ ion and Cl^- ion are 106 S cm^2 mol^-1 and 76.3 S cm^2 mol^-1 respectively.** (also in 2 other sets)
-    - (b) Lambda0_m = lambda0(Mg^2+) + 2 lambda0(Cl^-) **[0.5]**
-    - Lambda0_m = (106 + 2 x 76.3) S cm^2 mol^-1 = (106 + 152.6) S cm^2 mol^-1 *[note: printed with no mark of their own]*; Lambda0_m = 258.6 S cm^2 mol^-1 **[0.5]**
-- **Board 2022 (Term 2) · 56/1/2 · Q2(i) [1]: Out of the following pairs, predict with reason which will allow greater conduction of electricity : (i) 1M CH3COOH solution or 0.1M CH3COOH solution on dilution.**
-    - (i) 0.1 M CH3COOH *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-    - because on dilution degree of dissociation increases *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-- **Board 2022 (Term 2) · 56/1/3 · Q2(i) [1]: In the plot of molar conductivity (Lambda_m) Vs. square root of concentration (sqrt(C)), following curves are obtained for two electrolytes X and Y : [graph printed on p5: Lambda_m against sqrt(C), line X and curve Y, F-T2-2022-5613-01] Answer the following : (i) Predict the nature of electrolyte X and Y. *(figure in the paper: ask the instructor)***
-    - (i) X = Strong electrolyte *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
-    - Y = Weak electrolyte *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 - **Board 2022 (Term 2) · 56/2/2 · Q2 (part 2) [1]: Define molar conductivity for the solution of an electrolyte. How does it vary with concentration ?**
     - Molar conductivity decreases with increase in concentration or molar conductivity increases with dilution. **[1]**
-- **Board 2022 (Term 2) · 56/3/1 · Q2(i) [1]: (i) Why on dilution the Lambda_m of CH3COOH increases very fast, while that of CH3COONa increases gradually ?**
-    - (i) On dilution, degree of ionization increases for weak CH3COOH whereas CH3COONa is strong electrolyte and almost completely dissociated / Graphical explanation. **[1]**
 - **Board 2022 (Term 2) · 56/3/2 · Q3 (part 2) [1]: Define conductivity for the solution of an electrolyte. Why does the conductivity of a solution decrease with dilution ?**
     - Because of decrease in the number of ions per unit volume. **[1]**
-- **Board 2022 (Term 2) · 56/4/1 · Q2 (part 1) [1]: In a plot of Lambda_m against the square root of concentration (C^(1/2)) for strong and weak electrolyte, the value of limiting molar conductivity of a weak electrolyte cannot be obtained graphically. Suggest a way to obtain this value. Also state the related law, if any.** (also in 1 other set)
-    - Limiting molar conductivity for weak electrolyte can be obtained by using Kohlrausch law. **[1]**
 - **Board 2022 (Term 2) · 56/5/1 · Q12A(d-ii) [1]: (d) (ii) Why does conductivity of a solution decreases (sic) with dilution?** (also in 2 other sets)
     - (ii) Because the number of ions per unit volume decreases. **[1]**
 - **Compartment 2022 · 56/6/2 · Q2(c) [1]: Answer the following questions (Any two) : (c) How does Lambda_m vary with concentration ?**
@@ -497,9 +484,17 @@
 - **Compartment 2023 · 56/B · Q33(b) (VI paper) [2]: (b) Explain the variation of molar conductivity with concentration for strong electrolyte and weak electrolyte with the help of diagram.**
     - (b) Graph *[note: pasted picture]*: Lambda_m (y-axis) against c^(1/2) (x-axis), origin 0, ticks on both axes; Strong electrolyte: straight line falling slowly; Weak electrolyte: steep curve falling towards the c^(1/2) axis *[note: the scheme prints an OR row between 33 (a) and 33 (b); the paper prints (a) and (b) with no OR, 3+2=5]* **[1]**
     - on dilution, Lambda_m decreases slowly for strong electrolytes while it increases sharply for weak electrolytes. *[note: sic; on dilution Lambda_m increases for both, slowly for a strong electrolyte and sharply for a weak one; it decreases slowly with increasing concentration for a strong electrolyte]* **[1]**
+- **Board 2022 (Term 2) · 56/1/2 · Q2(i) [1]: Out of the following pairs, predict with reason which will allow greater conduction of electricity : (i) 1M CH3COOH solution or 0.1M CH3COOH solution on dilution.**
+    - (i) 0.1 M CH3COOH *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - because on dilution degree of dissociation increases *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/1/3 · Q2(i) [1]: In the plot of molar conductivity (Lambda_m) Vs. square root of concentration (sqrt(C)), following curves are obtained for two electrolytes X and Y : [graph printed on p5: Lambda_m against sqrt(C), line X and curve Y, F-T2-2022-5613-01] Answer the following : (i) Predict the nature of electrolyte X and Y. *(figure in the paper: ask the instructor)***
+    - (i) X = Strong electrolyte *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+    - Y = Weak electrolyte *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
 - **Board 2022 (Term 2) · 56/1/3 · Q2(ii) [1]: In the plot of molar conductivity (Lambda_m) Vs. square root of concentration (sqrt(C)), following curves are obtained for two electrolytes X and Y : [graph printed on p5: Lambda_m against sqrt(C), line X and curve Y, F-T2-2022-5613-01] Answer the following : (ii) What happens on extrapolation of Lambda_m to concentration approaching zero for electrolytes X and Y ? *(figure in the paper: ask the instructor)***
     - (ii) Curve X intercepts at Y-axis to obtain Lambda0_m *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
     - whereas curve Y runs parallel to Y-axis and no Lambda0_m is obtained. *[note: printed 0.5 + 0.5 in one cell]* **[0.5]**
+- **Board 2022 (Term 2) · 56/3/1 · Q2(i) [1]: (i) Why on dilution the Lambda_m of CH3COOH increases very fast, while that of CH3COONa increases gradually ?**
+    - (i) On dilution, degree of ionization increases for weak CH3COOH whereas CH3COONa is strong electrolyte and almost completely dissociated / Graphical explanation. **[1]**
 
 ## 15. Limiting molar conductivity (§2.4.2)
 
@@ -532,6 +527,8 @@
     - (a) (i) Limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte. **[1]**
 - **Board 2023 · 56/3/1 · Q35(b-d1) [1]: (b) State Kohlrausch law of independent migration of ions. Why does the conductivity of a solution decrease with dilution ?** (also in 2 other sets)
     - (b) Limiting molar conductivity of an electrolyte is equal to the sum of individual contributions of cation and anion of the electrolyte. **[1]**
+- **Board 2022 (Term 2) · 56/4/1 · Q2 (part 1) [1]: In a plot of Lambda_m against the square root of concentration (C^(1/2)) for strong and weak electrolyte, the value of limiting molar conductivity of a weak electrolyte cannot be obtained graphically. Suggest a way to obtain this value. Also state the related law, if any.** (also in 1 other set)
+    - Limiting molar conductivity for weak electrolyte can be obtained by using Kohlrausch law. **[1]**
 - **Board 2022 (Term 2) · 56/4/1 · Q2 (part 2) [1]: In a plot of Lambda_m against the square root of concentration (C^(1/2)) for strong and weak electrolyte, the value of limiting molar conductivity of a weak electrolyte cannot be obtained graphically. Suggest a way to obtain this value. Also state the related law, if any.** (also in 1 other set)
     - It states that limiting molar conductivity of an electrolyte is the sum of conductivity of constituent ions. **[1]**
 - **Compartment 2022 · 56/6/1 · Q1(b) [1]: Answer the following questions (Any two) : (b) State Kohlrausch's law of independent migration of ions.** (also in 1 other set)
@@ -549,6 +546,9 @@
     - Lambda0_m (CH3COOH) = lambda0 CH3COO^- + lambda0 H^+ **[1]**
 - **Board 2023 · 56/5/1 · Q32A(c) [2]: (c) If Rahul had used HCl instead to KCl then would you expect the Lambda_m values to be more or less than those per KCl for a given concentration. Justify.** (also in 2 other sets)
     - (c) More; Mobility of H^+ more than K^+. *[note: printed 1+1 in one cell]* *[note: Data given in the paper does not support the answer to the above question, award full mark if attempted]* **[2]**
+- **Board 2022 (Term 2) · 56/1/1 · Q11(b) [1]: (b) Calculate lambda0_m for MgCl2 if lambda0 values for Mg^2+ ion and Cl^- ion are 106 S cm^2 mol^-1 and 76.3 S cm^2 mol^-1 respectively.** (also in 2 other sets)
+    - (b) Lambda0_m = lambda0(Mg^2+) + 2 lambda0(Cl^-) **[0.5]**
+    - Lambda0_m = (106 + 2 x 76.3) S cm^2 mol^-1 = (106 + 152.6) S cm^2 mol^-1 *[note: printed with no mark of their own]*; Lambda0_m = 258.6 S cm^2 mol^-1 **[0.5]**
 
 ## 18. Degree of dissociation of a weak electrolyte (§2.4.2)
 
@@ -710,8 +710,6 @@
     - (a) (i) Secondary cell /Battery **[1]**
 - **Compartment 2023 · 56/B · Q3 (VI paper) [1]: Which of the following cells is not rechargeable ? — A) Dry cell | B) Lead storage battery | C) Ni-Cd battery | D) Fuel cell**
     - (A) **[1]**
-- **Compartment 2023 · 56/C/2 · Q23(a) [1]: (a) Why is mercury cell better than dry cell ?**
-    - (a) It provides constant voltage / steady voltage **[1]**
 - **Compartment 2023 · 56/C/3 · Q23(a) [1]: (a) Why is lead storage battery regarded as a secondary cell ?**
     - (a) It can be recharged. **[1]**
 
@@ -752,6 +750,8 @@
     - (C) **[1]**
 - **Compartment 2023 · 56/C/1 · Q23(b) [1]: (b) Why does mercury cell give a constant voltage throughout its life ?**
     - (b) It does not involve any ion in the solution whose concentration can change during its lifetime. **[1]**
+- **Compartment 2023 · 56/C/2 · Q23(a) [1]: (a) Why is mercury cell better than dry cell ?**
+    - (a) It provides constant voltage / steady voltage **[1]**
 
 ## 25. Lead storage battery (§2.6.2)
 

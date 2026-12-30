@@ -33,6 +33,14 @@ topic_id,keywords,idea
 *,code:CH-02-011|CH-02-073|CH-02-077|CH-02-078|CH-02-079|CH-02-080|CH-02-096|CH-02-114,Fuel cells and their advantages
 *,code:CH-02-083|CH-02-115,Corrosion (rusting) of iron
 *,code:CH-02-081|CH-02-082,Protecting iron with a more reactive metal
+*,code:CH-02-116,Equilibrium constant from the standard cell potential
+*,code:CH-02-117,Conductivity and molar conductivity: meaning and units
+*,code:CH-02-118,Strong and weak electrolytes: the graph of molar conductivity
+*,code:CH-02-119,Kohlrausch's law and its applications
+*,code:CH-02-120,Strong and weak electrolytes: the graph of molar conductivity
+*,code:CH-02-121,Limiting molar conductivity from ionic conductivities
+*,code:CH-02-122,Conductivity and molar conductivity on dilution
+*,code:CH-02-123,Mercury cell and its constant potential
 T-02-01,.,"Galvanic cells: electrodes, salt bridge and cell notation"
 T-02-02,.,Standard electrode potentials: oxidising and reducing power
 T-02-03,.,Nernst equation: potential of a cell
