@@ -342,9 +342,9 @@ def pieces(path, mm):
             continue                                          # the sentence goes on in the next line
         if part and re.match(r'[\[(|{]*(?:i|l|1|I|a|A)[)\]}]', q[2]) and any(PART.match(X[j][2]) for j in range(max(0, i - 1), i + 1)):
             continue                                          # "(b) (i) Give reasons:" is never left without its first part
-        C.append((0 if part else 9 if listed else 3 if on else 1 if short else 2, (x[1] + y[0]) // 2))        # 3: the next line begins with a formula or a name, but the sentence goes on
+        C.append((-1 if re.fullmatch(r'\W*(?:OR|Or)\W*', q[3]) else 0 if part else 9 if listed else 3 if on else 1 if short else 2, (x[1] + y[0]) // 2))        # 3: the next line begins with a formula or a name, but the sentence goes on
     cuts = []
-    for kind, most in ((0, 0), (1, MOST), (2, MOST + 25), (3, MOST + 25), (9, 235)):           # parts, paragraphs, sentences, options
+    for kind, most in ((-1, 0), (0, 0), (1, MOST), (2, MOST + 25), (3, MOST + 25), (9, 235)):           # before the word OR first, then parts, paragraphs, sentences, options
         for z, c in C:
             E = sorted([0] + cuts + [im.height]); n = next(q for q, t in enumerate(E) if t > c); lo, hi = E[n - 1], E[n]
             if z == kind and (hi - lo) * k > most and min(c - lo, hi - c) * k >= (LEAST if kind < 2 else 24):
@@ -445,7 +445,7 @@ PRODOT = re.compile(r'(?<![A-Za-z]{3})(?<=[\w)\]^]) \. (?=[(\[]|(?:log|ln|sin|co
 
 
 # notes that only tell how the scheme's page looks
-LOOKS = re.compile(r'^this line opens page|^no [^;:]{2,60} drawn$|^printed as ten to the power\b|\bprinted double-\w+$|^printed with the \w+ s\w+$|^sic: a \w+ \w+ as printed$|^(?!drawing)[^;:]{3,40}(?<! is) drawn$|^ring drawn\b|\bover the (?:arrow|first|second|third)\b[^;:]*\bunder it$')
+LOOKS = re.compile(r'\bprinted (?:as|with) (?:a )?r\w+ dot\b|^(?!so printed).*\bprinted as (?:a|the) (?:l\w+ o|c\w+ p\w+)$|^(?!so printed)[^;]*\bcarries a \w+ printed as an e\w+ b\w+$|^this line opens page|^no [^;:]{2,60} drawn$|^printed as ten to the power\b|\bprinted double-\w+$|^printed with the \w+ s\w+$|^sic: a \w+ \w+ as printed$|^(?!drawing)[^;:]{3,40}(?<! is) drawn$|^ring drawn\b|\bover the (?:arrow|first|second|third)\b[^;:]*\bunder it$')
 # where on the scheme's page something stands: of no use in a KEY, and never the board's words
 PLACE = [(re.compile(x), y) for x, y in (
     (r';\s*the scheme(?:\'s)? \w+ (?:\w+\)(?:, | and )?)+ answer the paper\'s (?:\(\w+\)(?:, | and )?)+', ''),
