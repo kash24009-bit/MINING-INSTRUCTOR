@@ -22,3 +22,9 @@ One fresh reader who built none of it: all 82 typeset questions against the boar
 ## Left on purpose
 - Mock 1 paper Q30 (a) is torn between its parts (i) and (ii) over a page: the board's own print is one picture.
 - B Q4, 7 and 30 ask one skill on different examples; A Q22 and 23 are of one kind. As the plan drew them.
+
+## The end of it (30 December, 9:24 pm)
+- The same reader looked at every mended place again, then twice more at the page ends that moved with the mending.
+- Page ends by code (`instructor/tools/pagebreaks.py`): 75 page breaks inside pasted questions, papers and thirty mocks of the three subjects: no lead-in without its first part, no OR at a page's foot, no part alone above an OR.
+- **A: PASS, B: PASS, C: PASS.** Mock 1: PASS, one small thing left on purpose (above).
+- **Cleared: Chemistry 2027, prediction papers A, B and C.**
