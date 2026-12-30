@@ -1092,6 +1092,24 @@ def vault(sub):
     return _V[sub]
 
 
+# cuts set by hand where a reader found the finding too tight: page and box in pixels at 200 dpi
+BY_HAND = {
+    'QN-2025-6511-Q24': [(13, 255, 1384, 1453, 1492)],                     # the raised figures of its first line
+    'QN-2025-6511-Q38': [(23, 253, 280, 1528, 1657)],                      # the upper half of the picture beside the passage
+}
+
+
+def by_hand(r, path, boxes):
+    """the crop of a hand-set box, laid out as Paper.crop does: six white rows, the box, six white rows"""
+    d, parts = pymupdf.open(path), []
+    for p, x0, y0, x1, y1 in boxes:
+        m = d[p - 1].get_pixmap(dpi=200, colorspace=pymupdf.csGRAY); a = np.frombuffer(m.samples, np.uint8).reshape(m.height, m.stride)[y0:y1, x0:x1].copy(); a[a >= 250] = 255
+        parts += [np.full((int(4 * 200 / 72), x1 - x0), 255, np.uint8)] * bool(parts) + [a]
+    r.update(img=np.vstack([np.full((6, parts[0].shape[1]), 255, np.uint8)] + parts + [np.full((6, parts[0].shape[1]), 255, np.uint8)]), ok='y', note='box set by hand')
+    r['crop box'] = '; '.join(f'p{p}:({x0},{y0},{x1},{y1})' for p, x0, y0, x1, y1 in boxes)
+    return r
+
+
 def do_paper(a):
     sub, pid, path, rows, voc, cases, jobs, out = a
     res = []
@@ -1103,7 +1121,7 @@ def do_paper(a):
                  'note': f'paper not readable: {type(e).__name__} {e}', 'path': ''} for q, s in jobs]
     for q, s in jobs:
         try:
-            r = P.crop(q, s)
+            r = P.crop(q, s); hand = BY_HAND.get(r['figure_id']); r = by_hand(r, path, hand) if hand else r
         except Exception as e:
             r = {'figure_id': f'QN-{pid}-Q{q:02d}{s}', 'sub': sub, 'paper_id': pid, 'q_no': str(q), 'side': s, 'file sha256': P.sha, 'page': '',
                  'crop box': '', 'date': datetime.date.today().isoformat(), 'share': '', 'ok': 'n', 'note': f'error: {type(e).__name__} {e}'}
