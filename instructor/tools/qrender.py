@@ -258,6 +258,24 @@ def cut_png(sub, fid):
     raise FileNotFoundError(fid)
 
 
+@functools.lru_cache(None)
+def _often(doc):
+    """the images of a paper that stand on more than two of its pages: watermarks and logos, no pictures of a question"""
+    import pymupdf
+    c = collections.Counter(x for g in pymupdf.open(doc) for x in {i[0] for i in g.get_images()}); return {x for x, n in c.items() if n > 2}
+
+
+def photos(doc, page, box):
+    """the pictures set on the page inside this box (points): their pale tones belong to them. Not the scan of a page, not a watermark"""
+    import pymupdf
+    A = page.rect.get_area(); out = []
+    for i in page.get_image_info(xrefs=True):
+        b = pymupdf.Rect(i['bbox']); c = b & box
+        if i['xref'] not in _often(doc) and b.get_area() < .35 * A and not c.is_empty and c.get_area() > 100:
+            out.append(c)
+    return out
+
+
 def sharp(sub, fid, up=2):
     """the crop again at 400 dpi: same boxes, and ink only where the cleaned 200 dpi crop has ink"""
     out = os.path.join(ROOT, 'work', 'crops', 'sharp', sub, fid + '.png'); low_p = cut_png(sub, fid)
@@ -273,18 +291,21 @@ def sharp(sub, fid, up=2):
         Image.fromarray(low).resize((low.shape[1] * up, low.shape[0] * up), Image.LANCZOS).save(out, optimize=True); return out
     if not r or not doc:
         return plain()
-    d = pymupdf.open(doc); rows = [np.full((6 * up, low.shape[1] * up), 255, np.uint8)]; k = 72 / 200
+    d = pymupdf.open(doc); rows = [np.full((6 * up, low.shape[1] * up), 255, np.uint8)]; k = 72 / 200; keep = []
     boxes = [tuple(map(int, b)) for b in re.findall(r'p(\d+):\((\d+),(\d+),(\d+),(\d+)\)', r['crop box'])]
     for i, (p, x0, y0, x1, y1) in enumerate(boxes):
         if i:
             rows.append(np.full((int(4 * 200 / 72) * up, low.shape[1] * up), 255, np.uint8))
         pm = d[p - 1].get_pixmap(dpi=200 * up, colorspace=pymupdf.csGRAY, clip=pymupdf.Rect(x0 * k, y0 * k, x1 * k, y1 * k))
         a = np.frombuffer(pm.samples, np.uint8).reshape(pm.height, pm.stride)[:, :pm.width]; w = np.full(((y1 - y0) * up, low.shape[1] * up), 255, np.uint8)
-        h, b = min(a.shape[0], w.shape[0]), min(a.shape[1], w.shape[1]); w[:h, :b] = a[:h, :b]; rows.append(w)
+        h, b = min(a.shape[0], w.shape[0]), min(a.shape[1], w.shape[1]); w[:h, :b] = a[:h, :b]
+        for c in photos(doc, d[p - 1], pymupdf.Rect(x0 * k, y0 * k, x1 * k, y1 * k)):
+            z = 200 * up / 72; t = sum(x.shape[0] for x in rows); keep.append((t + int((c.y0 - y0 * k) * z), t + int((c.y1 - y0 * k) * z), int((c.x0 - x0 * k) * z), int((c.x1 - x0 * k) * z)))
+        rows.append(w)
     hi = np.vstack(rows + [np.full((6 * up, low.shape[1] * up), 255, np.uint8)])
     if hi.shape != (low.shape[0] * up, low.shape[1] * up):
         return plain()
-    hi = hi.copy(); hi[hi >= 205] = 255
+    raw = hi; hi = hi.copy(); hi[hi >= 205] = 255
     ink = ndimage.binary_dilation(low < 250, iterations=2); hi[~np.kron(ink, np.ones((up, up), bool))] = 255
     small = hi.reshape(low.shape[0], up, low.shape[1], up).mean((1, 3)); lost = ndimage.binary_opening((low < 150) & (small > 235), iterations=1)
     if lost.any():                                            # a printed label that crops.py had set in: take it from the crop
@@ -292,7 +313,10 @@ def sharp(sub, fid, up=2):
         hi[m] = np.minimum(hi, big)[m]; small = hi.reshape(low.shape[0], up, low.shape[1], up).mean((1, 3))
     if np.abs(small - low.astype(float)).mean() > 9:
         return plain()
-    lv = 15; q = Image.fromarray(np.round(hi / 255 * lv).astype(np.uint8), 'P'); q.putpalette([int(round(i / lv * 255)) for i in range(lv + 1) for _ in range(3)]); q.save(out, optimize=True, bits=4)
+    pale = False
+    for y0, y1, x0, x1 in keep:                               # a picture keeps its own pale tones
+        z = raw[y0:y1, x0:x1]; pale |= bool(((z >= 205) & (z < 250)).mean() > .01); hi[y0:y1, x0:x1] = np.where(z >= 250, 255, z)
+    lv = 31 if pale else 15; q = Image.fromarray(np.round(hi / 255 * lv).astype(np.uint8), 'P'); q.putpalette([int(round(i / lv * 255)) for i in range(lv + 1) for _ in range(3)]); q.save(out, optimize=True, bits=8 if pale else 4)
     return out
 
 
