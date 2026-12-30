@@ -9,20 +9,20 @@
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
 | What quoted words mean in an extract | part of an extract (1) | 19 | 19 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 12% of the marks here, 33 of 75 papers |
-| Silence and pause that lead to introspection and understanding | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 9% of the marks here, 4 of 75 papers |
-| What nature gives and teaches man across two poems | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 9% of the marks here, 3 of 75 papers |
+| Silence and pause that lead to introspection and understanding | long answer (5), with another text | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 9% of the marks here, 4 of 75 papers |
+| What nature gives and teaches man across two poems | long answer (5), with another text | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 9% of the marks here, 3 of 75 papers |
 | Facts an extract states | part of an extract (1) | 11 | 11 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 7% of the marks here, 21 of 75 papers |
-| Stillness as life and renewal, learnt from nature | long answer (5) | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 6% of the marks here, 4 of 75 papers |
+| Stillness as life and renewal, learnt from nature | long answer (5), with another text | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 6% of the marks here, 4 of 75 papers |
 | Stillness as life and renewal, learnt from nature | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 5% of the marks here, 11 of 75 papers |
 | Assertion and reason on an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2025, 2026) | **HIGH** · 4% of the marks here, 21 of 75 papers |
 | The name of a poetic device in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2023, 2025) | **HIGH** · 4% of the marks here, 21 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 7 | 7 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 4% of the marks here, 15 of 75 papers |
 | What an image or other named device shows in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 15 of 75 papers |
-| Fear itself, not death, is what Douglas learns to face | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
-| Help for the have-nots across two poems | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
-| Oppression in marriage and how a woman answers it | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
-| Peace, not war, as the way to settle issues | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
-| Quiet introspection across two poems | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Fear itself, not death, is what Douglas learns to face | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| Help for the have-nots across two poems | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| Oppression in marriage and how a woman answers it | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Peace, not war, as the way to settle issues | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Quiet introspection across two poems | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
 | What a line or scene shows about life in an extract | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2023, 2025) | **MEDIUM** · 3% of the marks here, 12 of 75 papers |
 | Advice or a use for today drawn from an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2025, 2026) | **LOW** · 3% of the marks here, 12 of 75 papers |
 | The line of an extract that supports an idea | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **LOW** · 3% of the marks here, 12 of 75 papers |
@@ -45,9 +45,10 @@
 | 2025 | 21 | 19 | 6 | 3 | 4 |
 | 2026 | 18 | 18 | 3 | 2 | 2 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q12(A).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
-- **Words that came back in the scheme answers:** true (10), introspection (8), peace (8), reason (8), silence (8), understanding (8), assertion (7), death (7), introspect (7), nature (7), brotherhood (6), correct (6), explanation (6), break (5).
+- **Words that came back in the scheme answers:** introspection (8), peace (8), silence (8), understanding (8), death (7), introspect (7), nature (7), brotherhood (6), break (5), ourselves (5), pause (5), strength (5), face (4), harmony (4).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -89,7 +90,7 @@
     - (vi) How can the message in the excerpt, about silence and stillness be applied to promote peace in today’s world ?
         - pausing/introspection is essential for a better life/ world **[1]** *((any other relevant point))*
 
-## 2 · Silence and pause that lead to introspection and understanding · long answer (5)
+## 2 · Silence and pause that lead to introspection and understanding · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 4 years (2024, 2025), 15 marks, 4 of 75 papers.
 2. **The board's words:** "Discuss how", "Write a paragraph focusing on how", "Pen down your advice in a letter to".
@@ -112,7 +113,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, paper 143); A Roadside Stand is not named by its title, only by Robert Frost and the roadside stand owners (2024, paper 152).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 3 · What nature gives and teaches man across two poems · long answer (5)
+## 3 · What nature gives and teaches man across two poems · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 4 years (2024, 2025), 15 marks, 3 of 75 papers.
 2. **The board's words:** "analyse the themes of", "What do ... signify", "Draft a speech on".
@@ -139,10 +140,25 @@
 6. **Traps:** The three content points must include at least one from each poem (2025, paper 112; 2025, paper 113); An answer on two texts must refer to both texts (2024, paper 151); the answer is asked as a speech, with its opening given (2024, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 4 · Stillness as life and renewal, learnt from nature · long answer (5)
+## 4 · Stillness as life and renewal, learnt from nature · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 10 marks, 4 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
+2. **The board's words:** "Analyse both the poems".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2025 · 1/2/1 · Q12(B) [5]: Kamala Das (sic) in 'Keeping Quiet' and Keats in 'A Thing of Beauty' depict nature as a source of inspiration and strength to man. Analyse both the poems in terms of the above perspective.
+    - Keeping Quiet: Earth inspires Man to take a break for rejuvenation/ better life
+    - Keeping Quiet: gather strength from within himself to make a difference
+    - Keeping Quiet: end misunderstandings and start afresh for a better future
+    - A Thing of Beauty: nature is an everlasting source of happiness
+    - A Thing of Beauty: gives strength and inspiration to Man to face the struggles of life
+    - A Thing of Beauty: nature removes the pall of darkness from our lives
+    - A Thing of Beauty: things of beauty give solace to Man
+    - A Thing of Beauty: wreathing a flowery band connects us with Earth
+    - Content: (any three – at least one from each part) **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+6. **Traps:** The scheme repeats the slip and also accepts an answer on My Mother at Sixty-six (2025, paper 121).
+7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
 ## 5 · Stillness as life and renewal, learnt from nature · short answer (2)
 
@@ -160,17 +176,39 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
-## 6 · Fear itself, not death, is what Douglas learns to face · long answer (5)
+## 6 · Fear itself, not death, is what Douglas learns to face · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
+2. **The board's words:** "... Discuss".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2026 · 1/5/1 · Q12(A) [5]: ‘Deep Water’ by William Douglas and ‘Keeping Quiet’ by Pablo Neruda represent a state of introspection that leads to growth, understanding and liberation. Discuss.
+    - Both highlight looking inward / lead to a more enlightened / better state of being / life / introspection is essential for growth.
+    - Douglas realises - that the only thing to fear is fear itself - leads to conquering his fear / in death there is peace
+    - Keeping Quiet - introspection helps us realise we are hurting ourselves as well as nature - leads to a more peaceful / harmonious life / world
+    - Content: (three points with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+6. **Traps:** The three content points must include at least one from each text (2026, paper 151).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 7 · Help for the have-nots across two poems · long answer (5)
+## 7 · Help for the have-nots across two poems · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
+2. **The board's words:** no command word.
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Compartment 2024 · 1/S/1 · Q12(A) [5]: You are Pablo Neruda the poet of ‘Keeping Quiet’. After reading the poem of Frost you discovered that you and he share the same passion, to help the have-nots of the society. “Sometimes I feel myself I can hardly bear The thought of so much childish longing in vain, The sadness that lurks near the open window there, That waits all day in almost open prayer” Write a letter to Mr. Robert Frost expressing your desire to start a blog with him to appeal to the masses to help the ‘have-nots’ in their personal capacity. They can start by gradually selecting small pockets of neighbourhood localities and extending help to them. Begin your letter to Frost like this : Dear Robert, I recently read your poem ‘A Roadside Stand and ……. You may end this way : I hope we will make it together and rock the neighbourhood. Warmly, Pablo Neruda
+    - would earnestly like to reduce the plight of have-nots in the society / gap to be filled between have and have-nots
+    - spread awareness among rich
+    - sensitize the affluent to dole out in cash and kind (any three) *(Any 3 of the 8 points. Also paid: can develop feelings of love and acceptance as respected members of society; must encourage locals to purchase from them; to make them members of cooperatives; not to neglect the village folks as they are putting up their products for sale; to remove - the class difference - inequality, exploitation by the power people - cry for help)*
+    - CONTENT: [(any three); (inputs given in the question to be included)] **[3]** *((any other relevant point))*
+    - FLUENCY – 1 **[1]**
+    - SPELLING – ½ **[½]**
+    - GRAMMAR- ½ **[½]**
+6. **Traps:** The inputs given in the question have to be included in the letter (2024 compartment, paper 1S1).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 8 · Oppression in marriage and how a woman answers it · long answer (5)
+## 8 · Oppression in marriage and how a woman answers it · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
@@ -187,7 +225,7 @@
 6. **Traps:** Aunt Jennifer's Tigers is not named by its title, only by Aunt Jennifer (2024, paper 122); the answer is asked as a letter to Pablo Neruda in her voice (2024, paper 122).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 9 · Peace, not war, as the way to settle issues · long answer (5)
+## 9 · Peace, not war, as the way to settle issues · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Write an article on".
@@ -204,7 +242,7 @@
 6. **Traps:** Indigo is not named in the question, only Gandhi and the Champaran sharecroppers (2024, paper 142).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 10 · Quiet introspection across two poems · long answer (5)
+## 10 · Quiet introspection across two poems · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**

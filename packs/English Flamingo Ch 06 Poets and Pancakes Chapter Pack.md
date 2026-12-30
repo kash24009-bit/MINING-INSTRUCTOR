@@ -16,11 +16,11 @@
 | How the visitor was identified years later | short answer (2) | 6 | 3 questions in 2 of 4 years (2024, 2026) | **HIGH** · 5% of the marks here, 8 of 75 papers |
 | National integration in the make-up department | short answer (2) | 6 | 3 questions in 3 of 4 years (2024, 2025, 2026) | **HIGH** · 5% of the marks here, 7 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 6 | 6 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 5% of the marks here, 15 of 75 papers |
-| Humour and the title as a metaphor | long answer (5) | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
-| Many-sided talent, Eco set beside another man | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
-| Subbu's talents and rise in the studio | long answer (5) | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
+| Humour and the title as a metaphor | long answer (5), on this text alone | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
+| Many-sided talent, Eco set beside another man | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
+| Subbu's talents and rise in the studio | long answer (5), on this text alone | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
 | The line of an extract that supports an idea | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2024, 2025) | **MEDIUM** · 4% of the marks here, 15 of 75 papers |
-| The peddler's hard life and bitterness set beside another man's | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
+| The peddler's hard life and bitterness set beside another man's | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
 | The tone or style of the writing in an extract | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 15 of 75 papers |
 | The legal adviser, a man of logic among dreamers | short answer (2) | 4 | 2 questions in 1 of 4 years (2026) | **LOW** · 3% of the marks here, 2 of 75 papers |
 | Asokamitran's work that looked like no work | short answer (2) | 2 | 1 question in 1 of 4 years (2026) | **LOW** · 2% of the marks here, 1 of 75 papers |
@@ -41,6 +41,7 @@
 | 2025 | 21 | 19 | 5 | 3 | 2 |
 | 2026 | 18 | 18 | 2 | 13 | 0 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q12(B), Q9(B).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** studio (8), department (7), visit (7), accent (6), films (6), actor (5), look (5), understand (5), audience (4), background (4), creativity (4), makeup (4), name (4), purpose (4).
@@ -95,7 +96,7 @@
     - Content: tailor-made for films- could be inspired when commanded (any two points) **[½]**
     - Content: resourceful and innovative - could solve problems easily (any two points) **[½]** *(Any 2 of the 5 points. Also paid: gifted story writer, poet and novelist - composed original stories and wrote a sprawling novel; good actor whose acting in subsidiary roles was better than that of main actors; social and friendly, house was a permanent residence of near and far acquaintances)*
     - Expression **[1]**
-6. **Traps:** Two points are needed when the scheme halves the content mark or prints any two (2026, paper 123; 2024 compartment, paper 1S3).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
 ## 3 · The English poet's visit that baffled the studio · short answer (2)
@@ -147,7 +148,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
-## 6 · Humour and the title as a metaphor · long answer (5)
+## 6 · Humour and the title as a metaphor · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
 2. **The board's words:** "Pick out instances of this to show how".
@@ -161,7 +162,7 @@
 6. **Traps:** The question first names the chapter and then calls it the extract, yet the scheme takes instances from the whole text (2023, paper 111).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 7 · Many-sided talent, Eco set beside another man · long answer (5)
+## 7 · Many-sided talent, Eco set beside another man · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "How do ... compare".
@@ -180,23 +181,12 @@
 6. **Traps:** The three content points must include at least one from each character (2025, paper 143).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 8 · Subbu's talents and rise in the studio · long answer (5)
+## 8 · Subbu's talents and rise in the studio · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
-2. **The board's words:** no command word.
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Compartment 2023 · 1/C/1 · Q12(B) [5]: What attributes of Subbu raised him to the status of No. 2 at Gemini Studio ? Substantiate your answer with evidence from the text.
-    - ability to look cheerful
-    - tailor- made for films- came easy to him
-    - had a sense of loyalty- entire creativity to his principal's advantage / inspired when commanded / resourceful (scene of fight between tigress and rat underwater) (any three) *(Any 3 of the 5 points. Also paid: addressed his poetry to masses (composed original stories, poems in folk refrain and diction); charitable and improvident (his house, a permanent residence for dozens))*
-    - CONTENT: [(any three)] **[3]** *((any other suitable point))*
-    - EXPRESSION: fluency – 1 **[1]**
-    - EXPRESSION: 1 **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 9 · The peddler's hard life and bitterness set beside another man's · long answer (5)
+## 9 · The peddler's hard life and bitterness set beside another man's · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "How do ... compare".

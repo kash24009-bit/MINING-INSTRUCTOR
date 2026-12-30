@@ -29,9 +29,9 @@
 1. **Weight:** asked 85 times in 5 of 5 years (2022, 2023, 2024, 2025, 2026), 425 marks, 93 of 93 papers.
 2. **The board's words:** "wish to apply for the position advertised" (2), "Write an application with detailed bio-data" (2), "Write a job application with your bio-data", "Write an application with your bio-data", "Apply for the job giving all details", "Write a letter applying for the post to".
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/1/3 · Q5(B): Content: Suggested Value Points: Covering letter; Reference to advertisement; Mention qualifications; Offer candidature; Suitability for the post; Bio-Data / Resume / CV: Personal details; …
-    - Board 2026 · 1/2/2 · Q5(B): Content: Suggested value points: Covering Letter-: -reference to the advertisement; -suitability for post; -offer candidature; Bio-data/ Resume/ CV: -personal profile; -qualifications; -experience; …
-    - **Format line of the scheme:** Format: Formal letter format -sender's address, date, receiver's address, subject and salutation / salutation and subject, complimentary close, Sign/ Name; salutation and subject, complimentary close, name; No mark for format if content is irrelevant …
+    - Board 2026 · 1/1/3 · Q5(B): Content: Suggested Value Points: Covering letter; Reference to advertisement; Mention qualifications; Offer candidature; Suitability for the post; Bio-Data / Resume / CV: Personal details; Educational qualification; Work …
+    - Board 2026 · 1/2/2 · Q5(B): Content: Suggested value points: Covering Letter-: -reference to the advertisement; -suitability for post; -offer candidature; Bio-data/ Resume/ CV: -personal profile; -qualifications; -experience; -skills/ hobbies/ achievements; …
+    - **Format line of the scheme:** Format: Formal letter format -sender's address, date, receiver's address, subject and salutation / salutation and subject, complimentary close, Sign/ Name; salutation and subject, complimentary close, name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
 4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q5(B): You are Rashika / Paul from Kerala. You came across the following advertisement and wish to apply for the given post. Write this job application along with your bio-data.
     - Board 2026 · 1/2/2 · Q5(B): You are Sumita / Sumit from Karnataka. You read the given advertisement and wish to apply for the post advertised. Write a job application along with your bio-data.
@@ -40,7 +40,7 @@
     - Format: Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/Name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested Value Points: Covering letter: Reference to the advertisement; Mention qualifications; Offer candidature; Suitability for the post; Bio-Data / Resume / CV: Personal details; Educational qualification; Work experience; Skills and achievements; References; Enclosures if any; Note: no marks to be deducted if the Bio-data /Resume/CV is included in the covering letter; (inputs given in the question to be included) **[2]** *((any other relevant point))*
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** Bio-data points are rewarded even when the task names no bio-data (2026 compartment, paper 172; 2024, papers 122, 131 and 153), whether only the advertisement asks for one (2023, paper 153; 2022, papers 132 and 151) or nothing does (2022, papers 121 and 152); either addressee was accepted where the task names one and the advertisement another (2023, paper 122).
+6. **Traps:** Either addressee was accepted where the task names one and the advertisement another (2023, paper 122); no marks were lost for mixing the two styles of format (2022, papers 111, 112, 113, 121, 122, 131, 132, 133, 141, 151 and 152; 2022 compartment, paper 161).
 7. **2027 watch inside this part: HIGH** · asked in 5 of 5 years.
 
 ## 2 · Notice: an event or meeting · notice (4)
@@ -48,9 +48,9 @@
 1. **Weight:** asked 95 times in 4 of 4 years (2023, 2024, 2025, 2026), 403 marks, 66 of 75 papers.
 2. **The board's words:** "Draft a notice" (16), "draft a notice" (8), "write a notice" (7), "Write a notice" (4), "Draft a notice informing ... about" (3), "draft a notice inviting" (2).
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/1/3 · Q3(A): Content: Suggested value points: name of event; date, time, venue, purpose; target classes/ other details; invite registrations; deadline for registration; description - expert led session; contact …
-    - Board 2026 · 1/1/3 · Q3(B): Content: Suggested value points: name of event; date, time, venue, purpose; target classes/ other details; invite registrations; deadline for registration; contact information; (inputs given in the …
-    - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
+    - Board 2026 · 1/1/3 · Q3(A): Content: Suggested value points: name of event; date, time, venue, purpose; target classes/ other details; invite registrations; deadline for registration; description - expert led session; contact information; (inputs given in …
+    - Board 2026 · 1/1/3 · Q3(B): Content: Suggested value points: name of event; date, time, venue, purpose; target classes/ other details; invite registrations; deadline for registration; contact information; (inputs given in the question to be included)
+    - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of …
 4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q3(A): You are Simran Kaur / Daljeet Singh counsellor, Rahi International School. Draft a notice informing students and parents about a university fair to be held in your school. Representatives from over 45 universities both national and …
     - Board 2026 · 1/1/3 · Q3(B): Your school is organising a Night Sky Observation Camp in collaboration with 'Space India'. Students of Classes IX to XII can register to attend the stargazing event which includes telescope and guided sky tour. As Head Girl / Head Boy of …
@@ -67,8 +67,8 @@
 1. **Weight:** asked 74 times in 5 of 5 years (2022, 2023, 2024, 2025, 2026), 370 marks, 92 of 93 papers.
 2. **The board's words:** "Write a comprehensive report" (16), "Write a report" (12), "write a report" (3), "write a report on the event" (3), "Write a detailed report on the event" (2), "Write a comprehensive report detailing".
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/5/1 · Q6(B): Content: Suggested value points: What - name and theme of exhibition; When - day, date, time,; Where - venue of event; Why - purpose of the exhibition; Who - chief guest, judges, invitees, number …
-    - Compartment 2026 · 1/7/1 · Q6(B): Content: Suggested Value Points: what – name and theme of event - 'Each One Teach One'; when- date, day / period of time; where- venue of event; who – details of participation; why- purpose of …
+    - Board 2026 · 1/5/1 · Q6(B): Content: Suggested value points: What - name and theme of exhibition; When - day, date, time,; Where - venue of event; Why - purpose of the exhibition; Who - chief guest, judges, invitees, number of schools/students …
+    - Compartment 2026 · 1/7/1 · Q6(B): Content: Suggested Value Points: what – name and theme of event - 'Each One Teach One'; when- date, day / period of time; where- venue of event; who – details of participation; why- purpose of event; how – details of activities / …
     - **Format line of the scheme:** Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.
 4. **Other askings** (newest first):
     - Board 2026 · 1/5/1 · Q6(B): You are Mansi/Manas of Class XII C, student reporter of your school magazine. Your school recently organized an inter-school science exhibition in the school auditorium. Write a comprehensive report on the event including details of the …
@@ -78,7 +78,7 @@
     - Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested value points: What- name and theme of competition; When- day, date, time; Where- venue of the event; Who- host, chief guest, judges, invitees, number of students participating; How- description of presentations/ judgement criteria, winners, prizes/ overall response/ feedback from students, teachers and visitors; (inputs given in the question may be included) **[2]** *((any other relevant point))*
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The chief guest, and in 2025 the invitees, are a value point though neither the task nor its inputs name them (2025, papers 111, 122 and 143; 2023, paper 122); judgement criteria, winners and prizes are value points though the task asks only for details, participation, feedback and impact (2026, paper 131).
+6. **Traps:** The chief guest, and in 2025 the invitees, are a value point though neither the task nor its inputs name them (2025, papers 111, 122 and 143; 2023, paper 122); judgement criteria, winners and prizes are value points though the task asks only for details, participation, feedback and impact (2026, paper 131); date, time and venue are value points though the task's own list leaves out some or all of them (2023, papers 111 and 113; 2022, papers 111, 112, 113, 123, 131 and 141).
 7. **2027 watch inside this part: HIGH** · asked in 5 of 5 years.
 
 ## 4 · Letter to the editor · letter (5)
@@ -86,9 +86,9 @@
 1. **Weight:** asked 73 times in 4 of 4 years (2023, 2024, 2025, 2026), 365 marks, 75 of 75 papers.
 2. **The board's words:** "Write a letter to the editor" (20), "write a letter to the editor" (2), "Write a letter ... to the editor of" (2), "Write a letter to the Editor", "Write a letter to the editor expressing", "write a letter to the editor of".
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/1/3 · Q5(A): Content: Suggested Value Points: Difficulties: traffic congestion; emergency services not able to reach on time; parking crisis; safety hazards; increased social tension/road rage; Suggestions: …
-    - Board 2026 · 1/2/2 · Q5(A): Content: Suggested value points: Concerns- synthetic plants and turf gaining popularity in urban homes - as easy to maintain, greater variety, etc.; impact on biodiversity and temperature - reduces …
-    - **Format line of the scheme:** Format: Formal letter format -sender's address, date, receiver's address, subject and salutation / salutation and subject, complimentary close, Sign/ Name; salutation and subject, complimentary close, name; No mark for format if content is irrelevant …
+    - Board 2026 · 1/1/3 · Q5(A): Content: Suggested Value Points: Difficulties: traffic congestion; emergency services not able to reach on time; parking crisis; safety hazards; increased social tension/road rage; Suggestions: designated parking zones; to …
+    - Board 2026 · 1/2/2 · Q5(A): Content: Suggested value points: Concerns- synthetic plants and turf gaining popularity in urban homes - as easy to maintain, greater variety, etc.; impact on biodiversity and temperature - reduces biodiversity, increases heat, …
+    - **Format line of the scheme:** Format: Formal letter format -sender's address, date, receiver's address, subject and salutation / salutation and subject, complimentary close, Sign/ Name; salutation and subject, complimentary close, name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
 4. **Other askings** (newest first):
     - Board 2026 · 1/1/3 · Q5(A): With a significant increase in the number of cars and less parking space, there is a concern about the daily parking problems in residential colonies. Write a letter to the editor of local daily highlighting difficulties faced by residents …
     - Board 2026 · 1/2/2 · Q5(A): Many apartment complexes and urban homes now use artificial turf and synthetic plants for decoration and landscaping, ignoring the ecological benefits of real greenery. This shift not only affects biodiversity but also contributes to …
@@ -97,7 +97,7 @@
     - Format: Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/Name; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested Value Points: Negative impact: indiscriminate use of loud speakers; noise pollution; health issues; disturbs peace; causes stress, irritation; Suggestions: spread awareness- campaigns/workshops; strict laws for time and volume limits; enforcement of laws/penalty; (inputs given in the question may be included) (any four points and at least one from each part) **[2]** *((any other relevant point))*
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** Four points are needed, at least one from each part, so a letter with only the problem or only the suggestions loses content marks (2026, papers 112, 123 and 151); suggestions are a part of their own though the task asks only for the concern or for views (2026, paper 152; 2023, paper 143), and so is the reason for the conflict, which only a cue names (2026, paper 132).
+6. **Traps:** Four points are needed, at least one from each part, so a letter with only the problem or only the suggestions loses content marks (2026, papers 112, 123 and 151); suggestions are a part of their own though the task asks only for the concern or for views (2026, paper 152; 2023, paper 143), and so is the reason for the conflict, which only a cue names (2026, paper 132); a set number of the given cues has to be used, at least four (2023, paper 132) or three (2023, paper 133).
 7. **2027 watch inside this part: HIGH** · asked in 4 of 4 years.
 
 ## 5 · Article · article or report (5)
@@ -105,8 +105,8 @@
 1. **Weight:** asked 64 times in 4 of 4 years (2023, 2024, 2025, 2026), 320 marks, 75 of 75 papers.
 2. **The board's words:** "Write an article" (23), "write an article" (3), "Write an article exploring ... and suggest", "Write an article for ... on the need to", "Write an article for ... on", "Write an article exploring".
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/5/1 · Q6(A): Content: [Suggested value points: importance of water conservation - without it life is not possible; causes of water scarcity - over extraction / wastage / poor planning; effective water-saving …
-    - Compartment 2026 · 1/7/1 · Q6(A): Content: [Suggested Value Points: encourages cooperation and volunteerism fostering team spirit; promotes understanding, respect for diversity and social harmony; strengthens sense of belonging and …
+    - Board 2026 · 1/5/1 · Q6(A): Content: [Suggested value points: importance of water conservation - without it life is not possible; causes of water scarcity - over extraction / wastage / poor planning; effective water-saving methods - rainwater harvesting / …
+    - Compartment 2026 · 1/7/1 · Q6(A): Content: [Suggested Value Points: encourages cooperation and volunteerism fostering team spirit; promotes understanding, respect for diversity and social harmony; strengthens sense of belonging and identity making people feel …
     - **Format line of the scheme:** Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing.
 4. **Other askings** (newest first):
     - Board 2026 · 1/5/1 · Q6(A): India is facing an increasing water crisis due to overuse, pollution and poor conservation policies. Water scarcity is becoming a servious (sic) concern. Write an article for ‘Nature’ Magazine on the need to conserve water and promote …
@@ -116,7 +116,7 @@
     - Format: Title and by-line; No mark for format if content is irrelevant or missing. Partial credit of 0.5 mark if any of the aspects is missing. **[1]**
     - Content: Suggested value points: Introduction- cyber bullying, young adults and children as victims; Impact- social, emotional, mental stress; Reason- excessive and unmonitored use of internet, lack of guidance; Solutions- clear boundaries, role of family, school, universities, counsellors, awareness campaigns - workshops on online do's and don'ts, stricter government rules and stronger enforcement; (inputs given in the question may be included); (any four points) **[2]** *((any other relevant point))*
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The impact is a value point though the task asks only for reasons and solutions (2026, paper 131); suggestions or steps are value points though the task and its cues ask only for views, or for the problem and its effects (2024 compartment, paper 1S2; 2023, papers 123 and 142; 2023 compartment, paper 1C1); at least three of the given cues have to be used (2023, paper 133; 2023, paper 132).
+6. **Traps:** The impact is a value point though the task asks only for reasons and solutions (2026, paper 131); at least three of the given cues have to be used (2023, paper 133; 2023, paper 132); Two points from each side are needed, so an article with only the pros or only the cons loses content marks (2025, paper 141).
 7. **2027 watch inside this part: HIGH** · asked in 4 of 4 years.
 
 ## 6 · Invitation · invitation or reply (4)
@@ -124,7 +124,7 @@
 1. **Weight:** asked 71 times in 5 of 5 years (2022, 2023, 2024, 2025, 2026), 292 marks, 81 of 93 papers.
 2. **The board's words:** "Draft a formal invitation letter" (4), "Draft an invitation" (3), "draft a formal invitation card to be sent to" (3), "Draft a formal invitation card" (3), "draft a formal invitation card" (3), "Draft an invitation card" (2).
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/1/3 · Q4(A): Content: Suggested Value Points: host; purpose of invitation; venue, date, time; formal and cordial expression; request to confirm availability by a given date; one compelling highlight; (inputs …
+    - Board 2026 · 1/1/3 · Q4(A): Content: Suggested Value Points: host; purpose of invitation; venue, date, time; formal and cordial expression; request to confirm availability by a given date; one compelling highlight; (inputs given in the question to be …
     - Board 2026 · 1/2/2 · Q4(A): Content: Suggested value points: name of event; day, date, time, venue; details such as starting and end point, distance to be covered, etc.
     - **Format line of the scheme:** Format: INVITATION LETTER (FORMAL); Format - Formal letter; Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/ Name
 4. **Other askings** (newest first):
@@ -135,7 +135,7 @@
     - Format: Formal Invitation (Card format- put it in a box) **[1]**
     - Content: Suggested Value Points: invite in third person -mention host; occasion, day, date, time, venue, chief guest; one compelling highlight; formal and cordial expression; RSVP; (inputs given in the question to be included) **[2]**
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[1]**
-6. **Traps:** The venue is a value point though the task names only day, date and time (2023, paper 121; 2023, paper 152); one format item left out takes half the format mark, and irrelevant or missing content takes all of it (2026, paper 112); a card asked for one named guest was accepted as a card or as a formal letter (2024, paper 133); the card is a single sentence in the third person and the simple present (2023, paper 131).
+6. **Traps:** The venue is a value point though the task names only day, date and time (2023, paper 121; 2023, paper 152); one format item left out takes half the format mark, and irrelevant or missing content takes all of it (2026, paper 112); a card asked for one named guest was accepted as a card or as a formal letter (2024, paper 133); the card is a single sentence in the third person and the simple present (2023, paper 131); the salutation is printed as a content point too (2023, paper 143).
 7. **2027 watch inside this part: MEDIUM** · asked in 5 of 5 years.
 
 ## 7 · Reply: acceptance · invitation or reply (4)
@@ -154,7 +154,7 @@
     - Format: Formal Reply (Formal letter); Format -Sender's address, Date, Receiver's address, Subject and Salutation/ Salutation and Subject, Complimentary Close, Sign/Name **[1]**
     - Content: Suggested Value Points: express thanks; acknowledge the invitation with event, date, time and venue; accept the invitation; formal and cordial tone; (inputs given in the question to be included) **[2]**
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[1]**
-6. **Traps:** Congratulations are a value point though the task does not ask for them (2026, paper 132; 2023 compartment, paper 1C3); the salutation is printed as a content point too (2023, papers 142, 143 and 151); where accepting or declining is left open, a refusal must give reasons (2023, paper 123).
+6. **Traps:** Congratulations are a value point though the task does not ask for them (2026, paper 132; 2023 compartment, paper 1C3); the salutation is printed as a content point too (2023, papers 142, 143 and 151); where accepting or declining is left open, a refusal must give reasons (2023, paper 123); the task's word formal decides the format even for an uncle (2026 compartment, paper 171), but one scheme names an informal letter where the task says formal (2023, paper 152).
 7. **2027 watch inside this part: MEDIUM** · asked in 5 of 5 years.
 
 ## 8 · Notice: a change, a service or a rule · notice (4)
@@ -162,9 +162,9 @@
 1. **Weight:** asked 30 times in 4 of 4 years (2023, 2024, 2025, 2026), 132 marks, 29 of 75 papers.
 2. **The board's words:** "write a notice" (4), "Write a notice" (3), "draft a notice" (3), "Draft a notice" (3), "write a notice informing ... to", "write a notice ... informing".
 3. **Value points** (content lines of the schemes):
-    - Board 2025 · 1/5/2 · Q3(A): Content: Suggested value points: the event / names of the clubs / purpose of clubs; when are they going to be started; targeted classes; invitation for registration and deadline; contact …
-    - Board 2025 · 1/5/3 · Q3(A): Content: Suggested value points: purpose of notice; new books – such as title, when, for whom etc.; details - borrowing and returning books; contact information; (inputs given in the question to be …
-    - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
+    - Board 2025 · 1/5/2 · Q3(A): Content: Suggested value points: the event / names of the clubs / purpose of clubs; when are they going to be started; targeted classes; invitation for registration and deadline; contact information; (inputs given in the question …
+    - Board 2025 · 1/5/3 · Q3(A): Content: Suggested value points: purpose of notice; new books – such as title, when, for whom etc.; details - borrowing and returning books; contact information; (inputs given in the question to be included)
+    - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of …
 4. **Other askings** (newest first):
     - Board 2025 · 1/5/2 · Q3(A): Your school is planning to open clubs for different extracurricular activities. As the Head of the organising committee, write a notice to inform the students about the clubs and invite registrations. Include all necessary details. Put …
     - Board 2025 · 1/5/3 · Q3(A): Your school library has acquired a number of new library books. As the librarian of the school, write a notice informing the students about the arrival of new books along with details of borrowing and returning these books. Include other …
@@ -181,7 +181,7 @@
 1. **Weight:** asked 25 times in 4 of 5 years (2023, 2024, 2025, 2026), 111 marks, 29 of 93 papers.
 2. **The board's words:** "Write a formal reply declining", "Draft a formal letter ... expressing regret", "Write a formal letter of refusal", "Draft a formal letter of reply", "Write a reply".
 3. **Value points** (content lines of the schemes):
-    - Board 2026 · 1/3/3 · Q4(B): Content: Suggested value points: express thanks, acknowledge the invitation with name of the event, date, time and venue; decline/refusal with a reason; convey best wishes for the event; formal and …
+    - Board 2026 · 1/3/3 · Q4(B): Content: Suggested value points: express thanks, acknowledge the invitation with name of the event, date, time and venue; decline/refusal with a reason; convey best wishes for the event; formal and cordial tone
     - Board 2026 · 1/4/3 · Q4(B): Content: Suggested value points: express thanks/acknowledge the invitation with event name, time and venue; decline with reason; convey best wishes; formal and cordial tone
     - **Format line of the scheme:** Format: Formal Letter of Reply; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of 0.5 mark if any of the aspects is missing.
 4. **Other askings** (newest first):
@@ -190,7 +190,7 @@
     - … and more in the Bank.
 5. **Model question** · Board 2026 · 1/2/2 · Q4(B) [4]: You are Arvind Narayan, a renowned singer. You have been invited by the Principal of Green Valley International School, Dehradun, to deliver a guest lecture on ‘Owning the Stage’. Write a formal reply declining the invitation, due to a prior commitment.
     - its scheme lines stand in the Bank.
-6. **Traps:** The reason is a value point though the task asks only for inability, regret or a refusal (2025, papers 121 and 152; 2023, papers 111, 121 and 122), and so are best wishes (2026, papers 122, 133 and 151) or congratulations (2023 compartment, paper 1C1) the task never asks for; a refusal to a friend is marked as a formal letter when the task says formal (2025 compartment, paper 1S1).
+6. **Traps:** The reason is a value point though the task asks only for inability, regret or a refusal (2025, papers 121 and 152; 2023, papers 111, 121 and 122), and so are best wishes (2026, papers 122, 133 and 151) or congratulations (2023 compartment, paper 1C1) the task never asks for; a refusal to a friend is marked as a formal letter when the task says formal (2025 compartment, paper 1S1); the salutation is printed as a content point too (2023, paper 141).
 7. **2027 watch inside this part: LOW** · asked in 4 of 5 years.
 
 ## 10 · Notice: a request to readers · notice (4)
@@ -200,7 +200,7 @@
 3. **Value points** (content lines of the schemes):
     - Board 2026 · 1/3/2 · Q3(B): Content: Suggested value points: name of the event; date, time, venue; invite contributions; (inputs given in the question to be included)
     - Board 2024 · 1/2/2 · Q3(A): Content: Suggested value points:- invite articles, poems, short stories etc.; mention date of submission; (inputs given in the question to be included)
-    - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all …
+    - **Format line of the scheme:** Format: Name of issuing authority- organization / agency, NOTICE, suitable heading, date of issue, signature, name, designation (bottom left), all enclosed in a box; No mark for format if content is irrelevant or missing. Full credit of 1 mark if all aspects are mentioned. Partial credit of …
 4. **Other askings** (newest first):
     - Board 2026 · 1/3/2 · Q3(B): You are Amita/Akshay. The Horticulture Club of your colony, Kailash Colony, Oldtown, is hosting the annual flower show. As President of the club, draft a notice to be put up on the Resident Welfare Association notice board, inviting …
     - Board 2024 · 1/2/2 · Q3(A): You are Nidhi/Nihal, student editor of your school magazine 'Jyoti.' Write a notice for the school notice board inviting short stories, poems, articles, etc. from students of all classes for the school magazine. Invent all necessary …

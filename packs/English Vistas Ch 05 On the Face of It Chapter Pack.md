@@ -246,7 +246,7 @@
     - Board 2022 Term 2 · 1/2/1 · Q6(iii): Examine the characters of Derry and Mr. Lamb in the context of the themes of alienation and loneliness in the story 'On The Face Of It'.
 5. **Model question** · Board 2025 · 1/7/1 · Q13(A) [5]: Compare and contrast the characters of Mr Lamb and Derry in the play 'On The Face Of It'.
     - its scheme lines stand in the Bank.
-6. **Traps:** The three points must include at least one of comparison and one of contrast (2025, paper 171); three points on each of the two characters are needed, 1.5 marks for each (2022, paper 121).
+6. **Traps:** Three points on each of the two characters are needed, 1.5 marks for each (2022, paper 121).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
 
 ## 12 · Mr Lamb draws Derry out of self-pity · short answer (2)

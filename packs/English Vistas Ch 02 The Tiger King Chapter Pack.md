@@ -94,7 +94,7 @@
 5. **Model question** · Board 2025 · 1/2/1 · Q11(ii) [2]: What image of the Tiger King is revealed in the diamond ring episode ?
     - Content: Corrupt/selfish/irresponsible/foolish King/ruler (any one) **[1]**
     - Expression **[1]**
-6. **Traps:** Two qualities are needed for the full content mark when the question asks for qualities (2025 compartment, paper 1S1); the title is not printed, only the king and the episode (2025, paper 121).
+6. **Traps:** The title is not printed, only the king and the episode (2025, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
 ## 4 · The hundredth tiger that the king did not kill · short answer (2)
@@ -114,7 +114,7 @@
 5. **Model question** · Board 2025 · 1/5/1 · Q11(iii) [2]: What did the hunters decide to do when they realized that the tiger was not dead ? (The Tiger King)
     - Content: chose not to inform the king and kill the tiger themselves **[1]**
     - Expression **[1]**
-6. **Traps:** The no and its reason carry half a mark each, so a bare no earns half the content (2023, paper 112).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
 ## 5 · The irony of a toy tiger killing the tiger hunter · long answer (5)
@@ -167,7 +167,7 @@
 5. **Model question** · Compartment 2026 · 1/7/1 · Q11(ii) [2]: State one reason why the Maharaja ordered fifty diamond rings for the British officer’s wife. (The Tiger King)
     - Content: to please the British officer/ to save his kingdom. **[1]**
     - Expression **[1]**
-6. **Traps:** The scheme prints two points and no any one, so give both: the decision to bribe and the rings sent (2023, paper 122), the refused hunt and the rings that save the kingdom (2023, paper 143).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
 ## 8 · The king, his son and the wooden tiger · short answer (2)

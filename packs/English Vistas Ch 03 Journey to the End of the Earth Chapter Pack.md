@@ -41,7 +41,7 @@
 
 - **New sample paper 2026-27:** Q11(iii).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
-- **Words that came back in the scheme answers:** earth (13), global (13), future (12), changes (10), warming (10), humans (9), planet (9), students (9), understanding (9), change (8), climate (8), limited (8), population (8), environment (7).
+- **Words that came back in the scheme answers:** global (13), earth (12), future (12), changes (10), warming (10), humans (9), planet (9), students (9), understanding (9), change (8), climate (8), limited (8), population (8), environment (7).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -57,7 +57,7 @@
     - Board 2024 · 1/5/1 · Q8(A): Extract from Journey to the End of the Earth: the programme has been so successful because it is impossible to go anywhere near the South Pole and not be affected by it; it is easy to be blase about polar ice caps melting while …
     - Compartment 2024 · 1/S/1 · Q8(A): Extract from Journey to the End of the Earth, one paragraph in double quotes: Antarctica, because of her simple ecosystem and lack of biodiversity, is the perfect place to study how little changes in the environment can have big …
 3. **What the parts ask, with one real part each and the line that was paid:**
-    - **Facts an extract states** (10): What does the author suggest about human impact on the Earth ? → created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. (extract (b) closes '(Journey to the end of the Earth)') **[1]** *((any other … *(Compartment 2026 · 1/7/1 · Q8(B) i)*
+    - **Facts an extract states** (10): What does the author suggest about human impact on the Earth ? → created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. **[1]** *((any other relevant answer from the given extract))* *(Compartment 2026 · 1/7/1 · Q8(B) i)*
     - **Reasons for what people do or for how things are in an extract** (7): Select the correct option from those given in brackets to fill in the blanks. In the given excerpt, the main reason for the increase in the temperature world wide is the ______ (stoppable/unstoppable) burning of fossil fuel. A) stoppable · B) unstoppable → Unstoppable **[1]** *(Compartment 2026 · 1/7/1 · Q8(B) iv)*
     - **The quality, feeling or attitude of people in an extract** (4): Choose the correct option : 'unmitigated burning of fossil fuels' reflects the ______ (avaricious / furious) streak in man's nature. A) avaricious · B) furious → Avaricious **[1]** *(Board 2025 · 1/1/1 · Q8(B) iii)*
     - **What a line or scene shows in an extract** (4): Complete the following suitably. The passage suggests that the author's Antarctic experience was ______. → full of profound realisations/epiphanies (any one) **[1]** *(Any 1 of the 3 answers. Also paid: nothing short of revelations; unforgettable/life-changing experience; (any other relevant answer))* *(Board 2025 · 1/5/1 · Q8(A) i)*
@@ -69,7 +69,7 @@
     - **What two things share or how they differ in an extract** (1): What difference does the author draw between then and now ? → Then – humans hadn't arrived; Now – age of mammals (any one from each) (one '1' beside both bulleted lists) **[1]** *(Any one from each. Also paid: Then – giant amalgamated southern super continent / climate was warmer / dinosaur present; Now – landmass … *(Board 2025 · 1/6/1 · Q8(A) iv)*
 4. **Model:** every part of Compartment 2026 · 1/7/1 · Q8(B) with its scheme line (*Extract from Journey to the End of the Earth: human civilisations' paltry 12,000 years on the geological clock and our dominance over Nature through villages, towns, cities and megacities. It ends on the battle with other species for limited resources and the …*)
     - (i) What does the author suggest about human impact on the Earth ?
-        - created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. (extract (b) closes '(Journey to the end of the Earth)') **[1]** *((any other relevant answer from the given extract))*
+        - created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. **[1]** *((any other relevant answer from the given extract))*
     - (ii) Complete the following suitably : On the geological clock, human civilizations have existed for ______.
         - barely a few seconds/a paltry 12,000 years. **[1]**
     - (iii) Cite evidence from the passage that indicates that humans and other species compete with each other.

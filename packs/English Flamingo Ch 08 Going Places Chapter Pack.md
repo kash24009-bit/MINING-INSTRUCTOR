@@ -11,15 +11,15 @@
 | Sophie's world of fantasy against reality | long answer (5) | 15 | 3 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 14% of the marks here, 5 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 15 | 15 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 14% of the marks here, 12 of 75 papers |
 | Practical Jansie beside dreamy Sophie | short answer (2) | 10 | 5 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 10% of the marks here, 13 of 75 papers |
-| Women held down and the call to stand up for their rights | long answer (5) | 10 | 2 questions in 1 of 4 years (2024) | **HIGH** · 10% of the marks here, 4 of 75 papers |
+| Women held down and the call to stand up for their rights | long answer (5), with another text | 10 | 2 questions in 1 of 4 years (2024) | **HIGH** · 10% of the marks here, 4 of 75 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2023, 2026) | **HIGH** · 7% of the marks here, 12 of 75 papers |
 | Sophie and Geoff, trust and care | short answer (2) | 6 | 3 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 6% of the marks here, 8 of 75 papers |
 | Sophie and her strict, disbelieving father | short answer (2) | 6 | 3 questions in 2 of 4 years (2024, 2025) | **MEDIUM** · 6% of the marks here, 6 of 75 papers |
 | Sophie's hopes of a boutique and a better life | short answer (2) | 6 | 3 questions in 1 of 4 years (2025) | **MEDIUM** · 6% of the marks here, 9 of 75 papers |
 | Sophie's world of fantasy against reality | short answer (2) | 6 | 3 questions in 3 of 4 years (2024, 2025, 2026) | **MEDIUM** · 6% of the marks here, 7 of 75 papers |
-| Interstices, the empty spaces that give time and size | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 5% of the marks here, 2 of 75 papers |
-| Sophie's hopes of a boutique and a better life | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 5% of the marks here, 3 of 75 papers |
-| Theft for money and the fear and regret it brings | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **LOW** · 5% of the marks here, 3 of 75 papers |
+| Interstices, the empty spaces that give time and size | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 5% of the marks here, 2 of 75 papers |
+| Sophie's hopes of a boutique and a better life | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 5% of the marks here, 3 of 75 papers |
+| Theft for money and the fear and regret it brings | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **LOW** · 5% of the marks here, 3 of 75 papers |
 | The tone or mood of an extract | part of an extract (1) | 3 | 3 questions in 1 of 4 years (2026) | **LOW** · 3% of the marks here, 6 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 3 | 3 questions in 2 of 4 years (2025, 2026) | **LOW** · 3% of the marks here, 9 of 75 papers |
 | Facts an extract states | part of an extract (1) | 1 | 1 question in 1 of 4 years (2026) | **LOW** · 1% of the marks here, 3 of 75 papers |
@@ -35,6 +35,7 @@
 | 2025 | 21 | 21 | 1 | 6 | 1 |
 | 2026 | 18 | 18 | 3 | 3 | 2 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q12(A), Q9(A).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** dreams (7), family (6), practical (6), world (5), actress (4), disappointment (4), knows (4), manager (4), money (4), unrealistic (4), boutique (3), designer (3), dreamer (3), fashion (3).
@@ -110,10 +111,10 @@
     - Compartment 2023 · 1/C/1 · Q10(e): Why was Jansie feeling sad when she heard about Sophie's desire to open a boutique ? (Going Places)
 5. **Model question** · Compartment 2026 · 1/7/1 · Q10(iii) [2]: Why did Sophie want Jansie to know about her meeting with Danny Casey ? (Going Places)
     - Full marks to be awarded if the candidate has attempted the question. **[2]**
-6. **Traps:** Each girl carries her own half mark, so one side alone earns half the content (2024, paper 121); The scheme prints no value point and gives full marks for any attempt (2026 compartment, paper 171); the question may not fit the story: it is in doubt that Sophie wanted Jansie to know (2026 compartment, paper 171, Q-051).
+6. **Traps:** Each girl carries her own half mark, so one side alone earns half the content (2024, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
-## 4 · Women held down and the call to stand up for their rights · long answer (5)
+## 4 · Women held down and the call to stand up for their rights · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 4 years (2024), 10 marks, 4 of 75 papers.
 2. **The board's words:** "write an article to a newspaper on", "compose this draft. Give suggestions".
@@ -177,7 +178,7 @@
 5. **Model question** · Board 2025 · 1/5/1 · Q10(ii) [2]: How does Sophie plan to get the kind of money she wanted for her boutique ? (Going Places)
     - Content: By becoming: a manager (any one) **[1]** *(Any 1 of the 3 points. Also paid: an actress; a fashion designer)*
     - Expression **[1]**
-6. **Traps:** Either the reaction of the family as a whole or the reactions of any two members are needed (2025, paper 161).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
 ## 8 · Sophie's world of fantasy against reality · short answer (2)
@@ -191,10 +192,10 @@
 5. **Model question** · Compartment 2026 · 1/7/2 · Q10(iii) [2]: Sophie notices the incongruity of the delicate bow that fastened her mother’s apron strings and her crooked back. What is the significance of this ? (Going Places)
     - Content: shows the contrast / gap between Sophie's dreams and her reality **[1]**
     - Expression **[1]**
-6. **Traps:** Dream and disappointment carry half a mark each when the question asks for both (2025 compartment, paper 1S1).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 3 of 4 years.
 
-## 9 · Interstices, the empty spaces that give time and size · long answer (5)
+## 9 · Interstices, the empty spaces that give time and size · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
 2. **The board's words:** no command word.
@@ -211,15 +212,29 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 10 · Sophie's hopes of a boutique and a better life · long answer (5)
+## 10 · Sophie's hopes of a boutique and a better life · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 11 · Theft for money and the fear and regret it brings · long answer (5)
+## 11 · Theft for money and the fear and regret it brings · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
+2. **The board's words:** no command word.
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2026 · 1/3/1 · Q12(A) [5]: The peddler’s temptation for money and Sophie’s unrealistic dreams were the root cause for the sufferings of both the characters. Analyse the lessons ‘The Rattrap’ and ‘Going Places’ in the light of the above statement.
+    - Peddler: temptation/greed for money urged him to steal thirty kronors
+    - Peddler: act caused him fear, guilt, forcing him to evade public road, ended up trapped/ stuck in forest
+    - Peddler: greed to earn a little more, deceived iron master
+    - Peddler: ended up in their house, almost handed over to sheriff
+    - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
+    - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
+    - In both the cases dissatisfaction with life led to their sufferings
+    - Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+6. **Traps:** The three content points must include at least one from each text (2026, paper 131).
+7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
 
 ## Lines of the text the board has quoted in its questions
 

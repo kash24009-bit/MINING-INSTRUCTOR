@@ -9,7 +9,7 @@
 *In short: Extract from Journey to the End of the Earth: human civilisations' paltry 12,000 years on the geological clock and our dominance over Nature through villages, towns, cities and megacities. It ends on the battle with other species for limited resources and the blanket of carbon dioxide from burning fossil fuels that is raising the average global temperature.*
 
 - (i) What does the author suggest about human impact on the Earth ?
-    - created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. (extract (b) closes '(Journey to the end of the Earth)') **[1]** *((any other relevant answer from the given extract))*
+    - created significant environmental damage / created a ruckus/ etched their dominance over nature/ increase in average global temperature in a very short span of their existence. **[1]** *((any other relevant answer from the given extract))*
 - (ii) Complete the following suitably : On the geological clock, human civilizations have existed for ______.
     - barely a few seconds/a paltry 12,000 years. **[1]**
 - (iii) Cite evidence from the passage that indicates that humans and other species compete with each other.

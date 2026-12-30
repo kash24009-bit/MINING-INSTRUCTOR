@@ -8,16 +8,16 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| A loss or a fear, Franz's people set beside Douglas | long answer (5) | 10 | 2 questions in 1 of 4 years (2026) | **HIGH** · 10% of the marks here, 6 of 75 papers |
-| Fear overcome and the freedom it brings | long answer (5) | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 10% of the marks here, 4 of 75 papers |
-| Rajkumar Shukla's resolve against injustice | long answer (5) | 10 | 2 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 2 of 75 papers |
+| A loss or a fear, Franz's people set beside Douglas | long answer (5), with another text | 10 | 2 questions in 1 of 4 years (2026) | **HIGH** · 10% of the marks here, 6 of 75 papers |
+| Fear overcome and the freedom it brings | long answer (5), with another text | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 10% of the marks here, 4 of 75 papers |
+| Rajkumar Shukla's resolve against injustice | long answer (5), with another text | 10 | 2 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 2 of 75 papers |
 | How the fear of water took root in Douglas | short answer (2) | 6 | 3 questions in 2 of 4 years (2024, 2026) | **HIGH** · 6% of the marks here, 3 of 75 papers |
-| Fear itself, not death, is what Douglas learns to face | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **HIGH** · 5% of the marks here, 3 of 75 papers |
-| Freedom from fear and the courage it brings | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
-| Gandhi as the leader who gives the poor courage and justice | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
-| Many-sided talent, Eco set beside another man | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
-| Sophie's world of fantasy against reality | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **HIGH** · 5% of the marks here, 1 of 75 papers |
-| Will and perseverance that carry Douglas to his goal | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 2 of 75 papers |
+| Fear itself, not death, is what Douglas learns to face | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **HIGH** · 5% of the marks here, 3 of 75 papers |
+| Freedom from fear and the courage it brings | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
+| Gandhi as the leader who gives the poor courage and justice | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
+| Many-sided talent, Eco set beside another man | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 1 of 75 papers |
+| Sophie's world of fantasy against reality | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **HIGH** · 5% of the marks here, 1 of 75 papers |
+| Will and perseverance that carry Douglas to his goal | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **HIGH** · 5% of the marks here, 2 of 75 papers |
 | Fear itself, not death, is what Douglas learns to face | short answer (2) | 4 | 2 questions in 1 of 4 years (2026) | **MEDIUM** · 4% of the marks here, 2 of 75 papers |
 | Fear overcome and the freedom it brings | short answer (2) | 4 | 2 questions in 2 of 4 years (2023, 2025) | **MEDIUM** · 4% of the marks here, 6 of 75 papers |
 | What the fear of water took from Douglas's life | short answer (2) | 4 | 2 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 4 of 75 papers |
@@ -43,6 +43,7 @@
 | 2025 | 21 | 13 | 0 | 2 | 6 |
 | 2026 | 18 | 18 | 0 | 6 | 4 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q10(iii).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** fear (18), water (12), pool (10), swimming (9), overcome (8), learn (7), instructor (6), bodies (5), determined (5), enjoy (5), tested (5), training (5), conquering (4), court (4).
@@ -74,29 +75,17 @@
     - (vi) The writing style of the extract is autobiographical because ______ .
         - he shares his own experiences / first person **[1]**
 
-## 2 · A loss or a fear, Franz's people set beside Douglas · long answer (5)
+## 2 · A loss or a fear, Franz's people set beside Douglas · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 4 years (2026), 10 marks, 6 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
-## 3 · Fear overcome and the freedom it brings · long answer (5)
+## 3 · Fear overcome and the freedom it brings · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 10 marks, 4 of 75 papers.
-2. **The board's words:** "Analyse the portrayal of".
-3. **Value points** (content lines of the schemes):
-    - Board 2025 · 1/2/3 · Q12(A): Indigo: sharecroppers-feared landlords · Indigo: crushed and fear-stricken/maltreated · Indigo: forced to grow indigo · Indigo: could not raise their voice in courts · Indigo: Gandhi instilled confidence in them by defying the British openly · Indigo: their spontaneous demonstration around the courthouse- beginning of their …
-4. **Other askings** (newest first):
-    - Board 2025 · 1/2/3 · Q12(A): 'Deep Water' and 'Indigo' bring out the importance of overcoming fear. Discuss the two texts with reference to the above statement. *(with Indigo)*
-5. **Model question** · Board 2026 · 1/3/1 · Q12(B) [5]: Analyse the portrayal of fear and freedom in ‘Deep Water’ and ‘Aunt Jennifer’s Tigers’.
-    - Fear caused in Douglas by mishap at beach, pool- leads to inability to enjoy life whereas Aunt's fear caused by oppressive marriage / husband-leads to suppressed emotions/ desires/loss of identity
-    - Douglas hires instructor, works persistently, finally overcomes fear, even crossed lake whereas Aunt vented out feelings through her art, opposite to her personality but couldn't free herself from fear, not even after death
-    - Both suffered trauma but one overcame, the other couldn't While Douglas's journey reflects victory over fear and achievement of personal freedom, Aunt Jennifer's life reveals how deeply ingrained social structures can only offer freedom in imagination.
-    - Content: (three points of contrast) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The scheme asks for three points of contrast, so each point sets the two texts against each other (2026, paper 131); The three content points must include at least one from each text (2025, paper 123).
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
-## 4 · Rajkumar Shukla's resolve against injustice · long answer (5)
+## 4 · Rajkumar Shukla's resolve against injustice · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 4 years (2024, 2025), 10 marks, 2 of 75 papers.
 2. **The board's words:** "How do ... compare and contrast", "Elaborate with reference to the texts".
@@ -130,7 +119,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 6 · Fear itself, not death, is what Douglas learns to face · long answer (5)
+## 6 · Fear itself, not death, is what Douglas learns to face · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. **The board's words:** "... Discuss".
@@ -145,7 +134,7 @@
 6. **Traps:** The three content points must include at least one from each text (2026, paper 151).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 7 · Freedom from fear and the courage it brings · long answer (5)
+## 7 · Freedom from fear and the courage it brings · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
@@ -173,33 +162,17 @@
 6. **Traps:** The three content points must include at least one from each text (2025, paper 122).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 8 · Gandhi as the leader who gives the poor courage and justice · long answer (5)
+## 8 · Gandhi as the leader who gives the poor courage and justice · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
-## 9 · Many-sided talent, Eco set beside another man · long answer (5)
+## 9 · Many-sided talent, Eco set beside another man · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
-2. **The board's words:** "Elaborate with reference to the texts".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2025 · 1/1/3 · Q12(A) [5]: Umberto Eco : "I consider myself a University professor who writes novels on Sundays". Umberto Eco in 'The Interview' and William Douglas in 'Deep Water' are multifaceted personalities. Elaborate with reference to the texts.
-    - Umberto Eco: determined to use his time effectively/ interstices
-    - Umberto Eco: is an academician and a scholar
-    - Umberto Eco: utilizes his Sundays to vent his creativity by writing for children and novels/ columns in newspapers
-    - Umberto Eco: successful in both the fields
-    - Umberto Eco: aims to bring positive change in the world through his writing
-    - Douglas: a prolific writer
-    - Douglas: an advocate with a record of longest- serving Justice of American Court
-    - Douglas: advisor to Roosevelt
-    - Douglas: a childhood incident left him crippled mentally, displayed a resolute spirit by taking up swimming to overcome his fear of water.
-    - Content: Both the characters are high- spirited, determined and goal- oriented (Any three with at least one from each text) **[3]**
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each text (2025, paper 113).
-7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
-## 10 · Sophie's world of fantasy against reality · long answer (5)
+## 10 · Sophie's world of fantasy against reality · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Write an article on how".
@@ -216,7 +189,7 @@
 6. **Traps:** The answer is asked as an article, with its opening words printed in the question (2024, paper 153).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 11 · Will and perseverance that carry Douglas to his goal · long answer (5)
+## 11 · Will and perseverance that carry Douglas to his goal · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 2 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
@@ -244,7 +217,7 @@
 5. **Model question** · Compartment 2025 · 1/S/1 · Q10(vi) [2]: How does the experience at Warm Lake contrast with the earlier incident at the YMCA pool, and what does this contrast suggest about the narrator's growth ? (Deep Water)
     - Content: YMCA – nearly drowned in the pool/ severely traumatized/ deep-seated terror of being in water. Warm lake – swam across to the shore and back without a trace of fear/ had overcome his fear of water. **[1]**
     - Expression **[1]**
-6. **Traps:** The scheme sets a point for the pool and a point for the lake under one content mark (2025 compartment, paper 1S1); Each half of the question carries half the content mark: what the handicap was, and how he overcame it (2023, paper 151).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
 ## 14 · What the fear of water took from Douglas's life · short answer (2)
@@ -269,7 +242,7 @@
     - Content: hard work (any two points) **[½]**
     - Content: persistence (any two points) **[½]** *(Any 2 of the 7 points. Also paid: consistent practice/ determination/ perseverance/ strong will power / systematic and thorough approach)*
     - Expression **[1]**
-6. **Traps:** Two qualities are needed for the full content mark when the question asks what made him overcome his fear (2026, paper 122).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
 ## 16 · Shame at his body before entering the pool · short answer (2)
@@ -287,7 +260,7 @@
     - Content: sporty father / giving him space to learn (any one) **[1]** *(Any 1 of the 3 points. Also paid: not instilling fear in his son / friendly; insensitive to his son's fear at that point of time; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
     - COHERENCE OF IDEAS- ½ **[½]**
-6. **Traps:** The quoted line also names the son's terror, but the question asks only about the father (2024, papers 151 and 152).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
 
 ## 18 · The safe pool against the treacherous Yakima river · short answer (2)

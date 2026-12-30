@@ -86,6 +86,9 @@ for pf in sorted(glob.glob('packs/English *Chapter Pack.md')):
             for k in g:
                 for r in U[k]:
                     if root(r) is r: d = I[(cap(fam(r)), 'part of an extract (1)') if ch else (cap(SK.get(skill(r), skill(r))), f'question {q}: part (1 or 2)')]; d[0] += 1; d[1] += sum(num(x['marks']) for x in V.steps(r)) or 1; d[2].add(r['year'])
+    for n_ in [n_ for n_ in I if n_[1] == FORM[12]]:           # one text or two
+        newest = [sorted(g, key=lambda k: (-int(U[k][0]['year']), U[k][0]['exam'] == 'COMPT' or 'C-' in k[0], k[0]))[0] for g in mine if SLOT[g[0]] == 12]; two = {len(chaps(x)) > 1 for x in newest if (cap(fam(U[x][0])), FORM[12]) == n_}
+        if len(two) == 1: I[(n_[0], FORM[12] + (', with another text' if two == {True} else ', on this text alone'))] = I.pop(n_)
     S = sum(x[1] for x in I.values()); seen = set()
     for a, form, mk, n, ny, of, ys, lv, sh, pp, al in re.findall(r'(?m)^\| (?!Kind of|---|Year|\d{4})(.+?) \| (.+?) \| (.+?) \| (\d+) questions? in (\d) of (\d) years \((.*?)\) \| \*\*(HIGH|MEDIUM|LOW)\*\* · (\d+)% of the marks here, (\d+) of (\d+) papers \|$', t):
         d = I.get((a, form)); seen.add((a, form)); tot['rows'] += 1
@@ -112,7 +115,7 @@ for pf in sorted(glob.glob('packs/English *Chapter Pack.md')):
         if f(g[0]) not in shown: B['not in the Bank'] += 1; (B.update(['like a kept one']) if any(like_kept(k) for k in g) else lost.append((b[:16], lab(sorted(g)[0]))))
 # every line of a Pack that names its source: its words must stand in that source (question, options, passage, scheme)
 PAT = re.compile(r"(?:Board|Compartment) \d{4}(?: Term 2)? · [\w/]+ · Q\d+(?:\([ABivxa-f]+\))?|Sample paper 2026-27 · Q\d+(?:\([ABivxa-f]+\))?"); FIG = collections.defaultdict(str); [FIG.__setitem__(x['instance_id'], FIG[x['instance_id']] + ' ' + x['description']) for x in mi.load_table('ENG', 'l1/FIGURES.csv')]; VC = {}; Pq = collections.Counter(); badl = []
-LAY = set('whole also paid any mark marks board compartment sample term short long answer question questions bank its scheme line lines more with and in the of or from first asking times time years year watch medium high low kept every free full here extract poem prose texts two part parts one all his her last lesson lost spring deep water rattrap indigo poets pancakes interview going places mother sixty six keeping quiet thing beauty roadside stand aunt jennifer tigers third level tiger king journey end earth enemy face memories childhood notice invitation reply letter article report'.split())
+LAY = set('whole this alone another text also paid any mark marks board compartment sample term short long answer question questions bank its scheme line lines more with and in the of or from first asking times time years year watch medium high low kept every free full here extract poem prose texts two part parts one all his her last lesson lost spring deep water rattrap indigo poets pancakes interview going places mother sixty six keeping quiet thing beauty roadside stand aunt jennifer tigers third level tiger king journey end earth enemy face memories childhood notice invitation reply letter article report'.split())
 def vocab(k):
     t = ' '.join(' '.join([r['stem'], r['options'], r['extra'] or '', FIG[r['instance_id']], V.case.get(r['case_id'], {}).get('context', ''), ' '.join(s['step_text'] + ' ' + s['alt_accepted'] for s in V.steps(r))]) for r in U[k]); return set(C.words(t)), re.sub(r'[^a-z0-9]', '', C.fold(t))
 for pf in sorted(glob.glob('packs/English *Chapter Pack.md')):

@@ -8,21 +8,21 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Mistakes seen and lives changed, Franz and the peddler | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 5 of 75 papers |
-| Schooling and freedom, Franz set beside Saheb | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 7 of 75 papers |
+| Mistakes seen and lives changed, Franz and the peddler | long answer (5), with another text | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 5 of 75 papers |
+| Schooling and freedom, Franz set beside Saheb | long answer (5), with another text | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 10% of the marks here, 7 of 75 papers |
 | Franz late, unprepared and tempted on the way to school | short answer (2) | 12 | 6 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 8% of the marks here, 10 of 75 papers |
-| A loss or a fear, Franz's people set beside Douglas | long answer (5) | 10 | 2 questions in 1 of 4 years (2026) | **HIGH** · 7% of the marks here, 6 of 75 papers |
+| A loss or a fear, Franz's people set beside Douglas | long answer (5), with another text | 10 | 2 questions in 1 of 4 years (2026) | **HIGH** · 7% of the marks here, 6 of 75 papers |
 | French banned by the order from Berlin and how people take it | short answer (2) | 10 | 5 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 7% of the marks here, 10 of 75 papers |
-| M. Hamel and Gandhi as models of education and service | long answer (5) | 10 | 2 questions in 1 of 4 years (2024) | **HIGH** · 7% of the marks here, 2 of 75 papers |
+| M. Hamel and Gandhi as models of education and service | long answer (5), with another text | 10 | 2 questions in 1 of 4 years (2024) | **HIGH** · 7% of the marks here, 2 of 75 papers |
 | Neglect of French, with the blame and the regret it brings | short answer (2) | 8 | 4 questions in 2 of 4 years (2025, 2026) | **HIGH** · 6% of the marks here, 7 of 75 papers |
 | Respect and farewell for M. Hamel on his last day | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 6% of the marks here, 8 of 75 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2024, 2025) | **MEDIUM** · 5% of the marks here, 9 of 75 papers |
 | Mother tongue as identity and the key to freedom | short answer (2) | 6 | 3 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 5 of 75 papers |
-| Duty to language and nation in M. Hamel's words | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 2 of 75 papers |
-| Mother tongue as identity and the key to freedom | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
-| Neglect of French, with the blame and the regret it brings | long answer (5) | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
-| Sophie's world of fantasy against reality | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
-| Theft for money and the fear and regret it brings | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Duty to language and nation in M. Hamel's words | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 2 of 75 papers |
+| Mother tongue as identity and the key to freedom | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| Neglect of French, with the blame and the regret it brings | long answer (5), on this text alone | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| Sophie's world of fantasy against reality | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Theft for money and the fear and regret it brings | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2024, 2025) | **LOW** · 3% of the marks here, 9 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2024, 2025) | **LOW** · 3% of the marks here, 9 of 75 papers |
 | The tone of the speaker in an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2024, 2025) | **LOW** · 3% of the marks here, 6 of 75 papers |
@@ -42,6 +42,7 @@
 | 2025 | 21 | 21 | 1 | 5 | 6 |
 | 2026 | 18 | 18 | 0 | 9 | 3 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** does not ask it.
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** language (18), learning (12), school (9), importance (8), mother (8), tongue (8), books (7), regret (7), participles (6), hold (5), children (4), conquer (4), education (4), fear (4).
@@ -76,7 +77,7 @@
     - (vi) What does M. Hamel's ruler reflect about his image ?
         - strict/strict disciplinarian/hard task master **[1]**
 
-## 2 · Mistakes seen and lives changed, Franz and the peddler · long answer (5)
+## 2 · Mistakes seen and lives changed, Franz and the peddler · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 4 years (2024, 2025), 15 marks, 5 of 75 papers.
 2. **The board's words:** "Discuss with reference to the above texts", "Comment".
@@ -105,7 +106,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, papers 123 and 161); an answer on two texts must refer to both texts (2024, paper 143).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 3 · Schooling and freedom, Franz set beside Saheb · long answer (5)
+## 3 · Schooling and freedom, Franz set beside Saheb · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 4 years (2024, 2025), 15 marks, 7 of 75 papers.
 2. **The board's words:** "How do ... illustrate", "Analyse how", "Write a paragraph exploring".
@@ -149,7 +150,7 @@
 6. **Traps:** Where the question asks what he felt and why, each half carries half the content mark (2023, paper 111); Each half of the question carries half the content mark: what tempted him, and whether he gave in (2024, paper 122).
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 4 years.
 
-## 5 · A loss or a fear, Franz's people set beside Douglas · long answer (5)
+## 5 · A loss or a fear, Franz's people set beside Douglas · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 4 years (2026), 10 marks, 6 of 75 papers.
 2. **The board's words:** no command word.
@@ -187,10 +188,30 @@
 6. **Traps:** The question asks for two examples though the scheme prints any one (2024, paper 111).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
-## 7 · M. Hamel and Gandhi as models of education and service · long answer (5)
+## 7 · M. Hamel and Gandhi as models of education and service · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 4 years (2024), 10 marks, 2 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
+2. **The board's words:** no command word.
+3. **Value points** (content lines of the schemes):
+    - Board 2024 · 1/5/2 · Q12(B): M. Hamel: youngsters should equip themselves with the appropriate traits and qualities · M. Hamel: as M. Hamel feels the youth should preserve / uphold their identities like language / culture – should uphold patriotism · M. Hamel: else it weakens their roots and paves way for others to interfere / intrigue · M. Hamel: the …
+4. **Other askings** (newest first):
+    - Board 2024 · 1/5/2 · Q12(B): While M. Hamel talks of language being the key to nationalism. Gandhi tells the court it is a 'conflict of duties'. On the one hand, not to set a bad example as a law breaker, on the other hand, to render the humanitarian and national service. You get inspired and decide to write an article for a youth magazine urging the youth … *(with Indigo)*
+5. **Model question** · Board 2024 · 1/1/3 · Q12(A) [5]: M. Hamel in 'The Last Lesson' and Gandhiji in 'Indigo' were both concerned about the state of education in the face of oppression. Write a speech to be shared with your peers on the importance of education. You may use cues from the two texts.
+    - The Last Lesson: M. Hamel's dedication towards education
+    - The Last Lesson: talked about language as a key to freedom
+    - The Last Lesson: helps people realize how precious their own language is to them
+    - The Last Lesson: education instills resilience
+    - Indigo: Gandhi – understood exploitation happened due to illiteracy
+    - Indigo: opened primary schools in six villages
+    - Indigo: appealed for teachers
+    - Indigo: attempted to alleviate the distress of people
+    - Indigo: provides capability to be free from fear
+    - CONTENT: [(any three)] **[3]** *((any other relevant point))*
+    - FLUENCY – 1 **[1]**
+    - SPELLING – ½ **[½]**
+    - GRAMMAR- ½ **[½]**
+6. **Traps:** An answer on two texts must refer to both texts (2024, paper 113; 2024, paper 152).
+7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
 ## 8 · Neglect of French, with the blame and the regret it brings · short answer (2)
 
@@ -241,62 +262,54 @@
 5. **Model question** · Board 2026 · 1/1/3 · Q10(iv) [2]: Why did M. Hamel talk about the importance of the French language in his last lesson ? (The Last Lesson)
     - Content: invoke patriotic sentiments/mother tongue -symbol of identity/ to be guarded as it is a key to their prison **[1]** *((any other relevant point))*
     - Expression **[1]**
-6. **Traps:** The question has two parts, what he told the class and what he asked them to do and why, and the scheme answers both (2025 compartment, paper 1S3).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
-## 11 · Duty to language and nation in M. Hamel's words · long answer (5)
+## 11 · Duty to language and nation in M. Hamel's words · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
+2. **The board's words:** "Write a paragraph on Hamel's views on".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2024 · 1/2/2 · Q12(B) [5]: Imagine you are Mukund Padmanabhan (The Interview) and you interviewed M. Hamel, after he had finished delivering the last lesson (The Last Lesson). Write a paragraph on Hamel's views on individual responsibility and nationalism.
+    - Realization of individual responsibility: Display honesty: as parents- give importance to education, not to send children to mill / fields to earn money
+    - Realization of individual responsibility: Display honesty: as students- neither to procrastinate nor to take education lightly
+    - Realization of individual responsibility: Display honesty: as teachers- engage students in academic pursuits only (any three) *(Any 3 of the 7 points. Also paid: Realization of individual responsibility: Display honesty: as villagers / community- give importance to mother tongue; Nationalism: must realise the importance of mother tongue and education; Nationalism: hold fast to one's identity; Nationalism: language is the key to freedom/ identity)*
+    - CONTENT: [(any three)] **[3]** *((any other relevant point))*
+    - FLUENCY – 1 **[1]**
+    - SPELLING – ½ **[½]**
+    - GRAMMAR- ½ **[½]**
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 12 · Mother tongue as identity and the key to freedom · long answer (5)
+## 12 · Mother tongue as identity and the key to freedom · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 13 · Neglect of French, with the blame and the regret it brings · long answer (5)
+## 13 · Neglect of French, with the blame and the regret it brings · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
 2. **The board's words:** no command word.
 3. **Value points:** see the model question.
 4. **Other askings:** none quoted here.
 5. **Model question** · Board 2023 · 1/5/1 · Q12(A) [5]: Answer any ONE in about 120-150 words : The last lesson reflects the flaws in human character that led to the sad plight of people in Alsace. Substantiate your answer with evidences from the text.
-    - not giving importance to the learning of the mother tongue / school and education / putting off learning till tomorrow
-    - preferring to put children to work on farms or mills
-    - M Hamel himself sent children to water his flowers instead of help them to learn their lessons. *(Any 3 of the 4 points. Also paid: declaring a holiday when he wanted to go fishing)*
-    - CONTENT: [] **[3]**
-    - EXPRESSION: fluency – 1 **[1]**
-    - EXPRESSION: 1 **[1]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 14 · Sophie's world of fantasy against reality · long answer (5)
+## 14 · Sophie's world of fantasy against reality · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Analyse the result of both these characters".
 3. **Value points:** see the model question.
 4. **Other askings:** none quoted here.
 5. **Model question** · Board 2025 · 1/2/2 · Q12(B) [5]: Sophie is an escapist and a dreamer. Franz loves to miss school. Analyse the result of both these characters as a result of their attitude towards life. ('Going Places' 'The Last Lesson')
-    - Sophie: is a day-dreamer
-    - Sophie: wants instant success, fame,money,etc
-    - Sophie: ambitious –not focused on one goal-wants to become manager, open a boutique, become actress and fashion designer
-    - Sophie: not willing to accept reality
-    - Sophie: leads her to dream about meeting a celebrity like Danny Casey
-    - Sophie: results in her disappointment, not being believed by family members, delusional, continues to stay in her world of fantasy
-    - Franz: has lot of distractions-interested in bird watching, sliding on the saar, missed his lessons
-    - Franz: the outdoors have more attraction
-    - Franz: the drilling of the Prussians has more fascination than reaching the school on time
-    - Franz: postpones learning his language
-    - Franz: considers books as burden earlier
-    - Franz: loses opportunity to learn/write/speak his own language
-    - Franz: last lesson resulted in change of his perspective towards learning and M. Hamel
-    - Franz: full of regret, remorse, eager to learn the language on the day, respect for M. Hamel grows
-    - Content: (any three-at least one point from each part) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** The three content points must include at least one from each text (2025, paper 122).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 15 · Theft for money and the fear and regret it brings · long answer (5)
+## 15 · Theft for money and the fear and regret it brings · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 1 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**

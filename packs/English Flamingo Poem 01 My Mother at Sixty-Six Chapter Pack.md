@@ -8,18 +8,18 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| The inner lives of two women across two poems | long answer (5) | 35 | 7 questions in 3 of 4 years (2024, 2025, 2026) | **HIGH** · 24% of the marks here, 15 of 75 papers |
+| The inner lives of two women across two poems | long answer (5), with another text | 35 | 7 questions in 3 of 4 years (2024, 2025, 2026) | **HIGH** · 24% of the marks here, 15 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 21 | 21 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 15% of the marks here, 30 of 75 papers |
 | The daughter's fear of loss and how she keeps it hidden | short answer (2) | 20 | 10 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 14% of the marks here, 20 of 75 papers |
 | Ageing set against youth, and life that passes | short answer (2) | 12 | 6 questions in 1 of 4 years (2026) | **HIGH** · 8% of the marks here, 6 of 75 papers |
 | Reasons for what people do or feel in an extract | part of an extract (1) | 7 | 7 questions in 3 of 4 years (2023, 2024, 2025) | **MEDIUM** · 5% of the marks here, 15 of 75 papers |
 | The name of a poetic device in an extract | part of an extract (1) | 7 | 7 questions in 3 of 4 years (2023, 2024, 2025) | **MEDIUM** · 5% of the marks here, 21 of 75 papers |
 | What an image or other named device shows in an extract | part of an extract (1) | 6 | 6 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **MEDIUM** · 4% of the marks here, 18 of 75 papers |
-| Ageing set against youth, and life that passes | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| Ageing set against youth, and life that passes | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
 | Facts an extract states | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2023, 2024) | **MEDIUM** · 3% of the marks here, 12 of 75 papers |
-| Silence and pause that lead to introspection and understanding | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 2 of 75 papers |
+| Silence and pause that lead to introspection and understanding | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 2 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2023, 2024) | **LOW** · 3% of the marks here, 12 of 75 papers |
-| Women held down and the call to stand up for their rights | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **LOW** · 3% of the marks here, 3 of 75 papers |
+| Women held down and the call to stand up for their rights | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **LOW** · 3% of the marks here, 3 of 75 papers |
 | The line of an extract that supports an idea | part of an extract (1) | 3 | 3 questions in 2 of 4 years (2023, 2025) | **LOW** · 2% of the marks here, 9 of 75 papers |
 | Assertion and reason on an extract | part of an extract (1) | 2 | 2 questions in 2 of 4 years (2025, 2026) | **LOW** · 1% of the marks here, 6 of 75 papers |
 | The theme of a whole extract | part of an extract (1) | 2 | 2 questions in 2 of 4 years (2023, 2024) | **LOW** · 1% of the marks here, 6 of 75 papers |
@@ -37,6 +37,7 @@
 | 2025 | 21 | 15 | 1 | 1 | 3 |
 | 2026 | 18 | 18 | 1 | 11 | 2 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q10(v).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** mother (25), fear (18), separation (10), death (9), thought (9), emotions (7), energy (7), helplessness (7), hope (6), marriage (6), winter's (6), anxiety (5), approaching (5), away (5).
@@ -81,7 +82,7 @@
     - (vi) Read the assertion and the reason below, with reference to the given extract. Choose the correct interpretation of the following. Assertion : The poet attempts to mentally shield herself from her mother’s physical decline. Reason : She is emotionally unprepared to confront the inescapable reality …
         - (C) Both the assertion and the reason are strongly implied in the text. **[1]**
 
-## 2 · The inner lives of two women across two poems · long answer (5)
+## 2 · The inner lives of two women across two poems · long answer (5), with another text
 
 1. **Weight:** asked 7 times in 3 of 4 years (2024, 2025, 2026), 35 marks, 15 of 75 papers.
 2. **The board's words:** "... Elucidate", "How do these poems bring out", "Explain", "Illustrate how", "How does ... contribute to".
@@ -128,7 +129,7 @@
 5. **Model question** · Board 2026 · 1/2/2 · Q10(v) [2]: Kamala Das smiles to her mother as (sic) says, ‘See you soon Amma’. Comment. (My Mother at Sixty-six)
     - Content: wants to part on a positive note/ /hide her fear from her mother / give hope or reassurance to her mother and herself / hide her helplessness **[1]**
     - Expression **[1]**
-6. **Traps:** Two emotions are asked for, half a mark each, so one alone earns half the content (2025 compartment, paper 1S1).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 4 years.
 
 ## 4 · Ageing set against youth, and life that passes · short answer (2)
@@ -151,36 +152,17 @@
 6. **Traps:** The point must clearly show the contrast, both sides of it (2026, paper 132).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 5 · Ageing set against youth, and life that passes · long answer (5)
+## 5 · Ageing set against youth, and life that passes · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 6 · Silence and pause that lead to introspection and understanding · long answer (5)
+## 6 · Silence and pause that lead to introspection and understanding · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
-2. **The board's words:** "Write a paragraph focusing on how".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2024 · 1/1/3 · Q12(B) [5]: Write a paragraph focusing on how the poems 'Keeping Quiet' and 'My Mother at Sixty-six' illuminate different facets of human introspection and the significance of quiet reflection in understanding oneself.
-    - Keeping Quiet: rejuvenation of life
-    - Keeping Quiet: mutual understanding and universal brotherhood
-    - Keeping Quiet: no association with death
-    - Keeping Quiet: learning to avoid harmful activities
-    - Keeping Quiet: learning lessons from Earth to preserve and nurture life
-    - My Mother at Sixty Six: helps understand complex subtleties of human relationship
-    - My Mother at Sixty Six: childhood fear of separation
-    - My Mother at Sixty Six: reflection on ageing – contrast to youth and energy
-    - My Mother at Sixty Six: significance of parting words and smile
-    - My Mother at Sixty Six: trying to reassure one self
-    - CONTENT: [(any three)] **[3]** *((any other relevant point))*
-    - FLUENCY – 1 **[1]**
-    - SPELLING – ½ **[½]**
-    - GRAMMAR- ½ **[½]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 7 · Women held down and the call to stand up for their rights · long answer (5)
+## 7 · Women held down and the call to stand up for their rights · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
 2. **The board's words:** "compose this draft. Give suggestions".

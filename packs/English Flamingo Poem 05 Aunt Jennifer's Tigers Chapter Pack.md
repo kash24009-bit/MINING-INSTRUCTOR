@@ -8,17 +8,17 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| The inner lives of two women across two poems | long answer (5) | 35 | 7 questions in 3 of 5 years (2024, 2025, 2026) | **HIGH** · 22% of the marks here, 15 of 93 papers |
+| The inner lives of two women across two poems | long answer (5), with another text | 35 | 7 questions in 3 of 5 years (2024, 2025, 2026) | **HIGH** · 22% of the marks here, 15 of 93 papers |
 | The tigers and the other symbols of the poem | short answer (2) | 20 | 10 questions in 5 of 5 years (2022, 2023, 2024, 2025, 2026) | **HIGH** · 13% of the marks here, 20 of 93 papers |
 | Oppression in marriage and how a woman answers it | short answer (2) | 14 | 7 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **HIGH** · 9% of the marks here, 11 of 93 papers |
 | What an image or other named device shows in an extract | part of an extract (1) | 13 | 13 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 8% of the marks here, 21 of 75 papers |
-| Art that outlives and comforts the one who suffers | long answer (5) | 10 | 2 questions in 2 of 5 years (2023, 2025) | **HIGH** · 6% of the marks here, 6 of 93 papers |
-| Oppression in marriage and how a woman answers it | long answer (5) | 10 | 2 questions in 2 of 5 years (2024, 2026) | **HIGH** · 6% of the marks here, 4 of 93 papers |
-| Women held down and the call to stand up for their rights | long answer (5) | 10 | 2 questions in 1 of 5 years (2024) | **MEDIUM** · 6% of the marks here, 4 of 93 papers |
+| Art that outlives and comforts the one who suffers | long answer (5), with another text | 10 | 2 questions in 2 of 5 years (2023, 2025) | **HIGH** · 6% of the marks here, 6 of 93 papers |
+| Oppression in marriage and how a woman answers it | long answer (5), with another text | 10 | 2 questions in 2 of 5 years (2024, 2026) | **HIGH** · 6% of the marks here, 4 of 93 papers |
+| Women held down and the call to stand up for their rights | long answer (5), with another text | 10 | 2 questions in 1 of 5 years (2024) | **MEDIUM** · 6% of the marks here, 4 of 93 papers |
 | Art that outlives and comforts the one who suffers | short answer (2) | 6 | 3 questions in 2 of 5 years (2022, 2024) | **MEDIUM** · 4% of the marks here, 9 of 93 papers |
-| Fear overcome and the freedom it brings | long answer (5) | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 93 papers |
+| Fear overcome and the freedom it brings | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 93 papers |
 | Facts an extract states | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2023, 2024) | **MEDIUM** · 3% of the marks here, 12 of 75 papers |
-| The tigers and the other symbols of the poem | long answer (5) | 4 | 1 question in 1 of 5 years (2022) | **MEDIUM** · 3% of the marks here, 3 of 93 papers |
+| The tigers and the other symbols of the poem | long answer (5), on this text alone | 4 | 1 question in 1 of 5 years (2022) | **MEDIUM** · 3% of the marks here, 3 of 93 papers |
 | What a line or scene shows about life in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2024, 2025, 2026) | **MEDIUM** · 3% of the marks here, 9 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2024, 2026) | **LOW** · 3% of the marks here, 9 of 75 papers |
 | The name of a poetic device in an extract | part of an extract (1) | 3 | 3 questions in 2 of 4 years (2023, 2024) | **LOW** · 2% of the marks here, 9 of 75 papers |
@@ -43,6 +43,7 @@
 | 2025 | 21 | 15 | 1 | 1 | 4 |
 | 2026 | 18 | 18 | 2 | 3 | 3 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q10(vi).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** tigers (16), freedom (13), fear (9), married (9), marriage (9), oppression (9), constraints (8), fearless (8), band (7), chivalric (7), confidence (7), death (7), husband (7), male (7).
@@ -77,7 +78,7 @@
     - (vi) The heavy wedding ring is a source of : A) joy. · B) freedom. · C) dignity. · D) burden.
         - (D) burden. **[1]**
 
-## 2 · The inner lives of two women across two poems · long answer (5)
+## 2 · The inner lives of two women across two poems · long answer (5), with another text
 
 1. **Weight:** asked 7 times in 3 of 5 years (2024, 2025, 2026), 35 marks, 15 of 93 papers.
 2. **The board's words:** "... Elucidate", "How do these poems bring out", "Explain", "Illustrate how", "How does ... contribute to".
@@ -127,7 +128,7 @@
 5. **Model question** · Board 2026 · 1/1/2 · Q10(v) [2]: Describe the tigers embroidered by aunt Jennifer on the panel. (Aunt Jennifer's Tigers)
     - Content: bright, topaz coloured and denizens of the world of green /fearless, proud and unafraid/ chivalric, prancing, bold and magnificent **[1]** *((any other relevant point))*
     - Expression **[1]**
-6. **Traps:** Asked for the qualities set against her timidity, two are needed, half the content mark each (2022 compartment, paper 162); Two symbols are needed for the one content mark, so one alone does not earn it in full (2025 compartment, paper 1S1).
+6. **Traps:** Asked for the qualities set against her timidity, two are needed, half the content mark each (2022 compartment, paper 162).
 7. **2027 watch inside this chapter: HIGH** · asked in 5 of 5 years.
 
 ## 4 · Oppression in marriage and how a woman answers it · short answer (2)
@@ -152,28 +153,29 @@
 6. **Traps:** Asked for her difficulties, two are needed, half the content mark each (2022 compartment, paper 163).
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 5 years.
 
-## 5 · Art that outlives and comforts the one who suffers · long answer (5)
+## 5 · Art that outlives and comforts the one who suffers · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 5 years (2023, 2025), 10 marks, 6 of 93 papers.
-2. **The board's words:** "Comment".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2023 · 1/2/1 · Q12(B) [5]: 'Aunt Jennifer's Tigers' and 'A Thing of Beauty', can be read together to show the permanence and everlasting impact of art and of things of beauty. Comment.
-    - tigers created by aunt Jennifer on the tapestry will continue to prance and inspire / symbol of freedom
-    - Keats in ' A Thing of Beauty' shows how natural as well as man-made things of beauty have an everlasting impact
-    - nature's work of art is uplifting, man's work of art is inspiring *(Any 3 of the 4 points. Also paid: both the poems, as creative works of art, will have an everlasting impact)*
-    - CONTENT: [] **[3]**
-    - EXPRESSION: fluency – 1 **[1]**
-    - EXPRESSION: 1 **[1]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
-
-## 6 · Oppression in marriage and how a woman answers it · long answer (5)
-
-1. **Weight:** asked 2 times in 2 of 5 years (2024, 2026), 10 marks, 4 of 93 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
-## 7 · Women held down and the call to stand up for their rights · long answer (5)
+## 6 · Oppression in marriage and how a woman answers it · long answer (5), with another text
+
+1. **Weight:** asked 2 times in 2 of 5 years (2024, 2026), 10 marks, 4 of 93 papers.
+2. **The board's words:** "... Discuss".
+3. **Value points** (content lines of the schemes):
+    - Board 2024 · 1/2/2 · Q12(A): Acceptance- things would have been different: dominance of husband was wrong- fingers fluttering, massive weight of wedding band · Acceptance- things would have been different: could be countered at the right time · Acceptance- things would have been different: her meek and submissive attitude could be the reason for dominance …
+4. **Other askings** (newest first):
+    - Board 2024 · 1/2/2 · Q12(A): If Aunt Jennifer speaks to Pablo Neruda, the poet of "Keeping Quiet", about her problems and constraints, would it be right for her to accept his response of introspection, reflection and silence ? Write a letter to Pablo Neruda expressing her views. *(with Keeping Quiet)*
+5. **Model question** · Board 2026 · 1/5/1 · Q12(B) [5]: Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gandhi from ‘Indigo’ struggle against oppression to fight for freedom, even though the contexts are different. Discuss.
+    - Aunt Jennifer: oppressed by husband/ patriarchal society while Gandhi was fighting for peasants oppressed by British landlords
+    - Aunt was alone in her struggle and suffered silently while Gandhi's fight became a mass movement where peasants and lawyers united for the cause
+    - Aunt used art to vent out her feelings while Gandhi used civil disobedience to seek justice (three points showing contrast between the two characters) *(Any 3 of the 4 points. Also paid: Gandhi won by getting 25% compensation for the peasants - thus empowering them, making them self-reliant but Aunt will remain mastered by her ordeals even after her death; (any other relevant point))*
+    - Content **[3]**
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+6. **Traps:** The scheme asks for three points of contrast between the two characters, so each point sets the two texts against each other (2026, paper 151); Aunt Jennifer's Tigers is not named by its title, only by Aunt Jennifer (2024, paper 122); the answer is asked as a letter to Pablo Neruda in her voice (2024, paper 122).
+7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
+
+## 7 · Women held down and the call to stand up for their rights · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 5 years (2024), 10 marks, 4 of 93 papers.
 2. **The board's words:** "write an article to a newspaper on", "compose this draft. Give suggestions".
@@ -204,22 +206,12 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
 
-## 9 · Fear overcome and the freedom it brings · long answer (5)
+## 9 · Fear overcome and the freedom it brings · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 5 years (2026), 5 marks, 3 of 93 papers.
-2. **The board's words:** "Analyse the portrayal of".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2026 · 1/3/1 · Q12(B) [5]: Analyse the portrayal of fear and freedom in ‘Deep Water’ and ‘Aunt Jennifer’s Tigers’.
-    - Fear caused in Douglas by mishap at beach, pool- leads to inability to enjoy life whereas Aunt's fear caused by oppressive marriage / husband-leads to suppressed emotions/ desires/loss of identity
-    - Douglas hires instructor, works persistently, finally overcomes fear, even crossed lake whereas Aunt vented out feelings through her art, opposite to her personality but couldn't free herself from fear, not even after death
-    - Both suffered trauma but one overcame, the other couldn't While Douglas's journey reflects victory over fear and achievement of personal freedom, Aunt Jennifer's life reveals how deeply ingrained social structures can only offer freedom in imagination.
-    - Content: (three points of contrast) **[3]** *((any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The scheme asks for three points of contrast, so each point sets the two texts against each other (2026, paper 131).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 5 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 10 · The tigers and the other symbols of the poem · long answer (5)
+## 10 · The tigers and the other symbols of the poem · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 5 years (2022), 4 marks, 3 of 93 papers.
 2. **The board's words:** "Explain".

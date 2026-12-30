@@ -89,7 +89,7 @@
     - being patriotic informed the General but continued to care for the POW (any three) *(Any 3 of the 5 points. Also paid: waited for assassins before making arrangements for the POW to escape; balanced his duty with patriotism without compromising his conscience - proves that humanity is above enmity; (any other relevant point))*
     - Content **[3]**
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** At least one point from each side is needed when the question asks for both the patriot and the compassionate man (2025, paper 161); the answer is asked as a diary entry, and no title is printed (2024, paper 111); the diary entry has to be in the first person (2023, paper 121).
+6. **Traps:** At least one point from each side is needed when the question asks for both the patriot and the compassionate man (2025, paper 161); the diary entry has to be in the first person (2023, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 4 years.
 
 ## 3 · Sadao above prejudice and narrow nationalism · long answer (5)

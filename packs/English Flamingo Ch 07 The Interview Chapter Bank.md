@@ -26,7 +26,7 @@
 *In short: Extract from The Interview: Rudyard Kipling's condemnation of interviews, his wife Caroline's diary entry of 14th October 1892 that their day was 'wrecked by two reporters from Boston', and Kipling calling an interview immoral, a crime and an assault. It ends on his own earlier 'assault' on Mark Twain and H.G. Wells on 'the interviewing ordeal'.*
 
 - (i) Complete the following suitably : Kipling’s ‘condemnatory attitude’ towards interviews indicates ______.
-    - his dislike/ disgust towards interviews/ his negative opinion / harsh views about interviews / he didn't like being interviewed (extract (b) closes '(The Interview)') **[1]**
+    - his dislike/ disgust towards interviews/ his negative opinion / harsh views about interviews / he didn't like being interviewed **[1]**
 - (ii) Select the textual option that is closest to indicating the disruption of the day’s plan. A) why do I refuse to be interviewed · B) it is cowardly and vile · C) wrecked by two reporters · D) was a fairly frequent interviewee
     - (C) wrecked by two reporters **[1]**
 - (iii) Select the correct option form (sic) those given in brackets to fill in the blank. “Kipling’s comparison of interviews to assault reflects his ______ towards this journalistic practice.” (ambivalence/hostility) A) ambivalence · B) hostility

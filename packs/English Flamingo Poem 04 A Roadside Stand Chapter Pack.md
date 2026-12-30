@@ -8,18 +8,18 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| The solace of beauty beside the sorrow of the roadside villagers | long answer (5) | 15 | 3 questions in 1 of 4 years (2024) | **HIGH** · 12% of the marks here, 3 of 75 papers |
+| The solace of beauty beside the sorrow of the roadside villagers | long answer (5), with another text | 15 | 3 questions in 1 of 4 years (2024) | **HIGH** · 12% of the marks here, 3 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 12 | 12 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 10% of the marks here, 21 of 75 papers |
-| Poverty and exploitation by the powerful across two texts | long answer (5) | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 8% of the marks here, 4 of 75 papers |
+| Poverty and exploitation by the powerful across two texts | long answer (5), with another text | 10 | 2 questions in 2 of 4 years (2025, 2026) | **HIGH** · 8% of the marks here, 4 of 75 papers |
 | Neglect and false promises that the villagers suffer | short answer (2) | 8 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 10 of 75 papers |
 | The rich city world against the poor country world | short answer (2) | 8 | 4 questions in 2 of 4 years (2025, 2026) | **HIGH** · 7% of the marks here, 7 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 8 | 8 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 18 of 75 papers |
 | Assertion and reason on an extract | part of an extract (1) | 6 | 6 questions in 2 of 4 years (2025, 2026) | **HIGH** · 5% of the marks here, 15 of 75 papers |
 | Facts an extract states | part of an extract (1) | 6 | 6 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 5% of the marks here, 15 of 75 papers |
 | The selfish indifference of city people | short answer (2) | 6 | 3 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 5% of the marks here, 10 of 75 papers |
-| Help for the have-nots across two poems | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
-| Silence and pause that lead to introspection and understanding | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
-| The rich city world against the poor country world | long answer (5) | 5 | 1 question in 2 of 4 years (2023, 2024) | **MEDIUM** · 4% of the marks here, 4 of 75 papers |
+| Help for the have-nots across two poems | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
+| Silence and pause that lead to introspection and understanding | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 1 of 75 papers |
+| The rich city world against the poor country world | long answer (5), with another text | 5 | 1 question in 2 of 4 years (2023, 2024) | **MEDIUM** · 4% of the marks here, 4 of 75 papers |
 | Reasons for what people do or for how things are in an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2024, 2026) | **MEDIUM** · 3% of the marks here, 9 of 75 papers |
 | What an image or other named device shows in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2025, 2026) | **MEDIUM** · 3% of the marks here, 9 of 75 papers |
 | The name of a poetic device in an extract | part of an extract (1) | 3 | 3 questions in 2 of 4 years (2023, 2024) | **MEDIUM** · 2% of the marks here, 9 of 75 papers |
@@ -43,9 +43,10 @@
 | 2025 | 21 | 18 | 2 | 4 | 1 |
 | 2026 | 18 | 18 | 3 | 6 | 1 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q7(B).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
-- **Words that came back in the scheme answers:** city (11), stand (9), folk (7), poor (7), rural (7), greedy (6), business (5), contrast (5), exploit (5), false (5), indifferent (5), money (5), plight (5), rich (5).
+- **Words that came back in the scheme answers:** city (11), stand (9), folk (7), poor (7), rural (7), greedy (6), business (5), contrast (5), exploit (5), indifferent (5), money (5), plight (5), rich (5), stop (5).
 - **NCERT lines:** the book is not in a repository, so its lines and pages are not quoted; what the board itself quoted stands below.
 
 ## 1 · The extracts
@@ -85,7 +86,7 @@
     - (vi) Read the assertion and the reason below, with reference to the given extract : Assertion : Rural people put up their stand at the edge of the road. Reason : The flow of traffic will help them promote their business. Choose the correct option :
         - (B) Both the assertion and the reason are true and the reason is the correct explanation of the assertion **[1]**
 
-## 2 · The solace of beauty beside the sorrow of the roadside villagers · long answer (5)
+## 2 · The solace of beauty beside the sorrow of the roadside villagers · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 1 of 4 years (2024), 15 marks, 3 of 75 papers.
 2. **The board's words:** "Describe with reference to the two poems".
@@ -106,7 +107,7 @@
 6. **Traps:** An answer on two texts must refer to both texts (2024, papers 112 and 133); the question gives the words to begin and to conclude with (2024, paper 133); The answer is asked as a letter, with its opening and its closing given (2024, paper 111).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 4 years.
 
-## 3 · Poverty and exploitation by the powerful across two texts · long answer (5)
+## 3 · Poverty and exploitation by the powerful across two texts · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 4 years (2025, 2026), 10 marks, 4 of 75 papers.
 2. **The board's words:** "Analyse".
@@ -170,15 +171,27 @@
 5. **Model question** · Compartment 2026 · 1/7/3 · Q10(iv) [2]: What does the expression ‘polished traffic’ reveal about the city dwellers ? (A Roadside Stand)
     - Content: affluence / indifferent to the plight of the villagers / self-centred **[1]**
     - Expression **[1]**
-6. **Traps:** What the expression refers to and what it reveals carry half the content mark each (2023, papers 151 and 152).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 4 years.
 
-## 7 · Help for the have-nots across two poems · long answer (5)
+## 7 · Help for the have-nots across two poems · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 3 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
+2. **The board's words:** no command word.
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Compartment 2024 · 1/S/1 · Q12(A) [5]: You are Pablo Neruda the poet of ‘Keeping Quiet’. After reading the poem of Frost you discovered that you and he share the same passion, to help the have-nots of the society. “Sometimes I feel myself I can hardly bear The thought of so much childish longing in vain, The sadness that lurks near the open window there, That waits all day in almost open prayer” Write a letter to Mr. Robert Frost expressing your desire to start a blog with him to appeal to the masses to help the ‘have-nots’ in their personal capacity. They can start by gradually selecting small pockets of neighbourhood localities and extending help to them. Begin your letter to Frost like this : Dear Robert, I recently read your poem ‘A Roadside Stand and ……. You may end this way : I hope we will make it together and rock the neighbourhood. Warmly, Pablo Neruda
+    - would earnestly like to reduce the plight of have-nots in the society / gap to be filled between have and have-nots
+    - spread awareness among rich
+    - sensitize the affluent to dole out in cash and kind (any three) *(Any 3 of the 8 points. Also paid: can develop feelings of love and acceptance as respected members of society; must encourage locals to purchase from them; to make them members of cooperatives; not to neglect the village folks as they are putting up their products for sale; to remove - the class difference - inequality, exploitation by the power people - cry for help)*
+    - CONTENT: [(any three); (inputs given in the question to be included)] **[3]** *((any other relevant point))*
+    - FLUENCY – 1 **[1]**
+    - SPELLING – ½ **[½]**
+    - GRAMMAR- ½ **[½]**
+6. **Traps:** The inputs given in the question have to be included in the letter (2024 compartment, paper 1S1).
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 8 · Silence and pause that lead to introspection and understanding · long answer (5)
+## 8 · Silence and pause that lead to introspection and understanding · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Pen down your advice in a letter to".
@@ -195,7 +208,7 @@
 6. **Traps:** A Roadside Stand is not named by its title, only by Robert Frost and the roadside stand owners (2024, paper 152).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 9 · The rich city world against the poor country world · long answer (5)
+## 9 · The rich city world against the poor country world · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 2 of 4 years (2023, 2024), 5 marks, 4 of 75 papers.
 2. **The board's words:** "Justify this statement with reference to".

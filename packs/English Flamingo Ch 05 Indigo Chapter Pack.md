@@ -9,28 +9,28 @@
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
 | Gandhi as the leader who gives the poor courage and justice | long answer (5) | 19 | 4 questions in 3 of 5 years (2022, 2024, 2025) | **HIGH** · 9% of the marks here, 4 of 93 papers |
-| Gandhi's work to better life in the Champaran villages | long answer (5) | 16 | 4 questions in 1 of 5 years (2022) | **HIGH** · 7% of the marks here, 6 of 93 papers |
-| Rajkumar Shukla's resolve against injustice | long answer (5) | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 7% of the marks here, 3 of 93 papers |
+| Gandhi's work to better life in the Champaran villages | long answer (5), on this text alone | 16 | 4 questions in 1 of 5 years (2022) | **HIGH** · 7% of the marks here, 6 of 93 papers |
+| Rajkumar Shukla's resolve against injustice | long answer (5), with another text | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 7% of the marks here, 3 of 93 papers |
 | Freedom from fear and the courage it brings | long answer (5) | 14 | 3 questions in 3 of 5 years (2022, 2024, 2025) | **HIGH** · 7% of the marks here, 4 of 93 papers |
-| The first triumph of civil disobedience, at Champaran | long answer (5) | 14 | 3 questions in 2 of 5 years (2022, 2023) | **HIGH** · 7% of the marks here, 10 of 93 papers |
+| The first triumph of civil disobedience, at Champaran | long answer (5), on this text alone | 14 | 3 questions in 2 of 5 years (2022, 2023) | **HIGH** · 7% of the marks here, 10 of 93 papers |
 | What quoted words mean in an extract | part of an extract (1) | 11 | 11 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 5% of the marks here, 18 of 75 papers |
 | Facts an extract states | part of an extract (1) | 10 | 10 questions in 2 of 4 years (2023, 2024) | **HIGH** · 5% of the marks here, 12 of 75 papers |
 | Freedom from fear and the courage it brings | short answer (2) | 10 | 5 questions in 3 of 5 years (2022, 2024, 2026) | **HIGH** · 5% of the marks here, 8 of 93 papers |
-| M. Hamel and Gandhi as models of education and service | long answer (5) | 10 | 2 questions in 1 of 5 years (2024) | **HIGH** · 5% of the marks here, 2 of 93 papers |
-| Poverty and exploitation by the powerful across two texts | long answer (5) | 10 | 2 questions in 2 of 5 years (2023, 2024) | **HIGH** · 5% of the marks here, 4 of 93 papers |
+| M. Hamel and Gandhi as models of education and service | long answer (5), with another text | 10 | 2 questions in 1 of 5 years (2024) | **HIGH** · 5% of the marks here, 2 of 93 papers |
+| Poverty and exploitation by the powerful across two texts | long answer (5), with another text | 10 | 2 questions in 2 of 5 years (2023, 2024) | **HIGH** · 5% of the marks here, 4 of 93 papers |
 | How Gandhi was received on his way to Champaran | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2024, 2025, 2026) | **MEDIUM** · 4% of the marks here, 7 of 93 papers |
 | The refund that cost the landlords their prestige | short answer (2) | 8 | 4 questions in 4 of 5 years (2022, 2023, 2025, 2026) | **MEDIUM** · 4% of the marks here, 12 of 93 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 7 | 7 questions in 2 of 4 years (2024, 2026) | **MEDIUM** · 3% of the marks here, 12 of 75 papers |
 | Self-reliance taught by refusing outside help | short answer (2) | 6 | 3 questions in 3 of 5 years (2022, 2025, 2026) | **MEDIUM** · 3% of the marks here, 5 of 93 papers |
-| Fear overcome and the freedom it brings | long answer (5) | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
-| Oppression in marriage and how a woman answers it | long answer (5) | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
-| Peace, not war, as the way to settle issues | long answer (5) | 5 | 1 question in 1 of 5 years (2024) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
-| The peddler's hard life and bitterness set beside another man's | long answer (5) | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
+| Fear overcome and the freedom it brings | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
+| Oppression in marriage and how a woman answers it | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
+| Peace, not war, as the way to settle issues | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2024) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
+| The peddler's hard life and bitterness set beside another man's | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
 | Conscience against authority | short answer (2) | 4 | 2 questions in 3 of 5 years (2022, 2023, 2026) | **MEDIUM** · 2% of the marks here, 5 of 93 papers |
 | Gandhi's work to better life in the Champaran villages | short answer (2) | 4 | 2 questions in 2 of 5 years (2022, 2026) | **MEDIUM** · 2% of the marks here, 2 of 93 papers |
 | Rajkumar Shukla's resolve against injustice | short answer (2) | 4 | 2 questions in 3 of 5 years (2023, 2025, 2026) | **LOW** · 2% of the marks here, 7 of 93 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2024, 2026) | **LOW** · 2% of the marks here, 12 of 75 papers |
-| The support that won the battle of Champaran | long answer (5) | 4 | 1 question in 1 of 5 years (2022) | **LOW** · 2% of the marks here, 1 of 93 papers |
+| The support that won the battle of Champaran | long answer (5), on this text alone | 4 | 1 question in 1 of 5 years (2022) | **LOW** · 2% of the marks here, 1 of 93 papers |
 | The support that won the battle of Champaran | short answer (2) | 4 | 2 questions in 2 of 5 years (2022, 2026) | **LOW** · 2% of the marks here, 2 of 93 papers |
 | What a line or event shows about a situation in an extract | part of an extract (1) | 4 | 4 questions in 3 of 4 years (2023, 2024, 2026) | **LOW** · 2% of the marks here, 9 of 75 papers |
 | Gandhi as the leader who gives the poor courage and justice | short answer (2) | 2 | 1 question in 1 of 5 years (2022) | **LOW** · 1% of the marks here, 2 of 93 papers |
@@ -49,6 +49,7 @@
 | 2025 | 21 | 19 | 0 | 3 | 6 |
 | 2026 | 18 | 18 | 2 | 12 | 1 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q12(B).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** peasants (25), fear (17), landlords (16), rights (14), courage (13), lawyers (11), taught (11), became (8), court (8), defenders (8), learned (8), self (8), cleanliness (7), community (7).
@@ -105,10 +106,10 @@
     - Champaran: made them aware of their rights – won the case for them/ taught them courage and self- reliance
     - Content: A leader is courageous, decisive and has a clear vision. Lack of effective leadership the bangle- makers to resolve their misery, while the sharecroppers emerged victorious in asserting themselves through effective leadership. (any three points and at least one from each text) **[3]**
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each text (2025, paper 112; 2025, paper 142).
+6. **Traps:** The three content points must include at least one from each text (2025, paper 112).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 5 years.
 
-## 3 · Gandhi's work to better life in the Champaran villages · long answer (5)
+## 3 · Gandhi's work to better life in the Champaran villages · long answer (5), on this text alone
 
 1. **Weight:** asked 4 times in 1 of 5 years (2022), 16 marks, 6 of 93 papers.
 2. **The board's words:** "What changes occurred in", "Elaborate", "Justify".
@@ -129,7 +130,7 @@
 6. **Traps:** The question says that he worked for the social backwardness, and the scheme rewards his work against it (2022, paper 131).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 5 years.
 
-## 4 · Rajkumar Shukla's resolve against injustice · long answer (5)
+## 4 · Rajkumar Shukla's resolve against injustice · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 5 years (2024, 2025), 15 marks, 3 of 93 papers.
 2. **The board's words:** "How do ... compare and contrast", "Write a comparative analysis of", "Elaborate with reference to the texts".
@@ -182,7 +183,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, paper 122); An answer on two texts must refer to both texts (2024, paper 153).
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 5 years.
 
-## 6 · The first triumph of civil disobedience, at Champaran · long answer (5)
+## 6 · The first triumph of civil disobedience, at Champaran · long answer (5), on this text alone
 
 1. **Weight:** asked 3 times in 2 of 5 years (2022, 2023), 14 marks, 10 of 93 papers.
 2. **The board's words:** "When and how did it happen", "Why is ... considered as", "Why do you think ... considered".
@@ -216,7 +217,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 3 of 5 years.
 
-## 8 · M. Hamel and Gandhi as models of education and service · long answer (5)
+## 8 · M. Hamel and Gandhi as models of education and service · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 5 years (2024), 10 marks, 2 of 93 papers.
 2. **The board's words:** no command word.
@@ -229,7 +230,7 @@
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 113; 2024, paper 152).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 5 years.
 
-## 9 · Poverty and exploitation by the powerful across two texts · long answer (5)
+## 9 · Poverty and exploitation by the powerful across two texts · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 5 years (2023, 2024), 10 marks, 4 of 93 papers.
 2. **The board's words:** "Elaborate", "Explain".
@@ -242,35 +243,19 @@
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 143); the points stand under each text apart, any two of each (2023, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
 
-## 10 · How Gandhi was received on his way to Champaran · short answer (2)
+## 10 · The other kinds, one line each: their full scheme lines stand in the Bank
 
-1. **Weight:** asked 4 times in 4 of 5 years (2022, 2024, 2025, 2026), 8 marks, 7 of 93 papers.
-2. **The board's words:** "How did they treat", "Give a brief account of", "Why did ... tell".
-3. **Value points** (content lines of the schemes):
-    - Board 2025 · 1/6/1 · Q10(iv): Content: greeted by the vast multitude of people at the railway station / people welcomed him enthusiastically. (any one)
-    - Compartment 2024 · 1/S/2 · Q10(i): Content: ½: Why? to obtain more complete information about conditions of the sharecroppers than Shukla was capable of imparting · Content: ½: Who? Prof. J.B. Kriplani, of the Arts College in Muzzafarpur with a large body of …
-    - Compartment 2022 Term 2 · 1/6/3 · Q5(ii): CONTENT: Indians afraid to show sympathy for advocates of home rule (any one)
-4. **Other askings** (newest first):
-    - Board 2025 · 1/6/1 · Q10(iv): Give a brief account of the reception that Gandhi got in Motihari ? (Indigo)
-    - Compartment 2024 · 1/S/2 · Q10(i): Why did Gandhiji visit Muzaffarpur on his way to Champaran ? Who received him there ? (Indigo)
-    - Compartment 2022 Term 2 · 1/6/3 · Q5(ii): Why did Gandhi tell Prof. Malkani, a teacher in a government school, 'It was an extraordinary thing in those days for a government professor to harbour a man like me' ?
-5. **Model question** · Board 2026 · 1/3/1 · Q10(vi) [2]: The servants of Rajendra Prasad thought Gandhi was another peasant. How did they treat Gandhi ? (Indigo)
-    - its scheme lines stand in the Bank.
-6. **Traps:** Why and who carry half a mark each, so one alone earns half the content (2024 compartment, paper 1S2).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 4 of 5 years.
-
-## 11 · The other kinds, one line each: their full scheme lines stand in the Bank
-
+- **How Gandhi was received on his way to Champaran** · short answer (2) · 4 times in 4 of 5 years (2022, 2024, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/3/1 · Q10(vi): The servants of Rajendra Prasad thought Gandhi was another peasant. How did they treat Gandhi ? (Indigo) → Content: Gandhi not allowed to draw water as he was believed to be an untouchable/ felt Gandhi may pollute the water
 - **The refund that cost the landlords their prestige** · short answer (2) · 4 times in 4 of 5 years (2022, 2023, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/4/2 · Q10(ii): Gandhi felt that the surrender of part of the money to the peasants by the landlords was significant. Explain. (Indigo) → Content: the landlords had to surrender their prestige/ showed they were not above law (any one)
 - **Self-reliance taught by refusing outside help** · short answer (2) · 3 times in 3 of 5 years (2022, 2025, 2026) · 2027 watch: MEDIUM. Board 2026 · 1/1/2 · Q10(ii): Gandhi opposed C.F. Andrews' help in the Champaran episode. What were his reasons ? (Indigo) → Content: rely on themselves / believed in self-reliance/ seeking help from Andrews showed the weakness of their hearts
-- **Fear overcome and the freedom it brings** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Board 2025 · 1/2/3 · Q12(A): 'Deep Water' and 'Indigo' bring out the importance of overcoming fear. Discuss the two texts with reference to the above statement. → Indigo: sharecroppers-feared landlords · Indigo: crushed and fear-stricken/maltreated · Indigo: forced to grow indigo · Indigo: could not raise their voice in courts · …
-- **Oppression in marriage and how a woman answers it** · long answer (5) · 1 time in 1 of 5 years (2026) · 2027 watch: MEDIUM. Board 2026 · 1/5/1 · Q12(B): Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gandhi from ‘Indigo’ struggle against oppression to fight for freedom, even though the contexts are different. Discuss. → Aunt Jennifer: oppressed by husband/ patriarchal society while Gandhi was fighting for peasants oppressed by British landlords · Aunt was alone in her struggle and …
-- **Peace, not war, as the way to settle issues** · long answer (5) · 1 time in 1 of 5 years (2024) · 2027 watch: MEDIUM. Board 2024 · 1/4/2 · Q12(A): Wars with gas, wars with fire, Victory with no survivors. (Keeping Quiet) Pablo Neruda in the above lines, highlights the futility of war. Gandhi also brought about the change in the plight of the Champaran … → wars do not resolve issues, conflicts · dialogue ensures peace · peace paves way for: growth and development (any three)
-- **The peddler's hard life and bitterness set beside another man's** · long answer (5) · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. No question of it is quoted in this Pack.
+- **Fear overcome and the freedom it brings** · long answer (5), with another text · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Board 2025 · 1/2/3 · Q12(A): 'Deep Water' and 'Indigo' bring out the importance of overcoming fear. Discuss the two texts with reference to the above statement. → Indigo: sharecroppers-feared landlords · Indigo: crushed and fear-stricken/maltreated · Indigo: forced to grow indigo · Indigo: could not raise their voice in courts · …
+- **Oppression in marriage and how a woman answers it** · long answer (5), with another text · 1 time in 1 of 5 years (2026) · 2027 watch: MEDIUM. Board 2026 · 1/5/1 · Q12(B): Aunt Jennifer from Adrienne Rich’s poem ‘Aunt Jennifer’s Tigers’ and Gandhi from ‘Indigo’ struggle against oppression to fight for freedom, even though the contexts are different. Discuss. → Aunt Jennifer: oppressed by husband/ patriarchal society while Gandhi was fighting for peasants oppressed by British landlords · Aunt was alone in her struggle and …
+- **Peace, not war, as the way to settle issues** · long answer (5), with another text · 1 time in 1 of 5 years (2024) · 2027 watch: MEDIUM. Board 2024 · 1/4/2 · Q12(A): Wars with gas, wars with fire, Victory with no survivors. (Keeping Quiet) Pablo Neruda in the above lines, highlights the futility of war. Gandhi also brought about the change in the plight of the Champaran … → wars do not resolve issues, conflicts · dialogue ensures peace · peace paves way for: growth and development (any three)
+- **The peddler's hard life and bitterness set beside another man's** · long answer (5), with another text · 1 time in 1 of 5 years (2025) · 2027 watch: MEDIUM. Compartment 2025 · 1/S/1 · Q12(B): In the stories 'The Rattrap' by Selma Lagerlöf and 'Indigo' by Louis Fischer, both the rattrap peddler and Rajkumar Shukla face significant struggles. Compare and contrast their approaches to handling these … → Approaches to Challenges: Peddler: self-centered and opportunistic · Approaches to Challenges: Peddler: poverty and desperation lead him to steal · Approaches to …
 - **Conscience against authority** · short answer (2) · 2 times in 3 of 5 years (2022, 2023, 2026) · 2027 watch: MEDIUM. No question of it is quoted in this Pack.
 - **Gandhi's work to better life in the Champaran villages** · short answer (2) · 2 times in 2 of 5 years (2022, 2026) · 2027 watch: MEDIUM. Compartment 2026 · 1/7/2 · Q10(vi): What role did Kasturbai play in the Champaran Movement ? (Indigo) → Content: taught about personal cleanliness and community sanitation
 - **Rajkumar Shukla's resolve against injustice** · short answer (2) · 2 times in 3 of 5 years (2023, 2025, 2026) · 2027 watch: LOW. Compartment 2026 · 1/7/1 · Q10(vi): Describe the role of Rajkumar Shukla in Indigo. (Indigo) → Content: took the initiative to convince Gandhi to come to Champaran / his determination and persistence convinced Gandhi to come to Champaran for the sharecroppers/ …
-- **The support that won the battle of Champaran** · long answer (5) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/3/2 · Q6(iii): How was Gandhi able to influence the lawyers ? Give instances. → chided/scolded the lawyers for charging big fee from the peasants · made the lawyers realize their duty towards the peasants · makes them feel guilty of shameful …
+- **The support that won the battle of Champaran** · long answer (5), on this text alone · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/3/2 · Q6(iii): How was Gandhi able to influence the lawyers ? Give instances. → chided/scolded the lawyers for charging big fee from the peasants · made the lawyers realize their duty towards the peasants · makes them feel guilty of shameful …
 - **The support that won the battle of Champaran** · short answer (2) · 2 times in 2 of 5 years (2022, 2026) · 2027 watch: LOW. Board 2026 · 1/1/3 · Q10(ii): What led Gandhi to exclaim, 'The battle of Champaran is won' ? (Indigo) → Content: The prominent lawyers who had come to advise and help Gandhi were ready to follow him to jail/ the support / unity for the cause led Gandhi to exclaim thus
 - **Gandhi as the leader who gives the poor courage and justice** · short answer (2) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. Board 2022 Term 2 · 1/5/1 · Q5(ii): Gandhi effectively managed to redress the problems of the indigo sharecroppers with the Lieutenant Governor. What did he achieve ? → Content: Gandhi was able to get the Lieutenant-Governor to appoint an official commission of inquiry into the share croppers situation (any one)
 - **Synthetic indigo and the market for natural indigo** · short answer (2) · 1 time in 1 of 5 years (2022) · 2027 watch: LOW. No question of it is quoted in this Pack.

@@ -11,7 +11,7 @@
 | Facts an extract states | part of an extract (1) | 16 | 16 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 12% of the marks here, 24 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 15 | 15 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 11% of the marks here, 24 of 75 papers |
 | Interstices, the empty spaces that give time and size | short answer (2) | 10 | 5 questions in 2 of 4 years (2024, 2026) | **HIGH** · 7% of the marks here, 8 of 75 papers |
-| Many-sided talent, Eco set beside another man | long answer (5) | 10 | 2 questions in 1 of 4 years (2025) | **HIGH** · 7% of the marks here, 2 of 75 papers |
+| Many-sided talent, Eco set beside another man | long answer (5), with another text | 10 | 2 questions in 1 of 4 years (2025) | **HIGH** · 7% of the marks here, 2 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 9 | 9 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 18 of 75 papers |
 | Eco the professor who came to novels late | short answer (2) | 8 | 4 questions in 3 of 4 years (2024, 2025, 2026) | **HIGH** · 6% of the marks here, 9 of 75 papers |
 | The interview felt as an assault on the person | short answer (2) | 8 | 4 questions in 3 of 4 years (2024, 2025, 2026) | **HIGH** · 6% of the marks here, 7 of 75 papers |
@@ -19,9 +19,9 @@
 | The worth and the power of the interview | short answer (2) | 8 | 4 questions in 2 of 4 years (2024, 2026) | **MEDIUM** · 6% of the marks here, 4 of 75 papers |
 | Eco's narrative, playful way of scholarly writing | short answer (2) | 6 | 3 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 4% of the marks here, 5 of 75 papers |
 | The line or fact of an extract that supports an idea | part of an extract (1) | 6 | 6 questions in 3 of 4 years (2023, 2025, 2026) | **MEDIUM** · 4% of the marks here, 15 of 75 papers |
-| Duty to language and nation in M. Hamel's words | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 2 of 75 papers |
-| Interstices, the empty spaces that give time and size | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 2 of 75 papers |
-| Mother tongue as identity and the key to freedom | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
+| Duty to language and nation in M. Hamel's words | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 2 of 75 papers |
+| Interstices, the empty spaces that give time and size | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 4% of the marks here, 2 of 75 papers |
+| Mother tongue as identity and the key to freedom | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 4% of the marks here, 3 of 75 papers |
 | Reasons for what people do or feel in an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2023, 2025) | **LOW** · 3% of the marks here, 12 of 75 papers |
 | Eco's modesty about his fame | short answer (2) | 2 | 1 question in 1 of 4 years (2025) | **LOW** · 1% of the marks here, 3 of 75 papers |
 | Kipling's double standard on interviews | short answer (2) | 2 | 1 question in 1 of 4 years (2024) | **LOW** · 1% of the marks here, 3 of 75 papers |
@@ -41,6 +41,7 @@
 | 2025 | 21 | 18 | 4 | 3 | 2 |
 | 2026 | 18 | 18 | 2 | 18 | 1 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q10(i).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** novels (9), interviews (7), time (7), writing (7), empty (6), interstices (6), academic (5), calls (5), spaces (5), assault (4), experiences (4), professor (4), same (4), source (4).
@@ -99,7 +100,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 3 · Many-sided talent, Eco set beside another man · long answer (5)
+## 3 · Many-sided talent, Eco set beside another man · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 4 years (2025), 10 marks, 2 of 75 papers.
 2. **The board's words:** "Elaborate with reference to the texts", "How do ... compare".
@@ -201,24 +202,12 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
 
-## 9 · Duty to language and nation in M. Hamel's words · long answer (5)
+## 9 · Duty to language and nation in M. Hamel's words · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
-2. **The board's words:** "Write a paragraph on Hamel's views on".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2024 · 1/2/2 · Q12(B) [5]: Imagine you are Mukund Padmanabhan (The Interview) and you interviewed M. Hamel, after he had finished delivering the last lesson (The Last Lesson). Write a paragraph on Hamel's views on individual responsibility and nationalism.
-    - Realization of individual responsibility: Display honesty: as parents- give importance to education, not to send children to mill / fields to earn money
-    - Realization of individual responsibility: Display honesty: as students- neither to procrastinate nor to take education lightly
-    - Realization of individual responsibility: Display honesty: as teachers- engage students in academic pursuits only (any three) *(Any 3 of the 7 points. Also paid: Realization of individual responsibility: Display honesty: as villagers / community- give importance to mother tongue; Nationalism: must realise the importance of mother tongue and education; Nationalism: hold fast to one's identity; Nationalism: language is the key to freedom/ identity)*
-    - CONTENT: [(any three)] **[3]** *((any other relevant point))*
-    - FLUENCY – 1 **[1]**
-    - SPELLING – ½ **[½]**
-    - GRAMMAR- ½ **[½]**
-6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 10 · Interstices, the empty spaces that give time and size · long answer (5)
+## 10 · Interstices, the empty spaces that give time and size · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 2 of 75 papers.
 2. **The board's words:** no command word.
@@ -235,7 +224,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 11 · Mother tongue as identity and the key to freedom · long answer (5)
+## 11 · Mother tongue as identity and the key to freedom · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
@@ -262,7 +251,7 @@
     - Content: Kipling – an interviewer himself, interviewed Mark Twain **[1]** *(Calls interviews a crime, an assault, immoral, something that merits punishment; (any other relevant point))*
     - SPELLING AND GRAMMAR- ½ **[½]**
     - COHERENCE OF IDEAS- ½ **[½]**
-6. **Traps:** The scheme prints both what he said and what he did, with no any one beside them (2024, paper 141).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
 
 ## 14 · One set of interests behind all of Eco's work · short answer (2)

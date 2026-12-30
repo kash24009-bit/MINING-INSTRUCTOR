@@ -8,11 +8,11 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Poverty and exploitation by the powerful across two texts | long answer (5) | 20 | 4 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 11% of the marks here, 8 of 75 papers |
-| Schooling and freedom, Franz set beside Saheb | long answer (5) | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 8% of the marks here, 7 of 75 papers |
+| Poverty and exploitation by the powerful across two texts | long answer (5), with another text | 20 | 4 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 11% of the marks here, 8 of 75 papers |
+| Schooling and freedom, Franz set beside Saheb | long answer (5), with another text | 15 | 3 questions in 2 of 4 years (2024, 2025) | **HIGH** · 8% of the marks here, 7 of 75 papers |
 | What quoted words mean in an extract | part of an extract (1) | 13 | 13 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 7% of the marks here, 24 of 75 papers |
 | Daring to dream against poverty | short answer (2) | 10 | 5 questions in 2 of 4 years (2024, 2025) | **HIGH** · 6% of the marks here, 9 of 75 papers |
-| Gandhi as the leader who gives the poor courage and justice | long answer (5) | 10 | 2 questions in 2 of 4 years (2024, 2025) | **HIGH** · 6% of the marks here, 2 of 75 papers |
+| Gandhi as the leader who gives the poor courage and justice | long answer (5), with another text | 10 | 2 questions in 2 of 4 years (2024, 2025) | **HIGH** · 6% of the marks here, 2 of 75 papers |
 | Reasons for what people do in an extract | part of an extract (1) | 10 | 10 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 6% of the marks here, 15 of 75 papers |
 | Facts an extract states | part of an extract (1) | 8 | 8 questions in 2 of 4 years (2023, 2024) | **HIGH** · 4% of the marks here, 15 of 75 papers |
 | The quality, feeling or attitude of people in an extract | part of an extract (1) | 8 | 8 questions in 3 of 4 years (2023, 2024, 2025) | **HIGH** · 4% of the marks here, 18 of 75 papers |
@@ -20,15 +20,15 @@
 | Childhood and freedom lost to poverty and work | short answer (2) | 6 | 3 questions in 2 of 4 years (2025, 2026) | **HIGH** · 3% of the marks here, 5 of 75 papers |
 | Dark, unhealthy workrooms behind the bright bangles | short answer (2) | 6 | 3 questions in 2 of 4 years (2025, 2026) | **HIGH** · 3% of the marks here, 5 of 75 papers |
 | Rag-picking as the way to live in Seemapuri | short answer (2) | 6 | 3 questions in 3 of 4 years (2023, 2024, 2026) | **MEDIUM** · 3% of the marks here, 7 of 75 papers |
-| Childhood and freedom lost to poverty and work | long answer (5) | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
-| Dark, unhealthy workrooms behind the bright bangles | long answer (5) | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
-| Edla's kindness that changes the peddler | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
-| Freedom from fear and the courage it brings | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
-| Rajkumar Shukla's resolve against injustice | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
-| Sophie's hopes of a boutique and a better life | long answer (5) | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
-| The rich city world against the poor country world | long answer (5) | 5 | 1 question in 2 of 4 years (2023, 2024) | **MEDIUM** · 3% of the marks here, 4 of 75 papers |
-| Will and perseverance that carry Douglas to his goal | long answer (5) | 5 | 1 question in 1 of 4 years (2025) | **LOW** · 3% of the marks here, 2 of 75 papers |
-| Women held down and the call to stand up for their rights | long answer (5) | 5 | 1 question in 1 of 4 years (2024) | **LOW** · 3% of the marks here, 3 of 75 papers |
+| Childhood and freedom lost to poverty and work | long answer (5), on this text alone | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| Dark, unhealthy workrooms behind the bright bangles | long answer (5), on this text alone | 5 | 1 question in 1 of 4 years (2023) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| Edla's kindness that changes the peddler | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Freedom from fear and the courage it brings | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Rajkumar Shukla's resolve against injustice | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **MEDIUM** · 3% of the marks here, 1 of 75 papers |
+| Sophie's hopes of a boutique and a better life | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2026) | **MEDIUM** · 3% of the marks here, 3 of 75 papers |
+| The rich city world against the poor country world | long answer (5), with another text | 5 | 1 question in 2 of 4 years (2023, 2024) | **MEDIUM** · 3% of the marks here, 4 of 75 papers |
+| Will and perseverance that carry Douglas to his goal | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2025) | **LOW** · 3% of the marks here, 2 of 75 papers |
+| Women held down and the call to stand up for their rights | long answer (5), with another text | 5 | 1 question in 1 of 4 years (2024) | **LOW** · 3% of the marks here, 3 of 75 papers |
 | Migration from Dhaka to Seemapuri | short answer (2) | 4 | 2 questions in 1 of 4 years (2026) | **LOW** · 2% of the marks here, 2 of 75 papers |
 | What a line or scene shows about life in an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2024, 2026) | **LOW** · 2% of the marks here, 9 of 75 papers |
 | Dismal living conditions in Seemapuri | short answer (2) | 2 | 1 question in 1 of 4 years (2023) | **LOW** · 1% of the marks here, 3 of 75 papers |
@@ -47,6 +47,7 @@
 | 2025 | 21 | 18 | 1 | 3 | 5 |
 | 2026 | 18 | 18 | 1 | 9 | 2 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q10(ii).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** poverty (13), dream (10), circle (9), vicious (9), bangle (8), children (8), poor (8), caught (7), conditions (7), survival (7), education (6), lack (6), middlemen (6), money (6).
@@ -87,7 +88,7 @@
     - (vi) Select the textual option that is closest to acceptance of their plight. A) next to lines of flames of flickering oil lamps · B) they often end up losing their eyesight · C) welding pieces of coloured glass · D) sit boys and girls with their fathers and mothers
         - (D) sit boys and girls with their fathers and mothers **[1]**
 
-## 2 · Poverty and exploitation by the powerful across two texts · long answer (5)
+## 2 · Poverty and exploitation by the powerful across two texts · long answer (5), with another text
 
 1. **Weight:** asked 4 times in 4 of 4 years (2023, 2024, 2025, 2026), 20 marks, 8 of 75 papers.
 2. **The board's words:** "Analyse", "Elaborate", "Explain".
@@ -106,7 +107,7 @@
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 143); the points stand under each text apart, any two of each (2023, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 4 years.
 
-## 3 · Schooling and freedom, Franz set beside Saheb · long answer (5)
+## 3 · Schooling and freedom, Franz set beside Saheb · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 4 years (2024, 2025), 15 marks, 7 of 75 papers.
 2. **The board's words:** "How do ... illustrate", "Analyse how", "Write a paragraph exploring".
@@ -149,7 +150,7 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
-## 5 · Gandhi as the leader who gives the poor courage and justice · long answer (5)
+## 5 · Gandhi as the leader who gives the poor courage and justice · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 4 years (2024, 2025), 10 marks, 2 of 75 papers.
 2. **The board's words:** "analyse the importance ... and how".
@@ -214,7 +215,7 @@
 5. **Model question** · Compartment 2026 · 1/7/2 · Q10(ii) [2]: “Their eyes are more adjusted to the dark.” What does this phrase imply about the working conditions of the bangle makers ? (Lost Spring)
     - Content: worked in dingy rooms with poor lighting for long hours **[1]**
     - Expression **[1]**
-6. **Traps:** Each side of the contrast carries its own half mark, so one side alone earns half the content (2025 compartment, paper 1S1).
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 4 years.
 
 ## 9 · Rag-picking as the way to live in Seemapuri · short answer (2)
@@ -233,17 +234,29 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 3 of 4 years.
 
-## 10 · Childhood and freedom lost to poverty and work · long answer (5)
+## 10 · Childhood and freedom lost to poverty and work · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
+2. **The board's words:** "Support your answer with a rationale".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Compartment 2023 · 1/C/1 · Q12(A) [5]: Saheb and Mukesh are victims of the apathy of the Government and society. Support your answer with a rationale.
+    - its scheme lines stand in the Bank.
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 11 · Dark, unhealthy workrooms behind the bright bangles · long answer (5)
+## 11 · Dark, unhealthy workrooms behind the bright bangles · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 4 years (2023), 5 marks, 3 of 75 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
+2. **The board's words:** "Discuss".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2023 · 1/3/1 · Q12(B) [5]: Firozabad presents a strange paradox — the beauty of the glass bangles and the misery of the people who make bangles. Discuss.
+    - its scheme lines stand in the Bank.
+6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
+7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 12 · Edla's kindness that changes the peddler · long answer (5)
+## 12 · Edla's kindness that changes the peddler · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** no command word.
@@ -254,7 +267,7 @@
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 151).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 13 · Freedom from fear and the courage it brings · long answer (5)
+## 13 · Freedom from fear and the courage it brings · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "give a speech advising students how to".
@@ -265,7 +278,7 @@
 6. **Traps:** An answer on two texts must refer to both texts (2024, paper 153).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 14 · Rajkumar Shukla's resolve against injustice · long answer (5)
+## 14 · Rajkumar Shukla's resolve against injustice · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2024), 5 marks, 1 of 75 papers.
 2. **The board's words:** "Write a comparative analysis of".
@@ -276,36 +289,16 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 4 years.
 
-## 15 · Sophie's hopes of a boutique and a better life · long answer (5)
+## 15 · Sophie's hopes of a boutique and a better life · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 4 years (2026), 5 marks, 3 of 75 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 16 · The rich city world against the poor country world · long answer (5)
+## 16 · The other kinds, one line each: their full scheme lines stand in the Bank
 
-1. **Weight:** asked 1 time in 2 of 4 years (2023, 2024), 5 marks, 4 of 75 papers.
-2. **The board's words:** "Justify this statement with reference to".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2024 · 1/4/1 · Q12(B) [5]: 'A Roadside Stand' and 'Lost Spring' depict two contrasting worlds existing in society. Justify this statement with reference to the poem 'A Roadside Stand' and the text 'The Lost Spring' (sic). You may begin. social satire in the two texts portrays two contrasting worlds that exist in society.
-    - its scheme lines stand in the Bank.
-6. **Traps:** An answer on two texts must refer to both texts (2024, paper 141); the question gives the words to begin with (2024, paper 141).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 4 years.
-
-## 17 · Will and perseverance that carry Douglas to his goal · long answer (5)
-
-1. **Weight:** asked 1 time in 1 of 4 years (2025), 5 marks, 2 of 75 papers.
-2. **The board's words:** "Analyse the characters".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2025 · 1/1/1 · Q12(B) [5]: Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Lost Spring' in terms of their determination and will power in pursing (sic) their goals.
-    - its scheme lines stand in the Bank.
-6. **Traps:** The three content points must include at least one from each character (2025, papers 111 and 121).
-7. **2027 watch inside this chapter: LOW** · asked in 1 of 4 years.
-
-## 18 · The other kinds, one line each: their full scheme lines stand in the Bank
-
-- **Women held down and the call to stand up for their rights** · long answer (5) · 1 time in 1 of 4 years (2024) · 2027 watch: LOW. Compartment 2024 · 1/S/1 · Q12(B): Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother meet in a park nearby. They discuss one another’s lives. You are Kamala Das and are sitting with your mother and listening to their … → Aunt Jennifer: oppression · Aunt Jennifer: constraints of married life · Aunt Jennifer: permanence of art · Sophie's Mom, Mukesh's grandmother: poverty / impoverished · …
+- **The rich city world against the poor country world** · long answer (5), with another text · 1 time in 2 of 4 years (2023, 2024) · 2027 watch: MEDIUM. No question of it is quoted in this Pack.
+- **Will and perseverance that carry Douglas to his goal** · long answer (5), with another text · 1 time in 1 of 4 years (2025) · 2027 watch: LOW. Board 2025 · 1/1/1 · Q12(B): Analyse the characters of William Douglas from 'Deep Water' and Mukesh from 'Lost Spring' in terms of their determination and will power in pursing (sic) their goals. → Douglas: displayed a resolute spirit by taking up training in swimming · Douglas: tested himself in real water bodies: streams/ lakes, rivers, etc. · Douglas: faced fear …
+- **Women held down and the call to stand up for their rights** · long answer (5), with another text · 1 time in 1 of 4 years (2024) · 2027 watch: LOW. Compartment 2024 · 1/S/1 · Q12(B): Aunt Jennifer, Sophie’s mom, Mukesh’s grandmother, and the poet’s mother meet in a park nearby. They discuss one another’s lives. You are Kamala Das and are sitting with your mother and listening to their … → Aunt Jennifer: oppression · Aunt Jennifer: constraints of married life · Aunt Jennifer: permanence of art · Sophie's Mom, Mukesh's grandmother: poverty / impoverished · …
 - **Migration from Dhaka to Seemapuri** · short answer (2) · 2 times in 1 of 4 years (2026) · 2027 watch: LOW. Board 2026 · 1/5/3 · Q10(ii): Where have the inhabitants of Seemapuri come from ? Why ? (Lost Spring) → Content: They came from Dhaka / Bangladesh ['where'] · Content: as their homes and fields were destroyed by storm / natural calamity to earn a living / in search of food …
 - **Dismal living conditions in Seemapuri** · short answer (2) · 1 time in 1 of 4 years (2023) · 2027 watch: LOW. Board 2023 · 1/4/1 · Q10(a): The description of Seemapuri creates a very dismal picture. Explain. (The Lost Spring) (sic) → Content: structures of mud with roofs of tin and tarpaulin (any one)
 

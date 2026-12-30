@@ -8,22 +8,22 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Beauty as a lasting joy that heals and strengthens | long answer (5) | 28 | 7 questions in 1 of 5 years (2022) | **HIGH** · 14% of the marks here, 13 of 93 papers |
+| Beauty as a lasting joy that heals and strengthens | long answer (5), on this text alone | 28 | 7 questions in 1 of 5 years (2022) | **HIGH** · 14% of the marks here, 13 of 93 papers |
 | Beauty as a lasting joy that heals and strengthens | short answer (2) | 18 | 9 questions in 4 of 5 years (2022, 2023, 2025, 2026) | **HIGH** · 9% of the marks here, 19 of 93 papers |
 | What quoted words mean in an extract | part of an extract (1) | 17 | 17 questions in 4 of 4 years (2023, 2024, 2025, 2026) | **HIGH** · 8% of the marks here, 24 of 75 papers |
-| The solace of beauty beside the sorrow of the roadside villagers | long answer (5) | 15 | 3 questions in 1 of 5 years (2024) | **HIGH** · 7% of the marks here, 3 of 93 papers |
-| What nature gives and teaches man across two poems | long answer (5) | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 7% of the marks here, 3 of 93 papers |
+| The solace of beauty beside the sorrow of the roadside villagers | long answer (5), with another text | 15 | 3 questions in 1 of 5 years (2024) | **HIGH** · 7% of the marks here, 3 of 93 papers |
+| What nature gives and teaches man across two poems | long answer (5), with another text | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 7% of the marks here, 3 of 93 papers |
 | The mighty dead whose noble deeds inspire | short answer (2) | 12 | 6 questions in 4 of 5 years (2022, 2023, 2024, 2025) | **HIGH** · 6% of the marks here, 18 of 93 papers |
 | Facts an extract states | part of an extract (1) | 11 | 11 questions in 3 of 4 years (2023, 2024, 2026) | **HIGH** · 5% of the marks here, 18 of 75 papers |
-| Art that outlives and comforts the one who suffers | long answer (5) | 10 | 2 questions in 2 of 5 years (2023, 2025) | **HIGH** · 5% of the marks here, 6 of 93 papers |
-| Stillness as life and renewal, learnt from nature | long answer (5) | 10 | 2 questions in 2 of 5 years (2025, 2026) | **MEDIUM** · 5% of the marks here, 4 of 93 papers |
+| Art that outlives and comforts the one who suffers | long answer (5), with another text | 10 | 2 questions in 2 of 5 years (2023, 2025) | **HIGH** · 5% of the marks here, 6 of 93 papers |
+| Stillness as life and renewal, learnt from nature | long answer (5), with another text | 10 | 2 questions in 2 of 5 years (2025, 2026) | **MEDIUM** · 5% of the marks here, 4 of 93 papers |
 | Assertion and reason on an extract | part of an extract (1) | 6 | 6 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 3% of the marks here, 18 of 75 papers |
 | The dark feelings that beauty lifts | short answer (2) | 6 | 3 questions in 2 of 5 years (2022, 2026) | **MEDIUM** · 3% of the marks here, 6 of 93 papers |
 | The line of an extract that supports an idea | part of an extract (1) | 6 | 6 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 3% of the marks here, 15 of 75 papers |
 | Advice, a view or a use for today drawn from an extract | part of an extract (1) | 5 | 5 questions in 2 of 4 years (2025, 2026) | **MEDIUM** · 2% of the marks here, 15 of 75 papers |
-| Ageing set against youth, and life that passes | long answer (5) | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
-| Quiet introspection across two poems | long answer (5) | 5 | 1 question in 1 of 5 years (2024) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
-| Silence and pause that lead to introspection and understanding | long answer (5) | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
+| Ageing set against youth, and life that passes | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2026) | **MEDIUM** · 2% of the marks here, 3 of 93 papers |
+| Quiet introspection across two poems | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2024) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
+| Silence and pause that lead to introspection and understanding | long answer (5), with another text | 5 | 1 question in 1 of 5 years (2025) | **MEDIUM** · 2% of the marks here, 1 of 93 papers |
 | Nature as the band that ties us to the Earth | short answer (2) | 4 | 2 questions in 2 of 5 years (2022, 2026) | **LOW** · 2% of the marks here, 2 of 93 papers |
 | Reasons and causes an extract gives | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2023, 2024) | **LOW** · 2% of the marks here, 12 of 75 papers |
 | The beautiful things that the poet names | short answer (2) | 4 | 2 questions in 1 of 5 years (2022) | **LOW** · 2% of the marks here, 2 of 93 papers |
@@ -46,6 +46,7 @@
 | 2025 | 21 | 21 | 4 | 5 | 5 |
 | 2026 | 18 | 18 | 3 | 3 | 2 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q7(A).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** nature (19), despondence (11), inspiring (11), happiness (10), inspiration (10), sleep (10), beautiful (9), dead (9), deeds (9), mighty (9), never (9), source (9), clear (8), good (8).
@@ -89,7 +90,7 @@
     - (vi) Based on the given extract, state in one sentence, your views on the simple joys of beauty.
         - beauty has the power to remove darkness and negativity **[1]** *(Any 1 of the 3 points. Also paid: has healing or soothing power; helps one cope with troubles of life; (any other relevant word or phrase))*
 
-## 2 · Beauty as a lasting joy that heals and strengthens · long answer (5)
+## 2 · Beauty as a lasting joy that heals and strengthens · long answer (5), on this text alone
 
 1. **Weight:** asked 7 times in 1 of 5 years (2022), 28 marks, 13 of 93 papers.
 2. **The board's words:** "In what way do ... leave", "Explain with reference to the poem", "Justify", "What according to Keats are", "Discuss with reference to", "Explain".
@@ -131,14 +132,14 @@
     - Compartment 2023 · 1/C/1 · Q10(d): How does nature contribute to our good health ? (A Thing of Beauty)
     - Board 2022 Term 2 · 1/3/1 · Q5(iv): What makes human beings love life in spite of troubles and sufferings ? (A Thing of Beauty)
     - Board 2022 Term 2 · 1/3/3 · Q5(iv): What is the theme of the poem – 'A Thing of Beauty' ?
-    - … and more in the Bank.
+    - Board 2022 Term 2 · 1/4/1 · Q5(iii): How does a thing of beauty provide shelter and comfort ?
 5. **Model question** · Board 2026 · 1/3/2 · Q10(iii) [2]: Beautiful things ‘never pass into nothingness’. Explain in the context of the poem, ‘A Thing of Beauty’.
     - Content: memory of the beautiful things remains in our hearts forever/ the experience is a source of everlasting happiness or joy/ constant source of comfort in difficulties **[1]** *((any other relevant point))*
     - Expression **[1]**
 6. **Traps:** The answer, a lasting impression, and its explanation carry half the content mark each (2023, paper 121).
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 5 years.
 
-## 4 · The solace of beauty beside the sorrow of the roadside villagers · long answer (5)
+## 4 · The solace of beauty beside the sorrow of the roadside villagers · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 1 of 5 years (2024), 15 marks, 3 of 93 papers.
 2. **The board's words:** "Describe with reference to the two poems".
@@ -159,7 +160,7 @@
 6. **Traps:** An answer on two texts must refer to both texts (2024, papers 112 and 133); the question gives the words to begin and to conclude with (2024, paper 133); The answer is asked as a letter, with its opening and its closing given (2024, paper 111).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 5 years.
 
-## 5 · What nature gives and teaches man across two poems · long answer (5)
+## 5 · What nature gives and teaches man across two poems · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 5 years (2024, 2025), 15 marks, 3 of 93 papers.
 2. **The board's words:** "analyse the themes of", "What do ... signify", "Draft a speech on".
@@ -207,30 +208,15 @@
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: HIGH** · asked in 4 of 5 years.
 
-## 7 · Art that outlives and comforts the one who suffers · long answer (5)
+## 7 · Art that outlives and comforts the one who suffers · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 5 years (2023, 2025), 10 marks, 6 of 93 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
 
-## 8 · Stillness as life and renewal, learnt from nature · long answer (5)
+## 8 · Stillness as life and renewal, learnt from nature · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 5 years (2025, 2026), 10 marks, 4 of 93 papers.
-2. **The board's words:** "Analyse both the poems".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2025 · 1/2/1 · Q12(B) [5]: Kamala Das (sic) in 'Keeping Quiet' and Keats in 'A Thing of Beauty' depict nature as a source of inspiration and strength to man. Analyse both the poems in terms of the above perspective.
-    - Keeping Quiet: Earth inspires Man to take a break for rejuvenation/ better life
-    - Keeping Quiet: gather strength from within himself to make a difference
-    - Keeping Quiet: end misunderstandings and start afresh for a better future
-    - A Thing of Beauty: nature is an everlasting source of happiness
-    - A Thing of Beauty: gives strength and inspiration to Man to face the struggles of life
-    - A Thing of Beauty: nature removes the pall of darkness from our lives
-    - A Thing of Beauty: things of beauty give solace to Man
-    - A Thing of Beauty: wreathing a flowery band connects us with Earth
-    - Content: (any three – at least one from each part) **[3]** *(Wer with reference to 'My Mother at Sixty-six'.by Kamala Das also to be duly considered.; (any other relevant point))*
-    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The scheme repeats the slip and also accepts an answer on My Mother at Sixty-six (2025, paper 121).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 9 · The dark feelings that beauty lifts · short answer (2)
 
@@ -248,26 +234,20 @@
 6. **Traps:** Two things are needed for the content mark, half a mark each (2022 compartment, paper 162).
 7. **2027 watch inside this chapter: MEDIUM** · asked in 2 of 5 years.
 
-## 10 · Ageing set against youth, and life that passes · long answer (5)
+## 10 · Ageing set against youth, and life that passes · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 5 years (2026), 5 marks, 3 of 93 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 11 · Quiet introspection across two poems · long answer (5)
+## 11 · Quiet introspection across two poems · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 5 years (2024), 5 marks, 1 of 93 papers.
 2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
-## 12 · Silence and pause that lead to introspection and understanding · long answer (5)
+## 12 · Silence and pause that lead to introspection and understanding · long answer (5), with another text
 
 1. **Weight:** asked 1 time in 1 of 5 years (2025), 5 marks, 1 of 93 papers.
-2. **The board's words:** "Discuss how".
-3. **Value points:** see the model question.
-4. **Other askings:** none quoted here.
-5. **Model question** · Board 2025 · 1/4/3 · Q12(B) [5]: Discuss how the poems 'Keeping Quiet' and 'A Thing of Beauty' draw attention to the importance of beauty and introspection.
-    - its scheme lines stand in the Bank.
-6. **Traps:** The three content points must include at least one from each text (2025, paper 143).
-7. **2027 watch inside this chapter: MEDIUM** · asked in 1 of 5 years.
+2. No question of it is quoted in this Pack. **2027 watch inside this chapter: MEDIUM.**
 
 ## 13 · Nature as the band that ties us to the Earth · short answer (2)
 
@@ -278,7 +258,8 @@
 4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/1/1 · Q5(iv): Explain "On every morrow are we wreathing. (sic) A flowery band to bind us to the earth ...". (A Thing of Beauty)
 5. **Model question** · Board 2026 · 1/3/3 · Q10(iii) [2]: Keats feels that nature binds us to the Earth. How does he justify this ? (A Thing of Beauty)
-    - its scheme lines stand in the Bank.
+    - Content: on every morrow we are wreathing a flowery band that connects us to the Earth/ activities that bring us closer to the Earth **[1]**
+    - Expression **[1]**
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 2 of 5 years.
 
@@ -291,7 +272,8 @@
 4. **Other askings** (newest first):
     - Compartment 2022 Term 2 · 1/6/1 · Q5(iii): What are the things of beauty that the poet mentions in the poem 'A Thing of Beauty' ?
 5. **Model question** · Board 2022 Term 2 · 1/1/2 · Q5(iv) [2]: According to the poet, Keats, nature offers a vast array of beautiful things around us which we fail to notice in our mundane life. List the beautiful things.
-    - its scheme lines stand in the Bank.
+    - CONTENT: sun, moon (any two) **[1]** *(Any 2 of the 12 things in one list. Also paid: trees; rivulets; daffodils; musk rose; nature around; sheep grazing; green pastures; tombs; legends; inspiring stories of mighty dead)*
+    - Expression: (Deduct 1/2 mark for three or more grammatical / spelling mistakes) **[1]**
 6. **Traps:** Two things are needed for the full content mark (2022, paper 112; 2022 compartment, paper 161).
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 5 years.
 

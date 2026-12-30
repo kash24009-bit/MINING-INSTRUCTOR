@@ -48,7 +48,10 @@ class U:
         if s.q == 5: return 'letter to the editor' if r['q_type'] == 'EDT' else 'job application with bio-data'
         if s.q == 6: return 'article' if r['q_type'] == 'ART' else 'report'
         if s.q in (7, 8, 9): return 'extract'
-        if s.q == 12: n = sum(c in POEM for c in s.ch); return 'two poems' if n >= 2 else 'a poem and a prose text' if n else 'two prose texts'
+        if s.q == 12:                                        # 2022 and most of 2023 asked about one text, every paper since 2024 joins two
+            n = sum(c in POEM for c in s.ch)
+            if len(s.ch) == 1: return 'one poem' if n else 'one prose text'
+            return 'two poems' if n >= 2 else 'a poem and a prose text' if n else 'two prose texts'
         return skill(r)
 
 def units():

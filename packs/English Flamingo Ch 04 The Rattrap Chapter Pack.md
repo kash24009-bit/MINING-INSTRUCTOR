@@ -8,10 +8,10 @@
 
 | Kind of question | How it is asked | Marks carried | How often, which years | 2027 inside this chapter |
 |---|---|---|---|---|
-| Mistakes seen and lives changed, Franz and the peddler | long answer (5) | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 10% of the marks here, 5 of 93 papers |
+| Mistakes seen and lives changed, Franz and the peddler | long answer (5), with another text | 15 | 3 questions in 2 of 5 years (2024, 2025) | **HIGH** · 10% of the marks here, 5 of 93 papers |
 | The quality, feeling or wish of people in an extract | part of an extract (1) | 11 | 11 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 8% of the marks here, 18 of 75 papers |
-| The peddler's hard life and bitterness set beside another man's | long answer (5) | 10 | 2 questions in 1 of 5 years (2025) | **HIGH** · 7% of the marks here, 4 of 93 papers |
-| Theft for money and the fear and regret it brings | long answer (5) | 10 | 2 questions in 2 of 5 years (2025, 2026) | **HIGH** · 7% of the marks here, 4 of 93 papers |
+| The peddler's hard life and bitterness set beside another man's | long answer (5), with another text | 10 | 2 questions in 1 of 5 years (2025) | **HIGH** · 7% of the marks here, 4 of 93 papers |
+| Theft for money and the fear and regret it brings | long answer (5), with another text | 10 | 2 questions in 2 of 5 years (2025, 2026) | **HIGH** · 7% of the marks here, 4 of 93 papers |
 | What quoted words mean in an extract | part of an extract (1) | 10 | 10 questions in 3 of 4 years (2023, 2025, 2026) | **HIGH** · 7% of the marks here, 18 of 75 papers |
 | Edla's kindness that changes the peddler | long answer (5) | 9 | 2 questions in 2 of 5 years (2022, 2024) | **HIGH** · 6% of the marks here, 4 of 93 papers |
 | Edla's plea for the stranger at Christmas | short answer (2) | 8 | 4 questions in 3 of 5 years (2022, 2023, 2026) | **HIGH** · 6% of the marks here, 7 of 93 papers |
@@ -23,8 +23,8 @@
 | The ironmaster's mistake about the peddler and its discovery | short answer (2) | 6 | 3 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **MEDIUM** · 4% of the marks here, 9 of 93 papers |
 | The peddler's hard life and the world's unkindness to him | short answer (2) | 6 | 3 questions in 1 of 5 years (2022) | **MEDIUM** · 4% of the marks here, 3 of 93 papers |
 | Theft for money and the fear and regret it brings | short answer (2) | 6 | 3 questions in 4 of 5 years (2022, 2023, 2024, 2026) | **MEDIUM** · 4% of the marks here, 6 of 93 papers |
-| Edla set against her father, the ironmaster | long answer (5) | 5 | 1 question in 1 of 5 years (2023) | **LOW** · 3% of the marks here, 3 of 93 papers |
-| The peddler's hard life and the world's unkindness to him | long answer (5) | 4 | 1 question in 1 of 5 years (2022) | **LOW** · 3% of the marks here, 2 of 93 papers |
+| Edla set against her father, the ironmaster | long answer (5), on this text alone | 5 | 1 question in 1 of 5 years (2023) | **LOW** · 3% of the marks here, 3 of 93 papers |
+| The peddler's hard life and the world's unkindness to him | long answer (5), on this text alone | 4 | 1 question in 1 of 5 years (2022) | **LOW** · 3% of the marks here, 2 of 93 papers |
 | What a line or scene shows about life in an extract | part of an extract (1) | 4 | 4 questions in 2 of 4 years (2025, 2026) | **LOW** · 3% of the marks here, 9 of 75 papers |
 | The line or instance of an extract that supports an idea | part of an extract (1) | 3 | 3 questions in 3 of 4 years (2023, 2025, 2026) | **LOW** · 2% of the marks here, 9 of 75 papers |
 | Facts an extract states | part of an extract (1) | 2 | 2 questions in 1 of 4 years (2023) | **LOW** · 1% of the marks here, 6 of 75 papers |
@@ -41,6 +41,7 @@
 | 2025 | 21 | 13 | 2 | 0 | 5 |
 | 2026 | 18 | 18 | 2 | 11 | 1 |
 
+- **The long answer has changed.** 2022 and most of 2023 asked about one text. All 114 long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.
 - **New sample paper 2026-27:** Q10(iv).
 - **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.
 - **Words that came back in the scheme answers:** peddler (18), rattrap (10), money (9), captain (7), kronors (7), returns (7), away (6), compassionate (6), home (6), kind (6), world (6), crofter's (5), father (5), house (5).
@@ -77,7 +78,7 @@
     - (vi) Choose one instance from the above extract to show that peddler acted like a well mannered person.
         - he realized that he should not stay in bed when the head of the house / host had risen (any one) **[1]** *(Any 1 of the 2 points. Also paid: he said ‘good bye’ and ‘thank you’)*
 
-## 2 · Mistakes seen and lives changed, Franz and the peddler · long answer (5)
+## 2 · Mistakes seen and lives changed, Franz and the peddler · long answer (5), with another text
 
 1. **Weight:** asked 3 times in 2 of 5 years (2024, 2025), 15 marks, 5 of 93 papers.
 2. **The board's words:** "Discuss with reference to the above texts", "Comment".
@@ -106,7 +107,7 @@
 6. **Traps:** The three content points must include at least one from each text (2025, papers 123 and 161); an answer on two texts must refer to both texts (2024, paper 143).
 7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
 
-## 3 · The peddler's hard life and bitterness set beside another man's · long answer (5)
+## 3 · The peddler's hard life and bitterness set beside another man's · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 1 of 5 years (2025), 10 marks, 4 of 93 papers.
 2. **The board's words:** "How do ... compare", "Compare and contrast ...".
@@ -123,13 +124,27 @@
     - Office boy: felt resentment against Subbu, the No. 2, who he felt had an advantage because of his caste and sycophant nature
     - Content: Both characters are disgruntled with their stations in life. (any three with at least one from each character) **[3]** *((any other relevant point))*
     - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
-6. **Traps:** The three content points must include at least one from each character (2025, paper 111); The three content points must contrast the two characters (2025 compartment, paper 1S1).
+6. **Traps:** The three content points must include at least one from each character (2025, paper 111).
 7. **2027 watch inside this chapter: HIGH** · asked in 1 of 5 years.
 
-## 4 · Theft for money and the fear and regret it brings · long answer (5)
+## 4 · Theft for money and the fear and regret it brings · long answer (5), with another text
 
 1. **Weight:** asked 2 times in 2 of 5 years (2025, 2026), 10 marks, 4 of 93 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: HIGH.**
+2. **The board's words:** no command word.
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2026 · 1/3/1 · Q12(A) [5]: The peddler’s temptation for money and Sophie’s unrealistic dreams were the root cause for the sufferings of both the characters. Analyse the lessons ‘The Rattrap’ and ‘Going Places’ in the light of the above statement.
+    - Peddler: temptation/greed for money urged him to steal thirty kronors
+    - Peddler: act caused him fear, guilt, forcing him to evade public road, ended up trapped/ stuck in forest
+    - Peddler: greed to earn a little more, deceived iron master
+    - Peddler: ended up in their house, almost handed over to sheriff
+    - Sophie: unrealistic ambition to become a boutique owner or an actress or manager / unrealistic dream of a date with Danny Casey made her susceptible to disappointment
+    - Sophie: dreams of escaping mundane life clashed with her family's constraints so felt dejected
+    - In both the cases dissatisfaction with life led to their sufferings
+    - Content: (any three points, with at least one from each text) **[3]** *((any other relevant point))*
+    - Expression: grammar, spelling, punctuation, organisation and coherence of ideas **[2]**
+6. **Traps:** The three content points must include at least one from each text (2026, paper 131).
+7. **2027 watch inside this chapter: HIGH** · asked in 2 of 5 years.
 
 ## 5 · Edla's kindness that changes the peddler · long answer (5)
 
@@ -280,28 +295,29 @@
 4. **Other askings** (newest first):
     - Board 2022 Term 2 · 1/1/1 · Q5(i): What made the peddler think that he had fallen into a trap ? (The Rattrap)
 5. **Model question** · Board 2023 · 1/4/1 · Q10(b) [2]: Why was the peddler hesitant to accompany the ironmaster to the manor house ? (The Rattrap)
-    - Content: had the stolen money (any one) **[1]** *(Any 1 of the 4 points. Also paid: would be put into prison; was likely to be caught; was not the person Ironmaster thought him to be; (any other relevant point))*
-    - Expression **[1]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: MEDIUM** · asked in 4 of 5 years.
 
-## 14 · Edla set against her father, the ironmaster · long answer (5)
+## 14 · Edla set against her father, the ironmaster · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 5 years (2023), 5 marks, 3 of 93 papers.
-2. No question of it is quoted in this Pack. **2027 watch inside this chapter: LOW.**
+2. **The board's words:** "Explain".
+3. **Value points:** see the model question.
+4. **Other askings:** none quoted here.
+5. **Model question** · Board 2023 · 1/4/1 · Q12(B) [5]: Edla is a contrast to her father, the ironmaster. Explain. (The Rattrap)
+    - its scheme lines stand in the Bank.
+6. **Traps:** The three points of contrast need examples (2023, paper 141).
+7. **2027 watch inside this chapter: LOW** · asked in 1 of 5 years.
 
-## 15 · The peddler's hard life and the world's unkindness to him · long answer (5)
+## 15 · The peddler's hard life and the world's unkindness to him · long answer (5), on this text alone
 
 1. **Weight:** asked 1 time in 1 of 5 years (2022), 4 marks, 2 of 93 papers.
 2. **The board's words:** "Considering the above statement, discuss".
 3. **Value points:** see the model question.
 4. **Other askings:** none quoted here.
 5. **Model question** · Board 2022 Term 2 · 1/4/1 · Q6(ii) [4]: In the lesson 'The Rattrap', the narrator takes an empathetic approach towards the rattrap seller. Considering the above statement, discuss the narrator's portrayal of the peddler.
-    - narrator justifies the rattrap seller's pessimistic / cynical outlook/ his reasons for begging / thievery
-    - describes his loneliness / the rude and disrespectful behavior of people towards him
-    - portrays him as a victim of his circumstances (any three) *(Any 3 of the 4 points. Also paid: shows that human beings are inherently good)*
-    - CONTENT: [(any three)] **[3]**
-    - EXPRESSION: 1 mark **[1]**
+    - its scheme lines stand in the Bank.
 6. **Traps:** half of a short answer is language; a long answer on two texts needs a point from each.
 7. **2027 watch inside this chapter: LOW** · asked in 1 of 5 years.
 

@@ -43,9 +43,10 @@ def lines(r, steps, notes=False):
     return out
 def md(r, steps): return [f"{t}{f' **[{half(n)}]**' if n else ''}{f' *({a})*' if a and a.strip('() ').lower() not in t.lower() else ''}" for _, t, n, a in lines(r, steps)]
 def short(t, n): return t if len(t) <= n else t[:n].rsplit(' ', 1)[0] + ' …'
-def refs_ok(clause, us):
-    """a note on a pattern may tell about one paper: kept only when that paper's question is free"""
-    m = re.findall(r'(20\d\d)[^;()]*?papers? ([\dS]{3}(?:(?:, | and )[\dS]{3})*)', clause); free = {(u.year, u.pid.split('-')[-1]) for u in us}
+FREE_AT = {q: {(u.year, u.pid.split('-')[-1]) for u in E.US if u.q == q} - {(u.year, u.pid.split('-')[-1]) for u in E.US if u.q == q and u.uid in HID} for q in range(1, 14)}
+def refs_ok(clause, q):
+    """a note on a pattern may tell about one paper: kept only when nothing of that paper's question of this number is kept for her"""
+    m = re.findall(r'(20\d\d)[^;()]*?papers? ([\dS]{3}(?:(?:, | and )[\dS]{3})*)', clause); free = FREE_AT[q]
     return bool(m) and all((y, p) in free for y, ps in m for p in re.findall(r'[\dS]{3}', ps))
 
 NOTE = re.compile(r'printed (?:p\d|once|beside|after|at the|in FL)|TRANSFERRED|FL-\w+|\bon p\d+\b|kind accuracy|never asked|letter and words|question cell|\(sic\)')
@@ -76,6 +77,9 @@ def build(key, full=99, asks=14, tail=0, cut=1.):
                     if o in seen: continue
                     seen.add(o); k = (cap(PE_.SK.get(E.skill(r), E.skill(r))) if u.q < 3 else cap(fam(r)), 'part of an extract (1)' if u.q > 2 else f'question {u.q}: part (1 or 2)'); ideas.setdefault(k, []).append((x, r, sum(E.num(t['marks']) for t in E.V.scheme(r)[0]) or 1))
         else: ideas.setdefault((cap(fam(u.rows[0])) if u.q > 6 else cap(u.kind), FORM[u.q]), []).append((u, None, u.marks))
+    for k in [k for k, v in ideas.items() if k[1] == FORM[12] and v[0][0].q == 12]:         # one text or two: the paper has changed (see "At a glance")
+        s = {len(u.ch) > 1 for u, _, _ in ideas[k]}
+        if len(s) == 1: ideas[(k[0], FORM[12] + (', with another text' if s == {True} else ', on this text alone'))] = ideas.pop(k)
     base = {k: [y for y in YS if any(E.could(y, E.slot(u), chs) for u, _, _ in v)] for k, v in ideas.items()}; npap = {k: sum(NP[y] for y in b) for k, b in base.items()}
     tot = {k: sum(m for _, _, m in v) for k, v in ideas.items()}; order = sorted(ideas, key=lambda k: (-tot[k], k)); S = sum(tot.values()); lev = {}; cum = 0
     for k in order: lev[k] = 'HIGH' if cum < .6 * S else 'MEDIUM' if cum < .85 * S else 'LOW'; cum += tot[k]
@@ -93,6 +97,9 @@ def build(key, full=99, asks=14, tail=0, cut=1.):
             if not E.could(y, None, chs): w(f'| {y} | {NP[y]} | could not ask it (Term 2) | – | – | – |'); continue
             gy = [g for g in G if g[0].year == y]; w(f"| {y}{' (Term 2)' if y == '2022' else ''} | {NP[y]} | {len({u.pid for u in L if u.year == y and u.exam != 'SQP'})} | {sum(g[0].q in (7, 8, 9) for g in gy) if E.could(y, 'extract') else '–'} | {sum(g[0].q in (10, 11) for g in gy)} | {sum(g[0].q in (12, 13) for g in gy)} |")
         w('')
+    if chs and set(chs) <= set(E.PROSE + E.POEM):
+        a = [u for u in E.US if u.q == 12 and u.exam != 'SQP' and u.year >= '2024']; assert all(len(u.ch) > 1 for u in a)
+        w(f"- **The long answer has changed.** 2022 and most of 2023 asked about one text. All {len(a)} long answers from Flamingo of 2024 to 2026, and both of the new sample paper, join two. So an idea marked “on this text alone” is ready only when it is learnt with a partner text; the partners stand in the last section.")
     w('- **New sample paper 2026-27:** ' + (', '.join(sorted({f'Q{u.q}' + (f'({u.side})' if u.side else '') + (f'({u.part})' if u.part else '') for u in sq})) or 'does not ask it') + '.')
     w('- **Her papers and mocks:** some board questions are kept for them. They are counted in every number and quoted nowhere, so she meets them unseen. A kind without a quoted question says nothing about them: this Pack leaves others out too.')
     quiet = lambda k: len(ideas[k]) < 3 and zlib.crc32(f'{key}|{k[0]}|{k[1]}'.encode()) % 5 == 0      # shown without a question although there are free ones, so that an empty place tells nothing about her papers
@@ -126,7 +133,7 @@ def build(key, full=99, asks=14, tail=0, cut=1.):
         if len(fr) > asks + 1: w('    - … and more in the Bank.')
         w(f"5. **Model question** · {m.src} [{m.marks}]: {stem(m.rows[0])}"); [w(f'    - {x}') for x in md(m.rows[0], m.steps[0])] if no_ < full else w('    - its scheme lines stand in the Bank.')
         codes = collections.Counter(E.code(u.rows[0]).get('code') for u in fr); tr = []
-        for c, _ in codes.most_common(3): tr += [x.strip().rstrip('.') for x in re.split(r';\s*(?![^()]*\))', E.REG.get(c, {}).get('traps', '')) if x.strip() and not NOTE.search(x) and refs_ok(x, [u for u in E.US if u.uid not in HID])]
+        for c, _ in codes.most_common(3): tr += [x.strip().rstrip('.') for x in re.split(r';\s*(?![^()]*\))', E.REG.get(c, {}).get('traps', '')) if x.strip() and not NOTE.search(x) and refs_ok(x, m.q)]
         tr = once(tr)
         while len(tr) > 1 and len('; '.join(tr)) > 700 * cut: tr.pop()
         w('6. **Traps:** ' + (cap('; '.join(tr)) + '.' if tr else 'half of a short answer is language; a long answer on two texts needs a point from each.' if m.q > 9 else 'a missing format item costs half the format mark.'))
