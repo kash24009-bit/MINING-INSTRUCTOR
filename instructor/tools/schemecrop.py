@@ -1096,6 +1096,7 @@ def light(g, ids, ws, box):
 # finding goes wrong: most scanned pages (the Physics schemes of 2026), a neighbour's drawing, a caption cut through, a value table beside a graph.
 # The box may end anywhere in the white round the drawing (it is drawn in to the ink); what lies in a `white` (x0, y0, x1, y1) is left out.
 BY_HAND = {
+    '2024-5651-Q19A-ii': [(3, 51.7, 212.9, 120.9, 231.4, 'page')],
     '2023-5511-Q30A': [(11, 36.5, 46.5, 161, 110.5)],
     '2023-5521-Q24': [(6, 30.5, 12.8, 155, 76)],
     '2023-5521-Q31A-iii': [(10, 44, 222, 95, 269)],
@@ -1203,6 +1204,9 @@ def by_hand(sub, fid, b):
     """(image, box) of a place set by hand, all its ink as printed, without the rules of the scheme's table"""
     g, k = page(sub, fid, b[0]), DPI / 25.4
     x0, y0, x1, y1 = (int(round(v * k)) for v in b[1:5])
+    if 'page' in b[5:]:                                       # a pasted picture whose own edge carries ink: straight from the page
+        px = pymupdf.open(index()[sub][fid])[b[0] - 1].get_pixmap(dpi=DPI, colorspace=pymupdf.csGRAY); a = np.frombuffer(px.samples, np.uint8).reshape(px.height, px.width)
+        return np.pad(a[y0:y1, x0:x1], 12, constant_values=255), [x0, y0, x1, y1]
     im = g.im[y0:y1, x0:x1].copy()
     im[ndimage.binary_dilation(g.rule[y0:y1, x0:x1], iterations=2)] = 255
     for w in b[5:]:

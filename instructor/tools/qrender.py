@@ -187,9 +187,9 @@ def misprint(rows):
 
 
 def sidelabel(rows):
-    """does the stem of this side open with the side's own name, "(a) …" or "(b) …" (not with the label of a part (a))?"""
-    r = rows[0]; m = re.match(r'\(([a-zA-Z])\)', (r['stem'] or '').strip())
-    return bool(m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1))
+    """the side's own name where its stem opens with it, "a" of "(a) …" or "A" of "(A) …" (not the label of a part (a)), else nothing"""
+    r = rows[0]; m = re.match(r'\(([a-zA-Z])\)', printed(r, r['stem'] or '').strip())
+    return m.group(1) if m and r['side'] and m.group(1).lower() == r['side'].lower() and (path(r)[:1] or [''])[0] != m.group(1) else ''
 
 
 @functools.lru_cache(None)
@@ -441,8 +441,11 @@ ASIDE = re.compile(r"\s*\[((?:the scheme|scheme|the OR|figure printed|figure bes
 PRODOT = re.compile(r'(?<![A-Za-z]{3})(?<=[\w)\]^]) \. (?=[(\[]|(?:log|ln|sin|cos|tan|sec|cot|cosec|vec|sqrt|Delta)\b|[A-Za-z](?:_|\b|\^)|d[a-z]\b|-?\d|e\^)')      # K_f . (W_B/M_B), V . I: a product, no full stop
 
 
+# notes that only tell how the scheme's page looks
+LOOKS = re.compile(r'^this line opens page|^no [^;:]{2,60} drawn$|^printed as ten to the power\b|\bprinted double-\w+$|^printed with the \w+ s\w+$|^sic: a \w+ \w+ as printed$|^(?!drawing)[^;:]{3,40}(?<! is) drawn$|^ring drawn\b|\bover the (?:arrow|first|second|third)\b[^;:]*\bunder it$')
 # where on the scheme's page something stands: of no use in a KEY, and never the board's words
 PLACE = [(re.compile(x), y) for x, y in (
+    (r'\s*\(sic: labelled \(?\w+\)? for the paper\'s \(\w+\)\)', ''), (r'\s*[(\[]sic[;:,]\s*the paper\'s part is (?:\(\w+\)\s*)+[)\]]', ''), (r',\s+,\s*', ', '),
     (r'\s*\(no [^()]*\bprinted (?:over|above|below) the arrow[^()]*(?:\([^()]*\)[^()]*)*\)', ''),
     (r'\(Note printed below \([ivx]+\), for the whole question: ', '(Note for the whole question: '),
     (r'; printed below it with no mark of its own: ', '; '),
@@ -527,7 +530,7 @@ def clean(t, pic=False):
     t = plainly(''.join(out) + t[i:])
     for c in LEFT:
         t = c.sub('', t)
-    return re.sub(r'\s+(?=[.,;:])', '', PRODOT.sub('\x00', ' '.join(t.split()))).replace('\x00', ' . ').strip(' ;'), [plainly(n) for n in notes if not re.match(r'this line opens page', n)]
+    return re.sub(r'\s+(?=[.,;:])', '', PRODOT.sub('\x00', ' '.join(t.split()))).replace('\x00', ' . ').strip(' ;'), [plainly(n) for n in notes if not LOOKS.search(n)]
 
 
 def path(r):
@@ -565,6 +568,8 @@ def bare(t, r, first=True, others=()):
         return (re.sub(r'^\s*(?:OR|Or)\b\s*:?\s+(?=\S)', '', t) if first and 'B' in side else t), ''
     if picks(r) and re.fullmatch('[A-Da-d]', ls[-1][0]) and not t[ls[-1][1]:].startswith('('):
         ls = ls[:-1]                                          # the last one is the answer itself
+    if len(ls) > 1 and t[ls[-1][1]:].startswith('/'):
+        ls = ls[:-1]                                          # "(b) (b)/…": the second one is what the question asks for
     heads = {x for o in others for x, _ in chain(o)[0][:2]}; cut = cut if first and 'B' in side else 0
 
     def listed(n):
@@ -722,7 +727,7 @@ ALT = re.compile(r'\s*(?:Alternatively|Alternate(?:ly| method)?|Alternative (?:m
 FIG = re.compile(r'(?:^|(?<=[;:.] )|(?<=\) ))(?:(?:labelled |neat |ray |circuit |phasor |vector |energy level |energy band |schematic |block |free body )*(?:figure|graph|diagram|sketch)|circuit)(?: [^:;=]{0,40})?:\s[^;]*(?:;\s*|$)', re.I)
 
 
-def cells(sub, t):
+def cells(sub, t, table=False):
     """a comparison that the scheme prints as a table and the vault writes with bars, as two columns: "Table: A | B: a1 | b1; a2 | b2",
     "1. A: a | B: b", "1. a | 1. b"; None for a cell of electrochemistry, a modulus, a flow chart or anything it can't read for certain"""
     k = re.match(r'(.*?)\b(Corner [Pp]oints?) \| ([^:|]+): ((?:[A-Z]?\s*\([^()]*(?:\([^()]*\)[^()]*)*\)\s+[^;]+(?:;\s*|$)){2,})$', t)
@@ -733,6 +738,9 @@ def cells(sub, t):
                 + f'<b>{tx(sub, k.group(2))}</b><b>{tx(sub, k.group(3))}</b>' + ''.join(f'<span>{tx(sub, x.group(1))}</span><span>{tx(sub, x.group(2))}</span>' for x in R) + '</div>'
     if ' | ' not in t or re.search(r'\|\||\|\S[^|]*\S\||\((?:aq|s|g|l)\)|\bM\)|log\s*\||->|=>', t):
         return None
+    if table and t.count(' | ') == 1 and ':' not in t:       # one more row of the table that the line before began
+        return '<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:5mm">' + ''.join(f'<div>{tx(sub, x.strip(" ;"))}</div>' for x in t.split(' | ')) + '</div>'
+    t = re.sub(r'^((?:\(\w+\)\s*)?)[Tt]able:\s+(?=[A-Z][^:|]{2,45}:[^|]+ \| [A-Z][^:|]{2,45}:)', r'\1', t)
     m = re.match(r'(.*?)\b[Tt]able:?\s+([^|:]{2,60}?) \| ([^|:;]{2,60}?)(?:, row \d+)?:\s+(.+)$', t)
     q = None if m else re.match(r'([a-z][^:|]{5,60}):\s+(?=[A-Z])(.+)$', t)
     pre, head, body = (m.group(1).strip(), (m.group(2), m.group(3)), m.group(4)) if m else (q.group(1) + ':', None, q.group(2)) if q else ('', None, re.sub(r'^row \d+:\s+', '', t))
@@ -784,6 +792,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
         if L and r['instance_id'] in _said():
             L[-1]['n'].append(_said()[r['instance_id']])
         at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
+        grid = ''
         for i, x in enumerate(L):
             mk = ' + '.join(marks(m) for m in x['m'] if re.fullmatch(r'[\d.]+', m)) or '–'
             t, wrong = bare(x['t'], r, i == 0, [y['t'] for y in L if y is not x])
@@ -800,7 +809,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
             if m:                                             # an answer letter, always as our papers print the options: (A) to (D)
                 rest = t[m.end():].strip(); body = f'<b>({m.group(1).upper()})</b>' + (f' {up(tx(sub, rest))}' if rest else '') + (f' <span class="note">&nbsp;{up(c)}</span>' if c else '')
             else:
-                body = (cells(sub, t) or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
+                grid = cells(sub, t, grid) if t else ''; body = (grid or tx(sub, t)) if t else ('<span class="note">the drawing below</span>' if mine else '<span class="note">the drawing the question asks for</span>' if x['draw'] else '')
             if sub == 'CHE' and re.search(r'\bdrawn\b', t) and '<span class="note">' not in body:      # the board drew it; the words are the miner's
                 body = f'<span class="note">drawn, in words:</span> {body}'
             if x['a']:

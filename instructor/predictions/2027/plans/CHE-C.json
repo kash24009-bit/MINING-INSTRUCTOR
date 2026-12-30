@@ -216,7 +216,7 @@
    "codes": [
     "CH-04-014"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },

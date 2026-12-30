@@ -892,7 +892,7 @@
     "CH-03-018",
     "CH-03-019"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },
