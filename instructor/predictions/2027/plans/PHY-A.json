@@ -733,7 +733,7 @@
     "PH-09-021",
     "PH-10-018"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },
@@ -1252,7 +1252,7 @@
     "PH-07-057",
     "PH-07-067"
    ],
-   "crop": false,
+   "crop": true,
    "crop_ok": "",
    "scheme": "own"
   },

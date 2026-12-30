@@ -196,14 +196,15 @@ def sidelabel(rows):
 def _fixes():
     p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'print-fixes.csv'); out = collections.defaultdict(list)
     for x in csv.DictReader(open(p, encoding='utf-8')) if os.path.exists(p) else ():
-        out[x['uid']].append((x['find'], x['put']))
+        out[x['uid']].append((x['find'], x['put'], x['why'].startswith('KEY')))
     return out
 
 
-def printed(r, t):
-    """the words as the board prints them, where the vault's notation can't tell: "1 x 10^-10" and "10^-10" are both 1e-10 there (print-fixes.csv)"""
-    for a, b in _fixes().get(r['instance_id'], ()):
-        t = t.replace(a, b)
+def printed(r, t, key=False):
+    """the words as the board prints them, where the vault's notation can't tell: "1 x 10^-10" and "10^-10" are both 1e-10 there (print-fixes.csv);
+    a row whose reason begins with KEY is for the scheme lines, every other one for the question"""
+    for a, b, k in _fixes().get(r['instance_id'], ()):
+        t = t.replace(a, b) if k == key else t
     return t
 
 
@@ -600,10 +601,21 @@ def name(sub, r):
     return ''.join(f'({sheet.esc(x)})' for x in p)
 
 
+@functools.lru_cache(None)
+def _ours():
+    """rows whose lines the vault took over from another question's scheme although that scheme treats another case (own-lines.csv): they are worked out, and say so"""
+    p = os.path.join(ROOT, 'instructor', 'predictions', '2027', 'own-lines.csv')
+    return {x['uid'] for x in csv.DictReader(open(p, encoding='utf-8'))} if os.path.exists(p) else set()
+
+
+def worked(r, s):
+    return s['provenance'] == 'INFERRED' or r['instance_id'] in _ours() and s['provenance'] != 'PRINTED'
+
+
 def unprinted(v, rows, said=None):
     """what a KEY has to say where the board has published no scheme for a question (MI-02: never without saying so)"""
     from milib import label
-    P = [s['provenance'] for r in rows for s in v.scheme(r)[0] if s['provenance'] != 'PRINTED']
+    P = ['INFERRED' if worked(r, s) else s['provenance'] for r in rows for s in v.scheme(r)[0] if s['provenance'] != 'PRINTED']
     if not P or said is not None and said & {'unprinted'}:
         return ''
     if said is not None:
@@ -741,20 +753,20 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
         out.append(f'<div class="step{" lab" if lab else ""}{near}">' + (f'<div class="lb">{l}</div>' if lab else '') + f'<div class="t">{body}</div><div class="mk">{mk}</div></div>')
     for r in rows:
         st, src = v.scheme(r); mine = drawings(v, r, pics, st); loan, whose = ([], '') if mine else lent(v, r, pics)
-        nm = name(sub, r); l = nm if nm != last else ''; last = nm; bars = re.split(r'\s*\|\s*(?=\([A-D]\))', r['options'] or '')
-        named_ = len(bars) == 4 and all(re.fullmatch(r'\([A-D]\)\s*[A-Z]\.?', o.strip()) for o in bars); pair = bool(re.search(r'\bReason ?\(R\)', r['stem'] or ''))
+        nm = name(sub, r); l = nm if nm != last else ''; last = nm; bars = re.split(r'\s*\|\s*(?=\(?[A-D]\))', r['options'] or '')
+        named_ = len(bars) == 4 and all(re.fullmatch(r'\(?[A-D]\)\s*[A-Z]\.?', o.strip()) for o in bars); pair = bool(re.search(r'\bReason ?\(R\)', r['stem'] or ''))
 
         def up(h):                                            # options that are the letters of a drawing, A and R of an assertion: words, not quantities
             return re.sub(r'<tex>([A-Z])((?:\\text\{[.,;:)]+\})?)</tex>', lambda m: m.group(1) + re.sub(r'\\text\{(.*)\}', r'\1', m.group(2)) if named_ or pair and m.group(1) in 'AR' else m.group(0), h)
         if not st:
             row(l, '<span class="note">The board prints no scheme for this one.</span>', ''); continue
-        cnt = collections.Counter(s['alt_accepted'] for s in st if s['alt_accepted']); block = [a for a in cnt if cnt[a] > 1 or ALT.match(a)]
+        cnt = collections.Counter(a for a in (printed(r, s['alt_accepted'], True) for s in st) if a); block = [a for a in cnt if cnt[a] > 1 or ALT.match(a)]
         L = []
         for s in st:
-            t, notes = clean(s['step_text'], bool(mine)); a = s['alt_accepted']
+            t, notes = clean(printed(r, s['step_text'], True), bool(mine)); a = printed(r, s['alt_accepted'], True)
             if L and (t and L[-1]['t'] == t or again(s['step_text'])):
                 L[-1]['m'].append(s['marks']); continue
-            L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=s['provenance'] == 'INFERRED', draw=s['step_kind'] in ('diagram', 'graph')))
+            L.append(dict(t=t, m=[s['marks']], n=notes, a='' if a in block else a, inf=worked(r, s), draw=s['step_kind'] in ('diagram', 'graph')))
         if L and r['instance_id'] in _said():
             L[-1]['n'].append(_said()[r['instance_id']])
         at = max([i for i, x in enumerate(L) if x['draw'] or FIG.search(x['t'])] or [len(L) - 1])       # the drawing stands right under the line that names it
@@ -792,7 +804,7 @@ def key(v, rows, pics=None, heads=True, parts=0, said=None):
                 out.append(f'<div class="fig keep">{sheet.img(p["path"], f"""{min(float(p["width_mm"]), 150):.1f}mm""")}</div>')
         for a in block:
             m = ALT.match(a)
-            t, n = clean(m.group(2) if m else a, bool(mine)); ours = all(s['provenance'] == 'INFERRED' for s in st if s['alt_accepted'] == a); head = ('Another way' if ours else 'Another way the board accepts') if m else 'Note' if ours else 'Note from the scheme'
+            t, n = clean(m.group(2) if m else a, bool(mine)); ours = all(worked(r, s) for s in st if printed(r, s['alt_accepted'], True) == a); head = ('Another way' if ours else 'Another way the board accepts') if m else 'Note' if ours else 'Note from the scheme'
             t = re.sub(r'^Note\s*:\s*', '', t); t = bare(t, r, False)[0] if m else t; flat = lambda z: re.sub(r'[^a-z0-9]', '', z.lower())
             if not m and flat(t) and flat(t) in flat(' '.join(y['t'] for y in L)):
                 continue                                      # the line above says it already

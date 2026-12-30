@@ -42,8 +42,8 @@ CSS = qrender.CSS + """<style>
 .dir{font-size:9.6pt;margin:1mm 0 4mm;break-inside:avoid;break-after:avoid} .dir .codes div{padding-left:7.5mm;text-indent:-7.5mm;margin:.3mm 0}
 .side{position:relative;padding-left:9mm} .side>b.l{position:absolute;left:0;top:0;font-weight:normal} .or{margin:1.4mm 0;font-size:10pt}
 .kq{margin:0 0 4.4mm} .kt{font-family:Inter,sans-serif;font-size:8.8pt;font-weight:600;margin:0 0 .6mm;break-after:avoid;break-inside:avoid} .kt span{font-weight:400;color:#555} .kt .chip{font-weight:600;margin-left:1mm} .kt .chip.HIGH{color:#fff} .kt .chip.MEDIUM{color:#0e3d7e}
-.kq p{break-after:avoid} .sd{font-weight:bold;margin:1.4mm 0 .3mm;break-after:avoid} .kq .or{font-size:8.8pt;margin:1mm 0;break-after:avoid} .ans{font-size:9.9pt} table.list td.w{width:22mm;border-left:.18mm solid #d9d9d9}
-.end{text-align:center;font-weight:bold;font-size:10pt;margin:3mm 0 0} .slipped{font-size:8.6pt;color:#666;margin:.8mm 0 0}
+.kq p{break-after:avoid;break-inside:avoid} .sd{font-weight:bold;margin:1.4mm 0 .3mm;break-after:avoid} .kq .or{font-size:8.8pt;margin:1mm 0;break-after:avoid} .ans{font-size:9.9pt} table.list td.w{width:22mm;border-left:.18mm solid #d9d9d9}
+.yours{margin-top:9mm} .yours h1{break-after:avoid} .yours tr{break-inside:avoid} .yours tbody tr:nth-child(-n+5){break-after:avoid} .end{text-align:center;font-weight:bold;font-size:10pt;margin:3mm 0 0} .slipped{font-size:8.6pt;color:#666;margin:.8mm 0 0}
 </style>"""
 TIGHT = '<style>.q{margin-bottom:3.3mm} .sec{margin:4.2mm 0 2.2mm} .q p{margin-bottom:1.1mm} .kq{margin-bottom:3mm} .step{padding:.45mm 0} table.list td{padding-top:.5mm;padding-bottom:.5mm}</style>'
 
@@ -140,17 +140,17 @@ def keybody(sub, title, P, v, T, pics):
             if set(p['sides']) == {'A', 'B'}:
                 html.append('<div class="sd">' + (f'({"ab"["AB".index(k)]})' if named({x: [v.by[u] for u in us] for x, us in p['sides'].items()}) else ('The first side', 'The other side')["AB".index(k)]) + '</div>')
             html.append(qrender.key(v, rows, pics, parts=len(rows_), said=said))
-        m = qrender.marks(p['marks'])
-        out.append(f'<div class="kq ans"><div class="kt">{p["no"]} <span>· {esc(src)} · Chapter {ch}: {"; ".join(tn)}</span> <span class="chip {p["level"]}">{p["level"]}</span> <span style="white-space:nowrap">· {m} mark{"" if m == "1" else "s"}</span></div>{"".join(html)}</div>')
+        m = qrender.marks(p['marks']); words = ('; '.join(tn) or '–').split(' ')
+        out.append(f'<div class="kq ans"><div class="kt">{p["no"]} <span>· {m} mark{"" if m == "1" else "s"} · {esc(src)} · Chapter {ch}: {" ".join(words[:-1])} <span style="white-space:nowrap">{words[-1]} <span class="chip {p["level"]}">{p["level"]}</span></span></span></div>{"".join(html)}</div>')
         tab.append(f'<tr><td class="n">{p["no"]}</td><td class="n">{ch}</td><td>{"; ".join(tn)}</td><td><span class="chip {p["level"]}">{p["level"]}</span></td><td class="n">{m}</td><td class="w"></td></tr>')
         for c, x in p['chapters'].items():
             chap[int(c)] = chap.get(int(c), 0) + float(x)
     N = {int(t['chapter']): priority.chapter(t['chapter_name']) for t in T.values()}
-    out.append('<div class="newpage"></div><h1>Your marks</h1><table class="list"><thead><tr><th class="n">question</th><th class="n">chapter</th><th>topic</th><th>level</th><th class="n">marks</th><th>yours</th></tr></thead><tbody>' + ''.join(tab)
-               + f'<tr><td></td><td></td><td><b>Together</b></td><td></td><td class="n"><b>{total}</b></td><td class="w"></td></tr></tbody></table><h2>By chapter</h2><p class="small sans">A question over two chapters is shared between them.</p>'
+    out.append('<div class="yours"><h1>Your marks</h1><table class="list"><thead><tr><th class="n">question</th><th class="n">chapter</th><th>topic</th><th>level</th><th class="n">marks</th><th>yours</th></tr></thead><tbody>' + ''.join(tab)
+               + f'<tr><td></td><td></td><td><b>Together</b></td><td></td><td class="n"><b>{total}</b></td><td class="w"></td></tr></tbody></table></div><div class="keep"><h2>By chapter</h2><p class="small sans">A question over two chapters is shared between them.</p>'
                '<table class="list"><thead><tr><th class="n">chapter</th><th>name</th><th class="n">marks here</th><th>yours</th></tr></thead><tbody>'
                + ''.join(f'<tr><td class="n">{c}</td><td>{esc(N.get(c, ""))}</td><td class="n">{x:g}</td><td class="w"></td></tr>' for c, x in sorted(chap.items())) + '</tbody></table>'
-               + f'<p class="small sans" style="margin-top:3mm">Topics the forecast calls HIGH carry {level["HIGH"]} of the {total} marks here, MEDIUM {level["MEDIUM"]}, LOW {level["LOW"]}.</p>')
+               + f'<p class="small sans" style="margin-top:3mm">Topics the forecast calls HIGH carry {level["HIGH"]} of the {total} marks here, MEDIUM {level["MEDIUM"]}, LOW {level["LOW"]}.</p></div>')
     return ''.join(out), faults
 
 

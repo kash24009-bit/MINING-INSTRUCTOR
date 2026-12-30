@@ -21,12 +21,12 @@ what=sys.argv[2]
 if what=='papers':
     for a in 'ABC':
         for p in papers.plan(sub,a)['places']:
-            k,_=papers.keybody(sub,'x',[p],v,T,pics); look(f'P{a}{p["no"]}',txt(k.split('<div class="newpage">')[0].split('</p>',1)[1]),False)
+            k,_=papers.keybody(sub,'x',[p],v,T,pics); look(f'P{a}{p["no"]}',txt(k.split('<div class="yours')[0].split('</p>',1)[1]),False)
 if what=='mocks':
     M=mocks.Mocks(sub)
     for n in M.papers:
         for p in M.plans[n]:
-            k,_=papers.keybody(sub,'x',[p],v,M.T,pics); look(f'M{n}K{p["no"]}',txt(k.split('<div class="newpage">')[0].split('</p>',1)[1]),False)
+            k,_=papers.keybody(sub,'x',[p],v,M.T,pics); look(f'M{n}K{p["no"]}',txt(k.split('<div class="yours')[0].split('</p>',1)[1]),False)
 if what=='bank':
     for r in csv.DictReader(open(f'{papers.PRED}/bank-{s}.csv',encoding='utf-8')):
         sr=[v.by[u] for u in r['scheme_uids'].split()]; look(f"B{r['rank'] if 'rank' in r else r['topic_id']}.{r['item_no']}",txt(qrender.key(v,sr,pics)),True)

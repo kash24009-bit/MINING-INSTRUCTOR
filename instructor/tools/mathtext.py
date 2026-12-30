@@ -63,7 +63,6 @@ NORM = [(sub, re.compile(a, re.M), b) for sub, a, b in (
     ('MAT', r"^(?=.*=)(.*[\w)\]])(?<! x)(?<!\band)(?<!\bor)(?<!\bin)(?<!\bby)(?<!\bof)(?<!\beq)(?<!\bto)(?<!\bwith)(?<!\bfrom)(?<!\bpart)(?<!\bcase)(?<!\bfor)(?<!\bas)(?<!\bat)(?<!\bon)(?<!\busing) \((i{1,3}|iv|v|vi)\)$", r"\1 …(\2)"),
     ('MAT', r"(?:(?<=\))|(?<=[ (][a-z])|(?<=\d)) not in (?=[A-Z](?![a-z]))", ' notin '),
     ('', r"(?<=\d) x ?(?=-?\d)(?! ?\d+ ?\))|(?<=\d) x(?=\d)", r" × "),                   # (2 x -2 - 5x3), (3 x3 - 2 x 4)
-    ('PHY', r"\bvaries proportional to ", 'varies propto '),
     ('PHY', r"\bd\((vec\([A-Za-z]+\))\)", r"d \1"),                                             # d(vec(l)): the bracket is the notation's
     ('', r"\b([A-Z])-bar\b", r"bar(\1)"),
     ('', r"(?:(?<=[/(\[_^*+\-])|(?<=[=<>/,+\-*] )|(?<=<= )|(?<=-> ))infinity\b", 'inf'),
